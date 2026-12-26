@@ -54,14 +54,16 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
     for book in books {
         for v in book.verses {
             for version in english_versions() {
+                let text = verse_text(v, version)
                 entries.push(SearchEntry {
                     kind: "verse"
                     id: "${book.slug}-1-${v.verse}-${version}"
                     title: "${book.short_title} 1:${v.verse}"
                     subtitle: v.section.clone()
-                    snippet: verse_text(v, version)
-                    url: "${book.slug}/index.html#v${v.verse}"
+                    snippet: text.clone()
+                    url: "${book.slug}/#v${v.verse}"
                     lang: version.clone()
+                    search: "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
                 })
             }
         }
@@ -80,10 +82,11 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
                     kind: "commentary"
                     id: id.clone()
                     title: "${book.short_title} 1:${v.verse} · ${author_name}"
-                    subtitle: "Commentary"
-                    snippet: c.text.clone()
-                    url: "${book.slug}/index.html#${id}"
+                    subtitle: "Commentary · ${v.section}"
+                    snippet: truncate_snippet(c.text, 160)
+                    url: "${book.slug}/#${id}"
                     lang: "EN"
+                    search: "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${strip_markdown(c.text)}"
                 })
             }
         }
@@ -95,8 +98,9 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
             title: "${l.lemma} (${l.translit})"
             subtitle: "${l.language} · ${l.strongs}"
             snippet: l.gloss.clone()
-            url: "lexicon/index.html#${l.strongs}"
+            url: "lexicon/#${l.strongs}"
             lang: l.language.clone()
+            search: "${l.strongs} ${l.language} ${l.lemma} ${l.translit} ${l.gloss} ${l.definition} ${l.notes}"
         })
     }
     entries
@@ -169,9 +173,14 @@ pub fn build_site(
     std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "search-index.json"), search_json)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "lexicon.json"), lex_json)?
 
-    // Copy the library illustration and shared assets.
+    // Copy the library illustration, OG image, and shared assets.
     let hills = std.sys.Fs.read(std.path.join(assets_dir, "hills.webp"))?
     std.sys.Fs.write(std.path.join(std.path.join(out_dir, "assets"), "hills.webp"), hills)?
+    let og_src = std.path.join(assets_dir, "og-image.png")
+    if std.sys.Fs.exists(og_src)? {
+        let og_img = std.sys.Fs.read(og_src)?
+        std.sys.Fs.write(std.path.join(out_dir, "og-image.png"), og_img)?
+    }
     let css = std.sys.Fs.read_text(std.path.join(assets_dir, "style.css"))?
     let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
@@ -221,6 +230,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         std.sys.write_text("content/books/jude/commentary.md", jude_md)?
         std.sys.write_text("content/books/philemon/book.json", phlm_json)?
         std.sys.write_text("assets/hills.webp", "image")?
+        std.sys.write_text("assets/og-image.png", "png")?
         std.sys.write_text("assets/style.css", "body { margin: 0; }")?
         std.sys.write_text("assets/app.js", "console.log('ok');")?
 
@@ -235,16 +245,25 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert jude_page.contains("Study verse 3")
         assert jude_page.contains("Sample Berean text")
         assert jude_page.contains("Sample King James text")
+        assert jude_page.contains("Jude Commentary — Bible Marrow")
+        assert jude_page.contains("ScholarlyArticle")
+        assert jude_page.contains("og:image")
         let index = std.sys.Fs.read_text("dist/data/search-index.json")?
         assert index.contains("Sample Berean text")
         assert index.contains("Sample King James text")
+        assert index.contains("ἐπαγωνίζεσθαι")
+        assert index.contains("To struggle for the faith.")
+        assert index.contains("jude/#v3")
+        assert !index.contains("index.html")
+        assert !index.contains("**Phlm 1:1**")
         assert std.sys.Fs.read_text("dist/assets/hills.webp")? == "image"
-        assert jude_page.contains("../philemon/index.html#v1")
+        assert std.sys.Fs.read_text("dist/og-image.png")? == "png"
+        assert jude_page.contains("../philemon/#v1")
         assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")
         assert jude_page.contains("https://www.biblemarrow.org/jude/")
 
         let phlm_page = std.sys.Fs.read_text("dist/philemon/index.html")?
-        assert phlm_page.contains("../jude/index.html#v3")
+        assert phlm_page.contains("../jude/#v3")
 
         let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
         assert sitemap.contains("https://www.biblemarrow.org/jude/")
@@ -257,5 +276,8 @@ See **Phlm 1:1** and *Rom 8:28*.
 
         let not_found = std.sys.Fs.read_text("dist/404.html")?
         assert not_found.contains("Passage Not Found")
+        assert not_found.contains("name=\"robots\" content=\"noindex\"")
+        assert !not_found.contains("rel=\"canonical\"")
+        assert !not_found.contains("og:url")
     }
 }

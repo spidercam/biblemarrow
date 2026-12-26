@@ -89,7 +89,7 @@ pub fn ref_url(r: ParsedRef, local_book_slug: str, local_books: Vec<str>, depth_
             if slug == local_book_slug {
                 return "#v${r.verse}"
             }
-            return "${depth_prefix}${slug}/index.html#v${r.verse}"
+            return "${depth_prefix}${slug}/#v${r.verse}"
         }
     }
     let query = r.raw.replace(" ", "+").replace(":", "%3A")
@@ -210,5 +210,5 @@ test "link_inline_refs handles Greek, Hebrew, Aramaic, and cross-book local link
     assert linked.contains("מָרֵא")
     assert linked.contains("Dan+2%3A47")
     assert linked.contains("href=\"#v24\"")
-    assert linked.contains("href=\"../philemon/index.html#v15\"")
+    assert linked.contains("href=\"../philemon/#v15\"")
 }

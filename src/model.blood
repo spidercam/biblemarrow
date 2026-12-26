@@ -105,6 +105,7 @@ pub struct SearchEntry {
     pub snippet: str
     pub url: str
     pub lang: str
+    pub search: str = ""
 }
 
 @derive(Copy)

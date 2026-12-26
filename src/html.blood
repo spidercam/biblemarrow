@@ -38,36 +38,98 @@ priv fn lang_class(lang: str) -> str {
 
 const SITE_ORIGIN: str = "https://www.biblemarrow.org"
 
+priv fn json_quote(s: str) -> str {
+    std.json.encode<str>(s).replace("</", "<\\/")
+}
+
+priv fn format_book_list(books: Vec<Book>) -> str {
+    let n = books.len()
+    if n == 0 {
+        return "Scripture"
+    }
+    if n == 1 {
+        return books[0].short_title.clone()
+    }
+    if n == 2 {
+        return "${books[0].short_title} and ${books[1].short_title}"
+    }
+    let out = ""
+    for i in 0..n {
+        if i > 0 {
+            if i + 1 == n {
+                out.push(", and ")
+            } else {
+                out.push(", ")
+            }
+        }
+        out.push(books[i].short_title)
+    }
+    out
+}
+
 priv struct PageMeta {
     title: str
     description: str
     canonical_path: str
     root: str
+    og_type: str = "website"
+    noindex: bool = false
+    json_ld: str = ""
 }
 
 priv fn render_head(meta: PageMeta) -> str {
     let safe_title = escape_html(meta.title)
     let safe_desc = escape_html(meta.description)
     let canonical = "${SITE_ORIGIN}${meta.canonical_path}"
+    let og_image = "${SITE_ORIGIN}/og-image.png"
     let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fdf0d5' font-family='Georgia,serif' font-size='38'%3E%E2%9C%A0%3C/text%3E%3C/svg%3E"
-    "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n  <link rel=\"canonical\" href=\"${canonical}\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"${favicon}\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:site_name\" content=\"Bible Marrow\">\n  <meta property=\"og:title\" content=\"${safe_title}\">\n  <meta property=\"og:description\" content=\"${safe_desc}\">\n  <meta property=\"og:url\" content=\"${canonical}\">\n  <meta name=\"twitter:card\" content=\"summary\">\n  <meta name=\"twitter:title\" content=\"${safe_title}\">\n  <meta name=\"twitter:description\" content=\"${safe_desc}\">\n  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') === 'dark' ? 'dark' : 'light' } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n"
+    let out = "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n"
+    if meta.noindex {
+        out.push("  <meta name=\"robots\" content=\"noindex\">\n")
+    } else {
+        out.push("  <link rel=\"canonical\" href=\"${canonical}\">\n")
+    }
+    out.push("  <link rel=\"icon\" type=\"image/svg+xml\" href=\"${favicon}\">\n")
+    out.push("  <meta property=\"og:type\" content=\"${escape_html(meta.og_type)}\">\n")
+    out.push("  <meta property=\"og:site_name\" content=\"Bible Marrow\">\n")
+    out.push("  <meta property=\"og:title\" content=\"${safe_title}\">\n")
+    out.push("  <meta property=\"og:description\" content=\"${safe_desc}\">\n")
+    if !meta.noindex {
+        out.push("  <meta property=\"og:url\" content=\"${canonical}\">\n")
+    }
+    out.push("  <meta property=\"og:image\" content=\"${og_image}\">\n")
+    out.push("  <meta property=\"og:image:width\" content=\"1200\">\n")
+    out.push("  <meta property=\"og:image:height\" content=\"630\">\n")
+    out.push("  <meta name=\"twitter:card\" content=\"summary_large_image\">\n")
+    out.push("  <meta name=\"twitter:title\" content=\"${safe_title}\">\n")
+    out.push("  <meta name=\"twitter:description\" content=\"${safe_desc}\">\n")
+    out.push("  <meta name=\"twitter:image\" content=\"${og_image}\">\n")
+    if !meta.json_ld.is_empty() {
+        out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
+    }
+    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') === 'dark' ? 'dark' : 'light' } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
+    out
 }
 
 priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
+    let home_href = if root.is_empty() { "./" } else { root.clone() }
     let home_cls = if active == "home" { "nav-link active" } else { "nav-link" }
     let lex_cls = if active == "lexicon" { "nav-link active" } else { "nav-link" }
     let auth_cls = if active == "authors" { "nav-link active" } else { "nav-link" }
     let support_cls = if active == "support" { "nav-link active" } else { "nav-link" }
-    let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${root}index.html\">\n      <svg viewBox=\"0 0 44 40\" width=\"41\" height=\"38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 36Q14 30 2 32V12l4 1m16 23q8-6 20-4V12l-4 1M22 36V17Q16 11 6 10v18q9 0 16 8 7-8 16-8V10q-10 1-16 7ZM22 1v11m-5-7h10M11 17l7 3m-7 2 7 3m15-8-7 3m7 2-7 3\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${root}index.html\">Library</a>\n"
+    let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${home_href}\">\n      <svg viewBox=\"0 0 44 40\" width=\"41\" height=\"38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 36Q14 30 2 32V12l4 1m16 23q8-6 20-4V12l-4 1M22 36V17Q16 11 6 10v18q9 0 16 8 7-8 16-8V10q-10 1-16 7ZM22 1v11m-5-7h10M11 17l7 3m-7 2 7 3m15-8-7 3m7 2-7 3\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${home_href}\">Library</a>\n"
     for b in books {
         let b_cls = if active == b.slug { "nav-link active" } else { "nav-link" }
-        out.push("      <a class=\"${b_cls}\" href=\"${root}${escape_html(b.slug)}/index.html\">${escape_html(b.short_title)}</a>\n")
+        out.push("      <a class=\"${b_cls}\" href=\"${root}${escape_html(b.slug)}/\">${escape_html(b.short_title)}</a>\n")
     }
-    out.push("      <a class=\"${lex_cls}\" href=\"${root}lexicon/index.html\">Lexicon</a>\n")
-    out.push("      <a class=\"${auth_cls}\" href=\"${root}authors/index.html\">Commentators</a>\n")
-    out.push("      <a class=\"${support_cls}\" href=\"${root}support/index.html\">Support</a>\n")
+    out.push("      <a class=\"${lex_cls}\" href=\"${root}lexicon/\">Lexicon</a>\n")
+    out.push("      <a class=\"${auth_cls}\" href=\"${root}authors/\">Commentators</a>\n")
+    out.push("      <a class=\"${support_cls}\" href=\"${root}support/\">Support</a>\n")
     out.push("    </nav>\n")
     out.push("    <div class=\"header-actions\">\n")
+    out.push("      <button class=\"icon-btn search-trigger\" id=\"search-trigger\" type=\"button\" title=\"Search Bible Marrow (/)\" aria-label=\"Search Bible Marrow\" aria-haspopup=\"dialog\">\n")
+    out.push("        <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"7\"/><path d=\"m16 16 5 5\"/></svg>\n")
+    out.push("      </button>\n")
     out.push("      <button class=\"icon-btn\" id=\"theme-toggle\" type=\"button\" title=\"Toggle light/dark reading theme\" aria-label=\"Toggle theme\">\n")
     out.push("        <span class=\"theme-icon\"><svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z\"/></svg></span>\n")
     out.push("      </button>\n")
@@ -78,7 +140,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
 }
 
 priv fn render_footer(root: str) -> str {
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/index.html\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://ebible.org/eng-web/\">World English Bible</a>, <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, and <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply).\n    </div>\n  </div>\n</footer>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://ebible.org/eng-web/\">World English Bible</a>, <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, and <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply).\n    </div>\n  </div>\n</footer>\n<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses, commentaries, Greek/Hebrew, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
 }
 
 priv fn translation_picker() -> str {
@@ -94,11 +156,15 @@ priv fn translation_picker() -> str {
 
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
+    let book_list = format_book_list(books)
+    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Koine Greek interlinear, Greek, Hebrew, and Aramaic lexicon, and WEB, BSB, and KJV Scripture."
+    let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
     let out = render_head(PageMeta {
-        title: "Bible Marrow — Reformed Verse-by-Verse Scripture Study"
-        description: "Verse-by-verse Reformed Bible commentary with Greek, Hebrew, and Aramaic word-study tools, generated in Blood."
+        title: "Bible Marrow — Reformed Verse-by-Verse Bible Commentary"
+        description: home_desc
         canonical_path: "/"
         root: ""
+        json_ld: home_ld
     })
     out.push(render_nav("home", books, ""))
 
@@ -108,11 +174,11 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<p>Verse-by-verse commentary and original-language tools.</p>\n")
     out.push("<div class=\"finder-box\">\n")
     out.push("<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
-    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" placeholder=\"Search verses, words, or Strong’s IDs\" autocomplete=\"off\">\n")
+    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search verses, words, or Strong’s IDs\" autocomplete=\"off\">\n")
     out.push("<kbd class=\"finder-kbd\">/</kbd>\n")
-    out.push("<div id=\"finder-results\" class=\"finder-results\" hidden></div>\n")
+    out.push("<div id=\"finder-results\" class=\"finder-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n")
     out.push("</div>\n")
-    out.push("<div class=\"examples\">Try <a href=\"jude/index.html#v3\">Jude 3</a> · <a href=\"philemon/index.html#v16\">Philemon 16</a> · <a href=\"lexicon/index.html#G2842\">G2842</a></div>\n")
+    out.push("<div class=\"examples\">Try <a href=\"jude/#v3\">Jude 3</a> · <a href=\"philemon/#v16\">Philemon 16</a> · <a href=\"lexicon/#G2842\">G2842</a></div>\n")
     out.push("</section>\n")
     out.push("<div class=\"library\">\n")
     out.push("<div class=\"library-heading\"><h2>Books of the Bible</h2>\n")
@@ -121,7 +187,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<div class=\"shelf\">\n")
     for book in books {
         let description = if book.slug == "jude" { "Contending for the faith and trusting in God’s keeping power." } else if book.slug == "philemon" { "Paul’s appeal for forgiveness and reconciliation in Christ." } else { escape_html(book.theme) }
-        out.push("<a class=\"volume\" href=\"${escape_html(book.slug)}/index.html\">\n")
+        out.push("<a class=\"volume\" href=\"${escape_html(book.slug)}/\">\n")
         out.push("<span aria-hidden=\"true\" class=\"cover ${escape_html(book.slug)}\"><span>${escape_html(book.short_title)}</span></span>\n")
         out.push("<span class=\"summary\"><strong>${escape_html(book.short_title)}</strong>\n")
         out.push("<small>${escape_html(book.testament)} · ${book.verse_count} verses</small>\n")
@@ -130,8 +196,8 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("</div>\n")
     out.push("<h2>Study resources</h2>\n")
     out.push("<div class=\"shelf resources\">\n")
-    out.push("<a href=\"lexicon/index.html\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>${lexicon.len()} Greek, Hebrew, and Aramaic entries</small></span></a>\n")
-    out.push("<a href=\"authors/index.html\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
+    out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>${lexicon.len()} Greek, Hebrew, and Aramaic entries</small></span></a>\n")
+    out.push("<a href=\"authors/\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
     out.push("</div></div></main>\n")
     out.push(render_footer(""))
     out
@@ -145,11 +211,17 @@ pub fn render_book(
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
 ) -> str {
+    let book_title = "${book.short_title} Commentary — Bible Marrow"
+    let book_desc = "${book.theme} Verse-by-verse Reformed commentary on ${book.title} with Koine Greek interlinear, word studies, and WEB, BSB, and KJV text."
+    let book_url = "${SITE_ORIGIN}/${book.slug}/"
+    let book_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ScholarlyArticle\",\"headline\":${json_quote(book_title)},\"description\":${json_quote(book_desc)},\"url\":${json_quote(book_url)},\"image\":\"${SITE_ORIGIN}/og-image.png\",\"inLanguage\":[\"en\",\"grc\"],\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":${json_quote(book.short_title)},\"item\":${json_quote(book_url)}}]}]}"
     let out = render_head(PageMeta {
-        title: "${book.title} — Verse-by-Verse Study · Bible Marrow"
-        description: book.theme.clone()
+        title: book_title
+        description: book_desc
         canonical_path: "/${book.slug}/"
         root: "../"
+        og_type: "article"
+        json_ld: book_ld
     })
     out.push(render_nav(book.slug, all_books, "../"))
     out.push("<div class=\"reading-progress\" aria-hidden=\"true\"><div class=\"reading-progress-bar\" id=\"reading-progress-bar\"></div></div>\n")
@@ -324,20 +396,20 @@ pub fn render_book(
     out.push("    <button type=\"button\" class=\"icon-btn\" id=\"ld-close\" aria-label=\"Close word study\">&times;</button>\n")
     out.push("  </div>\n")
     out.push("  <div class=\"lex-drawer-body flow\">\n")
-    out.push("    <div class=\"ld-lemma\" id=\"ld-lemma\"></div>\n")
+    out.push("    <h2 class=\"ld-lemma\" id=\"ld-lemma\"></h2>\n")
     out.push("    <div class=\"ld-translit\" id=\"ld-translit\"></div>\n")
     out.push("    <div class=\"ld-gloss\" id=\"ld-gloss\"></div>\n")
     out.push("    <dl class=\"ld-facts\">\n")
     out.push("      <dt>Part of Speech</dt><dd id=\"ld-pos\"></dd>\n")
     out.push("      <dt>Morphology</dt><dd id=\"ld-morph\"></dd>\n")
     out.push("    </dl>\n")
-    out.push("    <h4>Lexical Definition</h4>\n")
+    out.push("    <h3>Lexical Definition</h3>\n")
     out.push("    <p id=\"ld-def\"></p>\n")
-    out.push("    <h4>Expository Significance</h4>\n")
+    out.push("    <h3>Expository Significance</h3>\n")
     out.push("    <p id=\"ld-notes\"></p>\n")
-    out.push("    <h4>Key Scripture Occurrences</h4>\n")
+    out.push("    <h3>Key Scripture Occurrences</h3>\n")
     out.push("    <div class=\"ld-refs\" id=\"ld-refs\"></div>\n")
-    out.push("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"../lexicon/index.html\">Open in Full Lexicon Workbench &rarr;</a>\n")
+    out.push("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"../lexicon/\">Open in Full Lexicon Workbench &rarr;</a>\n")
     out.push("  </div>\n")
     out.push("</dialog>\n")
 
@@ -347,11 +419,15 @@ pub fn render_book(
 
 /// Render the Original-Language Study Workbench (`dist/lexicon/index.html`).
 pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<LexiconEntry>) -> str {
+    let lex_desc = "Koine Greek, Biblical Hebrew, and Biblical Aramaic lexicon with Strong's numbers, morphology, and expository notes."
+    let lex_url = "${SITE_ORIGIN}/lexicon/"
+    let lex_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"DefinedTermSet\",\"name\":\"Greek, Hebrew & Aramaic Lexicon — Bible Marrow\",\"description\":${json_quote(lex_desc)},\"url\":${json_quote(lex_url)}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Lexicon\",\"item\":${json_quote(lex_url)}}]}]}"
     let out = render_head(PageMeta {
-        title: "Original-Language Study Workbench (Greek · Hebrew · Aramaic) — Bible Marrow"
-        description: "Koine Greek, Biblical Hebrew, and Biblical Aramaic lexicon and morphological notes."
+        title: "Greek, Hebrew & Aramaic Lexicon — Bible Marrow"
+        description: lex_desc
         canonical_path: "/lexicon/"
         root: "../"
+        json_ld: lex_ld
     })
     out.push(render_nav("lexicon", books, "../"))
 
@@ -381,10 +457,10 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
         out.push("        <span class=\"lex-badge ${cls}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</span>\n")
         out.push("        <span class=\"lex-pos\">${escape_html(entry.pos)}</span>\n")
         out.push("      </div>\n")
-        out.push("      <div class=\"lex-card-word\">\n")
+        out.push("      <h2 class=\"lex-card-word\">\n")
         out.push("        <span class=\"lex-lemma\" dir=\"${dir_attr}\">${escape_html(entry.lemma)}</span>\n")
         out.push("        <span class=\"lex-translit\">${escape_html(entry.translit)}</span>\n")
-        out.push("      </div>\n")
+        out.push("      </h2>\n")
         out.push("      <div class=\"lex-gloss\">${escape_html(entry.gloss)}</div>\n")
         out.push("      <div class=\"lex-morph\"><code>${escape_html(entry.morphology)}</code></div>\n")
         out.push("      <p class=\"lex-def\">${escape_html(entry.definition)}</p>\n")
@@ -406,11 +482,15 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
 
 /// Render the Authors & Copyright Policy page (`dist/authors/index.html`).
 pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
+    let auth_desc = "Public-domain Reformed commentators hosted in full alongside curated external links to modern Reformed expositors."
+    let auth_url = "${SITE_ORIGIN}/authors/"
+    let auth_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"name\":\"Commentators & Copyright Policy — Bible Marrow\",\"description\":${json_quote(auth_desc)},\"url\":${json_quote(auth_url)}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Commentators\",\"item\":${json_quote(auth_url)}}]}]}"
     let out = render_head(PageMeta {
         title: "Commentators & Copyright Policy — Bible Marrow"
-        description: "Public-domain Reformed commentators hosted in full alongside curated external links to modern Reformed expositors."
+        description: auth_desc
         canonical_path: "/authors/"
         root: "../"
+        json_ld: auth_ld
     })
     out.push(render_nav("authors", books, "../"))
 
@@ -470,7 +550,7 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push(render_nav("support", books, "../"))
     out.push("<main class=\"support\" id=\"main-content\">\n")
     out.push("  <p class=\"support-back\">\n")
-    out.push("    <a href=\"../index.html\">\n")
+    out.push("    <a href=\"../\">\n")
     out.push("      <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/></svg>\n")
     out.push("      Back to the library\n")
     out.push("    </a>\n")
@@ -526,8 +606,9 @@ pub fn render_404(books: Vec<Book>) -> str {
     let out = render_head(PageMeta {
         title: "Page Not Found — Bible Marrow"
         description: "The requested study page could not be found on Bible Marrow."
-        canonical_path: "/404.html"
+        canonical_path: ""
         root: "/"
+        noindex: true
     })
     out.push(render_nav("", books, "/"))
     out.push("<main id=\"main-content\" class=\"container flow\">\n")

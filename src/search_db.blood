@@ -45,14 +45,14 @@ CREATE TABLE search_docs (
         for v in book.verses {
             for version in english_versions() {
                 let text = verse_text(v, version)
-                let verse_body = "${book.short_title} 1:${v.verse} ${v.section} ${text} ${v.greek}"
+                let verse_body = "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
                 let params: Vec<bsqlite.OwnedVal> = [
                     bsqlite.OwnedVal.text("verse"),
                     bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${version}"),
                     bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse}"),
                     bsqlite.OwnedVal.text(v.section),
                     bsqlite.OwnedVal.text(text),
-                    bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
+                    bsqlite.OwnedVal.text("${book.slug}/#v${v.verse}"),
                     bsqlite.OwnedVal.text(version),
                     bsqlite.OwnedVal.text(verse_body),
                 ]
@@ -67,21 +67,17 @@ CREATE TABLE search_docs (
                         author_name = a.name.clone()
                     }
                 }
-                let snip = if c.text.len() > 160 {
-                    let cut = c.text.floor_char_boundary(160)
-                    "${c.text[0..cut]}..."
-                } else {
-                    c.text.clone()
-                }
+                let snip = truncate_snippet(c.text, 160)
+                let plain_body = strip_markdown(c.text)
                 let c_params: Vec<bsqlite.OwnedVal> = [
                     bsqlite.OwnedVal.text("commentary"),
                     bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${c.author_id}"),
                     bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} · ${author_name}"),
                     bsqlite.OwnedVal.text("Commentary · ${v.section}"),
                     bsqlite.OwnedVal.text(snip),
-                    bsqlite.OwnedVal.text("${book.slug}/index.html#${book.slug}-1-${v.verse}-${c.author_id}"),
+                    bsqlite.OwnedVal.text("${book.slug}/#${book.slug}-1-${v.verse}-${c.author_id}"),
                     bsqlite.OwnedVal.text("EN"),
-                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} ${author_name} ${c.text}"),
+                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${plain_body}"),
                 ]
                 db.exec_params(sql, c_params.view_of())?
                 inserted += 1
@@ -97,7 +93,7 @@ CREATE TABLE search_docs (
             bsqlite.OwnedVal.text("${l.lemma} (${l.translit})"),
             bsqlite.OwnedVal.text("${l.language} · ${l.strongs}"),
             bsqlite.OwnedVal.text(l.gloss),
-            bsqlite.OwnedVal.text("lexicon/index.html#${l.strongs}"),
+            bsqlite.OwnedVal.text("lexicon/#${l.strongs}"),
             bsqlite.OwnedVal.text(l.language),
             bsqlite.OwnedVal.text(lex_body),
         ]
@@ -117,18 +113,59 @@ priv fn cell_str(rs: bsqlite.RowSet, row: u64, col: u64) -> str {
     ""
 }
 
-/// Query a `bsqlite.Database` for matching verses, commentaries, and lexicon entries.
-pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
-    let trimmed = query.trim()
-    if trimmed.is_empty() {
-        return []
+priv fn escape_like(s: str) -> str {
+    s.replace("\\", "\\\\")
+        .replace("%", "\\%")
+        .replace("_", "\\_")
+}
+
+priv fn split_query_tokens(query: str) -> Vec<str> {
+    let tokens: Vec<str> = []
+    for raw in query.split(" ") {
+        let t = raw.trim()
+        if !t.is_empty() {
+            // Normalize "v3" or "v.3" to "3" when preceded by a book token
+            let norm = if tokens.len() == 1 && (t.starts_with("v.") || t.starts_with("V.")) && t.len() > 2 {
+                t[2..t.len()].clone()
+            } else if tokens.len() == 1 && (t.starts_with("v") || t.starts_with("V")) && t.len() > 1 && t.byte(1) >= '0' && t.byte(1) <= '9' {
+                t[1..t.len()].clone()
+            } else {
+                t
+            }
+            if !norm.is_empty() {
+                tokens.push(norm)
+            }
+        }
     }
-    let pattern = "%${trimmed}%"
-    let params: Vec<bsqlite.OwnedVal> = [bsqlite.OwnedVal.text(pattern), bsqlite.OwnedVal.text(version)]
-    let rs = db.query_params(
-        "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE (body LIKE ?1 OR title LIKE ?1) AND (kind != 'verse' OR lang = ?2) LIMIT 12",
-        params.view_of(),
-    )?
+    tokens
+}
+
+priv fn run_search_sql(
+    mut db: bsqlite.Database,
+    tokens: Vec<str>,
+    full_query: str,
+    version_filter: str,
+    version: str,
+    limit: u64,
+) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+    let params: Vec<bsqlite.OwnedVal> = [
+        bsqlite.OwnedVal.text(full_query),
+        bsqlite.OwnedVal.text("${escape_like(full_query)}%"),
+        bsqlite.OwnedVal.text("%${escape_like(full_query)}%"),
+        bsqlite.OwnedVal.text(version),
+    ]
+    let where_parts: Vec<str> = []
+    let p_idx: u64 = 5
+    for tok in tokens {
+        let pat = "%${escape_like(tok)}%"
+        params.push(bsqlite.OwnedVal.text(pat))
+        where_parts.push("(body LIKE ?${p_idx} ESCAPE '\\' OR title LIKE ?${p_idx} ESCAPE '\\' OR id LIKE ?${p_idx} ESCAPE '\\')")
+        p_idx += 1
+    }
+    let where_clause = std.text.join(where_parts, " AND ")
+    let sql = "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE (${where_clause}) AND (${version_filter}) ORDER BY CASE WHEN lower(id) = lower(?1) OR lower(title) = lower(?1) THEN 0 WHEN title LIKE ?2 ESCAPE '\\' THEN 1 WHEN title LIKE ?3 ESCAPE '\\' THEN 2 WHEN body LIKE ?3 ESCAPE '\\' THEN 3 ELSE 4 END, CASE kind WHEN 'verse' THEN 0 WHEN 'lexicon' THEN 1 ELSE 2 END LIMIT ${limit}"
+
+    let rs = db.query_params(sql, params.view_of())?
     let results: Vec<SearchEntry> = []
     for i in 0..rs.len() {
         results.push(SearchEntry {
@@ -142,6 +179,35 @@ pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Ve
         })
     }
     results
+}
+
+/// Query a `bsqlite.Database` for matching verses, commentaries, and lexicon entries.
+/// Supports multi-word AND matching, LIKE wildcard escaping, relevance ranking, and cross-translation fallback.
+pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+    let trimmed = query.trim()
+    if trimmed.is_empty() {
+        return []
+    }
+    let tokens = split_query_tokens(trimmed)
+    if tokens.is_empty() {
+        return []
+    }
+
+    let primary = run_search_sql(mut db, tokens, trimmed, "kind != 'verse' OR lang = ?4", version, 12)?
+    let has_verse = false
+    for r in primary {
+        if r.kind == "verse" {
+            has_verse = true
+        }
+    }
+    if !has_verse && primary.len() < 12 {
+        let remaining = 12 - primary.len()
+        let fallback = run_search_sql(mut db, tokens, trimmed, "kind = 'verse' AND lang != ?4", version, remaining)?
+        for fb in fallback {
+            primary.push(fb.clone())
+        }
+    }
+    primary
 }
 
 test "bsqlite search index indexes and queries verses, commentaries, and lexicon" {
@@ -201,7 +267,23 @@ test "bsqlite search index indexes and queries verses, commentaries, and lexicon
 
         let hits = query_search_db(mut db, "imputation", "WEB")?
         assert hits.len() >= 2
-        assert query_search_db(mut db, "mine account", "KJV")?.len() == 1
-        assert query_search_db(mut db, "mine account", "BSB")?.is_empty()
+        let kjv_hits = query_search_db(mut db, "mine account", "KJV")?
+        assert kjv_hits.len() == 1
+        assert kjv_hits[0].lang == "KJV"
+        // Cross-translation fallback surfaces KJV hit when searching in BSB
+        let bsb_fallback = query_search_db(mut db, "mine account", "BSB")?
+        assert bsb_fallback.len() == 1
+        assert bsb_fallback[0].lang == "KJV"
+        // Multi-word AND matching
+        let multi = query_search_db(mut db, "that account", "WEB")?
+        assert multi.len() == 1
+        assert multi[0].title == "Philemon 1:18"
+        // Passage shorthand matching ("Philemon 18" and "Philemon v18")
+        let passage = query_search_db(mut db, "Philemon 18", "WEB")?
+        assert !passage.is_empty()
+        assert passage[0].title == "Philemon 1:18"
+        let passage_v = query_search_db(mut db, "Philemon v18", "WEB")?
+        assert !passage_v.is_empty()
+        assert passage_v[0].title == "Philemon 1:18"
     }
 }

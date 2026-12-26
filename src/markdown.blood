@@ -183,6 +183,55 @@ pub fn render_markdown(md: str, local_book_slug: str, local_books: Vec<str>, dep
     out
 }
 
+/// Strip Markdown formatting into clean single-line plain text for search indexing and snippets.
+pub fn strip_markdown(md: str) -> str {
+    let parts: Vec<str> = []
+    for line in md.lines() {
+        let t = line.trim()
+        if t.is_empty() {
+            continue
+        }
+        let cleaned = if t.starts_with("> ") {
+            t[2..t.len()].trim()
+        } else if t.starts_with("- ") {
+            t[2..t.len()].trim()
+        } else {
+            t
+        }
+        let plain = cleaned
+            .replace("**", "")
+            .replace("*", "")
+            .replace("`", "")
+        if !plain.is_empty() {
+            parts.push(plain)
+        }
+    }
+    std.text.join(parts, " ")
+}
+
+/// Strip Markdown and truncate text to at most `max_len` bytes on a UTF-8 char boundary.
+pub fn truncate_snippet(s: str, max_len: u64) -> str {
+    let plain = strip_markdown(s)
+    if plain.len() <= max_len {
+        return plain
+    }
+    let cut = plain.floor_char_boundary(max_len)
+    let prefix = plain[0..cut].trim()
+    "${prefix}…"
+}
+
+test "strip_markdown and truncate_snippet clean Markdown syntax" {
+    let md = """
+See **Jude 1:24** and *Rom 8:28*.
+
+> Kept by `grace`.
+"""
+    assert strip_markdown(md) == "See Jude 1:24 and Rom 8:28. Kept by grace."
+    let short = truncate_snippet(md, 20)
+    assert short.ends_with("…")
+    assert !short.contains("**")
+}
+
 test "parse_commentary_md parses multiple verse sections" {
     let sample = """
 ## v1 :: calvin
