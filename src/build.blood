@@ -49,7 +49,7 @@ pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs } fails { st
     books
 }
 
-priv fn build_search_index(books: Vec<Book>, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
+priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
     let entries: Vec<SearchEntry> = []
     for book in books {
         for v in book.verses {
@@ -62,6 +62,28 @@ priv fn build_search_index(books: Vec<Book>, lexicon: Vec<LexiconEntry>) -> Vec<
                 url: "${book.slug}/index.html#v${v.verse}"
                 lang: "WEB"
             })
+        }
+    }
+    for book in books {
+        for v in book.verses {
+            for c in v.commentaries {
+                let author_name = c.author_id.clone()
+                for a in authors {
+                    if a.id == c.author_id {
+                        author_name = a.name.clone()
+                    }
+                }
+                let id = "${book.slug}-1-${v.verse}-${c.author_id}"
+                entries.push(SearchEntry {
+                    kind: "commentary"
+                    id: id.clone()
+                    title: "${book.short_title} 1:${v.verse} · ${author_name}"
+                    subtitle: "Commentary"
+                    snippet: c.text.clone()
+                    url: "${book.slug}/index.html#${id}"
+                    lang: "EN"
+                })
+            }
         }
     }
     for l in lexicon {
@@ -136,13 +158,15 @@ pub fn build_site(
     }
 
     // Emit JSON data bundles for client-side Verse Finder & Lexicon Drawer
-    let search_entries = build_search_index(books, lexicon)
+    let search_entries = build_search_index(books, authors, lexicon)
     let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
     let lex_json = std.json.encode<Vec<LexiconEntry>>(lexicon)
     std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "search-index.json"), search_json)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "lexicon.json"), lex_json)?
 
-    // Copy static CSS and JS assets
+    // Copy the library illustration and shared assets.
+    let hills = std.sys.Fs.read(std.path.join(assets_dir, "hills.webp"))?
+    std.sys.Fs.write(std.path.join(std.path.join(out_dir, "assets"), "hills.webp"), hills)?
     let css = std.sys.Fs.read_text(std.path.join(assets_dir, "style.css"))?
     let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
@@ -191,6 +215,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         std.sys.write_text("content/books/jude/book.json", jude_json)?
         std.sys.write_text("content/books/jude/commentary.md", jude_md)?
         std.sys.write_text("content/books/philemon/book.json", phlm_json)?
+        std.sys.write_text("assets/hills.webp", "image")?
         std.sys.write_text("assets/style.css", "body { margin: 0; }")?
         std.sys.write_text("assets/app.js", "console.log('ok');")?
 
@@ -202,6 +227,8 @@ See **Phlm 1:1** and *Rom 8:28*.
 
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
         assert jude_page.contains("il-token il-linked")
+        assert jude_page.contains("Study verse 3")
+        assert std.sys.Fs.read_text("dist/assets/hills.webp")? == "image"
         assert jude_page.contains("../philemon/index.html#v1")
         assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")
         assert jude_page.contains("https://www.biblemarrow.org/jude/")

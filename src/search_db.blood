@@ -76,7 +76,7 @@ CREATE TABLE search_docs (
                     bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} · ${author_name}"),
                     bsqlite.OwnedVal.text("Commentary · ${v.section}"),
                     bsqlite.OwnedVal.text(snip),
-                    bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
+                    bsqlite.OwnedVal.text("${book.slug}/index.html#${book.slug}-1-${v.verse}-${c.author_id}"),
                     bsqlite.OwnedVal.text("EN"),
                     bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} ${author_name} ${c.text}"),
                 ]

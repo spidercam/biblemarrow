@@ -3,16 +3,13 @@
 
   // Theme toggle
   const html = document.documentElement;
-  const savedTheme = localStorage.getItem("biblemarrow-theme");
-  if (savedTheme === "dark" || savedTheme === "light") {
-    html.setAttribute("data-theme", savedTheme);
-  }
+  document.querySelector(".nav-link.active")?.setAttribute("aria-current", "page");
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
       const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
       html.setAttribute("data-theme", next);
-      localStorage.setItem("biblemarrow-theme", next);
+      try { localStorage.setItem("biblemarrow-theme", next); } catch { /* Storage disabled */ }
     });
   }
 
@@ -32,12 +29,15 @@
       return indexData;
     }
 
-    const isLocalHost =
+    let isLocalHost =
       window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
 
     async function searchAll(rawQuery) {
       // Use Blood HTTP + SQLite FTS endpoint locally when served via `mise run server`
-      if (isLocalHost) {
+      const q = rawQuery.toLowerCase();
+      const ref = q.match(/^(jude|philemon|phlm)\s*(?:1:)?(\d+)$/);
+      const passage = ref && `${ref[1] === "phlm" ? "philemon" : ref[1]} 1:${ref[2]}`;
+      if (isLocalHost && !ref) {
         try {
           const apiRes = await fetch(`/api/search?q=${encodeURIComponent(rawQuery)}`);
           if (apiRes.ok) {
@@ -47,40 +47,66 @@
             }
           }
         } catch {
-          // Local static dev server fallback below
+          // A static preview has no search API.
         }
+        isLocalHost = false;
       }
       const items = await loadStaticIndex();
-      const q = rawQuery.toLowerCase();
-      const normalized = q.replace(/^(jude|philemon|phlm)\s+(\d+)$/, "$1 1:$2").replace(/^phlm /, "philemon ");
       return items.filter((it) => {
-        const hay = `${it.title} ${it.subtitle} ${it.snippet} ${it.id}`.toLowerCase();
-        return hay.includes(q) || hay.includes(normalized);
+        if (passage) return it.title.toLowerCase() === passage;
+        return `${it.title} ${it.subtitle} ${it.snippet} ${it.id}`.toLowerCase().includes(q);
       }).slice(0, 10);
     }
+
+    let generation = 0;
+    function dismiss() {
+      generation++;
+      finderResults.hidden = true;
+    }
+    finderInput.addEventListener("keydown", (event) => {
+      if (finderResults.hidden) return;
+      const first = finderResults.querySelector("a");
+      if (event.key === "Enter") first?.click();
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        first?.focus();
+      }
+    });
+    finderResults.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        const next = event.key === "ArrowDown" ? event.target.nextElementSibling : event.target.previousElementSibling;
+        (next || finderInput).focus();
+      }
+    });
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "/" && document.activeElement !== finderInput && !e.metaKey && !e.ctrlKey) {
         e.preventDefault();
         finderInput.focus();
-      } else if (e.key === "Escape") {
-        finderResults.hidden = true;
+      } else if (e.key === "Escape" && !finderResults.hidden) {
+        e.preventDefault();
+        finderInput.focus();
+        dismiss();
       }
     });
 
     finderInput.addEventListener("input", async () => {
       const q = finderInput.value.trim();
       if (!q) {
-        finderResults.hidden = true;
+        dismiss();
         finderResults.innerHTML = "";
         return;
       }
+      dismiss();
+      const request = generation;
       const matches = await searchAll(q);
+      if (request !== generation) return;
       if (matches.length === 0) {
         finderResults.innerHTML = `<div class="finder-item"><div class="finder-item-sub">No matching verse, commentary, or word study found.</div></div>`;
       } else {
         finderResults.innerHTML = matches.map((m) => `
-          <a class="finder-item" href="${ROOT}${m.url}">
+          <a class="finder-item" href="${escapeHtml(ROOT + m.url)}">
             <div class="finder-item-top">
               <span class="finder-item-title">${escapeHtml(m.title)}</span>
               <span class="finder-item-sub">${escapeHtml(m.subtitle)}</span>
@@ -92,9 +118,12 @@
       finderResults.hidden = false;
     });
 
+    finderInput.addEventListener("focus", () => {
+      if (finderInput.value) finderInput.dispatchEvent(new Event("input"));
+    });
     document.addEventListener("click", (e) => {
       if (!finderResults.contains(e.target) && e.target !== finderInput) {
-        finderResults.hidden = true;
+        dismiss();
       }
     });
   }
@@ -117,6 +146,19 @@
     toggleXrefs.addEventListener("change", () => document.body.classList.toggle("hide-xrefs", !toggleXrefs.checked));
   }
 
+  document.querySelectorAll(".filter-pills").forEach(group => {
+    for (const button of group.querySelectorAll("button")) {
+      button.setAttribute("aria-pressed", String(button.classList.contains("active")));
+    }
+    group.addEventListener("click", event => {
+      const selected = event.target.closest("button");
+      if (!selected) return;
+      for (const button of group.querySelectorAll("button")) {
+        button.setAttribute("aria-pressed", String(button === selected));
+      }
+    });
+  });
+
   // Commentator filter pills
   const authorFilters = document.getElementById("author-filters");
   if (authorFilters) {
@@ -132,33 +174,70 @@
     });
   }
 
-  // Verse quick jump & filter on study page
   const quickJump = document.getElementById("verse-quick-jump");
-  if (quickJump) {
-    quickJump.addEventListener("input", () => {
-      const raw = quickJump.value.trim().toLowerCase();
-      const numMatch = raw.match(/^(?:[a-z]+\s*)?(?:1:)?(\d+)$/);
-      const cards = document.querySelectorAll(".verse-card");
-      if (!raw) {
-        cards.forEach((c) => { c.hidden = false; });
-        return;
-      }
-      if (numMatch) {
-        const vNum = numMatch[1];
-        cards.forEach((c) => { c.hidden = c.dataset.verse !== vNum; });
-        return;
-      }
-      cards.forEach((c) => {
-        c.hidden = !c.textContent.toLowerCase().includes(raw);
-      });
-    });
-  }
-
-  // Reading progress bar + Scrollspy (verse grid & sidebar outline) + j/k keyboard nav
   const verseCards = Array.from(document.querySelectorAll(".verse-card"));
   const progressBar = document.getElementById("reading-progress-bar");
-  if (verseCards.length > 0) {
-    let activeVerseIdx = 0;
+  if (verseCards.length) {
+    const tools = document.getElementById("tools");
+    const status = document.getElementById("verse-status");
+    const expand = document.getElementById("expand-notes");
+    const notes = Array.from(document.querySelectorAll(".notes"));
+    function updateExpandLabel() {
+      expand.textContent = notes.every(n => n.open) ? "Collapse all verse notes" : "Expand all verse notes";
+    }
+    notes.forEach(n => n.addEventListener("toggle", updateExpandLabel));
+    expand.addEventListener("click", () => {
+      const open = !notes.every(n => n.open);
+      const top = activeCard?.getBoundingClientRect().top;
+      notes.forEach(n => { n.open = open; });
+      if (activeCard && scrollY > 0) scrollBy(0, activeCard.getBoundingClientRect().top - top);
+    });
+    let activeCard;
+    let visible = verseCards;
+    const closeTools = () => tools.setAttribute("aria-expanded", "false");
+    tools.addEventListener("click", () => {
+      tools.setAttribute("aria-expanded", String(tools.getAttribute("aria-expanded") !== "true"));
+    });
+
+    function filterBook() {
+      const q = quickJump.value.trim().toLowerCase();
+      const number = q.match(/^(?:[a-z]+\s*)?(?:1:)?(\d+)$/);
+      visible = verseCards.filter(card => {
+        const match = number ? card.dataset.verse === number[1] : card.textContent.toLowerCase().includes(q);
+        card.hidden = !match;
+        return match;
+      });
+      const sections = new Set(visible.map(card => card.dataset.section));
+      document.querySelectorAll(".pericope-heading").forEach(heading => {
+        heading.hidden = !sections.has(heading.textContent);
+      });
+      status.hidden = !q;
+      status.textContent = visible.length ? `${visible.length} matching ${visible.length === 1 ? "verse" : "verses"}` : "No matching verses. Try another word or verse number.";
+      updatePosition();
+    }
+
+    quickJump.addEventListener("input", filterBook);
+    quickJump.addEventListener("keydown", e => {
+      if (e.key === "Enter" && visible.length) {
+        closeTools();
+        visible[0].scrollIntoView();
+      }
+    });
+    document.addEventListener("click", e => {
+      if (!e.target.closest('a[href^="#v"]')) return;
+      closeTools();
+      quickJump.value = "";
+      filterBook();
+    });
+    window.addEventListener("hashchange", () => {
+      const target = document.getElementById(location.hash.slice(1));
+      updatePosition();
+      if (target?.closest(".verse-card")?.hidden) {
+        quickJump.value = "";
+        filterBook();
+        target.scrollIntoView();
+      }
+    });
 
     function setActiveVerse(vNum, sectionTitle) {
       document.querySelectorAll(".verse-num-btn.active-verse").forEach((el) => el.classList.remove("active-verse"));
@@ -170,46 +249,44 @@
       if (outlineLink) outlineLink.classList.add("active-section");
     }
 
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((e) => e.isIntersecting)
-            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-          if (visible.length > 0) {
-            const card = visible[0].target;
-            activeVerseIdx = verseCards.indexOf(card);
-            setActiveVerse(card.dataset.verse, card.dataset.section || "");
-          }
-        },
-        { rootMargin: "-90px 0px -65% 0px", threshold: 0.01 }
-      );
-      verseCards.forEach((c) => observer.observe(c));
+    function updatePosition() {
+      const max = Math.max(1, html.scrollHeight - html.clientHeight);
+      progressBar.style.width = `${Math.min(100, Math.max(0, scrollY / max * 100))}%`;
+      const target = document.querySelector(".verse-card:target");
+      const atEnd = scrollY >= max - 1;
+      const card = atEnd && target && !target.hidden && target.getBoundingClientRect().top >= 0
+        ? target
+        : visible.findLast(item => item.getBoundingClientRect().top <= 100) || visible[0];
+      if (activeCard !== card) {
+        activeCard = card;
+        setActiveVerse(card?.dataset.verse || "", card?.dataset.section || "");
+      }
+    }
+    window.addEventListener("scroll", updatePosition, { passive: true });
+    new ResizeObserver(updatePosition).observe(document.body);
+    filterBook();
+    const note = document.querySelector(".commentary-item:target");
+    if (note) {
+      note.closest("details").open = true;
+      note.scrollIntoView();
     }
 
-    if (progressBar) {
-      const updateProgress = () => {
-        const doc = document.documentElement;
-        const max = Math.max(1, doc.scrollHeight - doc.clientHeight);
-        const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
-        progressBar.style.width = `${pct.toFixed(1)}%`;
-      };
-      window.addEventListener("scroll", updateProgress, { passive: true });
-      updateProgress();
-    }
-
-    // j / k verse stepping
-    document.addEventListener("keydown", (e) => {
-      const tag = (document.activeElement && document.activeElement.tagName) || "";
-      if (tag === "INPUT" || tag === "TEXTAREA" || e.metaKey || e.ctrlKey || e.altKey) return;
+    document.addEventListener("keydown", e => {
+      if (document.querySelector("dialog[open]")) return;
+      if (e.key === "Escape" && tools.getAttribute("aria-expanded") === "true") {
+        closeTools();
+        tools.focus();
+      }
+      if (e.target.matches("input,textarea,select") || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "j" || e.key === "k") {
-        const delta = e.key === "j" ? 1 : -1;
-        const nextIdx = Math.min(verseCards.length - 1, Math.max(0, activeVerseIdx + delta));
-        const target = verseCards[nextIdx];
-        if (target) {
-          activeVerseIdx = nextIdx;
-          target.scrollIntoView({ behavior: "smooth", block: "start" });
-          setActiveVerse(target.dataset.verse, target.dataset.section || "");
+        updatePosition();
+        const next = visible[visible.indexOf(activeCard) + (e.key === "j" ? 1 : -1)];
+        if (next) {
+          closeTools();
+          history.replaceState(null, "", "#" + next.id);
+          next.scrollIntoView();
+          activeCard = next;
+          setActiveVerse(next.dataset.verse, next.dataset.section);
         }
       }
     });
@@ -235,6 +312,7 @@
   }
 
   async function copyText(str, btn) {
+    if (btn.classList.contains("copied")) return;
     try {
       await navigator.clipboard.writeText(str);
       const orig = btn.textContent;
@@ -245,15 +323,13 @@
         btn.classList.remove("copied");
       }, 1300);
     } catch {
-      // Clipboard API unavailable
+      window.prompt("Copy this text", str);
     }
   }
 
   // Interactive Original-Language Lexicon Drawer (works for both Strong's pills AND Interlinear tokens!)
   const drawer = document.getElementById("lex-drawer");
-  const backdrop = document.getElementById("drawer-backdrop");
-  const closeBtn = document.getElementById("ld-close");
-  if (drawer && backdrop) {
+  if (drawer) {
     let lexMap = null;
     async function getLexMap() {
       if (lexMap) return lexMap;
@@ -294,21 +370,14 @@
         return `<a class="xref-chip" href="https://www.biblegateway.com/passage/?search=${q}&version=WEB" target="_blank" rel="noopener">${escapeHtml(r)}</a>`;
       }).join("");
 
-      drawer.classList.add("open");
-      drawer.setAttribute("aria-hidden", "false");
-      backdrop.hidden = false;
+      drawer.showModal();
+      drawer.querySelector(".lex-drawer-body").scrollTop = 0;
     }
 
-    function closeDrawer() {
-      drawer.classList.remove("open");
-      drawer.setAttribute("aria-hidden", "true");
-      backdrop.hidden = true;
-    }
-
-    if (closeBtn) closeBtn.addEventListener("click", closeDrawer);
-    backdrop.addEventListener("click", closeDrawer);
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && drawer.classList.contains("open")) closeDrawer();
+    document.getElementById("ld-close").addEventListener("click", () => drawer.close());
+    drawer.addEventListener("click", e => {
+      if (e.clientX < drawer.getBoundingClientRect().left && e.target === drawer) drawer.close();
+      if (e.target.closest("a")) drawer.close();
     });
 
     document.addEventListener("click", async (e) => {
@@ -350,6 +419,7 @@
         const textOk = !q || (card.dataset.search || "").toLowerCase().includes(q) || card.textContent.toLowerCase().includes(q);
         card.hidden = !(langOk && textOk);
       });
+      document.getElementById("lex-status").hidden = !!document.querySelector(".lex-card:not([hidden])");
     }
     langFilters.addEventListener("click", (e) => {
       const btn = e.target.closest(".filter-pill");
@@ -360,6 +430,7 @@
       applyLexFilter();
     });
     lexSearch.addEventListener("input", applyLexFilter);
+    applyLexFilter();
   }
 
   function escapeHtml(str) {

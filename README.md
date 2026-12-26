@@ -11,7 +11,9 @@ Includes complete verse-by-verse studies for **The Epistle of Jude (vv. 1–25)*
 - **Multi-Book Discovery (`content/books/`):** Automatically discovers every book under `content/books/<slug>/` (`book.json` + `commentary.md`), generates each book's page, and cross-links Scripture citations locally between books (e.g., `Jude 1:24` and `Phlm 1:18`).
 - **Markdown Commentary Authoring:** Write verse-by-verse exposition in clean `commentary.md` files (`## v18 :: spurgeon`) supporting paragraphs, blockquotes, lists, bold/italic/code, and auto-linked Scripture references.
 - **Word-by-Word Interactive Greek Interlinear:** Stacked Koine Greek tokens (`surface`, `gloss`, `morph`) that open the slide-over **Original-Language Lexicon Drawer** on click, alongside clickable Greek (`G...`), Hebrew (`H...`), and Biblical Aramaic (`H...`) Strong's pills.
-- **Editorial Reading UX:**
+- **Reading and study**
+  - Press `/` in the library to search verses, commentary, or words. Use the arrow keys and Enter to open a result.
+  - Select **Study verse** to reveal the Greek, word studies, references, and commentary. **Study settings** lets you expand all notes or hide individual study tools.
   - Piccalilli `.flow` vertical rhythm, fluid `clamp()` type scale, `Newsreader` + `Gentium Plus` (Greek) + `Frank Ruhl Libre` (Hebrew/Aramaic) + `Inter` + `JetBrains Mono`.
   - Reading progress bar, sidebar outline & verse-grid scrollspy, `j` / `k` keyboard navigation, per-verse **Copy** & **Link** buttons, light/dark themes, and print-friendly study-sheet CSS.
 - **Copyright-Respectful Commentator Model:**
