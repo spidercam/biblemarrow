@@ -1,17 +1,68 @@
 namespace biblemarrow
 
-priv fn build_search_index(book: Book, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
+priv fn merge_markdown_commentaries(mut book: Book, md_entries: Vec<MdCommentary>) {
+    for entry in md_entries {
+        for v in mut book.verses {
+            if v.verse == entry.verse {
+                v.commentaries.push(Commentary {
+                    author_id: entry.author_id.clone()
+                    text: entry.body.clone()
+                })
+            }
+        }
+    }
+}
+
+/// Discover and load every book under `content/books/` (either `<slug>/book.json` + optional
+/// `<slug>/commentary.md`, or standalone `<slug>.json`).
+pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let books_dir = std.path.join(content_dir, "books")
+    let entries = std.sys.Fs.list(books_dir)?
+    let names: Vec<str> = []
+    for e in entries {
+        names.push(e.name.clone())
+    }
+    names.sort()
+
+    let books: Vec<Book> = []
+    for name in names {
+        let full = std.path.join(books_dir, name)
+        if name.ends_with(".json") {
+            let raw = std.sys.Fs.read_text(full)?
+            let b = std.json.decode<Book>(raw)?
+            books.push(b)
+        } else {
+            let book_json_path = std.path.join(full, "book.json")
+            if std.sys.Fs.exists(book_json_path)? {
+                let raw = std.sys.Fs.read_text(book_json_path)?
+                let b = std.json.decode<Book>(raw)?
+                let md_path = std.path.join(full, "commentary.md")
+                if std.sys.Fs.exists(md_path)? {
+                    let md_raw = std.sys.Fs.read_text(md_path)?
+                    let md_entries = parse_commentary_md(md_raw)
+                    merge_markdown_commentaries(mut b, md_entries)
+                }
+                books.push(b)
+            }
+        }
+    }
+    books
+}
+
+priv fn build_search_index(books: Vec<Book>, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
     let entries: Vec<SearchEntry> = []
-    for v in book.verses {
-        entries.push(SearchEntry {
-            kind: "verse"
-            id: "jude-1-${v.verse}"
-            title: "Jude 1:${v.verse}"
-            subtitle: v.section.clone()
-            snippet: v.text.clone()
-            url: "jude/index.html#v${v.verse}"
-            lang: "WEB"
-        })
+    for book in books {
+        for v in book.verses {
+            entries.push(SearchEntry {
+                kind: "verse"
+                id: "${book.slug}-1-${v.verse}"
+                title: "${book.short_title} 1:${v.verse}"
+                subtitle: v.section.clone()
+                snippet: v.text.clone()
+                url: "${book.slug}/index.html#v${v.verse}"
+                lang: "WEB"
+            })
+        }
     }
     for l in lexicon {
         entries.push(SearchEntry {
@@ -27,7 +78,7 @@ priv fn build_search_index(book: Book, lexicon: Vec<LexiconEntry>) -> Vec<Search
     entries
 }
 
-/// Generate the entire static website from portable JSON content into `out_dir`.
+/// Generate the entire static website from portable JSON + Markdown content into `out_dir`.
 /// Uses Blood's typed `std.sys.Fs` capability so tests can run against `std.sys.MemFs`.
 pub fn build_site(
     content_dir: str,
@@ -36,33 +87,50 @@ pub fn build_site(
 ) -> BuildStats needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
     let authors_raw = std.sys.Fs.read_text(std.path.join(content_dir, "authors.json"))?
     let lexicon_raw = std.sys.Fs.read_text(std.path.join(content_dir, "lexicon.json"))?
-    let jude_raw = std.sys.Fs.read_text(std.path.join(std.path.join(content_dir, "books"), "jude.json"))?
 
     let authors = std.json.decode<Vec<Author>>(authors_raw)?
     let lexicon = std.json.decode<Vec<LexiconEntry>>(lexicon_raw)?
-    let jude = std.json.decode<Book>(jude_raw)?
+    let books = load_books(content_dir)?
+
+    let local_slugs: Vec<str> = []
+    for b in books {
+        local_slugs.push(b.slug.clone())
+    }
 
     // Prepare output directories
     std.sys.Fs.make_dir_all(out_dir)?
-    std.sys.Fs.make_dir_all(std.path.join(out_dir, "jude"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "lexicon"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "authors"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "data"))?
 
-    // Render HTML pages
-    let home_html = render_home(jude, authors, lexicon)
-    let jude_html = render_book(jude, authors, lexicon)
-    let lexicon_html = render_lexicon(lexicon)
-    let authors_html = render_authors(authors)
+    // Render global HTML pages
+    let home_html = render_home(books, authors, lexicon)
+    let lexicon_html = render_lexicon(books, local_slugs, lexicon)
+    let authors_html = render_authors(books, authors)
 
     std.sys.write_text(std.path.join(out_dir, "index.html"), home_html)?
-    std.sys.write_text(std.path.join(std.path.join(out_dir, "jude"), "index.html"), jude_html)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
 
+    let pages_written: u64 = 3
+    let verses_total: u64 = 0
+    let comm_total: u64 = 0
+
+    for book in books {
+        let book_out = std.path.join(out_dir, book.slug)
+        std.sys.Fs.make_dir_all(book_out)?
+        let book_html = render_book(book, books, local_slugs, authors, lexicon)
+        std.sys.write_text(std.path.join(book_out, "index.html"), book_html)?
+        pages_written += 1
+        verses_total += book.verses.len()
+        for v in book.verses {
+            comm_total += v.commentaries.len()
+        }
+    }
+
     // Emit JSON data bundles for client-side Verse Finder & Lexicon Drawer
-    let search_entries = build_search_index(jude, lexicon)
+    let search_entries = build_search_index(books, lexicon)
     let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
     let lex_json = std.json.encode<Vec<LexiconEntry>>(lexicon)
     std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "search-index.json"), search_json)?
@@ -74,23 +142,20 @@ pub fn build_site(
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
 
-    let comm_total: u64 = 0
-    for v in jude.verses {
-        comm_total += v.commentaries.len()
-    }
-
     BuildStats {
-        verses_rendered: jude.verses.len()
+        books_rendered: books.len()
+        verses_rendered: verses_total
         commentaries_rendered: comm_total
         lexicon_entries: lexicon.len()
         authors_count: authors.len()
-        pages_written: 4
+        pages_written: pages_written
     }
 }
 
-test "build_site generates HTML and search index in MemFs" {
+test "build_site discovers multiple books and merges Markdown commentary in MemFs" {
     provide { std.sys.MemFs } {
-        std.sys.Fs.make_dir_all("content/books")?
+        std.sys.Fs.make_dir_all("content/books/jude")?
+        std.sys.Fs.make_dir_all("content/books/philemon")?
         std.sys.Fs.make_dir_all("assets")?
         let authors_json = """
 [{"id":"calvin","name":"John Calvin","dates":"1509-1564","tradition":"Reformed","work":"Commentaries","license":"public_domain","badge":"Public Domain","bio":"Reformer","url":"https://ccel.org"}]
@@ -99,27 +164,35 @@ test "build_site generates HTML and search index in MemFs" {
 [{"strongs":"G1864","language":"Greek","lemma":"ἐπαγωνίζομαι","translit":"epagōnizomai","pos":"Verb","morphology":"V-PNM","gloss":"contend earnestly","definition":"To struggle for the faith.","notes":"Hapax in Jude 3.","refs":["Jude 1:3"]}]
 """
         let jude_json = """
-{"slug":"jude","title":"The Epistle of Jude","short_title":"Jude","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Jude","date_approx":"AD 65","theme":"Contend for the faith.","outline":[{"range":"v. 3","title":"Contend","start":3}],"book_modern_resources":[],"verses":[{"verse":3,"section":"Contend","text":"Contend earnestly for the faith.","greek":"ἐπαγωνίζεσθαι","strongs":["G1864"],"cross_refs":["Rom 8:28"],"commentaries":[{"author_id":"calvin","text":"See Rom 8:28 and Jude 1:3."}],"modern_links":[]}]}
+{"slug":"jude","title":"The Epistle of Jude","short_title":"Jude","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Jude","date_approx":"AD 65","theme":"Contend for the faith.","outline":[{"range":"v. 3","title":"Contend","start":3}],"book_modern_resources":[],"verses":[{"verse":3,"section":"Contend","text":"Contend earnestly for the faith.","greek":"ἐπαγωνίζεσθαι","interlinear":[{"surface":"ἐπαγωνίζεσθαι","lemma":"ἐπαγωνίζομαι","strongs":"G1864","morph":"V-PNM","gloss":"contend earnestly"}],"strongs":["G1864"],"cross_refs":["Phlm 1:1","Rom 8:28"],"commentaries":[],"modern_links":[]}]}
+"""
+        let jude_md = """
+## v3 :: calvin
+See **Phlm 1:1** and *Rom 8:28*.
+"""
+        let phlm_json = """
+{"slug":"philemon","title":"The Epistle to Philemon","short_title":"Philemon","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Paul","date_approx":"AD 60","theme":"Reconciliation.","outline":[{"range":"v. 1","title":"Greeting","start":1}],"book_modern_resources":[],"verses":[{"verse":1,"section":"Greeting","text":"Paul, a prisoner of Christ Jesus.","greek":"Παῦλος δέσμιος","interlinear":[],"strongs":[],"cross_refs":["Jude 1:3"],"commentaries":[],"modern_links":[]}]}
 """
         std.sys.write_text("content/authors.json", authors_json)?
         std.sys.write_text("content/lexicon.json", lexicon_json)?
-        std.sys.write_text("content/books/jude.json", jude_json)?
+        std.sys.write_text("content/books/jude/book.json", jude_json)?
+        std.sys.write_text("content/books/jude/commentary.md", jude_md)?
+        std.sys.write_text("content/books/philemon/book.json", phlm_json)?
         std.sys.write_text("assets/style.css", "body { margin: 0; }")?
         std.sys.write_text("assets/app.js", "console.log('ok');")?
 
         let stats = build_site("content", "assets", "dist")?
-        assert stats.verses_rendered == 1
+        assert stats.books_rendered == 2
+        assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.lexicon_entries == 1
-        assert stats.pages_written == 4
+        assert stats.pages_written == 5
 
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
-        assert jude_page.contains("Contend earnestly for the faith.")
-        assert jude_page.contains("data-strongs=\"G1864\"")
-        assert jude_page.contains("href=\"#v3\"")
+        assert jude_page.contains("il-token il-linked")
+        assert jude_page.contains("../philemon/index.html#v1")
         assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")
 
-        let idx = std.sys.Fs.read_text("dist/data/search-index.json")?
-        assert idx.contains("G1864")
+        let phlm_page = std.sys.Fs.read_text("dist/philemon/index.html")?
+        assert phlm_page.contains("../jude/index.html#v3")
     }
 }

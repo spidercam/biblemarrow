@@ -1,6 +1,6 @@
 namespace biblemarrow
 
-/// Parsed Scripture reference (e.g. "Jude 1:24" or "Rom 8:28").
+/// Parsed Scripture reference (e.g. "Jude 1:24", "Phlm 1:15", or "Rom 8:28").
 pub struct ParsedRef {
     pub book: str
     pub chapter: u64
@@ -21,15 +21,25 @@ priv fn known_books() -> Vec<str> {
         "1 Cor", "2 Cor", "1 Tim", "2 Tim", "1 Pet", "2 Pet", "1 John", "2 John", "3 John",
         "Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Psalms", "Proverbs",
         "Isaiah", "Jeremiah", "Ezekiel", "Daniel", "Zechariah", "Malachi", "Matthew",
-        "Romans", "Galatians", "Ephesians", "Philippians", "Colossians", "Hebrews",
-        "James", "Revelation",
+        "Romans", "Galatians", "Ephesians", "Philippians", "Colossians", "Philemon",
+        "Hebrews", "James", "Revelation",
         "Gen", "Exod", "Lev", "Num", "Deut", "Ps", "Prov", "Isa", "Jer", "Ezek",
         "Dan", "Amos", "Zech", "Mal", "Matt", "Mark", "Luke", "John", "Acts",
-        "Rom", "Gal", "Eph", "Phil", "Col", "Titus", "Heb", "Jas", "Jude", "Rev"
+        "Rom", "Gal", "Eph", "Phil", "Col", "Phlm", "Titus", "Heb", "Jas", "Jude", "Rev"
     ]
 }
 
-/// Parse a standalone Scripture reference like "Jude 1:3" or "Rom 8:28".
+priv fn book_to_slug(book: str) -> Option<str> {
+    if book == "Jude" {
+        return .Some("jude")
+    }
+    if book == "Phlm" || book == "Philemon" {
+        return .Some("philemon")
+    }
+    .None
+}
+
+/// Parse a standalone Scripture reference like "Jude 1:3", "Phlm 1:15", or "Rom 8:28".
 pub fn parse_ref(raw: str) -> Option<ParsedRef> {
     let trimmed = raw.trim()
     let books = known_books()
@@ -40,7 +50,6 @@ pub fn parse_ref(raw: str) -> Option<ParsedRef> {
             let colon_pos = rest.find(":") catch { NotFound { .. } => { return .None } }
             let ch_str = rest[0..colon_pos]
             let after_colon = rest[(colon_pos + 1)..rest.len()]
-            // Take leading digits of verse number (handles ranges like "1:24-25" by anchoring start verse)
             let v_end: u64 = 0
             while v_end < after_colon.len() && is_ascii_digit(after_colon.byte(v_end)) {
                 v_end += 1
@@ -65,25 +74,34 @@ pub fn parse_ref(raw: str) -> Option<ParsedRef> {
     .None
 }
 
-/// Build an external or local link URL for a parsed Scripture reference.
-pub fn ref_url(r: ParsedRef, local_book_slug: str, depth_prefix: str) -> str {
-    if r.book == "Jude" && r.chapter == 1 && local_book_slug == "jude" {
-        return "${depth_prefix}#v${r.verse}"
+/// Return true if a parsed reference targets a book built locally in this site.
+pub fn is_local_ref(r: ParsedRef, local_books: Vec<str>) -> bool {
+    if book_to_slug(r.book) is .Some(slug) {
+        return r.chapter == 1 && local_books.contains(slug)
     }
-    if r.book == "Jude" && r.chapter == 1 {
-        return "${depth_prefix}jude/index.html#v${r.verse}"
+    false
+}
+
+/// Build an external or local link URL for a parsed Scripture reference.
+pub fn ref_url(r: ParsedRef, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
+    if book_to_slug(r.book) is .Some(slug) {
+        if r.chapter == 1 && local_books.contains(slug) {
+            if slug == local_book_slug {
+                return "#v${r.verse}"
+            }
+            return "${depth_prefix}${slug}/index.html#v${r.verse}"
+        }
     }
     let query = r.raw.replace(" ", "+").replace(":", "%3A")
     "https://www.biblegateway.com/passage/?search=${query}&amp;version=WEB"
 }
 
 /// Format a standalone reference as an HTML anchor tag.
-pub fn render_ref_chip(raw: str, local_book_slug: str, depth_prefix: str) -> str {
+pub fn render_ref_chip(raw: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
     let safe_label = escape_html(raw)
     if parse_ref(raw) is .Some(parsed) {
-        let href = ref_url(parsed, local_book_slug, depth_prefix)
-        let is_local = parsed.book == "Jude" && parsed.chapter == 1
-        if is_local {
+        let href = ref_url(parsed, local_book_slug, local_books, depth_prefix)
+        if is_local_ref(parsed, local_books) {
             return "<a class=\"xref-chip xref-local\" href=\"${href}\">${safe_label}</a>"
         }
         return "<a class=\"xref-chip\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${safe_label}</a>"
@@ -107,8 +125,8 @@ priv fn match_book_at(s: str, pos: u64, books: Vec<str>) -> Option<str> {
     .None
 }
 
-/// Escape HTML and auto-link inline Scripture references like "Rom 8:28" or "Jude 1:24".
-pub fn link_inline_refs(plain_text: str, local_book_slug: str, depth_prefix: str) -> str {
+/// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
+pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
     let escaped = escape_html(plain_text)
     let books = known_books()
     let out = ""
@@ -131,7 +149,6 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, depth_prefix: str
                         scan += 1
                     }
                     if scan > v_start {
-                        // Also include optional verse range like "-25"
                         let end_idx = scan
                         if end_idx + 1 < n && (escaped.byte(end_idx) == '-' || escaped.byte(end_idx) == ',') {
                             let probe = end_idx + 1
@@ -154,9 +171,8 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, depth_prefix: str
                                 verse: vs
                                 raw: ref_text.clone()
                             }
-                            let href = ref_url(parsed, local_book_slug, depth_prefix)
-                            let is_local = parsed.book == "Jude" && parsed.chapter == 1
-                            if is_local {
+                            let href = ref_url(parsed, local_book_slug, local_books, depth_prefix)
+                            if is_local_ref(parsed, local_books) {
                                 out.push("<a class=\"inline-ref inline-ref-local\" href=\"${href}\">${ref_text}</a>")
                             } else {
                                 out.push("<a class=\"inline-ref\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${ref_text}</a>")
@@ -168,7 +184,6 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, depth_prefix: str
                 }
             }
         }
-        // Advance one UTF-8 character safely
         let dec = std.text.decode_char(escaped, i)
         let next_i = i + dec.len
         out.push(escaped[i..next_i])
@@ -177,19 +192,23 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, depth_prefix: str
     out
 }
 
-test "parse_ref parses standard references" {
+test "parse_ref parses standard references including Philemon" {
     let r = parse_ref("Rom 8:28")
     assert r is .Some(p) && p.book == "Rom" && p.chapter == 8 && p.verse == 28
     let j = parse_ref("Jude 1:24")
     assert j is .Some(p) && p.book == "Jude" && p.chapter == 1 && p.verse == 24
+    let ph = parse_ref("Phlm 1:15")
+    assert ph is .Some(p) && p.book == "Phlm" && p.chapter == 1 && p.verse == 15
     let bad = parse_ref("NotABook 1:1")
     assert bad is .None
 }
 
-test "link_inline_refs handles Greek, Hebrew, and Aramaic text safely" {
-    let linked = link_inline_refs("Echoes ἠγαπημένοις and מָרֵא (Dan 2:47) and Jude 1:24.", "jude", "")
+test "link_inline_refs handles Greek, Hebrew, Aramaic, and cross-book local links" {
+    let local: Vec<str> = ["jude", "philemon"]
+    let linked = link_inline_refs("Echoes ἠγαπημένοις and מָרֵא (Dan 2:47), Jude 1:24, and Phlm 1:15.", "jude", local, "../")
     assert linked.contains("ἠγαπημένοις")
     assert linked.contains("מָרֵא")
     assert linked.contains("Dan+2%3A47")
     assert linked.contains("href=\"#v24\"")
+    assert linked.contains("href=\"../philemon/index.html#v15\"")
 }

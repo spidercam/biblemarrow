@@ -1,0 +1,200 @@
+namespace biblemarrow
+
+/// Build a SQLite search database indexing all verses, Markdown commentaries, and
+/// Greek/Hebrew/Aramaic lexicon entries using Blood's `bsqlite` package.
+pub fn build_search_db(
+    db_path: str,
+    books: Vec<Book>,
+    authors: Vec<Author>,
+    lexicon: Vec<LexiconEntry>,
+) -> u64 needs { std.sys.Fs } fails { std.sys.IoError, bsqlite.Error } {
+    // Open fresh SQLite database file (remove stale file if present so rebuilds are clean)
+    if std.sys.Fs.exists(db_path)? {
+        std.sys.Fs.remove(db_path)?
+    }
+    let db = bsqlite.Database.open_rw(db_path)?
+    defer bsqlite.Database.close(move db)
+
+    let count = populate_search_db(mut db, books, authors, lexicon)?
+    count
+}
+
+pub fn populate_search_db(
+    mut db: bsqlite.Database,
+    books: Vec<Book>,
+    authors: Vec<Author>,
+    lexicon: Vec<LexiconEntry>,
+) -> u64 needs { std.sys.Fs } fails { bsqlite.Error } {
+    db.exec("""
+CREATE TABLE search_docs (
+    kind TEXT NOT NULL,
+    id TEXT NOT NULL,
+    title TEXT NOT NULL,
+    subtitle TEXT NOT NULL,
+    snippet TEXT NOT NULL,
+    url TEXT NOT NULL,
+    lang TEXT NOT NULL,
+    body TEXT NOT NULL
+);
+""")?
+
+    let sql = "INSERT INTO search_docs (kind, id, title, subtitle, snippet, url, lang, body) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)"
+    let inserted: u64 = 0
+
+    for book in books {
+        for v in book.verses {
+            let verse_body = "${book.short_title} 1:${v.verse} ${v.section} ${v.text} ${v.greek}"
+            let params: Vec<bsqlite.OwnedVal> = [
+                bsqlite.OwnedVal.text("verse"),
+                bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}"),
+                bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse}"),
+                bsqlite.OwnedVal.text(v.section),
+                bsqlite.OwnedVal.text(v.text),
+                bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
+                bsqlite.OwnedVal.text("WEB"),
+                bsqlite.OwnedVal.text(verse_body),
+            ]
+            db.exec_params(sql, params.view_of())?
+            inserted += 1
+
+            for c in v.commentaries {
+                let author_name = c.author_id.clone()
+                for a in authors {
+                    if a.id == c.author_id {
+                        author_name = a.name.clone()
+                    }
+                }
+                let snip = if c.text.len() > 160 {
+                    let cut = c.text.floor_char_boundary(160)
+                    "${c.text[0..cut]}..."
+                } else {
+                    c.text.clone()
+                }
+                let c_params: Vec<bsqlite.OwnedVal> = [
+                    bsqlite.OwnedVal.text("commentary"),
+                    bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${c.author_id}"),
+                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} · ${author_name}"),
+                    bsqlite.OwnedVal.text("Commentary · ${v.section}"),
+                    bsqlite.OwnedVal.text(snip),
+                    bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
+                    bsqlite.OwnedVal.text("EN"),
+                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} ${author_name} ${c.text}"),
+                ]
+                db.exec_params(sql, c_params.view_of())?
+                inserted += 1
+            }
+        }
+    }
+
+    for l in lexicon {
+        let lex_body = "${l.strongs} ${l.language} ${l.lemma} ${l.translit} ${l.gloss} ${l.definition} ${l.notes}"
+        let l_params: Vec<bsqlite.OwnedVal> = [
+            bsqlite.OwnedVal.text("lexicon"),
+            bsqlite.OwnedVal.text(l.strongs),
+            bsqlite.OwnedVal.text("${l.lemma} (${l.translit})"),
+            bsqlite.OwnedVal.text("${l.language} · ${l.strongs}"),
+            bsqlite.OwnedVal.text(l.gloss),
+            bsqlite.OwnedVal.text("lexicon/index.html#${l.strongs}"),
+            bsqlite.OwnedVal.text(l.language),
+            bsqlite.OwnedVal.text(lex_body),
+        ]
+        db.exec_params(sql, l_params.view_of())?
+        inserted += 1
+    }
+
+    inserted
+}
+
+priv fn cell_str(rs: bsqlite.RowSet, row: u64, col: u64) -> str {
+    if rs.cell(row, col) is .Some(val) {
+        if val.as_str() is .Some(s) {
+            return s.clone()
+        }
+    }
+    ""
+}
+
+/// Query a `bsqlite.Database` for matching verses, commentaries, and lexicon entries.
+pub fn query_search_db(mut db: bsqlite.Database, query: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+    let trimmed = query.trim()
+    if trimmed.is_empty() {
+        return []
+    }
+    let pattern = "%${trimmed}%"
+    let params: Vec<bsqlite.OwnedVal> = [bsqlite.OwnedVal.text(pattern)]
+    let rs = db.query_params(
+        "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE body LIKE ?1 OR title LIKE ?1 LIMIT 12",
+        params.view_of(),
+    )?
+    let results: Vec<SearchEntry> = []
+    for i in 0..rs.len() {
+        results.push(SearchEntry {
+            kind: cell_str(rs, i, 0)
+            id: cell_str(rs, i, 1)
+            title: cell_str(rs, i, 2)
+            subtitle: cell_str(rs, i, 3)
+            snippet: cell_str(rs, i, 4)
+            url: cell_str(rs, i, 5)
+            lang: cell_str(rs, i, 6)
+        })
+    }
+    results
+}
+
+test "bsqlite search index indexes and queries verses, commentaries, and lexicon" {
+    provide { std.sys.MemFs } {
+        let db = bsqlite.Database.open_memory_rw()?
+        defer bsqlite.Database.close(move db)
+
+        let authors: Vec<Author> = [Author {
+            id: "spurgeon"
+            name: "Charles H. Spurgeon"
+            dates: "1834-1892"
+            tradition: "Reformed Baptist"
+            work: "Notes"
+            license: "public_domain"
+            badge: "Public Domain"
+            bio: "Preacher"
+            url: "https://spurgeon.org"
+        }]
+        let lexicon: Vec<LexiconEntry> = [LexiconEntry {
+            strongs: "G1677"
+            language: "Greek"
+            lemma: "ἐλλογέω"
+            translit: "ellogeō"
+            pos: "Verb"
+            morphology: "V-PAM-2S"
+            gloss: "charge to an account, impute"
+            definition: "Bookkeeping term for imputation."
+            notes: "Used in Philemon 1:18."
+            refs: ["Phlm 1:18"]
+        }]
+        let books: Vec<Book> = [Book {
+            slug: "philemon"
+            title: "The Epistle to Philemon"
+            short_title: "Philemon"
+            testament: "New Testament"
+            translation: "WEB"
+            chapters: 1
+            verse_count: 1
+            author_line: "Paul"
+            date_approx: "AD 60"
+            theme: "Reconciliation"
+            outline: []
+            book_modern_resources: []
+            verses: [Verse {
+                verse: 18
+                section: "Imputation"
+                text: "Put that to my account."
+                greek: "τοῦτο ἐμοὶ ἐλλόγα"
+                commentaries: [Commentary { author_id: "spurgeon", text: "The whole gospel of imputation!" }]
+            }]
+        }]
+
+        let n = populate_search_db(mut db, books, authors, lexicon)?
+        assert n == 3
+
+        let hits = query_search_db(mut db, "imputation")?
+        assert hits.len() >= 2
+    }
+}

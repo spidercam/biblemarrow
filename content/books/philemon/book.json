@@ -1,0 +1,364 @@
+{
+  "slug": "philemon",
+  "title": "The Epistle to Philemon",
+  "short_title": "Philemon",
+  "testament": "New Testament",
+  "translation": "World English Bible (WEB · Public Domain)",
+  "chapters": 1,
+  "verse_count": 25,
+  "author_line": "Paul, a prisoner of Christ Jesus, and Timothy our brother",
+  "date_approx": "c. AD 60–62",
+  "theme": "Gospel reconciliation and imputation in action: welcoming a runaway servant back as a beloved brother in Christ.",
+  "outline": [
+    { "range": "vv. 1–3", "title": "Salutation to Philemon & the House Church", "start": 1 },
+    { "range": "vv. 4–7", "title": "Thanksgiving for Philemon's Love & Faith", "start": 4 },
+    { "range": "vv. 8–16", "title": "Paul's Appeal for Onesimus, a Brother Beloved", "start": 8 },
+    { "range": "vv. 17–20", "title": "Imputation & Partnership: Charge It to My Account", "start": 17 },
+    { "range": "vv. 21–25", "title": "Confidence, Hospitality & Closing Benediction", "start": 21 }
+  ],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index: Studies & Sermons on Philemon",
+      "note": "D. A. Carson and The Gospel Coalition resources on reconciliation, providence, and Christian brotherhood in Philemon.",
+      "url": "https://www.thegospelcoalition.org/scripture/philemon/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Exposition of Philemon",
+      "note": "R. C. Sproul's teaching on Philemon, imputation in verse 18, and how the gospel transforms human relationships.",
+      "url": "https://www.ligonier.org/learn/scripture/philemon"
+    },
+    {
+      "author_id": "mcgee",
+      "title": "Thru the Bible: Verse-by-Verse Study of Philemon",
+      "note": "J. Vernon McGee's classic radio study walking through Philemon's portrait of redemption and forgiveness.",
+      "url": "https://ttb.org/programs/the-5-year-study/study-contents/philemon"
+    },
+    {
+      "author_id": "schaeffer",
+      "title": "L'Abri Fellowship: The Mark of the Christian",
+      "note": "Francis Schaeffer on observable Christian love and reconciliation as the final apologetic before a watching world.",
+      "url": "https://www.labri.org/"
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "section": "Salutation to Philemon & the House Church",
+      "text": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,",
+      "greek": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν",
+      "interlinear": [
+        { "surface": "Παῦλος", "lemma": "Παῦλος", "strongs": "", "morph": "N-NSM", "gloss": "Paul" },
+        { "surface": "δέσμιος", "lemma": "δέσμιος", "strongs": "G1198", "morph": "N-NSM", "gloss": "a prisoner" },
+        { "surface": "Χριστοῦ Ἰησοῦ", "lemma": "Χριστός", "strongs": "", "morph": "N-GSM", "gloss": "of Christ Jesus" },
+        { "surface": "Φιλήμονι", "lemma": "Φιλήμων", "strongs": "", "morph": "N-DSM", "gloss": "to Philemon" },
+        { "surface": "τῷ ἀγαπητῷ", "lemma": "ἀγαπάω", "strongs": "G25", "morph": "A-DSM", "gloss": "the beloved" },
+        { "surface": "συνεργῷ", "lemma": "συνεργός", "strongs": "", "morph": "A-DSM", "gloss": "fellow worker" }
+      ],
+      "strongs": ["G1198", "G25"],
+      "cross_refs": ["Eph 3:1", "Col 4:9", "Phlm 1:9"],
+      "commentaries": [],
+      "modern_links": [
+        { "author_id": "sproul", "title": "Ligonier: Paul, a Prisoner of Christ Jesus (Phlm 1:1)", "url": "https://www.ligonier.org/learn/scripture/philemon" }
+      ]
+    },
+    {
+      "verse": 2,
+      "section": "Salutation to Philemon & the House Church",
+      "text": "to the beloved Apphia, to Archippus our fellow soldier, and to the assembly in your house:",
+      "greek": "καὶ Ἀπφίᾳ τῇ ἀδελφῇ καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν καὶ τῇ κατ᾽ οἶκόν σου ἐκκλησίᾳ·",
+      "strongs": ["G25"],
+      "cross_refs": ["Col 4:17", "Rom 16:5", "1 Cor 16:19"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 3,
+      "section": "Salutation to Philemon & the House Church",
+      "text": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
+      "greek": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ.",
+      "strongs": ["H2617"],
+      "cross_refs": ["Rom 1:7", "Eph 1:2", "Jude 1:2"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 4,
+      "section": "Thanksgiving for Philemon's Love & Faith",
+      "text": "I thank my God always, making mention of you in my prayers,",
+      "greek": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε μνείαν σου ποιούμενος ἐπὶ τῶν προσευχῶν μου",
+      "strongs": [],
+      "cross_refs": ["Rom 1:8", "Phil 1:3", "Col 1:3"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 5,
+      "section": "Thanksgiving for Philemon's Love & Faith",
+      "text": "hearing of your love and of the faith which you have toward the Lord Jesus, and toward all the saints,",
+      "greek": "ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους",
+      "strongs": ["G25", "G4102"],
+      "cross_refs": ["Eph 1:15", "Col 1:4", "Gal 5:6"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 6,
+      "section": "Thanksgiving for Philemon's Love & Faith",
+      "text": "that the fellowship of your faith may become effective in the knowledge of every good thing which is in us in Christ Jesus.",
+      "greek": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν.",
+      "interlinear": [
+        { "surface": "ἡ κοινωνία", "lemma": "κοινωνία", "strongs": "G2842", "morph": "N-NSF", "gloss": "the sharing / fellowship" },
+        { "surface": "τῆς πίστεώς σου", "lemma": "πίστις", "strongs": "G4102", "morph": "N-GSF", "gloss": "of your faith" },
+        { "surface": "ἐνεργὴς", "lemma": "ἐνεργής", "strongs": "", "morph": "A-NSF", "gloss": "effective / active" },
+        { "surface": "γένηται", "lemma": "γίνομαι", "strongs": "", "morph": "V-2ADS-3S", "gloss": "may become" },
+        { "surface": "ἐν ἐπιγνώσει", "lemma": "ἐπίγνωσις", "strongs": "", "morph": "N-DSF", "gloss": "in full knowledge" },
+        { "surface": "εἰς Χριστόν", "lemma": "Χριστός", "strongs": "", "morph": "N-ASM", "gloss": "toward Christ" }
+      ],
+      "strongs": ["G2842", "G4102"],
+      "cross_refs": ["Phil 1:5", "Col 1:9", "Phlm 1:17"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 7,
+      "section": "Thanksgiving for Philemon's Love & Faith",
+      "text": "For we have much joy and comfort in your love, because the hearts of the saints have been refreshed through you, brother.",
+      "greek": "χαρὰν γὰρ πολλὴν ἔσχον καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου, ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ.",
+      "strongs": ["G4698", "H7356", "G25"],
+      "cross_refs": ["2 Cor 7:13", "Phlm 1:12", "Phlm 1:20"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 8,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "Therefore, though I have all boldness in Christ to command you that which is appropriate,",
+      "greek": "Διό, πολλὴν ἐν Χριστῷ παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον,",
+      "strongs": [],
+      "cross_refs": ["1 Thess 2:6", "2 Cor 10:8"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 9,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "yet for love's sake I rather beg, being such a one as Paul, the aged, but also a prisoner of Jesus Christ.",
+      "greek": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ, τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ·",
+      "strongs": ["G1198", "G25"],
+      "cross_refs": ["Phlm 1:1", "Eph 4:1", "2 Cor 5:20"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 10,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "I beg you for my child, whom I have become the father of in my chains, Onesimus,",
+      "greek": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς, Ὀνήσιμον,",
+      "interlinear": [
+        { "surface": "παρακαλῶ σε", "lemma": "παρακαλέω", "strongs": "", "morph": "V-PAI-1S", "gloss": "I appeal to you" },
+        { "surface": "περὶ τοῦ ἐμοῦ τέκνου", "lemma": "τέκνον", "strongs": "", "morph": "N-GSN", "gloss": "for my child" },
+        { "surface": "ὃν ἐγέννησα", "lemma": "γεννάω", "strongs": "", "morph": "V-AAI-1S", "gloss": "whom I fathered" },
+        { "surface": "ἐν τοῖς δεσμοῖς", "lemma": "δεσμός", "strongs": "G1198", "morph": "N-DPM", "gloss": "in my chains" },
+        { "surface": "Ὀνήσιμον", "lemma": "Ὀνήσιμος", "strongs": "G3682", "morph": "N-ASM", "gloss": "Onesimus ('Useful')" }
+      ],
+      "strongs": ["G3682", "G1198"],
+      "cross_refs": ["1 Cor 4:15", "Gal 4:19", "Col 4:9"],
+      "commentaries": [],
+      "modern_links": [
+        { "author_id": "mcgee", "title": "Thru the Bible: Onesimus Converted in Paul's Chains (Phlm 1:10–11)", "url": "https://ttb.org/programs/the-5-year-study/study-contents/philemon" }
+      ]
+    },
+    {
+      "verse": 11,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "who once was useless to you, but now is useful to you and to me.",
+      "greek": "τόν ποτέ σοι ἄχρηστον νυνὶ δὲ καὶ σοὶ καὶ ἐμοὶ εὔχρηστον,",
+      "interlinear": [
+        { "surface": "τόν ποτέ σοι", "lemma": "ποτέ", "strongs": "", "morph": "PRT", "gloss": "who formerly to you" },
+        { "surface": "ἄχρηστον", "lemma": "ἄχρηστος", "strongs": "G2173", "morph": "A-ASM", "gloss": "useless" },
+        { "surface": "νυνὶ δὲ", "lemma": "νυνί", "strongs": "", "morph": "ADV", "gloss": "but now" },
+        { "surface": "καὶ σοὶ καὶ ἐμοὶ", "lemma": "σύ / ἐγώ", "strongs": "", "morph": "P-2DS / P-1DS", "gloss": "both to you & to me" },
+        { "surface": "εὔχρηστον", "lemma": "εὔχρηστος", "strongs": "G2173", "morph": "A-ASM", "gloss": "very useful" }
+      ],
+      "strongs": ["G3682", "G2173"],
+      "cross_refs": ["2 Tim 2:21", "2 Tim 4:11", "Eph 2:10"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 12,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "I am sending him back. Therefore receive him, that is, my own heart,",
+      "greek": "ὃν ἀνέπεμψά σοι αὐτόν, τοῦτ᾽ ἔστιν τὰ ἐμὰ σπλάγχνα·",
+      "strongs": ["G4698", "H7356"],
+      "cross_refs": ["Phlm 1:7", "Phlm 1:20", "Phil 1:8"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 13,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "whom I desired to keep with me, that on your behalf he might serve me in my chains for the Good News.",
+      "greek": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ μοι διακονῇ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου,",
+      "strongs": ["G1198"],
+      "cross_refs": ["1 Cor 16:17", "Phil 2:30"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 14,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "But I was willing to do nothing without your consent, that your goodness would not be as of necessity, but of free will.",
+      "greek": "χωρὶς δὲ τῆς σῆς γνώμης οὐδὲν ἠθέλησα ποιῆσαι, ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον.",
+      "strongs": [],
+      "cross_refs": ["2 Cor 9:7", "1 Pet 5:2"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 15,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "For perhaps he was therefore separated from you for a while, that you would have him forever,",
+      "greek": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν ἵνα αἰώνιον αὐτὸν ἀπέχῃς,",
+      "interlinear": [
+        { "surface": "τάχα γὰρ", "lemma": "τάχα", "strongs": "", "morph": "ADV", "gloss": "for perhaps" },
+        { "surface": "ἐχωρίσθη", "lemma": "χωρίζω", "strongs": "", "morph": "V-API-3S", "gloss": "he was separated (divine passive)" },
+        { "surface": "πρὸς ὥραν", "lemma": "ὥρα", "strongs": "", "morph": "N-ASF", "gloss": "for an hour / a while" },
+        { "surface": "ἵνα αἰώνιον", "lemma": "αἰώνιος", "strongs": "H5957", "morph": "A-ASM", "gloss": "that forever" },
+        { "surface": "αὐτὸν ἀπέχῃς", "lemma": "ἀπέχω", "strongs": "", "morph": "V-PAS-2S", "gloss": "you might have him back" }
+      ],
+      "strongs": ["H5957"],
+      "cross_refs": ["Gen 50:20", "Rom 8:28"],
+      "commentaries": [],
+      "modern_links": [
+        { "author_id": "carson", "title": "TGC: God's Providence in Philemon 1:15–16", "url": "https://www.thegospelcoalition.org/scripture/philemon/" }
+      ]
+    },
+    {
+      "verse": 16,
+      "section": "Paul's Appeal for Onesimus, a Brother Beloved",
+      "text": "no longer as a slave, but more than a slave, a beloved brother, especially to me, but how much rather to you, both in the flesh and in the Lord.",
+      "greek": "οὐκέτι ὡς δοῦλον ἀλλ᾽ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.",
+      "interlinear": [
+        { "surface": "οὐκέτι", "lemma": "οὐκέτι", "strongs": "", "morph": "ADV", "gloss": "no longer" },
+        { "surface": "ὡς δοῦλον", "lemma": "δοῦλος", "strongs": "G1401", "morph": "N-ASM", "gloss": "as a bondservant" },
+        { "surface": "ἀλλ᾽ ὑπὲρ δοῦλον", "lemma": "δοῦλος", "strongs": "G1401", "morph": "N-ASM", "gloss": "but more than a servant" },
+        { "surface": "ἀδελφὸν ἀγαπητόν", "lemma": "ἀδελφός / ἀγαπάω", "strongs": "G25", "morph": "N-ASM / A-ASM", "gloss": "a beloved brother" },
+        { "surface": "καὶ ἐν κυρίῳ", "lemma": "κύριος", "strongs": "", "morph": "N-DSM", "gloss": "and in the Lord" }
+      ],
+      "strongs": ["G1401", "H5650", "G25"],
+      "cross_refs": ["Gal 3:28", "Col 3:11", "Deut 23:15", "Jude 1:1"],
+      "commentaries": [],
+      "modern_links": [
+        { "author_id": "schaeffer", "title": "L'Abri: Christian Brotherhood & Observable Love", "url": "https://www.labri.org/" }
+      ]
+    },
+    {
+      "verse": 17,
+      "section": "Imputation & Partnership: Charge It to My Account",
+      "text": "If then you count me a partner, receive him as you would receive me.",
+      "greek": "Εἰ οὖν με ἔχεις κοινωνόν, προσλαβοῦ αὐτὸν ὡς ἐμέ.",
+      "strongs": ["G2842"],
+      "cross_refs": ["Phlm 1:6", "Rom 15:7", "2 Cor 8:23"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 18,
+      "section": "Imputation & Partnership: Charge It to My Account",
+      "text": "But if he has wronged you at all, or owes you anything, put that to my account.",
+      "greek": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, τοῦτο ἐμοὶ ἐλλόγα·",
+      "interlinear": [
+        { "surface": "εἰ δέ τι", "lemma": "εἰ / τις", "strongs": "", "morph": "COND", "gloss": "but if in anything" },
+        { "surface": "ἠδίκησέν σε", "lemma": "ἀδικέω", "strongs": "", "morph": "V-AAI-3S", "gloss": "he wronged you" },
+        { "surface": "ἢ ὀφείλει", "lemma": "ὀφείλω", "strongs": "", "morph": "V-PAI-3S", "gloss": "or owes" },
+        { "surface": "τοῦτο ἐμοὶ", "lemma": "οὗτος / ἐγώ", "strongs": "", "morph": "D-ASN / P-1DS", "gloss": "this to me" },
+        { "surface": "ἐλλόγα", "lemma": "ἐλλογέω", "strongs": "G1677", "morph": "V-PAM-2S", "gloss": "charge / impute!" }
+      ],
+      "strongs": ["G1677"],
+      "cross_refs": ["Rom 5:13", "2 Cor 5:21", "Isa 53:6", "Col 2:14"],
+      "commentaries": [],
+      "modern_links": [
+        { "author_id": "sproul", "title": "Ligonier: Put That to My Account — Imputation in Philemon 1:18", "url": "https://www.ligonier.org/learn/scripture/philemon" }
+      ]
+    },
+    {
+      "verse": 19,
+      "section": "Imputation & Partnership: Charge It to My Account",
+      "text": "I, Paul, write this with my own hand: I will repay it (not to mention to you that you owe to me even your own self besides).",
+      "greek": "ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί, ἐγὼ ἀποτίσω· ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις.",
+      "strongs": [],
+      "cross_refs": ["Gal 6:11", "1 Cor 16:21", "Matt 18:33"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 20,
+      "section": "Imputation & Partnership: Charge It to My Account",
+      "text": "Yes, brother, let me have joy from you in the Lord. Refresh my heart in the Lord.",
+      "greek": "ναί, ἀδελφέ, ἐγώ σου ὀναίμην ἐν κυρίῳ· ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ.",
+      "strongs": ["G3682", "G4698", "H7356"],
+      "cross_refs": ["Phlm 1:7", "Phlm 1:12"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 21,
+      "section": "Confidence, Hospitality & Closing Benediction",
+      "text": "Having confidence in your obedience, I write to you, knowing that you will do even beyond what I say.",
+      "greek": "Πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις.",
+      "strongs": [],
+      "cross_refs": ["2 Cor 7:16", "2 Thess 3:4"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 22,
+      "section": "Confidence, Hospitality & Closing Benediction",
+      "text": "Also, prepare a guest room for me, for I hope that through your prayers I will be restored to you.",
+      "greek": "ἅμα δὲ καὶ ἑτοίμαζέ μοι ξενίαν· ἐλπίζω γὰρ ὅτι διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν.",
+      "strongs": [],
+      "cross_refs": ["Phil 1:25", "Phil 2:24", "2 Cor 1:11"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 23,
+      "section": "Confidence, Hospitality & Closing Benediction",
+      "text": "Epaphras, my fellow prisoner in Christ Jesus, greets you,",
+      "greek": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν Χριστῷ Ἰησοῦ,",
+      "strongs": ["G1198"],
+      "cross_refs": ["Col 1:7", "Col 4:12"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 24,
+      "section": "Confidence, Hospitality & Closing Benediction",
+      "text": "as do Mark, Aristarchus, Demas, and Luke, my fellow workers.",
+      "greek": "Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς, οἱ συνεργοί μου.",
+      "strongs": [],
+      "cross_refs": ["Col 4:10", "Col 4:14", "2 Tim 4:10"],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 25,
+      "section": "Confidence, Hospitality & Closing Benediction",
+      "text": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+      "greek": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν.",
+      "interlinear": [
+        { "surface": "Ἡ χάρις", "lemma": "χάρις", "strongs": "", "morph": "N-NSF", "gloss": "The grace" },
+        { "surface": "τοῦ κυρίου", "lemma": "κύριος", "strongs": "", "morph": "N-GSM", "gloss": "of the Lord" },
+        { "surface": "Ἰησοῦ Χριστοῦ", "lemma": "Ἰησοῦς Χριστός", "strongs": "", "morph": "N-GSM", "gloss": "Jesus Christ" },
+        { "surface": "μετὰ τοῦ πνεύματος ὑμῶν", "lemma": "πνεῦμα", "strongs": "", "morph": "N-GSN", "gloss": "be with your spirit" }
+      ],
+      "strongs": ["H2617"],
+      "cross_refs": ["Gal 6:18", "Phil 4:23", "2 Tim 4:22"],
+      "commentaries": [],
+      "modern_links": []
+    }
+  ]
+}

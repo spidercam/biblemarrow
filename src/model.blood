@@ -50,6 +50,15 @@ pub struct ModernLink {
 }
 
 @derive(std.Json)
+pub struct InterlinearToken {
+    pub surface: str
+    pub lemma: str
+    pub strongs: str = ""
+    pub morph: str = ""
+    pub gloss: str
+}
+
+@derive(std.Json)
 pub struct Commentary {
     pub author_id: str
     pub text: str
@@ -61,10 +70,11 @@ pub struct Verse {
     pub section: str
     pub text: str
     pub greek: str
-    pub strongs: Vec<str>
-    pub cross_refs: Vec<str>
-    pub commentaries: Vec<Commentary>
-    pub modern_links: Vec<ModernLink>
+    pub interlinear: Vec<InterlinearToken> = []
+    pub strongs: Vec<str> = []
+    pub cross_refs: Vec<str> = []
+    pub commentaries: Vec<Commentary> = []
+    pub modern_links: Vec<ModernLink> = []
 }
 
 @derive(std.Json)
@@ -97,6 +107,7 @@ pub struct SearchEntry {
 
 @derive(Copy)
 pub struct BuildStats {
+    pub books_rendered: u64
     pub verses_rendered: u64
     pub commentaries_rendered: u64
     pub lexicon_entries: u64

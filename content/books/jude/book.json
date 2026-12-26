@@ -1,0 +1,927 @@
+{
+  "slug": "jude",
+  "title": "The Epistle of Jude",
+  "short_title": "Jude",
+  "testament": "New Testament",
+  "translation": "World English Bible (WEB · Public Domain)",
+  "chapters": 1,
+  "verse_count": 25,
+  "author_line": "Jude, bondservant of Jesus Christ and brother of James",
+  "date_approx": "c. AD 65–80",
+  "theme": "Contending earnestly for the faith once for all delivered to the saints, while resting in the God who keeps His people from stumbling.",
+  "outline": [
+    {
+      "range": "vv. 1–2",
+      "title": "Salutation & Triad of Assurance",
+      "start": 1
+    },
+    {
+      "range": "vv. 3–4",
+      "title": "The Call to Contend for the Faith",
+      "start": 3
+    },
+    {
+      "range": "vv. 5–7",
+      "title": "Three Historical Warnings of Judgment",
+      "start": 5
+    },
+    {
+      "range": "vv. 8–13",
+      "title": "The Profile & Metaphors of False Teachers",
+      "start": 8
+    },
+    {
+      "range": "vv. 14–19",
+      "title": "Enoch's Prophecy & Apostolic Forewarning",
+      "start": 14
+    },
+    {
+      "range": "vv. 20–23",
+      "title": "Persevering in God's Love & Merciful Rescue",
+      "start": 20
+    },
+    {
+      "range": "vv. 24–25",
+      "title": "The Great Doxology of Preservation",
+      "start": 24
+    }
+  ],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index & Expository Essays on Jude",
+      "note": "D. A. Carson's New Testament theology and commentary resources on Jude's use of the Old Testament and contending for apostolic truth.",
+      "url": "https://www.thegospelcoalition.org/scripture/jude/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Study Series & Articles on Jude",
+      "note": "R. C. Sproul and Ligonier teaching on Jude's defense of the faith, antinomianism, and the perseverance of the saints.",
+      "url": "https://www.ligonier.org/learn/scripture/jude"
+    },
+    {
+      "author_id": "mcgee",
+      "title": "Thru the Bible: Verse-by-Verse Study of Jude",
+      "note": "J. Vernon McGee's classic radio exposition walking through every verse of Jude with plain-spoken clarity.",
+      "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+    },
+    {
+      "author_id": "schaeffer",
+      "title": "L'Abri Fellowship & The Great Evangelical Disaster",
+      "note": "Francis Schaeffer's prophetic call to hold the line on Scripture's authority and historic Christian truth in a compromising age.",
+      "url": "https://www.labri.org/"
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "section": "Salutation & Triad of Assurance",
+      "text": "Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:",
+      "greek": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς",
+      "strongs": [
+        "G2455",
+        "G1401",
+        "G2822",
+        "G25",
+        "G5083"
+      ],
+      "cross_refs": [
+        "Matt 13:55",
+        "Jas 1:1",
+        "Rom 1:1",
+        "Rom 8:28",
+        "John 17:11"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Preserved in Jesus Christ (Jude 1:1)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "Ἰούδας",
+          "lemma": "Ἰούδας",
+          "strongs": "G2455",
+          "morph": "N-NSM",
+          "gloss": "Jude"
+        },
+        {
+          "surface": "Ἰησοῦ Χριστοῦ",
+          "lemma": "Ἰησοῦς Χριστός",
+          "strongs": "",
+          "morph": "N-GSM",
+          "gloss": "of Jesus Christ"
+        },
+        {
+          "surface": "δοῦλος",
+          "lemma": "δοῦλος",
+          "strongs": "G1401",
+          "morph": "N-NSM",
+          "gloss": "bondservant"
+        },
+        {
+          "surface": "ἠγαπημένοις",
+          "lemma": "ἀγαπάω",
+          "strongs": "G25",
+          "morph": "V-RPP-DPM",
+          "gloss": "having been loved"
+        },
+        {
+          "surface": "τετηρημένοις",
+          "lemma": "τηρέω",
+          "strongs": "G5083",
+          "morph": "V-RPP-DPM",
+          "gloss": "having been kept"
+        },
+        {
+          "surface": "κλητοῖς",
+          "lemma": "κλητός",
+          "strongs": "G2822",
+          "morph": "A-DPM",
+          "gloss": "to the called"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "section": "Salutation & Triad of Assurance",
+      "text": "Mercy to you and peace and love be multiplied.",
+      "greek": "ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη.",
+      "strongs": [
+        "H2617",
+        "G25"
+      ],
+      "cross_refs": [
+        "1 Pet 1:2",
+        "2 Pet 1:2",
+        "Exod 34:6",
+        "Ps 136:1"
+      ],
+      "commentaries": [],
+      "modern_links": [],
+      "interlinear": [
+        {
+          "surface": "ἔλεος",
+          "lemma": "ἔλεος",
+          "strongs": "H2617",
+          "morph": "N-NSN",
+          "gloss": "mercy (chesed)"
+        },
+        {
+          "surface": "ὑμῖν",
+          "lemma": "σύ",
+          "strongs": "",
+          "morph": "P-2DP",
+          "gloss": "to you"
+        },
+        {
+          "surface": "καὶ εἰρήνη",
+          "lemma": "εἰρήνη",
+          "strongs": "",
+          "morph": "N-NSF",
+          "gloss": "and peace"
+        },
+        {
+          "surface": "καὶ ἀγάπη",
+          "lemma": "ἀγάπη",
+          "strongs": "G25",
+          "morph": "N-NSF",
+          "gloss": "and love"
+        },
+        {
+          "surface": "πληθυνθείη",
+          "lemma": "πληθύνω",
+          "strongs": "",
+          "morph": "V-APO-3S",
+          "gloss": "may be multiplied"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "section": "The Call to Contend for the Faith",
+      "text": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints.",
+      "greek": "Ἀγαπητοί, πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς ἡμῶν σωτηρίας, ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.",
+      "strongs": [
+        "G1864",
+        "G530",
+        "G4102"
+      ],
+      "cross_refs": [
+        "1 Tim 6:12",
+        "2 Tim 4:7",
+        "Gal 1:8",
+        "Phil 1:27",
+        "Heb 9:28"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: Contending for the Faith Once for All Delivered",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        },
+        {
+          "author_id": "schaeffer",
+          "title": "L'Abri: Standing for Historic Biblical Truth",
+          "url": "https://www.labri.org/"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "Ἀγαπητοί",
+          "lemma": "ἀγαπητός",
+          "strongs": "G25",
+          "morph": "A-VPM",
+          "gloss": "Beloved"
+        },
+        {
+          "surface": "ἐπαγωνίζεσθαι",
+          "lemma": "ἐπαγωνίζομαι",
+          "strongs": "G1864",
+          "morph": "V-PNM",
+          "gloss": "to contend earnestly"
+        },
+        {
+          "surface": "τῇ ἅπαξ",
+          "lemma": "ἅπαξ",
+          "strongs": "G530",
+          "morph": "ADV",
+          "gloss": "the once-for-all"
+        },
+        {
+          "surface": "παραδοθείσῃ",
+          "lemma": "παραδίδωμι",
+          "strongs": "",
+          "morph": "V-APP-DSF",
+          "gloss": "delivered"
+        },
+        {
+          "surface": "τοῖς ἁγίοις",
+          "lemma": "ἅγιος",
+          "strongs": "",
+          "morph": "A-DPM",
+          "gloss": "to the saints"
+        },
+        {
+          "surface": "πίστει",
+          "lemma": "πίστις",
+          "strongs": "G4102",
+          "morph": "N-DSF",
+          "gloss": "faith"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "section": "The Call to Contend for the Faith",
+      "text": "For there are certain men who crept in secretly, even those who were long ago written about for this condemnation: ungodly men, turning the grace of our God into indecency, and denying our only Master, God, and Lord, Jesus Christ.",
+      "greek": "παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν καὶ τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι.",
+      "strongs": [
+        "G3921",
+        "G763",
+        "G766",
+        "G1203",
+        "H4756"
+      ],
+      "cross_refs": [
+        "Gal 2:4",
+        "2 Pet 2:1",
+        "Rom 6:1",
+        "Titus 2:11",
+        "Acts 20:29"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: Apostates Who Creep In Unawares (Jude 1:4)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "παρεισέδυσαν",
+          "lemma": "παρεισδύω",
+          "strongs": "G3921",
+          "morph": "V-AAI-3P",
+          "gloss": "slipped in secretly"
+        },
+        {
+          "surface": "ἀσεβεῖς",
+          "lemma": "ἀσεβής",
+          "strongs": "G763",
+          "morph": "A-NPM",
+          "gloss": "ungodly ones"
+        },
+        {
+          "surface": "εἰς ἀσέλγειαν",
+          "lemma": "ἀσέλγεια",
+          "strongs": "G766",
+          "morph": "N-ASF",
+          "gloss": "into sensuality"
+        },
+        {
+          "surface": "τὸν μόνον δεσπότην",
+          "lemma": "δεσπότης",
+          "strongs": "G1203",
+          "morph": "N-ASM",
+          "gloss": "the only Master"
+        },
+        {
+          "surface": "καὶ κύριον",
+          "lemma": "κύριος",
+          "strongs": "H4756",
+          "morph": "N-ASM",
+          "gloss": "and Lord"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn't believe.",
+      "greek": "Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ὑμᾶς ἅπαξ πάντα, ὅτι κύριος λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν",
+      "strongs": [
+        "G530",
+        "H4714"
+      ],
+      "cross_refs": [
+        "Exod 12:51",
+        "Num 14:29",
+        "1 Cor 10:5",
+        "Heb 3:16"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 6,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Angels who didn't keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+      "greek": "ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν",
+      "strongs": [
+        "G5083"
+      ],
+      "cross_refs": [
+        "2 Pet 2:4",
+        "Gen 6:2",
+        "Matt 25:41",
+        "Rev 20:10"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 7,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Even as Sodom and Gomorrah and the cities around them, having in the same way as these given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.",
+      "greek": "ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις... πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.",
+      "strongs": [
+        "H5467"
+      ],
+      "cross_refs": [
+        "Gen 19:24",
+        "Deut 29:23",
+        "Isa 1:9",
+        "2 Pet 2:6"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 8,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "Yet in the same way, these also in their dreaming defile the flesh, despise authority, and slander celestial beings.",
+      "greek": "Ὁμοίως μέντοι καὶ οὗτοι ἐνυπνιαζόμενοι σάρκα μὲν μιαίνουσιν, κυριότητα δὲ ἀθετοῦσιν, δόξας δὲ βλασφημοῦσιν.",
+      "strongs": [
+        "G766"
+      ],
+      "cross_refs": [
+        "2 Pet 2:10",
+        "Deut 13:1",
+        "Jer 23:25"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 9,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, 'May the Lord rebuke you!'",
+      "greek": "ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· ἐπιτιμήσαι σοι κύριος.",
+      "strongs": [
+        "H4317",
+        "H1605"
+      ],
+      "cross_refs": [
+        "Zech 3:2",
+        "Deut 34:6",
+        "Dan 10:13",
+        "Dan 12:1",
+        "Rev 12:7"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: Michael and the Body of Moses (Jude 1:9)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "But these speak evil of whatever things they don't know. What they understand naturally, like the creatures without reason, they are destroyed in these things.",
+      "greek": "οὗτοι δὲ ὅσα μὲν οὐκ οἴδασιν βλασφημοῦσιν, ὅσα δὲ φυσικῶς ὡς τὰ ἄλογα ζῷα ἐπίστανται, ἐν τούτοις φθείρονται.",
+      "strongs": [
+        "G763"
+      ],
+      "cross_refs": [
+        "2 Pet 2:12",
+        "Ps 49:20",
+        "1 Cor 2:14"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 11,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah's rebellion.",
+      "greek": "οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο.",
+      "strongs": [
+        "H7014",
+        "H1109",
+        "H7141"
+      ],
+      "cross_refs": [
+        "Gen 4:8",
+        "Num 22:7",
+        "Num 31:16",
+        "Num 16:1",
+        "1 John 3:12"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: The Way of Cain, Balaam, and Korah (Jude 1:11)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots;",
+      "greek": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες συνευωχούμενοι ἀφόβως, ἑαυτοὺς ποιμαίνοντες, νεφέλαι ἄνυδροι ὑπὸ ἀνέμων παραφερόμεναι, δένδρα φθινοπωρινὰ ἄκαρπα δὶς ἀποθανόντα ἐκριζωθέντα",
+      "strongs": [
+        "G4694"
+      ],
+      "cross_refs": [
+        "2 Pet 2:13",
+        "Ezek 34:2",
+        "Prov 25:14",
+        "Matt 15:13"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 13,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "wild waves of the sea, foaming out their own shame; wandering stars, for whom the blackness of darkness has been reserved forever.",
+      "greek": "κύματα ἄγρια θαλάσσης ἐπαφρίζοντα τὰς ἑαυτῶν αἰσχύνας, ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται.",
+      "strongs": [
+        "G5083"
+      ],
+      "cross_refs": [
+        "Isa 57:20",
+        "2 Pet 2:17",
+        "Jude 1:6"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 14,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "About these also Enoch, the seventh from Adam, prophesied, saying, 'Behold, the Lord came with ten thousands of his holy ones,",
+      "greek": "Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ λέγων· ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ",
+      "strongs": [
+        "H2585",
+        "H4756",
+        "H6922",
+        "H7240"
+      ],
+      "cross_refs": [
+        "Gen 5:21",
+        "Deut 33:2",
+        "Dan 7:10",
+        "Dan 7:18",
+        "Heb 11:5"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: How Jude Uses the Old Testament & Second Temple Sources",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "to execute judgment on all, and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way, and of all the hard things which ungodly sinners have spoken against him.'",
+      "greek": "ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πᾶσαν ψυχὴν περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατ᾽ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.",
+      "strongs": [
+        "G763"
+      ],
+      "cross_refs": [
+        "Rom 1:18",
+        "Matt 12:36",
+        "Mal 3:13",
+        "Rev 20:12"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 16,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "These are murmurers and complainers, walking after their lusts—and their mouth speaks proud things—showing respect of persons to gain advantage.",
+      "greek": "Οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, κατὰ τὰς ἐπιθυμίας ἑαυτῶν πορευόμενοι, καὶ τὸ στόμα αὐτῶν λαλεῖ ὑπέρογκα, θαυμάζοντες πρόσωπα ὠφελείας χάριν.",
+      "strongs": [
+        "G766"
+      ],
+      "cross_refs": [
+        "Exod 16:8",
+        "1 Cor 10:10",
+        "2 Pet 2:18",
+        "Jas 2:1"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 17,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "But you, beloved, remember the words which have been spoken before by the apostles of our Lord Jesus Christ.",
+      "greek": "Ὑμεῖς δέ, ἀγαπητοί, μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+      "strongs": [
+        "G25",
+        "G4102"
+      ],
+      "cross_refs": [
+        "2 Pet 3:2",
+        "Acts 20:29",
+        "1 Tim 4:1",
+        "2 Tim 3:1"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 18,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "They said to you, 'In the last time there will be mockers, walking after their own ungodly lusts.'",
+      "greek": "ὅτι ἔλεγον ὑμῖν· ἐπ᾽ ἐσχάτου τοῦ χρόνου ἔσονται ἐμπαῖκται κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι τῶν ἀσεβειῶν.",
+      "strongs": [
+        "G763"
+      ],
+      "cross_refs": [
+        "2 Pet 3:3",
+        "2 Tim 4:3",
+        "1 John 2:18"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 19,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "These are those who cause divisions and are sensual, not having the Spirit.",
+      "greek": "Οὗτοί εἰσιν οἱ ἀποδιορίζοντες, ψυχικοί, πνεῦμα μὴ ἔχοντες.",
+      "strongs": [
+        "G763"
+      ],
+      "cross_refs": [
+        "Rom 8:9",
+        "1 Cor 2:14",
+        "Jas 3:15",
+        "Titus 3:10"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 20,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.",
+      "greek": "Ὑμεῖς δέ, ἀγαπητοί, ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει, ἐν πνεύματι ἁγίῳ προσευχόμενοι",
+      "strongs": [
+        "G2026",
+        "G4102"
+      ],
+      "cross_refs": [
+        "1 Cor 3:10",
+        "Eph 2:20",
+        "Col 2:7",
+        "Eph 6:18",
+        "Rom 8:26"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Praying in the Holy Spirit (Jude 1:20–21)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "ἐποικοδομοῦντες",
+          "lemma": "ἐποικοδομέω",
+          "strongs": "G2026",
+          "morph": "V-PAP-NPM",
+          "gloss": "building up"
+        },
+        {
+          "surface": "ἑαυτοὺς",
+          "lemma": "ἑαυτοῦ",
+          "strongs": "",
+          "morph": "F-2APM",
+          "gloss": "yourselves"
+        },
+        {
+          "surface": "τῇ ἁγιωτάτῃ",
+          "lemma": "ἅγιος",
+          "strongs": "",
+          "morph": "A-DSF-S",
+          "gloss": "in the most holy"
+        },
+        {
+          "surface": "πίστει",
+          "lemma": "πίστις",
+          "strongs": "G4102",
+          "morph": "N-DSF",
+          "gloss": "faith"
+        },
+        {
+          "surface": "ἐν πνεύματι ἁγίῳ",
+          "lemma": "πνεῦμα",
+          "strongs": "",
+          "morph": "N-DSN",
+          "gloss": "in the Holy Spirit"
+        },
+        {
+          "surface": "προσευχόμενοι",
+          "lemma": "προσεύχομαι",
+          "strongs": "",
+          "morph": "V-PNP-NPM",
+          "gloss": "praying"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "Keep yourselves in God's love, looking for the mercy of our Lord Jesus Christ to eternal life.",
+      "greek": "ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον.",
+      "strongs": [
+        "G5083",
+        "G25",
+        "H2617"
+      ],
+      "cross_refs": [
+        "John 15:9",
+        "Titus 2:13",
+        "Jude 1:1",
+        "Jude 1:24"
+      ],
+      "commentaries": [],
+      "modern_links": [],
+      "interlinear": [
+        {
+          "surface": "ἑαυτοὺς",
+          "lemma": "ἑαυτοῦ",
+          "strongs": "",
+          "morph": "F-2APM",
+          "gloss": "yourselves"
+        },
+        {
+          "surface": "ἐν ἀγάπῃ θεοῦ",
+          "lemma": "ἀγάπη",
+          "strongs": "G25",
+          "morph": "N-DSF",
+          "gloss": "in God's love"
+        },
+        {
+          "surface": "τηρήσατε",
+          "lemma": "τηρέω",
+          "strongs": "G5083",
+          "morph": "V-AAM-2P",
+          "gloss": "keep! (imperative)"
+        },
+        {
+          "surface": "προσδεχόμενοι",
+          "lemma": "προσδέχομαι",
+          "strongs": "",
+          "morph": "V-PNP-NPM",
+          "gloss": "waiting for"
+        },
+        {
+          "surface": "τὸ ἔλεος",
+          "lemma": "ἔλεος",
+          "strongs": "H2617",
+          "morph": "N-ASN",
+          "gloss": "the mercy"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "On some have compassion, making a distinction,",
+      "greek": "καὶ οὓς μὲν ἐλεᾶτε διακρινομένους,",
+      "strongs": [
+        "H2617"
+      ],
+      "cross_refs": [
+        "Gal 6:1",
+        "2 Tim 2:25",
+        "Jas 5:19"
+      ],
+      "commentaries": [],
+      "modern_links": []
+    },
+    {
+      "verse": 23,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "and some save, snatching them out of the fire with fear, hating even the clothing stained by the flesh.",
+      "greek": "οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.",
+      "strongs": [
+        "G766",
+        "H2617"
+      ],
+      "cross_refs": [
+        "Zech 3:2",
+        "Amos 4:11",
+        "Gal 6:1",
+        "Lev 13:47"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "schaeffer",
+          "title": "L'Abri: Truth with Tears and Compassionate Apologetics",
+          "url": "https://www.labri.org/"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "section": "The Great Doxology of Preservation",
+      "text": "Now to him who is able to keep them from stumbling, and to present you faultless before the presence of his glory in great joy,",
+      "greek": "Τῷ δὲ δυναμένῳ φυλάξαι ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει",
+      "strongs": [
+        "G679",
+        "G299",
+        "H3367"
+      ],
+      "cross_refs": [
+        "Rom 16:25",
+        "Eph 1:4",
+        "Eph 5:27",
+        "Col 1:22",
+        "Ps 121:3"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: Kept From Stumbling — Jude's Great Doxology (Jude 1:24–25)",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        },
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Now to Him Who Is Able to Keep You (Jude 1:24–25)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "Τῷ δὲ δυναμένῳ",
+          "lemma": "δύναμαι",
+          "strongs": "",
+          "morph": "V-PNP-DSM",
+          "gloss": "Now to Him who is able"
+        },
+        {
+          "surface": "φυλάξαι ὑμᾶς",
+          "lemma": "φυλάσσω",
+          "strongs": "",
+          "morph": "V-AAN",
+          "gloss": "to guard you"
+        },
+        {
+          "surface": "ἀπταίστους",
+          "lemma": "ἄπταιστος",
+          "strongs": "G679",
+          "morph": "A-APM",
+          "gloss": "without stumbling"
+        },
+        {
+          "surface": "ἀμώμους",
+          "lemma": "ἄμωμος",
+          "strongs": "G299",
+          "morph": "A-APM",
+          "gloss": "blameless"
+        },
+        {
+          "surface": "ἐν ἀγαλλιάσει",
+          "lemma": "ἀγαλλίασις",
+          "strongs": "",
+          "morph": "N-DSF",
+          "gloss": "with exceeding joy"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "section": "The Great Doxology of Preservation",
+      "text": "to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen.",
+      "greek": "μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν δόξα μεγαλωσύνη κράτος καὶ ἐξουσία πρὸ παντὸς τοῦ αἰῶνος καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν.",
+      "strongs": [
+        "H3367",
+        "H7985",
+        "H5957"
+      ],
+      "cross_refs": [
+        "Dan 2:20",
+        "Dan 7:14",
+        "1 Tim 1:17",
+        "Rom 11:36",
+        "Rev 5:13"
+      ],
+      "commentaries": [],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: The Grand Doxology of Jude (Jude 1:24–25)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ],
+      "interlinear": [
+        {
+          "surface": "μόνῳ θεῷ σωτῆρι",
+          "lemma": "σωτήρ",
+          "strongs": "",
+          "morph": "N-DSM",
+          "gloss": "to the only God Savior"
+        },
+        {
+          "surface": "δόξα",
+          "lemma": "δόξα",
+          "strongs": "H3367",
+          "morph": "N-NSF",
+          "gloss": "glory (yeqār)"
+        },
+        {
+          "surface": "μεγαλωσύνη",
+          "lemma": "μεγαλωσύνη",
+          "strongs": "",
+          "morph": "N-NSF",
+          "gloss": "majesty"
+        },
+        {
+          "surface": "κράτος",
+          "lemma": "κράτος",
+          "strongs": "H7985",
+          "morph": "N-NSN",
+          "gloss": "dominion (sholtān)"
+        },
+        {
+          "surface": "καὶ ἐξουσία",
+          "lemma": "ἐξουσία",
+          "strongs": "H7985",
+          "morph": "N-NSF",
+          "gloss": "and authority"
+        },
+        {
+          "surface": "εἰς πάντας τοὺς αἰῶνας",
+          "lemma": "αἰών",
+          "strongs": "H5957",
+          "morph": "N-APM",
+          "gloss": "unto all ages (ʿālam)"
+        }
+      ]
+    }
+  ]
+}

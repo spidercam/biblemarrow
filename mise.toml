@@ -30,6 +30,10 @@ run = 'python3 -m http.server -d dist "${PORT:-8080}"'
 description = "Build, watch src/content/assets for changes, and serve on http://localhost:${PORT:-8080}"
 run = "python3 scripts/dev.py"
 
+[tasks.server]
+description = "Run native Blood HTTP + bsqlite search server on http://127.0.0.1:${PORT:-8080}"
+run = "blood run biblemarrow.server.main"
+
 [tasks.install-blood]
 description = "Install the Blood compiler toolchain into ~/.blood"
 run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/install/install.sh | sh"

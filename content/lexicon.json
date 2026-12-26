@@ -370,5 +370,101 @@
     "definition": "Biblical Aramaic counterpart to Hebrew עוֹלָם (ʿōlām), used throughout Daniel's doxologies ('from everlasting to everlasting', Dan 2:20; 'forever', Dan 7:14).",
     "notes": "Mirrors Jude 1:25's sweeping temporal horizon: 'before all time, and now, and forever' (πρὸ παντὸς τοῦ αἰῶνος καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας).",
     "refs": ["Dan 2:20", "Dan 4:34", "Dan 7:14", "Jude 1:25"]
+  },
+  {
+    "strongs": "G1198",
+    "language": "Greek",
+    "lemma": "δέσμιος",
+    "translit": "desmios",
+    "pos": "Noun · Masculine",
+    "morphology": "N-NSM (Nominative Singular Masculine)",
+    "gloss": "prisoner, one bound in chains",
+    "definition": "One held in physical bonds; Paul uniquely opens Philemon not as 'apostle' (commanding by office) but as 'a prisoner of Christ Jesus', appealing through suffering love.",
+    "notes": "Frames the whole letter (Phlm 1:1, 9): Paul wears chains for the gospel rather than flexing apostolic authority over Philemon.",
+    "refs": ["Phlm 1:1", "Phlm 1:9", "Eph 3:1", "2 Tim 1:8"]
+  },
+  {
+    "strongs": "G2842",
+    "language": "Greek",
+    "lemma": "κοινωνία",
+    "translit": "koinōnia",
+    "pos": "Noun · Feminine",
+    "morphology": "N-NSF (Nominative Singular Feminine)",
+    "gloss": "fellowship, partnership, active sharing",
+    "definition": "Deep spiritual partnership and mutual sharing in Christ. In Phlm 1:6, Paul prays that 'the sharing of your faith' (ἡ κοινωνία τῆς πίστεώς σου) may become effective in knowing every good thing in Christ.",
+    "notes": "Prepares the theological ground for Phlm 1:17 ('if you consider me your partner [κοινωνόν], receive him as you would receive me').",
+    "refs": ["Phlm 1:6", "Phlm 1:17", "Phil 1:5", "1 John 1:3"]
+  },
+  {
+    "strongs": "G3682",
+    "language": "Greek",
+    "lemma": "Ὀνήσιμος",
+    "translit": "Onēsimos",
+    "pos": "Noun · Proper Masculine",
+    "morphology": "N-ASM (Accusative Singular Masculine)",
+    "gloss": "Onesimus ('useful / profitable')",
+    "definition": "A common Greco-Roman name for a slave meaning 'useful' or 'profitable'. Formerly a runaway from Philemon's household in Colossae, converted through Paul's ministry in Rome.",
+    "notes": "Paul crafts an affectionate pun in Phlm 1:11: formerly 'useless' (ἄχρηστος), now truly 'useful' (εὔχρηστος) to both Philemon and Paul—and in v. 20 'let me have benefit [ὀναίμην] from you'.",
+    "refs": ["Phlm 1:10", "Phlm 1:11", "Col 4:9"]
+  },
+  {
+    "strongs": "G2173",
+    "language": "Greek",
+    "lemma": "εὔχρηστος",
+    "translit": "euchrēstos",
+    "pos": "Adjective",
+    "morphology": "A-ASM (Accusative Singular Masculine)",
+    "gloss": "very useful, serviceable (wordplay with Christos)",
+    "definition": "Thoroughly useful or serviceable. Paired with its opposite ἄχρηστος (achrēstos, 'useless', G890) in Phlm 1:11; in Koine pronunciation, -chrēstos echoed Christos ('Christ'), underscoring that conversion in Christ transforms a person's whole usefulness.",
+    "notes": "Illustrates the Reformed doctrine of effectual calling and regeneration: grace makes the formerly unprofitable sinner genuinely fruitful.",
+    "refs": ["Phlm 1:11", "2 Tim 2:21", "2 Tim 4:11"]
+  },
+  {
+    "strongs": "G4698",
+    "language": "Greek",
+    "lemma": "σπλάγχνον",
+    "translit": "splanchnon",
+    "pos": "Noun · Neuter Plural",
+    "morphology": "N-NPN / N-APN (σπλάγχνα)",
+    "gloss": "heart, deepest affections, tender compassions",
+    "definition": "Literally the inward parts, viewed in biblical anthropology as the seat of deepest love and mercy (paralleling Hebrew רַחֲמִים, rachamîm, H7356). Occurs three times in this short letter (vv. 7, 12, 20).",
+    "notes": "In Phlm 1:12 Paul sends Onesimus back saying 'I am sending my very heart [τὰ ἐμὰ σπλάγχνα]', binding Philemon's reception of Onesimus to his love for Paul.",
+    "refs": ["Phlm 1:7", "Phlm 1:12", "Phlm 1:20", "Phil 1:8", "Col 3:12"]
+  },
+  {
+    "strongs": "G1677",
+    "language": "Greek",
+    "lemma": "ἐλλογέω",
+    "translit": "ellogeō",
+    "pos": "Verb",
+    "morphology": "V-PAM-2S (Present Active Imperative, 2nd Singular)",
+    "gloss": "to charge to an account, impute, reckon",
+    "definition": "A commercial bookkeeping term: to enter a debt onto someone's ledger. Used only twice in the NT—Romans 5:13 (imputation of sin) and Philemon 1:18 ('charge that to my account').",
+    "notes": "Luther, Calvin, and Spurgeon all saw Phlm 1:18 as one of the clearest living pictures of substitutionary imputation: just as Paul assumes Onesimus's debt, Christ says to the Father, 'Put it on My account.'",
+    "refs": ["Phlm 1:18", "Rom 5:13", "2 Cor 5:21", "Isa 53:6"]
+  },
+  {
+    "strongs": "H5650",
+    "language": "Hebrew",
+    "lemma": "עֶבֶד",
+    "translit": "ʿebed",
+    "pos": "Noun · Masculine",
+    "morphology": "Hebrew Common Noun",
+    "gloss": "servant, bondservant, slave",
+    "definition": "The Old Testament backdrop for New Testament δοῦλος (G1401). Under the Mosaic law (Deut 23:15–16), escaped servants were protected, and Israel was constantly reminded that Yahweh redeemed them from slavery in Egypt.",
+    "notes": "In Phlm 1:16 Paul transforms the category from within: Onesimus returns 'no longer as a bondservant, but more than a bondservant, as a beloved brother.'",
+    "refs": ["Deut 23:15", "Exod 21:2", "Phlm 1:16", "Gal 3:28"]
+  },
+  {
+    "strongs": "H7356",
+    "language": "Hebrew",
+    "lemma": "רַחֲמִים",
+    "translit": "rachamîm",
+    "pos": "Noun · Masculine Plural",
+    "morphology": "Hebrew Intensive Plural",
+    "gloss": "tender mercies, deep compassions",
+    "definition": "Rooted in רֶחֶם (womb), expressing visceral, maternal-like covenant compassion. Rendered σπλάγχνα (G4698) in Greek Jewish literature and the New Testament.",
+    "notes": "Underlies Philemon's refreshing of the 'hearts' (σπλάγχνα) of the saints (Phlm 1:7, 20) and Paul's appeal for Onesimus.",
+    "refs": ["Ps 103:13", "Isa 63:15", "Phlm 1:7", "Phlm 1:20"]
   }
 ]

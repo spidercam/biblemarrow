@@ -1,0 +1,76 @@
+namespace biblemarrow.server
+
+priv fn decode_query_value(raw: str) -> str {
+    raw.replace("+", " ")
+        .replace("%20", " ")
+        .replace("%3A", ":")
+        .replace("%3a", ":")
+}
+
+priv fn extract_q_param(query_bytes: [u8]) -> str {
+    let qstr = std.text.from_utf8_slice(query_bytes) catch { std.Malformed { .. } => { return "" } }
+    let parts = qstr.split("&")
+    for part in parts {
+        if part.starts_with("q=") {
+            let owned = part.clone()
+            return decode_query_value(owned[2..owned.len()].clone())
+        }
+    }
+    ""
+}
+
+priv layer MarrowApp: http.App needs { std.sys.Fs } {
+    fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
+        b.add(http.Method.Get, "/api/search", 1)?
+        b.add(http.Method.Get, "/", 2)?
+        b.add(http.Method.Get, "/*path", 3)?
+    }
+
+    fn handle(mut req: http.Request) -> http.Response {
+        let rid = req.route_id()
+        if rid == 1 {
+            let q = extract_q_param(req.query())
+            let .Some(results) = (try {
+                let db = bsqlite.Database.open("dist/data/search.db")?
+                defer bsqlite.Database.close(move db)
+                biblemarrow.query_search_db(mut db, q)?
+            }).ok() else {
+                return http.Response.error_json(500, "db_error", "Failed to query search database")
+            }
+            return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
+        }
+
+        let raw_path = if rid == 2 {
+            "index.html"
+        } else {
+            req.param(0) ?? "index.html"
+        }
+        let root = std.path.OsPath.from_str("dist")
+        http.serve_file(root, raw_path, req, http.FileOptions {})
+    }
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict } {
+    let stats = biblemarrow.build_site("content", "assets", "dist")?
+    let authors_raw = std.sys.Fs.read_text("content/authors.json")?
+    let lexicon_raw = std.sys.Fs.read_text("content/lexicon.json")?
+    let authors = std.json.decode<Vec<biblemarrow.Author>>(authors_raw)?
+    let lexicon = std.json.decode<Vec<biblemarrow.LexiconEntry>>(lexicon_raw)?
+    let books = biblemarrow.load_books("content")?
+    let docs = biblemarrow.build_search_db("dist/data/search.db", books, authors, lexicon)?
+
+    let port_str = std.sys.Env.var("PORT") ?? "8080"
+    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 8080
+    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 8080u16 }
+
+    std.sys.Stdio.write_out("Bible Marrow Blood HTTP + SQLite server\n")?
+    std.sys.Stdio.write_out("  Books built:   ${stats.books_rendered} (${stats.verses_rendered} verses, ${stats.commentaries_rendered} commentaries)\n")?
+    std.sys.Stdio.write_out("  SQLite docs:   ${docs} indexed in dist/data/search.db\n")?
+    std.sys.Stdio.write_out("  Listening on:  http://127.0.0.1:${port}/\n")?
+    std.sys.Stdio.write_out("  Search API:    http://127.0.0.1:${port}/api/search?q=imputation\n")?
+
+    provide { MarrowApp } {
+        http.serve(port)?
+    }
+    0
+}
