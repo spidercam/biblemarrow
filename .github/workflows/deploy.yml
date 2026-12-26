@@ -14,6 +14,9 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+env:
+  BLOOD_VERSION: "0.0.24"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,14 +29,60 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y clang
 
-      - name: Install Blood 0.0.24
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/install/install.sh -o /tmp/blood-install.sh
-          sh /tmp/blood-install.sh --version 0.0.24
-          echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
+      - name: Cache Blood toolchain
+        id: cache-blood-toolchain
+        uses: actions/cache@v4
+        with:
+          path: ~/.blood
+          key: blood-toolchain-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}
 
-      - name: Fetch locked Blood dependencies
-        run: blood pkg fetch
+      - name: Install Blood ${{ env.BLOOD_VERSION }} (verified release archive with retries)
+        if: steps.cache-blood-toolchain.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ver="${BLOOD_VERSION}"
+          archive="blood-${ver}-linux-x86_64.tar.gz"
+          base="https://github.com/anomalyco/blood/releases/download/v${ver}"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/${archive}" -o "${tmp}/${archive}"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/SHA256SUMS.txt" -o "${tmp}/SHA256SUMS.txt"
+
+          (cd "$tmp" && grep "  ${archive}\$" SHA256SUMS.txt | sha256sum -c -)
+
+          dest="$HOME/.blood/toolchains/v${ver}"
+          mkdir -p "$dest" "$HOME/.blood/bin"
+          tar -xzf "${tmp}/${archive}" -C "$dest"
+          ln -sfn "$dest" "$HOME/.blood/default"
+          ln -sfn "../default/blood" "$HOME/.blood/bin/blood"
+
+      - name: Add Blood to PATH
+        run: echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
+
+      - name: Cache Blood packages and incremental store
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/blood
+          key: blood-cache-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.lock') }}
+          restore-keys: |
+            blood-cache-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-
+
+      - name: Fetch locked Blood dependencies (with retries)
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if blood pkg fetch; then
+              exit 0
+            fi
+            echo "blood pkg fetch attempt ${attempt} failed; retrying in 5s..." >&2
+            sleep 5
+          done
+          exit 1
 
       - name: Verify Blood tests, type-check, and lint
         run: |
