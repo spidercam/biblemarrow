@@ -1,0 +1,125 @@
+namespace biblemarrow
+
+priv fn build_search_index(book: Book, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
+    let entries: Vec<SearchEntry> = []
+    for v in book.verses {
+        entries.push(SearchEntry {
+            kind: "verse"
+            id: "jude-1-${v.verse}"
+            title: "Jude 1:${v.verse}"
+            subtitle: v.section.clone()
+            snippet: v.text.clone()
+            url: "jude/index.html#v${v.verse}"
+            lang: "WEB"
+        })
+    }
+    for l in lexicon {
+        entries.push(SearchEntry {
+            kind: "lexicon"
+            id: l.strongs.clone()
+            title: "${l.lemma} (${l.translit})"
+            subtitle: "${l.language} · ${l.strongs}"
+            snippet: l.gloss.clone()
+            url: "lexicon/index.html#${l.strongs}"
+            lang: l.language.clone()
+        })
+    }
+    entries
+}
+
+/// Generate the entire static website from portable JSON content into `out_dir`.
+/// Uses Blood's typed `std.sys.Fs` capability so tests can run against `std.sys.MemFs`.
+pub fn build_site(
+    content_dir: str,
+    assets_dir: str,
+    out_dir: str,
+) -> BuildStats needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let authors_raw = std.sys.Fs.read_text(std.path.join(content_dir, "authors.json"))?
+    let lexicon_raw = std.sys.Fs.read_text(std.path.join(content_dir, "lexicon.json"))?
+    let jude_raw = std.sys.Fs.read_text(std.path.join(std.path.join(content_dir, "books"), "jude.json"))?
+
+    let authors = std.json.decode<Vec<Author>>(authors_raw)?
+    let lexicon = std.json.decode<Vec<LexiconEntry>>(lexicon_raw)?
+    let jude = std.json.decode<Book>(jude_raw)?
+
+    // Prepare output directories
+    std.sys.Fs.make_dir_all(out_dir)?
+    std.sys.Fs.make_dir_all(std.path.join(out_dir, "jude"))?
+    std.sys.Fs.make_dir_all(std.path.join(out_dir, "lexicon"))?
+    std.sys.Fs.make_dir_all(std.path.join(out_dir, "authors"))?
+    std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
+    std.sys.Fs.make_dir_all(std.path.join(out_dir, "data"))?
+
+    // Render HTML pages
+    let home_html = render_home(jude, authors, lexicon)
+    let jude_html = render_book(jude, authors, lexicon)
+    let lexicon_html = render_lexicon(lexicon)
+    let authors_html = render_authors(authors)
+
+    std.sys.write_text(std.path.join(out_dir, "index.html"), home_html)?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "jude"), "index.html"), jude_html)?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
+
+    // Emit JSON data bundles for client-side Verse Finder & Lexicon Drawer
+    let search_entries = build_search_index(jude, lexicon)
+    let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
+    let lex_json = std.json.encode<Vec<LexiconEntry>>(lexicon)
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "search-index.json"), search_json)?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "data"), "lexicon.json"), lex_json)?
+
+    // Copy static CSS and JS assets
+    let css = std.sys.Fs.read_text(std.path.join(assets_dir, "style.css"))?
+    let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
+    std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
+
+    let comm_total: u64 = 0
+    for v in jude.verses {
+        comm_total += v.commentaries.len()
+    }
+
+    BuildStats {
+        verses_rendered: jude.verses.len()
+        commentaries_rendered: comm_total
+        lexicon_entries: lexicon.len()
+        authors_count: authors.len()
+        pages_written: 4
+    }
+}
+
+test "build_site generates HTML and search index in MemFs" {
+    provide { std.sys.MemFs } {
+        std.sys.Fs.make_dir_all("content/books")?
+        std.sys.Fs.make_dir_all("assets")?
+        let authors_json = """
+[{"id":"calvin","name":"John Calvin","dates":"1509-1564","tradition":"Reformed","work":"Commentaries","license":"public_domain","badge":"Public Domain","bio":"Reformer","url":"https://ccel.org"}]
+"""
+        let lexicon_json = """
+[{"strongs":"G1864","language":"Greek","lemma":"ἐπαγωνίζομαι","translit":"epagōnizomai","pos":"Verb","morphology":"V-PNM","gloss":"contend earnestly","definition":"To struggle for the faith.","notes":"Hapax in Jude 3.","refs":["Jude 1:3"]}]
+"""
+        let jude_json = """
+{"slug":"jude","title":"The Epistle of Jude","short_title":"Jude","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Jude","date_approx":"AD 65","theme":"Contend for the faith.","outline":[{"range":"v. 3","title":"Contend","start":3}],"book_modern_resources":[],"verses":[{"verse":3,"section":"Contend","text":"Contend earnestly for the faith.","greek":"ἐπαγωνίζεσθαι","strongs":["G1864"],"cross_refs":["Rom 8:28"],"commentaries":[{"author_id":"calvin","text":"See Rom 8:28 and Jude 1:3."}],"modern_links":[]}]}
+"""
+        std.sys.write_text("content/authors.json", authors_json)?
+        std.sys.write_text("content/lexicon.json", lexicon_json)?
+        std.sys.write_text("content/books/jude.json", jude_json)?
+        std.sys.write_text("assets/style.css", "body { margin: 0; }")?
+        std.sys.write_text("assets/app.js", "console.log('ok');")?
+
+        let stats = build_site("content", "assets", "dist")?
+        assert stats.verses_rendered == 1
+        assert stats.commentaries_rendered == 1
+        assert stats.lexicon_entries == 1
+        assert stats.pages_written == 4
+
+        let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
+        assert jude_page.contains("Contend earnestly for the faith.")
+        assert jude_page.contains("data-strongs=\"G1864\"")
+        assert jude_page.contains("href=\"#v3\"")
+        assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")
+
+        let idx = std.sys.Fs.read_text("dist/data/search-index.json")?
+        assert idx.contains("G1864")
+    }
+}

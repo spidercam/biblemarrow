@@ -1,0 +1,105 @@
+namespace biblemarrow
+
+@derive(std.Json)
+pub struct Author {
+    pub id: str
+    pub name: str
+    pub dates: str
+    pub tradition: str
+    pub work: str
+    pub license: str
+    pub badge: str
+    pub bio: str
+    pub url: str
+}
+
+@derive(std.Json)
+pub struct LexiconEntry {
+    pub strongs: str
+    pub language: str
+    pub lemma: str
+    pub translit: str
+    pub pos: str
+    pub morphology: str
+    pub gloss: str
+    pub definition: str
+    pub notes: str
+    pub refs: Vec<str>
+}
+
+@derive(std.Json)
+pub struct OutlineItem {
+    pub range: str
+    pub title: str
+    pub start: u64
+}
+
+@derive(std.Json)
+pub struct BookModernResource {
+    pub author_id: str
+    pub title: str
+    pub note: str
+    pub url: str
+}
+
+@derive(std.Json)
+pub struct ModernLink {
+    pub author_id: str
+    pub title: str
+    pub url: str
+}
+
+@derive(std.Json)
+pub struct Commentary {
+    pub author_id: str
+    pub text: str
+}
+
+@derive(std.Json)
+pub struct Verse {
+    pub verse: u64
+    pub section: str
+    pub text: str
+    pub greek: str
+    pub strongs: Vec<str>
+    pub cross_refs: Vec<str>
+    pub commentaries: Vec<Commentary>
+    pub modern_links: Vec<ModernLink>
+}
+
+@derive(std.Json)
+pub struct Book {
+    pub slug: str
+    pub title: str
+    pub short_title: str
+    pub testament: str
+    pub translation: str
+    pub chapters: u64
+    pub verse_count: u64
+    pub author_line: str
+    pub date_approx: str
+    pub theme: str
+    pub outline: Vec<OutlineItem>
+    pub book_modern_resources: Vec<BookModernResource>
+    pub verses: Vec<Verse>
+}
+
+@derive(std.Json)
+pub struct SearchEntry {
+    pub kind: str
+    pub id: str
+    pub title: str
+    pub subtitle: str
+    pub snippet: str
+    pub url: str
+    pub lang: str
+}
+
+@derive(Copy)
+pub struct BuildStats {
+    pub verses_rendered: u64
+    pub commentaries_rendered: u64
+    pub lexicon_entries: u64
+    pub authors_count: u64
+    pub pages_written: u64
+}

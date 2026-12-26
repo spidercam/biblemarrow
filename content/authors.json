@@ -1,0 +1,112 @@
+[
+  {
+    "id": "calvin",
+    "name": "John Calvin",
+    "dates": "1509–1564",
+    "tradition": "Reformed (Geneva)",
+    "work": "Commentaries on the Catholic Epistles (1551)",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "French theologian and pastor in Geneva whose grammatical-historical commentaries set the benchmark for Reformed exegesis.",
+    "url": "https://ccel.org/ccel/calvin/calcom45/calcom45.vii.i.html"
+  },
+  {
+    "id": "geneva",
+    "name": "Geneva Bible Notes",
+    "dates": "1560 / 1599",
+    "tradition": "English & Scottish Reformed",
+    "work": "The 1599 Geneva Bible Study Notes",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "The marginal expository notes of the Reformation study Bible produced by English exiles in Geneva, prized by the Puritans.",
+    "url": "https://www.studylight.org/commentaries/eng/gsb/jude-1.html"
+  },
+  {
+    "id": "henry",
+    "name": "Matthew Henry",
+    "dates": "1662–1714",
+    "tradition": "Puritan / Presbyterian",
+    "work": "Exposition of the Old and New Testaments (1706–1721)",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Nonconformist minister in Chester celebrated for warm, Christ-centered, practical verse-by-verse exposition.",
+    "url": "https://ccel.org/ccel/henry/mhc6/mhc6.Jude.html"
+  },
+  {
+    "id": "gill",
+    "name": "John Gill",
+    "dates": "1697–1771",
+    "tradition": "Reformed Baptist · Hebraist",
+    "work": "Exposition of the Entire Bible (1746–1763)",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "London Baptist theologian and renowned rabbinic, Hebrew, and Aramaic scholar who brings rich Second Temple and OT background to Jude.",
+    "url": "https://www.studylight.org/commentaries/eng/geb/jude-1.html"
+  },
+  {
+    "id": "spurgeon",
+    "name": "Charles H. Spurgeon",
+    "dates": "1834–1892",
+    "tradition": "Reformed Baptist",
+    "work": "Metropolitan Tabernacle Pulpit & Expository Notes",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Pastor of the Metropolitan Tabernacle in London whose sermons on Jude—especially verses 1, 3, 20–21, and 24–25—combine doctrinal rigor with pastoral fire.",
+    "url": "https://www.spurgeon.org/resource-library/scripture-index/jude/"
+  },
+  {
+    "id": "robertson",
+    "name": "A. T. Robertson",
+    "dates": "1863–1934",
+    "tradition": "Southern Baptist · Greek Grammarian",
+    "work": "Word Pictures in the New Testament (1930–1933)",
+    "license": "public_domain",
+    "badge": "Public Domain · Greek Notes",
+    "bio": "Professor of New Testament Interpretation at Southern Seminary and author of A Grammar of the Greek New Testament.",
+    "url": "https://www.studylight.org/commentaries/eng/rwp/jude-1.html"
+  },
+  {
+    "id": "carson",
+    "name": "D. A. Carson",
+    "dates": "b. 1946",
+    "tradition": "Reformed Evangelical · NT Scholar",
+    "work": "The Gospel Coalition & Commentary on the NT Use of the OT",
+    "license": "external_link",
+    "badge": "Curated External Resource",
+    "bio": "Emeritus Professor of New Testament at Trinity Evangelical Divinity School and co-founder of The Gospel Coalition. Linked externally to respect copyright.",
+    "url": "https://www.thegospelcoalition.org/scripture/jude/"
+  },
+  {
+    "id": "sproul",
+    "name": "R. C. Sproul",
+    "dates": "1939–2017",
+    "tradition": "Reformed Presbyterian (PCA)",
+    "work": "Ligonier Ministries · Renewing Your Mind & Reformation Study Bible",
+    "license": "external_link",
+    "badge": "Curated External Resource",
+    "bio": "Founder of Ligonier Ministries and longtime champion of Reformed theology and the holiness of God. Linked externally to respect copyright.",
+    "url": "https://www.ligonier.org/learn/scripture/jude"
+  },
+  {
+    "id": "mcgee",
+    "name": "J. Vernon McGee",
+    "dates": "1904–1988",
+    "tradition": "Conservative Protestant · Expository",
+    "work": "Thru the Bible (TTB) Verse-by-Verse Radio Study",
+    "license": "external_link",
+    "badge": "Curated External Resource",
+    "bio": "Beloved Presbyterian pastor and founder of Thru the Bible, known for plain-spoken, verse-by-verse exposition of the entire Bible. Linked externally to respect copyright.",
+    "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+  },
+  {
+    "id": "schaeffer",
+    "name": "Francis A. Schaeffer",
+    "dates": "1912–1984",
+    "tradition": "Reformed Presbyterian · Apologist",
+    "work": "L'Abri Fellowship · The Great Evangelical Disaster",
+    "license": "external_link",
+    "badge": "Curated External Resource",
+    "bio": "Co-founder of L'Abri Fellowship whose writings on contending for historic biblical truth in an age of doctrinal compromise resonate deeply with Jude. Linked externally to respect copyright.",
+    "url": "https://www.labri.org/"
+  }
+]

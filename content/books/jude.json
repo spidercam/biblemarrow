@@ -1,0 +1,658 @@
+{
+  "slug": "jude",
+  "title": "The Epistle of Jude",
+  "short_title": "Jude",
+  "testament": "New Testament",
+  "translation": "World English Bible (WEB · Public Domain)",
+  "chapters": 1,
+  "verse_count": 25,
+  "author_line": "Jude, bondservant of Jesus Christ and brother of James",
+  "date_approx": "c. AD 65–80",
+  "theme": "Contending earnestly for the faith once for all delivered to the saints, while resting in the God who keeps His people from stumbling.",
+  "outline": [
+    { "range": "vv. 1–2", "title": "Salutation & Triad of Assurance", "start": 1 },
+    { "range": "vv. 3–4", "title": "The Call to Contend for the Faith", "start": 3 },
+    { "range": "vv. 5–7", "title": "Three Historical Warnings of Judgment", "start": 5 },
+    { "range": "vv. 8–13", "title": "The Profile & Metaphors of False Teachers", "start": 8 },
+    { "range": "vv. 14–19", "title": "Enoch's Prophecy & Apostolic Forewarning", "start": 14 },
+    { "range": "vv. 20–23", "title": "Persevering in God's Love & Merciful Rescue", "start": 20 },
+    { "range": "vv. 24–25", "title": "The Great Doxology of Preservation", "start": 24 }
+  ],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index & Expository Essays on Jude",
+      "note": "D. A. Carson's New Testament theology and commentary resources on Jude's use of the Old Testament and contending for apostolic truth.",
+      "url": "https://www.thegospelcoalition.org/scripture/jude/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Study Series & Articles on Jude",
+      "note": "R. C. Sproul and Ligonier teaching on Jude's defense of the faith, antinomianism, and the perseverance of the saints.",
+      "url": "https://www.ligonier.org/learn/scripture/jude"
+    },
+    {
+      "author_id": "mcgee",
+      "title": "Thru the Bible: Verse-by-Verse Study of Jude",
+      "note": "J. Vernon McGee's classic radio exposition walking through every verse of Jude with plain-spoken clarity.",
+      "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+    },
+    {
+      "author_id": "schaeffer",
+      "title": "L'Abri Fellowship & The Great Evangelical Disaster",
+      "note": "Francis Schaeffer's prophetic call to hold the line on Scripture's authority and historic Christian truth in a compromising age.",
+      "url": "https://www.labri.org/"
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "section": "Salutation & Triad of Assurance",
+      "text": "Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:",
+      "greek": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς",
+      "strongs": ["G2455", "G1401", "G2822", "G25", "G5083"],
+      "cross_refs": ["Matt 13:55", "Jas 1:1", "Rom 1:1", "Rom 8:28", "John 17:11"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Jude calls himself a servant of Jesus Christ, placing his spiritual office far above earthly kinship. He addresses believers as those who are called, beloved in God the Father, and kept for Jesus Christ—reminding them that their perseverance rests wholly on the election and guardianship of God, as in John 17:11 and Rom 8:28."
+        },
+        {
+          "author_id": "henry",
+          "text": "Though Jude was our Lord's kinsman according to the flesh (Matt 13:55), he counts it a far higher honor to be His humble servant (Jas 1:1). All true Christians are distinguished by three royal marks: they are effectually called, set apart in the Father's love, and preserved safe unto the day of Jesus Christ."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "Before Jude speaks a single word about apostasy or judgment, he anchors the saints in preserving grace. 'Kept for Jesus Christ' means we are the Redeemer's treasured possession, guarded by omnipotence until He comes to claim His own—compare Jude 1:24."
+        },
+        {
+          "author_id": "robertson",
+          "text": "Notice the two Greek perfect passive participles: ἠγαπημένοις ('having been loved and continuing loved') and τετηρημένοις ('having been kept and still kept'). Both govern the dative κλητοῖς ('to the called'), stressing settled, abiding security."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Preserved in Jesus Christ (Jude 1:1)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "section": "Salutation & Triad of Assurance",
+      "text": "Mercy to you and peace and love be multiplied.",
+      "greek": "ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη.",
+      "strongs": ["H2617", "G25"],
+      "cross_refs": ["1 Pet 1:2", "2 Pet 1:2", "Exod 34:6", "Ps 136:1"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Mercy is the fountain of every spiritual blessing, corresponding to the Old Testament covenant love of Exod 34:6; from mercy flows peace of conscience with God, and from peace blossoms steadfast love toward God and neighbor."
+        },
+        {
+          "author_id": "geneva",
+          "text": "In times of fierce doctrinal conflict, believers need not a bare trickle but a multiplication of mercy, peace, and love, so that zeal for truth never hardens into bitterness."
+        },
+        {
+          "author_id": "gill",
+          "text": "The optative 'be multiplied' (πληθυνθείη) reflects the Hebrew blessing of abundance (Ps 136:1): not that the saints lack mercy or love, but that they need fresh, enlarged discoveries of them amid the corruptions of the last days."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 3,
+      "section": "The Call to Contend for the Faith",
+      "text": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints.",
+      "greek": "Ἀγαπητοί, πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς ἡμῶν σωτηρίας, ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.",
+      "strongs": ["G1864", "G530", "G4102"],
+      "cross_refs": ["1 Tim 6:12", "2 Tim 4:7", "Gal 1:8", "Phil 1:27", "Heb 9:28"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Jude had intended a calm treatise on our common salvation, but urgent pastoral necessity compelled him to sound an alarm. The faith was 'once for all delivered' (ἅπαξ): no new revelations or human innovations may be added to the apostolic gospel (Gal 1:8)."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "We are not to invent a faith for each generation, nor to surrender a single jewel of the truth. To 'contend earnestly' is to wrestle like a runner in the stadium (1 Tim 6:12)—with courage, conviction, and love for Christ's honor."
+        },
+        {
+          "author_id": "robertson",
+          "text": "ἐπαγωνίζεσθαι occurs nowhere else in the New Testament: a vivid athletic compound ('to agonize upon/for'). With the definite article, τῇ πίστει means the objective body of Christian doctrine, handed down definitively once for all."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: Contending for the Faith Once for All Delivered",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        },
+        {
+          "author_id": "schaeffer",
+          "title": "L'Abri: Standing for Historic Biblical Truth",
+          "url": "https://www.labri.org/"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "section": "The Call to Contend for the Faith",
+      "text": "For there are certain men who crept in secretly, even those who were long ago written about for this condemnation: ungodly men, turning the grace of our God into indecency, and denying our only Master, God, and Lord, Jesus Christ.",
+      "greek": "παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν καὶ τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι.",
+      "strongs": ["G3921", "G763", "G766", "G1203", "H4756"],
+      "cross_refs": ["Gal 2:4", "2 Pet 2:1", "Rom 6:1", "Titus 2:11", "Acts 20:29"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Satan's ministers do not storm the church openly; they 'creep in secretly' (Acts 20:29; Gal 2:4). Their two deadly marks are inseparable: antinomianism (turning grace into license, Rom 6:1) and practical Christological denial—refusing Jesus as sovereign Master."
+        },
+        {
+          "author_id": "henry",
+          "text": "The grace of God in the gospel teaches us to deny ungodliness (Titus 2:11). To make free grace a cloak for sin is to turn the sweetest medicine into the deadliest poison."
+        },
+        {
+          "author_id": "gill",
+          "text": "By coupling 'Master' (δεσπότης) and 'Lord' (κύριος) under one article, Jude asserts the absolute sovereignty of Christ—echoing the Aramaic royal title מָרֵא (Dan 2:47) and the parallel warning in 2 Pet 2:1."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: Apostates Who Creep In Unawares (Jude 1:4)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn't believe.",
+      "greek": "Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ὑμᾶς ἅπαξ πάντα, ὅτι κύριος λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν",
+      "strongs": ["G530", "H4714"],
+      "cross_refs": ["Exod 12:51", "Num 14:29", "1 Cor 10:5", "Heb 3:16"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Past mercies do not grant immunity to unbelief. Israel was miraculously delivered from Egypt (Exod 12:51), yet the unbelieving generation perished in the desert (Num 14:29). Let no professing Christian presume upon outward sacraments without living faith (1 Cor 10:5)."
+        },
+        {
+          "author_id": "geneva",
+          "text": "Jude begins a triplet of solemn historical precedents (vv. 5–7): unbelieving Israel, rebellious angels, and immoral Sodom—proving that God's judgment on apostasy is certain."
+        },
+        {
+          "author_id": "robertson",
+          "text": "Notice the remarkable textual variant where early manuscripts (A, B, 33) read Ἰησοῦς ('Jesus') as the subject who saved Israel out of Egypt—reflecting the pre-incarnate Christ active in the Exodus, just as Paul writes in 1 Cor 10:4."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 6,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Angels who didn't keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+      "greek": "ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν",
+      "strongs": ["G5083"],
+      "cross_refs": ["2 Pet 2:4", "Gen 6:2", "Matt 25:41", "Rev 20:10"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "If God did not spare even heavenly angels when they abandoned their appointed station (2 Pet 2:4), how much less will He spare arrogant teachers who despise His order?"
+        },
+        {
+          "author_id": "gill",
+          "text": "Observe Jude's sharp irony with the verb τηρέω ('keep'): because they did not keep (τηρήσαντας) their original domain, God has kept (τετήρηκεν) them in everlasting chains of darkness until the great day of assize (Matt 25:41)."
+        },
+        {
+          "author_id": "henry",
+          "text": "Every creature's happiness lies in keeping its God-appointed station. Pride and discontent turned angels of light into prisoners of darkness."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 7,
+      "section": "Three Historical Warnings of Judgment",
+      "text": "Even as Sodom and Gomorrah and the cities around them, having in the same way as these given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.",
+      "greek": "ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις... πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.",
+      "strongs": ["H5467"],
+      "cross_refs": ["Gen 19:24", "Deut 29:23", "Isa 1:9", "2 Pet 2:6"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Sodom and Gomorrah (Gen 19:24) stand before every age as a public exhibit (δεῖγμα) of divine wrath against unbridled lust. God's holiness has not changed from Genesis to the New Testament."
+        },
+        {
+          "author_id": "henry",
+          "text": "The Dead Sea region remains a lasting monument to the warning of Deut 29:23 and 2 Pet 2:6: those who cross God's created boundaries in defiant rebellion face an unquenchable judgment."
+        },
+        {
+          "author_id": "robertson",
+          "text": "πρόκεινται δεῖγμα ('are set forth publicly as an exhibit'): the present tense emphasizes that Sodom's overthrow still speaks as a standing courtroom warning to Jude's readers."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 8,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "Yet in the same way, these also in their dreaming defile the flesh, despise authority, and slander celestial beings.",
+      "greek": "Ὁμοίως μέντοι καὶ οὗτοι ἐνυπνιαζόμενοι σάρκα μὲν μιαίνουσιν, κυριότητα δὲ ἀθετοῦσιν, δόξας δὲ βλασφημοῦσιν.",
+      "strongs": ["G766"],
+      "cross_refs": ["2 Pet 2:10", "Deut 13:1", "Jer 23:25"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Like the false prophets rebuked in Jer 23:25, these intruders claim visionary dreams to authorize three sins: sensual defilement, rejection of Christ's lordship, and reckless contempt for spiritual dignities (2 Pet 2:10)."
+        },
+        {
+          "author_id": "geneva",
+          "text": "False teachers live in a spiritual stupor ('dreaming'), mistaking their own imaginations for divine revelation while trampling both moral purity and lawful authority."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 9,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, 'May the Lord rebuke you!'",
+      "greek": "ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· ἐπιτιμήσαι σοι κύριος.",
+      "strongs": ["H4317", "H1605"],
+      "cross_refs": ["Zech 3:2", "Deut 34:6", "Dan 10:13", "Dan 12:1", "Rev 12:7"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Even Michael (Dan 10:13; 12:1), a prince among angels, refrained from railingly usurping God's judgment seat, answering Satan with the words of Zech 3:2: 'The LORD rebuke you!' Humility before God's sovereignty checks reckless speech."
+        },
+        {
+          "author_id": "gill",
+          "text": "Deut 34:6 records that the LORD Himself buried Moses so no man knew his sepulcher, likely guarding Israel from idolizing his relics. Michael's reply echoes the Hebrew jussive יִגְעַר יְהוָה בְּךָ (Zech 3:2), appealing directly to Yahweh's judicial authority."
+        },
+        {
+          "author_id": "henry",
+          "text": "If the highest archangel would not render railing for railing even against the devil, how unseemly is it for mere mortals to speak arrogantly about spiritual realities they do not comprehend!"
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: Michael and the Body of Moses (Jude 1:9)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "But these speak evil of whatever things they don't know. What they understand naturally, like the creatures without reason, they are destroyed in these things.",
+      "greek": "οὗτοι δὲ ὅσα μὲν οὐκ οἴδασιν βλασφημοῦσιν, ὅσα δὲ φυσικῶς ὡς τὰ ἄλογα ζῷα ἐπίστανται, ἐν τούτοις φθείρονται.",
+      "strongs": ["G763"],
+      "cross_refs": ["2 Pet 2:12", "Ps 49:20", "1 Cor 2:14"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Here is the twin tragedy of fallen pride: arrogant ignorance in heavenly things (1 Cor 2:14), and beastly self-destruction in earthly appetites (2 Pet 2:12)."
+        },
+        {
+          "author_id": "robertson",
+          "text": "Jude contrasts two verbs for knowing: οἴδασιν (spiritual perception, which they lack) and ἐπίστανται (instinctive acquaintance, like unreasoning beasts). Even in what they do grasp by instinct, they ruin themselves."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 11,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah's rebellion.",
+      "greek": "οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο.",
+      "strongs": ["H7014", "H1109", "H7141"],
+      "cross_refs": ["Gen 4:8", "Num 22:7", "Num 31:16", "Num 16:1", "1 John 3:12"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Jude pronounces a prophetic 'Woe!' using a devastating Old Testament triad: Cain's envious hatred of true worship (Gen 4:8; 1 John 3:12), Balaam's mercenary seduction of Israel (Num 31:16), and Korah's defiant schism against God's appointed order (Num 16:1)."
+        },
+        {
+          "author_id": "henry",
+          "text": "Notice the downward progression in the three verbs: they walked in Cain's way, rushed headlong into Balaam's greed, and perished in Korah's rebellion. The past tense 'perished' shows how certain their doom already is in God's decree."
+        },
+        {
+          "author_id": "gill",
+          "text": "In Jewish exposition, Cain, Balaam, and Korah stood as the archetypal triad of apostasy—corrupting worship, commerce, and community. All three sins resurface in every generation of false teachers."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: The Way of Cain, Balaam, and Korah (Jude 1:11)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots;",
+      "greek": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες συνευωχούμενοι ἀφόβως, ἑαυτοὺς ποιμαίνοντες, νεφέλαι ἄνυδροι ὑπὸ ἀνέμων παραφερόμεναι, δένδρα φθινοπωρινὰ ἄκαρπα δὶς ἀποθανόντα ἐκριζωθέντα",
+      "strongs": ["G4694"],
+      "cross_refs": ["2 Pet 2:13", "Ezek 34:2", "Prov 25:14", "Matt 15:13"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Like the selfish shepherds denounced in Ezek 34:2, they fatten themselves at the church's fellowship meals while wrecking fragile consciences like submerged reefs. Waterless clouds (Prov 25:14) promise refreshment and deliver drought."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "'Twice dead, plucked up by the roots' (Matt 15:13): dead once by nature in Adam, and dead again by apostasy after tasting outward light—stripped of leaf, fruit, and root alike."
+        },
+        {
+          "author_id": "robertson",
+          "text": "σπιλάδες ('hidden reefs') is a vivid seafaring picture: rocks lurking just below the surface of the church's agape feast, ready to tear open the hull of unsuspecting believers."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 13,
+      "section": "The Profile & Metaphors of False Teachers",
+      "text": "wild waves of the sea, foaming out their own shame; wandering stars, for whom the blackness of darkness has been reserved forever.",
+      "greek": "κύματα ἄγρια θαλάσσης ἐπαφρίζοντα τὰς ἑαυτῶν αἰσχύνας, ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται.",
+      "strongs": ["G5083"],
+      "cross_refs": ["Isa 57:20", "2 Pet 2:17", "Jude 1:6"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Jude echoes Isa 57:20: the wicked are like the tossing sea that casts up mire and dirt. And like 'wandering stars' (ἀστέρες πλανῆται) that leave their fixed orbit, teachers who stray from Scripture cannot guide any mariner home."
+        },
+        {
+          "author_id": "henry",
+          "text": "Again Jude uses the verb 'reserved/kept' (τετήρηται): for saints, an inheritance is kept in heaven (Jude 1:1); for unrepentant deceivers, the gloom of utter darkness is kept forever (2 Pet 2:17)."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 14,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "About these also Enoch, the seventh from Adam, prophesied, saying, 'Behold, the Lord came with ten thousands of his holy ones,",
+      "greek": "Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ λέγων· ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ",
+      "strongs": ["H2585", "H4756", "H6922", "H7240"],
+      "cross_refs": ["Gen 5:21", "Deut 33:2", "Dan 7:10", "Dan 7:18", "Heb 11:5"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Even before the Flood, Enoch (Gen 5:21; Heb 11:5) testified to the coming judgment of the Lord. The prophetic past tense 'came' (ἦλθεν) portrays the certainty of Christ's return with His heavenly host (Deut 33:2; Dan 7:10)."
+        },
+        {
+          "author_id": "gill",
+          "text": "Jude's citation of Enoch's prophecy aligns closely with the Aramaic courtroom vision of Dan 7:10 ('ten thousand times ten thousand', רִבּוֹ רִבְוָן) and the 'holy ones' (קַדִּישִׁין, Dan 7:18). Citing a true saying from an extra-canonical work no more canonizes the whole book than Paul's quotations of pagan poets in Acts 17:28 and Titus 1:12."
+        },
+        {
+          "author_id": "geneva",
+          "text": "The godly in every age—from the seventh from Adam to the last days—share one hope: the Lord Himself will appear in majesty to vindicate His truth."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: How Jude Uses the Old Testament & Second Temple Sources",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "to execute judgment on all, and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way, and of all the hard things which ungodly sinners have spoken against him.'",
+      "greek": "ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πᾶσαν ψυχὴν περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατ᾽ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.",
+      "strongs": ["G763"],
+      "cross_refs": ["Rom 1:18", "Matt 12:36", "Mal 3:13", "Rev 20:12"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "The fourfold repetition of 'all' and fourfold repetition of 'ungodly' (ἀσεβής / ἀσέβεια) leave no loophole: God's judgment searches both deeds and defiant words (Matt 12:36; Mal 3:13)."
+        },
+        {
+          "author_id": "henry",
+          "text": "Ungodliness—living without reverence for God—is the bitter root of both immoral works and harsh, arrogant words against the Almighty."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 16,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "These are murmurers and complainers, walking after their lusts—and their mouth speaks proud things—showing respect of persons to gain advantage.",
+      "greek": "Οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, κατὰ τὰς ἐπιθυμίας ἑαυτῶν πορευόμενοι, καὶ τὸ στόμα αὐτῶν λαλεῖ ὑπέρογκα, θαυμάζοντες πρόσωπα ὠφελείας χάριν.",
+      "strongs": ["G766"],
+      "cross_refs": ["Exod 16:8", "1 Cor 10:10", "2 Pet 2:18", "Jas 2:1"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Like grumbling Israel in the wilderness (Exod 16:8; 1 Cor 10:10), they are perpetually discontent with God's providence—boasting loudly with swollen words (2 Pet 2:18) while flattering the rich and influential for personal profit."
+        },
+        {
+          "author_id": "robertson",
+          "text": "μεμψίμοιροι ('faultfinders with their lot in life') is another NT hapax legomenon: literally 'blaming one's portion'. Pride and grumbling always travel together."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 17,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "But you, beloved, remember the words which have been spoken before by the apostles of our Lord Jesus Christ.",
+      "greek": "Ὑμεῖς δέ, ἀγαπητοί, μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
+      "strongs": ["G25", "G4102"],
+      "cross_refs": ["2 Pet 3:2", "Acts 20:29", "1 Tim 4:1", "2 Tim 3:1"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Here the tone pivots sharply: 'But you, beloved!' The chief antidote to novel error is remembering the apostolic word already given in Scripture (2 Pet 3:2; 2 Tim 3:1)."
+        },
+        {
+          "author_id": "henry",
+          "text": "Forewarned is forearmed. Because Christ's apostles explicitly predicted the rise of mockers (Acts 20:29; 1 Tim 4:1), their appearance should confirm our faith in Scripture rather than shake it."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 18,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "They said to you, 'In the last time there will be mockers, walking after their own ungodly lusts.'",
+      "greek": "ὅτι ἔλεγον ὑμῖν· ἐπ᾽ ἐσχάτου τοῦ χρόνου ἔσονται ἐμπαῖκται κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι τῶν ἀσεβειῶν.",
+      "strongs": ["G763"],
+      "cross_refs": ["2 Pet 3:3", "2 Tim 4:3", "1 John 2:18"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Jude summarizes the consensus of apostolic preaching (compare 2 Pet 3:3; 2 Tim 4:3): in the last times—the entire age between Christ's first and second comings—scoffers will cloak ungodly desires in clever skepticism."
+        },
+        {
+          "author_id": "gill",
+          "text": "Mockery of sacred truth rarely stems from honest intellectual difficulty; Jude traces it to the heart's desire to walk after its own ungodly lusts."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 19,
+      "section": "Enoch's Prophecy & Apostolic Warning",
+      "text": "These are those who cause divisions and are sensual, not having the Spirit.",
+      "greek": "Οὗτοί εἰσιν οἱ ἀποδιορίζοντες, ψυχικοί, πνεῦμα μὴ ἔχοντες.",
+      "strongs": ["G763"],
+      "cross_refs": ["Rom 8:9", "1 Cor 2:14", "Jas 3:15", "Titus 3:10"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Though false teachers boast of higher enlightenment, Jude strips away their mask with three strokes: they fracture the church (Titus 3:10), they remain merely 'soulish/natural' (ψυχικοί, 1 Cor 2:14), and they do not possess the indwelling Holy Spirit (Rom 8:9)."
+        },
+        {
+          "author_id": "robertson",
+          "text": "ἀποδιορίζοντες ('making boundary-lines/divisions') is a rare compound found only here in the NT, picturing elitist cliques who divide the body of Christ into 'spiritual' insiders and ordinary believers."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 20,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.",
+      "greek": "Ὑμεῖς δέ, ἀγαπητοί, ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει, ἐν πνεύματι ἁγίῳ προσευχόμενοι",
+      "strongs": ["G2026", "G4102"],
+      "cross_refs": ["1 Cor 3:10", "Eph 2:20", "Col 2:7", "Eph 6:18", "Rom 8:26"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Contending for the faith is never merely polemical; it requires positive spiritual construction. Notice the Trinitarian shape of vv. 20–21: praying in the Holy Spirit (Eph 6:18; Rom 8:26), keeping yourselves in the love of God the Father, and waiting for the mercy of our Lord Jesus Christ."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "Our faith is a 'most holy faith'—it sanctifies wherever it takes root. Build on that apostolic foundation (Eph 2:20; Col 2:7) through Scripture and Spirit-empowered prayer, for a praying church is an unshakeable church."
+        },
+        {
+          "author_id": "henry",
+          "text": "Believers are both a temple and builders: not building a new foundation, for none other can be laid than Christ (1 Cor 3:10), but rising higher in knowledge, holiness, and love."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Praying in the Holy Spirit (Jude 1:20–21)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "Keep yourselves in God's love, looking for the mercy of our Lord Jesus Christ to eternal life.",
+      "greek": "ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον.",
+      "strongs": ["G5083", "G25", "H2617"],
+      "cross_refs": ["John 15:9", "Titus 2:13", "Jude 1:1", "Jude 1:24"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "God keeps us (Jude 1:1, 24), yet He works through means—calling us to 'keep ourselves in God's love' (John 15:9). Human responsibility and divine preservation are not rivals; God's grace energizes our watchfulness."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "After all our building, praying, and watching, what do we look for at the last day? Not merit, not wages, but 'the mercy of our Lord Jesus Christ to eternal life' (Titus 2:13). From first to last, salvation is all of mercy!"
+        },
+        {
+          "author_id": "robertson",
+          "text": "τηρήσατε ('keep!') is the lone main imperative of vv. 20–21, flanked by three present participles: building up (v. 20), praying (v. 20), and eagerly awaiting (v. 21). Those three habits are how we abide in God's love."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 22,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "On some have compassion, making a distinction,",
+      "greek": "καὶ οὓς μὲν ἐλεᾶτε διακρινομένους,",
+      "strongs": ["H2617"],
+      "cross_refs": ["Gal 6:1", "2 Tim 2:25", "Jas 5:19"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Pastoral wisdom refuses a one-size-fits-all severity. Those who are wavering or confused by false teachers ('doubting', διακρινομένους) must be met with patient mercy and gentle instruction (Gal 6:1; 2 Tim 2:25)."
+        },
+        {
+          "author_id": "henry",
+          "text": "A good physician distinguishes between a mild fever and a raging plague. Compassion wins back many who are trembling on the edge of error (Jas 5:19)."
+        }
+      ],
+      "modern_links": []
+    },
+    {
+      "verse": 23,
+      "section": "Persevering in God's Love & Merciful Rescue",
+      "text": "and some save, snatching them out of the fire with fear, hating even the clothing stained by the flesh.",
+      "greek": "οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.",
+      "strongs": ["G766", "H2617"],
+      "cross_refs": ["Zech 3:2", "Amos 4:11", "Gal 6:1", "Lev 13:47"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Others are already half-consumed by error and must be snatched urgently 'like a brand plucked from the fire' (Zech 3:2; Amos 4:11). Yet even while showing mercy to the entrenched, we act 'with fear', guarding our own hearts against contamination (Gal 6:1)."
+        },
+        {
+          "author_id": "gill",
+          "text": "'Hating even the garment stained by the flesh' draws on the Levitical purity laws (Lev 13:47) and Zechariah's vision of Joshua's filthy garments (Zech 3:3–4): love the sinner enough to rescue him, while detesting every trace of the sin that ensnared him."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "schaeffer",
+          "title": "L'Abri: Truth with Tears and Compassionate Apologetics",
+          "url": "https://www.labri.org/"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "section": "The Great Doxology of Preservation",
+      "text": "Now to him who is able to keep them from stumbling, and to present you faultless before the presence of his glory in great joy,",
+      "greek": "Τῷ δὲ δυναμένῳ φυλάξαι ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει",
+      "strongs": ["G679", "G299", "H3367"],
+      "cross_refs": ["Rom 16:25", "Eph 1:4", "Eph 5:27", "Col 1:22", "Ps 121:3"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "Having charged believers to keep themselves (Jude 1:21), Jude immediately lifts their eyes to the only One who can actually keep them sure-footed (Ps 121:3; Rom 16:25). We persevere because God preserves."
+        },
+        {
+          "author_id": "spurgeon",
+          "text": "What a climax! He is able not only to keep you from stumbling on the slippery road of life, but to present you blameless (ἄμωμος, Eph 5:27; Col 1:22)—without spot or wrinkle—before the blazing splendor of His glory, and with exceeding joy!"
+        },
+        {
+          "author_id": "robertson",
+          "text": "ἀπταίστους ('without stumbling') is a vivid hapax legomenon used of a sure-footed steed; ἄμωμος ('blameless') is the Septuagint word for an unblemished sacrifice (1 Pet 1:19). What Christ is in Himself, He makes His people before the Father."
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "carson",
+          "title": "TGC: Kept From Stumbling — Jude's Great Doxology (Jude 1:24–25)",
+          "url": "https://www.thegospelcoalition.org/scripture/jude/"
+        },
+        {
+          "author_id": "sproul",
+          "title": "Ligonier: Now to Him Who Is Able to Keep You (Jude 1:24–25)",
+          "url": "https://www.ligonier.org/learn/scripture/jude"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "section": "The Great Doxology of Preservation",
+      "text": "to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen.",
+      "greek": "μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν δόξα μεγαλωσύνη κράτος καὶ ἐξουσία πρὸ παντὸς τοῦ αἰῶνος καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν.",
+      "strongs": ["H3367", "H7985", "H5957"],
+      "cross_refs": ["Dan 2:20", "Dan 7:14", "1 Tim 1:17", "Rom 11:36", "Rev 5:13"],
+      "commentaries": [
+        {
+          "author_id": "calvin",
+          "text": "All true theology ends in doxology (Rom 11:36; 1 Tim 1:17). Notice the mediation: glory ascends to the only God our Savior 'through Jesus Christ our Lord'—apart from the Mediator, no sinner could stand before His majesty."
+        },
+        {
+          "author_id": "gill",
+          "text": "The fourfold ascription—glory, majesty, dominion, and authority—and the threefold sweep of eternity ('before all time, now, and forever') echo the great Aramaic throne-room doxologies of Dan 2:20 and Dan 7:14 (יְקָר, שָׁלְטָן, עָלַם)."
+        },
+        {
+          "author_id": "henry",
+          "text": "Jude began with mercy, peace, and love multiplied to us (Jude 1:2), and closes with glory, majesty, dominion, and power ascribed to God forever. Amen—so let it be, and so it shall be!"
+        }
+      ],
+      "modern_links": [
+        {
+          "author_id": "mcgee",
+          "title": "Thru the Bible: The Grand Doxology of Jude (Jude 1:24–25)",
+          "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+        }
+      ]
+    }
+  ]
+}
