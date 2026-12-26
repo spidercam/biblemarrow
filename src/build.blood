@@ -142,6 +142,13 @@ pub fn build_site(
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
 
+    // Copy optional custom domain CNAME file to dist root for GitHub Pages
+    let cname_src = std.path.join(assets_dir, "CNAME")
+    if std.sys.Fs.exists(cname_src)? {
+        let cname = std.sys.Fs.read_text(cname_src)?
+        std.sys.write_text(std.path.join(out_dir, "CNAME"), cname)?
+    }
+
     BuildStats {
         books_rendered: books.len()
         verses_rendered: verses_total

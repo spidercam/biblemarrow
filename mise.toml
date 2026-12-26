@@ -15,7 +15,7 @@ run = "blood check && blood lint"
 
 [tasks.ci]
 description = "Run full verification suite (test, check, lint, build)"
-depends = ["test", "check", "build"]
+run = "blood test && blood check && blood lint && blood run"
 
 [tasks.clean]
 description = "Remove generated dist/ output"
