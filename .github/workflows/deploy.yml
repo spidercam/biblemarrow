@@ -32,6 +32,9 @@ jobs:
           sh /tmp/blood-install.sh --version 0.0.24
           echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
 
+      - name: Fetch locked Blood dependencies
+        run: blood pkg fetch
+
       - name: Verify Blood tests, type-check, and lint
         run: |
           blood --version
