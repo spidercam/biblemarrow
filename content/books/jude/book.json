@@ -77,6 +77,8 @@
       "verse": 1,
       "section": "Salutation & Triad of Assurance",
       "text": "Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:",
+      "bsb": "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ:",
+      "kjv": "Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called:",
       "greek": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς",
       "strongs": [
         "G2455",
@@ -148,7 +150,9 @@
     {
       "verse": 2,
       "section": "Salutation & Triad of Assurance",
-      "text": "Mercy to you and peace and love be multiplied.",
+      "text": "May mercy, peace, and love be multiplied to you.",
+      "bsb": "Mercy, peace, and love be multiplied to you.",
+      "kjv": "Mercy unto you, and peace, and love, be multiplied.",
       "greek": "ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη.",
       "strongs": [
         "H2617",
@@ -204,6 +208,8 @@
       "verse": 3,
       "section": "The Call to Contend for the Faith",
       "text": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints.",
+      "bsb": "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints.",
+      "kjv": "Beloved, when I gave all diligence to write unto you of the common salvation, it was needful for me to write unto you, and exhort you that ye should earnestly contend for the faith which was once delivered unto the saints.",
       "greek": "Ἀγαπητοί, πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς ἡμῶν σωτηρίας, ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.",
       "strongs": [
         "G1864",
@@ -279,6 +285,8 @@
       "verse": 4,
       "section": "The Call to Contend for the Faith",
       "text": "For there are certain men who crept in secretly, even those who were long ago written about for this condemnation: ungodly men, turning the grace of our God into indecency, and denying our only Master, God, and Lord, Jesus Christ.",
+      "bsb": "For certain men have crept in among you unnoticed—ungodly ones who were designated long ago for condemnation. They turn the grace of our God into a license for immorality, and they deny our only Master and Lord, Jesus Christ.",
+      "kjv": "For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.",
       "greek": "παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν καὶ τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι.",
       "strongs": [
         "G3921",
@@ -343,7 +351,9 @@
     {
       "verse": 5,
       "section": "Three Historical Warnings of Judgment",
-      "text": "Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn't believe.",
+      "text": "Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn’t believe.",
+      "bsb": "Although you are fully aware of this, I want to remind you that after Jesus had delivered His people out of the land of Egypt, He destroyed those who did not believe.",
+      "kjv": "I will therefore put you in remembrance, though ye once knew this, how that the Lord, having saved the people out of the land of Egypt, afterward destroyed them that believed not.",
       "greek": "Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ὑμᾶς ἅπαξ πάντα, ὅτι κύριος λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν",
       "strongs": [
         "G530",
@@ -361,7 +371,9 @@
     {
       "verse": 6,
       "section": "Three Historical Warnings of Judgment",
-      "text": "Angels who didn't keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+      "text": "Angels who didn’t keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+      "bsb": "And the angels who did not stay within their own domain but abandoned their proper dwelling—these He has kept in eternal chains under darkness, bound for judgment on that great day.",
+      "kjv": "And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day.",
       "greek": "ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν",
       "strongs": [
         "G5083"
@@ -379,6 +391,8 @@
       "verse": 7,
       "section": "Three Historical Warnings of Judgment",
       "text": "Even as Sodom and Gomorrah and the cities around them, having in the same way as these given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.",
+      "bsb": "In like manner, Sodom and Gomorrah and the cities around them, who indulged in sexual immorality and pursued strange flesh, are on display as an example of those who sustain the punishment of eternal fire.",
+      "kjv": "Even as Sodom and Gomorrha, and the cities about them in like manner, giving themselves over to fornication, and going after strange flesh, are set forth for an example, suffering the vengeance of eternal fire.",
       "greek": "ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις... πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.",
       "strongs": [
         "H5467"
@@ -396,6 +410,8 @@
       "verse": 8,
       "section": "The Profile & Metaphors of False Teachers",
       "text": "Yet in the same way, these also in their dreaming defile the flesh, despise authority, and slander celestial beings.",
+      "bsb": "Yet in the same way these dreamers defile their bodies, reject authority, and slander glorious beings.",
+      "kjv": "Likewise also these filthy dreamers defile the flesh, despise dominion, and speak evil of dignities.",
       "greek": "Ὁμοίως μέντοι καὶ οὗτοι ἐνυπνιαζόμενοι σάρκα μὲν μιαίνουσιν, κυριότητα δὲ ἀθετοῦσιν, δόξας δὲ βλασφημοῦσιν.",
       "strongs": [
         "G766"
@@ -411,7 +427,9 @@
     {
       "verse": 9,
       "section": "The Profile & Metaphors of False Teachers",
-      "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, 'May the Lord rebuke you!'",
+      "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”",
+      "bsb": "But even the archangel Michael, when he disputed with the devil over the body of Moses, did not presume to bring a slanderous charge against him, but said, “The Lord rebuke you!”",
+      "kjv": "Yet Michael the archangel, when contending with the devil he disputed about the body of Moses, durst not bring against him a railing accusation, but said, The Lord rebuke thee.",
       "greek": "ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· ἐπιτιμήσαι σοι κύριος.",
       "strongs": [
         "H4317",
@@ -436,7 +454,9 @@
     {
       "verse": 10,
       "section": "The Profile & Metaphors of False Teachers",
-      "text": "But these speak evil of whatever things they don't know. What they understand naturally, like the creatures without reason, they are destroyed in these things.",
+      "text": "But these speak evil of whatever things they don’t know. They are destroyed in these things that they understand naturally, like the creatures without reason.",
+      "bsb": "These men, however, slander what they do not understand, and like irrational animals, they will be destroyed by the things they do instinctively.",
+      "kjv": "But these speak evil of those things which they know not: but what they know naturally, as brute beasts, in those things they corrupt themselves.",
       "greek": "οὗτοι δὲ ὅσα μὲν οὐκ οἴδασιν βλασφημοῦσιν, ὅσα δὲ φυσικῶς ὡς τὰ ἄλογα ζῷα ἐπίστανται, ἐν τούτοις φθείρονται.",
       "strongs": [
         "G763"
@@ -452,7 +472,9 @@
     {
       "verse": 11,
       "section": "The Profile & Metaphors of False Teachers",
-      "text": "Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah's rebellion.",
+      "text": "Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah’s rebellion.",
+      "bsb": "Woe to them! They have traveled the path of Cain; they have rushed for profit into the error of Balaam; they have perished in Korah’s rebellion.",
+      "kjv": "Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the gainsaying of Core.",
       "greek": "οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο.",
       "strongs": [
         "H7014",
@@ -479,6 +501,8 @@
       "verse": 12,
       "section": "The Profile & Metaphors of False Teachers",
       "text": "These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots;",
+      "bsb": "These men are hidden reefs in your love feasts, shamelessly feasting with you but shepherding only themselves. They are clouds without water, carried along by the wind; fruitless trees in autumn, twice dead after being uprooted.",
+      "kjv": "These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;",
       "greek": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες συνευωχούμενοι ἀφόβως, ἑαυτοὺς ποιμαίνοντες, νεφέλαι ἄνυδροι ὑπὸ ἀνέμων παραφερόμεναι, δένδρα φθινοπωρινὰ ἄκαρπα δὶς ἀποθανόντα ἐκριζωθέντα",
       "strongs": [
         "G4694"
@@ -496,6 +520,8 @@
       "verse": 13,
       "section": "The Profile & Metaphors of False Teachers",
       "text": "wild waves of the sea, foaming out their own shame; wandering stars, for whom the blackness of darkness has been reserved forever.",
+      "bsb": "They are wild waves of the sea, foaming up their own shame; wandering stars, for whom blackest darkness has been reserved forever.",
+      "kjv": "Raging waves of the sea, foaming out their own shame; wandering stars, to whom is reserved the blackness of darkness for ever.",
       "greek": "κύματα ἄγρια θαλάσσης ἐπαφρίζοντα τὰς ἑαυτῶν αἰσχύνας, ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται.",
       "strongs": [
         "G5083"
@@ -511,7 +537,9 @@
     {
       "verse": 14,
       "section": "Enoch's Prophecy & Apostolic Warning",
-      "text": "About these also Enoch, the seventh from Adam, prophesied, saying, 'Behold, the Lord came with ten thousands of his holy ones,",
+      "text": "About these also Enoch, the seventh from Adam, prophesied, saying, “Behold, the Lord came with ten thousands of his holy ones,",
+      "bsb": "Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with myriads of His holy ones",
+      "kjv": "And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,",
       "greek": "Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ λέγων· ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ",
       "strongs": [
         "H2585",
@@ -538,7 +566,9 @@
     {
       "verse": 15,
       "section": "Enoch's Prophecy & Apostolic Warning",
-      "text": "to execute judgment on all, and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way, and of all the hard things which ungodly sinners have spoken against him.'",
+      "text": "to execute judgment on all, and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way, and of all the hard things which ungodly sinners have spoken against him.”",
+      "bsb": "to execute judgment on everyone, and to convict all the ungodly of every ungodly act of wickedness and every harsh word spoken against Him by ungodly sinners.”",
+      "kjv": "To execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard speeches which ungodly sinners have spoken against him.",
       "greek": "ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πᾶσαν ψυχὴν περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατ᾽ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.",
       "strongs": [
         "G763"
@@ -556,6 +586,8 @@
       "verse": 16,
       "section": "Enoch's Prophecy & Apostolic Warning",
       "text": "These are murmurers and complainers, walking after their lusts—and their mouth speaks proud things—showing respect of persons to gain advantage.",
+      "bsb": "These men are discontented grumblers, following after their own lusts; their mouths spew arrogance; they flatter others for their own advantage.",
+      "kjv": "These are murmurers, complainers, walking after their own lusts; and their mouth speaketh great swelling words, having men’s persons in admiration because of advantage.",
       "greek": "Οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, κατὰ τὰς ἐπιθυμίας ἑαυτῶν πορευόμενοι, καὶ τὸ στόμα αὐτῶν λαλεῖ ὑπέρογκα, θαυμάζοντες πρόσωπα ὠφελείας χάριν.",
       "strongs": [
         "G766"
@@ -573,6 +605,8 @@
       "verse": 17,
       "section": "Enoch's Prophecy & Apostolic Warning",
       "text": "But you, beloved, remember the words which have been spoken before by the apostles of our Lord Jesus Christ.",
+      "bsb": "But you, beloved, remember what was foretold by the apostles of our Lord Jesus Christ",
+      "kjv": "But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ;",
       "greek": "Ὑμεῖς δέ, ἀγαπητοί, μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ",
       "strongs": [
         "G25",
@@ -590,7 +624,9 @@
     {
       "verse": 18,
       "section": "Enoch's Prophecy & Apostolic Warning",
-      "text": "They said to you, 'In the last time there will be mockers, walking after their own ungodly lusts.'",
+      "text": "They said to you, “In the last time there will be mockers, walking after their own ungodly lusts.”",
+      "bsb": "when they said to you, “In the last times there will be scoffers who will follow after their own ungodly desires.”",
+      "kjv": "How that they told you there should be mockers in the last time, who should walk after their own ungodly lusts.",
       "greek": "ὅτι ἔλεγον ὑμῖν· ἐπ᾽ ἐσχάτου τοῦ χρόνου ἔσονται ἐμπαῖκται κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι τῶν ἀσεβειῶν.",
       "strongs": [
         "G763"
@@ -607,6 +643,8 @@
       "verse": 19,
       "section": "Enoch's Prophecy & Apostolic Warning",
       "text": "These are those who cause divisions and are sensual, not having the Spirit.",
+      "bsb": "These are the ones who cause divisions, who are worldly and devoid of the Spirit.",
+      "kjv": "These be they who separate themselves, sensual, having not the Spirit.",
       "greek": "Οὗτοί εἰσιν οἱ ἀποδιορίζοντες, ψυχικοί, πνεῦμα μὴ ἔχοντες.",
       "strongs": [
         "G763"
@@ -624,6 +662,8 @@
       "verse": 20,
       "section": "Persevering in God's Love & Merciful Rescue",
       "text": "But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.",
+      "bsb": "But you, beloved, by building yourselves up in your most holy faith and praying in the Holy Spirit,",
+      "kjv": "But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,",
       "greek": "Ὑμεῖς δέ, ἀγαπητοί, ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει, ἐν πνεύματι ἁγίῳ προσευχόμενοι",
       "strongs": [
         "G2026",
@@ -692,7 +732,9 @@
     {
       "verse": 21,
       "section": "Persevering in God's Love & Merciful Rescue",
-      "text": "Keep yourselves in God's love, looking for the mercy of our Lord Jesus Christ to eternal life.",
+      "text": "Keep yourselves in God’s love, looking for the mercy of our Lord Jesus Christ to eternal life.",
+      "bsb": "keep yourselves in the love of God as you await the mercy of our Lord Jesus Christ to bring you eternal life.",
+      "kjv": "Keep yourselves in the love of God, looking for the mercy of our Lord Jesus Christ unto eternal life.",
       "greek": "ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον.",
       "strongs": [
         "G5083",
@@ -749,6 +791,8 @@
       "verse": 22,
       "section": "Persevering in God's Love & Merciful Rescue",
       "text": "On some have compassion, making a distinction,",
+      "bsb": "And indeed, have mercy on those who doubt;",
+      "kjv": "And of some have compassion, making a difference:",
       "greek": "καὶ οὓς μὲν ἐλεᾶτε διακρινομένους,",
       "strongs": [
         "H2617"
@@ -765,6 +809,8 @@
       "verse": 23,
       "section": "Persevering in God's Love & Merciful Rescue",
       "text": "and some save, snatching them out of the fire with fear, hating even the clothing stained by the flesh.",
+      "bsb": "save others by snatching them from the fire; and to still others show mercy tempered with fear, hating even the clothing stained by the flesh.",
+      "kjv": "And others save with fear, pulling them out of the fire; hating even the garment spotted by the flesh.",
       "greek": "οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.",
       "strongs": [
         "G766",
@@ -789,6 +835,8 @@
       "verse": 24,
       "section": "The Great Doxology of Preservation",
       "text": "Now to him who is able to keep them from stumbling, and to present you faultless before the presence of his glory in great joy,",
+      "bsb": "Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy—",
+      "kjv": "Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy,",
       "greek": "Τῷ δὲ δυναμένῳ φυλάξαι ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει",
       "strongs": [
         "G679",
@@ -857,6 +905,8 @@
       "verse": 25,
       "section": "The Great Doxology of Preservation",
       "text": "to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen.",
+      "bsb": "to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord before all time, and now, and for all eternity. Amen.",
+      "kjv": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.",
       "greek": "μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν δόξα μεγαλωσύνη κράτος καὶ ἐξουσία πρὸ παντὸς τοῦ αἰῶνος καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν.",
       "strongs": [
         "H3367",

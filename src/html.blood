@@ -76,7 +76,18 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
 }
 
 priv fn render_footer(root: str) -> str {
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language.\n    </div>\n    <div class=\"footer-meta\">\n      Scripture: World English Bible (Public Domain) · Historic Commentaries: Public Domain · Modern Reformed Authors: Linked externally with copyright respected.\n    </div>\n  </div>\n</footer>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language.\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://ebible.org/eng-web/\">World English Bible</a>, <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, and <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply).\n    </div>\n  </div>\n</footer>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+}
+
+priv fn translation_picker() -> str {
+    let out = "<div class=\"translation\" hidden>\n"
+    out.push("  <span id=\"version-name\" aria-live=\"polite\">World English Bible</span>\n")
+    out.push("  <div role=\"group\" aria-label=\"English translation\">\n")
+    for code in english_versions() {
+        out.push("    <button type=\"button\" data-version=\"${code}\">${code}</button>\n")
+    }
+    out.push("  </div>\n</div>\n")
+    out
 }
 
 /// Render the landing page (`dist/index.html`).
@@ -102,7 +113,9 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<div class=\"examples\">Try <a href=\"jude/index.html#v3\">Jude 3</a> · <a href=\"philemon/index.html#v16\">Philemon 16</a> · <a href=\"lexicon/index.html#G2842\">G2842</a></div>\n")
     out.push("</section>\n")
     out.push("<div class=\"library\">\n")
-    out.push("<h2>Books of the Bible</h2>\n")
+    out.push("<div class=\"library-heading\"><h2>Books of the Bible</h2>\n")
+    out.push(translation_picker())
+    out.push("</div>\n")
     out.push("<div class=\"shelf\">\n")
     for book in books {
         let description = if book.slug == "jude" { "Contending for the faith and trusting in God’s keeping power." } else if book.slug == "philemon" { "Paul’s appeal for forgiveness and reconciliation in Christ." } else { escape_html(book.theme) }
@@ -183,8 +196,9 @@ pub fn render_book(
 
     // Main verse-by-verse study column
     out.push("  <main id=\"main-content\" class=\"study-main flow\">\n")
+    out.push(translation_picker())
     out.push("    <header class=\"book-header flow\">\n")
-    out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${escape_html(book.translation)}</div>\n")
+    out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${book.verse_count} verses</div>\n")
     out.push("      <h1>${escape_html(book.title)}</h1>\n")
     out.push("      <p class=\"book-header-theme\">${escape_html(book.theme)}</p>\n")
     out.push("      <details><summary>Further reading</summary><div class=\"modern-bar\">\n")
@@ -214,7 +228,7 @@ pub fn render_book(
         out.push("          </div>\n")
         out.push("        </div>\n")
         out.push("        <div class=\"verse-text-col flow\">\n")
-        out.push("          <p class=\"scripture-text\">${escape_html(v.text)}</p>\n")
+        out.push("          <p class=\"scripture-text\" data-bsb=\"${escape_html(v.bsb)}\" data-kjv=\"${escape_html(v.kjv)}\">${escape_html(v.text)}</p>\n")
         out.push("</div></div>\n<details class=\"notes flow\"><summary>Study verse ${v.verse}</summary>\n<p class=\"greek-line\" lang=\"grc\">${escape_html(v.greek)}</p>\n")
         // Word-by-Word Interactive Interlinear Ribbon
         if !v.interlinear.is_empty() {

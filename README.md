@@ -6,6 +6,16 @@ A verse-by-verse Reformed Bible study website—inspired by the expository depth
 
 Includes complete verse-by-verse studies for **The Epistle of Jude (vv. 1–25)** and **The Epistle to Philemon (vv. 1–25)**, with Koine Greek, Biblical Hebrew, and Biblical Aramaic study tools.
 
+## English translations
+
+Choose WEB, BSB, or KJV in the library or above a passage. The reader remembers the choice locally. Shared links such as [Jude 5 in the BSB](https://www.biblemarrow.org/jude/?version=BSB#v5) open in the specified translation. The default is WEB. Notes and original-language tools are shared across translations. External Bible Gateway references use WEB.
+
+Each verse stores three required fields, keyed by book and verse number.
+
+- `text` holds the [World English Bible](https://ebible.org/Scriptures/eng-web_vpl.zip) from eBible.org.
+- `bsb` holds the [Berean Standard Bible](https://bereanbible.com/bsb.txt), [dedicated to the public domain](https://berean.bible/terms.htm).
+- `kjv` holds the [King James Version](https://ebible.org/Scriptures/eng-kjv_vpl.zip) from eBible.org. Supplied words are retained without the source’s editorial brackets. The KJV is public domain in the US. [UK Crown rights apply](https://ebible.org/details.php?id=eng-kjv).
+
 ## Features
 
 - **Multi-Book Discovery (`content/books/`):** Automatically discovers every book under `content/books/<slug>/` (`book.json` + `commentary.md`), generates each book's page, and cross-links Scripture citations locally between books (e.g., `Jude 1:24` and `Phlm 1:18`).

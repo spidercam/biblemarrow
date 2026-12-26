@@ -7,13 +7,13 @@ priv fn decode_query_value(raw: str) -> str {
         .replace("%3a", ":")
 }
 
-priv fn extract_q_param(query_bytes: [u8]) -> str {
+priv fn query_param(query_bytes: [u8], prefix: str) -> str {
     let qstr = std.text.from_utf8_slice(query_bytes) catch { std.Malformed { .. } => { return "" } }
     let parts = qstr.split("&")
     for part in parts {
-        if part.starts_with("q=") {
+        if part.starts_with(prefix) {
             let owned = part.clone()
-            return decode_query_value(owned[2..owned.len()].clone())
+            return decode_query_value(owned[prefix.len()..owned.len()].clone())
         }
     }
     ""
@@ -29,11 +29,13 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
     fn handle(mut req: http.Request) -> http.Response {
         let rid = req.route_id()
         if rid == 1 {
-            let q = extract_q_param(req.query())
+            let q = query_param(req.query(), "q=")
+            let requested = query_param(req.query(), "version=")
+            let version = if biblemarrow.english_versions().contains(requested) { requested } else { "WEB" }
             let .Some(results) = (try {
                 let db = bsqlite.Database.open("dist/data/search.db")?
                 defer bsqlite.Database.close(move db)
-                biblemarrow.query_search_db(mut db, q)?
+                biblemarrow.query_search_db(mut db, q, version)?
             }).ok() else {
                 return http.Response.error_json(500, "db_error", "Failed to query search database")
             }

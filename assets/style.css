@@ -897,3 +897,32 @@ body:has(dialog[open]) { overflow:hidden; }
   .notes::details-content { content-visibility:visible; }
   .study-layout { display:block; }
 }
+
+/* English translation selector */
+.library-heading, .translation { display:flex; align-items:center; gap:18px; }
+.library-heading { margin:40px 0 20px; flex-wrap:wrap; }
+.library-heading h2 { margin:0; flex:1 0 auto; }
+.translation { color:var(--text-muted); font-size:14px; font-weight:500; justify-content:space-between; }
+.translation [role=group] { display:flex; gap:2px; padding:3px; border:1px solid var(--border); background:var(--surface-alt); border-radius:10px; }
+.translation button { background:transparent; border:none; border-radius:7px; padding:0 13px; min-height:34px; color:var(--text-muted); font:600 13px var(--font-sans); cursor:pointer; }
+.translation button:hover { color:var(--accent); }
+.translation button[aria-pressed=true] { background:var(--accent); color:var(--bg); }
+.study-main > .translation { position:sticky; top:0; z-index:3; background:var(--bg); border-bottom:1px solid var(--border); padding:8px 0; }
+.verse-card,.commentary-item { scroll-margin-top:74px; }
+@media(max-width:800px) {
+  .study-main > .translation { top:51px; }
+  .study-main { padding-top:0; }
+  .verse-card,.commentary-item { scroll-margin-top:122px; }
+  .library-heading { margin:28px 0 16px; gap:12px; }
+  .library-heading .translation { width:100%; }
+  .translation { gap:8px; font-size:13px; }
+  .translation button { padding:0 10px; min-height:38px; }
+}
+@media(max-width:380px) {
+  .translation button { padding:0 7px; }
+  #version-name { max-width:110px; line-height:1.35; }
+}
+@media print {
+  .translation [role=group] { display:none; }
+  .study-main > .translation { position:static; }
+}

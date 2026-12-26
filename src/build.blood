@@ -53,15 +53,17 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
     let entries: Vec<SearchEntry> = []
     for book in books {
         for v in book.verses {
-            entries.push(SearchEntry {
-                kind: "verse"
-                id: "${book.slug}-1-${v.verse}"
-                title: "${book.short_title} 1:${v.verse}"
-                subtitle: v.section.clone()
-                snippet: v.text.clone()
-                url: "${book.slug}/index.html#v${v.verse}"
-                lang: "WEB"
-            })
+            for version in english_versions() {
+                entries.push(SearchEntry {
+                    kind: "verse"
+                    id: "${book.slug}-1-${v.verse}-${version}"
+                    title: "${book.short_title} 1:${v.verse}"
+                    subtitle: v.section.clone()
+                    snippet: verse_text(v, version)
+                    url: "${book.slug}/index.html#v${v.verse}"
+                    lang: version.clone()
+                })
+            }
         }
     }
     for book in books {
@@ -201,14 +203,14 @@ test "build_site discovers multiple books and merges Markdown commentary in MemF
 [{"strongs":"G1864","language":"Greek","lemma":"ἐπαγωνίζομαι","translit":"epagōnizomai","pos":"Verb","morphology":"V-PNM","gloss":"contend earnestly","definition":"To struggle for the faith.","notes":"Hapax in Jude 3.","refs":["Jude 1:3"]}]
 """
         let jude_json = """
-{"slug":"jude","title":"The Epistle of Jude","short_title":"Jude","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Jude","date_approx":"AD 65","theme":"Contend for the faith.","outline":[{"range":"v. 3","title":"Contend","start":3}],"book_modern_resources":[],"verses":[{"verse":3,"section":"Contend","text":"Contend earnestly for the faith.","greek":"ἐπαγωνίζεσθαι","interlinear":[{"surface":"ἐπαγωνίζεσθαι","lemma":"ἐπαγωνίζομαι","strongs":"G1864","morph":"V-PNM","gloss":"contend earnestly"}],"strongs":["G1864"],"cross_refs":["Phlm 1:1","Rom 8:28"],"commentaries":[],"modern_links":[]}]}
+{"slug":"jude","title":"The Epistle of Jude","short_title":"Jude","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Jude","date_approx":"AD 65","theme":"Contend for the faith.","outline":[{"range":"v. 3","title":"Contend","start":3}],"book_modern_resources":[],"verses":[{"verse":3,"section":"Contend","text":"Contend earnestly for the faith.","bsb":"Sample Berean text","kjv":"Sample King James text","greek":"ἐπαγωνίζεσθαι","interlinear":[{"surface":"ἐπαγωνίζεσθαι","lemma":"ἐπαγωνίζομαι","strongs":"G1864","morph":"V-PNM","gloss":"contend earnestly"}],"strongs":["G1864"],"cross_refs":["Phlm 1:1","Rom 8:28"],"commentaries":[],"modern_links":[]}]}
 """
         let jude_md = """
 ## v3 :: calvin
 See **Phlm 1:1** and *Rom 8:28*.
 """
         let phlm_json = """
-{"slug":"philemon","title":"The Epistle to Philemon","short_title":"Philemon","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Paul","date_approx":"AD 60","theme":"Reconciliation.","outline":[{"range":"v. 1","title":"Greeting","start":1}],"book_modern_resources":[],"verses":[{"verse":1,"section":"Greeting","text":"Paul, a prisoner of Christ Jesus.","greek":"Παῦλος δέσμιος","interlinear":[],"strongs":[],"cross_refs":["Jude 1:3"],"commentaries":[],"modern_links":[]}]}
+{"slug":"philemon","title":"The Epistle to Philemon","short_title":"Philemon","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Paul","date_approx":"AD 60","theme":"Reconciliation.","outline":[{"range":"v. 1","title":"Greeting","start":1}],"book_modern_resources":[],"verses":[{"verse":1,"section":"Greeting","text":"Paul, a prisoner of Christ Jesus.","bsb":"Sample Berean text","kjv":"Sample King James text","greek":"Παῦλος δέσμιος","interlinear":[],"strongs":[],"cross_refs":["Jude 1:3"],"commentaries":[],"modern_links":[]}]}
 """
         std.sys.write_text("content/authors.json", authors_json)?
         std.sys.write_text("content/lexicon.json", lexicon_json)?
@@ -228,6 +230,11 @@ See **Phlm 1:1** and *Rom 8:28*.
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
         assert jude_page.contains("il-token il-linked")
         assert jude_page.contains("Study verse 3")
+        assert jude_page.contains("Sample Berean text")
+        assert jude_page.contains("Sample King James text")
+        let index = std.sys.Fs.read_text("dist/data/search-index.json")?
+        assert index.contains("Sample Berean text")
+        assert index.contains("Sample King James text")
         assert std.sys.Fs.read_text("dist/assets/hills.webp")? == "image"
         assert jude_page.contains("../philemon/index.html#v1")
         assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")

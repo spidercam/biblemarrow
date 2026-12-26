@@ -1,6 +1,53 @@
 (function () {
   const ROOT = window.BIBLEMARROW_ROOT || "";
 
+  const translations = new Map([
+    ["WEB", "World English Bible"],
+    ["BSB", "Berean Standard Bible"],
+    ["KJV", "King James Version"],
+  ]);
+  const picker = document.querySelector(".translation");
+  const requested = new URLSearchParams(location.search).get("version")?.toUpperCase();
+  let saved;
+  try { saved = localStorage.getItem("biblemarrow-version"); } catch { /* Storage disabled */ }
+  let version = translations.has(requested) ? requested : translations.has(saved) ? saved : "WEB";
+
+  if (picker) {
+    const passages = Array.from(document.querySelectorAll(".scripture-text"));
+    for (const passage of passages) passage.dataset.web = passage.textContent;
+
+    function showVersion() {
+      document.getElementById("version-name").textContent = translations.get(version);
+      for (const button of picker.querySelectorAll("button")) {
+        const code = button.dataset.version;
+        button.title = translations.get(code);
+        button.setAttribute("aria-label", translations.get(code) + " (" + code + ")");
+        button.setAttribute("aria-pressed", String(code === version));
+      }
+      for (const passage of passages) passage.textContent = passage.dataset[version.toLowerCase()];
+    }
+
+    showVersion();
+    picker.hidden = false;
+    picker.addEventListener("click", event => {
+      const selected = event.target.closest("button[data-version]");
+      if (!selected) return;
+      const bottom = picker.getBoundingClientRect().bottom;
+      const anchor = passages.find(p => p.getBoundingClientRect().bottom > bottom);
+      const top = anchor?.getBoundingClientRect().top;
+      version = selected.dataset.version;
+      try { localStorage.setItem("biblemarrow-version", version); } catch { /* Storage disabled */ }
+      const url = new URL(location.href);
+      url.searchParams.set("version", version);
+      history.replaceState(null, "", url);
+      showVersion();
+      if (anchor && scrollY > 0 && !document.getElementById("verse-quick-jump")?.value) scrollBy(0, anchor.getBoundingClientRect().top - top);
+      for (const input of document.querySelectorAll("#global-finder, #verse-quick-jump")) {
+        if (input.value) input.dispatchEvent(new Event("input"));
+      }
+    });
+  }
+
   // Theme toggle
   const html = document.documentElement;
   document.querySelector(".nav-link.active")?.setAttribute("aria-current", "page");
@@ -17,6 +64,12 @@
   const finderInput = document.getElementById("global-finder");
   const finderResults = document.getElementById("finder-results");
   if (finderInput && finderResults) {
+    function resultHref(item) {
+      const url = new URL(ROOT + item.url, location.href);
+      if (item.kind === "verse" || item.kind === "commentary") url.searchParams.set("version", version);
+      return escapeHtml(url.href);
+    }
+
     let indexData = null;
     async function loadStaticIndex() {
       if (indexData) return indexData;
@@ -39,7 +92,7 @@
       const passage = ref && `${ref[1] === "phlm" ? "philemon" : ref[1]} 1:${ref[2]}`;
       if (isLocalHost && !ref) {
         try {
-          const apiRes = await fetch(`/api/search?q=${encodeURIComponent(rawQuery)}`);
+          const apiRes = await fetch(`/api/search?q=${encodeURIComponent(rawQuery)}&version=${version}`);
           if (apiRes.ok) {
             const ct = apiRes.headers.get("content-type") || "";
             if (ct.includes("application/json")) {
@@ -53,6 +106,7 @@
       }
       const items = await loadStaticIndex();
       return items.filter((it) => {
+        if (it.kind === "verse" && it.lang !== version) return false;
         if (passage) return it.title.toLowerCase() === passage;
         return `${it.title} ${it.subtitle} ${it.snippet} ${it.id}`.toLowerCase().includes(q);
       }).slice(0, 10);
@@ -106,10 +160,10 @@
         finderResults.innerHTML = `<div class="finder-item"><div class="finder-item-sub">No matching verse, commentary, or word study found.</div></div>`;
       } else {
         finderResults.innerHTML = matches.map((m) => `
-          <a class="finder-item" href="${escapeHtml(ROOT + m.url)}">
+          <a class="finder-item" href="${resultHref(m)}">
             <div class="finder-item-top">
               <span class="finder-item-title">${escapeHtml(m.title)}</span>
-              <span class="finder-item-sub">${escapeHtml(m.subtitle)}</span>
+              <span class="finder-item-sub">${m.kind === "verse" ? version + " · " : ""}${escapeHtml(m.subtitle)}</span>
             </div>
             <div class="finder-item-snip">${escapeHtml(m.snippet)}</div>
           </a>
@@ -122,7 +176,7 @@
       if (finderInput.value) finderInput.dispatchEvent(new Event("input"));
     });
     document.addEventListener("click", (e) => {
-      if (!finderResults.contains(e.target) && e.target !== finderInput) {
+      if (!finderResults.contains(e.target) && e.target !== finderInput && !picker?.contains(e.target)) {
         dismiss();
       }
     });
@@ -256,7 +310,7 @@
       const atEnd = scrollY >= max - 1;
       const card = atEnd && target && !target.hidden && target.getBoundingClientRect().top >= 0
         ? target
-        : visible.findLast(item => item.getBoundingClientRect().top <= 100) || visible[0];
+        : visible.findLast(item => item.getBoundingClientRect().top <= 135) || visible[0];
       if (activeCard !== card) {
         activeCard = card;
         setActiveVerse(card?.dataset.verse || "", card?.dataset.section || "");
@@ -299,13 +353,13 @@
         if (!card) return;
         const ref = card.dataset.ref || "";
         const text = (card.querySelector(".scripture-text")?.textContent || "").trim();
-        await copyText(`${ref} — "${text}" (WEB)`, copyVerseBtn);
+        await copyText(`${ref} — "${text}" (${version})`, copyVerseBtn);
         return;
       }
       const copyLinkBtn = e.target.closest("[data-copy-link]");
       if (copyLinkBtn) {
         const anchor = copyLinkBtn.dataset.copyLink;
-        const url = `${window.location.origin}${window.location.pathname}#${anchor}`;
+        const url = `${window.location.origin}${window.location.pathname}?version=${version}#${anchor}`;
         await copyText(url, copyLinkBtn);
       }
     });

@@ -43,19 +43,22 @@ CREATE TABLE search_docs (
 
     for book in books {
         for v in book.verses {
-            let verse_body = "${book.short_title} 1:${v.verse} ${v.section} ${v.text} ${v.greek}"
-            let params: Vec<bsqlite.OwnedVal> = [
-                bsqlite.OwnedVal.text("verse"),
-                bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}"),
-                bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse}"),
-                bsqlite.OwnedVal.text(v.section),
-                bsqlite.OwnedVal.text(v.text),
-                bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
-                bsqlite.OwnedVal.text("WEB"),
-                bsqlite.OwnedVal.text(verse_body),
-            ]
-            db.exec_params(sql, params.view_of())?
-            inserted += 1
+            for version in english_versions() {
+                let text = verse_text(v, version)
+                let verse_body = "${book.short_title} 1:${v.verse} ${v.section} ${text} ${v.greek}"
+                let params: Vec<bsqlite.OwnedVal> = [
+                    bsqlite.OwnedVal.text("verse"),
+                    bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${version}"),
+                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse}"),
+                    bsqlite.OwnedVal.text(v.section),
+                    bsqlite.OwnedVal.text(text),
+                    bsqlite.OwnedVal.text("${book.slug}/index.html#v${v.verse}"),
+                    bsqlite.OwnedVal.text(version),
+                    bsqlite.OwnedVal.text(verse_body),
+                ]
+                db.exec_params(sql, params.view_of())?
+                inserted += 1
+            }
 
             for c in v.commentaries {
                 let author_name = c.author_id.clone()
@@ -115,15 +118,15 @@ priv fn cell_str(rs: bsqlite.RowSet, row: u64, col: u64) -> str {
 }
 
 /// Query a `bsqlite.Database` for matching verses, commentaries, and lexicon entries.
-pub fn query_search_db(mut db: bsqlite.Database, query: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
     let trimmed = query.trim()
     if trimmed.is_empty() {
         return []
     }
     let pattern = "%${trimmed}%"
-    let params: Vec<bsqlite.OwnedVal> = [bsqlite.OwnedVal.text(pattern)]
+    let params: Vec<bsqlite.OwnedVal> = [bsqlite.OwnedVal.text(pattern), bsqlite.OwnedVal.text(version)]
     let rs = db.query_params(
-        "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE body LIKE ?1 OR title LIKE ?1 LIMIT 12",
+        "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE (body LIKE ?1 OR title LIKE ?1) AND (kind != 'verse' OR lang = ?2) LIMIT 12",
         params.view_of(),
     )?
     let results: Vec<SearchEntry> = []
@@ -186,15 +189,19 @@ test "bsqlite search index indexes and queries verses, commentaries, and lexicon
                 verse: 18
                 section: "Imputation"
                 text: "Put that to my account."
+                bsb: "Charge that to me."
+                kjv: "Put that on mine account."
                 greek: "τοῦτο ἐμοὶ ἐλλόγα"
                 commentaries: [Commentary { author_id: "spurgeon", text: "The whole gospel of imputation!" }]
             }]
         }]
 
         let n = populate_search_db(mut db, books, authors, lexicon)?
-        assert n == 3
+        assert n == 5
 
-        let hits = query_search_db(mut db, "imputation")?
+        let hits = query_search_db(mut db, "imputation", "WEB")?
         assert hits.len() >= 2
+        assert query_search_db(mut db, "mine account", "KJV")?.len() == 1
+        assert query_search_db(mut db, "mine account", "BSB")?.is_empty()
     }
 }

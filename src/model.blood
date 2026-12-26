@@ -69,6 +69,8 @@ pub struct Verse {
     pub verse: u64
     pub section: str
     pub text: str
+    pub bsb: str
+    pub kjv: str
     pub greek: str
     pub interlinear: Vec<InterlinearToken> = []
     pub strongs: Vec<str> = []
@@ -113,4 +115,14 @@ pub struct BuildStats {
     pub lexicon_entries: u64
     pub authors_count: u64
     pub pages_written: u64
+}
+
+pub fn english_versions() -> Vec<str> {
+    ["WEB", "BSB", "KJV"]
+}
+
+pub fn verse_text(v: Verse, version: str) -> str {
+    if version == "BSB" { v.bsb.clone() }
+    else if version == "KJV" { v.kjv.clone() }
+    else { v.text.clone() }
 }
