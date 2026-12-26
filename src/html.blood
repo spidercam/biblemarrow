@@ -39,7 +39,7 @@ priv fn lang_class(lang: str) -> str {
 priv fn render_head(title: str, description: str, root: str) -> str {
     let safe_title = escape_html(title)
     let safe_desc = escape_html(description)
-    "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${root}assets/style.css\">\n</head>\n<body>\n"
+    "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n"
 }
 
 priv fn render_nav(active: str, root: str) -> str {
@@ -86,8 +86,8 @@ pub fn render_home(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
         }
     }
 
-    out.push("<main class=\"container\">\n")
-    out.push("  <section class=\"hero\">\n")
+    out.push("<main id=\"main-content\" class=\"container flow\">\n")
+    out.push("  <section class=\"hero flow\">\n")
     out.push("    <div class=\"hero-eyebrow\">Verse-by-Verse Exposition · Built in Blood</div>\n")
     out.push("    <h1>Deep Reformed Bible study, designed for calm, focused reading.</h1>\n")
     out.push("    <p class=\"hero-lead\">Inspired by the verse-by-verse richness of Precept Austin—reimagined with crisp typography, instant passage lookup, public-domain Reformed commentaries, curated modern voices, and interactive Greek, Hebrew, and Aramaic lexicons.</p>\n")
@@ -112,13 +112,13 @@ pub fn render_home(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
     out.push("  </section>\n")
 
     // Featured Book Card
-    out.push("  <section class=\"section-block\">\n")
+    out.push("  <section class=\"section-block flow\">\n")
     out.push("    <div class=\"section-header\">\n")
     out.push("      <h2>Start Studying: ${escape_html(book.title)}</h2>\n")
     out.push("      <span class=\"pill\">${escape_html(book.testament)} · ${escape_html(book.date_approx)}</span>\n")
     out.push("    </div>\n")
     out.push("    <div class=\"book-feature-card\">\n")
-    out.push("      <div class=\"book-feature-main\">\n")
+    out.push("      <div class=\"book-feature-main flow\">\n")
     out.push("        <p class=\"book-theme\">${escape_html(book.theme)}</p>\n")
     out.push("        <p class=\"book-meta\"><strong>Translation:</strong> ${escape_html(book.translation)} · <strong>Author:</strong> ${escape_html(book.author_line)}</p>\n")
     out.push("        <div class=\"outline-grid\">\n")
@@ -134,7 +134,7 @@ pub fn render_home(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
     out.push("  </section>\n")
 
     // Authors overview
-    out.push("  <section class=\"section-block\">\n")
+    out.push("  <section class=\"section-block flow\">\n")
     out.push("    <div class=\"section-header\">\n")
     out.push("      <h2>Commentators &amp; Expository Voices</h2>\n")
     out.push("      <a class=\"text-link\" href=\"authors/index.html\">View full directory &amp; copyright policy &rarr;</a>\n")
@@ -142,7 +142,7 @@ pub fn render_home(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
     out.push("    <div class=\"author-grid\">\n")
     for a in authors {
         let badge_cls = if a.license == "public_domain" { "badge badge-pd" } else { "badge badge-ext" }
-        out.push("      <article class=\"author-card\">\n")
+        out.push("      <article class=\"author-card flow\">\n")
         out.push("        <div class=\"author-card-top\">\n")
         out.push("          <h3>${escape_html(a.name)}</h3>\n")
         out.push("          <span class=\"${badge_cls}\">${escape_html(a.badge)}</span>\n")
@@ -216,8 +216,8 @@ pub fn render_book(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
     out.push("  </aside>\n")
 
     // Main verse-by-verse study column
-    out.push("  <main class=\"study-main\">\n")
-    out.push("    <header class=\"book-header\">\n")
+    out.push("  <main id=\"main-content\" class=\"study-main flow\">\n")
+    out.push("    <header class=\"book-header flow\">\n")
     out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${escape_html(book.translation)}</div>\n")
     out.push("      <h1>${escape_html(book.title)}</h1>\n")
     out.push("      <p class=\"book-header-theme\">${escape_html(book.theme)}</p>\n")
@@ -236,10 +236,10 @@ pub fn render_book(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
             out.push("    <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
             last_section = v.section.clone()
         }
-        out.push("    <article class=\"verse-card\" id=\"v${v.verse}\" data-verse=\"${v.verse}\">\n")
+        out.push("    <article class=\"verse-card flow\" id=\"v${v.verse}\" data-verse=\"${v.verse}\">\n")
         out.push("      <div class=\"verse-top\">\n")
         out.push("        <a class=\"verse-ref-badge\" href=\"#v${v.verse}\">Jude 1:${v.verse}</a>\n")
-        out.push("        <div class=\"verse-text-col\">\n")
+        out.push("        <div class=\"verse-text-col flow\">\n")
         out.push("          <p class=\"scripture-text\">${escape_html(v.text)}</p>\n")
         out.push("          <p class=\"greek-line\" lang=\"grc\">${escape_html(v.greek)}</p>\n")
         out.push("        </div>\n")
@@ -283,7 +283,7 @@ pub fn render_book(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
                 author_meta = "${a.dates} · ${a.tradition}"
             }
             let linked_body = link_inline_refs(c.text, book.slug, "")
-            out.push("        <div class=\"commentary-item\" data-author=\"${escape_html(c.author_id)}\">\n")
+                out.push("        <div class=\"commentary-item flow\" data-author=\"${escape_html(c.author_id)}\">\n")
             out.push("          <div class=\"commentary-meta\">\n")
             out.push("            <strong class=\"commentary-author\">${escape_html(author_name)}</strong>\n")
             out.push("            <span class=\"commentary-dates\">${escape_html(author_meta)}</span>\n")
@@ -319,7 +319,7 @@ pub fn render_book(book: Book, authors: Vec<Author>, lexicon: Vec<LexiconEntry>)
     out.push("    </div>\n")
     out.push("    <button type=\"button\" class=\"icon-btn\" id=\"ld-close\" aria-label=\"Close word study\">&times;</button>\n")
     out.push("  </div>\n")
-    out.push("  <div class=\"lex-drawer-body\">\n")
+    out.push("  <div class=\"lex-drawer-body flow\">\n")
     out.push("    <div class=\"ld-lemma\" id=\"ld-lemma\"></div>\n")
     out.push("    <div class=\"ld-translit\" id=\"ld-translit\"></div>\n")
     out.push("    <div class=\"ld-gloss\" id=\"ld-gloss\"></div>\n")
@@ -351,8 +351,8 @@ pub fn render_lexicon(lexicon: Vec<LexiconEntry>) -> str {
     )
     out.push(render_nav("lexicon", "../"))
 
-    out.push("<main class=\"container\">\n")
-    out.push("  <header class=\"page-header\">\n")
+    out.push("<main id=\"main-content\" class=\"container flow\">\n")
+    out.push("  <header class=\"page-header flow\">\n")
     out.push("    <div class=\"hero-eyebrow\">Original-Language Study Tools</div>\n")
     out.push("    <h1>Greek, Hebrew &amp; Aramaic Lexicon</h1>\n")
     out.push("    <p class=\"hero-lead\">Explore the Koine Greek text of Jude alongside the Biblical Hebrew Old Testament allusions and Biblical Aramaic royal-court imagery from Daniel and Second Temple tradition.</p>\n")
@@ -371,7 +371,7 @@ pub fn render_lexicon(lexicon: Vec<LexiconEntry>) -> str {
     for entry in lexicon {
         let cls = lang_class(entry.language)
         let dir_attr = if entry.language == "Greek" { "ltr" } else { "rtl" }
-        out.push("    <article class=\"lex-card ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\">\n")
+        out.push("    <article class=\"lex-card flow ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\">\n")
         out.push("      <div class=\"lex-card-head\">\n")
         out.push("        <span class=\"lex-badge ${cls}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</span>\n")
         out.push("        <span class=\"lex-pos\">${escape_html(entry.pos)}</span>\n")
@@ -408,19 +408,19 @@ pub fn render_authors(authors: Vec<Author>) -> str {
     )
     out.push(render_nav("authors", "../"))
 
-    out.push("<main class=\"container\">\n")
-    out.push("  <header class=\"page-header\">\n")
+    out.push("<main id=\"main-content\" class=\"container flow\">\n")
+    out.push("  <header class=\"page-header flow\">\n")
     out.push("    <div class=\"hero-eyebrow\">Editorial &amp; Copyright Transparency</div>\n")
     out.push("    <h1>Commentators &amp; Expository Sources</h1>\n")
     out.push("    <p class=\"hero-lead\">Bible Marrow is designed to be freely published and shared. Historic Reformed commentaries in the public domain are integrated directly verse-by-verse; modern copyrighted teachers—such as D. A. Carson, R. C. Sproul, J. Vernon McGee, and Francis Schaeffer—are honored through curated external study links.</p>\n")
     out.push("  </header>\n")
 
-    out.push("  <section class=\"section-block\">\n")
+    out.push("  <section class=\"section-block flow\">\n")
     out.push("    <h2>Public Domain Commentators (Inline Verse-by-Verse)</h2>\n")
     out.push("    <div class=\"author-grid\">\n")
     for a in authors {
         if a.license == "public_domain" {
-            out.push("      <article class=\"author-card\">\n")
+            out.push("      <article class=\"author-card flow\">\n")
             out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3><span class=\"badge badge-pd\">${escape_html(a.badge)}</span></div>\n")
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
@@ -432,12 +432,12 @@ pub fn render_authors(authors: Vec<Author>) -> str {
     out.push("    </div>\n")
     out.push("  </section>\n")
 
-    out.push("  <section class=\"section-block\">\n")
+    out.push("  <section class=\"section-block flow\">\n")
     out.push("    <h2>Modern Reformed &amp; Evangelical Voices (Curated External Links)</h2>\n")
     out.push("    <div class=\"author-grid\">\n")
     for a in authors {
         if a.license != "public_domain" {
-            out.push("      <article class=\"author-card\">\n")
+            out.push("      <article class=\"author-card flow\">\n")
             out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3><span class=\"badge badge-ext\">${escape_html(a.badge)}</span></div>\n")
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
