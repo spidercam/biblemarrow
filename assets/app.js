@@ -32,18 +32,23 @@
       return indexData;
     }
 
+    const isLocalHost =
+      window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+
     async function searchAll(rawQuery) {
-      // Try Blood HTTP + SQLite FTS endpoint first when served via `mise run server`
-      try {
-        const apiRes = await fetch(`/api/search?q=${encodeURIComponent(rawQuery)}`);
-        if (apiRes.ok) {
-          const ct = apiRes.headers.get("content-type") || "";
-          if (ct.includes("application/json")) {
-            return await apiRes.json();
+      // Use Blood HTTP + SQLite FTS endpoint locally when served via `mise run server`
+      if (isLocalHost) {
+        try {
+          const apiRes = await fetch(`/api/search?q=${encodeURIComponent(rawQuery)}`);
+          if (apiRes.ok) {
+            const ct = apiRes.headers.get("content-type") || "";
+            if (ct.includes("application/json")) {
+              return await apiRes.json();
+            }
           }
+        } catch {
+          // Local static dev server fallback below
         }
-      } catch {
-        // Static hosting fallback below
       }
       const items = await loadStaticIndex();
       const q = rawQuery.toLowerCase();

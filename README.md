@@ -1,5 +1,7 @@
 # Bible Marrow
 
+**Live Site:** https://www.biblemarrow.org
+
 A verse-by-verse Reformed Bible study website—inspired by the expository depth of [Precept Austin](https://www.preceptaustin.org/) with a calm, modern, typography-first UI/UX—built in the [Blood](https://blood-lang.org/) programming language.
 
 Includes complete verse-by-verse studies for **The Epistle of Jude (vv. 1–25)** and **The Epistle to Philemon (vv. 1–25)**, with Koine Greek, Biblical Hebrew, and Biblical Aramaic study tools.

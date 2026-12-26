@@ -104,16 +104,22 @@ pub fn build_site(
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "data"))?
 
-    // Render global HTML pages
+    // Render global HTML pages + 404 + sitemap/robots
     let home_html = render_home(books, authors, lexicon)
     let lexicon_html = render_lexicon(books, local_slugs, lexicon)
     let authors_html = render_authors(books, authors)
+    let not_found_html = render_404(books)
+    let sitemap_xml = render_sitemap(books)
+    let robots_txt = render_robots()
 
     std.sys.write_text(std.path.join(out_dir, "index.html"), home_html)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
     std.sys.write_text(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
+    std.sys.write_text(std.path.join(out_dir, "404.html"), not_found_html)?
+    std.sys.write_text(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
+    std.sys.write_text(std.path.join(out_dir, "robots.txt"), robots_txt)?
 
-    let pages_written: u64 = 3
+    let pages_written: u64 = 4
     let verses_total: u64 = 0
     let comm_total: u64 = 0
 
@@ -192,14 +198,22 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert stats.books_rendered == 2
         assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.pages_written == 5
+        assert stats.pages_written == 6
 
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
         assert jude_page.contains("il-token il-linked")
         assert jude_page.contains("../philemon/index.html#v1")
         assert jude_page.contains("biblegateway.com/passage/?search=Rom+8%3A28")
+        assert jude_page.contains("https://www.biblemarrow.org/jude/")
 
         let phlm_page = std.sys.Fs.read_text("dist/philemon/index.html")?
         assert phlm_page.contains("../jude/index.html#v3")
+
+        let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
+        assert sitemap.contains("https://www.biblemarrow.org/jude/")
+        assert sitemap.contains("https://www.biblemarrow.org/philemon/")
+
+        let not_found = std.sys.Fs.read_text("dist/404.html")?
+        assert not_found.contains("Passage Not Found")
     }
 }

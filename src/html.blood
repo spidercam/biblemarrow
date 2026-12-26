@@ -36,10 +36,21 @@ priv fn lang_class(lang: str) -> str {
     "lang-aramaic"
 }
 
-priv fn render_head(title: str, description: str, root: str) -> str {
-    let safe_title = escape_html(title)
-    let safe_desc = escape_html(description)
-    "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n"
+const SITE_ORIGIN: str = "https://www.biblemarrow.org"
+
+priv struct PageMeta {
+    title: str
+    description: str
+    canonical_path: str
+    root: str
+}
+
+priv fn render_head(meta: PageMeta) -> str {
+    let safe_title = escape_html(meta.title)
+    let safe_desc = escape_html(meta.description)
+    let canonical = "${SITE_ORIGIN}${meta.canonical_path}"
+    let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fdf0d5' font-family='Georgia,serif' font-size='38'%3E%E2%9C%A0%3C/text%3E%3C/svg%3E"
+    "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n  <link rel=\"canonical\" href=\"${canonical}\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"${favicon}\">\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:site_name\" content=\"Bible Marrow\">\n  <meta property=\"og:title\" content=\"${safe_title}\">\n  <meta property=\"og:description\" content=\"${safe_desc}\">\n  <meta property=\"og:url\" content=\"${canonical}\">\n  <meta name=\"twitter:card\" content=\"summary\">\n  <meta name=\"twitter:title\" content=\"${safe_title}\">\n  <meta name=\"twitter:description\" content=\"${safe_desc}\">\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n"
 }
 
 priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
@@ -61,11 +72,12 @@ priv fn render_footer(root: str) -> str {
 
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
-    let out = render_head(
-        "Bible Marrow — Reformed Verse-by-Verse Scripture Study",
-        "Verse-by-verse Reformed Bible commentary with Greek, Hebrew, and Aramaic word-study tools, generated in Blood.",
-        ""
-    )
+    let out = render_head(PageMeta {
+        title: "Bible Marrow — Reformed Verse-by-Verse Scripture Study"
+        description: "Verse-by-verse Reformed Bible commentary with Greek, Hebrew, and Aramaic word-study tools, generated in Blood."
+        canonical_path: "/"
+        root: ""
+    })
     out.push(render_nav("home", books, ""))
 
     let pd_count: u64 = 0
@@ -182,11 +194,12 @@ pub fn render_book(
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
 ) -> str {
-    let out = render_head(
-        "${book.title} — Verse-by-Verse Study · Bible Marrow",
-        book.theme,
-        "../"
-    )
+    let out = render_head(PageMeta {
+        title: "${book.title} — Verse-by-Verse Study · Bible Marrow"
+        description: book.theme.clone()
+        canonical_path: "/${book.slug}/"
+        root: "../"
+    })
     out.push(render_nav(book.slug, all_books, "../"))
     out.push("<div class=\"reading-progress\" aria-hidden=\"true\"><div class=\"reading-progress-bar\" id=\"reading-progress-bar\"></div></div>\n")
 
@@ -392,11 +405,12 @@ pub fn render_book(
 
 /// Render the Original-Language Study Workbench (`dist/lexicon/index.html`).
 pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<LexiconEntry>) -> str {
-    let out = render_head(
-        "Original-Language Study Workbench (Greek · Hebrew · Aramaic) — Bible Marrow",
-        "Koine Greek, Biblical Hebrew, and Biblical Aramaic lexicon and morphological notes.",
-        "../"
-    )
+    let out = render_head(PageMeta {
+        title: "Original-Language Study Workbench (Greek · Hebrew · Aramaic) — Bible Marrow"
+        description: "Koine Greek, Biblical Hebrew, and Biblical Aramaic lexicon and morphological notes."
+        canonical_path: "/lexicon/"
+        root: "../"
+    })
     out.push(render_nav("lexicon", books, "../"))
 
     out.push("<main id=\"main-content\" class=\"container flow\">\n")
@@ -449,11 +463,12 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
 
 /// Render the Authors & Copyright Policy page (`dist/authors/index.html`).
 pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
-    let out = render_head(
-        "Commentators & Copyright Policy — Bible Marrow",
-        "Public-domain Reformed commentators hosted in full alongside curated external links to modern Reformed expositors.",
-        "../"
-    )
+    let out = render_head(PageMeta {
+        title: "Commentators & Copyright Policy — Bible Marrow"
+        description: "Public-domain Reformed commentators hosted in full alongside curated external links to modern Reformed expositors."
+        canonical_path: "/authors/"
+        root: "../"
+    })
     out.push(render_nav("authors", books, "../"))
 
     out.push("<main id=\"main-content\" class=\"container flow\">\n")
@@ -499,6 +514,51 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
     out.push("</main>\n")
     out.push(render_footer("../"))
     out
+}
+
+/// Render a styled 404 page (`dist/404.html`) using root-absolute asset links so it works at any path depth.
+pub fn render_404(books: Vec<Book>) -> str {
+    let out = render_head(PageMeta {
+        title: "Page Not Found — Bible Marrow"
+        description: "The requested study page could not be found on Bible Marrow."
+        canonical_path: "/404.html"
+        root: "/"
+    })
+    out.push(render_nav("", books, "/"))
+    out.push("<main id=\"main-content\" class=\"container flow\">\n")
+    out.push("  <section class=\"hero flow\">\n")
+    out.push("    <div class=\"hero-eyebrow\">404 · Passage Not Found</div>\n")
+    out.push("    <h1>We couldn&apos;t find that page.</h1>\n")
+    out.push("    <p class=\"hero-lead\">The verse or book you requested isn&apos;t in the library yet. Jump back into one of our complete verse-by-verse studies or explore the original-language lexicon.</p>\n")
+    out.push("    <div class=\"hero-cta\">\n")
+    out.push("      <a class=\"btn btn-primary\" href=\"/\">Return Home</a>\n")
+    for b in books {
+        out.push("      <a class=\"btn btn-secondary\" href=\"/${escape_html(b.slug)}/\">Study ${escape_html(b.short_title)}</a>\n")
+    }
+    out.push("      <a class=\"btn btn-secondary\" href=\"/lexicon/\">Original-Language Lexicon</a>\n")
+    out.push("    </div>\n")
+    out.push("  </section>\n")
+    out.push("</main>\n")
+    out.push(render_footer("/"))
+    out
+}
+
+/// Render `dist/sitemap.xml` covering every generated page and discovered book.
+pub fn render_sitemap(books: Vec<Book>) -> str {
+    let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
+    out.push("  <url><loc>${SITE_ORIGIN}/</loc></url>\n")
+    for b in books {
+        out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
+    }
+    out.push("  <url><loc>${SITE_ORIGIN}/lexicon/</loc></url>\n")
+    out.push("  <url><loc>${SITE_ORIGIN}/authors/</loc></url>\n")
+    out.push("</urlset>\n")
+    out
+}
+
+/// Render `dist/robots.txt` pointing crawlers to the sitemap.
+pub fn render_robots() -> str {
+    "User-agent: *\nAllow: /\n\nSitemap: ${SITE_ORIGIN}/sitemap.xml\n"
 }
 
 test "escape_html escapes angle brackets and quotes" {
