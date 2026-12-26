@@ -1,0 +1,35 @@
+[env]
+_.path = ["{{env.HOME}}/.blood/bin"]
+
+[tasks.build]
+description = "Generate the static site into dist/ using Blood"
+run = "blood run"
+
+[tasks.test]
+description = "Run Blood unit and in-memory SSG tests"
+run = "blood test"
+
+[tasks.check]
+description = "Type-check and lint all Blood source files"
+run = "blood check && blood lint"
+
+[tasks.ci]
+description = "Run full verification suite (test, check, lint, build)"
+depends = ["test", "check", "build"]
+
+[tasks.clean]
+description = "Remove generated dist/ output"
+run = "rm -rf dist"
+
+[tasks.serve]
+description = "Build once and serve dist/ on http://localhost:${PORT:-8080}"
+depends = ["build"]
+run = 'python3 -m http.server -d dist "${PORT:-8080}"'
+
+[tasks.dev]
+description = "Build, watch src/content/assets for changes, and serve on http://localhost:${PORT:-8080}"
+run = "python3 scripts/dev.py"
+
+[tasks.install-blood]
+description = "Install the Blood compiler toolchain into ~/.blood"
+run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/install/install.sh | sh"

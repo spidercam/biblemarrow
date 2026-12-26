@@ -44,23 +44,34 @@ biblemarrow/
 
 ## Quick Start
 
-Install the [Blood](https://blood-lang.org/) toolchain (`v0.0.24`), then:
+This repo uses [mise](https://mise.jdx.dev/) for task management and automatically adds `~/.blood/bin` to `PATH`.
+
+If you don't have the [Blood](https://blood-lang.org/) toolchain installed yet:
 
 ```sh
-# Run unit & in-memory SSG tests
-blood test
-
-# Type-check and lint
-blood check && blood lint
-
-# Generate the static website into ./dist/
-blood run
-
-# Preview locally (any static file server)
-python3 -m http.server -d dist 8080
+mise run install-blood
 ```
 
-Then open [http://localhost:8080](http://localhost:8080) (and [http://localhost:8080/jude/](http://localhost:8080/jude/)).
+Then run a local copy with live rebuild on file changes:
+
+```sh
+mise run dev
+```
+
+Open [http://localhost:8080](http://localhost:8080) (and [http://localhost:8080/jude/](http://localhost:8080/jude/)). To use a different port: `PORT=3000 mise run dev`.
+
+### Available `mise` Tasks
+
+| Command | Description |
+|---|---|
+| `mise run dev` | Build with Blood, watch `src/`, `content/`, and `assets/` for changes, and serve on `http://localhost:8080` |
+| `mise run build` | Generate the static site into `dist/` (`blood run`) |
+| `mise run serve` | Build once and serve `dist/` without watching |
+| `mise run test` | Run Blood unit & in-memory SSG tests (`blood test`) |
+| `mise run check` | Type-check and lint (`blood check && blood lint`) |
+| `mise run ci` | Run `test`, `check`, and `build` |
+| `mise run clean` | Remove generated `dist/` output |
+| `mise run install-blood` | Install the Blood toolchain into `~/.blood` |
 
 ## Roadmap
 
