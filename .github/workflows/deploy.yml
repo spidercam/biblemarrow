@@ -19,14 +19,16 @@ env:
   BLOOD_VERSION: "0.0.24"
 
 jobs:
-  build:
-    strategy:
-      matrix:
-        task: [verify, export]
+  deploy:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     permissions:
       contents: read
-      pages: read
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -59,8 +61,6 @@ jobs:
 
       - name: Install Blood ${{ env.BLOOD_VERSION }} (verified release archive with retries)
         if: steps.cache-blood-toolchain.outputs.cache-hit != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           ver="${BLOOD_VERSION}"
@@ -85,13 +85,11 @@ jobs:
       - name: Add Blood to PATH
         run: echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
 
-      - name: Cache Blood packages and incremental store
+      - name: Cache locked Blood packages
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          path: ~/.cache/blood
-          key: blood-cache-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.lock') }}
-          restore-keys: |
-            blood-cache-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-
+          path: ~/.cache/blood/v1/pkgs
+          key: blood-pkgs-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.lock') }}
 
       - name: Fetch locked Blood dependencies (with retries)
         run: |
@@ -105,37 +103,35 @@ jobs:
           done
           exit 1
 
-      - name: Verify Blood tests, type-check, and lint
-        if: matrix.task == 'verify'
-        run: |
-          blood --version
-          blood test
-          blood check
-          blood lint
+      - name: Start Blood tests, type-check and lint
+        run: bash scripts/pages-checks.sh blood
+
+      - name: Cache release generator
+        id: generator
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ${{ runner.temp }}/generator
+          key: generator-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
+
+      - name: Compile release generator
+        if: steps.generator.outputs.cache-hit != 'true'
+        run: blood build --release -o "$RUNNER_TEMP/generator"
 
       - name: Generate static site
-        if: matrix.task == 'export'
-        run: blood run --release
+        run: '"$RUNNER_TEMP/generator"'
 
-      - name: Smoke-test exported pages and data
-        if: matrix.task == 'export'
-        run: python3 scripts/check-export.py
-
-      - name: Setup Pages
-        if: matrix.task == 'export'
-        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Start export smoke test
+        run: bash scripts/pages-checks.sh export
 
       # Keep the Pages tar layout and exclusions, but use fast ZIP compression
       # for transport. upload-pages-artifact does not expose compression-level.
       - name: Archive Pages site
-        if: matrix.task == 'export'
         run: |
           tar --dereference --hard-dereference --directory dist \
             --exclude=.git --exclude=.github --exclude='.[^/]*' \
             -cf "$RUNNER_TEMP/artifact.tar" .
 
       - name: Upload dist artifact
-        if: matrix.task == 'export'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: github-pages
@@ -144,16 +140,9 @@ jobs:
           retention-days: 1
           if-no-files-found: error
 
-  deploy:
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
+      - name: Require passing tests, type-check, lint and export smoke test
+        run: bash scripts/pages-checks.sh wait
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
