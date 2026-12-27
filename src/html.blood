@@ -2,6 +2,7 @@ namespace biblemarrow
 
 /// Escape HTML special characters for safe static output.
 pub fn escape_html(s: str) -> str {
+    if !s.contains("&") && !s.contains("<") && !s.contains(">") && !s.contains("\"") { return s.clone() }
     s.replace("&", "&amp;")
         .replace("<", "&lt;")
         .replace(">", "&gt;")

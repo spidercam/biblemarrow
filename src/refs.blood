@@ -156,21 +156,23 @@ pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local
 
 // Only look up a name when it is followed by a chapter and colon.
 // This avoids testing every alias at every word in a commentary.
-priv fn match_book_at(s: str, pos: u64) -> Option<str> {
-    let n = s.len()
+priv fn match_book_at_bytes(s: str, bytes: [u8], pos: u64) -> Option<str> {
+    let n = bytes.len()
     if pos >= n { return .None }
     let i = pos
-    if is_ascii_digit(s.byte(i)) {
-        if i + 2 >= n || s.byte(i + 1) != ' ' { return .None }
+    let first = bytes[i]
+    if is_ascii_digit(first) {
+        if i + 2 >= n || bytes[i + 1] != ' ' { return .None }
         i += 2
     }
-    if s.byte(i) < 'A' || s.byte(i) > 'Z' { return .None }
+    let lead = bytes[i]
+    if lead < 'A' || lead > 'Z' { return .None }
     while i < n && i - pos <= 20 {
-        let b = s.byte(i)
-        if b == ' ' && i + 1 < n && is_ascii_digit(s.byte(i + 1)) {
+        let b = bytes[i]
+        if b == ' ' && i + 1 < n && is_ascii_digit(bytes[i + 1]) {
             let j = i + 1
-            while j < n && is_ascii_digit(s.byte(j)) { j += 1 }
-            if j < n && s.byte(j) == ':' {
+            while j < n && is_ascii_digit(bytes[j]) { j += 1 }
+            if j < n && bytes[j] == ':' {
                 let name = s[pos..i]
                 if book_to_slug(name) is .Some(_) { return .Some(name.clone()) }
             }
@@ -182,35 +184,43 @@ priv fn match_book_at(s: str, pos: u64) -> Option<str> {
     .None
 }
 
+priv fn match_book_at(s: str, pos: u64) -> Option<str> {
+    let bytes: [u8] = s
+    match_book_at_bytes(s, bytes, pos)
+}
+
 /// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
 pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let escaped = escape_html(plain_text)
     if !escaped.contains(":") { return escaped }
     let out = ""
-    let n = escaped.len()
+    let bytes: [u8] = escaped
+    let n = bytes.len()
+    let chunk_start: u64 = 0
     let i: u64 = 0
     while i < n {
-        let at_boundary = i == 0 || !is_word_byte(escaped.byte(i - 1))
-        if at_boundary {
-            if match_book_at(escaped, i) is .Some(book_name) {
+        let at_boundary = i == 0 || !is_word_byte(bytes[i - 1])
+        let lead = bytes[i]
+        if at_boundary && ((lead >= 'A' && lead <= 'Z') || is_ascii_digit(lead)) {
+            if match_book_at_bytes(escaped, bytes, i) is .Some(book_name) {
                 let scan = i + book_name.len() + 1
                 let ch_start = scan
-                while scan < n && is_ascii_digit(escaped.byte(scan)) {
+                while scan < n && is_ascii_digit(bytes[scan]) {
                     scan += 1
                 }
-                if scan > ch_start && scan < n && escaped.byte(scan) == ':' {
+                if scan > ch_start && scan < n && bytes[scan] == ':' {
                     let colon_idx = scan
                     scan += 1
                     let v_start = scan
-                    while scan < n && is_ascii_digit(escaped.byte(scan)) {
+                    while scan < n && is_ascii_digit(bytes[scan]) {
                         scan += 1
                     }
                     if scan > v_start {
                         let end_idx = scan
-                        if end_idx + 1 < n && (escaped.byte(end_idx) == '-' || escaped.byte(end_idx) == ',') {
+                        if end_idx + 1 < n && (bytes[end_idx] == '-' || bytes[end_idx] == ',') {
                             let probe = end_idx + 1
-                            if probe < n && is_ascii_digit(escaped.byte(probe)) {
-                                while probe < n && is_ascii_digit(escaped.byte(probe)) {
+                            if probe < n && is_ascii_digit(bytes[probe]) {
+                                while probe < n && is_ascii_digit(bytes[probe]) {
                                     probe += 1
                                 }
                                 end_idx = probe
@@ -229,6 +239,8 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
                                 raw: ref_text.clone()
                             }
                             let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
+                            out.push(escaped[chunk_start..i])
+                            chunk_start = end_idx
                             if href.is_empty() {
                                 out.push(ref_text)
                             } else if !href.starts_with("https://") {
@@ -243,11 +255,10 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
                 }
             }
         }
-        let dec = std.text.decode_char(escaped, i)
-        let next_i = i + dec.len
-        out.push(escaped[i..next_i])
-        i = next_i
+        i += 1
     }
+    if chunk_start == 0 { return escaped }
+    out.push(escaped[chunk_start..n])
     out
 }
 

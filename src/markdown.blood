@@ -90,29 +90,31 @@ priv struct DelimRule {
 priv fn replace_delimited(s: str, rule: DelimRule) -> str {
     let dlen = rule.delim.len()
     let out = ""
-    let n = s.len()
-    let i: u64 = 0
-    while i < n {
-        if i + dlen <= n && s.is_char_boundary(i + dlen) && s[i..(i + dlen)] == rule.delim {
-            let search_from = i + dlen
-            if (try s.find_from(rule.delim, search_from)).ok() is .Some(end_pos) && end_pos > search_from {
-                out.push(rule.open_tag)
-                out.push(s[search_from..end_pos])
-                out.push(rule.close_tag)
-                i = end_pos + dlen
-                continue
-            }
+    let start: u64 = 0
+    let scan: u64 = 0
+    while (try s.find_from(rule.delim, scan)).ok() is .Some(i) {
+        let content = i + dlen
+        let .Some(end) = (try s.find_from(rule.delim, content)).ok() else { break }
+        if end == content {
+            // An empty pair can overlap the next opener (e.g. four stars).
+            scan = i + 1
+            continue
         }
-        let dec = std.text.decode_char(s, i)
-        let next_i = i + dec.len
-        out.push(s[i..next_i])
-        i = next_i
+        out.push(s[start..i])
+        out.push(rule.open_tag)
+        out.push(s[content..end])
+        out.push(rule.close_tag)
+        start = end + dlen
+        scan = start
     }
+    if start == 0 { return s.clone() }
+    out.push(s[start..s.len()])
     out
 }
 
 priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let linked = link_inline_refs(plain, local_book_slug, local_chapter, local_books, depth_prefix)
+    if !linked.contains("*") && !linked.contains("`") { return linked }
     let with_code = replace_delimited(linked, DelimRule { delim: "`", open_tag: "<code>", close_tag: "</code>" })
     let with_bold = replace_delimited(with_code, DelimRule { delim: "**", open_tag: "<strong>", close_tag: "</strong>" })
     replace_delimited(with_bold, DelimRule { delim: "*", open_tag: "<em>", close_tag: "</em>" })
@@ -222,10 +224,9 @@ pub fn strip_markdown(md: str) -> str {
         } else {
             t
         }
-        let plain = cleaned
-            .replace("**", "")
-            .replace("*", "")
-            .replace("`", "")
+        let plain = if cleaned.contains("*") || cleaned.contains("`") {
+            cleaned.replace("*", "").replace("`", "")
+        } else { cleaned }
         if !plain.is_empty() {
             parts.push(plain)
         }
@@ -287,4 +288,11 @@ See **Jude 1:24** and *Rom 8:28*.
     assert html.contains("<em><a class=\"inline-ref\"")
     assert html.contains("<blockquote class=\"commentary-quote\">")
     assert html.contains("<code>grace</code>")
+}
+
+test "delimiter scanning preserves overlapping openers, Unicode and unmatched markers" {
+    let bold = DelimRule { delim: "**", open_tag: "<strong>", close_tag: "</strong>" }
+    assert replace_delimited("****", bold) == "****"
+    assert replace_delimited("α **β** γ **δ", bold) == "α <strong>β</strong> γ **δ"
+    assert replace_delimited("****text**", bold) == "*<strong>*text</strong>"
 }

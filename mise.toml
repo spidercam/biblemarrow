@@ -3,7 +3,7 @@ _.path = ["{{env.HOME}}/.blood/bin"]
 
 [tasks.build]
 description = "Generate the static site into dist/ using Blood"
-run = "blood run"
+run = "blood run --release"
 
 [tasks.test]
 description = "Run Blood unit and in-memory SSG tests"
@@ -19,7 +19,7 @@ run = "python3 scripts/check-external-links.py"
 
 [tasks.ci]
 description = "Run full verification suite (test, check, lint, build)"
-run = "blood test && blood check && blood lint && blood run"
+run = "blood test && blood check && blood lint && blood run --release"
 
 [tasks.clean]
 description = "Remove generated dist/ output"

@@ -89,7 +89,9 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
 }
 
 pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict } {
-    let stats = biblemarrow.build_site("content", "assets", "dist")?
+    let stats = provide { std.tasks.PoolTasks } {
+        biblemarrow.build_site("content", "assets", "dist")?
+    }
     let authors_raw = std.sys.Fs.read_text("content/authors.json")?
     let lexicon_raw = std.sys.Fs.read_text("content/lexicon.json")?
     let authors = std.json.decode<Vec<biblemarrow.Author>>(authors_raw)?

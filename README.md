@@ -21,7 +21,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - Study settings to toggle individual tools, light/dark themes, reading progress bar, sidebar outline & verse-grid scrollspy, per-verse **Copy** & **Link** buttons, offline caching via service worker (`sw.js`), and print-friendly study-sheet CSS.
   - Typography built on fluid `clamp()` sizing with `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
 - **Dual Mode in Blood (`v0.0.24`):**
-  - **Static Site Generator (`blood run`):** Generates a zero-ops static site in `dist/`, verified by `scripts/check-export.py` and auto-deployed to GitHub Pages via `.github/workflows/deploy.yml`.
+  - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified by `scripts/check-export.py` and auto-deployed to GitHub Pages via `.github/workflows/deploy.yml`.
   - **Native Blood HTTP + SQLite Server (`mise run server`):** Powered by Blood's first-party `pkg/http` and `pkg/bsqlite`, indexing verses, commentary, and lexicon entries into `dist/data/search.db` and exposing `/api/search?q=...`.
 
 ## Quick Start
@@ -47,7 +47,7 @@ Open [http://localhost:8080](http://localhost:8080), [http://localhost:8080/gene
 |---|---|
 | `mise run dev` | Build with Blood, watch `src/`, `content/`, and `assets/`, and serve on `http://localhost:8080` |
 | `mise run server` | Run native Blood `pkg/http` + `pkg/bsqlite` server with `/api/search?q=...` |
-| `mise run build` | Generate the static site into `dist/` (`blood run`) |
+| `mise run build` | Generate the static site into `dist/` (`blood run --release`) |
 | `mise run serve` | Build once and serve `dist/` without watching |
 | `mise run test` | Run all Blood unit, Markdown, `MemFs` SSG, and `bsqlite` tests |
 | `mise run check` | Type-check and lint (`blood check && blood lint`) |
