@@ -1160,6 +1160,7 @@ body.verse-lines .chapter-vnum {
   backdrop-filter: blur(2px);
 }
 .study-panel {
+  container-type: inline-size;
   position: sticky;
   top: 16px;
   height: calc(100dvh - 32px);
@@ -1338,9 +1339,10 @@ body.verse-lines .chapter-vnum {
   border-bottom: 1px solid var(--border);
   background: var(--surface);
   flex-shrink: 0;
-  overflow-x: auto;
 }
 .study-tab {
+  justify-content: center;
+  min-width: 0;
   display: inline-flex;
   align-items: center;
   gap: 0.42rem;
@@ -1349,7 +1351,7 @@ body.verse-lines .chapter-vnum {
   border-bottom: 2px solid transparent;
   background: transparent;
   color: var(--text-muted);
-  font: 600 0.84rem/1 var(--font-sans);
+  font: 600 0.84rem/1.25 var(--font-sans);
   cursor: pointer;
   white-space: nowrap;
   transition: color 140ms ease, border-color 140ms ease;
@@ -2211,6 +2213,7 @@ body.verse-lines .chapter-vnum {
   border-radius: 9px;
   background: var(--surface);
   overflow: hidden;
+  max-width: 100%;
 }
 .ch-step-btn {
   display: grid;
@@ -2230,22 +2233,11 @@ body.verse-lines .chapter-vnum {
   opacity: 0.3;
   cursor: default;
 }
-.ch-select {
-  appearance: none;
-  -webkit-appearance: none;
-  border: 0;
-  border-inline: 1px solid var(--border);
-  background: transparent var(--select-chevron) no-repeat right 10px center / 14px 14px;
-  color: var(--text);
-  font: 600 13px/1 var(--font-sans);
-  height: 34px;
-  padding: 0 30px 0 12px;
-  cursor: pointer;
-  text-align: left;
-}
-.ch-select:focus {
-  outline: none;
-  background-color: var(--accent-soft);
+.chapter-switcher .reader-nav-btn {
+  border-block: 0;
+  border-radius: 0;
+  min-height: 34px;
+  align-self: stretch;
 }
 .chapter-grid {
   margin-bottom: 14px;
@@ -2507,10 +2499,20 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
   -webkit-user-select: none;
   margin-bottom: 0.35rem;
 }
-@media (max-width: 440px) {
-  .study-tabs { padding: 0 0.65rem; gap: 0.1rem; }
-  .study-tab { padding: 0.68rem 0.5rem; gap: 0.3rem; font-size: 0.79rem; }
+@container (max-width: 40rem) {
+  .study-tabs { padding-inline: 0.5rem; gap: 0; }
+  .study-tab { flex: 1 1 auto; padding-inline: 0.3rem; gap: 0.3rem; }
+  .sd-tabs-ref { font-size: 0; padding: 0; width: 2.5rem; flex: none; }
+  .sd-tabs-ref::before { content: "↑"; font: 600 1.1rem/2.5rem var(--font-sans); }
+}
+@container (max-width: 30rem) {
+  .study-tab { font-size: 0.79rem; padding-inline: 0.15rem; }
   .sd-tabs-ref { display: none; }
+}
+@container (max-width: 24rem) {
+  .study-tabs { padding-inline: 0.15rem; }
+  .study-tab { font-size: clamp(0.7rem, 3.5cqi, 0.79rem); gap: 0.15rem; }
+  .tab-count { font-size: 0.625rem; padding-inline: 0.25rem; }
 }
 @media (max-width: 768px), (pointer: coarse) {
   .study-drawer-controls .icon-btn,
@@ -2529,9 +2531,6 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
   }
   .ch-step-btn {
     width: 44px;
-    height: 44px;
-  }
-  .ch-select {
     height: 44px;
   }
 }

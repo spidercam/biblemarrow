@@ -453,16 +453,6 @@
       });
     }
 
-    // Multi-chapter dropdown navigation
-    const chapterSelect = document.getElementById("chapter-select");
-    if (chapterSelect) {
-      chapterSelect.addEventListener("change", () => {
-        if (chapterSelect.value) {
-          window.location.href = chapterSelect.value;
-        }
-      });
-    }
-
     document.addEventListener("keydown", (e) => {
       if (document.querySelector("dialog.journal[open]")) return;
       const inEditable = e.target.matches("input,textarea,select");

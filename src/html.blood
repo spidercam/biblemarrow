@@ -217,10 +217,10 @@ priv fn translation_picker() -> str {
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
     let book_list = if books.len() > 6 { "the Old and New Testaments" } else { format_book_list(books) }
-    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Hebrew, Aramaic, Greek, a lexicon, and BSB, KJV, and WEB Scripture."
+    let home_desc = "Verse-by-verse Bible commentary on ${book_list} with Hebrew, Aramaic, Greek, a lexicon, and BSB, KJV, and WEB Scripture."
     let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
     let out = render_head(PageMeta {
-        title: "Bible Marrow — Reformed Verse-by-Verse Bible Commentary"
+        title: "Bible Marrow — Verse-by-Verse Bible Commentary"
         description: home_desc
         canonical_path: "/"
         root: ""
@@ -231,7 +231,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<main id=\"main-content\">\n")
     out.push("<section class=\"panorama\">\n")
     out.push("<h1>Study the <em>Scriptures</em></h1>\n")
-    out.push("<p>Verse-by-verse Reformed commentary and original-language tools across both Testaments.</p>\n")
+    out.push("<p>Verse-by-verse commentary and original-language tools across both Testaments.</p>\n")
     out.push("<div class=\"finder-wrap\">\n")
     out.push("<div class=\"finder-box\">\n")
     out.push("<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
@@ -359,6 +359,15 @@ pub fn render_book_chapter(
     if all_books.len() > 4 {
         out.push("        <button type=\"button\" class=\"reader-nav-btn reader-book-btn\" data-open-books aria-haspopup=\"dialog\" title=\"Switch book\"><span>${escape_html(book.short_title)}</span><svg class=\"reader-nav-caret\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n")
     }
+    if is_multi {
+        out.push("        <div class=\"chapter-switcher\" role=\"group\" aria-label=\"Chapter navigation\">\n")
+        if chapter_num > 1 {
+            let prev_href = book_chapter_href(book.slug, book.chapters, chapter_num - 1, root)
+            out.push("          <a class=\"ch-step-btn\" href=\"${escape_html(prev_href)}\" title=\"Previous chapter ([)\" aria-label=\"Chapter ${chapter_num - 1}\">&lsaquo;</a>\n")
+        } else {
+            out.push("          <span class=\"ch-step-btn is-disabled\" aria-hidden=\"true\">&lsaquo;</span>\n")
+        }
+    }
     out.push("        <button type=\"button\" id=\"tools\" class=\"reader-nav-btn\" aria-expanded=\"false\" aria-controls=\"study-tools\">\n")
     out.push("          <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>\n")
     if is_multi {
@@ -369,20 +378,6 @@ pub fn render_book_chapter(
     out.push("          <svg class=\"reader-nav-caret\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg>\n")
     out.push("        </button>\n")
     if is_multi {
-        out.push("        <div class=\"chapter-switcher\" aria-label=\"Chapter navigation\">\n")
-        if chapter_num > 1 {
-            let prev_href = book_chapter_href(book.slug, book.chapters, chapter_num - 1, root)
-            out.push("          <a class=\"ch-step-btn\" href=\"${escape_html(prev_href)}\" title=\"Previous chapter ([)\" aria-label=\"Chapter ${chapter_num - 1}\">&lsaquo;</a>\n")
-        } else {
-            out.push("          <span class=\"ch-step-btn is-disabled\" aria-hidden=\"true\">&lsaquo;</span>\n")
-        }
-        out.push("          <select class=\"ch-select\" id=\"chapter-select\" aria-label=\"Select chapter\">\n")
-        for c in 1..(book.chapters + 1) {
-            let c_href = book_chapter_href(book.slug, book.chapters, c, root)
-            let sel = if c == chapter_num { " selected" } else { "" }
-            out.push("            <option value=\"${escape_html(c_href)}\"${sel}>Ch. ${c}</option>\n")
-        }
-        out.push("          </select>\n")
         if chapter_num < book.chapters {
             let next_href = book_chapter_href(book.slug, book.chapters, chapter_num + 1, root)
             out.push("          <a class=\"ch-step-btn\" href=\"${escape_html(next_href)}\" title=\"Next chapter (])\" aria-label=\"Chapter ${chapter_num + 1}\">&rsaquo;</a>\n")
@@ -479,7 +474,8 @@ pub fn render_book_chapter(
         out.push("    </dialog>\n")
     }
 
-    out.push("    <div id=\"reader-actions\" data-book=\"${escape_html(book.slug)}\" data-chapter=\"${chapter_num}\"></div>\n")
+    let reader_path = book_chapter_href(book.slug, book.chapters, chapter_num, "")
+    out.push("    <div id=\"reader-actions\" data-path=\"${escape_html(reader_path)}\" data-book=\"${escape_html(book.slug)}\" data-chapter=\"${chapter_num}\"></div>\n")
     out.push("    <p class=\"chapter-hint\">Select a verse to study it. Shift-click another verse to extend the selection.</p>\n")
     out.push("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
@@ -663,7 +659,7 @@ pub fn render_book_chapter(
     out.push("      </details>\n")
     out.push("    </div>\n")
     out.push("    <div class=\"study-tabs\" role=\"tablist\" aria-label=\"Verse study sections\">\n")
-    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\">Commentaries <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Comms <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
     out.push("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">${language_tab} <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
     out.push("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Cross-Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
     out.push("      <button type=\"button\" class=\"sd-tabs-ref\" id=\"sd-tabs-ref\" title=\"Back to top of study panel\" aria-label=\"Back to top of study panel\"></button>\n")

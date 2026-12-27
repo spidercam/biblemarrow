@@ -144,7 +144,7 @@
   };
   const toolbar = $('reader-actions');
   const cards = [...document.querySelectorAll('.verse-card')];
-  const path = toolbar && toolbar.dataset.book + '/' + ($('chapter-select') ? toolbar.dataset.chapter+'/' : '');
+  const path = toolbar?.dataset.path;
   const version = () => document.querySelector('[data-version][aria-pressed="true"]')?.dataset.version || 'BSB';
   function link(href,text) {
     const a = el('a',text);
