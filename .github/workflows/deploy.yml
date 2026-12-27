@@ -29,7 +29,22 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Cache release generator
+        id: generator
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ${{ runner.temp }}/generator
+          key: generator-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
+
+      - name: Cache Blood verification result
+        id: blood-verified
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ${{ runner.temp }}/blood-verified.ok
+          key: blood-verified-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
+
       - name: Use installed Clang or install it if missing
+        if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
         run: |
           if command -v clang; then
             clang --version
@@ -48,13 +63,14 @@ jobs:
 
       - name: Cache Blood toolchain
         id: cache-blood-toolchain
+        if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.blood
           key: blood-toolchain-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}
 
       - name: Install Blood ${{ env.BLOOD_VERSION }} (verified release archive with retries)
-        if: steps.cache-blood-toolchain.outputs.cache-hit != 'true'
+        if: (steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true') && steps.cache-blood-toolchain.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
           ver="${BLOOD_VERSION}"
@@ -77,15 +93,18 @@ jobs:
           ln -sfn "../default/blood" "$HOME/.blood/bin/blood"
 
       - name: Add Blood to PATH
+        if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
         run: echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
 
       - name: Cache locked Blood packages
+        if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.cache/blood/v1/pkgs
           key: blood-pkgs-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.lock') }}
 
       - name: Fetch locked Blood dependencies (with retries)
+        if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
           for attempt in 1 2 3; do
@@ -98,14 +117,8 @@ jobs:
           exit 1
 
       - name: Start Blood tests, type-check and lint
+        if: steps.blood-verified.outputs.cache-hit != 'true'
         run: bash scripts/pages-checks.sh blood
-
-      - name: Cache release generator
-        id: generator
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
-        with:
-          path: ${{ runner.temp }}/generator
-          key: generator-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
 
       - name: Compile release generator
         if: steps.generator.outputs.cache-hit != 'true'
@@ -127,7 +140,13 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Require passing tests, type-check, lint and export smoke test
-        run: bash scripts/pages-checks.sh wait
+        env:
+          SKIP_BLOOD_CHECKS: ${{ steps.blood-verified.outputs.cache-hit }}
+        run: |
+          bash scripts/pages-checks.sh wait
+          if [[ "${SKIP_BLOOD_CHECKS:-}" != "true" ]]; then
+            echo "verified" > "$RUNNER_TEMP/blood-verified.ok"
+          fi
 
       - name: Deploy to Cloudflare Workers Static Assets
         run: |

@@ -18,21 +18,27 @@ start_check() {
 
 case "${1:?}" in
   blood)
-    mkdir "$checks"
+    mkdir -p "$checks"
     # Each Blood process auto-syncs its own workspace. MemFs tests need only source.
     for task in test check; do
-      mkdir "$checks/$task"
+      mkdir -p "$checks/$task"
       cp -R src package.blood package.lock "$checks/$task/"
     done
     (cd "$checks/test" && start_check test blood test)
     (cd "$checks/check" && start_check check bash -ec 'blood check && blood lint')
     ;;
   export)
+    mkdir -p "$checks"
     start_check export python3 scripts/check-export.py
     ;;
   wait)
     failed=0
-    for task in test check export; do
+    if [[ "${SKIP_BLOOD_CHECKS:-}" == "true" ]]; then
+      tasks=(export)
+    else
+      tasks=(test check export)
+    fi
+    for task in "${tasks[@]}"; do
       until [[ -f "$checks/$task.status" || $SECONDS -ge 180 ]]; do sleep 0.25; done
       echo "::group::$task"
       cat "$checks/$task.log"
