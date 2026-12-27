@@ -3,6 +3,9 @@ name: Build and Deploy to GitHub Pages
 on:
   push:
     branches: ["master"]
+    paths-ignore:
+      - README.md
+      - AGENTS.md
   workflow_dispatch:
 
 permissions:
@@ -122,11 +125,24 @@ jobs:
         if: matrix.task == 'export'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
+      # Keep the Pages tar layout and exclusions, but use fast ZIP compression
+      # for transport. upload-pages-artifact does not expose compression-level.
+      - name: Archive Pages site
+        if: matrix.task == 'export'
+        run: |
+          tar --dereference --hard-dereference --directory dist \
+            --exclude=.git --exclude=.github --exclude='.[^/]*' \
+            -cf "$RUNNER_TEMP/artifact.tar" .
+
       - name: Upload dist artifact
         if: matrix.task == 'export'
-        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          path: dist
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          compression-level: 1
+          retention-days: 1
+          if-no-files-found: error
 
   deploy:
     permissions:
