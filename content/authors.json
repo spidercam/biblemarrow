@@ -11,6 +11,17 @@
     "url": "https://ccel.org/ccel/calvin"
   },
   {
+    "id": "luther",
+    "name": "Martin Luther",
+    "dates": "1483–1546",
+    "tradition": "Reformation · Lutheran",
+    "work": "Commentaries on Galatians, Genesis, Psalms & Selected Passages",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "German Reformer and professor of Scripture at Wittenberg whose gospel-centered expositions—especially on Galatians, the Sermon on the Mount, and the Magnificat—recovered justification by faith alone.",
+    "url": "https://ccel.org/ccel/luther"
+  },
+  {
     "id": "geneva",
     "name": "Geneva Bible Notes",
     "dates": "1560 / 1599",
@@ -20,6 +31,17 @@
     "badge": "Public Domain · Full Text",
     "bio": "The marginal expository notes of the Reformation study Bible produced by English exiles in Geneva, prized by the Puritans.",
     "url": "https://www.studylight.org/commentaries/eng/gsb/jude-1.html"
+  },
+  {
+    "id": "flavel",
+    "name": "John Flavel",
+    "dates": "1627–1691",
+    "tradition": "English Puritan · Presbyterian",
+    "work": "The Fountain of Life & The Method of Grace",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Puritan pastor in Dartmouth celebrated for his warm, experiential, Christ-centered expositions of the mediatorial person, work, and grace of Christ.",
+    "url": "https://ccel.org/ccel/flavel"
   },
   {
     "id": "henry",
@@ -33,6 +55,17 @@
     "url": "https://ccel.org/ccel/henry/mhc6/mhc6.Jude.html"
   },
   {
+    "id": "burkitt",
+    "name": "William Burkitt",
+    "dates": "1650–1703",
+    "tradition": "Reformed Anglican · Puritan Era",
+    "work": "Expository Notes, with Practical Observations, on the New Testament",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Vicar of Dedham in Essex whose clear, devotional, and practical verse-by-verse exposition of the entire New Testament was cherished by George Whitefield and generations of pastors.",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Burkitt"
+  },
+  {
     "id": "gill",
     "name": "John Gill",
     "dates": "1697–1771",
@@ -40,7 +73,7 @@
     "work": "Exposition of the Entire Bible (1746–1763)",
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
-    "bio": "London Baptist theologian and renowned rabbinic, Hebrew, and Aramaic scholar who brings rich Second Temple and OT background to Jude.",
+    "bio": "London Baptist theologian and renowned rabbinic, Hebrew, and Aramaic scholar who brings rich Second Temple and Old Testament background to every verse of Scripture.",
     "url": "https://www.studylight.org/commentaries/eng/geb/jude-1.html"
   },
   {
@@ -48,11 +81,44 @@
     "name": "Charles H. Spurgeon",
     "dates": "1834–1892",
     "tradition": "Reformed Baptist",
-    "work": "Metropolitan Tabernacle Pulpit & Expository Notes",
+    "work": "The Treasury of David & Expository Notes",
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
-    "bio": "Pastor of the Metropolitan Tabernacle in London whose sermons on Jude—especially verses 1, 3, 20–21, and 24–25—combine doctrinal rigor with pastoral fire.",
-    "url": "https://www.spurgeon.org/resource-library/scripture-index/jude/"
+    "bio": "Pastor of the Metropolitan Tabernacle in London whose magnum opus The Treasury of David—a verse-by-verse exposition of all 150 Psalms—combines doctrinal rigor with pastoral warmth.",
+    "url": "https://www.spurgeon.org/resource-library/scripture-index/"
+  },
+  {
+    "id": "maclaren",
+    "name": "Alexander Maclaren",
+    "dates": "1826–1910",
+    "tradition": "Scottish Baptist · Expository",
+    "work": "Expositions of Holy Scripture",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Known as the 'Prince of Expositors,' pastor of Union Chapel in Manchester for 45 years, prized for penetrating textual insight, vivid imagery, and Christ-exalting clarity across both Testaments.",
+    "url": "https://ccel.org/ccel/maclaren"
+  },
+  {
+    "id": "jfb",
+    "name": "Jamieson, Fausset & Brown",
+    "dates": "1871",
+    "tradition": "Scottish & Anglican Reformed",
+    "work": "Commentary Critical and Explanatory on the Whole Bible",
+    "license": "public_domain",
+    "badge": "Public Domain · Full Text",
+    "bio": "Robert Jamieson, A. R. Fausset, and David Brown produced a concise, scholarly, and warmly orthodox verse-by-verse commentary covering every book of Scripture.",
+    "url": "https://ccel.org/ccel/jamieson/jfb"
+  },
+  {
+    "id": "keil_delitzsch",
+    "name": "Keil & Delitzsch",
+    "dates": "1861–1875",
+    "tradition": "Confessional Lutheran · Hebraists",
+    "work": "Biblical Commentary on the Old Testament",
+    "license": "public_domain",
+    "badge": "Public Domain · Hebrew & OT",
+    "bio": "Carl Friedrich Keil and Franz Delitzsch authored the classic conservative grammatical-historical commentary on the entire Hebrew Old Testament.",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=KD"
   },
   {
     "id": "robertson",

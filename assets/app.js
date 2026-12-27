@@ -597,6 +597,7 @@
     const countCommentaries = document.getElementById("count-commentaries");
     const countLanguage = document.getElementById("count-language");
     const countXrefs = document.getElementById("count-xrefs");
+    const sdCommToolbar = document.getElementById("sd-comm-toolbar");
     const sdAuthorPills = document.getElementById("sd-author-pills");
     const sdCollapseAll = document.getElementById("sd-collapse-all");
     const sdCommList = document.getElementById("sd-comm-list");
@@ -606,6 +607,9 @@
     let activeTab = bm.get("tab","commentaries");
     let preferredAuthor = bm.get("author","all");
     let currentAuthorFilter = "all";
+    let commDefaultOpen = bm.get("commDefaultOpen", true);
+    let commAuthorOpen = bm.get("commAuthorOpen", {});
+    if (!commAuthorOpen || typeof commAuthorOpen !== "object") commAuthorOpen = {};
 
     function isPanelVisible() {
       if (!studyPanel) return false;
@@ -723,6 +727,13 @@
       `).join("");
     }
 
+    function isAuthorOpenByDefault(authorId) {
+      if (authorId && Object.hasOwn(commAuthorOpen, authorId)) {
+        return Boolean(commAuthorOpen[authorId]);
+      }
+      return Boolean(commDefaultOpen);
+    }
+
     function updateCollapseButton() {
       if (!sdCollapseAll || !sdCommList) return;
       const cards = Array.from(sdCommList.querySelectorAll(".sd-comm-card:not([hidden])"));
@@ -734,18 +745,15 @@
 
     function applyAuthorFilter(authorId) {
       currentAuthorFilter = authorId;
-      if (sdAuthorPills) {
-        for (const btn of sdAuthorPills.querySelectorAll("button")) {
-          const isMatch = btn.dataset.author === authorId;
-          btn.classList.toggle("active", isMatch);
-          btn.setAttribute("aria-pressed", String(isMatch));
-        }
-      }
+      const authorSelect = sdAuthorPills?.querySelector("select");
+      if (authorSelect) authorSelect.value = authorId;
       if (sdCommList) {
         for (const card of sdCommList.querySelectorAll(".sd-comm-card")) {
           const show = authorId === "all" || card.dataset.author === authorId;
           card.hidden = !show;
-          if (show && authorId !== "all") card.open = true;
+          if (show) {
+            card.open = authorId !== "all" ? true : isAuthorOpenByDefault(card.dataset.author);
+          }
         }
       }
       updateCollapseButton();
@@ -754,8 +762,12 @@
     sdCollapseAll?.addEventListener("click", () => {
       if (!sdCommList) return;
       const cards = Array.from(sdCommList.querySelectorAll(".sd-comm-card:not([hidden])"));
-      const anyOpen = cards.some(d => d.open);
-      for (const d of cards) d.open = !anyOpen;
+      const nextOpen = !cards.some(d => d.open);
+      commDefaultOpen = nextOpen;
+      commAuthorOpen = {};
+      bm.put("commDefaultOpen", commDefaultOpen);
+      bm.put("commAuthorOpen", commAuthorOpen);
+      for (const d of cards) d.open = nextOpen;
       updateCollapseButton();
     });
 
@@ -764,6 +776,7 @@
       const items = notesEl ? Array.from(notesEl.querySelectorAll(".commentary-item")) : [];
       sdCommList.innerHTML = "";
       sdAuthorPills.innerHTML = "";
+      if (sdCommToolbar) sdCommToolbar.hidden = items.length === 0;
 
       if (items.length === 0) {
         const index = verseCards.indexOf(notesEl?.closest(".verse-card"));
@@ -788,26 +801,6 @@
 
           authorsInVerse.push({ id: authorId, name: authorName });
 
-          const details = document.createElement("details");
-          details.className = "sd-comm-card";
-          details.open = true;
-          details.dataset.author = authorId;
-          if (item.id) details.dataset.commentaryId = item.id;
-
-          const summary = document.createElement("summary");
-          summary.className = "sd-comm-summary";
-          summary.innerHTML = `
-            <span class="sd-comm-head">
-              <span class="sd-comm-head-top">
-                <strong class="sd-comm-author">${escapeHtml(authorName)}</strong>
-                ${dates ? `<span class="sd-comm-dates">${escapeHtml(dates)}</span>` : ""}
-              </span>
-              ${work ? `<span class="sd-comm-work">${escapeHtml(work)}</span>` : ""}
-            </span>
-            <svg class="sd-comm-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          `;
-          details.appendChild(summary);
-
           const bodyWrap = document.createElement("div");
           bodyWrap.className = "sd-comm-body flow";
           if (contentEl) {
@@ -819,35 +812,73 @@
               }
             }
           }
+
+          const plain = (bodyWrap.textContent || "").replace(/\s+/g, " ").trim();
+          const words = plain ? plain.split(" ").length : 0;
+          const readLabel = words < 180 ? "< 1 min" : `${Math.max(1, Math.round(words / 220))} min`;
+          const previewText = plain.length > 180 ? plain.slice(0, 180).trimEnd() + "…" : plain;
+
+          const details = document.createElement("details");
+          details.className = "sd-comm-card";
+          details.open = Boolean(focusId && item.id === focusId) || isAuthorOpenByDefault(authorId);
+          details.dataset.author = authorId;
+          if (item.id) details.dataset.commentaryId = item.id;
+
+          const summary = document.createElement("summary");
+          summary.className = "sd-comm-summary";
+          summary.innerHTML = `
+            <span class="sd-comm-head">
+              <span class="sd-comm-head-top">
+                <strong class="sd-comm-author">${escapeHtml(authorName)}</strong>
+                ${dates ? `<span class="sd-comm-dates">${escapeHtml(dates)}</span>` : ""}
+                <span class="sd-comm-len">${escapeHtml(readLabel)}</span>
+              </span>
+              ${work ? `<span class="sd-comm-work">${escapeHtml(work)}</span>` : ""}
+              ${previewText ? `<span class="sd-comm-preview">${escapeHtml(previewText)}</span>` : ""}
+            </span>
+            <svg class="sd-comm-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          `;
+          summary.addEventListener("click", () => {
+            if (currentAuthorFilter === "all" && authorId) {
+              commAuthorOpen[authorId] = !details.open;
+              bm.put("commAuthorOpen", commAuthorOpen);
+            }
+          });
+          details.appendChild(summary);
+
+          const footer = document.createElement("div");
+          footer.className = "sd-comm-footer";
           const cite = document.createElement("button");
+          cite.type = "button";
           cite.className = "verse-act-btn";
           cite.textContent = "Copy with citation";
           const ref = drawerCard.dataset.ref;
           cite.onclick = () => copyText(bodyWrap.innerText + "\n\n— " + [authorName, work, ref].filter(Boolean).join(", ") + "\n" + location.origin + location.pathname + "#" + item.id, cite);
-          details.append(bodyWrap,cite);
+          footer.appendChild(cite);
+
+          details.append(bodyWrap, footer);
           details.addEventListener("toggle", updateCollapseButton);
           sdCommList.appendChild(details);
         }
 
-        // Build commentator filter pills for this verse
-        const allBtn = document.createElement("button");
-        allBtn.type = "button";
-        allBtn.className = "filter-pill active";
-        allBtn.dataset.author = "all";
-        allBtn.textContent = `All (${items.length})`;
-        sdAuthorPills.appendChild(allBtn);
+        // Compact commentator selector dropdown (scales cleanly to 6–10+ commentators)
+        const select = document.createElement("select");
+        select.className = "sd-author-select";
+        select.setAttribute("aria-label", "Filter commentaries by author");
+        select.add(new Option(`All commentators (${items.length})`, "all"));
 
         const seen = new Set();
         for (const a of authorsInVerse) {
           if (seen.has(a.id)) continue;
           seen.add(a.id);
-          const pill = document.createElement("button");
-          pill.type = "button";
-          pill.className = "filter-pill";
-          pill.dataset.author = a.id;
-          pill.textContent = a.name;
-          sdAuthorPills.appendChild(pill);
+          select.add(new Option(a.name, a.id));
         }
+        select.addEventListener("change", () => {
+          preferredAuthor = select.value || "all";
+          bm.put("author", preferredAuthor);
+          applyAuthorFilter(preferredAuthor);
+        });
+        sdAuthorPills.appendChild(select);
 
         // Respect preferredAuthor if present in this verse, unless a specific focusId was requested
         const hasPreferred = preferredAuthor !== "all" && seen.has(preferredAuthor);
@@ -869,14 +900,6 @@
 
       return items.length;
     }
-
-    sdAuthorPills?.addEventListener("click", (e) => {
-      const btn = e.target.closest(".filter-pill");
-      if (!btn) return;
-      preferredAuthor = btn.dataset.author || "all";
-      bm.put("author",preferredAuthor);
-      applyAuthorFilter(preferredAuthor);
-    });
 
     function renderLanguageTab(notesEl) {
       const panel = tabPanels.language;
