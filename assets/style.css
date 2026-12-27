@@ -1536,6 +1536,12 @@ body.verse-lines .chapter-vnum {
   background: var(--surface);
   flex-shrink: 0;
 }
+.study-tabs > [role="tablist"] {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  gap: inherit;
+}
 .study-tab {
   justify-content: center;
   min-width: 0;

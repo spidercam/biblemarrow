@@ -109,4 +109,10 @@ To refresh the eight imported collections below, save the source files in a loca
 
 ## Local verification
 
-Run Blood checks, build the site and validate the export with `mise run verify`. Install Blood and Python 3 first.
+Run Blood checks, build the site and validate the export with `mise run verify`. Install Blood and Python 3 first. Install Node 24, run `npm ci`, then `npx playwright install chromium`.
+
+### Performance and accessibility
+
+Run `mise run test:site` after building to check the current export at 390 and 1440 pixels. Playwright checks rendering, keyboard focus on interactive pages, horizontal overflow, images and axe WCAG A/AA rules. Automated checks cover the configured routes only.
+
+[Site budgets](.github/site-budget.json) limit the export size and each route's initial local assets. Sizes use KiB, with gzip estimates for text, combined JavaScript and CSS totals, and the largest individual image and font. The load timer measures local navigation through font and content readiness. CI also times the production build and saves measurements in the run summary. Review the failing route and asset changes before adjusting a limit.

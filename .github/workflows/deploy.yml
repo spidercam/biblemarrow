@@ -125,7 +125,10 @@ jobs:
         run: blood build --release -o "$RUNNER_TEMP/generator"
 
       - name: Generate static site
-        run: '"$RUNNER_TEMP/generator"'
+        run: |
+          SECONDS=0
+          "$RUNNER_TEMP/generator"
+          echo "SITE_BUILD_SECONDS=$SECONDS" >> "$GITHUB_ENV"
 
       - name: Start export smoke test
         run: bash scripts/pages-checks.sh export
@@ -138,6 +141,11 @@ jobs:
 
       - name: Install Cloudflare CLI
         run: npm ci --no-audit --no-fund
+
+      - run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Check page budgets and accessibility
+        run: node .github/scripts/site-check.mjs
 
       - name: Require passing tests, type-check, lint and export smoke test
         env:

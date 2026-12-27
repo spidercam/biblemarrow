@@ -24,7 +24,7 @@
       for (const button of picker.querySelectorAll("button")) {
         const code = button.dataset.version;
         button.title = translations.get(code);
-        button.setAttribute("aria-label", translations.get(code) + " (" + code + ")");
+        button.setAttribute("aria-label", code + " — " + translations.get(code));
         button.setAttribute("aria-pressed", String(code === version));
       }
       for (const passage of passages) {
@@ -997,7 +997,10 @@
       }
 
       if (sdRef) sdRef.textContent = card.dataset.ref || "";
-      if (sdTabsRef) sdTabsRef.textContent = card.dataset.ref || "";
+      if (sdTabsRef) {
+        sdTabsRef.textContent = card.dataset.ref || "";
+        sdTabsRef.setAttribute("aria-label", (card.dataset.ref || "") + " Back to top of study panel");
+      }
       if (sdSection) sdSection.textContent = card.dataset.section || "";
       const idx = visible.indexOf(card);
       const prevCard = idx > 0 ? visible[idx - 1] : null;

@@ -3,6 +3,8 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "cf": "^1.4.0"
+    "@axe-core/playwright": "4.14.1",
+    "cf": "^1.4.0",
+    "playwright": "1.66.1"
   }
 }

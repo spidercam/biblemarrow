@@ -1,0 +1,27 @@
+{
+  "exportKiB": 795689,
+  "loadMs": 5000,
+  "routes": {
+    "/": {
+      "jsKiB": 41,
+      "cssKiB": 26,
+      "imageKiB": 278,
+      "fontKiB": 0,
+      "totalKiB": 367
+    },
+    "/john/1/": {
+      "jsKiB": 41,
+      "cssKiB": 26,
+      "imageKiB": 0,
+      "fontKiB": 0,
+      "totalKiB": 474
+    }
+  },
+  "search": {
+    "input": "#global-finder",
+    "query": "John 3:16",
+    "result": "#finder-results .finder-item:has-text(\"John 3:16\")",
+    "limitMs": 2000
+  },
+  "buildSeconds": 180
+}
