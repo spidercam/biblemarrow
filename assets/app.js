@@ -65,7 +65,35 @@
   }
 
   // Shared Global Search Engine (used by Home #global-finder and global #search-modal)
-  const EXTRA_BOOK_ALIASES = { phlm: "philemon" };
+  const EXTRA_BOOK_ALIASES = {
+    mt: "matthew", matt: "matthew",
+    mk: "mark", mrk: "mark",
+    lk: "luke", luk: "luke",
+    jn: "john", jhn: "john",
+    ac: "acts", act: "acts",
+    rom: "romans", ro: "romans",
+    "1co": "1 corinthians", "1 cor": "1 corinthians", "1cor": "1 corinthians",
+    "2co": "2 corinthians", "2 cor": "2 corinthians", "2cor": "2 corinthians",
+    gal: "galatians", ga: "galatians",
+    eph: "ephesians",
+    phil: "philippians", php: "philippians",
+    col: "colossians",
+    "1th": "1 thessalonians", "1 thess": "1 thessalonians", "1thess": "1 thessalonians",
+    "2th": "2 thessalonians", "2 thess": "2 thessalonians", "2thess": "2 thessalonians",
+    "1ti": "1 timothy", "1 tim": "1 timothy", "1tim": "1 timothy",
+    "2ti": "2 timothy", "2 tim": "2 timothy", "2tim": "2 timothy",
+    tit: "titus",
+    phlm: "philemon", phm: "philemon",
+    heb: "hebrews",
+    jas: "james", jam: "james",
+    "1pe": "1 peter", "1 pet": "1 peter", "1pet": "1 peter",
+    "2pe": "2 peter", "2 pet": "2 peter", "2pet": "2 peter",
+    "1jn": "1 john", "1 jn": "1 john", "1john": "1 john",
+    "2jn": "2 john", "2 jn": "2 john", "2john": "2 john",
+    "3jn": "3 john", "3 jn": "3 john", "3john": "3 john",
+    jud: "jude",
+    rev: "revelation", re: "revelation",
+  };
   let indexData = null;
   let bookAliasMap = null;
   let isLocalHost =
@@ -101,14 +129,30 @@
   }
 
   function parsePassageQuery(q, aliases) {
-    const m = q.match(/^([a-z0-9]+(?:\s+[a-z]+)?)\s+(?:(?:v\.?\s*)|(?:1:))?(\d+)(?:\s*-\s*(\d+))?$/);
+    // Supports "Rom 8:28", "Rom 8:28-30", "John 3", "Jude 3", "1 Cor 13:4-7"
+    const m = q.match(/^([1-3]?\s*[a-z]+)\s+(?:v\.?\s*)?(\d+)(?::(\d+)(?:\s*-\s*(\d+))?|\s*-\s*(\d+))?$/);
     if (!m) return null;
-    const book = aliases.get(m[1].trim());
+    const rawBook = m[1].replace(/\s+/g, " ").trim();
+    const book = aliases.get(rawBook) || aliases.get(rawBook.replace(/\s+/g, ""));
     if (!book) return null;
-    const start = Number(m[2]);
-    const end = m[3] ? Math.max(start, Number(m[3])) : start;
-    if (!start || start < 1) return null;
-    return { book, start, end };
+    const singleChapter = book === "jude" || book === "philemon" || book === "2 john" || book === "3 john";
+    if (m[3]) {
+      const chapter = Number(m[2]);
+      const start = Number(m[3]);
+      const end = m[4] ? Math.max(start, Number(m[4])) : start;
+      if (!chapter || !start) return null;
+      return { book, chapter, start, end };
+    }
+    if (singleChapter) {
+      const start = Number(m[2]);
+      const end = m[5] ? Math.max(start, Number(m[5])) : start;
+      if (!start) return null;
+      return { book, chapter: 1, start, end };
+    }
+    // Multi-chapter book + single number -> chapter jump (e.g. "Romans 8" -> Rom 8:1..8)
+    const chapter = Number(m[2]);
+    if (!chapter) return null;
+    return { book, chapter, start: 1, end: 8 };
   }
 
   function scoreItem(it, q, tokens) {
@@ -142,17 +186,19 @@
     if (passage) {
       const targets = new Set();
       for (let v = passage.start; v <= Math.min(passage.end, passage.start + 15); v++) {
-        targets.add(`${passage.book} 1:${v}`);
+        targets.add(`${passage.book} ${passage.chapter}:${v}`);
       }
       const verses = items.filter(
-        (it) => it.kind === "verse" && it.lang === version && targets.has(it.title.toLowerCase())
+        (it) => it.kind === "verse" && targets.has(it.title.toLowerCase())
       );
+      const preferred = verses.filter((it) => it.lang === version);
+      const pickedVerses = preferred.length ? preferred : verses;
       const comms = items.filter((it) => {
         if (it.kind !== "commentary") return false;
         const prefix = it.title.toLowerCase().split(" · ")[0];
         return targets.has(prefix);
       });
-      return [...verses, ...comms].slice(0, 12);
+      return [...pickedVerses, ...comms].slice(0, 12);
     }
 
     const tokens = q.split(/\s+/).filter(Boolean);
@@ -373,6 +419,44 @@
     searchModal.addEventListener("close", () => {
       modalFinder.dismiss();
     });
+
+    // New Testament Books Modal
+    const booksModal = document.getElementById("books-modal");
+    const booksTrigger = document.getElementById("books-trigger");
+    const booksClose = document.getElementById("books-modal-close");
+    if (booksModal && booksTrigger) {
+      booksTrigger.addEventListener("click", () => {
+        if (!booksModal.open) booksModal.showModal();
+      });
+      booksClose?.addEventListener("click", () => booksModal.close());
+      booksModal.addEventListener("click", (e) => {
+        if (e.target === booksModal) booksModal.close();
+      });
+    }
+
+    // Further Reading Modal (book header)
+    const frModal = document.getElementById("further-reading-modal");
+    const frTrigger = document.getElementById("further-reading-trigger");
+    const frClose = document.getElementById("further-reading-close");
+    if (frModal && frTrigger) {
+      frTrigger.addEventListener("click", () => {
+        if (!frModal.open) frModal.showModal();
+      });
+      frClose?.addEventListener("click", () => frModal.close());
+      frModal.addEventListener("click", (e) => {
+        if (e.target === frModal) frModal.close();
+      });
+    }
+
+    // Multi-chapter dropdown navigation
+    const chapterSelect = document.getElementById("chapter-select");
+    if (chapterSelect) {
+      chapterSelect.addEventListener("change", () => {
+        if (chapterSelect.value) {
+          window.location.href = chapterSelect.value;
+        }
+      });
+    }
 
     document.addEventListener("keydown", (e) => {
       const inEditable = e.target.matches("input,textarea,select");
@@ -669,7 +753,7 @@
               </span>
               ${work ? `<span class="sd-comm-work">${escapeHtml(work)}</span>` : ""}
             </span>
-            <span class="sd-comm-chevron" aria-hidden="true">&#8964;</span>
+            <svg class="sd-comm-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           `;
           details.appendChild(summary);
 

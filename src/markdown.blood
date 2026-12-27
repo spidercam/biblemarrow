@@ -1,27 +1,30 @@
 namespace biblemarrow
 
-/// A parsed Markdown commentary entry targeting a specific verse and commentator.
+/// A parsed Markdown commentary entry targeting a specific chapter, verse, and commentator.
 pub struct MdCommentary {
+    pub chapter: u64 = 1
     pub verse: u64
     pub author_id: str
     pub body: str
 }
 
-/// Parse a `commentary.md` file with `## v<N> :: <author_id>` headings.
+/// Parse a `commentary.md` file with `## v<N> :: <author_id>` or `## <C>:<V> :: <author_id>` headings.
 pub fn parse_commentary_md(src: str) -> Vec<MdCommentary> {
     let entries: Vec<MdCommentary> = []
     let lines = src.lines()
+    let cur_chapter: u64 = 0
     let cur_verse: u64 = 0
     let cur_author = ""
     let cur_lines: Vec<str> = []
 
     for line in lines {
         let trimmed = line.trim()
-        if trimmed.starts_with("## v") && trimmed.contains("::") {
-            if cur_verse > 0 && !cur_author.is_empty() {
+        if trimmed.starts_with("## ") && trimmed.contains("::") {
+            if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() {
                 let body = std.text.join(cur_lines, "\n").trim()
                 if !body.is_empty() {
                     entries.push(MdCommentary {
+                        chapter: cur_chapter
                         verse: cur_verse
                         author_id: cur_author.clone()
                         body: body
@@ -29,16 +32,33 @@ pub fn parse_commentary_md(src: str) -> Vec<MdCommentary> {
                 }
             }
             cur_lines.clear()
+            cur_chapter = 0
             cur_verse = 0
             cur_author = ""
 
-            let after_v = trimmed[4..trimmed.len()]
-            if (try after_v.find("::")).ok() is .Some(sep) {
-                let v_str = after_v[0..sep].trim()
-                let a_str = after_v[(sep + 2)..after_v.len()].trim()
-                if (try std.num.parse_u64(v_str)).ok() is .Some(vnum) && vnum > 0 && !a_str.is_empty() {
-                    cur_verse = vnum
-                    cur_author = a_str
+            let after_h = trimmed[3..trimmed.len()].trim()
+            if (try after_h.find("::")).ok() is .Some(sep) {
+                let ref_str = after_h[0..sep].trim()
+                let a_str = after_h[(sep + 2)..after_h.len()].trim()
+                if !a_str.is_empty() {
+                    if ref_str.starts_with("v") {
+                        let v_str = ref_str[1..ref_str.len()].trim()
+                        if (try std.num.parse_u64(v_str)).ok() is .Some(vnum) && vnum > 0 {
+                            cur_chapter = 1
+                            cur_verse = vnum
+                            cur_author = a_str
+                        }
+                    } else if (try ref_str.find(":")).ok() is .Some(colon) {
+                        let c_str = ref_str[0..colon].trim()
+                        let v_str = ref_str[(colon + 1)..ref_str.len()].trim()
+                        if (try std.num.parse_u64(c_str)).ok() is .Some(cnum)
+                            && (try std.num.parse_u64(v_str)).ok() is .Some(vnum)
+                            && cnum > 0 && vnum > 0 {
+                            cur_chapter = cnum
+                            cur_verse = vnum
+                            cur_author = a_str
+                        }
+                    }
                 }
             }
         } else if cur_verse > 0 {
@@ -46,12 +66,13 @@ pub fn parse_commentary_md(src: str) -> Vec<MdCommentary> {
         }
     }
 
-    if cur_verse > 0 && !cur_author.is_empty() {
+    if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() {
         let body = std.text.join(cur_lines, "\n").trim()
         if !body.is_empty() {
             entries.push(MdCommentary {
+                chapter: cur_chapter
                 verse: cur_verse
-                author_id: cur_author
+                author_id: cur_author.clone()
                 body: body
             })
         }
@@ -90,8 +111,8 @@ priv fn replace_delimited(s: str, rule: DelimRule) -> str {
     out
 }
 
-priv fn format_inline_md(plain: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
-    let linked = link_inline_refs(plain, local_book_slug, local_books, depth_prefix)
+priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+    let linked = link_inline_refs(plain, local_book_slug, local_chapter, local_books, depth_prefix)
     let with_code = replace_delimited(linked, DelimRule { delim: "`", open_tag: "<code>", close_tag: "</code>" })
     let with_bold = replace_delimited(with_code, DelimRule { delim: "**", open_tag: "<strong>", close_tag: "</strong>" })
     replace_delimited(with_bold, DelimRule { delim: "*", open_tag: "<em>", close_tag: "</em>" })
@@ -101,13 +122,14 @@ priv fn flush_para(
     mut out: str,
     mut para_lines: Vec<str>,
     local_book_slug: str,
+    local_chapter: u64,
     local_books: Vec<str>,
     depth_prefix: str,
 ) {
     if !para_lines.is_empty() {
         let joined = std.text.join(para_lines, " ")
         out.push("<p class=\"commentary-body\">")
-        out.push(format_inline_md(joined, local_book_slug, local_books, depth_prefix))
+        out.push(format_inline_md(joined, local_book_slug, local_chapter, local_books, depth_prefix))
         out.push("</p>")
         para_lines.clear()
     }
@@ -117,13 +139,14 @@ priv fn flush_quote(
     mut out: str,
     mut quote_lines: Vec<str>,
     local_book_slug: str,
+    local_chapter: u64,
     local_books: Vec<str>,
     depth_prefix: str,
 ) {
     if !quote_lines.is_empty() {
         let joined = std.text.join(quote_lines, " ")
         out.push("<blockquote class=\"commentary-quote\"><p>")
-        out.push(format_inline_md(joined, local_book_slug, local_books, depth_prefix))
+        out.push(format_inline_md(joined, local_book_slug, local_chapter, local_books, depth_prefix))
         out.push("</p></blockquote>")
         quote_lines.clear()
     }
@@ -133,6 +156,7 @@ priv fn flush_list(
     mut out: str,
     mut list_items: Vec<str>,
     local_book_slug: str,
+    local_chapter: u64,
     local_books: Vec<str>,
     depth_prefix: str,
 ) {
@@ -140,7 +164,7 @@ priv fn flush_list(
         out.push("<ul class=\"commentary-ul\">")
         for item in list_items {
             out.push("<li>")
-            out.push(format_inline_md(item, local_book_slug, local_books, depth_prefix))
+            out.push(format_inline_md(item, local_book_slug, local_chapter, local_books, depth_prefix))
             out.push("</li>")
         }
         out.push("</ul>")
@@ -149,7 +173,7 @@ priv fn flush_list(
 }
 
 /// Render Markdown commentary text into semantic HTML paragraphs, blockquotes, and lists.
-pub fn render_markdown(md: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn render_markdown(md: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
     let lines = md.lines()
     let out = ""
     let para_lines: Vec<str> = []
@@ -159,27 +183,27 @@ pub fn render_markdown(md: str, local_book_slug: str, local_books: Vec<str>, dep
     for line in lines {
         let trimmed = line.trim()
         if trimmed.is_empty() {
-            flush_para(mut out, mut para_lines, local_book_slug, local_books, depth_prefix)
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_books, depth_prefix)
+            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
         } else if trimmed.starts_with("> ") {
-            flush_para(mut out, mut para_lines, local_book_slug, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_books, depth_prefix)
+            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
             quote_lines.push(trimmed[2..trimmed.len()].clone())
         } else if trimmed.starts_with("- ") {
-            flush_para(mut out, mut para_lines, local_book_slug, local_books, depth_prefix)
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_books, depth_prefix)
+            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
             list_items.push(trimmed[2..trimmed.len()].clone())
         } else {
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_books, depth_prefix)
+            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
             para_lines.push(trimmed)
         }
     }
 
-    flush_para(mut out, mut para_lines, local_book_slug, local_books, depth_prefix)
-    flush_quote(mut out, mut quote_lines, local_book_slug, local_books, depth_prefix)
-    flush_list(mut out, mut list_items, local_book_slug, local_books, depth_prefix)
+    flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+    flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
+    flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
     out
 }
 
@@ -239,14 +263,16 @@ First paragraph about **grace** in Rom 8:28.
 
 > A short quote.
 
-## v2 :: henry
+## 8:28 :: henry
 Second note with *emphasis*.
 """
     let parsed = parse_commentary_md(sample)
     assert parsed.len() == 2
+    assert parsed[0].chapter == 1
     assert parsed[0].verse == 1
     assert parsed[0].author_id == "calvin"
-    assert parsed[1].verse == 2
+    assert parsed[1].chapter == 8
+    assert parsed[1].verse == 28
     assert parsed[1].author_id == "henry"
 }
 
@@ -256,7 +282,7 @@ See **Jude 1:24** and *Rom 8:28*.
 
 > Kept by `grace`.
 """
-    let html = render_markdown(md, "jude", ["jude", "philemon"], "../")
+    let html = render_markdown(md, "jude", 1, ["jude", "philemon"], "../")
     assert html.contains("<strong><a class=\"inline-ref inline-ref-local\" href=\"#v24\">Jude 1:24</a></strong>")
     assert html.contains("<em><a class=\"inline-ref\"")
     assert html.contains("<blockquote class=\"commentary-quote\">")

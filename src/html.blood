@@ -118,9 +118,22 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
     let auth_cls = if active == "authors" { "nav-link active" } else { "nav-link" }
     let support_cls = if active == "support" { "nav-link active" } else { "nav-link" }
     let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${home_href}\">\n      <svg viewBox=\"0 0 44 40\" width=\"41\" height=\"38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 36Q14 30 2 32V12l4 1m16 23q8-6 20-4V12l-4 1M22 36V17Q16 11 6 10v18q9 0 16 8 7-8 16-8V10q-10 1-16 7ZM22 1v11m-5-7h10M11 17l7 3m-7 2 7 3m15-8-7 3m7 2-7 3\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${home_href}\">Library</a>\n"
-    for b in books {
-        let b_cls = if active == b.slug { "nav-link active" } else { "nav-link" }
-        out.push("      <a class=\"${b_cls}\" href=\"${root}${escape_html(b.slug)}/\">${escape_html(b.short_title)}</a>\n")
+    if books.len() <= 4 {
+        for b in books {
+            let b_cls = if active == b.slug { "nav-link active" } else { "nav-link" }
+            let b_href = book_chapter_href(b.slug, b.chapters, 1, root)
+            out.push("      <a class=\"${b_cls}\" href=\"${escape_html(b_href)}\">${escape_html(b.short_title)}</a>\n")
+        }
+    } else {
+        let books_active = active != "home" && active != "lexicon" && active != "authors" && active != "support" && !active.is_empty()
+        let books_cls = if books_active { "nav-link nav-books-btn active" } else { "nav-link nav-books-btn" }
+        let active_label = "Books"
+        for b in books {
+            if b.slug == active {
+                active_label = b.short_title.clone()
+            }
+        }
+        out.push("      <button type=\"button\" id=\"books-trigger\" class=\"${books_cls}\" aria-haspopup=\"dialog\"><span>${escape_html(active_label)}</span><svg class=\"nav-chevron\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n")
     }
     out.push("      <a class=\"${lex_cls}\" href=\"${root}lexicon/\">Lexicon</a>\n")
     out.push("      <a class=\"${auth_cls}\" href=\"${root}authors/\">Commentators</a>\n")
@@ -139,8 +152,46 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
     out
 }
 
-priv fn render_footer(root: str) -> str {
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>.\n    </div>\n  </div>\n</footer>\n<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses, commentaries, Greek/Hebrew, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+priv fn render_books_modal(books: Vec<Book>, root: str) -> str {
+    if books.len() <= 4 {
+        return ""
+    }
+    let categories: Vec<str> = ["Gospels", "History", "Pauline Epistles", "General Epistles", "Prophecy"]
+    let out = "<dialog id=\"books-modal\" class=\"books-modal\" aria-label=\"New Testament Books\">\n"
+    out.push("  <div class=\"books-modal-head\">\n")
+    out.push("    <strong>New Testament</strong>\n")
+    out.push("    <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"books-modal-close\" aria-label=\"Close books menu\">&times;</button>\n")
+    out.push("  </div>\n")
+    out.push("  <div class=\"books-modal-body\">\n")
+    for cat in categories {
+        let has_any = for b in books {
+            if book_category(b.slug) == cat {
+                break true
+            }
+        } else {
+            false
+        }
+        if !has_any { continue }
+        out.push("    <section class=\"books-modal-group\">\n")
+        out.push("      <h3>${escape_html(cat)}</h3>\n")
+        out.push("      <div class=\"books-modal-grid\">\n")
+        for b in books {
+            if book_category(b.slug) != cat { continue }
+            let href = book_chapter_href(b.slug, b.chapters, 1, root)
+            let ch_title = if b.chapters == 1 { "1 chapter" } else { "${b.chapters} chapters" }
+            out.push("        <a class=\"books-modal-item\" href=\"${escape_html(href)}\"><span>${escape_html(b.short_title)}</span><small class=\"books-modal-count\" title=\"${ch_title}\">${b.chapters}</small></a>\n")
+        }
+        out.push("      </div>\n")
+        out.push("    </section>\n")
+    }
+    out.push("  </div>\n")
+    out.push("</dialog>\n")
+    out
+}
+
+priv fn render_footer(root: str, books: Vec<Book>) -> str {
+    let modal = render_books_modal(books, root)
+    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
 }
 
 priv fn translation_picker() -> str {
@@ -156,8 +207,8 @@ priv fn translation_picker() -> str {
 
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
-    let book_list = format_book_list(books)
-    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Koine Greek interlinear, Greek, Hebrew, and Aramaic lexicon, and BSB, KJV, and WEB Scripture."
+    let book_list = if books.len() > 6 { "the entire New Testament" } else { format_book_list(books) }
+    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Koine Greek, lexicon, and BSB, KJV, and WEB Scripture."
     let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
     let out = render_head(PageMeta {
         title: "Bible Marrow — Reformed Verse-by-Verse Bible Commentary"
@@ -171,93 +222,188 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<main id=\"main-content\">\n")
     out.push("<section class=\"panorama\">\n")
     out.push("<h1>Study the <em>Scriptures</em></h1>\n")
-    out.push("<p>Verse-by-verse commentary and original-language tools.</p>\n")
+    out.push("<p>Verse-by-verse Reformed commentary and original-language tools across the New Testament.</p>\n")
     out.push("<div class=\"finder-box\">\n")
     out.push("<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
-    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search verses, words, or Strong’s IDs\" autocomplete=\"off\">\n")
+    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search passages (Rom 8:28), words, or Strong’s IDs\" autocomplete=\"off\">\n")
     out.push("<kbd class=\"finder-kbd\">/</kbd>\n")
     out.push("<div id=\"finder-results\" class=\"finder-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n")
     out.push("</div>\n")
-    out.push("<div class=\"examples\">Try <a href=\"jude/#v3\">Jude 3</a> · <a href=\"philemon/#v16\">Philemon 16</a> · <a href=\"lexicon/#G2842\">G2842</a></div>\n")
+    if books.len() > 4 {
+        out.push("<div class=\"examples\">Try <a href=\"romans/8/#v28\">Romans 8:28</a> · <a href=\"john/1/#v1\">John 1:1</a> · <a href=\"jude/#v3\">Jude 3</a> · <a href=\"lexicon/#G2842\">G2842</a></div>\n")
+    } else {
+        out.push("<div class=\"examples\">Try <a href=\"jude/#v3\">Jude 3</a> · <a href=\"philemon/#v16\">Philemon 16</a> · <a href=\"lexicon/#G2842\">G2842</a></div>\n")
+    }
     out.push("</section>\n")
     out.push("<div class=\"library\">\n")
-    out.push("<div class=\"library-heading\"><h2>Books of the Bible</h2>\n")
+    out.push("<div class=\"library-heading\"><h2>New Testament</h2>\n")
     out.push(translation_picker())
     out.push("</div>\n")
-    out.push("<div class=\"shelf\">\n")
-    for book in books {
-        let description = if book.slug == "jude" { "Contending for the faith and trusting in God’s keeping power." } else if book.slug == "philemon" { "Paul’s appeal for forgiveness and reconciliation in Christ." } else { escape_html(book.theme) }
-        out.push("<a class=\"volume\" href=\"${escape_html(book.slug)}/\">\n")
-        out.push("<span aria-hidden=\"true\" class=\"cover ${escape_html(book.slug)}\"><span>${escape_html(book.short_title)}</span></span>\n")
-        out.push("<span class=\"summary\"><strong>${escape_html(book.short_title)}</strong>\n")
-        out.push("<small>${escape_html(book.testament)} · ${book.verse_count} verses</small>\n")
-        out.push("<span>${description}</span><b>Start reading <span aria-hidden=\"true\">→</span></b></span></a>\n")
+    if books.len() <= 4 {
+        out.push("<div class=\"shelf\">\n")
+        for book in books {
+            let description = if book.slug == "jude" { "Contending for the faith and trusting in God’s keeping power." } else if book.slug == "philemon" { "Paul’s appeal for forgiveness and reconciliation in Christ." } else { escape_html(book.theme) }
+            let href = book_chapter_href(book.slug, book.chapters, 1, "")
+            out.push("<a class=\"volume\" href=\"${escape_html(href)}\">\n")
+            out.push("<span aria-hidden=\"true\" class=\"cover ${escape_html(book.slug)}\"><span>${escape_html(book.short_title)}</span></span>\n")
+            out.push("<span class=\"summary\"><strong>${escape_html(book.short_title)}</strong>\n")
+            out.push("<small>${escape_html(book.testament)} · ${book.verse_count} verses</small>\n")
+            out.push("<span>${description}</span><b>Start reading <span aria-hidden=\"true\">→</span></b></span></a>\n")
+        }
+        out.push("</div>\n")
+    } else {
+        let categories: Vec<str> = ["Gospels", "History", "Pauline Epistles", "General Epistles", "Prophecy"]
+        for cat in categories {
+            let has_any = for b in books {
+                if book_category(b.slug) == cat {
+                    break true
+                }
+            } else {
+                false
+            }
+            if !has_any { continue }
+            out.push("<h3 class=\"library-category\">${escape_html(cat)}</h3>\n")
+            out.push("<div class=\"nt-shelf\">\n")
+            for book in books {
+                if book_category(book.slug) != cat { continue }
+                let href = book_chapter_href(book.slug, book.chapters, 1, "")
+                let meta_str = if book.chapters == 1 { "1 chapter · ${book.verse_count} verses" } else { "${book.chapters} chapters · ${book.verse_count} verses" }
+                out.push("<a class=\"nt-book-card\" href=\"${escape_html(href)}\">\n")
+                out.push("  <span class=\"nt-book-top\"><strong>${escape_html(book.short_title)}</strong><small>${meta_str}</small></span>\n")
+                out.push("  <span class=\"nt-book-theme\">${escape_html(book.theme)}</span>\n")
+                out.push("</a>\n")
+            }
+            out.push("</div>\n")
+        }
     }
-    out.push("</div>\n")
     out.push("<h2>Study resources</h2>\n")
     out.push("<div class=\"shelf resources\">\n")
     out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>${lexicon.len()} Greek, Hebrew, and Aramaic entries</small></span></a>\n")
     out.push("<a href=\"authors/\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
     out.push("</div></div></main>\n")
-    out.push(render_footer(""))
+    out.push(render_footer("", books))
     out
 }
 
-/// Render a verse-by-verse book study page (`dist/<slug>/index.html`).
-pub fn render_book(
+/// Render a single chapter of a book study page (`dist/<slug>/index.html` or `dist/<slug>/<ch>/index.html`).
+pub fn render_book_chapter(
     book: Book,
+    chapter_num: u64,
+    root: str,
+    canonical_path: str,
     all_books: Vec<Book>,
     local_slugs: Vec<str>,
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
 ) -> str {
-    let book_title = "${book.short_title} Commentary — Bible Marrow"
-    let book_desc = "${book.theme} Verse-by-verse Reformed commentary on ${book.title} with Koine Greek interlinear, word studies, and BSB, KJV, and WEB text."
-    let book_url = "${SITE_ORIGIN}/${book.slug}/"
+    let is_multi = book.chapters > 1
+    let book_title = if is_multi {
+        "${book.short_title} ${chapter_num} Commentary — Bible Marrow"
+    } else {
+        "${book.short_title} Commentary — Bible Marrow"
+    }
+    let book_desc = if is_multi {
+        "Verse-by-verse Reformed commentary on ${book.short_title} chapter ${chapter_num} with Koine Greek, cross-references, and BSB, KJV, and WEB text."
+    } else {
+        "${book.theme} Verse-by-verse Reformed commentary on ${book.title} with Koine Greek interlinear, word studies, and BSB, KJV, and WEB text."
+    }
+    let book_url = "${SITE_ORIGIN}${canonical_path}"
     let book_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ScholarlyArticle\",\"headline\":${json_quote(book_title)},\"description\":${json_quote(book_desc)},\"url\":${json_quote(book_url)},\"image\":\"${SITE_ORIGIN}/og-image.png\",\"inLanguage\":[\"en\",\"grc\"],\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":${json_quote(book.short_title)},\"item\":${json_quote(book_url)}}]}]}"
     let out = render_head(PageMeta {
         title: book_title
         description: book_desc
-        canonical_path: "/${book.slug}/"
-        root: "../"
+        canonical_path: canonical_path.clone()
+        root: root.clone()
         og_type: "article"
         json_ld: book_ld
     })
-    out.push(render_nav(book.slug, all_books, "../"))
+    out.push(render_nav(book.slug, all_books, root))
     out.push("<div class=\"reading-progress\" aria-hidden=\"true\"><div class=\"reading-progress-bar\" id=\"reading-progress-bar\"></div></div>\n")
+
+    // Filter verses for this chapter
+    let ch_verses: Vec<Verse> = []
+    for v in book.verses {
+        if v.chapter == chapter_num {
+            ch_verses.push(v.clone())
+        }
+    }
 
     out.push("<div class=\"study-layout\">\n")
 
     // Main chapter reading column
     out.push("  <main id=\"main-content\" class=\"study-main flow\">\n")
     out.push("    <div class=\"reader-bar\">\n")
-    out.push("      <button type=\"button\" id=\"tools\" class=\"reader-nav-btn\" aria-expanded=\"false\" aria-controls=\"study-tools\">\n")
-    out.push("        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>\n")
-    out.push("        <span>Verses &amp; outline</span>\n")
-    out.push("        <span class=\"reader-nav-caret\" aria-hidden=\"true\">&#8964;</span>\n")
-    out.push("      </button>\n")
+    out.push("      <div class=\"reader-bar-left\">\n")
+    out.push("        <button type=\"button\" id=\"tools\" class=\"reader-nav-btn\" aria-expanded=\"false\" aria-controls=\"study-tools\">\n")
+    out.push("          <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>\n")
+    if is_multi {
+        out.push("          <span>Chapters &amp; verses</span>\n")
+    } else {
+        out.push("          <span>Verses &amp; outline</span>\n")
+    }
+    out.push("          <svg class=\"reader-nav-caret\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg>\n")
+    out.push("        </button>\n")
+    if is_multi {
+        out.push("        <div class=\"chapter-switcher\" aria-label=\"Chapter navigation\">\n")
+        if chapter_num > 1 {
+            let prev_href = book_chapter_href(book.slug, book.chapters, chapter_num - 1, root)
+            out.push("          <a class=\"ch-step-btn\" href=\"${escape_html(prev_href)}\" title=\"Previous chapter\" aria-label=\"Chapter ${chapter_num - 1}\">&lsaquo;</a>\n")
+        } else {
+            out.push("          <span class=\"ch-step-btn is-disabled\" aria-hidden=\"true\">&lsaquo;</span>\n")
+        }
+        out.push("          <select class=\"ch-select\" id=\"chapter-select\" aria-label=\"Select chapter\">\n")
+        for c in 1..(book.chapters + 1) {
+            let c_href = book_chapter_href(book.slug, book.chapters, c, root)
+            let sel = if c == chapter_num { " selected" } else { "" }
+            out.push("            <option value=\"${escape_html(c_href)}\"${sel}>Ch. ${c}</option>\n")
+        }
+        out.push("          </select>\n")
+        if chapter_num < book.chapters {
+            let next_href = book_chapter_href(book.slug, book.chapters, chapter_num + 1, root)
+            out.push("          <a class=\"ch-step-btn\" href=\"${escape_html(next_href)}\" title=\"Next chapter\" aria-label=\"Chapter ${chapter_num + 1}\">&rsaquo;</a>\n")
+        } else {
+            out.push("          <span class=\"ch-step-btn is-disabled\" aria-hidden=\"true\">&rsaquo;</span>\n")
+        }
+        out.push("        </div>\n")
+    }
+    out.push("      </div>\n")
     out.push(translation_picker())
     out.push("    </div>\n")
 
     out.push("    <aside id=\"study-tools\" class=\"study-tools-panel\" aria-label=\"Book navigation and filter\" hidden>\n")
     out.push("      <div class=\"tools-grid\">\n")
     out.push("        <div class=\"tools-col\">\n")
+    if is_multi {
+        out.push("          <div class=\"tools-heading\">Chapters (${book.chapters})</div>\n")
+        out.push("          <div class=\"verse-grid chapter-grid\">\n")
+        for c in 1..(book.chapters + 1) {
+            let c_href = book_chapter_href(book.slug, book.chapters, c, root)
+            let c_cls = if c == chapter_num { "verse-num-btn active-verse" } else { "verse-num-btn" }
+            out.push("            <a class=\"${c_cls}\" href=\"${escape_html(c_href)}\">${c}</a>\n")
+        }
+        out.push("          </div>\n")
+    }
     out.push("          <div class=\"tools-heading\">Jump to verse</div>\n")
     out.push("          <div class=\"verse-grid\" id=\"verse-grid\">\n")
-    for v in book.verses {
+    for v in ch_verses {
         out.push("            <a class=\"verse-num-btn\" href=\"#v${v.verse}\" data-grid-verse=\"${v.verse}\">${v.verse}</a>\n")
     }
     out.push("          </div>\n")
     out.push("          <div class=\"tools-search\">\n")
     out.push("            <label class=\"sr-only\" for=\"verse-quick-jump\">Filter verses in ${escape_html(book.short_title)}</label>\n")
-    out.push("            <input aria-label=\"Filter verses\" id=\"verse-quick-jump\" class=\"sidebar-input\" type=\"search\" placeholder=\"Filter ${escape_html(book.short_title)} by verse or phrase…\" autocomplete=\"off\">\n")
+    out.push("            <input aria-label=\"Filter verses\" id=\"verse-quick-jump\" class=\"sidebar-input\" type=\"search\" placeholder=\"Filter this chapter by verse or phrase…\" autocomplete=\"off\">\n")
     out.push("          </div>\n")
     out.push("        </div>\n")
     out.push("        <div class=\"tools-col\">\n")
     out.push("          <div class=\"tools-heading\">Book outline</div>\n")
     out.push("          <ol class=\"sidebar-outline\" id=\"sidebar-outline\">\n")
     for item in book.outline {
-        out.push("            <li><a href=\"#v${item.start}\" data-outline-start=\"${item.start}\" data-outline-title=\"${escape_html(item.title)}\"><span class=\"so-range\">${escape_html(item.range)}</span> ${escape_html(item.title)}</a></li>\n")
+        let item_href = if item.chapter == chapter_num {
+            "#v${item.start}"
+        } else {
+            "${book_chapter_href(book.slug, book.chapters, item.chapter, root)}#v${item.start}"
+        }
+        out.push("            <li><a href=\"${escape_html(item_href)}\" data-outline-start=\"${item.start}\" data-outline-title=\"${escape_html(item.title)}\"><span class=\"so-range\">${escape_html(item.range)}</span> ${escape_html(item.title)}</a></li>\n")
     }
     out.push("          </ol>\n")
     out.push("          <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> next/prev verse · <kbd>1</kbd>–<kbd>3</kbd> study tabs · <kbd>/</kbd> search</div>\n")
@@ -266,33 +412,62 @@ pub fn render_book(
     out.push("    </aside>\n")
 
     out.push("    <header class=\"book-header flow\">\n")
-    out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${book.verse_count} verses</div>\n")
-    out.push("      <h1>${escape_html(book.title)}</h1>\n")
-    out.push("      <p class=\"book-header-theme\">${escape_html(book.theme)}</p>\n")
-    out.push("      <details><summary>Further reading</summary><div class=\"modern-bar\">\n")
-    out.push("        <span class=\"modern-bar-label\">Modern Reformed Study Links:</span>\n")
-    for mr in book.book_modern_resources {
-        let aname = if find_author(authors, mr.author_id) is .Some(a) { a.name } else { mr.author_id.clone() }
-        out.push("        <a class=\"modern-chip\" href=\"${escape_html(mr.url)}\" target=\"_blank\" rel=\"noopener\" title=\"${escape_html(mr.note)}\">${escape_html(aname)} &#8599;</a>\n")
+    if is_multi {
+        out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · Chapter ${chapter_num} of ${book.chapters} · ${ch_verses.len()} verses</div>\n")
+        out.push("      <h1>${escape_html(book.short_title)} ${chapter_num}</h1>\n")
+    } else {
+        out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${book.verse_count} verses</div>\n")
+        out.push("      <h1>${escape_html(book.title)}</h1>\n")
     }
-    out.push("      </div></details>\n")
+    out.push("      <p class=\"book-header-theme\">${escape_html(book.theme)}</p>\n")
+    if !book.book_modern_resources.is_empty() {
+        out.push("      <div class=\"book-header-actions\">\n")
+        out.push("        <button type=\"button\" id=\"further-reading-trigger\" class=\"further-reading-btn\" aria-haspopup=\"dialog\">Further reading <span aria-hidden=\"true\">&#8599;</span></button>\n")
+        out.push("      </div>\n")
+    }
     out.push("    </header>\n")
+    if !book.book_modern_resources.is_empty() {
+        out.push("    <dialog id=\"further-reading-modal\" class=\"books-modal further-reading-modal\" aria-label=\"Further reading for ${escape_html(book.short_title)}\">\n")
+        out.push("      <div class=\"books-modal-head\">\n")
+        out.push("        <div>\n")
+        out.push("          <strong>Further reading</strong>\n")
+        out.push("          <div class=\"fr-modal-sub\">Modern Reformed &amp; evangelical study links for ${escape_html(book.short_title)}</div>\n")
+        out.push("        </div>\n")
+        out.push("        <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"further-reading-close\" aria-label=\"Close further reading\">&times;</button>\n")
+        out.push("      </div>\n")
+        out.push("      <div class=\"books-modal-body fr-modal-list\">\n")
+        for mr in book.book_modern_resources {
+            let aname = if find_author(authors, mr.author_id) is .Some(a) { a.name } else { mr.author_id.clone() }
+            out.push("        <a class=\"fr-modal-card\" href=\"${escape_html(mr.url)}\" target=\"_blank\" rel=\"noopener\">\n")
+            out.push("          <span class=\"fr-modal-card-top\"><strong>${escape_html(aname)}</strong><span aria-hidden=\"true\">&#8599;</span></span>\n")
+            out.push("          <span class=\"fr-modal-card-title\">${escape_html(mr.title)}</span>\n")
+            if !mr.note.is_empty() {
+                out.push("          <span class=\"fr-modal-card-note\">${escape_html(mr.note)}</span>\n")
+            }
+            out.push("        </a>\n")
+        }
+        out.push("      </div>\n")
+        out.push("    </dialog>\n")
+    }
 
     out.push("    <p class=\"chapter-hint\">Click any verse to read commentaries, original-language word studies, and cross-references.</p>\n")
     out.push("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
-    for v in book.verses {
-        if v.section != last_section {
+    for v in ch_verses {
+        let sec_label = if v.section.is_empty() { "${book.short_title} ${chapter_num}" } else { v.section.clone() }
+        if sec_label != last_section {
             if !last_section.is_empty() {
                 out.push("      </div>\n    </section>\n")
             }
-            out.push("    <section class=\"pericope-group flow\" data-section=\"${escape_html(v.section)}\">\n")
-            out.push("      <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
+            out.push("    <section class=\"pericope-group flow\" data-section=\"${escape_html(sec_label)}\">\n")
+            if !v.section.is_empty() {
+                out.push("      <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
+            }
             out.push("      <div class=\"pericope-verses flow\">\n")
-            last_section = v.section.clone()
+            last_section = sec_label.clone()
         }
-        let ref_label = "${book.short_title} 1:${v.verse}"
-        out.push("    <article class=\"verse-card\" id=\"v${v.verse}\" data-verse=\"${v.verse}\" data-section=\"${escape_html(v.section)}\" data-ref=\"${escape_html(ref_label)}\">\n")
+        let ref_label = "${book.short_title} ${chapter_num}:${v.verse}"
+        out.push("    <article class=\"verse-card\" id=\"v${v.verse}\" data-verse=\"${v.verse}\" data-section=\"${escape_html(sec_label)}\" data-ref=\"${escape_html(ref_label)}\">\n")
         out.push("      <button type=\"button\" class=\"chapter-vnum\" data-study-verse=\"${v.verse}\" aria-label=\"Study ${escape_html(ref_label)}\">${v.verse}</button><p class=\"scripture-text\" data-kjv=\"${escape_html(v.kjv)}\" data-web=\"${escape_html(v.text)}\">${escape_html(v.bsb)}</p>\n")
         out.push("      <div class=\"notes flow\" hidden>\n<p class=\"greek-line\" lang=\"grc\">${escape_html(v.greek)}</p>\n")
         // Word-by-Word Interactive Interlinear Ribbon
@@ -336,7 +511,7 @@ pub fn render_book(
             out.push("      <div class=\"xref-strip\">\n")
             for cr in v.cross_refs {
                 out.push("        ")
-                out.push(render_ref_chip(cr, book.slug, local_slugs, "../"))
+                out.push(render_ref_chip(cr, book.slug, chapter_num, local_slugs, root))
                 out.push("\n")
             }
             out.push("      </div>\n")
@@ -353,8 +528,8 @@ pub fn render_book(
                 author_meta = "${a.dates} · ${a.tradition}"
                 author_work = a.work
             }
-            let rendered_md = render_markdown(c.text, book.slug, local_slugs, "../")
-            out.push("        <div id=\"${book.slug}-1-${v.verse}-${escape_html(c.author_id)}\" class=\"commentary-item flow\" data-author=\"${escape_html(c.author_id)}\" data-author-name=\"${escape_html(author_name)}\">\n")
+            let rendered_md = render_markdown(c.text, book.slug, chapter_num, local_slugs, root)
+            out.push("        <div id=\"${book.slug}-${chapter_num}-${v.verse}-${escape_html(c.author_id)}\" class=\"commentary-item flow\" data-author=\"${escape_html(c.author_id)}\" data-author-name=\"${escape_html(author_name)}\">\n")
             out.push("          <div class=\"commentary-meta\">\n")
             out.push("            <strong class=\"commentary-author\">${escape_html(author_name)}</strong>\n")
             out.push("            <span class=\"commentary-dates\">${escape_html(author_meta)}</span>\n")
@@ -382,6 +557,21 @@ pub fn render_book(
     }
     if !last_section.is_empty() {
         out.push("      </div>\n    </section>\n")
+    }
+
+    if is_multi {
+        out.push("    <nav class=\"chapter-pager\" aria-label=\"Chapter pagination\">\n")
+        if chapter_num > 1 {
+            let prev_href = book_chapter_href(book.slug, book.chapters, chapter_num - 1, root)
+            out.push("      <a class=\"btn btn-secondary\" href=\"${escape_html(prev_href)}\">&larr; ${escape_html(book.short_title)} ${chapter_num - 1}</a>\n")
+        } else {
+            out.push("      <span></span>\n")
+        }
+        if chapter_num < book.chapters {
+            let next_href = book_chapter_href(book.slug, book.chapters, chapter_num + 1, root)
+            out.push("      <a class=\"btn btn-secondary\" href=\"${escape_html(next_href)}\">${escape_html(book.short_title)} ${chapter_num + 1} &rarr;</a>\n")
+        }
+        out.push("    </nav>\n")
     }
 
     out.push("  </main>\n")
@@ -454,12 +644,24 @@ pub fn render_book(
     out.push("    <p id=\"ld-notes\"></p>\n")
     out.push("    <h3>Key Scripture Occurrences</h3>\n")
     out.push("    <div class=\"ld-refs\" id=\"ld-refs\"></div>\n")
-    out.push("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"../lexicon/\">Open in Full Lexicon Workbench &rarr;</a>\n")
+    out.push("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"${root}lexicon/\">Open in Full Lexicon Workbench &rarr;</a>\n")
     out.push("  </div>\n")
     out.push("</dialog>\n")
 
-    out.push(render_footer("../"))
+    out.push(render_footer(root, all_books))
     out
+}
+
+/// Render a 1-chapter book study page (`dist/<slug>/index.html`).
+pub fn render_book(
+    book: Book,
+    all_books: Vec<Book>,
+    local_slugs: Vec<str>,
+    authors: Vec<Author>,
+    lexicon: Vec<LexiconEntry>,
+) -> str {
+    let canonical = if book.chapters > 1 { "/${book.slug}/1/" } else { "/${book.slug}/" }
+    render_book_chapter(book, 1, "../", canonical, all_books, local_slugs, authors, lexicon)
 }
 
 /// Render the Original-Language Study Workbench (`dist/lexicon/index.html`).
@@ -517,7 +719,7 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
         out.push("      <div class=\"xref-strip\">\n")
         for r in entry.refs {
             out.push("        ")
-            out.push(render_ref_chip(r, "", local_slugs, "../"))
+            out.push(render_ref_chip(r, "", 0, local_slugs, "../"))
             out.push("\n")
         }
         out.push("      </div>\n")
@@ -525,7 +727,7 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
     }
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../"))
+    out.push(render_footer("../", books))
     out
 }
 
@@ -556,7 +758,8 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
     for a in authors {
         if a.license == "public_domain" {
             out.push("      <article class=\"author-card flow\">\n")
-            out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3><span class=\"badge badge-pd\">${escape_html(a.badge)}</span></div>\n")
+            out.push("        <span class=\"badge badge-pd\">${escape_html(a.badge)}</span>\n")
+            out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3></div>\n")
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
             out.push("        <p class=\"author-bio\">${escape_html(a.bio)}</p>\n")
@@ -573,7 +776,8 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
     for a in authors {
         if a.license != "public_domain" {
             out.push("      <article class=\"author-card flow\">\n")
-            out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3><span class=\"badge badge-ext\">${escape_html(a.badge)}</span></div>\n")
+            out.push("        <span class=\"badge badge-ext\">${escape_html(a.badge)}</span>\n")
+            out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3></div>\n")
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
             out.push("        <p class=\"author-bio\">${escape_html(a.bio)}</p>\n")
@@ -584,7 +788,7 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../"))
+    out.push(render_footer("../", books))
     out
 }
 
@@ -646,7 +850,7 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push("    Bible Marrow is free to read. Thank you for being&nbsp;here.\n")
     out.push("  </p>\n")
     out.push("</main>\n")
-    out.push(render_footer("../"))
+    out.push(render_footer("../", books))
     out
 }
 
@@ -664,17 +868,22 @@ pub fn render_404(books: Vec<Book>) -> str {
     out.push("  <section class=\"hero flow\">\n")
     out.push("    <div class=\"hero-eyebrow\">404 · Passage Not Found</div>\n")
     out.push("    <h1>We couldn&apos;t find that page.</h1>\n")
-    out.push("    <p class=\"hero-lead\">The verse or book you requested isn&apos;t in the library yet. Jump back into one of our complete verse-by-verse studies or explore the original-language lexicon.</p>\n")
+    out.push("    <p class=\"hero-lead\">The verse or book you requested isn&apos;t in the library yet. Jump back into the New Testament library or explore the original-language lexicon.</p>\n")
     out.push("    <div class=\"hero-cta\">\n")
     out.push("      <a class=\"btn btn-primary\" href=\"/\">Return Home</a>\n")
-    for b in books {
-        out.push("      <a class=\"btn btn-secondary\" href=\"/${escape_html(b.slug)}/\">Study ${escape_html(b.short_title)}</a>\n")
+    if books.len() <= 4 {
+        for b in books {
+            out.push("      <a class=\"btn btn-secondary\" href=\"/${escape_html(b.slug)}/\">Study ${escape_html(b.short_title)}</a>\n")
+        }
+    } else {
+        out.push("      <a class=\"btn btn-secondary\" href=\"/matthew/1/\">Matthew 1</a>\n")
+        out.push("      <a class=\"btn btn-secondary\" href=\"/romans/1/\">Romans 1</a>\n")
     }
     out.push("      <a class=\"btn btn-secondary\" href=\"/lexicon/\">Original-Language Lexicon</a>\n")
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("/"))
+    out.push(render_footer("/", books))
     out
 }
 
@@ -683,7 +892,13 @@ pub fn render_sitemap(books: Vec<Book>) -> str {
     let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     out.push("  <url><loc>${SITE_ORIGIN}/</loc></url>\n")
     for b in books {
-        out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
+        if b.chapters <= 1 {
+            out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
+        } else {
+            for c in 1..(b.chapters + 1) {
+                out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/${c}/</loc></url>\n")
+            }
+        }
     }
     out.push("  <url><loc>${SITE_ORIGIN}/lexicon/</loc></url>\n")
     out.push("  <url><loc>${SITE_ORIGIN}/authors/</loc></url>\n")

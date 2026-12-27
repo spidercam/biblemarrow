@@ -43,16 +43,17 @@ CREATE TABLE search_docs (
 
     for book in books {
         for v in book.verses {
+            let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
             for version in english_versions() {
                 let text = verse_text(v, version)
-                let verse_body = "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
+                let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
                 let params: Vec<bsqlite.OwnedVal> = [
                     bsqlite.OwnedVal.text("verse"),
-                    bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${version}"),
-                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse}"),
+                    bsqlite.OwnedVal.text("${book.slug}-${v.chapter}-${v.verse}-${version}"),
+                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse}"),
                     bsqlite.OwnedVal.text(v.section),
                     bsqlite.OwnedVal.text(text),
-                    bsqlite.OwnedVal.text("${book.slug}/#v${v.verse}"),
+                    bsqlite.OwnedVal.text("${ch_url}#v${v.verse}"),
                     bsqlite.OwnedVal.text(version),
                     bsqlite.OwnedVal.text(verse_body),
                 ]
@@ -69,15 +70,16 @@ CREATE TABLE search_docs (
                 }
                 let snip = truncate_snippet(c.text, 160)
                 let plain_body = strip_markdown(c.text)
+                let c_id = "${book.slug}-${v.chapter}-${v.verse}-${c.author_id}"
                 let c_params: Vec<bsqlite.OwnedVal> = [
                     bsqlite.OwnedVal.text("commentary"),
-                    bsqlite.OwnedVal.text("${book.slug}-1-${v.verse}-${c.author_id}"),
-                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} · ${author_name}"),
+                    bsqlite.OwnedVal.text(c_id),
+                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse} · ${author_name}"),
                     bsqlite.OwnedVal.text("Commentary · ${v.section}"),
                     bsqlite.OwnedVal.text(snip),
-                    bsqlite.OwnedVal.text("${book.slug}/#${book.slug}-1-${v.verse}-${c.author_id}"),
+                    bsqlite.OwnedVal.text("${ch_url}#${c_id}"),
                     bsqlite.OwnedVal.text("EN"),
-                    bsqlite.OwnedVal.text("${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${plain_body}"),
+                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${plain_body}"),
                 ]
                 db.exec_params(sql, c_params.view_of())?
                 inserted += 1

@@ -1,14 +1,51 @@
 namespace biblemarrow
 
 priv fn merge_markdown_commentaries(mut book: Book, md_entries: Vec<MdCommentary>) {
+    let vlen = book.verses.len()
+    if vlen == 0 { return }
+    let cursor: u64 = 0
     for entry in md_entries {
-        for v in mut book.verses {
-            if v.verse == entry.verse {
-                v.commentaries.push(Commentary {
+        let found = false
+        let i = cursor
+        while i < vlen {
+            if book.verses[i].chapter == entry.chapter && book.verses[i].verse == entry.verse {
+                book.verses[i].commentaries.push(Commentary {
                     author_id: entry.author_id.clone()
                     text: entry.body.clone()
                 })
+                cursor = i
+                found = true
+                break
             }
+            if book.verses[i].chapter > entry.chapter || (book.verses[i].chapter == entry.chapter && book.verses[i].verse > entry.verse) {
+                break
+            }
+            i += 1
+        }
+        if !found {
+            for j in 0..cursor {
+                if book.verses[j].chapter == entry.chapter && book.verses[j].verse == entry.verse {
+                    book.verses[j].commentaries.push(Commentary {
+                        author_id: entry.author_id.clone()
+                        text: entry.body.clone()
+                    })
+                    break
+                }
+            }
+        }
+    }
+}
+
+priv fn sort_books_canonically(mut books: Vec<Book>) {
+    let n = books.len()
+    if n < 2 { return }
+    for i in 1..n {
+        let j = i
+        while j > 0 && canonical_book_order(books[j - 1].slug) > canonical_book_order(books[j].slug) {
+            let tmp = books[j - 1].clone()
+            books[j - 1] = books[j].clone()
+            books[j] = tmp
+            j -= 1
         }
     }
 }
@@ -46,48 +83,93 @@ pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs } fails { st
             }
         }
     }
+    sort_books_canonically(mut books)
     books
 }
 
 priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> Vec<SearchEntry> {
     let entries: Vec<SearchEntry> = []
+    let total_verses: u64 = 0
+    for book in books {
+        total_verses += book.verses.len()
+    }
+    let full_detail = total_verses <= 200
+
+    if !full_detail {
+        for book in books {
+            let b_url = book_chapter_href(book.slug, book.chapters, 1, "")
+            let sub = if book.chapters == 1 {
+                "${book_category(book.slug)} · 1 chapter · ${book.verse_count} verses"
+            } else {
+                "${book_category(book.slug)} · ${book.chapters} chapters · ${book.verse_count} verses"
+            }
+            entries.push(SearchEntry {
+                kind: "book"
+                id: "book-${book.slug}"
+                title: book.short_title.clone()
+                subtitle: sub
+                snippet: book.theme.clone()
+                url: b_url
+                lang: "EN"
+                search: "${book.short_title} ${book.title} ${book.slug} ${book.theme}"
+            })
+        }
+    }
+
     for book in books {
         for v in book.verses {
-            for version in english_versions() {
-                let text = verse_text(v, version)
+            let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
+            if full_detail {
+                for version in english_versions() {
+                    let text = verse_text(v, version)
+                    entries.push(SearchEntry {
+                        kind: "verse"
+                        id: "${book.slug}-${v.chapter}-${v.verse}-${version}"
+                        title: "${book.short_title} ${v.chapter}:${v.verse}"
+                        subtitle: v.section.clone()
+                        snippet: text.clone()
+                        url: "${ch_url}#v${v.verse}"
+                        lang: version.clone()
+                        search: "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
+                    })
+                }
+            } else {
                 entries.push(SearchEntry {
                     kind: "verse"
-                    id: "${book.slug}-1-${v.verse}-${version}"
-                    title: "${book.short_title} 1:${v.verse}"
+                    id: "${book.slug}-${v.chapter}-${v.verse}-BSB"
+                    title: "${book.short_title} ${v.chapter}:${v.verse}"
                     subtitle: v.section.clone()
-                    snippet: text.clone()
-                    url: "${book.slug}/#v${v.verse}"
-                    lang: version.clone()
-                    search: "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
+                    snippet: v.bsb.clone()
+                    url: "${ch_url}#v${v.verse}"
+                    lang: "BSB"
+                    search: "${book.short_title} ${v.chapter}:${v.verse} ${v.bsb}"
                 })
             }
         }
     }
-    for book in books {
-        for v in book.verses {
-            for c in v.commentaries {
-                let author_name = c.author_id.clone()
-                for a in authors {
-                    if a.id == c.author_id {
-                        author_name = a.name.clone()
+    if full_detail {
+        for book in books {
+            for v in book.verses {
+                let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
+                for c in v.commentaries {
+                    let author_name = c.author_id.clone()
+                    for a in authors {
+                        if a.id == c.author_id {
+                            author_name = a.name.clone()
+                        }
                     }
+                    let id = "${book.slug}-${v.chapter}-${v.verse}-${c.author_id}"
+                    entries.push(SearchEntry {
+                        kind: "commentary"
+                        id: id.clone()
+                        title: "${book.short_title} ${v.chapter}:${v.verse} · ${author_name}"
+                        subtitle: "Commentary · ${v.section}"
+                        snippet: truncate_snippet(c.text, 160)
+                        url: "${ch_url}#${id}"
+                        lang: "EN"
+                        search: "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${strip_markdown(c.text)}"
+                    })
                 }
-                let id = "${book.slug}-1-${v.verse}-${c.author_id}"
-                entries.push(SearchEntry {
-                    kind: "commentary"
-                    id: id.clone()
-                    title: "${book.short_title} 1:${v.verse} · ${author_name}"
-                    subtitle: "Commentary · ${v.section}"
-                    snippet: truncate_snippet(c.text, 160)
-                    url: "${book.slug}/#${id}"
-                    lang: "EN"
-                    search: "${book.short_title} 1:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${strip_markdown(c.text)}"
-                })
             }
         }
     }
@@ -160,6 +242,26 @@ pub fn build_site(
         let book_html = render_book(book, books, local_slugs, authors, lexicon)
         std.sys.write_text(std.path.join(book_out, "index.html"), book_html)?
         pages_written += 1
+
+        if book.chapters > 1 {
+            for c in 1..(book.chapters + 1) {
+                let ch_dir = std.path.join(book_out, "${c}")
+                std.sys.Fs.make_dir_all(ch_dir)?
+                let ch_html = render_book_chapter(
+                    book,
+                    c,
+                    "../../",
+                    "/${book.slug}/${c}/",
+                    books,
+                    local_slugs,
+                    authors,
+                    lexicon,
+                )
+                std.sys.write_text(std.path.join(ch_dir, "index.html"), ch_html)?
+                pages_written += 1
+            }
+        }
+
         verses_total += book.verses.len()
         for v in book.verses {
             comm_total += v.commentaries.len()

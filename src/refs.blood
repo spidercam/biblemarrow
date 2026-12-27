@@ -18,24 +18,49 @@ priv fn is_word_byte(b: u8) -> bool {
 
 priv fn known_books() -> Vec<str> {
     [
-        "1 Cor", "2 Cor", "1 Tim", "2 Tim", "1 Pet", "2 Pet", "1 John", "2 John", "3 John",
+        "1 Cor", "2 Cor", "1 Thess", "2 Thess", "1 Th", "2 Th", "1 Tim", "2 Tim",
+        "1 Pet", "2 Pet", "1 John", "2 John", "3 John", "1 Jn", "2 Jn", "3 Jn",
+        "1 Corinthians", "2 Corinthians", "1 Thessalonians", "2 Thessalonians",
+        "1 Timothy", "2 Timothy", "1 Peter", "2 Peter",
         "Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Psalms", "Proverbs",
         "Isaiah", "Jeremiah", "Ezekiel", "Daniel", "Zechariah", "Malachi", "Matthew",
         "Romans", "Galatians", "Ephesians", "Philippians", "Colossians", "Philemon",
         "Hebrews", "James", "Revelation",
         "Gen", "Exod", "Lev", "Num", "Deut", "Ps", "Prov", "Isa", "Jer", "Ezek",
-        "Dan", "Amos", "Zech", "Mal", "Matt", "Mark", "Luke", "John", "Acts",
-        "Rom", "Gal", "Eph", "Phil", "Col", "Phlm", "Titus", "Heb", "Jas", "Jude", "Rev"
+        "Dan", "Amos", "Zech", "Mal", "Matt", "Mt", "Mark", "Mk", "Luke", "Lk",
+        "John", "Jn", "Acts", "Ac", "Rom", "Gal", "Eph", "Phil", "Php", "Col",
+        "Phlm", "Titus", "Tit", "Heb", "Jas", "Jude", "Rev"
     ]
 }
 
 priv fn book_to_slug(book: str) -> Option<str> {
-    if book == "Jude" {
-        return .Some("jude")
-    }
-    if book == "Phlm" || book == "Philemon" {
-        return .Some("philemon")
-    }
+    if book == "Matthew" || book == "Matt" || book == "Mt" { return .Some("matthew") }
+    if book == "Mark" || book == "Mk" { return .Some("mark") }
+    if book == "Luke" || book == "Lk" { return .Some("luke") }
+    if book == "John" || book == "Jn" { return .Some("john") }
+    if book == "Acts" || book == "Ac" { return .Some("acts") }
+    if book == "Romans" || book == "Rom" { return .Some("romans") }
+    if book == "1 Corinthians" || book == "1 Cor" { return .Some("1-corinthians") }
+    if book == "2 Corinthians" || book == "2 Cor" { return .Some("2-corinthians") }
+    if book == "Galatians" || book == "Gal" { return .Some("galatians") }
+    if book == "Ephesians" || book == "Eph" { return .Some("ephesians") }
+    if book == "Philippians" || book == "Phil" || book == "Php" { return .Some("philippians") }
+    if book == "Colossians" || book == "Col" { return .Some("colossians") }
+    if book == "1 Thessalonians" || book == "1 Thess" || book == "1 Th" { return .Some("1-thessalonians") }
+    if book == "2 Thessalonians" || book == "2 Thess" || book == "2 Th" { return .Some("2-thessalonians") }
+    if book == "1 Timothy" || book == "1 Tim" { return .Some("1-timothy") }
+    if book == "2 Timothy" || book == "2 Tim" { return .Some("2-timothy") }
+    if book == "Titus" || book == "Tit" { return .Some("titus") }
+    if book == "Philemon" || book == "Phlm" { return .Some("philemon") }
+    if book == "Hebrews" || book == "Heb" { return .Some("hebrews") }
+    if book == "James" || book == "Jas" { return .Some("james") }
+    if book == "1 Peter" || book == "1 Pet" { return .Some("1-peter") }
+    if book == "2 Peter" || book == "2 Pet" { return .Some("2-peter") }
+    if book == "1 John" || book == "1 Jn" { return .Some("1-john") }
+    if book == "2 John" || book == "2 Jn" { return .Some("2-john") }
+    if book == "3 John" || book == "3 Jn" { return .Some("3-john") }
+    if book == "Jude" { return .Some("jude") }
+    if book == "Revelation" || book == "Rev" { return .Some("revelation") }
     .None
 }
 
@@ -77,19 +102,34 @@ pub fn parse_ref(raw: str) -> Option<ParsedRef> {
 /// Return true if a parsed reference targets a book built locally in this site.
 pub fn is_local_ref(r: ParsedRef, local_books: Vec<str>) -> bool {
     if book_to_slug(r.book) is .Some(slug) {
-        return r.chapter == 1 && local_books.contains(slug)
+        if !local_books.contains(slug) {
+            return false
+        }
+        if is_single_chapter_slug(slug) {
+            return r.chapter == 1
+        }
+        return r.chapter >= 1
     }
     false
 }
 
 /// Build an external or local link URL for a parsed Scripture reference.
-pub fn ref_url(r: ParsedRef, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
     if book_to_slug(r.book) is .Some(slug) {
-        if r.chapter == 1 && local_books.contains(slug) {
-            if slug == local_book_slug {
-                return "#v${r.verse}"
+        if local_books.contains(slug) {
+            if is_single_chapter_slug(slug) {
+                if r.chapter == 1 {
+                    if slug == local_book_slug && local_chapter == 1 {
+                        return "#v${r.verse}"
+                    }
+                    return "${depth_prefix}${slug}/#v${r.verse}"
+                }
+            } else if r.chapter >= 1 {
+                if slug == local_book_slug && r.chapter == local_chapter {
+                    return "#v${r.verse}"
+                }
+                return "${depth_prefix}${slug}/${r.chapter}/#v${r.verse}"
             }
-            return "${depth_prefix}${slug}/#v${r.verse}"
         }
     }
     let query = r.raw.replace(" ", "+").replace(":", "%3A")
@@ -97,10 +137,10 @@ pub fn ref_url(r: ParsedRef, local_book_slug: str, local_books: Vec<str>, depth_
 }
 
 /// Format a standalone reference as an HTML anchor tag.
-pub fn render_ref_chip(raw: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
     let safe_label = escape_html(raw)
     if parse_ref(raw) is .Some(parsed) {
-        let href = ref_url(parsed, local_book_slug, local_books, depth_prefix)
+        let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
         if is_local_ref(parsed, local_books) {
             return "<a class=\"xref-chip xref-local\" href=\"${href}\">${safe_label}</a>"
         }
@@ -126,7 +166,7 @@ priv fn match_book_at(s: str, pos: u64, books: Vec<str>) -> Option<str> {
 }
 
 /// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
-pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
     let escaped = escape_html(plain_text)
     let books = known_books()
     let out = ""
@@ -171,7 +211,7 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_books: Vec<
                                 verse: vs
                                 raw: ref_text.clone()
                             }
-                            let href = ref_url(parsed, local_book_slug, local_books, depth_prefix)
+                            let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
                             if is_local_ref(parsed, local_books) {
                                 out.push("<a class=\"inline-ref inline-ref-local\" href=\"${href}\">${ref_text}</a>")
                             } else {
@@ -204,11 +244,12 @@ test "parse_ref parses standard references including Philemon" {
 }
 
 test "link_inline_refs handles Greek, Hebrew, Aramaic, and cross-book local links" {
-    let local: Vec<str> = ["jude", "philemon"]
-    let linked = link_inline_refs("Echoes ἠγαπημένοις and מָרֵא (Dan 2:47), Jude 1:24, and Phlm 1:15.", "jude", local, "../")
+    let local: Vec<str> = ["jude", "philemon", "romans"]
+    let linked = link_inline_refs("Echoes ἠγαπημένοις and מָרֵא (Dan 2:47), Jude 1:24, Rom 8:28, and Phlm 1:15.", "jude", 1, local, "../")
     assert linked.contains("ἠγαπημένοις")
     assert linked.contains("מָרֵא")
     assert linked.contains("Dan+2%3A47")
     assert linked.contains("href=\"#v24\"")
+    assert linked.contains("href=\"../romans/8/#v28\"")
     assert linked.contains("href=\"../philemon/#v15\"")
 }

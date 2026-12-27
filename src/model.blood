@@ -31,6 +31,7 @@ pub struct LexiconEntry {
 pub struct OutlineItem {
     pub range: str
     pub title: str
+    pub chapter: u64 = 1
     pub start: u64
 }
 
@@ -66,6 +67,7 @@ pub struct Commentary {
 
 @derive(std.Json)
 pub struct Verse {
+    pub chapter: u64 = 1
     pub verse: u64
     pub section: str
     pub text: str
@@ -126,4 +128,56 @@ pub fn verse_text(v: Verse, version: str) -> str {
     if version == "BSB" { v.bsb.clone() }
     else if version == "KJV" { v.kjv.clone() }
     else { v.text.clone() }
+}
+
+pub fn canonical_book_order(slug: str) -> u64 {
+    if slug == "matthew" { return 1 }
+    if slug == "mark" { return 2 }
+    if slug == "luke" { return 3 }
+    if slug == "john" { return 4 }
+    if slug == "acts" { return 5 }
+    if slug == "romans" { return 6 }
+    if slug == "1-corinthians" { return 7 }
+    if slug == "2-corinthians" { return 8 }
+    if slug == "galatians" { return 9 }
+    if slug == "ephesians" { return 10 }
+    if slug == "philippians" { return 11 }
+    if slug == "colossians" { return 12 }
+    if slug == "1-thessalonians" { return 13 }
+    if slug == "2-thessalonians" { return 14 }
+    if slug == "1-timothy" { return 15 }
+    if slug == "2-timothy" { return 16 }
+    if slug == "titus" { return 17 }
+    if slug == "philemon" { return 18 }
+    if slug == "hebrews" { return 19 }
+    if slug == "james" { return 20 }
+    if slug == "1-peter" { return 21 }
+    if slug == "2-peter" { return 22 }
+    if slug == "1-john" { return 23 }
+    if slug == "2-john" { return 24 }
+    if slug == "3-john" { return 25 }
+    if slug == "jude" { return 26 }
+    if slug == "revelation" { return 27 }
+    999
+}
+
+pub fn book_category(slug: str) -> str {
+    let ord = canonical_book_order(slug)
+    if ord >= 1 && ord <= 4 { return "Gospels" }
+    if ord == 5 { return "History" }
+    if ord >= 6 && ord <= 18 { return "Pauline Epistles" }
+    if ord >= 19 && ord <= 26 { return "General Epistles" }
+    if ord == 27 { return "Prophecy" }
+    "Scripture"
+}
+
+pub fn is_single_chapter_slug(slug: str) -> bool {
+    slug == "philemon" || slug == "2-john" || slug == "3-john" || slug == "jude"
+}
+
+pub fn book_chapter_href(slug: str, chapters: u64, chapter: u64, root: str) -> str {
+    if chapters <= 1 {
+        return "${root}${slug}/"
+    }
+    "${root}${slug}/${chapter}/"
 }
