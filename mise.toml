@@ -45,6 +45,7 @@ run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/i
 [tasks.verify]
 description = "Run Blood checks, build the site and validate the export"
 run = [
+  "node scripts/check-content.mjs",
   "mise run ci",
   "python3 scripts/check-export.py",
   "node .github/scripts/site-check.mjs",
@@ -53,3 +54,7 @@ run = [
 [tasks."test:site"]
 description = "Check the existing export against performance and accessibility budgets"
 run = "node .github/scripts/site-check.mjs"
+
+[tasks."check:content"]
+description = "Check verse numbering, translations, commentary attribution and cross-references"
+run = "node scripts/check-content.mjs"

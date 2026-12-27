@@ -76,106 +76,7 @@
     });
   }
 
-  // Shared Global Search Engine (used by Home #global-finder and global #search-modal)
-  const EXTRA_BOOK_ALIASES = {
-    "gen": "genesis",
-    "exod": "exodus", "ex": "exodus",
-    "lev": "leviticus",
-    "num": "numbers",
-    "deut": "deuteronomy",
-    "josh": "joshua",
-    "judg": "judges", "jdg": "judges",
-    "1sam": "1 samuel",
-    "2sam": "2 samuel",
-    "1kgs": "1 kings", "1ki": "1 kings",
-    "2kgs": "2 kings", "2ki": "2 kings",
-    "1chr": "1 chronicles",
-    "2chr": "2 chronicles",
-    "neh": "nehemiah",
-    "esth": "esther",
-    "ps": "psalms", "psalm": "psalms", "psa": "psalms",
-    "prov": "proverbs",
-    "eccl": "ecclesiastes", "ecc": "ecclesiastes",
-    "song": "song of solomon", "song of songs": "song of solomon", "canticles": "song of solomon",
-    "isa": "isaiah",
-    "jer": "jeremiah",
-    "lam": "lamentations",
-    "ezek": "ezekiel", "eze": "ezekiel",
-    "dan": "daniel",
-    "hos": "hosea",
-    "obad": "obadiah", "ob": "obadiah",
-    "mic": "micah",
-    "nah": "nahum",
-    "hab": "habakkuk",
-    "zeph": "zephaniah", "zep": "zephaniah",
-    "hag": "haggai",
-    "zech": "zechariah",
-    "mal": "malachi",
-    mt: "matthew", matt: "matthew",
-    mk: "mark", mrk: "mark",
-    lk: "luke", luk: "luke",
-    jn: "john", jhn: "john",
-    ac: "acts", act: "acts",
-    rom: "romans", ro: "romans",
-    "1co": "1 corinthians", "1 cor": "1 corinthians", "1cor": "1 corinthians",
-    "2co": "2 corinthians", "2 cor": "2 corinthians", "2cor": "2 corinthians",
-    gal: "galatians", ga: "galatians",
-    eph: "ephesians",
-    phil: "philippians", php: "philippians",
-    col: "colossians",
-    "1th": "1 thessalonians", "1 thess": "1 thessalonians", "1thess": "1 thessalonians",
-    "2th": "2 thessalonians", "2 thess": "2 thessalonians", "2thess": "2 thessalonians",
-    "1ti": "1 timothy", "1 tim": "1 timothy", "1tim": "1 timothy",
-    "2ti": "2 timothy", "2 tim": "2 timothy", "2tim": "2 timothy",
-    tit: "titus",
-    phlm: "philemon", phm: "philemon",
-    heb: "hebrews",
-    jas: "james", jam: "james",
-    "1pe": "1 peter", "1 pet": "1 peter", "1pet": "1 peter",
-    "2pe": "2 peter", "2 pet": "2 peter", "2pet": "2 peter",
-    "1jn": "1 john", "1 jn": "1 john", "1john": "1 john",
-    "2jn": "2 john", "2 jn": "2 john", "2john": "2 john",
-    "3jn": "3 john", "3 jn": "3 john", "3john": "3 john",
-    jud: "jude",
-    rev: "revelation", re: "revelation",
-  };
   const bm = window.Marrow;
-  function parseQuery(q, books) {
-    const aliases = new Map(Object.entries(EXTRA_BOOK_ALIASES));
-    for (const book of books) {
-      const name = book.title.toLowerCase();
-      for (const alias of [name, name.replaceAll(" ", ""), bm.slug(book)]) aliases.set(alias, name);
-    }
-    return parsePassageQuery(q, aliases);
-  }
-
-  function parsePassageQuery(q, aliases) {
-    // Supports "Rom 8:28", "Rom 8:28-30", "John 3", "Jude 3", "1 Cor 13:4-7"
-    const m = q.match(/^([1-3]?\s*[a-z]+(?:[ -]+[a-z]+)*)\s+(?:v\.?\s*)?(\d+)(?::(\d+)(?:\s*-\s*(\d+))?|\s*-\s*(\d+))?$/);
-    if (!m) return null;
-    const rawBook = m[1].replace(/\s+/g, " ").trim();
-    const book = aliases.get(rawBook) || aliases.get(rawBook.replace(/\s+/g, ""));
-    if (!book) return null;
-    const singleChapter = book === "obadiah" || book === "jude" || book === "philemon" || book === "2 john" || book === "3 john";
-    if (m[3]) {
-      const chapter = Number(m[2]);
-      const start = Number(m[3]);
-      const end = m[4] ? Math.max(start, Number(m[4])) : start;
-      if (!chapter || !start) return null;
-      return { book, chapter, start, end };
-    }
-    if (singleChapter) {
-      const start = Number(m[2]);
-      const end = m[5] ? Math.max(start, Number(m[5])) : start;
-      if (!start) return null;
-      return { book, chapter: 1, start, end };
-    }
-    // Multi-chapter book + single number -> chapter jump (e.g. "Romans 8" -> Rom 8:1..8)
-    const chapter = Number(m[2]);
-    if (!chapter) return null;
-    return { book, chapter, start: 1, end: 8 };
-  }
-
   function resultHref(item) {
     const url = new URL(ROOT + item.url, location.href);
     if (item.kind === "verse") url.searchParams.set("version", item.lang || version);
@@ -237,7 +138,7 @@
       setExpanded(true);
       let matches;
       try {
-        matches = await bm.search(q, version, controls, parseQuery, () => request === generation);
+        matches = await bm.search(q, version, controls, () => request === generation);
       } catch {
         if (request === generation) resultsEl.innerHTML = '<div class="finder-item" role="status">Search data unavailable. Check your connection and try again.</div>';
         return;
@@ -1343,7 +1244,7 @@
       refsBox.innerHTML = (entry.refs || []).map((r) => {
         const ref = r.toLowerCase().match(/^(.+) (\d+):(\d+)$/);
         if (ref) {
-          const name = EXTRA_BOOK_ALIASES[ref[1]] || EXTRA_BOOK_ALIASES[ref[1].replace(/\s+/g, "")] || ref[1];
+          const name = bm.EXTRA_BOOK_ALIASES[ref[1]] || bm.EXTRA_BOOK_ALIASES[ref[1].replace(/\s+/g, "")] || ref[1];
           const bookLink = Array.from(document.querySelectorAll(".books-modal-item")).find(
             link => link.querySelector("span").textContent.toLowerCase() === name
           );

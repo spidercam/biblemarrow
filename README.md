@@ -116,3 +116,7 @@ Run Blood checks, build the site and validate the export with `mise run verify`.
 Run `mise run test:site` after building to check the current export at 390 and 1440 pixels. Playwright checks rendering, keyboard focus on interactive pages, horizontal overflow, images and axe WCAG A/AA rules. Automated checks cover the configured routes only.
 
 [Site budgets](.github/site-budget.json) limit the export size and each route's initial local assets. Sizes use KiB, with gzip estimates for text, combined JavaScript and CSS totals, and the largest individual image and font. The load timer measures local navigation through font and content readiness. CI also times the production build and saves measurements in the run summary. Review the failing route and asset changes before adjusting a limit.
+
+### Editorial checks
+
+Run `mise run check:content` with Node 24 to check the source books without a build. It checks chapter and verse order, the known BSB and WEB omissions, heading targets, commentary attribution and license, resource URLs and Scripture cross-references using the reader's passage parser. A broken reference reports its source and target. The full `mise run verify` also compares every exported translation search row against the source verse.

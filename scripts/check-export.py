@@ -94,6 +94,7 @@ if not isinstance(lexicon_rows, list) or not all(r.get("strongs") for r in lexic
 # 4. Per-book translation integrity, notes, original text, and interlinear data
 for book in books:
     slug = book["url"].split("/")[0]
+    source = json.loads((Path("content/books") / slug / "book.json").read_bytes())
     versions = {}
     for ver in ("BSB", "KJV", "WEB"):
         p = root / "data" / f"{slug}-{ver}.json"
@@ -102,6 +103,13 @@ for book in books:
         rows = json.loads(p.read_bytes())
         if not rows:
             raise SystemExit(f"Empty translation search data: {p}")
+        key = {"BSB": "bsb", "KJV": "kjv", "WEB": "text"}[ver]
+        if len(rows) != len(source["verses"]):
+            raise SystemExit(f"{p}: expected {len(source['verses'])} verses, got {len(rows)}")
+        for row, verse in zip(rows, source["verses"]):
+            ref = f"{verse.get('chapter', 1)}:{verse['verse']}"
+            if row != [ref, verse[key]]:
+                raise SystemExit(f"{p}: search record differs from source at {ref}")
         versions[ver] = [r[1] for r in rows]
     if versions["BSB"] == versions["KJV"] or versions["BSB"] == versions["WEB"]:
         raise SystemExit(f"Translation data for {slug} is identical to BSB")
