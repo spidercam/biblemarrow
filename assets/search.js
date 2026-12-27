@@ -57,7 +57,9 @@ window.Marrow = (() => {
     const bar = document.createElement('div');
     bar.className = 'search-scope';
     bar.innerHTML = '<select aria-label="Search in"><option value="verse">Scripture</option><option value="notes">Commentary</option><option value="lexicon">Lexicon</option><option value="original">Original text</option></select><select aria-label="Limit to book"><option value="">All books</option></select><select aria-label="Commentator" hidden><option value="">All authors</option></select>';
-    (input.closest('.finder-box') || input.closest('.search-modal-bar')).after(bar);
+    const box = input.closest('.finder-box');
+    (box || input.closest('.search-modal-bar')).after(bar);
+    if (box && results.parentElement !== box.parentElement) box.parentElement.append(results);
     const [scope, book, author] = bar.children;
     bar.onchange = () => {
       book.hidden = scope.value === 'lexicon';

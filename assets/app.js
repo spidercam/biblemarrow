@@ -57,12 +57,20 @@
     });
   }
 
-  // Theme toggle
+  // Theme toggle (preserves user's preferred light/paper theme when returning from dark)
   document.querySelector(".nav-link.active")?.setAttribute("aria-current", "page");
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
-      const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      const current = html.getAttribute("data-theme") || "light";
+      let next;
+      if (current === "dark") {
+        const preferredLight = window.Marrow?.get("lightTheme", "light") || "light";
+        next = preferredLight === "paper" ? "paper" : "light";
+      } else {
+        window.Marrow?.put("lightTheme", current);
+        next = "dark";
+      }
       html.setAttribute("data-theme", next);
       try { localStorage.setItem("biblemarrow-theme", next); } catch { /* Storage disabled */ }
     });
@@ -367,12 +375,59 @@
     const booksModal = document.getElementById("books-modal");
     const booksTrigger = document.getElementById("books-trigger");
     const booksClose = document.getElementById("books-modal-close");
-    if (booksModal && booksTrigger) {
-      booksTrigger.addEventListener("click", () => {
+    const booksFilter = document.getElementById("books-filter");
+    if (booksModal && (booksTrigger || document.querySelector("[data-open-books]"))) {
+      function openBooksModal() {
         if (!booksModal.open) booksModal.showModal();
+        if (booksFilter) {
+          booksFilter.value = "";
+          filterBooksModal();
+          if (!matchMedia("(hover:none)").matches) booksFilter.focus();
+        }
+      }
+      function filterBooksModal() {
+        if (!booksFilter) return;
+        const q = booksFilter.value.trim().toLowerCase();
+        for (const group of booksModal.querySelectorAll(".books-modal-group")) {
+          let shown = 0;
+          for (const item of group.querySelectorAll(".books-modal-item")) {
+            const title = (item.querySelector("span")?.textContent || "").toLowerCase();
+            const match = !q || title.includes(q) || title.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+            item.hidden = !match;
+            if (match) shown++;
+          }
+          group.hidden = shown === 0;
+        }
+        const body = booksModal.querySelector(".books-modal-body");
+        if (body) {
+          for (const h2 of body.querySelectorAll("h2")) {
+            let sibling = h2.nextElementSibling;
+            let anyVisible = false;
+            while (sibling && sibling.tagName !== "H2") {
+              if (!sibling.hidden) { anyVisible = true; break; }
+              sibling = sibling.nextElementSibling;
+            }
+            h2.hidden = !anyVisible;
+          }
+        }
+      }
+      booksTrigger?.addEventListener("click", openBooksModal);
+      for (const btn of document.querySelectorAll("[data-open-books]")) {
+        btn.addEventListener("click", openBooksModal);
+      }
+      booksFilter?.addEventListener("input", filterBooksModal);
+      booksFilter?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          const first = booksModal.querySelector(".books-modal-item:not([hidden])");
+          if (first) { e.preventDefault(); first.click(); }
+        }
       });
       for (const button of booksModal.querySelectorAll("[data-jump]")) {
         button.addEventListener("click", () => {
+          if (booksFilter && booksFilter.value) {
+            booksFilter.value = "";
+            filterBooksModal();
+          }
           const heading = booksModal.querySelector("#books-" + button.dataset.jump);
           heading?.focus({ preventScroll: true });
           heading?.scrollIntoView({ block: "start" });
@@ -531,6 +586,7 @@
     const sdCopy = document.getElementById("sd-copy");
     const sdLink = document.getElementById("sd-link");
     const sdClose = document.getElementById("sd-close");
+    const panelToggle = document.getElementById("study-panel-toggle");
 
     const tabButtons = Array.from(document.querySelectorAll(".study-tab"));
     const tabPanels = {
@@ -559,6 +615,13 @@
       return studyPanel.classList.contains("is-open");
     }
 
+    function syncPanelToggle() {
+      if (!panelToggle) return;
+      const open = isPanelVisible();
+      panelToggle.setAttribute("aria-pressed", String(open));
+      panelToggle.textContent = open ? "Hide study" : "Study panel";
+    }
+
     function showStudyPanel({ focusPanel = false } = {}) {
       if (!studyPanel) return;
       if (desktopMQ.matches) {
@@ -572,6 +635,7 @@
         bm.modalStudy(true);
         if (focusPanel) studyPanel.focus({preventScroll:true});
       }
+      syncPanelToggle();
     }
 
     function hideStudyPanel() {
@@ -585,7 +649,14 @@
         if (studyBackdrop) studyBackdrop.hidden = true;
         document.body.classList.remove("study-sheet-open");
       }
+      syncPanelToggle();
     }
+
+    panelToggle?.addEventListener("click", () => {
+      if (isPanelVisible()) hideStudyPanel();
+      else if (drawerCard) showStudyPanel({ focusPanel: !desktopMQ.matches });
+      else if (visible.length) openStudyDrawer(visible[0]);
+    });
 
     desktopMQ.addEventListener("change", () => {
       if (desktopMQ.matches) {
@@ -597,6 +668,7 @@
           openStudyDrawer(visible[0], { updateHash: false, reveal: false });
         }
       }
+      syncPanelToggle();
     });
 
     function setActiveTab(name) {
@@ -873,15 +945,6 @@
       }
       panel.appendChild(xrefSec);
 
-      const transSec = document.createElement("div");
-      transSec.className = "sd-section flow";
-      transSec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">Translation Comparison</h3></div>`;
-      const dl = document.createElement("dl");
-      dl.className = "sd-compare-list";
-      dl.innerHTML = buildCompareList(card);
-      transSec.appendChild(dl);
-      panel.appendChild(transSec);
-
       return xrefCount;
     }
 
@@ -908,6 +971,7 @@
       if (sdCompareList) {
         sdCompareList.innerHTML = buildCompareList(card);
       }
+      bm.renderUserNote?.(card);
 
       const notesEl = card.querySelector(".notes");
       const commCount = renderCommentariesTab(notesEl, focusId);
@@ -1102,6 +1166,7 @@
     } else if (visible.length) {
       openStudyDrawer(visible[0], { updateHash: false, reveal: desktopMQ.matches });
     }
+    syncPanelToggle();
 
     document.addEventListener("keydown", e => {
       const lexOpen = document.getElementById("lex-drawer")?.open;
@@ -1259,6 +1324,7 @@
   const langFilters = document.getElementById("lang-filters");
   const lexSearch = document.getElementById("lex-search");
   const lexHint = document.getElementById("lex-hint");
+  const lexQuickPicks = document.getElementById("lex-quick-picks");
   const lexStatus = document.getElementById("lex-status");
   if (langFilters && lexSearch) {
     const lexCards = Array.from(document.querySelectorAll(".lex-card"));
@@ -1278,6 +1344,7 @@
           if (match) shown++;
         });
         if (lexHint) lexHint.hidden = shown > 0;
+        if (lexQuickPicks) lexQuickPicks.hidden = shown > 0;
         if (lexStatus) lexStatus.hidden = true;
         return;
       }
@@ -1292,9 +1359,19 @@
         if (match) shown++;
       });
       if (lexHint) lexHint.hidden = true;
+      if (lexQuickPicks) lexQuickPicks.hidden = true;
       if (lexStatus) lexStatus.hidden = shown > 0;
     }
 
+    if (lexQuickPicks) {
+      lexQuickPicks.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-query]");
+        if (!btn) return;
+        lexSearch.value = btn.dataset.query;
+        applyLexSearch();
+        lexSearch.focus();
+      });
+    }
     langFilters.addEventListener("click", (e) => {
       const btn = e.target.closest(".filter-pill");
       if (!btn) return;

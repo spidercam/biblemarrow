@@ -52,35 +52,87 @@
   function apply() {
     style.setProperty('--reader-font',settings.font === 'sans' ? 'var(--font-sans)' :
       settings.font === 'classic' ? 'Georgia,serif' : 'var(--font-serif)');
-    if (settings.size) style.setProperty('--reader-size',settings.size+'px');
-    if (settings.spacing) style.setProperty('--reader-spacing',settings.spacing);
-    if (settings.width) style.setProperty('--reader-width',settings.width+'ch');
-    if (settings.pane) style.setProperty('--study-width',settings.pane+'%');
+    if (settings.size) style.setProperty('--reader-size',settings.size+'px'); else style.removeProperty('--reader-size');
+    if (settings.spacing) style.setProperty('--reader-spacing',settings.spacing); else style.removeProperty('--reader-spacing');
+    if (settings.width) style.setProperty('--reader-width',settings.width+'ch'); else style.removeProperty('--reader-width');
+    if (settings.pane) style.setProperty('--study-width',settings.pane+'%'); else style.removeProperty('--study-width');
     document.body.classList.toggle('no-headings',!!settings.plain);
+    document.body.classList.toggle('verse-lines',!!settings.lines);
   }
   apply();
   function preferences() {
     const d = modal('Reading preferences');
-    const theme = field(d,'Page',select({light:'Light',paper:'Paper',dark:'Dark'},document.documentElement.dataset.theme));
+    d.classList.add('prefs-modal');
+    const change = (key,value) => { settings[key] = value; apply(); bm.put('type',settings); };
+
+    const appearance = el('section',null,'prefs-group');
+    const theme = field(appearance,'Page',select({light:'Light',paper:'Paper',dark:'Dark'},document.documentElement.dataset.theme));
     theme.onchange = () => {
       document.documentElement.dataset.theme = theme.value;
+      if (theme.value !== 'dark') bm.put('lightTheme',theme.value);
       try { localStorage.setItem('biblemarrow-theme',theme.value); } catch {}
     };
-    const font = field(d,'Typeface',select({serif:'Newsreader',classic:'Georgia',sans:'Inter'},settings.font || 'serif'));
-    const change = (key,value) => { settings[key] = value; apply(); bm.put('type',settings); };
+    const font = field(appearance,'Typeface',select({serif:'Newsreader',classic:'Georgia',sans:'Inter'},settings.font || 'serif'));
     font.onchange = () => change('font',font.value);
-    for (const [key,label,min,max,step,value] of [
-      ['size','Type size',16,34,1,21],['spacing','Line spacing',1.35,2.35,0.05,1.85],
-      ['width','Line width',30,75,1,60],['pane','Study panel (%)',34,56,1,42]
+
+    const sizing = el('section',null,'prefs-group');
+    const sizingHead = el('div',null,'prefs-group-head');
+    sizingHead.append(el('h3','Typography & spacing','prefs-heading'));
+    const reset = button('Reset defaults',() => {
+      for (const k of ['font','size','spacing','width','pane','lines','plain']) delete settings[k];
+      apply(); bm.put('type',settings);
+      d.close(); preferences();
+    },'sd-collapse-btn');
+    sizingHead.append(reset);
+    sizing.append(sizingHead);
+    for (const [key,label,min,max,step,value,unit] of [
+      ['size','Type size',16,34,1,21,'px'],
+      ['spacing','Line spacing',1.35,2.35,0.05,1.85,''],
+      ['width','Line width',30,75,1,60,'ch'],
+      ['pane','Study panel',34,56,1,42,'%']
     ]) {
-      const input = field(d,label,el('input'));
-      Object.assign(input,{type:'range',min,max,step,value:settings[key] ?? value});
-      input.oninput = () => change(key,Number(input.value));
+      const cur = settings[key] ?? value;
+      const wrap = el('label');
+      const meta = el('span',null,'prefs-range-label');
+      const readout = el('span',cur+unit,'prefs-range-val');
+      meta.append(label,readout);
+      const input = el('input');
+      Object.assign(input,{type:'range',min,max,step,value:cur});
+      input.oninput = () => { readout.textContent = input.value+unit; change(key,Number(input.value)); };
+      wrap.append(meta,input);
+      sizing.append(wrap);
     }
-    const plain = field(d,'Hide editorial headings',el('input'));
+
+    const layout = el('section',null,'prefs-group');
+    layout.append(el('h3','Layout','prefs-heading'));
+    const lines = field(layout,'Verse-by-verse layout',el('input'));
+    lines.type = 'checkbox'; lines.checked = !!settings.lines;
+    lines.onchange = () => change('lines',lines.checked);
+    const plain = field(layout,'Hide editorial headings',el('input'));
     plain.type = 'checkbox'; plain.checked = !!settings.plain;
     plain.onchange = () => change('plain',plain.checked);
-    d.append(el('h3','Keyboard shortcuts'),el('p','/ Search · J / K Next or previous verse · 1–3 Study tabs · F Focus mode · Esc Close · ? Preferences'));
+
+    const shortcuts = el('section',null,'prefs-group');
+    shortcuts.append(el('h3','Keyboard shortcuts','prefs-heading'));
+    const grid = el('div',null,'kbd-grid');
+    for (const [keys,desc] of [
+      [['/'],'Search'],
+      [['J','K'],'Next / prev verse'],
+      [['[',']'],'Prev / next chapter'],
+      [['1–3'],'Study tabs'],
+      [['F'],'Focus mode'],
+      [['?'],'Preferences'],
+      [['Esc'],'Close panel']
+    ]) {
+      const row = el('div',null,'kbd-row');
+      const cap = el('span',null,'kbd-keys');
+      keys.forEach((k,i) => { if (i) cap.append(' '); cap.append(el('kbd',k)); });
+      row.append(cap,el('span',desc,'kbd-desc'));
+      grid.append(row);
+    }
+    shortcuts.append(grid);
+
+    d.append(appearance,sizing,layout,shortcuts);
     d.showModal();
   }
 
@@ -194,6 +246,29 @@
     if (!extend || anchor == null) anchor = cards.indexOf(card);
     range(anchor,cards.indexOf(card));
   };
+  function renderUserNote(card) {
+    const box = $('sd-user-note');
+    if (!box || !card) return;
+    const v = Number(card.dataset.verse);
+    const notes = bm.get('notes',{});
+    let match = null;
+    for (const [k,n] of Object.entries(notes)) {
+      if (!k.startsWith(path+'#v')) continue;
+      const [start,end=start] = k.split('#v')[1].split('-').map(Number);
+      if (v >= start && v <= end) { match = n; break; }
+    }
+    if (!match) { box.hidden = true; box.replaceChildren(); return; }
+    box.hidden = false;
+    box.dataset.tint = match.tint || 'none';
+    const head = el('div',null,'sd-user-note-head');
+    const title = el('strong','Your note' + (match.collection ? ' · ' + match.collection : ''));
+    const editBtn = button('Edit',edit,'verse-act-btn');
+    head.append(title,editBtn);
+    box.replaceChildren(head);
+    if (match.text) box.append(el('p',match.text,'sd-user-note-text'));
+    else box.append(el('p','Saved passage (' + (colors[match.tint] || 'No highlight') + ')','sd-user-note-meta'));
+  }
+  bm.renderUserNote = renderUserNote;
   function edit() {
     const d = modal('Save passage');
     const start = field(d,'From verse',select(Object.fromEntries(cards.map(c=>[c.dataset.verse,c.dataset.verse])),selected[0].dataset.verse));
@@ -211,7 +286,7 @@
       else notes[key()] = {label:label(),quote:quote(),version:version(),url:key().replace('#','?version='+version()+'#'),
         text:note.value,collection:collection.value.trim(),tint:tint.value,time:Date.now()};
       if (!bm.put('notes',notes)) { status.textContent='Could not save. Check browser storage.'; return; }
-      paint(); d.close();
+      paint(); renderUserNote(selected[0]); d.close();
     }
     const remove = button('Remove saved passage',()=>commit(true));
     function load() {
@@ -233,11 +308,13 @@
     focus.textContent = active?'Exit focus':'Focus';
     focus.setAttribute('aria-pressed',String(active));
   });
-  toolbar.append(button('Aa · Appearance',preferences),focus,button('My study',notebook),button('Print',()=>window.print()));
+  toolbar.append(button('Aa · Appearance',preferences),focus,button('Print',()=>window.print()));
   document.addEventListener('keydown',e=>{
     if (document.querySelector('dialog[open]') || e.target.matches('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key==='?') preferences();
     if (e.key==='f' || (e.key==='Escape' && document.body.classList.contains('reading-only'))) focus.click();
+    if (e.key==='[') document.querySelector('.chapter-pager a[rel="prev"]')?.click();
+    if (e.key===']') document.querySelector('.chapter-pager a[rel="next"]')?.click();
   });
   const handle = button('',null, 'pane-grip');
   handle.setAttribute('aria-label','Resize study panel'); handle.title='Drag to resize or use left and right arrows';
@@ -328,11 +405,13 @@
         const go=el('a','Open '+anchor.textContent+' →');
         url.searchParams.set('version',version);go.href=url.href;
         preview.replaceChildren(el('strong',anchor.textContent+' · '+version),el('p',row[1]),go);
-        anchor.closest('.xref-strip').before(preview);
+        const strip=anchor.closest('.xref-strip');
+        if (strip) strip.before(preview);
+        else (anchor.closest('p,li,blockquote') || anchor.parentElement)?.after(preview);
       } catch { /* The original reference remains navigable. */ }
     }
     for (const event of ['pointerover','focusin','click']) panel.addEventListener(event,e=>{
-      const a=e.target.closest('#panel-xrefs .xref-local');
+      const a=e.target.closest('#panel-xrefs .xref-local, #panel-commentaries .inline-ref-local');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
       if (event==='click' && matchMedia('(hover:none)').matches && current!==a) {
         e.preventDefault(); e.stopImmediatePropagation();
