@@ -27,7 +27,11 @@
         button.setAttribute("aria-label", translations.get(code) + " (" + code + ")");
         button.setAttribute("aria-pressed", String(code === version));
       }
-      for (const passage of passages) passage.textContent = passage.dataset[version.toLowerCase()];
+      for (const passage of passages) {
+        passage.textContent = passage.dataset[version.toLowerCase()];
+        passage.classList.toggle("omitted", !passage.textContent);
+        passage.title = passage.textContent ? "" : "No separate verse in this edition";
+      }
       if (onVersionChange) onVersionChange();
     }
 
@@ -127,39 +131,14 @@
     jud: "jude",
     rev: "revelation", re: "revelation",
   };
-  let indexData = null;
-  let bookAliasMap = null;
-  let isLocalHost =
-    window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
-
-  function buildBookAliases(items) {
-    const map = new Map();
-    for (const it of items) {
-      if (it.kind !== "verse") continue;
-      const titleMatch = it.title.match(/^(.+?)\s+\d+:\d+$/);
-      if (!titleMatch) continue;
-      const canonical = titleMatch[1].toLowerCase();
-      map.set(canonical, canonical);
-      map.set(canonical.replace(/\s+/g, ""), canonical);
-      const slug = (it.url || "").split("/")[0].toLowerCase();
-      if (slug) map.set(slug, canonical);
+  const bm = window.Marrow;
+  function parseQuery(q, books) {
+    const aliases = new Map(Object.entries(EXTRA_BOOK_ALIASES));
+    for (const book of books) {
+      const name = book.title.toLowerCase();
+      for (const alias of [name, name.replaceAll(" ", ""), bm.slug(book)]) aliases.set(alias, name);
     }
-    for (const [alias, target] of Object.entries(EXTRA_BOOK_ALIASES)) {
-      if (map.has(target)) map.set(alias, target);
-    }
-    return map;
-  }
-
-  async function loadStaticIndex() {
-    if (indexData) return indexData;
-    try {
-      const res = await fetch(ROOT + "data/search-index.json");
-      indexData = await res.json();
-    } catch {
-      indexData = [];
-    }
-    bookAliasMap = buildBookAliases(indexData);
-    return indexData;
+    return parsePassageQuery(q, aliases);
   }
 
   function parsePassageQuery(q, aliases) {
@@ -189,103 +168,6 @@
     return { book, chapter, start: 1, end: 8 };
   }
 
-  function scoreItem(it, q, tokens) {
-    const titleLower = (it.title || "").toLowerCase();
-    const subLower = (it.subtitle || "").toLowerCase();
-    const idLower = (it.id || "").toLowerCase();
-    const hay = (it.search || `${it.title} ${it.subtitle} ${it.snippet} ${it.id}`).toLowerCase();
-
-    for (const tok of tokens) {
-      if (!hay.includes(tok)) return -1;
-    }
-
-    let score = 10;
-    if (idLower === q || titleLower === q) score += 100;
-    else if (titleLower.startsWith(q)) score += 70;
-    else if (titleLower.includes(q)) score += 50;
-    else if (tokens.every((t) => titleLower.includes(t) || subLower.includes(t))) score += 35;
-
-    if (hay.includes(q)) score += 25;
-    if (it.kind === "verse") score += 3;
-    else if (it.kind === "lexicon") score += 2;
-    else score += 1;
-    return score;
-  }
-
-  function searchStatic(rawQuery, items, aliases) {
-    const q = rawQuery.trim().toLowerCase();
-    if (!q) return [];
-
-    const passage = parsePassageQuery(q, aliases);
-    if (passage) {
-      const targets = new Set();
-      for (let v = passage.start; v <= Math.min(passage.end, passage.start + 15); v++) {
-        targets.add(`${passage.book} ${passage.chapter}:${v}`);
-      }
-      const verses = items.filter(
-        (it) => it.kind === "verse" && targets.has(it.title.toLowerCase())
-      );
-      const preferred = verses.filter((it) => it.lang === version);
-      const pickedVerses = preferred.length ? preferred : verses;
-      const comms = items.filter((it) => {
-        if (it.kind !== "commentary") return false;
-        const prefix = it.title.toLowerCase().split(" · ")[0];
-        return targets.has(prefix);
-      });
-      return [...pickedVerses, ...comms].slice(0, 12);
-    }
-
-    const tokens = q.split(/\s+/).filter(Boolean);
-    if (!tokens.length) return [];
-
-    const primary = [];
-    const fallbackVerses = [];
-    for (const it of items) {
-      const s = scoreItem(it, q, tokens);
-      if (s < 0) continue;
-      if (it.kind === "verse" && it.lang !== version) {
-        fallbackVerses.push({ it, s });
-      } else {
-        primary.push({ it, s });
-      }
-    }
-
-    primary.sort((a, b) => b.s - a.s);
-    const results = primary.slice(0, 10).map((x) => x.it);
-    const hasPrimaryVerse = results.some((r) => r.kind === "verse");
-    if (!hasPrimaryVerse && fallbackVerses.length) {
-      fallbackVerses.sort((a, b) => b.s - a.s);
-      for (const fb of fallbackVerses) {
-        if (results.length >= 10) break;
-        results.push(fb.it);
-      }
-    }
-    return results;
-  }
-
-  async function searchAll(rawQuery) {
-    const trimmed = rawQuery.trim();
-    if (!trimmed) return [];
-    const q = trimmed.toLowerCase();
-    const isPassage = /\d+$/.test(q) && /[a-z]\s+\d/.test(q);
-    if (isLocalHost && !isPassage) {
-      try {
-        const apiRes = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}&version=${version}`);
-        if (apiRes.ok) {
-          const ct = apiRes.headers.get("content-type") || "";
-          if (ct.includes("application/json")) {
-            return await apiRes.json();
-          }
-        }
-      } catch {
-        // Static server has no /api/search endpoint.
-      }
-      isLocalHost = false;
-    }
-    const items = await loadStaticIndex();
-    return searchStatic(trimmed, items, bookAliasMap || new Map());
-  }
-
   function resultHref(item) {
     const url = new URL(ROOT + item.url, location.href);
     if (item.kind === "verse") url.searchParams.set("version", item.lang || version);
@@ -294,6 +176,7 @@
   }
 
   function attachFinder(input, resultsEl, { prefix, onSelect } = {}) {
+    const controls = bm.filters(input, resultsEl, runSearch);
     let generation = 0;
     let debounceTimer = null;
     let activeIndex = -1;
@@ -342,7 +225,15 @@
         return;
       }
       const request = ++generation;
-      const matches = await searchAll(q);
+      resultsEl.innerHTML = '<div class="finder-item" role="status">Searching…</div>';
+      setExpanded(true);
+      let matches;
+      try {
+        matches = await bm.search(q, version, controls, parseQuery, () => request === generation);
+      } catch {
+        if (request === generation) resultsEl.innerHTML = '<div class="finder-item" role="status">Search data unavailable. Check your connection and try again.</div>';
+        return;
+      }
       if (request !== generation) return;
 
       activeIndex = -1;
@@ -368,10 +259,28 @@
           `;
         }).join("");
       }
+      const needles = (q.replace(/[“”]/g, '"').match(/"[^"]+"|[^\s"]+/g) || [])
+        .map(t => t.replaceAll('"', "").trim())
+        .filter(t => t.length >= 2);
+      if (needles.length) {
+        const re = new RegExp("(" + needles.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
+        for (const el of resultsEl.querySelectorAll(".finder-item-snip")) {
+          const text = el.textContent;
+          const parts = text.split(re);
+          if (parts.length < 3) continue;
+          el.replaceChildren(...parts.map((part, i) => {
+            if (i % 2 === 0) return part;
+            const mark = document.createElement("mark");
+            mark.textContent = part;
+            return mark;
+          }));
+        }
+      }
       setExpanded(true);
     }
 
     input.addEventListener("input", () => {
+      generation++;
       const q = input.value.trim();
       clearTimeout(debounceTimer);
       if (!q) {
@@ -420,7 +329,7 @@
   if (finderInput && finderResults) {
     homeFinder = attachFinder(finderInput, finderResults, { prefix: "home-finder" });
     document.addEventListener("click", (e) => {
-      if (!finderResults.contains(e.target) && e.target !== finderInput && !picker?.contains(e.target)) {
+      if (!finderResults.contains(e.target) && e.target !== finderInput && !picker?.contains(e.target) && !e.target.closest(".search-scope")) {
         homeFinder.dismiss();
       }
     });
@@ -500,6 +409,7 @@
     }
 
     document.addEventListener("keydown", (e) => {
+      if (document.querySelector("dialog.journal[open]")) return;
       const inEditable = e.target.matches("input,textarea,select");
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
@@ -637,8 +547,8 @@
     const sdModernWrap = document.getElementById("sd-modern-wrap");
 
     let drawerCard = null;
-    let activeTab = "commentaries";
-    let preferredAuthor = "all";
+    let activeTab = bm.get("tab","commentaries");
+    let preferredAuthor = bm.get("author","all");
     let currentAuthorFilter = "all";
 
     function isPanelVisible() {
@@ -659,7 +569,8 @@
         studyPanel.classList.add("is-open");
         if (studyBackdrop) studyBackdrop.hidden = false;
         document.body.classList.add("study-sheet-open");
-        if (focusPanel) studyPanel.focus();
+        bm.modalStudy(true);
+        if (focusPanel) studyPanel.focus({preventScroll:true});
       }
     }
 
@@ -668,7 +579,9 @@
       if (desktopMQ.matches) {
         studyLayout?.classList.add("panel-collapsed");
       } else {
+        bm.modalStudy(false);
         studyPanel.classList.remove("is-open");
+        drawerCard?.querySelector(".chapter-vnum")?.focus({preventScroll:true});
         if (studyBackdrop) studyBackdrop.hidden = true;
         document.body.classList.remove("study-sheet-open");
       }
@@ -676,6 +589,7 @@
 
     desktopMQ.addEventListener("change", () => {
       if (desktopMQ.matches) {
+        bm.modalStudy(false);
         studyPanel?.classList.remove("is-open");
         if (studyBackdrop) studyBackdrop.hidden = true;
         document.body.classList.remove("study-sheet-open");
@@ -688,8 +602,11 @@
     function setActiveTab(name) {
       if (!tabPanels[name]) return;
       activeTab = name;
+      bm.put("tab",name);
+      if (name === "language" && drawerCard) bm.interlinear(drawerCard);
       for (const btn of tabButtons) {
         const selected = btn.dataset.tab === name;
+        btn.tabIndex = selected ? 0 : -1;
         btn.setAttribute("aria-selected", String(selected));
       }
       for (const [key, panel] of Object.entries(tabPanels)) {
@@ -700,6 +617,14 @@
 
     for (const btn of tabButtons) {
       btn.addEventListener("click", () => setActiveTab(btn.dataset.tab));
+      btn.addEventListener("keydown", e => {
+        const i = tabButtons.indexOf(btn);
+        const next = {ArrowLeft:(i+2)%3, ArrowRight:(i+1)%3, Home:0, End:2}[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        tabButtons[next].click();
+        tabButtons[next].focus();
+      });
     }
 
     function setChapterActive(card) {
@@ -709,6 +634,10 @@
     function buildCompareList(card) {
       const p = card.querySelector(".scripture-text");
       if (!p) return "";
+      const words = new Set(p.textContent.toLowerCase().match(/[\p{L}’]+/gu));
+      const compare = text => text.split(/([\p{L}’]+)/gu).map((part,i) =>
+        i%2 && !words.has(part.toLowerCase()) ? '<mark>'+escapeHtml(part)+'</mark>' : escapeHtml(part)
+      ).join("");
       const rows = [
         ["BSB", p.dataset.bsb || ""],
         ["KJV", p.dataset.kjv || ""],
@@ -717,7 +646,7 @@
       return rows.map(([code, text]) => `
         <div class="sd-compare-row${code === version ? " is-active" : ""}">
           <dt>${code}</dt>
-          <dd>${escapeHtml(text.trim())}</dd>
+          <dd>${compare(text.trim())}</dd>
         </div>
       `).join("");
     }
@@ -818,7 +747,12 @@
               }
             }
           }
-          details.appendChild(bodyWrap);
+          const cite = document.createElement("button");
+          cite.className = "verse-act-btn";
+          cite.textContent = "Copy with citation";
+          const ref = drawerCard.dataset.ref;
+          cite.onclick = () => copyText(bodyWrap.innerText + "\n\n— " + [authorName, work, ref].filter(Boolean).join(", ") + "\n" + location.origin + location.pathname + "#" + item.id, cite);
+          details.append(bodyWrap,cite);
           details.addEventListener("toggle", updateCollapseButton);
           sdCommList.appendChild(details);
         }
@@ -868,6 +802,7 @@
       const btn = e.target.closest(".filter-pill");
       if (!btn) return;
       preferredAuthor = btn.dataset.author || "all";
+      bm.put("author",preferredAuthor);
       applyAuthorFilter(preferredAuthor);
     });
 
@@ -950,8 +885,9 @@
       return xrefCount;
     }
 
-    function openStudyDrawer(card, { focusId = null, updateHash = true, reveal = true } = {}) {
+    function openStudyDrawer(card, { focusId = null, updateHash = true, reveal = true, extend = false } = {}) {
       if (!studyPanel || !card) return;
+      bm.select(card,extend);
       drawerCard = card;
       activeCard = card;
       setChapterActive(card);
@@ -1035,15 +971,14 @@
       studyBackdrop?.addEventListener("click", hideStudyPanel);
       sdCopy?.addEventListener("click", async () => {
         if (!drawerCard) return;
-        const ref = drawerCard.dataset.ref || "";
-        const text = (drawerCard.querySelector(".scripture-text")?.textContent || "").trim();
+        const {label:ref,quote:text} = bm.selection();
         await copyText(`${ref} — "${text}" (${version})`, sdCopy);
       });
       sdLink?.addEventListener("click", async () => {
         if (!drawerCard) return;
         const url = new URL(`${window.location.origin}${window.location.pathname}`);
         url.searchParams.set("version", version);
-        url.hash = drawerCard.id;
+        url.hash = bm.selection().hash;
         await copyText(url.href, sdLink);
       });
       studyPanel.addEventListener("click", (e) => {
@@ -1072,7 +1007,7 @@
         if (sel && !sel.isCollapsed && sel.toString().trim()) return;
         const card = e.target.closest(".verse-card");
         if (!card) return;
-        openStudyDrawer(card);
+        openStudyDrawer(card, { extend: e.shiftKey });
       });
     }
 
@@ -1148,7 +1083,8 @@
 
     // Initial verse selection: handle commentary hash, verse hash, or default to verse 1 on desktop
     // Deferred scripts can run before the browser applies :target.
-    const initialTarget = document.getElementById(location.hash.slice(1));
+    const [initialId, lastVerse] = location.hash.slice(1).split(/-(?=\d+$)/);
+    const initialTarget = document.getElementById(initialId);
     const note = initialTarget?.matches(".commentary-item") ? initialTarget : null;
     const targetedVerse = initialTarget?.matches(".verse-card") ? initialTarget : null;
     if (note) {
@@ -1159,6 +1095,10 @@
       }
     } else if (targetedVerse) {
       openStudyDrawer(targetedVerse, { updateHash: false, reveal: desktopMQ.matches });
+      if (lastVerse && document.getElementById("v"+lastVerse)) {
+        bm.select(document.getElementById("v"+lastVerse),true);
+        targetedVerse.scrollIntoView({block:"center"});
+      }
     } else if (visible.length) {
       openStudyDrawer(visible[0], { updateHash: false, reveal: desktopMQ.matches });
     }
@@ -1166,7 +1106,7 @@
     document.addEventListener("keydown", e => {
       const lexOpen = document.getElementById("lex-drawer")?.open;
       const searchOpen = document.getElementById("search-modal")?.open;
-      if (lexOpen || searchOpen) return;
+      if (lexOpen || searchOpen || document.querySelector("dialog[open]")) return;
 
       if (e.key === "Escape") {
         if (toolsPanel && !toolsPanel.hidden) {
@@ -1266,6 +1206,7 @@
         return `<a class="xref-chip" href="https://www.biblegateway.com/passage/?search=${q}&version=WEB" target="_blank" rel="noopener">${escapeHtml(r)}</a>`;
       }).join("");
 
+      if (entry.strongs) bm.concordance(entry.strongs,refsBox);
       drawer.showModal();
       drawer.querySelector(".lex-drawer-body").scrollTop = 0;
     }
@@ -1281,6 +1222,17 @@
       if (!trigger) return;
       const code = trigger.dataset.strongs;
       const map = await getLexMap();
+      if (trigger.dataset.aligned) {
+        const [item] = code ? await bm.dictionary(code) : [];
+        openDrawer({
+          language: trigger.dataset.lang, strongs:code, lemma:item?.lemma || trigger.dataset.surface,
+          translit:trigger.dataset.translit, gloss:trigger.dataset.gloss,
+          pos:trigger.dataset.surface, morphology:trigger.dataset.morph,
+          definition:item?.def || "No matching Strong’s entry.",
+          notes:[item?.derivation, map.get(code)?.notes].filter(Boolean).join(" ")
+        });
+        return;
+      }
       if (code && map.has(code)) {
         openDrawer(map.get(code));
         return;
@@ -1314,8 +1266,9 @@
 
     function applyLexSearch() {
       const q = lexSearch.value.trim().toLowerCase();
-      const hashId = decodeURIComponent(location.hash.replace(/^#/, "")).trim();
+      const hashId = location.hash.slice(1).trim();
       let shown = 0;
+      bm.lexicon(q || hashId, activeLang, lexCards);
 
       if (!q) {
         const targetId = hashId.toLowerCase();

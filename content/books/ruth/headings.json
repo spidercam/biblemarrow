@@ -1,0 +1,50 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Naomi Becomes a Widow",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 6,
+    "title": "Ruth’s Loyalty to Naomi",
+    "range": "1:6"
+  },
+  {
+    "chapter": 1,
+    "start": 19,
+    "title": "The Return to Bethlehem",
+    "range": "1:19"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Boaz Meets Ruth",
+    "range": "2:1"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Ruth’s Redemption Assured",
+    "range": "3:1"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "Boaz Redeems Ruth",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 13,
+    "title": "Boaz Marries Ruth",
+    "range": "4:13"
+  },
+  {
+    "chapter": 4,
+    "start": 18,
+    "title": "The Line of David",
+    "range": "4:18"
+  }
+]

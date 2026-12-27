@@ -1,0 +1,444 @@
+(() => {
+  const bm = window.Marrow, root = window.BIBLEMARROW_ROOT;
+  const $ = id => document.getElementById(id);
+  const el = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  function button(text, fn, cls = 'reader-nav-btn') {
+    const node = el('button',text,cls);
+    node.type = 'button';
+    node.onclick = fn;
+    return node;
+  }
+  function modal(title) {
+    const dialog = el('dialog',null,'journal');
+    dialog.setAttribute('aria-label',title);
+    const head = el('header');
+    head.append(el('h2',title),button('Close', () => dialog.close()));
+    dialog.append(head);
+    document.body.append(dialog);
+    dialog.onclose = () => dialog.remove();
+    dialog.onclick = e => { if (e.target === dialog) {
+      const r = dialog.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientY < r.top || e.clientX > r.right || e.clientY > r.bottom) dialog.close();
+    }};
+    return dialog;
+  }
+  function field(parent, label, input) {
+    const wrap = el('label',label);
+    wrap.append(input);
+    parent.append(wrap);
+    return input;
+  }
+  function select(options, initial) {
+    const box = el('select');
+    for (const [id,label] of Object.entries(options)) box.add(new Option(label,id));
+    box.value = initial;
+    return box;
+  }
+  function download(filename, text) {
+    const a = el('a');
+    a.download = filename;
+    a.href = URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  const colors = {none:'No highlight',gold:'Gold',sage:'Sage',blue:'Blue',rose:'Rose'};
+  const settings = bm.get('type',{});
+  const style = document.documentElement.style;
+  function apply() {
+    style.setProperty('--reader-font',settings.font === 'sans' ? 'var(--font-sans)' :
+      settings.font === 'classic' ? 'Georgia,serif' : 'var(--font-serif)');
+    if (settings.size) style.setProperty('--reader-size',settings.size+'px');
+    if (settings.spacing) style.setProperty('--reader-spacing',settings.spacing);
+    if (settings.width) style.setProperty('--reader-width',settings.width+'ch');
+    if (settings.pane) style.setProperty('--study-width',settings.pane+'%');
+    document.body.classList.toggle('no-headings',!!settings.plain);
+  }
+  apply();
+  function preferences() {
+    const d = modal('Reading preferences');
+    const theme = field(d,'Page',select({light:'Light',paper:'Paper',dark:'Dark'},document.documentElement.dataset.theme));
+    theme.onchange = () => {
+      document.documentElement.dataset.theme = theme.value;
+      try { localStorage.setItem('biblemarrow-theme',theme.value); } catch {}
+    };
+    const font = field(d,'Typeface',select({serif:'Newsreader',classic:'Georgia',sans:'Inter'},settings.font || 'serif'));
+    const change = (key,value) => { settings[key] = value; apply(); bm.put('type',settings); };
+    font.onchange = () => change('font',font.value);
+    for (const [key,label,min,max,step,value] of [
+      ['size','Type size',16,34,1,21],['spacing','Line spacing',1.35,2.35,0.05,1.85],
+      ['width','Line width',30,75,1,60],['pane','Study panel (%)',34,56,1,42]
+    ]) {
+      const input = field(d,label,el('input'));
+      Object.assign(input,{type:'range',min,max,step,value:settings[key] ?? value});
+      input.oninput = () => change(key,Number(input.value));
+    }
+    const plain = field(d,'Hide editorial headings',el('input'));
+    plain.type = 'checkbox'; plain.checked = !!settings.plain;
+    plain.onchange = () => change('plain',plain.checked);
+    d.append(el('h3','Keyboard shortcuts'),el('p','/ Search · J / K Next or previous verse · 1–3 Study tabs · F Focus mode · Esc Close · ? Preferences'));
+    d.showModal();
+  }
+
+  const plans = {
+    'Seven days in John':['john/1/','john/3/','john/6/','john/10/','john/15/','john/19/','john/20/'],
+    'A week in the Psalms':[1,8,23,46,51,103,139].map(n => 'psalms/'+n+'/')
+  };
+  const toolbar = $('reader-actions');
+  const cards = [...document.querySelectorAll('.verse-card')];
+  const path = toolbar && toolbar.dataset.book + '/' + ($('chapter-select') ? toolbar.dataset.chapter+'/' : '');
+  const version = () => document.querySelector('[data-version][aria-pressed="true"]')?.dataset.version || 'BSB';
+  function link(href,text) {
+    const a = el('a',text);
+    a.href = root + href;
+    return a;
+  }
+  function notebook() {
+    const d = modal('My study');
+    const notes = bm.get('notes',{});
+    const entries = Object.values(notes).sort((a,b) => b.time-a.time);
+    d.append(el('p','Saved in this browser. Export a backup before clearing site data.'));
+    const summary = el('div',null,'journal-list');
+    const filter = field(d,'Collection',select(Object.fromEntries(['',...new Set(entries.map(n=>n.collection).filter(Boolean))].map(k=>[k,k || 'All saved passages'])),''));
+    filter.onchange = () => {
+      summary.replaceChildren();
+      for (const note of entries) {
+        if (filter.value && filter.value !== note.collection) continue;
+        const item = el('article');
+        item.dataset.tint = note.tint;
+        item.append(link(note.url,note.label),el('small',[note.collection,note.version].filter(Boolean).join(' · ')),el('p',note.text));
+        summary.append(item);
+      }
+      if (!entries.length) summary.append(el('p','Select a verse and choose Save or note to start a collection.'));
+    };
+    filter.onchange();
+    const actions = el('div',null,'reader-row');
+    actions.append(button('Export Markdown',()=>download('bible-marrow.md',entries.map(n=>
+      '## '+n.label+' ('+n.version+')\n\n> '+n.quote+'\n\n'+n.text+'\n\n'+n.collection).join('\n\n'))));
+    actions.append(button('Back up',()=>download('bible-marrow.json',JSON.stringify({notes,plan:bm.get('plan',{})}))));
+    const restore = el('input'); restore.type='file'; restore.accept='.json'; restore.hidden=true;
+    actions.append(button('Import backup',()=>restore.click()),restore);
+    restore.onchange = async () => {
+      try {
+        const backup = JSON.parse(await restore.files[0].text());
+        const merged = bm.get('notes',{});
+        for (const [id,n] of Object.entries(backup.notes)) {
+          if (!/^[a-z0-9-]+\/(?:\d+\/)?#v\d+(?:-\d+)?$/.test(id) ||
+              !['BSB','WEB','KJV'].includes(n.version) || !Object.hasOwn(colors,n.tint) ||
+              !['text','quote','label','collection'].every(k => typeof n[k] === 'string') ||
+              !Number.isFinite(n.time)) throw Error();
+          n.url = id.replace('#','?version='+n.version+'#');
+          if (!merged[id] || merged[id].time < n.time) merged[id] = n;
+        }
+        if (!bm.put('notes',merged) || !bm.put('plan',{...backup.plan,...bm.get('plan',{})})) throw Error();
+        paint(); d.close(); notebook();
+      } catch { d.append(el('p','Could not import this backup. Check the file and available storage.')); }
+    };
+    d.append(summary,actions,el('h3','Reading plans'));
+    for (const [name,chapters] of Object.entries(plans)) {
+      const details = el('details'), progress = el('summary');
+      const update = () => { progress.textContent = name+' · '+chapters.filter(c=>bm.get('plan',{})[c]).length+' / '+chapters.length; };
+      update(); details.append(progress);
+      chapters.forEach((c,i) => {
+        const row = el('div',null,'reader-row'), check = el('input');
+        check.type='checkbox'; check.checked=!!bm.get('plan',{})[c]; check.setAttribute('aria-label','Complete day '+(i+1));
+        check.onchange = () => { bm.put('plan',{...bm.get('plan',{}),[c]:check.checked}); update(); };
+        row.append(check,link(c,'Day '+(i+1)+' · '+c.replaceAll('/',' ').trim().replace(/^./,x=>x.toUpperCase())));
+        details.append(row);
+      });
+      d.append(details);
+    }
+    d.append(el('h3','Recently read'));
+    for (const h of bm.get('history',[])) d.append(link(h.url,h.label));
+    d.append(button('Clear history and searches',()=>{ bm.put('history',[]); bm.put('recent',[]); d.close(); }));
+    d.showModal();
+  }
+  const library = button('My study',notebook,'my-study');
+  document.querySelector('.header-actions')?.prepend(library);
+  const previous = bm.get('history',[])[0];
+  if ($('global-finder') && previous) {
+    const resume = link(previous.url,'Continue reading · '+previous.label+' →');
+    resume.className = 'resume';
+    document.querySelector('.examples')?.after(resume);
+  }
+
+  function paint() {
+    const notes = bm.get('notes',{});
+    for (const c of cards) { delete c.dataset.tint; c.classList.remove('bookmarked'); }
+    for (const [key,n] of Object.entries(notes)) {
+      if (!key.startsWith(path+'#')) continue;
+      const [start,end=start] = key.split('#v')[1].split('-').map(Number);
+      for (const c of cards) if (+c.dataset.verse>=start && +c.dataset.verse<=end) {
+        c.dataset.tint=n.tint; c.classList.add('bookmarked');
+      }
+    }
+  }
+  if (!toolbar) return;
+  paint();
+  let selected = [], anchor;
+  function range(first,last) {
+    selected = cards.slice(Math.min(first,last),Math.max(first,last)+1);
+    cards.forEach(c=>c.classList.toggle('in-range',selected.length>1 && selected.includes(c)));
+    save.textContent = selected.length>1 ? 'Save '+selected.length+' verses' : 'Save or note';
+    $('sd-copy').title = 'Copy '+selected.length+' verse(s)';
+  }
+  const label = () => selected[0].dataset.ref + (selected.length>1 ? '–'+selected.at(-1).dataset.verse : '');
+  const quote = () => selected.map(c=>c.querySelector('.scripture-text').textContent).join(' ');
+  const key = () => path+'#'+selected[0].id+(selected.length>1?'-'+selected.at(-1).dataset.verse:'');
+  bm.selection = () => ({label:label(),quote:quote(),hash:key().split('#')[1]});
+  bm.select = (card,extend) => {
+    if (!extend || anchor == null) anchor = cards.indexOf(card);
+    range(anchor,cards.indexOf(card));
+  };
+  function edit() {
+    const d = modal('Save passage');
+    const start = field(d,'From verse',select(Object.fromEntries(cards.map(c=>[c.dataset.verse,c.dataset.verse])),selected[0].dataset.verse));
+    const end = field(d,'Through verse',select(Object.fromEntries(cards.map(c=>[c.dataset.verse,c.dataset.verse])),selected.at(-1).dataset.verse));
+    const preview = el('blockquote');
+    d.append(preview);
+    const tint = field(d,'Highlight',select(colors,'none'));
+    const collection = field(d,'Collection',el('input'));
+    collection.placeholder='e.g. Prayer';
+    const note = field(d,'Private note',el('textarea')); note.rows=4;
+    const status = el('p'); status.setAttribute('role','status');
+    function commit(remove) {
+      const notes = bm.get('notes',{});
+      if (remove) delete notes[key()];
+      else notes[key()] = {label:label(),quote:quote(),version:version(),url:key().replace('#','?version='+version()+'#'),
+        text:note.value,collection:collection.value.trim(),tint:tint.value,time:Date.now()};
+      if (!bm.put('notes',notes)) { status.textContent='Could not save. Check browser storage.'; return; }
+      paint(); d.close();
+    }
+    const remove = button('Remove saved passage',()=>commit(true));
+    function load() {
+      range(start.selectedIndex,end.selectedIndex);
+      const n = bm.get('notes',{})[key()];
+      preview.textContent = label()+' · '+quote();
+      remove.hidden = !n;
+      tint.value = n?.tint || 'none'; collection.value=n?.collection || ''; note.value=n?.text || '';
+    }
+    start.onchange = end.onchange = load;
+    load();
+    d.append(status,button('Save passage',()=>commit(false)),remove);
+    d.showModal();
+  }
+  const save = button('Save or note',edit,'verse-act-btn');
+  $('sd-copy').before(save);
+  const focus = button('Focus',()=> {
+    const active = document.body.classList.toggle('reading-only');
+    focus.textContent = active?'Exit focus':'Focus';
+    focus.setAttribute('aria-pressed',String(active));
+  });
+  toolbar.append(button('Aa · Appearance',preferences),focus,button('My study',notebook),button('Print',()=>window.print()));
+  document.addEventListener('keydown',e=>{
+    if (document.querySelector('dialog[open]') || e.target.matches('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key==='?') preferences();
+    if (e.key==='f' || (e.key==='Escape' && document.body.classList.contains('reading-only'))) focus.click();
+  });
+  const handle = button('',null, 'pane-grip');
+  handle.setAttribute('aria-label','Resize study panel'); handle.title='Drag to resize or use left and right arrows';
+  $('study-drawer').prepend(handle);
+  const resize = value => {
+    settings.pane = Math.max(34,Math.min(56,value)); apply(); bm.put('type',settings);
+  };
+  handle.onpointerdown = e => handle.setPointerCapture(e.pointerId);
+  handle.onpointermove = e => {
+    if (!handle.hasPointerCapture(e.pointerId)) return;
+    const rect = document.querySelector('.study-layout').getBoundingClientRect();
+    resize(Math.round(100*(rect.right-e.clientX)/rect.width));
+  };
+  handle.onkeydown = e => {
+    if (!['ArrowLeft','ArrowRight'].includes(e.key)) return;
+    e.preventDefault(); resize((settings.pane || 42)+(e.key==='ArrowLeft'?2:-2));
+  };
+  let timer;
+  function remember() {
+    const c = cards.findLast(c=>c.getBoundingClientRect().top<145) || cards[0];
+    const entry = {url:path+'?version='+version()+'#'+c.id,label:c.dataset.ref};
+    bm.put('history',[entry,...bm.get('history',[]).filter(h=>h.url.split('?')[0]!==path)].slice(0,24));
+    bm.put('position:'+path,{id:c.id,offset:c.getBoundingClientRect().top});
+  }
+  if (!location.hash && !location.search) {
+    const pos = bm.get('position:'+path);
+    if (pos && $(pos.id)) window.addEventListener('load',()=>scrollBy(0,$(pos.id).getBoundingClientRect().top-pos.offset),{once:true});
+  }
+  window.addEventListener('scroll',()=>{ clearTimeout(timer); timer=setTimeout(remember,350); },{passive:true});
+  window.addEventListener('pagehide',remember);
+  window.addEventListener('load',()=>setTimeout(remember,400));
+})();
+
+(() => {
+  const bm = window.Marrow, root = window.BIBLEMARROW_ROOT;
+  const $ = id => document.getElementById(id);
+  function el(tag,text,cls) {
+    const node = document.createElement(tag);
+    node.textContent = text || '';
+    if (cls) node.className=cls;
+    return node;
+  }
+  const panel = $('study-drawer');
+  bm.modalStudy = open => {
+    for (const target of document.querySelectorAll('.study-main,.site-header,.site-footer')) target.inert=open;
+    if (open) {
+      panel.setAttribute('role','dialog');
+      panel.setAttribute('aria-modal','true');
+    } else {
+      panel.removeAttribute('role');
+      panel.removeAttribute('aria-modal');
+    }
+  };
+  let start;
+  const header = panel?.querySelector('.study-drawer-header');
+  header?.addEventListener('touchstart',e=>{start=e.touches[0];},{passive:true});
+  header?.addEventListener('touchend',e=>{
+    const end=e.changedTouches[0];
+    if (start && panel.classList.contains('is-open') && end.clientX-start.clientX>80 && Math.abs(end.clientY-start.clientY)<50) $('sd-close').click();
+  });
+  panel?.addEventListener('keydown',e=>{
+    if (e.key!=='Tab' || !panel.classList.contains('is-open')) return;
+    const nodes=[...panel.querySelectorAll('button,summary,a[href],input,[tabindex="0"]')].filter(n=>n.tabIndex>=0 && !n.disabled && n.getClientRects().length);
+    const first=nodes[0], last=nodes.at(-1);
+    if (e.shiftKey && [first,panel].includes(e.target)) {e.preventDefault();last?.focus();}
+    else if (!e.shiftKey && e.target===last) {e.preventDefault();first?.focus();}
+  });
+  if (panel) {
+    const toggle=el('input'); toggle.type='checkbox'; toggle.checked=bm.get('diff',false);
+    toggle.onchange=()=>{panel.classList.toggle('diff',toggle.checked);bm.put('diff',toggle.checked);};
+    toggle.onchange();
+    const label=el('label',' Mark words absent from selected translation');
+    label.prepend(toggle); $('sd-compare').querySelector('summary').after(label);
+    const preview=el('aside',null,'ref-preview');
+    let current;
+    async function show(anchor) {
+      const url=new URL(anchor.href);
+      const parts=url.pathname.split('/').filter(Boolean);
+      const chapter=/^\d+$/.test(parts.at(-1)) ? parts.pop() : '1';
+      const slug=parts.at(-1);
+      current=anchor;
+      const version=document.querySelector('[data-version][aria-pressed="true"]')?.dataset.version || 'BSB';
+      try {
+        const rows=await bm.data(slug+'-'+version+'.json');
+        if (current!==anchor || !anchor.isConnected) return;
+        const row=rows.find(([ref])=>ref===chapter+':'+url.hash.slice(2));
+        if (!row) return;
+        const go=el('a','Open '+anchor.textContent+' →');
+        url.searchParams.set('version',version);go.href=url.href;
+        preview.replaceChildren(el('strong',anchor.textContent+' · '+version),el('p',row[1]),go);
+        anchor.closest('.xref-strip').before(preview);
+      } catch { /* The original reference remains navigable. */ }
+    }
+    for (const event of ['pointerover','focusin','click']) panel.addEventListener(event,e=>{
+      const a=e.target.closest('#panel-xrefs .xref-local');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (event==='click' && matchMedia('(hover:none)').matches && current!==a) {
+        e.preventDefault(); e.stopImmediatePropagation();
+      }
+      if (event==='pointerover' && e.pointerType==='touch') return;
+      show(a);
+    },true);
+  }
+
+  bm.interlinear = async card => {
+    const target=$('panel-language');
+    if (target.querySelector('.alignment')) return;
+    const box=el('section','Loading word studies…','alignment');
+    target.append(box);
+    const {book,chapter}=$('reader-actions').dataset;
+    try {
+      const rows=await bm.data(book+'.gz');
+      const words=rows[chapter+':'+card.dataset.verse] || [];
+      const lang=card.querySelector('.original-line')?.lang || (words[0]?.[4]?.startsWith('H')?'he':'grc');
+      const strip=el('div',null,'aligned-words');
+      strip.dir=lang==='grc'?'ltr':'rtl';
+      for (const [surface,translit,gloss,morph,code] of words) {
+        const token=el('button',null,'il-token il-linked');
+        Object.assign(token.dataset,{surface,translit:translit||'',gloss:gloss||'',morph:morph||'',strongs:code,
+          aligned:'true',lang:({he:'Hebrew',arc:'Aramaic',grc:'Greek'})[lang]});
+        const word=el('span',surface,'il-surface');word.lang=lang;
+        token.dir='ltr'; token.title=morph || '';
+        token.append(word,el('span',gloss,'il-gloss'),el('small',code));
+        strip.append(token);
+      }
+      box.replaceChildren(el('h3','Berean interlinear'),el('p',words.length?
+        'Source order · BSB renderings. Select a word for grammar and concordance. Textual variants may differ from the line above.':
+        'No alignment in this edition.'),strip);
+    } catch { box.textContent='Word data unavailable. Reopen the verse to retry.'; }
+  };
+
+  bm.concordance = (code,host) => {
+    const details=el('details',null,'concordance');
+    const title=el('summary','Find all verses · '+code);
+    details.append(title); host.append(details);
+    details.ontoggle=async()=>{
+      if (!details.open || details.children.length>1) return;
+      title.textContent='Loading references…';
+      try {
+        const key=code[0]+Math.floor(Number(code.slice(1))/100);
+        const [index,books]=await Promise.all([bm.data('refs-'+key+'.gz'),bm.books()]);
+        const refs=index[code]||[];
+        title.textContent=refs.length+' verses in the Berean tables · '+code;
+        let offset=0;
+        const more=el('button','Show more','reader-nav-btn');
+        details.append(more);
+        more.onclick=()=>{
+          for (const ref of refs.slice(offset,offset+40)) {
+            const split=ref.lastIndexOf(' ');
+            const book=books.find(b=>b.title===ref.slice(0,split));
+            if (!book) continue;
+            const a=el('a',ref,'xref-chip xref-local');
+            a.href=root+bm.href(book,ref.slice(split+1));
+            more.before(a);
+          }
+          offset+=40; more.hidden=offset>=refs.length;
+        };
+        more.click();
+      } catch {title.textContent='References unavailable · close and retry';}
+    };
+  };
+  let request=0;
+  bm.lexicon = async (query,language,cards) => {
+    const grid=$('lex-grid'), id=++request;
+    grid.querySelectorAll('.dictionary').forEach(n=>n.remove());
+    if (!query) return;
+    const status=$('lex-status');
+    try {
+      const results=await bm.dictionary(query,language);
+      if (id!==request) return;
+      for (const item of results) {
+        const existing=cards.find(c=>c.id===item.code && !c.hidden);
+        if (existing) {
+          if (!existing.querySelector('.concordance')) bm.concordance(item.code,existing);
+          continue;
+        }
+        const box=el('article',null,'lex-card flow dictionary');
+        const a=el('a',item.language+' · '+item.code);a.href='#'+item.code;
+        const lemma=el('h2',item.lemma,'lex-lemma');lemma.dir=item.language==='Greek'?'ltr':'rtl';
+        box.append(a,lemma,el('small',item.translit),el('p',item.def),el('p',item.gloss?'KJV · '+item.gloss:''));
+        const related=el('p');
+        for (const part of item.derivation.split(/([GH]\d+)/g)) {
+          if (/^[GH]\d+$/.test(part)) {
+            const ref=el('a',part);ref.href='#'+part;related.append(ref);
+          } else related.append(part);
+        }
+        box.append(related,el('small','Strong’s Dictionary · Open Scriptures'));
+        bm.concordance(item.code,box);grid.append(box);
+      }
+      status.hidden=results.length>0 || cards.some(c=>!c.hidden);
+      status.textContent='No matching dictionary entries.';
+      $('lex-hint').hidden=true;
+    } catch {
+      if (id===request) { status.hidden=false;status.textContent='Full dictionary unavailable. Showing local study notes only.'; }
+    }
+  };
+})();
+
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  navigator.serviceWorker.register(window.BIBLEMARROW_ROOT+'sw.js').then(async()=>{
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) await fetch(location.pathname);
+  }).catch(()=>{});
+}

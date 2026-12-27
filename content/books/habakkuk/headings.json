@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Habakkuk’s First Complaint",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 5,
+    "title": "The LORD’s Answer",
+    "range": "1:5"
+  },
+  {
+    "chapter": 1,
+    "start": 12,
+    "title": "Habakkuk’s Second Complaint",
+    "range": "1:12"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "The LORD Answers Again",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 6,
+    "title": "Woe to the Chaldeans",
+    "range": "2:6"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Habakkuk’s Prayer",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 17,
+    "title": "Habakkuk Rejoices",
+    "range": "3:17"
+  }
+]

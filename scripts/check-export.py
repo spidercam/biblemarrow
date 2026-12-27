@@ -1,19 +1,112 @@
-"""Verify representative public routes and the reader's data files."""
+"""Verify exported pages, internal links, Scripture translations, study data, and budgets."""
+from collections import Counter
+import gzip
 import json
+import os
 from pathlib import Path
+import re
 
 root = Path("dist")
-for route in ("index.html", "john/3/index.html", "lexicon/index.html", "404.html"):
-    html = (root / route).read_text(encoding="utf-8")
+
+# 1. Core assets
+for asset in ("assets/app.js", "assets/style.css", "reader.js", "search.js", "sw.js"):
+    p = root / asset
+    if not p.exists() or not p.stat().st_size:
+        raise SystemExit(f"Missing or empty asset: {asset}")
+
+# 2. Validate every HTML page for completeness, duplicate IDs, and internal links/anchors
+html_files = sorted(root.rglob("*.html"))
+if len(html_files) < 1100:
+    raise SystemExit(f"Expected full Bible export, found only {len(html_files)} HTML pages")
+
+ids = {}
+links = []
+duplicates = []
+for f in html_files:
+    html = f.read_text(encoding="utf-8")
+    key = str(f.relative_to(root))
     if "<title>" not in html or "</html>" not in html:
-        raise SystemExit(f"Incomplete document: {route}")
-    if route.startswith("john/") and 'id="v16"' not in html:
-        raise SystemExit("John 3:16 is missing its anchor")
-for asset in ("assets/app.js", "assets/style.css"):
-    if not (root / asset).stat().st_size:
-        raise SystemExit(f"Empty asset: {asset}")
-for name, key in (("search-index", "url"), ("lexicon", "strongs")):
-    rows = json.loads((root / "data" / f"{name}.json").read_bytes())
-    if not isinstance(rows, list) or not rows or not all(row.get(key) for row in rows):
-        raise SystemExit(f"Invalid {name} data")
-    print(f"{name}: {len(rows)} entries")
+        raise SystemExit(f"Incomplete HTML document: {key}")
+    found_ids = re.findall(r'\sid="([^"]+)"', html)
+    if len(found_ids) != len(set(found_ids)):
+        duplicates.append((key, Counter(found_ids).most_common(1)[0]))
+    ids[key] = set(found_ids)
+    for url in re.findall(r'<a [^>]*?href="([^"]*)"', html):
+        if ":" in url.split("/")[0] or url.startswith("//"):
+            continue
+        path, _, hashid = url.partition("#")
+        if path.startswith("/"):
+            page = path.lstrip("/").rstrip("/") + "/index.html" if path != "/" else "index.html"
+        elif path:
+            page = os.path.normpath(os.path.join(os.path.dirname(key), path))
+            if not page.endswith(".html"):
+                page = os.path.normpath(os.path.join(page, "index.html"))
+        else:
+            page = key
+        links.append((key, url, page, hashid))
+
+if duplicates:
+    raise SystemExit(f"Duplicate element IDs found: {duplicates[:5]}")
+
+broken = [(src, url, page, h) for src, url, page, h in links if page not in ids or (h and h not in ids[page])]
+if broken:
+    raise SystemExit(f"Broken internal links ({len(broken)}): {broken[:10]}")
+
+# Representative route checks
+john3 = (root / "john/3/index.html").read_text(encoding="utf-8")
+if 'id="v16"' not in john3:
+    raise SystemExit("John 3:16 is missing its anchor")
+if "Jesus and Nicodemus" not in john3:
+    raise SystemExit("John 3 is missing Berean editorial passage heading")
+
+# 3. Search index budget & completeness
+search_index_path = root / "data/search-index.json"
+search_size = search_index_path.stat().st_size
+if search_size > 512_000:
+    raise SystemExit(f"search-index.json exceeds 500 KB budget: {search_size} bytes")
+
+search_rows = json.loads(search_index_path.read_bytes())
+books = [r for r in search_rows if r.get("kind") == "book"]
+if len(books) != 66:
+    raise SystemExit(f"Expected 66 books in search-index.json, found {len(books)}")
+
+lexicon_rows = json.loads((root / "data/lexicon.json").read_bytes())
+if not isinstance(lexicon_rows, list) or not all(r.get("strongs") for r in lexicon_rows):
+    raise SystemExit("Invalid lexicon.json data")
+
+# 4. Per-book translation integrity, notes, original text, and interlinear data
+for book in books:
+    slug = book["url"].split("/")[0]
+    versions = {}
+    for ver in ("BSB", "KJV", "WEB"):
+        p = root / "data" / f"{slug}-{ver}.json"
+        if not p.exists():
+            raise SystemExit(f"Missing translation search data: {p}")
+        rows = json.loads(p.read_bytes())
+        if not rows:
+            raise SystemExit(f"Empty translation search data: {p}")
+        versions[ver] = [r[1] for r in rows]
+    if versions["BSB"] == versions["KJV"] or versions["BSB"] == versions["WEB"]:
+        raise SystemExit(f"Translation data for {slug} is identical to BSB")
+    for suffix in ("notes.json", "original.json"):
+        p = root / "data" / f"{slug}-{suffix}"
+        if not p.exists():
+            raise SystemExit(f"Missing study data: {p}")
+    interlinear = root / "data" / f"{slug}.gz"
+    if not interlinear.exists() or not json.load(gzip.open(interlinear)):
+        raise SystemExit(f"Missing or empty interlinear data: {interlinear}")
+
+# 5. Dictionary and concordance integrity
+dictionary = json.load(gzip.open(root / "data/dictionary.gz"))
+ref_keys = set()
+for ref_file in (root / "data").glob("refs-*.gz"):
+    ref_keys.update(json.load(gzip.open(ref_file)))
+missing_dict = ref_keys - dictionary.keys()
+if missing_dict:
+    raise SystemExit(f"Concordance references {len(missing_dict)} missing dictionary keys: {sorted(missing_dict)[:10]}")
+
+print(
+    f"ok: {len(html_files)} pages, {len(links)} internal links (0 broken, 0 duplicate IDs), "
+    f"{len(books)} books x 3 distinct translations, {len(dictionary)} dictionary entries, "
+    f"search-index.json={search_size // 1024} KB"
+)

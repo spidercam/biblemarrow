@@ -1,0 +1,548 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "The Command to Leave Horeb",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 9,
+    "title": "Moses Appoints Leaders",
+    "range": "1:9"
+  },
+  {
+    "chapter": 1,
+    "start": 19,
+    "title": "Twelve Spies Sent Out",
+    "range": "1:19"
+  },
+  {
+    "chapter": 1,
+    "start": 26,
+    "title": "Israel’s Rebellion",
+    "range": "1:26"
+  },
+  {
+    "chapter": 1,
+    "start": 34,
+    "title": "Israel’s Penalty",
+    "range": "1:34"
+  },
+  {
+    "chapter": 1,
+    "start": 41,
+    "title": "The Defeat at Hormah",
+    "range": "1:41"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Wanderings in the Wilderness",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 24,
+    "title": "The Defeat of Sihon",
+    "range": "2:24"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The Defeat of Og",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 12,
+    "title": "Land Division East of the Jordan",
+    "range": "3:12"
+  },
+  {
+    "chapter": 3,
+    "start": 23,
+    "title": "Moses Forbidden to Cross the Jordan",
+    "range": "3:23"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "An Exhortation to Obedience",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 15,
+    "title": "A Warning against Idolatry",
+    "range": "4:15"
+  },
+  {
+    "chapter": 4,
+    "start": 32,
+    "title": "The LORD Alone Is God",
+    "range": "4:32"
+  },
+  {
+    "chapter": 4,
+    "start": 41,
+    "title": "Cities of Refuge",
+    "range": "4:41"
+  },
+  {
+    "chapter": 4,
+    "start": 44,
+    "title": "Introduction to the Law",
+    "range": "4:44"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Covenant at Horeb",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 5,
+    "title": "The Ten Commandments",
+    "range": "5:5"
+  },
+  {
+    "chapter": 5,
+    "start": 22,
+    "title": "Moses Intercedes for the People",
+    "range": "5:22"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "The Greatest Commandment",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 20,
+    "title": "Teach Your Children",
+    "range": "6:20"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "Drive Out the Nations",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 12,
+    "title": "The Promises of God",
+    "range": "7:12"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "Remember the LORD Your God",
+    "range": "8:1"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "Assurance of Victory",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 7,
+    "title": "The Golden Calf",
+    "range": "9:7"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "New Stone Tablets",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 12,
+    "title": "A Call to Obedience",
+    "range": "10:12"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "Obedience and Discipline",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 8,
+    "title": "God’s Great Blessings",
+    "range": "11:8"
+  },
+  {
+    "chapter": 11,
+    "start": 18,
+    "title": "Remember God’s Words",
+    "range": "11:18"
+  },
+  {
+    "chapter": 11,
+    "start": 26,
+    "title": "A Blessing and a Curse",
+    "range": "11:26"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "One Place for Worship",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 29,
+    "title": "A Warning against Idolatry",
+    "range": "12:29"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Idolaters to Be Put to Death",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 12,
+    "title": "Idolatrous Cities to Be Destroyed",
+    "range": "13:12"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Clean and Unclean Animals",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 22,
+    "title": "Giving Tithes",
+    "range": "14:22"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "The Seventh Year",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 7,
+    "title": "Generosity in Lending and Giving",
+    "range": "15:7"
+  },
+  {
+    "chapter": 15,
+    "start": 12,
+    "title": "Hebrew Servants",
+    "range": "15:12"
+  },
+  {
+    "chapter": 15,
+    "start": 19,
+    "title": "Firstborn Animals",
+    "range": "15:19"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Passover and the Feast of Unleavened Bread",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 9,
+    "title": "The Feast of Weeks",
+    "range": "16:9"
+  },
+  {
+    "chapter": 16,
+    "start": 13,
+    "title": "The Feast of Tabernacles",
+    "range": "16:13"
+  },
+  {
+    "chapter": 16,
+    "start": 18,
+    "title": "Judges and Justice",
+    "range": "16:18"
+  },
+  {
+    "chapter": 16,
+    "start": 21,
+    "title": "Forbidden Forms of Worship",
+    "range": "16:21"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Detestable Sacrifices",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 2,
+    "title": "Purge the Idolater",
+    "range": "17:2"
+  },
+  {
+    "chapter": 17,
+    "start": 8,
+    "title": "Courts of Law",
+    "range": "17:8"
+  },
+  {
+    "chapter": 17,
+    "start": 14,
+    "title": "Guidelines for a King",
+    "range": "17:14"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Provision for Priests and Levites",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 9,
+    "title": "Sorcery Forbidden",
+    "range": "18:9"
+  },
+  {
+    "chapter": 18,
+    "start": 15,
+    "title": "A Prophet Like Moses",
+    "range": "18:15"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Cities of Refuge",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 15,
+    "title": "The Testimony of Two or Three Witnesses",
+    "range": "19:15"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Laws of Warfare",
+    "range": "20:1"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "Atonement for an Unsolved Murder",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 10,
+    "title": "Marrying a Captive Woman",
+    "range": "21:10"
+  },
+  {
+    "chapter": 21,
+    "start": 15,
+    "title": "Inheritance Rights of the Firstborn",
+    "range": "21:15"
+  },
+  {
+    "chapter": 21,
+    "start": 18,
+    "title": "A Rebellious Son",
+    "range": "21:18"
+  },
+  {
+    "chapter": 21,
+    "start": 22,
+    "title": "Cursed Is Anyone Hung on a Tree",
+    "range": "21:22"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "Various Laws",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 13,
+    "title": "Marriage Violations",
+    "range": "22:13"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "Exclusion from the Congregation",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 9,
+    "title": "Uncleanness in the Camp",
+    "range": "23:9"
+  },
+  {
+    "chapter": 23,
+    "start": 15,
+    "title": "Miscellaneous Laws",
+    "range": "23:15"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "Marriage and Divorce Laws",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 6,
+    "title": "Additional Laws",
+    "range": "24:6"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "Fairness and Mercy",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 5,
+    "title": "Widowhood and Marriage",
+    "range": "25:5"
+  },
+  {
+    "chapter": 25,
+    "start": 13,
+    "title": "Standard Weights and Measures",
+    "range": "25:13"
+  },
+  {
+    "chapter": 25,
+    "start": 17,
+    "title": "Revenge on the Amalekites",
+    "range": "25:17"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "Offering Firstfruits and Tithes",
+    "range": "26:1"
+  },
+  {
+    "chapter": 26,
+    "start": 16,
+    "title": "Obey the LORD’s Commands",
+    "range": "26:16"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "The Altar on Mount Ebal",
+    "range": "27:1"
+  },
+  {
+    "chapter": 27,
+    "start": 11,
+    "title": "Curses Pronounced from Ebal",
+    "range": "27:11"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "The Blessings of Obedience",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 15,
+    "title": "The Curses of Disobedience",
+    "range": "28:15"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "The Covenant in Moab",
+    "range": "29:1"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "The Promise of Restoration",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 11,
+    "title": "The Choice of Life or Death",
+    "range": "30:11"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Joshua to Succeed Moses",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 9,
+    "title": "The Reading of the Law",
+    "range": "31:9"
+  },
+  {
+    "chapter": 31,
+    "start": 14,
+    "title": "God Commissions Joshua",
+    "range": "31:14"
+  },
+  {
+    "chapter": 31,
+    "start": 24,
+    "title": "The Law Placed in the Ark",
+    "range": "31:24"
+  },
+  {
+    "chapter": 31,
+    "start": 30,
+    "title": "Moses Begins His Song",
+    "range": "31:30"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "The Song of Moses",
+    "range": "32:1"
+  },
+  {
+    "chapter": 32,
+    "start": 48,
+    "title": "Moses’ Death Foretold",
+    "range": "32:48"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "Moses Blesses the Twelve Tribes",
+    "range": "33:1"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "The Death of Moses",
+    "range": "34:1"
+  }
+]

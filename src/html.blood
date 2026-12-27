@@ -82,7 +82,7 @@ priv fn render_head(meta: PageMeta) -> str {
     let safe_desc = escape_html(meta.description)
     let canonical = "${SITE_ORIGIN}${meta.canonical_path}"
     let og_image = "${SITE_ORIGIN}/og-image.png"
-    let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fdf0d5' font-family='Georgia,serif' font-size='38'%3E%E2%9C%A0%3C/text%3E%3C/svg%3E"
+    let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Cpath fill='none' stroke='%23fdf0d5' stroke-width='3' stroke-linejoin='round' d='M32 50Q22 42 10 44V20Q22 18 32 27Q42 18 54 20V44Q42 42 32 50V27M32 8V21M25 13H39'/%3E%3C/svg%3E"
     let out = "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n"
     if meta.noindex {
         out.push("  <meta name=\"robots\" content=\"noindex\">\n")
@@ -107,7 +107,7 @@ priv fn render_head(meta: PageMeta) -> str {
     if !meta.json_ld.is_empty() {
         out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
     }
-    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') === 'dark' ? 'dark' : 'light'; } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
+    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') || 'light'; } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
     out
 }
 
@@ -196,7 +196,7 @@ priv fn render_books_modal(books: Vec<Book>, root: str) -> str {
 
 priv fn render_footer(root: str, books: Vec<Book>) -> str {
     let modal = render_books_modal(books, root)
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
 }
 
 priv fn translation_picker() -> str {
@@ -414,6 +414,7 @@ pub fn render_book_chapter(
     out.push("          <div class=\"tools-heading\">Book outline</div>\n")
     out.push("          <ol class=\"sidebar-outline\" id=\"sidebar-outline\">\n")
     for item in book.outline {
+        if item.chapter != chapter_num && item.start != 1 { continue }
         let item_href = if item.chapter == chapter_num {
             "#v${item.start}"
         } else {
@@ -466,7 +467,8 @@ pub fn render_book_chapter(
         out.push("    </dialog>\n")
     }
 
-    out.push("    <p class=\"chapter-hint\">Click any verse to read commentaries, original-language word studies, and cross-references.</p>\n")
+    out.push("    <div id=\"reader-actions\" data-book=\"${escape_html(book.slug)}\" data-chapter=\"${chapter_num}\"></div>\n")
+    out.push("    <p class=\"chapter-hint\">Select a verse to study it. Shift-click another verse to extend the selection.</p>\n")
     out.push("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
     for v in ch_verses {
@@ -477,7 +479,7 @@ pub fn render_book_chapter(
             }
             out.push("    <section class=\"pericope-group flow\" data-section=\"${escape_html(sec_label)}\">\n")
             if !v.section.is_empty() {
-                out.push("      <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
+                out.push("      <h2 class=\"pericope-heading\" title=\"Editorial passage heading\">${escape_html(v.section)}</h2>\n")
             }
             out.push("      <div class=\"pericope-verses flow\">\n")
             last_section = sec_label.clone()

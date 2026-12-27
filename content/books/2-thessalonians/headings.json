@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Greetings to the Thessalonians",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 5,
+    "title": "Christ’s Coming",
+    "range": "1:5"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "The Man of Lawlessness",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 13,
+    "title": "Stand Firm",
+    "range": "2:13"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Request for Prayer",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 6,
+    "title": "A Warning against Idleness",
+    "range": "3:6"
+  },
+  {
+    "chapter": 3,
+    "start": 16,
+    "title": "Signature and Final Greetings",
+    "range": "3:16"
+  }
+]

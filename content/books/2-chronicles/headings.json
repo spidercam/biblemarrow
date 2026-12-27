@@ -1,0 +1,638 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Solomon’s Prayer for Wisdom",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 14,
+    "title": "Solomon’s Riches",
+    "range": "1:14"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Preparations for the Temple",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 11,
+    "title": "Hiram’s Reply to Solomon",
+    "range": "2:11"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Temple Construction Begins",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 5,
+    "title": "The Temple’s Interior",
+    "range": "3:5"
+  },
+  {
+    "chapter": 3,
+    "start": 10,
+    "title": "The Cherubim",
+    "range": "3:10"
+  },
+  {
+    "chapter": 3,
+    "start": 14,
+    "title": "The Veil and Pillars",
+    "range": "3:14"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Bronze Altar and Molten Sea",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 6,
+    "title": "The Ten Basins, Lampstands, and Tables",
+    "range": "4:6"
+  },
+  {
+    "chapter": 4,
+    "start": 9,
+    "title": "The Courts",
+    "range": "4:9"
+  },
+  {
+    "chapter": 4,
+    "start": 11,
+    "title": "Completion of the Bronze Works",
+    "range": "4:11"
+  },
+  {
+    "chapter": 4,
+    "start": 19,
+    "title": "Completion of the Gold Furnishings",
+    "range": "4:19"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Ark Enters the Temple",
+    "range": "5:1"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "Solomon Blesses the LORD",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 12,
+    "title": "Solomon’s Prayer of Dedication",
+    "range": "6:12"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "Fire from Heaven",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 4,
+    "title": "Sacrifices of Dedication",
+    "range": "7:4"
+  },
+  {
+    "chapter": 7,
+    "start": 11,
+    "title": "The LORD’s Response to Solomon",
+    "range": "7:11"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "Solomon’s Additional Achievements",
+    "range": "8:1"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Queen of Sheba",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 13,
+    "title": "Solomon’s Wealth and Splendor",
+    "range": "9:13"
+  },
+  {
+    "chapter": 9,
+    "start": 29,
+    "title": "The Death of Solomon",
+    "range": "9:29"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "Rebellion against Rehoboam",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 16,
+    "title": "The Kingdom Divided",
+    "range": "10:16"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "Shemaiah’s Prophecy",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 5,
+    "title": "Rehoboam Fortifies Judah",
+    "range": "11:5"
+  },
+  {
+    "chapter": 11,
+    "start": 13,
+    "title": "Jeroboam Forsakes the Priests and Levites",
+    "range": "11:13"
+  },
+  {
+    "chapter": 11,
+    "start": 18,
+    "title": "Rehoboam’s Family",
+    "range": "11:18"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "Shishak Raids Jerusalem",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 13,
+    "title": "Rehoboam’s Reign and Death",
+    "range": "12:13"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Abijah Reigns in Judah",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 4,
+    "title": "Civil War against Jeroboam",
+    "range": "13:4"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Asa Reigns in Judah",
+    "range": "14:1"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "The Prophecy of Azariah",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 8,
+    "title": "Asa’s Reforms",
+    "range": "15:8"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "War between Asa and Baasha",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 7,
+    "title": "Hanani’s Message to Asa",
+    "range": "16:7"
+  },
+  {
+    "chapter": 16,
+    "start": 11,
+    "title": "The Death and Burial of Asa",
+    "range": "16:11"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Jehoshaphat Reigns in Judah",
+    "range": "17:1"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Jehoshaphat Allies with Ahab",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 12,
+    "title": "Micaiah Prophesies against Ahab",
+    "range": "18:12"
+  },
+  {
+    "chapter": 18,
+    "start": 28,
+    "title": "Ahab’s Defeat and Death",
+    "range": "18:28"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Jehoshaphat Reproved by Jehu",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 4,
+    "title": "Jehoshaphat’s Reforms",
+    "range": "19:4"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "War against Jehoshaphat",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 5,
+    "title": "Jehoshaphat’s Prayer",
+    "range": "20:5"
+  },
+  {
+    "chapter": 20,
+    "start": 14,
+    "title": "The Prophecy of Jahaziel",
+    "range": "20:14"
+  },
+  {
+    "chapter": 20,
+    "start": 20,
+    "title": "The Enemies Destroy Themselves",
+    "range": "20:20"
+  },
+  {
+    "chapter": 20,
+    "start": 26,
+    "title": "The Joyful Return",
+    "range": "20:26"
+  },
+  {
+    "chapter": 20,
+    "start": 31,
+    "title": "Summary of Jehoshaphat’s Reign",
+    "range": "20:31"
+  },
+  {
+    "chapter": 20,
+    "start": 35,
+    "title": "Jehoshaphat’s Fleet Is Wrecked",
+    "range": "20:35"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "Jehoram Reigns in Judah",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 8,
+    "title": "Edom and Libnah Rebel",
+    "range": "21:8"
+  },
+  {
+    "chapter": 21,
+    "start": 12,
+    "title": "Elijah’s Letter to Jehoram",
+    "range": "21:12"
+  },
+  {
+    "chapter": 21,
+    "start": 16,
+    "title": "Jehoram’s Disease and Death",
+    "range": "21:16"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "Ahaziah Reigns in Judah",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 8,
+    "title": "Jehu Kills the Princes of Judah",
+    "range": "22:8"
+  },
+  {
+    "chapter": 22,
+    "start": 10,
+    "title": "Athaliah and Joash",
+    "range": "22:10"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "Joash Anointed King of Judah",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 12,
+    "title": "The Death of Athaliah",
+    "range": "23:12"
+  },
+  {
+    "chapter": 23,
+    "start": 16,
+    "title": "Jehoiada Restores the Worship of the LORD",
+    "range": "23:16"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "Joash Repairs the Temple",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 15,
+    "title": "Jehoiada’s Death and Burial",
+    "range": "24:15"
+  },
+  {
+    "chapter": 24,
+    "start": 17,
+    "title": "The Wickedness of Joash",
+    "range": "24:17"
+  },
+  {
+    "chapter": 24,
+    "start": 23,
+    "title": "The Death of Joash",
+    "range": "24:23"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "Amaziah Reigns in Judah",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 5,
+    "title": "Amaziah’s Victories",
+    "range": "25:5"
+  },
+  {
+    "chapter": 25,
+    "start": 14,
+    "title": "Amaziah Rebuked for Idolatry",
+    "range": "25:14"
+  },
+  {
+    "chapter": 25,
+    "start": 17,
+    "title": "Jehoash Defeats Amaziah",
+    "range": "25:17"
+  },
+  {
+    "chapter": 25,
+    "start": 25,
+    "title": "The Death of Amaziah",
+    "range": "25:25"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "Uzziah Reigns in Judah",
+    "range": "26:1"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "Jotham Reigns in Judah",
+    "range": "27:1"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "Ahaz Reigns in Judah",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 5,
+    "title": "Aram Defeats Judah",
+    "range": "28:5"
+  },
+  {
+    "chapter": 28,
+    "start": 16,
+    "title": "The Idolatry of Ahaz",
+    "range": "28:16"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "Hezekiah Cleanses the Temple",
+    "range": "29:1"
+  },
+  {
+    "chapter": 29,
+    "start": 20,
+    "title": "Hezekiah Restores Temple Worship",
+    "range": "29:20"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "Hezekiah Proclaims a Passover",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 13,
+    "title": "Hezekiah Celebrates the Passover",
+    "range": "30:13"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "The Destruction of Idols",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 3,
+    "title": "Contributions for Worship",
+    "range": "31:3"
+  },
+  {
+    "chapter": 31,
+    "start": 11,
+    "title": "Hezekiah Organizes the Priests",
+    "range": "31:11"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "Sennacherib Invades Judah",
+    "range": "32:1"
+  },
+  {
+    "chapter": 32,
+    "start": 9,
+    "title": "Sennacherib Threatens Jerusalem",
+    "range": "32:9"
+  },
+  {
+    "chapter": 32,
+    "start": 20,
+    "title": "Jerusalem Delivered from the Assyrians",
+    "range": "32:20"
+  },
+  {
+    "chapter": 32,
+    "start": 24,
+    "title": "Hezekiah’s Illness and Recovery",
+    "range": "32:24"
+  },
+  {
+    "chapter": 32,
+    "start": 32,
+    "title": "Hezekiah’s Death",
+    "range": "32:32"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "Manasseh Reigns in Judah",
+    "range": "33:1"
+  },
+  {
+    "chapter": 33,
+    "start": 10,
+    "title": "Manasseh’s Repentance and Restoration",
+    "range": "33:10"
+  },
+  {
+    "chapter": 33,
+    "start": 21,
+    "title": "Amon Reigns in Judah",
+    "range": "33:21"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "Josiah Reigns in Judah",
+    "range": "34:1"
+  },
+  {
+    "chapter": 34,
+    "start": 3,
+    "title": "Josiah Destroys Idolatry",
+    "range": "34:3"
+  },
+  {
+    "chapter": 34,
+    "start": 8,
+    "title": "Josiah Repairs the Temple",
+    "range": "34:8"
+  },
+  {
+    "chapter": 34,
+    "start": 14,
+    "title": "Hilkiah Finds the Book of the Law",
+    "range": "34:14"
+  },
+  {
+    "chapter": 34,
+    "start": 22,
+    "title": "Huldah’s Prophecy",
+    "range": "34:22"
+  },
+  {
+    "chapter": 34,
+    "start": 29,
+    "title": "Josiah Renews the Covenant",
+    "range": "34:29"
+  },
+  {
+    "chapter": 35,
+    "start": 1,
+    "title": "Josiah Restores the Passover",
+    "range": "35:1"
+  },
+  {
+    "chapter": 35,
+    "start": 20,
+    "title": "The Death of Josiah",
+    "range": "35:20"
+  },
+  {
+    "chapter": 35,
+    "start": 25,
+    "title": "Laments over Josiah",
+    "range": "35:25"
+  },
+  {
+    "chapter": 36,
+    "start": 1,
+    "title": "Jehoahaz Succeeds Josiah",
+    "range": "36:1"
+  },
+  {
+    "chapter": 36,
+    "start": 5,
+    "title": "Jehoiakim Reigns in Judah",
+    "range": "36:5"
+  },
+  {
+    "chapter": 36,
+    "start": 9,
+    "title": "Jehoiachin Reigns in Judah",
+    "range": "36:9"
+  },
+  {
+    "chapter": 36,
+    "start": 11,
+    "title": "Zedekiah Reigns in Judah",
+    "range": "36:11"
+  },
+  {
+    "chapter": 36,
+    "start": 15,
+    "title": "The Fall of Jerusalem",
+    "range": "36:15"
+  },
+  {
+    "chapter": 36,
+    "start": 22,
+    "title": "The Proclamation of Cyrus",
+    "range": "36:22"
+  }
+]

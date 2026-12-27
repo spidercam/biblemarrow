@@ -1,0 +1,38 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Jonah Flees from the LORD",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 4,
+    "title": "The Great Storm",
+    "range": "1:4"
+  },
+  {
+    "chapter": 1,
+    "start": 11,
+    "title": "Jonah Cast into the Sea",
+    "range": "1:11"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Jonah’s Prayer",
+    "range": "2:1"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The Ninevites Repent",
+    "range": "3:1"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "Jonah’s Anger at the LORD’s Compassion",
+    "range": "4:1"
+  }
+]

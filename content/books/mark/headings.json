@@ -1,0 +1,578 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "The Mission of John the Baptist",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 12,
+    "title": "The Temptation and Preaching of Jesus",
+    "range": "1:12"
+  },
+  {
+    "chapter": 1,
+    "start": 16,
+    "title": "The First Disciples",
+    "range": "1:16"
+  },
+  {
+    "chapter": 1,
+    "start": 21,
+    "title": "Jesus Expels an Unclean Spirit",
+    "range": "1:21"
+  },
+  {
+    "chapter": 1,
+    "start": 29,
+    "title": "Jesus Heals at Peter’s House",
+    "range": "1:29"
+  },
+  {
+    "chapter": 1,
+    "start": 35,
+    "title": "Jesus Prays and Preaches",
+    "range": "1:35"
+  },
+  {
+    "chapter": 1,
+    "start": 40,
+    "title": "The Leper’s Prayer",
+    "range": "1:40"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Jesus Heals a Paralytic",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 13,
+    "title": "Jesus Calls Levi",
+    "range": "2:13"
+  },
+  {
+    "chapter": 2,
+    "start": 18,
+    "title": "Questions about Fasting",
+    "range": "2:18"
+  },
+  {
+    "chapter": 2,
+    "start": 21,
+    "title": "The Patches and the Wineskins",
+    "range": "2:21"
+  },
+  {
+    "chapter": 2,
+    "start": 23,
+    "title": "The Lord of the Sabbath",
+    "range": "2:23"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Jesus Heals on the Sabbath",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 7,
+    "title": "Jesus Heals the Multitudes",
+    "range": "3:7"
+  },
+  {
+    "chapter": 3,
+    "start": 13,
+    "title": "The Twelve Apostles",
+    "range": "3:13"
+  },
+  {
+    "chapter": 3,
+    "start": 20,
+    "title": "A House Divided",
+    "range": "3:20"
+  },
+  {
+    "chapter": 3,
+    "start": 28,
+    "title": "The Unpardonable Sin",
+    "range": "3:28"
+  },
+  {
+    "chapter": 3,
+    "start": 31,
+    "title": "Jesus’ Mother and Brothers",
+    "range": "3:31"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Parable of the Sower",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 10,
+    "title": "The Purpose of Jesus’ Parables",
+    "range": "4:10"
+  },
+  {
+    "chapter": 4,
+    "start": 13,
+    "title": "The Parable of the Sower Explained",
+    "range": "4:13"
+  },
+  {
+    "chapter": 4,
+    "start": 21,
+    "title": "The Lesson of the Lamp",
+    "range": "4:21"
+  },
+  {
+    "chapter": 4,
+    "start": 26,
+    "title": "The Seed Growing Secretly",
+    "range": "4:26"
+  },
+  {
+    "chapter": 4,
+    "start": 30,
+    "title": "The Parable of the Mustard Seed",
+    "range": "4:30"
+  },
+  {
+    "chapter": 4,
+    "start": 35,
+    "title": "Jesus Calms the Storm",
+    "range": "4:35"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Demons and the Pigs",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 21,
+    "title": "The Healing Touch of Jesus",
+    "range": "5:21"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "The Rejection at Nazareth",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 7,
+    "title": "The Ministry of the Twelve",
+    "range": "6:7"
+  },
+  {
+    "chapter": 6,
+    "start": 14,
+    "title": "The Beheading of John",
+    "range": "6:14"
+  },
+  {
+    "chapter": 6,
+    "start": 30,
+    "title": "The Feeding of the Five Thousand",
+    "range": "6:30"
+  },
+  {
+    "chapter": 6,
+    "start": 45,
+    "title": "Jesus Walks on Water",
+    "range": "6:45"
+  },
+  {
+    "chapter": 6,
+    "start": 53,
+    "title": "Jesus Heals at Gennesaret",
+    "range": "6:53"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "The Tradition of the Elders",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 14,
+    "title": "What Defiles a Man",
+    "range": "7:14"
+  },
+  {
+    "chapter": 7,
+    "start": 24,
+    "title": "The Faith of the Gentile Woman",
+    "range": "7:24"
+  },
+  {
+    "chapter": 7,
+    "start": 31,
+    "title": "The Deaf and Mute Man",
+    "range": "7:31"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Feeding of the Four Thousand",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 11,
+    "title": "The Demand for a Sign",
+    "range": "8:11"
+  },
+  {
+    "chapter": 8,
+    "start": 14,
+    "title": "The Leaven of the Pharisees and of Herod",
+    "range": "8:14"
+  },
+  {
+    "chapter": 8,
+    "start": 22,
+    "title": "The Blind Man at Bethsaida",
+    "range": "8:22"
+  },
+  {
+    "chapter": 8,
+    "start": 27,
+    "title": "Peter’s Confession of Christ",
+    "range": "8:27"
+  },
+  {
+    "chapter": 8,
+    "start": 31,
+    "title": "Christ’s Passion Foretold",
+    "range": "8:31"
+  },
+  {
+    "chapter": 8,
+    "start": 34,
+    "title": "Take Up Your Cross",
+    "range": "8:34"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Transfiguration",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 14,
+    "title": "The Boy with an Evil Spirit",
+    "range": "9:14"
+  },
+  {
+    "chapter": 9,
+    "start": 30,
+    "title": "The Second Prediction of the Passion",
+    "range": "9:30"
+  },
+  {
+    "chapter": 9,
+    "start": 33,
+    "title": "The Greatest in the Kingdom",
+    "range": "9:33"
+  },
+  {
+    "chapter": 9,
+    "start": 42,
+    "title": "Temptations and Trespasses",
+    "range": "9:42"
+  },
+  {
+    "chapter": 9,
+    "start": 49,
+    "title": "Good Salt",
+    "range": "9:49"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "Teachings about Divorce",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 13,
+    "title": "Jesus Blesses the Children",
+    "range": "10:13"
+  },
+  {
+    "chapter": 10,
+    "start": 17,
+    "title": "The Rich Young Man",
+    "range": "10:17"
+  },
+  {
+    "chapter": 10,
+    "start": 32,
+    "title": "The Third Prediction of the Passion",
+    "range": "10:32"
+  },
+  {
+    "chapter": 10,
+    "start": 35,
+    "title": "The Request of James and John",
+    "range": "10:35"
+  },
+  {
+    "chapter": 10,
+    "start": 46,
+    "title": "Jesus Heals Bartimaeus",
+    "range": "10:46"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "The Triumphal Entry",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 12,
+    "title": "Jesus Curses the Fig Tree",
+    "range": "11:12"
+  },
+  {
+    "chapter": 11,
+    "start": 15,
+    "title": "Jesus Cleanses the Temple",
+    "range": "11:15"
+  },
+  {
+    "chapter": 11,
+    "start": 20,
+    "title": "The Withered Fig Tree",
+    "range": "11:20"
+  },
+  {
+    "chapter": 11,
+    "start": 27,
+    "title": "Jesus’ Authority Challenged",
+    "range": "11:27"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "The Parable of the Wicked Tenants",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 13,
+    "title": "Paying Taxes to Caesar",
+    "range": "12:13"
+  },
+  {
+    "chapter": 12,
+    "start": 18,
+    "title": "The Sadducees and the Resurrection",
+    "range": "12:18"
+  },
+  {
+    "chapter": 12,
+    "start": 28,
+    "title": "The Greatest Commandment",
+    "range": "12:28"
+  },
+  {
+    "chapter": 12,
+    "start": 35,
+    "title": "Whose Son Is the Christ?",
+    "range": "12:35"
+  },
+  {
+    "chapter": 12,
+    "start": 38,
+    "title": "Beware of the Scribes",
+    "range": "12:38"
+  },
+  {
+    "chapter": 12,
+    "start": 41,
+    "title": "The Widow’s Offering",
+    "range": "12:41"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Temple Destruction and Other Signs",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 9,
+    "title": "Witnessing to All Nations",
+    "range": "13:9"
+  },
+  {
+    "chapter": 13,
+    "start": 14,
+    "title": "The Abomination of Desolation",
+    "range": "13:14"
+  },
+  {
+    "chapter": 13,
+    "start": 24,
+    "title": "The Return of the Son of Man",
+    "range": "13:24"
+  },
+  {
+    "chapter": 13,
+    "start": 28,
+    "title": "The Lesson of the Fig Tree",
+    "range": "13:28"
+  },
+  {
+    "chapter": 13,
+    "start": 32,
+    "title": "Readiness at Any Hour",
+    "range": "13:32"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "The Plot to Kill Jesus",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 3,
+    "title": "Jesus Anointed at Bethany",
+    "range": "14:3"
+  },
+  {
+    "chapter": 14,
+    "start": 10,
+    "title": "Judas Agrees to Betray Jesus",
+    "range": "14:10"
+  },
+  {
+    "chapter": 14,
+    "start": 12,
+    "title": "Preparing the Passover",
+    "range": "14:12"
+  },
+  {
+    "chapter": 14,
+    "start": 17,
+    "title": "The Last Supper",
+    "range": "14:17"
+  },
+  {
+    "chapter": 14,
+    "start": 27,
+    "title": "Jesus Predicts Peter’s Denial",
+    "range": "14:27"
+  },
+  {
+    "chapter": 14,
+    "start": 32,
+    "title": "Jesus Prays at Gethsemane",
+    "range": "14:32"
+  },
+  {
+    "chapter": 14,
+    "start": 43,
+    "title": "The Betrayal of Jesus",
+    "range": "14:43"
+  },
+  {
+    "chapter": 14,
+    "start": 53,
+    "title": "Jesus before the Sanhedrin",
+    "range": "14:53"
+  },
+  {
+    "chapter": 14,
+    "start": 66,
+    "title": "Peter Denies Jesus",
+    "range": "14:66"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Jesus Delivered to Pilate",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 6,
+    "title": "The Crowd Chooses Barabbas",
+    "range": "15:6"
+  },
+  {
+    "chapter": 15,
+    "start": 12,
+    "title": "Pilate Delivers Up Jesus",
+    "range": "15:12"
+  },
+  {
+    "chapter": 15,
+    "start": 16,
+    "title": "The Soldiers Mock Jesus",
+    "range": "15:16"
+  },
+  {
+    "chapter": 15,
+    "start": 21,
+    "title": "The Crucifixion",
+    "range": "15:21"
+  },
+  {
+    "chapter": 15,
+    "start": 33,
+    "title": "The Death of Jesus",
+    "range": "15:33"
+  },
+  {
+    "chapter": 15,
+    "start": 42,
+    "title": "The Burial of Jesus",
+    "range": "15:42"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "The Resurrection",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 9,
+    "title": "Jesus Appears to Mary Magdalene",
+    "range": "16:9"
+  },
+  {
+    "chapter": 16,
+    "start": 12,
+    "title": "Jesus Appears to Two Disciples",
+    "range": "16:12"
+  },
+  {
+    "chapter": 16,
+    "start": 14,
+    "title": "The Great Commission",
+    "range": "16:14"
+  },
+  {
+    "chapter": 16,
+    "start": 19,
+    "title": "The Ascension",
+    "range": "16:19"
+  }
+]

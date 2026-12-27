@@ -1,0 +1,386 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Saul’s Death Reported to David",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 17,
+    "title": "David’s Song for Saul and Jonathan",
+    "range": "1:17"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "David Anointed King of Judah",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 8,
+    "title": "Ish-bosheth Made King of Israel",
+    "range": "2:8"
+  },
+  {
+    "chapter": 2,
+    "start": 12,
+    "title": "The Battle of Gibeon",
+    "range": "2:12"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The House of David Strengthened",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 6,
+    "title": "Abner Joins David",
+    "range": "3:6"
+  },
+  {
+    "chapter": 3,
+    "start": 22,
+    "title": "Joab Murders Abner",
+    "range": "3:22"
+  },
+  {
+    "chapter": 3,
+    "start": 31,
+    "title": "David Mourns for Abner",
+    "range": "3:31"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Murder of Ish-bosheth",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 9,
+    "title": "The Execution of Rechab and Baanah",
+    "range": "4:9"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "David Anointed King of All Israel",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 6,
+    "title": "David Conquers Jerusalem",
+    "range": "5:6"
+  },
+  {
+    "chapter": 5,
+    "start": 12,
+    "title": "David’s Family Grows",
+    "range": "5:12"
+  },
+  {
+    "chapter": 5,
+    "start": 17,
+    "title": "Two Victories over the Philistines",
+    "range": "5:17"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "David Fetches the Ark",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 5,
+    "title": "Uzzah Touches the Ark",
+    "range": "6:5"
+  },
+  {
+    "chapter": 6,
+    "start": 12,
+    "title": "The Ark Brought to Jerusalem",
+    "range": "6:12"
+  },
+  {
+    "chapter": 6,
+    "start": 16,
+    "title": "Michal’s Contempt for David",
+    "range": "6:16"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "God’s Covenant with David",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 18,
+    "title": "David’s Prayer of Thanksgiving",
+    "range": "7:18"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "David’s Triumphs",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 15,
+    "title": "David’s Officers",
+    "range": "8:15"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "David and Mephibosheth",
+    "range": "9:1"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "David’s Messengers Disgraced",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 9,
+    "title": "David Defeats Ammon and Aram",
+    "range": "10:9"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "David and Bathsheba",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 14,
+    "title": "David Arranges Uriah’s Death",
+    "range": "11:14"
+  },
+  {
+    "chapter": 11,
+    "start": 26,
+    "title": "David Marries Bathsheba",
+    "range": "11:26"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "Nathan Rebukes David",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 13,
+    "title": "David’s Loss and Repentance",
+    "range": "12:13"
+  },
+  {
+    "chapter": 12,
+    "start": 24,
+    "title": "Solomon’s Birth",
+    "range": "12:24"
+  },
+  {
+    "chapter": 12,
+    "start": 26,
+    "title": "The Capture of Rabbah",
+    "range": "12:26"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Amnon and Tamar",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 23,
+    "title": "Absalom’s Revenge on Amnon",
+    "range": "13:23"
+  },
+  {
+    "chapter": 13,
+    "start": 34,
+    "title": "Absalom Flees to Geshur",
+    "range": "13:34"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Absalom’s Return to Jerusalem",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 28,
+    "title": "Absalom Reconciled to David",
+    "range": "14:28"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Absalom’s Conspiracy",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 13,
+    "title": "David Flees Jerusalem",
+    "range": "15:13"
+  },
+  {
+    "chapter": 15,
+    "start": 30,
+    "title": "David Weeps at the Mount of Olives",
+    "range": "15:30"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "David and Ziba",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 5,
+    "title": "Shimei Curses David",
+    "range": "16:5"
+  },
+  {
+    "chapter": 16,
+    "start": 15,
+    "title": "The Counsel of Ahithophel and Hushai",
+    "range": "16:15"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Hushai Counters Ahithophel’s Advice",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 15,
+    "title": "Hushai’s Warning Saves David",
+    "range": "17:15"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Absalom Killed",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 19,
+    "title": "David Mourns for Absalom",
+    "range": "18:19"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Joab Reproves David",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 8,
+    "title": "David Restored as King",
+    "range": "19:8"
+  },
+  {
+    "chapter": 19,
+    "start": 16,
+    "title": "Shimei Pardoned",
+    "range": "19:16"
+  },
+  {
+    "chapter": 19,
+    "start": 24,
+    "title": "Mephibosheth Excused",
+    "range": "19:24"
+  },
+  {
+    "chapter": 19,
+    "start": 31,
+    "title": "David’s Kindness to Barzillai",
+    "range": "19:31"
+  },
+  {
+    "chapter": 19,
+    "start": 41,
+    "title": "Contention over the King",
+    "range": "19:41"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Sheba’s Rebellion",
+    "range": "20:1"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "David Avenges the Gibeonites",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 15,
+    "title": "Four Battles against the Philistines",
+    "range": "21:15"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "David’s Song of Deliverance",
+    "range": "22:1"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "David’s Last Song",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 8,
+    "title": "David’s Mighty Men",
+    "range": "23:8"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "David’s Military Census",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 10,
+    "title": "Judgment for David’s Sin",
+    "range": "24:10"
+  },
+  {
+    "chapter": 24,
+    "start": 15,
+    "title": "A Plague on Israel",
+    "range": "24:15"
+  },
+  {
+    "chapter": 24,
+    "start": 18,
+    "title": "David Builds an Altar",
+    "range": "24:18"
+  }
+]

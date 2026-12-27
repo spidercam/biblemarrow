@@ -1,0 +1,368 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Prologue",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 4,
+    "title": "John Greets the Seven Churches",
+    "range": "1:4"
+  },
+  {
+    "chapter": 1,
+    "start": 9,
+    "title": "John’s Vision on Patmos",
+    "range": "1:9"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "To the Church in Ephesus",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 8,
+    "title": "To the Church in Smyrna",
+    "range": "2:8"
+  },
+  {
+    "chapter": 2,
+    "start": 12,
+    "title": "To the Church in Pergamum",
+    "range": "2:12"
+  },
+  {
+    "chapter": 2,
+    "start": 18,
+    "title": "To the Church in Thyatira",
+    "range": "2:18"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "To the Church in Sardis",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 7,
+    "title": "To the Church in Philadelphia",
+    "range": "3:7"
+  },
+  {
+    "chapter": 3,
+    "start": 14,
+    "title": "To the Church in Laodicea",
+    "range": "3:14"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Throne in Heaven",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 5,
+    "title": "Worship of the Creator",
+    "range": "4:5"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Lamb Takes the Scroll",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 11,
+    "title": "The Lamb Exalted",
+    "range": "5:11"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "The First Seal: The White Horse",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 3,
+    "title": "The Second Seal: War",
+    "range": "6:3"
+  },
+  {
+    "chapter": 6,
+    "start": 5,
+    "title": "The Third Seal: Famine",
+    "range": "6:5"
+  },
+  {
+    "chapter": 6,
+    "start": 7,
+    "title": "The Fourth Seal: Death",
+    "range": "6:7"
+  },
+  {
+    "chapter": 6,
+    "start": 9,
+    "title": "The Fifth Seal: The Martyrs",
+    "range": "6:9"
+  },
+  {
+    "chapter": 6,
+    "start": 12,
+    "title": "The Sixth Seal: Terror",
+    "range": "6:12"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "144,000 Sealed",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 9,
+    "title": "Praise from the Great Multitude",
+    "range": "7:9"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Seventh Seal",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 6,
+    "title": "The First Four Trumpets",
+    "range": "8:6"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Fifth Trumpet",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 13,
+    "title": "The Sixth Trumpet",
+    "range": "9:13"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "The Angel and the Small Scroll",
+    "range": "10:1"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "The Two Witnesses",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 7,
+    "title": "The Witnesses Killed and Raised",
+    "range": "11:7"
+  },
+  {
+    "chapter": 11,
+    "start": 15,
+    "title": "The Seventh Trumpet",
+    "range": "11:15"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "The Woman and the Dragon",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 7,
+    "title": "The War in Heaven",
+    "range": "12:7"
+  },
+  {
+    "chapter": 12,
+    "start": 13,
+    "title": "The Woman Persecuted",
+    "range": "12:13"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "The Beast from the Sea",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 11,
+    "title": "The Beast from the Earth",
+    "range": "13:11"
+  },
+  {
+    "chapter": 13,
+    "start": 16,
+    "title": "The Mark of the Beast",
+    "range": "13:16"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "The Lamb and the 144,000",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 6,
+    "title": "The Three Angels and Babylon’s Fall",
+    "range": "14:6"
+  },
+  {
+    "chapter": 14,
+    "start": 14,
+    "title": "The Harvest of the Earth",
+    "range": "14:14"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "The Song of Moses and the Lamb",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 5,
+    "title": "Preparation for Judgment",
+    "range": "15:5"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "The First Six Bowls of Wrath",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 17,
+    "title": "The Seventh Bowl of Wrath",
+    "range": "16:17"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "The Woman on the Beast",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 6,
+    "title": "The Mystery Explained",
+    "range": "17:6"
+  },
+  {
+    "chapter": 17,
+    "start": 14,
+    "title": "The Victory of the Lamb",
+    "range": "17:14"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Babylon Is Fallen",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 9,
+    "title": "Lament over Babylon",
+    "range": "18:9"
+  },
+  {
+    "chapter": 18,
+    "start": 21,
+    "title": "The Doom of Babylon",
+    "range": "18:21"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Rejoicing in Heaven",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 6,
+    "title": "The Marriage of the Lamb",
+    "range": "19:6"
+  },
+  {
+    "chapter": 19,
+    "start": 11,
+    "title": "The Rider on the White Horse",
+    "range": "19:11"
+  },
+  {
+    "chapter": 19,
+    "start": 17,
+    "title": "Defeat of the Beast and False Prophet",
+    "range": "19:17"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Satan Bound",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 7,
+    "title": "Satan Cast into the Lake of Fire",
+    "range": "20:7"
+  },
+  {
+    "chapter": 20,
+    "start": 11,
+    "title": "Judgment before the Great White Throne",
+    "range": "20:11"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "A New Heaven and a New Earth",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 9,
+    "title": "The New Jerusalem",
+    "range": "21:9"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "The River of Life",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 6,
+    "title": "Jesus Is Coming",
+    "range": "22:6"
+  },
+  {
+    "chapter": 22,
+    "start": 18,
+    "title": "Nothing May Be Added or Removed",
+    "range": "22:18"
+  }
+]

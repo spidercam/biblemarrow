@@ -1,0 +1,566 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Abishag Cares for David",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 5,
+    "title": "Adonijah Usurps the Kingdom",
+    "range": "1:5"
+  },
+  {
+    "chapter": 1,
+    "start": 11,
+    "title": "Nathan and Bathsheba before David",
+    "range": "1:11"
+  },
+  {
+    "chapter": 1,
+    "start": 28,
+    "title": "David Renews His Oath to Bathsheba",
+    "range": "1:28"
+  },
+  {
+    "chapter": 1,
+    "start": 32,
+    "title": "Solomon Anointed King",
+    "range": "1:32"
+  },
+  {
+    "chapter": 1,
+    "start": 41,
+    "title": "Adonijah Learns of Solomon’s Kingship",
+    "range": "1:41"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "David Instructs Solomon",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 10,
+    "title": "David’s Reign and Death",
+    "range": "2:10"
+  },
+  {
+    "chapter": 2,
+    "start": 13,
+    "title": "The Execution of Adonijah",
+    "range": "2:13"
+  },
+  {
+    "chapter": 2,
+    "start": 28,
+    "title": "The Execution of Joab",
+    "range": "2:28"
+  },
+  {
+    "chapter": 2,
+    "start": 36,
+    "title": "The Execution of Shimei",
+    "range": "2:36"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Solomon’s Prayer for Wisdom",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 16,
+    "title": "Solomon Judges Wisely",
+    "range": "3:16"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "Solomon’s Princes",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 7,
+    "title": "Solomon’s Twelve Officers",
+    "range": "4:7"
+  },
+  {
+    "chapter": 4,
+    "start": 20,
+    "title": "Solomon’s Prosperity",
+    "range": "4:20"
+  },
+  {
+    "chapter": 4,
+    "start": 29,
+    "title": "Solomon’s Wisdom",
+    "range": "4:29"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "Preparations for the Temple",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 7,
+    "title": "Hiram’s Reply to Solomon",
+    "range": "5:7"
+  },
+  {
+    "chapter": 5,
+    "start": 13,
+    "title": "Solomon’s Labor Force",
+    "range": "5:13"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "Temple Construction Begins",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 5,
+    "title": "The Chambers",
+    "range": "6:5"
+  },
+  {
+    "chapter": 6,
+    "start": 11,
+    "title": "God’s Promise to Solomon",
+    "range": "6:11"
+  },
+  {
+    "chapter": 6,
+    "start": 14,
+    "title": "The Temple’s Interior",
+    "range": "6:14"
+  },
+  {
+    "chapter": 6,
+    "start": 23,
+    "title": "The Cherubim",
+    "range": "6:23"
+  },
+  {
+    "chapter": 6,
+    "start": 31,
+    "title": "The Doors",
+    "range": "6:31"
+  },
+  {
+    "chapter": 6,
+    "start": 36,
+    "title": "The Courtyard",
+    "range": "6:36"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "Solomon’s Palace Complex",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 13,
+    "title": "The Pillars and Capitals",
+    "range": "7:13"
+  },
+  {
+    "chapter": 7,
+    "start": 23,
+    "title": "The Molten Sea",
+    "range": "7:23"
+  },
+  {
+    "chapter": 7,
+    "start": 27,
+    "title": "The Ten Bronze Stands",
+    "range": "7:27"
+  },
+  {
+    "chapter": 7,
+    "start": 38,
+    "title": "The Ten Bronze Basins",
+    "range": "7:38"
+  },
+  {
+    "chapter": 7,
+    "start": 40,
+    "title": "Completion of the Bronze Works",
+    "range": "7:40"
+  },
+  {
+    "chapter": 7,
+    "start": 48,
+    "title": "Completion of the Gold Furnishings",
+    "range": "7:48"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Ark Enters the Temple",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 12,
+    "title": "Solomon Blesses the LORD",
+    "range": "8:12"
+  },
+  {
+    "chapter": 8,
+    "start": 22,
+    "title": "Solomon’s Prayer of Dedication",
+    "range": "8:22"
+  },
+  {
+    "chapter": 8,
+    "start": 54,
+    "title": "Solomon’s Benediction",
+    "range": "8:54"
+  },
+  {
+    "chapter": 8,
+    "start": 62,
+    "title": "Sacrifices of Dedication",
+    "range": "8:62"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The LORD’s Response to Solomon",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 10,
+    "title": "Solomon’s Additional Achievements",
+    "range": "9:10"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "The Queen of Sheba",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 14,
+    "title": "Solomon’s Wealth and Splendor",
+    "range": "10:14"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "Solomon’s Foreign Wives",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 9,
+    "title": "God’s Anger against Solomon",
+    "range": "11:9"
+  },
+  {
+    "chapter": 11,
+    "start": 14,
+    "title": "Hadad’s Return",
+    "range": "11:14"
+  },
+  {
+    "chapter": 11,
+    "start": 23,
+    "title": "Rezon’s Hostility",
+    "range": "11:23"
+  },
+  {
+    "chapter": 11,
+    "start": 26,
+    "title": "Jeroboam’s Rebellion",
+    "range": "11:26"
+  },
+  {
+    "chapter": 11,
+    "start": 41,
+    "title": "The Death of Solomon",
+    "range": "11:41"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "Rebellion against Rehoboam",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 16,
+    "title": "The Kingdom Divided",
+    "range": "12:16"
+  },
+  {
+    "chapter": 12,
+    "start": 20,
+    "title": "Shemaiah’s Prophecy",
+    "range": "12:20"
+  },
+  {
+    "chapter": 12,
+    "start": 25,
+    "title": "Jeroboam’s Idolatry",
+    "range": "12:25"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Jeroboam’s Hand Withers",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 11,
+    "title": "The Old Prophet and the Man of God",
+    "range": "13:11"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Ahijah’s Prophecy against Jeroboam",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 19,
+    "title": "Nadab Succeeds Jeroboam",
+    "range": "14:19"
+  },
+  {
+    "chapter": 14,
+    "start": 21,
+    "title": "Rehoboam Reigns in Judah",
+    "range": "14:21"
+  },
+  {
+    "chapter": 14,
+    "start": 25,
+    "title": "Shishak Raids Jerusalem",
+    "range": "14:25"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Abijam Reigns in Judah",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 9,
+    "title": "Asa Reigns in Judah",
+    "range": "15:9"
+  },
+  {
+    "chapter": 15,
+    "start": 16,
+    "title": "War between Asa and Baasha",
+    "range": "15:16"
+  },
+  {
+    "chapter": 15,
+    "start": 23,
+    "title": "Jehoshaphat Succeeds Asa",
+    "range": "15:23"
+  },
+  {
+    "chapter": 15,
+    "start": 25,
+    "title": "Nadab Reigns in Israel",
+    "range": "15:25"
+  },
+  {
+    "chapter": 15,
+    "start": 33,
+    "title": "Baasha Reigns in Israel",
+    "range": "15:33"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Jehu’s Prophecy against Baasha",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 8,
+    "title": "Elah Reigns in Israel",
+    "range": "16:8"
+  },
+  {
+    "chapter": 16,
+    "start": 15,
+    "title": "Zimri Reigns in Israel",
+    "range": "16:15"
+  },
+  {
+    "chapter": 16,
+    "start": 21,
+    "title": "Omri Reigns in Israel",
+    "range": "16:21"
+  },
+  {
+    "chapter": 16,
+    "start": 29,
+    "title": "Ahab Reigns in Israel, Marries Jezebel",
+    "range": "16:29"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "The Ravens Feed Elijah",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 8,
+    "title": "The Widow of Zarephath",
+    "range": "17:8"
+  },
+  {
+    "chapter": 17,
+    "start": 17,
+    "title": "Elijah Raises the Widow’s Son",
+    "range": "17:17"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Elijah’s Message to Ahab",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 16,
+    "title": "Elijah on Mount Carmel",
+    "range": "18:16"
+  },
+  {
+    "chapter": 18,
+    "start": 36,
+    "title": "Elijah’s Prayer",
+    "range": "18:36"
+  },
+  {
+    "chapter": 18,
+    "start": 41,
+    "title": "The LORD Sends Rain",
+    "range": "18:41"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Elijah Flees from Jezebel",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 9,
+    "title": "The LORD Speaks to Elijah at Horeb",
+    "range": "19:9"
+  },
+  {
+    "chapter": 19,
+    "start": 19,
+    "title": "The Call of Elisha",
+    "range": "19:19"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Ben-hadad Attacks Samaria",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 13,
+    "title": "Ahab Defeats Ben-hadad",
+    "range": "20:13"
+  },
+  {
+    "chapter": 20,
+    "start": 26,
+    "title": "Another War with Ben-hadad",
+    "range": "20:26"
+  },
+  {
+    "chapter": 20,
+    "start": 31,
+    "title": "Ahab Spares Ben-hadad",
+    "range": "20:31"
+  },
+  {
+    "chapter": 20,
+    "start": 35,
+    "title": "A Prophet Reproves Ahab",
+    "range": "20:35"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "Naboth’s Vineyard",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 8,
+    "title": "Jezebel’s Plot",
+    "range": "21:8"
+  },
+  {
+    "chapter": 21,
+    "start": 17,
+    "title": "Elijah Denounces Ahab and Jezebel",
+    "range": "21:17"
+  },
+  {
+    "chapter": 21,
+    "start": 25,
+    "title": "Ahab’s Repentance",
+    "range": "21:25"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "Ahab and the False Prophets",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 13,
+    "title": "Micaiah Prophesies against Ahab",
+    "range": "22:13"
+  },
+  {
+    "chapter": 22,
+    "start": 29,
+    "title": "Ahab’s Defeat and Death",
+    "range": "22:29"
+  },
+  {
+    "chapter": 22,
+    "start": 41,
+    "title": "Jehoshaphat Reigns in Judah",
+    "range": "22:41"
+  },
+  {
+    "chapter": 22,
+    "start": 51,
+    "title": "Ahaziah Reigns in Israel",
+    "range": "22:51"
+  }
+]

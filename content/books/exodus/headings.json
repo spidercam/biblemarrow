@@ -1,0 +1,740 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "The Israelites Multiply in Egypt",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 8,
+    "title": "Oppression by a New King",
+    "range": "1:8"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "The Birth and Adoption of Moses",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 11,
+    "title": "The Rejection and Flight of Moses",
+    "range": "2:11"
+  },
+  {
+    "chapter": 2,
+    "start": 23,
+    "title": "God Hears the Cry of the Israelites",
+    "range": "2:23"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Moses at the Burning Bush",
+    "range": "3:1"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "Moses’ Staff",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 6,
+    "title": "Moses’ Hand",
+    "range": "4:6"
+  },
+  {
+    "chapter": 4,
+    "start": 10,
+    "title": "The Appointment of Aaron",
+    "range": "4:10"
+  },
+  {
+    "chapter": 4,
+    "start": 18,
+    "title": "Moses Leaves for Egypt",
+    "range": "4:18"
+  },
+  {
+    "chapter": 4,
+    "start": 27,
+    "title": "The People Believe Moses and Aaron",
+    "range": "4:27"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "Pharaoh’s First Refusal",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 6,
+    "title": "Bricks and Straw",
+    "range": "5:6"
+  },
+  {
+    "chapter": 5,
+    "start": 15,
+    "title": "The Cry of the Israelites",
+    "range": "5:15"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "God Promises Deliverance",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 14,
+    "title": "Genealogies of Moses and Aaron",
+    "range": "6:14"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "God Commands Moses and Aaron",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 8,
+    "title": "Aaron’s Staff",
+    "range": "7:8"
+  },
+  {
+    "chapter": 7,
+    "start": 14,
+    "title": "The First Plague: Blood",
+    "range": "7:14"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Second Plague: Frogs",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 16,
+    "title": "The Third Plague: Gnats",
+    "range": "8:16"
+  },
+  {
+    "chapter": 8,
+    "start": 20,
+    "title": "The Fourth Plague: Flies",
+    "range": "8:20"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Fifth Plague: Livestock",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 8,
+    "title": "The Sixth Plague: Boils",
+    "range": "9:8"
+  },
+  {
+    "chapter": 9,
+    "start": 13,
+    "title": "The Seventh Plague: Hail",
+    "range": "9:13"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "The Eighth Plague: Locusts",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 21,
+    "title": "The Ninth Plague: Darkness",
+    "range": "10:21"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "The Plague on the Firstborn Foretold",
+    "range": "11:1"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "The First Passover",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 14,
+    "title": "The Feast of Unleavened Bread",
+    "range": "12:14"
+  },
+  {
+    "chapter": 12,
+    "start": 29,
+    "title": "The Tenth Plague: Death of the Firstborn",
+    "range": "12:29"
+  },
+  {
+    "chapter": 12,
+    "start": 31,
+    "title": "The Exodus Begins",
+    "range": "12:31"
+  },
+  {
+    "chapter": 12,
+    "start": 43,
+    "title": "Instructions for the Passover",
+    "range": "12:43"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "The Dedication of the Firstborn",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 17,
+    "title": "The Pillars of Cloud and Fire",
+    "range": "13:17"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Pharaoh Pursues the Israelites",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 15,
+    "title": "Parting the Red Sea",
+    "range": "14:15"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "The Song at the Sea",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 22,
+    "title": "The Waters of Marah",
+    "range": "15:22"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Manna and Quail from Heaven",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 22,
+    "title": "The Sabbath Observed",
+    "range": "16:22"
+  },
+  {
+    "chapter": 16,
+    "start": 31,
+    "title": "The Jar of Manna",
+    "range": "16:31"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Water from the Rock",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 8,
+    "title": "The Defeat of the Amalekites",
+    "range": "17:8"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "The Visit of Jethro",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 13,
+    "title": "Jethro Advises Moses",
+    "range": "18:13"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Israel at Mount Sinai",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 16,
+    "title": "The LORD Visits Sinai",
+    "range": "19:16"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "The Ten Commandments",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 18,
+    "title": "Moses Comforts the People",
+    "range": "20:18"
+  },
+  {
+    "chapter": 20,
+    "start": 22,
+    "title": "Idolatry Forbidden",
+    "range": "20:22"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "Hebrew Servants",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 12,
+    "title": "Personal Injury Laws",
+    "range": "21:12"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "Property Laws",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 16,
+    "title": "Laws of Social Responsibility",
+    "range": "22:16"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "Justice and Mercy",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 10,
+    "title": "Sabbath Laws",
+    "range": "23:10"
+  },
+  {
+    "chapter": 23,
+    "start": 14,
+    "title": "The Three Feasts of Pilgrimage",
+    "range": "23:14"
+  },
+  {
+    "chapter": 23,
+    "start": 20,
+    "title": "God’s Angel to Lead",
+    "range": "23:20"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "The Covenant Sealed",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 12,
+    "title": "Moses on the Mountain",
+    "range": "24:12"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "Offerings for the Tabernacle",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 10,
+    "title": "The Ark of the Covenant",
+    "range": "25:10"
+  },
+  {
+    "chapter": 25,
+    "start": 17,
+    "title": "The Mercy Seat",
+    "range": "25:17"
+  },
+  {
+    "chapter": 25,
+    "start": 23,
+    "title": "The Table of Showbread",
+    "range": "25:23"
+  },
+  {
+    "chapter": 25,
+    "start": 31,
+    "title": "The Lampstand",
+    "range": "25:31"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "The Ten Curtains for the Tabernacle",
+    "range": "26:1"
+  },
+  {
+    "chapter": 26,
+    "start": 7,
+    "title": "The Eleven Curtains of Goat Hair",
+    "range": "26:7"
+  },
+  {
+    "chapter": 26,
+    "start": 15,
+    "title": "The Frames and Bases",
+    "range": "26:15"
+  },
+  {
+    "chapter": 26,
+    "start": 31,
+    "title": "The Veil",
+    "range": "26:31"
+  },
+  {
+    "chapter": 26,
+    "start": 36,
+    "title": "The Curtain for the Entrance",
+    "range": "26:36"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "The Bronze Altar",
+    "range": "27:1"
+  },
+  {
+    "chapter": 27,
+    "start": 9,
+    "title": "The Courtyard",
+    "range": "27:9"
+  },
+  {
+    "chapter": 27,
+    "start": 20,
+    "title": "The Oil for the Lamps",
+    "range": "27:20"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "Garments for the Priests",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 6,
+    "title": "The Ephod",
+    "range": "28:6"
+  },
+  {
+    "chapter": 28,
+    "start": 15,
+    "title": "The Breastpiece",
+    "range": "28:15"
+  },
+  {
+    "chapter": 28,
+    "start": 31,
+    "title": "Additional Priestly Garments",
+    "range": "28:31"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "Consecration of the Priests",
+    "range": "29:1"
+  },
+  {
+    "chapter": 29,
+    "start": 10,
+    "title": "The Order of the Sacrifices",
+    "range": "29:10"
+  },
+  {
+    "chapter": 29,
+    "start": 31,
+    "title": "Food for the Priests",
+    "range": "29:31"
+  },
+  {
+    "chapter": 29,
+    "start": 38,
+    "title": "The Daily Offerings",
+    "range": "29:38"
+  },
+  {
+    "chapter": 29,
+    "start": 45,
+    "title": "God Will Dwell among the People",
+    "range": "29:45"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "The Altar of Incense",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 11,
+    "title": "The Census Offering",
+    "range": "30:11"
+  },
+  {
+    "chapter": 30,
+    "start": 17,
+    "title": "The Bronze Basin",
+    "range": "30:17"
+  },
+  {
+    "chapter": 30,
+    "start": 22,
+    "title": "The Anointing Oil",
+    "range": "30:22"
+  },
+  {
+    "chapter": 30,
+    "start": 34,
+    "title": "The Incense",
+    "range": "30:34"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Bezalel and Oholiab",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 12,
+    "title": "The Sign of the Sabbath",
+    "range": "31:12"
+  },
+  {
+    "chapter": 31,
+    "start": 18,
+    "title": "Moses Receives the Tablets",
+    "range": "31:18"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "The Golden Calf",
+    "range": "32:1"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "The Command to Leave Sinai",
+    "range": "33:1"
+  },
+  {
+    "chapter": 33,
+    "start": 7,
+    "title": "The Tent of Meeting",
+    "range": "33:7"
+  },
+  {
+    "chapter": 33,
+    "start": 12,
+    "title": "The Promise of God’s Presence",
+    "range": "33:12"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "New Stone Tablets",
+    "range": "34:1"
+  },
+  {
+    "chapter": 34,
+    "start": 10,
+    "title": "The LORD Renews the Covenant",
+    "range": "34:10"
+  },
+  {
+    "chapter": 35,
+    "start": 1,
+    "title": "The Sabbath",
+    "range": "35:1"
+  },
+  {
+    "chapter": 35,
+    "start": 4,
+    "title": "Offerings for the Tabernacle",
+    "range": "35:4"
+  },
+  {
+    "chapter": 35,
+    "start": 10,
+    "title": "The Skilled Craftsmen",
+    "range": "35:10"
+  },
+  {
+    "chapter": 35,
+    "start": 20,
+    "title": "The People Offer Gifts",
+    "range": "35:20"
+  },
+  {
+    "chapter": 35,
+    "start": 30,
+    "title": "Bezalel and Oholiab",
+    "range": "35:30"
+  },
+  {
+    "chapter": 36,
+    "start": 1,
+    "title": "The People Bring More than Enough",
+    "range": "36:1"
+  },
+  {
+    "chapter": 36,
+    "start": 8,
+    "title": "The Ten Curtains for the Tabernacle",
+    "range": "36:8"
+  },
+  {
+    "chapter": 36,
+    "start": 14,
+    "title": "The Eleven Curtains of Goat Hair",
+    "range": "36:14"
+  },
+  {
+    "chapter": 36,
+    "start": 20,
+    "title": "The Frames and Bases",
+    "range": "36:20"
+  },
+  {
+    "chapter": 36,
+    "start": 35,
+    "title": "The Veil",
+    "range": "36:35"
+  },
+  {
+    "chapter": 36,
+    "start": 37,
+    "title": "The Curtain for the Entrance",
+    "range": "36:37"
+  },
+  {
+    "chapter": 37,
+    "start": 1,
+    "title": "Constructing the Ark",
+    "range": "37:1"
+  },
+  {
+    "chapter": 37,
+    "start": 6,
+    "title": "The Mercy Seat",
+    "range": "37:6"
+  },
+  {
+    "chapter": 37,
+    "start": 10,
+    "title": "The Table of Showbread",
+    "range": "37:10"
+  },
+  {
+    "chapter": 37,
+    "start": 17,
+    "title": "The Lampstand",
+    "range": "37:17"
+  },
+  {
+    "chapter": 37,
+    "start": 25,
+    "title": "The Altar of Incense",
+    "range": "37:25"
+  },
+  {
+    "chapter": 38,
+    "start": 1,
+    "title": "The Bronze Altar",
+    "range": "38:1"
+  },
+  {
+    "chapter": 38,
+    "start": 8,
+    "title": "The Bronze Basin",
+    "range": "38:8"
+  },
+  {
+    "chapter": 38,
+    "start": 9,
+    "title": "The Courtyard",
+    "range": "38:9"
+  },
+  {
+    "chapter": 38,
+    "start": 21,
+    "title": "An Inventory of Materials",
+    "range": "38:21"
+  },
+  {
+    "chapter": 39,
+    "start": 1,
+    "title": "The Ephod",
+    "range": "39:1"
+  },
+  {
+    "chapter": 39,
+    "start": 8,
+    "title": "The Breastpiece",
+    "range": "39:8"
+  },
+  {
+    "chapter": 39,
+    "start": 22,
+    "title": "Additional Priestly Garments",
+    "range": "39:22"
+  },
+  {
+    "chapter": 39,
+    "start": 32,
+    "title": "Moses Approves the Work",
+    "range": "39:32"
+  },
+  {
+    "chapter": 40,
+    "start": 1,
+    "title": "Setting Up the Tabernacle",
+    "range": "40:1"
+  },
+  {
+    "chapter": 40,
+    "start": 34,
+    "title": "The Cloud and the Glory",
+    "range": "40:34"
+  }
+]

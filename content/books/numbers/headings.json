@@ -1,0 +1,680 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "The First Census of Israel",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 5,
+    "title": "The Leaders of the Tribes",
+    "range": "1:5"
+  },
+  {
+    "chapter": 1,
+    "start": 17,
+    "title": "The Number of Every Tribe",
+    "range": "1:17"
+  },
+  {
+    "chapter": 1,
+    "start": 47,
+    "title": "The Exemption of the Levites",
+    "range": "1:47"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "The Order of the Camps",
+    "range": "2:1"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The Sons of Aaron",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 5,
+    "title": "The Duties of the Levites",
+    "range": "3:5"
+  },
+  {
+    "chapter": 3,
+    "start": 14,
+    "title": "The Numbering of the Levites",
+    "range": "3:14"
+  },
+  {
+    "chapter": 3,
+    "start": 21,
+    "title": "The Gershonites",
+    "range": "3:21"
+  },
+  {
+    "chapter": 3,
+    "start": 27,
+    "title": "The Kohathites",
+    "range": "3:27"
+  },
+  {
+    "chapter": 3,
+    "start": 33,
+    "title": "The Merarites",
+    "range": "3:33"
+  },
+  {
+    "chapter": 3,
+    "start": 38,
+    "title": "Moses and Aaron",
+    "range": "3:38"
+  },
+  {
+    "chapter": 3,
+    "start": 40,
+    "title": "The Redemption of the Firstborn",
+    "range": "3:40"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Duties of the Kohathites",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 21,
+    "title": "The Duties of the Gershonites",
+    "range": "4:21"
+  },
+  {
+    "chapter": 4,
+    "start": 29,
+    "title": "The Duties of the Merarites",
+    "range": "4:29"
+  },
+  {
+    "chapter": 4,
+    "start": 34,
+    "title": "The Numbering of the Levite Clans",
+    "range": "4:34"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "Cleansing the Camps",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 5,
+    "title": "Confession and Restitution",
+    "range": "5:5"
+  },
+  {
+    "chapter": 5,
+    "start": 11,
+    "title": "The Adultery Test",
+    "range": "5:11"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "The Nazirite Vow",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 22,
+    "title": "Aaron’s Blessing",
+    "range": "6:22"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "Offerings of Dedication",
+    "range": "7:1"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Lampstand",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 5,
+    "title": "Cleansing the Levites",
+    "range": "8:5"
+  },
+  {
+    "chapter": 8,
+    "start": 23,
+    "title": "Retirement for Levites",
+    "range": "8:23"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Second Passover",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 15,
+    "title": "The Cloud above the Tabernacle",
+    "range": "9:15"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "The Two Silver Trumpets",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 11,
+    "title": "From Sinai to Paran",
+    "range": "10:11"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "The Complaints of the People",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 10,
+    "title": "The Complaint of Moses",
+    "range": "11:10"
+  },
+  {
+    "chapter": 11,
+    "start": 16,
+    "title": "Seventy Elders Anointed",
+    "range": "11:16"
+  },
+  {
+    "chapter": 11,
+    "start": 31,
+    "title": "The Quail and the Plague",
+    "range": "11:31"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "The Complaint of Miriam and Aaron",
+    "range": "12:1"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "The Spies Explore Canaan",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 25,
+    "title": "The Reports of the Spies",
+    "range": "13:25"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Israel’s Rebellion",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 13,
+    "title": "Moses Intercedes for Israel",
+    "range": "14:13"
+  },
+  {
+    "chapter": 14,
+    "start": 20,
+    "title": "God’s Forgiveness and Judgment",
+    "range": "14:20"
+  },
+  {
+    "chapter": 14,
+    "start": 36,
+    "title": "The Plague on the Ten Spies",
+    "range": "14:36"
+  },
+  {
+    "chapter": 14,
+    "start": 40,
+    "title": "The Defeat at Hormah",
+    "range": "14:40"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Laws about Offerings",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 22,
+    "title": "Offerings for Unintentional Sins",
+    "range": "15:22"
+  },
+  {
+    "chapter": 15,
+    "start": 32,
+    "title": "A Sabbath-Breaker Stoned",
+    "range": "15:32"
+  },
+  {
+    "chapter": 15,
+    "start": 37,
+    "title": "The Law of Tassels",
+    "range": "15:37"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Korah’s Rebellion",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 23,
+    "title": "Moses Separates the People",
+    "range": "16:23"
+  },
+  {
+    "chapter": 16,
+    "start": 28,
+    "title": "The Earth Swallows Korah",
+    "range": "16:28"
+  },
+  {
+    "chapter": 16,
+    "start": 36,
+    "title": "The Censers Reserved for Holy Use",
+    "range": "16:36"
+  },
+  {
+    "chapter": 16,
+    "start": 41,
+    "title": "Murmuring and Plague",
+    "range": "16:41"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Aaron’s Staff Buds",
+    "range": "17:1"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Duties of Priests and Levites",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 8,
+    "title": "Offerings for Priests and Levites",
+    "range": "18:8"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "The Red Heifer",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 11,
+    "title": "Purification of the Unclean",
+    "range": "19:11"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Water from the Rock",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 14,
+    "title": "Edom Refuses Passage",
+    "range": "20:14"
+  },
+  {
+    "chapter": 20,
+    "start": 22,
+    "title": "The Death of Aaron",
+    "range": "20:22"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "The Defeat of Arad",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 4,
+    "title": "The Bronze Serpent",
+    "range": "21:4"
+  },
+  {
+    "chapter": 21,
+    "start": 10,
+    "title": "The Journey to Moab",
+    "range": "21:10"
+  },
+  {
+    "chapter": 21,
+    "start": 21,
+    "title": "The Defeat of Sihon",
+    "range": "21:21"
+  },
+  {
+    "chapter": 21,
+    "start": 31,
+    "title": "The Defeat of Og",
+    "range": "21:31"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "Balak Summons Balaam",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 22,
+    "title": "The Angel and Balaam’s Donkey",
+    "range": "22:22"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "Balaam’s First Oracle",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 13,
+    "title": "Balaam’s Second Oracle",
+    "range": "23:13"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "Balaam’s Third Oracle",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 10,
+    "title": "Balak Dismisses Balaam",
+    "range": "24:10"
+  },
+  {
+    "chapter": 24,
+    "start": 15,
+    "title": "Balaam’s Fourth Oracle",
+    "range": "24:15"
+  },
+  {
+    "chapter": 24,
+    "start": 20,
+    "title": "Balaam’s Final Three Oracles",
+    "range": "24:20"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "Moab Seduces Israel",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 6,
+    "title": "The Zeal of Phinehas",
+    "range": "25:6"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "The Second Census of Israel",
+    "range": "26:1"
+  },
+  {
+    "chapter": 26,
+    "start": 5,
+    "title": "The Tribe of Reuben",
+    "range": "26:5"
+  },
+  {
+    "chapter": 26,
+    "start": 12,
+    "title": "The Tribe of Simeon",
+    "range": "26:12"
+  },
+  {
+    "chapter": 26,
+    "start": 15,
+    "title": "The Tribe of Gad",
+    "range": "26:15"
+  },
+  {
+    "chapter": 26,
+    "start": 19,
+    "title": "The Tribe of Judah",
+    "range": "26:19"
+  },
+  {
+    "chapter": 26,
+    "start": 23,
+    "title": "The Tribe of Issachar",
+    "range": "26:23"
+  },
+  {
+    "chapter": 26,
+    "start": 26,
+    "title": "The Tribe of Zebulun",
+    "range": "26:26"
+  },
+  {
+    "chapter": 26,
+    "start": 28,
+    "title": "The Tribe of Manasseh",
+    "range": "26:28"
+  },
+  {
+    "chapter": 26,
+    "start": 35,
+    "title": "The Tribe of Ephraim",
+    "range": "26:35"
+  },
+  {
+    "chapter": 26,
+    "start": 38,
+    "title": "The Tribe of Benjamin",
+    "range": "26:38"
+  },
+  {
+    "chapter": 26,
+    "start": 42,
+    "title": "The Tribe of Dan",
+    "range": "26:42"
+  },
+  {
+    "chapter": 26,
+    "start": 44,
+    "title": "The Tribe of Asher",
+    "range": "26:44"
+  },
+  {
+    "chapter": 26,
+    "start": 48,
+    "title": "The Tribe of Naphtali",
+    "range": "26:48"
+  },
+  {
+    "chapter": 26,
+    "start": 52,
+    "title": "Inheritance by Lot",
+    "range": "26:52"
+  },
+  {
+    "chapter": 26,
+    "start": 57,
+    "title": "The Levites Numbered",
+    "range": "26:57"
+  },
+  {
+    "chapter": 26,
+    "start": 63,
+    "title": "Only Caleb and Joshua Remain",
+    "range": "26:63"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "The Daughters of Zelophehad",
+    "range": "27:1"
+  },
+  {
+    "chapter": 27,
+    "start": 12,
+    "title": "Moses Requests a Successor",
+    "range": "27:12"
+  },
+  {
+    "chapter": 27,
+    "start": 18,
+    "title": "Joshua to Succeed Moses",
+    "range": "27:18"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "The Daily Offerings",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 9,
+    "title": "The Sabbath Offerings",
+    "range": "28:9"
+  },
+  {
+    "chapter": 28,
+    "start": 11,
+    "title": "The Monthly Offerings",
+    "range": "28:11"
+  },
+  {
+    "chapter": 28,
+    "start": 16,
+    "title": "Passover and the Feast of Unleavened Bread",
+    "range": "28:16"
+  },
+  {
+    "chapter": 28,
+    "start": 26,
+    "title": "The Feast of Weeks",
+    "range": "28:26"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "The Feast of Trumpets",
+    "range": "29:1"
+  },
+  {
+    "chapter": 29,
+    "start": 7,
+    "title": "The Day of Atonement",
+    "range": "29:7"
+  },
+  {
+    "chapter": 29,
+    "start": 12,
+    "title": "The Feast of Tabernacles",
+    "range": "29:12"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "Laws about Vows",
+    "range": "30:1"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Vengeance on Midian",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 25,
+    "title": "Division of the Spoils",
+    "range": "31:25"
+  },
+  {
+    "chapter": 31,
+    "start": 48,
+    "title": "The Voluntary Offering",
+    "range": "31:48"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "The Tribes East of the Jordan",
+    "range": "32:1"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "Forty-Two Journeys of the Israelites",
+    "range": "33:1"
+  },
+  {
+    "chapter": 33,
+    "start": 50,
+    "title": "Instructions for Occupying Canaan",
+    "range": "33:50"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "The Boundaries of Canaan",
+    "range": "34:1"
+  },
+  {
+    "chapter": 34,
+    "start": 16,
+    "title": "Leaders to Divide the Land",
+    "range": "34:16"
+  },
+  {
+    "chapter": 35,
+    "start": 1,
+    "title": "Forty-Eight Cities for the Levites",
+    "range": "35:1"
+  },
+  {
+    "chapter": 35,
+    "start": 9,
+    "title": "Six Cities of Refuge",
+    "range": "35:9"
+  },
+  {
+    "chapter": 36,
+    "start": 1,
+    "title": "Zelophehad’s Daughters Marry",
+    "range": "36:1"
+  }
+]

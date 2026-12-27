@@ -1,0 +1,686 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Ezekiel’s Vision by the River Kebar",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 4,
+    "title": "The Four Living Creatures",
+    "range": "1:4"
+  },
+  {
+    "chapter": 1,
+    "start": 15,
+    "title": "The Four Wheels",
+    "range": "1:15"
+  },
+  {
+    "chapter": 1,
+    "start": 22,
+    "title": "The Divine Glory",
+    "range": "1:22"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Ezekiel’s Call",
+    "range": "2:1"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "Ezekiel Eats the Scroll",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 16,
+    "title": "A Watchman for Israel",
+    "range": "3:16"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "A Sign of Jerusalem’s Siege",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 9,
+    "title": "The Defiled Bread",
+    "range": "4:9"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Razor of Judgment",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 11,
+    "title": "Famine, Sword, and Dispersion",
+    "range": "5:11"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "Judgment against Idolatry",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 8,
+    "title": "A Remnant to Be Blessed",
+    "range": "6:8"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "The Hour of Doom",
+    "range": "7:1"
+  },
+  {
+    "chapter": 7,
+    "start": 14,
+    "title": "The Desolation of Israel",
+    "range": "7:14"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Vision of Idolatry in the Temple",
+    "range": "8:1"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "Execution of the Idolaters",
+    "range": "9:1"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "God’s Glory Exits the Temple",
+    "range": "10:1"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "Evil in High Places",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 13,
+    "title": "A Promise of Restoration",
+    "range": "11:13"
+  },
+  {
+    "chapter": 11,
+    "start": 22,
+    "title": "God’s Glory Leaves Jerusalem",
+    "range": "11:22"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "Signs of the Coming Captivity",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 21,
+    "title": "The Presumptuous Proverb",
+    "range": "12:21"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Reproof of False Prophets",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 17,
+    "title": "Reproof of False Prophetesses",
+    "range": "13:17"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Idolatrous Elders Condemned",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 12,
+    "title": "Four Dire Judgments",
+    "range": "14:12"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Jerusalem the Useless Vine",
+    "range": "15:1"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Jerusalem’s Unfaithfulness",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 35,
+    "title": "Judgment on Jerusalem",
+    "range": "16:35"
+  },
+  {
+    "chapter": 16,
+    "start": 59,
+    "title": "The Covenant Remembered",
+    "range": "16:59"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "The Parable of Two Eagles and a Vine",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 11,
+    "title": "The Parable Explained",
+    "range": "17:11"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "The Soul Who Sins Will Die",
+    "range": "18:1"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "A Lament for the Princes of Israel",
+    "range": "19:1"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Israel’s Rebellion in Egypt",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 10,
+    "title": "Israel’s Rebellion in the Wilderness",
+    "range": "20:10"
+  },
+  {
+    "chapter": 20,
+    "start": 27,
+    "title": "Israel’s Rebellion in the Land",
+    "range": "20:27"
+  },
+  {
+    "chapter": 20,
+    "start": 33,
+    "title": "Judgment and Restoration",
+    "range": "20:33"
+  },
+  {
+    "chapter": 20,
+    "start": 45,
+    "title": "A Prophecy against the South",
+    "range": "20:45"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "God’s Sword of Judgment",
+    "range": "21:1"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "The Sins of Jerusalem",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 17,
+    "title": "The Refining Furnace",
+    "range": "22:17"
+  },
+  {
+    "chapter": 22,
+    "start": 23,
+    "title": "Israel’s Wicked Leaders",
+    "range": "22:23"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "The Two Adulterous Sisters",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 22,
+    "title": "Oholibah to Be Plagued",
+    "range": "23:22"
+  },
+  {
+    "chapter": 23,
+    "start": 36,
+    "title": "Judgment on Both Sisters",
+    "range": "23:36"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "The Parable of the Cooking Pot",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 15,
+    "title": "Ezekiel’s Wife Dies",
+    "range": "24:15"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "A Prophecy against Ammon",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 8,
+    "title": "A Prophecy against Moab",
+    "range": "25:8"
+  },
+  {
+    "chapter": 25,
+    "start": 12,
+    "title": "A Prophecy against Edom",
+    "range": "25:12"
+  },
+  {
+    "chapter": 25,
+    "start": 15,
+    "title": "A Prophecy against the Philistines",
+    "range": "25:15"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "A Prophecy against Tyre",
+    "range": "26:1"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "A Lament for Tyre",
+    "range": "27:1"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "A Prophecy against the Ruler of Tyre",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 11,
+    "title": "A Lament for the King of Tyre",
+    "range": "28:11"
+  },
+  {
+    "chapter": 28,
+    "start": 20,
+    "title": "A Prophecy against Sidon",
+    "range": "28:20"
+  },
+  {
+    "chapter": 28,
+    "start": 25,
+    "title": "The Restoration of Israel",
+    "range": "28:25"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "A Prophecy against Pharaoh",
+    "range": "29:1"
+  },
+  {
+    "chapter": 29,
+    "start": 8,
+    "title": "The Desolation of Egypt",
+    "range": "29:8"
+  },
+  {
+    "chapter": 29,
+    "start": 17,
+    "title": "Egypt the Reward of Nebuchadnezzar",
+    "range": "29:17"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "A Lament for Egypt",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 20,
+    "title": "Pharaoh’s Power Broken",
+    "range": "30:20"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Egypt Will Fall like Assyria",
+    "range": "31:1"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "A Lament for Pharaoh King of Egypt",
+    "range": "32:1"
+  },
+  {
+    "chapter": 32,
+    "start": 17,
+    "title": "Egypt Cast into the Pit",
+    "range": "32:17"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "Ezekiel the Watchman for Israel",
+    "range": "33:1"
+  },
+  {
+    "chapter": 33,
+    "start": 10,
+    "title": "The Message of the Watchman",
+    "range": "33:10"
+  },
+  {
+    "chapter": 33,
+    "start": 21,
+    "title": "Word of Jerusalem’s Fall",
+    "range": "33:21"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "A Prophecy against Israel’s Shepherds",
+    "range": "34:1"
+  },
+  {
+    "chapter": 34,
+    "start": 11,
+    "title": "The Good Shepherd",
+    "range": "34:11"
+  },
+  {
+    "chapter": 34,
+    "start": 25,
+    "title": "The Covenant of Peace",
+    "range": "34:25"
+  },
+  {
+    "chapter": 35,
+    "start": 1,
+    "title": "A Prophecy against Mount Seir",
+    "range": "35:1"
+  },
+  {
+    "chapter": 36,
+    "start": 1,
+    "title": "A Prophecy to the Mountains of Israel",
+    "range": "36:1"
+  },
+  {
+    "chapter": 36,
+    "start": 16,
+    "title": "A New Heart and a New Spirit",
+    "range": "36:16"
+  },
+  {
+    "chapter": 37,
+    "start": 1,
+    "title": "The Valley of Dry Bones",
+    "range": "37:1"
+  },
+  {
+    "chapter": 37,
+    "start": 15,
+    "title": "One Nation with One King",
+    "range": "37:15"
+  },
+  {
+    "chapter": 38,
+    "start": 1,
+    "title": "A Prophecy against Gog",
+    "range": "38:1"
+  },
+  {
+    "chapter": 39,
+    "start": 1,
+    "title": "The Slaughter of Gog’s Armies",
+    "range": "39:1"
+  },
+  {
+    "chapter": 39,
+    "start": 21,
+    "title": "Israel to Be Restored",
+    "range": "39:21"
+  },
+  {
+    "chapter": 40,
+    "start": 1,
+    "title": "The Man with a Measuring Rod",
+    "range": "40:1"
+  },
+  {
+    "chapter": 40,
+    "start": 5,
+    "title": "The East Gate",
+    "range": "40:5"
+  },
+  {
+    "chapter": 40,
+    "start": 17,
+    "title": "The Outer Court",
+    "range": "40:17"
+  },
+  {
+    "chapter": 40,
+    "start": 20,
+    "title": "The North Gate",
+    "range": "40:20"
+  },
+  {
+    "chapter": 40,
+    "start": 24,
+    "title": "The South Gate",
+    "range": "40:24"
+  },
+  {
+    "chapter": 40,
+    "start": 28,
+    "title": "The Gates of the Inner Court",
+    "range": "40:28"
+  },
+  {
+    "chapter": 40,
+    "start": 38,
+    "title": "Eight Tables for Sacrifices",
+    "range": "40:38"
+  },
+  {
+    "chapter": 40,
+    "start": 44,
+    "title": "Chambers for Ministry",
+    "range": "40:44"
+  },
+  {
+    "chapter": 40,
+    "start": 47,
+    "title": "The Inner Court",
+    "range": "40:47"
+  },
+  {
+    "chapter": 41,
+    "start": 1,
+    "title": "Inside the Temple",
+    "range": "41:1"
+  },
+  {
+    "chapter": 41,
+    "start": 5,
+    "title": "Outside the Temple",
+    "range": "41:5"
+  },
+  {
+    "chapter": 41,
+    "start": 15,
+    "title": "The Interior Structures",
+    "range": "41:15"
+  },
+  {
+    "chapter": 42,
+    "start": 1,
+    "title": "Chambers for the Priests",
+    "range": "42:1"
+  },
+  {
+    "chapter": 42,
+    "start": 15,
+    "title": "The Outer Measurements",
+    "range": "42:15"
+  },
+  {
+    "chapter": 43,
+    "start": 1,
+    "title": "The Glory of the LORD Returns to the Temple",
+    "range": "43:1"
+  },
+  {
+    "chapter": 43,
+    "start": 13,
+    "title": "The Altar of Sacrifice",
+    "range": "43:13"
+  },
+  {
+    "chapter": 44,
+    "start": 1,
+    "title": "The East Gate Assigned to the Prince",
+    "range": "44:1"
+  },
+  {
+    "chapter": 44,
+    "start": 6,
+    "title": "Reproof of the Levites",
+    "range": "44:6"
+  },
+  {
+    "chapter": 44,
+    "start": 15,
+    "title": "The Duties of the Priests",
+    "range": "44:15"
+  },
+  {
+    "chapter": 45,
+    "start": 1,
+    "title": "Consecration of the Land",
+    "range": "45:1"
+  },
+  {
+    "chapter": 45,
+    "start": 7,
+    "title": "The Prince’s Portion",
+    "range": "45:7"
+  },
+  {
+    "chapter": 45,
+    "start": 10,
+    "title": "Honest Scales",
+    "range": "45:10"
+  },
+  {
+    "chapter": 45,
+    "start": 13,
+    "title": "Offerings and Feasts",
+    "range": "45:13"
+  },
+  {
+    "chapter": 46,
+    "start": 1,
+    "title": "The Prince’s Offerings",
+    "range": "46:1"
+  },
+  {
+    "chapter": 46,
+    "start": 19,
+    "title": "The Courts for Boiling and Baking",
+    "range": "46:19"
+  },
+  {
+    "chapter": 47,
+    "start": 1,
+    "title": "Waters from under the Temple",
+    "range": "47:1"
+  },
+  {
+    "chapter": 47,
+    "start": 13,
+    "title": "The Borders of the Land",
+    "range": "47:13"
+  },
+  {
+    "chapter": 48,
+    "start": 1,
+    "title": "The Portions for the Tribes",
+    "range": "48:1"
+  },
+  {
+    "chapter": 48,
+    "start": 8,
+    "title": "The Portions for the Priests and Levites",
+    "range": "48:8"
+  },
+  {
+    "chapter": 48,
+    "start": 15,
+    "title": "The Common Portion",
+    "range": "48:15"
+  },
+  {
+    "chapter": 48,
+    "start": 21,
+    "title": "The Portion for the Prince",
+    "range": "48:21"
+  },
+  {
+    "chapter": 48,
+    "start": 23,
+    "title": "The Portions for the Remaining Tribes",
+    "range": "48:23"
+  },
+  {
+    "chapter": 48,
+    "start": 30,
+    "title": "The City Gates and Dimensions",
+    "range": "48:30"
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "The Creation",
+    "range": "1:1"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "The Seventh Day",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 4,
+    "title": "Man and Woman in the Garden",
+    "range": "2:4"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The Serpent’s Deception",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 8,
+    "title": "God Arraigns Adam and Eve",
+    "range": "3:8"
+  },
+  {
+    "chapter": 3,
+    "start": 14,
+    "title": "The Fate of the Serpent",
+    "range": "3:14"
+  },
+  {
+    "chapter": 3,
+    "start": 16,
+    "title": "The Punishment of Mankind",
+    "range": "3:16"
+  },
+  {
+    "chapter": 3,
+    "start": 21,
+    "title": "The Expulsion from Paradise",
+    "range": "3:21"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "Cain and Abel",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 17,
+    "title": "The Descendants of Cain",
+    "range": "4:17"
+  },
+  {
+    "chapter": 4,
+    "start": 25,
+    "title": "Seth and Enosh",
+    "range": "4:25"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Descendants of Adam",
+    "range": "5:1"
+  },
+  {
+    "chapter": 5,
+    "start": 18,
+    "title": "God Takes Up Enoch",
+    "range": "5:18"
+  },
+  {
+    "chapter": 5,
+    "start": 25,
+    "title": "From Methuselah to Noah",
+    "range": "5:25"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "Corruption on the Earth",
+    "range": "6:1"
+  },
+  {
+    "chapter": 6,
+    "start": 8,
+    "title": "Noah’s Favor with God",
+    "range": "6:8"
+  },
+  {
+    "chapter": 6,
+    "start": 13,
+    "title": "Preparing the Ark",
+    "range": "6:13"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "The Great Flood",
+    "range": "7:1"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "The Ark Rests on Ararat",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 6,
+    "title": "Noah Sends a Raven and a Dove",
+    "range": "8:6"
+  },
+  {
+    "chapter": 8,
+    "start": 13,
+    "title": "Exiting the Ark",
+    "range": "8:13"
+  },
+  {
+    "chapter": 8,
+    "start": 20,
+    "title": "Noah Builds an Altar",
+    "range": "8:20"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "The Covenant of the Rainbow",
+    "range": "9:1"
+  },
+  {
+    "chapter": 9,
+    "start": 18,
+    "title": "Noah’s Shame and Canaan’s Curse",
+    "range": "9:18"
+  },
+  {
+    "chapter": 9,
+    "start": 26,
+    "title": "Shem’s Blessing and Noah’s Death",
+    "range": "9:26"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "The Table of Nations",
+    "range": "10:1"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "The Tower of Babel",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 10,
+    "title": "Genealogy from Shem to Abram",
+    "range": "11:10"
+  },
+  {
+    "chapter": 11,
+    "start": 27,
+    "title": "Terah’s Descendants",
+    "range": "11:27"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "The Call of Abram",
+    "range": "12:1"
+  },
+  {
+    "chapter": 12,
+    "start": 10,
+    "title": "Abram and Sarai in Egypt",
+    "range": "12:10"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "Abram and Lot Part Ways",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 10,
+    "title": "Lot Proceeds toward Sodom",
+    "range": "13:10"
+  },
+  {
+    "chapter": 13,
+    "start": 14,
+    "title": "God Renews the Promise to Abram",
+    "range": "13:14"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "The War of the Kings",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 10,
+    "title": "Abram Rescues Lot",
+    "range": "14:10"
+  },
+  {
+    "chapter": 14,
+    "start": 17,
+    "title": "Melchizedek Blesses Abram",
+    "range": "14:17"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "God’s Covenant with Abram",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 8,
+    "title": "God Confirms His Promise",
+    "range": "15:8"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Hagar and Ishmael",
+    "range": "16:1"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Abraham to Father Many Nations",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 9,
+    "title": "The Covenant of Circumcision",
+    "range": "17:9"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "The Three Visitors",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 9,
+    "title": "Sarah Laughs at the Promise",
+    "range": "18:9"
+  },
+  {
+    "chapter": 18,
+    "start": 16,
+    "title": "Abraham Intercedes for Sodom",
+    "range": "18:16"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Lot Welcomes the Angels",
+    "range": "19:1"
+  },
+  {
+    "chapter": 19,
+    "start": 12,
+    "title": "Lot Flees to Zoar",
+    "range": "19:12"
+  },
+  {
+    "chapter": 19,
+    "start": 24,
+    "title": "The Destruction of Sodom and Gomorrah",
+    "range": "19:24"
+  },
+  {
+    "chapter": 19,
+    "start": 30,
+    "title": "Lot and His Daughters",
+    "range": "19:30"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Abraham, Sarah, and Abimelech",
+    "range": "20:1"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "The Birth of Isaac",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 9,
+    "title": "Sarah Turns against Hagar",
+    "range": "21:9"
+  },
+  {
+    "chapter": 21,
+    "start": 22,
+    "title": "The Covenant at Beersheba",
+    "range": "21:22"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "The Offering of Isaac",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 11,
+    "title": "The LORD Provides the Sacrifice",
+    "range": "22:11"
+  },
+  {
+    "chapter": 22,
+    "start": 20,
+    "title": "The Sons of Nahor",
+    "range": "22:20"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "The Death and Burial of Sarah",
+    "range": "23:1"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "A Wife for Isaac",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 15,
+    "title": "Rebekah Is Chosen",
+    "range": "24:15"
+  },
+  {
+    "chapter": 24,
+    "start": 62,
+    "title": "Isaac Marries Rebekah",
+    "range": "24:62"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "Abraham and Keturah",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 7,
+    "title": "The Death of Abraham",
+    "range": "25:7"
+  },
+  {
+    "chapter": 25,
+    "start": 12,
+    "title": "The Descendants of Ishmael",
+    "range": "25:12"
+  },
+  {
+    "chapter": 25,
+    "start": 19,
+    "title": "Jacob and Esau",
+    "range": "25:19"
+  },
+  {
+    "chapter": 25,
+    "start": 29,
+    "title": "Esau Sells His Birthright",
+    "range": "25:29"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "God’s Promise to Isaac",
+    "range": "26:1"
+  },
+  {
+    "chapter": 26,
+    "start": 6,
+    "title": "Isaac Deceives Abimelech",
+    "range": "26:6"
+  },
+  {
+    "chapter": 26,
+    "start": 12,
+    "title": "Isaac’s Prosperity",
+    "range": "26:12"
+  },
+  {
+    "chapter": 26,
+    "start": 26,
+    "title": "Isaac’s Covenant with Abimelech",
+    "range": "26:26"
+  },
+  {
+    "chapter": 26,
+    "start": 34,
+    "title": "Esau’s Wives",
+    "range": "26:34"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "Isaac Blesses Jacob",
+    "range": "27:1"
+  },
+  {
+    "chapter": 27,
+    "start": 30,
+    "title": "Esau’s Lost Hope",
+    "range": "27:30"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "Jacob’s Departure",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 6,
+    "title": "Esau Marries Mahalath",
+    "range": "28:6"
+  },
+  {
+    "chapter": 28,
+    "start": 10,
+    "title": "Jacob’s Ladder",
+    "range": "28:10"
+  },
+  {
+    "chapter": 28,
+    "start": 18,
+    "title": "The Stone of Bethel",
+    "range": "28:18"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "Jacob Meets Rachel",
+    "range": "29:1"
+  },
+  {
+    "chapter": 29,
+    "start": 14,
+    "title": "Jacob Marries Leah and Rachel",
+    "range": "29:14"
+  },
+  {
+    "chapter": 29,
+    "start": 31,
+    "title": "Reuben, Simeon, Levi, and Judah",
+    "range": "29:31"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "Dan and Naphtali",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 9,
+    "title": "Gad and Asher",
+    "range": "30:9"
+  },
+  {
+    "chapter": 30,
+    "start": 17,
+    "title": "Issachar, Zebulun, and Dinah",
+    "range": "30:17"
+  },
+  {
+    "chapter": 30,
+    "start": 22,
+    "title": "Joseph",
+    "range": "30:22"
+  },
+  {
+    "chapter": 30,
+    "start": 25,
+    "title": "Jacob Prospers",
+    "range": "30:25"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Jacob Flees from Laban",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 22,
+    "title": "Laban Pursues Jacob",
+    "range": "31:22"
+  },
+  {
+    "chapter": 31,
+    "start": 43,
+    "title": "Jacob’s Covenant with Laban",
+    "range": "31:43"
+  },
+  {
+    "chapter": 32,
+    "start": 1,
+    "title": "Jacob Prepares to Meet Esau",
+    "range": "32:1"
+  },
+  {
+    "chapter": 32,
+    "start": 22,
+    "title": "Jacob Wrestles with God",
+    "range": "32:22"
+  },
+  {
+    "chapter": 33,
+    "start": 1,
+    "title": "Jacob Meets Esau",
+    "range": "33:1"
+  },
+  {
+    "chapter": 33,
+    "start": 18,
+    "title": "Jacob Settles in Shechem",
+    "range": "33:18"
+  },
+  {
+    "chapter": 34,
+    "start": 1,
+    "title": "The Defiling of Dinah",
+    "range": "34:1"
+  },
+  {
+    "chapter": 34,
+    "start": 13,
+    "title": "The Revenge of Dinah’s Brothers",
+    "range": "34:13"
+  },
+  {
+    "chapter": 35,
+    "start": 1,
+    "title": "Jacob Returns to Bethel",
+    "range": "35:1"
+  },
+  {
+    "chapter": 35,
+    "start": 16,
+    "title": "Benjamin Born, Rachel Dies",
+    "range": "35:16"
+  },
+  {
+    "chapter": 35,
+    "start": 21,
+    "title": "The Sons of Jacob",
+    "range": "35:21"
+  },
+  {
+    "chapter": 35,
+    "start": 27,
+    "title": "The Death of Isaac",
+    "range": "35:27"
+  },
+  {
+    "chapter": 36,
+    "start": 1,
+    "title": "The Descendants of Esau",
+    "range": "36:1"
+  },
+  {
+    "chapter": 36,
+    "start": 20,
+    "title": "The Descendants of Seir",
+    "range": "36:20"
+  },
+  {
+    "chapter": 36,
+    "start": 31,
+    "title": "The Kings of Edom",
+    "range": "36:31"
+  },
+  {
+    "chapter": 37,
+    "start": 1,
+    "title": "Joseph’s Dreams",
+    "range": "37:1"
+  },
+  {
+    "chapter": 37,
+    "start": 12,
+    "title": "Joseph Sold into Egypt",
+    "range": "37:12"
+  },
+  {
+    "chapter": 37,
+    "start": 31,
+    "title": "Jacob Mourns Joseph",
+    "range": "37:31"
+  },
+  {
+    "chapter": 38,
+    "start": 1,
+    "title": "Judah and Tamar",
+    "range": "38:1"
+  },
+  {
+    "chapter": 38,
+    "start": 27,
+    "title": "The Birth of Perez and Zerah",
+    "range": "38:27"
+  },
+  {
+    "chapter": 39,
+    "start": 1,
+    "title": "Joseph and Potiphar’s Wife",
+    "range": "39:1"
+  },
+  {
+    "chapter": 39,
+    "start": 13,
+    "title": "Joseph Falsely Imprisoned",
+    "range": "39:13"
+  },
+  {
+    "chapter": 40,
+    "start": 1,
+    "title": "The Cupbearer and the Baker",
+    "range": "40:1"
+  },
+  {
+    "chapter": 41,
+    "start": 1,
+    "title": "The Dreams of Pharaoh",
+    "range": "41:1"
+  },
+  {
+    "chapter": 41,
+    "start": 14,
+    "title": "Joseph Interprets Pharaoh’s Dreams",
+    "range": "41:14"
+  },
+  {
+    "chapter": 41,
+    "start": 37,
+    "title": "Joseph Given Charge of Egypt",
+    "range": "41:37"
+  },
+  {
+    "chapter": 41,
+    "start": 46,
+    "title": "The Seven Years of Plenty",
+    "range": "41:46"
+  },
+  {
+    "chapter": 41,
+    "start": 53,
+    "title": "The Famine Begins",
+    "range": "41:53"
+  },
+  {
+    "chapter": 42,
+    "start": 1,
+    "title": "Joseph’s Brothers Sent to Egypt",
+    "range": "42:1"
+  },
+  {
+    "chapter": 42,
+    "start": 25,
+    "title": "Joseph’s Brothers Return to Canaan",
+    "range": "42:25"
+  },
+  {
+    "chapter": 43,
+    "start": 1,
+    "title": "The Return to Egypt with Benjamin",
+    "range": "43:1"
+  },
+  {
+    "chapter": 43,
+    "start": 16,
+    "title": "Joseph’s Hospitality to His Brothers",
+    "range": "43:16"
+  },
+  {
+    "chapter": 44,
+    "start": 1,
+    "title": "Benjamin and the Silver Cup",
+    "range": "44:1"
+  },
+  {
+    "chapter": 44,
+    "start": 18,
+    "title": "Judah Pleads for Benjamin",
+    "range": "44:18"
+  },
+  {
+    "chapter": 45,
+    "start": 1,
+    "title": "Joseph Reveals His Identity",
+    "range": "45:1"
+  },
+  {
+    "chapter": 45,
+    "start": 9,
+    "title": "Joseph Sends for His Father",
+    "range": "45:9"
+  },
+  {
+    "chapter": 45,
+    "start": 16,
+    "title": "Pharaoh Invites Jacob to Egypt",
+    "range": "45:16"
+  },
+  {
+    "chapter": 45,
+    "start": 25,
+    "title": "The Revival of Jacob",
+    "range": "45:25"
+  },
+  {
+    "chapter": 46,
+    "start": 1,
+    "title": "Jacob’s Journey to Egypt",
+    "range": "46:1"
+  },
+  {
+    "chapter": 46,
+    "start": 7,
+    "title": "Those Who Went to Egypt",
+    "range": "46:7"
+  },
+  {
+    "chapter": 46,
+    "start": 28,
+    "title": "Jacob Arrives in Egypt",
+    "range": "46:28"
+  },
+  {
+    "chapter": 47,
+    "start": 1,
+    "title": "Jacob Settles in Goshen",
+    "range": "47:1"
+  },
+  {
+    "chapter": 47,
+    "start": 13,
+    "title": "The Famine Continues",
+    "range": "47:13"
+  },
+  {
+    "chapter": 47,
+    "start": 27,
+    "title": "The Israelites Prosper in Goshen",
+    "range": "47:27"
+  },
+  {
+    "chapter": 48,
+    "start": 1,
+    "title": "Jacob Blesses Ephraim and Manasseh",
+    "range": "48:1"
+  },
+  {
+    "chapter": 49,
+    "start": 1,
+    "title": "Jacob Blesses His Sons",
+    "range": "49:1"
+  },
+  {
+    "chapter": 49,
+    "start": 29,
+    "title": "The Death of Jacob",
+    "range": "49:29"
+  },
+  {
+    "chapter": 50,
+    "start": 1,
+    "title": "Mourning and Burial for Jacob",
+    "range": "50:1"
+  },
+  {
+    "chapter": 50,
+    "start": 15,
+    "title": "Joseph Comforts His Brothers",
+    "range": "50:15"
+  },
+  {
+    "chapter": 50,
+    "start": 22,
+    "title": "The Death of Joseph",
+    "range": "50:22"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "chapter": 1,
+    "start": 1,
+    "title": "Elkanah and His Wives",
+    "range": "1:1"
+  },
+  {
+    "chapter": 1,
+    "start": 9,
+    "title": "Hannah Prays for a Son",
+    "range": "1:9"
+  },
+  {
+    "chapter": 1,
+    "start": 19,
+    "title": "The Birth of Samuel",
+    "range": "1:19"
+  },
+  {
+    "chapter": 2,
+    "start": 1,
+    "title": "Hannah’s Prayer of Thanksgiving",
+    "range": "2:1"
+  },
+  {
+    "chapter": 2,
+    "start": 12,
+    "title": "Eli’s Wicked Sons",
+    "range": "2:12"
+  },
+  {
+    "chapter": 2,
+    "start": 27,
+    "title": "A Prophecy against the House of Eli",
+    "range": "2:27"
+  },
+  {
+    "chapter": 3,
+    "start": 1,
+    "title": "The LORD Calls Samuel",
+    "range": "3:1"
+  },
+  {
+    "chapter": 3,
+    "start": 15,
+    "title": "Samuel Shares the Vision",
+    "range": "3:15"
+  },
+  {
+    "chapter": 4,
+    "start": 1,
+    "title": "The Philistines Capture the Ark",
+    "range": "4:1"
+  },
+  {
+    "chapter": 4,
+    "start": 12,
+    "title": "The Death of Eli",
+    "range": "4:12"
+  },
+  {
+    "chapter": 5,
+    "start": 1,
+    "title": "The Ark Afflicts the Philistines",
+    "range": "5:1"
+  },
+  {
+    "chapter": 6,
+    "start": 1,
+    "title": "The Ark Returned to Israel",
+    "range": "6:1"
+  },
+  {
+    "chapter": 7,
+    "start": 1,
+    "title": "Samuel Subdues the Philistines",
+    "range": "7:1"
+  },
+  {
+    "chapter": 8,
+    "start": 1,
+    "title": "Israel Demands a King",
+    "range": "8:1"
+  },
+  {
+    "chapter": 8,
+    "start": 10,
+    "title": "Samuel’s Warning",
+    "range": "8:10"
+  },
+  {
+    "chapter": 8,
+    "start": 19,
+    "title": "God Grants the Request",
+    "range": "8:19"
+  },
+  {
+    "chapter": 9,
+    "start": 1,
+    "title": "Saul Chosen as King",
+    "range": "9:1"
+  },
+  {
+    "chapter": 10,
+    "start": 1,
+    "title": "Samuel Anoints Saul",
+    "range": "10:1"
+  },
+  {
+    "chapter": 10,
+    "start": 9,
+    "title": "Samuel’s Signs Fulfilled",
+    "range": "10:9"
+  },
+  {
+    "chapter": 10,
+    "start": 17,
+    "title": "Saul Proclaimed King",
+    "range": "10:17"
+  },
+  {
+    "chapter": 11,
+    "start": 1,
+    "title": "Saul Defeats the Ammonites",
+    "range": "11:1"
+  },
+  {
+    "chapter": 11,
+    "start": 12,
+    "title": "Saul Confirmed as King",
+    "range": "11:12"
+  },
+  {
+    "chapter": 12,
+    "start": 1,
+    "title": "Samuel’s Farewell Address",
+    "range": "12:1"
+  },
+  {
+    "chapter": 13,
+    "start": 1,
+    "title": "War with the Philistines",
+    "range": "13:1"
+  },
+  {
+    "chapter": 13,
+    "start": 8,
+    "title": "Saul’s Unlawful Sacrifice",
+    "range": "13:8"
+  },
+  {
+    "chapter": 13,
+    "start": 16,
+    "title": "Israel without Weapons",
+    "range": "13:16"
+  },
+  {
+    "chapter": 14,
+    "start": 1,
+    "title": "Jonathan’s Victory over the Philistines",
+    "range": "14:1"
+  },
+  {
+    "chapter": 14,
+    "start": 24,
+    "title": "Jonathan Eats the Honey",
+    "range": "14:24"
+  },
+  {
+    "chapter": 14,
+    "start": 37,
+    "title": "The People Save Jonathan",
+    "range": "14:37"
+  },
+  {
+    "chapter": 14,
+    "start": 47,
+    "title": "Saul’s Victories",
+    "range": "14:47"
+  },
+  {
+    "chapter": 15,
+    "start": 1,
+    "title": "Saul’s Disobedience",
+    "range": "15:1"
+  },
+  {
+    "chapter": 15,
+    "start": 10,
+    "title": "Samuel Denounces Saul",
+    "range": "15:10"
+  },
+  {
+    "chapter": 15,
+    "start": 24,
+    "title": "Saul’s Confession",
+    "range": "15:24"
+  },
+  {
+    "chapter": 16,
+    "start": 1,
+    "title": "Samuel Anoints David",
+    "range": "16:1"
+  },
+  {
+    "chapter": 16,
+    "start": 14,
+    "title": "David Serves Saul",
+    "range": "16:14"
+  },
+  {
+    "chapter": 17,
+    "start": 1,
+    "title": "Goliath’s Challenge",
+    "range": "17:1"
+  },
+  {
+    "chapter": 17,
+    "start": 12,
+    "title": "David Accepts the Challenge",
+    "range": "17:12"
+  },
+  {
+    "chapter": 17,
+    "start": 38,
+    "title": "David Slays Goliath",
+    "range": "17:38"
+  },
+  {
+    "chapter": 18,
+    "start": 1,
+    "title": "Jonathan Befriends David",
+    "range": "18:1"
+  },
+  {
+    "chapter": 18,
+    "start": 5,
+    "title": "Saul Envies David",
+    "range": "18:5"
+  },
+  {
+    "chapter": 18,
+    "start": 17,
+    "title": "David Marries Michal",
+    "range": "18:17"
+  },
+  {
+    "chapter": 19,
+    "start": 1,
+    "title": "Saul Tries to Kill David",
+    "range": "19:1"
+  },
+  {
+    "chapter": 20,
+    "start": 1,
+    "title": "Jonathan Helps David",
+    "range": "20:1"
+  },
+  {
+    "chapter": 20,
+    "start": 10,
+    "title": "Jonathan and David Renew Their Covenant",
+    "range": "20:10"
+  },
+  {
+    "chapter": 20,
+    "start": 30,
+    "title": "Saul Seeks to Kill Jonathan",
+    "range": "20:30"
+  },
+  {
+    "chapter": 21,
+    "start": 1,
+    "title": "David Takes the Consecrated Bread",
+    "range": "21:1"
+  },
+  {
+    "chapter": 21,
+    "start": 8,
+    "title": "David Flees to Gath",
+    "range": "21:8"
+  },
+  {
+    "chapter": 22,
+    "start": 1,
+    "title": "David Flees to Adullam and Mizpeh",
+    "range": "22:1"
+  },
+  {
+    "chapter": 22,
+    "start": 6,
+    "title": "Saul Slays the Priests of Nob",
+    "range": "22:6"
+  },
+  {
+    "chapter": 23,
+    "start": 1,
+    "title": "David Delivers Keilah",
+    "range": "23:1"
+  },
+  {
+    "chapter": 23,
+    "start": 7,
+    "title": "Saul Pursues David",
+    "range": "23:7"
+  },
+  {
+    "chapter": 24,
+    "start": 1,
+    "title": "David Spares Saul",
+    "range": "24:1"
+  },
+  {
+    "chapter": 24,
+    "start": 16,
+    "title": "David’s Oath to Saul",
+    "range": "24:16"
+  },
+  {
+    "chapter": 25,
+    "start": 1,
+    "title": "The Death of Samuel",
+    "range": "25:1"
+  },
+  {
+    "chapter": 25,
+    "start": 2,
+    "title": "David, Nabal, and Abigail",
+    "range": "25:2"
+  },
+  {
+    "chapter": 25,
+    "start": 18,
+    "title": "Abigail Intercedes for Nabal",
+    "range": "25:18"
+  },
+  {
+    "chapter": 25,
+    "start": 39,
+    "title": "David Marries Abigail",
+    "range": "25:39"
+  },
+  {
+    "chapter": 26,
+    "start": 1,
+    "title": "David Again Spares Saul",
+    "range": "26:1"
+  },
+  {
+    "chapter": 26,
+    "start": 13,
+    "title": "David Reproves Abner",
+    "range": "26:13"
+  },
+  {
+    "chapter": 26,
+    "start": 21,
+    "title": "Saul Acknowledges His Sin",
+    "range": "26:21"
+  },
+  {
+    "chapter": 27,
+    "start": 1,
+    "title": "David and the Philistines",
+    "range": "27:1"
+  },
+  {
+    "chapter": 28,
+    "start": 1,
+    "title": "The Philistines Gather against Israel",
+    "range": "28:1"
+  },
+  {
+    "chapter": 28,
+    "start": 7,
+    "title": "Saul and the Medium of Endor",
+    "range": "28:7"
+  },
+  {
+    "chapter": 29,
+    "start": 1,
+    "title": "The Philistines Reject David",
+    "range": "29:1"
+  },
+  {
+    "chapter": 30,
+    "start": 1,
+    "title": "The Amalekites Raid Ziklag",
+    "range": "30:1"
+  },
+  {
+    "chapter": 30,
+    "start": 7,
+    "title": "David Destroys the Amalekites",
+    "range": "30:7"
+  },
+  {
+    "chapter": 30,
+    "start": 21,
+    "title": "The Spoils Are Divided",
+    "range": "30:21"
+  },
+  {
+    "chapter": 31,
+    "start": 1,
+    "title": "Saul’s Overthrow and Death",
+    "range": "31:1"
+  },
+  {
+    "chapter": 31,
+    "start": 7,
+    "title": "The Philistines Possess the Towns",
+    "range": "31:7"
+  },
+  {
+    "chapter": 31,
+    "start": 11,
+    "title": "Jabesh-gilead’s Tribute to Saul",
+    "range": "31:11"
+  }
+]
