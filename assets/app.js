@@ -586,6 +586,7 @@
     const sdCopy = document.getElementById("sd-copy");
     const sdLink = document.getElementById("sd-link");
     const sdClose = document.getElementById("sd-close");
+    const sdTabsRef = document.getElementById("sd-tabs-ref");
     const panelToggle = document.getElementById("study-panel-toggle");
 
     const tabButtons = Array.from(document.querySelectorAll(".study-tab"));
@@ -689,6 +690,7 @@
         if (panel) panel.hidden = key !== name;
       }
       if (sdBody) sdBody.scrollTop = 0;
+      studyPanel?.classList.remove("is-scrolled");
     }
 
     for (const btn of tabButtons) {
@@ -997,10 +999,23 @@
       }
 
       if (sdRef) sdRef.textContent = card.dataset.ref || "";
+      if (sdTabsRef) sdTabsRef.textContent = card.dataset.ref || "";
       if (sdSection) sdSection.textContent = card.dataset.section || "";
       const idx = visible.indexOf(card);
-      if (sdPrev) sdPrev.disabled = idx <= 0;
-      if (sdNext) sdNext.disabled = idx < 0 || idx >= visible.length - 1;
+      const prevCard = idx > 0 ? visible[idx - 1] : null;
+      const nextCard = idx >= 0 && idx < visible.length - 1 ? visible[idx + 1] : null;
+      if (sdPrev) {
+        sdPrev.disabled = !prevCard;
+        const prevRef = prevCard?.dataset.ref;
+        sdPrev.title = prevRef ? `Previous verse · ${prevRef} (k)` : "Previous verse (k)";
+        sdPrev.setAttribute("aria-label", prevRef ? `Previous verse, ${prevRef}` : "Previous verse");
+      }
+      if (sdNext) {
+        sdNext.disabled = !nextCard;
+        const nextRef = nextCard?.dataset.ref;
+        sdNext.title = nextRef ? `Next verse · ${nextRef} (j)` : "Next verse (j)";
+        sdNext.setAttribute("aria-label", nextRef ? `Next verse, ${nextRef}` : "Next verse");
+      }
 
       if (sdScripture) {
         sdScripture.textContent = (card.querySelector(".scripture-text")?.textContent || "").trim();
@@ -1038,6 +1053,7 @@
         }
       } else if (sdBody) {
         sdBody.scrollTop = 0;
+        studyPanel.classList.remove("is-scrolled");
       }
     }
 
@@ -1070,6 +1086,10 @@
       sdPrev?.addEventListener("click", () => stepStudyDrawer(-1));
       sdNext?.addEventListener("click", () => stepStudyDrawer(1));
       sdClose?.addEventListener("click", hideStudyPanel);
+      sdTabsRef?.addEventListener("click", () => sdBody?.scrollTo({ top: 0, behavior: "smooth" }));
+      sdBody?.addEventListener("scroll", () => {
+        studyPanel.classList.toggle("is-scrolled", sdBody.scrollTop > 16);
+      }, { passive: true });
       studyBackdrop?.addEventListener("click", hideStudyPanel);
       sdCopy?.addEventListener("click", async () => {
         if (!drawerCard) return;
@@ -1247,13 +1267,25 @@
     if (btn.classList.contains("copied")) return;
     try {
       await navigator.clipboard.writeText(str);
-      const orig = btn.textContent;
-      btn.textContent = "Copied";
       btn.classList.add("copied");
-      setTimeout(() => {
-        btn.textContent = orig;
-        btn.classList.remove("copied");
-      }, 1300);
+      if (btn.classList.contains("icon-btn")) {
+        const origHtml = btn.innerHTML;
+        const origTitle = btn.title;
+        btn.innerHTML = `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>`;
+        btn.title = "Copied";
+        setTimeout(() => {
+          btn.innerHTML = origHtml;
+          btn.title = origTitle;
+          btn.classList.remove("copied");
+        }, 1300);
+      } else {
+        const orig = btn.textContent;
+        btn.textContent = "Copied";
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove("copied");
+        }, 1300);
+      }
     } catch {
       window.prompt("Copy this text", str);
     }

@@ -238,7 +238,9 @@
     selected = cards.slice(Math.min(first,last),Math.max(first,last)+1);
     cards.forEach(c=>c.classList.toggle('in-range',selected.length>1 && selected.includes(c)));
     save.textContent = selected.length>1 ? 'Save '+selected.length+' verses' : 'Save or note';
-    $('sd-copy').title = 'Copy '+selected.length+' verse(s)';
+    const copyLabel = selected.length > 1 ? 'Copy ' + selected.length + ' verses' : 'Copy verse text';
+    $('sd-copy').title = copyLabel;
+    $('sd-copy').setAttribute('aria-label', copyLabel);
   }
   const label = () => selected[0].dataset.ref + (selected.length>1 ? '–'+selected.at(-1).dataset.verse : '');
   const quote = () => selected.map(c=>c.querySelector('.scripture-text').textContent).join(' ');
@@ -388,7 +390,7 @@
     const toggle=el('input'); toggle.type='checkbox'; toggle.checked=bm.get('diff',false);
     toggle.onchange=()=>{panel.classList.toggle('diff',toggle.checked);bm.put('diff',toggle.checked);};
     toggle.onchange();
-    const label=el('label',' Mark words absent from selected translation');
+    const label=el('label',' Highlight words absent from selected translation');
     label.prepend(toggle); $('sd-compare').querySelector('summary').after(label);
     const preview=el('aside',null,'ref-preview');
     let current;
