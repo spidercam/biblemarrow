@@ -17,7 +17,9 @@
     const dialog = el('dialog',null,'journal');
     dialog.setAttribute('aria-label',title);
     const head = el('header');
-    head.append(el('h2',title),button('Close', () => dialog.close()));
+    const closeBtn = button('×', () => dialog.close(), 'icon-btn close-btn');
+    closeBtn.setAttribute('aria-label','Close ' + title.toLowerCase());
+    head.append(el('h2',title),closeBtn);
     dialog.append(head);
     document.body.append(dialog);
     dialog.onclose = () => dialog.remove();
@@ -478,71 +480,93 @@
     return false;
   }
 
-  function applyWordHighlight(card, gloss, idx, total) {
+  function applyWordHighlight(card, gloss, idx, total, prefix = 'he') {
     clearWordHighlight();
     if (!card) return;
     if (idx != null) {
-      panel?.querySelectorAll(`[data-align-idx="${idx}"]`).forEach(n => n.classList.add('is-linked-hover'));
+      panel?.querySelectorAll(`[data-align-idx="${prefix}-${idx}"]`).forEach(n => n.classList.add('is-linked-hover'));
     }
     if (!gloss || gloss === '-' || gloss === '—') return;
     const ratio = total > 1 && idx != null ? idx / (total - 1) : 0.5;
     const p = card.querySelector('.scripture-text');
-    if (p) {
-      const raw = p.textContent;
-      if (highlightPhrase(p, gloss, ratio)) {
-        activeHighlightCard = card;
-        activeHighlightRaw = raw;
-      }
-    }
     const sd = $('sd-scripture');
-    if (sd) {
-      const raw = sd.textContent;
-      if (highlightPhrase(sd, gloss, ratio)) {
-        activeSdRaw = raw;
+    const parts = gloss.split(/\s*\/\s*/).map(s => s.trim()).filter(Boolean);
+    for (const part of [gloss, ...parts]) {
+      if (p) {
+        const raw = p.textContent;
+        if (highlightPhrase(p, part, ratio)) {
+          activeHighlightCard = card;
+          activeHighlightRaw = raw;
+          if (sd) {
+            const rawS = sd.textContent;
+            if (highlightPhrase(sd, part, ratio)) activeSdRaw = rawS;
+          }
+          return;
+        }
       }
     }
   }
 
   const foldOrig = s => s.normalize('NFD').replace(/[\u0591-\u05C7\p{M}\p{P}\p{S}]/gu, '').toLowerCase();
 
-  let lxxIndexPromise = null;
-  function getLxxIndex() {
-    if (!lxxIndexPromise) {
-      lxxIndexPromise = bm.data('dictionary.gz').then(dict => {
-        const byWord = new Map();
-        const entries = [];
-        for (const [code, [language, lemma, translit, def, gloss]] of Object.entries(dict)) {
-          if (language !== 'Greek') continue;
-          const k = foldOrig(lemma);
-          if (!k) continue;
-          const item = { code, lemma, translit, def, gloss };
-          if (!byWord.has(k)) byWord.set(k, item);
-          if (k.length >= 3) entries.push([k, item]);
+  function wireOrigLine(lineEl, words, card, langName, prefix) {
+    if (!lineEl || !words.length) return;
+    const rawTokens = lineEl.textContent.trim().split(/\s+/).filter(Boolean);
+    const normWords = words.map(w => foldOrig(w[0]));
+    let cursor = 0;
+    const frag = document.createDocumentFragment();
+    rawTokens.forEach((tok, tIdx) => {
+      if (tIdx > 0) frag.append(' ');
+      const nt = foldOrig(tok);
+      let matchIdx = -1;
+      for (let j = cursor; j < Math.min(cursor + 4, words.length); j++) {
+        if (normWords[j] && nt && (normWords[j] === nt || normWords[j].includes(nt) || nt.includes(normWords[j]))) {
+          matchIdx = j;
+          cursor = j + 1;
+          break;
         }
-        return { byWord, entries };
-      }).catch(() => ({ byWord: new Map(), entries: [] }));
-    }
-    return lxxIndexPromise;
+      }
+      if (matchIdx === -1 && tIdx < words.length && rawTokens.length === words.length) {
+        matchIdx = tIdx;
+        cursor = tIdx + 1;
+      }
+      if (matchIdx >= 0) {
+        const [surface,translit,gloss,morph,code] = words[matchIdx];
+        const btn = el('button', tok, 'orig-word');
+        btn.type = 'button';
+        Object.assign(btn.dataset,{surface,translit:translit||'',gloss:gloss||'',morph:morph||'',strongs:code||'',
+          aligned:'true',lang:langName,alignIdx:`${prefix}-${matchIdx}`});
+        btn.title = [gloss, translit, morph, code].filter(Boolean).join(' · ');
+        btn.addEventListener('pointerenter', () => applyWordHighlight(card, gloss, matchIdx, words.length, prefix));
+        btn.addEventListener('focus', () => applyWordHighlight(card, gloss, matchIdx, words.length, prefix));
+        btn.addEventListener('pointerleave', clearWordHighlight);
+        btn.addEventListener('blur', clearWordHighlight);
+        frag.append(btn);
+      } else {
+        frag.append(tok);
+      }
+    });
+    lineEl.replaceChildren(frag);
   }
 
-  async function lookupLxxWord(surface) {
-    const k = foldOrig(surface);
-    if (k.length < 2) return null;
-    const { byWord, entries } = await getLxxIndex();
-    if (byWord.has(k)) return byWord.get(k);
-    // Match inflected Greek forms by longest shared stem (min 3 chars)
-    let best = null, bestLen = 2;
-    const maxStem = Math.min(k.length, 7);
-    for (const [lemmaKey, item] of entries) {
-      let common = 0;
-      const lim = Math.min(k.length, lemmaKey.length);
-      while (common < lim && k[common] === lemmaKey[common]) common++;
-      if (common >= 3 && common >= Math.min(maxStem - 1, lemmaKey.length - 1) && common > bestLen) {
-        bestLen = common;
-        best = item;
-      }
-    }
-    return best;
+  function buildWordStrip(words, card, lang, langName, prefix) {
+    const strip = el('div', null, 'aligned-words');
+    strip.dir = lang === 'grc' ? 'ltr' : 'rtl';
+    words.forEach(([surface,translit,gloss,morph,code], idx) => {
+      const token = el('button', null, 'il-token il-linked');
+      token.type = 'button';
+      Object.assign(token.dataset,{surface,translit:translit||'',gloss:gloss||'',morph:morph||'',strongs:code||'',
+        aligned:'true',lang:langName,alignIdx:`${prefix}-${idx}`});
+      const word = el('span', surface, 'il-surface'); word.lang = lang;
+      token.dir = 'ltr'; token.title = [gloss, translit, morph].filter(Boolean).join(' · ');
+      token.append(word, el('span', gloss, 'il-gloss'), el('small', code || ''));
+      token.addEventListener('pointerenter', () => applyWordHighlight(card, gloss, idx, words.length, prefix));
+      token.addEventListener('focus', () => applyWordHighlight(card, gloss, idx, words.length, prefix));
+      token.addEventListener('pointerleave', clearWordHighlight);
+      token.addEventListener('blur', clearWordHighlight);
+      strip.append(token);
+    });
+    return strip;
   }
 
   bm.interlinear = async card => {
@@ -551,129 +575,46 @@
     const box=el('section','Loading word studies…','alignment');
     target.append(box);
     const {book,chapter}=$('reader-actions').dataset;
+    const lxxLine = target.querySelector('.lxx-line');
     try {
-      const rows=await bm.data(book+'.gz');
-      const words=rows[chapter+':'+card.dataset.verse] || [];
+      const [rows, lxxRows] = await Promise.all([
+        bm.data(book+'.gz'),
+        lxxLine ? bm.data('lxx-'+book+'.gz').catch(() => null) : Promise.resolve(null),
+      ]);
+      const verseKey = chapter+':'+card.dataset.verse;
+      const words = rows[verseKey] || [];
       const origLine = target.querySelector('.original-line:not(.lxx-line)');
-      const lang=origLine?.lang || card.querySelector('.original-line')?.lang || (words[0]?.[4]?.startsWith('H')?'he':'grc');
+      const lang = origLine?.lang || card.querySelector('.original-line')?.lang || (words[0]?.[4]?.startsWith('H')?'he':'grc');
       const langName = ({he:'Hebrew',arc:'Aramaic',grc:'Greek'})[lang] || 'Original';
-      const strip=el('div',null,'aligned-words');
-      strip.dir=lang==='grc'?'ltr':'rtl';
-      words.forEach(([surface,translit,gloss,morph,code], idx) => {
-        const token=el('button',null,'il-token il-linked');
-        token.type='button';
-        Object.assign(token.dataset,{surface,translit:translit||'',gloss:gloss||'',morph:morph||'',strongs:code,
-          aligned:'true',lang:langName,alignIdx:String(idx)});
-        const word=el('span',surface,'il-surface');word.lang=lang;
-        token.dir='ltr'; token.title=[gloss,translit,morph].filter(Boolean).join(' · ');
-        token.append(word,el('span',gloss,'il-gloss'),el('small',code));
-        token.addEventListener('pointerenter', () => applyWordHighlight(card, gloss, idx, words.length));
-        token.addEventListener('focus', () => applyWordHighlight(card, gloss, idx, words.length));
-        token.addEventListener('pointerleave', clearWordHighlight);
-        token.addEventListener('blur', clearWordHighlight);
-        strip.append(token);
-      });
+      const strip = buildWordStrip(words, card, lang, langName, 'orig');
 
-      // Make the primary Hebrew/Aramaic/Greek line interactive word-by-word
-      if (origLine && words.length) {
-        const rawTokens = origLine.textContent.trim().split(/\s+/).filter(Boolean);
-        const normWords = words.map(w => foldOrig(w[0]));
-        let cursor = 0;
-        const frag = document.createDocumentFragment();
-        rawTokens.forEach((tok, tIdx) => {
-          if (tIdx > 0) frag.append(' ');
-          const nt = foldOrig(tok);
-          let matchIdx = -1;
-          for (let j = cursor; j < Math.min(cursor + 4, words.length); j++) {
-            if (normWords[j] && nt && (normWords[j] === nt || normWords[j].includes(nt) || nt.includes(normWords[j]))) {
-              matchIdx = j;
-              cursor = j + 1;
-              break;
-            }
-          }
-          if (matchIdx === -1 && tIdx < words.length && rawTokens.length === words.length) {
-            matchIdx = tIdx;
-            cursor = tIdx + 1;
-          }
-          if (matchIdx >= 0) {
-            const [surface,translit,gloss,morph,code] = words[matchIdx];
-            const btn = el('button', tok, 'orig-word');
-            btn.type = 'button';
-            Object.assign(btn.dataset,{surface,translit:translit||'',gloss:gloss||'',morph:morph||'',strongs:code,
-              aligned:'true',lang:langName,alignIdx:String(matchIdx)});
-            btn.title = [gloss, translit, code].filter(Boolean).join(' · ');
-            btn.addEventListener('pointerenter', () => applyWordHighlight(card, gloss, matchIdx, words.length));
-            btn.addEventListener('focus', () => applyWordHighlight(card, gloss, matchIdx, words.length));
-            btn.addEventListener('pointerleave', clearWordHighlight);
-            btn.addEventListener('blur', clearWordHighlight);
-            frag.append(btn);
-          } else {
-            frag.append(tok);
-          }
-        });
-        origLine.replaceChildren(frag);
-      }
+      wireOrigLine(origLine, words, card, langName, 'orig');
 
-      // Make the Septuagint (LXX) line interactive word-by-word on OT verses
-      const lxxLine = target.querySelector('.lxx-line');
-      if (lxxLine) {
-        const lxxTokens = lxxLine.textContent.trim().split(/\s+/).filter(Boolean);
-        const frag = document.createDocumentFragment();
-        lxxTokens.forEach((tok, idx) => {
-          if (idx > 0) frag.append(' ');
-          const btn = el('button', tok, 'orig-word lxx-word');
-          btn.type = 'button';
-          const onEnter = async () => {
-            clearWordHighlight();
-            btn.classList.add('is-linked-hover');
-            const hit = await lookupLxxWord(tok);
-            if (!btn.classList.contains('is-linked-hover') || !hit) return;
-            const glossStr = (hit.gloss || hit.def || '').split(/[,;]/)[0].trim();
-            btn.title = [glossStr, hit.translit, hit.code].filter(Boolean).join(' · ');
-            Object.assign(btn.dataset, {
-              surface: tok, translit: hit.translit || '', gloss: glossStr,
-              morph: 'Septuagint (LXX)', strongs: hit.code, aligned: 'true', lang: 'Greek'
-            });
-            // Match against English text using dictionary gloss/def keywords
-            const candidates = `${hit.gloss || ''} ${hit.def || ''}`
-              .split(/[,;()]+/).map(s => s.trim()).filter(s => s.length >= 3);
-            const ratio = lxxTokens.length > 1 ? idx / (lxxTokens.length - 1) : 0.5;
-            const p = card.querySelector('.scripture-text');
-            const sd = $('sd-scripture');
-            for (const cand of candidates) {
-              const rawP = p?.textContent;
-              if (p && highlightPhrase(p, cand, ratio)) {
-                activeHighlightCard = card;
-                activeHighlightRaw = rawP;
-                if (sd) {
-                  const rawS = sd.textContent;
-                  if (highlightPhrase(sd, cand, ratio)) activeSdRaw = rawS;
-                }
-                break;
-              }
-            }
-          };
-          btn.addEventListener('pointerenter', onEnter);
-          btn.addEventListener('focus', onEnter);
-          btn.addEventListener('pointerleave', clearWordHighlight);
-          btn.addEventListener('blur', clearWordHighlight);
-          frag.append(btn);
-        });
-        lxxLine.replaceChildren(frag);
+      box.replaceChildren(el('h3', lang === 'grc' ? 'Berean Greek interlinear' : 'Berean Hebrew interlinear'), el('p', words.length ?
+        'Hover any word to highlight the matching English. Select a word for grammar and concordance.' :
+        'No alignment in this edition.'), strip);
+
+      // Septuagint (LXX) full morphological interlinear on Old Testament verses
+      const lxxWords = lxxRows?.[verseKey] || [];
+      if (lxxLine && lxxWords.length) {
+        wireOrigLine(lxxLine, lxxWords, card, 'Greek', 'lxx');
+        const lxxDetails = el('details', null, 'alignment lxx-alignment');
+        lxxDetails.open = true;
+        const lxxSum = el('summary', 'Septuagint (LXX) Greek interlinear');
+        const lxxNote = el('p', 'Rahlfs LXX morphology & Strong’s numbers (CC BY-NC-SA 4.0). Hover to highlight English; select for full parsing.');
+        const lxxStrip = buildWordStrip(lxxWords, card, 'grc', 'Greek', 'lxx');
+        lxxDetails.append(lxxSum, lxxNote, lxxStrip);
+        target.append(lxxDetails);
       }
 
       // Also wire Jude/Philemon static .interlinear-strip tokens if present
       const staticTokens = [...target.querySelectorAll('.interlinear-strip .il-token')];
-      staticTokens.forEach((tok, idx) => {
+      staticTokens.forEach((tok) => {
         tok.addEventListener('pointerenter', () => applyWordHighlight(card, tok.dataset.gloss, null, staticTokens.length));
         tok.addEventListener('focus', () => applyWordHighlight(card, tok.dataset.gloss, null, staticTokens.length));
         tok.addEventListener('pointerleave', clearWordHighlight);
         tok.addEventListener('blur', clearWordHighlight);
       });
-
-      box.replaceChildren(el('h3','Berean interlinear'),el('p',words.length?
-        'Hover any word above or below to highlight the matching English. Select a word for grammar and concordance.':
-        'No alignment in this edition.'),strip);
     } catch { box.textContent='Word data unavailable. Reopen the verse to retry.'; }
   };
 

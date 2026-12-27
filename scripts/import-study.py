@@ -60,6 +60,12 @@ def clean(text):
     return html.unescape(re.sub("<[^>]*>", "", str(text or ""))).strip()
 
 
+def clean_kjv_def(text):
+    s = re.sub(r"(^|[,;(\s])X\s+", r"\1", str(text or ""))
+    s = re.sub(r"(^|[,;(\s])\+\s+", r"\1", s)
+    return re.sub(r"\s{2,}", " ", s).strip()
+
+
 dictionary = {}
 for lang in ["hebrew", "greek"]:
     path = source / f"node_modules/strongs/{lang}/strongs-{lang}-dictionary.js"
@@ -70,7 +76,7 @@ for lang in ["hebrew", "greek"]:
         if "Aramaic" in item.get("derivation", "") or "Chaldee" in item.get("derivation", ""):
             language = "Aramaic"
         dictionary[key] = [language, item.get("lemma", ""), item.get("translit") or item.get("xlit", ""),
-                           item.get("strongs_def", "").strip(), item.get("kjv_def", ""), item.get("derivation", "")]
+                           item.get("strongs_def", "").strip(), clean_kjv_def(item.get("kjv_def", "")), item.get("derivation", "")]
 
 concordance = defaultdict(lambda: defaultdict(list))
 tokens = defaultdict(list)
