@@ -135,5 +135,40 @@ window.Marrow = (() => {
     }
     return matches;
   }
-  return {data,get,put,books,slug,href,dictionary,filters,search};
+  const SCRIPT_RE = /([\u0590-\u05FF]+(?:[\s\u05BE-]+[\u0590-\u05FF]+)*|[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*(?:[\s'’-]+[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*)*)/g;
+  const SCRIPT_OR_STRONGS_RE = /([GH]\d+|[\u0590-\u05FF]+(?:[\s\u05BE-]+[\u0590-\u05FF]+)*|[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*(?:[\s'’-]+[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*)*)/g;
+
+  function scriptNodes(text, { linkStrongs = false } = {}) {
+    const frag = document.createDocumentFragment();
+    if (!text) return frag;
+    const re = linkStrongs ? SCRIPT_OR_STRONGS_RE : SCRIPT_RE;
+    for (const part of String(text).split(re)) {
+      if (!part) continue;
+      if (linkStrongs && /^[GH]\d+$/.test(part)) {
+        const a = document.createElement('a');
+        a.className = 'lex-strongs-ref';
+        a.href = '#' + part;
+        a.textContent = part;
+        frag.append(a);
+      } else if (/[\u0590-\u05FF]/.test(part)) {
+        const span = document.createElement('span');
+        span.className = 'script-he';
+        span.lang = 'he';
+        span.dir = 'rtl';
+        span.textContent = part;
+        frag.append(span);
+      } else if (/[\u0370-\u03FF\u1F00-\u1FFF]/.test(part)) {
+        const span = document.createElement('span');
+        span.className = 'script-grc';
+        span.lang = 'grc';
+        span.textContent = part;
+        frag.append(span);
+      } else {
+        frag.append(part);
+      }
+    }
+    return frag;
+  }
+
+  return {data,get,put,books,slug,href,dictionary,filters,search,scriptNodes};
 })();

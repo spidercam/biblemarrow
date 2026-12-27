@@ -668,7 +668,10 @@
   bm.lexicon = async (query,language,cards) => {
     const grid=$('lex-grid'), id=++request;
     grid.querySelectorAll('.dictionary').forEach(n=>n.remove());
-    if (!query) return;
+    if (!query) {
+      grid.classList.toggle('is-single', cards.filter(c=>!c.hidden).length===1);
+      return;
+    }
     const status=$('lex-status');
     try {
       const results=await bm.dictionary(query,language);
@@ -676,22 +679,66 @@
       for (const item of results) {
         const existing=cards.find(c=>c.id===item.code && !c.hidden);
         if (existing) {
-          if (!existing.querySelector('.concordance')) bm.concordance(item.code,existing);
+          if (!existing.querySelector('.concordance')) {
+            const host=existing.querySelector('.lex-card-foot') || existing;
+            bm.concordance(item.code,host);
+          }
           continue;
         }
-        const box=el('article',null,'lex-card flow dictionary');
-        const a=el('a',item.language+' · '+item.code);a.href='#'+item.code;
-        const lemma=el('h2',item.lemma,'lex-lemma');lemma.dir=item.language==='Greek'?'ltr':'rtl';
-        box.append(a,lemma,el('small',item.translit),el('p',item.def),el('p',item.gloss?'KJV · '+item.gloss:''));
-        const related=el('p');
-        for (const part of item.derivation.split(/([GH]\d+)/g)) {
-          if (/^[GH]\d+$/.test(part)) {
-            const ref=el('a',part);ref.href='#'+part;related.append(ref);
-          } else related.append(part);
+        const isGreek=item.language==='Greek';
+        const langCls=isGreek?'lang-greek':item.language==='Hebrew'?'lang-hebrew':'lang-aramaic';
+        const langAttr=isGreek?'grc':item.language==='Hebrew'?'he':'arc';
+        const box=el('article',null,'lex-card dictionary '+langCls);
+        if (!document.getElementById(item.code)) box.id=item.code;
+
+        const head=el('div',null,'lex-card-head');
+        const badge=el('a',item.language+' · '+item.code,'lex-badge '+langCls);
+        badge.href='#'+item.code;
+        head.append(badge,el('span','Strong’s Dictionary','lex-source'));
+
+        const headword=el('div',null,'lex-headword-block');
+        const wordRow=el('h2',null,'lex-card-word');
+        const lemma=el('span',item.lemma,'lex-lemma');
+        lemma.lang=langAttr;
+        lemma.dir=isGreek?'ltr':'rtl';
+        wordRow.append(lemma);
+        if (item.translit) wordRow.append(el('span',item.translit,'lex-translit'));
+        headword.append(wordRow);
+        if (item.def) {
+          const def=el('p',null,'lex-primary-def');
+          def.append(bm.scriptNodes(item.def,{linkStrongs:true}));
+          headword.append(def);
         }
-        box.append(related,el('small','Strong’s Dictionary · Open Scriptures'));
-        bm.concordance(item.code,box);grid.append(box);
+
+        box.append(head,headword);
+
+        if (item.gloss || item.derivation) {
+          const details=el('dl',null,'lex-details');
+          if (item.gloss) {
+            const row=el('div',null,'lex-detail-row');
+            const dd=el('dd');
+            dd.append(bm.scriptNodes(item.gloss,{linkStrongs:true}));
+            row.append(el('dt','KJV Usage'),dd);
+            details.append(row);
+          }
+          if (item.derivation) {
+            const row=el('div',null,'lex-detail-row');
+            const dd=el('dd');
+            dd.append(bm.scriptNodes(item.derivation,{linkStrongs:true}));
+            row.append(el('dt','Derivation'),dd);
+            details.append(row);
+          }
+          box.append(details);
+        }
+
+        const foot=el('div',null,'lex-card-foot');
+        bm.concordance(item.code,foot);
+        foot.append(el('small','Strong’s Dictionary · Open Scriptures','lex-attribution'));
+        box.append(foot);
+        grid.append(box);
       }
+      const totalVisible=grid.querySelectorAll('.lex-card:not([hidden])').length;
+      grid.classList.toggle('is-single',totalVisible===1);
       status.hidden=results.length>0 || cards.some(c=>!c.hidden);
       status.textContent='No matching dictionary entries.';
       $('lex-hint').hidden=true;

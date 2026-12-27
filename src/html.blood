@@ -9,6 +9,131 @@ pub fn escape_html(s: str) -> str {
         .replace("\"", "&quot;")
 }
 
+priv fn utf8_char_len(b: u8) -> u64 {
+    if b < 0x80 { return 1 }
+    if b < 0xE0 { return 2 }
+    if b < 0xF0 { return 3 }
+    4
+}
+
+priv fn is_hebrew_at(s: str, i: u64, n: u64) -> bool {
+    if i + 1 >= n { return false }
+    let b0 = s.byte(i)
+    let b1 = s.byte(i + 1)
+    (b0 == 0xD6 && b1 >= 0x90 && b1 <= 0xBF) || (b0 == 0xD7 && b1 >= 0x80 && b1 <= 0xBF)
+}
+
+priv fn is_greek_at(s: str, i: u64, n: u64) -> bool {
+    if i + 1 >= n { return false }
+    let b0 = s.byte(i)
+    let b1 = s.byte(i + 1)
+    if (b0 == 0xCD && b1 >= 0xB0 && b1 <= 0xBF) || b0 == 0xCE || b0 == 0xCF {
+        return true
+    }
+    if b0 == 0xE1 && i + 2 < n && b1 >= 0xBC && b1 <= 0xBF {
+        return true
+    }
+    false
+}
+
+priv fn is_combining_at(s: str, i: u64, n: u64) -> bool {
+    if i + 1 >= n { return false }
+    let b0 = s.byte(i)
+    let b1 = s.byte(i + 1)
+    (b0 == 0xCC && b1 >= 0x80 && b1 <= 0xBF) || (b0 == 0xCD && b1 >= 0x80 && b1 <= 0xAF)
+}
+
+/// Wrap inline Hebrew/Aramaic and Greek runs in semantic serif spans while preserving HTML tags.
+pub fn wrap_script_spans(html: str) -> str {
+    let n = html.len()
+    let has_script = for i in 0..n {
+        let b = html.byte(i)
+        if b == 0xD6 || b == 0xD7 || b == 0xCD || b == 0xCE || b == 0xCF || b == 0xE1 {
+            break true
+        }
+    } else {
+        false
+    }
+    if !has_script { return html.clone() }
+
+    let out = ""
+    let i: u64 = 0
+    let last_copy: u64 = 0
+    while i < n {
+        let b = html.byte(i)
+        if b == '<' {
+            i += 1
+            while i < n && html.byte(i) != '>' {
+                i += 1
+            }
+            if i < n { i += 1 }
+            continue
+        }
+        if is_hebrew_at(html, i, n) {
+            out.push(html[last_copy..i])
+            let run_start = i
+            let run_end = i
+            while i < n {
+                if is_hebrew_at(html, i, n) {
+                    i += 2
+                    run_end = i
+                } else if html.byte(i) == ' ' || html.byte(i) == '-' {
+                    let look = i + 1
+                    while look < n && (html.byte(look) == ' ' || html.byte(look) == '-') {
+                        look += 1
+                    }
+                    if is_hebrew_at(html, look, n) {
+                        i = look
+                    } else {
+                        break
+                    }
+                } else {
+                    break
+                }
+            }
+            out.push("<span class=\"script-he\" lang=\"he\" dir=\"rtl\">")
+            out.push(html[run_start..run_end])
+            out.push("</span>")
+            last_copy = run_end
+            i = run_end
+            continue
+        }
+        if is_greek_at(html, i, n) {
+            out.push(html[last_copy..i])
+            let run_start = i
+            let run_end = i
+            while i < n {
+                if is_greek_at(html, i, n) || is_combining_at(html, i, n) {
+                    i += utf8_char_len(html.byte(i))
+                    run_end = i
+                } else if html.byte(i) == ' ' || html.byte(i) == '-' || html.byte(i) == '\'' {
+                    let look = i + 1
+                    while look < n && (html.byte(look) == ' ' || html.byte(look) == '-' || html.byte(look) == '\'') {
+                        look += 1
+                    }
+                    if is_greek_at(html, look, n) {
+                        i = look
+                    } else {
+                        break
+                    }
+                } else {
+                    break
+                }
+            }
+            out.push("<span class=\"script-grc\" lang=\"grc\">")
+            out.push(html[run_start..run_end])
+            out.push("</span>")
+            last_copy = run_end
+            i = run_end
+            continue
+        }
+        i += utf8_char_len(b)
+    }
+    if last_copy == 0 { return html.clone() }
+    out.push(html[last_copy..n])
+    out
+}
+
 priv fn find_author(authors: Vec<Author>, id: str) -> Option<Author> {
     for a in authors {
         if a.id == id {
@@ -531,12 +656,14 @@ pub fn render_book_chapter(
             for code in v.strongs {
                 if find_lexicon(lexicon, code) is .Some(lex) {
                     let cls = lang_class(lex.language)
+                    let lang_attr = if lex.language == "Greek" { "grc" } else if lex.language == "Hebrew" { "he" } else { "arc" }
+                    let dir_attr = if lex.language == "Greek" { "ltr" } else { "rtl" }
                     out.push("        <button type=\"button\" class=\"lex-pill ${cls}\" data-strongs=\"${escape_html(lex.strongs)}\" data-gloss=\"${escape_html(lex.gloss)}\" title=\"${escape_html(lex.language)}: ${escape_html(lex.gloss)}\">\n")
                     out.push("          <span class=\"lex-pill-top\">\n")
                     out.push("            <span class=\"lex-pill-lang\">${escape_html(lex.language)}</span>\n")
                     out.push("            <span class=\"lex-pill-code\">${escape_html(lex.strongs)}</span>\n")
                     out.push("          </span>\n")
-                    out.push("          <span class=\"lex-pill-lemma\">${escape_html(lex.lemma)}</span>\n")
+                    out.push("          <span class=\"lex-pill-lemma\" lang=\"${lang_attr}\" dir=\"${dir_attr}\">${escape_html(lex.lemma)}</span>\n")
                     out.push("          <span class=\"lex-pill-gloss\">${escape_html(lex.gloss)}</span>\n")
                     out.push("        </button>\n")
                 }
@@ -773,24 +900,40 @@ pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Ve
     for entry in lexicon {
         let cls = lang_class(entry.language)
         let dir_attr = if entry.language == "Greek" { "ltr" } else { "rtl" }
+        let lang_attr = if entry.language == "Greek" { "grc" } else if entry.language == "Hebrew" { "he" } else { "arc" }
+        let safe_def = wrap_script_spans(escape_html(entry.definition))
+        let safe_notes = wrap_script_spans(escape_html(entry.notes))
         out.push("    <article class=\"lex-card flow ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\" hidden>\n")
         out.push("      <div class=\"lex-card-head\">\n")
-        out.push("        <span class=\"lex-badge ${cls}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</span>\n")
+        out.push("        <a class=\"lex-badge ${cls}\" href=\"#${escape_html(entry.strongs)}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</a>\n")
         out.push("        <span class=\"lex-pos\">${escape_html(entry.pos)}</span>\n")
         out.push("      </div>\n")
-        out.push("      <h2 class=\"lex-card-word\">\n")
-        out.push("        <span class=\"lex-lemma\" dir=\"${dir_attr}\">${escape_html(entry.lemma)}</span>\n")
-        out.push("        <span class=\"lex-translit\">${escape_html(entry.translit)}</span>\n")
-        out.push("      </h2>\n")
-        out.push("      <div class=\"lex-gloss\">${escape_html(entry.gloss)}</div>\n")
-        out.push("      <div class=\"lex-morph\"><code>${escape_html(entry.morphology)}</code></div>\n")
-        out.push("      <p class=\"lex-def\">${escape_html(entry.definition)}</p>\n")
-        out.push("      <p class=\"lex-notes\"><strong>Expository Note:</strong> ${escape_html(entry.notes)}</p>\n")
-        out.push("      <div class=\"xref-strip\">\n")
-        for r in entry.refs {
-            out.push("        ")
-            out.push(render_ref_chip(r, "", 0, local_books, "../"))
-            out.push("\n")
+        out.push("      <div class=\"lex-headword-block\">\n")
+        out.push("        <h2 class=\"lex-card-word\">\n")
+        out.push("          <span class=\"lex-lemma\" lang=\"${lang_attr}\" dir=\"${dir_attr}\">${escape_html(entry.lemma)}</span>\n")
+        out.push("          <span class=\"lex-translit\">${escape_html(entry.translit)}</span>\n")
+        out.push("        </h2>\n")
+        out.push("        <div class=\"lex-gloss\">${escape_html(entry.gloss)}</div>\n")
+        out.push("      </div>\n")
+        out.push("      <dl class=\"lex-details\">\n")
+        if !entry.morphology.is_empty() {
+            out.push("        <div class=\"lex-detail-row\"><dt>Morphology</dt><dd class=\"lex-morph\"><code>${escape_html(entry.morphology)}</code></dd></div>\n")
+        }
+        out.push("        <div class=\"lex-detail-row\"><dt>Definition</dt><dd class=\"lex-def\">${safe_def}</dd></div>\n")
+        if !entry.notes.is_empty() {
+            out.push("        <div class=\"lex-detail-row\"><dt>Expository</dt><dd class=\"lex-notes\">${safe_notes}</dd></div>\n")
+        }
+        out.push("      </dl>\n")
+        out.push("      <div class=\"lex-card-foot\">\n")
+        if !entry.refs.is_empty() {
+            out.push("        <div class=\"xref-strip\">\n")
+            out.push("          <span class=\"xref-label\">Key Verses</span>\n")
+            for r in entry.refs {
+                out.push("          ")
+                out.push(render_ref_chip(r, "", 0, local_books, "../"))
+                out.push("\n")
+            }
+            out.push("        </div>\n")
         }
         out.push("      </div>\n")
         out.push("    </article>\n")
@@ -984,4 +1127,14 @@ pub fn render_robots() -> str {
 
 test "escape_html escapes angle brackets and quotes" {
     assert escape_html("<a href=\"x\">A & B</a>") == "&lt;a href=&quot;x&quot;&gt;A &amp; B&lt;/a&gt;"
+}
+
+test "wrap_script_spans wraps inline Hebrew and Greek while preserving HTML tags" {
+    let input = "See <em>Yehudah</em> (יְהוּדָה, H3063) and δοῦλος or ἀγάπη."
+    let wrapped = wrap_script_spans(input)
+    assert wrapped.contains("<em>Yehudah</em>")
+    assert wrapped.contains("<span class=\"script-he\" lang=\"he\" dir=\"rtl\">יְהוּדָה</span>")
+    assert wrapped.contains("<span class=\"script-grc\" lang=\"grc\">δοῦλος</span>")
+    assert wrapped.contains("<span class=\"script-grc\" lang=\"grc\">ἀγάπη</span>")
+    assert wrap_script_spans("Plain ASCII text") == "Plain ASCII text"
 }

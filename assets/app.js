@@ -270,19 +270,27 @@
       const needles = (q.replace(/[“”]/g, '"').match(/"[^"]+"|[^\s"]+/g) || [])
         .map(t => t.replaceAll('"', "").trim())
         .filter(t => t.length >= 2);
-      if (needles.length) {
-        const re = new RegExp("(" + needles.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
-        for (const el of resultsEl.querySelectorAll(".finder-item-snip")) {
-          const text = el.textContent;
+      for (const titleEl of resultsEl.querySelectorAll(".finder-item-title")) {
+        titleEl.replaceChildren(bm.scriptNodes(titleEl.textContent));
+      }
+      const re = needles.length
+        ? new RegExp("(" + needles.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi")
+        : null;
+      for (const el of resultsEl.querySelectorAll(".finder-item-snip")) {
+        const text = el.textContent;
+        if (re) {
           const parts = text.split(re);
-          if (parts.length < 3) continue;
-          el.replaceChildren(...parts.map((part, i) => {
-            if (i % 2 === 0) return part;
-            const mark = document.createElement("mark");
-            mark.textContent = part;
-            return mark;
-          }));
+          if (parts.length >= 3) {
+            el.replaceChildren(...parts.map((part, i) => {
+              if (i % 2 === 0) return bm.scriptNodes(part);
+              const mark = document.createElement("mark");
+              mark.append(bm.scriptNodes(part));
+              return mark;
+            }));
+            continue;
+          }
         }
+        el.replaceChildren(bm.scriptNodes(text));
       }
       setExpanded(true);
     }
@@ -1301,17 +1309,28 @@
       document.getElementById("ld-lang").textContent = entry.language;
       document.getElementById("ld-code").textContent = entry.strongs || "Interlinear";
       const lemmaEl = document.getElementById("ld-lemma");
+      const isGreek = entry.language === "Greek";
+      const langAttr = isGreek ? "grc" : entry.language === "Aramaic" ? "arc" : "he";
       lemmaEl.textContent = entry.lemma;
-      lemmaEl.dir = entry.language === "Greek" ? "ltr" : "rtl";
+      lemmaEl.lang = langAttr;
+      lemmaEl.dir = isGreek ? "ltr" : "rtl";
       document.getElementById("ld-translit").textContent = entry.translit || "";
       document.getElementById("ld-gloss").textContent = entry.gloss;
       const pos = document.getElementById("ld-pos");
       pos.previousElementSibling.textContent = entry.surface ? "Word form" : "Part of speech";
       pos.textContent = entry.surface || entry.pos || "—";
-      pos.dir = "auto";
+      pos.classList.remove("script-he", "script-grc");
+      if (entry.surface) {
+        pos.lang = langAttr;
+        pos.dir = isGreek ? "ltr" : "rtl";
+        pos.classList.add(isGreek ? "script-grc" : "script-he");
+      } else {
+        pos.removeAttribute("lang");
+        pos.dir = "auto";
+      }
       document.getElementById("ld-morph").textContent = entry.morphology || "—";
-      document.getElementById("ld-def").textContent = entry.definition;
-      document.getElementById("ld-notes").textContent = entry.notes;
+      document.getElementById("ld-def").replaceChildren(bm.scriptNodes(entry.definition || ""));
+      document.getElementById("ld-notes").replaceChildren(bm.scriptNodes(entry.notes || ""));
       const fullLink = document.getElementById("ld-full-link");
       fullLink.href = entry.strongs
         ? `${ROOT}lexicon/#${encodeURIComponent(entry.strongs)}`
@@ -1409,6 +1428,7 @@
         if (lexHint) lexHint.hidden = shown > 0;
         if (lexQuickPicks) lexQuickPicks.hidden = shown > 0;
         if (lexStatus) lexStatus.hidden = true;
+        document.getElementById("lex-grid")?.classList.toggle("is-single", shown === 1);
         return;
       }
 
@@ -1424,6 +1444,7 @@
       if (lexHint) lexHint.hidden = true;
       if (lexQuickPicks) lexQuickPicks.hidden = true;
       if (lexStatus) lexStatus.hidden = shown > 0;
+      document.getElementById("lex-grid")?.classList.toggle("is-single", shown === 1);
     }
 
     if (lexQuickPicks) {
