@@ -176,7 +176,12 @@ a:hover { text-decoration: underline; }
   font-weight: 600;
   border-radius: 8px;
 }
-.skip-link:focus { top: 0.75rem; text-decoration: none; }
+.skip-link:focus {
+  position: static;
+  display: inline-block;
+  margin: 0.75rem 1rem;
+  text-decoration: none;
+}
 
 /* Piccalilli's Flow Utility — https://piccalil.li/blog/my-favourite-3-lines-of-css/ */
 .flow > * + * {
