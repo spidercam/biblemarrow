@@ -1,0 +1,13 @@
+import { defineConfig } from "cf/config";
+
+export default defineConfig({
+  worker: {
+    name: "biblemarrow",
+    compatibilityDate: "2026-12-01",
+    workersDev: false,
+    domains: ["www.biblemarrow.org"],
+    assets: {
+      notFoundHandling: "404-page",
+    },
+  },
+});
