@@ -238,7 +238,12 @@ pub fn build_site(
         }
         let originals: Vec<Vec<str>> = []
         for v in book.verses {
-            originals.push(["${v.chapter}:${v.verse}", "${v.greek}${v.hebrew}"])
+            let orig_text = if !v.greek.is_empty() && !v.hebrew.is_empty() {
+                "${v.hebrew} ${v.greek}"
+            } else {
+                "${v.greek}${v.hebrew}"
+            }
+            originals.push(["${v.chapter}:${v.verse}", orig_text])
         }
         std.sys.write_text(std.path.join(data_dir, "${book.slug}-original.json"), std.json.encode<Vec<Vec<str>>>(originals))?
         let notes: Vec<Vec<str>> = []

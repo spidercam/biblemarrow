@@ -14,6 +14,9 @@
   --accent-hover: #67221f;
   --verse-hover-bg: color-mix(in srgb, var(--accent-soft) 58%, transparent);
   --verse-active-bg: var(--accent-soft);
+  --word-hl-bg: #d9eaf5;
+  --word-hl-fg: #003049;
+  --word-hl-bd: #4e89ae;
   --greek-bg: #e7f0f6;
   --greek-fg: #003049;
   --greek-bd: #669bbc;
@@ -77,6 +80,9 @@
   --accent-hover: #ffc3ae;
   --verse-hover-bg: color-mix(in srgb, var(--accent-soft) 68%, transparent);
   --verse-active-bg: var(--accent-soft);
+  --word-hl-bg: #1f455c;
+  --word-hl-fg: #eef7fc;
+  --word-hl-bd: #7db4d4;
   --greek-bg: #003049;
   --greek-fg: #a8d0e6;
   --greek-bd: #669bbc;
@@ -1571,6 +1577,42 @@ body.verse-lines .chapter-vnum {
   font-size: 1.12rem;
   line-height: 1.75;
 }
+.orig-word {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  padding: 0;
+  margin: 0;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, box-shadow 120ms ease;
+}
+.orig-word:hover,
+.orig-word:focus-visible,
+.orig-word.is-linked-hover {
+  background: var(--word-hl-bg);
+  color: var(--word-hl-fg);
+  box-shadow: 0 0 0 3px var(--word-hl-bg), inset 0 -2px 0 var(--word-hl-bd);
+}
+.il-token.is-linked-hover {
+  border-color: var(--word-hl-bd);
+  background: var(--word-hl-bg);
+  color: var(--word-hl-fg);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--word-hl-bd) 35%, transparent);
+}
+.word-link-hl {
+  background: var(--word-hl-bg);
+  color: var(--word-hl-fg);
+  padding: 0;
+  margin: 0;
+  border-radius: 3px;
+  box-shadow: 0 0 0 2.5px var(--word-hl-bg), inset 0 -2px 0 var(--word-hl-bd);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 
 /* Upgraded Word Study Cards inside Study Panel */
 .study-panel .lex-strip {
@@ -2177,6 +2219,7 @@ body.verse-lines .chapter-vnum {
 [data-theme=paper] {
   --bg:#f3e6ca; --surface:#fcf3de; --surface-alt:#f4e9d2; --text:#352c21;
   --text-muted:#67563d; --border:#cdbb97; --accent-soft:#edd6b7;
+  --word-hl-bg:#d4e3ec; --word-hl-fg:#002b42; --word-hl-bd:#3d7599;
   --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2367563d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 [hidden] { display:none !important }

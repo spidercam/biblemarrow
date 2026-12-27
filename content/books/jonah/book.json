@@ -1,1 +1,999 @@
-{"slug":"jonah","title":"Jonah","short_title":"Jonah","testament":"Old Testament","translation":"Berean Standard Bible (BSB · Public Domain)","chapters":4,"verse_count":48,"author_line":"","date_approx":"","theme":"A reluctant prophet encounters God’s mercy toward Nineveh.","outline":[{"chapter":1,"start":1,"title":"Jonah 1","range":"Ch. 1"},{"chapter":2,"start":1,"title":"Jonah 2","range":"Ch. 2"},{"chapter":3,"start":1,"title":"Jonah 3","range":"Ch. 3"},{"chapter":4,"start":1,"title":"Jonah 4","range":"Ch. 4"}],"book_modern_resources":[],"verses":[{"chapter":1,"verse":1,"section":"Jonah 1","text":"Now Yahweh’s word came to Jonah the son of Amittai, saying,","bsb":"Now the word of the LORD came to Jonah son of Amittai, saying,","kjv":"Now the word of the LORD came unto Jonah the son of Amittai, saying,","hebrew":"וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־יוֹנָ֥ה בֶן־אֲמִתַּ֖י לֵאמֹֽר׃","original_lang":"he","strongs":[],"cross_refs":["2 Kgs 14:25","Matt 12:39","Luke 11:29"]},{"chapter":1,"verse":2,"section":"Jonah 1","text":"“Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me.”","bsb":"“Get up! Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me.”","kjv":"Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.","hebrew":"ק֠וּם לֵ֧ךְ אֶל־נִֽינְוֵ֛ה הָעִ֥יר הַגְּדוֹלָ֖ה וּקְרָ֣א עָלֶ֑יהָ כִּֽי־עָלְתָ֥ה רָעָתָ֖ם לְפָנָֽי׃","original_lang":"he","strongs":[],"cross_refs":["Gen 10:11","2 Kgs 19:36","Nah 1:1","Zeph 2:13","Isa 58:1","Jer 1:7","Ezek 2:7","Mic 3:8"]},{"chapter":1,"verse":3,"section":"Jonah 1","text":"But Jonah rose up to flee to Tarshish from the presence of Yahweh. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of Yahweh.","bsb":"Jonah, however, got up to flee to Tarshish, away from the presence of the LORD. He went down to Joppa and found a ship bound for Tarshish. So he paid the fare and went aboard to sail for Tarshish, away from the presence of the LORD.","kjv":"But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the LORD.","hebrew":"וַיָּ֤קָם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָ֑ה וַיֵּ֨רֶד יָפ֜וֹ וַיִּמְצָ֥א אָנִיָּ֣ה ׀ בָּאָ֣ה תַרְשִׁ֗ישׁ וַיִּתֵּ֨ן שְׂכָרָ֜הּ וַיֵּ֤רֶד בָּהּ֙ לָב֤וֹא עִמָּהֶם֙ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָֽה׃","original_lang":"he","strongs":[],"cross_refs":["Exod 4:13","1 Kgs 19:3","Jer 20:7","Ezek 3:14","Luke 9:62","Acts 15:38","1 Cor 9:16","Gen 3:8"]},{"chapter":1,"verse":4,"section":"Jonah 1","text":"But Yahweh sent out a great wind on the sea, and there was a mighty storm on the sea, so that the ship was likely to break up.","bsb":"Then the LORD hurled a great wind upon the sea, and such a violent storm arose that the ship was in danger of breaking apart.","kjv":"But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.","hebrew":"וַֽיהוָ֗ה הֵטִ֤יל רֽוּחַ־גְּדוֹלָה֙ אֶל־הַיָּ֔ם וַיְהִ֥י סַֽעַר־גָּד֖וֹל בַּיָּ֑ם וְהָ֣אֳנִיָּ֔ה חִשְּׁבָ֖ה לְהִשָּׁבֵֽר׃","original_lang":"he","strongs":[],"cross_refs":["Exod 10:13","Num 11:31","Ps 107:24","Amos 4:13","Matt 8:24","Acts 27:13"]},{"chapter":1,"verse":5,"section":"Jonah 1","text":"Then the mariners were afraid, and every man cried to his god. They threw the cargo that was in the ship into the sea to lighten the ship. But Jonah had gone down into the innermost parts of the ship and he was laying down, and was fast asleep.","bsb":"The sailors were afraid, and each cried out to his own god. And they threw the ship’s cargo into the sea to lighten the load. But Jonah had gone down to the lowest part of the vessel, where he lay down and fell into a deep sleep.","kjv":"Then the mariners were afraid, and cried every man unto his god, and cast forth the wares that were in the ship into the sea, to lighten it of them. But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep.","hebrew":"וַיִּֽירְא֣וּ הַמַּלָּחִ֗ים וַֽיִּזְעֲקוּ֮ אִ֣ישׁ אֶל־אֱלֹהָיו֒ וַיָּטִ֨לוּ אֶת־הַכֵּלִ֜ים אֲשֶׁ֤ר בָּֽאֳנִיָּה֙ אֶל־הַיָּ֔ם לְהָקֵ֖ל מֵֽעֲלֵיהֶ֑ם וְיוֹנָ֗ה יָרַד֙ אֶל־יַרְכְּתֵ֣י הַסְּפִינָ֔ה וַיִּשְׁכַּ֖ב וַיֵּרָדַֽם׃","original_lang":"he","strongs":[],"cross_refs":["1 Kgs 18:26","Isa 44:17","Jer 2:28","Hos 7:14","Job 2:4","Acts 27:18","Phil 3:7","1 Sam 24:3"]},{"chapter":1,"verse":6,"section":"Jonah 1","text":"So the ship master came to him, and said to him, “What do you mean, sleeper? Arise, call on your God! Maybe your God will notice us, so that we won’t perish.”","bsb":"The captain approached him and said, “How can you sleep? Get up and call upon your God. Perhaps this God will consider us, so that we may not perish.”","kjv":"So the shipmaster came to him, and said unto him, What meanest thou, O sleeper? arise, call upon thy God, if so be that God will think upon us, that we perish not.","hebrew":"וַיִּקְרַ֤ב אֵלָיו֙ רַ֣ב הַחֹבֵ֔ל וַיֹּ֥אמֶר ל֖וֹ מַה־לְּךָ֣ נִרְדָּ֑ם ק֚וּם קְרָ֣א אֶל־אֱלֹהֶ֔יךָ אוּלַ֞י יִתְעַשֵּׁ֧ת הָאֱלֹהִ֛ים לָ֖נוּ וְלֹ֥א נֹאבֵֽד׃","original_lang":"he","strongs":[],"cross_refs":["Isa 3:15","Ezek 18:2","Acts 21:13","Rom 13:11","Eph 5:14","Ps 78:34","Jer 2:27","Mark 4:37"]},{"chapter":1,"verse":7,"section":"Jonah 1","text":"They all said to each other, “Come! Let’s cast lots, that we may know who is responsible for this evil that is on us.” So they cast lots, and the lot fell on Jonah.","bsb":"“Come!” said the sailors to one another. “Let us cast lots to find out who is responsible for this calamity that is upon us.” So they cast lots, and the lot fell on Jonah.","kjv":"And they said every one to his fellow, Come, and let us cast lots, that we may know for whose cause this evil is upon us. So they cast lots, and the lot fell upon Jonah.","hebrew":"וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ לְכוּ֙ וְנַפִּ֣ילָה גֽוֹרָל֔וֹת וְנֵ֣דְעָ֔ה בְּשֶׁלְּמִ֛י הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ וַיַּפִּ֙לוּ֙ גּֽוֹרָל֔וֹת וַיִּפֹּ֥ל הַגּוֹרָ֖ל עַל־יוֹנָֽה׃","original_lang":"he","strongs":[],"cross_refs":["Judg 7:13","Isa 41:6","Josh 7:14","Judg 20:9","1 Sam 10:20","Esth 3:7","Ps 22:18","Prov 16:33"]},{"chapter":1,"verse":8,"section":"Jonah 1","text":"Then they asked him, “Tell us, please, for whose cause this evil is on us. What is your occupation? Where do you come from? What is your country? Of what people are you?”","bsb":"“Tell us now,” they demanded, “who is to blame for this calamity that is upon us? What is your occupation, and where have you come from? What is your country, and who are your people?”","kjv":"Then said they unto him, Tell us, we pray thee, for whose cause this evil is upon us; What is thine occupation? and whence comest thou? what is thy country? and of what people art thou?","hebrew":"וַיֹּאמְר֣וּ אֵלָ֔יו הַגִּידָה־נָּ֣א לָ֔נוּ בַּאֲשֶׁ֛ר לְמִי־הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ מַה־מְּלַאכְתְּךָ֙ וּמֵאַ֣יִן תָּב֔וֹא מָ֣ה אַרְצֶ֔ךָ וְאֵֽי־מִזֶּ֥ה עַ֖ם אָֽתָּה׃","original_lang":"he","strongs":[],"cross_refs":["Josh 7:19","1 Sam 14:43","Jas 5:16","Gen 47:3","1 Sam 30:13"]},{"chapter":1,"verse":9,"section":"Jonah 1","text":"He said to them, “I am a Hebrew, and I fear Yahweh, the God of heaven, who has made the sea and the dry land.”","bsb":"“I am a Hebrew,” replied Jonah. “I worship the LORD, the God of the heavens, who made the sea and the dry land.”","kjv":"And he said unto them, I am an Hebrew; and I fear the LORD, the God of heaven, which hath made the sea and the dry land.","hebrew":"וַיֹּ֥אמֶר אֲלֵיהֶ֖ם עִבְרִ֣י אָנֹ֑כִי וְאֶת־יְהוָ֞ה אֱלֹהֵ֤י הַשָּׁמַ֙יִם֙ אֲנִ֣י יָרֵ֔א אֲשֶׁר־עָשָׂ֥ה אֶת־הַיָּ֖ם וְאֶת־הַיַּבָּשָֽׁה׃","original_lang":"he","strongs":[],"cross_refs":["Gen 14:13","Phil 3:5","2 Kgs 17:25","Job 1:9","Hos 3:5","Acts 27:23","Rev 15:4","Ezra 1:2"]},{"chapter":1,"verse":10,"section":"Jonah 1","text":"Then the men were exceedingly afraid, and said to him, “What have you done?” For the men knew that he was fleeing from the presence of Yahweh, because he had told them.","bsb":"Then the men were even more afraid and said to him, “What have you done?” The men knew that he was fleeing from the presence of the LORD, because he had told them.","kjv":"Then were the men exceedingly afraid, and said unto him, Why hast thou done this? For the men knew that he fled from the presence of the LORD, because he had told them.","hebrew":"וַיִּֽירְא֤וּ הָֽאֲנָשִׁים֙ יִרְאָ֣ה גְדוֹלָ֔ה וַיֹּאמְר֥וּ אֵלָ֖יו מַה־זֹּ֣את עָשִׂ֑יתָ כִּֽי־יָדְע֣וּ הָאֲנָשִׁ֗ים כִּֽי־מִלִּפְנֵ֤י יְהוָה֙ ה֣וּא בֹרֵ֔חַ כִּ֥י הִגִּ֖יד לָהֶֽם׃","original_lang":"he","strongs":[],"cross_refs":["John 19:8","Dan 5:6","Josh 7:25","2 Sam 24:3","Job 27:22"]},{"chapter":1,"verse":11,"section":"Jonah 1","text":"Then they said to him, “What shall we do to you, that the sea may be calm to us?” For the sea grew more and more stormy.","bsb":"Now the sea was growing worse and worse, so they said to Jonah, “What must we do to you to calm this sea for us?”","kjv":"Then said they unto him, What shall we do unto thee, that the sea may be calm unto us? for the sea wrought, and was tempestuous.","hebrew":"וַיֹּאמְר֤וּ אֵלָיו֙ מַה־נַּ֣עֲשֶׂה לָּ֔ךְ וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעָלֵ֑ינוּ כִּ֥י הַיָּ֖ם הוֹלֵ֥ךְ וְסֹעֵֽר׃","original_lang":"he","strongs":[],"cross_refs":["1 Sam 6:2","2 Sam 21:1","Mic 6:6"]},{"chapter":1,"verse":12,"section":"Jonah 1","text":"He said to them, “Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.”","bsb":"“Pick me up,” he answered, “and cast me into the sea, so it may quiet down for you. For I know that I am to blame for this violent storm that has come upon you.”","kjv":"And he said unto them, Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest is upon you.","hebrew":"וַיֹּ֣אמֶר אֲלֵיהֶ֗ם שָׂא֙וּנִי֙ וַהֲטִילֻ֣נִי אֶל־הַיָּ֔ם וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעֲלֵיכֶ֑ם כִּ֚י יוֹדֵ֣עַ אָ֔נִי כִּ֣י בְשֶׁלִּ֔י הַסַּ֧עַר הַגָּד֛וֹל הַזֶּ֖ה עֲלֵיכֶֽם׃","original_lang":"he","strongs":[],"cross_refs":["2 Sam 24:17","John 11:50","Josh 7:12","1 Chr 21:17","Eccl 9:18","Acts 27:24"]},{"chapter":1,"verse":13,"section":"Jonah 1","text":"Nevertheless the men rowed hard to get them back to the land; but they could not, for the sea grew more and more stormy against them.","bsb":"Nevertheless, the men rowed hard to get back to dry land, but they could not, for the sea was raging against them more and more.","kjv":"Nevertheless the men rowed hard to bring it to the land; but they could not: for the sea wrought, and was tempestuous against them.","hebrew":"וַיַּחְתְּר֣וּ הָאֲנָשִׁ֗ים לְהָשִׁ֛יב אֶל־הַיַּבָּשָׁ֖ה וְלֹ֣א יָכֹ֑לוּ כִּ֣י הַיָּ֔ם הוֹלֵ֥ךְ וְסֹעֵ֖ר עֲלֵיהֶֽם׃","original_lang":"he","strongs":[],"cross_refs":["Job 34:29","Prov 21:30"]},{"chapter":1,"verse":14,"section":"Jonah 1","text":"Therefore they cried to Yahweh, and said, “We beg you, Yahweh, we beg you, don’t let us die for this man’s life, and don’t lay on us innocent blood; for you, Yahweh, have done as it pleased you.”","bsb":"So they cried out to the LORD: “Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased.”","kjv":"Wherefore they cried unto the LORD, and said, We beseech thee, O LORD, we beseech thee, let us not perish for this man’s life, and lay not upon us innocent blood: for thou, O LORD, hast done as it pleased thee.","hebrew":"וַיִּקְרְא֨וּ אֶל־יְהוָ֜ה וַיֹּאמְר֗וּ אָנָּ֤ה יְהוָה֙ אַל־נָ֣א נֹאבְדָ֗ה בְּנֶ֙פֶשׁ֙ הָאִ֣ישׁ הַזֶּ֔ה וְאַל־תִּתֵּ֥ן עָלֵ֖ינוּ דָּ֣ם נָקִ֑יא כִּֽי־אַתָּ֣ה יְהוָ֔ה כַּאֲשֶׁ֥ר חָפַ֖צְתָּ עָשִֽׂיתָ׃","original_lang":"he","strongs":[],"cross_refs":["Ps 107:28","Isa 26:16","Gen 9:6","Deut 21:8","Acts 28:4","Ps 115:3","Dan 4:34","Matt 11:26"]},{"chapter":1,"verse":15,"section":"Jonah 1","text":"So they took up Jonah and threw him into the sea; and the sea ceased its raging.","bsb":"Then they picked up Jonah and cast him into the sea, and the raging sea grew calm.","kjv":"So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.","hebrew":"וַיִּשְׂאוּ֙ אֶת־יוֹנָ֔ה וַיְטִלֻ֖הוּ אֶל־הַיָּ֑ם וַיַּעֲמֹ֥ד הַיָּ֖ם מִזַּעְפּֽוֹ׃","original_lang":"he","strongs":[],"cross_refs":["Josh 7:24","2 Sam 21:8","Ps 89:9","Matt 8:26","Luke 8:24"]},{"chapter":1,"verse":16,"section":"Jonah 1","text":"Then the men feared Yahweh exceedingly; and they offered a sacrifice to Yahweh and made vows.","bsb":"Then the men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him.","kjv":"Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.","hebrew":"וַיִּֽירְא֧וּ הָאֲנָשִׁ֛ים יִרְאָ֥ה גְדוֹלָ֖ה אֶת־יְהוָ֑ה וַיִּֽזְבְּחוּ־זֶ֙בַח֙ לַֽיהוָ֔ה וַֽיִּדְּר֖וּ נְדָרִֽים׃","original_lang":"he","strongs":[],"cross_refs":["Isa 26:9","Dan 4:34","Mark 4:31","Acts 5:11","Gen 8:20","Judg 13:16","2 Kgs 5:17","Ps 107:22"]},{"chapter":1,"verse":17,"section":"Jonah 1","text":"Yahweh prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.","bsb":"Now the LORD had appointed a great fish to swallow Jonah, and Jonah spent three days and three nights in the belly of the fish.","kjv":"Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.","hebrew":"וַיְמַ֤ן יְהוָה֙ דָּ֣ג גָּד֔וֹל לִבְלֹ֖עַ אֶת־יוֹנָ֑ה וַיְהִ֤י יוֹנָה֙ בִּמְעֵ֣י הַדָּ֔ג שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת׃","original_lang":"he","strongs":[],"cross_refs":["Gen 1:21","Ps 104:25","Hab 3:2","Matt 12:40","Luke 11:30"]},{"chapter":2,"verse":1,"section":"Jonah 2","text":"Then Jonah prayed to Yahweh, his God, out of the fish’s belly.","bsb":"From inside the fish, Jonah prayed to the LORD his God,","kjv":"Then Jonah prayed unto the LORD his God out of the fish’s belly,","hebrew":"וַיִּתְפַּלֵּ֣ל יוֹנָ֔ה אֶל־יְהוָ֖ה אֱלֹהָ֑יו מִמְּעֵ֖י הַדָּגָֽה׃","original_lang":"he","strongs":[],"cross_refs":["2 Chr 33:11","Ps 50:15","Isa 26:16","Hos 5:15","Jas 5:13","Job 13:15","Ps 130:1","Lam 3:53"]},{"chapter":2,"verse":2,"section":"Jonah 2","text":"He said, “I called because of my affliction to Yahweh. He answered me. Out of the belly of Sheol I cried. You heard my voice.","bsb":"saying: “In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice.","kjv":"And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice.","hebrew":"וַיֹּ֗אמֶר קָ֠רָאתִי מִצָּ֥רָה לִ֛י אֶל־יְהוָ֖ה וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן שְׁא֛וֹל שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ קוֹלִֽי׃","original_lang":"he","strongs":[],"cross_refs":["Gen 32:7","1 Sam 30:6","Ps 4:1","Ps 120:1","Luke 22:44","Heb 5:7","1 Sam 1:16","Ps 18:5"]},{"chapter":2,"verse":3,"section":"Jonah 2","text":"For you threw me into the depths, in the heart of the seas. The flood was all around me. All your waves and your billows passed over me.","bsb":"For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me.","kjv":"For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all thy billows and thy waves passed over me.","hebrew":"וַתַּשְׁלִיכֵ֤נִי מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים וְנָהָ֖ר יְסֹבְבֵ֑נִי כָּל־מִשְׁבָּרֶ֥יךָ וְגַלֶּ֖יךָ עָלַ֥י עָבָֽרוּ׃","original_lang":"he","strongs":[],"cross_refs":["Ps 69:1","Lam 3:54","Ps 42:7"]},{"chapter":2,"verse":4,"section":"Jonah 2","text":"I said, ‘I have been banished from your sight; yet I will look again toward your holy temple.’","bsb":"At this, I said, ‘I have been banished from Your sight; yet I will look once more toward Your holy temple.’","kjv":"Then I said, I am cast out of thy sight; yet I will look again toward thy holy temple.","hebrew":"וַאֲנִ֣י אָמַ֔רְתִּי נִגְרַ֖שְׁתִּי מִנֶּ֣גֶד עֵינֶ֑יךָ אַ֚ךְ אוֹסִ֣יף לְהַבִּ֔יט אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃","original_lang":"he","strongs":[],"cross_refs":["Ps 31:22","Isa 38:10","Ezek 37:11","1 Kgs 9:7","Jer 7:15","1 Kgs 8:38","2 Chr 6:38","Ps 5:7"]},{"chapter":2,"verse":5,"section":"Jonah 2","text":"The waters surrounded me, even to the soul. The deep was around me. The weeds were wrapped around my head.","bsb":"The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head.","kjv":"The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head.","hebrew":"אֲפָפ֤וּנִי מַ֙יִם֙ עַד־נֶ֔פֶשׁ תְּה֖וֹם יְסֹבְבֵ֑נִי ס֖וּף חָב֥וּשׁ לְרֹאשִֽׁי׃","original_lang":"he","strongs":[],"cross_refs":["Ps 40:2","Lam 3:54"]},{"chapter":2,"verse":6,"section":"Jonah 2","text":"I went down to the bottoms of the mountains. The earth barred me in forever; yet you have brought my life up from the pit, Yahweh my God.","bsb":"To the roots of the mountains I descended; the earth beneath me barred me in forever! But You raised my life from the pit, O LORD my God!","kjv":"I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.","hebrew":"לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי׃","original_lang":"he","strongs":[],"cross_refs":["Deut 32:22","Ps 65:6","Isa 40:12","Hab 3:6","Job 38:4","Prov 8:25","Ps 16:10","Isa 38:17"]},{"chapter":2,"verse":7,"section":"Jonah 2","text":"“When my soul fainted within me, I remembered Yahweh. My prayer came in to you, into your holy temple.","bsb":"As my life was fading away, I remembered the LORD. My prayer went up to You, to Your holy temple.","kjv":"When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.","hebrew":"בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֙יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃","original_lang":"he","strongs":[],"cross_refs":["Ps 22:14","Heb 12:3","1 Sam 30:6","Ps 20:7","Isa 50:10","Lam 3:21","2 Cor 1:9","2 Chr 30:27"]},{"chapter":2,"verse":8,"section":"Jonah 2","text":"Those who regard vain idols forsake their own mercy.","bsb":"Those who cling to worthless idols forsake His loving devotion.","kjv":"They that observe lying vanities forsake their own mercy.","hebrew":"מְשַׁמְּרִ֖ים הַבְלֵי־שָׁ֑וְא חַסְדָּ֖ם יַעֲזֹֽבוּ׃","original_lang":"he","strongs":[],"cross_refs":["1 Sam 12:21","2 Kgs 17:15","Ps 31:6","Jer 2:13","Hab 2:18"]},{"chapter":2,"verse":9,"section":"Jonah 2","text":"But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.”","bsb":"But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”","kjv":"But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.","hebrew":"וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהוָֽה׃","original_lang":"he","strongs":[],"cross_refs":["Gen 35:3","Ps 50:14","Jer 33:11","Hos 14:2","Rom 12:1","Heb 13:15","Deut 23:18","2 Sam 15:7"]},{"chapter":2,"verse":10,"section":"Jonah 2","text":"Then Yahweh spoke to the fish, and it vomited out Jonah on the dry land.","bsb":"And the LORD commanded the fish, and it vomited Jonah onto dry land.","kjv":"And the LORD spake unto the fish, and it vomited out Jonah upon the dry land.","hebrew":"וַיֹּ֥אמֶר יְהוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה׃","original_lang":"he","strongs":[],"cross_refs":["Gen 1:3","Ps 33:9","Isa 50:2","Matt 8:8"]},{"chapter":3,"verse":1,"section":"Jonah 3","text":"Yahweh’s word came to Jonah the second time, saying,","bsb":"Then the word of the LORD came to Jonah a second time:","kjv":"And the word of the LORD came unto Jonah the second time, saying,","hebrew":"וַיְהִ֧י דְבַר־יְהוָ֛ה אֶל־יוֹנָ֖ה שֵׁנִ֥ית לֵאמֹֽר׃","original_lang":"he","strongs":[],"cross_refs":["John 21:15"]},{"chapter":3,"verse":2,"section":"Jonah 3","text":"“Arise, go to Nineveh, that great city, and preach to it the message that I give you.”","bsb":"“Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.”","kjv":"Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee.","hebrew":"ק֛וּם לֵ֥ךְ אֶל־נִֽינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה וִּקְרָ֤א אֵלֶ֙יהָ֙ אֶת־הַקְּרִיאָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר אֵלֶֽיךָ׃","original_lang":"he","strongs":[],"cross_refs":["Gen 10:11","Zeph 2:13","Jer 1:17","Ezek 2:7","Matt 3:8","John 5:14"]},{"chapter":3,"verse":3,"section":"Jonah 3","text":"So Jonah arose, and went to Nineveh, according to Yahweh’s word. Now Nineveh was an exceedingly great city, three days’ journey across.","bsb":"This time Jonah got up and went to Nineveh, in accordance with the word of the LORD. Now Nineveh was an exceedingly great city, requiring a three-day journey.","kjv":"So Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding great city of three days’ journey.","hebrew":"וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֶ֖ה כִּדְבַ֣ר יְהוָ֑ה וְנִֽינְוֵ֗ה הָיְתָ֤ה עִיר־גְּדוֹלָה֙ לֵֽאלֹהִ֔ים מַהֲלַ֖ךְ שְׁלֹ֥שֶׁת יָמִֽים׃","original_lang":"he","strongs":[],"cross_refs":["Gen 22:3","Matt 21:28","2 Tim 4:11","Gen 30:8","Ps 36:6","Ps 80:10"]},{"chapter":3,"verse":4,"section":"Jonah 3","text":"Jonah began to enter into the city a day’s journey, and he cried out, and said, “In forty days, Nineveh will be overthrown!”","bsb":"On the first day of his journey, Jonah set out into the city and proclaimed, “Forty more days and Nineveh will be overturned!”","kjv":"And Jonah began to enter into the city a day’s journey, and he cried, and said, Yet forty days, and Nineveh shall be overthrown.","hebrew":"וַיָּ֤חֶל יוֹנָה֙ לָב֣וֹא בָעִ֔יר מַהֲלַ֖ךְ י֣וֹם אֶחָ֑ד וַיִּקְרָא֙ וַיֹּאמַ֔ר ע֚וֹד אַרְבָּעִ֣ים י֔וֹם וְנִֽינְוֵ֖ה נֶהְפָּֽכֶת׃","original_lang":"he","strongs":[],"cross_refs":["Deut 18:22","2 Kgs 20:1","Jer 18:7"]},{"chapter":3,"verse":5,"section":"Jonah 3","text":"The people of Nineveh believed God; and they proclaimed a fast and put on sackcloth, from their greatest even to their least.","bsb":"And the Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least.","kjv":"So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.","hebrew":"וַֽיַּאֲמִ֛ינוּ אַנְשֵׁ֥י נִֽינְוֵ֖ה בֵּֽאלֹהִ֑ים וַיִּקְרְאוּ־צוֹם֙ וַיִּלְבְּשׁ֣וּ שַׂקִּ֔ים מִגְּדוֹלָ֖ם וְעַד־קְטַנָּֽם׃","original_lang":"he","strongs":[],"cross_refs":["Exod 9:18","Matt 12:41","Luke 11:32","Acts 27:25","Heb 11:1","2 Chr 20:3","Ezra 8:21","Jer 36:9"]},{"chapter":3,"verse":6,"section":"Jonah 3","text":"The news reached the king of Nineveh, and he arose from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.","bsb":"When word reached the king of Nineveh, he got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.","kjv":"For word came unto the king of Nineveh, and he arose from his throne, and he laid his robe from him, and covered him with sackcloth, and sat in ashes.","hebrew":"וַיִּגַּ֤ע הַדָּבָר֙ אֶל־מֶ֣לֶך נִֽינְוֵ֔ה וַיָּ֙קָם֙ מִכִּסְא֔וֹ וַיַּעֲבֵ֥ר אַדַּרְתּ֖וֹ מֵֽעָלָ֑יו וַיְכַ֣ס שַׂ֔ק וַיֵּ֖שֶׁב עַל־הָאֵֽפֶר׃","original_lang":"he","strongs":[],"cross_refs":["Jer 13:18","Ps 2:10","Jas 1:9","Esth 4:1","Job 2:8","Jer 6:26","Lam 3:29","Dan 9:3"]},{"chapter":3,"verse":7,"section":"Jonah 3","text":"He made a proclamation and published through Nineveh by the decree of the king and his nobles, saying, “Let neither man nor animal, herd nor flock, taste anything; let them not feed, nor drink water;","bsb":"Then he issued a proclamation in Nineveh: “By the decree of the king and his nobles: Let no man or beast, herd or flock, taste anything at all. They must not eat or drink.","kjv":"And he caused it to be proclaimed and published through Nineveh by the decree of the king and his nobles, saying, Let neither man nor beast, herd nor flock, taste any thing: let them not feed, nor drink water:","hebrew":"וַיַּזְעֵ֗ק וַיֹּ֙אמֶר֙ בְּנִֽינְוֵ֔ה מִטַּ֧עַם הַמֶּ֛לֶךְ וּגְדֹלָ֖יו לֵאמֹ֑ר הָאָדָ֨ם וְהַבְּהֵמָ֜ה הַבָּקָ֣ר וְהַצֹּ֗אן אַֽל־יִטְעֲמוּ֙ מְא֔וּמָה אַ֨ל־יִרְע֔וּ וּמַ֖יִם אַל־יִשְׁתּֽוּ׃","original_lang":"he","strongs":[],"cross_refs":["2 Chr 20:3","Ezra 8:21","Joel 2:15","Joel 1:18","Rom 8:20"]},{"chapter":3,"verse":8,"section":"Jonah 3","text":"but let them be covered with sackcloth, both man and animal, and let them cry mightily to God. Yes, let them turn everyone from his evil way and from the violence that is in his hands.","bsb":"Furthermore, let both man and beast be covered with sackcloth, and have everyone call out earnestly to God. Let each one turn from his evil ways and from the violence in his hands.","kjv":"But let man and beast be covered with sackcloth, and cry mightily unto God: yea, let them turn every one from his evil way, and from the violence that is in their hands.","hebrew":"וְיִתְכַּסּ֣וּ שַׂקִּ֗ים הָֽאָדָם֙ וְהַבְּהֵמָ֔ה וְיִקְרְא֥וּ אֶל־אֱלֹהִ֖ים בְּחָזְקָ֑ה וְיָשֻׁ֗בוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וּמִן־הֶחָמָ֖ס אֲשֶׁ֥ר בְּכַפֵּיהֶֽם׃","original_lang":"he","strongs":[],"cross_refs":["Ps 130:1","Isa 1:16","Ezek 18:21","Dan 4:27","Matt 3:8","Acts 3:19","Isa 59:6"]},{"chapter":3,"verse":9,"section":"Jonah 3","text":"Who knows whether God will not turn and relent, and turn away from his fierce anger, so that we might not perish?”","bsb":"Who knows? God may turn and relent; He may turn from His fierce anger, so that we will not perish.”","kjv":"Who can tell if God will turn and repent, and turn away from his fierce anger, that we perish not?","hebrew":"מִֽי־יוֹדֵ֣עַ יָשׁ֔וּב וְנִחַ֖ם הָאֱלֹהִ֑ים וְשָׁ֛ב מֵחֲר֥וֹן אַפּ֖וֹ וְלֹ֥א נֹאבֵֽד׃","original_lang":"he","strongs":[],"cross_refs":["2 Sam 12:22","Ps 106:45","Joel 2:13","Amos 5:15","Luke 15:18"]},{"chapter":3,"verse":10,"section":"Jonah 3","text":"God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it.","bsb":"When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them.","kjv":"And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did it not.","hebrew":"וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה׃","original_lang":"he","strongs":[],"cross_refs":["1 Kgs 21:27","Job 33:27","Jer 31:18","Luke 11:32","Jer 18:8","Joel 2:13","Amos 7:3"]},{"chapter":4,"verse":1,"section":"Jonah 4","text":"But it displeased Jonah exceedingly, and he was angry.","bsb":"Jonah, however, was greatly displeased, and he became angry.","kjv":"But it displeased Jonah exceedingly, and he was very angry.","hebrew":"וַיֵּ֥רַע אֶל־יוֹנָ֖ה רָעָ֣ה גְדוֹלָ֑ה וַיִּ֖חַר לֽוֹ׃","original_lang":"he","strongs":[],"cross_refs":["Matt 20:15","Luke 7:39","Acts 13:46","Jas 4:5"]},{"chapter":4,"verse":2,"section":"Jonah 4","text":"He prayed to Yahweh, and said, “Please, Yahweh, wasn’t this what I said when I was still in my own country? Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.","bsb":"So he prayed to the LORD, saying, “O LORD, is this not what I said while I was still in my own country? This is why I was so quick to flee toward Tarshish. I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion—One who relents from sending disaster.","kjv":"And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.","hebrew":"וַיִּתְפַּלֵּ֨ל אֶל־יְהוָ֜ה וַיֹּאמַ֗ר אָנָּ֤ה יְהוָה֙ הֲלוֹא־זֶ֣ה דְבָרִ֗י עַד־הֱיוֹתִי֙ עַל־אַדְמָתִ֔י עַל־כֵּ֥ן קִדַּ֖מְתִּי לִבְרֹ֣חַ תַּרְשִׁ֑ישָׁה כִּ֣י יָדַ֗עְתִּי כִּ֤י אַתָּה֙ אֵֽל־חַנּ֣וּן וְרַח֔וּם אֶ֤רֶךְ אַפַּ֙יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה׃","original_lang":"he","strongs":[],"cross_refs":["1 Kgs 19:4","Jer 20:7","Luke 10:29","Exod 34:6","Num 14:18","Ps 78:38","Hos 11:8","Joel 2:13"]},{"chapter":4,"verse":3,"section":"Jonah 4","text":"Therefore now, Yahweh, take, I beg you, my life from me, for it is better for me to die than to live.”","bsb":"And now, O LORD, please take my life from me, for it is better for me to die than to live.”","kjv":"Therefore now, O LORD, take, I beseech thee, my life from me; for it is better for me to die than to live.","hebrew":"וְעַתָּ֣ה יְהוָ֔ה קַח־נָ֥א אֶת־נַפְשִׁ֖י מִמֶּ֑נִּי כִּ֛י ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃","original_lang":"he","strongs":[],"cross_refs":["Num 11:15","1 Kgs 19:4","Job 3:20","Jer 20:14","Phil 1:21","Job 7:15","Eccl 7:1","1 Cor 9:15"]},{"chapter":4,"verse":4,"section":"Jonah 4","text":"Yahweh said, “Is it right for you to be angry?”","bsb":"But the LORD replied, “Have you any right to be angry?”","kjv":"Then said the LORD, Doest thou well to be angry?","hebrew":"וַיֹּ֣אמֶר יְהוָ֔ה הַהֵיטֵ֖ב חָ֥רָה לָֽךְ׃","original_lang":"he","strongs":[],"cross_refs":["Num 20:11","Ps 106:32","Mic 6:3","Matt 20:15","Jas 1:19"]},{"chapter":4,"verse":5,"section":"Jonah 4","text":"Then Jonah went out of the city and sat on the east side of the city, and there made himself a booth and sat under it in the shade, until he might see what would become of the city.","bsb":"Then Jonah left the city and sat down east of it, where he made himself a shelter and sat in its shade to see what would happen to the city.","kjv":"So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.","hebrew":"וַיֵּצֵ֤א יוֹנָה֙ מִן־הָעִ֔יר וַיֵּ֖שֶׁב מִקֶּ֣דֶם לָעִ֑יר וַיַּעַשׂ֩ ל֨וֹ שָׁ֜ם סֻכָּ֗ה וַיֵּ֤שֶׁב תַּחְתֶּ֙יהָ֙ בַּצֵּ֔ל עַ֚ד אֲשֶׁ֣ר יִרְאֶ֔ה מַה־יִּהְיֶ֖ה בָּעִֽיר׃","original_lang":"he","strongs":[],"cross_refs":["1 Kgs 19:9","Isa 57:17","Jer 20:9","Gen 19:27","Jer 17:15","Luke 19:41"]},{"chapter":4,"verse":6,"section":"Jonah 4","text":"Yahweh God prepared a vine and made it to come up over Jonah, that it might be a shade over his head to deliver him from his discomfort. So Jonah was exceedingly glad because of the vine.","bsb":"So the LORD God appointed a vine, and it grew up to provide shade over Jonah’s head to ease his discomfort, and Jonah was greatly pleased with the plant.","kjv":"And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd.","hebrew":"וַיְמַ֣ן יְהוָֽה־אֱ֠לֹהִים קִיקָי֞וֹן וַיַּ֣עַל ׀ מֵעַ֣ל לְיוֹנָ֗ה לִֽהְי֥וֹת צֵל֙ עַל־רֹאשׁ֔וֹ לְהַצִּ֥יל ל֖וֹ מֵרָֽעָת֑וֹ וַיִּשְׂמַ֥ח יוֹנָ֛ה עַל־הַקּֽ͏ִיקָי֖וֹן שִׂמְחָ֥ה גְדוֹלָֽה׃","original_lang":"he","strongs":[],"cross_refs":["Ps 103:10","Esth 5:9","Prov 23:5","Isa 39:2","Amos 6:13","Luke 10:20","1 Cor 7:30"]},{"chapter":4,"verse":7,"section":"Jonah 4","text":"But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered.","bsb":"When dawn came the next day, God appointed a worm that attacked the plant so that it withered.","kjv":"But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.","hebrew":"וַיְמַ֤ן הָֽאֱלֹהִים֙ תּוֹלַ֔עַת בַּעֲל֥וֹת הַשַּׁ֖חַר לַֽמָּחֳרָ֑ת וַתַּ֥ךְ אֶת־הַקִּֽיקָי֖וֹן וַיִּיבָֽשׁ׃","original_lang":"he","strongs":[],"cross_refs":["Job 1:21","Ps 30:6","Ps 90:5","Isa 40:6","Joel 1:12"]},{"chapter":4,"verse":8,"section":"Jonah 4","text":"When the sun arose, God prepared a sultry east wind; and the sun beat on Jonah’s head, so that he was faint and requested for himself that he might die. He said, “It is better for me to die than to live.”","bsb":"As the sun was rising, God appointed a scorching east wind, and the sun beat down on Jonah’s head so that he grew faint and wished to die, saying, “It is better for me to die than to live.”","kjv":"And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live.","hebrew":"וַיְהִ֣י ׀ כִּזְרֹ֣חַ הַשֶּׁ֗מֶשׁ וַיְמַ֨ן אֱלֹהִ֜ים ר֤וּחַ קָדִים֙ חֲרִישִׁ֔ית וַתַּ֥ךְ הַשֶּׁ֛מֶשׁ עַל־רֹ֥אשׁ יוֹנָ֖ה וַיִּתְעַלָּ֑ף וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֕אמֶר ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃","original_lang":"he","strongs":[],"cross_refs":["Ezek 19:12","Rev 3:19","Ps 121:6","Song 1:6","Isa 49:10","Rev 7:16","Lev 10:3","1 Sam 3:18"]},{"chapter":4,"verse":9,"section":"Jonah 4","text":"God said to Jonah, “Is it right for you to be angry about the vine?” He said, “I am right to be angry, even to death.”","bsb":"Then God asked Jonah, “Have you any right to be angry about the plant?” “I do,” he replied. “I am angry enough to die!”","kjv":"And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death.","hebrew":"וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־יוֹנָ֔ה הַהֵיטֵ֥ב חָרָֽה־לְךָ֖ עַל־הַקִּֽיקָי֑וֹן וַיֹּ֕אמֶר הֵיטֵ֥ב חָֽרָה־לִ֖י עַד־מָֽוֶת׃","original_lang":"he","strongs":[],"cross_refs":["Gen 4:5","Job 18:4","Judg 16:16","Job 5:2","Matt 26:38","2 Cor 7:10","Rev 9:6"]},{"chapter":4,"verse":10,"section":"Jonah 4","text":"Yahweh said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night.","bsb":"But the LORD said, “You cared about the plant, which you neither tended nor made grow. It sprang up in a night and perished in a night.","kjv":"Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night:","hebrew":"וַיֹּ֣אמֶר יְהוָ֔ה אַתָּ֥ה חַ֙סְתָּ֙ עַל־הַקִּ֣יקָי֔וֹן אֲשֶׁ֛ר לֹא־עָמַ֥לְתָּ בּ֖וֹ וְלֹ֣א גִדַּלְתּ֑וֹ שֶׁבִּן־לַ֥יְלָה הָיָ֖ה וּבִן־לַ֥יְלָה אָבָֽד׃","original_lang":"he","strongs":[],"cross_refs":["1 Sam 20:31","Gen 17:12"]},{"chapter":4,"verse":11,"section":"Jonah 4","text":"Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals?”","bsb":"So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”","kjv":"And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?","hebrew":"וַֽאֲנִי֙ לֹ֣א אָח֔וּס עַל־נִינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה אֲשֶׁ֣ר יֶשׁ־בָּ֡הּ הַרְבֵּה֩ מִֽשְׁתֵּים־עֶשְׂרֵ֨ה רִבּ֜וֹ אָדָ֗ם אֲשֶׁ֤ר לֹֽא־יָדַע֙ בֵּין־יְמִינ֣וֹ לִשְׂמֹאל֔וֹ וּבְהֵמָ֖ה רַבָּֽה׃ 48 4 4 4","original_lang":"he","strongs":[],"cross_refs":["Isa 1:18","Matt 18:33","Luke 15:28","Deut 1:39","Ps 36:6"]}]}
+{
+  "slug": "jonah",
+  "title": "Jonah",
+  "short_title": "Jonah",
+  "testament": "Old Testament",
+  "translation": "Berean Standard Bible (BSB · Public Domain)",
+  "chapters": 4,
+  "verse_count": 48,
+  "author_line": "",
+  "date_approx": "",
+  "theme": "A reluctant prophet encounters God’s mercy toward Nineveh.",
+  "outline": [
+    {
+      "chapter": 1,
+      "start": 1,
+      "title": "Jonah 1",
+      "range": "Ch. 1"
+    },
+    {
+      "chapter": 2,
+      "start": 1,
+      "title": "Jonah 2",
+      "range": "Ch. 2"
+    },
+    {
+      "chapter": 3,
+      "start": 1,
+      "title": "Jonah 3",
+      "range": "Ch. 3"
+    },
+    {
+      "chapter": 4,
+      "start": 1,
+      "title": "Jonah 4",
+      "range": "Ch. 4"
+    }
+  ],
+  "book_modern_resources": [],
+  "verses": [
+    {
+      "chapter": 1,
+      "verse": 1,
+      "section": "Jonah 1",
+      "text": "Now Yahweh’s word came to Jonah the son of Amittai, saying,",
+      "bsb": "Now the word of the LORD came to Jonah son of Amittai, saying,",
+      "kjv": "Now the word of the LORD came unto Jonah the son of Amittai, saying,",
+      "hebrew": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־יוֹנָ֥ה בֶן־אֲמִתַּ֖י לֵאמֹֽר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "2 Kgs 14:25",
+        "Matt 12:39",
+        "Luke 11:29"
+      ],
+      "greek": "ΚΑΙ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν τὸν τοῦ Ἀμαθὶ, λέγων,"
+    },
+    {
+      "chapter": 1,
+      "verse": 2,
+      "section": "Jonah 1",
+      "text": "“Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me.”",
+      "bsb": "“Get up! Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me.”",
+      "kjv": "Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.",
+      "hebrew": "ק֠וּם לֵ֧ךְ אֶל־נִֽינְוֵ֛ה הָעִ֥יר הַגְּדוֹלָ֖ה וּקְרָ֣א עָלֶ֑יהָ כִּֽי־עָלְתָ֥ה רָעָתָ֖ם לְפָנָֽי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 10:11",
+        "2 Kgs 19:36",
+        "Nah 1:1",
+        "Zeph 2:13",
+        "Isa 58:1",
+        "Jer 1:7",
+        "Ezek 2:7",
+        "Mic 3:8"
+      ],
+      "greek": "ἀνάστηθι, καὶ πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην, καὶ κήρυξον ἐν αὐτῇ, ὅτι ἀνέβη ἡ κραυγὴ τῆς κακίας αὐτῆς πρὸς μέ."
+    },
+    {
+      "chapter": 1,
+      "verse": 3,
+      "section": "Jonah 1",
+      "text": "But Jonah rose up to flee to Tarshish from the presence of Yahweh. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of Yahweh.",
+      "bsb": "Jonah, however, got up to flee to Tarshish, away from the presence of the LORD. He went down to Joppa and found a ship bound for Tarshish. So he paid the fare and went aboard to sail for Tarshish, away from the presence of the LORD.",
+      "kjv": "But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the LORD.",
+      "hebrew": "וַיָּ֤קָם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָ֑ה וַיֵּ֨רֶד יָפ֜וֹ וַיִּמְצָ֥א אָנִיָּ֣ה ׀ בָּאָ֣ה תַרְשִׁ֗ישׁ וַיִּתֵּ֨ן שְׂכָרָ֜הּ וַיֵּ֤רֶד בָּהּ֙ לָב֤וֹא עִמָּהֶם֙ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Exod 4:13",
+        "1 Kgs 19:3",
+        "Jer 20:7",
+        "Ezek 3:14",
+        "Luke 9:62",
+        "Acts 15:38",
+        "1 Cor 9:16",
+        "Gen 3:8"
+      ],
+      "greek": "Καὶ ἀνέστη Ἰωνᾶς τοῦ φυγεῖν εἰς Θαρσὶς ἐκ προσώπου Κυρίου· καὶ κατέβη εἰς Ἰόππην, καὶ εὗρε πλοῖον βαδίζον εἰς Θαρσὶς, καὶ ἔδωκε τὸ ναῦλον αὐτοῦ, καὶ ἀνέβη εἰς αὐτὸ, τοῦ πλεῦσαι μετʼ αὐτῶν εἰς Θαρσὶς ἐκ προσώπου Κυρίου."
+    },
+    {
+      "chapter": 1,
+      "verse": 4,
+      "section": "Jonah 1",
+      "text": "But Yahweh sent out a great wind on the sea, and there was a mighty storm on the sea, so that the ship was likely to break up.",
+      "bsb": "Then the LORD hurled a great wind upon the sea, and such a violent storm arose that the ship was in danger of breaking apart.",
+      "kjv": "But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.",
+      "hebrew": "וַֽיהוָ֗ה הֵטִ֤יל רֽוּחַ־גְּדוֹלָה֙ אֶל־הַיָּ֔ם וַיְהִ֥י סַֽעַר־גָּד֖וֹל בַּיָּ֑ם וְהָ֣אֳנִיָּ֔ה חִשְּׁבָ֖ה לְהִשָּׁבֵֽר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Exod 10:13",
+        "Num 11:31",
+        "Ps 107:24",
+        "Amos 4:13",
+        "Matt 8:24",
+        "Acts 27:13"
+      ],
+      "greek": "Καὶ Κύριος ἐξήγειρε πνεῦμα ἐπὶ τὴν θάλασσαν, καὶ ἐγένετο κλύδων μέγας ἐν τῇ θαλάσσῃ, καὶ τὸ πλοῖον ἐκινδύνευε τοῦ συντριβῆναι."
+    },
+    {
+      "chapter": 1,
+      "verse": 5,
+      "section": "Jonah 1",
+      "text": "Then the mariners were afraid, and every man cried to his god. They threw the cargo that was in the ship into the sea to lighten the ship. But Jonah had gone down into the innermost parts of the ship and he was laying down, and was fast asleep.",
+      "bsb": "The sailors were afraid, and each cried out to his own god. And they threw the ship’s cargo into the sea to lighten the load. But Jonah had gone down to the lowest part of the vessel, where he lay down and fell into a deep sleep.",
+      "kjv": "Then the mariners were afraid, and cried every man unto his god, and cast forth the wares that were in the ship into the sea, to lighten it of them. But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep.",
+      "hebrew": "וַיִּֽירְא֣וּ הַמַּלָּחִ֗ים וַֽיִּזְעֲקוּ֮ אִ֣ישׁ אֶל־אֱלֹהָיו֒ וַיָּטִ֨לוּ אֶת־הַכֵּלִ֜ים אֲשֶׁ֤ר בָּֽאֳנִיָּה֙ אֶל־הַיָּ֔ם לְהָקֵ֖ל מֵֽעֲלֵיהֶ֑ם וְיוֹנָ֗ה יָרַד֙ אֶל־יַרְכְּתֵ֣י הַסְּפִינָ֔ה וַיִּשְׁכַּ֖ב וַיֵּרָדַֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Kgs 18:26",
+        "Isa 44:17",
+        "Jer 2:28",
+        "Hos 7:14",
+        "Job 2:4",
+        "Acts 27:18",
+        "Phil 3:7",
+        "1 Sam 24:3"
+      ],
+      "greek": "Καὶ ἐφοβήθησαν οἱ ναυτικοὶ, καὶ ἀνεβόησαν ἕκαστος πρὸς τὸν θεὸν αὐτοῦ, καὶ ἐκβολὴν ἐποιήσαντο τῶν σκευῶν τῶν ἐν τῷ πλοίῳ εἰς τὴν θάλασσαν, τοῦ κουφισθῆναι ἀπʼ αὐτῶν· Ἰωνᾶς δὲ κατέβη εἰς τὴν κοίλην τοῦ πλοίου, καὶ ἐκάθευδε, καὶ ἔρεγχε."
+    },
+    {
+      "chapter": 1,
+      "verse": 6,
+      "section": "Jonah 1",
+      "text": "So the ship master came to him, and said to him, “What do you mean, sleeper? Arise, call on your God! Maybe your God will notice us, so that we won’t perish.”",
+      "bsb": "The captain approached him and said, “How can you sleep? Get up and call upon your God. Perhaps this God will consider us, so that we may not perish.”",
+      "kjv": "So the shipmaster came to him, and said unto him, What meanest thou, O sleeper? arise, call upon thy God, if so be that God will think upon us, that we perish not.",
+      "hebrew": "וַיִּקְרַ֤ב אֵלָיו֙ רַ֣ב הַחֹבֵ֔ל וַיֹּ֥אמֶר ל֖וֹ מַה־לְּךָ֣ נִרְדָּ֑ם ק֚וּם קְרָ֣א אֶל־אֱלֹהֶ֔יךָ אוּלַ֞י יִתְעַשֵּׁ֧ת הָאֱלֹהִ֛ים לָ֖נוּ וְלֹ֥א נֹאבֵֽד׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Isa 3:15",
+        "Ezek 18:2",
+        "Acts 21:13",
+        "Rom 13:11",
+        "Eph 5:14",
+        "Ps 78:34",
+        "Jer 2:27",
+        "Mark 4:37"
+      ],
+      "greek": "Καὶ προσῆλθε πρὸς αὐτὸν ὁ πρωρεὺς, καὶ εἶπεν αὐτῷ, τί σὺ ῥέγχεις; ἀνάστα, καὶ ἐπικαλοῦ τὸν Θεόν σου, ὅπως διασώσῃ ὁ Θεὸς ἡμᾶς, καὶ οὐ μὴ ἀπολώμεθα."
+    },
+    {
+      "chapter": 1,
+      "verse": 7,
+      "section": "Jonah 1",
+      "text": "They all said to each other, “Come! Let’s cast lots, that we may know who is responsible for this evil that is on us.” So they cast lots, and the lot fell on Jonah.",
+      "bsb": "“Come!” said the sailors to one another. “Let us cast lots to find out who is responsible for this calamity that is upon us.” So they cast lots, and the lot fell on Jonah.",
+      "kjv": "And they said every one to his fellow, Come, and let us cast lots, that we may know for whose cause this evil is upon us. So they cast lots, and the lot fell upon Jonah.",
+      "hebrew": "וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ לְכוּ֙ וְנַפִּ֣ילָה גֽוֹרָל֔וֹת וְנֵ֣דְעָ֔ה בְּשֶׁלְּמִ֛י הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ וַיַּפִּ֙לוּ֙ גּֽוֹרָל֔וֹת וַיִּפֹּ֥ל הַגּוֹרָ֖ל עַל־יוֹנָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Judg 7:13",
+        "Isa 41:6",
+        "Josh 7:14",
+        "Judg 20:9",
+        "1 Sam 10:20",
+        "Esth 3:7",
+        "Ps 22:18",
+        "Prov 16:33"
+      ],
+      "greek": "Καὶ εἶπεν ἕκαστος πρὸς τὸν πλησίον αὐτοῦ, δεῦτε βάλωμεν κλήρους, καὶ ἐπιγνῶμεν, τίνος ἕνεκεν ἡ κακία αὕτη ἐστὶν ἐν ἡμῖν· καὶ ἔβαλον κλήρους, καὶ ἔπεσεν ὁ κλῆρος ἐπὶ Ἰωνᾶν."
+    },
+    {
+      "chapter": 1,
+      "verse": 8,
+      "section": "Jonah 1",
+      "text": "Then they asked him, “Tell us, please, for whose cause this evil is on us. What is your occupation? Where do you come from? What is your country? Of what people are you?”",
+      "bsb": "“Tell us now,” they demanded, “who is to blame for this calamity that is upon us? What is your occupation, and where have you come from? What is your country, and who are your people?”",
+      "kjv": "Then said they unto him, Tell us, we pray thee, for whose cause this evil is upon us; What is thine occupation? and whence comest thou? what is thy country? and of what people art thou?",
+      "hebrew": "וַיֹּאמְר֣וּ אֵלָ֔יו הַגִּידָה־נָּ֣א לָ֔נוּ בַּאֲשֶׁ֛ר לְמִי־הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ מַה־מְּלַאכְתְּךָ֙ וּמֵאַ֣יִן תָּב֔וֹא מָ֣ה אַרְצֶ֔ךָ וְאֵֽי־מִזֶּ֥ה עַ֖ם אָֽתָּה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Josh 7:19",
+        "1 Sam 14:43",
+        "Jas 5:16",
+        "Gen 47:3",
+        "1 Sam 30:13"
+      ],
+      "greek": "Καὶ εἶπον πρὸς αὐτὸν, ἀπάγγειλον ἡμῖν, τίς σου ἡ ἐργασία ἐστὶ, καὶ πόθεν ἔρχῃ, καὶ ἐκ ποίας χώρας, καὶ ἐκ ποίου λαοῦ εἶ σύ;"
+    },
+    {
+      "chapter": 1,
+      "verse": 9,
+      "section": "Jonah 1",
+      "text": "He said to them, “I am a Hebrew, and I fear Yahweh, the God of heaven, who has made the sea and the dry land.”",
+      "bsb": "“I am a Hebrew,” replied Jonah. “I worship the LORD, the God of the heavens, who made the sea and the dry land.”",
+      "kjv": "And he said unto them, I am an Hebrew; and I fear the LORD, the God of heaven, which hath made the sea and the dry land.",
+      "hebrew": "וַיֹּ֥אמֶר אֲלֵיהֶ֖ם עִבְרִ֣י אָנֹ֑כִי וְאֶת־יְהוָ֞ה אֱלֹהֵ֤י הַשָּׁמַ֙יִם֙ אֲנִ֣י יָרֵ֔א אֲשֶׁר־עָשָׂ֥ה אֶת־הַיָּ֖ם וְאֶת־הַיַּבָּשָֽׁה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 14:13",
+        "Phil 3:5",
+        "2 Kgs 17:25",
+        "Job 1:9",
+        "Hos 3:5",
+        "Acts 27:23",
+        "Rev 15:4",
+        "Ezra 1:2"
+      ],
+      "greek": "Καὶ εἶπε πρὸς αὐτοὺς, δοῦλος Κυρίου εἰμὶ ἐγὼ, καὶ τὸν Κύριον Θεὸν τοῦ οὐρανοῦ ἐγὼ σέβομαι, ὃς ἐποίησε τὴν θάλασσαν καὶ τὴν ξηράν."
+    },
+    {
+      "chapter": 1,
+      "verse": 10,
+      "section": "Jonah 1",
+      "text": "Then the men were exceedingly afraid, and said to him, “What have you done?” For the men knew that he was fleeing from the presence of Yahweh, because he had told them.",
+      "bsb": "Then the men were even more afraid and said to him, “What have you done?” The men knew that he was fleeing from the presence of the LORD, because he had told them.",
+      "kjv": "Then were the men exceedingly afraid, and said unto him, Why hast thou done this? For the men knew that he fled from the presence of the LORD, because he had told them.",
+      "hebrew": "וַיִּֽירְא֤וּ הָֽאֲנָשִׁים֙ יִרְאָ֣ה גְדוֹלָ֔ה וַיֹּאמְר֥וּ אֵלָ֖יו מַה־זֹּ֣את עָשִׂ֑יתָ כִּֽי־יָדְע֣וּ הָאֲנָשִׁ֗ים כִּֽי־מִלִּפְנֵ֤י יְהוָה֙ ה֣וּא בֹרֵ֔חַ כִּ֥י הִגִּ֖יד לָהֶֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "John 19:8",
+        "Dan 5:6",
+        "Josh 7:25",
+        "2 Sam 24:3",
+        "Job 27:22"
+      ],
+      "greek": "Καὶ ἐφοβήθησαν οἱ ἄνδρες φόβον μέγαν, καὶ εἶπον πρὸς αὐτὸν, τί τοῦτο ἐποίησας; διότι ἔγνωσαν οἱ ἄνδρες ὅτι ἐκ προσώπου Κυρίου ἦν φεύγων, ὅτι ἀπήγγειλεν αὐτοῖς·"
+    },
+    {
+      "chapter": 1,
+      "verse": 11,
+      "section": "Jonah 1",
+      "text": "Then they said to him, “What shall we do to you, that the sea may be calm to us?” For the sea grew more and more stormy.",
+      "bsb": "Now the sea was growing worse and worse, so they said to Jonah, “What must we do to you to calm this sea for us?”",
+      "kjv": "Then said they unto him, What shall we do unto thee, that the sea may be calm unto us? for the sea wrought, and was tempestuous.",
+      "hebrew": "וַיֹּאמְר֤וּ אֵלָיו֙ מַה־נַּ֣עֲשֶׂה לָּ֔ךְ וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעָלֵ֑ינוּ כִּ֥י הַיָּ֖ם הוֹלֵ֥ךְ וְסֹעֵֽר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Sam 6:2",
+        "2 Sam 21:1",
+        "Mic 6:6"
+      ],
+      "greek": "καὶ εἶπον πρὸς αὐτὸν, τί ποιήσομέν σοι, καὶ κοπάσει ἡ θάλασσα ἀφʼ ἡμῶν; ὅτι ἡ θάλασσα ἐπορεύετο καὶ ἐξήγειρε μᾶλλον κλύδωνα."
+    },
+    {
+      "chapter": 1,
+      "verse": 12,
+      "section": "Jonah 1",
+      "text": "He said to them, “Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.”",
+      "bsb": "“Pick me up,” he answered, “and cast me into the sea, so it may quiet down for you. For I know that I am to blame for this violent storm that has come upon you.”",
+      "kjv": "And he said unto them, Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest is upon you.",
+      "hebrew": "וַיֹּ֣אמֶר אֲלֵיהֶ֗ם שָׂא֙וּנִי֙ וַהֲטִילֻ֣נִי אֶל־הַיָּ֔ם וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעֲלֵיכֶ֑ם כִּ֚י יוֹדֵ֣עַ אָ֔נִי כִּ֣י בְשֶׁלִּ֔י הַסַּ֧עַר הַגָּד֛וֹל הַזֶּ֖ה עֲלֵיכֶֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "2 Sam 24:17",
+        "John 11:50",
+        "Josh 7:12",
+        "1 Chr 21:17",
+        "Eccl 9:18",
+        "Acts 27:24"
+      ],
+      "greek": "Καὶ εἶπεν Ἰωνᾶς πρὸς αὐτοὺς, ἄρατέ με, καὶ ἐμβάλετέ με εἰς τὴν θάλασσαν, καὶ κοπάσει ἡ θάλασσα ἀφʼ ὑμῶν· διότι ἔγνωκα ἐγὼ, ὅτι διʼ ἐμὲ ὁ κλύδων ὁ μέγας οὗτος ἐφʼ ὑμᾶς ἐστι."
+    },
+    {
+      "chapter": 1,
+      "verse": 13,
+      "section": "Jonah 1",
+      "text": "Nevertheless the men rowed hard to get them back to the land; but they could not, for the sea grew more and more stormy against them.",
+      "bsb": "Nevertheless, the men rowed hard to get back to dry land, but they could not, for the sea was raging against them more and more.",
+      "kjv": "Nevertheless the men rowed hard to bring it to the land; but they could not: for the sea wrought, and was tempestuous against them.",
+      "hebrew": "וַיַּחְתְּר֣וּ הָאֲנָשִׁ֗ים לְהָשִׁ֛יב אֶל־הַיַּבָּשָׁ֖ה וְלֹ֣א יָכֹ֑לוּ כִּ֣י הַיָּ֔ם הוֹלֵ֥ךְ וְסֹעֵ֖ר עֲלֵיהֶֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Job 34:29",
+        "Prov 21:30"
+      ],
+      "greek": "Καὶ παρεβιάζοντο οἱ ἄνδρες τοῦ ἐπιστρέψαι πρὸς τὴν γῆν, καὶ οὐκ ἠδύναντο, ὅτι ἡ θάλασσα ἐπορεύετο, καὶ ἐξηγείρετο μᾶλλον ἐπʼ αὐτούς."
+    },
+    {
+      "chapter": 1,
+      "verse": 14,
+      "section": "Jonah 1",
+      "text": "Therefore they cried to Yahweh, and said, “We beg you, Yahweh, we beg you, don’t let us die for this man’s life, and don’t lay on us innocent blood; for you, Yahweh, have done as it pleased you.”",
+      "bsb": "So they cried out to the LORD: “Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased.”",
+      "kjv": "Wherefore they cried unto the LORD, and said, We beseech thee, O LORD, we beseech thee, let us not perish for this man’s life, and lay not upon us innocent blood: for thou, O LORD, hast done as it pleased thee.",
+      "hebrew": "וַיִּקְרְא֨וּ אֶל־יְהוָ֜ה וַיֹּאמְר֗וּ אָנָּ֤ה יְהוָה֙ אַל־נָ֣א נֹאבְדָ֗ה בְּנֶ֙פֶשׁ֙ הָאִ֣ישׁ הַזֶּ֔ה וְאַל־תִּתֵּ֥ן עָלֵ֖ינוּ דָּ֣ם נָקִ֑יא כִּֽי־אַתָּ֣ה יְהוָ֔ה כַּאֲשֶׁ֥ר חָפַ֖צְתָּ עָשִֽׂיתָ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 107:28",
+        "Isa 26:16",
+        "Gen 9:6",
+        "Deut 21:8",
+        "Acts 28:4",
+        "Ps 115:3",
+        "Dan 4:34",
+        "Matt 11:26"
+      ],
+      "greek": "Καὶ ἀνεβόησαν πρὸς Κύριον, καὶ εἶπαν, μηδαμῶς Κύριε· μὴ ἀπολώμεθα ἕνεκεν τῆς ψυχῆς τοῦ ἀνθρώπου τούτου, καὶ μὴ δῷς ἐφʼ ἡμᾶς αἷμα δίκαιον, διότι σὺ Κύριε, ὃν τρόπον ἐβούλου, πεποίηκας."
+    },
+    {
+      "chapter": 1,
+      "verse": 15,
+      "section": "Jonah 1",
+      "text": "So they took up Jonah and threw him into the sea; and the sea ceased its raging.",
+      "bsb": "Then they picked up Jonah and cast him into the sea, and the raging sea grew calm.",
+      "kjv": "So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.",
+      "hebrew": "וַיִּשְׂאוּ֙ אֶת־יוֹנָ֔ה וַיְטִלֻ֖הוּ אֶל־הַיָּ֑ם וַיַּעֲמֹ֥ד הַיָּ֖ם מִזַּעְפּֽוֹ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Josh 7:24",
+        "2 Sam 21:8",
+        "Ps 89:9",
+        "Matt 8:26",
+        "Luke 8:24"
+      ],
+      "greek": "Καὶ ἔλαβον τὸν Ἰωνᾶν, καὶ ἐξέβαλον αὐτὸν εἰς τὴν θάλασσαν, καὶ ἔστη ἡ θάλασσα ἐκ τοῦ σάλου αὐτῆς."
+    },
+    {
+      "chapter": 1,
+      "verse": 16,
+      "section": "Jonah 1",
+      "text": "Then the men feared Yahweh exceedingly; and they offered a sacrifice to Yahweh and made vows.",
+      "bsb": "Then the men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him.",
+      "kjv": "Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.",
+      "hebrew": "וַיִּֽירְא֧וּ הָאֲנָשִׁ֛ים יִרְאָ֥ה גְדוֹלָ֖ה אֶת־יְהוָ֑ה וַיִּֽזְבְּחוּ־זֶ֙בַח֙ לַֽיהוָ֔ה וַֽיִּדְּר֖וּ נְדָרִֽים׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Isa 26:9",
+        "Dan 4:34",
+        "Mark 4:31",
+        "Acts 5:11",
+        "Gen 8:20",
+        "Judg 13:16",
+        "2 Kgs 5:17",
+        "Ps 107:22"
+      ],
+      "greek": "Καὶ ἐφοβήθησαν οἱ ἄνδρες φόβῳ μεγάλῳ τὸν Κύριον, καὶ ἔθυσαν θυσίαν τῷ Κυρίῳ, καὶ ηὔξαντο τὰς εὐχάς."
+    },
+    {
+      "chapter": 1,
+      "verse": 17,
+      "section": "Jonah 1",
+      "text": "Yahweh prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.",
+      "bsb": "Now the LORD had appointed a great fish to swallow Jonah, and Jonah spent three days and three nights in the belly of the fish.",
+      "kjv": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+      "hebrew": "וַיְמַ֤ן יְהוָה֙ דָּ֣ג גָּד֔וֹל לִבְלֹ֖עַ אֶת־יוֹנָ֑ה וַיְהִ֤י יוֹנָה֙ בִּמְעֵ֣י הַדָּ֔ג שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 1:21",
+        "Ps 104:25",
+        "Hab 3:2",
+        "Matt 12:40",
+        "Luke 11:30"
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse": 1,
+      "section": "Jonah 2",
+      "text": "Then Jonah prayed to Yahweh, his God, out of the fish’s belly.",
+      "bsb": "From inside the fish, Jonah prayed to the LORD his God,",
+      "kjv": "Then Jonah prayed unto the LORD his God out of the fish’s belly,",
+      "hebrew": "וַיִּתְפַּלֵּ֣ל יוֹנָ֔ה אֶל־יְהוָ֖ה אֱלֹהָ֑יו מִמְּעֵ֖י הַדָּגָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "2 Chr 33:11",
+        "Ps 50:15",
+        "Isa 26:16",
+        "Hos 5:15",
+        "Jas 5:13",
+        "Job 13:15",
+        "Ps 130:1",
+        "Lam 3:53"
+      ],
+      "greek": "Καὶ προσέταξε Κύριος κήτει μεγάλῳ καταπιεῖν τὸν Ἰωνᾶν· καὶ ἦν Ἰωνᾶς ἐν τῇ κοιλίᾳ τοῦ κήτους τρεῖς ἡμέρας καὶ τρεῖς νύκτας."
+    },
+    {
+      "chapter": 2,
+      "verse": 2,
+      "section": "Jonah 2",
+      "text": "He said, “I called because of my affliction to Yahweh. He answered me. Out of the belly of Sheol I cried. You heard my voice.",
+      "bsb": "saying: “In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice.",
+      "kjv": "And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice.",
+      "hebrew": "וַיֹּ֗אמֶר קָ֠רָאתִי מִצָּ֥רָה לִ֛י אֶל־יְהוָ֖ה וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן שְׁא֛וֹל שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ קוֹלִֽי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 32:7",
+        "1 Sam 30:6",
+        "Ps 4:1",
+        "Ps 120:1",
+        "Luke 22:44",
+        "Heb 5:7",
+        "1 Sam 1:16",
+        "Ps 18:5"
+      ],
+      "greek": "Καὶ προσηύξατο Ἰωνᾶς πρὸς Κύριον τὸν Θεὸν αὐτοῦ ἐκ τῆς κοιλίας τοῦ κήτους,"
+    },
+    {
+      "chapter": 2,
+      "verse": 3,
+      "section": "Jonah 2",
+      "text": "For you threw me into the depths, in the heart of the seas. The flood was all around me. All your waves and your billows passed over me.",
+      "bsb": "For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me.",
+      "kjv": "For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all thy billows and thy waves passed over me.",
+      "hebrew": "וַתַּשְׁלִיכֵ֤נִי מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים וְנָהָ֖ר יְסֹבְבֵ֑נִי כָּל־מִשְׁבָּרֶ֥יךָ וְגַלֶּ֖יךָ עָלַ֥י עָבָֽרוּ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 69:1",
+        "Lam 3:54",
+        "Ps 42:7"
+      ],
+      "greek": "καὶ εἶπεν, Ἐβόησα ἐν θλίψει μου πρὸς Κύριον τὸν Θεόν μου, καὶ εἰσήκουσέ μου, ἐκ κοιλίας ᾅδου κραυγῆς μου, ἤκουσας φωνῆς μου, ἀπέῤῥιψάς με εἰς βάθη καρδίας θαλάσσης,"
+    },
+    {
+      "chapter": 2,
+      "verse": 4,
+      "section": "Jonah 2",
+      "text": "I said, ‘I have been banished from your sight; yet I will look again toward your holy temple.’",
+      "bsb": "At this, I said, ‘I have been banished from Your sight; yet I will look once more toward Your holy temple.’",
+      "kjv": "Then I said, I am cast out of thy sight; yet I will look again toward thy holy temple.",
+      "hebrew": "וַאֲנִ֣י אָמַ֔רְתִּי נִגְרַ֖שְׁתִּי מִנֶּ֣גֶד עֵינֶ֑יךָ אַ֚ךְ אוֹסִ֣יף לְהַבִּ֔יט אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 31:22",
+        "Isa 38:10",
+        "Ezek 37:11",
+        "1 Kgs 9:7",
+        "Jer 7:15",
+        "1 Kgs 8:38",
+        "2 Chr 6:38",
+        "Ps 5:7"
+      ],
+      "greek": "καὶ ποταμοί ἐκύκλωσάν με, πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπʼ ἐμὲ διῆλθον."
+    },
+    {
+      "chapter": 2,
+      "verse": 5,
+      "section": "Jonah 2",
+      "text": "The waters surrounded me, even to the soul. The deep was around me. The weeds were wrapped around my head.",
+      "bsb": "The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head.",
+      "kjv": "The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head.",
+      "hebrew": "אֲפָפ֤וּנִי מַ֙יִם֙ עַד־נֶ֔פֶשׁ תְּה֖וֹם יְסֹבְבֵ֑נִי ס֖וּף חָב֥וּשׁ לְרֹאשִֽׁי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 40:2",
+        "Lam 3:54"
+      ],
+      "greek": "Καὶ ἐγὼ εἶπα, ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἆρα προσθήσω τοῦ ἐπιβλέψαι με πρὸς ναὸν τὸν ἅγιόν σου;"
+    },
+    {
+      "chapter": 2,
+      "verse": 6,
+      "section": "Jonah 2",
+      "text": "I went down to the bottoms of the mountains. The earth barred me in forever; yet you have brought my life up from the pit, Yahweh my God.",
+      "bsb": "To the roots of the mountains I descended; the earth beneath me barred me in forever! But You raised my life from the pit, O LORD my God!",
+      "kjv": "I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.",
+      "hebrew": "לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Deut 32:22",
+        "Ps 65:6",
+        "Isa 40:12",
+        "Hab 3:6",
+        "Job 38:4",
+        "Prov 8:25",
+        "Ps 16:10",
+        "Isa 38:17"
+      ],
+      "greek": "Περιεχύθη μοι ὕδωρ ἕως ψυχῆς, ἄβυσσος ἐκύκλωσέ με ἐσχάτη, ἔδυ ἡ κεφαλή μου εἰς σχισμὰς ὀρέων,"
+    },
+    {
+      "chapter": 2,
+      "verse": 7,
+      "section": "Jonah 2",
+      "text": "“When my soul fainted within me, I remembered Yahweh. My prayer came in to you, into your holy temple.",
+      "bsb": "As my life was fading away, I remembered the LORD. My prayer went up to You, to Your holy temple.",
+      "kjv": "When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.",
+      "hebrew": "בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֙יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 22:14",
+        "Heb 12:3",
+        "1 Sam 30:6",
+        "Ps 20:7",
+        "Isa 50:10",
+        "Lam 3:21",
+        "2 Cor 1:9",
+        "2 Chr 30:27"
+      ],
+      "greek": "κατέβην εἰς γῆν, ἧς οἱ μοχλοὶ αὐτῆς κάτοχοι αἰώνιοι· καὶ ἀναβήτω φθορὰ ζωῆς μου Κύριε ὁ Θεός μου."
+    },
+    {
+      "chapter": 2,
+      "verse": 8,
+      "section": "Jonah 2",
+      "text": "Those who regard vain idols forsake their own mercy.",
+      "bsb": "Those who cling to worthless idols forsake His loving devotion.",
+      "kjv": "They that observe lying vanities forsake their own mercy.",
+      "hebrew": "מְשַׁמְּרִ֖ים הַבְלֵי־שָׁ֑וְא חַסְדָּ֖ם יַעֲזֹֽבוּ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Sam 12:21",
+        "2 Kgs 17:15",
+        "Ps 31:6",
+        "Jer 2:13",
+        "Hab 2:18"
+      ],
+      "greek": "Ἐν τῷ ἐκλείπειν ἀπʼ ἐμοῦ τὴν ψυχήν μου, τοῦ Κυρίου ἐμνήσθην, καὶ ἔλθοι πρὸς σὲ ἡ προσευχή μου εἰς ναὸν τὸν ἅγιόν σου."
+    },
+    {
+      "chapter": 2,
+      "verse": 9,
+      "section": "Jonah 2",
+      "text": "But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.”",
+      "bsb": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”",
+      "kjv": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.",
+      "hebrew": "וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהוָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 35:3",
+        "Ps 50:14",
+        "Jer 33:11",
+        "Hos 14:2",
+        "Rom 12:1",
+        "Heb 13:15",
+        "Deut 23:18",
+        "2 Sam 15:7"
+      ],
+      "greek": "Φυλασσόμενοι μάταια καὶ ψευδῆ, ἔλεος αὐτῶν ἐγκατέλιπον."
+    },
+    {
+      "chapter": 2,
+      "verse": 10,
+      "section": "Jonah 2",
+      "text": "Then Yahweh spoke to the fish, and it vomited out Jonah on the dry land.",
+      "bsb": "And the LORD commanded the fish, and it vomited Jonah onto dry land.",
+      "kjv": "And the LORD spake unto the fish, and it vomited out Jonah upon the dry land.",
+      "hebrew": "וַיֹּ֥אמֶר יְהוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 1:3",
+        "Ps 33:9",
+        "Isa 50:2",
+        "Matt 8:8"
+      ],
+      "greek": "Ἐγὼ δὲ μετὰ φωνῆς αἰνέσεως καὶ ἐξομολογήσεως θύσω σοι, ὅσα ηὐξάμην ἀποδώσω σοι σωτηρίου τῷ Κυρίῳ."
+    },
+    {
+      "chapter": 3,
+      "verse": 1,
+      "section": "Jonah 3",
+      "text": "Yahweh’s word came to Jonah the second time, saying,",
+      "bsb": "Then the word of the LORD came to Jonah a second time:",
+      "kjv": "And the word of the LORD came unto Jonah the second time, saying,",
+      "hebrew": "וַיְהִ֧י דְבַר־יְהוָ֛ה אֶל־יוֹנָ֖ה שֵׁנִ֥ית לֵאמֹֽר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "John 21:15"
+      ],
+      "greek": "Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἰωνᾶν ἐκ δευτέρου, λέγων,"
+    },
+    {
+      "chapter": 3,
+      "verse": 2,
+      "section": "Jonah 3",
+      "text": "“Arise, go to Nineveh, that great city, and preach to it the message that I give you.”",
+      "bsb": "“Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.”",
+      "kjv": "Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee.",
+      "hebrew": "ק֛וּם לֵ֥ךְ אֶל־נִֽינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה וִּקְרָ֤א אֵלֶ֙יהָ֙ אֶת־הַקְּרִיאָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר אֵלֶֽיךָ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 10:11",
+        "Zeph 2:13",
+        "Jer 1:17",
+        "Ezek 2:7",
+        "Matt 3:8",
+        "John 5:14"
+      ],
+      "greek": "ἀνάστηθι, πορεύθητι εἰς Νινευὴ τὴν πόλιν τὴν μεγάλην; καὶ κήρυξον ἐν αὐτῇ κατὰ τὸ κήρυγμα τὸ ἔμπροσθεν, ὃ ἐγὼ ἐλάλησα πρὸς σέ."
+    },
+    {
+      "chapter": 3,
+      "verse": 3,
+      "section": "Jonah 3",
+      "text": "So Jonah arose, and went to Nineveh, according to Yahweh’s word. Now Nineveh was an exceedingly great city, three days’ journey across.",
+      "bsb": "This time Jonah got up and went to Nineveh, in accordance with the word of the LORD. Now Nineveh was an exceedingly great city, requiring a three-day journey.",
+      "kjv": "So Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding great city of three days’ journey.",
+      "hebrew": "וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֶ֖ה כִּדְבַ֣ר יְהוָ֑ה וְנִֽינְוֵ֗ה הָיְתָ֤ה עִיר־גְּדוֹלָה֙ לֵֽאלֹהִ֔ים מַהֲלַ֖ךְ שְׁלֹ֥שֶׁת יָמִֽים׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 22:3",
+        "Matt 21:28",
+        "2 Tim 4:11",
+        "Gen 30:8",
+        "Ps 36:6",
+        "Ps 80:10"
+      ],
+      "greek": "Καὶ ἀνέστη Ἰωνᾶς, καὶ ἐπορεύθη εἰς Νινευὴ, καθὰ ἐλάλησε Κύριος· ἡ δὲ Νινευὴ ἦν πόλις μεγάλη τῷ Θεῷ, ὡσεὶ πορείας ὁδοῦ τριῶν ἡμερῶν·"
+    },
+    {
+      "chapter": 3,
+      "verse": 4,
+      "section": "Jonah 3",
+      "text": "Jonah began to enter into the city a day’s journey, and he cried out, and said, “In forty days, Nineveh will be overthrown!”",
+      "bsb": "On the first day of his journey, Jonah set out into the city and proclaimed, “Forty more days and Nineveh will be overturned!”",
+      "kjv": "And Jonah began to enter into the city a day’s journey, and he cried, and said, Yet forty days, and Nineveh shall be overthrown.",
+      "hebrew": "וַיָּ֤חֶל יוֹנָה֙ לָב֣וֹא בָעִ֔יר מַהֲלַ֖ךְ י֣וֹם אֶחָ֑ד וַיִּקְרָא֙ וַיֹּאמַ֔ר ע֚וֹד אַרְבָּעִ֣ים י֔וֹם וְנִֽינְוֵ֖ה נֶהְפָּֽכֶת׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Deut 18:22",
+        "2 Kgs 20:1",
+        "Jer 18:7"
+      ],
+      "greek": "καὶ ἤρξατο Ἰωνᾶς τοῦ εἰσελθεῖν εἰς τὴν πόλιν, ὡσεὶ πορείαν ἡμέρας μιᾶς· καὶ ἐκήρυξε, καὶ εἶπεν, ἔτι τρεῖς ἡμέραι, καὶ Νινευὴ καταστραφήσεται."
+    },
+    {
+      "chapter": 3,
+      "verse": 5,
+      "section": "Jonah 3",
+      "text": "The people of Nineveh believed God; and they proclaimed a fast and put on sackcloth, from their greatest even to their least.",
+      "bsb": "And the Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least.",
+      "kjv": "So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.",
+      "hebrew": "וַֽיַּאֲמִ֛ינוּ אַנְשֵׁ֥י נִֽינְוֵ֖ה בֵּֽאלֹהִ֑ים וַיִּקְרְאוּ־צוֹם֙ וַיִּלְבְּשׁ֣וּ שַׂקִּ֔ים מִגְּדוֹלָ֖ם וְעַד־קְטַנָּֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Exod 9:18",
+        "Matt 12:41",
+        "Luke 11:32",
+        "Acts 27:25",
+        "Heb 11:1",
+        "2 Chr 20:3",
+        "Ezra 8:21",
+        "Jer 36:9"
+      ],
+      "greek": "Καὶ ἐπίστευσαν οἱ ἄνδρες Νινευὴ τῷ Θεῷ, καὶ ἐκήρυξαν νηστείαν, καὶ ἐνεδύσαντο σάκκους ἀπὸ μεγάλου αὐτῶν ἕως μικροῦ αὐτῶν."
+    },
+    {
+      "chapter": 3,
+      "verse": 6,
+      "section": "Jonah 3",
+      "text": "The news reached the king of Nineveh, and he arose from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.",
+      "bsb": "When word reached the king of Nineveh, he got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.",
+      "kjv": "For word came unto the king of Nineveh, and he arose from his throne, and he laid his robe from him, and covered him with sackcloth, and sat in ashes.",
+      "hebrew": "וַיִּגַּ֤ע הַדָּבָר֙ אֶל־מֶ֣לֶך נִֽינְוֵ֔ה וַיָּ֙קָם֙ מִכִּסְא֔וֹ וַיַּעֲבֵ֥ר אַדַּרְתּ֖וֹ מֵֽעָלָ֑יו וַיְכַ֣ס שַׂ֔ק וַיֵּ֖שֶׁב עַל־הָאֵֽפֶר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Jer 13:18",
+        "Ps 2:10",
+        "Jas 1:9",
+        "Esth 4:1",
+        "Job 2:8",
+        "Jer 6:26",
+        "Lam 3:29",
+        "Dan 9:3"
+      ],
+      "greek": "Καὶ ἤγγισεν ὁ λόγος πρὸς τὸν βασιλέα τῆς Νινευὴ, καὶ ἐξανέστη ἀπὸ τοῦ θρόνου αὐτοῦ, καὶ περιείλατο τὴν στολὴν αὐτοῦ ἀφʼ ἑαυτοῦ, καὶ περιεβάλετο σάκκον, καὶ ἐκάθισεν ἐπὶ σποδοῦ."
+    },
+    {
+      "chapter": 3,
+      "verse": 7,
+      "section": "Jonah 3",
+      "text": "He made a proclamation and published through Nineveh by the decree of the king and his nobles, saying, “Let neither man nor animal, herd nor flock, taste anything; let them not feed, nor drink water;",
+      "bsb": "Then he issued a proclamation in Nineveh: “By the decree of the king and his nobles: Let no man or beast, herd or flock, taste anything at all. They must not eat or drink.",
+      "kjv": "And he caused it to be proclaimed and published through Nineveh by the decree of the king and his nobles, saying, Let neither man nor beast, herd nor flock, taste any thing: let them not feed, nor drink water:",
+      "hebrew": "וַיַּזְעֵ֗ק וַיֹּ֙אמֶר֙ בְּנִֽינְוֵ֔ה מִטַּ֧עַם הַמֶּ֛לֶךְ וּגְדֹלָ֖יו לֵאמֹ֑ר הָאָדָ֨ם וְהַבְּהֵמָ֜ה הַבָּקָ֣ר וְהַצֹּ֗אן אַֽל־יִטְעֲמוּ֙ מְא֔וּמָה אַ֨ל־יִרְע֔וּ וּמַ֖יִם אַל־יִשְׁתּֽוּ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "2 Chr 20:3",
+        "Ezra 8:21",
+        "Joel 2:15",
+        "Joel 1:18",
+        "Rom 8:20"
+      ],
+      "greek": "Καὶ ἐκηρύχθη, καὶ ἐῤῥέθη ἐν τῇ Νινευὴ παρὰ τοῦ βασιλέως καὶ παρὰ τῶν μεγιστάνων αὐτοῦ, λέγων, οἱ ἄνθρωποι, καὶ τὰ κτήνη, καὶ οἱ βόες, καὶ τὰ πρόβατα μὴ γευσάσθωσαν, μηδὲ νεμέσθωσαν, μηδὲ ὕδωρ πιέτωσαν."
+    },
+    {
+      "chapter": 3,
+      "verse": 8,
+      "section": "Jonah 3",
+      "text": "but let them be covered with sackcloth, both man and animal, and let them cry mightily to God. Yes, let them turn everyone from his evil way and from the violence that is in his hands.",
+      "bsb": "Furthermore, let both man and beast be covered with sackcloth, and have everyone call out earnestly to God. Let each one turn from his evil ways and from the violence in his hands.",
+      "kjv": "But let man and beast be covered with sackcloth, and cry mightily unto God: yea, let them turn every one from his evil way, and from the violence that is in their hands.",
+      "hebrew": "וְיִתְכַּסּ֣וּ שַׂקִּ֗ים הָֽאָדָם֙ וְהַבְּהֵמָ֔ה וְיִקְרְא֥וּ אֶל־אֱלֹהִ֖ים בְּחָזְקָ֑ה וְיָשֻׁ֗בוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וּמִן־הֶחָמָ֖ס אֲשֶׁ֥ר בְּכַפֵּיהֶֽם׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 130:1",
+        "Isa 1:16",
+        "Ezek 18:21",
+        "Dan 4:27",
+        "Matt 3:8",
+        "Acts 3:19",
+        "Isa 59:6"
+      ],
+      "greek": "Καὶ περιεβάλλοντο σάκκους οἱ ἄνθρωποι καὶ τὰ κτήνη, καὶ ἀνεβόησαν πρὸς τὸν Θεὸν ἐκτενῶς· καὶ ἀπέστρεψαν ἕκαστος ἀπὸ τῆς ὁδοῦ αὐτῶν τῆς πονηρᾶς, καὶ ἀπὸ τῆς ἀδικίας τῆς ἐν χερσὶν αὐτῶν, λέγοντες,"
+    },
+    {
+      "chapter": 3,
+      "verse": 9,
+      "section": "Jonah 3",
+      "text": "Who knows whether God will not turn and relent, and turn away from his fierce anger, so that we might not perish?”",
+      "bsb": "Who knows? God may turn and relent; He may turn from His fierce anger, so that we will not perish.”",
+      "kjv": "Who can tell if God will turn and repent, and turn away from his fierce anger, that we perish not?",
+      "hebrew": "מִֽי־יוֹדֵ֣עַ יָשׁ֔וּב וְנִחַ֖ם הָאֱלֹהִ֑ים וְשָׁ֛ב מֵחֲר֥וֹן אַפּ֖וֹ וְלֹ֥א נֹאבֵֽד׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "2 Sam 12:22",
+        "Ps 106:45",
+        "Joel 2:13",
+        "Amos 5:15",
+        "Luke 15:18"
+      ],
+      "greek": "τίς οἶδεν εἰ μετανοήσει ὁ Θεὸς, καὶ ἀποστρέψει ἐξ ὀργῆς θυμοῦ αὐτοῦ, καὶ οὐ μὴ ἀπολώμεθα;"
+    },
+    {
+      "chapter": 3,
+      "verse": 10,
+      "section": "Jonah 3",
+      "text": "God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it.",
+      "bsb": "When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them.",
+      "kjv": "And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did it not.",
+      "hebrew": "וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Kgs 21:27",
+        "Job 33:27",
+        "Jer 31:18",
+        "Luke 11:32",
+        "Jer 18:8",
+        "Joel 2:13",
+        "Amos 7:3"
+      ],
+      "greek": "Καὶ εἶδεν ὁ Θεὸς τὰ ἔργα αὐτῶν, ὅτι ἀπέστρεψαν ἀπὸ τῶν ὁδῶν αὐτῶν τῶν πονηρῶν, καὶ μετενόησεν ὁ Θεὸς ἐπὶ τῇ κακίᾳ, ᾗ ἐλάλησε τοῦ ποιῆσαι αὐτοῖς, καὶ οὐκ ἐποίησε."
+    },
+    {
+      "chapter": 4,
+      "verse": 1,
+      "section": "Jonah 4",
+      "text": "But it displeased Jonah exceedingly, and he was angry.",
+      "bsb": "Jonah, however, was greatly displeased, and he became angry.",
+      "kjv": "But it displeased Jonah exceedingly, and he was very angry.",
+      "hebrew": "וַיֵּ֥רַע אֶל־יוֹנָ֖ה רָעָ֣ה גְדוֹלָ֑ה וַיִּ֖חַר לֽוֹ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Matt 20:15",
+        "Luke 7:39",
+        "Acts 13:46",
+        "Jas 4:5"
+      ],
+      "greek": "Καὶ ἐλυπήθη Ἰωνᾶς λύπην μεγάλην· καὶ συνεχύθη,"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "section": "Jonah 4",
+      "text": "He prayed to Yahweh, and said, “Please, Yahweh, wasn’t this what I said when I was still in my own country? Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.",
+      "bsb": "So he prayed to the LORD, saying, “O LORD, is this not what I said while I was still in my own country? This is why I was so quick to flee toward Tarshish. I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion—One who relents from sending disaster.",
+      "kjv": "And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.",
+      "hebrew": "וַיִּתְפַּלֵּ֨ל אֶל־יְהוָ֜ה וַיֹּאמַ֗ר אָנָּ֤ה יְהוָה֙ הֲלוֹא־זֶ֣ה דְבָרִ֗י עַד־הֱיוֹתִי֙ עַל־אַדְמָתִ֔י עַל־כֵּ֥ן קִדַּ֖מְתִּי לִבְרֹ֣חַ תַּרְשִׁ֑ישָׁה כִּ֣י יָדַ֗עְתִּי כִּ֤י אַתָּה֙ אֵֽל־חַנּ֣וּן וְרַח֔וּם אֶ֤רֶךְ אַפַּ֙יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Kgs 19:4",
+        "Jer 20:7",
+        "Luke 10:29",
+        "Exod 34:6",
+        "Num 14:18",
+        "Ps 78:38",
+        "Hos 11:8",
+        "Joel 2:13"
+      ],
+      "greek": "καὶ προσεύξατο πρὸς Κύριον, καὶ εἶπεν, Κύριε, οὐχ οὗτοι οἱ λόγοι μου, ἔτι ὄντος μου ἐν τῇ γῇ μου; διατοῦτο προέφθασα τοῦ φυγεῖν εἰς Θαρσὶς, διότι ἔγνων ὅτι σὺ ἐλεήμων καὶ οἰκτίρμων, μακρόθυμος καὶ πολυέλεος, καὶ μετανοῶν ἐπὶ ταῖς κακίαις."
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "section": "Jonah 4",
+      "text": "Therefore now, Yahweh, take, I beg you, my life from me, for it is better for me to die than to live.”",
+      "bsb": "And now, O LORD, please take my life from me, for it is better for me to die than to live.”",
+      "kjv": "Therefore now, O LORD, take, I beseech thee, my life from me; for it is better for me to die than to live.",
+      "hebrew": "וְעַתָּ֣ה יְהוָ֔ה קַח־נָ֥א אֶת־נַפְשִׁ֖י מִמֶּ֑נִּי כִּ֛י ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Num 11:15",
+        "1 Kgs 19:4",
+        "Job 3:20",
+        "Jer 20:14",
+        "Phil 1:21",
+        "Job 7:15",
+        "Eccl 7:1",
+        "1 Cor 9:15"
+      ],
+      "greek": "Καὶ νῦν, δέσποτα Κύριε, λάβε τὴν ψυχήν μου ἀπʼ ἐμοῦ, ὅτι καλὸν τὸ ἀποθανεῖν με ἢ ζῇν με."
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "section": "Jonah 4",
+      "text": "Yahweh said, “Is it right for you to be angry?”",
+      "bsb": "But the LORD replied, “Have you any right to be angry?”",
+      "kjv": "Then said the LORD, Doest thou well to be angry?",
+      "hebrew": "וַיֹּ֣אמֶר יְהוָ֔ה הַהֵיטֵ֖ב חָ֥רָה לָֽךְ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Num 20:11",
+        "Ps 106:32",
+        "Mic 6:3",
+        "Matt 20:15",
+        "Jas 1:19"
+      ],
+      "greek": "Καὶ εἶπε Κύριος πρὸς Ἰωνᾶν, εἰ σφόδρα λελύπησαι σύ;"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "section": "Jonah 4",
+      "text": "Then Jonah went out of the city and sat on the east side of the city, and there made himself a booth and sat under it in the shade, until he might see what would become of the city.",
+      "bsb": "Then Jonah left the city and sat down east of it, where he made himself a shelter and sat in its shade to see what would happen to the city.",
+      "kjv": "So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.",
+      "hebrew": "וַיֵּצֵ֤א יוֹנָה֙ מִן־הָעִ֔יר וַיֵּ֖שֶׁב מִקֶּ֣דֶם לָעִ֑יר וַיַּעַשׂ֩ ל֨וֹ שָׁ֜ם סֻכָּ֗ה וַיֵּ֤שֶׁב תַּחְתֶּ֙יהָ֙ בַּצֵּ֔ל עַ֚ד אֲשֶׁ֣ר יִרְאֶ֔ה מַה־יִּהְיֶ֖ה בָּעִֽיר׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Kgs 19:9",
+        "Isa 57:17",
+        "Jer 20:9",
+        "Gen 19:27",
+        "Jer 17:15",
+        "Luke 19:41"
+      ],
+      "greek": "Καὶ ἐξῆλθεν Ἰωνᾶς ἐκ τῆς πόλεως, καὶ ἐκάθισεν ἀπέναντι τῆς πόλεως· καὶ ἐποίησεν αὐτῷ ἐκεῖ σκηνὴν, καὶ ἐκάθητο ὑποκάτω αὐτῆς, ἕως οὗ ἀπίδῃ τί ἔσται τῇ πόλει."
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "section": "Jonah 4",
+      "text": "Yahweh God prepared a vine and made it to come up over Jonah, that it might be a shade over his head to deliver him from his discomfort. So Jonah was exceedingly glad because of the vine.",
+      "bsb": "So the LORD God appointed a vine, and it grew up to provide shade over Jonah’s head to ease his discomfort, and Jonah was greatly pleased with the plant.",
+      "kjv": "And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd.",
+      "hebrew": "וַיְמַ֣ן יְהוָֽה־אֱ֠לֹהִים קִיקָי֞וֹן וַיַּ֣עַל ׀ מֵעַ֣ל לְיוֹנָ֗ה לִֽהְי֥וֹת צֵל֙ עַל־רֹאשׁ֔וֹ לְהַצִּ֥יל ל֖וֹ מֵרָֽעָת֑וֹ וַיִּשְׂמַ֥ח יוֹנָ֛ה עַל־הַקּֽ͏ִיקָי֖וֹן שִׂמְחָ֥ה גְדוֹלָֽה׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ps 103:10",
+        "Esth 5:9",
+        "Prov 23:5",
+        "Isa 39:2",
+        "Amos 6:13",
+        "Luke 10:20",
+        "1 Cor 7:30"
+      ],
+      "greek": "Καὶ προσέταξε Κύριος ὁ Θεὸς κολοκύνθῃ, καὶ ἀνέβη ὑπὲρ κεφαλῆς τοῦ Ἰωνᾶ, τοῦ εἶναι σκιὰν ὑπεράνω τῆς κεφαλῆς αὐτοῦ, τοῦ σκιάζειν αὐτῷ ἀπὸ τῶν κακῶν αὐτοῦ· καὶ ἐχάρη Ἰωνᾶς ἐπὶ τῇ κολοκύνθῃ χαρὰν μεγάλην."
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "section": "Jonah 4",
+      "text": "But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered.",
+      "bsb": "When dawn came the next day, God appointed a worm that attacked the plant so that it withered.",
+      "kjv": "But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.",
+      "hebrew": "וַיְמַ֤ן הָֽאֱלֹהִים֙ תּוֹלַ֔עַת בַּעֲל֥וֹת הַשַּׁ֖חַר לַֽמָּחֳרָ֑ת וַתַּ֥ךְ אֶת־הַקִּֽיקָי֖וֹן וַיִּיבָֽשׁ׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Job 1:21",
+        "Ps 30:6",
+        "Ps 90:5",
+        "Isa 40:6",
+        "Joel 1:12"
+      ],
+      "greek": "Καὶ προσέταξεν ὁ Θεὸς σκώληκι ἑωθινῇ τῇ ἐπαυρίον, καὶ ἐπάταξε τὴν κολόκυνθαν, καὶ ἀπεξηράνθη."
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "section": "Jonah 4",
+      "text": "When the sun arose, God prepared a sultry east wind; and the sun beat on Jonah’s head, so that he was faint and requested for himself that he might die. He said, “It is better for me to die than to live.”",
+      "bsb": "As the sun was rising, God appointed a scorching east wind, and the sun beat down on Jonah’s head so that he grew faint and wished to die, saying, “It is better for me to die than to live.”",
+      "kjv": "And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live.",
+      "hebrew": "וַיְהִ֣י ׀ כִּזְרֹ֣חַ הַשֶּׁ֗מֶשׁ וַיְמַ֨ן אֱלֹהִ֜ים ר֤וּחַ קָדִים֙ חֲרִישִׁ֔ית וַתַּ֥ךְ הַשֶּׁ֛מֶשׁ עַל־רֹ֥אשׁ יוֹנָ֖ה וַיִּתְעַלָּ֑ף וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֕אמֶר ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Ezek 19:12",
+        "Rev 3:19",
+        "Ps 121:6",
+        "Song 1:6",
+        "Isa 49:10",
+        "Rev 7:16",
+        "Lev 10:3",
+        "1 Sam 3:18"
+      ],
+      "greek": "Καὶ ἐγένετο ἅμα τῷ ἀνατεῖλαι τὸν ἥλιον, καὶ προσέταξεν ὁ Θεὸς πνεύματι καύσωνι συγκαίοντι, καὶ ἐπάταξεν ὁ ἥλιος ἐπὶ τὴν κεφαλὴν τοῦ Ἰωνᾶ· καὶ ὠλιγοψύχησε, καὶ ἀπελέγετο τὴν ψυχὴν αὐτοῦ, καὶ εἶπε, καλόν μοι ἀποθανεῖν με ἢ ζῇν."
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "section": "Jonah 4",
+      "text": "God said to Jonah, “Is it right for you to be angry about the vine?” He said, “I am right to be angry, even to death.”",
+      "bsb": "Then God asked Jonah, “Have you any right to be angry about the plant?” “I do,” he replied. “I am angry enough to die!”",
+      "kjv": "And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death.",
+      "hebrew": "וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־יוֹנָ֔ה הַהֵיטֵ֥ב חָרָֽה־לְךָ֖ עַל־הַקִּֽיקָי֑וֹן וַיֹּ֕אמֶר הֵיטֵ֥ב חָֽרָה־לִ֖י עַד־מָֽוֶת׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Gen 4:5",
+        "Job 18:4",
+        "Judg 16:16",
+        "Job 5:2",
+        "Matt 26:38",
+        "2 Cor 7:10",
+        "Rev 9:6"
+      ],
+      "greek": "Καὶ εἶπεν ὁ Θεὸς πρὸς Ἰωνᾶν, εἰ σφόδρα λελύπησαι σὺ ἐπὶ τῇ κολοκύνθῃ; καὶ εἶπε, σφόδρα λελύπημαι ἐγὼ ἕως θανάτου."
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "section": "Jonah 4",
+      "text": "Yahweh said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night.",
+      "bsb": "But the LORD said, “You cared about the plant, which you neither tended nor made grow. It sprang up in a night and perished in a night.",
+      "kjv": "Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night:",
+      "hebrew": "וַיֹּ֣אמֶר יְהוָ֔ה אַתָּ֥ה חַ֙סְתָּ֙ עַל־הַקִּ֣יקָי֔וֹן אֲשֶׁ֛ר לֹא־עָמַ֥לְתָּ בּ֖וֹ וְלֹ֣א גִדַּלְתּ֑וֹ שֶׁבִּן־לַ֥יְלָה הָיָ֖ה וּבִן־לַ֥יְלָה אָבָֽד׃",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "1 Sam 20:31",
+        "Gen 17:12"
+      ],
+      "greek": "Καὶ εἶπε Κύριος, σὺ ἐφείσω ὑπὲρ τῆς κολοκύνθης, ὑπὲρ ἧς οὐκ ἐκακοπάθησας ἐπʼ αὐτὴν, καὶ οὐδὲ ἐξέθρεψας αὐτὴν, ἣ ἐγενήθη ὑπὸ νύκτα, καὶ ὑπὸ νύκτα ἀπώλετο·"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "section": "Jonah 4",
+      "text": "Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals?”",
+      "bsb": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”",
+      "kjv": "And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?",
+      "hebrew": "וַֽאֲנִי֙ לֹ֣א אָח֔וּס עַל־נִינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה אֲשֶׁ֣ר יֶשׁ־בָּ֡הּ הַרְבֵּה֩ מִֽשְׁתֵּים־עֶשְׂרֵ֨ה רִבּ֜וֹ אָדָ֗ם אֲשֶׁ֤ר לֹֽא־יָדַע֙ בֵּין־יְמִינ֣וֹ לִשְׂמֹאל֔וֹ וּבְהֵמָ֖ה רַבָּֽה׃ 48 4 4 4",
+      "original_lang": "he",
+      "strongs": [],
+      "cross_refs": [
+        "Isa 1:18",
+        "Matt 18:33",
+        "Luke 15:28",
+        "Deut 1:39",
+        "Ps 36:6"
+      ],
+      "greek": "ἐγὼ δὲ οὐ φείσομαι ὑπὲρ Νινευὴ τῆς πόλεως τῆς μεγάλης, ἐν ᾗ κατοικοῦσι πλείους ἢ δώδεκα μυριάδες ἀνθρώπων, οἵτινες οὐκ ἔγνωσαν δεξιὰν αὐτῶν ἢ ἀριστερὰν αὐτῶν, καὶ κτήνη πολλά;"
+    }
+  ]
+}

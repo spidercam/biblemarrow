@@ -906,7 +906,8 @@
       if (!panel) return 0;
       panel.innerHTML = "";
 
-      const originalEl = notesEl?.querySelector(".original-line");
+      const originalEl = notesEl?.querySelector(".original-line:not(.lxx-line)");
+      const lxxEl = notesEl?.querySelector(".lxx-line");
       const interlinearEl = notesEl?.querySelector(".interlinear-strip");
       const lexEl = notesEl?.querySelector(".lex-strip");
       const wordCount = lexEl ? lexEl.querySelectorAll(".lex-pill").length : 0;
@@ -917,10 +918,22 @@
         const languages = { he: "Biblical Hebrew", arc: "Biblical Aramaic", grc: "Koine Greek" };
         const sec = document.createElement("div");
         sec.className = "sd-section flow";
-        sec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">${languages[originalEl.lang] || "Original Text"}</h3></div>`;
+        const hint = originalEl.lang === "grc" ? "" : `<span class="sd-section-hint">Westminster Leningrad Codex</span>`;
+        sec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">${languages[originalEl.lang] || "Original Text"}</h3>${hint}</div>`;
         const box = document.createElement("div");
         box.className = "sd-greek-box";
         box.appendChild(originalEl.cloneNode(true));
+        sec.appendChild(box);
+        panel.appendChild(sec);
+      }
+
+      if (lxxEl && lxxEl.textContent.trim()) {
+        const sec = document.createElement("div");
+        sec.className = "sd-section flow";
+        sec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">Septuagint (LXX)</h3><span class="sd-section-hint">Brenton’s Greek Old Testament</span></div>`;
+        const box = document.createElement("div");
+        box.className = "sd-greek-box";
+        box.appendChild(lxxEl.cloneNode(true));
         sec.appendChild(box);
         panel.appendChild(sec);
       }
@@ -973,6 +986,7 @@
 
     function openStudyDrawer(card, { focusId = null, updateHash = true, reveal = true, extend = false } = {}) {
       if (!studyPanel || !card) return;
+      bm.clearWordHighlight?.();
       bm.select(card,extend);
       drawerCard = card;
       activeCard = card;
@@ -1028,6 +1042,7 @@
     }
 
     onVersionChange = () => {
+      bm.clearWordHighlight?.();
       if (drawerCard) {
         if (sdScripture) {
           sdScripture.textContent = (drawerCard.querySelector(".scripture-text")?.textContent || "").trim();
@@ -1306,7 +1321,7 @@
     });
 
     document.addEventListener("click", async (e) => {
-      const trigger = e.target.closest(".lex-pill, .il-token");
+      const trigger = e.target.closest(".lex-pill, .il-token, .orig-word[data-aligned]");
       if (!trigger) return;
       const code = trigger.dataset.strongs;
       const map = await getLexMap();
