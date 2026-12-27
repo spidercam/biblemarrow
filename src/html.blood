@@ -228,50 +228,43 @@ pub fn render_book(
 
     out.push("<div class=\"study-layout\">\n")
 
-    out.push("<button id=\"tools\" aria-expanded=\"false\" aria-controls=\"study-tools\">${escape_html(book.short_title)} · Verses &amp; study settings ⌄</button>\n")
-
-    out.push("  <aside id=\"study-tools\" class=\"study-sidebar\" aria-label=\"Book navigation and study controls\">\n")
-    out.push("<details open class=\"sidebar-section\"><summary>Jump to verse</summary>\n")
-    out.push("      <div class=\"verse-grid\" id=\"verse-grid\">\n")
-    for v in book.verses {
-        out.push("        <a class=\"verse-num-btn\" href=\"#v${v.verse}\" data-grid-verse=\"${v.verse}\">${v.verse}</a>\n")
-    }
-    out.push("      </div>\n")
-    out.push("</details>\n")
-    out.push("<details class=\"sidebar-section\"><summary>Book outline</summary>\n")
-    out.push("      <ol class=\"sidebar-outline\" id=\"sidebar-outline\">\n")
-    for item in book.outline {
-        out.push("        <li><a href=\"#v${item.start}\" data-outline-start=\"${item.start}\" data-outline-title=\"${escape_html(item.title)}\"><span class=\"so-range\">${escape_html(item.range)}</span> ${escape_html(item.title)}</a></li>\n")
-    }
-    out.push("      </ol>\n")
-    out.push("</details>\n")
-    out.push("<details open class=\"sidebar-section\"><summary>Study settings</summary>\n")
-    out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-greek\" checked> <span>Greek text</span></label>\n")
-    out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-interlinear\" checked> <span>Interlinear</span></label>\n")
-    out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-strongs\" checked> <span>Word studies</span></label>\n")
-    out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-xrefs\" checked> <span>Cross-references</span></label>\n")
-    out.push("</details>\n")
-    out.push("<details class=\"sidebar-section\"><summary>Commentators</summary>\n")
-    out.push("      <div class=\"filter-pills\" id=\"author-filters\">\n")
-    out.push("        <button type=\"button\" class=\"filter-pill active\" data-author=\"all\">All</button>\n")
-    for a in authors {
-        if a.license == "public_domain" {
-            out.push("        <button type=\"button\" class=\"filter-pill\" data-author=\"${escape_html(a.id)}\">${escape_html(a.name)}</button>\n")
-        }
-    }
-    out.push("      </div>\n")
-    out.push("</details>\n")
-    out.push("<details class=\"sidebar-section\"><summary>Find in book</summary>\n")
-    out.push("      <input aria-label=\"Filter verses\" id=\"verse-quick-jump\" class=\"sidebar-input\" type=\"search\" placeholder=\"Filter by verse or phrase\" autocomplete=\"off\">\n")
-    out.push("      <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> next/prev verse · <kbd>Enter</kbd> study · <kbd>Esc</kbd> close</div>\n")
-    out.push("</details>\n")
-    out.push("  </aside>\n")
-
-    // Main chapter study column
+    // Main chapter reading column
     out.push("  <main id=\"main-content\" class=\"study-main flow\">\n")
     out.push("    <div class=\"reader-bar\">\n")
+    out.push("      <button type=\"button\" id=\"tools\" class=\"reader-nav-btn\" aria-expanded=\"false\" aria-controls=\"study-tools\">\n")
+    out.push("        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>\n")
+    out.push("        <span>Verses &amp; outline</span>\n")
+    out.push("        <span class=\"reader-nav-caret\" aria-hidden=\"true\">&#8964;</span>\n")
+    out.push("      </button>\n")
     out.push(translation_picker())
     out.push("    </div>\n")
+
+    out.push("    <aside id=\"study-tools\" class=\"study-tools-panel\" aria-label=\"Book navigation and filter\" hidden>\n")
+    out.push("      <div class=\"tools-grid\">\n")
+    out.push("        <div class=\"tools-col\">\n")
+    out.push("          <div class=\"tools-heading\">Jump to verse</div>\n")
+    out.push("          <div class=\"verse-grid\" id=\"verse-grid\">\n")
+    for v in book.verses {
+        out.push("            <a class=\"verse-num-btn\" href=\"#v${v.verse}\" data-grid-verse=\"${v.verse}\">${v.verse}</a>\n")
+    }
+    out.push("          </div>\n")
+    out.push("          <div class=\"tools-search\">\n")
+    out.push("            <label class=\"sr-only\" for=\"verse-quick-jump\">Filter verses in ${escape_html(book.short_title)}</label>\n")
+    out.push("            <input aria-label=\"Filter verses\" id=\"verse-quick-jump\" class=\"sidebar-input\" type=\"search\" placeholder=\"Filter ${escape_html(book.short_title)} by verse or phrase…\" autocomplete=\"off\">\n")
+    out.push("          </div>\n")
+    out.push("        </div>\n")
+    out.push("        <div class=\"tools-col\">\n")
+    out.push("          <div class=\"tools-heading\">Book outline</div>\n")
+    out.push("          <ol class=\"sidebar-outline\" id=\"sidebar-outline\">\n")
+    for item in book.outline {
+        out.push("            <li><a href=\"#v${item.start}\" data-outline-start=\"${item.start}\" data-outline-title=\"${escape_html(item.title)}\"><span class=\"so-range\">${escape_html(item.range)}</span> ${escape_html(item.title)}</a></li>\n")
+    }
+    out.push("          </ol>\n")
+    out.push("          <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> next/prev verse · <kbd>1</kbd>–<kbd>3</kbd> study tabs · <kbd>/</kbd> search</div>\n")
+    out.push("        </div>\n")
+    out.push("      </div>\n")
+    out.push("    </aside>\n")
+
     out.push("    <header class=\"book-header flow\">\n")
     out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${book.verse_count} verses</div>\n")
     out.push("      <h1>${escape_html(book.title)}</h1>\n")
@@ -285,7 +278,7 @@ pub fn render_book(
     out.push("      </div></details>\n")
     out.push("    </header>\n")
 
-    out.push("    <p class=\"chapter-hint\">Select any verse to open Greek, word studies, and commentary.</p>\n")
+    out.push("    <p class=\"chapter-hint\">Click any verse to read commentaries, original-language word studies, and cross-references.</p>\n")
     out.push("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
     for v in book.verses {
@@ -325,10 +318,13 @@ pub fn render_book(
             for code in v.strongs {
                 if find_lexicon(lexicon, code) is .Some(lex) {
                     let cls = lang_class(lex.language)
-                    out.push("        <button type=\"button\" class=\"lex-pill ${cls}\" data-strongs=\"${escape_html(lex.strongs)}\" title=\"${escape_html(lex.language)}: ${escape_html(lex.gloss)}\">\n")
-                    out.push("          <span class=\"lex-pill-lang\">${escape_html(lex.language)}</span>\n")
+                    out.push("        <button type=\"button\" class=\"lex-pill ${cls}\" data-strongs=\"${escape_html(lex.strongs)}\" data-gloss=\"${escape_html(lex.gloss)}\" title=\"${escape_html(lex.language)}: ${escape_html(lex.gloss)}\">\n")
+                    out.push("          <span class=\"lex-pill-top\">\n")
+                    out.push("            <span class=\"lex-pill-lang\">${escape_html(lex.language)}</span>\n")
+                    out.push("            <span class=\"lex-pill-code\">${escape_html(lex.strongs)}</span>\n")
+                    out.push("          </span>\n")
                     out.push("          <span class=\"lex-pill-lemma\">${escape_html(lex.lemma)}</span>\n")
-                    out.push("          <span class=\"lex-pill-code\">${escape_html(lex.strongs)}</span>\n")
+                    out.push("          <span class=\"lex-pill-gloss\">${escape_html(lex.gloss)}</span>\n")
                     out.push("        </button>\n")
                 }
             }
@@ -338,7 +334,6 @@ pub fn render_book(
         // Cross-references
         if !v.cross_refs.is_empty() {
             out.push("      <div class=\"xref-strip\">\n")
-            out.push("        <span class=\"xref-label\">Cross-References</span>\n")
             for cr in v.cross_refs {
                 out.push("        ")
                 out.push(render_ref_chip(cr, book.slug, local_slugs, "../"))
@@ -352,17 +347,22 @@ pub fn render_book(
         for c in v.commentaries {
             let author_name = c.author_id.clone()
             let author_meta = ""
+            let author_work = ""
             if find_author(authors, c.author_id) is .Some(a) {
                 author_name = a.name
                 author_meta = "${a.dates} · ${a.tradition}"
+                author_work = a.work
             }
             let rendered_md = render_markdown(c.text, book.slug, local_slugs, "../")
-            out.push("        <div id=\"${book.slug}-1-${v.verse}-${escape_html(c.author_id)}\" class=\"commentary-item flow\" data-author=\"${escape_html(c.author_id)}\">\n")
+            out.push("        <div id=\"${book.slug}-1-${v.verse}-${escape_html(c.author_id)}\" class=\"commentary-item flow\" data-author=\"${escape_html(c.author_id)}\" data-author-name=\"${escape_html(author_name)}\">\n")
             out.push("          <div class=\"commentary-meta\">\n")
             out.push("            <strong class=\"commentary-author\">${escape_html(author_name)}</strong>\n")
             out.push("            <span class=\"commentary-dates\">${escape_html(author_meta)}</span>\n")
+            if !author_work.is_empty() {
+                out.push("            <span class=\"commentary-work\">${escape_html(author_work)}</span>\n")
+            }
             out.push("          </div>\n")
-            out.push("          ${rendered_md}\n")
+            out.push("          <div class=\"commentary-content flow\">${rendered_md}</div>\n")
             out.push("        </div>\n")
         }
         out.push("      </div>\n")
@@ -370,7 +370,7 @@ pub fn render_book(
         // Curated modern links for this verse (if any)
         if !v.modern_links.is_empty() {
             out.push("      <div class=\"verse-modern-links\">\n")
-            out.push("        <span class=\"vml-label\">Further Listening &amp; Reading (External):</span>\n")
+            out.push("        <span class=\"vml-label\">Further Listening &amp; Reading (External)</span>\n")
             for ml in v.modern_links {
                 let aname = if find_author(authors, ml.author_id) is .Some(a) { a.name } else { ml.author_id.clone() }
                 out.push("        <a class=\"vml-link\" href=\"${escape_html(ml.url)}\" target=\"_blank\" rel=\"noopener\"><strong>${escape_html(aname)}:</strong> ${escape_html(ml.title)} &#8599;</a>\n")
@@ -385,25 +385,51 @@ pub fn render_book(
     }
 
     out.push("  </main>\n")
-    out.push("</div>\n")
 
-    // Interactive Verse Study Drawer (used in Chapter View)
-    out.push("<dialog aria-label=\"Verse study\" class=\"study-drawer\" id=\"study-drawer\">\n")
-    out.push("  <div class=\"study-drawer-header\">\n")
-    out.push("    <div class=\"study-drawer-title\">\n")
-    out.push("      <strong id=\"sd-ref\"></strong>\n")
-    out.push("      <span id=\"sd-section\"></span>\n")
+    // Mobile/tablet backdrop for the Verse Study Panel
+    out.push("  <div class=\"study-backdrop\" id=\"study-backdrop\" hidden></div>\n")
+
+    // Docked Split-Pane Verse Study Workbench (desktop) / Slide-Over Sheet (mobile/tablet)
+    out.push("  <aside aria-label=\"Verse study\" class=\"study-panel\" id=\"study-drawer\" tabindex=\"-1\">\n")
+    out.push("    <div class=\"study-drawer-header\">\n")
+    out.push("      <div class=\"study-drawer-title\">\n")
+    out.push("        <strong id=\"sd-ref\">Select a verse</strong>\n")
+    out.push("        <span id=\"sd-section\"></span>\n")
+    out.push("      </div>\n")
+    out.push("      <div class=\"study-drawer-controls\">\n")
+    out.push("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\">&lsaquo;</button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\">&rsaquo;</button>\n")
+    out.push("        <button type=\"button\" class=\"verse-act-btn\" id=\"sd-copy\" title=\"Copy verse text\">Copy</button>\n")
+    out.push("        <button type=\"button\" class=\"verse-act-btn\" id=\"sd-link\" title=\"Copy permalink\">Link</button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" title=\"Close study panel\" aria-label=\"Close verse study\">&times;</button>\n")
+    out.push("      </div>\n")
     out.push("    </div>\n")
-    out.push("    <div class=\"study-drawer-controls\">\n")
-    out.push("      <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\">&lsaquo;</button>\n")
-    out.push("      <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\">&rsaquo;</button>\n")
-    out.push("      <button type=\"button\" class=\"verse-act-btn\" id=\"sd-copy\" title=\"Copy verse text\">Copy</button>\n")
-    out.push("      <button type=\"button\" class=\"verse-act-btn\" id=\"sd-link\" title=\"Copy permalink\">Link</button>\n")
-    out.push("      <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" aria-label=\"Close verse study\">&times;</button>\n")
+    out.push("    <div class=\"sd-verse-context\">\n")
+    out.push("      <p class=\"sd-scripture\" id=\"sd-scripture\"></p>\n")
+    out.push("      <details class=\"sd-compare\" id=\"sd-compare\">\n")
+    out.push("        <summary>Compare BSB · KJV · WEB</summary>\n")
+    out.push("        <dl class=\"sd-compare-list\" id=\"sd-compare-list\"></dl>\n")
+    out.push("      </details>\n")
     out.push("    </div>\n")
-    out.push("  </div>\n")
-    out.push("  <div class=\"study-drawer-body flow\" id=\"sd-body\"></div>\n")
-    out.push("</dialog>\n")
+    out.push("    <div class=\"study-tabs\" role=\"tablist\" aria-label=\"Verse study sections\">\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\">Commentaries <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">Greek &amp; Words <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Cross-Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
+    out.push("    </div>\n")
+    out.push("    <div class=\"study-drawer-body\" id=\"sd-body\">\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-commentaries\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-commentaries\">\n")
+    out.push("        <div class=\"sd-comm-toolbar\" id=\"sd-comm-toolbar\">\n")
+    out.push("          <div class=\"filter-pills sd-author-pills\" id=\"sd-author-pills\" aria-label=\"Filter commentaries by author\"></div>\n")
+    out.push("          <button type=\"button\" class=\"sd-collapse-btn\" id=\"sd-collapse-all\" hidden>Collapse all</button>\n")
+    out.push("        </div>\n")
+    out.push("        <div class=\"sd-comm-list flow\" id=\"sd-comm-list\"></div>\n")
+    out.push("        <div class=\"sd-modern-wrap\" id=\"sd-modern-wrap\" hidden></div>\n")
+    out.push("      </section>\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-language\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-language\" hidden></section>\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-xrefs\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-xrefs\" hidden></section>\n")
+    out.push("    </div>\n")
+    out.push("  </aside>\n")
+    out.push("</div>\n")
 
     // Interactive Lexicon Drawer
     out.push("<dialog aria-label=\"Word study\" class=\"lex-drawer\" id=\"lex-drawer\">\n")
