@@ -15,7 +15,7 @@ self.addEventListener('fetch',event=>{
     const cache=await caches.open(name);
     try {
       const response=await fetch(req);
-      if (response.ok && response.status===200 && !url.pathname.endsWith('-notes.json')) {
+      if (response.ok && response.status===200 && !url.pathname.endsWith('-notes.gz') && !url.pathname.endsWith('-notes.json')) {
         try {await cache.put(url.origin+url.pathname,response.clone());} catch {}
       }
       return response;

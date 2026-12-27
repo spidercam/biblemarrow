@@ -68,7 +68,7 @@ for slug, expected in {
     "2-corinthians": ("hodge",),
 }.items():
     page = (root / slug / "1/index.html").read_text(encoding="utf-8")
-    notes = json.loads((root / "data" / f"{slug}-notes.json").read_bytes())
+    notes = json.load(gzip.open(root / "data" / f"{slug}-notes.gz"))
     opening = {author for ref, author, text in notes if ref == "1:1" and text.strip()}
     for author in expected:
         if author not in opening or author not in historic:
@@ -105,10 +105,12 @@ for book in books:
         versions[ver] = [r[1] for r in rows]
     if versions["BSB"] == versions["KJV"] or versions["BSB"] == versions["WEB"]:
         raise SystemExit(f"Translation data for {slug} is identical to BSB")
-    for suffix in ("notes.json", "original.json"):
-        p = root / "data" / f"{slug}-{suffix}"
-        if not p.exists():
-            raise SystemExit(f"Missing study data: {p}")
+    notes_gz = root / "data" / f"{slug}-notes.gz"
+    if not notes_gz.exists() or not json.load(gzip.open(notes_gz)):
+        raise SystemExit(f"Missing or empty commentary search data: {notes_gz}")
+    original_json = root / "data" / f"{slug}-original.json"
+    if not original_json.exists():
+        raise SystemExit(f"Missing study data: {original_json}")
     interlinear = root / "data" / f"{slug}.gz"
     if not interlinear.exists() or not json.load(gzip.open(interlinear)):
         raise SystemExit(f"Missing or empty interlinear data: {interlinear}")
@@ -121,6 +123,12 @@ for ref_file in (root / "data").glob("refs-*.gz"):
 missing_dict = ref_keys - dictionary.keys()
 if missing_dict:
     raise SystemExit(f"Concordance references {len(missing_dict)} missing dictionary keys: {sorted(missing_dict)[:10]}")
+
+# 6. Cloudflare Workers Static Assets single-file limit (25 MiB)
+MAX_ASSET_BYTES = 25 * 1024 * 1024
+oversized = [(str(p.relative_to(root)), p.stat().st_size) for p in root.rglob("*") if p.is_file() and p.stat().st_size > MAX_ASSET_BYTES]
+if oversized:
+    raise SystemExit(f"Exported files exceed Cloudflare 25 MiB asset limit: {oversized[:5]}")
 
 print(
     f"ok: {len(html_files)} pages, {len(links)} internal links (0 broken, 0 duplicate IDs), "

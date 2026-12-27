@@ -13,8 +13,8 @@ window.Marrow = (() => {
       }).catch(error => { cache.delete(file); throw error; });
       cache.set(file, request);
       // Limit retained commentary text on long sessions.
-      if (file.endsWith('-notes.json')) {
-        const notes = [...cache.keys()].filter(key => key.endsWith('-notes.json'));
+      if (file.endsWith('-notes.gz')) {
+        const notes = [...cache.keys()].filter(key => key.endsWith('-notes.gz'));
         if (notes.length > 5) cache.delete(notes[0]);
       }
     }
@@ -104,11 +104,11 @@ window.Marrow = (() => {
     const notes = scope === 'notes';
     const authors = notes ? await data('authors.json') : [];
     const matches = !passage && scope === 'verse' ? library.filter(b => b.title.toLowerCase().startsWith(q)).slice(0,3) : [];
-    const suffix = scope === 'verse' ? version : scope;
+    const suffix = scope === 'verse' ? version + '.json' : scope === 'notes' ? 'notes.gz' : scope + '.json';
     for (let i=0; i<library.length && matches.length<24; i+=4) {
       if (!current()) return [];
       const group = library.slice(i,i+4);
-      const batches = await Promise.all(group.map(b => data(slug(b)+'-'+suffix+'.json')));
+      const batches = await Promise.all(group.map(b => data(slug(b)+'-'+suffix)));
       for (const [j,rows] of batches.entries()) {
         const b = group[j];
         for (const row of rows) {

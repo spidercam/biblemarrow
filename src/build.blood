@@ -223,7 +223,22 @@ pub fn build_site(
     // Compact rows keep passage lookup independent of full-text commentary search.
     let data_dir = std.path.join(out_dir, "data")
     std.sys.Fs.write_atomic(std.path.join(data_dir, "authors.json"), authors_raw)?
-    for book in books {
+    let book_indices: Vec<u64> = []
+    for i in 0..books.len() { book_indices.push(i) }
+    let compressed_notes = std.tasks.par_map_dynamic<u64, Vec<u8>>(book_indices, 1) { idx =>
+        let book = books[idx]
+        let notes: Vec<Vec<str>> = []
+        for v in book.verses {
+            for c in v.commentaries {
+                notes.push(["${v.chapter}:${v.verse}", c.author_id.clone(), strip_markdown(c.text)])
+            }
+        }
+        let raw_json = std.json.encode<Vec<Vec<str>>>(notes)
+        let raw_bytes: [u8] = raw_json
+        std.compress.gzip.compress_level(raw_bytes, 6u8)
+    }
+    for i in 0..books.len() {
+        let book = books[i]
         for version in english_versions() {
             let rows: Vec<Vec<str>> = []
             for v in book.verses {
@@ -241,13 +256,7 @@ pub fn build_site(
             originals.push(["${v.chapter}:${v.verse}", orig_text])
         }
         std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-original.json"), std.json.encode<Vec<Vec<str>>>(originals))?
-        let notes: Vec<Vec<str>> = []
-        for v in book.verses {
-            for c in v.commentaries {
-                notes.push(["${v.chapter}:${v.verse}", c.author_id.clone(), strip_markdown(c.text)])
-            }
-        }
-        std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.json"), std.json.encode<Vec<Vec<str>>>(notes))?
+        std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), compressed_notes[i])?
     }
     let study_dir = std.path.join(assets_dir, "study")
     if std.sys.Fs.exists(study_dir)? {
@@ -361,7 +370,11 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert index.contains("To struggle for the faith.")
         assert index.contains("jude/")
         assert !index.contains("index.html")
-        assert !std.sys.Fs.read_text("dist/data/jude-notes.json")?.contains("**Phlm 1:1**")
+        let jude_notes_gz = std.sys.Fs.read("dist/data/jude-notes.gz")?
+        let jude_notes_raw = std.compress.gzip.decompress(jude_notes_gz, 65536)?
+        let jude_notes = std.text.from_utf8(jude_notes_raw)?
+        assert jude_notes.contains("Phlm 1:1")
+        assert !jude_notes.contains("**Phlm 1:1**")
         assert std.sys.Fs.read_text("dist/assets/hills.webp")? == "image"
         assert std.sys.Fs.read_text("dist/og-image.png")? == "png"
         assert jude_page.contains("../philemon/#v1")
