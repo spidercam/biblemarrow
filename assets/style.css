@@ -2404,7 +2404,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 @media (max-width:540px) {
   .header-inner {gap:0;padding-inline:12px}
   .brand {font-size:23px;gap:6px}
-  .brand svg {width:30px}
+  .brand svg {width:30px;height:30px}
   .my-study {font-size:12px;padding:2px}
   .header-actions .icon-btn {width:34px;height:34px}
   .study-drawer-header {padding:10px 12px;gap:8px}

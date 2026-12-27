@@ -82,7 +82,7 @@ priv fn render_head(meta: PageMeta) -> str {
     let safe_desc = escape_html(meta.description)
     let canonical = "${SITE_ORIGIN}${meta.canonical_path}"
     let og_image = "${SITE_ORIGIN}/og-image.png"
-    let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Cpath fill='none' stroke='%23fdf0d5' stroke-width='3' stroke-linejoin='round' d='M32 50Q22 42 10 44V20Q22 18 32 27Q42 18 54 20V44Q42 42 32 50V27M32 8V21M25 13H39'/%3E%3C/svg%3E"
+    let favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23780000'/%3E%3Cpath transform='translate(8 8)' fill='%23fdf0d5' fill-rule='evenodd' d='M7.5 39V20.5C7.5 11.8 14.2 5.9 24 3.6C33.8 5.9 40.5 11.8 40.5 20.5V39C34.5 39 29.2 40.7 24 44.2C18.8 40.7 13.5 39 7.5 39ZM22.4 9.8h3.2v4.4h4.5v2.9h-4.5v5.8h-3.2v-5.8h-4.5v-2.9h4.5V9.8ZM22.7 37.4c-3.2-2.4-6.9-3.1-10.5-2.7v-9c3.6-.4 7.3.6 10.5 3.3v8.4Zm2.6 0c3.2-2.4 6.9-3.1 10.5-2.7v-9c-3.6-.4-7.3.6-10.5 3.3v8.4Z'/%3E%3C/svg%3E"
     let out = "<!DOCTYPE html>\n<html lang=\"en\" data-theme=\"light\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>${safe_title}</title>\n  <meta name=\"description\" content=\"${safe_desc}\">\n"
     if meta.noindex {
         out.push("  <meta name=\"robots\" content=\"noindex\">\n")
@@ -117,7 +117,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
     let lex_cls = if active == "lexicon" { "nav-link active" } else { "nav-link" }
     let auth_cls = if active == "authors" { "nav-link active" } else { "nav-link" }
     let support_cls = if active == "support" { "nav-link active" } else { "nav-link" }
-    let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${home_href}\">\n      <svg viewBox=\"0 0 44 40\" width=\"41\" height=\"38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 36Q14 30 2 32V12l4 1m16 23q8-6 20-4V12l-4 1M22 36V17Q16 11 6 10v18q9 0 16 8 7-8 16-8V10q-10 1-16 7ZM22 1v11m-5-7h10M11 17l7 3m-7 2 7 3m15-8-7 3m7 2-7 3\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${home_href}\">Library</a>\n"
+    let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${home_href}\">\n      <svg viewBox=\"0 0 48 48\" width=\"38\" height=\"38\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M7.5 39V20.5C7.5 11.8 14.2 5.9 24 3.6C33.8 5.9 40.5 11.8 40.5 20.5V39C34.5 39 29.2 40.7 24 44.2C18.8 40.7 13.5 39 7.5 39ZM22.4 9.8h3.2v4.4h4.5v2.9h-4.5v5.8h-3.2v-5.8h-4.5v-2.9h4.5V9.8ZM22.7 37.4c-3.2-2.4-6.9-3.1-10.5-2.7v-9c3.6-.4 7.3.6 10.5 3.3v8.4Zm2.6 0c3.2-2.4 6.9-3.1 10.5-2.7v-9c-3.6-.4-7.3.6-10.5 3.3v8.4Z\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${home_href}\">Library</a>\n"
     if books.len() <= 4 {
         for b in books {
             let b_cls = if active == b.slug { "nav-link active" } else { "nav-link" }
