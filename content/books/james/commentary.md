@@ -19,6 +19,185 @@ to the twelve tribes which are scattered abroad; by whom are meant believing Jew
 
 (f) T. Bab. Sanhedrin, fol. 110. 2.
 
+## 1:1 :: poole
+James, the son of Alpheus and brother of Jude, called likewise the brother of the Lord, Gal 1:19.
+
+A servant; not only by creation, as all the creatures are, Psa 119:91, or by redemption, as all believers are, but by special commission in the office of an apostle; see Gal 1:10; Phi 1:1; 2Pe 1:1; compare likewise Rom 1:9.
+
+Of God and of the Lord Jesus Christ: the members of this clause may be taken, either jointly, and then the conjunction and hath the power only of an explication, q.d. The servant of God, even the Lord Jesus Christ, as Tit 2:2 and the sense must be, the servant of Jesus Christ, who is God: or, separately, (which our translation seems to favour), to let his countrymen know, that in serving Christ he served the God of his fathers; and by the authority both of God and of Christ wrote this to them.
+
+To the twelve tribes which are scattered abroad: being one of the apostles of the circumcision, Gal 2:9, he writes to all his believing countrymen wherever dispersed, as they were upon several occasions, and at several times, into divers countries, Act 2:9-11.
+
+Greeting; a salutation usual, not only among the heathen, but the Jews, Mat 26:49; 27:29; and used by the Christians, Act 15:23. It seems to answer to the Hebrew salutation, peace, which was comprehensive of all happiness; and so is this here to be understood.
+
+## 1:1 :: barnes
+James, a servant of God - On the meaning of the word “servant” in this connection, see the note at Rom 1:1. Compare the note at Phm 1:16. It is remarkable that James does not call himself an apostle; but this does not prove that the writer of the Epistle was not an apostle, for the same omission occurs in the Epistle of John, and in the Epistle of Paul to the Philippians, the Thessalonians, and to Philemon. It is remarkable, also, considering the relation which James is supposed to have borne to the Lord Jesus as his “brother” (Gal 1:19; Introduction, 1). That he did not refer to that as constituting a ground of claim to his right to address others; but this is only one instance out of many, in the New Testament, in which it is regarded as a higher honor to be the “servant of God,” and to belong to his family, than to sustain any relations of blood or kindred. Compare Mat 11:50. It may be observed also (Compare the introduction, Section 1), that this term is one which was especially appropriate to James, as a man eminent for his integrity. His claim to respect and deference was not primarily founded on any relationship which he sustained; any honor of birth or blood; or even any external office, but on the fact that he was a “servant of God.”
+
+And of the Lord Jesus Christ - The “servant of the Lord Jesus,” is an appellation which is often given to Christians, and particularly to the ministers of religion. They are his servants, not in the sense that they are slaves, but in the sense that they voluntarily obey his will, and labor for him, and not for themselves.
+
+To the twelve tribes which are scattered abroad - Greek “The twelve tribes which are in the dispersion,” or of the dispersion (ἐν τῇ διασπορᾷ en tē diaspora). This word occurs only here and in 1Pe 1:1, and Joh 7:35. It refers properly to those who lived out of Palestine, or who were scattered among the Gentiles. There were two great “dispersions;” the Eastern and the Western. The first had its origin about the time when the ten tribes were carried away to Assyria, and in the time of the Babylonian captivity. In consequence of these events, and of the fact that large numbers of the Jews went to Babylon, and other Eastern countries, for purposes of travel, commerce, etc., there were many Jews in the East in the times of the apostles. The other was the Western “dispersion,” which commenced about the time of Alexander the Great, and which was promoted by various causes, until there were large numbers of Jews in Egypt and along Northern Africa, in Asia Minor, in Greece proper, and even in Rome. To which of these classes this Epistle was directed is not known; but most probably the writer had particular reference to those in the East. See the introduction, Section 2. The phrase “the twelve tribes,” was the common term by which the Jewish people were designated, and was in use long after the ten tribes were carried away, leaving, in fact, only two of the twelve in Palestine. Compare the notes at Act 26:7. Many have supposed that James here addressed them as Jews, and that the Epistle was sent to them as such. But this opinion has no probability; because:
+
+If this had been the case, he would not have been likely to begin his Epistle by saying that he was “a servant of Jesus Christ,” a name so odious to the Jews. (2)And, if he had spoken of himself as a Christian, and had addressed his countrymen as himself a believer in Jesus as the Messiah, though regarding them as Jews, it is incredible that he did not make a more distinct reference to the principles of the Christian religion; that he used no arguments to convince them that Jesus was the Messiah; that he did not attempt to convert them to the Christian faith.
+
+It should be added, that at first most converts were made from those who had been trained in the Jewish faith, and it is not improbable that one in Jerusalem, addressing those who were Christians out of Palestine, would naturally think of them as of Jewish origin, and would be likely to address them as appertaining to the “twelve tribes.” The phrase “the twelve tribes” became also a sort of technical expression to denote the people of God - the church.
+
+Greeting - A customary form of salutation, meaning, in Greek, to joy, to rejoice; and implying that he wished their welfare. Compare Act 15:23.
+
+## 1:1 :: clarke
+THE GENERAL EPISTLE OF JAMES.
+
+Chronological Notes relative to this Epistle.
+
+-Year of the Constantinopolitan era of the world, or that used by the Byzantine historians, and other eastern writers, 5569.
+
+-Year of the Alexandrian era of the world, 5563.
+
+-Year of the Antiochian era of the world, 5553.
+
+-Year of the world, according to Archbishop Usher, 4065.
+
+-Year of the world, according to Eusebius, in his Chronicon, 4289.
+
+-Year of the minor Jewish era of the world, or that in common use, 3821.
+
+-Year of the Greater Rabbinical era of the world, 4420.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2409.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3163.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1001.
+
+-Year of the era of Nabonassar, king of Babylon, 810.
+
+-Year of the CCXth Olympiad, 1.
+
+-Year from the building of Rome, according to Fabius Pictor, 808.
+
+-Year from the building of Rome, according to Frontinus, 812.
+
+-Year from the building of Rome, according to the Fasti Capitolini, 813.
+
+-Year from the building of Rome, according to Varro, which was that most generally used, 814.
+
+-Year of the era of the Seleucidae, 373.
+
+-Year of the Caesarean era of Antioch, 109.
+
+-Year of the Julian era, 106.
+
+-Year of the Spanish era, 99.
+
+-Year from the birth of Jesus Christ according to Archbishop Usher, 65.
+
+-Year of the vulgar era of Christ's nativity, 61.
+
+-Year of Porcius Festus, governor of the Jews, 1.
+
+-Year of Vologesus, king of the Parthians, 12.
+
+-Year of Domitius Corbulo, governor of Syria, 2.
+
+-Jesus, high priest of the Jews.
+
+-Year of the Dionysian period, or Easter Cycle, 62.
+
+-Year of the Grecian Cycle of nineteen years, or Common Golden Number, 5; or the second embolismic.
+
+-Year of the Jewish Cycle of nineteen years, 2, or the year before the first embolismic.
+
+-Year of the Solar Cycle, 14.
+
+-Dominical Letter, it being the first after the Bissextile, or Leap Year, D.
+
+-Day of the Jewish Passover, according to the Roman computation of time, the XIth of the calends of April, or, in our common mode of reckoning, the twenty-second of March, which happened in this year on the day after the Jewish Sabbath.
+
+-Easter Sunday, the IVth of the Calends of April, named by the Jews the 22d of Nisan or Abib; and by Europeans in general, the 29th of March.
+
+-Epact, or age of the moon on the 22d of March, (the day of the earliest Easter Sunday possible,) 14.
+
+-Epact, according to the present mode of computation, or the moon's age on New Year's day, or the Calends of January, 22.
+
+-Monthly Epacts, or age of the moon on the Calends of each month respectively, (beginning with January,) 22, 24, 22, 23, 24, 25, 26, 27, 28, 28, 0, 0.
+
+-Number of Direction, or the number of days from the twenty-first of March to the Jewish Passover, 1.
+
+-Year of the reign of Caius Tiberius Claudius Nero Caesar, the fifth Roman monarch, computing from Octavianus, or Augustus Caesar, properly the first Roman emperor, 8.
+
+-Roman Consuls, C. Caesonius Paetus and C. Petronius Turpilianus.
+
+CHAPTER I.
+
+He addresses the dispersed of the twelve tribes, 1.
+
+Shows that they should rejoice under the cross, because of the
+
+spiritual good which they may derive from it, especially in
+
+the increase and perfecting of their patience, 2-4.
+
+They are exhorted to ask wisdom of God, who gives liberally to
+
+all, 5.
+
+But they must ask in faith, and not with a doubting mind, 6-8.
+
+Directions to the rich and the poor, 9-11.
+
+The blessedness of the man that endures trials, 12.
+
+How men are tempted and drawn away from God, 13-15.
+
+God is the Father of lights, and all good proceeds from him,
+
+16-18.
+
+Cautions against hasty words and wrong tempers, 19-21.
+
+We should be doers of the word, and not hearers merely, lest we
+
+resemble those who, beholding their natural face in a glass,
+
+when it is removed forget what manner of persons they were,
+
+22-24.
+
+We should look into the perfect law of liberty, and continue
+
+therein, 25.
+
+The nature and properties of pure religion, 26, 27.
+
+NOTES ON CHAP. I.
+
+Verse 1. James, a servant of God] For an account of this person, or rather for the conjectures concerning him, see the preface. He neither calls himself an apostle, nor does he say that he was the brother of Christ, or bishop of Jerusalem; whether he was James the elder, son of Zebedee, or James the less, called our Lord's brother, or some other person of the same name, we know not. The assertions of writers concerning these points are worthy of no regard. The Church has always received him as an apostle of Christ.
+
+To the twelve tribes - scattered abroad] To the Jews, whether converted to Christianity or not, who lived out of Judea, and sojourned among the Gentiles for the purpose of trade or commerce. At this time there were Jews partly travelling, partly sojourning, and partly resident in most parts of the civilized world; particularly in Asia, Greece, Egypt, and Italy. I see no reason for restricting it to Jewish believers only; it was sent to all whom it might concern, but particularly to those who had received the faith of our Lord Jesus Christ; much less must we confine it to those who were scattered abroad at the persecution raised concerning Stephen, Ac 8:1, c. Ac 11:19, c. That the twelve tribes were in actual existence when James wrote this epistle, Dr. Macknight thinks evident from the following facts:
+
+"1. Notwithstanding Cyrus allowed all the Jews in his dominions to return to their own land, many of them did not return. This happened agreeably to God's purpose, in permitting them to be carried captive into Assyria and Babylonia for he intended to make himself known among the heathens, by means of the knowledge of his being and perfections, which the Jews, in their dispersion, would communicate to them. This also was the reason that God determined that the ten tribes should never return to their own land, Ho 1:6; Ho 8:8; Ho 9:3; Ho 9:15-17.
+
+2. That, comparatively speaking, few of the twelve tribes returned in consequence of Cyrus's decree, but continued to live among the Gentiles, appears from this: that in the days of Ahasuerus, one of the successors of Cyrus, who reigned from India to AEthiopia, over one hundred and twenty-seven provinces, Es 3:8, The Jews were dispersed among the people in all the provinces of his kingdom, and their laws were diverse from the laws of all other people, and they did not keep the king's laws; so that, by adhering to their own usages, they kept themselves distinct from all the nations among whom they lived.
+
+3. On the day of pentecost, which happened next after our Lord's ascension, Ac 2:5; Ac 2:9, There were dwelling at Jerusalem Jews, devout men, out of every nation under heaven; Parthians, Medes, and Elamites, c. so numerous were the Jews, and so widely dispersed through all the countries of the world.
+
+4. When Paul travelled through Asia and Europe, he found the Jews so numerous, that in all the noted cities of the Gentiles they had synagogues in which they assembled for the worship of God, and were joined by multitudes of proselytes from among the heathens, to whom likewise he preached the Gospel.
+
+5. The same apostle, in his speech to King Agrippa, affirmed that the twelve tribes were then existing, and that they served God day and night, in expectation of the promise made to the fathers, Ac 26:6.
+
+6. Josephus, Ant. i. 14, cap. 12, tells us that one region could not contain the Jews, but they dwelt in most of the flourishing cities of Asia and Europe, in the islands and continent, not much less in number than the heathen inhabitants. From all this it is evident that the Jews of the dispersion were more numerous than even the Jews in Judea, and that James very properly inscribed this letter to the twelve tribes which were in the dispersion, seeing the twelve tribes really existed then, and do still exist, although not distinguished by separate habitations, as they were anciently in their own land.
+
+Greeting.] χαιρειν. Health; a mere expression of benevolence, a wish for their prosperity; a common form of salutation; see Ac 15:23; Ac 23:26; 2Jo 1:11.
+
+## 1:1 :: trapp
+1 James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
+
+Ver. 1. To the twelve tribes] Once very devout, Acts 26:7; still the most nimble and mercurial wits in the world, but light, aerial, and fanatical, apt to work themselves into the fool’s paradise of a sublime dotage.
+
+Which are scattered abroad] Banished from Rome by the Emperor Claudius, Acts 18:2; (Sueton. xxv.), and called by St Peter, "strangers of the dispersion," 1 Peter 1:1. The Jews at this day are a disjected and despised people, according to Deuteronomy 28:64, having neither country nor resting place; even in Jerusalem there be not to be found at this day a hundred households of them. (Breerwood’s Inq.)
+
+## 1:1 :: wesley
+A servant of Jesus Christ - Whose name the apostle mentions but once more in the whole epistle, James 2:1. And not at all in his whole discourse, Acts 15:14, &c.; or Acts 21:20 - 25. It might have seemed, if he mentioned him often, that he did it out of vanity, as being the brother of the Lord. To the twelve tribes - Of Israel; that is, those of them that believe. Which are scattered abroad - In various countries. Ten of the tribes were scattered ever since the reign of Hosea; and great part of the rest were now dispersed through the Roman empire: as was foretold, Deut 28:25, &c.30:4. Greeting - That is, all blessings, temporal and eternal.
+
 ## 1:2 :: calvin
 2 All joy. The first exhortation is, to bear trials with a cheerful mind. And it was especially necessary at that time to comfort the Jews, almost overwhelmed as they were with troubles. For the very name of the nation was so infamous, that they were hated and despised by all people wherever they went; and their condition as Christians rendered them still more miserable, because they held their own nation as their most inveterate enemies. At the same time, this consolation was not so suited to one time, but that it is always useful to believers, whose life is a constant warfare on earth. But that we may know more fully what he means, we must doubtless take temptations or trials as including all adverse things; and they are so called, because they are the tests of our obedience to God. He bids the faithful, while exercised with these, to rejoice; and that not only when they fall into one temptation, but into many, not only of one kind, but of various kinds. And doubtless, since they serve to mortify our flesh, as the vices of the flesh continually shoot up in us, so they must necessarily be often repeated. Besides, as we labor under diseases, so it is no wonder that different remedies are applied to remove them. The Lord then afflicts us in various ways, because ambition, avarice, envy, gluttony, intemperance, excessive love of the world, and the innumerable lusts in which we abound, cannot be cured by the same medicine. When he bids us to count it all joy, it is the same as though he had said, that temptations ought to be so deemed as gain, as to be regarded as occasions of joy. He means, in short, that there is nothing in afflictions which ought to disturb our joy. And thus, he not only commands us to bear adversities calmly, and with an even mind, but shews us that this is a reason why the faithful should rejoice when pressed down by them. It is, indeed, certain, that all the senses of our nature are so formed, that every trial produces in us grief and sorrow; and no one of us can so far divest himself of his nature as not to grieve and be sorrowful whenever he feels any evil. But this does not prevent the children of God to rise, by the guidance of the Spirit, above the sorrow of the flesh. Hence it is, that in the midst of trouble they cease not to rejoice.
 
@@ -49,6 +228,43 @@ fall into--unexpectedly, so as to be encompassed by them (so the original Greek)
 
 temptations--not in the limited sense of allurements to sin, but trials or distresses of any kind which test and purify the Christian character. Compare "tempt," that is, try, Gen 22:1. Some of those to whom James writes were "sick," or otherwise "afflicted" (Jam 5:13). Every possible trial to the child of God is a masterpiece of strategy of the Captain of his salvation for his good.
 
+## 1:2 :: poole
+My brethren; both as being of the same nation and the same religion; so he calls them, that the kindness of his compellation might sweeten his exhortations.
+
+Count it; esteem it so by a spiritual judgment, though the flesh judge otherwise.
+
+All joy; matter of the chiefest joy, viz. spiritual. So all is taken, 1Ti 1:15.
+
+When ye fall into; when ye are so beset and circumvented by them, that there is no escaping them, but they come upon you, though by the directeth of God’s providence, yet not by your own seeking.
+
+Divers temptations; so he calls afflictions, from God’s end in them, which is to try and discover what is in men, and whether they will cleave to him or not. The Jews were hated by other nations, and the Christian Jews even by their own, and therefore were exposed to divers afflictions, and of divers kinds, 1Pe 1:6.
+
+## 1:2 :: barnes
+My brethren - Not brethren as Jews, but as Christians. Compare Jam 2:1.
+
+Count it all joy - Regard it as a thing to rejoice in; a matter which should afford you happiness. You are not to consider it as a punishment, a curse, or a calamity, but as a fit subject of felicitation. Compare the notes at Mat 5:12.
+
+When ye fall into divers temptations - Oh the meaning of the word “temptations,” see the notes at Mat 4:1. It is now commonly used in the sense of placing allurements before others to induce them to sin, and in this sense the word seems to be used in Jam 1:13-14 of this chapter. Here, however, the word is used in the sense of trials, to wit, by persecution, poverty, calamity of any kind. These cannot be said to be direct inducements or allurements to sin, but they try the faith, and they show whether he who is tried is disposed to adhere to his faith in God, or whether he will apostatize. They so far coincide with temptations, properly so called, as to test the religion of men. They differ from temptations, properly so called, in that they are not brought before the mind for the express purpose of inducing people to sin. In this sense it is true that God never tempts men, Jam 1:13-14. On the sentiment in the passage before us, see the notes at 1Pe 1:6-7. The word “divers” here refers to the various kinds of trials which they might experience - sickness, poverty, bereavement, persecution, etc. They were to count it a matter of joy that their religion was subjected to anything that tried it. It is well for us to have the reality of our religion tested, in whatever way it may be done.
+
+## 1:2 :: clarke
+Verse 2. Count it all joy] The word πειρασμος, which we translate temptation, signifies affliction, persecution, or trial of any kind; and in this sense it is used here, not intending diabolic suggestion, or what is generally understood by the word temptation.
+
+## 1:2 :: trapp
+2 My brethren, count it all joy when ye fall into divers temptations;
+
+Ver. 2. Count it all joy] The world wondereth (saith Mr Philpot the martyr) how we can be so merry in such extreme misery. But our God is omnipotent, who turneth misery into felicity. Believe me, there is no such joy in the world as the people of Christ have under the cross; I speak it by experience, &c. He counted it so upon mature deliberation, as the apostle here adviseth.
+
+All joy] That is, full joy (by a Hebraism), complete and perfect; such as is the joy of merchants when they see their ships come laden in.
+
+When ye fall into] Not go in step by step, but are precipitated, plunged. Or when ye fall among, as he that went down towards Jericho fell among thieves, Luke 10:30. When ye are so surrounded that there is no escaping them, being distressed, as David was, Psalms 116:3.
+
+Into divers temptations] Crosses seldom come single ( Catenata piorum crux), as neither do mercies, but trooping and treading one upon the heels of another. {a} After rain cometh clouds, Ecclesiastes 12:2. As in April, no sooner is one shower unburdened, but another is brewed. And when the apostle calleth them temptations, he meaneth such afflictions as will put us hard to it, and show what metal we are made of; pressing and piercing crosses.
+
+{a} Aliud ex alio malum. Teren.
+
+## 1:2 :: wesley
+My brethren, count it all joy - Which is the highest degree of patience, and contains all the rest. When ye fall into divers temptations - That is, trials.
+
 ## 1:3 :: calvin
 3 Knowing this, that the trying. We now see why he called adversities trials or temptations, even because they serve to try our faith. And there is here a reason given to confirm the last sentence. For it might, on the other hand, be objected, “How comes it, that we judge that sweet which to the sense is bitter?” He then shews by the effect that we ought to rejoice in afflictions, because they produce fruit that ought to be highly valued, even patience. If God then provides for our salvation, he affords us an occasion of rejoicing. Peter uses a similar argument at the beginning of his first Epistle, “That the trial of your faith, more precious than gold, may be,” etc. [1Peter 1:7.] We certainly dread diseases, and want, and exile, and prison, and reproach, and death, because we regard them as evils; but when we understand that they are turned through God’s kindness unto helps and aids to our salvation, it is ingratitude to murmur, and not willingly to submit to be thus paternally dealt with. Paul says, in Romans 5:3, that we are to glory in tribulations; and James says here, that we are to rejoice. “We glory,” says Paul, “in tribulations, knowing that tribulation worketh patience.” What immediately follows seems contrary to the words of James; for he mentions probation in the third place, as the effect of patience, which is here put first as though it were the cause. But the solution is obvious; the word there has an active, but here a passive meaning. Probation or trial is said by James to produce patience; for were not God to try us, but leave us free from trouble, there would be no patience, which is no other thing than fortitude of mind in bearing evils. But Paul means, that while by enduring we conquer evils, we experience how much God’s help avails in necessities; for then the truth of God is as it were in reality manifested to us. Hence it comes that we dare to entertain more hope as to futurity; for the truth of God, known by experience, is more fully believed by us. Hence Paul teaches that by such a probation, that is, by such an experience of divine grace, hope is produced, not that hope then only begins, but that it increases and is confirmed. But both mean, that tribulation is the means by which patience is produced. Moreover, the minds of men are not so formed by nature, that affliction of itself produces patience in them. But Paul and Peter regard not so much the nature of men as the providence of God through which it comes, that the faithful learn patience from troubles; for the ungodly are thereby more and more provoked to madness, as the example of Pharaoh proves.
 
@@ -64,6 +280,32 @@ that the trying of your faith worketh patience: two things afflictions do when s
 the trying--the testing or proving of your faith, namely, by "divers temptations." Compare Rom 5:3, tribulation worketh patience, and patience experience (in the original dokime, akin to dokimion, "trying," here; there it is experience: here the "trying" or testing, whence experience flows).
 
 patience--The original implies more; persevering endurance and continuance (compare Luk 8:15).
+
+## 1:3 :: poole
+Knowing this; considering.
+
+That the trying of your faith; the reason why he called afflictions temptations, as well as why believers should count it all joy to fall into them, viz. because they are trials of their faith, and such trials as tend to approbation, as the word (different from that in the former verse) imports.
+
+Of your faith; both of the truth of the grace itself, and of your constancy in the profession of it.
+
+Worketh patience; not of itself, but as a means in the hand of God, made effectual to that end.
+
+Objection. Rom 5:3, it is said, Tribulation worketh patience, and patience, experience, or trial; whereas here it is said, that trial works patience.
+
+Answer. The words used here and Rom 5:3 are different; here it is δοκιμιον, which signifies actively, the trying itself, and this works patience; there it is δοκιμη, which is taken passively, for the experiment following upon the trial; or, as we read it, the experience, viz. of our sincerity, as well as of God’s consolation, which may well be the effect of patience wrought by and under trials. And so both are true, that tribulation, as Paul speaks, and trial, as James, work patience; and patience, not a further trial, but rather discovery, or experiment, or approbation of what we are, which appears by nothing more than by patience under sufferings.
+
+## 1:3 :: barnes
+Knowing this, that the trying of your faith worketh patience - Patience is one of the fruits of such a trial, and the grace of patience is worth the trial which it may cost to procure it. This is one of the passages which show that James was acquainted with the writings of Paul. See the Introduction, Section 5. The sentiment expressed here is found in Rom 5:3. See the notes at that verse. Paul has carried the sentiment out farther, and shows that tribulation produces other effects than patience. James only asks that patience may have its perfect work, supposing that every Christian grace is implied in this.
+
+## 1:3 :: clarke
+Verse 3. The trying of your faith] Trials put religion, and all the graces of which it is composed to proof; the man that stands in such trials gives proof that his religion is sound, and the evidence afforded to his own mind induces him to take courage, bear patiently, and persevere.
+
+## 1:3 :: trapp
+3 Knowing this, that the trying of your faith worketh patience.
+
+Ver. 3. The trial of your faith] Yea, such a well knit patience, as maketh a man suffer after he hath suffered, as David did from Shimei, but first from Absalom. Tile stones till baked are not useful; but well burnt and hardened they withstand all storms and ill-weather. See my Love Tokens, p. 170.
+
+Knowing this] And therefore rejoicing, if not in the sense, yet in the use of your afflictions. {See Trapp on "Hebrews 12:10"} {See Trapp on "Hebrews 12:11"}
 
 ## 1:4 :: calvin
 4 But let patience have her perfect work. As boldness and courage often appear in us and soon fail, he therefore requires perseverance. “Real patience,” he says, “is that which endures to the end.” For work here means the effort not only to overcome in one contest, but to persevere through life. His perfection may also he referred to the sincerity of the soul, that men ought willingly and not feignedly to submit to God; but as the word work is added, I prefer to explain it of constancy. For there are many, as we have said, who shew at first an heroic greatness, and shortly after grow weary and faint. He therefore bids those who would be perfect and entire, to persevere to the end. But what he means by these two words, he afterwards explains of those who fail not, or become not wearied: for they, who being overcome as to patience, be broken down, must, by degrees, be necessarily weakened, and at length wholly fail. James 1:5-8 5 If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him. 5 Porro si quis autem vestrum destituitur sapientia, postulet a Deo, qui dat omnibus simpliciter, nec exprobrat; et dabitur ei. 6 But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed. 6 Postulet autem in fide, nihil haesitans; nam qui haesitat similis est fluctui maris, qui a vento agitur et circumfertur. 7 For let not that man think that he shall receive any thing of the Lord. 7 non ergo existimet homo ille quod sit quicquam accepturus a Domino. 8 A double minded man is unstable in all his ways. 8 Vir duplici animo, instabilis est in omnibus viis suis.
@@ -85,6 +327,33 @@ Let endurance have a perfect work (taken out of the previous "worketh patience" 
 ye may be perfect--fully developed in all the attributes of a Christian character. For this there is required "joy" [BENGEL], as part of the "perfect work" of probation. The work of God in a man is the man. If God's teachings by patience have had a perfect work in you, you are perfect [ALFORD].
 
 entire--that which has all its parts complete, wanting no integral part; Th1 5:23, "your whole (literally, 'entire') spirit, soul, and body"; as "perfect" implies without a blemish in its parts.
+
+## 1:4 :: poole
+But let patience have her perfect work; i.e. effect: q.d. Let it have its full efficacy in you, both in making you absolutely subject to God’s will, and constant to the end under all your sufferings.
+
+That ye may be perfect and entire; that you may grow perfect in this grace, as well as in others, and have the image of Christ (to whom ye are to be conformed) completed in you.
+
+Wanting nothing; either not failing, not fainting in trials, or not defective in any thing which is a needful part of Christianity.
+
+## 1:4 :: barnes
+But let patience have her perfect work - Let it be fairly developed; let it produce its appropriate effects without being hindered. Let it not be obstructed in its fair influence on the soul by murmurings, complaining, or rebellion. Patience under trials is fitted to produce important effects on the soul, and we are not to hinder them in any manner by a perverse spirit, or by opposition to the will of God. Every one who is afflicted should desire that the fair effects of affliction should be produced on his mind, or that there should be produced in his soul precisely the results which his trials are adapted to accomplish.
+
+That ye may be perfect and entire - The meaning of this is explained in the following phrase - “wanting nothing;” that is, that there may be nothing lacking to complete your character. There may be the elements of a good character; there may be sound principles, but those principles may not be fully carried out so as to show what they are. Afflictions, perhaps more than anything else, will do this, and we should therefore allow them to do all that they are adapted to do in developing what is good in us. The idea here is, that it is desirable not only to have the elements or principles of piety in the soul, but to have them fairly carried out, so as to show what is their real tendency and value. Compare the notes at 1Pe 1:7. On the word “perfect,” as used in the Scriptures, see the notes at Job 1:1. The word rendered “entire” (ὁλόκληροι holoklēroi) means, whole in every part. Compare the notes at 1Th 5:23. The word occurs only in these two places. The corresponding noun (ὁλοκληρία holoklēria) occurs in Act 3:16, rendered “perfect soundness.”
+
+Wanting nothing - “Being left in nothing;” that is, everything being complete, or fully carried out.
+
+## 1:4 :: clarke
+Verse 4. Let patience have her perfect work] That is, Continue faithful, and your patience will be crowned with its full reward; for in this sense is εργον, which we translate work, to be understood. It is any effect produced by a cause, as interest from money, fruit from tillage, gain from labour, a reward for services performed; the perfect work is the full reward. See many examples in Kypke.
+
+That ye may be perfect and entire] τελειοι, Fully instructed, in every part of the doctrine of God, and in his whole will concerning you. ολοκληροι, having all your parts, members, and portions; that ye may have every grace which constitutes the mind that was in Christ, so that your knowledge and holiness may be complete, and bear a proper proportion to each other. These expressions in their present application are by some thought to be borrowed from the Grecian games: the man was τελειος, perfect, who in any of the athletic exercises had got the victory; he was ολοκληοος, entire, having every thing complete, who had the victory in the pentathlon, in each of the five exercises. Of this use in the last term I do not recollect an example, and therefore think the expressions are borrowed from the sacrifices under the law. A victim was τελειος, perfect, that was perfectly sound, having no disease; it was ολοκληρος, entire, if it had all its members, having nothing redundant, nothing deficient. Be then to the Lord what he required his sacrifices to be; let your whole heart, your body, soul, and spirit, be sanctified to the Lord of hosts, that he may fill you with all his fulness.
+
+## 1:4 :: trapp
+4 But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.
+
+Ver. 4. Let patience have her perfect work] Patience must not be an inch shorter than the affliction. If the bridge reach but half-way over the brook, we shall have but ill-favoured passage. It is the devil’s desire to set us on a hurry; he knows his temptations will then work best.
+
+## 1:4 :: wesley
+Let patience have its perfect work - Give it full scope, under whatever trials befal you. That ye may be perfect and entire - Adorned with every Christian grace. And wanting nothing - Which God requires in you.
 
 ## 1:5 :: calvin
 5 If any of you lack wisdom. As our reason, and all our feelings are averse to the thought that we can be happy in the midst of evils, he bids us to ask of the Lord to give us wisdom. For wisdom here, I confine to the subject of the passage, as though he had said, “If this doctrine is higher than what your minds can reach to, ask of the Lord to illuminate you by his Spirit; for as this consolation alone is sufficient to mitigate all the bitterness of evils, that what is grievous to the flesh is salutary to us; so we must necessarily be overcome with impatience, except we be sustained by this kind of comfort.” Since we see that the Lord does not so require from us what is above our strength, but that he is ready to help us, provided we ask, let us, therefore, learn, whenever he commands anything, to ask from him the power to perform it. Though in this place to be wise is to submit to God in the endurance of evils, under a due conviction that he so orders all things as to promote our salvation; yet the sentence may be generally applied to every branch of right knowledge. But why does he say If any one, as though all of them did not want wisdom. To this I answer, that all are by nature without it; but that some are gifted with the spirit of wisdom, while others are without it. As, then, all had not made such progress as to rejoice in affliction, but few there were to whom this had been given, James, therefore, referred to such cases; and he reminded those who were not as yet fully convinced that by the cross their salvation was promoted by the Lord, that they were to ask to be endued with wisdom. And yet there is no doubt, but that necessity reminds us all to ask the same thing; for he who has made the greatest progress, is yet far off from the goal. But to ask an increase of wisdom is another thing than to ask for it at first. When he bids us to ask of the Lord, he intimates, that he alone can heal our diseases and relieve our wants. That giveth to all men liberally. By all, he means those who ask; for they who seek no remedy for their wants, deserve to pine away in them. However, this universal declaration, by which every one of us is invited to ask, without exception, is very important; hence no man ought to deprive himself of so great a privilege. To the same purpose is the promise which immediately follows; for as by this command he shews what is the duty of every one, so he affirms that they would not do in vain what he commands; according to what is said by Christ, “Knock, and it shall be opened.” (Matthew 7:7; Luke 11:9.) The word liberally, or freely, denotes promptitude in giving. So Paul, in Romans 12:8, requires simplicity in deacons. And in 2 Corinthians 8 and 2 Corinthians 9, when speaking of charity or love, he repeats the same word several times. The meaning, then, is, that God is so inclined and ready to give, that he rejects none, or haughtily puts them off, being not like the niggardly and grasping, who either sparingly, as with a closed hand, give but little, or give only a part of what they were about to give, or long debate with themselves whether to give or not. And upbraideth not. This is added, lest any one should fear to come too often to God. Those who are the most liberal among men, when any one asks often to be helped, mention their formal acts of kindness, and thus excuse themselves for the future. Hence, a mortal man, however open-handed he may be, we are ashamed to weary by asking too often. But James reminds us, that there is nothing like this in God;
@@ -113,6 +382,73 @@ liberally--So the Greek is rendered by English Version. It is rendered with simp
 
 upbraideth not--an illustration of God's giving simply. He gives to the humble suppliant without upbraiding him with his past sin and ingratitude, or his future abuse of God's goodness. The Jews pray, "Let me not have need of the gifts of men, whose gifts are few, but their upbraidings manifold; but give me out of Thy large and full hand." Compare Solomon's prayer for "wisdom," and God's gift above what he asked, though God foresaw his future abuse of His goodness would deserve very differently. James has before his eye the Sermon on the Mount (see my Introduction). God hears every true prayer and grants either the thing asked, or else something better than it; as a good physician consults for his patient's good better by denying something which the latter asks not for his good, than by conceding a temporary gratification to his hurt.
 
+## 1:5 :: poole
+If any of you lack wisdom; if, doth not imply a doubt, but supposeth something which they themselves would grant; viz. that they did lack wisdom, either in whole or in part. It is as if he had said, Since, or seeing, ye lack, &c. See the like, Mal 1:6. Though this hold true of wisdom taken more generally, yet wisdom here is to be restrained, according to the circumstances of the text, and taken for wisdom or skill to bear afflictions so as to rejoice in them.
+
+Let him ask of God; by believing, fervent prayer.
+
+That giveth to all men; either to all sorts of men, Jew or Gentile, bond or free, &c., or to all that so ask, as appears by the next verse.
+
+Liberally; or simply, Rom 12:8, i.e. with an open, free, large heart, in opposition to the contracted, narrow spirits of covetous misers. Our translation renders it well liberally; and so the word is used, 2Co 8:2; 9:13.
+
+And upbraideth not; doth not twit them with their importunity, or frequency in asking, (as men often do), however he may upbraid them with their unthankfulness for, or abuse of, what they have received.
+
+And it shall be given him: see Mat 7:7,8; Joh 16:23. The promise is here added to encourage faith in asking.
+
+## 1:5 :: barnes
+If any of you lack wisdom - Probably this refers particularly to the kind of wisdom which they would need in their trials, to enable them to bear them in a proper manner, for there is nothing in which Christians more feel the need of heavenly wisdom than in regard to the manner in which they should bear trials, and what they should do in the perplexities, and disappointments, and bereavements that come upon them; but the language employed is so general, that what is here said may be applied to the need of wisdom in all respects. The particular kind of wisdom which we need in trials is to enable us to understand their design and tendency; to perform our duty under them, or the new duties which may grow out of them; to learn the lessons which God designs to teach, for he always designs to teach us some valuable lessons by affliction; and to cultivate such views and feelings as are appropriate under the peculiar forms of trial which are brought upon us; to find out the sins for which we have been afflicted, and to learn how we may avoid them in time to come. We are in great danger of going wrong when we are afflicted; of complaining and murmuring; of evincing a spirit of rebellion, and of losing the benefits which we might have obtained if we had submitted to the trial in a proper manner. So in all things we “lack wisdom.” We are short-sighted; we have hearts prone to sin; and there are great and important matters pertaining to duty and salvation on which we cannot but feel that we need heavenly guidance.
+
+Let him ask of God - That is, for the specific wisdom which he needs; the very wisdom which is necessary for him in the particular case. It is proper to bear the very case before God; to make mention of the specific want; to ask of God to guide us in the very matter where we feel so much embarrassment. It is one of the privileges of Christians, that they may not only go to God and ask him for that general wisdom which is needful for them in life, but that whenever a particular emergency arises, a case of perplexity and difficulty in regard to duty, they may bring that particular thing before his throne, with the assurance that he will guide them. Compare Psa 25:9; Isa 37:14; Joe 2:17.
+
+That giveth to all men liberally - The word men here is supplied by the translators, but not improperly, though the promise should be regarded as restricted to those who ask. The object of the writer was to encourage those who felt their need of wisdom, to go and ask it of God; and it would not contribute anything to furnish such a specific encouragement to say of God that he gives to all men liberally whether they ask or not. In the Scriptures, the promise of divine aid is always limited to the desire. No blessing is promised to man that is not sought; no man can feel that he has a right to hope for the favor of God, who does not value it enough to pray for it; no one ought to obtain it, who does not prize it enough to ask for it. Compare Mat 7:7-8. The word rendered “liberally” haploos - means, properly, “simply;” that is, in simplicity, sincerity, reality. It occurs nowhere else in the New Testament, though the corresponding noun occurs in Rom 12:8; 2Co 1:12; 2Co 11:3, rendered simplicity; in 2Co 8:2; 2Co 9:13, rendered “liberality,” and “liberal;” 2Co 9:11, rendered “bountifulness;” and Eph 6:5; Col 3:22, rendered “singleness,” of the heart. The idea seems to be that of openness, frankness, generosity; the absence of all that is sordid and contracted; where there is the manifestation of generous feeling, and liberal conduct. In a higher sense than in the case of any man, all that is excellent in these things is to be found in God; and we may therefore come to him feeling that in his heart there is more that is noble and generous in bestowing favors than in any other being. There is nothing that is stinted and close; there is no partiality; there is no withholding of his favor because we are poor, and unlettered, and unknown.
+
+And upbraideth not - Does not reproach, rebuke, or treat harshly. He does not coldly repel us, if we come and ask what we need, though we do it often and with importunity. Compare Luk 18:1-7. The proper meaning of the Greek word is to rail at, reproach, revile, chide; and the object here is probably to place the manner in which God bestows his favors in contrast with what sometimes occurs among men. He does not reproach or chide us for our past conduct; for our foolishness; for our importunity in asking. He permits us to come in the most free manner, and meets us with a Spirit of entire kindness, and with promptness in granting our requests. We are not always sure, when we ask a favor of a man, that we shall not encounter something that will be repulsive, or that will mortify us; we are certain, however, when we ask a favor of God, that we shall never be reproached in an unfeeling manner, or meet with a harsh response.
+
+And it shall be given him - Compare Jer 29:12-13; “Then shall ye call upon me, and go and pray unto me, and I will hearken unto you. And ye shall seek me, and find me, when ye shall search for me with your whole heart.” See also Mat 7:7-8; Mat 21:22; Mar 11:24; 1Jo 3:22; 1Jo 5:14. This promise in regard to the wisdom that may be necessary for us, is absolute; and we may be sure that if it be asked in a proper manner it will be granted us. There can be no doubt that it is one of the things which God is able to impart; which will be for our own good; and which, therefore, he is ever ready to bestow. About many things there might be doubt whether, if they were granted, they would be for our real welfare, and therefore there may be a doubt whether it would be consistent for God to bestow them; but there can be no such doubt about wisdom. That is always for our good; and we may be sure, therefore, that we shall obtain that, if the request be made with a right spirit. If it be asked in what way we may expect he will bestow it on us, it may be replied:
+
+That it is through his word - by enabling us to see clearly the meaning of the sacred volume, and to understand the directions which he has there given to guide us; By the secret influences of his Spirit. (a) Suggesting to us the way in which we should go, and,
+
+(b) Inclining us to do that which is prudent and wise; and,
+
+By the events of His Providence making plain to us the path of duty, and removing the obstructions which may be in our path. It is easy for God to guide his people; and they who “watch daily at the gates, and wait at the posts of the doors” of wisdom Pro 8:34, will not be in danger of going astray. Psa 25:9.
+
+## 1:5 :: clarke
+Verse 5. If any of you lack wisdom] Wisdom signifies in general knowledge of the best end, and the best means of attaining it; but in Scripture it signifies the same as true religion, the thorough practical knowledge of God, of one's self, and of a Saviour.
+
+Let him ask of God] Because God is the only teacher of this wisdom.
+
+That giveth to all men liberally] Who has all good, and gives all necessary good to every one that asks fervently. He who does not ask thus does not feel his need of Divine teaching. The ancient Greek maxim appears at first view strange, but it is literally true: -
+
+Αρχη γνωσεως της αγνοιας ἡ γνωσις.
+
+"The knowledge of ignorance is the beginning of knowledge."
+
+In knowledge we may distinguish these four things: -
+
+1. INTELLIGENCE, the object of which is intuitive truths.
+
+2. WISDOM, which is employed in finding out the best end.
+
+3. PRUDENCE, which regulates the whole conduct through life.
+
+4. ART, which provides infallible rules to reason by.
+
+## 1:5 :: trapp
+5 If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
+
+Ver. 5. If any of you lack wisdom] That is, patience to bear afflictions as he ought, cheerfully, thankfully, fruitfully, so as to be able to say, "Well for the present, and it will be better hereafter," which is the patient man’s motto, Qui placide sortem ferre scit, ille sapit. I thank thee, O Lord, for all my pain (said Francis of Assisi, in all his extremity), and I beseech thee, if thou think good, to add to it a hundred-fold more. Feri Domino, feri, said Luther; a peccatis enim absolutus sum: Smite, Lord, smite on, my sins are pardoned; all shall be for the best. Mr William Perkins, when he lay in his last and killing torment of the stone, hearing the bystanders pray for a mitigation of his pain, willed them not to pray for an ease of his complaint, but for an increase of his patience. (Dr Hall, Rein. of Profaneness.)
+
+Let him ask it of God] It hath been questioned by some whether a man can have patience, sine auxilio gratice, without the help of God’s grace. (Aquinas.) But Christians know they cannot. It is not patience but pertinacy in godless men, that call not upon God; it is stupidity of sense, not a solidity of faith; a reckless desperation, not a confident resolution: such was that patience put forth by Mithridates of old, and by Baltasar Gerardus the Burgundian, that slew the Prince of Orange, 1584, and for the same endured very grievous torments. True patience is the fruit of prayer; this wisdom from above is one of those perfect gifts that cometh down from the "Father of lights," who is therefore called the "God of patience and consolation." God, as he is skilful in dirigendo, pitiful in corrigendo, so will he be bountiful in porrigendo.
+
+That giveth to all men liberally] Not scantily, sparingly, or with an ill will. He is no penny father (as they say), but rich in mercy to all that call upon him. Αξιωματικωτατος μεν εστιν ο βασιλευς ημων, saith Basil. (Consil. Mon. i.) Our king gives like himself, and according to his state; he is angry with those that ask him small matters. He doth not shift off his suitors as Antigonus did the philosopher; who first asked him a groat; he answered, that was too little for a king to give; he requested the king then to give him a talent; who replied, that that was too much for a beggar to crave. {a} God solicits suitors, John 4:23, and complains (as the Emperor Severus once did of his courtiers), "Hitherto ye have asked me nothing." He gives also according to his excellent greatness; as Alexander the Great gave a poor man a city; and when he modestly refused it as too great for him, Alexander answered, Non quaero quid te accipere deceat, sed quid me dare, The business is not what thou art fit to receive, but what it becometh me to give. (Sen. de Benef. ii. 16.)
+
+And upbraideth not] Neither with present failings, nor former infirmities. Qui exprobrat, reposcit. (Tacit.) So doth not God; unless in case of unthankfulness. For then he will take his own, and be gone, Hosea 2:8-9.
+
+{a} ου βασιλικον το δομα. ου κυνικον το λημμα.
+
+## 1:5 :: wesley
+If any want - The connexion between the first and following verses, both here and in the fourth chapter, will be easily discerned by him who reads them, while he is suffering wrongfully. He will then readily perceive, why the apostle mentions all those various affections of the mind. Wisdom - To understand, whence and why temptations come, and how they are to be improved. Patience is in every pious man already. Let him exercise this, and ask for wisdom. The sum of wisdom, both in the temptation of poverty and of riches, is described in the ninth and tenth verses. Who giveth to all - That ask aright. And upbraideth not - Either with their past wickedness, or present unworthiness.
+
 ## 1:6 :: calvin
 6 But let him ask in faith. He shews here, first the right way of praying; for as we cannot pray without the word, as it were, leading the way, so we must believe before we pray; for we testify by prayer, that we hope to obtain from God the grace which he has promised. Thus every one who has no faith in the promises, prays dissemblingly. Hence, also, we learn what is true faith; for James, after having bidden us to ask in faith, adds this explanation, nothing wavering, or, doubting nothing. Then faith is that which relies on God’s promises, and makes us sure of obtaining what we ask. It hence follows, that it is connected with confidence and certainty as to God’s love towards us. The verb διακρίνεσθαι, which he uses, means properly to inquire into both sides of a question, after the manner of pleaders. He would have us then to be so convinced of what God has once promised, as not to admit a doubt whether he shall be heard or not. He that wavereth, or doubteth. By this similitude he strikingly expresses how God punishes the unbelief of those who doubt his promises; for, by their own restlessness, they torment themselves inwardly; for there is never any calmness for our souls, except they recumb on the truth of God. He, at length, concludes, that such are unworthy to receive anything from God. This is a remarkable passage, fitted to disprove that impious dogma which is counted as an oracle under the whole Papacy, that is, that we ought to pray doubtingly, and with uncertainty as to our success. This principle, then, we hold, that our prayers are not heard by the Lord, except when we have a confidence that we shall obtain. It cannot indeed be otherwise, but that through the infirmity of our flesh we must be tossed by various temptations, which are like engines employed to shake our confidence; so that no one is found who does not vacillate and tremble according to the feeling of his flesh; but temptations of this kind are at length to be overcome by faith. The case is the same as with a tree, which has struck firm roots; it shakes, indeed, through the blowing of the wind, but is not rooted up; on the contrary, it remains firm in its own place.
 
@@ -137,6 +473,37 @@ driven with the wind--from without.
 
 tossed--from within, by its own instability [BENGEL]. At one time cast on the shore of faith and hope, at another rolled back into the abyss of unbelief; at one time raised to the height of worldly pride, at another tossed in the sands of despair and affliction [WIESINGER].
 
+## 1:6 :: poole
+But let him ask in faith; with confidence of God’s hearing, grounded on the Divine attributes and promises, Mar 11:24; 1Jo 5:14.
+
+Nothing wavering; either not disputing God’s power or promise; or rather, not doubting, not slandering through unbelief, Rom 4:20, where the same Greek word is used: so Act 10:20, nothing doubting; and Mar 11:23, where it is opposed to believing.
+
+For he that wavereth is like a wave of the sea driven with the wind and tossed: this notes either the emptiness and unprofitableness of faithless prayer, when men’s minds are thus at uncertainties, tossed to and fro; the confidence they sometimes seem to have, like waves, falls down and fails, and their prayers come to nothing: or, the disquiet and torment distrust works in the minds of such waverers, which are never settled till faith come and fix them, Isa 57:20.
+
+## 1:6 :: barnes
+But let him ask in faith - See the passages referred to in Jam 1:5. Compare the Mat 7:7 note, and Heb 11:6 note. We cannot hope to obtain any favor from God if there is not faith; and where, as in regard to the wisdom necessary to guide us, we are sure that it is in accordance with his will to grant it to us, we may come to him with the utmost confidence, the most entire assurance, that it will be granted. In this case, we should come to God without a doubt that, if we ask with a proper spirit, the very thing that we ask will be bestowed on us. We cannot in all other cases be so sure that what we ask will be for our good, or that it will be in accordance with his will to bestow it; and hence, we cannot in such cases come with the same kind of faith. We can then only come with unwavering confidence in God, that he will do what is right and best; and that if he sees that what we ask will be for our good, he will bestow it upon us. Here, however, nothing prevents our coming with the assurance that the very thing which we ask will be conferred on us.
+
+Nothing wavering - (μηδὲν διακρινόμενος mēden diakrinomenos.) “Doubting or hesitating as to nothing, or in no respect.” See Act 20:20; Act 11:12. In regard to the matter under consideration, there is to be no hesitancy, no doubting, no vacillation of the mind. We are to come to God with the utmost confidence and assurance.
+
+For he that wavereth, is like a wave of the sea ... - The propriety and beauty of this comparison will be seen at once. The wave of the sea has no stability. It is at the mercy of every wind, and seems to be driven and tossed every way. So he that comes to God with unsettled convictions and hopes, is liable to be driven about by every new feeling that may spring up in the mind. At one moment, hope and faith impel him to come to God; then the mind is at once filled with uncertainty and doubt, and the soul is agitated and restless as the ocean. Compare Isa 57:20. Hope on the one hand, and the fear of not obtaining the favor which is desired on the other, keep the mind restless and discomposed.
+
+## 1:6 :: clarke
+Verse 6. Let him ask in faith] Believing that God IS; that he has all good; and that he is ever ready to impart to his creatures whatever they need.
+
+Nothing wavering.] μηδεν διακρινομενος. Not judging otherwise; having no doubt concerning the truth of these grand and fundamental principles, never supposing that God will permit him to ask in vain, when he asks sincerely and fervently. Let him not hesitate, let him not be irresolute; no man can believe too much good of God.
+
+Is like a wave of the sea] The man who is not thoroughly persuaded that if he ask of God he shall receive, resembles a wave of the sea; he is in a state of continual agitation; driven by the wind, and tossed: now rising by hope, then sinking by despair.
+
+## 1:6 :: trapp
+6 But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed.
+
+Ver. 6. But let him ask in faith] {See Trapp on "Hebrews 11:6"}
+
+Nothing wavering] We are too ready in temptation to doubt, yea, to hold it a duty to doubt. This (saith one) is to light a candle before the devil, as we use to speak.
+
+## 1:6 :: wesley
+But let him ask in faith - A firm confidence in God. St. James also both begins and ends with faith, James 5:15; the hinderances of which he removes in the middle part of his epistle. He that doubteth is like a wave of the sea - Yea, such are all who have not asked and obtained wisdom. Driven with the wind - From without. And tossed - From within, by his own unstableness.
+
 ## 1:7 :: gill
 For let not that man think,.... Imagine, conclude, or please himself with such thoughts,
 
@@ -150,6 +517,24 @@ that man--such a wavering self-deceiver.
 think--Real faith is something more than a mere thinking or surmise.
 
 anything--namely, of the things that he prays for: he does receive many things from God, food, raiment, &c., but these are the general gifts of His providence: of the things specially granted in answer to prayer, the waverer shall not receive "anything," much less wisdom.
+
+## 1:7 :: poole
+For let not that man; he that wavers, in opposition to him that asks in faith: all doubting doth not hinder the hearing of prayer, but that which excludes faith, Mar 9:23,24.
+
+Think; vainly conceit, or persuade himself.
+
+That he shall receive any thing of the Lord; even the least mercy, much less the wisdom mentioned.
+
+## 1:7 :: barnes
+For let not that man think that he shall receive anything of the Lord - Compare Heb 11:6. A man can hope for favor from God only as he puts confidence in him. He sees the heart; and if he sees that there is no belief in his existence, or his perfections - no real trust in him - no reliance on his promises, his wisdom, his grace - it cannot be proper that he should grant an answer to our petitions. That will account sufficiently for the fact that there are so many prayers unanswered; that we so frequently go to the throne of grace, and are sent empty away. A man that goes to God in such a state of mind, should not expect to receive any favor.
+
+## 1:7 :: clarke
+Verse 7. Let not that man think] The man whose mind is divided, who is not properly persuaded either of his own wants or God's sufficiency. Such persons may pray, but having no faith, they can get no answer.
+
+## 1:7 :: trapp
+7 For let not that man think that he shall receive any thing of the Lord.
+
+Ver. 7. That he shall receive] Unless he strive against his doubting, and wade out of it, as the moon doth out of the cloud. Qui timide rogat, negare docet; He that prayeth doubtingly, shuts heaven’s gates against his own prayers.
 
 ## 1:8 :: calvin
 8 A double-minded man, or, a man of a double mind. This sentence may be read by itself, as he speaks generally of hypocrites. It seems, however, to me to be rather the conclusion of the preceding doctrine; and thus there is an implied contrast between the simplicity or liberality of God, mentioned before, and the double-mindedness of man; for as God gives to us with a stretched out hand, so it behooves us in our turn to open the bosom of our heart. He then says that the unbelieving, who have tortuous recesses, are unstable; because they are never firm or fixed, but at one time they swell with the confidence of the flesh, at another they sink into the depth of despair. James 1:9-11 9 Let the brother of low degree rejoice in that he is exalted: 9 Porro glorietur frater humilis in sublimate sua; 10 But the rich, in that he is made low: because as the flower of the grass he shall pass away. 10 Dives autem in humilitate sua, quia tanquam flos herbae prateteribit. 11 For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways. 11 Nam sol exortus est cum aestu, et exarescit herba, et flos ejus cecidit, et decor aspectus ejus periit; sic et dives in suis viis (vel, copiis) marcescet.
@@ -168,6 +553,33 @@ unstable in all his ways; he is confused in his mind; restless in his thoughts, 
 ## 1:8 :: jfb
 double-minded--literally, "double-souled," the one soul directed towards God, the other to something else. The Greek favors ALFORD'S translation, "He (the waverer, Jam 1:6) is a man double-minded, unstable," &c.; or better, BEZA'S. The words in this Jam 1:8 are in apposition with "that man," Jam 1:7; thus the "us," which is not in the original, will not need to be supplied, "A man double-minded, unstable in all his ways!" The word for "double-minded" is found here and in Jam 4:8, for the first time in Greek literature. It is not a hypocrite that is meant, but a fickle, "wavering" man, as the context shows. It is opposed to the single eye (Mat 6:22).
 
+## 1:8 :: poole
+A double minded man; either;
+
+1. A hypocrite, who is said to have a double heart, Psa 12:2. Or rather;
+
+2. He that is of a doubtful mind, wavering, and fluctuating with contrary motions, sometimes of one mind, sometimes of another; sometimes hoping, sometimes desponding.
+
+Is unstable; either unconstant, without any fixedness or consistency of spirit, as ready to depart from God as to cleave to him; or unquiet, troubled, full of inward tumults.
+
+In all his ways; by a Hebraism, ways, for counsels, purposes, actions, &c.
+
+## 1:8 :: barnes
+A double minded man - The word here used, δίψυχος dipsuchos occurs only here and in Jam 4:8. It means, properly, one who has two souls; then one who is wavering or inconstant. It is applicable to a man who has no settled principles; who is controlled by passion; who is influenced by popular feeling; who is now inclined to one opinion or course of conduct, and now to another.
+
+Is unstable in all his ways - That is, not merely in regard to prayer, the point particularly under discussion, but in respect to everything. From the instability which the wavering must evince in regard to prayer, the apostle takes occasion to make the general remark concerning such a man, that stability and firmness could be expected on no subject. The hesitancy which manifested on that one subject would extend to all; and we might expect to find such a man irresolute and undetermined in all things. This is always true. If we find a man who takes hold of the promises of God with firmness; who feels the deepest assurance when he prays that God will hear prayer; who always goes to him without hesitation in his perplexities and trials, never wavering, we shall find one who is firm in his principles, steady in his integrity, settled in his determinations, and steadfast in his plans of life - a man whose character we shall feel that we understand, and in whom we can confide. Such a man eminently was Luther; and the spirit which is thus evinced by taking firmly hold of the promises of God is the best kind of religion.
+
+## 1:8 :: clarke
+Verse 8. A double-minded man] ανηρ διψυχος. The man of two souls, who has one for earth, and another for heaven; who wishes to secure both worlds; he will not give up earth, and he is loth to let heaven go. This was a usual term among the Jews, to express the man who attempted to worship God, and yet retained the love of the creature. Rabbi Tanchum, fol. 84, on De 26:17, said: "Behold, the Scripture exhorts the Israelites, and tells them when they pray, לא יהיה להם שתי לבבות lo yiyeh lahem shetey lebaboth, that they should not have two hearts, one for the holy blessed God, and one for something else." A man of this character is continually distracted; he will neither let earth nor heaven go, and yet he can have but one. Perhaps St. James refers to those Jews who were endeavoring to incorporate the law with the Gospel, who were divided in their minds and affections, not willing to give up the Levitical rites, and yet unwilling to renounce the Gospel. Such persons could make no progress in Divine things.
+
+## 1:8 :: trapp
+8 A double minded man is unstable in all his ways.
+
+Ver. 8. Unstable in all his ways] As he is that stands on one leg, or as a bowl on a smooth table. Contrariwise, a believer is as a square stone set into the building, 1 Peter 2:7; shaken he may be, but he is rooted as a tree; wag he may up and down as a ship at anchor, but yet he removes not.
+
+## 1:8 :: wesley
+A doubleminded man - Who has, as it were, two souls; whose heart is not simply given up to God. Is unstable - Being without the true wisdom; perpetually disagrees both with himself and others, James 3:16.
+
 ## 1:9 :: calvin
 9 Let the brother of low degree. As Paul, exhorting servants submissively to bear their lot, sets before them this consolation, that they were the free-men of God, having been set free by his grace from the most miserable bondage of Satan, and reminds them, though free, yet to remember that they were the servants of God; so here James in the same manner bids the lowly to glory in this, that they had been adopted by the Lord as his children; and the rich, because they had been brought down into the same condition, the world’s vanity having been made evident to them. Thus the first thing he would have to do is to be content with their humble and low state; and he forbids the rich to be proud. Since it is incomparably the greatest dignity to be introduced into the company of angels, nay, to be made the associates of Christ, he who estimates this favor of God aright, will regard all other things as worthless. Then neither poverty, nor contempt, nor nakedness, nor famine nor thirst, will make his mind so anxious, but that he will sustain himself with this consolation. “Since the Lord has conferred on me the principal thing, it behooves me patiently to bear the loss of other things, which are inferior.” Behold, how a lowly brother ought to glory in his elevation or exaltation; for if he be accepted of God, he has sufficient consolation in his adoption alone, so as not to grieve unduly for a less prosperous state of life.
 
@@ -185,6 +597,35 @@ rejoice in that he is exalted; or to "glory in his exaltation"; in that high est
 ## 1:9 :: jfb
 Translate, "But let the brother," &c. that is, the best remedy against double-mindedness is that Christian simplicity of spirit whereby the "brother," low in outward circumstances, may "rejoice" (answering to Jam 1:2) "in that he is exalted," namely, by being accounted a son and heir of God, his very sufferings being a pledge of his coming glory and crown (Jam 1:12), and the rich may rejoice "in that he is made low," by being stripped of his goods for Christ's sake [MENOCHIUS]; or in that he is made, by sanctified trials, lowly in spirit, which is true matter for rejoicing [GOMARUS]. The design of the Epistle is to reduce all things to an equable footing (Jam 2:1; Jam 5:13). The "low," rather than the "rich," is here called "the brother" [BENGEL].
 
+## 1:9 :: poole
+Let the brother; i.e. the believer, (for to such he writes), all believers, or saints, being brethren in Christ, 1Co 16:20; 1Th 5:26; 1Ti 6:2.
+
+Of low degree; the Greek word signifies both lowliness of mind and lowness of condition, (as the Hebrew word doth, to which it answers), but here is to be understood of the latter, {as Luk 1:48} but especially of such a low estate as a man is brought into for Christ’s sake and the gospel’s.
+
+Rojoice in that he is exalted; either exalted to be a brother, a member of Christ, a child of God, and heir of glory, which is the greatest preferment; or exalted to the honour of suffering for Christ: see Act 5:41; Rom 5:3.
+
+## 1:9 :: barnes
+Let the brother of low degree - This verse seems to introduce a new topic, which has no other connection with what precedes than that the apostle is discussing the general subject of trials. Compare Jam 1:2. Turning from the consideration of trials in general, he passes to the consideration of a particular kind of trials, that which results from a change of circumstances in life, from poverty to affluence, and from affluence to poverty. The idea which seems to have been in the mind of the apostle is, that there is a great and important trial of faith in any reverse of circumstances; a trial in being elevated from poverty to riches, or in being depressed from a state of affluence to want. Wherever change occurs in the external circumstances of life, there a man’s religion is put to the test, and there he should feel that God is trying the reality of his faith. The phrase “of low degree” (ταπεινὸς tapeinos) means one in humble circumstances; one of lowly rank or employment; one in a condition of dependence or poverty. It stands here particularly opposed to one who is rich; and the apostle doubtless had his eye, in the use of this word, on those who had been poor.
+
+Rejoice - Margin, “glory.” Not because, being made rich, he has the means of sensual gratification and indulgence; not because he will now be regarded as a rich man, and will feel that he is above want; not even because he will have the means of doing good to others. Neither of these was the idea in the mind of the apostle; but it was, that the poor man that is made rich should rejoice because his faith and the reality of his religion are now tried; because a test is furnished which will show, in the new circumstances in which he is placed, whether his piety is genuine. In fact, there is almost no trial of religion which is more certain and decisive than that furnished by a sudden transition from poverty to affluence from adversity to prosperity, from sickness to health. There is much religion in the world that will bear the ills of poverty, sickness, and persecution, or that will bear the temptations arising from prosperity, and even affluence, which will not bear the transition from one to the other; as there is many a human frame that could become accustomed to bear either the steady heat of the equator, or the intense cold of the north, that could not bear a rapid transition from the one to the other. See this thought illustrated in the notes at Phi 4:12.
+
+In that he is exalted - A good man might rejoice in such a transition, because it would furnish him the means of being more extensively useful; most persons would rejoice because such a condition is that for which men commonly aim, and because it would furnish them the means of display, of sensual gratification, or of ease; but neither of these is the idea of the apostle. The thing in which we are to rejoice in the transitions of life is, that a test is furnished of our piety; that a trial is applied to it which enables us to determine whether it is genuine. The most important thing conceivable for us is to know whether we are true Christians, and we should rejoice in everything that will enable us to settle this point.
+
+(Yet it seems not at all likely that an Apostle would exhort a poor man to rejoice in his exaltation to wealth. An exhortation to fear and trembling appears more suitable. Wealth brings along with it so many dangerous temptations, that a man must have greater confidence in his faith and stability than he ought to have, who can rejoice in its acquisition, simply as furnishing occasion to try him: the same may be said of poverty, or of the transition front riches to poverty. The spirit of Agar is more suitable to the humility of piety, “Give me neither poverty nor riches; feed me with food convenient for me, lest I be full and deny thee, and say, Who is the Lord? or lest I be poor, and steal, and take the name of my God in vain, “Pro 30:8-9. Besides, there is no necessity for resorting to this interpretation. The words will, without any straining, bear another sense, which is both excellent in itself, and suitable in its connection. The poor man, or man in humble life, may well rejoice “in that he is exalted” to the dignity of a child of God, and heir of glory.
+
+If he be depressed with his humble rank in this life, let him but think of his spiritual elevation, of his relation to God and Christ, and he shall have an antidote for his dejection. What is the world’s dignity in comparison of his! The rich man, or the man of rank, on the other hand, has reason to rejoice “in that he is made low” through the possession of a meek and humble spirit which his affluence illustrates, but neither destroys nor impairs. It would be matter of grief were he otherwise minded; since all his adventitious splendor is as evanescent as the flower which, forming for a time the crown of the green stalk on which it hangs, perishes before it. This falls admirably in with the design of the Apostle, which was to fortify Christians against trial. Every condition in life had its own trials. The two great conditions of poverty and wealth had theirs; but Christianity guards against the danger, both of the one state and of the other. It elevates the poor under his depression, and humbles the rich in his elevation, and bids both rejoice in its power to shield and bless them. The passage in this view is conceived in the same spirit with one of Paul, in which he beautifully balances the respective conditions of slaves and freemen, by honoring the former with the appellation of the Lord’s freemen, and imposing on the latter that of Christ’s servants, 1Co 7:22.)
+
+## 1:9 :: clarke
+Verse 9. Let the brother of low degree] The poor, destitute Christian may glory in the cross of Christ, and the blessed hope laid up for him in heaven; for, being a child of God, he is an heir of God, and a joint heir with Christ.
+
+## 1:9 :: trapp
+9 Let the brother of low degree rejoice in that he is exalted:
+
+Ver. 9. Rejoice in that he is exalted] Gr. εν τω υψει αυτου, in his sublimity, in that high honour of his, John 1:12. This should make him hold up his head, but not too high; be cheerful, but not withal scornful. Laeti simus, sed non securi, gaudentes in Domino, sed caventes a recidivo. (Bern.)
+
+## 1:9 :: wesley
+Let the brother - St James does not give this appellation to the rich. Of low degree - Poor and tempted. Rejoice - The most effectual remedy against doublemindedness. In that he is exalted - To be a child of God, and an heir of glory.
+
 ## 1:10 :: calvin
 10 But the rich, in that he is made low, or, in his lowness. He has mentioned the particular for the general; for this admonition pertains to all those who excel in honor; or in dignity, or in any other external thing. He bids them to glory in their lowness or littleness, in order to repress the haughtiness of those who are usually inflated with prosperity. But he calls it lowness, because the manifested kingdom of God ought to lead us to despise the world, as we know that all the things we previously greatly admired, are either nothing or very little things. For Christ, who is not a teacher except of babes, checks by his doctrine all the haughtiness of the flesh. Lest, then, the vain joy of the world should captivate the rich, they ought to habituate themselves to glory in the casting down of their carnal excellency. As the flower of the grass. Were any one to say that James alludes to the words of Isaiah, I would not much object; but I cannot allow that he quotes the testimony of the Prophet, who speaks not only of the things of this life and the fading character of the world, but of the whole man, both body and soul; [Isaiah 40:6-8;] but here what is spoken of is the pomp of wealth or of riches. And the meaning is, that glorying in riches is foolish and preposterous, because they pass away in a moment. The philosophers teach the same thing; but the song is sung to the deaf, until the ears are opened by the Lord to hear the truth concerning the eternity of the celestial kingdom. Hence he mentions brother; intimating that there is no place for this truth, until we are admitted into the order of God’s children.
 
@@ -201,6 +642,35 @@ Because, as the flower of the grass he shall pass away; shortly, and suddenly; e
 
 ## 1:10 :: jfb
 So far as one is merely "rich" in worldly goods, "he shall pass away"; in so far as his predominant character is that of a "brother," he "abideth for ever" (Jo1 2:17). This view meets all ALFORD'S objections to regarding "the rich" here as a "brother" at all. To avoid making the rich a brother, he translates, "But the rich glories in his humiliation," namely, in that which is really his debasement (his rich state, Phi 3:19), just as the low is told to rejoice in what is really his exaltation (his lowly state).
+
+## 1:10 :: poole
+But the rich; viz. broher, he that is in a high, honourable, or plentiful condition in the world.
+
+In that he is made low; supply from the former verse, let him rejoice in that he is made low; not as to his outward state, (for he is supposed to be rich still), but his inward disposition and frame of mind, God having given him a lowly heart in a high condition, and thereby prepared him for the cross, though as yet he be not under it.
+
+Because as the flower of the grass he shall pass away: the reason why the rich brother should be humble in his greatest abundance, viz. because of the uncertainty of his enjoying what at present he possesseth; he is neither secure of his life, nor his wealth; he and his enjoyments pass away, and his pomp vanisheth as easily as the flower of the grass, which fades as soon as it flourisheth.
+
+## 1:10 :: barnes
+But the rich, in that he is made low - That is, because his property is taken away, and he is made poor. Such a transition is often the source of the deepest sorrow; but the apostle says that even in that a Christian may find occasion for thanksgiving. The reasons for rejoicing in this manner, which the apostle seems to have had in view, were these:
+
+(1)Because it furnished a test of the reality of religion, by showing that it is adapted to sustain the soul in this great trial; that it can not only bear prosperity, but that it can bear the rapid transition from that state to one of poverty; and,
+
+(2)Because it would furnish to the mind an impressive and salutary illustration of the fact that all earthly glory is soon to fade away.
+
+I may remark here, that the transition from affluence to poverty is often borne by Christians with the manifestation of a most lovely spirit, and with an entire freedom from murmuring and complaining. Indeed, there are more Christians who could safely bear a transition from affluence to poverty, from prosperity to adversity, than there are who could bear a sudden transition from poverty to affluence. Some of the loveliest exhibitions of piety which I have ever witnessed have been in such transitions; nor have I seen occasion anywhere to love religion more than in the ease, and grace, and cheerfulness, with which it has enabled those accustomed long to more elevated walks, to descend to the comparatively humble lot where God places them. New grace is imparted for this new form of trial, and new traits of Christian character are developed in these rapid transitions, as some of the most beautiful exhibitions of the laws of matter are brought out in the rapid transitions in the laboratory of the chemist.
+
+Because as the flower of the grass he shall pass away - That is, since it is a fact that he will thus pass away, he should rejoice that he is reminded of it. He should, therefore, esteem it a favor that this lesson is brought impressively before his mind. To learn this effectually, though by the loss of property, is of more value to him than all his wealth would be if he were forgetful of it. The comparison of worldly splendor with the fading flower of the field, is one that is common in Scripture. It is probable that James had his eye on the passage in Isa 40:6-8. See the notes at that passage. Compare the notes at 1Pe 1:24-25. See also Psa 103:15; Mat 6:28-30.
+
+## 1:10 :: clarke
+Verse 10. But the rich, in that he is made low] εν τη ταπεινωσει. In his humiliation - in his being brought to the foot of the cross to receive, as a poor and miserable sinner, redemption through the blood of the cross: and especially let him rejoice in this, because all outward glory is only as the flower of the field, and, like that, will wither and perish.
+
+## 1:10 :: trapp
+10 But the rich, in that he is made low: because as the flower of the grass he shall pass away.
+
+Ver. 10. In that he is made low] Drawn from that high esteem of outward excellencies. He is now made a greater man, because he seems too big for them; or low, that is, lowly.
+
+## 1:10 :: wesley
+But the rich, in that he is made low - Is humbled by a deep sense of his true condition. Because as the flower - Beautiful, but transient. He shall pass away - Into eternity.
 
 ## 1:11 :: calvin
 Though the received reading is ἐν ταῖς πορείαις, yet I agree with Erasmus, and read the last word, πορίαις, without the diphthong “in his riches,” or, with his riches; and the latter I prefer. James 1:12-15 12 Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him. 12 Beatus vir qui suffert temptationem; quod quum probatus fuerit, accipiet coronam vitae, quam promisit Deus diligentibus ipsum. 13 Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man: 13 Nemo quum tentatur dicat, a Deo tentor; Deus enim nec tentari malis potest, nec quenquam tentat. 14 But every man is tempted, when he is drawn away of his own lust, and enticed. 14 Sed unusquisque tentatur, dum a sua concupiscentia abstrahitur, et inescatur. 15 Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death. 15 Postquam antum concupiscentia conceperit, parit peccatum vero perfectum generat mortem.
@@ -227,6 +697,33 @@ heat--rather, "the hot wind" from the (east or) south, which scorches vegetation
 grace of the fashion--that is of the external appearance.
 
 in his ways--referring to the burdensome extent of the rich man's devices [BENGEL]. Compare "his ways," that is, his course of life, Jam 1:8.
+
+## 1:11 :: poole
+With a burning heat; or, the scorching east wind, which in those countries was wont to rise with the sun, Jon 4:8.
+
+So also shall the rich man fade away; either shall is here put for may, the future tense for the potential mood; and then the apostle doth not so much declare what always certainly stall be, as what easily may be, and frequently is, the prosperity of rich men not being always of so short continuance. Or, shall may be taken properly, as we read it; and then his is a general proposition, showing the mutable nature and short continuance of rich men and their riches, whose longest life is but short, and death, when it comes, strips them of their enjoyments: and though this frailty be common to all, yet he speaks of the rich especially, because they are so apt to hear themselves high upon their wealth, and put confidence in it, 1Ti 6:17.
+
+In his ways; either in his journeyings and travels for his riches, or rather in his counsels, purposes, actions, Psa 146:4.
+
+## 1:11 :: barnes
+For the sun is no sooner risen with a burning heat - Isaiah Isa 40:7 employs the word “wind,” referring to a burning wind that dries up the flowers. It is probable that the apostle also refers not so much to the sun itself, as to the hot and fiery wind called the simoom, which often rises with the sun, and which consumes the green herbage of the fields. So Rosenmuller and Bloomfield interpret it.
+
+It withereth the grass - Isa 40:7. It withereth the stalk, or that which, when dried, produces hay or fodder - the word here used being commonly employed in the latter sense. The meaning is, that the effect of the hot wind is to wither the stalk or spire which supports the flower, and when that is dried up, the flower itself falls. This idea will give increased beauty and appropriateness to the figure - that man himself is blasted and withered, and then that all the external splendor which encircled him falls to the ground, like a flower whose support is gone.
+
+And the grace of the fashion of it perisheth - Its beauty disappears.
+
+So shall the rich man fade away in his ways - That is, his splendor, and all on which he prideth himself, shall vanish. The phrase “in his ways,” according to Rosenmuller, refers to his counsels, his plans, his purposes; and the meaning is, that the rich man, with all by which he is known, shall vanish. A man’s “ways,” that is, his mode of life, or those things by which he appears before the world, may have somewhat the same relation to him which the flower has to the stalk on which it grows, and by which it is sustained. The idea of James seems to be, that as it was indisputable that the rich man must soon disappear, with all that he had of pomp and splendor in the view of the world, it was well for him to be reminded of it by every change of condition; and that he should therefore rejoice in the providential dispensation by which his property would be taken away, and by which the reality of his religion would be tested. We should rejoice in anything by which it can be shown whether we are prepared for heaven or not.
+
+## 1:11 :: clarke
+Verse 11. For the sun is no sooner risen] We need not pursue this metaphor, as St. James' meaning is sufficiently clear: All human things are transitory; rise and fall, or increase and decay, belong to all the productions of the earth, and to all its inhabitants. This is unavoidable, for in many cases the very cause of their growth becomes the cause of their decay and destruction. The sun by its genial heat nourishes and supports all plants and animals; but when it arises with a burning heat, the atmosphere not being tempered with a sufficiency of moist vapours, the juices are exhaled from the plants; the earth, for lack of moisture, cannot afford a sufficient supply; vegetation becomes checked; and the plants soon wither and die. Earthly possessions are subject to similar mutations. God gives and resumes them at his pleasure, and for reasons which he seldom explains to man. He shows them to be uncertain, that they may never become an object of confidence to his followers, and that they may put their whole trust in God. If for righteousness' sake any of those who were in affluence suffer loss, or spoiling of their goods, they should consider that, while they have gained that of infinite worth, they have lost what is but of little value, and which in the nature of things they must soon part with, though they should suffer nothing on account of religion.
+
+## 1:11 :: trapp
+11 For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways.
+
+Ver. 11. Shall the rich man fade] Perish eternally, if he trust in uncertain riches, and not in the living God. See James 5:1. Thus that sapless fellow Nabal faded, when his heart died within him, nor could his riches any more relieve him than they did that rich and wretched cardinal, Henry Beaufort, Chancellor of England in the reign of Henry VI, who murmured at death, that his riches could not reprieve him till a further time. Fie (quoth he), will not death be hired? Will money do nothing? No; money here bears no mastery. (Acts and Mon.)
+
+## 1:11 :: wesley
+For the sun arose and withered the grass - There is an unspeakable beauty and elegance, both in the comparison itself, and in the very manner of expressing it, intimating both the certainty and the suddenness of the event. So shall the rich fade away in his ways - In the midst of his various pleasures and employments.
 
 ## 1:12 :: calvin
 12 Blessed is the man. After having applied consolation, he moderated the sorrow of those who were severely handled in this world, and again humbled the arrogance of the great. He now draws this conclusion, that they are happy who magnanimously endure troubles and other trials, so as to rise above them. The word temptation may indeed be otherwise understood, even for the stings of lusts which annoy the soul within; but which is here commended, as I think, is fortitude of mind in enduring adversities. It is, however, a paradox, that they are not happy to whom all things come according to their wishes, but such as are not overcome with evils. For when he is tried. He gives a reason for the preceding sentence; for the crown follows the contest. If, then, it be our chief happiness to be crowned in the kingdom of God, it follows, that the contests with which the Lord tries us, are aids and helps to our happiness. Thus the argument is from the end or the effect: hence we conclude, that the faithful are harassed by so many evils for this purpose, that their piety and obedience may be made manifest, and that they may be thus at length prepared to receive the crown of life. But they reason absurdly who hence infer that we by fighting merit the crown; for since God has gratuitously appointed it for us, our fighting only renders us fit to receive it. He adds, that it is promised to those who love God. By speaking thus, he means not that the love of man is the cause of obtaining the crown, (for God anticipates us by his gratuitous love;) but he only intimates that the elect who love him are alone approved by God. He then reminds us that the conquerors of all temptations are those who love God, and that we fail not in courage when we are tried, for no other cause than because the love of the world prevails in us.
@@ -261,6 +758,51 @@ the Lord--not found in the best manuscripts and versions. The believer's heart f
 
 to them that love him--In Ti2 4:8, "the crown of righteousness to them that love His appearing." Love produces patient endurance: none attest their love more than they who suffer for Him.
 
+## 1:12 :: poole
+Blessed is the man theft endureth; holds out against the assaults and impressions of temptations with patience and constancy, Jam 5:11; Heb 12:5,7.
+
+Temptations; afflictions, as Jam 1:2.
+
+For when he is tried; approved, and found upon the trial to be sound in the faith: a metaphor taken from metals tried by fire, and found pure.
+
+He shall receive the crown of life; so the heavenly glory is called, Rev 2:10, either because it is not to be had but in eternal life, or because of its duration and not fading away, 1Pe 5:4.
+
+Which the Lord hath promised: this shows on what gronnd it is to be expected, viz. on the account of the promise, and how sure we may be of it.
+
+To them that love him; i.e. all true believers, whose faith, and thereby title to the crown, is evidenced by love, which is the fulfilling of the law.
+
+Objection. Why not, promised to them that suffer for Christ, of whom he here speaks?
+
+Answer. That is implied, for none have him more, or evidence their love to him more, than they, that suffer for him.
+
+## 1:12 :: barnes
+Blessed is the man that endureth temptation - The apostle seems here to use the word “temptation” in the most general sense, as denoting anything that will try the reality of religion, whether affliction, or persecution, or a direct inducement to sin placed before the mind. The word temptation appears in this chapter to be used in two senses; and the question may arise, why the apostle so employs it. Compare Jam 1:2, Jam 1:13. But, in fact, the word “temptation” is in itself of so general a character as to cover the whole usage, and to justify the manner in which it is employed. It denotes anything that will try or test the reality of our religion; and it may be applied, therefore, either to afflictions or to direct solicitations to sin - the latter being the sense in which it is now commonly employed. In another respect, also, essentially the same idea enters into both the ways in which the word is employed.
+
+Affliction, persecution, sickness, etc., may be regarded as, in a certain sense, temptations to sin; that is, the question comes before us whether we will adhere to the religion on account of which we are persecuted, or apostatize from it, and escape these sufferings; whether in sickness and losses we will be patient and submissive to that God who lays his hand upon us, or revolt and murmur. In each and every case, whether by affliction, or by direct allurements to do wrong, the question comes before the mind whether we have religion enough to keep us, or whether we will yield to murmuring, to rebellion, and to sin. In these respects, in a general sense, all forms of trial may be regarded as temptation. Yet in the following verse Jam 1:13 the apostle would guard this from abuse. So far as the form of trial involved an allurement or inducement to sin, he says that no man should regard it as from God. That cannot be his design. The trial is what he aims at, not the sin. In the verse before us he says, that whatever may be the form of the trial, a Christian should rejoice in it, for it will furnish an evidence that he is a child of God.
+
+For when he is tried - In any way - if he bears the trial.
+
+He shall receive the crown of life - See the notes at 2Ti 4:8. It is possible that James had that passage in his eye Compare the Introduction, 5.
+
+Which the Lord hath promised - The sacred writers often speak of such a crown as promised, or as in reserve for the children of God. 2Ti 4:8; 1Pe 5:4; Rev 2:10; Rev 3:11; Rev 4:4.
+
+Them that love him - A common expression to denote those who are truly pious, or who are his friends. It is sufficiently distinctive to characterize them, for the great mass of men do not love God. Compare Rom 1:30.
+
+## 1:12 :: clarke
+Verse 12. Blessed is the man that endureth temptation] This is a mere Jewish sentiment, and on it the Jews speak some excellent things. In Shemoth Rabba, sec. 31, fol. 129, and in Rab. Tanchum, fol. 29, 4, we have these words: "Blessed is the man שהיה עומד בנסיונו shehayah omed benisyono who stands in his temptation; for there is no man whom God does not try. He tries the rich, to see if they will open their hands to the poor. He tries the poor, to see if they will receive affliction and not murmur. If, therefore, the rich stand in his temptation, and give alms to the poor, he shall enjoy his riches in this world, and his horn shall be exalted in the world to come, and the holy blessed God shall deliver him from the punishment of hell. If the poor stand in his temptation, and do not repine, (kick back,) he shall have double in the world to come." This is exactly the sentiment of James. Every man is in this life in a state of temptation or trial, and in this state he is a candidate for another and a better world; he that stands in his trial shall receive the crown of life, which the Lord hath promised to them that love him. It is only love to God that can enable a man to endure the trials of life. Love feels no loads; all practicable things are possible to him who loveth.
+
+There may be an allusion here to the contests in the Grecian games. He is crowned who conquers; and none else.
+
+## 1:12 :: trapp
+12 Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
+
+Ver. 12. Blessed is the man] Provided that God teach him, as well as chastise him, Psalms 94:12, instruct him as well as correct him. See my Love Tokens, par. 2.
+
+He shall receive the crown] A man can be content to have his head broken with a bag of gold, so he may have it, when it is done. Eternal life is called "a crown:" 1. For the perpetuity of it; for a crown hath neither beginning nor ending. 2. For the plenty; because as the crown compasseth on every side, so there is nothing wanting in this life. 3. The dignity; eternal life is a coronation day. (Bishop Lake.) Tertullian wrote his book De corona militis Concerning the crown of a soldier, upon occasion of a certain Christian soldier’s refusing to be crowned, and saying, Non decet Christianum in hac vita coronari; A Christian is to be crowned when he cometh to heaven.
+
+## 1:12 :: wesley
+Happy is the man that endureth temptation - Trials of various kinds. He shall receive the crown - That fadeth not away. Which the Lord hath promised to them that love him - And his enduring proves his love. For it is love only that "endureth all things."
+
 ## 1:13 :: calvin
 13 Let no man, when he is tempted. Here, no doubt, he speaks of another kind of temptation. It is abundantly evident that the external temptations, hitherto mentioned, are sent to us by God. In this way God tempted Abraham, (Genesis 22:1,) and daily tempts us, that is, he tries us as to what are we by laying before us an occasion by which our hearts are made known. But to draw out what is hid in our hearts is a far different thing from inwardly alluring our hearts by wicked lusts. He then treats here of inward temptations which are nothing else than the inordinate desires which entice to sin. He justly denies that God is the author of these, because they flow from the corruption of our nature. This warning is very necessary, for nothing is more common among men than to transfer to another the blame of the evils they commit; and they then especially seem to free themselves, when they ascribe it to God himself. This kind of evasion we constantly imitate, delivered down to us as it is from the first man. For this reason James calls us to confess our own guilt, and not to implicate God, as though he compelled us to sin. But the whole doctrine of scripture seems to be inconsistent with this passage; for it teaches us that men are blinded by God, are given up to a reprobate mind, and delivered over to filthy and shameful lusts. To this I answer, that probably James was induced to deny that we are tempted by God by this reason, because the ungodly, in order to form an excuse, armed themselves with testimonies of Scripture. But there are two things to be noticed here: when Scripture ascribes blindness or hardness of heart to God, it does not assign to him the beginning of this blindness, nor does it make him the author of sin, so as to ascribe to him the blame: and on these two things only does James dwell. Scripture asserts that the reprobate are delivered up to depraved lusts; but is it because the Lord depraves or corrupts their hearts? By no means; for their hearts are subjected to depraved lusts, because they are already corrupt and vicious. But since God blinds or hardens, is he not the author or minister of evil? Nay, but in this manner he punishes sins, and renders a just reward to the ungodly, who have refused to be ruled by his Spirit. (Romans 1:26.) It hence follows that the origin of sin is not in God, and no blame can be imputed to him as though he took pleasure in evils. (Genesis 6:6.) The meaning is, that man in vain evades, who attempts to cast the blame of his vices on God, because every evil proceeds from no other fountain than from the wicked lust of man. And the fact really is, that we are not otherwise led astray, except that every one has his own inclination as his leader and impeller. But that God tempts no one, he proves by this, because he is not tempted with evils For it is the devil who allures us to sin, and for this reason, because he wholly burns with the mad lust of sinning. But God does not desire what is evil: he is not, therefore, the author of doing evil in us.
 
@@ -289,6 +831,41 @@ of God--by agency proceeding from God. The Greek is not "tempted by," but, "from
 
 cannot be tempted with evil, &c.--"Neither do any of our sins tempt God to entice us to worse things, nor does He tempt any of His own accord" (literally, "of Himself"; compare the antithesis, Jam 1:18, "Of His own will He begat us" to holiness, so far is He from tempting us of His own will) [BENGEL]. God is said in Gen 22:1 to have "tempted Abraham"; but there the tempting meant is that of trying or proving, not that of seducement. ALFORD translates according to the ordinary sense of the Greek, "God is unversed in evil." But as this gives a less likely sense, English Version probably gives the true sense; for ecclesiastical Greek often uses words in new senses, as the exigencies of the new truths to be taught required.
 
+## 1:13 :: poole
+Let no man say; neither with his mouth, nor so much as in his heart, blasphemously cast the blame of his sins upon God, to clear himself.
+
+When he is tempted; so stirred up to sin as to be drawn to it.
+
+I am tempted of God; either solicited by God to sin, or enforced to it.
+
+For God cannot be tempted with evil; cannot be drawn aside to any thing that is unrighteous, by any motion from within, or impression from without.
+
+Neither tempteth he any man; doth no way seduce or enforce to sin, so as to be justly chargeable as the author of it.
+
+Objection. God is said to be tempted, Exo 17:2,7; Deu 6:16; Psa 78:41; and to tempt, Gen 22:1; Deu 8:2; 13:3.
+
+Answer. Both are to be understood of temptations of exploration, or for the discovery of something that was before hidden. Men tempt God, that they may know what he will do; God tempts men, that they (not he, for he knows it already) may know what themselves will do, which then appears, when the temptation draws it out; but neither is to be understood of the temptation here spoken of, viz. of seduction, or drawing into sin. God tempts by giving hard commands, Gen 22:1; by afflicting, as in Job’s case; by letting loose Satan or other wicked instruments to tempt, 1Ki 22:22; by withholding his grace and deserting men, 1Sa 28:15; by presenting occasions which corruption within improves unto sin, and by ordering and governing the evil wills of men, as that a thief should steal out of this flock rather than that, that Nebuchadnezzar should come against Jerusalem rather than Rabbah, Eze 21:21,22. But God doth not tempt by commanding, suggesting, soliciting, or persuading to sin.
+
+## 1:13 :: barnes
+Let no man say when he is tempted, I am tempted of God - See the remarks on the previous verse. The apostle here seems to have had his eye on whatever there was in trial of any kind to induce us to commit sin - whether by complaining, by murmuring, by apostacy, or by yielding to sin. So far as that was concerned, he said that no one should charge it on God. He did nothing in any way with a view to induce men to do evil. That was only an incidental thing in the trial, and was no part of the divine purpose or design. The apostle felt evidently that there was great danger, from the general manner in which the word “temptation” was used, and from the perverse tendency of the heart, that it would be charged on God that he so arranged these trials, and so influenced the mind, as to present inducements to sin. Against this, it was proper that an inspired apostle should bear his solemn testimony; so to guard the whole subject as to show that whatever there was in any form of trial that could be regarded as an inducement or allurement to sin, is not the thing which he contemplated in the arrangement, and does not proceed from him. It has its origin in other causes; and if there was nothing in the corrupt human mind itself leading to sin, there would be nothing in the divine arrangement that would produce it.
+
+For God cannot be tempted with evil - Margin, “evils.” The sense is the same. The object seems to be to show that, in regard to the whole matter of temptation, it does not pertain to God. Nothing can be presented to his mind as an inducement to do wrong, and as little can he present anything to the mind of man to induce him to sin. Temptation is a subject which does not pertain to him. He stands aloof from it altogether. In regard to the particular statement here, that “God cannot be tempted with evil,” or to do evil, there can be no doubt of its truth, and it furnishes the highest security for the welfare of the universe. There is nothing in him that has a tendency to wrong; there can be nothing presented from without to induce him to do wrong:
+
+There is no evil passion to be gratified, as there is in men; There is no want of power, so that an allurement could be presented to seek what he has not; There is no want of wealth, for he has infinite resources, and all that there is or can be is his Psa 50:10-11; There is no want of happiness, that he should seek happiness in sources which are not now in his possession. Nothing, therefore, could be presented to the divine mind as an inducement to do evil. Neither tempteth he any man - That is, he places nothing before any human being with a view to induce him to do wrong. This is one of the most positive and unambiguous of all the declarations in the Bible, and one of the most important. It may be added, that it is one which stands in opposition to as many feelings of the human heart as perhaps any other one. We are perpetually thinking - the heart suggests it constantly - that God does place before us inducements to evil, with a view to lead us to sin. This is done in many ways:
+
+People take such views of his decrees as if the doctrine implied that he meant that we should sin, and that it could not be otherwise than that we should sin. It is felt that all things are under his control, and that he has made his arrangements with a design that men should do as they actually do. It is said that he has created us with just such dispositions as we actually have, and knowing that we would sin. It is said that, by the arrangements of his Providence, he actually places inducements before us to sin, knowing that the effect will be that we will fall into sin, when we might easily have prevented it. It is said that he suffers some to tempt others, when he might easily prevent it if he chose, and that this is the same as tempting them himself. Now, in regard to these things, there may be much which we cannot explain, and much which often troubles the heart even of the good; yet the passage before us is explicit on one point, and all these things must be held in consistency with that - that God does not place inducements before us with a view that we should sin, or in order to lead us into sin. None of his decrees, or his arrangements, or his desires, are based on that, but all have some other purpose and end. The real force of temptation is to be traced to some other source - to ourselves, and not to God. See the next verse.
+
+## 1:13 :: clarke
+Verse 13. Let no man say] Lest the former sentiment should be misapplied, as the word temptation has two grand meanings, solicitation to sin, and trial from providential situation or circumstances, James, taking up the word in the former sense, after having used it in the latter, says: Let no man say, when he is tempted, (solicited to sin,) I am tempted of God; for God cannot be tempted with evil, neither tempteth he (thus) any man. Thus the author has explained and guarded his meaning.
+
+## 1:13 :: trapp
+13 Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
+
+Ver. 13. I am tempted of God] The inclination of man’s heart to good, is of itself and properly of God, as light is of the sun. His inclination to evil is by accident only of God, like as darkness is of the sunset by accident, being properly not of the sun, but of the earth.
+
+## 1:13 :: wesley
+But let no man who is tempted - To sin. Say, I am tempted of God - God thus tempteth no man.
+
 ## 1:14 :: calvin
 14 When he is drawn away by his own lust. As the inclination and excitement to sin are inward, in vain does the sinner seek an cause from an external impulse. At the same time these two effects of lust ought to be noticed — that it ensnares us by its allurements, and that it does us away; each of which is sufficient to render us guilty.
 
@@ -303,6 +880,47 @@ Every man, when tempted, is so through being drawn away of (again here, as in Ja
 drawn away--the beginning step in temptation: drawn away from truth and virtue.
 
 enticed--literally, "taken with a bait," as fish are. The further progress: the man allowing himself (as the Greek middle voice implies) to be enticed to evil [BENGEL]. "Lust" is here personified as the harlot that allures the man.
+
+## 1:14 :: poole
+He shows the great cause of sin; that lust hath a greater hand in it than either the devil or his instruments, who cannot make us sin without ourselves: they sometimes tempt, and do not prevail; but when lust tempts, it always prevails, either in whole or in part, it being a degree of sin to be our own tempters.
+
+Drawn away; either this notes a degree of sin, the heart’s being drawn off from God; or the way whereby lust brings into sin, viz. the impetuousness and violence of its motions in us.
+
+Of his own lust; original corruption in its whole latitude, though chiefly with respect to the appetitive faculties.
+
+And enticed; either a further degree of sin, enticed by the pleasantness of the object, as represented by our own corruption; or another way of lust’s working in us to sin, viz. by the delightfulness and pleasure of its motions: in the former it works by a kind of force, in this by flattery and deceit. It is either a metaphor taken from a fish enticed by a bait, and drawn after it, or rather from a harlot drawing a young man out of the right way, and alluring him with the bait of pleasure to commit folly with her.
+
+## 1:14 :: barnes
+But every man is tempted, when he is drawn away of his own lust - That is, the fountain or source of all temptation is in man himself. It is true that external inducements to sin may be placed before him, but they would have no force if there was not something in himself to which they corresponded, and over which they might have power. There must be some “lust;” some desire; some inclination; something which is unsatisfied now, which is made the foundation of the temptation, and which gives it all its power. If there were no capacity for receiving food, or desire for it, objects placed before us appealing to the appetite could never be made a source of temptation; if there were nothing in the soul which could be regarded as the love of acquisition or possession, gold would furnish no temptation; if there were no sensual propensities, we should be in that quarter above the power of temptation.
+
+In each case, and in every form, the power of the temptation is laid in some propensity of our nature, some desire of that which we do not now possess. The word rendered “lust” in this place (ἐπιθυμίας epithumias), is not employed here in the narrow sense in which it is now commonly used, as denoting libidinousness. It means desire in general; an earnest wish for anything. Notes, Eph 4:22. It seems here to be used with reference to the original propensities of our nature - the desires implanted in us, which are a stimulus to employment - as the desire of knowledge, of food, of power, of sensual gratifications; and the idea is, that a man may be drawn along by these beyond the prescribed limits of indulgence, and in the pursuit of objects that are forbidden. He does not stop at the point at which the law requires him to stop, and is therefore guilty of transgression. This is the source of all sin. The original propensity may not be wrong, but may be perfectly harmless - as in the case of the desire of food, etc. Nay, it may furnish a most desirable stimulus to action; for how could the human powers be called forth, if it were not for this? The error, the fault, the sin, is, not restraining the indulgence where we are commanded to do it, either in regard to the objects sought, or in regard to the degree of indulgence.
+
+And enticed - Entrapped, caught; that is, he is seized by this power, and held fast; or he is led along and beguiled, until he falls into sin, as in a snare that springs suddenly upon him.
+
+Επιθυμια Epithumia in the New Testament, is sometimes employed in a good sense, Luk 22:15; Phi 1:23; 1Th 2:17; often in a bad sense, as in Mar 4:19; Joh 8:44; Rom 1:24; Rom 6:12; Rom 7:7; 1Jo 2:16; but there is no difficulty in making the distinction; the context easily determining the matter. And this passage in James seems at once to fix down on επιθυμιας epithumias the sense of evil or corrupt desire. That it can mean a “harmless propensity;” or that it is a propensity on whose character the apostle does not at all pronounce, is incredible. It is said to “draw away a man and entice him;” to “conceive and bring forth sin:” and a principle from which such fruit springs cannot be very harmless. Without doubt, the apostle traces the whole evil of temptation, which some falsely ascribed to God, to the sinful desires of the human heart; and, as our author remarks, he seems to take the common sense view without entertaining any thought of nice philosophical distinction. We cannot for a moment suppose the apostle to say - “the evil is not to be traced to God, but to a harmless propensity.”
+
+The whole passage, with the words and figures which are used, show that the idea in the apostle’s mind was that of an enticing harlot. The επιθυμια epithumia is personified. She persuades the understanding and will into her impure embrace. The result of this fatal union is the “conception” and ultimate “bringing forth” of actual sin, which again brings forth death. This is the true genealogy of sin (McKnight); and to say that the επιθυμια epithumia, or evil desire, of which the apostle says that it is the “origo mali,” is harmless, - is to contradict him, and Paul also, who in a parallel passage says that he had not known the επιθυμια epithumia, or inward desire after forbidden objects, to be sinful, unless the law had enlightened him and said “thou shalt not covet.” Mr. Scott has spoken in strong terms of the folly of some parties who understand επιθυμια epithumia. Here only of the desire of sensual gross indulgence, to the exclusion of other sinful desires; but the extreme of interpreting it as meaning nothing sinful at all, deserves equal reprehension. The reader, however, will notice that the author does not venture on this assertion. He says “it may be so,” and otherwise modifies his view.)
+
+## 1:14 :: clarke
+Verse 14. But every man is tempted] Successfully solicited to sin, when he is drawn away of his own lust-when, giving way to the evil propensity of his own heart, he does that to which he is solicited by the enemy of his soul.
+
+Among the rabbins we find some fine sayings on this subject. In Midrash hanaalam, fol. 20, and Yalcut Rubeni, fol. 17, it is said: "This is the custom of evil concupiscence, יצר הרע yetser hara: To-day it saith, Do this; to-morrow, Worship an idol. The man goes and worships. Again it saith, Be angry."
+
+"Evil concupiscence is, at the beginning, like the thread of a spider's web; afterwards it is like a cart rope." Sanhedrim, fol. 99.
+
+In the words, drawn away by his own lust and enticed, ὑπο της ιδιας επιθυμιας εξελκομενος και δελεαζομενος, there is a double metaphor; the first referring to the dragging a fish out of the water by a hook which it had swallowed, because concealed by a bait; the second, to the enticements of impure women, who draw away the unwary into their snares, and involve them in their ruin. Illicit connections of this kind the writer has clearly in view; and every word that he uses refers to something of this nature, as the following verse shows.
+
+## 1:14 :: trapp
+14 But every man is tempted, when he is drawn away of his own lust, and enticed.
+
+Ver. 14. Drawn away of his lust] Δελεαζομενος, Satan hath only a persuading sleight, not an enforcing might. Our own concupiscence carries the greatest stroke.
+
+And enticed] As the silly fish is by the bait covering the hook, being first drawn aside into the clear water. {a} Or as the unwary younker, drawn to folly by some subtle she-sinner; who thereupon conceiveth, and bringeth forth a bastardly brood.
+
+{a} Δελεαρ, quasi δολεαρ, a δολος.
+
+## 1:14 :: wesley
+Every man is tempted, when - In the beginning of the temptation. He is drawn away - Drawn out of God, his strong refuge. By his own desire - We are therefore to look for the cause of every sin, in, not out of ourselves. Even the injections of the devil cannot hurt before we make them our own. And every one has desires arising from his own constitution, tempers, habits, and way of life. And enticed - In the progress of the temptation, catching at the bait: so the original word signifies.
 
 ## 1:15 :: calvin
 15 Then when lust hath conceived. He first calls that lust which is not any kind of evil affection or desire, but that which is the fountain of all evil affections; by which, as he shews, are conceived vicious broods, which at length break forth into sins. It seems, however, improper, and not according to the usage of Scripture, to restrict the word sin to outward works, as though indeed lust itself were not a sin, and as though corrupt desires, remaining closed up within and suppressed, were not so many sins. But as the use of a word is various, there is nothing unreasonable if it be taken here, as in many other places, for actual sin. And the Papists ignorantly lay hold on this passage, and seek to prove from it that vicious, yea, filthy, wicked, and the most abominable lusts are not sins, provided there is no assent; for James does not shew when sin begins to be born, so as to be sin, and so accounted by God, but when it breaks forth. For he proceeds gradually and shews that the consummation of sin is eternal death, and that sin arises from depraved desires, and that these depraved desires or affections have their root in lust. It hence follows that men gather fruit in eternal perdition, and fruit which they have procured for themselves. By perfected sin, therefore, I understand, not any one act of sin perpetrated, but the completed course of sinning. For though death is merited by every sin whatever, yet it is said to be the reward of an ungodly and wicked life. Hence is the dotage of those confuted who conclude from these words, that sin is not mortal until it breaks forth, as they say, into an external act. Nor is this what James treats of; but his object was only this, to teach that there is in us the root of our own destruction. James 1:16-18 16 Do not err, my beloved brethren. 16 Ne erretis, fratres mei dilecti: 17 Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning. 17 Omnis donatio bona et omne donum perfectum desursum est, descendens a Patre luminum; apud quem non est transmutatio, aut conversionis obumbratio. 18 Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures. 18 Is sua voluntate genuit nos veritatis, ut essemus primitiae quaedam suaram creaturarum.
@@ -330,6 +948,63 @@ bringeth forth death; as the first sin of man brought death into the world, brou
 ## 1:15 :: jfb
 The guilty union is committed by the will embracing the temptress. "Lust," the harlot, then, "brings forth sin," namely, of that kind to which the temptation inclines. Then the particular sin (so the Greek implies), "when it is completed, brings forth death," with which it was all along pregnant [ALFORD]. This "death" stands in striking contrast to the "crown of life" (Jam 1:12) which "patience" or endurance ends in, when it has its "perfect work" (Jam 1:4). He who will fight Satan with Satan's own weapons, must not wonder if he finds himself overmatched. Nip sin in the bud of lust.
 
+## 1:15 :: poole
+Then when lust hath conceived; lust (compared to a harlot) may be said to conceive, when the heart is pleased with the motion, and yields some consent to it.
+
+It bringeth forth sin; the birth of sin may be the complete consent of the will to it, or the outward act of it.
+
+And sin; actual sin, the fruit and product of original.
+
+When it is finished; sin is finished, when it is not only committed, but continued in, as the way and course of a man’s life.
+
+Bringeth forth death; not only temporal, but eternal. Or we may thus take the order and progress of sin: the first indeliberate motion of lust, is the temptation or bait, which by its pleasantness enticeth, and by its vehemency draws the heart after it (as the harlot, Pro 7:21, with the flattering of her lips forced the young man, telling him of the pleasure he should enjoy, Jam 1:14,16-18, and then he goes after her, Jam 1:22); the heart’s lingering about and being entangled with the delightful motion of lust, is its committing folly with it; when the full consent is joined, lust hath conceived; when the outward act is performed, sin is brought forth; and when sin is finished in a settled course, it brings forth death; which, though every sin do in the merit of it, yet sin only finished doth in the event.
+
+Objection. Doth not this imply lust, and its first motions, not to be sin?
+
+Answer. No: for;
+
+1. The least motions of it are forbidden, Mat 5:28; Rom 7:7.
+
+2. It is contrary to the law and Spirit of God, Rom 7:23,25; Ga 5:16,17.
+
+3. It is the fountain of impurity, and therefore is itself impure, Job 14:4; Mat 7:15,16; Jas 3:11.
+
+4. Evil thoughts defile a man, Mat 15:19; Act 8:22.
+
+Objection. How is lust said here to bring forth sin, when, Rom 7:8, sin is said to work lust?
+
+Answer. James calls the corrupt principle itself lust, and the actings of it, sin; whereas Paul calls the same principle sin, and the actings of it lust. And so both are true, lust, as a root, brings forth the acts of sin as its fruits; and sin as a root, brings forth actual lusts, as its fruits.
+
+## 1:15 :: barnes
+Then when lust hath conceived - Compare Job 15:35. The allusion here is obvious. The meaning is, when the desire which we have naturally is quickened, or made to act, the result is that sin is produced. As our desires of good lie in the mind by nature, as our propensities exist as they were created, they cannot be regarded as sin, or treated as such; but when they are indulged, when plans of gratification are formed, when they are developed in actual life, the effect is sin. In the mere desire of good, of happiness, of food, of raiment, there is no sin; it becomes sin when indulged in an improper manner, and when it leads us to seek that which is forbidden - to invade the rights of others, or in any way to violate the laws of God. The Rabbis have a metaphor which strongly expresses the general sense of this passage” - “Evil concupiscence is at the beginning like the thread of a spider’s web; afterwards it is like a cart rope.” Sanhedrin, fol. 99.
+
+It bringeth forth sin - The result is sin - open, actual sin. When that which is conceived in the heart is matured, it is seen to be sin. The design of all this is to show that sin is not to be traced to God, but to man himself; and in order to this, the apostle says that there is enough in the heart of man to account for all actual sin, without supposing that it is caused by God. The solution which he gives is, that there are certain propensities in man which, when they are suffered to act themselves out, will account for all the sin in the world. In regard to those native propensities themselves, he does not say whether he regards them as sinful and blameworthy or not; and the probability is, that he did not design to enter into a formal examination, or to make a formal statement, of the nature of these propensities themselves. He looked at man as he is as a creature of God - as endowed with certain animal propensities - as seen, in fact, to have strong passions by nature; and he showed that there was enough in him to account for the existence of sin, without bringing in the agency of God, or charging it on him.
+
+In reference to those propensities, it may be observed that there are two kinds, either of which may account for the existence of sin, but which are frequently both combined. There are, first, our natural propensities; those which we have as men, as endowed with an animal nature, as having constitutional desires to be gratified, and wants to be supplied. Such Adam had in innocence; such the Saviour had; and such are to be regarded as in no respect in themselves sinful and wrong. Yet they may, in our case, as they did in Adam, lead us to sin, because, under their strong influence, we may be led to desire that which is forbidden, or which belongs to another. But there are, secondly, the propensities and inclinations which we have as the result of the fall, and which are evil in their nature and tendency; which as a matter of course, and especially when combined with the former, lead to open transgression. It is not always easy to separate these, and in fact they are often combined in producing the actual guilt of the world. It often requires a close analysis of a man’s own mind to detect these different ingredients in his conduct, and the one often gets the credit of the other. The apostle James seems to have looked at it as a simple matter of fact, with a common sense view, by saying that there were “desires” (ἐπιθυμίας epithumias) in a man’s own mind which would account for all the actual sin in the world, without charging it on God. Of the truth of this, no one can entertain a doubt. - (See the supplementary note above at Jam 1:14.)
+
+And sin, when it is finished bringeth forth death - The result of sin when it is fully carried out, is death - death in all forms. The idea is, that death, in whatever form it exists, is to be traced to sin, and that sin will naturally and regularly produce it. There is a strong similarity between this declaration and that of the apostle Paul Rom 6:21-23; and it is probable that James had that passage in his mind. See the sentiment illustrated in the notes at that passage, and Rom 5:12 note. Any one who indulges in a sinful thought or corrupt desire, should reflect that it may end in death - death temporal and eternal. Its natural tendency will be to produce such a death. This reflection should induce us to check an evil thought or desire at the beginning. Not for one moment should we indulge in it, for soon it may secure the mastery and be beyond our control; and the end may be seen in the grave, and the awful world of woe.
+
+## 1:15 :: clarke
+Verse 15. When lust hath conceived] When the evil propensity works unchecked, it bringeth forth sin-the evil act between the parties is perpetrated.
+
+And sin, when it is finished] When this breach of the law of God and of innocence has been a sufficient time completed, it bringeth forth death-the spurious offspring is the fruit of the criminal connection, and the evidence of that death or punishment due to the transgressors.
+
+Any person acquainted with the import of the verbs συλλαμβανειν, τικτειν, and αποκυειν, will see that this is the metaphor, and that I have not exhausted it. συλλαμβανω signifies concipio sobolem, quae comprehenditur utero; concipio foetum; - τικτω, pario, genero, efficio; - αποκυεω ex απο et κυω, praegnans sum, in utero gero. Verbum proprium praegnantium, quae foetum maturum emittunt. Interdum etiam gignendi notionem habet.-MAIUS, Obser. Sacr., vol. ii., page 184. Kypke and Schleusner.
+
+Sin is a small matter in its commencement; but by indulgence it grows great, and multiplies itself beyond all calculation. To use the rabbinical metaphor lately adduced, it is, in the commencement, like the thread of a spider's web-almost imperceptible through its extreme tenuity or fineness, and as easily broken, for it is as yet but a simple irregular imagination; afterwards it becomes like a cart rope-it has, by being indulged produced strong desire and delight; next consent; then, time, place, and opportunity serving, that which was conceived in the mind, and finished in that purpose, is consummated by act.
+
+"The soul, which the Greek philosophers considered as the seat of the appetites and passions, is called by Philo τοθηλυ, the female part of our nature; and the spirit τοαρρεν, the male part. In allusion to this notion, James represents men's lust as a harlot; which entices their understanding and will into its impure embraces, and from that conjunction conceives sin. Sin, being brought forth, immediately acts, and is nourished by frequent repetition, till at length it gains such strength that in its turn it begets death. This is the true genealogy of sin and death. Lust is the mother of sin, and sin the mother of death, and the sinner the parent of both." See Macknight.
+
+## 1:15 :: trapp
+15 Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.
+
+Ver. 15. When lust hath conceived] As the plot of all diseases lies in the humours of the body; so of all sin, in the lust of the soul. There is in it a πανσπερμια, a tacit consent, a seed plot of all sin. {a} The Papists say (but falsely) that it is the smallest of all sins, not deserving any more of God’s wrath than only a want of his beatific presence, and that too without any pain or sorrow of mind from the apprehension of so great a loss. There are also of ours that say, That it is not forbidden by the law; but sure we are, it is cursed and condemned (and therefore forbidden) by the law.
+
+{a} Empedoclis vocabulum apud Aristot.
+
+## 1:15 :: wesley
+Then desire having conceived - By our own will joining therewith. Bringeth forth actual sin - It doth not follow that the desire itself is not sin. He that begets a man is himself a man. And sin being perfected - Grown up to maturity, which it quickly does. Bringeth forth death - Sin is born big with death.
+
 ## 1:16 :: calvin
 16 Do not err. This is an argument from what is opposite; for as God is the author of all good, it is absurd to suppose him to be the author of evil. To do good is what properly belongs to him, and according to his nature; and from him all good things come to us. Then, whatever evil he does, is not agreeable to his nature. But as it sometimes happens, that he who quits himself well through life, yet in some things fails, he meets this doubt by denying that God is mutable like men. But if God is in all things and always like himself, it hence follows that well-doing is his perpetual work.
 
@@ -347,6 +1022,23 @@ Do not err, my beloved brethren. For to make God the author of sin, or to charge
 
 ## 1:16 :: jfb
 Do not err in attributing to God temptation to evil; nay (as he proceeds to show), "every good," all that is good on earth, comes from God.
+
+## 1:16 :: poole
+Viz. in imputing your sins to God, and saying, that when you are tempted you are tempted of him.
+
+## 1:16 :: barnes
+Do not err, my beloved brethren - This is said as if there were great danger of error in the point under consideration. The point on which he would guard them, seems to have been in respect to the opinion that God was the author of sin, and that the evils in the world are to be traced to him. There was great danger that they would embrace that opinion, for experience has shown that it is a danger into which men are always prone to fall. Some of the sources of this danger have been already alluded to. Notes, Jam 1:13. To meet the danger he says that, so far is it from being true that God is the source of evil, he is in fact the author of all that is good: every good gift, and every perfect gift Jam 1:17, is from him, Jam 1:18.
+
+## 1:16 :: clarke
+Verse 16. Do not err] By supposing that God is the author of sin, or that he impels any man to commit it.
+
+## 1:16 :: trapp
+16 Do not err, my beloved brethren.
+
+Ver. 16. Do not err] Wander not, as wandering stars, to whom is reserved the blackness of darkness for ever, Judges 1:13, by seeking to father your faults upon God, as Adam did, Genesis 3:12.
+
+## 1:16 :: wesley
+Do not err - It is a grievous error to ascribe the evil and not the good which we receive to God.
 
 ## 1:17 :: calvin
 This reasoning is far different from that of Plato, who maintained that no calamities are sent on men by God, because he is good; for though it is just that the crimes of men should be punished by God, yet it is not right, with regard to him, to regard among evils that punishment which he justly inflicts. Plato, indeed, was ignorant; but James, leaving to God his right and office of punishing, only removes blame from him. This passage teaches us, that we ought to be so affected by God’s innumerable blessings, which we daily receive from his hand, as to think of nothing but of his glory; and that we should abhor whatever comes to our mind, or is suggested by others, which is not compatible with his praise. God is called the Father of lights, as possessing all excellency and the highest dignity. And when he immediately adds, that there is in him no shadow of turning, he continues the metaphor; so that we may not measure the brightness of God by the irradiation of the sun which appears to us.
@@ -371,6 +1063,45 @@ from above--(Compare Jam 3:15).
 Father of lights--Creator of the lights in heaven (compare Job 38:28 [ALFORD]; Gen 4:20-21; Heb 12:9). This accords with the reference to the changes in the light of the heavenly bodies alluded to in the end of the verse. Also, Father of the spiritual lights in the kingdom of grace and glory [BENGEL]. These were typified by the supernatural lights on the breastplate of the high priest, the Urim. As "God is light, and in Him is no darkness at all" (Jo1 1:5), He cannot in any way be the Author of sin (Jam 1:13), which is darkness (Joh 3:19).
 
 no variableness . . . shadow of turning-- (Mal 3:6). None of the alternations of light and shadow which the physical "lights" undergo, and which even the spiritual lights are liable to, as compared with God. "Shadow of turning," literally, the dark "shadow-mark" cast from one of the heavenly bodies, arising from its "turning" or revolution, for example, when the moon is eclipsed by the shadow of the earth, and the sun by the body of the moon. BENGEL makes a climax, "no variation--not even the shadow of a turning"; the former denoting a change in the understanding; the latter, in the will.
+
+## 1:17 :: poole
+Every good gift; Greek, giving; and so it may be distinct from gift in the next clause; to show, that whereas men sometimes give good gifts in all evil way, and with an evil mind, God’s giving, as well as gift, is always good; and therefore when we receive any thing of him, we should look not only to the thing itself, but to his bounty and goodness in giving it. Or, it may be rendered as our translators do, gift, and so the word is sometimes used by profane writer’s themselves; and then, though it may be implied, that all good gifts, and of all kinds, of nature and of grace, are from God, yet the apostle’s design in this place being to prove that God is not the author of sin, good gifts may most fairly be understood the best gifts, those of grace, (spiritual blessings, Eph 1:3), such being contrary to sin, and destructive of it, in one of which he instanceth, viz. regeneration, Jam 1:18.
+
+And every perfect gift; the highest degree of good gifts, those that perfect us most; to intimate, that all the parts and steps of spiritual life, from the first beginning of grace in regeneration to the consummation of it in glory, are of God.
+
+Is from above; i.e. from heaven, Joh 3:27,31; and heaven is put for God that dwells there, Luk 15:21.
+
+And cometh down from the Father; the Creator, Author, or First Cause, as Heb 12:9; it is spoken after the manner of the Hebrews: see Gen 4:20,21.
+
+Of lights; God is the author of all perfection, and so of corporeal light; but here we are to understand spiritual light, the light of knowledge, faith, holiness, as opposed to the darkness of ignorance, unbelief, sin; of which he cannot be the author.
+
+With whom is no variableness, neither shadow of turning: he here sets forth God as essentially and immutably good, and the Father of lights, by allusion to the sun, the fountain of corporeal light, and makes use of terms borrowed from astronomy. The sun, though it scattereth its beams every where, yet is not without its changes, parallaxes, and diversities of aspects, not only sometimes clear and sometimes eclipsed, but one while in the east, another in the south, then in the west; nor without its turnings in its annual course from tropic to tropic, (to which the Greek word here used seems to allude), its various accesses and recesses, by reason of which it casts different shadows: but God is always the same, like himself, constant in the emanations of his goodness, without casting any dark shadow of evil, which might infer a change in him.
+
+## 1:17 :: barnes
+Every good gift and every perfect gift - The difference between good and perfect here, it is not easy to mark accurately. It may be that the former means that which is benevolent in its character and tendency; the latter that which is entire, where there is nothing even apparently wanting to complete it; where it can be regarded as good as a whole and in all its parts. The general sense is, that God is the author of all good. Every thing that is good on the earth we are to trace to him; evil has another origin. Compare Mat 13:28.
+
+Is from above - From God, who is often represented as dwelling above - in heaven.
+
+And cometh down from the Father of lights - From God, the source and fountain of all light. Light, in the Scriptures, is the emblem ot knowledge, purity, happiness; and God is often represented as light. Compare 1Jo 1:5. Notes, 1Ti 6:16. There is, doubtless, an allusion here to the heavenly bodies, among which the sun is the most brilliant. It appears to us to be the great original fountain of light, diffusing its radiance overall worlds. No cloud, no darkness seems to come from the sun, but it pours its rich effulgence on the farthest part of the universe. So it is with God. There is no darkness in him 1Jo 1:5; and all the moral light and purity which there is in the universe is to be traced to him. The word Father here is used in a sense which is common in Hebrew (Compare the notes at Mat 1:1) as denoting that which is the source of anything, or that from which anything proceeds. Compare the notes at Isa 9:6.
+
+With whom is no variableness, neither shadow of turning - The design here is clearly to contrast God with the sun in a certain respect. As the source of light, there is a strong resemblance. But in the sun there are certain changes. It does not shine on all parts of the earth at the same time, nor in the same manner all the year. It rises and sets; it crosses the line, and seems to go far to the south, and sends its rays obliquely on the earth; then it ascends to the north, recrosses the line, and sends its rays obliquely on southern regions. By its revolutions it produces the changes of the seasons, and makes a constant variety on the earth in the productions of different climes. In this respect God is not indeed like the sun. With him there is no variableness, not even the appearance of turning. He is always the same, at all seasons of the year, and in all ages; there is no change in his character, his mode of being, his purposes and plans. What he was millions of ages before the worlds were made, he is now; what he is now, he will be countless millions of ages hence. We may be sure that whatever changes there may be in human affairs; whatever reverses we may undergo; whatever oceans we may cross, or whatever mountains we may climb, or in whatever worlds we may hereafter take up our abode, God is the same. The word which is here rendered “variableness” (παραλλαγὴ parallagē) occurs nowhere else in the New Testament. It means change, alteration, vicissitude, and would properly be applied to the changes observed in astronomy. See the examples quoted in Wetstein. The phrase rendered “shadow of turning” would properly refer to the different shade or shadow cast by the sun from an object, in its various revolutions, in rising and setting, and in its changes at the different seasons of the year. God, on the other hand, is as if the sun stood in the meridian at noon-day, and never cast any shadow.
+
+## 1:17 :: clarke
+Verse 17. Every good gift and every perfect gift is from above] Whatever is good is from God; whatever is evil is from man himself. As from the sun, which is the father or fountain of light, all light comes; so from GOD, who is the infinite Fountain, Father, and Source of good, all good comes. And whatever can be called good, or pure, or light, or excellence of any kind, must necessarily spring from him, as he is the only source of all goodness and perfection.
+
+With whom is no variableness] The sun, the fountain of light to the whole of our system, may be obscured by clouds; or the different bodies which revolve round him, and particularly the earth, may from time to time suffer a diminution of his light by the intervention of other bodies eclipsing his splendour; and his apparent tropical variation, shadow of turning; when, for instance, in our winter, he has declined to the southern tropic, the tropic of Capricorn, so that our days are greatly shortened, and we suffer in consequence a great diminution both of light and heat. But there is nothing of this kind with God; he is never affected by the changes and chances to which mortal things are exposed. He occupies no one place in the universe; he fills the heavens and the earth, is everywhere present, sees all, pervades all, and shines upon all; dispenses his blessings equally to the universe; hates nothing that he has made; is loving to every man; and his tender mercies are over all his works: therefore he is not affected with evil, nor does he tempt, or influence to sin, any man. The sun, the source of light, rises and sets with a continual variety as to the times of both, and the length of the time in which, in the course of three hundred and sixty-five days, five hours, forty-eight minutes, and forty-eight seconds, it has its revolution through the ecliptic, or rather the earth has its revolution round the sun; and by which its light and heat are, to the inhabitants of the earth, either constantly increasing or decreasing: but God, the Creator and Preserver of all things, is eternally the same, dispensing his good and perfect gifts-his earthly and heavenly blessings, to all his creatures, ever unclouded in himself, and ever nilling EVIL and willing GOOD. Men may hide themselves from his light by the works of darkness, as owls and bats hide themselves in dens and caves of the earth during the prevalency of the solar light: but his good will to his creatures is permanent; he wills not the death of a sinner, but rather that he may come unto him and live; and no man walks in wretchedness or misery but he who will not come unto God that he may have life. See diagram and notes at the end of this chapter. See Clarke on Jas 1:27.
+
+## 1:17 :: trapp
+17 Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.
+
+Ver. 17. Every good gift, &c.] A hexameter verse in the Greek; as little intended perhaps by the apostle as the first line in Tacitus, which yet may be scanned a long verse.
+
+And perfect giving] Not temporals only (which are good gifts), but spirituals also, those perfect givings. The greatest excellencies in us do as much depend upon God as the effigies in the glass doth upon the face that causeth it; or as the light doth upon the sun, that father of all the light in the lower world.
+
+With whom is no variableness] παραλλαγη, no parallax, as there is with the sun, when he declines and leaves us darkling. This word notes the sun’s motion from east to west, as the following word τροπη, turning, notes his motion every year from north to south. That which the apostle would here assert is, that God tempts no man to evil, because he is unchangeably good, and can be no other.
+
+## 1:17 :: wesley
+No evil, but every good gift - Whatever tends to holiness. And every perfect gift - Whatever tends to glory. Descendeth from the Father of lights - The appellation of Father is here used with peculiar propriety. It follows, "he begat us." He is the Father of all light, material or spiritual, in the kingdom of grace and of glory. With whom is no variableness - No change in his understanding. Or shadow of turning - in his will. He infallibly discerns all good and evil; and invariably loves one, and hates the other. There is, in both the Greek words, a metaphor taken from the stars, particularly proper where the Father of lights is mentioned. Both are applicable to any celestial body, which has a daily vicissitude of day and night, and sometimes longer days, sometimes longer nights. In God is nothing of this kind. He is mere light. If there Is any such vicissitude, it is in ourselves, not in him.
 
 ## 1:18 :: calvin
 18 Of his own will. He now brings forward a special proof of the goodness of God which he had mentioned, even that he has regenerated us unto eternal life. This invaluable benefit every one of the faithful feels in himself. Then the goodness of God, when known by experience, ought to remove from them all a contrary opinion respecting him. When he says that God of his own will, or spontaneously, hath begotten us, he intimates that he was induced by no other reason, as the will and counsel of God are often set in opposition to the merits of men. What great thing, indeed, would it have been to say that God was not constrained to do this? But he impresses something more, that God according to his own goodwill hath begotten us, and has been thus a cause to himself. It hence follows that it is natural to God to do good. But this passage teaches us, that as our election before the foundation of the world was gratuitous, so we are illuminated by the grace of God alone as to the knowledge of the truth, so that our calling corresponds with our election. The Scripture shews that we have been gratuitously adopted by God before we were born. But James expresses here something more, that we obtain the right of adoption, because God does also call us gratuitously. (Ephesians 1:4, 5.) Farther, we hence learn, that it is the peculiar office of God spiritually to regenerate us; for that the same thing is sometimes ascribed to the ministers of the gospel, means no other thing than this, that God acts through them; and it happens indeed through them, but he nevertheless alone doeth the work. The word begotten means that we become new men, so that we put off our former nature when we are effectually called by God. He adds how God begets us, even by the word of truth, so that we may know that we cannot enter the kingdom of God by any other door. That we should be a kind of firstfruits of his creatures. The word τινὰ, “some,” has the meaning of likeness, as though he had said, that we are in a manner firstfruits. But this ought not to be restricted to a few of the faithful; but it belongs to all in common. For as man excels among all creatures, so the Lord elects some from the whole mass and separates them as a holy offering, to himself. It is no common nobility into which God extols his own children. Then justly are they said to be excellent as firstfruits, when God’s image is renewed in them. James 1:19-21 19 Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath: 19 Itaque, fratres mei dilecti, sit omnis homo celer ad audiendum, tardus autem ad loquendum, tardus ad iram: 20 For the wrath of man worketh not the righteousness of God. 20 Ira enim hominus justitiam Dei non operatur. 21 Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls. 21 Quapropter deposita omni inmunditie, et redundantia malitiae, cum mansuetudine suscipite insitum sermonem qui potest servare animas vestras.
@@ -397,6 +1128,45 @@ word of truth--the Gospel. The objective mean, as faith is the appropriating mea
 
 a kind of first-fruits--Christ is, in respect to the resurrection, "the first-fruits" (Co1 15:20, Co1 15:23): believers, in respect to regeneration, are, as it were, first-fruits (image from the consecration of the first-born of man, cattle, and fruits to God; familiar to the Jews addressed), that is, they are the first of God's regenerated creatures, and the pledge of the ultimate regeneration of the creation, Rom 8:19, Rom 8:23, where also the Spirit, the divine agent of the believer's regeneration, is termed "the first-fruits," that is, the earnest that the regeneration now begun in the soul, shall at last extend to the body too, and to the lower parts of creation. Of all God's visible creatures, believers are the noblest part, and like the legal "first-fruits," sanctify the rest; for this reason they are much tried now.
 
+## 1:18 :: poole
+Of his own will; out of his mere good pleasure, as the original cause, and not moved to it by any dignity or merit in us, Eph 1:9; 2Ti 1:9.
+
+Begat he us; by a spiritual generation, whereby we are new born, and are made partakers of a Divine nature, Joh 1:13; 1Pe 1:3,23.
+
+With the word of truth; i.e. the word of the gospel, as the instrument or means whereby we are regenerated: why it is called
+
+the word of truth, see Eph 1:13.
+
+That we should be a kind of first-fruits; i.e. most excellent creatures, being singled out and separated from the rest, and consecrated to God, as under the law the first-fruits were, Rev 14:4.
+
+Of his creatures; viz. reasonable creatures; the word creature being elsewhere restrained to men: see Mar 16:15; Col 1:15.
+
+## 1:18 :: barnes
+Of his own will - Greek “willing.” βουληθεὶς boulētheis. The idea is, that the fact that we are “begotten” to be his children is to be traced solely to his will. He purposed it, and it was done. The antecedent in the case on which all depended was the sovereign will of God. See this sentiment explained in the notes at Joh 1:13. Compare the notes at Eph 1:5. When it is said, however, that he has done this by his mere will, it is not to be inferred that there was no reason why it should be done, or that the exercise of his will was arbitrary, but only that his will determined the matter, and that is the cause of our conversion. It is not to be inferred that there are not in all cases good reasons why God wills as he does, though those reasons are not often stated to us, and perhaps we could not comprehend them if they were. The object of the statement here seems to be to direct the mind up to God as the source of good and not evil; and among the most eminent illustrations of his goodness is this, that by his mere will, without any external power to control him, and where there could be nothing but benevolence, he has adopted us into his family, and given us a most exalted condition, as renovated beings, among his creatures.
+
+Begat he us - The Greek word here is the same which in Jam 1:15 is rendered “bringeth forth,” - “sin bringeth forth death.” The word is perhaps designedly used here in contrast with that, and the object is to refer to a different kind of production, or bringing forth, under the agency of sin, and the agency of God. The meaning here is, that we owe the beginning of our spiritual life to God.
+
+With the word of truth - By the instrumentality of truth. It was not a mere creative act, but it was by truth as the seed or germ. There is no effect produced in our minds in regeneration which the truth is not fitted to produce, and the agency of God in the case is to secure its fair and full influence on the soul.
+
+That we should be a kind of first-fruits of his creatures - Compare Eph 1:12. For the meaning of the word rendered “first-fruits,” see the note at Rom 8:23. Compare Rom 11:6; Rom 16:5; 1Co 15:20, 1Co 15:23; 1Co 16:15; Rev 14:4. It does not elsewhere occur in the New Testament It denotes, properly, that which is first taken from anything; the portion which was usually offered to God. The phrase here does not primarily denote eminence in honor or degree, but refers rather to time - the first in time; and in a secondary sense it is then used to denote the honor attached to that circumstance. The meaning here is, either.
+
+(1)That, under the gospel, those who were addressed by the apostles had the honor of being first called into his kingdom as a part of that glorious harvest which it was designed to gather in this world, and that the goodness of God was manifested in thus furnishing the first-fruits of a most glorious harvest; or,
+
+(2)The reference may be to the rank and dignity which all who are born again would have among the creatures of God in virtue of the new birth.
+
+## 1:18 :: clarke
+Verse 18. Of his own will begat he us] God's will here is opposed to the lust of man, Jas 1:15; his truth, the means of human salvation, to the sinful means referred to in the above verse; and the new creatures, to the sin conceived and brought forth, as above. As the will of God is essentially good, all its productions must be good also; as it is infinitely pure, all its productions must be holy. The word or doctrine of truth, what St. Paul calls the word of the truth of the Gospel, Col 1:5, is the means which God uses to convert souls.
+
+A kind of first fruits] By creatures we are here to understand the Gentiles, and by first fruits the Jews, to whom the Gospel was first sent; and those of them that believed were the first fruits of that astonishing harvest which God has since reaped over the whole Gentile world. See Clarke on Ro 8:19, &c. There is a remarkable saying in Philo on this subject, De Allegoris, lib. ii. p. 101: God begat Isaac, for he is the father of the perfect nature, σπειρων εν ταις ψυχαις, sowing seed in souls, and begetting happiness.
+
+## 1:18 :: trapp
+18 Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.
+
+Ver. 18. Of his own will begat he us] Gr. απεκυησε, brought he us forth, as a special instance of his free grace and fatherly goodness, Ephesians 1:4-5. The word properly signifies, He did the office of a mother to us, the bringing us into the light of life. The Hebrew word ילד also signifieth genuit, peperit, parturiit; et est proprium feminarum: quamvis eleganter de viro etiam et aliis rebus dicatur, to bring forth. (Marenus in Arca Noae.)
+
+## 1:18 :: wesley
+Of his own will - Most loving, most free, most pure, just opposite to our evil desire, Jas 1:15. Begat he us - Who believe. By the word of truth - The true word, emphatically so termed; the gospel. That we might be a kind of first - fruits of his creatures - Christians are the chief and most excellent of his visible creatures; and sanctify the rest. Yet he says, A kind of - For Christ alone is absolutely the first - fruits.
+
 ## 1:19 :: calvin
 19 Let every man. Were this a general sentence, the inference would be farfetched; but as he immediately adds a sentence respecting the word of truth suitable to the last verse, I doubt not but that he accommodates this exhortation peculiarly to the subject in hand. Having then set before us the goodness of God, he shews how it becomes us to be prepared to receive the blessing which he exhibits towards us. And this doctrine is very useful, for spiritual generation is not a work of one moment. Since some remnants of the old man ever abide in us, we must necessarily be through life renewed, until the flesh be abolished; for either our perverseness, or arrogance, or sloth, is a great impediment to God in perfecting in us his work. Hence, when James would have us to be swift to hear, he commends promptitude, as though he had said, “When God so freely and kindly presents himself to you, you also ought to render yourselves teachable, lest your slowness should cause him to desist from speaking.” But inasmuch as we do not calmly hear God speaking to us, when we seem to ourselves to be very wise, but by our haste interrupt him when addressing us, the Apostle requires us to be silent, to be slow to speak. And, doubtless, no one can be a true disciple of God, except he hears him in silence. He does not, however, require the silence of the Pythagorean school, so that it should not be right to inquire whenever we desire to learn what is necessary to be known; but he would only have us to correct and restrain our forwardness, that we may not, as it commonly happens, unseasonably interrupt God, and that as long as he opens his sacred mouth, we may open to him our hearts and our ears, and not prevent him to speak. Slow to wrath. Wrath also, I think, is condemned with regard to the hearing which God demands to be given to him, as though making a tumult it disturbed and impeded him, for God cannot be heard except when the mind is calm and sedate. Hence, he adds, that as long as wrath bears rule there is no place for the righteousness of God. In short, except the heat of contention be banished, we shall never observe towards God that calm silence of which he has just spoken.
 
@@ -422,6 +1192,51 @@ slow to speak-- (Pro 10:19; Pro 17:27-28; Ecc 5:2). A good way of escaping one k
 
 slow to wrath-- (Jam 3:13-14; Jam 4:5). Slow in becoming heated by debate: another Jewish fault (Rom 2:8), to which much speaking tends. TITTMANN thinks not so much "wrath" is meant, as an indignant feeling of fretfulness under the calamities to which the whole of human life is exposed; this accords with the "divers temptations" in Jam 1:2. Hastiness of temper hinders hearing God's word; so Naaman, Kg2 5:11; Luk 4:28.
 
+## 1:19 :: poole
+Let every man be swift to hear; prompt and ready to hear God speaking in
+
+the word of truth, before mentioned.
+
+Slow to speak; either silently and submissively hear the word, or speak not rashly and precipitately of the things of faith, but be well furnished yourselves with spiritual knowledge, ere you take upon you to teach others.
+
+Slow to wrath; either, be not angry at the word, or the dispensers of it, though it come close to your consciences, and discover your secret sins; the word is salt, do not quarrel if it make your sores smart, being it will keep them from festering: or, be not angrily prejudiced against those that dissent from you.
+
+For the wrath of man: that anger which is merely human, and generally sinful, inordinate passion and carnal zeal.
+
+Worketh not the righteousness of God; will not accomplish the ends of the word in you, viz. to work that righteousness which in the word God prescribes you. But here is withal a meiosis in the words, less being spoken than is intended; it is implied therefore, that the wrath of man hinders the operation of the word, and disposeth to that unrighteousness which is forbidden by it.
+
+## 1:19 :: barnes
+Wherefore, my beloved brethren - The connection is this: “since God is the only source of good; since he tempts no man; and since by his mere sovereign goodness, without any claim on our part, we have had the high honor conferred on us of being made the first-fruits of his creatures, we ought to be ready to hear his voice, to subdue all our evil passions, and to bring our souls to entire practical obedience.” The necessity of obedience, or the doctrine that the gospel is not only to be learned but practiced, is pursued at length in this and the following chapter. The particular statement here Jam 1:19-21 is, that religion requires us to be meek and docile; to lay aside all irritability against the truth, and all pride of opinion, and all corruption of heart, and to receive meekly the ingrafted word. See the analysis of the chapter.
+
+Let every man be swift to hear, slow to speak - That is, primarily, to hear God; to listen to the instructions of that truth by which we have been begotten, and brought into so near relation to him. At the same time, though this is the primary sense of the phrase here, it may be regarded as inculcating the general doctrine that we are to be more ready to hear than to speak; or that we are to be disposed to learn always, and from any source. Our appropriate condition is rather that of learners than instructors; and the attitude of mind which we should cultivate is that of a readiness to receive information from any quarter. The ancients have some sayings on this subject which are well worthy of our attention. “Men have two ears, and but one tongue, that they should hear more than they speak.” “The ears are always open, ever ready to receive instruction; but the tongue is surrounded with a double row of teeth, to hedge it in, and to keep it within proper bounds.” See Benson. So Valerius Maximus, vii. 2.
+
+“How noble was the response of Xenocrates! When he met the reproaches of others with a profound silence, someone asked him why he alone was silent. ‘Because,’ says he, ‘I have sometimes had occasion to regret that I have spoken, never that I was silent.’” See Wetstein. So the son of Sirach, “Be swift to hear, and with deep consideration (ἐν μακροθυμίᾳ en makrothumia) give answer.” So the Rabbis have some similar sentiments. “Talk little and work much.” Pirkey Aboth. c. i. 15. “The righteous speak little and do much; the wicked speak much and do nothing.” Bava Metsia, fol. 87. A sentiment similar to that before us is found in Ecc 5:2. “Be not rash with thy mouth, and let not thine heart be hasty to utter anything before God.” So Pro 10:19. “In the multitude of words there wanteth not sin.” Pro 13:3. “He that keepeth his mouth keepeth his life.” Pro 15:2. “The tongue of the wise useth knowledge aright, but the mouth of fools poureth out foolishness.”
+
+Slow to wrath - That is, we are to govern and restrain our temper; we are not to give indulgence to excited and angry passions. Compare Pro 16:32, “He that is slow to anger is greater than the mighty; and he that ruleth his spirit than he that taketh a city.” See also on this subject, Job 5:2; Pro 11:17; Pro 13:10; Pro 14:16; Pro 15:18; Pro 19:19; Pro 22:24; Pro 25:28; Ecc 7:9; Rom 12:17; 1Th 5:14; 1Pe 3:8. The particular point here is, however, not that we should be slow to wrath as a general habit of mind, which is indeed most true, but in reference particularly to the reception of the truth. We should lay aside all anger and wrath, and should come to the investigation of truth with a calm mind, and an imperturbed spirit. A state of wrath or anger is always unfavorable to the investigation of truth. Such an investigation demands a calm spirit, and he whose mind is excited and enraged is not in a condition to see the value of truth, or to weigh the evidence for it.
+
+## 1:19 :: clarke
+Verse 19. Swift to hear] Talk little and work much, is a rabbinical adage.-Pirkey Aboth, cap. i. 15.
+
+The righteous speak little, and do much; the wicked speak much, and do nothing.-Bava Metzia, fol. 87.
+
+The son of Sirach says, cap. v. 11: Γινου ταχυς εν τῃ ακροασει σου, και εν μακροθυμιᾳ φθεγγου αποκρισιν. "Be swift to hear, and with deep consideration give answer."
+
+Slow to wrath] "There are four kinds of dispositions," says the Midrash hanaalam, cap. v. 11: "First, Those who are easily incensed, and easily pacified; these gain on one hand, and lose on the other. Secondly, Those who are not easily incensed, but are difficult to be appeased; these lose on the one hand, and gain on the other. Thirdly, Those who are difficult to be incensed, and are easily appeased; these are the good. Fourthly, Those who are easily angered, and difficult to be appeased; these are the wicked."
+
+Those who are hasty in speech are generally of a peevish or angry disposition. A person who is careful to consider what he says, is not likely to be soon angry.
+
+## 1:19 :: trapp
+19 Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:
+
+Ver. 19. Swift to hear] Reaching after that word of truth, the gospel, James 1:18, and drinking it in as the dry earth doth the dew of heaven. Life doth now enter into the soul at the ear, as at first death did, Genesis 3:19
+
+Slow to speak] We read often, "He that hath an ear to hear, let him hear;" but never, he that hath a tongue to speak, let him speak; for this we can do fast enough, without bidding. But hath not Nature taught us the same that the apostle here doth, by giving us two ears, and those open; and but one tongue, and that hedged in with teeth and lips? It is also tied and bound fast by the root, and hath for guides and counsellors the brain above and the heart beneath it. Hence your wisest men are most silent; for they know that as some gravel and mud passeth away with much water, so in many words there lacketh not sin.
+
+Slow to wrath] Slow to snuff at those that reprove you. {See Trapp on "Hebrews 13:22"} Rage not when touched, though to the quick.
+
+## 1:19 :: wesley
+Let every man be swift to hear - This is treated of from Jas 1:21 to the end of the next chapter. Slow to speak - Which is treated of in the third chapter. Slow to wrath - Neither murmuring at God, nor angry at his neighbour. This is treated of in the third, and throughout the fourth and fifth chapters.
+
 ## 1:20 :: geneva
 (s) That which God appoints.
 
@@ -430,6 +1245,20 @@ For the wrath of man worketh not the righteousness of God. This is so far from e
 
 ## 1:20 :: jfb
 Man's angry zeal in debating, as if jealous for the honor of God's righteousness, is far from working that which is really righteousness in God's sight. True "righteousness is sown in peace," not in wrath (Jam 3:18). The oldest and best reading means "worketh," that is, practiceth not: the received reading is "worketh," produceth not.
+
+## 1:20 :: barnes
+For the wrath of man worketh not the righteousness of God - Does not produce in the life that righteousness which God requires. Its tendency is not to incline us to keep the law, but to break it; not to induce us to embrace the truth, but the opposite. The meaning of this passage is not that our wrath will make God either more or less righteous; but that its tendency is not to produce that upright course of life, and love of truth, which God requires. A man is never sure of doing right under the influence of excited feelings; he may do that which is in the highest sense wrong, and which he will regret all his life. The particular meaning of this passage is, that wrath in the mind of man will not have any tendency to make him righteous. It is only that candid state of mind which will lead him to embrace the truth which can be hoped to have such an effect.
+
+## 1:20 :: clarke
+Verse 20. The wrath of man] A furious zeal in matters of religion is detestable in the sight of God; he will have no sacrifice that is not consumed by fire from his own altar. The zeal that made the Papists persecute and burn the Protestants, was kindled in hell. This was the wrath of man, and did not work any righteous act for God; nor was it the means of working righteousness in others; the bad fruit of a bad tree. And do they still vindicate these cruelties? Yes: for still they maintain that no faith is to be kept with heretics, and they acknowledge the inquisition.
+
+## 1:20 :: trapp
+20 For the wrath of man worketh not the righteousness of God.
+
+Ver. 20. For the wrath of man] Unless it be as Moses’ and Christ’s anger was, pure and free from guile and gall, prompting us to pity and pray for the party, Exodus 32:32; Mark 3:5.
+
+## 1:20 :: wesley
+The righteousness of God here includes all duties prescribed by him, and pleasing to him.
 
 ## 1:21 :: calvin
 21 Wherefore lay apart. He concludes by saying how the word of life is to be received. And first, indeed, he intimates that it cannot be rightly received except it be implanted, or strike roots in us. For the expression, to receive the implanted word, ought to be thus explained, “to receive it, that it may be really implanted.” For he alludes to seed often sown on and ground, and not received into the moist bosom of the earth; or to plants, which being cast on the ground, or laid on dead wood, soon wither. He then requires that it should be a living implanting, by which the word becomes as it were united with our heart. He at the same time shews the way and manner of this reception, even with meekness. By this word he means humility and the readiness of a mind disposed to learn, such as Isaiah describes when he says, “On whom does my Spirit rest, except on the humble and meek?” (Isaiah 57:15.) Hence it is, that so far profit in the school of God, because hardly one in a hundred renounces the stubbornness of his own spirit, and gently submits to God; but almost all are conceited and refractory. But if we desire to be the living plantation of God, we must subdue our proud hearts and be humble, and labor to become like lambs, so as to suffer ourselves to be ruled and guided by our Shepherd. But as men are never thus tamed, so as to have a calm and meek heart, except they are purged from depraved affections, so he bids us to lay aside uncleanness and redundancy of wickedness. And as James borrowed a comparison from agriculture, it was necessary for him to observe this order, to begin by rooting up noxious weeds. And since he addressed all, we may hence conclude that these are the innate evils of our nature, and that they cleave to us all; yea, since he addresses the faithful, he shews that we are never wholly cleansed from them in this life, but that they are continually sprouting up, and therefore he requires that care should be constantly taken to eradicate them. As the word of God is especially a holy thing; to be fitted to receive it, we must put off the filthy things by which we have been polluted. Under the word κακία, he comprehends hypocrisy and obstinacy as well as unlawful desires or lusts. Not satisfied with specifying the seat of wickedness as being in the soul of man, he teaches us that so abounding is the wickedness that dwells there, that it overflows, or that it rises up as it were into a heap; and doubtless, whosoever will well examine himself will find that there is within him an immense chaos of evils. Which is able to save. It is a high eulogy on heavenly truth, that we obtain through it a sure salvation; and this is added, that we may learn to seek and love and magnify the word as a treasure that is incomparable. It is then a sharp goad to chastise our idleness, when he says that the word which we are wont to hear so negligently, is the means of our salvation, though for this purpose the power of saving is not ascribed to the word, as if salvation is conveyed by the external sound of the word, or as if the office of saving is taken away from God and transferred elsewhere; for James speaks of the word which by faith penetrates into the hearts of men, and only intimates that God, the author of salvation, conveys it by his Gospel. James 1:22-27 22 But be ye doers of the word, and not hearers only, deceiving your own selves. 22 Estote factores sermones, et non auditores solum, fallentes vos ipsos.
@@ -464,6 +1293,57 @@ able to save--a strong incentive to correct our dulness in hearing the word: tha
 
 souls--your true selves, for the "body" is now liable to sickness and death: but the soul being now saved, both soul and body at last shall be so (Jam 5:15, Jam 5:20).
 
+## 1:21 :: poole
+Wherefore lay apart; not only restrain it, and keep it in; but put off, and throw it away as a filthy rag, Isa 30:22; see Eph 4:22; Col 3:8; 1Pe 2:1.
+
+All, of every kind.
+
+Filthiness; or, sordidness; a metaphor borrowed from the filth of the body, 1Pe 3:21, and thence transferred to the soul; and it here seems to imply, not only sensuality or covetousness, but all sorts of lusts, whereby men are defiled, 2Co 7:1; 2Pe 2:20.
+
+And superfluity of naughtiness; i.e. that naughtiness which is superfluous. That is said to be superfluous or redundant, which is more than should be in a thing; in which respect all sin is superfluous in the soul, as being that which should not be in it: and so this intimates that we are not only to lay apart more gross pollutions, but all the lusts of the flesh, and relics of old Adam, as being all superfluities which may well be spared, or excrements, (as some render the word, agreeably to the former metaphor), which should be cast away.
+
+And receive; not only into your heads by knowledge, but into your hearts by faith.
+
+With meekness; with humility, modesty, and gentleness, which makes men submissive to the truth of the word, and ready to learn of God even those things which are above their natural capacity, Psa 25:9; Isa 66:2; Mat 11:5,27; this is opposed to wrath, which makes men unteachable.
+
+The ingrafted word; either which is ingrafted or implanted, viz. ministerially, by the preachers of the gospel, 1Co 3:6,7; principally by the Spirit of God, who writes it in the heart, Jer 31:33. And thus it may be taken particularly for the word of the gospel, in opposition to the law, which came to men’s ears from without, and admonished them of their duty, but was not written in their hearts, or ingrafted thereto from them unto obedience to it. Or, that it may be ingrafted, i.e. intimately united to, or rooted in, the heart by a vital union; or made natural to it, (as some render the word), the heart being transformed by the power of it, and conformed to the precepts of it, 2Co 3:18; Rom 6:17.
+
+Which, viz. when received by faith, is able to save, instrumentally, as being the means wherein God puts forth his power in saving them, Rev 1:16.
+
+Your souls; yourselves; the soul, as the noblest part, is by a synecdoche put for the whole person: see 1Pe 1:9.
+
+## 1:21 :: barnes
+Wherefore - In view of the fact that God has begotten us for his own service; in view of the fact that excited feeling tends only to wrong, let us lay aside all that is evil, and submit ourselves wholly to the influence of truth.
+
+Lay apart all filthiness - The word here rendered filthiness, occurs nowhere else in the New Testament, It means properly filth; and then is applied to evil conduct considered as disgusting or offensive. Sin may be contemplated as a wrong thing; as a violation of law; as evil in its nature and tendency, and therefore to be avoided; or it may be contemplated as disgusting, offensive, loathsome. To a pure mind, this is one of its most odious characteristics; for, to such a mind, sin in any form is more loathsome than the most offensive object can be to any of the senses.
+
+And superfluity of haughtiness - Literally, “abounding of evil.” It is rendered by Doddridge, “overflowing of malignity;” by Tindal, “superfluity of maliciousness;” by Benson, “superfluity of malice;” by Bloomfield, “petulance.” The phrase “superfluity of haughtiness,” or of evil, does not exactly express the sense, as if we were only to lay aside that which abounded, or which is superfluous, though we might retain that which does not come under this description; but the object of the apostle is to express his deep abhorrence of the thing referred to by strong and emphatic language. He had just spoken of sin in one aspect, as filthy, loathsome, detestable; here he designs to express his abhorrence of it by a still more emphatic description, and he speaks of it not merely as an evil, but as an evil abounding, overflowing; an evil in the highest degree. The thing referred to had the essence of evil in it (κακία kakia); but it was not merely evil, it was evil that was aggravated, that was overflowing, that was eminent in degree (περισσείαν perisseian). The particular reference in these passages is to the reception of the truth; and the doctrine taught is, that a corrupt mind, a mind full of sensuality and wickedness, is not favorable to the reception of the truth. It is not fitted to see its beauty, to appreciate its value, to understand its just claims, or to welcome it to the soul. Purity of heart is the best preparation always for seeing the force of truth.
+
+And receive with meekness - That is, open the mind and heart to instruction, and to the fair influence of truth. Meekness, gentleness, docility, are everywhere required in receiving the instructions of religion, as they are in obtaining knowledge of any kind. See the notes at Mat 18:2-3.
+
+The engrafted word - The gospel is here represented under the image of that which is implanted or engrafted from another source; by a figure that would be readily understood, for the art of engrafting is everywhere known. Sometimes the gospel is represented under the image of seed sown (Compare Mar 6:14, following); but here it is under the figure of a shoot implanted or engrafted, that produces fruit of its own, whatever may be the original character of the tree into which it is engrafted. Compare the notes at Rom 11:17. The meaning here is, that we should allow the principles of the gospel to be thus engrafted on our nature; that however crabbed or perverse our nature may be, or however bitter and vile the fruits which it might bring forth of its own accord, it might, through the engrafted word, produce the fruits of righteousness.
+
+Which is able to save your souls - It is not, therefore, a weak and powerless thing, merely designed to show its own feebleness, and to give occasion for God to work a miracle; but it has power, and is adapted to save. Compare the notes at Rom 1:16; 1Co 1:18; 2Ti 3:15.
+
+## 1:21 :: clarke
+Verse 21. All filthiness] πασαν ροπαριαν. This word signifies any impurity that cleaves to the body; but applied to the mind, it implies all impure and unholy affections, such as those spoken of Jas 1:15, which pollute the soul; in this sense it is used by the best Greek writers.
+
+Superfluity of naughtiness] περισσειαν κακιας. The overflowing of wickedness. Perhaps there is an allusion here to the part cut off in circumcision, which was the emblem of impure desire; and to lessen that propensity, God, in his mercy, enacted this rite. Put all these evil dispositions aside, for they blind the soul, and render it incapable of receiving any good, even from that ingrafted word of God which otherwise would have saved their souls.
+
+The ingrafted word] That doctrine which has already been planted among you, which has brought forth fruit in all them that have meekly and humbly received it, and is as powerful to save your souls as the souls of those who have already believed. I think this to be the meaning of εμφυτον λογον, the ingrafted word or doctrine. The seed of life had been sown in the land; many of them had received it to their salvation; others had partially credited it, but not so as to produce in them any saving effects. Besides, they appear to have taken up with other doctrines, from which they had got no salvation; he therefore exhorts them to receive the doctrine of Christ, which would be the means of saving them unto eternal life. And when those who were Jews, and who had been originally planted by God as altogether a right vine, received the faith of the Gospel, it is represented as being ingrafted on that right stock, the pure knowledge of the true God and his holy moral law. This indeed was a good stock on which to implant Christianity. This appears to be what the apostle means by the ingrafted word, which is able to save the soul.
+
+## 1:21 :: trapp
+21 Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.
+
+Ver. 21. All filthiness] Gr. ρυπαριαν, the stinking filth of a pestilent ulcer. Sin is the devil’s vomit, the soul’s excrement, the superfluity or garbage of naughtiness, περισσειαν, as it is here called by an allusion to the garbage of the sacrifices cast into the brook Kedron, that is, into the town ditch. Retentio excrementorum est parens morborum. Out with it, therefore. Some say that the word rendered filthiness, properly signifies "the filth under the nails and armholes;" but translated to the mind, it signifies covetousness, as sordes in Latin; but here any kind of sin, especially inward, as superfluity may note outward evils, that do superfluere, float at top.
+
+Receive with meekness] It is ill sowing in a storm: so a stormy spirit will not suffer the word to take place.
+
+The engrafted word] εμφυτος, engrafted upon the heart, as the scion upon the stock, or sowed in the soul, and mingled with faith, that it may bring forth fruit to God.
+
+## 1:21 :: wesley
+Therefore laying aside - As a dirty garment. All the filthiness and superfluity of wickedness - For however specious or necessary it may appear to worldly wisdom, all wickedness is both vile, hateful, contemptible, and really superfluous. Every reasonable end may be effectually answered without any kind or degree of it. Lay this, every known sin, aside, or all your hearing is vain. With meekness - Constant evenness and serenity of mind. Receive - Into your ears, your heart, your life. The word - Of the gospel. Ingrafted - In believers, by regeneration, Jas 1:18 and by habit, Heb 5:14. Which is able to save your souls - The hope of salvation nourishes meekness.
+
 ## 1:22 :: calvin
 22 Be ye doers of the word. The doer here is not the same as in Romans 2:13, who satisfied the law of God and fulfilled it in every part, but the doer is he who from the heart embraces God’s word and testifies by his life that he really believes, according to the saying of Christ, “Blessed are they who hear God’s word and keep it,” (Luke 11:28;) for he shews by the fruits what that implanting is, before mentioned. We must further observe, that faith with all its works is included by James, yea, faith especially, as it is the chief work which God requires from us. The import of the whole is, that we ought to labor that the word of the Lord should strike root in us, so that it may afterwards fructify.
 
@@ -482,6 +1362,30 @@ and not hearers only; though the word should be heard swiftly and readily, and r
 Qualification of the precept, "Be swift to hear": "Be ye doers . . . not hearers only"; not merely "Do the word," but "Be doers" systematically and continually, as if this was your regular business. James here again refers to the Sermon on the Mount (Mat 7:21-29).
 
 deceiving your own selves--by the logical fallacy (the Greek implies this) that the mere hearing is all that is needed.
+
+## 1:22 :: poole
+But be ye doers of the word; the same as doers of the work, Jam 1:25, namely, which the word prescribes; q.d. Receive the word by faith into your hearts, and bring forth the fruit of it in your lives: see Luk 11:28; Joh 13:17.
+
+And not hearers only; not contenting yourselves with a bare hearing the word, though it have no influence upon you.
+
+Deceiving your own selves; playing the sophisters with, or putting a fallacy upon, yourselves; particularly, persuading yourselves into a good opinion of your state, merely because of your being hearers of the word, Mat 7:21.
+
+## 1:22 :: barnes
+But be ye doers of the word, and not hearers only - Obey the gospel, and do not merely listen to it. Compare Mat 7:21.
+
+Deceiving your own selves - It is implied here, that by merely hearing the word but not doing it, they would deceive their own souls. The nature of this deception was this, that they would imagine that that was all which was required, whereas the main thing was that they should be obedient. If a man supposes that by a mere punctual attendance on preaching, or a respectful attention to it, he has done all that is required of him, he is laboring under a most gross self-deception. And yet there are multitudes who seem to imagine that they have done all that is demanded of them when they have heard attentively the word preached. Of its influence on their lives, and its claims to obedience, they are utterly regardless.
+
+## 1:22 :: clarke
+Verse 22. But be ye doers of the word] They had heard this doctrine; they had believed it; but they had put it to no practical use. They were downright Antinomians, who put a sort of stupid, inactive faith in the place of all moral righteousness. This is sufficiently evident from the second chapter.
+
+Deceiving your own selves.] παραλογιζομενοι εαυτους. Imposing on your own selves by sophistical arguments; this is the meaning of the words. They had reasoned themselves into a state of carnal security, and the object of St. James is, to awake them out of their sleep.
+
+## 1:22 :: trapp
+22 But be ye doers of the word, and not hearers only, deceiving your own selves.
+
+Ver. 22. And not hearers only] The Panotii in Scythia are said to have such large ears, as that therewith they cover their whole bodies. (Isidore.) Such are our hearers only.
+
+Deceiving your own souls] Either as by false reckoning or false reasoning; Gr. παραλογιζομενοι, putting paralogisms and fallacies upon yourselves. For hypocrites may easily deceive not others only, but themselves too; as a drunken stage player, that in his drunkenness acting a king’s part, thinks himself a king indeed.
 
 ## 1:23 :: calvin
 23 He is like to a man. Heavenly doctrine is indeed a mirror in which God presents himself to our view; but so that we may be transformed unto his image, as Paul says in 2 Corinthians 3:18. But here he speaks of the external glance of the eye, not of the vivid and efficacious meditation which penetrates into the heart. It is a striking comparison, by which he briefly intimates, that a doctrine merely heard and not received inwardly into the heart avails nothing, because it soon vanishes away.
@@ -506,6 +1410,43 @@ not a doer--more literally, "a notdoer" [ALFORD]. The true disciple, say the rab
 
 his natural face--literally, "the countenance of his birth": the face he was born with. As a man may behold his natural face in a mirror, so the hearer may perceive his moral visage in God's Word. This faithful portraiture of man's soul in Scripture, is the strongest proof of the truth of the latter. In it, too, we see mirrored God's glory, as well as our natural vileness.
 
+## 1:23 :: poole
+He is like unto a man: the Greek word here used, properly signifies the sex, not the species, but is indifferently used by this apostle with the other, as Jam 1:12,20, so that by a man looking at his face in a glass, is meant any man or woman.
+
+Beholding his natural face; or, the face of his nativity, by a Hebraism, for natural face, as we translate it; i.e. his own face, that which nature gave him, or he was born with.
+
+In a glass; the word is here compared to a looking-glass: as the glass represents to us the features and complexions of our faces, whether beautiful or deformed; so the word shows us the true face of our souls, the beauty of God’s image when restored to them, and the spots of sin which so greatly disfigure them.
+
+## 1:23 :: barnes
+For if any be ... - The ground of the comparison in these verses is obvious. The apostle refers to what all persons experience, the fact that we do not retain a distinct impression of ourselves after we have looked in a mirror. While actually looking in the mirror, we see all our features, and can trace them distinctly; when we turn away, the image and the impression both vanish. When looking in the mirror, we can see all the defects and blemishes of our person; if there is a scar, a deformity, a feature of ugliness, it is distinctly before the mind; but when we turn away, that is “out of sight and out of mind.” When unseen it gives no uneasiness, and, even if capable of correction, we take no pains to remove it. So when we hear the word of God. It is like a mirror held up before us. In the perfect precepts of the law, and the perfect requirements of the gospel, we see our own short-comings and defects, and perhaps think that we will correct them. But we turn away immediately, and forget it all. If, however, we were doers of the word,” we should endeavor to remove all those defects and blemishes in our moral character, and to bring our whole souls into conformity with what the law and the gospel require. The phrase “natural face” (Greek: face of birth), means, the face or appearance which we have in virtue of our natural birth. The word glass here means mirror. Glass was not commonly used for mirrors among the ancients, but they were made of polished plates of metal. See the Isa 3:24 note, and Job 37:18 note.
+
+Jam 1:24
+
+For he beholdeth himself - While he looks in the mirror he sees his true appearance.
+
+And goeth his way, and straightway forgetteth - As soon as he goes away, he forgets it. The apostle does not refer to any intention on his part, but to what is known to occur as a matter of fact.
+
+What manner of than he was - How he looked; and especially if there was anything in his appearance that required correction.
+
+## 1:23 :: clarke
+Verse 23. Beholding his natural face in a glass] This metaphor is very simple, but very expressive. A man wishes to see his own face, and how, in its natural state, it appears; for this purpose he looks into a mirror, by which his real face, with all its blemishes and imperfections, is exhibited. He is affected with his own appearance; he sees deformities that might be remedied; spots, superfluities, and impurities, that might be removed. While he continues to look into the mirror he is affected, and wishes himself different to what he appears, and forms purposes of doing what he can to render his countenance agreeable. On going away he soon forgets what manner of person he was, because the mirror is now removed, and his face is no longer reflected to himself; and he no longer recollects how disagreeable he appeared, and his own resolutions of improving his countenance. The doctrines of God, faithfully preached, are such a mirror; he who hears cannot help discovering his own character, and being affected with his own deformity; he sorrows, and purposes amendment; but when the preaching is over, the mirror is removed, and not being careful to examine the records of his salvation, the perfect law of liberty, Jas 1:25, or not continuing to look therein, he soon forgets what manner of man he was; or, reposing some unscriptural trust in God's mercy, he reasons himself out of the necessity of repentance and amendment of life, and thus deceives his soul.
+
+## 1:23 :: trapp
+23 For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
+
+Ver. 23. His natural face] Gr. the face of his nativity, that wherewith he was born into the world. Pythagoras wished his scholars often to view themselves in a glass, that if they were well-favoured, they might likewise be well-conditioned; as if otherwise, they might make it up in virtue.
+
+" Si mihi difficilis formam natura negavit,
+
+Ingenio formae damna rependo meae."
+
+Ovid. Epist.
+
+The law is a crystal glass, wherein a man may soon see his spiritual deformities, and be advertised of his duty. {See Trapp on "James 1:25"}
+
+## 1:23 :: wesley
+Beholding his face in a glass - How exactly does the scripture glass show a man the face of his soul!
+
 ## 1:24 :: gill
 For he beholdeth himself, and goeth his way,.... He takes a slight glance of himself, and departs:
 
@@ -517,6 +1458,17 @@ beholdeth--more literally, "he contemplated himself and hath gone his way," that
 and . . . and--The repetition expresses hastiness joined with levity [BENGEL].
 
 forgetteth what manner of man he was--in the mirror. Forgetfulness is no excuse (Jam 1:25; Pe2 1:9).
+
+## 1:24 :: poole
+The remembrance of what his face is vanisheth as soon as his eye is off the glass; he remembers not the spots he saw in his face, to wipe them off. So he that sees the blemishes of his soul in the glass of the word, and doth not remember them to do them away, looks in that glass (i.e. hears the word) in vain.
+
+## 1:24 :: trapp
+24 For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was.
+
+Ver. 24. Straightway forgetteth] Naturalists make mention of a certain creature called cervarius, that though he be feeding never so hard and hungerly, if he cast but back his head, he forgets immediately the meat he was eating, and runs to look after new: the lynx is very sharp sighted, but also very forgetful; out of sight, out of mind straight.
+
+## 1:24 :: wesley
+He beheld himself, and went away - To other business. And forgot - But such forgetting does not excuse.
 
 ## 1:25 :: calvin
 25 The perfect law of liberty. After having spoken of empty speculation, he comes now to that penetrating intuition which transforms us to the image of God. And as he had to do with the Jews, he takes the word law, familiarly known to them, as including the whole truth of God. But why he calls it a perfect law, and a law of liberty, interpreters have not been able to understand; for they have not perceived that there is here a contrast, which may be gathered from other passages of Scripture. As long as the law is preached by the external voice of man, and not inscribed by the finger and Spirit of God on the heart, it is but a dead letter, and as it were a lifeless thing. It is, then, no wonder that the law is deemed imperfect, and that it is the law of bondage; for as Paul teaches in Galatians 4:24, separated from Christ, it generates to condemn and as the same shews to us in Romans 8:13, it can do nothing but fill us with diffidence and fear. But the Spirit of regeneration, who inscribes it on our inward parts, brings also the grace of adoption. It is, then, the same as though James had said, “The teaching of the law, let it no longer lead you to bondage, but, on the contrary, bring you to liberty; let it no longer be only a schoolmaster, but bring you to perfection: it ought to be received by you with sincere affection, so that you may lead a godly and a holy life.” Moreover, since it is a blessing of the Old Testament that the law of God should reform us, as it appears from Jeremiah 31:33, and other passages, it follows that it cannot be obtained until we come to Christ. And, doubtless, he alone is the end and perfection of the law; and James adds liberty, as an inseparable associate, because the Spirit of Christ never regenerates but that he becomes also a witness and an earnest of our divine adoption, so as to free our hearts from fear and trembling. And continueth. This is firmly to persevere in the knowledge of God; and when he adds, this man shall be blessed in his deed, or work, he means that blessedness is to be found in doing, not in cold hearing.
@@ -540,6 +1492,61 @@ continueth therein--contrasted with "goeth his way," Jam 1:24, continues both lo
 doer of the work--rather, "a doer of work" [ALFORD], an actual worker.
 
 blessed in his deed--rather, "in his doing"; in the very doing there is blessedness (Psa 19:11).
+
+## 1:25 :: poole
+But whose looketh into; viz. intently and earnestly, searching diligently into the mind of God. The word signifies a bowing down of the head to look into a thing; and is used of the disciples’ looking into Christ’s sepulchre, Luk 24:12; Joh 20:5; see 1Pe 1:12; and seems to be opposed to looking into a glass, which is more slight, and without such prying and inquisitiveness.
+
+The perfect law of liberty; the whole doctrine of the Scripture, or especially the gospel, called law, Rom 3:27, both as it is a rule, and by reason of the power it hath over the heart; and a law of liberty, because it shows the way to the best liberty, freedom from sin, the bondage of the ceremonial law, the rigour of the moral, and from the wrath of God; and likewise the way of serving God freely and ingenuously as children; and because, being received into the heart, it is accompanied with the Spirit of adoption who works this liberty, 2Co 3:17. It is called a perfect law, not only as being entire and without any defect, but as directing us to the greatest perfection, full conformity to God, and enjoyment of him, 2Ti 3:16,17.
+
+And continueth therein; perseveres in the study, belief, and obedience of this doctrine, {Psa 1:2} in all conditions, and under all temptations and afflictions. This seems to be opposed to him, who, when he hath looked in a glass, goes away, Jam 1:24. By which are set forth slight, superficial hearers, who do not continue in Christ’s word, Joh 8:31.
+
+He being not a forgetful hearer; Greek, hearer of forgetfulness, by a Hebraism, for a forgetful hearer; it answers to him in the former verse, that forgetteth what manner of man he was; and implies, not only not remembering the truths we have heard, but a not practising them, as appears by the next clause.
+
+But a doer of the work; viz. which the word directs him to do: the singular number is put for the plural; he means, he that reduceth what he hears into practice, Psa 103:18.
+
+This man shall be blessed in his deed; this is opposed to bare hearing, and the doer of the work is said to be blessed in or by his deed, as the evidence of his present begun blessedness, and the way to his future perfect happiness.
+
+## 1:25 :: barnes
+But whoso looketh - (παρακύψας parakupsas). This word means, to stoop down near by anything; to bend forward near, so as to look at anything more closely. See the word explained in the notes at 1Pe 1:12. The idea here is that of a close and attentive observation. The object is not to contrast the manner of looking in the glass, and in the law of liberty, implying that the former was a “careless beholding,” and the latter an attentive and careful looking, as Doddridge, Rosenmuller, Bloomfield, and others suppose; for the word used in the former case (κατενόησε katanoēse) implies intense or accurate observation, as really as the word used here; but the object is to show that if a man would attentively look into, and continue in the law of liberty, and not do as one who went away and forgot how he looked, he would be blessed. The emphasis is not in the manner of looking, it is on the duty of continuing or persevering in the observance of the law.
+
+The perfect law of liberty - Referring to the law of God or his will, however made known, as the correct standard of conduct. It is called the perfect law, as being wholly free from all defects; being just such as a law ought to be. Compare Psa 19:7. It is called the law of liberty, or freedom because it is a law producing freedom from the servitude of sinful passions and lusts. Compare Psa 119:45; Notes, Rom 6:16-18.
+
+And continueth therein - He must not merely look at the law, or see what he is by comparing himself with its requirements, but he must yield steady obedience to it. See the notes at Joh 14:21.
+
+This man shall be blessed in his deed - Margin, doing. The meaning is, that he shall be blessed in the very act of keeping the law. It will produce peace of conscience; it will impart happiness of a high order to his mind; it will exert a good influence over his whole soul. Psa 19:11. “In keeping of them there is great reward.”
+
+## 1:25 :: clarke
+Verse 25. But whoso looketh into the perfect law] The word παρακυψας, which we translate looketh into, is very emphatic, and signifies that deep and attentive consideration given to a thing or subject which a man cannot bring up to his eyes, and therefore must bend his back and neck, stooping down, that he may see it to the greater advantage. The law of liberty must mean the Gospel; it is a law, for it imposes obligations from God, and prescribes a rule of life; and it punishes transgressors, and rewards the obedient. It is, nevertheless, a law that gives liberty from the guilt, power, dominion, and influence of sin; and it is perfect, providing a fulness of salvation for the soul: and it may be called perfect here, in opposition to the law, which was a system of types and representations of which the Gospel is the sum and substance. Some think that the word τελειον, perfect, is added here to signify that the whole of the Gospel must be considered and received, not a part; all its threatenings with its promises, all its precepts with its privileges.
+
+And continueth] παραμεινας Takes time to see and examine the state of his soul, the grace of his God, the extent of his duty, and the height of the promised glory. The metaphor here is taken from those females who spend much time at their glass, in order that they may decorate themselves to the greatest advantage, and not leave one hair, or the smallest ornament, out of its place.
+
+He being not a forgetful hearer] This seems to be a reference to De 4:9: "Only take heed to thyself, and keep thy soul diligently, lest thou forget the things which thine eyes have seen, and lest they depart from thy heart all the days of thy life." He who studies and forgets is like to a woman who brings forth children, and immediately buries them. Aboth R. Nathan, cap. 23.
+
+Shall be blessed in his deed.] In Pirkey Aboth, cap. v. 14, it is said: "There are four kinds of men who visit the synagogues,
+
+1. He who enters but does not work;
+
+2. He who works but does not enter.
+
+3. He who enters and works.
+
+4. He who neither enters nor works.
+
+The first two are indifferent characters; the third is the righteous man; the fourth is wholly evil."
+
+As the path of duty is the way of safety, so it is the way of happiness; he who obeys God from a loving heart and pure conscience, will infallibly find continual blessedness.
+
+## 1:25 :: trapp
+25 But whoso looketh into the perfect law of liberty, and continueth therein, he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.
+
+Ver. 25. Whoso looketh into, &c.] παρακυψας, as into a glass, wishly and intently with the body bowed down. Get thee God’s law as a glass to toot in, saith Mr Bradford (Ser. of Repent.); so shalt thou see thy face foul arrayed, and so shamefully saucy, mangy, pocky, and scabbed, that thou canst not but be sorry at the contemplation thereof. It is said of the basilisk, that if he look into a glass, he presently dieth: sin doth. Physicians in some kind of unseemly convulsions wish the patient to view himself in a glass, which will help him to strive the more when he shall see his own deformity; so reflect, &c.
+
+The perfect law of liberty] The moral law, in opposition to the ceremonial, or so called because never is a man free indeed till out of a principle of love he keep God’s law.
+
+Not a forgetful hearer] Some are as hourglasses, no sooner turned up but running out immediately. Their souls are like filthy ponds, wherein fish die soon and frogs live long; profane jests are remembered, pious passages forgotten.
+
+## 1:25 :: wesley
+But he that looketh diligently - Not with a transient glance, but bending down, fixing his eyes, and searching all to the bottom. Into the perfect law - Of love as established by faith. St. James here guards us against misunderstanding what St. Paul says concerning the "yoke and bondage of the law." He who keeps the law of love is free, John 8:31, &c. He that does not, is not free, but a slave to sin, and a criminal before God, James 2:10. And continueth therein - Not like him who forgot it, and went away. This man - There is a peculiar force in the repetition of the word. Shall be happy - Not barely in hearing, but doing the will of God.
 
 ## 1:26 :: calvin
 26 Seem to be religious. He now reproves even in those who boasted that they were doers of the law, a vice under which hypocrites commonly labor, that is, the wantonness of the tongue in detraction. He has before touched on the duty of restraining the tongue, but for a different end; for he then bade silence before God, that we might be more fitted to learn. He speaks now of another thing, that the faithful should not employ their tongue in evil speaking. It was indeed needful that this vice should be condemned, when the subject was the keeping of the law; for they who have put off the grosser vices, are especially subject to this disease. He who is neither an adulterer, nor a thief, nor a drunkard, but, on the contrary, seems brilliant with some outward shew of sanctity will set himself off by defaming others, and this under the pretense of zeal, but really through the lust of slandering. The object here, then, was to distinguish between the true worshippers of God and hypocrites, who are so swollen with Pharisaic pride, that they seek praise from the defects of others. If any one, he says, seems to be religious, that is, who has a show of sanctity, and the meantime flatters himself by speaking evil of others, it is hence evident that he does not truly serve God. For by saying that his religion is vain, he not only intimates that other virtues are marred by the stain of evil-speaking, but that the conclusion is, that the zeal for religion which appears is not sincere. But deceiveth his own heart. I do not approve of the version of Erasmus — “But suffers his heart to err;” for he points out the fountain of that arrogance to which hypocrites are addicted, through which, being blinded by an immoderate love of themselves, they believe themselves to be far better than they really are; and hence, no doubt, is the disease of slandering, because the wallet, as Aesop says in his Apologue, hanging behind, is not seen. Rightly, then, has James, wishing to remove the effect, that is, the lust of evil-speaking, added the cause, even that hypocrites flatter themselves immoderately. For they would be ready to forgive were they in their turn to acknowledge themselves to be in need of forgiveness. Hence the flatteries by which they deceive themselves as to their own vices, make them such supercilious censors of others.
@@ -567,6 +1574,43 @@ religious . . . religion--The Greek expresses the external service or exercise o
 bridleth not . . . tongue--Discretion in speech is better than fluency of speech (compare Jam 3:2-3). Compare Psa 39:1. God alone can enable us to do so. James, in treating of the law, naturally notices this sin. For they who are free from grosser sins, and even bear the outward show of sanctity, will often exalt themselves by detracting others under the pretense of zeal, while their real motive is love of evil-speaking [CALVIN].
 
 heart--It and the tongue act and react on one another.
+
+## 1:26 :: poole
+If any man among you seem to be religious; seems to others, or rather to himself; thinks himself religious, because cause of his hearing and outward worship: thus the word rendered seems is often taken, 1Co 3:18; 8:2; 14:37; Gal 6:3. Here he shows who are not doers of the work, as in the next verse, who are.
+
+And bridleth not his tongue; restrains it not from the common vices of the tongue, reviling, railing, censuring, &c.
+
+But deceiveth his own heart; either deceiveth his own heart in thinking himself religious, when indulging himself in things so contrary to religion, or deceiveth his own heart, being blinded with self-love, and lifted up with self-conceit, which is the cause of his censuring and speaking evil of others.
+
+This man’s religion is vain; empty, and to no purpose, having no reality in itself, and bringing no benefit to him.
+
+## 1:26 :: barnes
+If any man among you seem to be religious - Pious, or devout. That is, if he does not restrain his tongue, his other evidences of religion are worthless. A man may undoubtedly have many things in his character which seem to be evidences of the existence of religion in his heart, and yet there may be some one thing that shall show that all those evidences are false. Religion is designed to produce an effect on our whole conduct; and if there is any one thing in reference to which it does not bring us under its control, that one thing may show that all other appearances of piety are worthless.
+
+And bridleth not his tongue - Restrains or curbs it not, as a horse is restrained with a bridle. There may have been some reason why the apostle referred to this particular sin which is now unknown to us; or he may perhaps have intended to select this as a specimen to illustrate this idea, that if there is any one evil propensity which religion does not control, or if there is any one thing in respect to which its influence is not felt, whatever other evidences of piety there may be, this will demonstrate that all those appearances of religion are vain. For religion is designed to bring the whole man under control, and to subdue every faculty of the body and mind to its demands. If the tongue is not restrained, or if there is any unsubdued propensity to sin whatever, it proves that there is no true religion.
+
+But deceiveth his own heart - Implying that he does deceive his heart by supposing that any evidence can prove that he is under the influence of religion if his tongue is unrestrained. Whatever love, or zeal, or orthodoxy, or gift in preaching or in prayer he may have, this one evil propensity will neutralize it all, and show that there is no true religion at heart.
+
+This man’s religion is vain - As all religion must be which does not control all the faculties of the body and the mind. The truths, then, which are taught in this verse are:
+
+(1) That there may be evidences of piety which seem to be very plausible or clear, but which in themselves do not prove that there is any true religion. There may be much zeal, as in the case of the Pharisees; there may be much apparent love of Christians, or much outward benevolence; there may be an uncommon gift in prayer; there may be much self-denial, as among those who withdraw from the world in monasteries or nunneries; or there may have been deep conviction for sin, and much joy at the time of the supposed conversion, and still there be no true religion. Each and all of these things may exist in the heart where there is no true religion.
+
+(2) A single unsubdued sinful propensity neutralizes all these things, and shows that there is no true religion. If the tongue is not subdued; if any sin is indulged, it will show that the seat of the evil has not been reached, and that the soul, as such, has never been brought into subjection to the law of God. For the very essence of all the sin that there was in the soul may have been concentrated on that one propensity. Everything else which may be manifested may be accounted for on the supposition that there is no religion; this cannot be accounted for on the supposition that there is any.
+
+## 1:26 :: clarke
+Verse 26. Seem to be religious] The words θρησκος and θρησκεια, which we translate religious and religion, (see the next verse,) are of very uncertain etymology. Suidas, under the word θρησκευει, which he translates θεοσεβειυπηρετειτοιςθεοις, he worships or serves the gods, accounts for the derivation thus: "It is said that Orpheus, a Thracian, instituted the mysteries (or religious rites) of the Greeks, and called the worshipping of God θρησκευειν threskeuein, as being a Thracian invention." Whatever its derivation may be, the word is used both to signify true religion, and superstition or heterodoxy. See Hesychius, and See Clarke on Jas 1:27.
+
+Bridleth not his tongue] He who speaks not according to the oracles of God, whatever pretences he makes to religion, only shows, by his want of scriptural knowledge, that his religion is false, ματαιος, or empty of solid truth, profit to others, and good to himself. Such a person should bridle his tongue, put the bit in his mouth; and particularly if he be a professed teacher of religion; ho matter where he has studied, or what else he has learned, if he have not learned religion, he can never teach it. And religion is of such a nature that no man can learn it but by experience; he who does not feel the doctrine of God to be the power of God to the salvation of his soul, can neither teach religion, nor act according to its dictates, because he is an unconverted, unrenewed man. If he be old, let him retire to the desert, and pray to God for light; if he be in the prime of life, let him turn his attention to some honest calling; if he be young, let him tarry at Jericho till his beard grows.
+
+## 1:26 :: trapp
+26 If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.
+
+Ver. 26. Seem to be religious] There is a great deal of this seemingness now abroad: Aliud in titulo, aliud in pyxide. Verba tua Dei plane sunt, facta veto Diaboli, as one told Pope Innocent III: You speak like a God, but do like a devil; a fair professor, but a foul sinner. The form of religion is honos; the power onus. Many do but act it, play it: they do no more than assume it, as the angels did the dead bodies without a soul to animate them, or as Jeroboam’s wife put on her demure apparel when she was to go to the prophet. The mere seemer is a fraud, Job 13:16, imposturam facit et patitur: fumum vendidit, fumo peribit. He is like the painted grapes that deceived the living birds, saith one, or the golden apples with this motto, "No further than colour;" touch them and they vanish.
+
+But deceiveth] The heart first deceiveth us with colours, and when we are once doting after sin, then we join and deceive our hearts by fallacious reasonings.
+
+## 1:26 :: wesley
+If any one be ever so religious - Exact in the outward offices of religion. And bridleth not his tongue - From backbiting, talebearing, evilspeaking, he only deceiveth his own heart, if he fancies he has any true religion at all.
 
 ## 1:27 :: calvin
 27 Pure religion. As he passes by those things which are of the greatest moment in religion, he does not define generally what religion is, but reminds us that religion without the things he mentions is nothing; as when one given to wine and gluttony boasts that he is temperate, and another should object, and say that the temperate man is he who does not indulge in excess as to wine or eating; his object is not to express the whole of what temperance is, but to refer only to one thing, suitable to the subject in hand. For they are in vain religious of whom he speaks, as they are for the most part trifling pretenders. James then teaches us that religion is not to be estimated by the pomp of ceremonies; but that there are important duties to which the servants of God ought to attend. To visit in necessity is to extend a helping hand to alleviate such as are in distress. And as there are many others whom the Lord bids us to succor, in mentioning widows and orphans, he states a part for the whole. There is then no doubt but that under one particular thing he recommends to us every act of love, as though he had said, “Let him who would be deemed religious, prove himself to be such by self denial and by mercy and benevolence towards his neighbors.” And he says, before God, to intimate that it appears in deed otherwise to men, who are led astray by external masks, but that we ought to seek what pleases him. By God and Father, we are to understand God who is a father. CHAPTER 2 James 2:1-4 1 My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons. 1 Fratres mei, ne in acceptionabus personarum fidem habeatis Domini Jesu Christi ex opinione, (vel, gloriae.) 2 For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment; 2 Si enim ingressus fuerit in coetum vestrum vir aureos anulos gestans, veste indudus spliendida; ingressus autem fuerit et pauper in sordida veste; 3 And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool: 3 Et respexeritis in cum qui vestem fert splendidam, et ei dixeritis, Tu sede hic honeste, et pauperi dixeritis, Tu sta illic, vel, Sede hic sub scabello pedum meorum; 4 Are ye not then partial in yourselves, and are become judges of evil thoughts? 4 An non dijudicati eestis in vobisipsis, et facti judices malarum cogitationum?
@@ -601,6 +1645,279 @@ keep himself--with jealous watchfulness, at the same time praying and depending 
 
 Next: James Chapter 2
 
+## 1:27 :: poole
+Pure religion; true, sincere, genuine, Mat 5:8; Joh 15:3.
+
+And undefiled; this seems to reflect upon the hypocritical Jews, whose religion consisted so much in external observances, and keeping themselves from ceremonial defilements, when yet they were sullied with so many moral ones, Jam 1:14; Mat 23:23; Joh 18:28; devoured widows’ houses. They thought their religion pure and undefiled; the apostle shows here which is really so before God; in the sight of God, and according to his judgment.
+
+God and the Father; i.e. God who is the Father, and being only explicative, as Eph 1:3; 5:20; yet this title may be given here to God with respect to what follows, and to show that such acts of charity are acceptable to him that is called the the Judge of widows, and the Father of the fatherless, Psa 68:5.
+
+To visit; this includes all other acts of charity to them, comforting, counselling, relieving them, &c.
+
+The fatherless and widows; he doth not exclude others from being the objects of our charity and compassion, but instanceth in fatherless and widows, as being usually most miserable, because destitute of those relations which might be most helpful to them; and possibly in those times persecution might increase the number of widows and orphans.
+
+In their affliction; when they had most need; lest any should think it sufficient to visit them that were rich, or in a prosperous condition.
+
+And to keep himself unspotted from the world; untainted by the evil example of men in the world, and free from the lusts of the world, moral pollutions. The apostle doth not here define religion but only instanceth in these two things, good works and holiness of conversation, as testimonies and arguments of the truth of it.
+
+## 1:27 :: barnes
+Pure religion - On the word here rendered “religion” (θρησκεία thrēskeia), see the notes at Col 2:18. It is used here evidently in the sense of piety, or as we commonly employ the word religion. The object of the apostle is to describe what enters essentially into religion; what it will do when it is properly and fairly developed. The phrase “pure religion” means that which is genuine and sincere, or which is free from any improper mixture.
+
+And undefiled before God and the Father - That which God sees to be pure and undefiled. Rosenmuller supposes that there is a metaphor here taken from pearls or gems, which should be pure, or without stain.
+
+Is this - That is, this enters into it; or this is religion such as God approves. The apostle does not say that this is the whole of religion, or that there is nothing else essential to it; but his general design clearly is, to show that religion will lead to a holy life, and he mentions this as a specimen, or an instance of what it will lead us to do. The things which he specifies here are in fact two:
+
+(1)That pure religion will lead to a life of practical benevolence; and,
+
+(2)That it will keep us unspotted from the world. If these things are found, they show that there is true piety. If they are not, there is none.
+
+To visit the fatherless and widows in their affliction - To go to see, to look after, to be ready to aid them. This is an instance or specimen of what true religion will do, showing that it will lead to a life of practical benevolence. It may be remarked in respect to this:
+
+(1)That this has always been regarded as an essential thing in true religion; because
+
+(a) it is thus an imitation of God, who is “a father of the fatherless, and a judge of the widows in his holy habitation,” Psa 68:5; and who has always revealed himself as their friend, Deu 10:18; Deu 14:29; Psa 10:14; Psa 82:3; Isa 1:17; Jer 7:7; Jer 49:11; Hos 14:3.
+
+(b) Religion is represented as leading its friends to do this, or this is required everywhere of those who claim to be religious, Isa 1:17; Deu 24:17; Deu 14:29; Exo 22:22; Job 29:11-13.
+
+(2)Where this disposition to be the real friend of the widow and the orphan exists, there will also exist other corresponding things which go to make up the religious character. This will not stand alone. It will show what the heart is, and prove that it will ever be ready to do good. If a man, from proper motives, is the real friend of the widow and the fatherless, he will be the friend of every good word and work, and we may rely on him in any and every way in doing good.
+
+And to keep himself unspotted from the world - Compare the Rom 12:2 note; Jam 4:4 note; 1Jo 2:15-17 note. That is, religion will keep us from the maxims, vices, and corruptions which prevail in the world, and make us holy. These two things may, in fact, be said to constitute religion. If a man is truly benevolent, he bears the image of that God who is the fountain of benevolence; if he is pure and uncontaminated in his walk and deportment, he also resembles his Maker, for he is holy. If he has not these things, he cannot have any well-founded evidence that he is a Christian; for it is always the nature and tendency of religion to produce these things. It is, therefore, an easy matter for a man to determine whether he has any religion; and equally easy to see that religion is eminently desirable. Who can doubt that that is good which leads to compassion for the poor and the helpless, and which makes the heart and the life pure?
+
+## 1:27 :: clarke
+Verse 27. Pure religion, and undefiled] Having seen something of the etymology of the word θρησκεια, which we translate religion, it will be well to consider the etymology of the word religion itself.
+
+In the 28th chapter of the 4th book of his Divine Instructions, LACTANTIUS, who flourished about A. D. 300, treats of hope, true religion, and superstition; of the two latter he gives Cicero's definition from his book De Natura Deorum, lib. ii. c. 28, which with his own definition will lead us to a correct view, not only of the etymology, but of the thing itself.
+
+"Superstition," according to that philosopher, "had its name from the custom of those who offered daily prayers and sacrifices, that their children might SURVIVE THEM; ut sui sibi liberi superstites essent. Hence they were called superstitiosi, superstitious. On the other hand, religion, religio, had its name from those who, not satisfied with what was commonly spoken concerning the nature and worship of the gods, searched into the whole matter, and perused the writings of past times; hence they were called religiosi, from re, again, and lego, I read."
+
+This definition Lactantius ridicules, and shows that religion has its name from re, intensive, and ligo, I bind, because of that bond of piety by which it binds us to God, and this he shows was the notion conceived of it by Lucretius, who laboured to dissolve this bond, and make men atheists.
+
+Primum quod magnis doceo de rebus, et ARCTIS
+
+RELIGIONUM animos NODIS EXSOLVERE pergo.
+
+For first I teach great things in lofty strains,
+
+And loose men from religion's grievous chains.
+
+Lucret., lib. i., ver. 930, 931
+
+As to superstition, he says it derived its name from those who paid religious veneration to the memory of the dead, (qui superstitem memoriam defunctorem colunt,) or from those who, surviving their parents, worshipped their images at home, as household gods; aut qui, parentibus suis superstites, colebant imagines eorum domi, tanquam deos penates. Superstition, according to others, refers to novel rites and ceremonies in religion, or to the worship of new gods. But by religion are meant the ancient forms of worship belonging to those gods, which had long been received. Hence that saying of Virgil: -
+
+Vana superstitio veterumque ignara deorum.
+
+"Vain superstition not knowing the ancient gods."
+
+Here Lactantius observes, that as the ancient gods were consecrated precisely in the same way with these new ones, that therefore it was nothing but superstition from the beginning. Hence he asserts, the superstitious are those who worship many and false gods, and the Christians alone are religious, who worship and supplicate the one true God only. St. James' definition rather refers to the effects of pure religion than to its nature. The life of God in the soul of man, producing love to God and man, will show itself in the acts which St. James mentions here. It is pure in the principle, for it is Divine truth and Divine love. It is undefiled in all its operations: it can produce nothing unholy, because it ever acts in the sight of God; and it can produce no ungentle word nor unkind act, because it comes from the Father.
+
+The words καθαρα και αμιαντος, pure and undefiled, are supposed to have reference to a diamond or precious stone, whose perfection consists in its being free from flaws; not cloudy, but of a pure water. True religion is the ornament of the soul, and its effects, the ornament of the life.
+
+To visit the fatherless and widows in their affliction] Works of charity and mercy are the proper fruits of religion; and none are more especially the objects of charity and mercy than the orphans and widows. False religion may perform acts of mercy and charity; but its motives not being pure, and its principle being defiled, the flesh, self, and hypocrisy, spot the man, and spot his acts. True religion does not merely give something for the relief of the distressed, but it visits them, it takes the oversight of them, it takes them under its care; so επισκεπτεσθαι means. It goes to their houses, and speaks to their hearts; it relieves their wants, sympathizes with them in their distresses, instructs them in Divine things and recommends them to God. And all this it does for the Lord's sake. This is the religion of Christ. The religion that does not prove itself by works of charity and mercy is not of God. Reader, what religion hast thou? Has thine ever led thee to cellars, garrets, cottages, and houses, to find out the distressed? Hast thou ever fed, clothed, and visited a destitute representative of Christ?
+
+The subject in Jas 1:11 suggests several reflections on the mutability of human affairs, and the end of all things.
+
+1. Nature herself is subject to mutability, though by her secret and inscrutable exertions she effects her renovation from her decay, and thus change is prevented from terminating in destruction. Yet nature herself is tending, by continual mutations, to a final destruction; or rather to a fixed state, when time, the place and sphere of mutability, shall be absorbed in eternity. Time and nature are coeval; they began and must terminate together. All changes are efforts to arrive at destruction or renovation; and destruction must be the term or bound of all created things, had not the Creator purposed that his works should endure for ever. According to his promise, we look for a new heaven and a new earth; a fixed, permanent, and endless state of things; an everlasting sabbath to all the works of God.
+
+I shall confirm these observations with the last verses of that incomparable poem, the Faery Queene, of our much neglected but unrivalled poet, Edmund Spenser: -
+
+"When I bethink me on that speech whylear,
+
+Of mutability, and well it weigh;
+
+Me seems, that though she all unworthy were
+
+Of the heaven's rule; yet very sooth to say,
+
+In all things else she bears the greatest sway;
+
+Which makes me loath this state of life so tickle,
+
+And love of things so vain to cast away;
+
+Whose flow'ring pride, so fading and so fickle,
+
+Short Time shall soon cut down with his consuming sickle.
+
+Then gin I think on that which Nature sayd,
+
+Of that same time when no more change shall be,
+
+But stedfast rest of all things, firmly stayd
+
+Upon the pillours of eternity,
+
+That is contrayr to mutability:
+
+For all that moveth, doth in change delight:
+
+But thenceforth all shall rest eternally
+
+With him that is the God of Sabaoth hight:
+
+O that great Sabaoth God, grant me that Sabaoth's sight!"
+
+When this is to be the glorious issue, who can regret the speedy lapse of time? Mutability shall end in permanent perfection, when time, the destroyer of all things, shall be absorbed in eternity. And what has a righteous man to fear from that "wreck of matter and that crush of worlds," which to him shall usher in the glories of an eternal day? A moralist has said, "Though heaven shall vanish like a vapour, and this firm globe of earth shall crumble into dust, the righteous man shall stand unmoved amidst the shocked depredations of a crushed world; for he who hath appointed the heavens and the earth to fail, hath said unto the virtuous soul, Fear not! for thou shalt neither perish nor be wretched."
+
+Dr. Young has written most nervously, in the spirit of the highest order of poetry, and with the knowledge and feeling of a sound divine, on this subject, in his Night Thoughts. Night vi. in fine.
+
+Of man immortal hear the lofty style: -
+
+"If so decreed, th' Almighty will be done.
+
+Let earth dissolve, yon ponderous orbs descend
+
+And grind us into dust: the soul is safe;
+
+The man emerges; mounts above the wreck,
+
+As towering flame from nature's funeral pyre;
+
+O'er desolation, as a gainer, smiles;
+
+His charter, his inviolable rights,
+
+Well pleased to learn from thunder's impotence,
+
+Death's pointless darts, and hell's defeated storms."
+
+After him, and borrowing his imagery and ideas, another of our poets, in canticis sacris facile princeps, has expounded and improved the whole in the following hymn on the Judgment.
+
+"Stand the Omnipotent decree,
+
+Jehovah's will be done!
+
+Nature's end we wait to see,
+
+And hear her final groan.
+
+Let this earth dissolve, and blend
+
+In death the wicked and the just;
+
+Let those ponderous orbs descend
+
+And grind us into dust.
+
+Rests secure the righteous man;
+
+At his Redeemer's beck,
+
+Sure to emerge, and rise again,
+
+And mount above the wreck.
+
+Lo! the heavenly spirit towers
+
+Like flames o'er nature's funeral pyre;
+
+Triumphs in immortal powers,
+
+And claps her wings of fire.
+
+Nothing hath the just to lose
+
+By worlds on worlds destroy'd;
+
+Far beneath his feet he views,
+
+With smiles, the flaming void;
+
+Sees the universe renew'd;
+
+The grand millennial reign begun;
+
+Shouts with all the sons of God
+
+Around th' eternal throne." WESLEY
+
+One word more, and I shall trouble my reader no farther on a subject on which I could wear out my pen and drain the last drop of my ink. The learned reader will join in the wish.
+
+"Talia saecla suis dixerunt, currite, fusis
+
+Concordes stabili fatorum numine Parcae.
+
+Aggredere O magnos (aderit jam tempus!) honores,
+
+Cara Deum soboles, magnum Jovis incrementum.
+
+Aspice convexo nutantem pondere mundum,
+
+Terrasque, tractusque maris, coelumque profundum:
+
+Aspice, venturo laetentur ut omnia saeclo.
+
+O mihi tam longae maneat pars ultima vitae,
+
+Spiritus, et quantum sat erit tua dicere facta!"
+
+VIRG. Eclog. iv.
+
+There has never been a translation of this, worthy of the poet; and to such a piece I cannot persuade myself to append the hobbling verses of Mr. Dryden.
+
+2. Taken in every point of view, Jas 1:17 is one of the most curious and singular in the New Testament. It has been well observed, that the first words make a regular Greek hexameter verse, supposed to be quoted from some Greek poet not now extant; and the last clause of the verse, with a very little change, makes another hexameter: -
+
+Πασα δοσις αγαθη, και παν δωρημα τελειον,
+
+Εστ' απο των φωτων Πατρος καταβαινον ανωθεν.
+
+"Every goodly gift, and every perfect donation,
+
+Is from the Father of lights, and from above it descendeth."
+
+The first line, which is incontestably a perfect hexameter, may have been designed by St. James, or in the course of composition may have originated from accident, a thing which often occurs to all good writers; but the sentiment itself is immediately from heaven. I know not that we can be justified by sound criticism in making any particular distinction between δοσις and δωρημα· our translators have used the same word in rendering both. They are often synonymous; but sometimes we may observe a shade of difference, δοσις signifying a gift of any kind, here probably meaning earthly blessings of all sorts, δωρημα signifying a free gift-one that comes without constraint, from the mere benevolence of the giver; and here it may signify all spiritual and eternal blessings. Now all these come from above; God is as much the AUTHOR of our earthly good, as he is of our eternal salvation. Earthly blessings are simply good; but they are imperfect, they perish in the using. The blessings of grace and glory are supreme goods, they are permanent and perfect; and to the gift that includes these the term τελειον, perfect, is here properly added by St. James. There is a sentiment very similar to this in the ninth Olympic Ode of Pindar, l. 41: -
+
+- - Αγαθοι δε
+
+Και σοφοι κατα Δαιμον' ανδρες.
+
+Man, boast of naught: whate'er thou hast is given;
+
+Wisdom and virtue are the gifts of Heaven.
+
+But how tame is even Pindar's verse when compared with the energy of James!
+
+3. In the latter part of the verse, παρ ᾡ ουκ ενι παραλλαγη, η τροπης αποσκιασμα, which we translate, with whom is no variableness, neither shadow of turning, there is an allusion to some of the most abstruse principles in astronomy. This is not accidental, for every word in the whole verse is astronomical. In his Πατηρ των φωτων, Father of lights, there is the most evident allusion to the SUN, who is the father, author, or source of all the lights or luminaries proper to our system. It is not only his light which we enjoy by day, but it is his light also which is reflected to us, from the moon's surface, by night. And it is demonstrable that all the planets - Mercury, Venus, the Earth, the Moon, Mars, Ceres, Pallas, Juno, Vesta, Jupiter, Saturn, Saturn's Rings, and Herschel, or the Georgium Sidus, with the four satellites of Jupiter, the seven satellites of Saturn, and the six satellites of the Georgium Sidus, thirty-one bodies in all, besides the comets, all derive their light from the sun, being perfectly opaque or dark in themselves; the sun being the only luminous body in our system; all the rest being illumined by him.
+
+The word παραλλαγη, which we translate variableness, from παραλλαττω, to change alternately, to pass from one change to another, evidently refers to parallax in astronomy. To give a proper idea of what astronomers mean by this term, it must be premised that all the diurnal motions of the heavenly bodies from east to west are only apparent, being occasioned by the rotation of the earth upon its axis in an opposite direction in about twenty-four hours. These diurnal motions are therefore performed uniformly round the axis or polar diameter of the earth, and not round the place of the spectator, who is upon the earth's surface. Hence every one who observes the apparent motion of the heavens from this surface will find that this motion is not even, equal arches being described in unequal times; for if a globular body, such as the earth, describe equally the circumference of a circle by its rotatory motion, it is evident the equality of this motion can be seen in no other points than those in the axis of the circle, and therefore any object viewed from the centre of the earth will appear in a different place from what it does when observed from the surface. This difference of place of the same object, seen at the same time from the earth's centre and surface, is called its parallax.
+
+As I shall make some farther use of this point, in order to make it plain to those who are not much acquainted with the subject, to which I am satisfied St. James alludes, I shall introduce the following diagram: Let the circle OKNS. in the annexed figure, represent the earth, E its center, O the place of an observer on its surface, whose visible or sensible horizon is OH, and the line EST, parallel to OH, the rational, true, or mathematical horizon. Let ZDFT be considered a portion of a great circle in the heavens, and A the place of an object in the visible horizon. Join EA by a line produced to C: then C is the true place of the object, and H is its apparent place; and the angle CAH is its parallax; and, because the object is in the horizon, it is called its horizontal parallax. As OAE, the angle which the earth's radius or semidiameter subtends to the object, is necessarily equal to its opposite angle CAH, hence the horizontal parallax of an object is defined to be the angle which the earth's semidiameter subtends at that object.
+
+The whole effect of parallax is in a vertical direction; for the parallactic angle is in the plane passing through the observer and the earth's center, which plane is necessarily perpendicular to the horizon, the earth being considered as a sphere. The more elevated an object is above the horizon, the less the parallax, the distance from the earth's center continuing the same. To make this sufficiently clear, let B represent an object at any given altitude above the visible horizon OAH; then the angle DBF, formed by the straight lines OB and EB produced to F and D, will be the parallax of the object at the given altitude, and is less than the parallax of the same object when in the visible horizon OAH, for the angle DBF is less than the angle CAH. Hence the horizontal parallax is the greatest of all diurnal parallaxes; and when the object is in the zenith, it has no parallax, the visual ray passing perpendicularly from the object through the observer to the earth's center, as in the line Zoe.
+
+The quantity of the horizontal parallax of any object is in proportion to its distance from the place of observation, being greater or less as the object is nearer to or farther removed from the spectator. In illustration of this point, let I be the place of an object in the sensible horizon; then will LIH be its horizontal parallax, which is a smaller angle than CAH, the horizontal parallax of the nearer object A.
+
+The horizontal parallax being given, the distance of the object from the earth's center, EA or EI, may be readily found in semidiameters of the earth by the resolution of the right-angled triangle OEA, in which we have given the angle OAE, the horizontal parallax, the side OE, the semidiameter of the earth, considered as unity, and the right angle AOE, to find the side EA, the distance of the object from the earth's center. The proportion to be used in this case is: The sine of the horizontal parallax is to unity, the semidiameter of the earth, as radius, i.e. the right angle AOE, the sine of ninety degrees being the radius of a circle, is to the side EA. This proportion is very compendiously wrought by logarithms as follows: Subtract the logarithmic sine of the horizontal parallax from 10, the radius, and the remainder will be the logarithm of the answer.
+
+Example. When the moon's horizontal parallax is a degree, what is her distance from the earth's center in semidiameters of the earth?
+
+From the radius 10.0000000 Subtract the sine of 1 degree 8.2418553 Remainder the logarithm of 57.2987 1.7581447
+
+Which is the distance of the moon in semidiameters of the earth, when her horizontal parallax amounts to a degree. If 57.2987 be multiplied by 3977, the English miles contained in the earth's semidiameter, the product, 227876.9, will be the moon's distance from the earth's center in English miles.
+
+The sun's horizontal parallax is about eight seconds and three-fifths, as is evident from the phenomena attending the transits of Venus, of 1761 and 1769, as observed in different parts of the world: a method of obtaining the solar parallax abundantly less liable to be materially affected by error of observation than that of Hipparchus, who lived between the 154th and 163d Olympiad, from lunar eclipses; or than that of Aristarchus the Samian, from the moon's dichotomy; or even than that of modern astronomers from the parallax of Mars when in opposition, and, at the same time, in or near his perihelion. The sun's horizontal parallax being scarcely the four hundred and eighteenth part of that of the moon given in the preceding example, if 227876.9, the distance of the moon as found above, be multiplied by 418.6, (for the horizontal parallax decreases nearly in proportion as the distance increases), the product will be the distance of the sun from the earth's center, which will be found to be upwards of ninety-five millions of English miles.
+
+When we know the horizontal parallax of any object, its magnitude is easily determined. The apparent diameter of the sun, for example, at his mean distance from the earth, is somewhat more than thirty-two minutes of a degree, which is at least a hundred and eleven times greater than the double of the sun's horizontal parallax, or the apparent diameter of the earth as seen from the sun; therefore, the real solar diameter must be at least a hundred and eleven times greater than that of the earth; i.e. upwards of 880,000 English miles. And as spherical bodies are to each other as the cubes of their diameters, if 111 be cubed, we shall find that the magnitude of the sun is more than thirteen hundred thousand times greater than that of the earth.
+
+The whole effect of parallax being in a vertical circle, and the circles of the sphere not being in this direction, the parallax of a star will evidently change its true place with respect to these different circles; whence there are five kinds of diurnal parallaxes, viz. the parallax of longitude, parallax of latitude, parallax of ascension or descension, parallax: of declination, and parallax of altitude, the last of which has been already largely explained; and the meaning of the first four, simply, is the difference between the true and visible longitude, latitude, right ascension, and declination of an object. Besides these, there is another kind of parallax, called by modern astronomers the parallax of the earth's Annual Orbit, by which is meant the difference between the places of a planet as seen from the sun and the earth at the same time, the former being its true or heliocentric place, and the latter its apparent or geocentric place. The ancient astronomers gave the term parallax only to the diurnal apparent inequalities of motion in the moon and planets; Ptolemy, who lived in the second century, calling prosaphaeresis orbis what is now named the parallax of the great or annual orbit. This parallax is more considerable than the diurnal parallax, as the earth's annual orbit is more considerable than the earth's semidiameter. This parallax, when greatest, amounts in Mars, the nearest superior planet, to upwards of forty-seven degrees; in Jupiter to near twelve degrees; in Saturn to more than six degrees, etc. In the region of the nearest fixed stars, i.e. those new ones of 1572 and 1604, double the radius of the earth's orbit does not subtend an angle of a single minute of a degree; whence it is evident the nearest fixed stars are at least hundreds of times more distant from us than the Georgium Sidus is, whose greatest annual parallax amounts to upwards of three degrees. The annual parallaxes of the fixed stars are, in general, too minute to be measured; hence their distances from the earth must be inconceivably great.
+
+Any farther description of parallax would be useless in reference to the subject to be illustrated.
+
+The words τροπης αποσκιασμα, shadow of turning, either refer to the darkness in which the earth is involved in consequence of its turning round its axis once in every twenty-four hours, by means of which one hemisphere, or half of its surface, is involved in darkness, being hidden from the sun by the opposite hemisphere; or to the different portions of the earth which come gradually into the solar light by its revolution round its orbit, which, in consequence of the pole of the earth being inclined nearly twenty-three degrees and a half to the plane of its orbit, and keeping its parallelism through every part of its revolution, causes all the vicissitudes of season, with all the increasing and decreasing proportions of light and darkness, and of cold and heat.
+
+Every person who understands the images will see with what propriety St. James has introduced them; and through this his great object is at once discernible. It is evident from this chapter that there were persons, among those to whom he wrote, that held very erroneous opinions concerning the Divine nature; viz. that God tempted or influenced men to sin, and, consequently, that he was the author of all the evil that is in the world; and that he withholds his light and influence when necessary to convey truth and to correct vice. To destroy this error he shows that though the sun, for its splendor, genial heat, and general utility to the globe and its inhabitants, may be a fit emblem of God, yet in several respects the metaphor is very imperfect; for the sun himself is liable to repeated obscurations; and although, as to his mass, he is the focus of the system, giving light and heat to all, yet he is not everywhere present, and both his light and heat may be intercepted by a great variety of opposing bodies, and other causes. St. James refers particularly to the Divine ubiquity or omnipresence. Wherever his light and energy are, there is he himself; neither his word nor his Spirit gives false or inconsistent views of his nature and gracious purposes. He has no parallax, because he is equally present everywhere, and intimately near to all his creatures; He is never seen where he is not, or not seen where he is. He is the God and Father of all; who is Above all, and Through all, and In all; "in the wide waste, as in the city full;" nor can any thing be hidden from his light and heat. There can be no opposing bodies to prevent him from sending forth his light and truth, because he is everywhere essentially present. He suffers no eclipses; he changes not in his nature; he varies not in his designs; he is ever a full, free, and eternal fountain of mercy, goodness, truth, and good will, to all his intelligent offspring. Hallelujah, the Lord God Omnipotent reigneth! Amen.
+
+In concluding these observations, I think it necessary to refer to Mr. Wakefield's translation of this text, and his vindication of that translation: Every good gift, and every perfect kindness, cometh down from above, from the Father of lights, with whom is no parallax, nor tropical shadow. "Some have affected," says he, "to ridicule my translation of this verse, if it be obscure, the author must answer for that, and not the translator. Why should we impoverish the sacred writers, by robbing them of the learning and science they display? Why should we conceal in them what we should ostentatiously point out in profane authors? And if any of these wise, learned, and judicious critics think they understand the phrase shadow of turning, I wish they would condescend to explain it." Yes, if such a sentiment were found in Aratus, or in any other ancient astronomical writer, whole pages of commentary would be written on it, and the subtle doctrine of the parallactic angle proved to be well known in itself, and its use in determining the distances and magnitudes of the heavenly bodies, to the ancients some hundreds of years before the Christian era.
+
+The sentiment is as elegant as it is just, and forcibly points out the unchangeableness and beneficence of God. He is the Sun, not of a system, but of all worlds; the great Fountain and Dispenser of light and heat, of power and life, of order, harmony, and perfection. In him all live and move, and from him they have their being. There are no spots on his disk; all is unclouded splendor. Can he who dwells in this unsufferable and unapproachable light, in his own eternal self-sufficiency, concern himself with the affairs of mortals? Yes, for we are his offspring; and it is one part of his perfection to delight in the welfare of his intelligent creatures. He is loving to every man: he hates nothing that he has made; and his praise endureth for ever!
+
+## 1:27 :: trapp
+27 Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep himself unspotted from the world.
+
+Ver. 27. And widows] A vine whose root is uncovered thrives not; a widow whose covering of eyes is taken away, joys not.
+
+## 1:27 :: wesley
+The only true religion in the sight of God, is this, to visit - With counsel, comfort, and relief. The fatherless and widows - Those who need it most. In their affliction - In their most helpless and hopeless state. And to keep himself unspotted from the world - From the maxims, tempers, and customs of it. But this cannot be done, till we have given our hearts to God, and love our neighbour as ourselves.
+
 ## 2:1 :: calvin
 This reproof seems at first sight to be hard and unreasonable; for it is one of the duties of courtesy, not to be neglected, to honor those who are elevated in the world. Further, if respect of persons be vicious, servants are to be freed from all subjection; for freedom and servitude are deemed by Paul as conditions of life. The same must be thought of magistrates. But the solution of these questions is not difficult, if what James writes is not separated. For he does not simply disapprove of honor being paid to the rich, but that this should not be done in a way so as to despise or reproach the poor; and this will appear more clearly, when he proceeds to speak of the rule of love. Let us therefore remember that the respect of persons here condemned is that by which the rich is so extolled, wrong is done to the poor, which also he shews clearly by the context and surely ambitions is that honor, and full of vanity, which is shewn to the rich to the contempt of the poor. Nor is there a doubt but that ambition reigns and vanity also, when the masks of this world are alone in high esteem. We must remember this truth, that he is to be counted among the heirs of God’s kingdom, who disregards the reprobate and honors those who fear God. (Psalm 15:4.) Here then is the contrary vice condemned, that is, when from respect alone to riches, anyone honors the wicked, and as it has been said, dishonors the good. If then thou shouldest read thus, “He sins who respects the rich,” the sentence would be absurd; but if as follows, “He sins who honors the rich alone and despises the poor, and treats him with contempt,” it would be a pious and true doctrine. 1 Have not the faith, etc., with respect of persons. He means that the respect of persons is inconsistent with the faith of Christ, so that they cannot be united together, and rightly so; for we are by faith united into one body, in which Christ holds the primacy. When therefore the pomps of the world become preeminent so as to cover over what Christ is, it is evident that faith hath but little vigor. In rendering τὢς δόξης, “on account of esteem,” (ex opinione,) I have followed Erasmus; though the old interpreter cannot be blamed, who has rendered it “glory,” for the word means both; and it may be fitly applied to Christ, and that according to the drift of the passage. For so great is the brightness of Christ, that it easily extinguishes all the glories of the world, if indeed it irradiates our eyes. It hence follows, that Christ is little esteemed by us, when the admiration of worldly glory lays hold on us. But the other exposition is also very suitable, for when the esteem or value of riches or of honors dazzles our eyes, the truth is suppressed, which ought alone to prevail. To sit becomingly means to sit honorably.
 
@@ -617,6 +1934,79 @@ For the better understanding of these words, let us consider. 1. What the apostl
 My brethren,.... As the apostle is about to dissuade from the evil of having respect to persons, this is a very fit introduction to it, and carries in it an argument why it should not obtain; since the saints are all brethren, they are children of the same Father, belong to the same family, and are all one in Christ Jesus, whether high or low, rich, or poor:
 
 have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons: that is, such as have, and hold, and profess the faith of Christ, ought not along with it to use respect of persons, or to make such a distinction among the saints, as to prefer the rich, to the contempt of the poor; and in this exhortation many things are contained, which are so many arguments why such a practice should not be encouraged; for faith, whether as a doctrine or as a grace, is alike precious, and common to all; and is the faith of Christ, which, as a doctrine, is delivered by him to all the saints, and as a grace, he is both the author and object of it; and is the faith of their common Lord and Saviour, and who is the Lord of glory, or the glorious Lord; and the poor as well as the rich are espoused by him, as their Lord and husband; and are redeemed by him, and are equally under his government and protection, and members of his body: the Syriac Version reads, "have not the faith of the glory of our Lord Jesus", &c. meaning either the glory which Christ is possessed of, whether as the Son of God, in the perfections of his nature, or as man and Mediator, being now crowned with glory and honour, and which is seen and known by faith; or else that glory which Christ has in his hands, to bestow upon his people, and to which they are called, and will appear in, when he shall appear, and about which their faith is now employed: and since this glory equally belongs to them all, no difference should be made on account of outward circumstances, so as to treat any believer with neglect and contempt.
+
+## 2:1 :: poole
+Have not; profess not yourselves, and regard not, or esteem not in others.
+
+The faith of our Lord Jesus Christ; i.e. faith in our Lord Jesus Christ; not the author but the object of faith is meant, as Gal 2:20; Gal 3:22; Phi 3:9.
+
+The Lord of glory; Lord not being in the Greek, glory may be joined with faith, ( admitting only a trajection in the words, so frequent in the sacred writers), and then the words will run thus, the faith of the glory of our Lord Jesus Christ, i.e. the faith of his being glorified, which by a synecdoche may be put for the whole work of redemption wrought by him, which was completed by his glorification, as the last part of it; or, by a Hebraism, the faith of the glory, may be for the glorious faith. But the plainest way of reading the words is (as our translators do) by supplying the word Lord just before mentioned; Lord of glory, ( Christ being elsewhere so called, 1Co 2:8), i.e. the glorious Lord; as the Father is called the Father of glory, Eph 1:17, i.e. the glorious Father: and then it may be an argument to second what the apostle is speaking of; Christ being the Lord of glory, a relation to him by faith puts an honour upon believers, though poor and despicable in the world; and therefore they are not to be contemned.
+
+With respect of persons; the word rendered persons signifies the face or countenance, and synecdochically the whole person; and, by consequence, all those parts or qualities we take notice of in the person. To respect a person is sometimes taken in a good sense, Gen 19:21; 1Sa 25:35. Mostly in an evil, when either the person is opposed to the cause, we give more or less to a man upon the account of something we see in him which is altogether foreign to his cause, Lev 19:15, or when we accept one with injury to or contempt of another. To have, then, the faith of Christ with respect of persons, is to esteem the professors of religion, not for their faith, or relation to Christ, but according to their worldly condition, their being great or mean, rich or poor; this the apostle taxeth in the Hebrews to whom he wrote, that whereas in the things of God all believers are equal, they respected the greater and richer sort of professors, because great or rich; so as to despise those that were poor or low. The Greek hath the word plurally, respects, which may intimate the several ways of respecting persons, in judgment or out, of judgment. This doth not exclude the civil respect we owe to magistrates and superiors upon the account of their places or gifts; but only a respecting men in the things of religion upon such accounts as are extrinsical to religion; or, with prejudice to others as considerable in religion as themselves, though inferior to them in the world.
+
+## 2:1 :: barnes
+My brethren - Perhaps meaning brethren in two respects - as Jews, and as Christians. In both respects the form of address would be proper.
+
+Have not the faith of our Lord Jesus Christ - Faith is the distinguishing thing in the Christian religion, for it is this by which man is justified, and hence, it comes to be put for religion itself. Notes, 1Ti 3:9. The meaning here is, “do not hold such views of the religion of Christ, as to lead you to manifest partiality to others on account of their difference of rank or outward circumstances.”
+
+The Lord of glory - The glorious Lord; he who is glorious himself, and who is encompassed with glory. See the notes at 1Co 2:8. The design here seems to be to show that the religion of such a Lord should be in no way dishonored.
+
+With respect of persons - That is, you are not to show respect of persons, or to evince partiality to others on account of their rank, wealth, apparel, etc. Compare Pro 24:23; Pro 28:21; Lev 19:15; Deu 1:17; Deu 10:17; 2Ch 19:7; Psa 40:4. See the subject explained in the Act 10:34 note; Rom 2:11 note.
+
+## 2:1 :: clarke
+CHAPTER II.
+
+We should not prefer the rich to the poor, nor show any
+
+partiality inconsistent with the Gospel of Christ, 1-4.
+
+God has chosen the poor, rich in faith, to be heirs of his
+
+kingdom, even those whom some among their brethren despised
+
+and oppressed, 5, 6.
+
+They should love their neighbour as themselves, and have no
+
+respect of persons, 7-9.
+
+He who breaks one command of God is guilty of the whole,
+
+10, 11.
+
+They should act as those who shall be judged by the law of
+
+liberty; and he shall have judgment without mercy, who shows
+
+no mercy, 12, 13.
+
+Faith without works of charity and mercy is dead; nor can it
+
+exist where there are no good works, 14-20.
+
+Abraham proved his faith by his works, 21-24.
+
+And so did Rahab, 25.
+
+As the body without the soul is dead, so is faith without good
+
+works, 26.
+
+NOTES ON CHAP. II.
+
+Verse 1. My brethren, have not] This verse should be read interrogatively: My brethren, do ye not make profession of the faith or religion of our glorious Lord Jesus Christ with acceptance of persons? That is, preferring the rich to the poor merely because of their riches, and not on account of any moral excellence, personal piety, or public usefulness. πιστις, faith, is put here for religion; and τηςδοξης, of glory, should, according to some critics, be construed with it as the Syriac and Coptic have done. Some connect it with our Lord Jesus Christ-the religion of our glorious Lord Jesus Christ. Others translate thus, the faith of the glory of our Lord Jesus. There are many various readings in the MSS. and versions on this verse: the meaning is clear enough, though the connection be rather obscure.
+
+## 2:1 :: trapp
+1 My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons.
+
+Ver. 1. The Lord of glory] Or, "Have not the glorious faith of our Lord Jesus Christ," &c. Faith is a glorious grace indeed.
+
+With respect of persons] i.e. Of their outward quality or conditions, as rich or poor, of this side or that, &c. Zanchy relates about a certain Frenchman, a friend of his, and a constant hearer of Calvin at Geneva, that being solicited by him to hear Viret, an excellent preacher, who preached at the same time that Calvin did, he answered, If St Paul himself should preach here at the same hour with Calvin, Ego, relicto Paulo, audirem Calvinum, I would not leave Calvin to hear Paul. This is not only partiality, but anthropolatry {a} or man worship, saith he. Grynaeus reports a speech of George, duke of Saxony: Although I am not ignorant, saith he, that there are various errors and abuses crept into the Church, Nolo tamen amplecti Evangelium quod Lutherus annunciat, yet I will none of that gospel reformation that Luther preacheth. (Lect. in Hag.) Compertum est, it is for certain, saith Erasmus, that many things are condemned as heretical in Luther’s writings, that in Austin’s and Bernard’s books are approved for sound and pious passages. (Erasm. Epist. ad Card. Mogunt.)
+
+{a} Man worship; the giving of divine honours to a human being. ŒD
+
+## 2:1 :: wesley
+My brethren - The equality of Christians, intimated by this name, is the ground of the admonition. Hold not the faith of our common Lord, the Lord of glory - Of which glory all who believe in him partake. With respect of persons - That is, honour none merely for being rich; despise none merely for being poor.
 
 ## 2:2 :: gill
 For if there come unto your assembly,.... The place of religious worship where saints are assembled together for that purpose; though some think a civil court of judicature is intended, and to which the context seems to incline; see James 2:6
@@ -637,6 +2027,41 @@ and there come in also a poor man in vile raiment; mean and despicable, filthy a
 assembly--literally, "synagogue"; this, the latest honorable use, and the only Christian use of the term in the New Testament, occurs in James's Epistle, the apostle who maintained to the latest possible moment the bonds between the Jewish synagogue and the Christian Church. Soon the continued resistance of the truth by the Jews led Christians to leave the term to them exclusively (Rev 3:9). The "synagogue" implies a mere assembly or congregation not necessarily united by any common tie. "Church," a people bound together by mutual ties and laws, though often it may happen that the members are not assembled [TRENCH and VITRINGA]. Partly from James' Hebrew tendencies, partly from the Jewish Christian churches retaining most of the Jewish forms, this term "synagogue" is used here instead of the Christian term "Church" (ecclesia, derived from a root, "called out," implying the union of its members in spiritual bonds, independent of space, and called out into separation from the world); an undesigned coincidence and mark of truth. The people in the Jewish synagogue sat according to their rank, those of the same trade together. The introduction of this custom into Jewish Christian places of worship is here reprobated by James. Christian churches were built like the synagogues, the holy table in the east end of the former, as the ark was in the latter; the desk and pulpit were the chief articles of furniture in both alike. This shows the error of comparing the Church to the temple, and the ministry to the priesthood; the temple is represented by the whole body of worshippers; the church building was formed on the model of the synagogue. See VITRINGA [Synagogue and Temple].
 
 goodly apparel . . . gay clothing--As the Greek, is the same in both, translate both alike, "gay," or "splendid clothing."
+
+## 2:2 :: poole
+For if there come unto your assembly; either church assemblies for worship, Heb 10:25; and in these we find some respect of men’s persons, which may here be blamed: see 1Co 11:20-22. Or their assemblies for disposing church offices, and deciding church controversies, &c.; for he speaks of such respecting men’s persons as is condemned by the law, Jam 2:9, which was especially in judgment.
+
+A man with a gold ring, in goodly apparel; the usual ensigns of honourable or rich persons, Gen 38:18,25; 41:42; Luk 15:22; 16:19.
+
+And there come in also a poor man; the word signifies one very poor, even to beggarliness.
+
+In vile raiment; filthy and sordid, Zec 3:3,4, the sign of extreme poverty.
+
+## 2:2 :: barnes
+For if there come into your assembly - Margin, as in Greek, “synagogue.” It is remarkable that this is the only place in the New Testament where the word “synagogue” is applied to the Christian church. It is probably employed here because the apostle was writing to those who had been Jews; and it is to be presumed that the word synagogue would be naturally used by the early converts from Judaism to designate a Christian place of worship, or a Christian congregation, and it was probably so employed until it was superseded by a word which the Gentile converts would be more likely to employ, and which would, in fact, be better and more expressive - the word church. The word “synagogue” (συναγωγὴν sunagōgēn) would properly refer to the whole congregation, considered as “assembled together,” without respect to the question whether all were truly pious or not; the word “church” (ἐκκλησία ekklēsia) would refer to the assembly convened for worship as called out, referring to the fact that they were called out from the world, and convened as worshippers of God, and would, therefore, be more applicable to a body of spiritual worshippers.
+
+It is probable that the Christian church was modelled, in its general arrangements, after the Jewish synagogue; but there would be obviously some disadvantages in retaining the name, as applicable to Christian worship. It would be difficult to avoid the associations connected with the name, and hence it was better to adopt some other name which would be free from this disadvantage, and on which might be engrafted all the ideas which it was necessary to connect with the notion of the Christian organization. Hence the word “church,” liable to no such objection as that of “synagogue,” was soon adopted, and ultimately prevailed, though the passage before us shows that the word “synagogue” would be in some places, and for a time, employed to designate a Christian congregation. We should express the idea here by saying. “If a man of this description should come into the church.”
+
+A man with a gold ring - Indicative of rank or property. Rings were common ornaments of the rich; and probably then, as now, of those who desired to be esteemed to be rich. For proof that they were commonly worn, see the quotations in Wetstein, in loc.
+
+In goodly apparel - Rich and splendid dress. Compare Luk 16:19.
+
+A poor man in vile raiment - The Greek here is, filthy, foul; the meaning of the passage is, in sordid, shabby clothes. The reference here seems to be, not to those who commonly attended on public worship, or who were members of the church, but to those who might accidentally drop in to witness the services of Christians. See 1Co 14:24.
+
+## 2:2 :: clarke
+Verse 2. If there come unto your assembly] εις την συναγωγην. Into the synagogue. It appears from this that the apostle is addressing Jews who frequented their synagogues, and carried on their worship there and judicial proceedings, as the Jews were accustomed to do. Our word assembly does not express the original; and we cannot suppose that these synagogues were at this time occupied with Christian worship, but that the Christian Jews continued to frequent them for the purpose of hearing the law and the prophets read, as they had formerly done, previously to their conversion to the Christian faith. But St. James may refer here to proceedings in a court of justice.
+
+With a gold ring, in goodly apparel] The ring on the finger and the splendid garb were proofs of the man's opulence; and his ring and his coat, not his worth, moral good qualities, or the righteousness of his cause, procured him the respect of which St. James speaks.
+
+There come in also a poor man] In ancient times petty courts of judicature were held in the synagogues, as Vitringa has sufficiently proved, De Vet. Syn. l. 3, p. 1, c. 11; and it is probable that the case here adduced was one of a judicial kind, where, of the two parties, one was rich and the other poor; and the master or ruler of the synagogue, or he who presided in this court, paid particular deference to the rich man, and neglected the poor man; though, as plaintiff and defendant, they were equal in the eye of justice, and should have been considered so by an impartial judge.
+
+## 2:2 :: trapp
+2 For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment;
+
+Ver. 2. For if there come, &c.] It is probable, saith an interpreter here, that the primitive Christians, the better to ingratiate with the richer pagans, gave them very great respect, contrary to that, Psalms 15:4. But I rather think the apostle speaketh in this text of wealthier Christians, unworthily preferred before better but poorer persons.
+
+## 2:2 :: wesley
+With gold rings - Which were not then so common as now.
 
 ## 2:3 :: geneva
 (b) In a worshipful and honourable place.
@@ -665,6 +2090,33 @@ here--near the speaker.
 
 under my footstool--not literally so; but on the ground, down by my footstool. The poor man must either stand, or if he sits, sit in a degrading position. The speaker has a footstool as well as a good seat.
 
+## 2:3 :: poole
+And ye have respect to him; Greek, look upon, viz. with respect and veneration, or a care and concern to please him.
+
+Sit thou here in a good place; an honourable place, either contrary to the usual orders of the churches, according to which, (as some say) the elder sat in chairs, the next to them on benches; and the novices on the pavement at their feet; the apostle taxing their carnal partiality in disposing these places to the people as rich, not as Christians; or it may note their disposing church offices to them that were rich, or favouring them in their causes rather than the poor.
+
+Stand thou there, or sit here under my footstool; the meanest places, and belonging to the youngest disciples: both are expressions of contempt.
+
+## 2:3 :: barnes
+And ye have respect to him that weareth the gay clothing - If you show him superior attention on account of his rich and gay apparel, giving him a seat by himself, and treating others with neglect or contempt. Religion does not forbid proper respect to rank, to office, to age, or to distinguished talents and services, though even in such cases it does not require that we should feel that such persons have any peculiar claims to salvation, or that they are not on a level with all others, as sinners before God; it does not forbid that a man who has the means of procuring for himself an eligible pew in a church should be permitted to do so; but it requires that men shall be regarded and treated according to their moral worth, and not according to their external adorning; that all shall be considered as in fact on a level before God, and entitled to the privileges which grow out of the worship of the Creator. A stranger coming into any place of worship, no matter what his rank, dress, or complexion, should be treated with respect, and everything should be done that can be to win his heart to the service of God.
+
+And say unto him, Sit thou here in a good place - Margin, as in Greek, “well” or “seemly;” that is, in an honorable place near the pulpit; or in some elevated place where he would be conspicuous. The meaning is, you treat him with distinguished marks of respect on the first appearance, merely from the indications that he is a rich man, without knowing any thing about his character.
+
+And say to the poor, Stand thou there - Without even the civility of offering him a seat at all. This may be presumed not often to occur in a Christian church; yet it practically does sometimes, when no disposition is evinced to furnish a stranger with a seat.
+
+Or sit here under my footstool - Perhaps some seats in the places of worship were raised, so that even the footstool would be elevated above a lower seat. The meaning is, that he would be treated as if he were not worth the least attention.
+
+## 2:3 :: clarke
+Verse 3. Sit here under my footstool] Thus evidently prejudging the cause, and giving the poor man to see that he was to expect no impartial administration of justice in his cause.
+
+## 2:3 :: trapp
+3 And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool:
+
+Ver. 3. That weareth the gay cloth] As Hospinian tells us of the dogs that kept Vulcan’s temple, and as others say of the Bohemian curs, that they will fawn upon a good suit, but fly upon one that is in ragged apparel. So is it with many; Vestis virum.
+
+## 2:3 :: wesley
+Ye look upon him - With respect.
+
 ## 2:4 :: calvin
 4 Are ye not then partial in yourselves? or, are ye not condemned in yourselves. This may be read affirmatively as well as interrogatively, but the sense would be the same, for he amplifies the fault by this, that they took delight and indulged themselves in so great a wickedness. If it be read interrogatively, the meaning is, “Does not your own conscience hold you convicted, so that you need no other judge?” If the affirmative be preferred, it is the same as though he had said, “This evil also happens, that ye think not that ye sin, nor know that your thoughts are so wicked as they are.” James 2:5-7 5 Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him? 5 Audite, fratres mei dilecti, nonne Deus elegit pauperes mundi hujus divites in fide et heredes regni quod promisit iis qui diligunt eum? 6 But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats? 6 Vos autem contemptui habiustis pauperem: nonne divites tyrnnidem in vos exercent et iidem trahunt vos ad tribunalia? 7 Do not they blaspheme that worthy name by the which ye are called? 7 Et iidem contumelia afficiunt bonum nomen quod invocatum est super vos?
 
@@ -682,6 +2134,29 @@ Are ye not . . . partial--literally, "Have ye not made distinctions" or "differe
 in yourselves--in your minds, that is, according to your carnal inclination [GROTIUS].
 
 are become judges of evil thoughts--The Greek words for "judges" and for "partial," are akin in sound and meaning. A similar translation ought therefore to be given to both. Thus, either for "judges," &c. translate, "distinguishers of (that is, according to your) evil thoughts"; or, do ye not partially judge between men, and are become evilly-thinking judges (Mar 7:21)? The "evil thoughts" are in the judges themselves; as in Luk 18:6, the Greek, "judge of injustice," is translated, "unjust judge." ALFORD and WAHL translate, "Did ye not doubt" (respecting your faith, which is inconsistent with the distinctions made by you between rich and poor)? For the Greek constantly means "doubt" in all the New Testament. So in Jam 1:6, "wavering." Mat 21:21; Act 10:20; Rom 4:20, "staggered not." The same play on the same kindred words occurs in the Greek of Rom 14:10, Rom 14:23, "judge . . . doubteth." The same blame of being a judge, when one ought to be an obeyer, of the law is found in Jam 4:11.
+
+## 2:4 :: poole
+Are ye not then partial in yourselves? Either, are ye not judged in yourselves, convicted by your own consciences of partiality, and accepting men’s persons? Or, have ye not made a difference? viz. out of a corrupt affection rather than a right judgment; and then it falls in with our translation; Are ye not partial? The Greek word is used in this sense, Act 15:9; Jud 1:22.
+
+And are become judges of evil thoughts; i.e. judges that have evil thoughts, or are evil affected: q.d. You evidence the corruptness of your affections by your thus perversely judging.
+
+## 2:4 :: barnes
+Are ye not then partial in yourselves? - Among yourselves. Do you not show that you are partial?
+
+And are become judges of evil thoughts - There has been considerable difference of opinion respecting this passage, yet the sense seems not to be difficult. There are two ideas in it: one is, that they showed by this conduct that they took it upon themselves to be judges, to pronounce on the character of men who were strangers, and on their claims to respect (Compare Mat 7:1); the other is, that in doing this, they were not guided by just rules, but that they did it under the influence of improper “thoughts.” They did it not from benevolence; not from a desire to do justice to all according to their moral character; but from that improper feeling which leads us to show honor to men on account of their external appearance, rather than their real worth. The wrong in the case was in their presuming to “judge” these strangers at all, as they practically did by making this distinction, and then by doing it under the influence of such an unjust rule of judgment. The sense is, that we have no right to form a decisive judgment of men on their first appearance, as we do when we treat one with respect and the other not; and that when we make up our opinion in regard to them, it should be by some other means of judging than the question whether they can wear gold rings, and dress well, or not. Beza and Doddridge render this, “ye become judges who reason ill.”
+
+## 2:4 :: clarke
+Verse 4. Are ye not then partial] ου διεκριθητε. Do ye not make a distinction, though the case has not been heard, and the law has not decided?
+
+Judges of evil thoughts?] κριται διαλογισμων πονηρων. Judges of evil reasonings; that is, judges who reason wickedly; who, in effect, say in your hearts, we will espouse the cause of the rich, because they can befriend us; we will neglect that of the poor, because they cannot help us, nor have they power to hurt us.
+
+## 2:4 :: trapp
+4 Are ye not then partial in yourselves, and are become judges of evil thoughts?
+
+Ver. 4. Are ye not then partial] ου διακριθητε, or, "Are ye not for so doing condemned in your own consciences?" Or, "Neither have ye so much as once doubted or questioned the matter within yourselves, whether in so doing you have not done amiss?"
+
+## 2:4 :: wesley
+Ye distinguish not - To which the most respect is due, to the poor or to the rich. But are become evil - reasoning judges - You reason ill, and so judge wrong: for fine apparel is no proof of worth in him that wears it.
 
 ## 2:5 :: calvin
 5 Hearken, my beloved brethren. He proves now by a two-fold argument, that they acted preposterously, when for the sake of the rich they despised the poor: The first is, that it is unbecoming and disgraceful to cast down those whom God exalts, and to treat reproachfully those whom he honors. As God honors the poor, then every one who repudiates them, reverses the order of God. The other argument is taken from common experience; for since the rich are for the most part vexatious to the good and innocent, it is very unreasonable to render such a reward for the wrongs they do, so that they should be more approved by us than the poor, who aid us more than they wrong us. We shall now see how he proceeds with these two points. Hath not God chosen the poor of this world? Not indeed alone, but he wished to begin with them, that he might beat down the pride of the rich. This is also what Paul says, that God hath chosen, not many noble, not many mighty in the world, but those who are weak, that he might make ashamed such as are strong (1 Corinthians 1:25.) In short, though God pours forth his grace on the rich in common with the poor, yet his will is to prefer these to those, that the mighty might learn not to flatter themselves, and that the ignoble and the obscure might ascribe in what they are to the mercy of God, and that both might be trained up to meekness and humility. The rich in faith are not those who abound in the greatness of faith, but such as God has enriched with the various gifts of his Spirit, which we receive by faith. For, doubtless, since the Lord deals bountifully with all, every one becomes partaker of his gifts according to the measure of his own faith. If, then, we are empty or needy, that proves the deficiency of our faith; for if we only enlarge the bosom of faith, God is always ready to fill it. He says, that a kingdom is promised to those who love God: not that the promise depends on love; but he reminds us that we are called by God unto the hope of eternal life, on this condition and to this end, that we may love him. Then the end, and not the beginning, is here pointed out.
@@ -705,6 +2180,47 @@ poor of this world--The best manuscripts read, "those poor in respect to the wor
 rich in faith--Their riches consist in faith. Luk 12:21, "rich toward God." Ti1 6:18, "rich in good works" (Rev 2:9; compare Co2 8:9). Christ's poverty is the source of the believer's riches.
 
 kingdom . . . promised-- (Luk 12:32; Co1 2:9; Ti2 4:8).
+
+## 2:5 :: poole
+Hath not God chosen the poor? Not that God hath chosen all the poor in the world, but his choice is chiefly of them, 1Co 1:26,28. Poor he means in the things of this world, and in the esteem of worldly men; they are opposed to those that Paul calls rich in this world, 1Ti 6:17,18.
+
+Rich: some insert the verb substantive to be between this and the former clause, and read: Hath not God chosen the poor of this world to be rich, &c. So Rom 8:29, predestinate to be conformed: the like defective speeches we find, Joh 12:46; 2Co 3:6. And the verb understood here is expressed, Eph 1:4, after the same word we have in this text. And yet if we read the words as they stand in our translation, they do not prove that foresight of faith is previous to election, any more than that being heirs of the kingdom is so too.
+
+In faith; either in the greatness and abundance of their faith, Mat 15:28; Rom 4:20; or rather, rich in those privileges and hopes to which by faith they have a title.
+
+And heirs of the kingdom; an instance of their being rich, in that they are to inherit a kingdom.
+
+Which he hath promised to them that love him: see Jam 1:12, where the same words occur, only that which is here a kingdom, is there a crown.
+
+## 2:5 :: barnes
+Hearken, my beloved brethren - The apostle now proceeds to show that the rich, as such, had no special claim on their favor, and that the poor in fact might be made more entitled to esteem than they were. For a view of the arguments by which he does this, compare the analysis of the chapter.
+
+Hath not God chosen the poor of this world? - Those who are poor so far as this world is concerned, or those who have not wealth. This is the first argument which the apostle suggests why the poor should not be treated with neglect. It is, that God has had special reference to them in choosing those who should be his children. The meaning is not that he is not as willing to save the rich as the poor, for he has no partiality; but that there are circumstances in the condition of the poor which make it more likely that they will embrace the offers of the gospel than the rich; and that in fact the great mass of believers is taken from those who are in comparatively humble life. Compare the notes at 1Co 1:26-28. The fact that God has chosen one to be an “heir of the kingdom” is as good a reason now why he should not be treated with neglect, as it was in the times of the apostles.
+
+Rich in faith - Though poor in this world’s goods, they are rich in a higher and more important sense. They have faith in God their Saviour; and in this world of trial and of sin, that is a more valuable possession than piles of hoarded silver or gold. A man who has that is sure that he will have all that is truly needful for him in this world and the next; a man who has it not, though he may have the wealth of Croesus, will be utterly without resources in respect to the great wants of his existence.
+
+“Give what thou wilt, without thee we are poor;
+
+And with thee rich, take what thou wilt away.”
+
+Faith in God the Saviour will answer more purposes, and accomplish more valuable ends for man, than the wealth of the Indies could: and this the poor may have as well as the rich. Compare Rev 2:9.
+
+And heirs of the kingdom ... - Margin, “that.” Compare the notes at Mat 5:3.
+
+## 2:5 :: clarke
+Verse 5. Hath not God chosen the poor of this world] This seems to refer to Mt 11:5: And the poor have the Gospel preached to them. These believed on the Lord Jesus, and found his salvation; while the rich despised, neglected, and persecuted him. These had that faith in Christ which put them in possession of the choicest spiritual blessings, and gave them a right to the kingdom of heaven. While, therefore, they were despised of men, they were highly prized of God.
+
+## 2:5 :: trapp
+5 Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him?
+
+Ver. 5. Chosen the poor] This the world wonders and stumbles at. The heathen Romans would not receive Christ (though they heard of his miracles and mighty works) into the number of their gods, because he preached poverty and made use of poor persons. Aigoland, king of Saragossa in Arragon, refused to be baptized because he saw many lazars {a} and poor people expecting alms from Charlemagne’s table; and asking what they were, was answered, that they were the messengers and servants of God. And can he keep his servants no better? said he. I will be none of his servants. (Turpine.) But what saith Christ? "I know thy poverty; but (that is nothing) thou art rich," Revelation 2:9. And the poor are gospellized, not only receive it, but are changed by it, Matthew 11:5. We usually call a poor man a poor soul: a poor soul may be a rich Christian, and a rich man may have a poor soul; as he in the Gospel that had animam triticeam, a wheaten soul, Luke 12:16-21, and as those other rich fools in David’s days, whose hearts were as fat as grease; they delighted not in God’s law, Psalms 119:70.
+
+Heirs of the kingdom] Heads destinated to the diadem, saith Tertullian.
+
+{a} A poor and diseased person, usually one afflicted with a loathsome disease; esp. a leper. ŒD
+
+## 2:5 :: wesley
+Hearken - As if he had said, Stay, consider, ye that judge thus. Does not the presumption lie rather in favour of the poor man? Hath not God chosen the poor - That is, are not they whom God hath chosen, generally speaking, poor in this world? who yet are rich in faith, and heirs of the kingdom - Consequently, the most honourable of men: and those whom God so highly honours, ought not ye to honour likewise?
 
 ## 2:6 :: calvin
 6 Do not the rich. He seems to instigate them to vengeance by bringing forward the unjust rule of the rich, in order that they who were unjustly treated, might render like for like: and yet we are everywhere bid to do good to those who injure us. But the object of James was another; for he only wished to shew that they were without reason or judgment who through ambition honored their executioners, and in the meantime injured their own friends, at least those from whom they never suffered any wrong. For hence appeared more fully their vanity, that they were induced by no acts of kindness: they only admired the rich, because they were rich; nay, they servilely flattered those whom they found, to their own loss, to be unjust and cruel. There are, indeed, some of the rich who are just, and meek, and hate all unrighteousness; but few of such men are to be found. James, then, mentions what for the most part usually happens, and what daily experience proves true. For as men commonly exercise their power in doing what is wrong, it hence happens, that the more power any one has, the worse he is, and the more unjust towards his neighbors. The more careful then ought the rich to be, lest they should contract any of the contagion which everywhere prevails among those of their own rank.
@@ -735,6 +2251,37 @@ draw you--Translate, "is it not they (those very persons whom ye partially prefe
 
 before . . . judgment seats--instituting persecutions for religion, as well as oppressive lawsuits, against you.
 
+## 2:6 :: poole
+But ye have despised the poor; God’s poor, viz. by your respecting persons.
+
+Do not rich men? Either those that were unbelieving Jews or heathen; or such as made a profession of Christianity, but were not cordial friends to it; or, both may be included.
+
+Oppress you; insolently abuse you, and unrighteously, either usurping a power over you which belongs not to them, or abusing the power they have.
+
+And draw you before the judgment-seats; especially before unbelieving judges, 1Co 6:1,6; they would colour their oppression with a pretence of law, and therefore drew the poor saints before the judgment-seat.
+
+## 2:6 :: barnes
+But ye have despised the poor - Koppe reads this as an interrogation: “Do ye despise the poor?” Perhaps it might be understood somewhat ironically: “You despise the poor, do you, and are disposed to honor the rich! Look then, and see how the rich treat you, and see whether you have so much occasion to regard them with any peculiar respect.” The object of the apostle is to fix the attention on the impropriety of that partiality which many were disposed to show to the rich, by reminding them that the rich had never evinced towards them any such treatment as to lay the foundation of a claim to the honor which they were disposed to render them.
+
+Do not rich men oppress you? - Referring probably to something in their conduct which existed particularly then. The meaning is not that they oppressed the poor as such, but that they oppressed those whom James addressed. It is probable that then, as since, a considerable portion of those who were Christians were in fact poor, and that this would have all the force of a personal appeal; but still the particular thought is, that it was a characteristic of the rich and the great, whom they were disposed peculiarly to honor, to oppress and crush the poor. The Greek here is very expressive: “Do they not imperiously lord it over you?” The statement here will apply with too much force to the rich in every age.
+
+And draw you before the judgment-seats - That is, they are your persecutors rather than your friends. It was undoubtedly the case that many of the rich were engaged in persecuting Christians, and that on various pretences they dragged them before the judicial tribunals.
+
+## 2:6 :: clarke
+Verse 6. Do not rich men oppress you] The administration of justice was at this time in a miserable state of corruption among the Jews; but a Christian was one who was to expect no justice any where but from his God. The words καταδυναστευουσιν, exceedingly oppress, and ελκουσινειςκριτηρια, drag you to courts of justice, show how grievously oppressed and maltreated the Christians were by their countrymen the Jews, who made law a pretext to afflict their bodies, and spoil them of their property.
+
+## 2:6 :: trapp
+6 But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats?
+
+Ver. 6. Ye have despised the poor] Pauper ubique iacet. Zephaniah 3:12, afflicted and poor are joined together; because poverty is an affliction, and makes a man trodden upon. Men go over the hedge where it is lowest. Therefore St Paul joins them together, "I have learned to want, and to be abased;" they that want shall be abased; Luke 15:30; "This thy son." He saith not, This my brother, because in poverty; which is therefore to be deprecated and prayed against, as Proverbs 30:8; Proverbs 1:1-33. Propter inediam, on account of starvation, as Genesis 37:25; Genesis 2:1-25. Propter iniuriam, On account of wrongs, Psalms 10:9; Psalms 3:1-8. Propter infamiam, On account of disgrace, as here. Our Saviour calls that good beggar Lazarus, that is, God help me, Luke 16:29; as proper a name for a beggar as could be given.
+
+Oppress you] καταδυναστευουσιν, subjugate you, and bring your heads under their belts; trample upon you with the feet of pride and cruelty; yea, devour you, as the greater fish do the lesser. Ferae parcunt, aves pascunt, homines saeviunt, saith Cyprian. The wild beasts spare Daniel, the ravenous ravens feed Elias; only men rage and ravage, they tyranically oppress God’s poor people (as the word here imports), acting therein the devil’s part. See Acts 10:38; (where the same word is used); there is neither equity nor mercy to be had at their hands. Hence they are called men eaters, cannibals, Psalms 14:4, and charged with beating God’s people to pieces, and grinding the faces of the poor, Isaiah 3:15; with eating their very flesh and flaying their skins from off them, and breaking off their bones, and chopping them in pieces as for the pot, and as flesh within the caldron, Micah 3:3. This is a sin against race, grace, and place.
+
+Draw you before the judgment seats] Vex you with lawsuits, and by might rob you of your right. Cedit viribus aequum.
+
+## 2:6 :: wesley
+Do not the rich often oppress you - By open violence; often drag you - Under colour of law.
+
 ## 2:7 :: calvin
 7 Worthy, or good name. I doubt not but that he refers here to the name of God and of Christ. And he says, by, or, on, the which ye are called; not in prayer, as Scripture is wont sometimes to speak, but by profession; as the name of a father, in Genesis 48:16, is said to be called on his offspring, and in Isaiah 4:1, the name of a husband is called on the wife. It is, then, the same as though he had said, “The good name in which ye glory, or which ye deem it an honor to be called by; but if they proudly calumniate the glory of God, how unworthy are they of being honored by Christians!” James 2:8-11 8 If ye fulfill the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well: 8 Si legem quidem regiam perfectis juxta scripturum, Diliges proximum tuum sicut te ipsum, bene facitis. (Leviticus 19:18; Matthew 22:39; Mark 12:31; Romans 13:9; Galatians 5:14.) 9 But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors. 9 Sin personam respicitis, peccatum committis, et redarguimini a lege veluti transgressores. (Leviticus 19:15; Deuteronomy 1:17, 19.) 10 For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all. 10 Quisquis enim totam legem servaverit, offenderit autem in uno, factus est omnium reus. 11 For he that said, Do not commit adultery, said also, Do not kill. Now if thou commit no adultery, yet if thou kill, thou art become a transgressor of the law. 11 Nam qui dixit, Ne moecheris, dixit etiam, Ne occidas. Quod si non fueris moechatus, occideris tamen, factus es transgressor legis.
 
@@ -750,6 +2297,27 @@ by the which ye are called? and which, as before, may design either unbelieving 
 "Is it not they that blaspheme?" &c. as in Jam 2:6 [ALFORD]. Rich heathen must here chiefly be meant; for none others would directly blaspheme the name of Christ. Only indirectly rich Christians can be meant, who, by their inconsistency, caused His name to be blasphemed; so Eze 36:21-22; Rom 2:24. Besides, there were few rich Jewish Christians at Jerusalem (Rom 15:26). They who dishonor God's name by wilful and habitual sin, "take (or bear) the Lord's name in vain" (compare Pro 30:9, with Exo 20:7).
 
 that worthy name--which is "good before the Lord's saints" (Psa 52:9; Psa 54:6); which ye pray may be "hallowed" (Mat 6:9), and "by which ye are called," literally, "which was invoked" or, "called upon by you" (compare Gen 48:16; Isa 4:1, Margin; Act 15:17), so that at your baptism "into the name" (so the Greek, Mat 28:19) of Christ, ye became Christ's people (Co1 3:23).
+
+## 2:7 :: poole
+Do not they blaspheme? If the rich here spoken of were Christians, then they may be said to blaspheme Christ’s name, when by their wicked carriage they caused it to be blasphemed by others, unbelievers, among whom they were, Rom 2:24; Tit 2:5, &c.; 1Ti 6:1; but if rich unbelievers be here meant, the rich men of those times being generally great enemies to Christianity; he would from thence show how mean a consideration riches were, to incline the professors of religion to such partiality as he taxeth them for.
+
+That worthy name; or, good or honourable (as good place, Jam 2:3, for honourable) name of Christ; they blaspheme what they should adore.
+
+By the which ye are called; or, which is called upon you, either, which was called upon over you, when you were baptized into it; or rather it is a Hebrew phrase, and, implies no more than (as we read it) their being called by it, as children are after their fathers, and wives after their husbands, Gen 48:16; Isa 4:1; for so God’s people are called by his name, Deu 28:10 Eph 3:15.
+
+## 2:7 :: barnes
+Do they not blaspheme that worthy name? - This is another argument to show that the rich had no special claim to the honor which they were disposed to show them. The “worthy name” here referred to is, doubtless, the name of the Saviour. The thing here affirmed would, of course, accompany persecution. They who persecuted Christians, would revile the name which they bore. This has always occurred. But besides this, it is no improbable supposition that many of those who were not disposed to engage in open persecution, would revile the name of Christ, by speaking contemptuously of him and his religion. This has been sufficiently common in every age of the world, to make the description here not improper. And yet nothing has been more remarkable than the very thing adverted to here by James, that notwithstanding this, many who profess to be Christians have been more disposed to treat even such persons with respect and attention than they have their own brethren, if they were poor; that they have cultivated the favor, sought the friendship, desired the smiles, aped the manners, and coveted the society of such persons, rather than the friendship and the favor of their poorer Christian brethren. Even though they are known to despise religion in their hearts, and not to be sparing of their words of reproach and scorn towards Christianity; though they are known to be blasphemers, and to have the most thorough contempt for serious, spiritual religion, yet there is many a professing Christian who would prefer to be at a party given by such persons than at a prayer-meeting where their poorer brethren are assembled; who would rather be known by the world to be the associates and friends of such persons, than of those humble believers who can make no boast of rank or wealth, and who are looked down upon with contempt by the great and the gay.
+
+## 2:7 :: clarke
+Verse 7. Blaspheme that worthy name] They took every occasion to asperse the Christian name and the Christian faith, and have been, from the beginning to the present day, famous for their blasphemies against Christ and his religion. It is evident that these were Jews of whom St. James speaks; no Christians in these early times could have acted the part here mentioned.
+
+## 2:7 :: trapp
+7 Do not they blaspheme that worthy name by the which ye are called?
+
+Ver. 7. Do not they blaspheme] That is, cause to be blasphemed, as Romans 2:24; 1 Timothy 1:20. Marcellinus, a heathen historian, taxeth the Christians of his times for their dissensions, biting and devouring one another, till they were even consumed one of another. {Am. Mar. ii. 2.} A sad thing that a heathen should see such hellish miscarriages among Christ’s followers.
+
+## 2:7 :: wesley
+Do not they blaspheme that worthy name - Of God and of Christ. The apostle speaks chiefly of rich heathens: but are Christians, so called, a whit behind them?
 
 ## 2:8 :: calvin
 Now follows a plainer declaration; for he expressly points out the cause of the last reproof, for they were officiously attentive to the rich, not from love, but on the contrary, from a vain desire of attaining their favor: And it is in anticipation, by which he obviated an excuse on the other side; for they might have objected and said, that he ought not to be blamed, who humbly submiteth himself to the unworthy. James, indeed, concedes that this is true, but he shews that it was falsely pretended by them, because they shewed this submission of homage, not from love to their neighbors, but from respect of persons. In the first clause, then, he acknowledges as right and praiseworthy, as the duties of love which we perform towards our neighbors. In the second, he denies that the ambitious respect of persons ought to be deemed as of this kind, for it widely differs from what the law prescribes. And the hinge of this answer turns on the words “neighbor” and “respect of persons,” as though he had said, “If you pretend that there is a sort of love in what you do, this may be easily disproved; for God bids us to love our neighbors, and not to shew respect of persons.” Besides, this word “neighbor” includes all mankind: he, then, who says, that a very few, according to his own fancy, ought to be honored, and others passed by, does not keep the law of God, but yields to the depraved desires of his own heart. God expressly commends to us strangers and enemies, and all, even the most contemptible. To this doctrine the respect of persons is wholly contrary. Hence, rightly does James assert, that respect of persons is inconsistent with love. 8 If ye fulfill the royal law. The law here I take simply as the rule of life; and to fulfill, or perform it, is to keep it with real integrity of heart, and as they say, roundly, (rotunde;) and he sets such a keeping in opposition to a partial observance of it. It is said, indeed, to be a royal law, as it is the royal way, or road; that is, plain, straight, and level, which, by implication, is set in opposition to sinuous by-paths and windings. Allusion however is made, as I think, to servile obedience which they rendered to the rich, when they might, by serving in sincerity their neighbors, be not only free men, but live as kings.
@@ -781,6 +2349,33 @@ royal--the law that is king of all laws, being the sum and essence of the ten co
 
 ye do well--being "blessed in your deed" ("doing," Margin) as a doer, not a forgetful hearer of the law (Jam 1:25).
 
+## 2:8 :: poole
+If ye fulfil; or, perfect; the word signifnies to accomplish perfectly, but no more is meant by it than sincerity in observing the duties of the law in an indifferent respect to one as well as another, which he seems to oppose to their partiality in the law, by respecting some and neglecting others.
+
+The royal law; either the law of God the great King, or Christ the King of saints; or rather, the royal law is the king’s law, i.e. the great law which is the same to all, rich and poor, the common rule by which all are to act, as, the king’s way, Num 21:22, i.e. the great plain way in which all are to travel. Here may likewise be a tacit reflection on the servile disposition of these accepters of men’s persons, evil becoming them that pretended to be governed by the royal law, which was to be observed with a more free and king-like spirit.
+
+According to the Scripture: see Mat 22:39; Gal 5:14.
+
+Ye do well; ye are not to be blamed, but commended. The apostle seems here to answer an objection they might make in their own defence; that in the respect they gave to rich men, they did but act according to the law which commands us to love our neighbour as ourselves: to this he replies partly in this verse by way of concession, or on supposition; that if the respect they gave to rich men were indeed in obedience to the law of charity, which commands us to love our neighbour as ourselves, then they did well, and he found no fault with them; but the contrary he shows in the next verse.
+
+## 2:8 :: barnes
+If ye fulfil the royal law - That is, the law which he immediately mentions requiring us to love our neighbor as ourselves. It is called a “royal law,” or kingly law, on account of its excellence or nobleness; not because it is ordained by God as a king, but because it has some such prominence and importance among other laws as a king has among other men; that is, it is majestic, noble, worthy of veneration. It is a law which ought to govern and direct us in all our intercourse with men - as a king rules his subjects.
+
+According to the Scripture, Thou shalt love thy neighbor as thyself - Lev 19:18. Compare Mat 19:19. See it explained by the Saviour, in the parable of the good Samaritan, Luk 10:25-37. In regard to its meaning, see the notes at Mat 19:19.
+
+Ye do well - That is, “if you fairly comply with the spirit of this law, you do all that is required of you in regulating your intercourse with others. You are to regard all persons as your “neighbors,” and are to treat them according to their real worth; you are not to be influenced in judging of them, or in your treatment of them, by their apparel, or their complexion, or the circumstances of their birth, but by the fact that they are fellow-beings.” This is another reason why they should not show partiality in their treatment of others, for if, in the true sense, they regarded all others as “neighbors,” they would treat no one with neglect or contempt.
+
+## 2:8 :: clarke
+Verse 8. The royal law] νομον βασιλικον. This epithet, of all the New Testament writers, is peculiar to James; but it is frequent among the Greek writers in the sense in which it appears St. James uses it. βασιλικος, royal, is used to signify any thing that is of general concern, is suitable to all, and necessary for all, as brotherly love is. This commandment; Thou shalt love thy neighbour as thyself, is a royal law, not only because it is ordained of God, and proceeds from his kingly authority over men, but because it is so useful, suitable, and necessary to the present state of man; and as it was given us particularly by Christ himself, Joh 13:34; Joh 15:12, who is our King, as well as Prophet and Priest, it should ever put us in mind of his authority over us, and our subjection to him. As the regal state is the most excellent for secular dignity and civil utility that exists among men, hence we give the epithet royal to whatever is excellent, noble, grand, or useful.
+
+## 2:8 :: trapp
+8 If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well:
+
+Ver. 8. If ye fulfil the royal law] Acknowledging God’s sovereignty, and sending a lamb to the ruler of the earth, Isaiah 16:1, seeking the help of that free or noble spirit of his, Psalms 51:13, that royal, ruling spirit, as the Greek version there hath it.
+
+## 2:8 :: wesley
+If ye fulfil the royal law - The supreme law of the great King which is love; and that to every man, poor as well as rich, ye do well. Lev 19:18.
+
 ## 2:9 :: calvin
 When, in the second place, he says, that those who had respect of persons were convinced, or reproved by the law, the law is taken according to its proper meaning. For since we are bidden by God’s command to embrace all mortals, every one who, with a few exceptions, rejects all the rest, breaks the bond of God, and inverts also his order, and is, therefore, rightly called a transgressor of the law.
 
@@ -797,6 +2392,31 @@ ye commit sin--literally, "ye work sin," Mat 7:23, to which the reference here i
 convinced--Old English for "convicted."
 
 as transgressors--not merely of this or that particular command, but of the whole absolutely.
+
+## 2:9 :: poole
+But if ye have respect to persons, ye commit sin; the second part of the apostle’s answer, in which he sets persons in opposition to neighbour: q.d. If you, instead of loving your neighbour, which excludes no sort of men, poor no more than rich, choose and single out (as ye do) only some few (viz. rich men) to whom ye give respect, despising others, ye are so far from fulfilling the royal law, that ye sin against it.
+
+And are convinced of the law; either by the particular law against respecting persons, Lev 19:15, or rather, by that very law you urge; your thus partially respecting the rich to the excluding of the poor, being so contrary to the command of loving your neighbour, which excludes none.
+
+As transgressors; i.e. to be transgressors, viz. of the whole law, as fellows.
+
+## 2:9 :: barnes
+But if ye have respect to persons, ye commit sin - You transgress the plain law of God, and do wrong. See the references on Jam 2:1.
+
+And are convinced of the law as transgressors - Greek “By the law.” The word convinced is now used in a somewhat different sense from what it was formerly. It now commonly refers to the impression made on a man’s mind by showing him the truth of a thing which before was doubted, or in respect to which the evidence was not clear. A man who doubted the truth of a report or a proposition may be convinced or satisfied of its truth; a man who has done wrong, though he supposed he was doing what was proper, may be convinced of his error. So a man may be convinced that he is a sinner, though before he had no belief of it, and no concern about it; and this may produce in his mind the feeling which is technically known as conviction, producing deep distress and anguish. See the notes at Joh 16:8. Here, however, the word does not refer so much to the effect produced on the mind itself, as to the fact that the law would hold such an one to be guilty; that is, the law pronounces what is done to be wrong. Whether they would be personally convinced of it, and troubled about it as convicted sinners, would be a different question, and one to which the apostle does not refer; for his object is not to show that they would be troubled about it, but to show that the law of God condemned this course, and would hold them to be guilty. The argument here is not from the personal distress which this course would produce in their own minds, but from the fact that the law of God condemned it.
+
+## 2:9 :: clarke
+Verse 9. But if ye have respect to persons] In judgment, or in any other way; ye commit sin against God, and against your brethren, and are convinced, ελεγχομενοι, and are convicted, by the law; by this royal law, Thou shalt love thy neighbour as thyself; as transgressors, having shown this sinful acceptance of persons, which has led you to refuse justice to the poor man, and uphold the rich in his oppressive conduct.
+
+## 2:9 :: trapp
+9 But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors.
+
+Ver. 9. Ye commit sin] That is flat; though ye have thought otherwise. {See Trapp on "James 2:4"}
+
+And are convinced of the law as transgressors] This they held either no sin or a small one, a peccadillo. The Civilian indeed saith, De minutis non curat lex, the law makes no matter of small matters. But God’s law condemneth small faults: as the sunshine showeth us atoms, moths.
+
+## 2:9 :: wesley
+Being convicted - By that very law. Exod 23:3.
 
 ## 2:10 :: calvin
 10 For whosoever shall keep the whole law. What alone he means is, that God will not be honored with exceptions, nor will he allow us to cut off from his law what is less pleasing to us. At the first view, this sentence seems hard to some, as though the apostle countenanced the paradox of the Stoics, which makes all sins equal, and as though he asserted that he who offends in one thing ought to be punished equally with him whose whole life has been sinful and wicked. But it is evident from the context that no such thing entered into his mind. For we must always observe the reason anything is said. He denies that our neighbors are loved when a part only of them is through ambition chosen, and the rest neglected. This he proves, because it is no obedience to God, when it is not rendered equally according to his command. Then as the rule of God is plain and complete or perfect, so we ought to regard completeness; so that none of us should presumptuously separate what he has joined together. Let there be, therefore, a uniformity, if we desire rightly to obey God. As, for instance, were a judge to punish ten thefts, and leave one man unpunished, he would betray the obliquity of his mind, for he would thus shew himself indignant against men rather than against crimes; because what he condemns in one he absolves in another. We now, then, understand the design of James, that is, that if we cut off from God’s law what is less agreeable to us, though in other parts we may be obedient, yet we be come guilty of all, because in one particular thing we violate the whole law. And though he accommodates what is said to the subject in hand, it is yet taken from a general principle, — that God has prescribed to us a rule of life, which it is not lawful for us to mutilate. For it is not said of a part of the law, “This is the way, walk ye in it;” nor does the law promise a reward except to universal obedience. Foolish, then, are the schoolmen, who deem partial righteousness, as they call it, to be meritorious; for this passage and many others, clearly shew that there is no righteousness except in a perfect obedience to the law.
@@ -816,6 +2436,45 @@ he is guilty of all: this seems to agree with some common sayings of the Jews, t
 
 ## 2:10 :: jfb
 The best manuscripts read, "Whosoever shall have kept the whole law, and yet shall have offended (literally, 'stumbled'; not so strong as 'fall,' Rom 11:11) in one (point; here, the respecting of persons), is (hereby) become guilty of all." The law is one seamless garment which is rent if you but rend a part; or a musical harmony which is spoiled if there be one discordant note [TIRINUS]; or a golden chain whose completeness is broken if you break one link [GATAKER]. You thus break the whole law, though not the whole of the law, because you offend against love, which is the fulfilling of the law. If any part of a man be leprous, the whole man is judged to be a leper. God requires perfect, not partial, obedience. We are not to choose out parts of the law to keep, which suit our whim, while we neglect others.
+
+## 2:10 :: poole
+For whosoever shall keep: this is not an assertion, that any man doth keep the whole law so as to offend but in one point, but a supposition that if, or admitting, such a one were.
+
+The whole law; all the rest of the law, that one point only of the whole being excepted.
+
+And yet offend in one point; slip, or trip, or stumble at; it seems to signify the least failing in any point of the law.
+
+He is guilty of all; guilty of the breach, and obnoxious to the punishment, of all; not distributively, or separately, as if he transgressed every precept distinctly; but:
+
+1. Conjunctively or copulatively; he is guilty of not keeping the whole law, though not of breaking each particular command; he breaks the whole law, though not the whole of the law: as he that wounds a man’s arm wounds the whole man, though not the whole of the man; he that breaks one link breaks the whole chain, and he that fails in one musical note spoils the whole harmony.
+
+2. He sins against charity, which is the sum of the law, and upon which all the commands depend; and so though he keep most of them, as to the substance, yet he keeps none of them in a right manner, because none out of love, which should be the principle out of which he observes all of them.
+
+3. He sins against the authority of the whole law, which is the same in every command.
+
+4. He is liable to the same punishment, though not the same degree of it, as if he had broken all the commandments, Gal 3:1; and his keeping most, cannot exempt him from the punishment due for the breach of that one. This he speaks either in opposition to the Pharisees among the Jews, who thought themselves righteous if they kept most of the law, though in some things they came short; or rather, against hypocrites among Christians, who would pick and choose duties, obey some commands and neglect others; whereas no obedience to God is right, but that which is impartial, and respects all the commands, Psa 119:6; Mat 5:19.
+
+## 2:10 :: barnes
+For whosoever shall keep the whole law - All except the single point referred to. The apostle does not say that this in fact ever did occur, but he says that if it should, and yet a man should have failed in only one particular, he must be judged to be guilty. The case supposed seems to be that of one who claimed that he had kept the whole law. The apostle says that even if this should be admitted for the time to be true in all other respects, yet, if he had failed in any one particular - in showing respect to persons, or in anything else - he could not but be held to be a transgressor, The design of this is to show the importance of yielding universal obedience, and to impress upon the mind a sense of the enormity of sin from the fact that the violation of any one precept is in fact an offence against the whole law of God. The whole law here means all the law of God; all that he has required; all that he has given to regulate us in our lives.
+
+And yet offend in one point - In one respect; or shall violate any one of the commands included in the general word law. The word offend here means, properly, to stumble, to fall; then to err, or fail in duty. See the notes at Mat 5:29; Mat 26:31.
+
+He is guilty of all - He is guilty of violating the law as a whole, or of violating the law of God as such; he has rendered it impossible that he should be justified and saved by the law. This does not affirm that he is as guilty as if he had violated every law of God; or that all sinners are of equal grade because all have violated some one or more of the laws of God; but the meaning is, that he is guilty of violating the law of God as such; he shows that be has not the true spirit of obedience; he has exposed himself to the penalty of the law, and made it impossible now to be saved by it. His acts of obedience in other respects, no matter how many, will not screen him from the charge of being a violator of the law, or from its penalty. He must be held and treated as a transgressor for that offence, however upright he may be in other respects, and must meet the penalty of the law as certainly as though he had violated every commandment.
+
+One portion of the law is as much binding as another, and if a man violates any one plain commandment, he sets at nought the authority of God. This is a simple principle which is everywhere recognised, and the apostle means no more by it than occurs every day. A man who has stolen a horse is held to be a violator of the law, no matter in how many other respects he has kept it, and the law condemns him for it. He cannot plead his obedience to the law in other things as a reason why he should not be punished for this sin; but however upright he may have been in general, even though it may have been through a long life, the law holds him to be a transgressor, and condemns him. He is as really condemned, and as much thrown from the protection of law, as though he had violated every command. So of murder, arson, treason, or any other crime. The law judges a man for what he has done in this specific case, and he cannot plead in justification of it that he has been obedient in other things.
+
+It follows, therefore, that if a man has been guilty of violating the law of God in any one instance, or is not perfectly holy, he cannot be justified and saved by it, though he should have obeyed it in every other respect, any more than a man who has been guilty of murder can be saved from the gallows because he has, in other respects, been a good citizen, a kind father, an honest neighbor, or has been compassionate to the poor and the needy. He cannot plead his act of truth in one case as an offset to the sin of falsehood in another; he cannot defend himself from the charge of dishonesty in one instance by the plea that he has been honest in another; he cannot urge the fact that he has done a good thing as a reason why he should not be punished for a bad one. He must answer for the specific charge against him, and none of these other things can be an offset against this one act of wrong. Let it be remarked, also, in respect to our being justified by obedience to the law, that no man can plead before God that he has kept all his law except in one point. Who is there that has not, in spirit at least, broken each one of the ten commandments? The sentiment here expressed by James was not new with him. It was often expressed by the Jewish writers, and seems to have been an admitted principle among the Jews. See Wetstein, in loc., for examples.
+
+## 2:10 :: clarke
+Verse 10. For whosoever shall keep the whole law, c.] This is a rabbinical form of speech. In the tract Shabbath, fol. 70, where they dispute concerning the thirty-nine works commanded by Moses, Rabbi Yochanan says: But if a man do the whole, with the omission of one, he is guilty of the whole, and of every one. In Bammidar rabba, sec. 9, fol. 200, and in Tanchum, fol. 60, there is a copious example given, how an adulteress, by that one crime, breaks all the ten commandments, and by the same mode of proof any one sin may be shown to be a breach of the whole decalogue. The truth is, any sin is against the Divine authority and he who has committed one transgression is guilty of death; and by his one deliberate act dissolves, as far as he can, the sacred connection that subsists between all the Divine precepts and the obligation which he is under to obey, and thus casts off in effect his allegiance to God. For, if God should be obeyed in any one instance, he should be obeyed in all, as the authority and reason of obedience are the same in every case; he therefore who breaks one of these laws is, in effect, if not in fact, guilty of the whole. But there is scarcely a more common form of speech among the rabbins than this, for they consider that any one sin has the seeds of all others in it. See a multitude of examples in Schoettgen.
+
+## 2:10 :: trapp
+10 For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all.
+
+Ver. 10. He is guilty of all] The whole law is but one copulative, Exodus 16:18; Ezekiel 18:10-13. He that breaketh one commandment habitually breaketh all; not so actually. The godly keep those commandments that actually they break; but a dispensatory conscience keeps not any commandment. Deus non vult cum exceptione coli, God will not be served with an exception, saith a learned interpreter here. He that repents with a contradiction (saith Tertullian) God will pardon him with contradiction. A man must not be funambulus virtutum (saith the same author), going in a narrow track of obedience; but must do everything as well as anything, or all is lost; his obedience must be universal, extending to the compass of the whole law.
+
+## 2:10 :: wesley
+Whosoever keepeth the whole law, except in one point, he is guilty of all - Is as liable to condemnation as if he had offended in every point.
 
 ## 2:11 :: calvin
 11 For he that said, or he who hath said. This is a proof of the former verse; because the Lawgiver is to be considered rather than each particular precept apart. The righteousness of God, as an indivisible body, is contained in the law. Whosoever, then, transgresses one article of the Law, destroys, as far as he can, the righteousness of God. Besides, as in one part, so in every part, God’s will is to try our obedience. Hence a transgressor of the law is every one who offends as to any one of its commandments according to this saying, “Cursed is he who fulfills not all things.” (Deuteronomy 27:26.) We further see, that the transgressor of the law, and the guilty of all, mean the same according to James. James 2:12-13 12 So speak ye, and so do, as they that shall be judged by the law of liberty. 12 Sic loquimini, et sic facite, ut per legem libertatis judicandi. 13 For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment. 13 Judicium enim sine misericordia ei qui non praestiterit misericordiam; et gloriatur misericordia adversus judicium.
@@ -842,6 +2501,27 @@ He is One who gave the whole law; therefore, they who violate His will in one po
 
 adultery . . . kill--selected as being the most glaring cases of violation of duty towards one's neighbor.
 
+## 2:11 :: poole
+All proof of what he laid down in the former verse, by instancing in these two commands, there being the same reason of all the rest, the same sovereignty and righteousness of God appearing in them, and it being the will of God to try our obedience in one as well as another.
+
+Thou art become a transgressor of the law; viz. by contemning the authority and holiness of God, which appears in the whole law, and every command of it.
+
+## 2:11 :: barnes
+For he that said, Do not commit adultery, said also, Do not kill - That is, these are parts of the same law of God, and one is as obligatory as the other. If, therefore, you violate either of these precepts, you transgress the law of God as such, and must be held to be guilty of violating it as a whole. The penalty of the law will be incurred, whatever precept you violate.
+
+## 2:11 :: clarke
+Verse 11. For he that said] That is, the authority that gave one commandment gave also the rest; and he who breaks one resists this authority; so that the breach of any one commandment may be justly considered a breach of the whole law. It was a maxim also among the Jewish doctors that, if a man kept any one commandment carefully, though he broke all the rest, he might assure himself of the favour of God; for while they taught that "He who transgresses all the precepts of the law has broken the yoke, dissolved the covenant, and exposed the law to contempt, and so has he done who has broken even one precept," (Mechilta, fol. 5, Yalcut Simeoni, part 1, fol. 59,) they also taught, "that he who observed any principal command was equal to him who kept the whole law;" (Kiddushin, fol. 39;) and they give for example, "If a man abandon idolatry, it is the same as if he had fulfilled the whole law," (Ibid., fol. 40.) To correct this false doctrine James lays down that in the 11th verse. Jas 2:11 Thus they did and undid.
+
+## 2:11 :: trapp
+11 For he that said, Do not commit adultery, said also, Do not kill. Now if thou commit no adultery, yet if thou kill, thou art become a transgressor of the law.
+
+Ver. 11. For he that said] "God spake all those words, and said;" there is the same divine authority for one commandment as another, Exodus 20:1. The Pharisees had their minutula legis, insignificant laws, but Christ cries them down, Matthew 5:20. The Jews to this day senselessly argue, "Cursed is he that abides not in all things," therefore he is not cursed that abides in some things only.
+
+Thou art become a transgressor of the law] Now every transgression and disobedience receiveth a just recompence of reward, Hebrews 2:2.
+
+## 2:11 :: wesley
+For it is the same authority which establishes every commandment.
+
 ## 2:12 :: calvin
 12 So speak ye. Some give this explanation, that as they flattered themselves too much, they are summoned to the right tribunal; for men absolve themselves according to their own notions, because they withdraw themselves from the judgment of the divine law. He then reminds them that all deeds and words are there to be accounted for, because God will judge the world according to his law. As, however, such a declaration might have smitten them with immoderate terror, to correct or mitigate what they might have thought severe, he adds, the law of liberty. For we know what Paul says, “Whosoever are under the law are under a curse.” (Galatians 3:10.) Hence the judgment of the law in itself is condemnation to eternal death; but he means by the word liberty, that we are freed from the rigor of the law. This meaning is not altogether unsuitable, though if one examines more minutely what immediately follows, he will see that James meant another thing; the sense is as though he had said, “Except ye wish to undergo the rigor of the law, ye must be less rigid towards your neighbors; for the law of liberty is the same as the mercy of God, which delivers us from the curse of the law” And so this verse ought to be read with what follows, where he speaks of the duty of bearing with infirmities. And doubtless the whole passage thus reads well: “Since none of us can stand before God, except we be delivered and freed from the strict rigor of the law, we ought so to act, that we may not through too much severity exclude the indulgence or mercy of God, of which we all have need to the last.”
 
@@ -859,6 +2539,27 @@ Summing up of the previous reasonings.
 speak--referring back to Jam 1:19, Jam 1:26; the fuller discussion of the topic is given Jam 3:5-12.
 
 judged by the law of liberty-- (Jam 1:25); that is, the Gospel law of love, which is not a law of external constraint, but of internal, free, instinctive inclination. The law of liberty, through God's mercy, frees us from the curse of the law, that henceforth we should be free to love and obey willingly. If we will not in turn practice the law of love to our neighbor, that law of grace condemns us still more heavily than the old law, which spake nothing but wrath to him who offended in the least particular (Jam 2:13). Compare Mat 18:32-35; Joh 12:48; Rev 6:16, "Wrath of the (merciful) Lamb."
+
+## 2:12 :: poole
+So speak ye, and so do: the apostle concluding his discourse about respecting persons, which consisted both in their words and actions, be directs them how to govern themselves in both.
+
+As they that shall be judged; viz. for both your words and actions, and that, not only in your own consciences at present, but at God’s tribunal hereafter.
+
+By the law of liberty; the gospel, of the liberty of which it is one branch, that these differences among men, of Jew and Gentile, bond and free, circumcised and uncircumcised, &c., are taken away, Act 10:28; Gal 3:28; Col 3:11; against this law of liberty you sin if you respect persons, and then may well fear to be judged by it; as it takes away differences of persons now, so it will make none at last, but will be as impartial in its judgment as it is in its commands.
+
+## 2:12 :: barnes
+So speak ye, and so do, as they that shall be judged by the law of liberty - On the phrase, “the law of liberty,” see the notes at Jam 1:25. Compare the notes at Jam 4:11. The meaning is, that in all our conduct we are to act under the constant impression of the truth that we are soon to be brought into judgment, and that the law by which we are to be judged is that by which it is contemplated that we shall be set free from the dominion of sin. In the rule which God has laid down in his word, called “the law of liberty,” or the rule by which true freedom is to be secured, a system of religion is revealed by which it is designed that man shall be emancipated not only from one sin, but from all. Now, it is with reference to such a law that we are to be judged; that is, we shall not be able to plead on our trial that we were under a necessity of sinning, but we shall be judged under that law by which the arrangement was made that we might be free from sin. If we might be free from sin; if an arrangement was made by which we could have led holy lives, then it will be proper that we shall be judged and condemned if we are not righteous. The sense is, “In all your conduct, whatever you do or say, remember that you are to be judged, or that you are to give an impartial account; and remember also that the rule by which you are to be judged is that by which provision is made for being delivered from the dominion of sin, and brought into the freedom of the gospel.” The argument here seems to be, that he who habitually feels that he is soon to be judged by a law under which it was contemplated that he might be, and should be, free from the bondage of sin, has one of the strongest of all inducements to lead a holy life.
+
+## 2:12 :: clarke
+Verse 12. So speak ye, and so do] Have respect to every commandment of God, for this the law of liberty - the Gospel of Jesus Christ, particularly requires; and this is the law by which all mankind, who have had the opportunity of knowing it, shall be judged. But all along St. James particularly refers to the precept, Thou shalt love thy neighbour as thyself.
+
+## 2:12 :: trapp
+12 So speak ye, and so do, as they that shall be judged by the law of liberty.
+
+Ver. 12. As they that shall be judged] Or, as they that should judge by the law of liberty; which is so called, because it doth freely and fully discover unto every man, without respect of persons, the errors and evils of his life. And we should walk as patterns of the rule. {See Trapp on "Matthew 11:19"} It is also called a law of liberty, because it is freely and willingly kept of the regenerate, to whom it is no burden or bondage.
+
+## 2:12 :: wesley
+So speak and act - In all things. As they that shall be judged - Without respect of persons. By the law of liberty - The gospel; the law of universal love, which alone is perfect freedom. For their transgressions of this, both in word and deed, the wicked shall be condemned; and according to their works, done in obedience to this, the righteous will be rewarded.
 
 ## 2:13 :: calvin
 13 For he shall have judgment. This is an application of the last verse to the subject in hand, which confirms altogether the second explanation which I have mentioned: for he shews, that since we stand through God’s mercy alone, we ought to shew that to those whom the Lord himself commends to us. It is, indeed, a singular commendation of kindness and benevolence, that God promises that he will be merciful to us, if we be so to our brethren: not that our mercy, how ever great it may be, shewn towards men, merits the mercy of God; but that God would have those whom he has adopted, as he is to them a kind and an indulgent Father, to bear and exhibit his image on the earth, according to the saying of Christ, “Be ye merciful, as your heavenly Father is merciful.” (Matthew 5:7.) We must notice, on the other hand, that he could denounce nothing on them more severe or more dreadful than the judgment of God. It hence follows, that all they are miserable and lost who flee not to the asylum of pardon. And mercy rejoiceth. As though he had said, “God’s mercy alone is that which delivers us from the dread and terror of judgment.” he takes rejoicing or glorying in the sense of being victorious or triumphant; for the judgment of condemnation is suspended over the whole world, and nothing but mercy can bring relief. Hard and forced is the explanation of those who regard mercy as put here for the person, for men cannot properly be said to rejoice or glory against the judgment of God; but mercy itself in a manner triumphs, and alone reigns when the severity of judgment gives way; though I do not deny but that hence arises confidence in rejoicing, that is, when the faithful know that the wrath of God in a manner yields to mercy, so that being relieved by the latter, they are not overwhelmed by the former. James 2:14-17 14 What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him? 14 Quid prodest, fratres mei, si fidem dicataliquis se habere, opera autem non habeat? nunquid potest fides salvum facere ipsum? 15 If a brother or sister be naked, and destitute of daily food, 15 Quod si frater aut soror nudi fuerint, et egentes quotidiano victu, 16 And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit? 16 Dicat autem aliquis vestrum illis, Abite cum pace, calescite et saturamini; non tamen dederitis quae sunt necessaria corpori, quae utilitas? 17 Even so faith, if it hath not works, is dead, being alone. 17 Sic et fides, si opera non habuerit, mortua est per se.
@@ -880,6 +2581,59 @@ and mercy rejoiceth against judgment; that is merciful men, who have shown mercy
 The converse of, "Blessed are the merciful, for they shall obtain mercy" (Mat 5:7). Translate, "The judgment (which is coming on all of us) shall be without mercy to him who hath showed no mercy." It shall be such toward every one as every one shall have been [BENGEL]. "Mercy" here corresponds to "love," Jam 2:8.
 
 mercy rejoiceth against judgment--Mercy, so far from fearing judgment in the case of its followers, actually glorifieth against it, knowing that it cannot condemn them. Not that their mercy is the ground of their acquittal, but the mercy of God in Christ towards them, producing mercy on their part towards their fellow men, makes them to triumph over judgment, which all in themselves otherwise deserve.
+
+## 2:13 :: poole
+For he shall have judgment without mercy; shall be judged according to the rigour of the law, by pure justice without any mixture of mercy.
+
+That hath showed no mercy; that hath been cruel and unmerciful to his neighbour here.
+
+And mercy rejoiceth against judgment; either,
+
+1. The mercy of God rejoiceth and glorieth over judgment, being as it were superior and victorious in relation to those that show mercy, to whom the promise of obtaining. mercy is made, Mat 5:7. Or rather:
+
+2. The mercy of men, i.e. of those that deal mercifully with others; their mercy having the mercy and promise of God on its side, need not fear, but rather may rejoice, and as it were glory against judgment, as not being like to go against them.
+
+Objection. Is not this to make some ground of glorying to be in men themselves, contrary to Psa 143:2; Rom 4:2?
+
+Answer. Mercy in believers is an evidence of their interest in God’s mercy, which prevails on their belief against his justice; and so its rejoicing against judgment, is not against it as overcome by itself, but by God’s mercy. Thus both senses are included.
+
+## 2:13 :: barnes
+For he shall have judgment without mercy, that hath showed no mercy - This is obviously an equitable principle, and is one which is everywhere found in the Bible. Pro 21:13. “Whoso stoppeth his ears at the cry of the poor, he also shall cry himself but will not be heard.” 2Sa 22:26-27, “with the merciful thou wilt show thyself merciful, and with the froward thou wilt show thyself unsavory.” Compare Psa 18:25-26; Mat 6:15; Mat 7:1-2. The idea which the apostle seems to design to convey here is, that there will certainly be a judgment, and that we must expect that it will be conducted on equitable principles; that no mercy is to be shown when the character is not such that it will be proper that it should be; and that we should habitually feel in our conduct that God will be impartial, and should frame our lives accordingly.
+
+And mercy rejoiceth against judgment - Margin, “glorieth.” Greek Boasts, glories, or exults. The idea is that of glorying over, as where one is superior to another, or has gained a victory over another. The reference all along here is to the judgment, the trial of the great day; and the apostle is stating the principles on which the trial at that day will be conducted - on which one class shall be condemned, and the other acquitted and saved. In reference to one class, the wicked, he says that where there has been no mercy shown to others - referring to this as one evidence of piety - that is, where there is no true piety, there will be judgment without mercy; in the other case there will be, as it were, a triumph of mercy, or mercy will appear to have gained a victory over judgment. Strict justice would indeed plead for their condemnation, but the attribute of mercy will triumph, and they will be acquitted.
+
+The attributes of mercy and justice would seem to come in conflict, but mercy would prevail. This is a true statement of the plan of salvation, and of what actually occurs in the redemption of a sinner. Justice demands, as what is her due, that the sinner should be condemned; mercy pleads that he may be saved - and mercy prevails. It is not uncommon that there seems to be a conflict between the two. In the dispensations of justice before human tribunals, this often occurs. Strict justice demands the punishment of the offender; and yet there are cases when mercy pleads, and when every man feels that it would be desirable that pardon should be extended to the guilty, and when we always rejoice if mercy triumphs. In such a case, for example, as that of Major Andre, this is strikingly seen. On the one hand, there was the undoubted proof that he was guilty; that he had been taken as a spy; that by the laws of war he ought to be put to death; that as what he had done had tended to the ruin of the American cause, and as such an act, if unpunished, would always expose an army to surprise and destruction, he ought, in accordance with the law of nations, to die.
+
+On the other hand, there were his youth, his high attainments, his honorable connections, his brilliant hopes, all pleading that he might live, and that he might be pardoned. In the bosom of Washington, the promptings of justice and mercy thus came into collision. Both could not be gratified, and there seemed to be but one course to be pursued. His sense of justice was shown in the act by which he signed the death-warrant; his feelings of compassion in the fact that when he did it his eyes poured forth a flood of tears. How every generous feeling of our nature would have been gratified if mercy could have triumphed, and the youthful and accomplished officer could have been spared! In the plan of salvation, this does occur. Respect is done to justice, but mercy triumphs. Justice indeed pleaded for the condemnation of the sinner, but mercy interposed, and he is saved. Justice is not disregarded, for the great Redeemer of mankind has done all that is needful to uphold it; but there is the most free and full exercise of mercy, and, while the justice of God is maintained, every benevolent feeling in the breasts of all holy beings can be gratified in the salvation of countless thousands.
+
+## 2:13 :: clarke
+Verse 13. For he shall have judgment] He who shows no mercy to man, or, in other words, he who does not exercise himself in works of charity and mercy to his needy fellow creatures, shall receive no mercy at the hand of God; for he hath said, Blessed are the merciful, for they shall obtain mercy. The unmerciful therefore are cursed, and they shall obtain no mercy.
+
+Mercy rejoiceth against judgment.] These words are variously understood.
+
+1. Mercy, the merciful man, the abstract for the concrete, exults over judgment, that is, he is not afraid of it, having acted according to the law of liberty, Thou shalt love thy neighbour as thyself.
+
+2. Ye shall be exalted by mercy above judgment.
+
+3. For he (God) exalts mercy above judgment.
+
+4. A merciful man rejoices rather in opportunities of showing mercy, than in acting according to strict justice.
+
+5. In the great day, though justice might condemn every man according to the rigour of the law, yet God will cause mercy to triumph over justice in bringing those into his glory who, for his sake, had fed the hungry, clothed the naked, ministered to the sick, and visited the prisoners. See what our Lord says, Mt 25:31-46.
+
+In the MSS. and versions there is a considerable variety of readings on this verse, and some of the senses given above are derived from those readings. The spirit of the saying may be found in another scripture, I will have mercy and not sacrifice-I prefer works of charity and mercy to every thing else, and especially to all acts of worship. The ROYAL LAW, Thou shalt love thy neighbour as thyself, should particularly prevail among men, because of the miserable state to which all are reduced by sin, so that each particularly needs the help of his brother.
+
+## 2:13 :: trapp
+13 For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment.
+
+Ver. 13. For he shall have mercy] {See Trapp on "Matthew 5:7"}
+
+And mercy rejoiceth against judgment] κατακαυχαται, {a} that is, the merciful man glorieth, as one that hath received mercy, and shall not come into condemnation; for God’s mercy rejoiceth against such a man’s sins, as against an adversary which he hath subdued and trampled on.
+
+{a} from αυχην, cervus: treadeth on the neck of judgment.
+
+## 2:13 :: wesley
+Judgment without mercy shall be to him - In that day. Who hath showed no mercy - To his poor brethren. But the mercy of God to believers, answering to that which they have shown, will then glory over judgment.
 
 ## 2:14 :: calvin
 14 What doth it profit. He proceeds to commend mercy. And as he had threatened that God would be a severe Judge to us, and at the same time very dreadful, except we be kind and merciful towards our neighbors, and as on the other hand hypocrites objected and said, that faith is sufficient to us, in which the salvation of men consists, he now condemns this vain boasting. The sum, then, of what is said is, that faith without love avails nothing, and that it is therefore wholly dead. But here a question arises, Can faith be separated from love? It is indeed true that the exposition of this passage has produced that common distinction of the Sophists, between unformed and formed faith; but of such a thing James knew nothing, for it appears from the first words, that he speaks of false profession of faith: for he does not begin thus, “If any one has faith;” but, “If any says that he has faith;” by which he certainly intimates that hypocrites boast of the empty name of faith, which really does not belong to them. That he calls it then faith, is a concession, as the Rhetoricians say; for when we discuss a point, it does no harm, nay, it is sometimes expedient, to concede to an adversary what he demands, for as soon as the thing itself is known, what is conceded may be easily taken away from him. James then, as he was satisfied that it was a false pretext by which hypocrites covered themselves, was not disposed to raise a dispute about a word or an expression. Let us, however, remember that he does not speak according to the impression of his own mind when he mentions faith, but that on the contrary he disputes against those who made a false pretense as to faith, of which they were wholly destitute. Can faith save him? This is the same as though he had said, that we do not attain salvation by a frigid and bare knowledge of God, which all confess to be most true; for salvation comes to us by faith for this reason, because it joins us to God. And this comes not in any other way than by being united to the body of Christ, so that, living through his Spirit, we are also governed by him. There is no such thing as this in the dead image of faith. There is then no wonder that James denies that salvation is connected with it.
@@ -909,6 +2663,45 @@ though a man say--James' expression is not, "If a man have faith," but "if a man
 
 can faith save him--rather, "can such a faith (literally, 'the faith') save him?"--the faith you pretend to: the empty name of boasted faith, contrasted with true fruit-producing faith. So that which self-deceivers claim is called "wisdom," though not true wisdom, Jam 3:15. The "him" also in the Greek is emphatic; the particular man who professes faith without having the works which evidence its vitality.
 
+## 2:14 :: poole
+What doth it profit; viz. as to his eternal salvation? Wherein are the ends of religion promoted by it? The apostle had just before declared, that they who are unmerciful to men shall find God severe to themselves, and have judgment without mercy: but hypocritical professors boasted of their faith as sufficient to secure them against that judgment, though they neglected the practice of holiness and righteousness. Hence he seems to take occasion for the following discourse, to beat down their vain boasting of an empty, unfruitful faith, and possibly, lest they should abuse or misunderstand what he had said about the law of liberty, as if that inferred a licence of sinning, and living as they pleased.
+
+Though a man say; whether boastingly with his mouth to others, or flatteringly in his heart to himself. The apostle doth not say, that a man’s having faith simply is unprofitable, but either that faith he pretends to without works, or his boasting he hath faith, when the contrary is evident by his not having works.
+
+He hath faith; such as he pretends to be good, and sound, and saving, but is really empty and dead, Jam 2:26, and unfruitful.
+
+And have not works; i.e. good works, such as are not only acts of charity, to which the papists would restrain it, but all the fruits of righteousness and holiness proceeding from faith, and appearing both in heart and life.
+
+Can faith save him? The interrogation is a vehement negation; q.d. It cannot save him, viz. such a faith as a man may have (as well as boast he hath) without works. This James calls faith only by way of concession for the present, though it be but equivocally called faith, and no more really so, than the carcass of a man is a man.
+
+## 2:14 :: barnes
+What doth it profit, my brethren, though a man say he hath faith? - The apostle here returns to the subject adverted to in Jam 1:22-27, the importance of a practical attention to the duties of religion, and the assurance that men cannot be saved by a mere speculative opinion, or merely by holding correct sentiments. He doubtless had in his eye those who abused the doctrine of justification by faith, by holding that good works are unnecessary to salvation, provided they maintain an orthodox belief. As this abuse probably existed in the time of the apostles, and as the Holy Ghost saw that there would be danger that in later times the great and glorious doctrine of justification by faith would be thus abused, it was important that the error should be rebuked, and that the doctrine should be distinctly laid down that good works are necessary to salvation. The apostle, therefore, in the question before us, implicitly asserts that faith would not “profit” at all unless accompanied with a holy life, and this doctrine he proceeds to illustrate in the following verses, See the analysis of this chapter; and Introduction, Section 5, (2). In order to a proper interpretation of this passage, it should be observed that the stand-point from which the apostle views this subject is not before a man is converted, inquiring in what way he may be justified before God, or on what ground his sins may be forgiven; but it is after a man is converted, showing that that faith can have no value which is not followed by good works; that is, that it is not real faith, and that good works are necessary if a man would have evidence that he is justified. Thus understood, all that James says is in entire accordance with what is taught elsewhere in the New Testament.
+
+Can faith save him? - It is implied in this question that faith cannot save him, for very often the most emphatic way of making an affirmation is by asking a question. The meaning here is, that that faith which does not produce good works, or which would not produce holy living if fairly acted out, will save no man, for it is not genuine faith.
+
+## 2:14 :: clarke
+Verse 14. What doth it profit - though a man say he hath faith] We now come to a part of this epistle which has appeared to some eminent men to contradict other portions of the Divine records. In short, it has been thought that James teaches the doctrine of justification by the merit of good works, while Paul asserts this to be insufficient, and that man is justified by faith. Luther, supposing that James did actually teach the doctrine of justification by works, which his good sense showed him to be absolutely insufficient for salvation, was led to condemn the epistle in toto, as a production unauthenticated by the Holy Spirit, and consequently worthy of no regard; he therefore termed it epistola straminea, a chaffy epistle, an epistle of straw, fit only to be burnt. Learned men have spent much time in striving to reconcile these two writers, and to show that St. Paul and St. James perfectly accord; one teaching the pure doctrine, the other guarding men against the abuse of it. Mr. Wesley sums the whole up in the following words, with his usual accuracy and precision: "From Jas 1:22 the apostle has been enforcing Christian practice. He now applies to those who neglect this under the pretence of faith. St. Paul had taught that a man is justified by faith without the works of the law. This some already began to wrest to their own destruction. Wherefore St. James, purposely repeating, Jas 1:21; Jas 1:23; Jas 1:25, the same phrases, testimonies, and examples which St. Paul had used, Ro 4:3; Heb 11:17; Heb 11:31, refutes not the doctrine of St. Paul, but the error of those who abused it. There is therefore no contradiction between the apostles; they both delivered the truth of God, but in a different manner, as having to do with different kinds of men. This verse is a summary of what follows: What profiteth it, is enlarged on, Jas 2:15-17; though a man say, Jas 2:18; Jas 2:19; can that faith save him? Jas 2:20. It is not though he have faith, but though he say, I have faith. Here therefore true living faith is meant. But in other parts of the argument the apostle speaks of a dead imaginary faith. He does not therefore teach that true faith can, but that it cannot, subsist without works. Nor does he oppose faith to works, but that empty name of faith to real faith working by love. Can that faith which is without works save him? No more than it can profit his neighbour." - Explanatory notes.
+
+That St James quotes the same scriptures, and uses the same phrases, testimonies, and examples which St. Paul has done, is fully evident; but it does not follow that he wrote after St. Paul. It is possible that one had seen the epistle of the other; but if so, it is strange that neither of them should quote the other. That St. Paul might write to correct the abuses of St. James' doctrine is as possible as that James wrote to prevent St. Paul's doctrine from being abused; for there were Antinomians in the Church in the time of St. James, as there were Pharisaic persons in it at the time of St. Paul. I am inclined to think that James is the elder writer, and rather suppose that neither of them had ever seen the other's epistle. Allowing them both to be inspired, God could teach each what was necessary for the benefit of the Church, without their having any knowledge of each other. See the preface to this epistle.
+
+As the Jews in general were very strenuous in maintaining the necessity of good works or righteousness in order to justification, wholly neglecting the doctrine of faith, it is not to be wondered at that those who were converted, and saw the absolute necessity of faith in order to their justification, should have gone into the contrary extreme.
+
+Can faith save him?] That is, his profession of faith; for it is not said that he has faith, but that he says, I have faith. St. James probably refers to that faith which simply took in the being and unity of God. See on Jas 2:19; Jas 2:24; Jas 2:25.
+
+## 2:14 :: trapp
+14 What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
+
+Ver. 14. Though a man say he hath faith] Saying serves not the turn. Livy telleth us of the Athenians (Dec. iv.) that they waged a word war against Philip, king of Macedon; Quibus solis valebant, and that was all they could do. Men may word it with God and yet miscarry, Isaiah 58:2-3; he is too wise to be put off with words; he turns up our leaves, and looks what fruit; whereof if he miss, he lays down his basket, and takes up his axe, Luke 13:7. Christianity is not a talking, but a walking with God; and at the last day it shall be required of men, non quid legerint, sed quid egerint, non quid dixerint, sed quomodo vixerint, not what they have said, but how they have acted.
+
+Can faith save him?] That is, an ineffectual faith, that worketh not by love, such as is the faith of the Solifidians, a faith in profession only; if a man say he hath faith, and no more, as good he might say nothing. Quid verba quaero, &c.? That faith is easily wrought, which teacheth men to believe well of themselves, though their lives be evil.
+
+## 2:14 :: wesley
+From James 1:22, the apostle has been enforcing Christian practice. He now applies to those who neglect this, under the pretence of faith. St. Paul had taught that "a man is justified by faith without the works of the law." This some began already to wrest to their own destruction. Wherefore St. James, purposely repeating (Jas 2:21,23,25) the same phrases, testimonies, and examples, which St. Paul had used, Rom 4:3, Heb 11:17,31, refutes not the doctrine of St. Paul, but the error of those who abused it. There is, therefore, no contradiction between the apostles: they both delivered the truth of God, but in a different manner, as having to do with different kinds of men. On another occasion St. James himself pleaded the cause of faith, Acts 15:13 - 21; and St. Paul himself strenuously pleads for works, particularly in his latter epistles. This verse is a summary of what follows. What profiteth it? is enlarged on,
+
+Jas 2:15-17; though a man say, Jas 2:18,19 can that faith save him? Jas 2:20.
+
+It is not, though he have faith; but, though he say he have faith. Here, therefore, true, living faith is meant: but in other parts of the argument the apostle speaks of a dead, imaginary faith. He does not, therefore, teach that true faith can, but that it cannot, subsist without works: nor does he oppose faith to works; but that empty name of faith, to real faith working by love. Can that faith "which is without works" save him? No more than it can profit his neighbour.
+
 ## 2:15 :: calvin
 15 If a brother, or, For if a brother. He takes an example from what was connected with his subject; for he had been exhorting them to exercise the duties of love. If any one, on the contrary, boasted that he was satisfied with faith without works, he compares this shadowy faith to the saying of one who bids a famished man to be filled without supplying him with the food of which he is destitute. As, then, he who sends away a poor man with words, and offers him no help, treats him with mockery, so they who devise for themselves faith without works, and without any of the duties of religion, trifle with God.
 
@@ -928,6 +2721,32 @@ The Greek is, "But if," &c.: the "But" taking up the argument against such a one
 a brother, &c.--a fellow Christian, to whom we are specially bound to give help, independent of our general obligation to help all our fellow creatures.
 
 be--The Greek implies, "be found, on your access to them."
+
+## 2:15 :: poole
+If a brother or sister; a Christian man or woman, who are frequently thus called: see 1Co 7:12,15.
+
+Be naked; badly clothed, or destitute of such clothing as is fit for them, Job 22:6; 1Co 4:11.
+
+And destitute of daily food: see Mat 6:11; that which is necessary for the sustaining of life a day to an end. Under these two of nakedness and hunger, he comprehends all the calamities of human life, which may be relieved by the help of others; as food and raiment contain all the ordinary supports and comforts of life, Gen 28:20; Mat 6:25; 1Ti 6:8.
+
+## 2:15 :: barnes
+If a brother or sister be naked ... - The comparison in these verses is very obvious and striking. The sense is, that faith in itself, without the acts that correspond to it, and to which it would prompt, is as cold, and heartless, and unmeaning, and useless, as it would be to say to one who was destitute of the necessaries of life, depart in peace.” In itself considered, it might seem to have something that was good; but it would answer none of the purposes of faith unless it should prompt to action. In the case of one who was hungry or naked, what he wanted was not good wishes or kind words merely, but the acts to which good wishes and kind words prompt. And so in religion, what is wanted is not merely the abstract state of mind which would be indicated by faith, but the life of goodness to which it ought to lead. Good wishes and kind words, in order to make them what they should be for the welfare of the world, should be accompanied with corresponding action. So it is with faith. It is not enough for salvation without the benevolent and holy acts to which it would prompt, any more than the good wishes and kind words of the benevolent are enough to satisfy the wants of the hungry, and to clothe the naked, without correspondent action. Faith is not and cannot be shown to be genuine, unless it is accompanied with corresponding acts; as our good wishes for the poor and needy can be shown to be genuine, when we have the means of aiding them, only by actually ministering to their necessities. In the one case, our wishes would be shown to be unmeaning and heartless; in the other, our faith would be equally so. In regard to this passage, therefore, it may be observed:
+
+(1) That in fact faith is of no more value, and has no more evidence of genuineness when it is unaccompanied with good works, than such empty wishes for the welfare of the poor would be when unaccompanied with the means of relieving their wants. Faith is designed to lead to good works. It is intended to produce a holy life; a life of activity in the service of the Saviour. This is its very essence; it is what it always produces when it is genuine. Religion is not designed to be a cold abstraction; it is to be a living and vivifying principle.
+
+(2) There is a great deal of that kindness and charity in the world which is expressed by mere good wishes. If we really have not the means of relieving the poor and the needy, then the expression of a kind wish may be in itself an alleviation to their sorrows, for even sympathy in such a case is of value, and it is much to us to know that others feel for us; but if we have the means, and the object is a worthy one, then such expressions are mere mockery, and aggravate rather than soothe the feelings of the sufferer. Such wishes will neither clothe nor feed them; and they will only make deeper the sorrows which we ought to heal. But how much of this is there in the world, when the sufferer cannot but feel that all these wishes, however kindly expressed, are hollow and false, and when he cannot but feel that relief would be easy!
+
+(3) In like manner there is much of this same kind of worthless faith in the world - faith that is dead; faith that produces no good works; faith that exerts no practical influence whatever on the life. The individual professes indeed to believe the truths of the gospel; he may be in the church of Christ; he would esteem it a gross calumny to be spoken of as an infidel; but as to any influence which his faith exerts over him, his life would be the same if he had never heard of the gospel. There is not one of the truths of religion which is bodied forth in his life; not a deed to which he is prompted by religion; not an act which could not be accounted for on the supposition that he has no true piety. In such a case, faith may with propriety be said to be dead.
+
+Being alone - Margin, “by itself.” The sense is, “being by itself:” that is, destitute of any accompanying fruits or results, it shows that it is dead. That which is alive bodies itself forth, produces effects, makes itself visible; that which is dead produces no effect, and is as if it were not.
+
+## 2:15 :: clarke
+Verse 15. If a brother or sister be naked] That is, ill-clothed; for γυμνος, naked, has this meaning in several parts of the New Testament, signifying bad clothing, or the want of some particular article of dress. See Mt 25:36; Mt 25:38; Mt 25:43; Mt 25:44, and Joh 21:7. It has the same comparative signification in most languages.
+
+## 2:15 :: trapp
+15 If a brother or sister be naked, and destitute of daily food,
+
+Ver. 15. If a brother or a sister] As it may befall the best to be, and they are not of the chameleon kind, to live (with Ephraim) upon wind, Hosea 12:1, to be fed with fair words, or to be clothed with a suit of compliments. Sion should be taken by the hand, Isaiah 51:18. And Tyre converted, leaves hoarding and heaping up wealth, and falls to feeding and clothing God’s poor people, Isaiah 23:18.
 
 ## 2:16 :: gill
 And one of you say unto them,.... That is, one of the same faith, and in the same communion and church fellowship.
@@ -953,6 +2772,27 @@ filled--instead of being "destitute of food" (Mat 15:37).
 
 what doth it profit--concluding with the same question as at the beginning, Jam 2:14. Just retribution: kind professions unaccompanied with corresponding acts, as they are of no "profit" to the needy object of them, so are of no profit to the professor himself. So faith consisting in mere profession is unacceptable to God, the object of faith, and profitless to the possessor.
 
+## 2:16 :: poole
+Depart in peace; a usual form of salutation, wherein, under the name of peace, they wished all prosperity and happiness to them they greeted, Mar 5:34; Luk 7:50; 8:48.
+
+Be ye warmed; i.e. be ye clothed; the warmth here mentioned being such as is procured by clothes, Job 31:20.
+
+And be ye filled, or, satisfied with food; a metaphor from the fatting of cattle with grass or hay. The same word is used, Mat 14:20; Mar 6:42; Phi 4:12. These two good wishes answer the two former great wants.
+
+Notwithstanding ye give them not those things which are needful to the body; understand, when yet ye are able to relieve them; for he speaks to the rich, or such as were in a capacity of being helpful to others.
+
+What doth it profit? Either, what do your good words and charitable wishes profit them, without charitable deeds? Or, what do they profit yourselves? Or both may be included: as your fair speeches convey no real good to them, so they bring in no reward to you from God.
+
+## 2:16 :: clarke
+Verse 16. Be ye warmed and filled] Your saying so to them, while you give them nothing, will just profit them as much as your professed faith, without those works which are the genuine fruits of true faith, will profit you in the day when God comes to sit in judgment upon your soul.
+
+## 2:16 :: trapp
+16 And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit?
+
+Ver. 16. And one of you say] This age aboundeth with mouth mercy, which is good cheap. But a little handful were better than a great many such mouthfuls.
+
+Be ye warmed] But with what? with a fire of words. Be filled; but with what? with a mess of words. Away with those airy courtesies. How many have we today that will be but as friends at a sneeze! the most you can get of these benefactors is, "God bless you, Christ help you."
+
 ## 2:17 :: calvin
 17 Is dead, being alone. He says that faith is dead, being by itself, that is, when destitute of good works. We hence conclude that it is indeed no faith, for when dead, it does not properly retain the name. The Sophists plead this expression and say, that some sort of faith is found by itself; but this frivolous caviling is easily refuted; for it is sufficiently evident that the Apostle reasons from what is impossible, as Paul calls an angel anathema, if he attempted to subvert the gospel. (Galatians 1:8.) James 2:18-19 18 Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works. 18 Quin dicat quispam, Tu fidem habes, et ego opera habeo; ostende mihi fidem tuam sine operibus (alias, ex operibus) tuis, et ego tibi ex operibus meis ostendam fidem meam. 19 Thou believest that there is one God; thou doest well: the devils also believe, and tremble. 19 Tu credis quod Deus unus est, bene facis; et daemones credunt, ac contremiscunt.
 
@@ -963,6 +2803,24 @@ Even so faith, if it hath not works, is dead, being alone. It is like a lifeless
 
 ## 2:17 :: jfb
 faith . . . being alone--ALFORD joins "is dead in itself." So BENGEL, "If the works which living faith produces have no existence, it is a proof that faith itself (literally, 'in respect to itself') has no existence; that is, that what one boasts of as faith, is dead." "Faith" is said to be "dead in itself," because when it has works it is alive, and it is discerned to be so, not in respect to its works, but in respect to itself. English Version, if retained, must not be understood to mean that faith can exist "alone" (that is, severed from works), but thus: Even so presumed faith, if it have not works, is dead, being by itself "alone," that is, severed from works of charity; just as the body would be "dead" if alone, that is, severed from the spirit (Jam 2:26). So ESTIUS.
+
+## 2:17 :: poole
+Even so faith; that which they boasted of, and called faith.
+
+Is dead; void of that life, in which the very essence of faith consists, and which always discovers itself in vital actings and good fruits, where it is not hindered by some forcible impediment; in allusion to a corpse, which plainly appears to have no vital principle in it, all vital operations being ceased. It resembles a man’s body, and is called so, but in reality is not so, but a dead carcass.
+
+Being alone; margin, by itself, or in itself; be it what it will, it is but dead: or, as we render it, being alone, i.e. not in conjunction with works, which always it should be.
+
+## 2:17 :: clarke
+Verse 17. If it hath not works, is dead] The faith that does not produce works of charity and mercy is without the living principle which animates all true faith, that is, love to God and love to man. They had faith, such as a man has who credits a well-circumstanced relation because it has all the appearance of truth; but they had nothing of that faith that a sinner, convinced of his sinfulness, God's purity, and the strictness of the Divine laws, is obliged to exert in the Lord Jesus, in order to be saved from his sins.
+
+## 2:17 :: trapp
+17 Even so faith, if it hath not works, is dead, being alone.
+
+Ver. 17. Is dead, being alone] That is, being workless; for life discovers itself by action; so doth true faith by trust in God and love to men. A tree that is not for fruit, is for the fire.
+
+## 2:17 :: wesley
+So likewise that faith which hath not works is a mere dead, empty notion; of no more profit to him that hath it, than the bidding the naked be clothed is to him.
 
 ## 2:18 :: calvin
 18 Yea, a man may say. Erasmus introduces here two persons as speakers; one of whom boasts of faith without works, and the other of works without faith; and he thinks that both are at length confuted by the Apostle. But this view seems to me too forced. He thinks it strange, that this should be said by James, Thou hast faith, who acknowledges no faith without works. But in this he is much mistaken, that he does not acknowledge an irony in these words. Then ἀλλὰ I take for “nay rather;” and τὶς for “any one;” for the design of James was to expose the foolish boasting of those who imagined that they had faith when by their life they shewed that they were unbelievers; for he intimates that it would be easy for all the godly who led a holy life to strip hypocrites of that boasting with which they were inflated. Shew me. Though the more received reading is, “by works,” yet the old Latin is more suitable, and the reading is also found in some Greek copies. I therefore hesitated not to adopt it. Then he bids to shew faith without works, and thus reasons from what is impossible, to prove what does not exist. So he speaks ironically. But if any one prefers the other reading, it comes to the same thing, “Shew me by works thy faith;” for since it is not an idle thing, it must necessarily be proved by works. The meaning then is, “Unless thy faith brings forth fruits, I deny that thou hast any faith.” But it may be asked, whether the outward uprightness of life is a sure evidence of faith? For James says, “I will shew thee my faith by my works.” To this I reply, that the unbelieving sometimes excel in specious virtues, and lead an honorable life free from every crime; and hence works apparently excellent may exist apart from faith. Nor indeed does James maintain that every one who seems good possesses faith. This only he means, that faith, without the evidence of good works, is vainly pretended, because fruit ever comes from the living root of a good tree.
@@ -984,6 +2842,43 @@ and I will show thee my faith by my works; there may be indeed an appearance of 
 "But some one will say": so the Greek. This verse continues the argument from Jam 2:14, Jam 2:16. One may say he has faith though he have not works. Suppose one were to say to a naked brother, "Be warmed," without giving him needful clothing. "But someone (entertaining views of the need of faith having works joined to it) will say (in opposition to the 'say' of the professor)."
 
 show me thy faith without thy works--if thou canst; but thou canst not SHOW, that is, manifest or evidence thy alleged (Jam 2:14, "say") faith without works. "Show" does not mean here to prove to me, but exhibit to me. Faith is unseen save by God. To show faith to man, works in some form or other are needed: we are justified judicially by God (Rom 8:33); meritoriously, by Christ (Isa 53:11); mediately, by faith (Rom 5:1); evidentially, by works. The question here is not as to the ground on which believers are justified, but about the demonstration of their faith: so in the case of Abraham. In Gen 22:1 it is written, God did tempt Abraham, that is, put to the test of demonstration the reality of his faith, not for the satisfaction of God, who already knew it well, but to demonstrate it before men. The offering of Isaac at that time, quoted here, Jam 2:21, formed no part of the ground of his justification, for he was justified previously on his simply believing in the promise of spiritual heirs, that is, believers, numerous as the stars. He was then justified: that justification was showed or manifested by his offering Isaac forty years after. That work of faith demonstrated, but did not contribute to his justification. The tree shows its life by its fruits, but it was alive before either fruits or even leaves appeared.
+
+## 2:18 :: poole
+A man; any true believer.
+
+May say; to any such boasting hypocrite.
+
+Thou hast faith; thou pretendest to have faith, or admit thou hast faith; and an historical faith he might have, as Jam 2:19.
+
+And I have works: I do not boast of my faith; or, to say nothing of my faith, yet works I do profess to have.
+
+Show me thy faith without thy works: there are two readings of these words, but in both the sense agrees with the rest of the apostle’s discourse. If we take the marginal reading, show me thy faith by thy works, the sense is, evidence the faith thou pretendest to by thy works, as the fruits of it; let thy actions vouch for thy profession. But if we take the reading in the text, without thy works, it is a kind of ironical expression; q.d. Make it appear by convincing arguments that thou hast true faith, when yet thou wantest works, the only argument of the truth of it. Understand here, but this thou canst not.
+
+And I will show thee my faith by my works; I will easily prove my faith to be true and genuine, by those good works it brings forth in me. Demonstrate the cause to me without the effect, if thou canst; but I will easily demonstrate the cause by the effect, and prove the root of faith to be in me, by my bringing forth that fruit which is proper to it. It cannot hence be inferred, that wherever such works are, as men count and call good, there must needs be faith: the apostle’s meaning only is, that wherever true faith is, there good works will certainly be.
+
+## 2:18 :: barnes
+Yea, a man may say ... - The word which is rendered “yea” (ἀλλὰ alla) would be better rendered by “but.” The apostle designs to introduce an objection, not to make an affirmation. The sense is, “some one might say,” or, “to this it might be urged in reply.” That is, it might perhaps be said that religion is not always manifested in the same way, or we should not suppose that, because it is not always exhibited in the same form, it does not exist. One man may manifest it in one way, and another in another, and still both have true piety. One may be distinguished for his faith, and another for his works, and both may have real religion. This objection would certainly have some plausibility, and it was important to meet it. It would seem that all religion was not to be manifested in the same way, as all virtue is not; and that it might occur that one man might be particularly eminent for one form of religion, and another for another; as one man may be distinguished for zeal, and another for meekness, and another for integrity, and another for truth, and another for his gifts in prayer, and another for his large-hearted benevolence. To this the apostle replies, that the two things referred to, faith and works, were not independent things, which could exist separately, without the one materially influencing another - as, for example, charity and chastity, zeal and meekness; but that the one was the germ or source of the other, and that the existence of the one was to be known only by its developing itself in the form of the other. A man could not show that he possessed the one unless it developed itself in the form of the other. In proof of this, he could boldly appeal to anyone to show a case where faith existed without works. He was himself willing to submit to this just trial in regard to this point, and to demonstrate the existence of his own faith by his works.
+
+Thou hast faith, and I have works - You have one form or manifestation of religion in an eminent or prominent degree, and I have another. You are characterized particularly for one of the virtues of religion, and I am for another; as one man may be particularly eminent for meekness, and another for zeal, and another for benevolence, and each be a virtuous man. The expression here is equivalent to saying, “One may have faith, and another works.”
+
+Show me thy faith without thy works - That is, you who maintain that faith is enough to prove the existence of religion; that a man may be justified and saved by that alone, or where it does not develop itself in holy living; or that all that is necessary in order to be saved is merely to believe. Let the reality of any such faith as that be shown, if it can be; let any real faith be shown to exist without a life of good works, and the point will be settled. I, says the apostle, will undertake to exhibit the evidence of my faith in a different way - in a way about which there can be no doubt, and which is the appropriate method. It is clear, if the common reading here is correct, that the apostle meant to deny that true faith could be evinced without appropriate works. It should be said, however, that there is a difference of reading here of considerable importance. Many manuscripts and printed editions of the New Testament, instead of “without” (works - χωρίς chōris), read “from” or “by” (ἐκ ek), as in the other part of the verse, “show me thy faith by thy works, and I will show thee my faith by my works.”
+
+This reading is found in Walton, Wetstein, Mill, and in the received text generally; the other (without) is found in many manuscripts, and in the Vulgate, Syriac, Coptic, English, and Armenian versions; and is adopted by Beza, Castalio, Grotius, Bengel, Hammond, Whitby, Drusius, Griesbach, Tittman, and Hahn, and is now commonly received as the correct reading. It may be added that this reading seems to be demanded by the similar reading in Jam 2:20, “But wilt thou know that faith “without works” (χωρὶς τὼν ἔργων chōris tōn ergōn) is dead,” evidently implying that something had been said before about “faith without works.” This reading also is so natural, and makes so good sense in the connection, that it would seem to be demanded. Doddridge felt the difficulty in the other reading, and has given a version of the passage which showed his great perplexity, and which is one of the most unhappy that he ever made.
+
+And I will show thee my faith by my works - I will furnish in this way the best and most certain proof of the existence of faith. It is implied here that true faith is adapted to lead to a holy life, and that such a life would be the appropriate evidence of the existence of faith. By their fruits the principles held by men are known. See the notes at Mat 7:16.
+
+## 2:18 :: clarke
+Verse 18. Show me thy faith without thy works] Your pretending to have faith, while you have no works of charity or mercy, is utterly vain: for as faith, which is a principle in the mind, cannot be discerned but by the effects, that is, good works; he who has no good works has, presumptively, no faith.
+
+I will show thee my faith by my works.] My works of charity and mercy will show that I have faith; and that it is the living tree, whose root is love to God and man, and whose fruit is the good works here contended for.
+
+## 2:18 :: trapp
+18 Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.
+
+Ver. 18. My faith by my works] It appeared by the fruits it was a good land, Numbers 13:23. It appeared that Dorcas was a true believer by the coats she had made: so here.
+
+## 2:18 :: wesley
+But one - Who judges better. Will say - To such a vain talker. Show me, if thou canst, thy faith without thy works.
 
 ## 2:19 :: calvin
 19 Thou believest that there is one God. From this one sentence it appears evident that the whole dispute is not about faith, but of the common knowledge of God, which can no more connect man with God, than the sight of the sun carry him up to heaven; but it is certain that by faith we come nigh to God. Besides, it would be ridiculous were any one to say, that the devils have faith; and James prefers them in this respect to hypocrites. The devil trembles, he says, at the mention of God’s name, because when he acknowledges his own judge he is filled with the fear of him. He then who despises an acknowledged God is much worse. Thou doest well, is put down for the purpose of extenuating, as though he had said, “It is, forsooth! a great thing to sink down below the devils.” James 2:20-26 20 But wilt thou know, O vain man, that faith without works is dead? 20 Vis autem scire, O homo inanis! quod fides absque operibus mortua sit? 21 Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar? 21 Abraham pater noster, nonne ex operibus justificatus est, quum filium suum Isaac super altare? 22 Seest thou how faith wrought with his works, and by works was faith made perfect? 22 Vides quod fides cooperata fuerit ejus operibus, et ex operibus fides perfecta fuerit? 23 And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God. 23 Atque implenta fuit scriptura, quae dicit, Credidit Abraham Deo, et imputatum illi fuit in justitiam, et Amicus Deo vacatus est? 24 Ye see then how that by works a man is justified, and not by faith only. 24 Videtis igitur quod ex operibus justificatur homo, et non ex fide solum. 25 Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way? 25 Similiter et Rahab meretrix, nonne ex operibus justificata est, quum excepit nuntios, et alia via ejecit? 26 For as the body without the spirit is dead, so faith without works is dead also. 26 Quemadmodum enim corpus sine anima mortuum est, ita et fides sine operibus mortua est.
@@ -1010,6 +2905,39 @@ that there is one God--rather, "that God is one": God's existence, however, is a
 
 thou doest well--so far good. But unless thy faith goes farther than an assent to this truth, "the evil spirits (literally, 'demons': 'devil' is the term restricted to Satan, their head) believe" so far in common with thee, "and (so far from being saved by such a faith) shudder (so the Greek)," Mat 8:29; Luk 4:34; Pe2 2:4; Jde 1:6; Rev 20:10. Their faith only adds to their torment at the thought of having to meet Him who is to consign them to their just doom: so thine (Heb 10:26-27, it is not the faith of love, but of fear, that hath torment, Jo1 4:18).
 
+## 2:19 :: poole
+Thou believest that there is one God; thou givest thy assent to this truth, that there is one God. This may likewise imply other articles of the creed, to which the like assent may be given.
+
+Thou doest well; either this kind of faith hath its goodness, though it be not saving; or ironically, q.d. A great matter thou dost, when thou goest almost as high as the devils.
+
+The devils also believe; yield the like assent to the same truth.
+
+And tremble: the word signifies extreme fear and horror, viz. such as the thoughts of their Judge strike into them. This shows the faith the apostle speaks of in this place, not to be the faith of God’s elect, which begets in believers a holy confidence in God, and frees them from slavish fears; whereas the faith here spoken of, if it have any effect upon men, it is but to fill them with horror.
+
+## 2:19 :: barnes
+Thou believest that there is one God - One of the great and cardinal doctrines of religion is here selected as an illustration of all. The design of the apostle seems to have been to select one of the doctrines of religion, the belief of which would - if mere belief in any doctrine could - save the soul; and to show that even this might be held as an article of faith by those who could be supposed by no one to have any claim to the name of Christian. He selects, therefore, the great fundamental doctrine of all religion, - the doctrine of the existence of one Supreme Being, - and shows that if even this were held in such a way as it might be, and as it was held by devils, it could not save men. The apostle here is not to be supposed to be addressing such an one as Paul, who held to the doctrine that we are justified by faith; nor is he to be supposed to be combating the doctrine of Paul, as some have maintained, (see the Introduction); but he is to be regarded as addressing one who held, in the broadest and most unqualified sense, that provided there was faith, a man would be saved. To this he replies, that even the devils might have faith of a certain sort, and faith that would produce sensible effects on them of a certain kind, and still it could not be supposed that they had true religion, or that they would be saved. Why might not the same thing occur in regard to man?
+
+Thou doest well - So far as this is concerned, or so far as it goes. It is a doctrine which ought to be held, for it is one of the great fundamental truths of religion.
+
+The devils - The “demons,” - (τα δαιμόνια ta daimonia). There is, properly, but one being spoken of in the New Testament as “the devil” - ὁ διάβολος ho diabolos, and ὁ Σατᾶν ho Satan - though “demons” are frequently spoken of in the plural number. They are represented as evil spirits, subject to Satan, or under his control, and engaged with him in carrying out his plans of wickedness. These spirits or demons were supposed to wander in desert and desolate places, Mat 12:43, or to dwell in the atmosphere, (Notes, Eph 2:2); they were thought to have the power of working miracles, but not for good, (Rev 16:14; compare Joh 10:21); to be hostile to mankind, Joh 8:44; to utter the pagan oracles, Act 16:17; to lurk in the idols of the heathen, 1Co 10:20; and to take up their abodes in the bodies of men, afflicting them with various kinds of diseases, Mat 7:22; Mat 9:34; Mat 10:8; Mat 17:18; Mar 7:29-30; Luk 4:33; Luk 8:27, Luk 8:30, et soepe. It is of these evil spirits that the apostle speaks when he says that they believe.
+
+Also believe - That is, particularly, they believe in the existence of the one God. How far their knowledge may extend respecting God, we cannot know; but they are never represented in the Scriptures as denying his existence, or as doubting the great truths of religion. They are never described as atheists. That is a sin of this world only. They are not represented as sceptics. That, too, is a peculiar sin of the earth; and probably, in all the universe besides, there are no beings but those who dwell on this globe, who doubt or deny the existence of God, or the other great truths of religion.
+
+And tremble - The word here used (φρίσσουσιν phrissousin) occurs nowhere else in the New Testament. It means, properly, to be rough, uneven, jaggy, sc., with bristling hair; to bristle, to stand on end, as the hair does in a fright; and then to shudder or quake with fear, etc. Here the meaning is, that there was much more in the case referred to than mere speculative faith. There was a faith that produced some effect, and an effect of a very decided character. It did not, indeed, produce good works, or a holy life, but it made it manifest that there was faith; and, consequently, it followed that the existence of mere faith was not all that was necessary to save men, or to make it certain that they would be secure, unless it were held that the devils would be justified and saved by it. If they might hold such faith, and still remain in perdition, men might hold it, and go to perdition. A man should not infer, therefore, because he has faith, even that faith in God which will fill him with alarm, that therefore he is safe. He must have a faith which will produce another effect altogether - that which will lead to a holy life.
+
+## 2:19 :: clarke
+Verse 19. Thou believest that there is one God] This is the faith in which these persons put their hope of pleasing God, and of obtaining eternal life. Believing in the being and unity of God distinguished them from all the nations of the world; and having been circumcised, and thus brought into the covenant, they thought themselves secure of salvation. The insufficiency of this St. James immediately shows.
+
+The devils also believe, and tremble.] It is well to believe there is one only true God; this truth universal nature proclaims. Even the devils believe it; but far from justifying or saving them, it leaves them in their damned state, and every act of it only increases their torment; φρισσουσι, they shudder with horror, they believe and tremble, are increasingly tormented; but they can neither love nor obey.
+
+## 2:19 :: trapp
+19 Thou believest that there is one God; thou doest well: the devils also believe, and tremble.
+
+Ver. 19. Believe and tremble] Gr. φρισσουσι, roar as the sea, and shriek horribly, Acts 19:29; Mark 6:49. Their hearts ache and quake within them; and shall any man mock at God’s menaces? Shall not the devils keep holiday in hell, in respect of such atheists?
+
+## 2:19 :: wesley
+Thou believest there is one God - I allow this: but this proves only that thou hast the same faith with the devils. Nay, they not only believe, but tremble - At the dreadful expectation of eternal torments. So far is that faith from either justifying or saving them that have it.
+
 ## 2:20 :: calvin
 20 But wilt thou know. We must understand the state of the question, for the dispute here is not respecting the cause of justification, but only what avails a profession of faith without works, and what opinion we are to form of it. Absurdly then do they act who strive to prove by this passage that man is justified by works, because James meant no such thing, for the proofs which he subjoins refer to this declaration, that no faith, or only a dead faith, is without works. No one will ever understand what is said, nor judge wisely of words, except he who keeps in view the design of the writer.
 
@@ -1033,6 +2961,41 @@ without works--The Greek, implies separate from the works [ALFORD] which ought t
 
 is dead--Some of the best manuscripts read, "is idle," that is, unavailing to effect what you hope, namely, to save you.
 
+## 2:20 :: poole
+But wilt thou know? Either this question is in order to teaching, as Joh 13:12; Rom 13:3; and then the sense is: If thou hast a mind to know, I shall instruct thee: or, it is a teaching by way of question, as more emphatical and pressing; and then it is as if he had said, Know, O vain man.
+
+O vain man; an allusion to an empty vessel, which sounds more than one that is full. The carnal professor to whom he speaks is vain, because empty of true faith and good works, though full of noise and boasting.
+
+Objection. Doth not the apostle sin against Christ’s command, Mat 5:22?
+
+Answer.
+
+1. He speaks not of any particular man, but to all in general, of such a sort, viz. who boasted of their faith, and yet did not evidence it by their works.
+
+2. It is not spoken in rash anger, or by way of contempt, but by way of correction and just reproof; see the like spoken by Christ himself, Mat 23:17,19; Lu 24:25 and by Paul, Gal 3:1; 1Co 15:36.
+
+That faith without works is dead; a defective speech, faith without works, for that that which is without works, or, faith, if it be without works. He doth not say, faith is dead without works, lest it should be thought that works were the cause of the life of faith; but faith without works is dead, as Jam 2:17,26; implying, that works are the effects and signs of the life of faith.
+
+## 2:20 :: barnes
+But wilt thou know - Will you have a full demonstration of it; will you have the clearest proof in the case. The apostle evidently felt that the instances to which he was about to refer, those of Abraham and Rahab, were decisive.
+
+O vain man - The reference by this language is to a man who held an opinion that could not be defended. The word “vain” here used (κενε kene) means properly “empty,” as opposed to “full” - as empty hands, having nothing in them; then fruitless, or without utility or success; then false, fallacious. The meaning here, properly, would be “empty,” in the sense of being void of understanding; and this would be a mild and gentle way of saying of one that he was foolish, or that he maintained an argument that was without sense. James means, doubtless, to represent it as a perfectly plain matter, a matter about which no man of sense could have any reasonable doubt. If we must call a man foolish, as is sometimes necessary, let us use as mild and inoffensive a term as possible - a term which, while it will convey our meaning, will not unnecessarily wound and irritate.
+
+That faith without works is dead - That the faith which does not produce good works is useless in the matter of salvation. He does not mean to say that it would produce no effect, for in the case of the demons it did produce trembling and alarm; but that it would be valueless in the matter of salvation. The faith of Abraham and of Rahab was entirely different from this.
+
+## 2:20 :: clarke
+Verse 20. But wilt thou know] Art thou willing to be instructed in the nature of true saving faith? Then attend to the following examples.
+
+## 2:20 :: trapp
+20 But wilt thou know, O vain man, that faith without works is dead?
+
+Ver. 20. But wilt thou know] Interrogatio doeturientis, saith Piscator. A question made by one that is desirous to teach.
+
+Thou vain man] Gr. Thou empty man; for works without faith are nothing else but a nutshell without a kernel, grapes without juice, chaff without grain, saith Mercer in Jonah 3:8.
+
+## 2:20 :: wesley
+But art than willing to know - Indeed thou art not: thou wouldest fain be ignorant of it. O empty man - Empty of all goodness. That the faith which is without works is dead - And so is not properly faith, as a dead carcase is not a man.
+
 ## 2:21 :: calvin
 21 Was not Abraham. The Sophists lay hold on the word justified, and then they cry out as being victorious, that justification is partly by works. But we ought to seek out a right interpretation according to the general drift of the whole passage. We have already said that James does not speak here of the cause of justification, or of the manner how men obtain righteousness, and this is plain to every one; but that his object was only to shew that good works are always connected with faith; and, therefore, since he declares that Abraham was justified by works, he is speaking of the proof he gave of his justification. When, therefore, the Sophists set up James against Paul, they go astray through the ambiguous meaning of a term. When Paul says that we are justified by faith, he means no other thing than that by faith we are counted righteous before God. But James has quite another thing in view, even to shew that he who professes that he has faith, must prove the reality of his faith by his works. Doubtless James did not mean to teach us here the ground on which our hope of salvation ought to rest; and it is this alone that Paul dwells upon. That we may not then fall into that false reasoning which has deceived the Sophists, we must take notice of the two fold meaning, of the word justified. Paul means by it the gratuitous imputation of righteousness before the tribunal of God; and James, the manifestation of righteousness by the conduct, and that before men, as we may gather from the preceding words, “Shew to me thy faith,” etc. In this sense we fully allow that man is justified by works, as when any one says that a man is enriched by the purchase of a large and valuable chest, because his riches, before hid, shut up in a chest, were thus made known.
 
@@ -1048,6 +3011,39 @@ when he had offered Isaac his son upon the altar: for when he was bid to take hi
 Abraham . . . justified by works--evidentially, and before men (see on Jam 2:18). In Jam 2:23, James, like Paul, recognizes the Scripture truth, that it was his faith that was counted to Abraham for righteousness in his justification before God.
 
 when he had offered--rather, "when he offered" [ALFORD], that is, brought as an offering at the altar; not implying that he actually offered him.
+
+## 2:21 :: poole
+Was not Abraham our father; not only the father of us as Jews, (for to them he wrote), and according to the flesh, but as believers, and according to the promise; so all believers are called Abraham’s children, Rom 4:11; Gal 3:7.
+
+Justified by works; found or declared to be justified, not only before God, but in the face of the world; and his faith (by which he had been justified above thirty years before in the sight of God) now approved as a true, lively, justifying faith, by this proof he gave of it, upon God’s trying him in the offering up his son, Gen 22:9,12,
+
+Now I know that thou fearest God, & c. Abraham did fear God, and believe him before, and was justified before in the sight of God; but by the working of his faith in so eminent an act of obedience, the sincerity of all his graces, and so of his faith, was manifested and made known, and so his faith itself justified, as his person was before, and he obtained this ample testimony from the mouth of God himself. So that Abraham’s justification here was not the absolution of a sinner; but the solemn approbation of a believer; not a justifying him as ungodly, but commending him for his godliness. He was by his works justified as a righteous person, but not made righteous, or constituted in a justified state, by his works. The design of the apostle is not to show how sinners are justified in God’s court, but only what kind of faith it is whereby they are justified, viz. such a one as purifies the heart, Act 15:9, and looks to Christ, not only as made righteousness, but sanctification to them, 1Co 1:30; and consequently not only rests on him for justification, but stirs them up to yield obedience to him.
+
+When he had offered Isaac his son; viz. in his firm purpose and resolution, and was about to do it actually, had not God hindered him. It was no fault in Abraham that it was not actually done, and therefore it was counted to him as if it had been really done, Gen 22:12; Heb 11:17.
+
+Upon the altar; this shows the settled purpose of Abraham to sacrifice Isaac, when he proceeded so far as to bind him, and lay him upon the altar; for that argues, that he expected and intended nothing but his death, which generally was wont to follow in sacrifices when once laid upon the altar.
+
+## 2:21 :: barnes
+Was not Abraham our father - Our progenitor, our ancestor; using the word “father,” as frequently occurs in the Bible, to denote a remote ancestor. Compare the notes at Mat 1:1. A reference to his case would have great weight with those who were Jews by birth, and probably most of those to whom this Epistle was addressed were of this character. See the Introduction.
+
+Justified by works - That is, in the sense in which James is maintaining that a man professing religion is to be justified by his works. He does not affirm that the ground of acceptance with God is that we keep the law, or are perfect; or that our good works make an atonement for our sins, and that it is on their account that we are pardoned; nor does he deny that it is necessary that a man should believe in order to be saved. In this sense he does not deny that men are justified by faith; and thus he does not contradict the doctrine of the apostle Paul. But he does teach that where there are no good works, or where there is not a holy life, there is no true religion; that that faith which is not productive of good works is of no value; that if a man has that faith only, it would be impossible that he could be regarded as justified, or could be saved and that consequently, in that large sense, a man is justified by his works that is, they are the evidence that he is a justified man, or is regarded and treated as righteous by his Maker. The point on which the apostle has his eye is the nature of saving faith; and his design is to show that a mere faith which would produce no more effect than that of the demons did, could not save.
+
+In this he states no doctrine which contradicts that of Paul. The evidence to which he appeals in regard to faith, is good works and a holy life; and where that exists it shows that the faith is genuine. The case of Abraham is one directly in point. He showed that he had that kind of faith which was not dead. He gave the most affecting evidence that his faith was of such a kind as to lead him to implicit obedience, and to painful sacrifices. Such an act as that referred to - the act of offering up his son - demonstrated, if anything could, that his faith was genuine, and that his religion was deep and pure. In the sight of heaven and earth it would justify him as a righteous man, or would prove that he was a righteous man. In regard to the strength of his faith, and the nature of his obedience in this sacrifice, see the notes at Heb 11:19. That the apostle here cannot refer to the act of justification as the term is commonly understood, referring by that to the moment when he was accepted of God as a righteous man, is clear from the fact that in a passage of the Scriptures which he himself quotes, that is declared to be consequent on his believing: “Abraham believed God, and it was imputed unto him for righteousness.”
+
+The act here referred to occurred long subsequent to that, and was thus a fulfillment or confirmation of the declaration of Scripture, which says that “he believed God.” It showed that his faith was not merely speculative, but was an active principle, leading to holy living. See the notes at Jam 2:23. This demonstrates that what the apostle refers to here is the evidence by which it is shown that a man’s faith is genuine, and that he does not refer to the question whether the act of justification, where a sinner is converted, is solely in consequence of believing. Thus the case proves what James purposes to prove, that the faith which justifies is only that which leads to good works.
+
+When he had offered Isaac his son upon the altar - This was long after he believed, and was an act which, if any could, would show that his faith was genuine and sincere. On the meaning of this passage, see the notes at Heb 11:17.
+
+## 2:21 :: clarke
+Verse 21. Was not Abraham our father] Did not the conduct of Abraham, in offering up his son Isaac on the altar, sufficiently prove that he believed in God, and that it was his faith in him that led him to this extraordinary act of obedience?
+
+## 2:21 :: trapp
+21 Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar?
+
+Ver. 21. Justified by works] sc. Declarative et in fore humano, but not before God, Romans 3:2. It is faith that justifieth the man; but they are works that justify faith to be right and real, saving and justifying.
+
+## 2:21 :: wesley
+Was not Abraham justified by works - St. Paul says he was justified by faith, Rom 4:2, &c.: yet St. James does not contradict him; for he does not speak of the same justification. St. Paul speaks of that which Abraham received many years before Isaac was born, Gen 15:6. St. James, of that which he did not receive till he had offered up Isaac on the altar. He was justified, therefore, in St. Paul's sense, (that is, accounted righteous,) by faith, antecedent to his works. He was justified in St. James's sense, (that is, made righteous,) by works, consequent to his faith. So that St. James's justification by works is the fruit of St Paul's justification by faith.
 
 ## 2:22 :: calvin
 22 By works was faith made perfect By this he again shews, that the question here is not respecting the cause of our salvation, but whether works necessarily accompany faith; for in this sense it is said to have been perfected by works, because it was not idle. It is said to have been perfected by works, not because it received thence its own perfection, but because it was thus proved to be true. For the futile distinction which the Sophists draw from these words, between formed and unformed faith, needs no labored refutation; for the faith of Abram was formed and therefore perfected before he sacrificed his son. And this work was not as it were the finishing, or last work. Formerly things afterwards followed by which Abraham proved the increase of his faith. Hence this was not the perfection of his faith, nor did it then for the first time put on its form. James then understood no other thing, than that the integrity of his faith then appeared, because it brought forth that remarkable fruit of obedience.
@@ -1068,6 +3064,41 @@ how--rather, "that." In the two clauses which follow, emphasize "faith" in the f
 faith wrought with his works--for it was by faith he offered his son. Literally, "was working (at the time) with his works."
 
 by works was faith made perfect--not was vivified, but attained its fully consummated development, and is shown to be real. So "my strength is made perfect in weakness," that is, exerts itself most perfectly, shows how great it is [CAMERON]: so Jo1 4:17; Heb 2:10; Heb 5:9. The germ really, from the first, contains in it the full-grown tree, but its perfection is not attained till it is matured fully. So Jam 1:4, "Let patience have her perfect work," that is, have its full effect by showing the most perfect degree of endurance, "that ye may be perfect," that is, fully developed in the exhibition of the Christian character. ALFORD explains, "Received its realization, was entirely exemplified and filled up." So Paul, Phi 2:12, "Work out your own salvation": the salvation was already in germ theirs in their free justification through faith. It needed to be worked out still to fully developed perfection in their life.
+
+## 2:22 :: poole
+Seest thou how faith wrought with his works? He doth not say, works wrought with his faith, as he should have said, if he had intended their concurrence in justification; but
+
+faith wrought with his works, i.e. his faith was not idle, but effectual in producing good works, it being the office and business of faith to respect Christ for sanctification, as well as righteousness, Act 26:18.
+
+And by works was faith made perfect; either:
+
+1. Faith by producing good works is itself encouraged, heightened, improved; and so not made perfect by any communication of the perfection of works to it, but by being stirred up and exercised as to the internal strength and power of it. Or rather:
+
+2. Faith is made perfect by works declaratively, inasmuch as works evidence and manifest the perfection and strength of faith.
+
+Faith is the cause, and works are the effects; but the cause is not perfected by the effect, only its perfection is demonstrated by it, as good fruit doth not make a tree good, but show that it is so. See 2Co 12:9.
+
+## 2:22 :: barnes
+Seest thou - Margin, “Thou seest.” Either rendering is correct, and the sense is the same. The apostle means to say that this was so plain that they could not but see it.
+
+How faith wrought with his works - συνήργει sunērgei. Cooperated with. The meaning of the word is, “to work together with anyone; to co operate,” 1Co 16:16; 2Co 6:1; then to aid, or help, Mar 16:20; to contribute to the production of any result, where two or more persons or agents are united. Compare Rom 8:28. The idea here is, that the result in the case of Abraham, that is, his salvation, or his religion, was secured, not by one of these things alone, but that both contributed to it. The result which was reached, to wit, his acceptance with God, could not have been obtained by either one of them separately, but both, in some sense, entered into it. The apostle does not say that, in regard to the merit which justifies, they came in for an equal share, for he makes no affirmation on that point; he does not deny that in the sight of God, who foresees and knows all things, he was regarded as a justified man the moment he believed, but he looks at the result as it was, at Abraham as he appeared under the trial of his faith, and says that in that result there was to be seen the co-operation of faith and good works. Both contributed to the end, as they do now in all cases where there is true religion.
+
+(By the somewhat unhappy term “merit,” the author clearly means nothing more than “principle,” as is obvious from his acute and evangelical comment on the verse; as well as from the admirable reconciliation of Paul and James below.)
+
+And by works was faith made perfect - Made complete, finished, or entire. It was so carried out as to show its legitimate and fair results. This does not mean that the faith in itself was defective before this, and that the defect was remedied by good works; or that there is any deficiency in what the right kind of faith can do in the matter of justification, which is to be helped out by good works; but that there was that kind of completion which a thing has when it is fully developed, or is fairly carried out.
+
+## 2:22 :: clarke
+Verse 22. Seest thou how faith wrought] Here is a proof that faith cannot exist without being active in works of righteousness. His faith in God would have been of no avail to him, had it not been manifested by works; for by works - by his obedience to the commands of God, his faith was made perfect - it dictated obedience, he obeyed; and thus faith ετελειωθη, had its consummation. Even true faith will soon die, if its possessor do not live in the spirit of obedience.
+
+## 2:22 :: trapp
+22 Seest thou how faith wrought with his works, and by works was faith made perfect?
+
+Ver. 22. Wrought with his works] Or, was a help to his works, and was her own midwife to bring them forth of herself into the open light, Hebrews 11:17.
+
+Was faith made perfect] That is, declared to be operative and effectual.
+
+## 2:22 :: wesley
+Thou seest that faith - For by faith Abraham offered him, Heb 11:17. Wrought together with his works - Therefore faith has one energy and operation; works, another: and the energy and operation of faith are before works, and together with them. Works do not give life to faith, but faith begets works, and then is perfected by them. And by works was faith made perfect - Here St. James fixes the sense wherein he uses the word justified; so that no shadow of contradiction remains between his assertion and St. Paul's. Abraham returned from that sacrifice perfected in faith, and far higher in the favour of God. Faith hath not its being from works, (for it is before them,) but its perfection. That vigour of faith which begets works is then excited and increased thereby, as the natural heat of the body begets motion, whereby itself is then excited and increased. See 1John 3:22.
 
 ## 2:23 :: calvin
 23 And the Scripture was fulfilled. They who seek to prove from this passage of James that the works of Abraham were imputed for righteousness, must necessarily confess that Scripture is perverted by him; for however they may turn and twist, they can never make the effect to be its own cause. The passage is quoted from Moses. (Genesis 15:6.) The imputation of righteousness which Moses mentions, preceded more than thirty years the work by which they would have Abraham to have been justified. Since faith was imputed to Abraham fifteen years before the birth of Isaac, this could not surely have been done through the work of sacrificing him. I consider that all those are bound fast by an indissoluble knot, who imagine that righteousness was imputed to Abraham before God, because he sacrificed his son Isaac, who was not yet born when the Holy Spirit declared that Abraham was justified. It hence necessarily follows that something posterior is pointed out here. Why then does James say that it was fulfilled? Even because he intended to shew what sort of faith that was which justified Abraham; that is, that it was not idle or evanescent, but rendered him obedient to God, as also we find in Hebrews 11:8. The conclusion, which is immediately added, as it depends on this, has no other meaning. Man is not justified by faith alone, that is, by a bare and empty knowledge of God; he is justified by works, that is, his righteousness is known and proved by its fruits.
@@ -1091,6 +3122,41 @@ scripture was fulfilled-- Gen 15:6, quoted by Paul, as realized in Abraham's jus
 
 and he was called the Friend of God--He was not so called in his lifetime, though he was so even then from the time of his justification; but he was called so, being recognized as such by all on the ground of his works of faith. "He was the friend (in an active sense), the lover of God, in reference to his works; and (in a passive sense) loved by God in reference to his justification by works. Both senses are united in Joh 15:14-15" [BENGEL].
 
+## 2:23 :: poole
+And the Scripture was fulfilled; this illustrious instance of Abraham’s obedience did so clearly evidence the sincerity of his faith, that it did most plainly appear, that what the Scripture said of him, it spoke most truly, viz. that he did indeed believe God,
+
+and it was counted to him for righteousness. Things are said to be fulfilled when they are most clearly manifested. As those words, Psa 2:7; This day have I begotten thee, are said to be fulfilled at Christ’s resurrection, Act 13:32,33; not that he was then first begotten of the Father, but that he was then in a glorious manner declared to be the Son of God by the resurrection from the dead, Rom 1:4. So here Abraham’s offering up his son being the evident discovery of his faith, it did by that appear, that the Scripture report of him was true, that he
+
+believed God, & c.: he did believe before, and his faith was imputed to him before, but it was never so fully made known, as by this so high an act of obedience.
+
+It was imputed unto him for righteousness; viz. as apprehending Christ in the promise. Faith is said to be imputed for righteousness, Rom 4:3-6, as being the instrument or means of applying Christ’s righteousness, by which elsewhere we are said to be justified, Rom 3:24,25; 5:19; 2Co 5:21; Phi 3:9.
+
+And he was called the Friend of God; either he was the friend of God; to be called, sometimes times implies as much as to be, Isa 48:8; or properly, he was called, 2Ch 20:7; Isa 41:8; and that not only on the account of God’s frequent appearances to him, conversing with him, revealing secrets to him, Gen 18:17,18; Joh 15:15, and entering into covenant with him; but especially his renewing the covenant with him upon the sacrificing of his son, and confirming it by oath, and thereby, as it were, admitting him into a nearer degree of friendship, Gen 22:16, &c.
+
+## 2:23 :: barnes
+And the Scripture was fulfilled which saith - That is, the fair and full meaning of the language of Scripture was expressed by this act, showing in the highest sense that his faith was genuine; or the declaration that he truly believed, was confirmed or established by this act. His faith was shown to be genuine; and the fair meaning of the declaration that he believed God was carried out in the subsequent act. The passage here referred to occurs in Gen 15:6. That which it is said Abraham believed, or in which he believed God, was this: “This shall not be thine heir (namely, Eliezer of Damascus), but he that shall come forth out of thine own bowels, shall be thine heir.” And again, “Look now toward heaven, and tell the stars, if thou be able to number them. And he said unto him, So shall thy seed be,” Jam 2:3-5. The act of confiding in these promises, was that act of which it is said that “he believed in the Lord; and he counted it to him for righteousness.”
+
+The act of offering his son on the altar by which James says this Scripture was fulfilled, occurred some 20 years afterward. That act confirmed or fulfilled the declaration. It showed that his faith was genuine, and that the declaration that he believed in God was true; for what could do more to confirm that, than a readiness to offer his own son at the command of God? It cannot be supposed that James meant to say that Abraham was justified by works without respect to faith, or to deny that the primary round of his justification in the sight of God was faith, for the very passage which he quotes shows that faith was the primary consideration: “Abraham believed God, and it was imputed,” etc. The meaning, therefore, can only be, that this declaration received its fair and full expression when Abraham, by an act of obedience of the most striking character, long after he first exercised that faith by which he was accepted of God, showed that his faith was genuine. It he had not thus obeyed, his faith would have been inoperative and of no value. As it was, his act showed that the declaration of the Scripture that, he “believed” was well founded.
+
+Abraham believed God, and it was imputed ... - See this passage fully explained in the notes at Rom 4:3.
+
+And he was called the friend of God - In virtue of his strong faith and obedience. See 2Ch 20:7; “Art not thou our God, who didst drive out the inhabitants of this land before thy people Israel, and gavest it to the seed of Abraham thy friend forever?” Isa 41:8. “But thou, Israel, art my servant, Jacob whom I have chosen, the seed of Abraham my friend.” This was a most honorable appellation; but it is one which, in all cases, will result from true faith and obedience.
+
+## 2:23 :: clarke
+Verse 23. The scripture was fulfilled] He believed God; this faith was never inactive, it was accounted to him for righteousness: and being justified by thus believing, his life of obedience showed that he had not received the grace of God in vain. See Clarke on Ge 15:6; "Ro 4:3"; "Ga 3:6"; where this subject is largely explained.
+
+The friend of God.] The highest character ever given to man. As among friends every thing is in common; so God took Abraham into intimate communion with himself, and poured out upon him the choicest of his blessings: for as God can never be in want, because he possesses all things; so Abraham his friend could never be destitute, because God was his friend.
+
+## 2:23 :: trapp
+23 And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God.
+
+Ver. 23. And it was imputed] {See Trapp on "Genesis 15:6"} {See Trapp on "Romans 4:3"} {See Trapp on "Galatians 3:6"}
+
+The friend of God] A very high style. If Eusebius held it such an honour to be the friend of Pamphilus, and Sir Fulk Greville, Lord Brook, to be friend to Sir Philip Sidney, causing it to be so engraven upon his tomb; what is it to be the friend of God? And yet such honour have all the saints.
+
+## 2:23 :: wesley
+And the scripture - Which was afterwards written. Was hereby eminently fulfilled, Abraham believed God, and it was imputed to him for righteousness - This was twice fulfilled, - when Abraham first believed, and when he offered up Isaac. St. Paul speaks of the former fulfilling; St. James, of the latter. And he was called the Friend of God - Both by his posterity, 2Chron 20:7; and by God himself, Isa 41:8 so pleasing to God were the works be wrought in faith. Gen 15:6
+
 ## 2:24 :: geneva
 (12) The conclusion: Only he who has faith that has works following it is justified. (o) Is proved to be just. (p) Of that dead and fruitless faith which you boast of.
 
@@ -1101,6 +3167,51 @@ and not by faith only: or as without works, or a mere historical faith, which be
 
 ## 2:24 :: jfb
 justified and, not by faith only--that is, by "faith without (separated from: severed from) works," its proper fruits (see on Jam 2:20). Faith to justify must, from the first, include obedience in germ (to be developed subsequently), though the former alone is the ground of justification. The scion must be grafted on the stock that it may live; it must bring forth fruit to prove that it does live.
+
+## 2:24 :: poole
+Ye see then; an inference either from the instance of Abraham, or from the whole preceding discourse.
+
+How that by works; works of new obedience.
+
+A man is justified; declared to be righteous, or approved as such, and acquitted from the guilt of hypocrisy.
+
+And not by faith only; not by a mere profession of faith, or a bare assent to the truth, without the fruit of good works.
+
+Question. How doth this general conclusion follow from the particular case of Abraham?
+
+Answer. Abraham’s faith and justification, both before God and the world, are set forth as the exempars of ours, to which the faith and justification of all believers, both Jews and Gentiles, is to be conformed, Rom 4:11,12,23,24.
+
+Question. Doth not James here contradict Paul’s doctrine in the matter of justification, Rom 4:1-25?
+
+Answer. The contradiction is but seeming, not real, as will appear, if four things be considered:
+
+1. The occasion of these apostles’ writing, and their scope in it. Having to do with different sorts of persons, they had likewise different designs. As Christ speaks one way when he dealt with proud Pharisees, whom he would humble; another way, when with humble hearers, whom he would encourage. and Paul carried it one way when among weak brethren, in condescension to whose infirmities he circumcised Timothy, Act 16:2,3; and another, when he was among false brethren, and men of contention, who opposed Christian liberty, seeking to bring believers into bondage, and then would not suffer Titus to be circumcised, Gal 2:3-5. So in the present affair. Paul’s business lay with false apostles and Judaizing Christians, such as did, in the matter of justification, either substitute a self-righteousness instead of God’s grace, or set it up in conjunction with it; and therefore his scope is (especially in his Epistles to the Romans and Galatians) to show the true cause and manner of justification, and vindicate the freeness of grace in it, by the exclusion of man’s works, of what kind soever; to which purpose he propounds the examples of Abraham and David, in their justification, Rom 4:1-25. Whereas James having to do with carnal professors, and such as abused the doctrine of grace to encourage themselves in sin, and thought it sufficient that they had faith, (such as it was), though they did not live like believers, resting in an empty profession, with the neglect of holiness; his design plainly is, to show the effects and fruits of justification, viz. holiness and good works; thereby to check the vanity and folly of them who did thus divorce faith from a holy life, (which God hath joined to it), and fancied themselves safe in the profession of the one, without any respect to, or care of, the other, as appears in this chapter, Jam 2:14,17,26. And because they might bear themselves high in this false confidence by the example of Abraham, their father according to the flesh, and whom Paul had set forth, Rom 4:1-25, as justified by faith, without the concurrence of works to his justification; James makes use of the same example of Abraham, as one eminent for holiness as well as faith, and who made his faith famous by the highest act of obedience that ever a saint did, to show, that faith and holiness ought not to be separated; Abraham’s faith being so highly commended, especially as productive of it. To the same purpose he makes use of the instance of Rahab, who, though a young saint, and newly come to the knowledge of God, yet showed the truth of her faith by so considerable an exercise of her love and mercy to God’s people, as her receiving the spies in peace was. This therefore helps not a little to reconcile the difference between these two apostles. Paul deals with those that magnified works too much, as if they were justified by them, and slighted faith and grace; and therefore, though he frequently shows the usefulness of faith and good works unto salvation, and presseth men every where to the practice of them, yet he proves that they have no interest in the justification of a sinner before God’s tribunal, which he asserts to be wholly and solely of grace, and by faith. But James, in dealing with loose Christians, who magnified faith, and slighted good works, not only as having no influence on justification, but as not necessary at all to salvation; he takes upon him to maintain good works, not as necessary to justification, but as the effects, signs, and evidences of it, and such as without which their faith was vain, and themselves in an unjustified state.
+
+2. Paul and James take faith in different senses: Paul speaks of a true, lively faith, which purifies the heart, and worketh by love, Gal 5:6. Whereas James speaks of a profession, or presumption of faith, barren, and destitute of good fruits, such a faith as is dead, Jam 2:17, such as the devils may have, Jam 2:19, which is but historical, and consists only in a belief of God’s being, not a consent to his offer, or relying on his promises. What contradiction then is there here between these two apostles, if Paul assert justification to be by faith, viz. a lively, working faith; and James deny it to be by faith, viz. an idle, inactive, barren faith, and which hath only the name, but not the nature of that grace, and is rather the image of faith than faith itself?
+
+3. But because James not only denies justification to the faith he speaks of, but ascribes it to works in this verse; therefore it is to be considered, that justification is taken one way by him, and another by Paul. Paul takes it for the absolution and acceptation of a sinner at God’s bar, by the imputation of Christ’s righteousness, which is the primary and proper notion of justification. But James takes it for the manifestation and declaration of that justification; and the word is taken in the like sense in other scriptures: Luk 7:29, the people justified God, i.e. owned and declared his righteousness by confession of their sins, and submission to John’s baptism; and Luk 7:35, Wisdom is justified, i.e. declared to be just and right. Rom 3:4, justified in thy sayings, i.e. acknowledged and declared to be true in thy word. And what is Christ’s being justified in the Spirit, 1Ti 3:16, but his being declared to be the Son of God? Rom 1:4. And that James takes justification in this sense, appears:
+
+(1.) By the history of Abraham here mentioned: he was (as hath been said) justified by faith long before his offering up his son, Gen 15:1-21, but here is said to be justified, i.e. declared and proved to be so, by this testimony which he gave to the truth of his faith, and consequently to his justification by it; and the Lord therefore tells him, Gen 22:12, Now I know that thou fearest God, & c.; q.d. By this obedience thou hast abundantly showed the sincerity of thy graces.
+
+(2.) Because if James doth not here speak of Abraham’s being justified declaratively, how can it be true which he speaks, Jam 2:23, that the Scripture was fulfilled (in his sacrificing his son) which saith, He believed God, and it was imputed unto him for righteousness? For if James intends justification in the proper sense, how was Abraham’s being justified by works a fulfilling of the Scripture, which asserts him to be justified by faith? Here therefore again there is no contradiction between these apostles. For it is true, that Abraham was justified, i.e. accepted of God, and absolved from guilt, by faith only; and it is as true, that he was justified, i.e. manifested and declared to be a believer, and a justified person, by his works.
+
+4. Lastly, we may distinguish of the person that is said to be justified; either he is a sinner, in the state of nature; or a believer, in a state of grace; whence ariseth the two-fold justification here mentioned. The justification of a sinner, in the remission of his sins through the imputation of Christ’s righteousness, and acquitting him from the condemnation of the law, is the justification properly so called, and which Paul speaks so much of; and this is by faith only. The justification of a believer, is his absolution from condemnation by the gospel, and the charge of infidelity, or hypocrisy, and is no other than that declarative justification James speaks of, or an asserting and clearing up the truth and reality of the former justification, which is done by good works, as the signs and fruits of the faith, by which that former is obtained: and this is but improperly called justification. The former is an absolution from the general charge of sin, this from the special charge of hypocrisy, or infidelity. A sinner’s great fear (when first awakened to a sense of his sin and misery) is of a holy law, and a righteous Judge ready to condemn him for the violation of that law; and so his first business is to look to Christ by faith for righteousness, and remission of sin. But when he is justified by that righteousness, men may charge him with hypocrisy or unbelief, and so may the devil and conscience too, when faith is weak, or a temptation strong; and therefore his next work is to clear himself of this imputation, and to evidence the truth and reality of his faith and justification in God’s sight, which must be done by producing his obedience and good works, as the indications of his faith; and hereby he proves that he hath indeed closed with the promise of the gospel, and so is clear of the charge of not believing it, which was false; as well as (by consequence) is justified from the charge of sin against the law, which was true. To conclude, therefore, here is no opposition between Paul and James. Paul speaks of Abraham’s being justified as a sinner, and properly, and so by faith only; James speaks of his being justified as a believer, improperly, and so by works; by which not his person was justified, but rather his faith declared to be justifying: nor he constituted righteous, but approved as righteous. In a word, what God hath joined must not be divided, and what he hath divided must not be joined. He hath separated faith and works in the business of justification, and therefore we must not join them in it, as Paul disputes; and he hath joined them in the lives of justified persons, and there we must not separate them, as James teaches. Paul assures us they have not a co-efficiency in justification itself; and James assures us they may, and ought to have, a co-existence in them that are justified. If the reader desire further satisfaction yet, let him consult Turretine de Concordia Pauli et Jacobi, where he may find much more to the same purpose as hath been here said.
+
+## 2:24 :: barnes
+Ye see then - From the course of reasoning pursued, and the example referred to.
+
+How that by works a man is justified, and not by faith only - Not by a cold, abstract, inoperative faith. It must be by a faith that shall produce good works, and whose existence will be shown to men by good works. As justification takes place in the sight of God, it is by faith, for he sees that the faith is genuine, and that it will produce good works if the individual who exercises faith shall live; and he justifies men in view of that faith, and of no other. If he sees that the faith is merely speculative; that it is cold and dead, and would not produce good works, the man is not justified in his sight. As a matter of fact, therefore, it is only the faith that produces good works that justifies; and good works, therefore, as the proper expression of the nature of faith, foreseen by God as the certain result of faith, and actually performed as seen by men, are necessary in order to justification. In other words, no man will be justified who has not a faith which will produce good works, and which is of an operative and practical character. The ground of justification in the case is faith, and that only; the evidence of it, the carrying it out, the proof of the existence of the faith, is good works; and thus men are justified and saved not by mere abstract and cold faith, but by a faith necessarily connected with good works, and where good works perform an important part. James, therefore, does not contradict Paul, but he contradicts a false explanation of Paul’s doctrine. He does not deny that a man is justified in the sight of God by faith, for the very passage which he quotes shows that he believes that; but he does deny that a man is justified by a faith which would not produce good works, and which is not expressed by good works; and thus he maintains, as Paul always did, that nothing else than a holy life can show that a man is a true Christian, and is accepted of God.
+
+## 2:24 :: clarke
+Verse 24. Ye see then how] It is evident from this example that Abraham's faith was not merely believing that there is a God; but a principle that led him to credit God's promises relative to the future Redeemer, and to implore God's mercy: this he received, and was justified by faith. His faith now began to work by love, and therefore he was found ever obedient to the will of his Maker. He brought forth the fruits of righteousness; and his works justified-proved the genuineness of his faith; and he continued to enjoy the Divine approbation, which he could not have done had he not been thus obedient; for the Spirit of God would have been grieved, and his principle of faith would have perished. Obedience to God is essentially requisite to maintain faith. Faith lives, under God, by works; and works have their being and excellence from faith. Neither can subsist without the other, and this is the point which St. James labours to prove, in order to convince the Antinomians of his time that their faith was a delusion, and that the hopes built on it must needs perish.
+
+## 2:24 :: trapp
+24 Ye see then how that by works a man is justified, and not by faith only.
+
+Ver. 24. By works a man is justified] Declaratively, as by faith apprehensively, by God effectively.
+
+## 2:24 :: wesley
+Ye see then that a man is justified by works, and not by faith only - St. Paul, on the other hand, declares, "A man is justified by faith," and not by works, Rom 3:28. And yet there is no contradiction between the apostles: because, They do not speak of the same faith: St. Paul speaking of living faith; St. James here, of dead faith. They do not speak of the same works: St. Paul speaking of works antecedent to faith; St. James, of works subsequent to it.
 
 ## 2:25 :: calvin
 25 Likewise also was not Rahab. It seems strange that he connected together those who were so unlike. Why did he not rather choose some one from so large a number of illustrious fathers, and join him to Abraham? Why did he prefer a harlot to all others? he designedly put together two persons so different in their character, in order more clearly to shew, that no one, whatever may have been his or her condition, nation, or class in society, has ever been counted righteous without good works. He had named the patriarch, by far the most eminent of all; he now includes under the person of a harlot, all those who, being aliens, were joined to the Church. Whosoever, then, seeks to be counted righteous, though he may even be among the lowest, must yet shew that he is such by good works. James, according to his manner of speaking, declares that Rahab was justified by works; and the Sophists hence conclude that we obtain righteousness by the merits of works. But we deny that the dispute here is concerning the mode of obtaining righteousness. We, indeed, allow that good works are required for righteousness; we only take away from them the power of conferring righteousness, because they cannot stand before the tribunal of God. CHAPTER 3 James 3:1-5 1 My brethren, be not many masters, knowing that we shall receive the greater condemnation. 1 Nolite plures magistri fieri, fratres mei; scientes quod majus judicium sumpturi sumus. 2 For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body. 2 In multis enim labimur omnes: si quis in sermone non labitur, hic perfectus est vir, ut qui posssit fraeno moderari totum etiam corpus. 3 Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body. 3 Ecce equis fraena in ora injicimus, ut obediant nobis; et totum illorum corpus circumagimus: 4 Behold also the ships, which though they be so great, and are driven of fierce winds, yet are they turned about with a very small helm, whithersoever the governor listeth. 4 Ecce etiam naves, cum tantae sint, et a saevis ventis pulsentur, circumagnuntur a minimo gubernaculo, quocunque affectus dirigentis voluerit: 5 Even so the tongue is a little member, and boasteth great things. 5 Ita et lingua pusillum membrum est, et magna jactat.
@@ -1127,6 +3238,29 @@ had received . . . had sent--rather, "received . . . thrust them forth" (in hast
 
 another way--from that whereby they entered her house, namely, through the window of her house on the wall, and thence to the mountain.
 
+## 2:25 :: poole
+This instance of Rahab is joined to that of Abraham, either to show, that none of any condition, degree, or nation, was ever numbered among true believers, without good works; or else to prove, that faith, wherever it is sincere and genuine, is likewise operative and fruitful, not only in older disciples and stronger, such as Abraham was, but even proportionably in those that are weaker, and but newly converted to the faith, which was Rahab’s case.
+
+The harlot; really and properly so, Jos 2:1; Heb 11:31; though possibly she might keep an inn, and that might occasion the spies’ going to her house, not knowing her to be one of so scandalous a life; which yet the Holy Ghost takes special notice of, that by the infamousness of her former conversation, the grace of God in her conversion might be more conspicuous.
+
+Justified by works; in the same sense as Abraham was, i.e. declared to be righteous, and her sincerity approved in the face of the congregation of Israel, when, upon her hiding the spies, God gave a commandment to save her alive, though the rest of her people were to be destroyed.
+
+When she had received the messengers, and had sent them out another way: her receiving them implies likewise her hiding them; both which, together with her sending them forth another way, were acts of love to the people of God, of mercy to the spies, and of great self-denial in respect of her own safety, which she hazarded by thus exposing herself to the fury of the king of Jericho and her countrymen; but all proceeded from her faith in the God of Israel, of whose great works she had heard, and whom she had now taken to be her God, and under whose wings she was now come to trust.
+
+## 2:25 :: barnes
+Likewise also was not Rahab the harlot justified by works? - In the same sense in which Abraham was, as explained above - showing by her act that her faith was genuine, and that it was not a mere cold and speculative assent to the truths of religion. Her act showed that she truly believed God. If that act had not been performed, the fact would have shown that her faith was not genuine, and she could not have been justified. God saw her faith as it was; he saw that it would produce acts of obedience, and he accepted her as righteous. The act which she performed was the public manifestation of her faith, the evidence that she was justified. See the case of Rahab fully explained in the notes at Heb 11:31. It may be observed here, that we are not to suppose that everything in the life and character of this woman is commended. She is commended for her faith, and for the fair expression of it; a faith which, as it induced her to receive the messengers of the true God, and to send them forth in peace, and as it led her to identify herself with the people of God, was also influential, we have every reason to suppose, in inducing her to abandon her former course of life. When we commend the faith of a man who has been a profane swearer, or an adulterer, or a robber, or a drunkard, we do not commend his former life, or give a sanction to it. We commend that which has induced him to abandon his evil course, and to turn to the ways of righteousness. The more evil his former course has been, the more wonderful, and the more worthy of commendation, is that faith by which he is reformed and saved.
+
+## 2:25 :: clarke
+Verse 25. Rahab the harlot] See Clarke on Jos 2:1, c., and "Heb 11:31", &c. Rahab had the approbation due to genuine faith, which she actually possessed, and gave the fullest proof that she did so by her conduct. As justification signifies, not only the pardon of sin, but receiving the Divine approbation, James seems to use the word in this latter sense. God approved of them, because of their obedience to his will and he approves of no man who is not obedient.
+
+## 2:25 :: trapp
+25 Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way?
+
+Ver. 25. The messengers] Gr. The angels, so Luke 7:24; Acts 12:15. {See Trapp on "Acts 12:15"}
+
+## 2:25 :: wesley
+After Abraham, the father of the Jews, the apostle cites Rahab, a woman, and a sinner of the gentiles; to show, that in every nation and sex true faith produces works, and is perfected by them; that is, by the grace of God working in the believer, while he is showing his faith by his works.
+
 ## 2:26 :: geneva
 (14) The conclusion repeated again: faith does not bring forth fruits and works is not faith, but a dead carcass.
 
@@ -1145,6 +3279,82 @@ Faith is a spiritual thing: works are material. Hence we might expect faith to a
 
 Next: James Chapter 3
 
+## 2:26 :: poole
+The spirit: this may be understood either, according to the marginal reading, of the breath; and then the sense is, that life and breath being inseparable companions, as the the of breath argues want of life in the body, so, lively faith and works being as inseparable, want of works argues want of life in faith: or, according to the reading in the text, spirit, taking it for that substance which animates the body, and is the cause of vital functions in it, which is sometimes called spirit, Psa 31:5; Ecc 12:7; 1Co 2:11; and then the sense is, that as a body is without a soul, so faith is without works, i.e. both are dead. As a body without the soul hath the shape and lineaments of a man, but nothing that may discover life in it; so faith without works may be like true faith, have some resemblance of it, but hath nothing to discover the truth and life of it.
+
+So faith; not true faith, for that cannot be dead, but an empty profession of faith, which is rather called faith by way of concession, or because of some likeness it hath to it, than really is so; as a dead body, though called a body, is really but a carcass.
+
+## 2:26 :: barnes
+For as the body without the spirit is dead - Margin, “breath.” The Greek word πνεύμα pneuma is commonly used to denote spirit or soul, as referring to the intelligent nature. The meaning here is the obvious one, that the body is animated or kept alive by the presence of the soul, and that when that is withdrawn, hope departs. The body has no life independent of the presence of the soul.
+
+So faith without works is dead also - There is as much necessity that faith and works should be united to constitute true religion, as there is that the body and soul should be united to constitute a living man. If good works do not follow, it is clear that there is no true and proper faith; none that justifies and saves. If faith produces no fruit of good living, that fact proves that it is dead, that it has no power, and that it is of no value. This shows that James was not arguing against real and genuine faith, nor against its importance in justification, but against the supposition that mere faith was all that was necessary to save a man, whether it was accompanied by good works or not. He maintains that if there is genuine faith it will always be accompanied by good works, and that it is only that faith which can justify and save. If it leads to no practical holiness of life, it is like the body without the soul, and is of no value whatever. James and Paul both agree in the necessity of true faith in order to salvation; they both agree that the tendency of true faith is to produce a holy life; they both agree that where there is not a holy life there is no true religion, and that a man cannot be saved. We may learn, then, from the whole doctrine of the New Testament on the subject, that unless we believe in the Lord Jesus we cannot be justified before God; and that unless our faith is of that kind which will produce holy living, it has no more of the characteristics of true religion than a dead body has of a living man.
+
+Reconciliation of Paul and James.
+
+At the close of the exposition of this chapter, it may be proper to make a few additional remarks on the question in what way the statements of James can be reconciled with those of Paul, on the subject of justification. A difficulty has always been felt to exist on the subject; and there are, perhaps, no readers of the New Testament who are not perplexed with it. Infidels, and particularly Voltaire, have seized the occasion which they supposed they found here to sneer against the Scriptures, and to pronounce them to be contradictory. Luther felt the difficulty to be so great that, in the early part of his career, he regarded it as insuperable, and denied the inspiration of James, though be afterwards changed his opinion, and believed that his Epistle was a part of the inspired canon; and one of Luther’s followers was so displeased with the statements of James, as to charge him with willful falsehood. - Dr. Dwight’s Theology, Serm. lxviii. The question is, whether their statements can be so reconciled, or can be shown to be so consistent with each other, that it is proper to regard them both as inspired men? Or, are their statements so opposite and contradictory, that it cannot be believed that both were under the influences of an infallible Spirit? In order to answer these questions, there are two points to be considered:
+
+What the real difficulty is; and, How the statements of the two writers can be reconciled, or whether there is any way of explanation which will remove the difficulty. I. What the difficulty is. This relates to two points - that James seems to contradict Paul in express terms, and that both writers make use of the same case to illustrate their opposite sentiments.
+
+(1) That James seems to contradict Paul in express terms. The doctrine of Paul on the subject of justification is stated in such language as the following: “By the deeds of the law there shall no flesh be justified in his sight,” Rom 3:20. “We conclude that a man is justified by faith without the deeds of the law,” Rom 3:28. “Being justified by faith,” Rom 5:1. “Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ,” Gal 2:16. Compare Rom 3:24-26; Gal 3:11; Tit 3:5-6. On the other hand, the statement of James seems to be equally explicit that a man is not justified by faith only, but that good works come in for an important share in the matter. “Was not Abraham our father justified by works?” Jam 2:21. “Seest thou how faith wrought with his works?” Jam 2:22. “Ye see then how that by works a man is justified, and not by faith only,” Jam 2:24.
+
+(2) Both writers refer to the same case to illustrate their views - the case of Abraham. Thus Paul Rom 4:1-3 refers to it to prove that justification is wholly by faith. “For if Abraham were justified by works, he hath whereof to glory; but not before God. For what saith the Scripture? Abraham believed God, and it was imputed unto him for righteousness.” And thus James Jam 2:21-22 refers to it to prove that justification is by works: “Was not Abraham our father justified by works when he had offered Isaac his son upon the altar?”
+
+The difficulty of reconciling these statements would be more clearly seen if they occurred in the writings of the same author; by supposing, for example, that the statements of James were appended to the fourth chapter of the Epistle to the Romans, and were to be read in connection with that chapter. Who, the infidel would ask, would not be struck with the contradiction? Who would undertake to harmonize statements so contradictory? Yet the statements are equally contradictory, though they occur in different writers, and especially when it is claimed for both that they wrote under the influence of inspiration.
+
+II. The inquiry then is, how these apparently contradictory statements may be reconciled, or whether there is any way of explanation that will remove the difficulty. This inquiry resolves itself into two - whether there is any theory that can be proposed that would relieve the difficulty, and whether that theory can be shown to be well founded.
+
+(1) Is there any theory which would remove the diffficulty - any explanation which can be given on this point which, if true, would show that the two statements may be in accordance with each other and with truth?
+
+Before suggesting such an explanation, it may be further observed, that, as all history has shown, the statements of Paul on the subject of justification are liable to great abuse. All the forms of Antinomianism have grown out of such abuse, and are only perverted statements of his doctrine. It has been said, that if Christ has freed us from the necessity of obeying the law in order to justification; if he has fulfilled it in our stead, and borne its penalty, then the law is no longer binding on those who are justified, and they are at liberty to live as they please. It has been further said, that if we are saved by faith alone, a man is safe the moment he believes, and good works are therefore not necessary. It is possible that such views as these began to prevail as early as the time of James, and, if so, it was proper that there should be an authoritative apostolic statement to correct them, and to check these growing abuses. If, therefore, James had, as it has been supposed he had, any reference to the sentiments of Paul, it was not to correct his sentiments, or to controvert them but it was to correct the abuses which began already to flow from his doctrines, and to show that the alleged inferences did not properly follow from the opinions which he held; or, in other words, to show that the Christian religion required men to lead holy lives, and that the faith by which it was acknowledged that the sinner must be justified, was a faith which was productive of good works.
+
+Now, all that is necessary to reconcile the statements of Paul and James, is to suppose that they contemplate the subject of justification from different points of view, and with reference to different inquiries. Paul looks at it before a man is converted, with reference to the question how a sinner may be justified before God; James after a man is converted, with reference to the question how he may show that he has the genuine faith which justifies. Paul affirms that the sinner is justified before God only by faith in the Lord Jesus, and not by his own works; James affirms that it is not a mere speculative or dead faith which justifies, but only a faith that is productive of good works, and that its genuineness is seen only by good works. Paul affirms that whatever else a man has, if he have not faith in the Lord Jesus, he cannot be justified; James affirms that no matter what pretended faith a man has, if it is not a faith which is adapted to produce good works, it is of no value in the matter of justification. Supposing this to be the true explanation, and that these are the “stand-points” from which they view the subject, the reconciliation of these two writers is easy: for it was and is still true, that if the question is asked how a sinner is to be justified before God, the answer is to be that of Paul, that it is by faith alone, “without the works of the law;” if the question be asked, how it can be shown what is the kind of faith that justifies, the answer is that of James, that it is only that which is productive of holy living and practical obedience.
+
+(2) Is this a true theory? Can it be shown to be in accordance with the statements of the two writers? Would it be a proper explanation if the same statements had been made by the same writer? That it is a correct theory, or that it is an explanation founded in truth, will be apparent if:
+
+(a)The language used by the two writers will warrant it;
+
+(b)If it accords with a fair interpretation of the declarations of both writers; and,
+
+(c)If, in fact, each of the two writers held respectively the same doctrine on the subject.
+
+(a) Will the language bear this explanation? That is, will the word justify, as used by the two writers, admit of this explanation? That it will, there need be no reasonable doubt; for both are speaking of the way in which man, who is a sinner, may be regarded and treated by God as if he were righteous - the true notion of justification. It is not of justification in the sight of men that they speak, but of justification in the sight of God. Both use the word “justify” in this sense - Paul as affirming that it is only by faith that it can be done; James as affirming, in addition not in contradiction, that it is by a faith that produces holiness, and no other.
+
+(b) Does this view accord with the fair interpretation of the declarations of both writers?
+
+In regard to Paul, there can be no doubt that this is the point from which he contemplates the subject, to wit, with reference to the question how a sinner may be justified. Thus, in the Epistle to the Romans, where his principal statements on the subject occur, he shows, first, that the Gentiles cannot be justified by the works of the law, Rom. 1, and then that the same thing is true in regard to the Jews, Rom. 2–3, by demonstrating that both had violated the law given them, and were transgressors, and then Rom 3:20 draws his conclusion, “Therefore by the deeds of the law there shall no flesh be justified in his sight” - the whole argument showing conclusively that he is contemplating the subject before a man is justified, and with reference to the question how he may be.
+
+In regard to James, there can be as little doubt that the point of view from which he contemplates the subject, is after a man professes to have been justified by faith, with reference to the question what kind of faith justifies, or how it may be shown that faith is genuine. This is clear,
+
+(aa) because the whole question is introduced by him with almost express reference to that inquiry: “What doth it profit, my brethren, though a man say he hath faith, and have not works? Can faith save him?” Jam 2:14. That is, can such faith - can this faith (ἡ πίστις hē pistis) save him? In other words, He must have a different kind of faith in order to save him. The point of James” denial is not that faith, if genuine, would save; but it is, that such a faith, or a faith without works, would save.
+
+(bb) That this is the very point which he discusses, is further shown by his illustrations, Jam 2:15-16, Jam 2:19. He shows Jam 2:15-16 that mere faith in religion would be of no more value in regard to salvation, than if one were naked and destitute of food, it would meet his wants to say, “Depart in peace, be ye warmed and filled;” and then Jam 2:19, that even the demons had a certain kind of faith in one of the cardinal doctrines of religion, but that it was a faith which was valueless - thus showing that his mind was on the question what is true and genuine faith.
+
+(cc) Then he shows by the case to which he refers Jam 2:21-23 - the case of Abraham - that this was the question before his mind. He refers not to the act when Abraham first believed - the act by which as a sinner he was justified before God; but to an act that occurred twenty years after - the offering up of his son Isaac. See the notes at those verses. He affirms that the faith of Abraham was of such a kind that it led him to obey the will of God; that is, to good works. Though, as is implied in the objection referred to above, he does refer to the same case to which Paul referred - the case of Abraham - yet it is not to the same act in Abraham. Paul Rom 4:1-3 refers to him when he first believed, affirming that he was then justified by faith; James refers indeed to an act of the same man, but occurring twenty years after, showing that the faith by which he had been justified was genuine. Abraham was, in fact, according to Paul, justified when he believed, and, had he died then, he would have been saved; but according to James, the faith which justified him was not a dead faith, but was living and operative, as was shown by his readiness to offer his son on the altar.
+
+(c) Did each of these two writers in reality hold the same doctrine on the subject? This will be seen, if it can be shown that James held to the doctrine of justification by faith, as really as Paul did; and that Paul held that good works were necessary to show the genuineness of faith, as really as James did.
+
+(1) They both agreed in holding the doctrine of justification by faith. Of Paul’s belief there can be no doubt. That James held the doctrine is apparent from the fact that he quotes the very passage in Genesis, Gen 15:6, and the one on which Paul relies, Rom 4:1-3, as expressing his own views - “Abraham believed God, and it was imputed unto him for righteousness.” The truth of this, James does not deny, but affirms that the Scripture which made this declaration was fulfilled or confirmed by the act to which he refers.
+
+(2) They both agreed in holding that good works are necessary to show the genuineness of faith. Of James” views on that point there can be no doubt. That Paul held the same opinion is clear.
+
+(a) from his own life, no man ever having been more solicitous to keep the whole law of God than he was.
+
+(b) From his constant exhortations and declarations, such as these: “Created in Christ Jesus unto good works,” Eph 2:10; “Charge them that are rich, that they be rich in good works,” 1Ti 6:17-18; “In all things showing thyself a pattern of good works,” Tit 2:7; “Who gave himself for us, that he might purify unto himself a peculiar people, zealous of good works,” Tit 2:14; “These things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works,” Tit 3:8.
+
+(c) It appears from the fact that Paul believed that the rewards of heaven are to be apportioned according to our good works, or according to our character and our attainments in the divine life. The title indeed to eternal life is, according to him, in consequence of faith; the measure of the reward is to be our holiness, or what we do. Thus he says, 2Co 5:10, “For we must all appear before the judgment-seat of Christ, that every one may receive the things done in his body.” Thus also he says, 2Co 9:6, “He which soweth sparingly. shall reap also sparingly; and he which soweth bountifully, shall reap also bountifully.” And thus also he says, Rom 2:6, that God “will render to every man according to his deeds.” See also the influence which faith had on Paul personally, as described in the third chapter of his Epistle to the Philippians. If these things are so, then these two writers have not contradicted each other, but, viewing the subject from different points, they have together stated important truths which might have been made by any one writer without contradiction; first, that it is only by faith that a sinner can be justified - and second, that the faith which justifies is that only which leads to a holy life, and that no other is of value in saving the soul. Thus, on the one hand, men would be guarded from depending on their own righteousness for eternal life; and, on the other, from all the evils of Antinomianism. The great object of religion would be secured - the sinner would be justified, and would become personally holy.
+
+## 2:26 :: clarke
+Verse 26. For as the body without the spirit is dead] There can be no more a genuine faith without good works, than there can be a living human body without a soul.
+
+WE shall never find a series of disinterested godly living without true faith. And we shall never find true faith without such a life. We may see works of apparent benevolence without faith; their principle is ostentation; and, as long as they can have the reward (human applause) which they seek, they may be continued. And yet the experience of all mankind shows how short-lived such works are; they want both principle and spring; they endure for a time, but soon wither away. Where true faith is, there is God; his Spirit gives life, and his love affords motives to righteous actions. The use of any Divine principle leads to its increase. The more a man exercises faith in Christ, the more he is enabled to believe; the more he believes, the more he receives; and the more he receives, the more able he is to work for God. Obedience is his delight, because love to God and man is the element in which his soul lives. Reader, thou professest to believe; show thy faith, both to God and man, by a life conformed to the royal law, which ever gives liberty and confers dignity.
+
+"Some persons, known to St. James, must have taught that men are justified by merely believing in the one true God; or he would not have taken such pains to confute it. Crediting the unity of the Godhead, and the doctrine of a future state, was that faith through which both the Jews in St. James' time and the Mohammedans of the present day expect justification. St. James, in denying this faith to be of avail, if unaccompanied with good works, has said nothing more than what St. Paul has said, in other words, Rom. 2, where he combats the same Jewish error, and asserts that not the hearers but the doers of the law will be justified, and that a knowledge of God's will, without the performance of it, serves only to increase our condemnation."-Michaelis.
+
+## 2:26 :: trapp
+26 For as the body without the spirit is dead, so faith without works is dead also.
+
+Ver. 26. As the body, &c.] Yet is not charity the soul of faith, but the vital spirit only.
+
 ## 3:1 :: calvin
 1 Be not many masters. The common and almost universal interpretation of this passage is, that the Apostle discourages the desire for the office of teaching, and for this reason, because it is dangerous, and exposes one to a heavier judgment, in case he transgresses: and they think that he said, Be not many masters, because there ought to have been some. But I take masters not to be those who performed a public duty in the Church, but such as took upon them the right of passing judgment upon others: for such reprovers sought to be accounted as masters of morals. And it has a mode of speaking usual among the Greeks as well as Latins, that they were called masters who superciliously animadverted on others. And that he forbade them to be many, it was done for this reason, because many everywhere did thrust in themselves; for it is, as it were, an innate disease in mankind to seek reputation by blaming others. And, in this respect, a twofold vice prevails — though few excel in wisdom, yet all intrude indiscriminately into the office of masters; and then few are influenced by a right feeling, for hypocrisy and ambition stimulate them, and not a care for the salvation of their brethren. For it is to be observed, that James does not discourage those brotherly admonitions, which the Spirit so often and so much recommends to us, but that immoderate desire to condemn, which proceeds from ambition and pride, when any one exalts himself against his neighbor, slanders, carps, bites, and malignantly seeks for what he may turn to a sinister purpose: for this is usually done when impertinent censors of this kind insolently boast themselves in the work of exposing the vices of others. From this outrage and annoyance James recalls us; and he adds a reason, because they who are thus severe towards others shall undergo a heavier judgment: for he imposes a hard law on himself, who tries the words and deeds of others according to the rule of extreme rigor; nor does he deserve pardon, who will pardon none. This truth ought to be carefully observed, that they who are too rigid towards their brethren, provoke against themselves the severity of God.
 
@@ -1161,6 +3371,47 @@ For the clearer understanding of these words, let us consider, 1. What the apost
 My brethren, be not many masters,.... The apostle having dispatched the subject of faith and good works, which constitute the pure and undefiled religion mentioned in James 1:27 which gave rise to this discourse, he proceeds to consider the evidence of a religious man, suggested in James 1:26 who is one that bridles the tongue; and enters into an account of the use and abuse of the tongue: and which is introduced by this exhortation; and which seems to be opposed to an affectation among the Jews, to whom James writes, of being called "Rabbi, Rabbi", or "Mori, Mori", master, master, condemned by Christ, Matthew 23:8. The words may be rendered, "be not many teachers"; or be not fond, and forward, and ambitious of being preachers of the word, but rather choose to be hearers of it, agreeably to the advice in James 1:19, "be swift to hear, slow to speak"; not but that the office of a teacher is a good work, and a very desirable one; and spiritual gifts, qualifying for it, are to be coveted with a view to the glory of God, and the good of souls; and to have many teachers is a blessing to the churches of Christ and a large number of them is often not only proper, but absolutely necessary: but then this office should not be entered upon without suitable gifts, a divine mission, and a regular call by a church; and when entered into, should not be performed in a magisterial way, as lords over God's heritage, and as claiming a dominion over the faith of men, but as helpers of their joy, peace, and comfort; nor according to the commandments of men, but according to the oracles of God. Or it may be, this exhortation may have respect to censorious persons, rigid and severe reprovers of others, who take upon them, in a haughty manner, to charge and rebuke others for their faults; reproof for sin ought to be given; sin should not be suffered upon the brethren; to reprove is not blameworthy, but commendable, when it is done in a right manner, with a good spirit, and to a good end: in case of private offences, it should be privately given, and for public ones, men should be rebuked before all; but then this ought to be done in a gentle manner, and in a spirit of meekness; and when it is a clear case, and plain matter of fact, and which ought not to be exaggerated and aggravated; mole hills are not to be made mountains of, or a man be made an offender for a word, or a matter of human frailty; and reproof should be given by persons not guilty of the same, or worse crimes, themselves, and always with a good end; not to screen and cover their own vices, or to be thought more holy and religious than others, or to satisfy a revengeful spirit, but for the glory of God, and the restoring of the person that has sinned.
 
 Knowing that we shall receive the greater condemnation: should men enter into the office of teaching others without a call, or perform it negligently, or live not according to the doctrine they teach others, such would be judged out of their own mouths, and by their own words, and their condemnation would be aggravated; and should men judge rash judgment, they themselves will be judged at a higher tribunal; and should they be too censorious, and bear too hard on others, they will have judgment without mercy.
+
+## 3:1 :: poole
+Be not many masters; let not every man make himself a master of other men’s faith and manners, a censor, or supercilious reprover of their failings and infirmities, Mat 7:1. All reproof is not here forbidden, neither authoritative by church officers, nor charitative by private brethren; but that which is irregular, either in the ground of it, when that is false; or the manner of it, when it is masterly and imperious, or preposterous, as when we reprehend others and are no less reprehensible ourselves, Rom 2:21; or in the end of it, when we seek to advance our own reputation by observing or aggravating others’ faults, &c.
+
+Knowing that we shall receive the greater condemnation; by how much the more severe and rigid we are in judging others, the greater will be our judgment, not only from men, who will be apt to retaliate, but from God himself, Mat 7:1-3; Luk 6:38; Rev 2:2,3. See the like expression, Mat 23:8,14.
+
+## 3:1 :: barnes
+My brethren, be not many masters - “Be not many of you teachers.” The evil referred to is that where many desired to be teachers, though but few could be qualified for the office, and though, in fact, comparatively few were required. A small number, well qualified, would better discharge the duties of the office, and do more good, than many would; and there would be great evil in having many crowding themselves unqualified into the office. The word here rendered “masters” (διδάσκαλοι didaskaloi) should have been rendered “teachers.” It is so rendered in Joh 3:2; Act 13:1; Rom 2:20; 1Co 12:28-29; Eph 4:11; 1Ti 2:11; 1Ti 4:3; Heb 5:12; though it is elsewhere frequently rendered master. It has, however, in it primarily the notion of “teaching” (διδάσκω didaskō), even when rendered “master;” and the word “master” is often used in the New Testament, as it is with us, to denote an instructor - as the “school-master.”
+
+Compare Mat 10:24-25; Mat 22:16; Mar 10:17; Mar 12:19, et al. The word is not properly used in the sense of master, as distinguished from a servant, but as distinguished from a disciple or learner. Such a position, indeed, implies authority, but it is authority based not on power, but on superior qualifications. The connection implies that the word is used in that sense in this place; and the evil reprehended is that of seeking the office of public instructor, especially the sacred office. It would seem that this was a prevailing fault among those to whom the apostle wrote. This desire was common among the Jewish people, who coveted the name and the office of “Rabbi,” equivalent to that here used, (compare Mat 23:7), and who were ambitious to be doctors and teachers. See Rom 2:19; 1Ti 1:7. This fondness for the office of teachers they naturally carried with them into the Christian church when they were converted, and it is this which the apostle here rebukes. The same spirit the passage before us would rebuke now and for the same reasons; for although a man should be willing to become a public instructor in religion when called to it by the Spirit and Providence of God, and should esteem it a privilege when so called, yet there would be scarcely anything more injurious to the cause of true religion, or that would tend more to produce disorder and confusion, than a prevailing desire of the prominence and importance which a man has in virtue of being a public instructor. If there is anything which ought to be managed with extreme prudence and caution, it is that of introducing men into the Christian ministry. Compare 1Ti 5:22; Act 1:15-26; Act 13:2-3.
+
+Knowing that we shall receive the greater condemnation - (μεῖζον κρὶμα meizon krima. Or rather, “a severer judgment;” that is, we shall have a severer trial, and give a stricter account. The word here used does not necessarily mean “condemnation,” but “judgment, trial, account;” and the consideration which the apostle suggests is not that those who were public teacher would be condemned, but that there would be a much more solemn account to be rendered by them than by other men, and that they ought duly to reflect on this in seeking the office of the ministry. He would carry them in anticipation before the judgment-seat, and have them determine the question of entering the ministry there. No better “stand-point” can be taken in making up the mind in regard to this work; and if that had been the position assumed in order to estimate the work, and to make up the mind in regard to the choice of this profession, many a one who has sought the office would have been deterred from it; and it may be added, also, that many a pious and educated youth would have sought the office, who has devoted his life to other pursuits. A young man, when about to make choice of a calling in life, should place himself by anticipation at the judgment-bar of Christ, and ask himself how human pursuits and plans will appear there. If that were the point of view taken, how many would have been deterred from the ministry who have sought it with a view to honor or emolument! How many, too, who have devoted themselves to the profession of the law, to the army or navy, or to the pursuits of elegant literature, would have felt that it was their duty to serve God in the ministry of reconciliation? How many at the close of life, in the ministry and out of it, feel, when too late to make a change, that they have wholly mistaken the purpose for which they should have lived!
+
+## 3:1 :: clarke
+CHAPTER III.
+
+They are exhorted not to be many masters, 1.
+
+And to bridle the tongue, which is often an instrument of
+
+much evil, 2-12.
+
+The character and fruits of true and false wisdom, 13-18.
+
+NOTES ON CHAP. III.
+
+Verse 1. Be not many masters] Do not affect the teacher's office, for many wish to be teachers who have more need to learn. There were many teachers or rabbins among the Jews, each affecting to have THE truth, and to draw disciples after him. We find a caution against such persons, and of the same nature with that of St. James, in Pirkey Aboth, c. i. 10: Love labour, and hate the rabbin's office.
+
+This caution is still necessary; there are multitudes, whom God has never called, and never can call, because he has never qualified them for the work, who earnestly wish to get into the priest's office. And of this kind, in opposition to St. James, we have many masters-persons who undertake to show us the way of salvation, who know nothing of that ways and are unsaved themselves. These are found among all descriptions of Christians, and have been the means of bringing the ministerial office into contempt. Their case is awful; they shall receive greater condemnation than common sinners; they have not only sinned in thrusting themselves into that office to which God has never called them, but through their insufficiency the flocks over whom they have assumed the mastery perish for lack of knowledge, and their blood will God require at the watchman's hand. A man may have this mastery according to the law of the land, and yet not have it according to the Gospel; another may affect to have it according to the Gospel, because he dissents from the religion of the state, and not have it according to Christ. Blockheads are common, and knaves and hypocrites may be found everywhere.
+
+## 3:1 :: trapp
+1 My brethren, be not many masters, knowing that we shall receive the greater condemnation.
+
+Ver. 1. Be not many masters] Masters of opinions, that boldly obtrude upon others their own placits, and will not have them disputed or debated. Such are the Sorbonists, who rejoice to be called Magistri nostri Parisienses, our Masters of Paris. Bacon, the Carmelite, was called Doctor resolutissimus, because he would endure no guessing or maybes. (Praefat. in 1 Sent.) The pope’s parasites persuade the people, that what interpretation soever he gives of Scripture, be it right or wrong, it is without further trial to be received as the very word of God. Est ipsissimum Dei verbum. (Hosius.)
+
+Knowing that we shall receive the greater condemnation] sc. If either we become heresiarchs and sect masters, Revelation 19:20, or supercilious censurers of others, Matthew 7:1; Romans 2:1.
+
+{a} A leader or founder of a heresy. ŒD
+
+## 3:1 :: wesley
+Be not many teachers - Let no more of you take this upon you than God thrusts out; seeing it is so hard not to offend in speaking much. Knowing that we - That all who thrust themselves into the office. Shall receive greater condemnation - For more offences. St. James here, as in several of the following verses, by a common figure of speech, includes himself: we shall receive, - we offend, - we put bits, - we curse - None of which, as common sense shows, are to be interpreted either of him or of the other apostles.
 
 ## 3:2 :: calvin
 2 For in many things we offend all. This may be taken as having been said by way of concession, as though he had said, “Be it that thou findest what is blamable in thy brethren, for no one is free from sins; but dost thou think that thou art perfect who usest a slanderous and virulent tongue?” But James seems to me to exhort us by this argument to meekness, since we are ourselves also surrounded with many infirmities; for he acts unjustly who denies to others the pardon he needs himself. So also Paul says, when he bids the fallen to be reproved kindly, and in the spirit of meekness; for he immediately adds, “considering thyself, lest thou also be tempted.” (Galatians 6:1.) For there is nothing which serves more to moderate extreme rigor than the knowledge of our own infirmity. If any man offend not in word. After having said that there is no one who does not sin in many things, he now shews that the disease of evil-speaking is more odious than other sins; for by saying that he who offends not with his tongue is perfect, he intimates that the restraining of the tongue is a great virtue, and one of the chief virtues. Hence they act most perversely who curiously examine every fault, even the least, and yet so grossly indulge themselves. He then indirectly touches here on the hypocrisy of censors, because in examining themselves they omitted the chief thing, and that was of great moment even their evil-speaking; for they who reproved others pretended a zeal for perfect holiness, but they ought to have begun with the tongue, if they wished to be perfect. As they made no account of bridling the tongue, but, on the contrary, did bite and tear others, they exhibited only a fictitious sanctity. It is hence evident that they were the most reprehensible of all, because they neglected a primary virtue. This connection renders the meaning of the Apostle plain to us.
@@ -1185,6 +3436,41 @@ all--The Greek implies "all without exception": even the apostles.
 
 offend not--literally "stumbleth not": is void of offence or "slip" in word: in which respect one is especially tried who sets up to be a "teacher."
 
+## 3:2 :: poole
+For in many things we offend all: there is no man absolutely free from sin, 1Ki 8:46; Job 14:4; Pro 20:9; Ecc 7:20; 1Jo 1:8,10; and therefore we must not be too critical in other men’s actions, having so many failings ourselves, Gal 6:1.
+
+If any man offend not in word; know how to govern his tongue aright, speak what, and when; as he ought.
+
+The same is a perfect man; either sincere, in opposition to the hypocrisy of those that pretend so great zeal in correcting others, when they are alike or more guilty themselves: or rather, we may understand it comparatively, and with respect to others, of one that hath made good proficiency in religion, and is of greater attainments than others: see 1Co 2:6.
+
+And able also to bridle the whole body; to govern all the other parts, (eyes, ears, hands, &c.,) as to those actions which are performed by them. No member of the body being more ready to offend than the tongue, he that can rule that, may rule all else.
+
+## 3:2 :: barnes
+For in many things we offend all - We all offend. The word here rendered offend, means to stumble, to fall; then to err, to fail in duty; and the meaning here is, that all were liable to commit error, and that this consideration should induce men to be cautious in seeking an office where an error would be likely to do so much injury. The particular thing, doubtless, which the apostle had in his eye, was the peculiar liability to commit error, or to do wrong with the tongue. Of course, this liability is very great in an office where the very business is public speaking. If anywhere the improper use of the tongue will do mischief, it is in the office of a religious teacher; and to show the danger of this, and the importance of caution in seeking that office, the apostle proceeds to show what mischief the tongue is capable of effecting.
+
+If any man offend not in word - In his speech; in the use of his tongue.
+
+The same is a perfect man - Perfect in the sense in which the apostle immediately explains himself; that he is able to keep every other member of his body in subjection. His object is not to represent the man as absolutely spotless in every sense, and as wholly free from sin, for he had himself just said that “all offend in many things;” but the design is to show that if a man can control his tongue, he has complete dominion over himself, as much as a man has over a horse by the bit, or as a steersman has over a ship if he has hold of the rudder. He is perfect in that sense, that he has complete control over himself, and will not be liable to error in anything. The design is to show the important position which the tongue occupies, as governing the whole man. On the meaning of the word perfect, see the notes at Job 1:1.
+
+And able also to bridle the whole body - To control his whole body, that is, every other part of himself, as a man does a horse by the bridle. The word rendered “to bridle,” means to lead or guide with a bit; then to rein in, to check, to moderate, to restrain. A man always has complete government over himself if he has the entire control of his tongue. It is that by which he gives expression to his thoughts and passions; and if that is kept under proper restraint, all the rest of his members are as easily controlled as the horse is by having the control of the bit.
+
+## 3:2 :: clarke
+Verse 2. In many things we offend all.] πταιομεν απαντες. We all stumble or trip. Dr. Barrow very properly observes: "As the general course of life is called a way, and particular actions steps, so going on in a regular course of right action is walking uprightly; and acting amiss, tripping or stumbling." There are very few who walk so closely with God, and inoffensively with men, as never to stumble; and although it is the privilege of every follower of God to be sincere and without offence to the day of Christ, yet few of them are so. Were this unavoidable, it would be useless to make it a subject of regret; but as every man may receive grace from his God to enable him to walk in every respect uprightly, it is to be deplored that so few live up to their privileges. Some have produced these words as a proof that "no man can live without sinning against God; for James himself, a holy apostle speaking of himself, all the apostles, and the whole Church of Christ, says, In many things we offend all." This is a very bad and dangerous doctrine; and, pushed to its consequences, would greatly affect the credibility of the whole Gospel system. Besides, were the doctrine as true as it is dangerous and false, it is foolish to ground it upon such a text; because St. James, after the common mode of all teachers, includes himself in his addresses to his hearers. And were we to suppose that where he appears by the use of the plural pronoun to include himself, he means to be thus understood, we must then grant that himself was one of those many teachers who were to receive a great condemnation, Jas 3:1; that he was a horse-breaker, because he says, "we put bits in the horses' mouths, that they may obey us," Jas 3:3; that his tongue was a world of iniquity, and set on fire of hell, for he says, "so is the tongue among our members," Jas 3:6; that he cursed men, "wherewith curse we men, Jas 3:9. No man possessing common sense could imagine that James, or any man of even tolerable morals, could be guilty of those things. But some of those were thus guilty to whom he wrote; and to soften his reproofs, and to cause them to enter the more deeply into their hearts, he appears to include himself in his own censure; and yet not one of his readers would understand him as being a brother delinquent.
+
+Offend not in word, the same is a perfect man] To understand this properly we must refer to the caution St. James gives in the preceding verse: Be not many masters or teachers-do not affect that for which you are not qualified, because in your teaching, not knowing the heavenly doctrine, ye may sin against the anology of faith. But, says he, if any man offend not, ουπταιει, trip not, ενλογω, in doctrine, teaching the truth, the whole truth, and nothing but the truth, the same is τελειοςανηρ, a man fully instructed in Divine things: How often the term λογος, which we render word, is used to express doctrine, and the doctrine of the Gospel, we have seen in many parts of the preceding comment. And how often the word τελειος, which we translate perfect, is used to signify an adult Christian, one thoroughly instructed in the doctrines of the Gospel, may be seen in various parts of St. Paul's writings. See among others, 1Co 2:6; 1Co 14:20; Eph 4:13; Php 3:15; Col 4:12; Heb 5:14. The man, therefore, who advanced no false doctrine, and gave no imperfect view of any of the great truths of Christianity; that man proved himself thereby to be thoroughly instructed in Divine things; to be no novice, and consequently, among the many teachers, to be a perfect master, and worthy of the sacred vocation.
+
+Able also to bridle the whole body.] Grotius, by body, believed that the Church of Christ was intended; and this the view we have taken of the preceding clauses renders very probable. But some think the passions and appetites are intended; yet these persons understand not offending in word as referring simply to well guarded speech. Now how a man's cautiousness in what he says can be a proof that he has every passion and appetite under control, I cannot see. Indeed, I have seen so many examples of a contrary kind, that I can have no doubt of the impropriety of this exposition. But it is objected "that χαλιναγωγεω signifies to check, turn, or rule with a bridle; and is never applied to the government of the Church of Christ." Probably not: but St. James is a very peculiar writer; his phraseology, metaphors, and diction in general, are different from all the rest of the New Testament writers, so as to have scarcely any thing in common with them, but only that he writes in Greek. The sixth verse Jas 3:6 is supposed to be a proof against the opinion of Grotius; but I conceive that verse to belong to a different subject, which commences Jas 3:3.
+
+## 3:2 :: trapp
+2 For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body.
+
+Ver. 2. For in many things, &c.] This is triste mortalitatis privilegium, the sad privilege of mankind, as one phraseth it, to have leave to offend sometimes. Every pomegranate hath at least one rotten grain within it, saith Crates. And it is the honour of God alone to be perfect, saith Plato (Euphormio). Jerome pronounceth a curse upon him that shall say that the fulfilling of the whole law is impossible to any. But patres legendi cum venia; Jerome was out in this, and too to blame, μονου Θεου γερας εστι ειναι τετραγωνον. St James, a far better man than Jerome (for he was worthily called James the Just), affirmeth here of himself and other sanctified persons, We offend or stumble all, πταιομεν, impingimus omnes.
+
+A perfect man] That is, a prudent man, Psalms 37:30-31.
+
+## 3:2 :: wesley
+The same is able to bridle the whole body - That is, the whole man. And doubtless some are able to do this, and so are in this sense perfect.
+
 ## 3:3 :: calvin
 3 We put bits in the horses’ mouths. By these two comparisons he proves that a great part of true perfection is in the tongue, and that it exercises dominion, as he has just said, over the whole life. He compares the tongue, first, to a bridle, and then to a helm of a ship. Though a horse be a ferocious animal, yet he is turned about at the will of its rider, because he is bridled; no less can the tongue serve to govern man. So also with regard to the helm of a ship, which guides a large vessel and surmounts the impetuosity of winds. Though the tongue be a small member, yet it avails much in regulating the life of man.
 
@@ -1204,6 +3490,23 @@ and we turn about the whole body of the horse, this way, and that way, as is tho
 ## 3:3 :: jfb
 Behold--The best authorities read, "but if," that is, Now whensoever (in the case) of horses (such is the emphatic position of "horses" in the Greek) we put the bits (so literally, "the customary bits") into their mouths that they may obey us, we turn about also their whole body. This is to illustrate how man turns about his whole body with the little tongue. "The same applies to the pen, which is the substitute for the tongue among the absent" [BENGEL].
 
+## 3:3 :: poole
+He illustrates the former proposition, that he that can rule his tongue may rule his whole body, by two similitudes: the first, of an unruly horse, which yet, as wanton as he is, being curbed in with a bit, may be easily managed; intimating, that even so, if a man’s tongue be well governed, the rest of the man will be under command.
+
+## 3:3 :: barnes
+Behold, we put bits in the horses” mouths ... - The meaning of this simple illustration is, that as we control a horse by the bit - though the bit is a small thing - so the body is controlled by the tongue. He who has a proper control over his tongue can govern his whole body, as he who holds a bridle governs and turns about the horse.
+
+## 3:3 :: clarke
+Verse 3. Behold, we put bits in the horses' mouths] In order to show the necessity of regulating the tongue, to which St. James was led by his exhortation to them who wished to thrust themselves into the teacher's office, supposing, because they had the gift of a ready flow of speech, that therefore they might commence teachers of Divine things; he proceeds to show that the tongue must be bridled as the horse, and governed as the ships; because, though it is small, it is capable of ruling the whole man; and of irritating and offending others.
+
+## 3:3 :: trapp
+3 Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body.
+
+Ver. 3. That they may obey us] Horses, asses, camels, elephants, God in great wisdom, for the use of man, hath made without galls, that they might with the more ease be made tame and serviceable.
+
+## 3:3 :: wesley
+We - That is, men.
+
 ## 3:4 :: burkitt
 The design of our apostle, by this and the former similitude, is to shew, that little things well governed can govern great bodies; as the rider by a small bit can govern the horse at pleasure, and the pilot, by a small rudder, can manage the ship with ease; so the government of that little member the tongue, is a special mean for governing the whole man. Next he compares the tongue to fire, in regard to the danger that attends it: Will a spark of fire set a house, a town, a city in a flame, and lay it in ashes? In like manner will a fiery tongue inflame a family, a society, a church, a kingdom: Yea, the whole world, by strife and contention, putting all into combustion; such a tongue being set on work by the devil, and kindled by that fire which came from hell; but verily, a tongue set on fire from hell, shall, without repentance, be set on fire in hell. Learn hence, that a wicked tongue is of a hellish original, the fire of such a tongue is blown up by the breath of hell; let us abhor contentions, revilings, and reproaches, as we would hell itself.
 
@@ -1220,6 +3523,25 @@ yet are they turned about with a very small helm, whithersoever the governor lis
 Not only animals, but even ships.
 
 the governor listeth--literally, "the impulse of the steersman pleaseth." The feeling which moves the tongue corresponds with this.
+
+## 3:4 :: poole
+The other similitude, in which a man is compared to a ship, the tongue to the rudder, the governing the whole body to the turning about the ship. As the rudder is but a small thing, in comparison of the much greater bulk of a ship, and yet, being itself turned, turns the whole ship (though so great, and driven of so fierce winds) which way soever the steersman pleaseth: so likewise the tongue, though little to the whole man, (which may withal be driven, and acted by storms of furious passions), yet if it be itself under government, the rest of the man will be so too.
+
+## 3:4 :: barnes
+Behold also the ships - This illustration is equally striking and obvious. A ship is a large object. It seems to be unmanageable by its vastness, and it is also impelled by driving storms. Yet it is easily managed by a small rudder; and he that has control of that, has control of the ship itself. So with the tongue. It is a small member as compared with the body; in its size not unlike the rudder as compared with the ship. Yet the proper control of the tongue in respect to its influence on the whole man, is not unlike the control of the rudder in its power over the ship.
+
+Which though they be so great - So great in themselves, and in comparison with the rudder. Even such bulky and unwieldy objects are controlled by a very small thing.
+
+And are driven of fierce winds - By winds that would seem to leave the ship beyond control. It is probable that by the “fierce winds” here as impelling the ship, the apostle meant to illustrate the power of the passions in impelling man. Even a man under impetuous passion would be restrained, if the tongue is properly controlled, as the ship driven by the winds is by the helm.
+
+Yet are they turned about with a very small helm - The ancient rudder or helm was made in the shape of an oar. This was very small when compared with the size of the vessel - about as small as the tongue is as compared with the body.
+
+Whithersoever the governor listeth - As the helmsman pleases. It is entirely under his control.
+
+## 3:4 :: trapp
+4 Behold also the ships, which though they be so great, and are driven of fierce winds, yet are they turned about with a very small helm, whithersoever the governor listeth.
+
+Ver. 4. Whithersoever the governor] Peterent caelum Belgae si navibus peti posset, Ley them ask for the skys of Belge if it would be possible to reach them by ship, saith one (Johnston, de Nat. Constant.)
 
 ## 3:5 :: calvin
 And boasteth great things. The verb μεγαλαυχεῖν means to boast one’s self, or to vaunt. But James in this passage did not intend to reprove ostentation so much as to show that the tongue is the doer of great things; for in this last clause he applies the previous comparisons to his subject; and vain boasting is not suitable to the bridle and the helm. He then means that the tongue is endued with great power. I have rendered what Erasmus has translated the impetuosity, the inclination, of the pilot or guide; for ὁρμὴ means desire. I indeed allow that among the Greeks it designates those lusts which are not subservient to reason. But here James simply speaks of the will of the pilot. James 3:5-6 5 — Behold, how great a matter a little fire kindleth! 5 Ecce exiguus ignis quantam sylvam incendit. 6 And the tongue is a fire, a world of iniquity: so is the tongue among our members, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell. 6 Et lingua ignis est, et mundus iniquitatis: sic inquam lingua constituta est in membris nostris, inquinans totum corpus, inflammans rotam nativitatis, et inflammatur a gehenna.
@@ -1242,6 +3564,41 @@ suggesting, that an evil tongue does great mischief, as did the tongue of Doeg t
 boasteth great things--There is great moment in what the careless think "little" things [BENGEL]. Compare "a world," "the course of nature," "hell," Jam 3:6, which illustrate how the little tongue's great words produce great mischief.
 
 how great a matter a little fire kindleth--The best manuscripts read, "how little a fire kindleth how great a," &c. ALFORD, for "matter," translates, "forest." But GROTIUS translates as English Version, "material for burning": a pile of fuel.
+
+## 3:5 :: poole
+The accommodation of the former similitudes.
+
+The tongue is a little member, i.e. one of the lesser, in comparison of the body.
+
+And boasteth great things; the Greek word signifies, according to its derivation, the lifting up of the neck (as horses, mentioned Jam 3:3, are wont to do in their pride) in a way of bravery and triumph; and hence it is used to express boasting and glorying, but here seems to imply something more, viz. not only the uttering big words, but doing great things, whether good and useful, as in the former similitudes, or evil, as in what follows; or its boasting how great things it can do: q.d. The tongue, though little, is of great force and efficacy, and it will tell you so itself; it not only boasts what its fellow members can do, but especially what itself can.
+
+Behold, how great a matter a little fire kindleth! Another similitude, in which he sets forth the evil the tongue, as little as it is, doth, where it is not well governed, as in the former he had shown the good it may do, when kept under rule.
+
+A matter; the word signifies either any combustible stuff, or, as in the margin, wood, that being the ordinary fuel then in use.
+
+A little fire kindleth; even a spark, the smallest quantity or particle, which may do great mischief, when lighting in suitable matter.
+
+## 3:5 :: barnes
+Even so the tongue is a little member - Little compared with the body, as the bit or the rudder is, compared with the horse or the ship.
+
+And boasteth great things - The design of the apostle is to illustrate the power and influence of the tongue. This may be done in a great many respects: and the apostle does it by referring to its boasting; to the effects which it produces, resembling that of fire, Jam 3:6; to its untameableness, Jam 3:8-9; and to its giving utterance to the most inconsistent and incongruous thoughts, Jam 3:9-10. The particular idea here is, that the tongue seems to be conscious of its influence and power, and boasts largely of what it can do. The apostle means doubtless to convey the idea that it boasts not unjustly of its importance. It has all the influence in the world, for good or for evil, which it claims.
+
+Behold, how great a matter a little fire kindleth! - Margin, “wood.” The Greek word ὕλην hulēn, means a wood, forest, grove; and then fire-wood, fuel. This is the meaning here. The sense is, that a very little fire is sufficient to ignite a large quantity of combustible materials, and that the tongue produces effects similar to that. A spark will kindle a lofty pile; and a word spoken by the tongue may set a neighborhood or a village “in a flame.”
+
+## 3:5 :: clarke
+Verse 5. Boasteth great things.] That is, can do great things, whether of a good or evil kind. He seems to refer here to the powerful and all commanding eloquence of the Greek orators: they could carry the great mob whithersoever they wished; calm them to peaceableness and submission, or excite them to furious sedition.
+
+Behold, how great a matter] See what a flame of discord and insubordination one man, merely by his persuasive tongue, may kindle among the common people.
+
+## 3:5 :: trapp
+5 Even so the tongue is a little member, and boasteth great things. Behold, how great a matter a little fire kindleth!
+
+Ver. 5. Boasteth great things] Gr. μεγαλαυχει. It doth magnifically lift up itself, as an untamed horse doth his head. It exalts itself and exults of great things. It walketh through the earth, and faceth the very heavens, Psalms 73:9. It can run all the world over, and bite at everybody; being as a sharp razor, that doth deceit, that instead of shaving the hair cutteth the throat, Psalms 52:2. It is made in the shape of a sword; and David felt it as a sword in his bones, Psalms 42:10. It is thin, broad, and long, as an instrument most fit to empty both the speaker’s and the hearer’s heart. It is of a flame colour, as apt to set on fire the whole wheel of nature, James 3:6.
+
+Behold how great a matter] Or wood. Camerarius tells a story of two brethren walking out in a star light night. Saith one of the brethren, Would I had a pasture as large as this element; and said the other, Would I had as many oxen as there be stars. Saith the other again, Where would you feed those oxen? In your pasture, replied he. What? whether I would or no? Yea, said he, whether you will or no. What, in spite of me? Yes, said he. And thus it went on from words, till at length each sheathed his sword in the other’s bowels.
+
+## 3:5 :: wesley
+Boasteth great things - Hath great influence.
 
 ## 3:6 :: calvin
 He now explains the evils which proceed from the neglect of restraining the tongue, in order that we may know that the tongue may do much good or much evil, — that if it be modest and well regulated, it becomes a bridle to the whole life, but that if it be petulant and violent, like a fire it destroys all things. He represents it as a small or little fire, to intimate that this smallness of the tongue will not be a hindrance that its power should not extend far and wide to do harm. 6. By adding that it is a world of iniquity, it is the same as though he had called it the sea or the abyss. And he suitably connects the smallness of the tongue with the vastness of the world; according to this meaning, A slender portion of flesh contains in it the whole world of iniquity. So is the tongue. He explains what he meant by the term world, even because the contagion of the tongue spreads through every part of life; or rather he shews what he understood by the metaphor fire, even that the tongue pollutes the whole man. He however immediately returns to the fire, and says, that the whole course of nature is set on fire by the tongue. And he compares human life to a course or a wheel: and γένεσις, as before, he takes for nature, (James 1:23.) The meaning is, that when other vices are corrected by age or by the succession of time, or when at least then do not possess the whole man, the vice of the tongue spreads and prevails over every part of life; except one prefers to take setting on fire as signifying a violent impulse, for we call that fervid which is accompanied with violence. And thus Horace speaks of wheels, for he calls chariots in battle fervid, on account of their rapidity. The meaning then would be, that the tongue is like untamed horses; for as these draw violently the chariots, so the tongue hurries a man headlong by its own wantonness. When he says that it is set on fire by hell, it is the same as though he had said, that the outrageousness of the tongue is the flame of the infernal fire. For as heathen poets imagined that the wicked are tormented by the torches of the Furies; so it is true, that Satan by the fans of temptations kindles the fire of all evils in the world: but James means, that fire, sent by Satan, is most easily caught by the tongue, so that it immediately burns; in short, that it is a material fitted for receiving or fostering and increasing the fire of hell. James 3:7-12 7 For every kind of beasts, and of birds, and of serpents, and of things in the sea, is tamed, and hath been tamed of mankind: 7 Omnis enim natura ferarum et volucrum et serpentium et marinorum, a natura humana domatur et dimota est: 8 But the tongue can no man tame; it is an unruly evil, full of deadly poison. 8 Linguam vero nullus hominum domare potest, incoercibile malum, plena veneno mortifero. 9 Therewith bless we God, even the Father; and therewith curse we men, which are made after the similitude of God. 9 Per ipsam benedicimus Deum et Patrem; et per ipsam execramur homines ad similitudinem ejus factos. 10 Out of the same mouth proceedeth blessing and cursing. My brethren, these things ought not so to be. 10 Ex eodem ore procedit benedictio et maledictio. Non onvenit, fratres mei, haec ita fieri. 11 Doth a fountain send forth at the same place sweet water and bitter? 11 An fons ex codem foramine ejicit dulce et amarum? 12 Can the fig tree, my brethren, bear olive berries? either a vine, figs? so can no fountain both yield salt water and fresh. 12 Non potest, fratres mei, ficus oleas proferre; aut vitis ficus;
@@ -1273,6 +3630,63 @@ setteth on fire . . . is set on fire--habitually and continually. While a man in
 
 of hell--that is, of the devil. Greek, "Gehenna"; found here only and in Mat 5:22. James has much in common with the Sermon on the Mount (Pro 16:27).
 
+## 3:6 :: poole
+The application of the similitude in the foregoing words.
+
+The tongue is a fire, i.e. hath the force of fire, and resembles it in the mischief it doth.
+
+A world of iniquity; a heap or aggregation of evils, (as the natural world is an aggregation of many several beings), as we say, an ocean, or a world, of troubles, meaning, a great multitude of them. And the words may be understood, earlier with an ellipsis of the word matter, expressed just before, and supplied here; and the pointing a little altered, they may be thus read, And the tongue is a fire, a world of iniquity (or an unrighteous world, viz. which lies in wickedness, 1Jo 5:19) is the matter, namely, which it inflames. A wicked world is fit fuel for a wicked tongue, and soon catcheth the fire which it kindles. Or rather, as they stand plainly, without any such defect: The tongue is a world of iniquity, i.e. a heap or mass of various sorts of sins; though it be but a little piece of flesh, yet it contains a whole world of wickedness in it, or is as full of evils as the world is of bodies.
+
+It defileth the whole body; infecteth the whole man with sin, Ecc 5:6, as being the cause of sin committed by all the members of the body; for though sin begin in the soul, yet it is executed by the body, which therefore seems here put {as Jam 3:2} for the man.
+
+And setteth on fire the course of nature; or, setteth on fire the wheel of geniture, or nativity, (in allusion to a wheel set on fire by a violent, rapid motion), meaning the course of nativity, i.e. the natural course of life, as the face of nativity or geniture, Jam 1:23, for the natural face: the sense is, it inflames with various lusts, wrath, malice, wantonness, pride, &c., the whole course of man’s life, so that there is no state nor age free from the evils of it. Whereas other vices either do not extend to the whole man, or are abated with age, or worn away with length of time; the vices of the tongue reach the whole man, and the whole time of his life.
+
+And it is set on fire of hell; i.e. by the devil, the father of lies and slanders, and other tongue sins, Job 1:10; Joh 8:44; Rev 12:10; the tongue being the fire, the devil, by the bellows of temptations, inflames it yet more, and thereby kindles the fire of all mischiefs in the world.
+
+## 3:6 :: barnes
+And the tongue is a fire - In this sense, that it produces a “blaze,” or a great conflagration. It produces a disturbance and an agitation that may be compared with the conflagration often produced by a spark.
+
+A world of iniquity - A little world of evil in itself. This is a very expressive phrase, and is similar to one which we often employ, as when we speak of a town as being a world in miniature. We mean by it that it is an epitome of the world; that all that there is in the world is represented there on a small scale. So when the tongue is spoken of as being “a world of iniquity,” it is meant that all kinds of evil that are in the world are exhibited there in miniature; it seems to concentrate all sorts of iniquity that exist on the earth. And what evil is there which may not be originated or fomented by the tongue? What else is there that might, with so much propriety, be represented as a little world of iniquity? With all the good which it does, who can estimate the amount of evil which it causes? Who can measure the evils which arise from scandal, and slander, and profaneness, and perjury, and falsehood, and blasphemy, and obscenity, and the inculcation of error, by the tongue? Who can gauge the amount of broils, and contentions, and strifes, and wars, and suspicions, and enmities, and alienations among friends and neighbors, which it produces? Who can number the evils produced by the “honeyed” words of the seducer; or by the tongue of the eloquent in the maintenance of error, and the defense of wrong? If all men were dumb, what a portion of the crimes of the world would soon cease! If all men would speak only that which ought to be spoken, what a change would come over the face of human affairs!
+
+So is the tongue among our members, that it defileth the whole body - It stains or pollutes the whole body. It occupies a position and relation so important in respect to every part of our moral frame, that there is no portion which is not affected by it. Of the truth of this, no one can have any doubt. There is nothing else pertaining to us as moral and intellectual beings, which exerts such an influence over ourselves as the tongue. A man of pure conversation is understood and felt to be pure in every respect; but who has any confidence in the virtue of the blasphemer, or the man of obscene lips, or the calumniator and slanderer? We always regard such a man as corrupt to the core.
+
+And setteth on fire the course of nature - The margin is “the wheel of nature.” The Greek word also (τροχός trochos) means “a wheel,” or any thing made for revolving and running. Then it means the course run by a wheel; a circular course or circuit. The word rendered “nature” (γένεσις genesis), means “procreation, birth, nativity;” and therefore the phrase means, literally, the wheel of birth - that is, the wheel which is set in motion at birth, and which runs on through life. - Rob. Lex. sub voce γένεσεως geneseōs. It may be a matter of doubt whether this refers to successive generations, or to the course of individual life. The more literal sense would be that which refers to an individual; but perhaps the apostle meant to speak in a popular sense, and thought of the affairs of the world as they roll on from age to age, as all enkindled by the tongue, keeping the world in a constant blaze of excitement. Whether applied to an individual life, or to the world at large, every one can see the justice of the comparison. One naturally thinks, when this expression is used, of a chariot driven on with so much speed that its wheels by their rapid motion become self-ignited, and the chariot moves on amidst flames.
+
+And it is set on fire of hell - Hell, or Gehenna, is represented as a place where the fires continually burn. See the notes at Mat 5:22. The idea here is, that that which causes the tongue to do so much evil derives its origin from hell. Nothing could better characterize much of that which the tongues does, than to say that it has its origin in hell, and has the spirit which reigns there. The very spirit of that world of fire and wickedness - a spirit of falsehood, and slander, and blasphemy, and pollution - seems to inspire the tongue. The image which seems to have been before the mind of the apostle was that of a torch which enkindles and burns everything as it goes along - a torch itself lighted at the fires of hell. One of the most striking descriptions of the woes and curses which there may be in hell, would be to portray the sorrows caused on the earth by the tongue.
+
+## 3:6 :: clarke
+Verse 6. The tongue is a fire] It is often the instrument of producing the most desperate contentions and insurrections.
+
+A world of iniquity] This is an unusual form of speech, but the meaning is plain enough; WORLD signifies here a mass, a great collection, an abundance. We use the term in the same sense-a world of troubles, a world of toil, a world of anxiety; for great troubles, oppressive toil, most distressing anxiety. And one of our lexicographers calls his work a world of words; i.e. a vast collection of words: so we also say, a deluge of wickedness, a sea of troubles; and the Latins, oceanus malorum, an ocean of evils. I do not recollect an example of this use of the word among the Greek writers; but in this sense it appears to be used by the Septuagint, Pr 17:6: Του πιστου ὁλος ὁ κοσμος των χρηματων, του δε απιστου ουδε οβολος, which may be translated, "The faithful has a world of riches, but the unfaithful not a penny." This clause has nothing answering to it in the Hebrew text. Some think that the word is thus used, 2Pe 2:5: And brought the flood, κοσμω ασεβων, on the multitude of the ungodly. Mr. Wakefield translates the clause thus: The tongue is the varnisher of injustice. We have seen that κοσμος signifies adorned, elegant, beautiful, c., but I can scarcely think that this is its sense in this place. The Syriac gives a curious turn to the expression: And the tongue is a fire and the world of iniquity is like a wood. Above, the same version has: A little fire burns great woods. So the world of iniquity is represented as inflamed by the wicked tongues of men; the world being fuel, and the tongue a fire.
+
+So is the tongue among our members] I think St. James refers here to those well known speeches of the rabbins, Vayikra Rabba, sec. 16, fol. 159. "Rabbi Eleazar said, Man has one hundred and forty-eight members, some confined, others free. The tongue is placed between the jaws; and from under it proceeds a fountain of water, (the great sublingual salivary gland,) and it is folded with various foldings. Come and see what a flame the tongue kindles! Were it one of the unconfined members, what would it not do?" The same sentiment, with a little variation, may be found in Midrash, Yalcut Simeoni, par. 2, fol. 107; and in Erachin, fol. xv. 2, on Ps 120:3: What shall be given unto thee, or what shall be done unto thee, thou false tongue? "The holy blessed God said to the tongue: All the rest of the members of the body are erect, but thou liest down; all the rest are external, but thou art internal. Nor is this enough: I have built two walls about thee; the one bone, the other flesh: What shall be given unto thee, and what shall be done unto thee, O thou false tongue?"
+
+Setteth on fire the course of nature] Φλογιζουσα τον τροχον της γενεσεως· And setteth on fire the wheel of life. I question much whether this verse be in general well understood. There are three different interpretations of it:
+
+1. St. James does not intend to express the whole circle of human affairs, so much affected by the tongue of man; but rather the penal wheel of the Greeks, and not unknown to the Jews, on which they were accustomed to extend criminals, to induce them to confess, or to punish them for crimes; under which wheels, fire was often placed to add to their torments. In the book, De Maccabaeis, attributed to Josephus, and found in Haverkamp's edition, vol. ii., p. 497-520, where we have the account of the martyrdom of seven Hebrew brothers, in chap. ix, speaking of the death of the eldest, it is said: Ανεβαλον αυτον επι τον τροχοι - περι ὁν κατατεινομενος· "They cast him on the wheel, over which they extended him; πυρ ὑπεστρωσαν και διηρεθισαν τον τροχον προσεπικατατεινοντες· they put coals under it, and strongly agitated the wheel." And of the martyrdom of the sixth brother it is said, cap. 11: Παρηγον επι τον τροχον, εφ' οὑ κατατεινομενος εκμελως και εκσφονδυλιζομενος ὑπεκαιετο, και οβελισκους δε οξεις πυρωσαντες, τοις νοτοις προσεφερον, και τα πλευρα διαπειραντες αυτου, και τα σπλαγχνα διεκαιον· They brought him to the wheel, on which, having distended his limbs, and broken his joints, they scorched him with the fire placed underneath; and with sharp spits heated in the fire, they pierced his sides, and burned his bowels.
+
+The fire and the wheel are mentioned by Achilles Tatius, lib. 7, p. 449. "Having stripped me of my garments, I was carried aloft, των μεν μαστιγας κομιζοντων, των δε πυρ και τροχον, some bringing scourges, others the fire and the wheel." Now as γενεσις often signifies life, then the wheel of life will signify the miseries and torments of life. To set on fire the wheel of life is to increase a man's torments; and to be set on fire from hell implies having these miseries rendered more active by diabolic agency; or, in other words, bad men, instigated by the devil, through their lies and calumnies, make life burdensome to the objects of their malicious tongues. The wheel and the fire, so pointedly mentioned by St. James, make it probable that this sort of punishment might have suggested the idea to him. See more in Kypke.
+
+2. But is it not possible that by the wheel of life St. James may have the circulation of the blood in view? Angry or irritating language has an astonishing influence on the circulation of the blood: the heart beats high and frequent; the blood is hurried through the arteries to the veins, through the veins to the heart, and through the heart to the arteries again, and so on; an extraordinary degree of heat is at the same time engendered; the eyes become more prominent in their sockets; the capillary vessels suffused with blood; the face flushed; and, in short, the whole wheel of nature is set on fire of hell. No description can be more natural than this: but it may be objected that this intimates that the circulation of the blood was known to St. James. Now supposing it does, is the thing impossible? It is allowed by some of the most judicious medical writers, that Solomon refers to this in his celebrated portraiture of old age, particularly in Ec 12:6: "Or ever the silver cord be loosed, or the golden bowl be broken, or the pitcher be broken at the fountain, or the wheel broken at the cistern." Here is the very wheel of life from which St. James might have borrowed the idea; and the different times evidently refer to the circulation of the blood, which might be as well known to St. James as the doctrine of the parallax of the sun. See Clarke on Jas 1:17.
+
+3. It is true, however, that the rabbins use the term גלגל תולדות gilgal toledoth, "the wheel of generations," to mark the successive generations of men: and it is possible that St. James might refer to this; as if he had said: "The tongue has been the instrument of confusion and misery through all the ages of the world." But the other interpretations are more likely.
+
+## 3:6 :: trapp
+6 And the tongue is a fire, a world of iniquity: so is the tongue among our members, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell.
+
+Ver. 6. A world of iniquity] A newly found world. Not a city or country only, but "a world of iniquity," a sink, a sea of sin, wherein there is not only that Leviathan, but creeping things innumerable, Psalms 104:26.
+
+So is the tongue among our members] For better purpose it was there set, sc. in the midst between the brain and the heart, that it might take the advice of both; and that we might verba prius ad limam revocare, quam ad linguam.
+
+That it defileth the whole body] Leaving a stain upon the speaker, and setting a stain upon the hearer; even the guilt and filth of sin.
+
+The course of nature] Gr. The wheel of our nativity. Their breath, as fire, devoureth, Isaiah 33:10; "The poison of asps is under their lips," Romans 3:13. The venomous heat of which deadly poison, like a fire in the flesh, killeth the wounded with torments, the likeliest hell of any other. In the holy tongue dabber signifieth a word, debher a pest; to show (saith one) that an evil tongue hath the pestilence in it.
+
+And is set on fire of hell] That is, of the devil (called elsewhere the gates of hell), as the Holy Ghost (on the other side) set on fire the apostles’ tongues with zeal, that flame of God, Song of Solomon 8:6; Acts 2:3. Evil speech is the devil’s drivel; a slanderer carries the devil’s pack. He hath his name in Hebrew from footing it, trotting and tracing up and down to sow strife: Ragal, to defame or slander; regel, a foot. In Greek the same word signifieth a devil and a slanderer. The talebearer carrieth the devil in his tongue (saith one), the talehearer in his ear.
+
+## 3:6 :: wesley
+A world of iniquity - Containing an immense quantity of all manner of wickedness. It defileth - As fire by its smoke. The whole body - The whole man. And setteth on fire the course of nature - All the passions, every wheel of his soul.
+
 ## 3:7 :: calvin
 7 For every kind of beasts. This is a confirmation of the last clause; for that Satan by the tongue rules most effectively he proves by this — that it can by no means be brought to due order; and he amplifies this by comparisons. For he says that there is no animal so savage or fierce, which is not tamed by the skill of man, — that fishes, which in a manner inhabit another world, — that birds, which are so quick and roving — and that serpents, which are so inimical to mankind, are sometimes tamed. Since then the tongue cannot be restrained, there must be some secret fire of hell hidden in it. What he says of wild beasts, of serpents, and of other animals, is not to be understood of them all; it is enough that the skill of man should subdue and tame some of the most ferocious of them, and also that serpents are sometimes tamed. He refers to present and to past time: the present regards power and capacity, and the past, usage or experience. He hence justly concludes that the tongue is full of deadly poison. Though all these things most suitably refer in the first place to the subject of this passage — that they claim an unreasonable command over others, who labor under a worse vice; yet a universal doctrine may be understood as taught here, — that if we desire to form our life aright, we must especially strive to restrain the tongue, for no part of man does more harm.
 
@@ -1297,6 +3711,57 @@ is tamed, and hath been--is continually being tamed, and hath been so long ago.
 
 of mankind--rather, "by the nature of man": man's characteristic power taming that of the inferior animals. The dative in the Greek may imply, "Hath suffered itself to be brought into tame subjection TO the nature of men." So it shall be in the millennial world; even now man, by gentle firmness, may tame the inferior animal, and even elevate its nature.
 
+## 3:7 :: poole
+Every kind; some of every kind.
+
+Of beasts; wild beasts, such as are most fierce and untractable.
+
+And of birds; though so movable and wandering, the very vagabonds of nature.
+
+And of serpents; which are such enemies to mankind.
+
+And of things in the sea; the inhabitants, as it were, of another world, really of another element.
+
+Is tamed, and hath been tamed of mankind; either made gentle, or at least, brought into subjection to man by one means or other. He useth both tenses, the present and the past perfect, to note that such things not only have been, but still are; and that not as the effects of some miraculous providence, as in the case of Daniel, Dan 6:1-28, and Paul, Act 28:1-31, but as that which is usually experienced, and in man’s power still to do.
+
+## 3:7 :: barnes
+For every kind of beasts - The apostle proceeds to state another thing showing the power of the tongue, the fact that it is ungovernable, and that there is no power of man to keep it under control. Everything else but this has been tamed. It is unnecessary to refine on the expressions used here, by attempting to prove that it is literally true that every species of beasts, and birds, and fishes has been tamed. The apostle is to be understood as speaking in a general and popular sense, showing the remarkable power of man over those things which are by nature savage and wild. The power of man in taming wild beasts is wonderful. Indeed, it is to be remembered that nearly all those beasts which we now speak of as “domestic” animals, and which we are accustomed to see only when they are tame, were once fierce and savage races. This is the case with the horse, the ox, the ass, (see the notes at Job 11:12; Job 39:5), the swine, the dog, the cat, etc. The editor of the Pictorial Bible well remarks, “There is perhaps no kind of creature, to which man has access, which might not be tamed by him with proper perseverance. The ancients seem to have made more exertions to this end, and with much better success, than ourselves. The examples given by Pliny, of creatures tamed by men, relate to elephants, lions, and tigers, among beasts; to the eagle, among birds; to asps, and other serpents; and to crocodiles, and various fishes, among the inhabitants of the water. Natural History viii. 9, 16, 17; x. 5, 44. The lion was very commonly tamed by the ancient Egyptians, and trained to assist both in hunting and in war.” Notes in loc. The only animal which it has been supposed has defied the power of man to tame it, is the hyena, and even this, it is said, has been subdued, in modern times. There is a passage in Euripides which has a strong resemblance to this of James:
+
+Βραχὺ τοι σθένος ἀνέρος
+
+Ἀλλὰ ποικιλίαις πραπίδων
+
+Δαμᾷ φῦλα πόντου,
+
+Χθονίων τ ̓ ἀερίων τε παιδεύματα.
+
+Brachu toi sthenos aneros
+
+Alla poikiliais prapidōn
+
+Dama phula pontou,
+
+Chthoniōn t' aeriōn te paideumata.
+
+“Small is the power which nature has given to man; but, by various acts of his superior understanding, he has subdued the tribes of the sea, the earth, and the air.” Compare on this subject, the passages quoted by Pricaeus in the Critici Sacri, in loc.
+
+And of birds - It is a common thing to tame birds, and even the most wild are susceptible of being tamed. A portion of the leathered race, as the hen, the goose, the duck, is thoroughly domesticated. The pigeon, the martin, the hawk, the eagle, may be; and perhaps there are none of that race which might not be made subject to the will of man.
+
+And of serpents - The ancients showed great skill in this art, in reference to asps and other venomous serpents, and it is common now in India. In many instances, indeed, it is known that the fangs of the serpents are extracted; but even when this is not done, they who practice the art learn to handle them with impunity.
+
+And of things in the sea - As the crocodile mentioned by Pliny. It may be affirmed with confidence that there is no animal which might not, by proper skill and perseverance, be rendered tame, or made obedient to the will of man. It is not necessary, however, to understand the apostle as affirming that literally every animal has been tamed, or ever can be. He evidently speaks in a popular sense of the great power which man undeniably has over all kinds of wild animals - over the creation beneath him.
+
+## 3:7 :: clarke
+Verse 7. Every kind of beasts] That is, every species of wild beasts, πασα φυσις θηριων, is tamed, i.e. brought under man's power and dominion. Beasts, birds, serpents, and some kinds of fishes have been tamed so as to be domesticated; but every kind, particularly των εναλιων, of sea monsters, has not been thus tamed; but all have been subjected to the power of man; both the shark and whale become an easy prey to the skill and influence of the human being. I have had the most credible information, when in the Zetland Isles, of the seals being domesticated, and of one that would pass part of his time on shore, receive his allowance of milk, &c., from the servants, go again to sea, and return, and so on.
+
+## 3:7 :: trapp
+7 For every kind of beasts, and of birds, and of serpents, and of things in the sea, is tamed, and hath been tamed of mankind:
+
+Ver. 7. For every kind of beasts, &c.] {See Trapp on "Hebrews 2:7"} Some creatures indeed may be taken, but not tamed, as the tiger, panther, monoceros, of which last it is testified, quod interimi potest, capi non potest; slain he may be, but not taken. Such unruly talkers and deceivers the Church is pestered with, Titus 1:10; 1 Thessalonians 5:14; sons of Belial, untamable, untractable, untouchable, unteachable, 2 Samuel 23:6-7 1 Samuel 25:17.
+
+## 3:7 :: wesley
+Every kind - The expression perhaps is not to be taken strictly. Reptiles - That is, creeping things.
+
 ## 3:8 :: gill
 But the tongue can no man tame,.... Either his own, or others; not his own, for the man that has the greatest guard upon himself, his words and actions; yet, what through pride or passion, or one lust or another in his heart, at one time or another, bolts out vain, idle, angry, and sinful words: and he that does not may be set down for a perfect man indeed: nor can he tame or restrain the tongues of others from detraction, calumnies, backbitings, and whisperings; who say, their lips are their own, and who is Lord over us? no man can, by his own power and strength, tame or subdue his tongue, or restrain it from evils it is habituated to, be it lying, cursing, swearing, or what else: God, by his Spirit, power, and grace, can, and often does, change the note of the curser, swearer, liar, and blasphemer; but no man can do this, though he can tame beasts, birds, serpents, and fishes; which shows the tongue to be worse than anything to be found in the whole compass of nature:
 
@@ -1310,6 +3775,57 @@ no man--literally, "no one of men": neither can a man control his neighbor's, no
 unruly evil--The Greek, implies that it is at once restless and incapable of restraint. Nay, though nature has hedged it in with a double barrier of the lips and teeth, it bursts from its barriers to assail and ruin men [ESTIUS].
 
 deadly--literally, "death-bearing."
+
+## 3:8 :: poole
+But the tongue; not only other men’s tonges, but his own.
+
+Can no man tame; no man of himself, and without the assistance of Divine grace, can bring his tongue into subjection, and keep it in order; nor can any man, by the assistance of any grace promised in this life, so keep it, as that it shall never at all offend.
+
+It is an unruly evil; or, which cannot be restrained, and kept within bounds: wild beasts are kept in by grates and bars, but this by no restraint.
+
+Full of dead poison; the wickedness of the tongue is compared to poison, in respect of the mischief it doth to others. It seems to allude to those kinds of serpents which have poison under their tongues, Psa 140:3, with which they kill those they bite. The poison of the tongue is no less deadly, it murders men’s reputations by the slanders it utters, their souls by the lusts and passions it stirs up in them, and many times their bodies too by the contentions and quarrels it raiseth against men.
+
+## 3:8 :: barnes
+But the tongue can no man tame - This does not mean that it is never brought under control, but that it is impossible effectually and certainly to subdue it. It would be possible to subdue and domesticate any kind of beasts, but this could not be done with the tongue.
+
+It is an unruly evil - An evil without restraint, to which no certain and effectual check can be applied. Of the truth of this no one can have any doubt, who looks at the condition of the world.
+
+Full of deadly poison - That is, it acts on the happiness of man, and on the peace of society, as poison does on the human frame. The allusion here seems to be to the bite of a venomous reptile. Compare Psa 140:3, “They have sharpened their tongues like serpent; adders” poison is under their lips.” Rom 3:13, “with their tongues they have used deceit; the poison of asps is under their lips.” Nothing would better describe the mischief that may be done by the tongue. There is no sting of a serpent that does so much evil in the world; there is no poison more deadly to the frame than the poison of the tongue is to the happiness of man. Who, for example, can stand before the power of the slanderer? What mischief can be done in society that can be compared with that which he may do?
+
+- ’Tis slander;
+
+Whose edge is sharper than the sword; whose tongue
+
+Outvenoms all the worms of Nile; whose breath
+
+Rides on the posting winds, and doth belie
+
+All corners of the world: kings, queens, and states,
+
+Maids, matrons, nay, the secrets of the grave
+
+This viperous slander enters.
+
+Shakespeare in Cymbellna.
+
+## 3:8 :: clarke
+Verse 8. But the tongue wan no man tame] No cunning, persuasion, or influence has ever been able to silence it. Nothing but the grace of God, excision, or death, can bring it under subjection.
+
+It is an unruly evil] ακατασχετον κακον. An evil that cannot be restrained; it cannot be brought under any kind of government; it breaks all bounds.
+
+Full of deadly poison.] He refers here to the tongues of serpents, supposed to be the means of conveying their poison into wounds made by their teeth. Throughout the whole of this poetic and highly declamatory description, St. James must have the tongue of the slanderer, calumniator, backbiter, whisperer, and tale-bearer, particularly in view. Vipers, basilisks; and rattlesnakes are not more dangerous to life, than these are to the peace and reputation of men.
+
+## 3:8 :: trapp
+8 But the tongue can no man tame; it is an unruly evil, full of deadly poison.
+
+Ver. 8. But the tongue, &c.] Where then are our justiciaries with their pretended perfection? David’s heart deceived him Psalms 39:1; "I said, I will look to my ways, I will bridle my tongue." But presently after, he shows how soon he brake his word. "My heart was hot," &c., and "I spake with my tongue." Pambus, in the ecclesiastical history, could never take out that one lesson read him out of Psalms 39:1. There is one Bennus celebrated in the same ecclesiastical history for this (but I can hardly believe it), that he was never seen of any man to be angry, never beard to swear, or lie, or utter a vain word. (Sozomen, vi. 28.)
+
+An unruly evil] There be but five virtues of the tongue reckoned by philosophers. But there are 24 different sins of the tongue, as Peraldus recounteth them. The Arabians have a proverb, Cave ne feriat lingua tua collum tuum; Take heed thy tongue cut not thy throat. An open mouth is often a purgatory to the master. {See Trapp on "James 3:6"}
+
+Full of deadly poison] Such as poisoneth itself, and poisoneth at a distance, which no other poison doth. Some poisons are not poisonous to some creatures; storks feed upon serpents, ducks upon toads, &c. But the tongue is a universal poison, &c.
+
+## 3:8 :: wesley
+But no man can tame the tongue - Of another; no, nor his own, without peculiar help from God.
 
 ## 3:9 :: calvin
 9 Therewith, or, by it, bless we God. It is a clear instance of its deadly poison, that it can thus through a monstrous levity transform itself; for when it pretends to bless God, it immediately curses him in his own image, even by cursing men. For since God ought to be blessed in all his works, he ought to be so especially as to men, in whom his image and glory peculiarly shine forth. It is then a hypocrisy not to be borne, when man employs the same tongue in blessing God and in cursing men. There can be then no calling on God, and his praises must necessarily cease, when evil-speaking prevails; for it is impious profanation of God’s name, which the tongue is virulent towards our brethren and pretends to praise him. That he may therefore rightly praise God, the view of evil speaking as to our neighbor must especially be corrected.
@@ -1334,6 +3850,47 @@ men, which--not "men who"; for what is meant is not particular men, but men gene
 
 are made after . . . similitude of God--Though in a great measure man has lost the likeness of God in which he was originally made, yet enough of it still remains to show what once it was, and what in regenerated and restored man it shall be. We ought to reverence this remnant and earnest of what man shall be in ourselves and in others. "Absalom has fallen from his father's favor, but the people still recognize him to be the king's son" [BENGEL]. Man resembles in humanity the Son of man, "the express image of His person" (Heb 1:3), compare Gen 1:26; Jo1 4:20. In the passage, Gen 1:26, "image" and "likeness" are distinct: "image," according to the Alexandrians, was something in which men were created, being common to all, and continuing to man after the fall, while the "likeness" was something toward which man was created, to strive after and attain it: the former marks man's physical and intellectual, the latter his moral pre-eminence.
 
+## 3:9 :: poole
+Therewith bless we God; pray, and speak well of God.
+
+Even the Father; of Christ, and in him of all true believers.
+
+And therewith curse we men; rail on, revile, speak evil of, as well as wish evil to.
+
+Which are made after the similitude of God; either:
+
+1. Saints in whom God’s image is anew restored; or rather:
+
+2. Men more generally, who, though they have lost that spiritual knowledge, righteousness, and true holiness in which that image of God, after which man was created, principally consists; yet still have some relics of his image continuing in them.
+
+This is added to aggravate the sin; speaking evil of men made after God’s image, is speaking evil of God obliquely, and by reflection.
+
+## 3:9 :: barnes
+Therewith bless we God - We men do this; that is, all this is done by the tongue. The apostle does not mean that the same man does this, but that all this is done by the same organ - the tongue.
+
+Even the Father - Who sustains to us the relation of a father. The point in the remark of the apostle is, the absurdity of employing the tongue in such contradictory uses as to bless one who has to us the relation of a father, and to curse any being, especially those who are made in his image. The word bless here is used in the sense of praise, thank, worship.
+
+And therewith curse we men - That is, it is done by the same organ by which God is praised and honored.
+
+Which are made after the similitude of God - After his image, Gen 1:26-27. As we bless God, we ought with the same organ to bless those who are like him. There is an absurdity in cursing men who are thus made, like what there would be in both blessing and cursing the Creator himself.
+
+## 3:9 :: clarke
+Verse 9. Therewith bless we God] The tongue is capable of rehearsing the praises, and setting forth the glories, of the eternal King: what a pity that it should ever be employed in a contrary work! It can proclaim and vindicate the truth of God, and publish the Gospel of peace and good will among men: what a pity that it should ever be employed in falsehoods, calumny, or in the cause of infidelity!
+
+And therewith curse we men] In the true Satanic spirit, many pray to God, the Father, to destroy those who are objects of their displeasure! These are the common swearers, whose mouths are generally full of direful imprecations against those with whom they are offended.
+
+The consideration that man is made after the image of God should restrain the tongue of the swearer; but there are many who, while they pretend to sing the high praises of God, are ready to wish the direst imprecations either on those who offend them, or with whom they choose to be offended.
+
+## 3:9 :: trapp
+9 Therewith bless we God, even the Father; and therewith curse we men, which are made after the similitude of God.
+
+Ver. 9. Therewith bless we God] And so make our tongues our glory.
+
+Therewith curse we men] Yea, the best of men; as Korah and his accomplices fear not to object to Moses the meek, with one breath, pride, ambition, and usurpation of authority. So Shimei cursed David, the pope curseth the Reformed Churches. But cursing men are cursed men; those detestable God-damn-mes especially, with their fearful self-damning imprecations, and innominate soul-damning oaths, God justly may, and doubtlessly doth, take many of them at their words, as he did those who wished they might die in the wilderness, Numbers 14:28-29.
+
+## 3:9 :: wesley
+Men made after the likeness of God - Indeed we have now lost this likeness; yet there remains from thence an indelible nobleness, which we ought to reverence both in ourselves and others.
+
 ## 3:10 :: calvin
 This particular truth ought also to be borne in mind, that severe censors discover their own virulence, which they suddenly vomit forth against their brethren whatever curses they can imagine, after having in sweet strains offered praises to God. Were any one to object and say, that the image of God in human nature has been blotted out by the sin of Adam; we must, indeed, confess that it has been miserably deformed, but in such a way that some of its lineaments still appear. Righteousness and rectitude, and the freedom of choosing what is good, have been lost; but many excellent endowments, by which we excel the brutes, still remain. He, then, who truly worships and honors God, will be afraid to speak slanderously of man.
 
@@ -1352,6 +3909,28 @@ brethren--an appeal to their consciences by their brotherhood in Christ.
 
 ought not so to be--a mild appeal, leaving it to themselves to understand that such conduct deserves the most severe reprobation.
 
+## 3:10 :: poole
+He repeats here, by way of exaggeration, what he had said Jam 3:9, to show how exceedingly absurd it is that two such contrary actions should proceed from the same agent.
+
+These things ought not so to be; there is a meiosis in the words; he means, things should be quite contrary. See the like expression, 1Ti 5:13; Tit 1:11.
+
+## 3:10 :: barnes
+Out of the same mouth proceedeth blessing and cursing - The meaning here may be, either that out of the mouth of man two such opposite things proceed, not referring to the same individual, but to different persons; or, out of the mouth of the same individual. Both of these are true; and both are equally incongruous and wrong. No organ should be devoted to uses so unlike, and the mouth should be employed in giving utterance only to that which is just, benevolent, and good. It is true, however, that the mouth is devoted to these opposite employments; and that while one part of the race employ it for purposes of praise, the other employ it in uttering maledictions. It is also true of many individuals that at one time they praise their Maker, and then, with the same organ, calumniate, and slander, and revile their fellow-men. After an act of solemn devotion in the house of God, the professed worshipper goes forth with the feelings of malice in his heart, and the language of slander, detraction, or even blasphemy on his lips.
+
+My brethren, these things ought not so to be - They are as incongruous as it would be for the same fountain to send forth both salt water and fresh; or for the same tree to bear different kinds of fruit.
+
+## 3:10 :: clarke
+Verse 10. Out of the same mouth] This saying is something like that, Pr 18:21: Death and life are in the power of the tongue; and on this, for an illustration of St. James' words, hear Vayikra Rabba, sec. 33: "Rabbi Simeon, the son of Gamaliel, said to his servant Tobias, Go and bring me some good food from the market: the servant went, and he bought tongues. At another time he said to the same servant, Go and buy me some bad food: the servant went, and bought tongues. The master said, What is the reason that when I ordered thee to buy me good and bad food, thou didst bring tongues? The servant answered, From the tongue both good and evil come to man: if it be good, there is nothing better; if bad, there is nothing worse."
+
+A saying very like that of St. James as found in Rabbi Tanchum, fol. 10, 4: "The mouth desires to study in the law, and to speak good words; to praise God, to glorify him, and to celebrate him with hymns: but it can also slander, blaspheme, reproach, and swear falsely." See Schoettgen.
+
+To find a man who officiates in sacred things to be a common swearer, a slanderer, c., is truly monstrous but there have been many cases of this kind, and I have known several. Let me say to all such, My brethren, these things ought not so to be.
+
+## 3:10 :: trapp
+10 Out of the same mouth proceedeth blessing and cursing. My brethren, these things ought not so to be.
+
+Ver. 10. Out of the same mouth] As it did once out of the mouth of Pope Julius II, who in the battle of Ravenna on Easter Day, between him and the French, as he sat by the fire reading his prayers, and having news of the defeat, he flung away his book, saying, Sit ergo Gallus in nomine diabolorum, Let Gaul be in the name of the demons. The devil take the French. (Annal. Gallic.) Is not this that mouth that speaketh great things and blasphemies? Revelation 13:5. A loaf of the same bran was that foul mouthed cardinal, who entering the city of Paris, and being met by the people who begged his blessing, blessed them at first; but when they came thicker upon him, and hindered his passage, he cursed them as fast; using these words, Quandoquidem hic populus vult decipi, decipiatur in nomine diaboli, i.e. Since this people will needs be deceived, let them be deceived in the devil’s name. Os sceleratum et profanum! The mouth is wicked and imious! (Dr Prideaux, Lect.) Plutarch in Dion tells of a land about Athens, that brings forth the best honey and worst poison. In Polypidis capite bonum inest et malum. Lo, such is the tongue.
+
 ## 3:11 :: calvin
 11 Doth a fountain. He adduces these comparisons in order to shew that a cursing tongue is something monstrous, contrary to all nature, and subverts the order everywhere established by God. For God hath so arranged things which are contrary, that inanimate things ought to deter us from a chaotic mixture, sure as is found in a double tongue. James 3:13-18 13 Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom. 13 Quis sapiens et intelligens inter vos? ostendat ex honesta conversatione opera sua in mansuetudine sapientiae. 14 But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth. 14 Si vero aemulationem amaraem habetis, et contentionem in corde vestro, ne gloriemini, et mentiamini adversus veritatem. 15 This wisdom descendeth not from above, but is earthly, sensual, devilish. 15 Non est haec sapientia de sursum veniens, sed terrestris, animalis, daemonica. 16 For where envying and strife is, there is confusion and every evil work. 16 Ubi enim aemulatio et contentio, ibi perturbatio et omne pravum opus. 17 But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy. 17 Quae autem e sursum est sapientia, primum pura est, deinde pacata, aequa, comis, plena misericordiae et bonorum operum, sine disquisitione, sine simulatione. 18 And the fruit of righteousness is sown in peace of them that make peace. 18 Fructus autem justitiae in pace seminatur facientibus pacem.
 
@@ -1364,6 +3943,26 @@ sweet water and bitter: and it is reported (n), there is a lake with the Troglod
 
 ## 3:11 :: jfb
 fountain--an image of the heart: as the aperture (so the Greek for "place" is literally) of the fountain is an image of man's mouth. The image here is appropriate to the scene of the Epistle, Palestine, wherein salt and bitter springs are found. Though "sweet" springs are sometimes found near, yet "sweet and bitter" (water) do not flow "at the same place" (aperture). Grace can make the same mouth that "sent forth the bitter" once, send forth the sweet for the time to come: as the wood (typical of Christ's cross) changed Marah's bitter water into sweet.
+
+## 3:11 :: poole
+Ordinarily and naturally; if any such be, it is looked upon as uncouth and prodigious.
+
+## 3:11 :: barnes
+Doth a fountain send forth at the same place - Margin, “hole.” The Greek word means “opening, fissure,” such as there is in the earth, or in rocks from which a fountain gushes.
+
+Sweet water and bitter - Fresh water and salt, Jam 3:12. Such things do not occur in the works of nature, and they should not be found in man.
+
+## 3:11 :: clarke
+Verse 11. Doth a fountain send forth - sweet water and bitter?] In many things nature is a sure guide to man; but no such inconsistency is found in the natural world as this blessing and cursing in man. No fountain, at the same opening, sends forth sweet water and bitter; no fig tree can bear olive berries; no vine can bear figs; nor can the sea produce salt water and fresh from the same place. These are all contradictions, and indeed impossibilities, in nature. And it is depraved man alone that can act the monstrous part already referred to.
+
+## 3:11 :: trapp
+11 Doth a fountain send forth at the same place sweet water and bitter?
+
+Ver. 11. Doth a fountain send forth] The fountain, or rather the botch, of sensual and sinful pleasures doth. Sin is a bitter sweet, γλυκυπικρον, the poison of asps, which first tickleth, and then killeth. All creature comforts are dulcis acerbitas, saith one. Amarissima volulptas, saith another, (Tertul.)
+
+" Principium dulce est, at finis amoris amarus;
+
+Laeta venire Venus, tristis abire solet."
 
 ## 3:12 :: gill
 Can the fig tree, my brethren, bear olive berries?.... Every tree bears fruit, according to its kind; a fig tree produces figs, and an olive tree olive berries; a fig tree does not produce olive berries, or an olive tree figs; and neither of them both:
@@ -1378,6 +3977,30 @@ Transition from the mouth to the heart.
 Can the fig tree, &c.--implying that it is an impossibility: as before in Jam 3:10 he had said it "ought not so to be." James does not, as Matthew (Mat 7:16-17), make the question, "Do men gather figs of thistles?" His argument is, No tree "can" bring forth fruit inconsistent with its nature, as for example, the fig tree, olive berries: so if a man speaks bitterly, and afterwards speaks good words, the latter must be so only seemingly, and in hypocrisy, they cannot be real.
 
 so can no fountain . . . salt . . . and fresh--The oldest authorities read, "Neither can a salt (water spring) yield fresh." So the mouth that emits cursing, cannot really emit also blessing.
+
+## 3:12 :: poole
+Can the tree, my brethren, bear olive berries? either a vine, figs? The same tree cannot ordinarily bring forth fruit of different kinds, (on the same branch, whatever it may on different, by ingrafting), much less contrary natures: see Mat 7:16-18.
+
+So can no fountain both yield salt water and fresh; or, neither can a salt fountain yield fresh water; but the scope is still the same as in our reading. The apostle argues from what is impossible, or monstrous, in naturals, to what is absurd in manners: q.d. It is as absurd in religion, for the tongue of a regenerate man, which is used to bless God, to take a liberty at other times to curse man, as it would be strange in nature for the same tree, on the same branch, to bear fruits of different kinds; or the same fountain at the same place to send forth bitter water and sweet.
+
+## 3:12 :: barnes
+Can the fig-tree, my brethren, bear olive-berries? - Such a thing is impossible in nature, and equally absurd in morals. A fig-tree bears only figs; and so the tongue ought to give utterance only to one class of sentiments and emotions. These illustrations are very striking, and show the absurdity of that which the apostle reproves. At the same time, they accomplish the main purpose which he had in view, to repress the desire of becoming public teachers without suitable qualifications. They show the power of the tongue; they show what a dangerous power it is for a man to wield who has not the proper qualifications; they show that no one should put himself in the position where he may wield this power without such a degree of tried prudence, wisdom, discretion, and piety, that there shall be a moral certainty that he will use it aright.
+
+## 3:12 :: clarke
+Verse 12. So can no fountain both yield salt water and fresh.] For the reading of the common text, which is οὑτως ουδεμια πηγη ἁλυκον και γλυκυ ποιησαι ὑδωρ, so no fountain can produce salt water and sweet, there are various other readings in the MSS. and versions. The word ουτως, so, which makes this a continuation of the comparison in Jas 3:11, is wanting in ABC, one other, with the Armenian and ancient Syriac; the later Syriac has it in the margin with an asterisk. ABC, five others, with the Coptic, Vulgate, one copy of the Itala, and Cyril, have ουτε ἁλυκον γλυκυ ποιησαι ὑδωρ, neither can salt water produce sweet. In the Syriac and the Arabic of Erpen, it is, So, likewise, sweet water cannot become bitter; and bitter water cannot become sweet. The true reading appears to be, Neither can salt water produce sweet, or, Neither can the sea produce fresh water; and this is a new comparison, and not an inference from that in Jas 3:11. This reading Griesbach has admitted into the text; and of it Professor White, in his Crisews, says, Lectio indubie genuina, "a reading undoubtedly genuine." There are therefore, four distinct comparisons here:
+
+1. A fountain cannot produce sweet water and bitter.
+
+2. A fig tree cannot produce olive berries.
+
+3. A vine cannot produce figs.
+
+4. Salt water cannot be made sweet. That is, according to the ordinary operations of nature, these things are impossible. Chemical analysis is out of the question.
+
+## 3:12 :: trapp
+12 Can the fig tree, my brethren, bear olive berries? either a vine, figs? so can no fountain both yield salt water and fresh.
+
+Ver. 12. Both yield salt water and fresh] That is strange that is reported of the rivers of Peru, that after they have run into the main sea, yea, some write 20 or 30 miles, they keep themselves unmixed with the salt water; so that a very great way within the sea men may take up as fresh water as if they were near the land. (Abbot’s Geog.) But that is as sure as strange, that an eyewitness reporteth of the Danube and Sara (two great rivers in Hungary), that their waters meeting mingle no more than water and oil; so that near the middle of the river I have gone in a boat (saith mine author) and tasted of the Danube, as clear and pure as a well; then putting my hand not an inch farther, I have taken of the Sava, as troubled as a street channel, tasting the gravel in my teeth. Thus they run 60 miles together. (Blount’s Voyage.)
 
 ## 3:13 :: calvin
 13 Who is a wise man. As the lust of slandering arises mostly from pride, and as the false conceit of wisdom for the most part generates pride, he therefore speaks here of wisdom. It is usual with hypocrites to exalt and shew off themselves by criminating all others, as the case was formerly with many of the philosophers, who sought glory for themselves by a bitter abuse of all other orders. Such haughtiness as slanderous men swell with and are blinded by, James checked, by denying that the conceit of wisdom, with which men flatter themselves, has in it anything divine; but, on the contrary, he declares that it proceeds from the devil. Then the meaning is, that supercilious censors, who largely indulge themselves, and at the same time spare none, seem to themselves to be very wise, but are greatly mistaken; for the Lord teaches his people far otherwise, even to be meek, and to be courteous to others. They, then, are alone wise in the sight of God, who connect this meekness with an honest conversation; for they who are severe and inexorable, though they may excel others in many virtues, do not yet follow the right way of wisdom.
@@ -1405,6 +4028,41 @@ out of a good conversation his works--by general "good conduct" manifested in pa
 
 with meekness of wisdom--with the meekness inseparable from true "wisdom."
 
+## 3:13 :: poole
+Who is a wise man and endued with knowledge among you? i.e. if there be a wise man, &c. See Psa 25:12, and 1Pe 3:10, where what David speaks by way of interrogation, Peter explains by way of assertion. The apostle having shown the disease of the tongue, comes now to remove the cause, viz. men’s opinion of their own wisdom; (they censure others, because they take themselves to be wiser than others); and to point out the remedy, godly meekness, which is the truest wisdom. By wisdom and knoledge the same thing may be meant; or if they be taken for several things, (as sometimes there may be great knoledge where there is but little wisdom), yet these masterly censors he speaks of pretended to both, and were so rigid toward others because so well conceited of themselves: the sense is: You pretend to be wise and knowing, but if you would approve yourselves as such indeed,
+
+show out of a good conversation, & c.
+
+His works; let him show as the testimony of his wisdom, not his words in hard censures, but his works, viz. good ones, and those not done now and then, or on the by, but in the constant course and tenor of his life; or show his works to be good, by their being not casual, but constant, and his ordinary practice in his whole conversation.
+
+With meekness of wisdom; i.e. meek and gentle wisdom, which can bear, and answer, and teach, and admonish, and rebuke mildly and sweetly, with long-suffering, as well as doctrine, 2Ti 4:2; and then it notes the quality of this wisdom, or such meekness as proceeds from wisdom, or is joined with it, there being some which is foolish, affected, carnal, viz. that which is opposed to zeal; whereas true meekness is only opposed to fierceness and rashness: and thus it notes the cause of meekness.
+
+## 3:13 :: barnes
+Who is a wise man, and endued with knowledge among you? - This is spoken with reference to the work of public teaching; and the meaning of the apostle is, that if there were such persons among them, they should be selected for that office. The characteristics here stated as necessary qualifications, are wisdom and knowledge. Those, it would seem, on which reliance had been placed, were chiefly those which were connected with a ready elocution, or the mere faculty of speaking. The apostle had stated the dangers which would follow if reliance were placed on that alone, and he now says that something more is necessary, that the main qualifications for the office are wisdom and knowledge. No mere power of speaking, however eloquent it might be, was a sufficient qualification. The primary things to be sought in reference to that office were wisdom and knowledge, and they who were endowed with these things should be selected for public instructors.
+
+Let him show out of a good conversation - From a correct and consistent life and deportment. On the meaning of the word “conversation,” see the notes at Phi 1:27. The meaning here is, that there should be an upright life, and that this should be the basis in forming the judgment in appointing persons to fill stations of importance, and especially in the office of teaching in the church.
+
+His works - His acts of uprightness and piety. He should be a man of a holy life.
+
+With meekness of wisdom - With a wise and prudent gentleness of life; not in a noisy, arrogant, and boastful manner. True wisdom is always meek, mild, gentle; and that is the wisdom which is needful, if men would become public teachers. It is remarkable that the truly wise man is always characterized by a calm spirit, a mild and placid demeanor, and by a gentle, though firm, enunciation of his sentiments. A noisy, boisterous, and stormy declaimer we never select as a safe counsellor. He may accomplish much in his way by his bold eloquence of manner, but we do not put him in places where we need far-reaching thought, or where we expect the exercise of profound philosophical views. In an eminent degree, the ministry of the gospel should be characterized by a calm, gentle, and thoughtful wisdom - a wisdom which shines in all the actions of the life.
+
+## 3:13 :: clarke
+Verse 13. Who is a wise man] One truly religious; who, although he can neither bridle nor tame other men's tongues, can restrain his own.
+
+And endued with knowledge] και επιστημων. And qualified to teach others.
+
+Let him show] Let him by a holy life and chaste conversation show, through meekness and gentleness, joined to his Divine information, that he is a Christian indeed; his works and his spirit proving that God is in him of a truth; and that, from the fulness of a holy heart, his feet walk, his hands work; and his tongue speaks. We may learn from this that genuine wisdom is ever accompanied with meekness and gentleness. Those proud, overbearing, and disdainful men, who pass for great scholars and eminent critics, may have learning, but they have not wisdom. Their learning implies their correct knowledge of the structure of language, and of composition in general; but wisdom they have none, nor any self-government. They are like the blind man who carried a lantern in daylight to keep others from jostling him in the street. That learning is not only little worth, but despicable, that does not teach a man to govern his own spirit, and to be humble in his conduct towards others.
+
+## 3:13 :: trapp
+13 Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom.
+
+Ver. 13. Who is a wise man] Not he that words it most; for multiloquio stultiloquium; follish excessive talking and as any one is more wise, he is more sparing of his censures; but every fool will be meddling. Sapiens is est, cui res sapiunt prout sunt, saith Bernard (lib. iii. cap. 30). He is a wise man that judgeth aright of everything. And all the wisdom of a man is in this one thing, saith Lactantius, ut Deum cognoscat et colat, that he know and worship God.
+
+With meekness of wisdom] As it is said of Athanasius, that he was high in worth and humble in heart; a loadstone in his sweet, gentle, drawing nature, and yet an adamant in his wise and stout deportment towards those that were evil. (Nazianzen in encom. Athan.) Jerome and Austin in their disputations, it was no matter who gained the day; they would both win by understanding their errors. What a sweet resolution was that of Calvin, Though Luther call me devil, yet I will honour him as a servant of God.
+
+## 3:13 :: wesley
+Let him show his wisdom as well as his faith by his works; not by words only.
+
 ## 3:14 :: calvin
 l4 But if ye have bitter envying. He points out the fruits which proceed from that extreme austerity which is contrary to meekness; for immoderate rigor necessarily begets mischievous emulations, which presently break forth into contentions. It is, indeed, an improper mode of speaking, to place contentions in the heart; but this affects not the meaning; for the object was to shew that the evil disposition of the heart is the fountain of these evils. He has called envying, or emulation, bitter; for it prevails not, except when minds are so infected with the poison of malignity, that they turn all things into bitterness. That we may then really glory that we are the children of God, he bids us to act calmly and meekly towards our brethren; otherwise he declares that we are lying in assuming the Christian name. But it is not without reason that he has added the associate of envying, even strife, or contention, for contests and quarrels ever arise from malignity and envy.
 
@@ -1431,6 +4089,51 @@ in your hearts--from which flow your words and deeds, as from a fountain.
 
 glory not, and lie not against the truth--To boast of your wisdom is virtually a lying against the truth (the gospel), while your lives belie your glorying. Jam 3:15; Jam 1:18, "The word of truth." Rom 2:17, Rom 2:23, speaks similarly of the same contentious Jewish Christians.
 
+## 3:14 :: poole
+Bitter envying; Greek, zeal, which he calls bitter, partly to distinguish it from that zeal which is good, whereas this he speaks of is evil, and though it pretends to be zeal, yet is really no other than envy; and partly because it commonly proceeds from an imbittered spirit. and tends to the imbittering it more.
+
+Strife; the usual effect of bitter zeal, or envy.
+
+In your hearts; the fountain whence it proceeds; or strife in the heart implies a heart propense and inclined to strife.
+
+Glory not; glory not of your zeal, or rather of your wisdom, as if you were so well able to reprehend others, but rather be humbled; what you make the matter of your glorying, being really just cause of shame.
+
+And lie not against the truth; viz. by professing yourselves wise, or zealous, when ye are really neither.
+
+## 3:14 :: barnes
+But if ye have bitter envying and strife in your hearts - If that is your characteristic. There is reference here to a fierce and unholy zeal against each other; a spirit of ambition and contention.
+
+Glory not - Do not boast, in such a case, of your qualifications to be public teachers. Nothing would render you more unfit for such an office than such a spirit.
+
+And lie not against the truth - You would lie against what is true by setting up a claim to the requisite qualifications for such an office, if this is your spirit. Men should seek no office or station which they could not properly seek if the whole truth about them were known.
+
+## 3:14 :: clarke
+Verse 14. If ye have bitter envying and strife] If ye be under the influence of an unkind, fierce, and contemptuous spirit, even while attempting or pretending to defend true religion, do not boast either of your exertions or success in silencing an adversary; ye have no religion, and no true wisdom, and to profess either is to lie against the truth. Let all writers on what is called polemic (fighting, warring) divinity lay this to heart. The pious Mr. Herbert gives excellent advice on this subject: -
+
+"Be calm in arguing, for fierceness makes
+
+Error a fault, and truth discourtesy;
+
+Why should I feel another man's mistakes
+
+More than his sickness or his poverty?
+
+In love I should; but anger is not love,
+
+Nor wisdom neither; therefore g-e-n-t-l-y m-o-v-e."
+
+## 3:14 :: trapp
+14 But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth.
+
+Ver. 14. Bitter envying] Properly so called; for it flows from the gall; it shows that the man is in the gall of bitterness, and of kin to the star called Wormwood, Revelation 8:11. It is also an evil wherein is steeped the venom of all other vices. It is the observation of a late reverend divine, that, Genesis 38:29, Pharez was the son of Tamar, division, of a palm tree, which hath its name ab amaritudine, from bitterness, saith Pagnine. Division comes from bitterness, and envy drinks up the most part of its own venom. It infecteth also others with her venomous breath; as that maid mentioned by Avicen, who fed upon poison.
+
+Glory not] viz. Of your wisdom.
+
+Lie not against the truth] As if ye were true Christians, when in truth you are not so; Jesuits you may be (those great boutefeans of the world), but Christians ye are none; ye have not so learned Christ.
+
+## 3:14 :: wesley
+If ye have bitter zeal - True Christian zeal is only the flame of love. Even in your hearts - Though it went no farther. Do not lie against the truth - As if such zeal could consist with heavenly wisdom.
+
 ## 3:15 :: calvin
 15 This wisdom descendeth not. As hypocrites with difficulty give way, he sharply checked their haughtiness, denying that to be true wisdom with which they were inflated, while they were extremely morose in searching out the vices of others. Conceding to them, however, the term wisdom, he shews by the words he applies to it its true character, and says that it is earthly, sensual, devilish, or demoniac, while true wisdom must be heavenly, spiritual, divine; which three things are directly contrary to the three preceding ones. For James takes it as granted, that we are not wise, except when we are illuminated by God from above through his Spirit. However, then, the mind of man may enlarge itself, all its acuteness will be vanity; and not only so, but being at length entangled in the wiles of Satan, it will become wholly delirious. Sensual, or animal, is in opposition to what is spiritual, as in 1 Corinthians 2:14, where Paul says that the sensual or animal man receives not the things of God. And the pride of man could not have been more effectually cast down, than when thus is condemned whatever wisdom he has from himself, without the Spirit of God; nay, when from himself a transition is made to the devil. For it is the same as though he had said, that men, following their own sense, or minds, or feelings, soon became a prey to the delusions of Satan.
 
@@ -1452,6 +4155,47 @@ sensual--literally, "animal-like": the wisdom of the "natural" (the same Greek) 
 
 devilish--in its origin (from "hell," Jam 3:6; not from God, the Giver of true wisdom, Jam 1:5), and also in its character, which accords with its origin. Earthly, sensual, and devilish, answer to the three spiritual foes of man, the world, the flesh, and the devil.
 
+## 3:15 :: poole
+This wisdom, which they pretended so much to, who so criticized on other men’s actions, and inveighed against them, and which was accompanied with strife and envy.
+
+Descendeth not from above; i.e. from God the author of wisdom, from whom, though every good and perfect gift descends, Jam 1:17, and even knowledge and skill in natural things, Isa 28:26,29; yet this wisdom, being sinful, is not from him, because it
+
+is earthly, of the earth, of no higher original than from the first Adam, who was of the earth, and earthly, 1Co 15:47; and likewise because it is employed, and fixeth men’s minds, on earthly things.
+
+Sensual; this may be understood either:
+
+1. According to the reading in the text, the word here used being so rendered, Jud 1:19, agreeable to 1Th 5:23, where soul, from whence the word is derived, is opposed to spirit, and taken for the sensitive powers, which men have in common with brutes, in distinction from the intellectual, which go under the name of spirit, and are proper to men: mere reason, without the Divine grace, being apt to degenerate into brutishness, and easily brought to serve the ends of sensual appetite, this wisdom may well be called sensual. Or:
+
+2. According to Jud 1:19, natural, in opposition to spiritual. The natural man {1Co 2:14, where the same word, in the Greek, is used as here} is one that lives under the conduct of his own carnal reason, not enlightened, nor regenerated by the Spirit of God; a man of soul, (as the word imports), or that hath no better, no higher principle in him than his own soul. Accordingly, this wisdom here mentioned, is such as proceeds merely from a man’s own soul, in its natural state, destitute of the light and grace of God’s Spirit, and therefore may be termed natural.
+
+Devilish; because it is of the devil, or such as is in him, and makes men like him, who is a proud spirit, and envious, a liar and slanderer, Joh 8:44, and who observes men’s faults, not to amend them, but accuse them for them.
+
+## 3:15 :: barnes
+This wisdom descendeth not from above - Compare the notes at 1Co 3:3. The wisdom here referred to is that carnal or worldly wisdom which produces strife and contention; that kind of knowledge which leads to self-conceit, and which prompts a man to defend his opinions with over-heated zeal. In the contentions which are in the world, in church and state, in neighborhoods and families, at the bar, in political life, and in theological disputes, even where there is the manifestation of enraged and irascible feeling, there is often much of a certain kind of wisdom. There is learning, shrewdness, tact, logical skill, subtle and skilful argumentation - “making the worse appear the better reason;” but all this is often connected with a spirit so narrow, bigoted, and contentious, as to show clearly that it has not its origin in heaven. The spirit which is originated there is always connected with gentleness, calmness, and a love of truth.
+
+But is earthly - Has its origin in this world, and partakes of its spirit. It is such as men exhibit who are governed only by worldly maxims and principles.
+
+Sensual - Margin, “natural.” The meaning is, that it has its origin in our sensual rather than in our intellectual and moral nature. It is that which takes counsel of our natural appetites and propensities, and not of high and spiritual influences.
+
+devilish - Demoniacal (δαιμονιώδης daimoniōdēs). Such as the demons exhibit. See the notes at Jam 2:19. There may be indeed talent in it, but there is the intermingling of malignant passions, and it leads to contentions, strifes, divisions, and “every evil work.”
+
+## 3:15 :: clarke
+Verse 15. This wisdom descendeth not from above] God is not the author of it, because it is bitter-not meek. See at the end of this chapter. "Jas 3:18"
+
+Is earthly] Having this life only in view.
+
+Sensual] ψυχικη. Animal-having for its object the gratification of the passions and animal propensities.
+
+Devilish] δαιμονιωδης. Demoniacal-inspired by demons, and maintained in the soul by their indwelling influence.
+
+## 3:15 :: trapp
+15 This wisdom descendeth not from above, but is earthly, sensual, devilish.
+
+Ver. 15. Earthly, sensual] Here is a true character of carnal wisdom; the world is a pearl in its eyes, it cannot see God. Earthly it is called, as managing the lusts of the eyes unto the ends of gain; sensual, managing the lusts of the flesh unto the ends of pleasure; and devilish, managing the pride of life unto the ends of power.
+
+## 3:15 :: wesley
+This wisdom - Which is consistent with such zeal. Is earthly - Not heavenly; not from the Father of Lights. Animal - Not spiritual; not from the Spirit of God. Devilish - Not the gift of Christ, but such as Satan breathes into the soul.
+
 ## 3:16 :: calvin
 16 For where envying is. It is an argument from what is contrary; for envying, by which hypocrites are influenced, produces effects contrary to wisdom. For wisdom requires a state of mind that is calm and composed, but envying disturbs it, so that in itself it becomes in a manner tumultuous, and boils up immoderately against others. Some render ἀκαταστασία inconstancy, and sometimes it means this, but as it signifies also sedition and tumult, perturbation seems the most suitable to this passage. For James meant to express something more than levity, even that the malignant and the slanderer does everything confusedly and rashly, as though he were beside himself; and hence he adds, every evil work
 
@@ -1466,6 +4210,30 @@ envying--So English Version translates the Greek, which usually means "zeal"; "e
 strife--rivalry [ALFORD].
 
 confusion--literally, "tumultuous anarchy": both in society (translated "commotions," Luk 21:9; "tumults," Co2 6:5), and in the individual mind; in contrast to the "peaceable" composure of true "wisdom," Jam 3:17. James does not honor such effects of this earthly wisdom with the name "fruit," as he does in the case of the wisdom from above. Jam 3:18; compare Gal 5:19-22, "works of the flesh . . . fruit of the Spirit."
+
+## 3:16 :: poole
+For where envying and strife is; the usual companions of this devilish wisdom.
+
+There is confusion; or, inconsistency, viz. both with man’s self and others; envy makes him unqniet in himself, and troublesome to others, by causing contentions and seditions among them, and breaking their peace, as well as his own.
+
+And every evil work; all manner of wickedness is ushered in by this confusion and sedition.
+
+## 3:16 :: barnes
+For where envying and strife is, there is confusion - Margin, tumult or unquietness. Everything is unsettled and agitated. There is no mutual confidence; there is no union of plan and effort; there is no co-operation in promoting a common object; there is no stability in any plan; for a purpose, though for good, formed by one portion, is defeated by another.
+
+And every evil work - Of the truth of this no one can have any doubt who has observed the effects in a family or neighborhood where a spirit of strife prevails. All love and harmony of course are banished; all happiness disappears; all prosperity is at an end. In place of the peaceful virtues which ought to prevail, there springs up every evil passion that tends to mar the peace of a community. Where this spirit prevails in a church, it is of course impossible to expect any progress in divine things; and in such a church any effort to do good is vain.
+
+“The Spirit, like a peaceful dove,
+
+Flies from the realms of noise and strife.”
+
+## 3:16 :: clarke
+Verse 16. For where envying and strife is] ζηλοςκαιεριθεια. Zeal-fiery, inflammatory passion, and contention-altercations about the different points of the law, of no use for edification, such as those mentioned, Tit 3:9. The Jews were the most intolerant of all mankind; it was a maxim with them to kill those who would not conform to their law; and their salvation they believed to be impossible. This has been the spirit of Popery, and of the Romish Church at large; in vain do they attempt to deny it; they have written it in characters of blood and fire even in this country, (England,) when they were possessed of political power. With them it is still an established maxim, that out of their Church there is no redemption; and fire and faggot have been in that Church legal means of conversion or extinction. In the short popish reign of Mary in this country, besides multitudes who suffered by fine, imprisonment, confiscation, c., two hundred and seventy-seven were burnt alive, among whom were one archbishop, four bishops, twenty-one clergymen, eight lay gentlemen, eighty-four tradesmen, one hundred husbandmen, fifty-five women, and four children! O earth! thou hast not drunk their blood but their ashes have been strewed on the face of the field.
+
+## 3:16 :: trapp
+16 For where envying and strife is, there is confusion and every evil work.
+
+Ver. 16. For where envying and strife is, &c.] The number of two hath been therefore accounted accursed, because it was the first that departed from unity. Divisions (saith one) are like the torrid zone, nothing prospers under it. (Dr Rayner.) When the dogstar ariseth, no plants thrive as at other times. When a fire is kindled in a town, the bells ring backwards; when fires of contentions are kindled in places, all things go awry. (Mr Burr’s Heart Divisions.)
 
 ## 3:17 :: calvin
 17 But the wisdom which is from above. He now mentions the effects of celestial wisdom which are wholly contrary to the former effects. He says first that it is pure; by which term he excludes hypocrisy and ambition. He, in the second place, calls it peaceable, to intimate that it is not contentious. In the third place, he calls it kind or humane, that we may know that it is far away from that immoderate austerity which tolerates nothing in our brethren. He also calls it gentle or tractable; by which he means that it widely differs from pride and malignity. In the last place, he says that it is full of mercy, etc., while hypocrisy is inhuman and inexorable. By good fruits he generally refers to all those duties which benevolent men perform towards their brethren; as though he had said, it is full of benevolence. It hence follows, that they lie who glory in their cruel austerity. But though he had sufficiently condemned hypocrisy, when he said that wisdom is pure or sincere; he makes it more clear by repeating the same thing at the end. We are hence reminded, that for no other reason are we beyond measure morose or austere, but this, because we too much spare ourselves, and connive at our own vices. But what he says, without discerning (sine dijudicatione,) seems strange; for the Spirit of God does not take away the difference between good and evil; nor does he render us so senseless as to be so void of judgment as to praise vice, and regard it as virtue. To this I reply, that James here, by discerning or distinguishing refers to that overanxious and overscrupulous inquiry, such as is commonly carried on by hypocrites, who too minutely examine the sayings and doings of their brethren, and put on them the worst construction.
@@ -1506,6 +4274,85 @@ without partiality--recurring to the warning against partial "respect to persons
 
 without hypocrisy--Not as ALFORD explains from Jam 1:22, Jam 1:26, "Without deceiving yourselves" with the name without the reality of religion. For it must refer, like the rest of the six epithets, to our relations to others; our peaceableness and mercy towards others must be "without dissimulation."
 
+## 3:17 :: poole
+But the wisdom that is from above; true wisdom, which is of God, opposed to that which descendeth not from above, Jam 3:15.
+
+Is first pure; either excluding mixture, and then it is opposed to hypocritical; or rather excluding filthiness, and then it is opposed to sensual, Jam 3:15, and implies freedom from the defilement of sin and error, it being the property of true wisdom to make men adhere both to truth and holiness.
+
+Then peaceable; disposeth men to peace, both as to the making and keeping it, in opposition to strife and contention, which is the fruit of the earthly wisdom. Peaceableness, which relates to man, is set after purity, which respects God in the first place, to intimate, that purity must have the preference to peace. Our peace with men must always be with a salvo to our respects to God and holiness.
+
+Gentle; or equal, or moderate, Phi 4:5; 1Ti 3:3; Tit 3:2. It implies that gentleness (as we translate it) whereby we bear with others’ infirmities, forgive injuries, interpret all things for the best, recede from our own right for peace sake; and is opposed to that austerity and rigidness in our practices and censures, which will bear with nothing in weak, dissenting, or offending brethren.
+
+Easy to be entreated; easily persuadable. True wisdom makes men yield to good admonitions, good counsel, good reason. This is opposed to implacableness, Rom 1:31; pride, and obstinacy in evil, Pro 12:1; 13:1.
+
+Full of mercy; a grace whereby we pity others that are afflicted, or that offend, and is opposed to inhumanity and inexorableness.
+
+And good fruits; beneficence, liberality, and all other offices of humanity, which proceed from mercy.
+
+Without partiality; or, without judging, i.e. either a curious inquiring into the faults of others, to find matter for censures, which many times infers wrangling, as our margin renders it; or a discerning between person and person, upon carnal accounts, which is partiality, as it is here translated, and Jam 2:4.
+
+And without hypocrisy; or, counterfeiting, as they do that judge others, being guilty of the same things, or as bad, themselves: or hypocrisy may be here added, to show that sincerity is the perfection of all the rest before named; purity, peace, and gentleness, &c., may be counterfeit; hypocrisy spoils all; and therefore the wisdom that is from above is sincere, and without hypocrisy.
+
+## 3:17 :: barnes
+But the wisdom that is from above - Compare the notes at 1Co 2:6-7. The wisdom which has a heavenly origin, or which is from God. The man who is characterised by that wisdom will be pure, peaceable, etc. This does not refer to the doctrines of religion, but to its spirit.
+
+Is first pure - That is, the first effect of it on the mind is to make it pure. The influence on the man is to make him upright, sincere, candid, holy. The word here used (ἁγνη hagnē) is that which would be applied to one who is innocent, or flee from crime or blame. Compare Phi 4:8; 1Ti 5:22; 1Jo 3:3; where the word is rendered, as here, “pure”; 2Co 7:11; where it is rendered clear, (in this matter); 2Co 11:2; Tit 2:5; 1Pe 3:2, where it is rendered chaste. The meaning here is, that the first and immediate effect of religion is not on the intellect, to make it more enlightened; or on the imagination, to make it more discursive and brilliant; or on the memory and judgment, to make them clearer and stronger; but it is to purify the heart, to make the man upright, inoffensive, and good. This passage should not be applied, as it often is, to the doctrines of religion, as if it were the first duty of a church to keep itself free from errors in doctrine, and that this ought to be sought even in preference to the maintenance of peace - as if it meant that in doctrine a church should be “first pure, then peaceable;” but it should be applied to the individual consciences of men, as showing the effect of religion on the heart and life.
+
+The first thing which it produces is to make the man himself pure and good; then follows the train of blessings which the apostle enumerates as flowing from that. It is true that a church should be pure in doctrinal belief, but that is not the truth taught here. It is not true that the scripture teaches, here or elsewhere, that purity of doctrine is to be preferred to a peaceful spirit; or that it always leads to a peaceful spirit; or that it is proper for professed Christians and Christian ministers to sacrifice, as is often done, a peaceful spirit, in an attempt to preserve purity of doctrine. Most of the persecutions in the church have grown out of this maxim. This led to the establishment of the Inquisition; this kindled the fires of Smithfield; this inspirited Laud and his friends; this has been the origin of no small part of the schisms in the church. A pure spirit is the best promoter of peace, and will do more than anything else to secure the prevalence of truth.
+
+(It is but too true that much unseemly strife has had the aegis of this text thrown over it. The “wrath of man” accounts itself zeal for God, and strange fire usurps the place of the true fire of the sanctuary. Yet the author’s statement here seems somewhat overcharged; possibly his own personal history may have contributed a little to this result. Although the Greek word ἁγνη hagnē, here qualifying the σοφια sophia, or wisdom, refers to purity of heart, still it remains true that a pure heart will never relinquish its hold on God’s truth for the sake of a peace that at such a price would be too dearly purchased. A pure heart cannot but be faithful to the truth; it could not otherwise be pure, provided conscientiousness and love of truth form any part of moral purity. Surely, then, an individual solicited to yield up what he believed to be truth, or what were cherished convictions, might properly assign this text as a reason why he could not, and ought not; and if an individual might, why not any number associated into a church?
+
+It is true the Scriptures do not teach that “doctrinal purity” is to be preferred to a “peaceful spirit.” However pure a man’s doctrine may be, if he has not the peaceful spirit he is none of Christ’s. But the common view of this passage is not chargeable with any such absurdity. It supposes only that there may be circumstances in which the spirit of peace, though possessed, cannot be exercised, except in meek submission to wrong for conscience sake; never can it turn traitor to truth, or make any compromise with error. The “first” of the apostle does not indicate even preference of the pure spirit to the peaceful spirit, but only the order in which they are to be exercised. There must be no attempts to reach peace by overleaping purity. The maxim that a pure heart ought not to sacrifice truth on any consideration whatever, never gave rise to persecution: it has made many martyrs, but never one persecutor; it has pined in the dungeon, but never immured any there; it has burned amid the flames, but never lighted the faggot; it has ascended scaffolds, but never erected them; it has preserved and bequeathed civil and religious liberty, but never assaulted them; it is a divine principle - the principle by which Christianity became strong, and will ultimately command the homage of the world. There is another principle, with which this has no brotherhood, that denies the right of private judgment, and enforces uniformity by the sword: its progeny are inquisitors, and Lauds and Sharpes; and let it have the credit of its own offspring.)
+
+Then peaceable - The effect of true religion - the wisdom which is from above - will be to dispose a man to live in peace with all others. See the Rom 14:19 note; Heb 12:14.
+
+Gentle - Mild, inoffensive, clement. The word here used (ἐπιεικὴς epieikēs) is rendered “moderation” in Phi 4:5; patient in 1Ti 3:3; and gentle in Tit 3:2; Jam 3:17, and 1Pe 2:18. It does not occur elsewhere in the New Testament. Every one has a clear idea of the virtue of gentleness - gentleness of spirit, of deportment, and of manners; and every one can see that that is the appropriate spirit of religion. Compare the notes at 2Co 10:1. It is from this word that we have derived the word “gentleman”; and the effect of true religion is to make everyone, in the proper and best sense of the term, a gentleman. How can a man have evidence that he is a true Christian, who is not such? The highest title which can be given to a man is, that he is a Christian gentleman.
+
+And easy to be entreated - The word here used does not elsewhere occur in the New Testament. It means easily persuaded, compliant. Of course, this refers only to cases where it is right and proper to be easily persuaded and complying. It cannot refer to things which are in themselves wrong. The sense is, that he who is under the influence of the wisdom which is from above, is not a stiff, stern, obstinate, unyielding man. He does not take a position, and then hold it whether right or wrong; he is not a man on whom no arguments or persuasions can have any influence. He is not one who cannot be affected by any appeals which may be made to him on the grounds of patriotism, justice, or benevolence; but is one who is ready to yield when truth requires him to do it, and who is willing to sacrifice his own convenience for the good of others. See this illustrated in the case of the apostle Paul, in 1Co 9:20-22. Compare the notes at that passage.
+
+Full of mercy - Merciful; disposed to show compassion to others. This is one of the results of the wisdom that is from above, for it makes us like God, the “Father of mercies.” See the notes at Mat 5:7.
+
+And good fruits - The fruits of good living; just, benevolent, and kind actions. Phi 1:11 note; 2Co 9:10 note. Compare Jam 2:14-26.
+
+Without partiality - Margin, “or wrangling.” The word here used (ἀδιάκριτος adiakritos) occurs nowhere else in the New Testament. It means, properly, “not to be distinguished.” Here it may mean either of the following things:
+
+(a)Not open to distinction or doubt; that is, unambiguous, so that there shall be no doubt about its origin or nature;
+
+(b)Making no distinction, that is, in the treatment of others, or impartial towards them; or,
+
+(c)Without strife, from διακρίνω diakrinō, to contend.
+
+The second meaning here suggested seems best to accord with the sense of the passage; and according to this the idea is, that the wisdom which is from above, or true religion, makes us impartial in our treatment of others: that is, we are not influenced by a regard to dress, rank, or station, but we are disposed to do equal justice to all, according to their moral worth, and to show kindness to all, according to their wants. See Jam 2:1-4.
+
+And without hypocrisy - What it professes to be; sincere. There is no disguise or mask assumed. What the man pretends to be, he is. This is everywhere the nature of true religion. It has nothing of its own of which to be ashamed, and which needs to be concealed; its office is not to hide or conceal anything that is wrong. It neither is a mask, nor does it need a mask. If such is the nature of the “wisdom which is from above,” who is there that should be ashamed of it? Who is there that should not desire that its blessed influence should spread around the world?
+
+## 3:17 :: clarke
+Verse 17. The wisdom that is from above] The pure religion of the Lord Jesus, bought by his blood, and infused by his Spirit. See the rabbinical meaning of this phrase at the end of this chapter.
+
+Is first pure] αγνη. Chaste, holy, and clean.
+
+Peaceable] ειρηνικη. Living in peace with others, and promoting peace among men.
+
+Gentle] επιεικης. Meek, modest, of an equal mind, taking every thing in good part, and putting the best construction upon all the actions of others.
+
+Easy to be entreated] ευπειθης. Not stubborn nor obstinate; of a yielding disposition in all indifferent things; obsequious, docile.
+
+Full of mercy] Ready to pass by a transgression, and to grant forgiveness to those who offend, and performing every possible act of kindness.
+
+Good fruits] Each temper and disposition producing fruits suited to and descriptive of its nature.
+
+Without partiality] αδιακριτος. Without making a difference-rendering to every man his due; and being never swayed by self-interest, worldly honour, or the fear of man; knowing no man after the flesh. One of the Itala has it irreprehensible.
+
+Without hypocrisy.] ανυποκριτος. Without dissimulation; without pretending to be what it is not; acting always in its own character; never working under a mask. Seeking nothing but God's glory, and using no other means to attain it than those of his own prescribing.
+
+## 3:17 :: trapp
+17 But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.
+
+Ver. 17. Easy to be entreated] Tractable, docile, not as horse and mule that must be ruled with rigour, not with reason, Psalms 32:9. Without partiality (or, without judging), without hypocrisy. These two stand fitly together; to note, that the greatest censurers are usually the greatest hypocrites; and as any one is more wise, he is more sparing of his censures.
+
+## 3:17 :: wesley
+But the wisdom from above is first pure - From all that is earthly, natural, devilish. Then peaceable - True peace attending purity, it is quiet, inoffensive. Gentle - Soft, mild, yielding, not rigid. Easy to be entreated - To be persuaded, or convinced; not stubborn, sour, or morose. Full of good fruits - Both in the heart and in the life, two of which are immediately specified. Without partiality - Loving all, without respect of persons; embracing all good things, rejecting all evil. And without dissimulation - Frank, open.
+
 ## 3:18 :: calvin
 18 And the fruit of righteousness. This admits of two meanings, — that fruit is sown by the peaceable, which afterwards they gather, — or, that they themselves, though they meekly tolerate many things in their neighbors, do not yet cease to sow righteousness. It is, however, an anticipation of an objection; for they who are carried away to evil speaking by the lust of slandering, have always this excuse, “What! can we then remove evil by our courteousness?” Hence James says, that those who are wise according to God’s will, are so kind, meek, and merciful, as yet not to cover vices nor favor them; but on the contrary in such a way as to strive to correct them, and yet in a peaceable manner, that is, in moderation, so that union is preserved. And thus he testifies that what he had hitherto said tends in no degree to do away with calm reproofs; but that those who wish to be physicians to heal vices ought not to be executioners. He therefore adds, by those who make peace; which ought to be thus explained: they who study peace, are nevertheless careful to sow righteousness; nor are they slothful or negligent in promoting and encouraging good works; but they moderate their zeal with the condiment of peace, while hypocrites throw all things into confusion by a blind and furious violence. CHAPTER 4 James 4:1-3 1 From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members? 1 Unde bella et pugnae inter vos? nonne hinc, ex voluptatibus vestris, quae militant in membris vestris. 2 Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not. 2 Concupiscitis et non habetis; invidetis et aemulamini, et non potestis obtinere; pugnatis et belligeramini, non habetis, propterea quod non petitis; 3 Ye ask, and receive not, because ye ask amiss, that ye may consume it upon your lusts. 3 Petitis, et non accipitis, quia male petitis, ut in voluptates vestras insumatis.
 
@@ -1529,6 +4376,51 @@ of them that make peace--"by (implying also that it is for them, and to their go
 
 Next: James Chapter 4
 
+## 3:18 :: poole
+And the fruit of righteousness; either the fruit we bring forth, which is righteousness itself, Luk 3:8,9; Ro 6:22; Phi 1:11; or the fruit we reap, which is the reward of righteousness, viz. eternal life.
+
+Righteousness; metonymically here put for the heavenly wisdom before described, whereof it is the inseparable companion, or the effect, Job 28:28.
+
+Is sown; either righteousness, as the good fruit, is wrought or exercised, Hos 10:12, (as wickedness is said to be sown when it is acted, Job 4:8), or it relates to the reward, which is the fruit, of which righteousness is the seed, Psa 97:11; and then it implies, either the sureness of that reward, that it is as certain as harvest after seed-time: or the non-enjoyment of it for the present, as they that sow their seed receive not the crop till long after.
+
+In peace; either in a mild, peaceable, amicable way; or in peace is as much as with peace, viz. spiritual peace and comfort of conscience.
+
+Of them that make peace; that follow after and are studious of peace; and so the words may have a two-fold sense: either the meaning is:
+
+1. That they that exercise righteousnes must do it in a sweet and peaceable way: in particular, men may reprehend others, so they do it with moderation and gentleness, not as executioners, to torment them, but as physicians, to heal them; as, on the other side, they that are most peaceably disposed, yet must not make peace without sowing righteousness with it, which includes just reprehension, whereby righteousness is promoted. Or:
+
+2. That they who sow righteousness in peace, i.e. join righteousness with their endeavours after peace, shall reap the reward, not only in comfort here, but in glory hereafter.
+
+## 3:18 :: barnes
+And the fruit of righteousness - That which the righteousness here referred to produces, or that which is the effect of true religion. The meaning is, that righteousness or true religion produces certain results on the life like the effects of seed sown in good ground. Righteousness or true religion as certainly produces such effects, as seed that is sown produces a harvest.
+
+Is sown in peace - Is scattered over the world in a peaceful manner. That is, it is not done amidst contentions, and brawls, and strifes. The farmer sows his seed in peace. The fields are not sown amidst the tumults of a mob, or the excitements of a battle or a camp. Nothing is more calm, peaceful, quiet, and composed, than the farmer, as he walks with measured tread over his fields, scattering his seed. So it is in sowing the “seed of the kingdom,” in preparing for the great harvest of righteousness in the world. It is done by men of peace; it is done in peaceful scenes, and with a peaceful spirit; it is not in the tumult of war, or amidst the hoarse brawling of a mob. In a pure and holy life; in the peaceful scenes of the sanctuary and the Sabbath; by noiseless and unobtrusive laborers, the seed is scattered over the world, and the result is seen in an abundant harvest in producing peace and order.
+
+Of them that make peace - By those who desire to produce peace, or who are of a peaceful temper and disposition. They are engaged everywhere in scattering these blessed seeds of peace, contentment, and order; and the result shall be a glorious harvest for themselves and for mankind - a harvest rich and abundant on earth and in heaven. The whole effect, therefore, of religion, is to produce peace. It is all peace - peace in its origin and in its results; in the heart of the individual, and in society; on earth, and in heaven. The idea with which the apostle commenced this chapter seems to have been that such persons only should be admitted to the office of public teachers. From that, the mind naturally turned to the effect of religion in general; and he states that in the ministry and out of it; in the heart of the individual and on society at large; here and hereafter, the effect of religion is to produce peace. Its nature is peaceful as it exists in the heart, and as it is developed in the world: and wherever and however it is manifested, it is like seed sown, not amid the storms of war and the contentions of battle, but in the fields of quiet husbandry, producing in rich abundance a harvest of peace. In its origin, and in all its results, it is productive only of contentment, sincerity, goodness, and peace. Happy he who has this religion in his heart; happy he who with liberal hand scatters its blessings broadcast over the world!
+
+## 3:18 :: clarke
+Verse 18. And the fruit of righteousness is sown] The whole is the principle of righteousness in the soul, and all the above virtues are the fruits of that righteousness.
+
+Is sown in peace] When the peace of God rules the heart, all these virtues and graces grow and flourish abundantly.
+
+Of them that make peace.] The peace-makers are continually recommending this wisdom to others, and their own conduct is represented as a sowing of heavenly seed, which brings forth Divine fruit. Perhaps sowing in peace signifies sowing prosperously-being very successful. This is not only the proper disposition for every teacher of the Gospel, but for every professed follower of the Lord Jesus.
+
+Some render this verse, which is confessedly obscure, thus: And the peaceable fruits of righteousness are sown for the practisers of peace. He who labours to live peaceably shall have peace for his reward.
+
+1. ALMOST the whole of the preceding chapter is founded on maxims highly accredited in the rabbinical writings, and without a reference to those writings it would have been impossible, in some cases, to have understood St. James' meaning. There is one phrase, the rabbinical meaning and use of which I have reserved for this place, viz.. The wisdom that is from above. This is greatly celebrated among them by the terms חכמה עליונה chocmah elyonah, the supernal wisdom. This they seem to understand to be a peculiar inspiration of the Almighty, or a teaching communicated immediately by the angels of God. In Sohar, Yalcut Rubeni, fol. 19, Rabbi Chiya said: "The wisdom from above was in Adam more than in the supreme angels, and he knew all things."
+
+In Sohar Chadash, fol. 35, it is said concerning Enoch, "That the angels were sent from heaven, and taught him the wisdom that is from above." Ibid. fol. 42, 4: "Solomon came, and he was perfect in all things, and strongly set forth the praises of the wisdom that is from above." See more in Schoettgen. St. James gives us the properties of this wisdom, which are not to be found in such detail in any of the rabbinical writers. It is another word for the life of God in the soul of man, or true religion; it is the teaching of God in the human heart, and he who has this not is not a child of God; for it is written, All thy children shall be taught of the Lord.
+
+2. To enjoy the peace of God in the conscience, and to live to promote peace among men, is to answer the end of our creation, and to enjoy as much happiness ourselves as the present state of things can afford. They who are in continual broils live a wretched life; and they who love the life of the salamander must share no small portion of the demoniacal nature. In domestic society such persons are an evil disease; therefore a canker in the Church, and a pest in the state.
+
+## 3:18 :: trapp
+18 And the fruit of righteousness is sown in peace of them that make peace.
+
+Ver. 18. Is sown in peace] Only we must not think to sow and reap all in a day. By the fruit of righteousness may be meant the crown of righteousness, 2 Timothy 4:8, which Christ (the Prince of peace) shall put upon all the sons of peace, Luke 10:6; as, in the mean time, they shall be called the sons of God, Matthew 5:9, have not only the comfort, but the credit, the name and note of such.
+
+## 3:18 :: wesley
+And the principle productive of this righteousness is sown, like good seed, in the peace of a believer's mind, and brings forth a plentiful harvest of happiness, (which is the proper fruit of righteousness,) for them that make peace - That labour to promote this pure and holy peace among all men.
+
 ## 4:1 :: calvin
 1 From whence come wars. As he had spoken of peace, and had reminded them that vices are to be exterminated in such a way as to preserve peace, he now comes to their contentions, by which they created confusion among themselves; and he shews that these arose from their invidious desires and lusts, rather than from a zeal for what was just and right; for if every one observed moderation, they would not have disturbed and annoyed one another. They had their hot conflicts, because their lusts were allowed to prevail unchecked. It hence appears, that greater peace would have been among them, had every one abstained from doing wrong to others; but the vices which prevailed among them were so many attendants armed to excite contentions. He calls our faculties members. He takes lusts as designating all illicit and lustful desires or propensities which cannot be satisfied without doing injury to others.
 
@@ -1545,6 +4437,69 @@ The Jews, to whom St. James directed this epistle, had at that time great wars a
 From whence come wars and fightings among you?.... Which are to be understood, not of public and national wars, such as might be between the Jews and other nations at this time; for the apostle is not writing to the Jews in Judea, as a nation, or body politic, but to the twelve tribes scattered abroad, and to such of them as were Christians; nor were Christians in general as yet increased, and become such large bodies, or were whole nations become Christians, and much less at war one against another, which has been the case since; and which, when it is, generally speaking arises from a lust after an increase of power; from the pride and ambitious views of men, and their envy at the happiness of other princes and states: nor do these design theological debates and disputes, or contentions about religious principles; but rather lawsuits, commenced before Heathen magistrates, by the rich, to the oppression of the poor; see James 2:6 though it seems best of all to interpret them of those stirs and bustlings, strifes, contentions, and quarrels, about honours and riches; endeavouring to get them by unlawful methods, at least at the expense of their own peace, and that of others:
 
 come they not hence, even of your lusts that war in your members? as pride, envy, covetousness, ambition, &c. which, like so many soldiers, are stationed and quartered in the members of the body, and war against the soul; for in the believer, or converted man, however, there is as it were two armies; a law in the members, warring against the law of the mind; the flesh against the Spirit, and the Spirit against the flesh; and from this inward war arise external ones; or at least from the corruption of nature, which militates against all that is good, all quarrels and contentions, whether public or private, of a greater or lesser nature, and consequence, spring.
+
+## 4:1 :: poole
+Wars and fightings; either it may be understood properly of insurrections, and tumults, in which, possibly, some carnal professors might be engaged; or rather, strife and contention about outward things, wranglings among themselves, and going to law, especially before unbelieving judges, 1Co 6:1.
+
+Your lusts; Greek, pleasures, i.e. those lusts whereof pleasure is the end, which is therefore put for the lusts themselves: he means the over eager desire of riches, worldly greatness, carnal delights, Tit 3:3, where lusts and pleasures go together.
+
+That war; oppose and tumultuate against reason, conscience, grace, Rom 7:23; 1Pe 2:11.
+
+In your members; not only the members of the body, but faculties of the soul, exercised by them; all the parts of man unrenewed, Col 3:5, which are used as weapons of unrighteousness, Rom 6:13.
+
+## 4:1 :: barnes
+From whence come wars and fightings among you? - Margin, “brawlings.” The reference is to strifes and contentions of all kinds; and the question, then, as it is now, was an important one, what was their source or origin? The answer is given in the succeeding part of the verse. Some have supposed that the apostle refers here to the contests and seditions existing among the Jews, which afterwards broke out in rebellion against the Roman authority, and which led to the overthrow of the Jewish nation. But the more probable reference is to domestic broils, and to the strifes of sects and parties; to the disputes which were carried on among the Jewish people, and which perhaps led to scenes of violence, and to popular outbreaks among themselves. When the apostle says “among you,” it is not necessary to suppose that he refers to those who were members of the Christian church as actually engaged in these strifes, though he was writing to such; but he speaks of them as a part of the Jewish people, and refers to the contentions which prevailed among them as a people - contentions in which those who were Christian converts were in great danger of participating, by being drawn into their controversies, and partaking of the spirit of strife which existed among their countrymen. It is known that such a spirit of contention prevailed among the Jews at that time in an eminent degree, and it was well to put those among them who professed to be Christians on their guard against such a spirit, by stating the causes of all wars and contentions. The solution which the apostle has given of the causes of the strifes prevailing then, will apply substantially to all the wars which have ever existed on the earth.
+
+Come they not hence, even of your lusts? - Is not this the true source of all war and contention? The word rendered “lusts” is in the margin rendered “pleasures.” This is the usual meaning of the word (ἡδονὴ hēdonē); but it is commonly applied to the pleasures of sense, and thence denotes desire, appetite, lust. It may be applied to any desire of sensual gratification, and then to the indulgence of any corrupt propensity of the mind. The lust or desire of rapine, of plunder, of ambition, of fame, of a more extended dominion, I would be properly embraced in the meaning of the word. The word would equally comprehend the spirit which leads to a brawl in the street, and that which prompted to the conquests of Alexander, Caesar, or Napoleon. All this is the same spirit evinced on a larger or smaller scale.
+
+That war in your members - The word “member” (μέλος melos) denotes, properly, a limb or member of the body; but it is used in the New Testament to denote the members of the body collectively; that is, the body itself as the seat of the desires and passions, Rom 6:13, Rom 6:19; Rom 7:5, Rom 7:23; Col 3:5. The word war here refers to the conflict between those passions which have their seat in the flesh, and the better principles of the mind and conscience, producing a state of agitation and conflict. See the notes at Rom 7:23. Compare Gal 5:17. Those corrupt passions which have their seat in the flesh, the apostle says are the causes of war. Most of the wars which have occurred in the world can be traced to what the apostle here calls lusts. The desire of booty, the love of conquest, the ambition for extended rule, the gratification of revenge, these and similar causes have led to all the wars that have desolated the earth. Justice, equity, the fear of God, the spirit of true religion, never originated any war, but the corrupt passions of men have made the earth one great battle-field. If true religion existed among all men, there would be no more war. War always supposes that wrong has been done on one side or the other, and that one party or the other, or both, is indisposed to do right. The spirit of justice, equity, and truth, which the religion of Christ would implant in the human heart, would put an end to war forever.
+
+## 4:1 :: clarke
+CHAPTER IV.
+
+The origin of wars and contentions, and the wretched lot of
+
+those who are engaged in them, 1, 2.
+
+Why so little heavenly good is obtained, 3.
+
+The friendship of the world is enmity with God, 4, 5.
+
+God resists the proud, 6.
+
+Men should submit to God, and pray, 7, 8.
+
+Should humble themselves, 9, 10.
+
+And not speak evil of each other, 11, 12.
+
+The impiety of those who consult not the will of God, and
+
+depend not on his providence, 13-15.
+
+The sin of him who knows the will of God, and does not do it,
+
+16, 17.
+
+NOTES ON CHAP. IV.
+
+Verse 1. From whence come wars and fightings] About the time in which St. James wrote, whether we follow the earlier or the later date of this epistle, we find, according to the accounts given by Josephus, Bell. Jud. lib. ii. c. 17, c., that the Jews, under pretence of defending their religion, and procuring that liberty to which they believed themselves entitled, made various insurrections in Judea against the Romans, which occasioned much bloodshed and misery to their nation. The factions also, into which the Jews were split, had violent contentions among themselves, in which they massacred and plundered each other. In the provinces, likewise, the Jews became very turbulent particularly in Alexandria, and different other parts of Egypt, of Syria, and other places, where they made war against the heathens, killing many, and being massacred in their turn. They were led to these outrages by the opinion that they were bound by their law to extirpate idolatry, and to kill all those who would not become proselytes to Judaism. These are probably the wars and fightings to which St. James alludes; and which they undertook rather from a principle of covetousness than from any sincere desire to convert the heathen. See Macknight.
+
+Come they not hence - of your lusts] This was the principle from which these Jewish contentions and predatory wars proceeded, and the principle from which all the wars that have afflicted and desolated the world have proceeded. One nation or king covets another's territory or property; and, as conquest is supposed to give right to all the possessions gained by it, they kill, slay, burn, and destroy, till one is overcome or exhausted, and then the other makes his own terms; or, several neighbouring potentates fall upon one that is weak; and, after murdering one half of the people, partition among themselves the fallen king's territory; just as the Austrians, Prussians, and Russians have done with the kingdom of Poland! - a stain upon their justice and policy which no lapse of time can ever wash out.
+
+These wars and fightings could not be attributed to the Christians in that time; for, howsoever fallen or degenerate, they had no power to raise contentions; and no political consequence to enable them to resist their enemies by the edge of the sword, or resistance of any kind.
+
+## 4:1 :: trapp
+1 From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members?
+
+Ver. 1. From whence come wars] That is, word wars, needless and endless strifes and contentions. The Greek word πολεμοι properly signifies quarrels that cause much bloodshed.
+
+Among you] Being, 1. Brethren; and that one consideration should quash all quarrels; and should be like the angel that stayed Abraham’s hand when the blow was coming. 2. Scattered brethren, James 1:1; and should not misery breed unity? Is it not enough, that blows great store are dealt you by the common adversary, but your own must add to the violence? Surely all unkind and unchristian strifes would easily be composed, did we not forget that we are brethren and fellow sufferers.
+
+Even of your lusts] Gr. νδονων, of your pleasures, for wicked men take pleasure in unrighteousness, it is their meat and drink, Proverbs 4:17, they cannot sleep, nay, live without it, James 4:16. Look how Tartarians feed upon carrion with as great delight as we do upon venison; as the Turkish galley slaves eat opium as if it were bread, and as the maid in Pliny fed on spiders, and digested them into nourishment; so do sensualists feed upon sin’s murdering morsels, and swallow them down with delight.
+
+## 4:1 :: wesley
+From whence come wars and fightings - Quarrels and wars among you, quite opposite to this peace? Is it not from your pleasures - Your desires of earthly pleasures. Which war - Against your souls. In your members - Here is the first seat of the war. Hence proceeds the war of man with man, king with king, nation with nation.
 
 ## 4:2 :: calvin
 2 Ye lust, or covet, and have not. He seems to intimate that the soul of man is insatiable, when he indulges wicked lusts; and truly it is so; for he who suffers his sinful propensities to rule uncontrolled, will know no end to his lust. Were even the world given to him, he would wish other worlds to be created for him. It thus happens, that men seek torments which exceed the cruelty of all executioners. For that saying of Horace is true: The tyrants of Sicily found no torment greater than envy. Some copies have φονεύετε, “ye kill;” but I doubt not but that we ought to read, φθονεῖτε, “ye envy,” as I have rendered it; for the verb, to kill, does in no way suit the context. Ye fight: he does not mean those wars and fightings, which men engage in with drawn swords, but the violent contentions which prevailed among them. They derived no benefit from contentions of this kind, for he affirms that they received the punishment of their own wickedness. God, indeed, whom they owned not as the author of blessings, justly disappointed them. For when they contended in ways so unlawful, they sought to be enriched through the favor of Satan rather than through the favor of God. One by fraud, another by violence, one by calumnies, and all by some evil or wicked arts, strove for happiness. They then sought to be happy, but not through God. It was therefore no wonder that they were frustrated in their efforts, since no success can be expected except through the blessings of God alone.
@@ -1571,6 +4526,53 @@ have not--The lust of desire does not ensure the actual possession. Hence "ye ki
 
 ye have not, because ye ask not--God promises to those who pray, not to those who fight. The petition of the lustful, murderous, and contentious is not recognized by God as prayer. If ye prayed, there would be no "wars and fightings." Thus this last clause is an answer to the question, Jam 4:1, "Whence come wars and fightings?"
 
+## 4:2 :: poole
+Ye lust; passionately and greedily desire.
+
+And have not; either soon lose, or rather cannot get, what ye so lust after.
+
+Ye kill; some copies have it, ye envy, and many suppose that to be the better reading, as agreeing with the context, and with Jam 3:14; envy being the cause of strife there, and joined with emulation, or a desire of having, here. We read it according to other copies, ye kill, which, if he speaketh of wars in a proper sense, Jam 4:1, was, no doubt, the effect of them; and if he speak only of strife and contentions, yet they might proceed so far, that the death of some (though not intended) might be the consequent of them, and occasioned by them. Or, he may mean their murderous desires, killing men in their hearts, wishing for and gaping after their death, that they might gain by it; and this agrees with what he speaks of the frustration of their greedy desires, none being more frequently disappointed of their hopes than they that hope to be gainers by other men’s deaths.
+
+And disire to have; or, emulate, i.e. ambitiously affect to have what ye see others have, grieving that they should have more than you.
+
+And cannot obtain; viz; that which ye envy others’ having.
+
+Ye fight and war: you wrangle and quarrel with your neighbours for what they have, that ye may get it for yourselves.
+
+Yet ye have not; ye are still needy, though still craving; your lusts are infinite and insatiable in themselves, and no way helpful to you.
+
+Because ye ask not; viz. of God by prayer, who hath promised to give to them that ask, Mat 7:7, not to them that war and fight. Instead of humble seeking to God for what ye want, ye would extort it by force or fraud from one another.
+
+## 4:2 :: barnes
+Ye lust, and have not - That is, you wish to have something which you do not now possess, and to which you have no just claim, and this prompts to the effort to obtain it by force. You desire extension of territory, fame, booty, the means of luxurious indulgence, or of magnificence and grandeur, and this leads to contest and bloodshed. These are the causes of wars on the large scale among nations and of the contentions and strifes of individuals. The general reason is, that others have that which we have not, and which we desire to have; and not content with endeavoring to obtain it, if we can, in a peaceful and honest manner, and not willing to content ourselves without its possession, we resolve to secure it by force. Socrates is reported by Plato to have said on the day of his death, “nothing else but the body and its desires cause wars, seditions, and contests of every kind; for all wars arise through the possession of wealth.”
+
+Phaedo of Plato, by Taylor, London, 1793, p. 158. The system of wars in general, therefore, has been a system of great robberies, no more honest or honorable than the purposes of the foot-pad, and more dignified only because it involves greater skill and talent. It has been said that “to kill one man makes a murderer, to kill many makes a hero.” So it may be said, that to steal a horse, or to rob a house, makes a man a thief or burglar; to fire a dwelling subjects him to the punishment of arson; but to plunder kingdoms and provinces, and to cause cities, towns, and hamlets to be wrapped in flames, makes an illustrious conqueror, and gives a title to what is deemed a bright page in history. The one enrolls the name among felons, and consigns the perpetrator to the dungeon or the gibbet; the other, accompanied with no more justice, and with the same spirit, sends the name down to future times as immortal. Yet in the two the all-discerning eye of God may see no difference except in the magnitude of the crime, and in the extent of the injury which has been inflicted. In his way, and according to the measure of his ability, the felon who ends his life in a dungeon, or on the gibbet, is as worthy of grateful and honored remembrance as the conqueror triumphing in the spoils of desolated empires.
+
+Ye kill - Margin, or “envy.” The marginal reading “envy” has been introduced from some doubt as to the correct reading of the text, whether it should be φονεύτε phoneute, “ye kill,” or φθονεῖτε phthoneite, “ye envy.” The latter reading has been adopted by Erasmus, Schmidius, Luther, Beza, and some others, though merely from conjecture. There is no authority from the manuscripts for the change. The correct reading undoubtedly is, ye kill. This expression is probably to be taken in the sense of having a murderous disposition, or fostering a brutal and murderous spirit. It is not exactly that they killed or committed murder previous to “desiring to have,” but that they had such a covetous desire of the possessions of others as to produce a murderous and bloody temper. The spirit of murder was at the bottom of the whole; or there was such a desire of the possessions of others as to lead to the commission of this crime. Of what aggressive wars which have ever existed is not this true?
+
+Desire to have - That is, what is in the possession of others.
+
+And cannot obtain - By any fair and honest means; by purchase or negotiation: and this leads to bloody conquest. All wars might have been avoided if men had been content with what they had, or could rightfully obtain, and had not desired to have what was in the possession of others, which they could not obtain by honest and honorable means. Every war might have been avoided by fair and honorable negociation.
+
+Ye fight and war, yet ye have not, because ye ask not - Notwithstanding you engage in contentions and strifes, you do not obtain what you seek after. If you sought that from God which you truly need, you would obtain it, for he would bestow upon you all that is really necessary. But you seek it by contention and strife, and you have no security of obtaining it. He who seeks to gain anything by war seeks it in an unjust manner, and cannot depend on the divine help and blessing. The true way of obtaining anything which we really need is to seek it from God by prayer, and then to make use of just and fair means of obtaining it, by industry and honesty, and by a due regard for the rights of others. Thus sought, we shall obtain it if it would be for our good; if it is withheld, it will be because it is best for us that it should not be ours. In all the wars which have been waged on the earth, whether for the settlement of disputed questions, for the adjustment of boundaries, for the vindication of violated rights, or for the permanent extension of empire, how rare has it been that the object which prompted to the war has been secured! The course of events has shown that indisposed as men are to do justice, there is much more probability of obtaining the object by patient negotiation than there is by going to war.
+
+## 4:2 :: clarke
+Verse 2. Ye lust, and have not] Ye are ever covetous, and ever poor.
+
+Ye kill, and, desire to have] Ye are constantly engaged in insurrections and predatory wars, and never gain any advantage.
+
+Ye have not, because ye ask not.] Ye get no especial blessing from God as your fathers did, because ye do not pray. Worldly good is your god; ye leave no stone unturned in order to get it; and as ye ask nothing from God but to consume it upon your evil desires and propensities, your prayers are not heard.
+
+## 4:2 :: trapp
+2 Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not.
+
+Ver. 2. Ye lust and have not] viz. To the satisfying of your lusts; for that is an endless piece of work. Lust still cries Give, give; and is ever sick of a spiritual dropsy; the barren womb, the horseleech’s daughter, the grave, is nothing to this gulf, to this curse of unsatisfiableness.
+
+Because ye ask not] He must be of a sedate spirit that prays to purpose. How shall we think God will hear us when we hardly hear ourselves? Married couples must agree, that their prayers be not hindered, 1 Peter 3:7. There is no sowing in a storm; no taking medicine in a hot fit, as said before.
+
+## 4:2 :: wesley
+Ye kill - In your heart, for "he that hateth his brother is a murderer." Ye fight and war - That is, furiously strive and contend. Ye ask not - And no marvel; for a man full of evil desire, of envy or hatred, cannot pray.
+
 ## 4:3 :: calvin
 3 Ye seek and receive not. He goes farther: though they sought, yet they were deservedly denied; because they wished to make God the minister of their own lusts. For they set no bounds to their wishes, as he had commanded; but gave unbridled license to themselves, so as to ask those things of which man, conscious of what is right, ought especially to be ashamed. Pliny somewhere ridicules this impudence, that men so wickedly abuse the ears of God. The less tolerable is such a thing in Christians, who have had the rule of prayer given them by their heavenly Master. And doubtless there appears to be in us no reverence for God, no fear of him, in short, no regard for him, when we dare to ask of him what even our own conscience does not approve. James meant briefly this, — that our desires ought to be bridled: and the way of bridling them is to subject them to the will of God. And he also teaches us, that what we in moderation wish, we ought to seek from God himself; which if it be done, we shall be preserved from wicked contentions, from fraud and violence, and from doing any injury to others. James 4:4-6 4 Ye adulterers and adulteresses, know ye not that the friendship of the world is enmity with God? whosoever therefore will be a friend of the world is the enemy of God. 4 Adulteri et adulterae, an nescitis quod amicitia mundi inimictia Dei est? qui ergo voluerit amicus esse mundi, inimicus Dei constituitur. 5 Do ye think that the scripture saith in vain, The spirit that dwelleth in us lusteth to envy? 5 An putatis quod frustra dicat scriptura? An ad invidiam concupiscit spiritus qui habitat in nobis? 6 But he giveth more grace. Wherefore he saith, God resisteth the proud, but giveth grace unto the humble. 6 Quin majorem dat gratiam: —
 
@@ -1583,6 +4585,33 @@ that ye may consume it upon your lusts; indulge to intemperance and luxury; as t
 
 ## 4:3 :: jfb
 Some of them are supposed to say in objection, But we do "ask" (pray); compare Jam 4:2. James replies, It is not enough to ask for good things, but we must ask with a good spirit and intention. "Ye ask amiss, that ye may consume it (your object of prayer) upon (literally, 'in') your lusts (literally, 'pleasures')"; not that ye may have the things you need for the service of God. Contrast Jam 1:5 with Mat 6:31-32. If ye prayed aright, all your proper wants would be supplied; the improper cravings which produce "wars and fightings" would then cease. Even believers' prayers are often best answered when their desires are most opposed.
+
+## 4:3 :: poole
+Ye ask; he prevents an objection; q.d. Admit you do pray for the good things you want, or, though you pray for them.
+
+Ye ask amiss; though you pray for good things, yet you do not pray well, or in a right manner, not according to God’s will, 1Jo 5:14, and therefore ye are not to complain of not being heard.
+
+That ye may consume it upon your lusts; you pray for the things of this life only, that you may have wherewith to please the flesh, and gratify your carnal appetites, and so an evil end spoils good means; and while you would have God serve your lusts you lose your prayers.
+
+## 4:3 :: barnes
+Ye ask, and receive not - That is, some of you ask, or you ask on some occasions. Though seeking in general what you desire by strife, and without regard to the rights of others, yet you sometimes pray. It is not uncommon for men who go to war to pray, or to procure the services of a chaplain to pray for them. It sometimes happens that the covetous and the quarrelsome; that those who live to wrong others, and who are fond of litigation, pray. Such men may be professors of religion. They keep up a form of worship in their families. They pray for success in their worldly engagements, though those engagements are all based on covetousness. Instead of seeking property that they may glorify God, and do good; that they may relieve the poor and distressed; that they may be the patrons of learning, philanthropy, and religion, they do it that they may live in splendor, and be able to pamper their lusts. It is not indeed very common that persons with such ends and aims of life pray, but they sometimes do it; for, alas! there are many professors of religion who have no higher aims than these, and not a few such professors feel that consistency demands that they should observe some form of prayer. If such persons do not receive what they ask for, if they are not prospered in their plans, they should not set it down as evidence that God does not hear prayer, but as evidence that their prayers are offered for improper objects, or with improper motives.
+
+Because ye ask amiss - Ye do it with a view to self-indulgence and carnal gratification.
+
+That you may consume it upon your lusts - Margin, “pleasures.” This is the same word which is used in Jam 4:1, and rendered lusts. The reference is to sensual gratifications, and the word would include all that comes under the name of sensual pleasure, or carnal appetite. It was not that they might have a decent and comfortable living, which would not be improper to desire, but that they might have the means of luxurious dress and living; perhaps the means of gross sensual gratifications. Prayers offered that we may have the means of sensuality and voluptuousness, we have no reason to suppose God will answer, for he has not promised to hear such prayers; and it becomes every one who prays for worldly prosperity, and for success in business, to examine his motives with the closest scrutiny. Nowhere is deception more likely to creep in than into such prayers; nowhere are we more likely to be mistaken in regard to our real motives, than when we go before God and ask for success in our worldly employments.
+
+## 4:3 :: clarke
+Verse 3. Ye ask, and receive not] Some think that this refers to their prayers for the conversion of the heathen; and on the pretence that they were not converted thus; they thought it lawful to extirpate them and possess their goods.
+
+Ye ask amiss] κακως αιτεισθε. Ye ask evilly, wickedly. Ye have not the proper dispositions of prayer, and ye have an improper object. Ye ask for worldly prosperity, that ye may employ it in riotous living. This is properly the meaning of the original, ἱνα εν ταις ἡδοναις ὑμων δαπανησητε, That ye may expend it upon your pleasures. The rabbins have many good observations on asking amiss or asking improperly, and give examples of different kinds of this sort of prayer; the phrase is Jewish and would naturally occur to St. James in writing on this subject. Whether the lusting of which St. James speaks were their desire to make proselytes, in order that they might increase their power and influence by means of such, or whether it were a desire to cast off the Roman yoke, and become independent; the motive and the object were the same, and the prayers were such as God could not hear.
+
+## 4:3 :: trapp
+3 Ye ask, and receive not, because ye ask amiss, that ye may consume it upon your lusts.
+
+Ver. 3. Ye ask and receive not] Ye ask and miss, because ye ask amiss. It is the manner that makes or mars an action.
+
+## 4:3 :: wesley
+But if ye do ask, ye receive not, because ye ask amiss - That is, from a wrong motive.
 
 ## 4:4 :: calvin
 4 Ye adulterers. I connect this verse with the foregoing verses: for he calls them adulterers, as I think, metaphorically; for they corrupted themselves with the vanities of this world, and alienated themselves from God; as though he had said, that they had become degenerated, or were become bastards. We know how frequent, in Holy Scripture, is that marriage mentioned which God forms with us. He would have us, then, to be like a chaste virgin, as Paul says, (2 Corinthians 11:2.) This chastity is violated and corrupted by all impure affections towards the world. James, then, does not without reason compare the love of the world to adultery. They, then, who take his words literally, do not sufficiently observe the context: for he goes on still to speak against the lusts of men, which lead away those entangled with the world from God, as it follows, — The friendship of the world. He calls it the friendship of the world when men surrender themselves to the corruptions of the world, and become slaves to them. For such and so great is the disagreement between the world and God, that as much as any one inclines to the world, so much he alienates himself from God. Hence the Scripture bids us often to renounce the world, if we wish to serve God.
@@ -1609,6 +4638,69 @@ enmity--not merely "inimical"; a state of enmity, and that enmity itself. Compar
 
 whosoever . . . will be--The Greek is emphatic, "shall be resolved to be." Whether he succeed or not, if his wish be to be the friend of the world, he renders himself, becomes (so the Greek for "is") by the very fact, "the enemy of God." Contrast "Abraham the friend of God."
 
+## 4:4 :: poole
+Ye adulterers and adulteresses; he means adulterers and adulteresses in a spiritual sense, i.e. worldly-minded Christians, who being, by profession, married to the Lord, yet gave up those affections to the things of the world which were due to God only. The like expression is used, Mat 12:39; 16:4.
+
+Know ye not; ye ought to know, and cannot but know.
+
+That the friendship of the world; inordinate affection to the world, addictedness or devotedness to the things or men of the world.
+
+Is enmity with God; alienates the sole from God, and God from it, 1Jo 2:15.
+
+Whosoever therefore will be a friend of the world; if it be the purpose and resolution of a man’s heart to get in with the world, though perhaps he cannot obtain its favour; he courts it, though it be coy to him.
+
+Is the enemy of God; exerciseth hostility against God, by adhering to an interest so contrary to him.
+
+## 4:4 :: barnes
+Ye adulterers and adulteresses - These words are frequently used to denote those who are faithless towards God, and are frequently applied to those who forsake God for idols, Hos 3:1; Isa 57:3, Isa 57:7; Ezek. 16; 23. It is not necessary to suppose that the apostle meant that those to whom he wrote were literally guilty of the sins here referred to; but he rather refers to those who were unfaithful to their covenant with God by neglecting their duty to him, and yielding themselves to the indulgence of their own lusts and passions. The idea is, “You have in effect broken your marriage covenant with God by loving the world more than him; and, by the indulgence of your carnal inclinations, you have violated those obligations to self-mortification and self-denial to which you were bound by your religious engagements.” To convince them of the evil of this, the apostle shows them what was the true nature of that friendship of the world which they sought. It may be remarked here, that no terms could have been found which would have shown more decidedly the nature of the sin of forgetting the covenant vows of religion for the pleasures of the world, than those which the apostle uses here. It is a deeper crime to be unfaithful to God than to any created being; and it will yet be seen that even the violation of the marriage contract, great as is the sin, is a slight offence compared with unfaithfulness toward God.
+
+Know ye not that the friendship of the world - Compare 1Jo 2:15. The term world here is to be understood not of the physical world as God made it, for we could not well speak of the “friendship” of that, but of the community, or people, called “the world,” in contradistinction from the people of God. Compare Joh 12:31; 1Co 1:20; 1Co 3:19; Gal 4:3; Col 2:8. The “friendship of the world” (φιλία τοῦ κόσμου philia tou kosmou) is the love of that world; of the maxims which govern it, the principles which reign there, the ends that are sought, the amusements and gratifications which characterize it as distinguished from the church of God. It consists in setting our hearts on those things; in conforming to them; in making them the object of our pursuit with the same spirit with which they are sought by those who make no pretensions to religion. See the notes at Rom 12:2.
+
+Is enmity with God - Is in fact hostility against God, since that world is arrayed against him. It neither obeys his laws, submits to his claims, nor seeks to honor him. To love that world is, therefore, to be arrayed against God; and the spirit which would lead us to this is, in fact, a spirit of hostility to God.
+
+Whosoever therefore will be a friend of the world - “Whoever” he may be, whether in the church or out of it. The fact of being a member of the church makes no difference in this respect, for it is as easy to be a friend of the world in the church as out of it. The phrase “whosoever will” (βούληθῇ boulēthē) implies “purpose, intention, design.” It supposes that the heart is set on it; or that there is a deliberate purpose to seek the friendship of the world. It refers to that strong desire which often exists, even among professing Christians, to secure the friendship of the world; to copy its fashions and vanities; to enjoy its pleasures; and to share its pastimes and its friendships. Wherever there is a manifested purpose to find our chosen friends and associates there rather than among Christians; wherever there is a greater desire to enjoy the smiles and approbation of the world than there is to enjoy the approbation of God and the blessings of a good conscience; and wherever there is more conscious pain because we have failed to win the applause of the world, or have offended its votaries, and have sunk ourselves in its estimation, than there is because we have neglected our duty to our Saviour, and have lost the enjoyment of religion, there is the clearest proof that the heart wills or desires to be the “friend of the world.”
+
+Is the enemy of God - This is a most solemn declaration, and one of fearful import in its bearing on many who are members of the church. It settles the point that anyone, no matter what his professions, who is characteristically a friend of the world, cannot be a true Christian. In regard to the meaning of this important verse, then, it may be remarked:
+
+(1) That there is a sense in which the love of this world, or of the physical universe, is not wrong. That kind of love for it as the work of God, which perceives the evidence of his wisdom and goodness and power in the various objects of beauty, usefulness, and grandeur, spread around us, is not evil. The world as such - the physical structure of the earth, of the mountains, forests flowers, seas, lakes, and vales - is full of illustrations of the divine character, and it cannot be wrong to contemplate those things with interest, or with warm affection toward their Creator.
+
+(2) When that world, however, becomes our portion; when we study it only as a matter of science, without “looking through nature up to nature’s God;” when we seek the wealth which it has to confer, or endeavor to appropriate as our supreme portion its lands, its minerals, its fruits; when we are satisfied with what it yields, and when in the possession or pursuit of these things, our thoughts never rise to God; and when we partake of the spirit which rules in the hearts of those who avowedly seek this world as their portion, though we profess religion, then the love of the world becomes evil, and comes in direct conflict with the spirit of true religion.
+
+(3) The statement in this verse is, therefore, one of most fearful import for many professors of religion. There are many in the church who, so far as human judgment can go, are characteristically lovers of the world. This is shown:
+
+(a) by their conformity to it in all in which the world is distinguished from the church as such;
+
+(b) in their seeking the friendship of the world, or their finding their friends there rather than among Christians;
+
+(c) in preferring the amusements of the world to the scenes where spiritually-minded Christians find their chief happiness;
+
+(d) in pursuing the same pleasures that the people of the world do, with the same expense, the same extravagance, the same luxury;
+
+(e) in making their worldly interests the great object of living, and everything else subordinate to that.
+
+This spirit exists in all cases where no worldly interest is sacrificed for religion; where everything that religion peculiarly requires is sacrificed for the world. If this be so, then there are many professing Christians who are the “enemies of God.” See the notes at Phi 3:18. They have never known what is true friendship for him, and by their lives they show that they can be ranked only among his foes. It becomes every professing Christian, therefore, to examine himself with the deepest earnestness to determine whether he is characteristically a friend of the world or of God; whether he is living for this life only, or is animated by the high and pure principles of those who are the friends of God. The great Searcher of hearts cannot be deceived, and soon our appropriate place will be assigned us, and our final Judge will determine to which class of the two great divisions of the human family we belong - to those who are the friends of the world, or to those who are the friends of God.
+
+## 4:4 :: clarke
+Verse 4. Ye adulterers and adulteresses] The Jews, because of their covenant with God, are represented as being espoused to him; and hence their idolatry, and their iniquity in general, are represented under the notion of adultery. And although they had not since the Babylonish captivity been guilty of idolatry; according to the letter; yet what is intended by idolatry, having their hearts estranged from God, and seeking their portion in this life and out of God, is that of which the Jews were then notoriously guilty. And I rather think that it is in this sense especially that St. James uses the words. "Lo! they that are far from thee shall perish; thou hast destroyed all them that go a whoring from thee." But perhaps something more than spiritual adultery is intended. See Jas 4:9.
+
+The friendship of the world] The world was their god; here they committed their spiritual adultery; and they cultivated this friendship in order that they might gain this end.
+
+The word μοιχαλιδες, adulteresses, is wanting in the Syriac, Coptic, AEthiopic, Armenian, Vulgate, and one copy of the Itala.
+
+Whosoever-will be a friend of the world] How strange it is that people professing Christianity can suppose that with a worldly spirit, worldly companions, and their lives governed by worldly maxims, they can be in the favour of God, or ever get to the kingdom of heaven! When the world gets into the Church, the Church becomes a painted sepulchre; its spiritual vitality being extinct.
+
+## 4:4 :: trapp
+4 Ye adulterers and adulteresses, know ye not that the friendship of the world is enmity with God? whosoever therefore will be a friend of the world is the enemy of God.
+
+Ver. 4. Ye adulterers and adulteresses] You that have your hearts full of harlotry, that go a whoring from God after the creature, that mind only earthly things, Philippians 3:19, and woo this Mundus immundus, this Propudium, this vile strumpet the world, that lays forth her two breasts of profit and pleasure, and ensnareth many; for the which she must be burnt, as a whore, by the fire of the last day.
+
+Know ye not] Worldlings care not to know anything more than how to get, &c., their wits serve them not for better things; they cannot skill of these Scripture matters; they are brutishly ignorant of God and his will, of themselves and their duties.
+
+Is enmity with God] That such both hate God, and, interchangeably, are hated of God.
+
+## 4:4 :: wesley
+Ye adulterers and adulteresses - Who have broken your faith with God, your rightful spouse. Know ye not that the friendship or love of the world - The desire of the flesh, the desire of the eye, and the pride of life, or courting the favour of worldly men, is enmity against God? Whosoever desireth to be a friend of the world - Whosoever seeks either the happiness or favour of it, does thereby constitute himself an enemy of God; and can he expect to obtain anything of him?
+
 ## 4:5 :: calvin
 5 Do ye think. He seems to adduce from Scripture the next following sentence. Hence interpreters toil much, because none such, at least none exactly alike, is found in Scripture. But nothing hinders the reference to be made to what has been already said, that is, that the friendship of the world is adverse to God. Moreover; it has been rightly said, that this is a truth which occurs everywhere in Scripture. And that he has omitted the pronoun, which would have rendered the sentence clearer, is not to be wondered at, for, as it is evident, he is everywhere very concise. The Spirit, or, Does the Spirit? Some think that the soul of man is meant, and therefore read the sentence affirmatively, and according to this meaning, — that the spirit of man, as it is malignant, is so infected with envy, that it has ever a mixture of it. They, however, think better who regard the Spirit of God as intended; for it is he that is given to dwell in us. I then take the Spirit as that of God, and read the sentence as a question; for it was his object to prove, that because they envied they were not ruled by the Spirit of God; because he teaches the faithful otherwise; and this he confirms in the next verse, by adding that he giveth more grace For it is an argument arising from what is contrary. Envy is a proof or sign of malignity; but the Spirit of God proves himself to be bountiful by the affluence of his blessings. There is then nothing more repugnant to his nature than envy. In short, James denies that the Spirit of God rules where depraved lusts prevail, which excite to mutual contention; because it is peculiarly the office of the Spirit to enrich men more and more continually with new gifts. I will not stop to refute other explanations. Some give this meaning that the Spirit lusteth against envy; which is too harsh and forced. Then they say that God gives more grace to conquer and subdue lust. But the meaning I have given is more suitable and simple, — that he restores us by his bounty from the power of malignant emulation. The continuative particle δὲ is to be taken adversatively, for ἀλλὰ or ἀλλά γε; so have I rendered it quin, but. James 4:7-10 7 Submit yourselves therefore to God. Resist the devil, and he will flee from you. 7 Subjecti igitur estote Deo; Resistite diabolo, et fugiet a vobis; 8 Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded. 8 Appropinquate Deo, et appropinquabit vobis; mundate manus, peccatores; purificate corda duplici animo; 9 Be afflicted, and mourn, and weep: let your laughter be turned to mourning, and your joy to heaviness. 9 Affligimini, lugete et plorate; risus vester in luctum vertatur et gaudium in moerorem. 10 Humble yourselves in the sight of the Lord, and he shall lift you up. 10 Humiliamini coram Deo, et eriget vos.
 
@@ -1631,6 +4723,50 @@ the spirit that dwelleth in us lusteth to envy? that is, the depraved spirit of 
 in vain--No word of Scripture can be so. The quotation here, as in Eph 5:14, seems to be not so much from a particular passage as one gathered by James under inspiration from the general tenor of such passages in both the Old and New Testaments, as Num 14:29; Pro 21:20; Gal 5:17.
 
 spirit that dwelleth in us--Other manuscripts read, "that God hath made to dwell in us" (namely, at Pentecost). If so translated, "Does the (Holy) Spirit that God hath placed in us lust to (towards) envy" (namely, as ye do in your worldly "wars and fightings")? Certainly not; ye are therefore walking in the flesh, not in the Spirit, while ye thus lust towards, that is, with envy against one another. The friendship of the world tends to breed envy; the Spirit produces very different fruit. ALFORD attributes the epithet "with envy," in the unwarrantable sense of jealously, to the Holy Spirit: "The Spirit jealously desires us for His own." In English Version the sense is, "the (natural) spirit that hath its dwelling in us lusts with (literally, 'to,' or 'towards') envy." Ye lust, and because ye have not what ye lust after (Jam 4:1-2), ye envy your neighbor who has, and so the spirit of envy leads you on to "fight." James also here refers to Jam 3:14, Jam 3:16.
+
+## 4:5 :: poole
+Do ye think that the Scripture saith in vain? Greek, emptily, or vainly, i.e. to no purpose. This question hath the force of a negation, q.d. It doth not speak in vain.
+
+Question. What is it which the Scripture doth not speak in vain?
+
+Answer. Either those truths he had been speaking of before, particularly in the former verse, that the friendship of the world is enmity with God; or, that which follows in this verse, the spirit that dwelleth in us, & c.
+
+The spirit that dwelleth in us; either the Spirit of God, who is said to dwell in believers, 1Co 3:16,17; or the spirit of men, viz. as defiled by sin, and acted by the devil, who works in men while children of disobedience; and then it is the same as corrupt nature.
+
+Lusteth to envy; either is vehemently carried out to envy, or makes us lust, and carrieth us out to it; or lusteth against envy: so the Greek preposition is often used, as Luk 20:19; Eph 6:11; Heb 12:4. Under envy he comprehends all other fleshly lusts, but instanceth in this particularly, as having been speaking of it before, Jam 3:14,16; and because it hath so near a connection with other lusts, whereof it is the cause, or concomitant, and so is a principal member of the old man. This latter clause may either be read interrogatively or affirmatively; and then according as we take spirit, either for the Spirit of God, or the human spirit, the sense of the words may be either:
+
+1. Doth the Spirit of God, that dwelleth in us, lust unto envy, i.e. incline and dispose us to so base an affection? The answer is understood: No, and confirmed by the next words, he giveth more grace, gives freely, liberally, and therefore doth not make us envy others any good they have. Nothing is more contrary to the Spirit of God, who abounds in his gifts to us, than to make us envy others theirs. Or:
+
+2. We may understand it without any interrogation, taking the preposition to signify, against; and then the sense is: That good Spirit which is in us teacheth us better things than strife and envy, &c., for it lusteth against envy, i.e. makes us lust against it, carries out our hearts to hate and resist it. And this well agrees with what follows; The Spirit, &c., lusts against envy, but he gives more grace, viz. than to envy the good f others. Or:
+
+3. If spirit here be understood of the spirit of man, corrupt nature, the sense is plain, as the words lie; man’s spirit (especially by the instigation of the devil) lusts, or strongly inclines, to envy, and consequently to other wickednesses, but he (that is, God, Jam 4:4) gives more grace.
+
+Question. Where is any such sentence to be found in the Scripture?
+
+Answer. No where in so many words; but which soever of these ways we take the words, we find the sense in the Scripture. Joshua’s envying Eldad and Medad’s prophesying, for Moses’s sake, seems to be an instance of this lust, Num 11:29, (compared with Gen 6:5; 8:21, where the general inclination of man’s heart by nature is said to be evil), and Moses’s not envying them an instance of the two former.
+
+## 4:5 :: barnes
+Do ye think that the Scripture saith in vain - Few passages of the New Testament have given expositors more perplexity than this. The difficulty has arisen from the fact that no such passage as that which seems here to be quoted is found in the Old Testament; and to meet this difficulty, expositors have resorted to various conjectures and solutions. Some have supposed that the passage is spurious, and that it was at first a gloss in the margin, placed there by some transcriber, and was then introduced into the text; some that the apostle quotes from an apocryphal book; some, that he quotes the general spirit of the Old Testament rather than any particular place; some regard it not as a quotation, but read the two members separately, supplying what is necessary to complete the sense, thus: “Do you think that the Scripture speaks in vain, or without a good reason, when it condemns such a worldly temper? No; that you cannot suppose. Do you imagine that the Spirit of God, which dwelleth in us Christians, leads to covetousness, pride, envy? No. On the contrary, to such as follow his guidance and direction, he gives more abundant grace and favor.” This is the solution proposed by Benson, and adopted by Bloomfield. But this solution is by no means satisfactory. Two things are clear in regard to the passage:
+
+(1) That James meant to adduce something that was said somewhere, or which could be regarded as a quotation, or as authority in the case, for he uses the formula by which such quotations are made; and,
+
+(2) That he meant to refer, not to an apocryphal book, but to the inspired and canonical Scriptures, for he uses a term ἡ γραφὴ hē graphē - the Scripture) which is everywhere employed to denote the Old Testament, and which is nowhere applied to an apocryphal book, Mat 21:42; Mat 22:29; Mat 26:54, Mat 26:56; Joh 2:22; Joh 5:39; Joh 7:38, Joh 7:42; Joh 10:35, et al. The word is used more than fifty times in the New Testament, and is never applied to any books but those which were regarded by the Jews as inspired, and which constitute now the Old Testament, except in 2Pe 3:16, where it refers to the writings of Paul. The difficulty in the case arises from the fact that no such passage as the one here quoted is found in so many words in the Old Testament, nor any of which it can fairly be regarded as a quotation. The only solution of the difficulty which seems to me to be at all satisfactory, is to suppose that the apostle, in the remark made here in the form of a quotation, refers to the Old Testament, but that he had not his eye on any particular passage, and did not mean to quote the words literally, but meant to refer to what was the current teaching or general spirit of the Old Testament; or that he meant to say that this sentiment was found there, and designed himself to embody the sentiment in words, and to put it into a condensed form.
+
+His eye was on envy as at the bottom of many of the contentions and strifes existing on earth, Jam 3:16, and of the spirit of the world which prevailed everywhere, Jam 4:4; and he refers to the general teaching of the Old Testament that the soul is by nature inclined to envy; or that this has a deep lodgement in the heart of man. That truth which was uttered every where in the Scriptures, was not taught “in vain.” The abundant facts which existed showing its developement and operation in contentions, and wars, and a worldly spirit, proved that it was deeply imbedded in the human soul. This general truth, that man is prone to envy, or that there is much in our nature which inclines us to it, is abundantly taught in the Old Testament. Ecc 4:4, “I considered all travail, and every right work, that for this a man is envied of his neighbor.” Job 5:2, “wrath killeth, and envy slayeth the silly one.” Pro 14:30, “envy is the rottenness of the bones.” Pro 27:4, “who is able to stand before envy?” For particular instances of this, and the effects, see Gen 26:14; Gen 30:1; Gen 37:11; Psa 106:16; Psa 73:3. These passages prove that there is a strong propensity in human nature to envy, and it was in accordance with the design of the apostle to show this. The effects of envy to which be himself referred evinced the same thing, and demonstrated that the utterance given to this sentiment in the Old Testament was not “in vain,” or was not false, for the records in the Old Testament on the subject found a strong confirmation in the wars and strifes and worldliness of which he was speaking.
+
+Saith in vain - Says falsely;” that is, the testimony thus borne is true. The apostle means that what was said in the Old Testament on the subject found abundant confirmation in the facts which were continually occurring, and especially in those to which he was adverting.
+
+The spirit that dwelleth in us - Many have supposed that the word “spirit” here refers to the Holy Spirit, or the Christian spirit; but in adopting this interpretation they are obliged to render the passage, “the spirit that dwells in us lusteth against envy,” or tends to check and suppress it. But this interpretation is forced and unnatural, and one which the Greek will not well bear. The more obvious interpretation is to refer it to our spirit or disposition as we are by nature, and it is equivalent to saying that we are naturally prone to envy.
+
+Lusteth to envy - Strongly tends to envy. The margin is “enviously,” but the sense is the same. The idea is, that there is in man a strong inclination to look with dissatisfaction on the superior happiness and prosperity of others; to desire to make what they possess our own; or at any rate to deprive them of it by detraction, by fraud, or by robbery. It is this feeling which leads to calumny, to contentions, to wars, and to that strong worldly ambition which makes us anxious to surpass all others, and which is so hostile to the humble and contented spirit of religion. He who could trace all wars and contentions and worldly plans to their source - all the schemes and purposes of even professed Christians, that do so much to mar their religion and to make them worldly-minded, to their real origin - would be surprised to find how much is to be attributed to envy. We are pained that others are more prosperous than we are; we desire to possess what others have, though we have no right to it; and this leads to the various guilty methods which are pursued to lessen their enjoyment of it, or to obtain it ourselves, or to show that they do not possess as much as they are commonly supposed to. This purpose will be accomplished if we can obtain more than they have; or if we can diminish what they actually possess; or if by any statements to which we can give currency in society, the general impression shall be that they do not possess as much wealth, domestic peace, happiness, or honor, as is commonly supposed - for thus the spirit of envy in our bosoms will be gratified.
+
+## 4:5 :: trapp
+5 Do ye think that the scripture saith in vain, The spirit that dwelleth in us lusteth to envy?
+
+Ver. 5. That the Scripture saith in vain] No, it doth not only say, but do; not only convince us that an evil and an envious spirit possesseth us (such a spirit as lusteth to have other men’s abilities eclipsed, that so our candle might shine alone), but also it giveth more grace; it not only convinceth, but converteth the soul, Psalms 19:7. It causeth a man to rejoice heartily in the good parts of others; and this is more than to excel others in any excellence if this be wanting.
+
+## 4:5 :: wesley
+Do you think that the scripture saith in vain - Without good ground. St. James seems to refer to many, not any one particular scripture. The spirit of love that dwelleth in all believers lusteth against envy - Gal 5:17; is directly opposite to all those unloving tempers which necessarily flow from the friendship of the world.
 
 ## 4:6 :: burkitt
 The sin of envy being censured before, our apostle next condemns the sin of pride; he uses a military term when he tells us, the God resisted the proud; it signifies, that he sees himself as in battle array against the proud, in a direct oppositon to him; there are no sort of sinners whom God sets himself so much against to punish and plague as proud sinners: such are wholly out of his favour; he beholdeth them afar off, and they are the subjects of his high displeasure; like naked men in an army, they stand exposed to his wrath, they have no shelter, nothing to keep off the threatening from them: for there can be no shelter from divine wrath, but in divine love. There are two eminent works of divine providence in the world, the one is to lift us and exalt the humble, the other is to abase and pull down the proud; some pride themselves in their natural parts, others in their acquired parts; some in their moral virues and evangelical graces, others in their holy duties and spiritual performances; we seldom do well, but we think too well of ourselves. Learn hence, that pride is a common sin, and provoking; yea, a very provoking sin, and so must needs be, because it is an usurpation of the place and power of God, and sets itself against all the commands and threatenings of God: God resisteth the proud, but he giveth grace to the humble: grace, that is, 1. Favour; the humble shall have his favour, and the proud his frowns. 2. God giveth grace, that is, more grace, farther measures of grace, to the humble: as we lay up our richest wines in the lowest cellars so does God lodge his choicest graces in humble and lowly hearts; he giveth not only grace, but more grace, to the humble; such as are low in their own eyes, are under the special protection and direction of the Most High God.
@@ -1657,6 +4793,67 @@ the proud--The Greek means in derivation one who shows himself above his fellows
 
 the humble--the unenvious, uncovetous, and unambitious as to the world. Contrast Jam 4:4.
 
+## 4:6 :: poole
+But he; either the Spirit of God, if spirit in the former verse be understood of the Spirit of God; or God, if spirit be there taken for the spirit of man.
+
+Giveth more grace; either, though we, according to our natural inclination, be envious, yet God (or his Spirit) is bountiful and liberal; or God gives to those that are renewed, more grace than to be hurried on by their own old spirit, to envy, strife, and suchlike lusts.
+
+Wherefore he saith; God saith, viz. in the Spripture: or it may be taken indefinitely, and impersonally, for, it is said. The particular place he refers to, is Pro 3:34, according to the translation of the LXX., which not only James, but other New Testament writers, frequently follow.
+
+God resisteth; it is a military term: God sets himself, as in battle, against the proud, defying, beating down, exposing to contempt, and destroying them; he is so far from giving them more gifts, that he rather spoils them, as sworn enemies, of what they have.
+
+The proud; those that by reason of the gifts God hath given them, lift themselves above others: Solomon, in the parallel place, calls them scorners; it being the usual guise of those that think over-well of themselves, to despise others, and even contemn the warnings and judgments of God himself, which may well draw him out to fight against them.
+
+But giveth grace unto the humble; not only gives favour and honour in the sight of men to those that are lowly in their own eyes, but especially furnisheth them with grace for the overcoming and mortifying their carnal desires and remaining corruptions.
+
+## 4:6 :: barnes
+But he giveth more grace - The reference here is undoubtedly to God. Some have regarded this clause as a continuation of the quotation in the previous verse, but it is rather to be considered as a declaration of the apostle himself. The writer had just spoken of envy, and of the crimes which grew out of it. He thought of the wars and commotions of the earth, and of the various lusts which reigned among men. In the contemplation of these things, it seems suddenly to have occurred to him that all were not under the influence of these things; that there were cases where men were restrained, and where a spirit opposite to these things prevailed. Another passage of Scripture struck his mind, containing the truth that there was a class of men to whom God gave grace to restrain these passions, and to subdue these carnal propensities. They were the humble, in contradistinction to the proud; and he states the fact that “God giveth more grace;” that is, that in some instances he confers more grace than in the cases referred to; to some he gives more grace to overcome their evil passions, and to subdue their corrupt inclinations, than he does to others. The meaning may be thus expressed: - “It is true that the natural spirit in man is one that tends to envy, and thus leads to all the sad consequences of envy. But there are instances in which higher grace or favor is conferred; in which these feelings are subdued, and these consequences are prevented. They are not indeed to be found among the proud, whom God always resists; but they are to be found among the meek and the humble. Wherefore submit yourselves to his arrangements; resist the devil; draw nigh to God; purify yourselves, and weep over your past offences, and you shall find that the Lord will lift you up, and bestow his favor upon you,” Jam 4:10.
+
+Wherefore he saith - The reference here is to Pro 3:34, “Surely he scorneth the scorners; but he giveth grace unto the lowly.” The quotation is made exactly from the Septuagint, which, though not entirely literal, expresses the sense of the Hebrew without essential inaccuracy. This passage is also quoted in 1Pe 5:5.
+
+God resisteth the proud - The proud are those who have an inordinate self-esteem; who have a high and unreasonable conceit of their own excellence or importance. This may extend to anything; to beauty, or strength, or attainments, or family, or country, or equipage, or rank, or even religion. A man may be proud of anything that belongs to him, or which can in any way be construed as a part of himself, or as pertaining to him. This does not, of course, apply to a correct estimate of ourselves, or to the mere knowledge that we may excel others. One may know that he has more strength, or higher attainments in learning or in the mechanic arts, or greater wealth than others, and yet have properly no pride in the case. He has only a correct estimate of himself, and he attaches no undue importance to himself on account of it. His heart is not lifted up; he claims no undue deference to himself; he concedes to all others what is their due; and he is humble before God, feeling that all that he has, and is, is nothing in his sight. He is willing to occupy his appropriate place in the sight of God and men, and to be esteemed just as he is. Pride goes beyond this, and gives to a man a degree of self-estimation which is not warranted by anything that he possesses. God looks at things as they are; and hence he abhors and humbles this arrogant claim, Lev 26:19; Job 33:17; Psa 59:12; Pro 8:13; Pro 16:18; Pro 29:13; Isa 23:9; Isa 28:1; Dan 4:37; Zec 10:11. This resistance of pride he shows not only in the explicit declarations of his word, but in the arrangements of his providence and grace:
+
+In his providence, in the reverses and disappointments which occur; in the necessity of abandoning the splendid mansion which we had built, or in disappointing us in some favorite plan by which our pride was to be nurtured and gratified. (2)In sickness, taking away the beauty and strength on which we had so much valued ourselves, and bring us to the sad condition of a sick bed.
+
+(3)In the grave, bringing us down to corruption and worms. Why should one be proud who will soon become so offensive to his best friends that they will gladly hide him in the grave?
+
+(4)In the plan of salvation he opposes our pride. Not a feature of that plan is fitted to foster pride, but all is adapted to make us humble.
+
+(a) The necessity for the plan - that we are guilty and helpless sinners;
+
+(b) the selection of a Saviour - one who was so poor, and who was so much despised by the world, and who was put to death on a cross;
+
+(c) our entire dependence on him for salvation, with the assurance that we have no merit of our own, and that salvation is all of grace;
+
+(d) the fact that we are brought to embrace it only by the agency of the Holy Spirit, and that if we were left to ourselves we should never have one right thought or holy desire - all this is fitted to humble us, and to bring us low before God. God has done nothing to foster the self-estimation of the human heart; but how much has he done to “stain the pride of all glory? See the notes at Isa 23:9.
+
+But giveth grace unto the humble - The meaning is, that he shows them favor; he bestows upon them the grace needful to secure their salvation. This he does:
+
+(1)Because they feel their need of his favor;
+
+(2)Because they will welcome his teaching and value his friendship;
+
+(3)Because all the arrangements of his grace are adapted only to such a state of mind. You cannot teach one who is so wise that he already supposes he knows enough; you cannot bestow grace on one who has no sense of the need of it. The arrangements of salvation are adapted only to an humble heart.
+
+## 4:6 :: clarke
+Verse 6. But he giveth more grace] μειζονα χαριν, A greater benefit, than all the goods that the world can bestow; for he gives genuine happiness, and this the world cannot confer. May this be St. James' meaning?
+
+God resisteth the proud] αντιτασσεται. Sets himself in battle array against him.
+
+Giveth grace unto the humble.] The sure way to please God is to submit to the dispensation of his grace and providence; and when a man acknowledges him in all his ways, he will direct all his steps. The covetous man grasps at the shadow, and loses the substance.
+
+## 4:6 :: trapp
+6 But he giveth more grace. Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.
+
+Ver. 6. But he giveth] Or, "it," that is, the Scripture "giveth," &c., transforming us into the same image, and conforming us to the heavenly pattern by the Spirit that breatheth in it.
+
+God resisteth the proud] Gr. αντιτασσεται, "setteth himself in battle array against such," above all other sorts of sinners, as invaders of his territories, and foragers or plunderers of his chief treasures. Pray therefore to be preserved from the perilous pinnacle of self-exaltation. God defieth such as deify themselves; he knoweth them afar off, Psalms 138:6, he cannot abide the sight of them. Neither need we wonder, since (as Boetius well observeth) whereas all other vices fly from God, pride lets fly at him; yea, flies in his face, and seeks to dethrone him; as we see in that proud prince of Tyre, Ezekiel 28:2, who thought himself first wiser than Daniel, Ezekiel 28:3; then, that he exceeded the high priest in all his ornaments, Ezekiel 28:13; then, he thought himself to be above Adam, Ezekiel 28:13; then above the cherubims, Ezekiel 28:14; and lastly, he said he was God himself, and sat in the seat of God. So the pope, 2 Thessalonians 2:4.
+
+But giveth grace to the humble] Humility is both a grace, and a vessel to receive grace. God poureth the oil of his grace into broken vessels, contrite spirits.
+
+## 4:6 :: wesley
+But he giveth greater grace - To all who shun those tempers. Therefore it - The scripture. Saith, God resisteth the proud - And pride is the great root of all unkind affections. Prov 3:34
+
 ## 4:7 :: calvin
 7 Submit yourselves. The submission which he recommends is that of humility; for he does not exhort us generally to obey God, but requires submission; for the Spirit of God rests on the humble and the meek. (Isaiah 57:15.) On this account he uses the illative particle. For as he had declared that God’s Spirit is bountiful in increasing his gifts, he hence concludes that we ought to lay aside envy, and to submit to God. Many copies have introduced here the following sentence: “Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.” But in others it is not found. Erasmus suspects that it was first a note in the margin, and afterwards crept into the text. It may have been so, though it is not unsuitable to the passage. For what some think, that it is strange that what is found only in Peter, should be quoted as Scripture, may be easily disposed of. But I rather conjecture that this sentence which accords with the common doctrine of Scripture, had become then a sort of proverbial saying common among the Jews. And, indeed, it is no more than what is found in Psalm 18:27, “The humble O Lord, thou wilt save; and the eyes of the proud wilt thou cast down:” and similar sentences are found in many other passages. Resist the devil. He shews what that contention is which we ought to engage in, as Paul says, that our contest is not with flesh and blood, but he stimulates us to a spiritual fight. Then, after having taught us meekness towards men, and submission towards God, he brings before us Satan as our enemy, whom it behooves us to fight against. However, the promise which he adds, respecting the fleeing of Satan, seems to be refuted by daily experience; for it is certain, that the more strenuously any one resists, the more fiercely he is urged. For Satan, in a manner, acts playfully, when he is not in earnest repelled; but against those who really resist him, he employs all the strength he possesses. And further, he is never wearied with fighting; but when conquered in one battle, he immediately engages in another. To this I reply, that fleeing is to be taken here for putting to flight, or routing. And, doubtless, though he repeats his attacks continually, he yet always departs vanquished.
 
@@ -1677,6 +4874,39 @@ Submit to . . . God--so ye shall be among "the humble," Jam 4:6; also Jam 4:10; 
 Resist . . . devil--Under his banner pride and envy are enlisted in the world; resist his temptations to these. Faith, humble prayers, and heavenly wisdom, are the weapons of resistance. The language is taken from warfare. "Submit" as a good soldier puts himself in complete subjection to his captain. "Resist," stand bravely against.
 
 he will flee--Translate, "he shall flee." For it is a promise of God, not a mere assurance from man to man [ALFORD]. He shall flee worsted as he did from Christ.
+
+## 4:7 :: poole
+Submit yourselves therefore to God; viz. voluntarily and freely, and that not only in a way of obedience to all his commands, but (which is chiefly meant here) in a way of humility, and sense of your weakness, and emptiness, and need of his grace.
+
+Therefore; both because of the danger of pride, (opposed in the former verse to humility), he resisteth the proud; and because of the benefit that comes by humility, he giveth grace to the humble.
+
+Resist, by faith, and the rest of the spiritual armour, Eph 6:13,14, &c. Or, resist, i.e. comply not with his motions and temptations.
+
+The devil; the head and leader of fleshly lusts. These likewise are military terms. Having spoken before of strife and contention, he directs here with whom we may, and with whom we may not, contend. He had commended modesty toward men, they are our equals, we must not lift ourselves above them, nor envy nor strive with them; here he adviseth to submission to God as our supreme Governor, we must not contend with him; and to open war with the devil as our great enemy, our contention must be with him.
+
+And he will flee from you; as to that particular assault in which you resist him; and though he return again, and tempt you again, yet you still resisting, he will still be overcome; ye are never conquered so long as you do not consent.
+
+## 4:7 :: barnes
+Submit yourselves therefore to God - That is, in his arrangements for obtaining his favor. Yield to what he has judged necessary for your welfare in the life that is, and your salvation in the life to come. The duty here enjoined is that of entire acquiescence in the arrangements of God, whether in his providence or grace. All these are for our good, and submission to them is required by the spirit of true humility. The object of the command here, and in the succeeding injunctions to particular duties, is to show them how they might obtain the grace which God is willing to bestow, and how they might overcome the evils against which the apostle had been endeavoring to guard them. The true method of doing this is by submitting ourselves in all things to God.
+
+Resist the devil, and he will flee from you - While you yield to God in all things, you are to yield to the devil in none. You are to resist and oppose him in whatever way he may approach you, whether by allurements, by flattering promises, by the fascinations of the world, by temptation, or by threats. See 1Pe 5:9. Satan makes his way, and secures his triumphs, rather by art, cunning, deception, and threatenings, than by true courage; and when opposed manfully, he flies. The true way of meeting him is by direct resistance, rather than by argument; by steadfastly refusing to yield in the slightest degree, rather than by a belief that we can either convince him that he is wrong, or can return to virtue when we have gone a certain length in complying with his demands. No one is safe who yields in the least to the suggestions of the tempter; there is no one who is not safe if he does not yield. A man, for example, is always safe from intemperance if he resists all allurements to indulgence in strong drink, and never yields in the slightest degree; no one is certainly safe if he drinks even moderately.
+
+## 4:7 :: clarke
+Verse 7. Submit - to God] Continue to bow to all his decisions, and to all his dispensations.
+
+Resist the devil] He cannot conquer you if you continue to resist. Strong as he is, God never permits him to conquer the man who continues to resist him; he cannot force the human will. He who, in the terrible name of JESUS, opposes even the devil himself, is sure to have a speedy and glorious conquest. He flees from that name, and from his conquering blood.
+
+## 4:7 :: trapp
+7 Submit yourselves therefore to God. Resist the devil, and he will flee from you.
+
+Ver. 7. Submit yourselves therefore to God] Gr. υποταγητε, set yourselves under him, not above him; as the proud person doth, James 4:6. Sit at his feet to receive his law, as scholars sat at the feet of their teachers, {Deuteronomy 33:3} {See Trapp on "Deuteronomy 33:3"} obey him as your superior in all things; say to him, Iussa sequi tam velle mihi quam posse necesse est.
+
+Resist the devil] i.e. Worldly and fleshly lusts stirred up by the devil, Ephesians 4:26. Lust resisted is sin materially, not formally; for the guilt is done away, in that we do not allow it, but abhor it, as some are of the opinion. (Mr Capell on Tempt.)
+
+And he will flee from you] He is but a coward therefore; for like the crocodile, if you follow him he fleeth, if you flee from him he followeth you. In all other fights, the first encounter is sharpest, but here, essiest; for the old serpent having his head bruised and crushed, cannot now so easily thrust in his mortal sting, unless we dally with him, and so lay ourselves open. Est Leo si fugias: si stas, quasi musca recedit.
+
+## 4:7 :: wesley
+Therefore by humbly submitting yourselves to God, resist the devil - The father of pride and envy.
 
 ## 4:8 :: calvin
 8 Draw nigh to God. He again reminds us that the aid of God will not be wanting to us, provided we give place to him. For when he bids us to draw nigh to God, that we may know him to be near to us, he intimates that we are destitute of his grace, because we withdraw from him. But as God stands on our side, there is no reason to fear succumbing. But if any one concludes from this passage, that the first part of the work belongs to us, and that afterwards the grace of God follows, the Apostle meant no such thing; for though we ought to do this, yet it does [not] immediately follow that we can. And the Spirit of God, in exhorting us to our duty, derogates nothing from himself, or from his own power; but the very thing he bids us to do, he himself fulfills in us. In short, James meant no other thing in this passage, than that God is never wanting to us, except when we alienate ourselves from him. He is like one who brings the hungry to a table and the thirsty to a fountain. There is this difference, that our steps must be guided and sustained by the Lord, for our feet fail us. But what some cavil at, and say, that God’s grace is secondary to our preparation, and as it were the waiting-maid, is only frivolous; for we know that it is no new thing that he adds now to former graces and thus enriches more and more those to whom he has already given much. Cleanse your hands. He here addresses all those who were alienated from God and he does not refer to two sorts of men, but he calls the same sinners and double-minded Nor does he understand every kind of sinners, but the wicked and those of a corrupt life. It is said in John 9:3, “God does not hear sinners;” in the same sense a woman is called a sinner by Luke. (Luke 7:39.) It is said by the same and the other evangelists, “He drinketh and eateth with sinners.” He, therefore, does not smite all indiscriminately to that sort of repentance mentioned here, but those who are wicked and corrupt in heart, and whose life is base and flagitious or at least wicked; it is from these he requires a purity of heart and outward cleanliness. We hence learn what is the true character of repentance. It is not only an outward amendment of life, but its beginning is the cleansing of the heart. It is also necessary on the other hand that the fruits of inward repentance should appear in the brightness of our works.
@@ -1700,6 +4930,55 @@ purify . . . hearts--literally "make chaste" of your spiritual adultery (Jam 4:4
 
 double-minded--divided between God and the world. The "double-minded" is at fault in heart; the sinner in his hands likewise.
 
+## 4:8 :: poole
+Draw nigh to God; by faith, which is a coming to God, Heb 7:25; by true repentance, which is a returning to God, Hos 14:1; Mal 3:7; and by fervent prayer to him for the help of his grace, Psa 25:1.
+
+And he will draw nigh to you; by the manifestation of his grace and favour to you, particularly giving you strength against the devil and your lusts.
+
+Cleanse your hands; reform your actions, amend your lives. Hands, the principal instruments of bodily actions, being put for the actions themselves; cleanness of hands signifies the innocency of the outward conversation, Job 22:30; Psa 24:4; 26:6; Isa 33:15,16.
+
+Ye sinners; you that are openly and notoriously vicious, whose wickedness appears in your ordinary practices: so such are called, Mat 11:19; Mar 2:15; Luk 7:37; 15:2; Joh 9:31.
+
+And purify your hearts; your thoughts and inward affections, from whence the evils of your outward actions proceed, Isa 60:7; see 1Pe 1:22; 1Jo 3:3.
+
+Ye double minded; either by the former he understands the profane, and by these, hypocrites, or the same by both, viz. such as had wicked hearts, and led wicked lives; only he shows wherein true repentance consists, viz. in the reformation both of the inward and outward man.
+
+## 4:8 :: barnes
+Draw nigh to God, and he will draw nigh to you - Compare 2Ch 15:2. This declaration contains a great and important principle in religion. If we wish the favor of God, we must come to him; nor can we hope for his mercy, unless we approach him and ask him for it. We cannot come literally any nearer to God than we always are, for he is always round about us; but we may come nearer in a spiritual sense. We may address him directly in prayer; we may approach him by meditation on his character; we may draw near to him in the ordinances of religion. We can never hope for his favor while we prefer to remain at a distance from him; none who in fact draw near to him will find him unwilling to bestow on them the blessings which they need.
+
+Cleanse your hands, ye sinners - There may possibly be an allusion here to Isa 1:15-16; “Your hands are full of blood; wash you, make you clean; put away the evil of your doings from before mine eyes; cease to do evil.” The heart is the seat of motives and intentions - that by which we devise anything; the hands, the instruments by which we execute our purposes. The hands here are represented as defiled by blood, or by acts of iniquity. To wash or cleanse the hands was, therefore, emblematic of putting away transgression, Mat 27:24. Compare Deu 21:6; Psa 26:6. The heathen and the Jews were accustomed to wash their hands before they engaged in public worship. The particular idea here is, that in order to obtain the favor of God, it is necessary to put away our sins; to approach him with a desire to be pure and holy. The mere washing of the hands, in itself, could not recommend us to his favor; but that of which the washing of the hands would be an emblem, would be acceptable in his sight. It may be inferred from what is said here that no one can hope for the favor of God who does not abandon his transgressions. The design of the apostle is, evidently, to state one of the conditions on which we can make an acceptable approach to God. It is indispensable that we come with a purpose and desire to wash ourselves from all iniquity, to put away from us all our transgressions. So David said, “I will wash my hands in innocency; so will I compass thine altar. O Lord,” Psa 26:6.
+
+(“To obtain the favor of God, it is necessary to put away our sins” - is somewhat unguarded phraseology. If the favor of God were not obtained but on this condition, none ever would obtain it. The passage is a strong injunction to holiness and singleness of heart: it does not say, however, that by these we obtain acceptance with God. Of his favor, holiness is the fruit, the effect, and not the cause. The sinner must not think of getting quit of his sins to prepare him for going to God by Jesus; but he must first go to Jesus to prepare for laying aside his sins. Yet in every approach to God, it is true there must be a “desire “to be free from sin; and this doubtless is the view of the commentary; indeed it is so expressed, though some words are objectionable.)
+
+And purify your hearts - That is, do not rest satisfied with a mere external reformation; with putting away your outward transgressions. There must be a deeper work than that; a work which shall reach to the heart, and which shall purify the affections. This agrees with all the requisitions of the Bible, and is in accordance with what must be the nature of religion. If the heart is wrong, nothing can be right. If, while we seek an external reformation, we still give indulgence to the secret corruptions of the heart, it is clear that we can have no true religion.
+
+Ye double-minded - See the notes at Jam 1:8. The apostle here seems to have had his eye on those who were vacillating in their purposes; whose hearts were not decidedly fixed, but who were halting between good and evil. The heart was not right in such persons. It was not settled and determined in favor of religion, but vibrated between that and the world. The proper business of such persons, therefore, was to cleanse the heart from disturbing influences, that it might settle down in unwavering attachment to that which is good.
+
+## 4:8 :: clarke
+Verse 8. Draw nigh to God] Approach HIM, in the name of Jesus, by faith and prayer, and he will draw nigh to you-he will meet you at your coming. When a soul sets out to seek God, God sets out to meet that soul; so that while we are drawing near to him, he is drawing near to us. The delicacy and beauty of these expressions are, I think, but seldom noted.
+
+Cleanse your hands, ye sinners] This I think to be the beginning of a new address, and to different persons; and should have formed the commencement of a new verse. Let your whole conduct be changed; cease to do evil learn to do well. Washing or cleansing the hands was a token of innocence and purity.
+
+Purify your hearts] Separate yourselves from the world, and consecrate yourselves to God: this is the true notion of sanctification. We have often seen that to sanctify signifies to separate a thing or person from profane or common use, and consecrate it or him to God. This is the true notion of קדש kadash, in Hebrew, and αγιαζω in Greek. The person or thing thus consecrated or separated is considered to be holy, and to be God's property; and then God hallows it to himself. There are, therefore, two things implied in a man's sanctification:
+
+1. That he separates himself from evil ways and evil companions, and devotes himself to God.
+
+2. That God separates guilt from his conscience, and sin from his soul, and thus makes him internally and externally holy.
+
+This double sanctification is well expressed in Sohar, Levit. fol. 33, col. 132, on the words, be ye holy, for I the Lord am holy: אותו מלמעלה ארס מקדש עצמו מלמטה מקישין, a man sanctifies himself on the earth, and then he is sanctified from heaven. As a man is a sinner, he must have his hands cleansed from wicked works; as he is double-minded, he must have his heart sanctified. Sanctification belongs to the heart, because of pollution of mind; cleansing belongs to the hands, because of sinful acts. See Clarke on Jas 1:8, for the signification of double-minded.
+
+## 4:8 :: trapp
+8 Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded.
+
+Ver. 8. Draw nigh to God] viz. In duty, and he will draw nigh to you in mercy. Sanctify him, Leviticus 10:3, and he will satisfy you, Psalms 91:16. The very Turks are remorseless to those that bear up, but they receive humiliation with much sweetness.
+
+Cleanse your hands] For there is no coming near God, Joshua 24:19. The very heathens knew this; and had therefore their coena pura before their solemn sacrifices; and the sacrificers were appointed to purify themselves some days before. (Godw. Antiq. Demosth.) We wash our hands every day; but, when to dine with some great man, we scour them with balls. God will be sanctified in all them that draw nigh to him, Leviticus 10:3, he will be served like himself, he will be no loser by us.
+
+Ye double minded] Ye that have your hearts divided between two, and as it were cloven asunder. Out with the corruption that cleaveth to your hearts; and then there will be a constancy and an evenness in your mouths and manners.
+
+## 4:8 :: wesley
+Then draw nigh to God in prayer, and he will draw nigh unto you, will hear you; which that nothing may hinder, cleanse your hands - Cease from doing evil. And purify your hearts - From all spiritual adultery. Be no more double minded, vainly endeavouring to serve both God and mammon.
+
 ## 4:9 :: calvin
 9 Be afflicted and mourn. Christ denounces mourning on those who laugh, as a curse, (Luke 6:25;) and James, in what shortly follows, alluding to the same words, threatens the rich with mourning. But here he speaks of that salutary mourning or sorrow which leads us to repentance. He addresses those who, being inebriated in their minds, did not perceive God’s judgment. Thus it happened that they flattered themselves in their vices. That he might shake off from them this deadly torpor, he admonishes them to learn to mourn, that being touched with sorrow of conscience they might cease to flatter themselves and to exult on the verge of destruction. Then laughter is to be taken as signifying the flattering with which the ungodly deceive themselves, while they are infatuated by the sweetness of their sins and forget the judgment of God.
 
@@ -1719,6 +4998,53 @@ Be afflicted--literally, "Endure misery," that is, mourn over your wretchedness 
 
 heaviness--literally, "falling of the countenance," casting down of the eyes.
 
+## 4:9 :: poole
+Be afflicted; humble yourselves for your sins, before mentioned, and in the sense of wrath approaching, if ye do not.
+
+And mourn, with inward sorrow of heart.
+
+And weep; show your inward grief by weeping, the usual expression and sign of it.
+
+Let your laughter; your carnal rejoicing in what you get by sinful courses, Jam 4:1,2, lusting, warring, fighting.
+
+Be turned into mourning; exchange your carnal joy for godly sorrow.
+
+And your joy; to the same purpose as laughter, before: by it he means their pleasing themselves in the success of their unrighteousness, the gain of their rapine and violence.
+
+Into heaviness; the same as mourning, or an outward expression of it in the dejection of the countenance, which usually proceeds from shame or sorrow, (and the Greek word signifies both), whereas joy and confidence make men lift up their heads or faces, Ezr 9:6; Job 10:15; Job 11:15; 22:26; Luk 21:28.
+
+## 4:9 :: barnes
+Be afflicted, and mourn, and weep - That is, evidently, on account of your sins. The sins to which the apostle refers are those which he had specified in the previous part of the chapter, and which he had spoken of as so evil in their nature, and so dangerous in their tendency. The word rendered “be afflicted” means, properly, to endure toil or hardship; then to endure affliction or distress; and here means, that they were to afflict themselves - that is, they were to feel distressed and sad on account of their transgressions. Compare Ezr 8:21. The other words in this clause are those which are expressive of deep grief or sorrow. The language here used shows that the apostle supposed that it was possible that those who had done wrong should voluntarily feel sorrow for it, and that, therefore, it was proper to call upon them to do it.
+
+(All who feel true sorrow for sin, do so voluntarily; but it is not intended by this assertion to insinuate that repentance is not the work of the Spirit. He operates on men without destroying their freedom, or doing violence to their will: “in the day of his power they are willing.” Nor is it improper to call on men to do that for which they require the Spirit’s aid. That aid is not withheld in the hour of need; and everywhere the Bible commands sinners to believe and repent.)
+
+Let your laughter be turned to mourning - It would seem that the persons referred to, instead of suitable sorrow and humiliation on account of sin, gave themselves to joyousness, mirth, and revelry. See a similar instance in Isa 22:12-13. It is often the case, that those for whom the deep sorrows of repentance would be peculiarly appropriate, give themselves to mirth and vanity. The apostle here says that such mirth did not become them. Sorrow, deep and unfeigned, was appropriate on account of their sins, and the sound of laughter and of revelry should be changed to notes of lamentation. To how many of the assemblies of the vain, the gay, and the dissipated, might the exhortation in this passage with propriety be now addressed!
+
+Your joy to heaviness - The word here rendered heaviness occurs nowhere else in the New Testament. It means dejection, sorrow. It is not gloom, melancholy, or moroseness, but it is sorrow on account of sin. God has so made us that we should feel sorrow when we are conscious that we have done wrong, and it is appropriate that we should do so.
+
+## 4:9 :: clarke
+Verse 9. Be afflicted, and mourn] Without true and deep repentance ye cannot expect the mercy of God.
+
+Let your laughter be turned to mourning] It appears most evidently that many of those to whom St. James addressed this epistle had lived a very irregular and dissolute life. He had already spoken of their lust, and pleasures, and he had called them adulterers and adulteresses; and perhaps they were so in the grossest sense of the words. He speaks here of their laughter and their joy; and all the terms taken together show that a dissolute life is intended. What a strange view must he have of the nature of primitive Christianity, who can suppose that these words can possibly have been addressed to people professing the Gospel of Jesus Christ, who were few in number, without wealth or consequence, and were persecuted and oppressed both by their brethren the Jews and by the Romans!
+
+## 4:9 :: trapp
+9 Be afflicted, and mourn, and weep: let your laughter be turned to mourning, and your joy to heaviness.
+
+Ver. 9. Be afflicted] ταλαιπωρησατε. or, Be miserable; ye are so, but see yourselves to be so. Or, afflict yourselves, viz. with voluntary sorrows for your sins. See that ye be active here.
+
+And mourn] Savourly and soakingly, with a deep and downright sorrow, so as a man would do in the death of his dearest friend. The Greek word, πενθησατε, imports a funeral grief.
+
+And weep] In judgment at least, and then, dry sorrow may go as far as wet, where tears will not come. But if it be possible, look not upon sin with dry eyes; point every sin with a tear.
+
+Let your laughter be turned] Turn all the streams into this one channel, that may drive the mill, that may grind the heart. Meal was offered of old, and not whole corn.
+
+And your joy to heaviness] κατηφεια, {a} such as makes a man hang down his head, and go heavily through grief and shame.
+
+{a} Tristitia cum vultus demissione. Budaeus.
+
+## 4:9 :: wesley
+Be afflicted - For your past unfaithfulness to God.
+
 ## 4:10 :: calvin
 10 Humble yourselves, or, be ye humbled. The conclusion of what is gone before is, that the grace of God then be ready to raise us up when he sees that our proud spirits are laid aside. We emulate and envy, because we desire to be eminent. This is a way wholly unreasonable, for it is God’s peculiar work to raise up the lowly, and especially those who willingly humble themselves. Whosoever, then, seeks a firm elevation, let him be cast down under a sense of his own infirmity, and think humbly of himself. Augustine well observes somewhere, As a tree must strike deep roots downwards, that it may grow upwards, so every one who has not his soul fixed deep in humility, exalts himself to his own ruin. James 4:11-12 11 Speak not evil one of another, brethren. He that speaketh evil of his brother, and judgeth his brother, speaketh evil of the law, and judgeth the law: but if thou judge the law, thou art not a doer of the law, but a judge. 11 Ne detrahatis invicem, fratres; qui detrahit fratri, aut judicat fratrem suum, detrahit legi, et judicat legem; si autem judicas legem, non es factor legis sed judex. 12 There is one lawgiver, who is able to save and to destroy: who art thou that judgest another? 12 Unus est legislator, qui potest servare et perdere: tu, quis es qui judicas alterum?
 
@@ -1731,6 +5057,34 @@ and he shall lift you up; this is God's usual way to lift up the meek, and exalt
 in the sight of the Lord--as continually in the presence of Him who alone is worthy to be exalted: recognizing His presence in all your ways, the truest incentive to humility. The tree, to grow upwards, must strike its roots deep downwards; so man, to be exalted, must have his mind deep-rooted in humility. In Pe1 5:6, it is, Humble yourselves under the mighty hand of God, namely, in His dealings of Providence: a distinct thought from that here.
 
 lift you up--in part in this world, fully in the world to come.
+
+## 4:10 :: poole
+Humble yourselves: the same duty pressed again, only with respect to the more internal part of it, the debasement of the heart, lest they should rest too much in the outward exercises before mentioned. They did lift up themselves through pride and emulation, and he shows them the best way to the truest exaltation, viz. humility, Mat 23:12; Pro 15:33; 18:12.
+
+In the sight of the Lord; sincerely, as in the presence of the Searcher of hearts.
+
+And he shall lift you up; as to your outward state and enjoyments, so far as God sees good for you; but, however, in grace here, and glory hereafter, Luk 14:11.
+
+## 4:10 :: barnes
+Humble yourselves in the sight of the Lord - Compare Mat 23:12. See the notes at Jam 4:6. That is, be willing to take your appropriate place in the dust on account of your transgressions. This is to be “in the sight of the Lord,” or before him. Our sins have been committed against him; and their principal aggravation, whoever may have been wronged by them, and great as is their criminality in other respects, arises from that consideration. Psa 51:4, “against thee, thee only, have I sinned, and done this evil in thy sight.” Luk 15:18, “I will arise and go to my father, and will say to him, Father, I have sinned against heaven, and before thee.” As the Being against whom we have sinned is the only one who can pardon, it is proper that we should humble ourselves before him with penitent confession.
+
+And he shall lift you up - He will exalt you from the condition of a broken-hearted penitent to that of a forgiven child; will wipe away your tears, remove the sadness of your heart, fill you with joy, and clothe you with the garments of salvation. This declaration is in accordance with all the promises in the Bible, and with all the facts which occur on the earth, that God is willing to show mercy to the humble and contrite, and to receive those who are truly penitent into his favor. Compare Luk 15:22.
+
+## 4:10 :: clarke
+Verse 10. Humble yourselves in the sight of the Lord] In Jas 4:7 they were exhorted to submit to God; here they are exhorted to humble themselves in his sight. Submission to God's authority will precede humiliation of soul, and genuine repentance is performed as in the sight of God; for when a sinner is truly awakened to a sense of his guilt and danger, he seems to see, whithersoever he turns, the face of a justly incensed God turned against him.
+
+He shall lift you up.] Mourners and penitents lay on the ground, and rolled themselves in the dust. When comforted and pardoned, they arose from the earth, shook themselves from the dust, and clothed themselves in their better garments. God promises to raise these from the dust, when sufficiently humbled.
+
+## 4:10 :: trapp
+10 Humble yourselves in the sight of the Lord, and he shall lift you up.
+
+Ver. 10. Humble yourselves] He beats often upon this most needful but much neglected duty of humiliation, and all is little enough; there being nothing that more goes against the heart and the hair with us, than to go downward; and yet it must be done, or we are undone.
+
+And he shall lift you up] The Lion of Judah rends not the prostrate prey. But as William the Conqueror ever held submission satisfactory for the greatest offences, and often received rebels into grace (Daniel’s Chron.), so doth Christ much more. The sun in the morning gathereth clouds, but then it soon scattereth them again; so doth the Sun of righteousness cast men down, that he may raise them up again.
+
+" Deiecit ut relevet, premit ut solatia praestet,
+
+Enecat ut possit vivificare Deus."
 
 ## 4:11 :: calvin
 11 Speak not evil, or, defame not. We see how much labor James takes in correcting the lust for slandering. For hypocrisy is always presumptuous, and we are by nature hypocrites, fondly exalting ourselves by calumniating others. There is also another disease innate in human nature, that every one would have all others to live according to his own will or fancy. This presumption James suitably condemns in this passage, that is, because we dare to impose on our brethren our rule of life. He then takes detraction as including all the calumnies and suspicious works which flow from a malignant and perverted judgment. The evil of slandering takes a wide range; but here he properly refers to that kind of slandering which I have mentioned, that is, when we superciliously determine respecting the deeds and sayings of others, as though our own morosity were the law, when we confidently condemn whatever does not please us. That such presumption is here reproved is evident from the reason that is immediately added, He that speaketh evil of, or defames his brother, speaketh evil of, or defames the law. He intimates, that so much is taken away from the law as one claims of authority over his brethren. Detraction, then, against the law is opposed to that reverence with which it behooves us to regard it. Paul handles nearly the same argument in Romans 14, though on a different occasion. For when superstition in the choice of meats possessed some, what they thought unlawful for themselves, they condemned also in others. He then reminded them, that there is but one Lord, according to whose will all must stand or fall, and at whose tribunal we must all appear. Hence he concludes that he who judges his brethren according to his own view of things, assumes to himself what peculiarly belongs to God. But James reproves here those who under the pretense of sanctity condemned their brethren, and therefore set up their own morosity in the place of the divine law. He, however, employs the same reason with Paul, that is, that we act presumptuously when we assume authority over our brethren, while the law of God subordinates us all to itself without exception. Let us then learn that we are not to judge but according to God’s law. Thou art not a doer of the law, but a judge. This sentence ought to be thus explained: “When thou claimest for thyself a power to censure above the law of God thou exemptest thyself from the duty of obeying the law.” He then who rashly judges his brother; shakes off the yoke of God, for he submits not to the common rule of life. It is then an argument from what is contrary; because the keeping of the law is wholly different from this arrogance, when men ascribe to their conceit the power and authority of the law. It hence follows, that we then only keep the law, when we wholly depend on its teaching alone and do not otherwise distinguish between good and evil; for all the deeds and words of men ought to be regulated by it. Were any one to object and say, that still the saints will be the judges of the world, (1 Corinthians 6:2,) the answer is obvious, that this honor does not belong to them according to their own right, but inasmuch as they are the members of Christ; and that they now judge according to the law, so that they are not to be deemed judges because they only obediently assent to God as their own judge and the judge of all. With regard to God he is not to be deemed the doer of the law, because his righteousness is prior to the law;
@@ -1764,6 +5118,59 @@ speaketh evil of the law--for the law in commanding, "Love thy neighbor as thyse
 
 if thou judge the law, thou art not a doer . . . but a judge--Setting aside the Christian brotherhood as all alike called to be doers of the law, in subjection to it, such a one arrogates the office of a judge.
 
+## 4:11 :: poole
+Speak not evil one of another; viz. unless in the way of an ordinance, by reproof, admonition, &c., Lev 5:1; 1Co 1:11; 11:18; 2Co 11:13; 2Ti 4:14,15.
+
+He forbids all detraction, rigid censuring, and rash judging the hearts and lives of others, when men condemn whatever doth not suit with their notions or humours, and make their own moroseness the rule of other men’s manners.
+
+Judgeth his brother; finds fault with and condemns him for those things which the law doth not condemn in him, or forbid to him, Rom 14:3,4.
+
+Judgeth the law; viz. either:
+
+1. By his practising and approving what the law condemns, i.e. this very censoriousness and detraction: or:
+
+2. By condemning that which the law allows; he condemns the law for allowing it, taxing it as too short and imperfect.
+
+But if thou judge the law, thou art not a doer of the law, but a judge; if thou not only judgest thy brother, and therein invadest the law’s office, (whose part it is to judge him), but judgest him for what the law doth not forbid him, and therein judgest the law itself, as insufficient, and not strict enough; thou dost cast off the law’s government, disown its superiority, exempt thyself from any subjection to it, and make thyself merely a judge of it.
+
+## 4:11 :: barnes
+Speak not evil one of another, brethren - It is not known to whom the apostle here particularly refers, nor is it necessary to know. It is probable that among those whom he addressed there were some who were less circumspect in regard to speaking of others than they should be, and perhaps this evil prevailed. There are few communities where such an injunction would not be proper at any time, and few churches where some might not be found to whom the exhortation would be appropriate. Compare the Eph 4:31 note; 1Pe 2:1 note. The evil here referred to is that of talking against others - against their actions, their motives, their manner of living, their families, etc. Few things are more common in the world; nothing is more decidedly against the true spirit of religion.
+
+He that speaketh evil of his brother - Referring here probably to Christian brother, or to a fellow Christian. The word may however be used in a larger sense to denote anyone - a brother of the human race. Religion forbids both, and would restrain us from all evil speaking against any human being.
+
+And judgeth his brother - His motives, or his conduct. See the notes at Mat 7:1.
+
+Speaketh evil of the law, and judgeth the law - Instead of manifesting the feelings of a brother he sets himself up as judge, and not only a judge of his brother, but a judge of the law. The law here referred to is probably the law of Christ, or the rule which all Christians profess to obey. It is that which James elsewhere calls the “law of liberty,” (Notes, Jam 1:25) the law which released men from the servitude of the Jewish rites, and gave them liberty to worship God without the restraint and bondage Act 15:10; Gal 4:21-31 implied in that ancient system of worship; and the law by which it was contemplated that they should be free from sin. It is not absolutely certain to what the apostle refers here, but it would seem probable that it is to some course of conduct which one portion of the church felt they were at liberty to follow, but which another portion regarded as wrong, and for which they censured them.
+
+The explanation which will best suit the expressions here used, is that which supposes that it refers to some difference of opinion which existed among Christians, especially among those of Jewish origin, about the binding nature of the Jewish laws, in regard to circumcision, to holy days, to ceremonial observances, to the distinctions of meats, etc. A part regarded the law on these subjects as still binding, another portion supposed that the obligation in regard to these matters had ceased by the introduction of the gospel. Those who regarded the obligation of the Mosaic law as still binding, would of course judge their brethren, and regard them as guilty of a disregard of the law of God by their conduct. We know that differences of opinion on these points gave rise to contentions, and to the formation of parties in the church, and that it required all the wisdom of Paul and of the other apostles to hush the contending elements to peace.
+
+Compare the notes at Col 2:16-18. To some such source of contention the apostle doubtless refers here; and the meaning probably is, that they who held the opinion that all the Jewish ceremonial laws were still binding on Christians, and who judged and condemned their brethren who did not observe them, by such a course judged and condemned “the law of liberty” under which they acted - the law of Christianity that had abolished the ceremonial observances, and released men from their obligation. The judgment which they passed, therefore, was not only on their brethren, but was on that law of Christianity which had given greater liberty of conscience, and which was intended to abolish the obligation of the Jewish ritual. The same thing now occurs when we judge others for a course which their consciences approve, because they do not deem it necessary to comply with all the rules which we think to be binding.
+
+Not a few of the harsh judgments which one class of religionists pronounce on others, are in fact judgments on the laws of Christ. We set up our own standards, or our own interpretations, and then we judge others for not complying with them, when in fact they may be acting only as the law of Christianity, properly understood, would allow them to do. They who set up a claim to a right to judge the conduct of others, should be certain that they understand the nature of religion themselves. It may be presumed, unless there is evidence to the contrary, that others are as conscientious as we are; and it may commonly be supposed that they who differ from us have some reason for what they do, and may be desirous of glorifying their Lord and Master, and that they may possibly be right. It is commonly not safe to judge hastily of a man who has turned his attention to a particular subject, or to suppose that he has no reasons to allege for his opinions or conduct.
+
+But if thou judge the law, thou art not a doer of the law, but a judge - It is implied here that it is the simple duty of every Christian to obey the law. He is not to assume the office of a judge about its propriety or fitness; but he is to do what he supposes the law to require of him, and is to allow others to do the same. Our business in religion is not to make laws, or to declare what they should have been, or to amend those that are made; it is simply to obey those which are appointed, and to allow others to do the same, as they understand them. It would be well for all individual Christians, and Christian denominations, to learn this, and to imbibe the spirit of charity to which it would prompt.
+
+## 4:11 :: clarke
+Verse 11. Speak not evil one of another] Perhaps this exhortation refers to evil speaking, slander, and backbiting in general, the writer having no particular persons in view. It may, however, refer to the contentions among the zealots, and different factions then prevailing among this wretched people, or to their calumnies against those of their brethren who had embraced the Christian faith.
+
+He that speaketh evil of his brother] It was an avowed and very general maxim among the rabbins, that "no one could speak evil of his brother without denying God, and becoming an atheist." They consider detraction as the devil's crime originally: he calumniated God Almighty in the words, "He doth know that in the day in which ye eat of it, your eyes shall be opened, and ye shall be like God, knowing good and evil;" and therefore insinuated that it was through envy God had prohibited the tree of knowledge.
+
+Speaketh evil of the law] The law condemns all evil speaking and detraction. He who is guilty of these, and allows himself in these vices, in effect judges and condemns the law; i.e. he considers it unworthy to be kept, and that it is no sin to break it.
+
+Thou art not a doer of the law, but a judge.] Thou rejectest the law of God, and settest up thy own mischievous conduct as a rule of life; or, by allowing this evil speaking and detraction, dost intimate that the law that condemns them is improper, imperfect, or unjust.
+
+## 4:11 :: trapp
+11 Speak not evil one of another, brethren. He that speaketh evil of his brother, and judgeth his brother, speaketh evil of the law, and judgeth the law: but if thou judge the law, thou art not a doer of the law, but a judge.
+
+Ver. 11. Speak not evil, &c.] As Ezekiel’s hearers did of him "by the walls, and in the doors of the houses," Ezekiel 33:30, and as too many of ours do; for the which they will be full dearly accountable. The tale bearer hath the devil in his tongue, the tale hearer in his ear.
+
+Speaketh evil of the law] Which flatly forbiddeth detraction. And as the strokes given upon the left side are felt upon the right, so it is here. The law is evil spoken of when a brother is evil spoken of.
+
+And judgeth the law] As not severe enough, or as overly strait. Plato commendeth that law of the Lydians, that punisheth detractors like as they did murderers. There is a murder of the tongue also, Ezekiel 22:9.
+
+## 4:11 :: wesley
+Speak not evil one of another - This is a grand hinderance of peace. O who is sufficiently aware of it! He that speaketh evil of another does in effect speak evil of the law, which so strongly prohibits it. Thou art not a doer of the law, but a judge - Of it; thou settest thyself above, and as it were condemnest, it.
+
 ## 4:12 :: calvin
 12 There is one lawgiver Now he connects the power of saying and destroying with the office of a lawgiver, he intimates that the whole majesty of God is forcibly assumed by those who claim for themselves the right of making a law; and this is what is done by those who impose as a law on others their own nod or will. And let us remember that the subject here is not civil government, in which the edicts and laws of magistrates have place, but the spiritual government of the soul, in which the word of God alone ought to bear rule. There is then one God, who has consciences subjected by right to his own laws, as he alone has in his own hand the power to save and to destroy. It hence appears what is to be thought of human precepts, which cast the snare of necessity on consciences. Some indeed would have us to shew modesty, when we call the Pope antichrist, who exercises tyranny over the souls of men, making himself a lawgiver equal to God. But we learn from this passage something far more, even that they are the members of Antichrist, who willingly submit to be thus ensnared, and that they thus renounce Christ, when they connect themselves with a man that is not only a mortal, but who also extols himself against him. It is, I say, a prevaricating obedience, rendered to the devil, when we allow any other than God himself to be a lawgiver to rule our souls. Who art thou. Some think that they are admonished here to become reprovers of their own vices, in order that they might begin to examine themselves, and that by finding out that they were not purer than others, they might cease to be so severe. I think that their own condition is simply suggested to men, so that they may think how much they are below that dignity which they assumed, as Paul also says, “Who art thou who judgest another?” (Romans 14:4.) James 4:13-17 13 Go to now, ye that say, To day or to morrow we will go into such a city, and continue there a year, and buy and sell, and get gain: 13 Age nunc, qui dicitis, Hodie et cras eamus in civitatem, et transigamus illic annum unum, et mercemur et lucremur; 14 Whereas ye know not what shall be on the morrow. For what is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away. 14 Qui nescitis quid cras futurum sit; quae enim est vita nostra? vapor est scilicet ad exiguum tempus apparens, deinde evanescens: 15 For that ye ought to say, If the Lord will, we shall live, and do this, or that. 15 Quum dicere debeatis, Si Dominus voluerit, et vixerimus, faciemus hoc vel illud. 16 But now ye rejoice in your boastings: all such rejoicing is evil. 16 Nunc autem gloriamini in superbiis vestris; omnia gloriatio talis, mala est. 17 Therefore to him that knoweth to do good, and doeth it not, to him it is sin. 17 Qui ergo novit facere bonum, nec facit, peccati reus est.
 
@@ -1780,6 +5187,37 @@ There is one lawgiver--The best authorities read in addition, "and judge." Trans
 who art thou, &c.--The order in the Greek is emphatic, "But (inserted in oldest manuscripts) thou, who art thou that judgest another?" How rashly arrogant in judging thy fellows, and wresting from God the office which belongs to Him over thee and THEM alike!
 
 another--The oldest authorities read, "thy neighbor."
+
+## 4:12 :: poole
+There is one lawgiver; one absolute, supreme, universal and spiritual Lawgiver, and who can simply and directly bind men’s consciences, and make laws for their souls, Pro 8:15,16; Isa 33:22; Act 4:19. By this he intimates, that they did invade God’s right, who took upon them a legislative power in prescribing to other men’s consciences, and making their own will the rule of the others’ duty.
+
+Who is able to save and to destroy, both temporally and eternally, Deu 32:39; 1Sa 2:6; Isa 43:13; whereas other lawgivers cannot save or destroy men’s souls, nor so much as their lives, without God’s concurrence.
+
+Who art thou; what a sorry creature, a man, a worm, that thou shouldst lift up thyself into God’s place, and make thyself a judge of one not subject to thee!
+
+That judgest another; the servant of another Master, Rom 14:4. It is a fond thing for thee to take upon thee the power of a judge, when thou hast no power of saving or destroying, rewarding or punishing.
+
+## 4:12 :: barnes
+There is one lawgiver - There is but one who has a right to give law. The reference here is undoubtedly to the Lord Jesus Christ, the great Legislator of the church. This, too, is a most important and vital principle, though one that has been most imperfectly understood and acted on. The tendency everywhere has been to enact other laws than those appointed by Christ - the laws of synods and councils - and to claim that Christians are bound to observe them, and should be punished if they do not. But it is a fundamental principle in Christianity that no laws are binding on the conscience, but those which Christ has ordained; and that all attempts to make other laws pertaining to religion binding on the conscience is a usurpation of his prerogatives. The church is safe while it adheres to this as a settled principle; it is not safe when it submits to any legislation in religious matters as binding the conscience.
+
+Who is able to save and to destroy - Compare Mat 10:28. The idea here would seem to be, that he is able to save those whom you condemn, and to destroy you who pronounce a judgment on them. Or, in general, it may mean that he is intrusted with all power, and is abundantly able to administer his government; to restrain where it is necessary to restrain; to save where it is proper to save; to punish where it is just to punish. The whole matter pertaining to judgment, therefore, may be safely left in his hands; and, as he is abundantly qualified for it, we should not usurp his prerogatives.
+
+Who art thou that judgest another? - “Who art thou, a weak and frail and erring mortal, thyself accountable to that Judge, that thou shouldest interfere, and pronounce judgment on another, especially when he is doing only what that Judge permits him to do?” See this sentiment explained at length in the notes at Rom 14:4. Compare the Rom 2:1 note, and Mat 7:1 note. There is nothing more decidedly condemned in the Scriptures than the habit of pronouncing a judgment on the motives and conduct of others. There is nothing in which we are more liable to err, or to indulge in wrong feelings; and there is nothing which God claims more for himself as his peculiar prerogative.
+
+## 4:12 :: clarke
+Verse 12. There is one lawgiver] και κριτης, And judge, is added here by AB, about thirty others, with both the Syriac, Erpen's Arabic, the Coptic, Armenian, AEthiopic, Slavonic, Vulgate, two copies of the Itala, Cyril of Antioch, Euthalius, Theophylact, and Cassiodorus. On this evidence Griesbach has received it into the text.
+
+The man who breaks the law, and teaches others so to do, thus in effect set himself up as a lawgiver and judge. But there is only one such lawgiver and judge-God Almighty, who is able to save all those who obey him, and able to destroy all those who trample under feet his testimonies.
+
+Who art thou that judgest another?] Who art thou who darest to usurp the office and prerogative of the supreme Judge? But what is that law of which St. James speaks? and who is this lawgiver and judge? Most critics think that the law mentioned here is the same as that which he elsewhere calls the royal law and the law of liberty, thereby meaning the Gospel; and that Christ is the person who is called the lawgiver and judge. This, however, is not clear to me. I believe James means the Jewish law; and by the lawgiver and judge, God Almighty, as acknowledged by the Jewish people. I find, or think I find, from the closest examination of this epistle, but few references to Jesus Christ or his Gospel. His Jewish creed, forms, and maxims, this writer keeps constantly in view; and it is proper he should, considering the persons to whom he wrote. Some of them were, doubtless, Christians; some of them certainly no Christians; and some of them half Christians and half Jews. The two latter descriptions are those most frequently addressed.
+
+## 4:12 :: trapp
+12 There is one lawgiver, who is able to save and to destroy: who art thou that judgest another?
+
+Ver. 12. There is one lawgiver] What dost thou then do perking into his place, by censuring and defaming another; is not this to be a pope in thine own cause, exalting thyself above God, 2 Thessalonians 2:4, or at least appealing from him to thyself?
+
+## 4:12 :: wesley
+There is one lawgiver that is able - To execute the sentence he denounces. But who art thou - A poor, weak, dying worm.
 
 ## 4:13 :: calvin
 13 Go to now. He condemns here another kind of presumption, that many, who ought to have depended on God’s providence, confidently settled what they were to do, and arranged their plans for a long time, as though they had many years at their own disposal, while they were not sure, no not even of one moment. Solomon also sharply ridicules this kind of foolish boasting, when he says that “men settle their ways in their heart, and the Lord in the mean time rules the tongue.” (Proverbs 16:1.) And it is a very insane thing to undertake to execute what we cannot pronounce with our tongue. James does not reprove the form of speaking, but rather the arrogance of mind, that men should forget their own weakness, and speak thus presumptuously; for even the godly, who think humbly of themselves, and acknowledge that their steps are guided by the will of God, may yet sometimes say, without any qualifying clause, that they will do this or that. It is indeed right and proper, when we promise anything as to future time, to accustom ourselves to such words as these, “If it shall please the Lord,” “If the Lord will permit.” But no scruple ought to be entertained, as though it were a sin to omit them; for we read everywhere in the Scriptures that the holy servants of God spoke unconditionally of future things, when yet they had it as a principle fixed in their minds, that they could do nothing without the permission of God. Then as to the practice of saying, “If the Lord will or permit,” it ought to be carefully attended to by all the godly. But James roused the stupidity of those who disregarded God’s providence, and claimed for themselves a whole year, though they had not a single moment in their own power; the gain which was afar off they promised to themselves, though they had no possession of that which was before their feet.
@@ -1810,6 +5248,45 @@ continue . . . a year--rather, "spend one year." Their language implies that whe
 
 buy and sell--Their plans for the future are all worldly.
 
+## 4:13 :: poole
+Go to now; either this is a note of transition, or of command to inferiors, or rather of admonition to such as are stupid or rash, and tends to the awakening their attention, and stirring them up to the consideration of their duty, danger, &c.
+
+Ye that say; either with your mouths, or in your hearts.
+
+To-day or to-morrow we will go into such a city; not, let us go, but, we will go, in the indicative mood; noting the peremptoriness of their purposes, and their presuming upon future times and things, which were not in their power.
+
+And continue there a year, and buy and sell, and get gain: he doth not condemn merchants travelling into other countries, nor trading there, nor designing gain by their trade, nor forecasting their business; but their promising themselves the continuance of their life, the accomplishing their designs, and the success of their labours, without respect to God’s providence and direction, as if their times and their works were in their own hands, not in his.
+
+## 4:13 :: barnes
+Go to now - The apostle here introduces a new subject, and refers to another fault which was doubtless prevalent among them, as it is everywhere, that of a presumptuous confidence respecting the future, or of forming plans stretching into the future, without any proper sense of the uncertainty of life, and of our absolute dependence on God. The phrase “go to now,” (ἄγε νῦν age nun,) is a phrase designed to arrest attention, as if there were something that demanded their notice, and especially, as in this case, with the implied thought that that to which the attention is called is wrong. See Jam 5:1. Compare Gen 11:7; Isa 1:18.
+
+Ye that say - You that form your plans in this manner or that speak thus confidently of what you will do in the future. The word say here probably refers to what was in their thoughts, rather than to what was openly expressed.
+
+Today or tomorrow we will go into such a city - That is, they say this without any proper sense of the uncertainty of life, and of their absolute dependence on God.
+
+And continue there a year - Fixing a definite time; designating the exact period during which they would remain, and when they would leave, without any reference to the will of God. The apostle undoubtedly means to refer here to this as a mere specimen of what he would reprove. It cannot be supposed that he refers to this single case alone as wrong. All plans are wrong that are formed in the same spirit. “The practice to which the apostle here alludes,” says the editor of the Pictorial Bible, “is very common in the East to this day, among a very respectable and intelligent class of merchants. They convey the products of one place to some distant city, where they remain until they have disposed of their own goods and have purchased others suitable for another distant market; and thus the operation is repeated, until, after a number of years, the trader is enabled to return prosperously to his home. Or again, a shopkeeper or a merchant takes only the first step in this process - conveying to a distant town, where the best purchases of his own line are to be made, such goods as are likely to realise a profit, and returning, without any farther stop, with a stock for his own concern. These operations are seldom very rapid, as the adventurer likes to wait opportunities for making advantageous bargains; and sometimes opens a shop in the place to which he comes, to sell by retail the goods which he has bought.” The practice is common in India. See Roberts” Oriental Illustrations.
+
+And buy and sell, and get gain - It is not improbable that there is an allusion here to the commercial habits of the Jews at the time when the apostle wrote. Many of them were engaged in foreign traffic, and for this purpose made long journeys to distant trading cities, as Alexandria, Antioch, Ephesus, Corinth, etc. - Bloomfield.
+
+## 4:13 :: clarke
+Verse 13. Go to now] αγε νυν. Come now, the same in meaning as the Hebrew הבה habah, come, Ge 11:3; Ge 11:4; Ge 11:7. Come, and hear what I have to say, ye that say, c.
+
+To-day, or to-morrow, we will go] This presumption on a precarious life is here well reproved and the ancient Jewish rabbins have some things on the subject which probably St. James had in view. In Debarim Rabba, sec. 9, fol. 261, 1, we have the following little story; "Our rabbins tell us a story which happened in the days of Rabbi Simeon, the son of Chelpatha. He was present at the circumcision of a child, and stayed with its father to the entertainment. The father brought out wine for his guests that was seven years old, saying, With this wine will I continue for a long time to celebrate the birth of my new-born son. They continued supper till midnight. At that time Rabbi Simeon arose and went out, that he might return to the city in which he dwelt. On the way he saw the angel of death walking up and down. He said to him, Who art thou? He answered, I am the messenger of God. The rabbin said, Why wanderest thou about thus? He answered, I slay those persons who say, We will do this, or that, and think not how soon death may overpower them: that man with whom thou hast supped, and who said to his guests, With this wine will I continue for a long time to celebrate the birth of my new-born son, behold the end of his life is at hand, for he shall die within thirty days." By this parable they teach the necessity of considering the shortness and uncertainty of human life; and that God is particularly displeased with those ...
+
+"Who, counting on long years of pleasure here,
+
+Are quite unfurnished for a world to come."
+
+And continue there a year, and buy and sell] This was the custom of those ancient times; they traded from city to city, carrying their goods on the backs of camels. The Jews traded thus to Tyre, Sidon, Caesarea, Crete, Ephesus, Philippi, Thessalonica, Corinth, Rome, &c. And it is to this kind of itinerant mercantile life that St. James alludes. See at the end of this chapter (Jas 4:17).
+
+## 4:13 :: trapp
+13 Go to now, ye that say, To day or to morrow we will go into such a city, and continue there a year, and buy and sell, and get gain:
+
+Ver. 13. We will go into such, &c.] As if they were petty gods within themselves, and needed not to call God into counsel, or to take his leave along with them. But such confident exchange language became not the mouths of scattered exiles. And yet it is the common sin of dispersed Jews in all places to this day. And I would it were their sin only; and that this rude and rash peremptoriness were not in use among us also.
+
+## 4:13 :: wesley
+Come now, ye that say - As peremptorily as if your life were in your own hands.
+
 ## 4:14 :: calvin
 14 For what is your life? He might have checked this foolish license in determining things to come by many other reasons; for we see how the Lord daily frustrates those presumptuous men who promise what great things they will do. But he was satisfied with this one argument, who has promised to thee a life for tomorrow? Canst thou, a dying man, do what thou so confidently resolvest to do? For he who remembers the shortness of his life, will have his audacity easily checked so as not to extend too far his resolves. Nay, for no other reason do ungodly men indulge themselves so much, but because they forget that they are men. By the similitude of vapor, he strikingly shews that the purposes which are founded only on the present life, are altogether evanescent.
 
@@ -1826,6 +5303,76 @@ what--literally, "of what nature" is your life? that is, how evanescent it is.
 It is even--Some oldest authorities read, "For ye are." BENGEL, with other old authorities, reads, "For it shall be," the future referring to the "morrow" (Jam 4:13-15). The former expresses, "Ye yourselves are transitory"; so everything of yours, even your life, must partake of the same transitoriness. Received text has no old authority.
 
 and then vanisheth away--"afterwards vanishing as it came"; literally, "afterwards (as it appeared), so vanishing" [ALFORD].
+
+## 4:14 :: poole
+Whereas ye know not what shall be on the morrow; whether ye yourselves shall continue till then, or what else shall then be, or not be. In vain do ye boast of whole years, when ye cannot command the events of one day.
+
+For what is your life? This question implies contempt, as 1Sa 25:10; Psa 144:3,4.
+
+It is even a vapour; like a vapour, frail, uncertain, and of short continuance; and then how vain are those counsels and purposes that are built upon no more sure a foundation than your own lives.
+
+## 4:14 :: barnes
+Whereas, ye know not what shall be on the morrow - They formed their plans as if they knew; the apostle says it could not be known. They had no means of ascertaining what would occur; whether they would live or die; whether they would be prospered, or would be overwhelmed with adversity. Of the truth of the remark made by the apostle here, no one can doubt; but it is amazing how men act as if it were false. We have no power of penetrating the future so as to be able to determine what will occur in a single day or a single hour, and yet we are almost habitually forming our plans as if we saw with certainty all that is to happen. The classic writings abound with beautiful expressions respecting the uncertainty of the future, and the folly of forming our plans as if it were known to us. Many of those passages, some of them almost precisely in the words of James, may be seen in Grotius and Pricaeus, in loc. Such passages occur in Anacreon, Euripides, Menander, Seneca, Horace, and others, suggesting an obvious but much-neglected thought, that the future is to is all unknown. Man cannot penetrate it; and his plans of life should be formed in view of the possibility that his life may be cut off and all his plans fail, and consequently in constant preparation for a higher world.
+
+For what is your life? - All your plans must depend of course on the continuance of your life; but what a frail and uncertain thing is that! How transitory and evanescent as a basis on which to build any plans for the future! Who can calculate on the permanence of a vapor? Who can build any solid hopes on a mist?
+
+It is even a vapour - Margin, “For it is.” The margin is the more correct rendering. The previous question had turned the attention to life as something peculiarly frail, and as of such a nature that no calculation could be based on its permanence. This expression gives a reason for that, to wit, that it is a mere vapor. The word “vapor” (ἀτμὶς atmis,) means a mist, an exhalation, a smoke; such a vapor as we see ascending from a stream, or as lies on the mountain side on the morning, or as floats for a little time in the air, but which is dissipated by the rising sun, leaving not a trace behind. The comparison of life with a vapor is common, and is as beautiful as it is just. Job says,
+
+O remember that my life is Wind;
+
+Mine eyes shall no more see good.
+
+Job 7:7.
+
+So the Psalmist,
+
+For he remembered that they were but flesh,
+
+A wind that passeth away and that cometh not again.
+
+Psa 78:39.
+
+Compare 1Ch 29:15; Job 14:10-11.
+
+And then vanisheth away - Wholly disappears. Like the dissipated vapor, it is entirely gone. There is no remnant, no outline, nothing that reminds us that it ever was. So of life. Soon it disappears altogether. The works of art that man has made, the house that he has built, or the book that he has written, remain for a little time, but the life has gone. There is nothing of it remaining - any more than there is of the vapor which in the morning climbed silently up the mountain side. The animating principle has vanished forever. On such a frail and evanescent thing, who can build any substantial hopes?
+
+## 4:14 :: clarke
+Verse 14. Whereas ye know not] This verse should be read in a parenthesis. It is not only impious, but grossly absurd, to speak thus concerning futurity, when ye know not what a day may bring forth. Life is utterly precarious; and God has not put it within the power of all the creatures he has made to command one moment of what is future.
+
+It is even a vapour] Ατμις γαρ εστιν· It is a smoke, always fleeting, uncertain, evanescent, and obscured with various trials and afflictions. This is a frequent metaphor with the Hebrews; see Ps 102:11; My days are like a shadow: Job 8:9; Our days upon earth are a shadow: 1Ch 29:15; Our days on the earth are a shadow, and there is no abiding. Quid tam circumcisum, tam breve, quam hominis vita longissima? Plin. l. iii., Ep. 7. "What is so circumscribed, or so short, as the longest life of man?" "All flesh is grass, and all the goodliness thereof is as the flower of the field. The grass withereth, and the flower fadeth, because the breath of the Lord bloweth upon it. Surely the people is like grass." St. James had produced the same figure, Jas 1:10; Jas 1:11. But there is a very remarkable saying in the book of Ecclesiasticus, which should be quoted: "As of the green leaves of a thick tree, some fall and some grow; so is the generation of flesh and blood: one cometh to an end, and another is born." Ecclus. xiv. 18.
+
+We find precisely the same image in Homer as that quoted above. Did the apocryphal writer borrow it from the Greek poet?
+
+Οἱη περ φυλλων γενεη, τοιηδε και ανδρων·
+
+Φυλλα τα μεν τ' ανεμος χαμαδις χεει, αλλα δε θ' ὑλη
+
+Τηλεθοωσα φυει, εσρος δ' επιγιγνεται ὡρη·
+
+Ὡς ανδρων γενεη, ἡ μεν φυει, ἡ δ' αποληγει.
+
+Il. l. vi., ver. 146.
+
+Like leaves on trees the race of man is found,
+
+Now green in youth, now withering on the ground
+
+Another race the following spring supplies;
+
+They fall successive, and successive rise.
+
+So generations in their course decay;
+
+So flourish these, when those are pass'd away.
+
+POPE.
+
+## 4:14 :: trapp
+14 Whereas ye know not what shall be on the morrow. For what is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away.
+
+Ver. 14. Ye know not what, &c.] God delights to cross such vain boasters, and to confute their confidences, that speak and live as if their lives were riveted upon eternity. They might easily observe that many things happen between the cup and the lip, between the chin and the chalice. Ne glorietur igitur accinctus quasi discinctus. Sell not the hide before ye have taken the beast. Who knows what a great bellied day may bring forth? Proverbs 27:1. While a woman is yet with child, none can tell what kind of birth it will be, Luke 12:16-17.
+
+It is even a vapour] Thy breath is in thy nostrils, ever ready to puff out; at the next puff of breath thou mayest blow away thy life. Petrarch relates about a certain holy man, that being invited to a feast on the morrow, he answered, I have not had a tomorrow to dispose of this many a year; if you would have anything from me now, I am ready (lib. iii. Memor.). Mere man is but the dream of a dream, but the generation of a fancy, but a poor feeble, unable, dying flash, but the curious picture of nothing. Can a picture continue that is drawn upon the ice? What is man, saith Nazianzen, but soul and soil, breath and body (νους και χους, ex Genesis 2:7); a puff of wind the one, a pile of dust the other, no solidity in either? Surely every man in his best estate, when he is best underlaid, and settled upon his best bottom, is altogether vanity, Psalms 39:5. Two fits of an ague could shake great Tamerlane to death, in the midst of his great hopes and greatest power, when he was preparing for the utter rooting out of the Othoman family, and the conquest of the Greek empire. (Turk. Hist.) What is man’s body but a bubble the soul the wind that filleth it? the bubble riseth higher and higher till at last it breaketh; so doth the body from infancy to youth, and thence to age. So that it is improper to ask when we shall die; but rather when we shall make an end of dying (said a divine); for first the infancy dieth, then the childhood, then the youth, then age, and then we make an end of dying. Should we then live and trade as if our lives were riveted upon eternity? To blame were those Agrigentines who did eat, build, &c., as though they should never die.
 
 ## 4:15 :: calvin
 15 If the Lord will. A twofold condition is laid down, “If we shall live so long,” and, “If the Lord will;” because many things may intervene to upset what we may have determined; for we are blind as to all future events. By will he means not that which is expressed in the law, but God’s counsel by which he governs all things.
@@ -1850,6 +5397,37 @@ Literally, "instead of your saying," &c. This refers to "ye that say" (Jam 4:13)
 
 we shall live--The best manuscripts read, "We shall both live and do," &c. The boasters spoke as if life, action, and the particular kind of action were in their power, whereas all three depend entirely on the will of the Lord.
 
+## 4:15 :: poole
+For that ye ought to say: it is the real acknowledgment of God’s providence, and the dependence of all our affairs upon him, which is here required; and this is to be done, either expressly with the mouth in such like forms of speech as this is, so far as is needful for our glorifying God, and distinguishing ourselves from those that are profane, as hath been customary with the saints in Scripture, Act 18:21; Rom 1:10, and other places, but always inwardly, and in the heart.
+
+If the Lord will; i.e. with his providential or directive will, which as yet we do not know, and therefore we say: If the Lord will: for all our counsels and determinations must be regulated by his preceptive or directive will, which we do know; and therefore, with respect to that will, we are not to say: We will do this, or that, if God will, i.e. commands it, but we must first see that it be commanded, and then resolve to do it if God will, that is, if in his providence he shall permit us.
+
+If the Lord will, we shall live, and do this, or that; some read the words: If the Lord will, and we shall live, we will do this, or that; and then the latter copulative and is redundant, and the sense is, that all our actions depend not only upon our living, but upon God’s willing; God may permit us to live, and yet not permit us to do this or that. But if we take the words according to our reading: If the Lord will, we shall live, and do this, or that, the meaning is, that both our life and actions depend upon the will of God, nor the one, nor the other, is in our power. And so here is a double check to the vain boasts of those that were so peremptory in their resolutions, without considering the frailty of their own lives, or the dependence of their actions upon God’s will, when both the one and the other are at his disposal.
+
+## 4:15 :: barnes
+For that ye ought to say - Instead of what you do say, “we will go into such a city,” you ought rather to recognise your absolute dependence on God, and feel that life and success are subject to his will. The meaning is not that we ought always to be saying that in so many words, for this might become a mere ostentatious form, offensive by constant unmeaning repetition; but we are, in the proper way, to recognise our dependence on him, and to form all our plans with reference to his will.
+
+If the Lord will ... - This is proper, because we are wholly dependent on him for life, and as dependent on him for success. He alone can keep us, and he only can make our plans prosperous. In a thousand ways he can thwart our best-laid schemes, for all things are under his control. We need not travel far in life to see how completely all that we have is in the hands of God, or to learn how easily he can frustrate us if he pleases. There is nothing on which the success of our plans depends over which we have absolute control; there is nothing, therefore, on which we can base the assurance of success but his favor.
+
+## 4:15 :: clarke
+Verse 15. For that ye ought to say] Αντι τοι λεγειν ὑμας· Instead of saying, or instead of which ye should say,
+
+If the Lord will, we shall live] I think St. James had another example from the rabbins in view, which is produced by Drusius, Gregory, Cartwright, and Schoettgen, on this clause: "The bride went up to her chamber, not knowing what was to befall her there." On which there is this comment: "No man should ever say that he will do this or that, without the condition IF GOD WILL. A certain man said, 'To-morrow shall I sit with my bride in my chamber, and there shall rejoice with her.' To which some standing by said, אם גוזר השם im gozer hashshem, 'If the Lord will.' To which he answered, 'Whether the Lord will or not, to-morrow will I sit with my bride in my chamber.' He did so; he went with his bride into his chamber, and at night they lay down; but they both died, antequam illam cognosceret." It is not improbable that St. James refers to this case, as he uses the same phraseology.
+
+On this subject I shall quote another passage which I read when a schoolboy, and which even then taught me a lesson of caution and of respect for the providence of God. It may be found in Lucian, in the piece entitled, Χαρων, η επισκοπουντες, c. 6: Επι δειπνον, οιμαι, κληθεις ὑπο τινος των φιλων ες την ὑστεραιαν, μαλιστα ἡξω, εφη· και μεταξυ λεγοντος, απο του τεγους κεραμις επιπεσουσα, ουκ οιδ' ὁτου κινησαντος, απεκτεινεν αυτον· εγελασα ουν, ουκ επιτελεσαντος την ὑποσχεσιν. "A man was invited by one of his friends to come the next day to supper. I will certainly come, said he. In the mean time a tile fell from a house, I knew not who threw it, and killed him. I therefore laughed at him for not fulfilling his engagement." It is often said Fas est et ab hoste doceri, " we should learn even from our enemies." Take heed, Christian, that this heathen buffoon laugh thee not out of countenance.
+
+## 4:15 :: trapp
+15 For that ye ought to say, If the Lord will, we shall live, and do this, or that.
+
+Ver. 15. If the Lord will, &c.] εαν Θεος εθελη. So Socrates taught Alcibiades to say, "If God will," &c. And another could say,
+
+" Nullius est felix conatus et utilis unquam,
+
+Consilium si non detque iuvetque Deus."
+
+## 4:15 :: wesley
+Instead of your saying - That is, whereas ye ought to say.
+
 ## 4:16 :: calvin
 16 But now ye rejoice, or, glory. We may learn from these words that James condemned something more than a passing speech. Ye rejoice, or, glory, he says, in your empty boastings. Though they robbed God of his government, they yet flattered themselves; not that they openly set themselves up as superior to God, though they were especially inflated with confidence in themselves, but that their minds were inebriated with vanity so as to disregard God. And as warnings of this kind are usually received with contempt by ungodly men — nay, this answer is immediately given, “known to ourselves is what is offered to us, so that there is no need of such a warning;” — he alleges against them this knowledge in which they gloried, and declares that they sinned the more grievously, because they did not sin through ignorance, but through contempt. CHAPTER 5 James 5:1-6 1 Go to now, ye rich men, weep and howl for your miseries that shall come upon you 1 Agedum nunc divites, plorate, ululantes super miseriis vestris quae advenient vobis. 2 Your riches are corrupted, and your garments are motheaten. 2 Divitiae vestrae putrefactae sunt, vestimenta vestra a tineis excesa sunt. 3 Your gold and silver is cankered; and the rust of them shall be a witness against you, and shall eat your flesh as it were fire. Ye have heaped treasure together for the last days. 3 Aurum et argentum vestrum aerugine corruptum est; et aerugo eorum in testimonium vobis erit, et exedet carnes vestras sicut ignis: thesaurum congessistis in extremis diebus. 4 Behold, the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth: and the cries of them which have reaped are entered into the ears of the Lord of sabaoth. 4 Ecce merces operariorum, qui messuerunt regiones vestras, quae fraude aversa est a vobis, clamat; et clamores eorum qui messuerunt, in aures Domini Sabaoth introierunt. 5 Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter. 5 In deliciis vixistis super terram; lacivistis, enutristis corda vestra, sicut in die mactationis. 6 Ye have condemned and killed the just; and he doth not resist you. 6 Condemnastis et occidistis justum, et non resistit vobis.
 
@@ -1864,6 +5442,26 @@ now--as it is.
 rejoice in . . . boastings--"ye boast in arrogant presumptions," namely, vain confident fancies that the future is certain to you (Jam 4:13).
 
 rejoicing--boasting [BENGEL].
+
+## 4:16 :: poole
+But now ye rejoice, or, glory; ye please yourselves with them.
+
+In your boastings; viz. of your carnal projects, and hopes of what you intend to do, and expect to get: q.d. You vainly boast of your designs and successes, without taking notice of God’s providence, under the government of which you and your affairs all are.
+
+All such rejoicing is evil; both as being contrary to the word, which assures us so often that it is vain to promise ourselves long life, or prosperity in our worldly business, without God’s leave and blessing, Psa 127:1; Pro 16:9,33; and likewise as proceeding from pride and security.
+
+## 4:16 :: barnes
+But now ye rejoice in your boastings - That is, probably, in your boastings of what you can do; your reliance on your own skill and sagacity. You form your plans for the future as if with consummate wisdom, and are confident of success. You do not anticipate a failure; you do not see how plans so skilfully formed can fail. You form them as if you were certain that you would live; as if secure from the numberless casualties which may defeat your schemes.
+
+All such rejoicing is evil - It is founded on a wrong view of yourselves and of what may occur. It shows a spirit forgetful of our dependence on God; forgetful of the uncertainty of life; forgetful of the many ways by which the best-laid plans may be defeated. We should never boast of any wisdom or skill in regard to the future. A day, an hour may defeat our best-concerted plans, and show us that we have not the slightest power to control coming events.
+
+## 4:16 :: clarke
+Verse 16. But now ye rejoice in your boastings] Ye glory in your proud and self-sufficient conduct, exulting that ye are free from the trammels of superstition, and that ye can live independently of God Almighty. All such boasting is wicked, πονηραεστιν, is impious. In an old English work, entitled, The godly man's picture drawn by a Scripture pencil, there are these words: "Some of those who despise religion say, Thank God we are not of this holy number! They who thank God for their unholiness had best go ring the bells for joy that they shall never see God."
+
+## 4:16 :: trapp
+16 But now ye rejoice in your boastings: all such rejoicing is evil.
+
+Ver. 16. In your boastings] Of long life and suitable success. God will shoot an arrow at such suddenly, Psalms 64:9, as he did at the rich fool, Nebuchadnezzar, Haman, Herod, Sennacherib, and other braggarts.
 
 ## 4:17 :: geneva
 (9) The conclusion of all the former treatise. The knowledge of the will of God does not only not at all profit, unless the life be answerable unto it, but also makes the sins far more grievous.
@@ -1880,6 +5478,35 @@ and doth it not, to him it is sin: it is a greater sin; it is an aggravated one;
 The general principle illustrated by the particular example just discussed is here stated: knowledge without practice is imputed to a man as great and presumptuous sin. James reverts to the principle with which he started. Nothing more injures the soul than wasted impressions. Feelings exhaust themselves and evaporate, if not embodied in practice. As we will not act except we feel, so if we will not act out our feelings, we shall soon cease to feel.
 
 Next: James Chapter 5
+
+## 4:17 :: poole
+Either this may relate to all that the apostle had been before speaking of; q.d. I have admonished you of your duty, and now ye know what ye are to do, and therefore if you do it not it will be your sin: or, it may refer to what he was immediately before discoursing of, and may be spoken to prevent an objection. They might say, he taught them no more than what they knew already; and that they acknowledged God’s providence in all things. To this he replies, that if they knew their duty, they ought to practise it, and so actually submit themselves and their affairs to the conduct of that providence; and their not doing it, now that they knew it, would the rather be their sin.
+
+To him it is sin; i.e. sin indeed, or (as we say) sin with a witness; a greater sin, and which hath more of the nature of sin in it, or is more highly aggravated, by being against knowledge, and so is punishable with severer vengeance, than if done out of ignorance, Luk 12:47. See the like expression, Joh 9:41; 15:22,24.
+
+## 4:17 :: barnes
+Therefore to him that knoweth to do good, and doeth it not, to him it is sin - That is, he is guilty of sin if he does not do it. Cotton Mather adopted it as a principle of action, “that the ability to do good in any case imposes an obligation to do it.” The proposition in the verse before us is of a general character, but probably the apostle meant that it should refer to the point specified in the previous verses - the forming of plans respecting the future. The particular meaning then would be, “that he who knows what sort of views he should take in regard to the future, and how he should form his plans in view of the uncertainty of life, and still does not do it, but goes on recklessly, forming his plans beastingly and confident of success, is guilty of sin against God.” Still, the proposition will admit of a more general application. It is universally true that if a man knows what is right, and does not do it, he is guilty of sin.
+
+If he understands what his duty is; if he has the means of doing good to others; if by his name, his influence, his wealth, he can promote a good cause; if he can, consistently with other duties, relieve the distressed, the poor, the prisoner, the oppressed; if he can send the gospel to other lands, or can wipe away the tear of the mourner; if he has talents by which he can lift a voice that shall be heard in favor of temperance, chastity, liberty, and religion, he is under obligations to do it: and if, by indolence, or avarice, or selfishness, or the dread of the loss of popularity, he does not do it, he is guilty of sin before God. No man can be released from the obligation to do good in this world to the extent of his ability; no one should desire to be. The highest privilege conferred on a mortal, besides that of securing the salvation of his own soul, is that of doing good to others - of alleviating sorrow, instructing ignorance, raising up the bowed down, comforting those that mourn, delivering the wronged and the oppressed, supplying the wants of the needy guiding inquirers into the way of truth, and sending liberty, knowledge, and salvation around the world. If a man does not do this when he has the means, he sins against his own soul, against humanity, and against his Maker; if he does it cheerfully and to the extent of his means, it likens him more than anything else to God.
+
+## 4:17 :: clarke
+Verse 17. To him that knoweth to do good] As if he had said: After this warning none of you can plead ignorance; if, therefore, any of you shall be found to act their ungodly part, not acknowledging the Divine providence, the uncertainty of life, and the necessity of standing every moment prepared to meet God-as you will have the greater sin, you will infallibly get the greater punishment. This may be applied to all who know better than they act. He who does not the Master's will because he does not know it, will be beaten with few stripes; but he who knows it and does not do it, shall be beaten with many; Lu 12:47; Lu 12:48. St. James may have the Christians in view who were converted from Judaism to Christianity. They had much more light and religious knowledge than the Jews had; and God would require a proportionable improvement from them.
+
+1. SAADY, a celebrated Persian poet, in his Gulistan, gives us a remarkable example of this going from city to city to buy and sell, and get gain. "I knew," says he, "a merchant who used to travel with a hundred camels laden with merchandise, and who had forty slaves in his employ. This person took me one day to his warehouse, and entertained me a long time with conversation good for nothing. 'I have,' said he, 'such a partner in Turquestan; such and such property in India; a bond for so much cash in such a province; a security for such another sum.' Then, changing the subject, he said, 'I purpose to go and settle at Alexandria, because the air of that city is salubrious.' Correcting himself, he said, 'No, I will not go to Alexandria; the African sea (the Mediterranean) is too dangerous. But I will make another voyage; and after that I will retire into some quiet corner of the world, and give up a mercantile life.' I asked him (says Saady) what voyage he intended to make. He answered, 'I intend to take brimstone to Persia and China, where I am informed it brings a good price; from China I shall take porcelain to Greece; from Greece I shall take gold tissue to India; from India I shall carry steel to Haleb (Aleppo;) from Haleb I shall carry glass to Yemen (Arabia Felix;) and from Yemen I shall carry printed goods to Persia. When this is accomplished I shall bid farewell to the mercantile life, which requires so many troublesome journeys, and spend the rest of my life in a shop.' He said so much on this subject, till at last he wearied himself with talking; then turning to me he said, 'I entreat thee, Saady, to relate to me something of what thou hast seen and heard in thy travels.' I answered, Hast thou never heard what a traveller said, who fell from his camel in the desert of Joor? Two things only can fill the eye of a covetous man-contentment, or the earth that is cast on him when laid in his grave."
+
+This is an instructive story, and is taken from real life. In this very way, to those same places and with the above specified goods, trade is carried on to this day in the Levant. And often the same person takes all these journeys, and even more. We learn also from it that a covetous man is restless and unhappy, and that to avarice there are no bounds. This account properly illustrates that to which St. James refers: To-day or to-morrow we will go into such a city, and continue there a year, and buy and sell, and get gain.
+
+2. Providence is God's government of the world; he who properly trusts in Divine providence trusts in God; and he who expects God's direction and help must walk uprightly before him; for it is absurd to expect God to be our friend if we continue to be his enemy.
+
+3. That man walks most safely who has the least confidence in himself. True magnanimity keeps God continually in view. He appoints it its work, and furnishes discretion and power; and its chief excellence consists in being a resolute worker together with him. Pride ever sinks where humility swims; for that man who abases himself God will exalt. To know that we are dependent creatures is well; to feel it, and to act suitably, is still better.
+
+## 4:17 :: trapp
+17 Therefore to him that knoweth to do good, and doeth it not, to him it is sin.
+
+Ver. 17. To him that knoweth] Lest they should reply, we know all this, that except we live and God list, we can do nothing. Do ye know to do well, saith he, and do it not? this increaseth your guilt. Sin against knowledge is sin with an accent, wickedness with a witness, such as is not to be excused by any plea or colour. See John 9:41. {See Trapp on "John 9:41"}
+
+## 4:17 :: wesley
+Therefore to him that knoweth to do good and doeth it not - That knows what is right, and does not practise it. To him it is sin - This knowledge does not prevent, but increase, his condemnation.
 
 ## 5:1 :: calvin
 1 Go to now. They are mistaken, as I think, who consider that James here exhorts the rich to repentance. It seems to me to be a simple denunciation of God’s judgment, by which he meant to terrify them without giving them any hope of pardon; for all that he says tends only to despair. He, therefore, does not address them in order to invite them to repentance; but, on the contrary, he has a regard to the faithful, that they, hearing of the miserable and of the rich, might not envy their fortune, and also that knowing that God would be the avenger of the wrongs they suffered, they might with a calm and resigned mind bear them. But he does not speak of the rich indiscriminately, but of those who, being immersed in pleasures and inflated with pride, thought of nothing but of the world, and who, like inexhaustible gulfs, devoured everything; for they, by their tyranny, oppressed others, as it appears from the whole passage. Weep and howl, or, Lament, howling. Repentance has indeed its weeping, but being mixed with consolation, it does not proceed to howling. Then James intimates that the heaviness of God’s vengeance will be so horrible and severe on the rich, that they will be constrained to break forth into howling, as though he had said briefly to them, “Woe to you!” But it is a prophetic mode of speaking: the ungodly have the punishment which awaits them set before them, and they are represented as already enduring it. As, then, they were now flattering themselves, and promising to themselves that the prosperity in which they thought themselves happy would be perpetual, he declared that the most grievous miseries were nigh at hand.
@@ -1898,6 +5525,73 @@ Go to now, ye rich men,.... All rich men are not here designed; there are some r
 
 weep and howl for your miseries that shall come upon you; meaning, not temporal calamities that should come upon them at the destruction of Jerusalem, in which the rich greatly suffered by the robbers among themselves, as well as by the Roman soldiers; for the apostle is not writing to the Jews in Judea, and at Jerusalem; but to the Christians of the twelve tribes scattered in the several parts of the world, and who were not distressed by that calamity; but eternal miseries, or the torments of hell are intended, which, unless they repented of their sins, would shortly, suddenly, and unavoidably come upon them, when their present joy and laughter would be turned into howling and weeping.
 
+## 5:1 :: poole
+Go to now: see Jam 4:13.
+
+Ye rich men; he speaks to them not simply as rich, (for riches and grace sometimes may go together), but as wicked, not only wallowing in wealth, but abusing it to pride, luxury, oppression, and cruelty. Against these, either as looking on them as incurable, or upon supposition of their impenitency, he denounceth God’s judgments; and that whether they were unconverted Jews, vexing the believing Jews; or Gentiles, oppressing the Christian Jews; or Christians in profession and name, who yet were so vile in their practice, as to condemn and kill the just; and that they might more speciously do it, to draw them before the judgment-seats, &c.
+
+Weep and howl; to denote the extremity of the calamities coming upon them, in which they should not only weep like men, but howl like wild beasts: see Jer 4:8; Mic 1:8; Joe 1:10,13.
+
+For your miseries that shall come upon you; or, are coming upon you, to signify the certainty and nearness of them. The miseries he means may be both temporal and eternal.
+
+## 5:1 :: barnes
+Go to now - Notes, Jam 4:13.
+
+Ye rich men - Not all rich men, but only that class of them who are specified as unjust and oppressive. There is no sin in merely being rich; where sin exists peculiarly among the rich, it arises from the manner in which wealth is acquired, the spirit which it tends to engender in the heart, and the way in which it is used. Compare the Luk 6:24 note; 1Ti 6:9 note.
+
+Weep and howl - Greek: “Weep howling.” This would be expressive of very deep distress. The language is intensive in a high degree, showing that the calamities which were coming upon them were not only such as would produce tears, but tears accompanied with loud lamentations. In the East, it is customary to give expression to deep sorrow by loud outcries. Compare Isa 13:6; Isa 14:31; Isa 15:2; Isa 16:7; Jer 4:8; Jer 47:2; Joe 1:5.
+
+For your miseries that shall come upon you - Many expositors, as Benson, Whitby, Macknight, and others, suppose that this refers to the approaching destruction of Jerusalem by the Romans, and to the miseries which would be brought in the siege upon the Jewish people, in which the rich would be the peculiar objects of cupidity and vengeance. They refer to passages in Josephus, which describe particularly the sufferings to which the rich were exposed; the searching of their houses by the zealots, and the heavy calamities which came upon them and their families. But there is no reason to suppose that the apostle referred particularly to those events. The poor as well as the rich suffered in that siege, and there were no such special judgments then brought upon the rich as to show that they were the marked objects of the divine displeasure. It is much more natural to suppose that the apostle means to say that such men as he here refers to exposed themselves always to the wrath of God, and that they had great reason to weep in the anticipation of his vengeance. The sentiments here expressed by the apostle are not applicable merely to the Jews of his time. If there is any class of men which has special reason to dread the wrath of God at all times, it is just the class of men here referred to.
+
+## 5:1 :: clarke
+CHAPTER V.
+
+The profligate rich are in danger of God's judgments, because
+
+of their pride, fraudulent dealings, riotous living, and
+
+cruelty, 1-6.
+
+The oppressed followers of God should be patient, for the
+
+Lord's coming is nigh; and should not grudge against each
+
+other, 7-9.
+
+They should take encouragement from the example of the
+
+prophets, and of Job, 10, 11.
+
+Swearing forbidden, 12.
+
+Directions to the afflicted, 13-16.
+
+They should confess their faults to each other, 16.
+
+The great prevalence of prayer instanced in Elijah, 17, 18.
+
+The blessedness of converting a sinner from the error of his
+
+way, 19, 20.
+
+NOTES ON CHAP. V.
+
+Verse 1. Go to now] See Clarke on Jas 4:13.
+
+Weep and howl for your miseries] St. James seems to refer here, in the spirit of prophecy, to the destruction that was coming upon the Jews, not only in Judea, but in all the provinces where they sojourned. He seems here to assume the very air and character of a prophet; and in the most dignified language and peculiarly expressive and energetic images, foretells the desolations that were coming upon this bad people.
+
+## 5:1 :: trapp
+1 Go to now, ye rich men, weep and howl for your miseries that shall come upon you.
+
+Ver. 1. Go to now, ye rich men] Those rich wretches mentioned James 2:6-7, that blasphemed God and oppressed men. Magna cognatio ut rei sic nominis, divitiis et vitiis.
+
+Weep and howl] Better weep here, where there are wiping handkerchiefs in the hand of Christ, than to have your eyes whipped out in hell. Better howl with men than yell with devils.
+
+That shall come upon you] Gr. επερχομεναις, that are even now stealing upon you.
+
+## 5:1 :: wesley
+Come now, ye rich - The apostle does not speak this so much for the sake of the rich themselves, as of the poor children of God, who were then groaning under their cruel oppression. Weep and howl for your miseries which are coming upon you - Quickly and unexpectedly. This was written not long before the siege of Jerusalem; during which, as well as after it, huge calamities came on the Jewish nation, not only in Judea, but through distant countries. And as these were an awful prelude of that wrath which was to fall upon them in the world to come, so this may likewise refer to the final vengeance which will then be executed on the impenitent.
+
 ## 5:2 :: calvin
 2 Your riches. The meaning may be twofold: — that he ridicules their foolish confidence, because the riches in which they placed their happiness, were wholly fading, yea, that they could be reduced to nothing by one blast from God — or that he condemns as their insatiable avarice, because they heaped together wealth only for this, that they might perish without any benefit. This latter meaning is the most suitable. It is, indeed, true that those rich men are insane who glory in things so fading as garments, gold, silver, and such things, since it is nothing else than to make their glory subject to rust and moths; and well known is that saying “What is ill got is soon lost;” because the curse of God consumes it all, for it is not right that the ungodly or their heirs should enjoy riches which they have snatched, as it were, by violence from the hand of God. But as James enumerates the vices of which the rich brought on themselves the calamity which he mentions, the context requires, as I think, that we should say, that what he condemns here is the extreme rapacity of the rich, in retaining everything they could lay hold on, that it might rot uselessly in their chests. For thus it was, that what God had created for the use of men, they destroyed, as though they were the enemies of mankind. But it must be observed, that the vices which he mentions here do not belong to all the rich; for some of them indulge themselves in luxury, some spend much in show and display, and some pinch themselves, and live miserably in their own filth. Let us, then, know that he here reproves some vices in some, and some vices in others. However, all those are generally condemned who unjustly accumulate riches, or who foolishly abuse them. But what James now says, is not only suitable to the rich of extreme tenacity, (such as Euclio of Plautus,) but to those also who delight in pomp and luxury, and yet prefer to heap up riches rather than to employ them for necessary purposes. For such is the malignity of some, that they grudge to others the common sun and air.
 
@@ -1910,6 +5604,29 @@ and your garments are moth eaten; being neither wore by themselves, nor put upon
 corrupted--about to be destroyed through God's curse on your oppression, whereby your riches are accumulated (Jam 5:4). CALVIN thinks the sense is, Your riches perish without being of any use either to others or even to yourselves, for instance, your garments which are moth-eaten in your chests.
 
 garments . . . moth-eaten--referring to Mat 6:19-20.
+
+## 5:2 :: poole
+Your riches are corrupted: either by riches he means the general, and by
+
+garments, gold and silver, the particulars in which their riches consisted; and then being corrupted, is to be taken generally, as comprehending the several ways whereby the several kinds of their riches were spoiled: or else, by riches he understands such things as were liable to corruption, or putrefaction, as corn, wine, oil, which were a great part of their riches.
+
+And your garments are moth-eaten; costly garments, in which rich men are wont to pride themselves; and under them may be comprehended all such clothes as may be eaten by worms or moths.
+
+## 5:2 :: barnes
+Your riches are corrupted - The word here rendered “corrupted” (σήπω sēpō) does not occur elsewhere in the New Testament. It means, to cause to rot, to corrupt, to destroy. The reference here is to their hoarded treasures; and the idea is, that they had accumulated more than they needed for their own use; and that, instead of distributing them to do good to others, or employing them in any useful way, they kept them until they rotted or spoiled. It is to be remembered, that a considerable part of the treasures which a man in the East would lay up, consisted of perishable materials, as garments, grain, oil, etc. Such articles of property were often stored up, expecting that they would furnish a supply for many years, in case of the prevalence of famine or wars. Compare Luk 12:18-19. A suitable provision for the time to come cannot be forbidden; but the reference here is to cases in which great quantities had been laid up, perhaps while the poor were suffering, and which were kept until they became worthless.
+
+Your garments are moth-eaten - The same idea substantially is expressed here in another form. As the fashions in the East did not change as they do with us, wealth consisted much in the garments that were laid up for show or for future use. See the notes at Mat 6:19. Q. Curtius says that when Alexander the Great was going to take Persepolis, the riches of all Asia were gathered there together, which consisted not only of a great abundance of gold and silver, but also of garments, Lib. vi. c. 5. Horace tells us that when Lucullus the Roman was asked if he could lend a hundred garments for the theater, he replied that he had five thousand in his house, of which they were welcome to take part or all. Of course, such property would be liable to be moth-eaten; and the idea here is, that they had amassed a great amount of this kind of property which was useless to them, and which they kept until it became destroyed.
+
+## 5:2 :: clarke
+Verse 2. Your riches are corrupted] σεσηπε. Are putrefied. The term πλουτος, riches, is to be taken here, not for gold, silver, or precious stones, (for these could not putrefy,) but for the produce of the fields and flocks, the different stores of grain, wine, and oil, which they had laid up in their granaries, and the various changes of raiment which they had amassed in their wardrobes.
+
+## 5:2 :: trapp
+2 Your riches are corrupted, and your garments are motheaten.
+
+Ver. 2. Your riches are corrupted] Being subject to vanity and violence, Matthew 6:19. See the note there. Provide yourselves therefore bags that wax not old; treasure that faileth not, &c., Luke 12:33.
+
+## 5:2 :: wesley
+The riches of the ancients consisted much in large stores of corn, and of costly apparel.
 
 ## 5:3 :: calvin
 3 A witness against you. He confirms the explanation I have already given. For God has not appointed gold for rust, nor garments for moths; but, on the contrary, be has designed them as aids and helps to human life. Therefore, even spending without benefit is a witness of inhumanity. The rusting of gold and silver will be, as it were, the occasion of inflaming the wrath of God, so that it will, like fire, consume them. Ye have heaped treasure together: These words may also admit of two explanations: — that the rich, as they would always live, are never satisfied, but weary themselves in heaping together what may be sufficient to the end of the world, — or, that they heap together the wrath and curse of God for the last day; and this second view I embrace.
@@ -1933,6 +5650,49 @@ shall eat your flesh--The rust which once ate your riches, shall then gnaw your 
 as . . . fire--not with the slow process of rusting, but with the swiftness of consuming fire.
 
 for the last days--Ye have heaped together, not treasures as ye suppose (compare Luk 12:19), but wrath against the last days, namely, the coming judgment of the Lord. ALFORD translates more literally, "In these last days (before the coming judgment) ye laid up (worldly) treasure" to no profit, instead of repenting and seeking salvation (see on Jam 5:5).
+
+## 5:3 :: poole
+Your gold and silver is cankered; the most precious and lasting metals; yet even they, with long disuse, canker, and go to decay. Under these, other metals in esteem among them may be understood.
+
+And the rust of them shall be a witness against you: by a prosopopoeia, that which properly belongs to living persons is ascribed to dead things, as Hab 2:11; Luk 19:40. It is as much as if he had said: The rust shall be a certain evidence against you, and which will as effectually convict you, as any living witness could do, of your folly in putting your trust in perishing things, your greediness in hoarding them up, your unmercifulness in not supplying the wants of others, and your unreasonableness in denying the use of them to yourselves, when you had rather let them lie by and perish, than enjoy the comfort of them, or do good with them. The like expression we have, Mar 6:11.
+
+And shall eat your flesh; the rust (the witness of your covetousness and cruelty) which now eats your money, shall hereafter devour yourselves, soul and body, (which he means by flesh), viz. by procuring and kindling the wrath of God upon you, (compared to fire), and likewise by galling your consciences with a vexatious remembrance of your sin and folly; and so what in the judgment is a witness against you, in hell will be a tormentor to you.
+
+As it were fire; as if you had reserved fire in your treasure, as well as treasure in your chests.
+
+Ye have heaped treasure together for the last days: either this may be understood metaphorically, ye have heaped a treasure of wrath for the last days, Rom 2:5; or literally, ye have hoarded up your wealth against the last and fatal days, in which God is bringing those judgments upon you which will consume all.
+
+## 5:3 :: barnes
+Your gold and silver is cankered - That is, that you have heaped together, by injustice and fraud, a large amount, and have kept it from those to whom it is due, Jam 5:4, until it has become corroded. The word rendered is “cankered” (κατίωται katiōtai,) does not occur elsewhere in the New Testament. It properly means “to cause to rust; to rust out” (Passow); “to be corroded with rust” (Robinson); to be spotted with rust. It is true that gold and silver do not properly rust, or become oxidized, and that they will not be corroded like iron and steel; but by being kept long in a damp place they will contract a dark color, resembling rust in appearance. This seems to be the idea in the mind of the apostle. He speaks of gold and silver as they appear after having been long laid up without use; and undoubtedly the word which he uses here is one which would to an ancient have expressed that idea, as well as the mere literal idea of the rusting or oxidizing of metals. There is no reason to suppose that the word was then used in the strict chemical sense of rusting, for there is no reason to suppose that the nature of oxidization was then fully understood.
+
+And the rust of them - Another word is used here - ἰὸς ios. This properly denotes something sent out or emitted, (from ἕημι hēmi), and is applied to a missile weapon, as an arrow; to poison, as emitted from the tooth of a serpent; and to rust, as it seems to be emitted from metals. The word refers to the dark discoloration which appears on gold and silver, when they have remained long without use.
+
+Shall be a witness against you - That is, the rust or discoloration shall bear testimony against you that the money is not used as it should be, either in paying those to whom it is due, or in doing good to others. Among the ancients, the gold and silver which anyone possessed was laid up in some secret and safe place. Compare the notes at Isa 45:3. There were no banks then in which money might be deposited; there were few ways of investing money so as to produce regular interest; there were no corporations to employ money in joint operations; and it was not very common to invest money in the purchase of real estate, and stocks and mortgages were little known.
+
+And shall eat your flesh as it were fire - This cannot be taken literally. It must mean that the effect would be as if it should corrode or consume their very flesh; that is, the fact of their laying up treasures would be followed by painful consequences. The thought is very striking, and the language in which it is conveyed is singularly bold and energetic. The effect of thus heaping up treasure will be as corroding as fire in the flesh. The reference is to the punishment which God would bring on them for their avarice and in-justice - effects that will come on all now for the same offences.
+
+Ye have heaped treasure together for the last days - The day of judgment; the closing scenes of this world. You have been heaping up treasure; but it will be treasure of a different kind from what you have supposed. It is treasure not laid up for ostentation, or luxury, or use in future life, but treasure the true worth of which will be seen at the judgment-day. So Paul speaks of “treasuring up wrath against the day of wrath, and revelation of the righteous judgment of God,” Rom 2:5. There are many who suppose they are accumulating property that may be of use to them, or that may secure them the reputation of possessing great wealth, who are in fact accumulating a most fearful treasure against the day of final retribution. Every man who is rich should examine himself closely to see whether there is anything in the manner in which he has gained his property, or in which he now holds it, that will expose him to the wrath of God in the last day. That on which he so much prides himself may yet bring down on him the vengeance of heaven; and in the day of judgment he may curse his own madness and folly in wasting his probation in efforts to amass property.
+
+## 5:3 :: clarke
+Verse 3. Your gold and silver is cankered] Instead of helping the poor, and thus honouring God with your substance, ye have, through the principle of covetousness, kept all to yourselves.
+
+The rust of them shall be a witness against you] Your putrefied stores, your moth-eaten garments, and your tarnished coin, are so many proofs that it was not for want of property that you assisted not the poor, but through a principle of avarice; loving money, not for the sake of what it could procure, but for its own sake, which is the genuine principle of the miser. This was the very character given to this people by our Lord himself; he called them φιλαργυροι, lovers of money. Against this despicable and abominable disposition, the whole of the 12th chapter of St. Luke is levelled; but it was their easily besetting sin, and is so to the present day.
+
+Shall eat your flesh as it were fire.] This is a very bold and sublime figure. He represents the rust of their coin as becoming a canker that should produce gangrenes and phagedenous ulcers in their flesh, till it should be eaten away from their bones.
+
+Ye have heaped treasure together] This verse is variously pointed. The word ως, like as, in the preceding clause, is left out by the Syriac, and some others; and πυρ, fire, is added here from that clause; so that the whole verse reads thus: "Your gold and your silver is cankered; and the rust of them shall be a witness against you, and shall consume your flesh. Ye have treasured up FIRE against the last days." This is a bold and fine image: instead of the treasures of corn, wine, and oil, rich stuffs, with silver and gold, which ye have been laying up, ye shall find a treasure, a magazine of fire, that shall burn up your city, and consume even your temple. This was literally true; and these solemn denunciations of Divine wrath were most completely fulfilled. See the notes on Matt. 24, where all the circumstances of this tremendous and final destruction are particularly noted.
+
+By the last days we are not to understand the day of judgment, but the last days of the Jewish commonwealth, which were not long distant from the date of this epistle, whether we follow the earlier or later computation, of which enough has been spoken in the preface.
+
+## 5:3 :: trapp
+3 Your gold and silver is cankered; and the rust of them shall be a witness against you, and shall eat your flesh as it were fire. Ye have heaped treasure together for the last days.
+
+Ver. 3. And shall eat your flesh] i.e. With hell-fire, which shall consume your flesh, nay, your souls, with eternal torments. Some strong poison is made of the rust of metals; none worse than that of money.
+
+For the last days] Wrath for the day of wrath; or store for old age, it being the old man’s care, as Plutarch observes, οτι ουκ εξει θαφοντας και θρεφοντας, that he shall not have what to keep him while alive, and what to bury him honestly when dead.
+
+## 5:3 :: wesley
+The canker of them - Your perishing stores and motheaten garments. Will be a testimony against you - Of your having buried those talents in the earth, instead of improving them according to your Lord's will. And will eat your flesh as fire - Will occasion you as great torment as if fire were consuming your flesh. Ye have laid up treasure in the last days - When it is too late; when you have no time to enjoy them.
 
 ## 5:4 :: calvin
 4 Behold, the hire. He now condemns cruelty, the invariable companion of avarice. But he refers only to one kind, which, above all others, ought justly to be deemed odious. For if a humane and a just man, as Solomon says in Proverbs 12:10, regards the life of his beast, it is a monstrous barbarity, when man feels no pity towards the man whose sweat he has employed for his own benefit. Hence the Lord has strictly forbidden, in the law, the hire of the laborer to sleep with us (Deuteronomy 24:15). Besides, James does not refer to laborers in common, but, for the sake of amplifying, he mentions husbandmen and reapers. For what can be more base than that they, who supply us with bread by their labor should be pined through want? And yet this monstrous thing is common; for there are many of such a tyrannical disposition, that they think that the rest of mankind live only for their benefit alone. But he says that this hire crieth, for whatever men retain either by fraud or by violence, of what belongs to another; it calls for vengeance as it were by a loud voice. We ought to notice what he adds, that the cries of the poor come to the ears of God, so that we may know that the wrong done to them shall not be unpunished. They, therefore, who are oppressed by the unjust ought resignedly to sustain their evils, because they will have God as their defender. And they who have the power of doing wrong ought to abstain from injustice, lest they provoke God against them, who is the protector and patron of the poor. And for this reason also he calls God the Lord of Sabaoth, or of hosts, intimating thereby his power and his might, by which he renders his judgment more dreadful.
@@ -1961,6 +5721,51 @@ cries of them--a double cry; both that of the hire abstractly, and that of the l
 
 the Lord of sabaoth--here only in the New Testament. In Rom 9:29 it is a quotation. It is suited to the Jewish tone of the Epistle. It reminds the rich who think the poor have no protector, that the Lord of the whole hosts in heaven and earth is the guardian and avenger of the latter. He is identical with the "coming Lord" Jesus (Jam 5:7).
 
+## 5:4 :: poole
+Behold; this is either a note of demonstration, as Joh 1:29; q.d. The case is plain, and cannot be denied; or of excitation; q.d. Seriously consider it; or rather, of confirmation, to intimate, that the threatenings here denounced should certainly be made good upon them: see Jud 1:14.
+
+The hire of the labourers who have reaped down your fields; the wages of those by whose labour and sweat ye yourselves live and are nourished.
+
+Which is of you kept back by fraud; either wholly denied them, or detained from them when due to them, contrary to the law, Lev 19:13; Deu 24:14,15. Deferring payment is a sort of defrauding, as it bereaves the creditor of the benefit of improvement; and so they are taxed here with injustice, as well as covetousness, in that they lived upon other men’s labours, and starved the poor to enrich themselves.
+
+Crieth; viz. to God for vengeance, as such sins are said to do, which either are so openly and boldly committed, as to dare the justice of God, or so secretly, or securely, that they are like to escape the justice of men, Gen 4:10; 18:20,21. Among others, oppression of the poor is a loud crying sin, Exo 2:23; Job 24:11,12; Hab 2:9,11,12.
+
+The Lord of sabaoth; i. e. the Lord of hosts, as having all the creatures above and below, of all sorts, ranked under him as their great Commander, whose will they are ready to execute. He mentions God by this title, not only for the encouragement of the poor oppressed, whose Patron and Protector he avows himself to be, Exo 22:23,24,27; Pr 23:11; but for terror to the powerful oppressors, who think themselves out of the reach of men’s judgment.
+
+## 5:4 :: barnes
+Behold, the hire of the labourers who have reaped down your fields - In the previous verses the form of the sin which the apostle specified was that they had hoarded their property. He now states another form of their guilt, that, while doing this, they had withheld what was due from the very laborers who had cultivated their fields, and to whose labor they were indebted for what they had. The phrase “who have reaped down your fields,” is used to denote labor in general. This particular thing is specified, perhaps, because the reaping of the harvest seems to be more immediately connected with the accumulation of property. What is said here, however, will apply to all kinds of labor. It may be remarked, also, that the sin condemned here is one that may exist not only in reference to those who are hired to cultivate a farm, but to all in our employ - to day-laborers, to mechanics, to seamen, etc.
+
+It will apply, in an eminent degree, to those who hold others in slavery, and who live by their unrequited toils. The very essence of slavery is, that the slave shall produce by his labor so much more than he receives for his own maintenance as to support the master and his family in indolence. The slave is to do the work which the master would otherwise be obliged to do; the advantage of the system is supposed to be that the master is not under a necessity of laboring at all. The amount which the slave receives is not presumed to be what is a fair equivalent for what he does, or what a freeman could be hired for; but so much less than his labor is fairly worth, as to be a source of so much gain to the master. If slaves were fairly compensated for their labor; if they received what was understood to be a just price for what they do, or what they would be willing to bargain for if they were free, the system would at once come to an end. No owner of a slave would keep him if he did not suppose that out of his unrequited toil he might make money, or might be relieved himself from the necessity of labor. He who hires a freeman to reap down his fields pays what the freeman regards as a fair equivalent for what he does; he who employs a slave does not give what the slave would regard as an equivalent, and expects that what he gives will be so much less titan an equivalent, that he may be free alike from the necessity of labor and of paying him what he has fairly earned. The very essence of slavery, therefore, is fraud; and there is nothing to which the remarks of the apostle here are more applicable than to that unjust and oppressive system.
+
+Which is of you kept back by fraud - The Greek word here used is rendered defraud, in Mar 10:10; 1Co 6:7-8; 1Co 7:5; and destitute, in 1Ti 6:5. It occurs nowhere else, except in the passage before us. It means to deprive of, with the notion that that to which it is applied was due to one, or that he had a claim on it. The fraud referred to in keeping it back, may be anything by which the payment is withheld, or the claim evaded - whether it be mere neglect to pay it; or some advantage taken in making the bargain; or some evasion of the law; or mere vexatious delay; or such superior power that he to whom it is due cannot enforce the payment; or such a system that he to whom it is fairly due is supposed in the laws to have no rights, and to be incapable of suing or being sued. Any one of these things would come under the denomination of fraud.
+
+Crieth - That is, cries out to God for punishment. The voice of this wrong goes up to heaven.
+
+And the cries of them which have reaped are entered into the ears of the Lord of sabaoth - That is, he hears them, and he will attend to their cry. Comp, Exo 22:27. They are oppressed and wronged; they have none to regard their cry on earth, and to redress their wrongs, and they go and appeal to that God who will regard their cry, and avenge them. On the phrase “Lord of sabaoth,” or Lord of hosts, for so the word sabaoth means, see the Isa 1:9 note, and Rom 9:29 note. Perhaps by the use of the word here it is implied that the God to whom they cry - the mighty Ruler of all worlds - is able to vindicate them. It may be added, that the cry of the oppressed and the wronged is going up constantly from all parts of the earth, and is always heard by God. In his own time he will come forth to vindicate the oppressed, and to punish the oppressor. It may be added, also, that if what is here said were regarded as it should be by all men, slavery, as well as other systems of wrong, would soon come to an end.
+
+If everywhere the workman was fairly paid for his earnings; if the poor slave who cultivates the fields of the rich were properly compensated for his toil; if he received what a freeman would contract to do the work for; if there was no fraud in withholding what he earns, the system would soon cease in the earth. Slavery could not live a day if this were done. Now there is no such compensation; but the cry of oppressed millions will continue to go up to heaven, and the period must come when the system shall cease. Either the master must be brought to such a sense of right that he will be disposed to do justice, and let the oppressed go free; or God will so impoverish the lands where the system prevails as to make all men see that the system is unprofitable and ruinous as compared with free labor; or the oppressed will somehow become so acquainted with their own strength and their rights that they shall arise and assert their freedom; or under the prevalence of true religion better views will prevail, and oppressors, turned to God, shall relax the yoke of bondage; or God will so bring heavy judgments in his holy providence on the oppressors, that the system of slavery will everywhere come to an end on the earth.
+
+Nothing is more certain than that the whole system is condemned by the passage of Scripture before us; that it is contrary to the genuine spirit of Christianity, and that the prevalence of true religion would bring it to an end. Probably all slaveholders feel that to place the Bible in the hands of slaves, and to instruct them to read it, would be inconsistent with the perpetuity of the system. Yet a system which cannot survive the most full and free circulation of the sacred Scriptures, must be founded in wrong.
+
+## 5:4 :: clarke
+Verse 4. The hire of the labourers] The law, Le 19:13, had ordered: The wages of him that is hired shall not abide with thee all night until the morning, every day's labour being paid for as soon as ended. This is more clearly stated in another law, De 24:15: At his day thou shalt give him his hire; neither shall the sun go down upon it;-lest he cry against thee unto the Lord, and it be sin unto thee. And that God particularly resented this defrauding of the hireling we see from Mal 3:5: I will come near to you in judgment, and will be a swift witness against those who oppress the hireling in his wages. And on these laws and threatenings is built what we read in Synopsis Sohar, p. 100, l. 45: "When a poor man does any work in a house, the vapour proceeding from him, through the severity of his work, ascends towards heaven. Wo to his employer if he delay to pay him his wages." To this James seems particularly to allude, when he says: The cries of them who have reaped are entered into the ears of the Lord of hosts; and the rabbins say, "The vapour arising from the sweat of the hard-worked labourer ascends up before God." Both images are sufficiently expressive.
+
+The Lord of sabaoth.] St. James often conceives in Hebrew though he writes in Greek. It is well known that יהוה צבאות Yehovah tsebaoth, Lord of hosts, or Lord of armies, is a frequent appellation of God in the Old Testament; and signifies his uncontrollable power, and the infinitely numerous means he has for governing the world, and defending his followers, and punishing the wicked.
+
+## 5:4 :: trapp
+4 Behold, the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth: and the cries of them which have reaped are entered into the ears of the Lord of sabaoth.
+
+Ver. 4. Kept back by fraud crieth] Bloodshed, Genesis 4:10, unnatural lust, Genesis 18:21, and oppression (whether by force or fraud), cry to God, and he will hear, for "he is gracious," Exodus 22:27. Oppression is a bony sin, Amos 5:12-13.
+
+" Clamitat in caelum vex sanguinis, et Sodomorum,
+
+Vex oppressorum, et merces detenta laborum."
+
+Lord of Sabaoth] Who hath all power in his hand, and can easily reach you.
+
+## 5:4 :: wesley
+The hire of your labourers crieth - Those sins chiefly cry to God concerning which human laws are silent. Such are luxury, unchastity, and various kinds of injustice. The labourers themselves also cry to God, who is just coming to avenge their cause. Of sabaoth - Of hosts, or armies.
+
 ## 5:5 :: calvin
 5 In pleasure. He comes now to another vice, even luxury and sinful gratifications; for they who abound in wealth seldom keep within the bounds of moderation, but abuse their abundance by extreme indulgences. There are, indeed, some rich men, as I have said, who pine themselves in the midst of their abundance. For it was not without reason that the poets have imagined Tantalus to be hungry near a table well furnished. There have ever been Tantalians in the world. But James, as it has been said, does not speak of all rich men. It is enough that we see this vice commonly prevailing among the rich, that they are given too much to luxuries, to pomps and superfluities. And though the Lord allows them to live freely on what they have, yet profusion ought to be avoided and frugality practiced. For it was not in vain that the Lord by his prophets severely reproved those who slept on beds of ivory, who used precious ointments, who delighted themselves at their feasts with the sound of the harp, who were like fat cows in rich pastures. For all these things have been said for this end, that we may know that moderation ought to be observed, and that extravagance is displeasing to God. Ye have nourished your hearts. He means that they indulged themselves, not only as far as to satisfy nature, but as far as their cupidity led them. He adds a similitude, as in a day of slaughter, because they were wont in their solemn sacrifices to eat more freely than according to their daily habits. He then says, that the rich feasted themselves every day of their life, because they immersed themselves in perpetual indulgences.
 
@@ -1986,6 +5791,47 @@ nourished . . . hearts--that is glutted your bodies like beasts to the full exte
 
 as in a day of slaughter--The oldest authorities omit "as." Ye are like beasts which eat to their hearts' content on the very day of their approaching slaughter, unconscious it is near. The phrase answers to "the last days," Jam 5:3, which favors ALFORD'S translation there, "in," not "for."
 
+## 5:5 :: poole
+Ye have lived in pleasure; luxuriously and deliciously, giving up yourselves to your sensual appetites, Amo 6:4-6; Luk 16:19,25.
+
+On the earth; where you place your happiness without looking higher, and from whence you fetch your delights, Phi 3:19.
+
+And been wanton: the same word is used 1Ti 5:6; it seems to imply effeminate, lascivious behaviour, as the effect of their riotous living.
+
+Ye have nourished your hearts: either by a Hebrew phrase, ye have nourished your hearts, for ye have nourished yourselves, Est 6:6; Job 10:13; or, ye have cheered up and encouraged your hearts in your luxury by pampering your flesh, {Luk 12:19} and feeding not to the satisfaction of nature, but the inflaming of your lusts.
+
+As in a day of slaughter; either securely, and without fear of the destruction coming upon you, as sheep graze quietly, though by and by to be brought to the shambles; or rather, in a day of slaughter, i.e. in a day of solemn feasting, when many beasts were killed in sacrifice, on which they were wont to feast, Pro 7:14; 17:1. They made every day a feasting day, and that, too, lavishing out other men’s dues upon their own flesh, and sparing from their labourers that they might spend upon their lusts. This he brings to aggravate their sin.
+
+## 5:5 :: barnes
+Ye have lived in pleasure on the earth - One of the things to which the rich are peculiarly addicted. Their wealth is supposed to be of value, because it furnishes them the means of doing it. Compare Luk 12:19; Luk 16:19. The word translated “lived in pleasure, (τρυφάω truphaō) occurs only here in the New Testament. It means, to live delicately, luxuriously, at ease. There is not in the word essentially the idea or vicious indulgence, but that which characterizes those who live for enjoyment. They lived in ease and affluence on the avails of the labors of others; they indulged in what gratified the taste, and pleased the ear and the eye, while those who contributed the means of this were groaning under oppression. A life of mere indolence and ease, of delicacy and luxury, is nowhere countenanced in the Bible; and even where unconnected with oppression and wrong to others, such a mode of living is regarded as inconsistent with the purpose for which God made man, and placed him on the earth. See Luk 12:19-20. Every man has high and solemn duties to perform, and there is enough to be done on earth to give employment to every human being, and to fill up every hour in a profitable and useful way.
+
+And been wanton - This word now probably conveys to most minds a sense which is not in the original. Our English word is now commonly used in the sense of “lewd, lustful, lascivious.” It was, however, formerly used in the sense of “sportive, joyous, gay,” and was applied to anything that was variable or fickle. The Greek word used here (σπαταλάω spatalaō) means, to live luxuriously or voluptuously. Compare the notes at 1Ti 5:6, where the word is explained. It does not refer necessarily to gross criminal pleasures, though the kind of living here referred to often leads to such indulgences. There is a close connection between what the apostle says here, and what he refers to in the previous verses - the oppression of others, and the withholding of what is due to those who labor. Such acts of oppression and wrong are commonly resorted to in order to obtain the means of luxurious living, and the gratification of sensual pleasures. In all countries where slavery exists, the things here referred to are found in close connection. The fraud and wrong by which the reward of hard toil is withheld from the slave is connected with indolence and sensual indulgence on the part of the master.
+
+Ye have nourished your hearts - Or, yourselves - the word hearts here being equivalent to themselves. The meaning is, that they appeared to have been fattening themselves, like stall-fed beasts, for the day of slaughter. As cattle are carefully fed, and are fattened with a view to their being slaughtered, so they seemed to have been fattoned for the slaughter that was to come on them - the day of vengeance. Thus many now live. They do no work; they contribute nothing to the good of society; they are mere consumers - fruges, consumere nati; and, like stall-fed cattle, they seem to live only with reference to the day of slaughter, and to the recompense which awaits them after death.
+
+As in a day of slaughter - There has been much variety in the interpretation of this expression. Robinson (lex.) renders it, “like beasts in the day of slaughter, without care or forethought.” Rosenmuller (Morgenland) supposes that it means, as in a festival; referring, as he thinks, to the custom among the ancients of having a feast when a part of the animal was consumed in sacrifice, and the rest was eaten by the worshippers. So Benson. On such occasions, indulgence was given to appetite almost without limit; and the idea then would be, that they had given themselves up to a life of pampered luxury. But probably the more correct idea is, that they had fattened themselves as for the day of destruction; that is, as animals are fattened for slaughter. They lived only to eat and drink, and to enjoy life. But, by such a course, they were as certainly preparing for perdition, as cattle were prepared to be killed by being stall-fed.
+
+## 5:5 :: clarke
+Verse 5. Ye have lived in pleasure] ετρυφησατε. Ye have lived luxuriously; feeding yourselves without fear, pampering the flesh.
+
+And been wanton] εσπαταλησατε. Ye have lived lasciviously. Ye have indulged all your sinful and sensual appetites to the uttermost; and your lives have been scandalous.
+
+Ye have nourished your hearts] εθρεψατε. Ye have fattened your hearts, and have rendered them incapable of feeling, as in a day of slaughter, ημεραα φαγης, a day of sacrifice, where many victims are offered at once, and where the people feast upon the sacrifices; many, no doubt, turning, on that occasion, a holy ordinance into a riotous festival.
+
+## 5:5 :: trapp
+5 Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter.
+
+Ver. 5. Ye have lived in pleasure] Ye have lain melting in sensual delights, which have drawn out your spirits, and dissolved them, τρυφη, of θρυπτω.
+
+Upon earth] No place of pleasure to good men, but of purgatory, banishment, and bondage. A place of that nature, that (as it is reported of the Straits of Magellan) which way soever a man bend his course (if homeward) he is sure to have the wind against him. It was a heavy charge laid upon Dives, "Son, remember that thou in thy lifetime receivedst thy good things," Luke 16:25.
+
+And been wanton] Fulness breeds forgetfulness, Deuteronomy 32:15. The word εσπαταλησατε properly signifies, Ye have petulantly skipped up and down, like young kids; ye are so wanton that ye know not whether to go on your heads or on your feet. This was the guise of these rich roiters.
+
+As in a day of slaughter] For sacrifice; when they used to have good cheer, Proverbs 7:14. And hereunto the wise man alludeth, Proverbs 17:1. The apostle here seemeth to intimate that these rich sensualists lived upon the cream of sinning, and had such plenty that they picked out none but the sweetest bits to nourish their hearts also.
+
+## 5:5 :: wesley
+Ye have cherished your hearts - Have indulged yourselves to the uttermost. As in a day of sacrifice - Which were solemn feast - days among the Jews.
+
 ## 5:6 :: calvin
 6 Ye have condemned. Here follows another kind of inhumanity, that the rich by their power oppressed and destroyed the poor and weak. He says by a metaphor that the just were condemned and killed; for when they did not kill them by their own hand, or condemn them as judges, they yet employed the authority which they had to do wrong, they corrupted judgments, and contrived various arts to destroy the innocent, that is, really to condemn and kill them. By adding that the just did not resist them, he intimates that the audacity of the rich was greater; because those whom they oppressed were without any protection. He, however, reminds them that the more ready and prompt would be the vengeance of God, when the poor have no protection from men. But though the just did not resist, because he ought to have patiently endured wrongs, I yet think that their weakness is at the same time referred to, that is he did not resist, because he was unprotected and without any help from men. James 5:7-9 7 Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain. 7 Patienter ergo agite, fratres, usque in adventum Domini. Ecce agricola expectat pretiosum fructum terrae, patienter se gerens erga eum, donec recipiat pluvium matutinam et vespertinam. 8 Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh. 8 Patienter ergo agite et vos; confirmate corda vestra, quonim adventus Domini propinquus est. 9 Grudge not one against another, brethren, lest ye be condemned: behold, the judge standeth before the door. 9 Ne ingemiscatis alii in alios, fratres, ne condemnemeni: ecce judex stat pro foribus.
 
@@ -2001,6 +5847,45 @@ and he doth not resist you; it being neither in his power, nor in his inclinatio
 Ye have condemned . . . the just--The Greek aorist expresses, "Ye are accustomed to condemn . . . the just." Their condemnation of Christ, "the Just," is foremost in James' mind. But all the innocent blood shed, and to be shed, is included, the Holy Spirit comprehending James himself, called "the Just," who was slain in a tumult. See my Introduction. This gives a peculiar appropriateness to the expression in this verse, the same "as the righteous (just) man" (Jam 5:16). The justice or righteousness of Jesus and His people is what peculiarly provoked the ungodly great men of the world.
 
 he doth not resist you--The very patience of the Just one is abused by the wicked as an incentive to boldness in violent persecution, as if they may do as they please with impunity. God doth "resist the proud" (Jam 4:6); but Jesus as man, "as a sheep is dumb before the shearers, so He opened not His mouth": so His people are meek under persecution. The day will come when God will resist (literally, "set Himself in array against") His foes and theirs.
+
+## 5:6 :: poole
+Ye have condemned and killed; i.e. procured by your wealth and power the passing unrighteous sentences, and thereby the destruction of the just.
+
+The just; indefinitely and collectively, the just for any just man, viz. such as were innocent and just in comparison of their persecutors.
+
+And he doth not resist you; this notes not only the patience of such in bearing injuries, but their weakness, and being destitute of human help against their adversaries’ power.
+
+## 5:6 :: barnes
+Ye have condemned and killed the just - τὸν δίκαιον ton dikaion - “the just one,” or “the just man” - for the word used is in the singular number. This may either refer to the condemnation and crucifixion of Christ - meaning that their conduct towards his people had been similar to the treatment of the Saviour, and was in fact a condemnation and crucifixion of him afresh; or, that by their rejection of him in order to live in sin, they in fact condemned him and his religion; or, that they had condemned and killed the just man - meaning that they had persecuted those who were Christians; or, that by their harsh treatment of others in withholding what was due to them, they had deprived them of the means of subsistence, and had, as it were, killed the righteous. Probably the true meaning is, that it was one of their characteristics that they had been guilty of wrong towards good men. Whether it refers, however, to any particular act of violence, or to such a course as would wear out their lives by a system of oppression, injustice, and fraud, cannot now be determined.
+
+And he doth not resist you - Some have supposed that this refers to God, meaning that he did not oppose them; that is, that he bore with them patiently while they did it. Others suppose that it should be read a question - “and doth he not resist you?” meaning that God would oppose them, and punish them for their acts of oppression and wrong. But probably the true reference is to the “just man” whom they condemned and killed; meaning that they were so powerful that all attempts to resist them would be vain, and that the injured and oppressed could do nothing but submit patiently to their acts of injustice and violence. The sense may be either that they could not oppose them - the rich men being so powerful, and they who were oppressed so feeble; or that they bore their wrongs with meekness, and did not attempt it. The sins, therefore, condemned in these verses Jam 5:1-6, and for which it is said the divine vengeance would come upon those referred to, are these four:
+
+(1)That of hoarding up money when it was unnecessary for their real support and comfort, and when they might do so much good with it, (compare Mat 6:19;)
+
+(2)That of keeping back the wages which was due to those who cultivated their fields; that is, keeping back what would be a fair compensation for their toil - applicable alike to hired men and to slaves;
+
+(3)That of giving themselves up to a life of ease, luxury, and sensual; indulgence; and,
+
+(4)That of wronging and oppressing good and just men - men, perhaps in humble life, who were unable to vindicate their rights, and who had none to undertake their cause; men who were too feeble to offer successful resistance, or who were restrained by their principles from attempting it.
+
+It is needless to say that there are multitudes of such persons now on the earth, and that they have the same reason to dread the divine vengeance which the same class had in the time of the apostle James.
+
+## 5:6 :: clarke
+Verse 6. Ye have condemned and killed the just; and he doth not resist you.] Several by τονδικαιον, the just one, understand Jesus Christ, who is so called, Ac 3:14; Ac 7:52; Ac 22:14; but the structure of the sentence, and the connection in which it stands, seem to require that we should consider this as applying to the just or righteous in general, who were persecuted and murdered by those oppressive rich men; and their death was the consequence of their dragging them before the judgment seats, Jas 2:6, where, having no influence, and none to plead their cause, they were unjustly condemned and executed.
+
+And he doth not resist you. - In this, as in τονδικαιον, the just, there is an enallege of the singular for the plural number. And in the word ουκ αντιτασσεται, he doth not resist, the idea is included of defence in a court of justice. These poor righteous people had none to plead their cause; and if they had it would have been useless, as their oppressors had all power and all influence, and those who sat on these judgment seats were lost to all sense of justice and right. Some think that he doth not resist you should be referred to GOD; as if he had said, God permits you to go on in this way at present, but he will shortly awake to judgment, and destroy you as enemies of truth and righteousness.
+
+## 5:6 :: trapp
+6 Ye have condemned and killed the just; and he doth not resist you.
+
+Ver. 6. Ye have condemned and killed] Take it either properly, or metaphorically of usurers and extortioners, that not only rob, but ravish the poor that are fallen into their nets, Psalms 10:9, that is, their bonds, debts, mortgages, as Chrysostom interpreteth it; there is neither equity nor mercy to be had at their hands; hence they are called meneaters, cannibals, &c. One saith there is more justice to be found in hell than here among men; for in hell no innocent person is oppressed.
+
+And he doth not resist you] Meekness of spirit commonly draws on injuries and indignities from unreasonable men. A crow will stand upon a sheep’s back, pulling off wool from her side, she dare not do so to a wolf or a mastiff. {a} Veterem ferendo iniuriam invitas novam. Bearing old wrongs encourages new ones.
+
+{a} A large, powerful dog with a large head, drooping ears and pendulous lips, valuable as a watch-dog. ŒD
+
+## 5:6 :: wesley
+Ye have killed the just - Many just men; in particular, "that Just One," Acts 3:14. They afterwards killed James, surnamed the Just, the writer of this epistle. He doth not resist you - And therefore you are secure. But the Lord cometh quickly, Jas 5:8.
 
 ## 5:7 :: calvin
 7 Be patient therefore. From this inference it is evident that what has hitherto been said against the rich, pertains to the consolation of those who seemed for a time to be exposed to their wrongs with impunity. For after having mentioned the causes of those calamities which were hanging over the rich, and having stated this among others, that they proudly and cruelly ruled over the poor, he immediately adds, that we who are unjustly oppressed, have this reason to be patient, because God would become the judge. For this is what he means when he says, unto the coming of the Lord, that is, that the confusion of things which is now seen in the world will not be perpetual, because the Lord at his coming will reduce things to order, and that therefore our minds ought to entertain good hope; for it is not without reason that the restoration of all things is promised to us at that day. And though the day of the Lord is everywhere called in the Scriptures a manifestation of his judgment and grace, when he succors his people and chastises the ungodly, yet I prefer to regard the expression here as referring to our final deliverance. Behold, the husbandman. Paul briefly refers to the same similitude in 2 Timothy 2:6, when he says that the husbandman ought to labor before he gathers the fruit; but James more fully expresses the idea, for he mentions the daily patience of the husbandman, who, after having committed the seed to the earth, confidently, or at least patiently, waits until the time of harvest comes; nor does he fret because the earth does not immediately yield a ripe fruit. He hence concludes, that we ought not to be immoderately anxious, if we must now labor and sow, until the harvest as it were comes, even the day of the Lord. The precious fruit. He calls it precious, because it is the nourishment of life and the means of sustaining it. And James intimates, that since the husbandman suffers his life, so precious to him, to lie long deposited in the bosom of the earth, and calmly suspends his desire to gather the fruit, we ought not to be too hasty and fretful, but resignedly to wait for the day of our redemption. It is not necessary to specify particularly the other parts of the comparison. The early and the latter rains. By the two words, early and latter, two seasons are pointed out; the first follows soon after sowing; and the other when the corn is ripening. So the prophets spoke, when they intended to set forth the time for rain, (Deuteronomy 28:12; Joel 2:23; Hosea 6:3.) And he has mentioned both times, in order more fully to shew that husbandmen are not disheartened by the slow progress of time, but bear with the delay.
@@ -2035,6 +5920,47 @@ hath long patience for it--"over it," in respect to it.
 
 until he receive--"until it receive" [ALFORD]. Even if English Version be retained, the receiving of the early and latter rains is not to be understood as the object of his hope, but the harvest for which those rains are the necessary preliminary. The early rain fell at sowing time, about November or December; the latter rain, about March or April, to mature the grain for harvest. The latter rain that shall precede the coming spiritual harvest, will probably be another Pentecost-like effusion of the Holy Ghost.
 
+## 5:7 :: poole
+Be patient therefore, brethren, unto the coming of the Lord; viz. to judgment, and that either particular, to avenge the quarrels of innocent sufferers upon their tyrannical persecutors; or rather, to the general judgment, in which a full retribution is to be made both to the just and unjust, Rom 2:5,6, &c. To which judgment the Scripture calls all to look, especially those that are under oppression and persecution, 2Th 1:6,7, &c.
+
+Behold, the husbandman waiteth for the precious fruit of the earth; which cost him hard labour, and by which he receives great benefit, the sustentation of his life.
+
+Until he receive the early and latter rain; the rain soon after the sowing, which caused the corn to spring up; and that before the harvest, which plumped it, and made it fit for reaping, Deu 11:14; Jer 5:24; Hos 6:3; Joe 2:23.
+
+## 5:7 :: barnes
+Be patient therefore, brethren - That is, under such wrongs as the apostle had described in the previous verses. Those whom he addressed were doubtless suffering under those oppressions, and his object was to induce them to bear their wrongs without murmuring and without resistance. One of the methods of doing this was by showing them, in an address to their rich oppressors, that those who injured and wronged them would be suitably punished at the day of judgment, or that their cause was in the hands of God; and another method of doing it was by the direct inculcation of the duty of patience. Compare the notes at Mat 5:38-41, Mat 5:43-45. The margin here is, “be long patient,” or “suffer with long patience.” The sense of the Greek is, “be long-suffering, or let not your patience be exhausted. Your courage, vigor, and forbearance is not to be short-lived, but is to be enduring. Let it continue as long as there is need of it, even to the coming of the Lord. Then you will be released from sufferings.”
+
+Unto the coming of the Lord - The coming of the Lord Jesus - either to remove you by death, or to destroy the city of Jerusalem and bring to an end the Jewish institutions, or to judge the world and receive his people to himself. The “coming of the Lord” in any way was an event which Christians were taught to expect, and which would be connected with their deliverance from troubles. As the time of his appearing was not revealed, it was not improper to refer to that as an event that might possibly be near; and as the removal of Christians by death is denoted by the phrase “the coming of the Lord” - that is, his coming to each one of us - it was not improper to speak of death in that view. On the general subject of the expectations entertained among the early Christians of the second advent of the Saviour, see the 1Co 15:51 note; 2Th 2:2-3 note.
+
+Behold, the husbandman waiteth for the precious fruit of the earth - The farmer waits patiently for the grain to grow. It requires time to mature the crop, and he does not become impatient. The idea seems to be, that we should wait for things to develop themselves in their proper season, and should not be impatient before that season arrives. In due time we may expect the harvest to be ripened. We cannot hasten it. We cannot control the rain, the sun, the season; and the farmer therefore patiently waits until in the regular course of events he has a harvest. So we cannot control and hasten the events which are in God’s own keeping; and we should patiently wait for the developments of his will, and the arrangements of his providence, by which we may obtain what we desire.
+
+And hath long patience for it - That is, his patience is not exhausted. It extends through the whole time in which, by the divine arrangements, he may expect a harvest.
+
+Until he receive the early and latter rain - In the climate of Palestine there are two rainy seasons, on which the harvest essentially depends - the autumnal and the spring rains - called here and elsewhere in the Scriptures the early and the latter rains. See Deu 11:14; Job 29:23; Jer 5:24. The autumnal or early rains of Scripture, usually commence in the latter half of October or the beginning of November; not suddenly, but by degrees, which gives opportunity for the husbandman to sow his fields of wheat and barley. The rains come mostly from the west or south-west, continuing for two or three days at a time, and falling especially during the nights. The wind then chops round to the north or east, and several days of fine weather succeed. During the months of November and December the rains continue to fail heavily; afterwards they return only at longer intervals, and are less heavy; but at no period during the winter do they entirely cease to occur.
+
+Snow often falls in Jerusalem, in January and February, to the depth of a foot or more, but it does not last long. Rain continues to fall more or less through the month of March, but it is rare after that period. At the present time there are not any particular periods of rain, or successions of showers, which might be regarded as distinct rainy seasons. The whole period from October to March now constitutes only one continued rainy season, without any regularly intervening time of prolonged fair weather. Unless, therefore, there has been some change in the climate since the times of the New Testament, the early and the latter rains for which the husbandman waited with longing, seem rather to have implied the first showers of autumn, which revived the parched and thirsty earth, and prepared it for the seed; and the latter showers of spring, which continued to refresh and forward the ripening crops and the vernal products of the fields. In ordinary seasons, from the cessation of the showers in spring until their commencement in October or November, rain never falls, and the sky is usually serene. - Robinson’s Biblical Researches, vol. ii., pp. 96-100.
+
+## 5:7 :: clarke
+Verse 7. Be patient, therefore] Because God is coming to execute judgment on this wicked people, therefore be patient till he comes. He seems here to refer to the coming of the Lord to execute judgment on the Jewish nation, which shortly afterwards took place.
+
+The husbandman waiteth] The seed of your deliverance is already sown, and by and by the harvest of your salvation will take place. God's counsels will ripen in due time.
+
+The early and latter rain.] The rain of seed time; and the rain of ripening before harvest: the first fell in Judea, about the beginning of November, after the seed was sown; and the second towards the end of April, when the ears were filling, and this prepared for a full harvest. Without these two rains, the earth would have been unfruitful. These God had promised: I will give you the rain of your land in his due season, the first rain and the latter rain, that thou mayest gather in thy corn, and thy wine, and thy oil, De 11:14. But for these they were not only to wait patiently, but also to pray, Ask ye of the Lord rain in the time of the latter rain; so shall the Lord make bright clouds, and give them showers of rain, to every one grass in the field; Zec 10:1.
+
+## 5:7 :: trapp
+7 Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain.
+
+Ver. 7. Be patient therefore] q.d. You poor oppressed ones, hold out faith and patience. You shall shortly have help. As the mother’s breasts ache to be sucklings so doth God’s heart yearn to be helping.
+
+Unto the coming of the Lord] sc. By particular deliverance; and not only by the general judgment. Let patience have line and rope.
+
+Waiteth for the precious fruit] Being in novum annum semper dives, as the proverb is ever rich against the next year. Spes alit agricolas, Hope holds up the husbandman’s heart.
+
+And hath long patience] He looks not to sow and reap in a day, as the Hyperboreans are said to do, that sow shortly after the sunrising with them, and reap before the sun set; because the whole half year is one continual day with them. (Heresbach de re Rustic.)
+
+## 5:7 :: wesley
+The husbandman waiteth for the precious fruit - Which will recompense his labour and patience. Till he receives the former rain - Immediately after sowing. And the latter - Before the harvest.
+
 ## 5:8 :: calvin
 8 Stablish your hearts. Lest any should object and say, that the time of deliverance was too long delayed, he obviates this objection and says, that the Lord was at hand, or (which is the same thing) that his coming was drawing nigh. In the meantime, he bids us to correct the softness of the heart, which weakens us, so as not to persevere in hope. And doubtless the time appears long, because we are too tender and delicate. We ought, then, to gather strength that we may become hardened and this cannot be better attained than by hope, and as it were by a realizing view of the near approach of our Lord.
 
@@ -2045,6 +5971,37 @@ stablish your hearts; though the state of the saints is stable, they being fixed
 
 ## 5:8 :: jfb
 coming . . . draweth nigh--The Greek expresses present time and a settled state. Pe1 4:7, "is at hand." We are to live in a continued state of expectancy of the Lord's coming, as an event always nigh. Nothing can more "stablish the heart" amidst present troubles than the realized expectation of His speedy coming.
+
+## 5:8 :: poole
+Be ye also patient; viz. in expectation of your harvest, and the fruit of your labours, as the husbandman is in looking for his.
+
+Stablish your hearts; let your hearts be stedfast in faith and constant in holiness, encouraging yourselves to both by the coming of the Lord.
+
+For the coming of the Lord draweth nigh; as before, his coming to the general judgment, which is said to be nigh, because of the certainty of its coming, and the uncertainty of the time when it will come, and because it is continually drawing on, and the whole time of the world’s duration till then is but short in comparison of the eternity following; and likewise because the particular judgment of every man is nigh at hand. See Phi 4:5; Heb 10:37.
+
+## 5:8 :: barnes
+Be ye also patient - As the farmer is. In due time, as he expects the return of the rain, so you may anticipate deliverance from your trials.
+
+Stablish your hearts - Let your purposes and your faith be firm and unwavering. Do not become weary and fretful; but bear with constancy all that is laid upon you, until the time of your deliverance shall come.
+
+For the coming of the Lord draweth nigh - Compare Rev 22:10, Rev 22:12, Rev 22:20; the notes at 1Co 15:51. It is clear, I think, from this place, that the apostle expected that that which he understood by “the coming of the Lord” was soon to occur; for it was to be that by which they would obtain deliverance from the trials which they then endured. See Jam 5:7. Whether it means that he was soon to come to judgment, or to bring to an end the Jewish policy and to set up his kingdom on the earth, or that they would soon be removed by death, cannot be determined from the mere use of the language. The most natural interpretation of the passage, and one which will accord well with the time when the Epistle was written, is, that the predicted time of the destruction of Jerusalem Matt. 24 was at hand; that there were already indications that that would soon occur; and that there was a prevalent expectation among Christians that that event would be a release from many trials of persecution, and would be followed by the setting up of the Redeemer’s kingdom.
+
+Perhaps many expected that the judgment would occur at that time, and that the Saviour would set up a personal reign on the earth. But the expectation of others might have been merely - what is indeed all that is necessarily implied in the predictions on the subject - that there would be after that a rapid and extensive spread of the principles of the Christian religion in the world. The destruction of Jerusalem and of the temple would contribute to that by bringing to an end the whole system of Jewish types and sacrifices; by convincing Christians that there was not to be one central rallying-point, thus destroying their lingering prejudices in favor of the Jewish mode of worship; and by scattering them abroad through the world to propagate the new religion. The Epistle was written, it is supposed, some ten or twelve years before the destruction of Jerusalem, (Introduction, Section 3,) and it is not improbable that there were already some indications of that approaching event.
+
+## 5:8 :: clarke
+Verse 8. Be ye also patient] Wait for God's deliverance, as ye wait for his bounty in providence.
+
+Stablish your hearts] Take courage; do not sink under your trials.
+
+The coming of the Lord draweth nigh.] ηγγικε. Is at hand. He is already on his way to destroy this wicked people, to raze their city and temple, and to destroy their polity for ever; and this judgment will soon take place.
+
+## 5:8 :: trapp
+8 Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh.
+
+Ver. 8. For the coming] See James 5:7. And he when he comes shall set all to rights. We shall see so much reason in his proceedings, which now we comprehend not, that we shall yield him the "only wise God."
+
+## 5:8 :: wesley
+Stablish your hearts - In faith and patience. For the coming of the Lord - To destroy Jerusalem. Is nigh - And so is his last coming to the eye of a believer.
 
 ## 5:9 :: calvin
 9 Grudge not, or, groan not. As the complaints of many were heard, that they were more severely treated than others, this passage is so explained by some, as though James bade each to be contented with his own lot, not to envy others, nor grudge if the condition of others was more tolerable. But I take another view; for after having spoken of the unhappiness of those who distress good and quiet men by their tyranny, he now exhorts the faithful to be just towards one another and ready to pass by offenses. That this is the real meaning may be gathered from the reason that is added: Be not querulous one against another; lest ye be condemned. We may, indeed, groan, when any evil torments us; but he means an accusing groan, when one expostulates with the Lord against another. And he declares that thus they would all be condemned, because there is no one who does not offend his brethren, and afford them an occasion of groaning. Now, if everyone complained, they would all have accused one another; for no one was so innocent, that he did not do some harm to others. God will be the common judge of all. What, then, will be the case, but that every one who seeks to bring judgment on others, must allow the same against himself; and thus all will be given up to the same ruin. Let no one, then, ask for vengeance on others, except he wishes to bring it on his own head. And lest they should be hasty in making complaints of this kind, he declares that the judge was at the door. For as our propensity is to profane the name of God, in the slightest offenses we appeal to his judgment. Nothing is a fitter bridle to check our rashness, than to consider that our imprecations vanish not into air, because God’s judgment is at hand. James 5:10-11 10 Take, my brethren, the prophets, who have spoken in the name of the Lord, for an example of suffering affliction, and of patience. 10 Exemplum accipite afflictionis, fratres mei, et tolerentiae, prophetas, qui loquuti sunt in nomine Domini. 11 Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy. 11 Ecce beatos esse ducimus eos qui sustinent: patientiam Job audistis, et finem Domini vidistis, quod multum sit misericors et commiserans.
@@ -2069,6 +6026,41 @@ lest . . . condemned--The best manuscript authorities read, "judged." James refe
 
 judge . . . before the door--referring to Mat 24:33. The Greek is the same in both passages, and so ought to be translated here as there, "doors," plural. The phrase means "near at hand" (Gen 4:7), which in the oldest interpretations [Targums of Jonathan and Jerusalem] is explained, "thy sin is reserved unto the judgment of the world to come." Compare "the everlasting doors" (Psa 24:7, whence He shall come forth). The Lord's coming to destroy Jerusalem is primarily referred to; and ultimately, His coming again visibly to judgment.
 
+## 5:9 :: poole
+Grudge not; Greek: Groan not; the sense may be, either: Envy not one another, (or, as we translate it: Grudge not), it being the nature of envy to groan at other men’s good; or, Groan not by way of accusation or complaint to God against others, desiring him to avenge your quarrels, as if you were too good to suffer injuries, or God were unjnst or forgetful of righting you.
+
+One against another; brother against brother, Christian against Christian: they were injured not only by rich worldlings and open oppressors, but by their fellow professors, and gave one another mutual cause of sighing and groaning.
+
+Lest ye be condemned; lest God punish you all; there being none of you but have given others cause of grief and complaint, as well as others have given you, Mat 7:1.
+
+Behold, the Judge standeth before the door; the Lord Jesus Christ, the Judge of you all, is at hand, {Phi 4:5} in a readiness either to bring those evils upon you which you wish may fall upon others, or to give you your reward, if through patient continuance in well doing you seek for it, Rom 2:7. The like phrase we have, Mat 24:33; Mar 13:29; or it may allude to Gen 4:7.
+
+## 5:9 :: barnes
+Grudge not one against another - Margin, “groan, grieve.” The Greek word (στενάζω stenazō) means, “to sigh, to groan,” as of persons in distress, Rom 8:23; and then to sigh or groan through impatience, fretfulness, ill-humor; and hence “to murmur, to find fault, to complain.” The exact idea here is, not that of grudging in the sense of dissatisfaction with what others possess, or of being envious; it is that of being fretful and impatient - or, to use a common word which more exactly expresses the sense that of grumbling. This may arise from many causes; either because others have advantages which we have not, and we are discontented and unhappy, as if it were wrong in them to have such enjoyments; or because we, without reason, suppose they intend to slight and neglect us; or because we are ready to take offence at any little thing, and to “pick a quarrel” with them. There are some persons who are always grumbling. They have a sour, dissatisfied, discontented temper; they see no excellence in other persons; they are displeased that others are more prospered, honored, and beloved than they are themselves; they are always complaining of what others do, not because they are injured, but because others seem to them to be weak and foolish; they seem to feel that it becomes them to complain if everything is not done precisely as in their estimation it should be. It is needless to say that this spirit - the offspring of pride - will make any man lead a wretched life; and equally needless to say that it is wholly contrary to the spirit of the gospel. Compare Luk 3:14; Phi 4:11; 1Ti 6:8; Heb 13:5.
+
+Lest ye be condemned - That is, for judging others with this spirit - for this spirit is in fact judging them. Compare the notes at Mat 7:1.
+
+Behold, the judge standeth before the door - The Lord Jesus, who is soon to come to judge the world. See Jam 5:8. He is, as it were, even now approaching the door - so near that he can hear all that you say.
+
+## 5:9 :: clarke
+Verse 9. Grudge not] μη στεναζετε. Groan not; grumble not; do not murmur through impatience; and let not any ill treatment which you receive, induce you to vent your feelings in imprecations against your oppressors. Leave all this in the hands of God.
+
+Lest ye be condemned] By giving way to a spirit of this kind, you will get under the condemnation of the wicked.
+
+The judge standeth before the door.] His eye is upon every thing that is wrong in you, and every wrong that is done to you; and he is now entering into judgment with your oppressors.
+
+## 5:9 :: trapp
+9 Grudge not one against another, brethren, lest ye be condemned: behold, the judge standeth before the door.
+
+Ver. 9. Grudge not, &c.] μη στεναζετε, groan not, grumble not, grow not sour and sullen one to another.
+
+Lest ye be condemned] As Sarah had been, if the Lord had come, as she desired him, to judge between her and her husband. The most guilty are commonly most querulous and complaining.
+
+The judge standeth before the door] If the magistrate be present we may not offend another to defend ourselves. Ecce iudex pro foribus; therefore, Hold a blow, as we say.
+
+## 5:9 :: wesley
+Murmur not one against another - Have patience also with each other. The judge standeth before the door - Hearing every word, marking every thought.
+
 ## 5:10 :: calvin
 10 Take, my brethren, the prophets. The comfort which he brings is not that which is according to the common proverb, that the miserable hope for like companions in evils. That they set before them associates, in whose number it was desirable to be classed; and to have the same condition with them, was no misery. For as we must necessarily feel extreme grief, when any evil happens to us which the children of God have never experienced, so it is a singular consolation when we know that we suffer nothing different from them; nay, when we know that we have to sustain the same yoke with them. When Job heard from his friends, “Turn to the saints, can you find any like to thee?” (Job 5:1,) it was the voice of Satan, because he wished to drive him to despair. When, on the other hand, the Spirit by the mouth of James designs to raise us up to a good hope, he shews to us all the fore-going saints, who as it were stretch out their hand to us, and by their example encourage us to undergo and to conquer afflictions. The life of men is indeed indiscriminately subject to troubles and adversities; but James did not bring forward any kind of men for examples, for it would have availed nothing to perish with the multitude; but he chose the prophets, a fellowship with whom is blessed. Nothing so breaks us down and disheartens us as the feeling of misery; it is therefore a real consolation to know that those things commonly deemed evils are aids and helps to our salvation. This is, indeed, what is far from being understood by the flesh; yet the faithful ought to be convinced of this, that they are happy when by various troubles they are proved by the Lord. To convince us of this, James reminds us to consider the end or design of the afflictions endured by the prophets; for as our own evils we are without judgment, being influenced by grief, sorrow, or some other immoderate feelings, as we see nothing under a foggy sky and in the midst of storms, and being tossed here and there as it were by a tempest, it is therefore necessary for us to cast our eyes to another quarter, where the sky is in a manner serene and bright. When the afflictions of the saints are related to us, there is no one who will allow that they were miserable, but, on the contrary, that they were happy. Then James has done well for us; for he has laid before our eyes a pattern, that we may learn to look at it whenever we are tempted to impatience or to despair: and he takes this principle as granted, that the prophets were blessed in their afflictions, for they courageously sustained them. Since it was so, he concludes that the same judgment ought to be formed of us when afflicted. And he says, the prophets who have spoken in the name of the Lord; by which he intimates that they were accepted and approved by God. If, then, it had been useful for them to have been free from miseries, doubtless God would have kept them free. But it was otherwise. It hence follows that afflictions are salutary to the faithful. He, therefore, bids them to be taken as an example of suffering affliction. But patience also must be added, which is a real evidence of our obedience. Hence he has joined them both together.
 
@@ -2087,6 +6079,37 @@ for an example suffering affliction, and of patience; their afflictions were man
 the prophets--who were especially persecuted, and therefore were especially "blessed."
 
 example of suffering affliction--rather, simply, "of affliction," literally, "evil treatment."
+
+## 5:10 :: poole
+Take, my brethren, the prophets; as being most eminent among God’s people, and leaders of them; he intimates that it is an honour to suffer among the best.
+
+Who have spoken in the name of the Lord; by his command and authority, and so were employed in the highest services in the church, and thereby appeared to be approved of God, and most dear to him.
+
+For an example of suffering affliction: as much as God honoured and loved them, yet they were not exempted from afflictions, but were maligned, traduced, and persecuted by men, 1Ki 18:13; 19:14; 2Ki 6:31; Amo 7:10; Heb 11:1-40; and therefore when they suffered such hard things, it is no shame for you to suffer the like, Mat 5:12.
+
+And of patience; as the example of their sufferings should prevent your discouragement, so the example of their patience should provoke your imitation; God having set them forth as examples of both, that if you suffer the same things, you may suffer with the same minds.
+
+## 5:10 :: barnes
+Take, my brethren, the prophets - That is, in your trials and persecutions. To encourage them to the exercise of patience, he points them to the example of those who had trod the same thorny path before them. The prophets were in general a much persecuted race of men; and the argument on which the apostle relies from their example is this:
+
+(1)That if the prophets were persecuted and tried, it may be expected that other good men will be;
+
+(2)That they showed such patience in their trials as to be a model for us.
+
+An example of suffering affliction - That is, they showed us how evils are to be borne.
+
+## 5:10 :: clarke
+Verse 10. Take - the prophets] The prophets who had spoken to their forefathers by the authority of God, were persecuted by the very people to whom they delivered the Divine message; but they suffered affliction and persecution with patience, commending their cause to him who judgeth righteously; therefore, imitate their example.
+
+## 5:10 :: trapp
+10 Take, my brethren, the prophets, who have spoken in the name of the Lord, for an example of suffering affliction, and of patience.
+
+Ver. 10. For an example of suffering] Examples very much affect us, as they did many of the martyrs. {See Trapp on "Matthew 5:12"}
+
+" A bove maiori discit arare minor."
+
+## 5:10 :: wesley
+Take the prophets for an example - Once persecuted like you, even for speaking in the name of the Lord. The very men that gloried in having prophets yet could not bear their message: nor did either their holiness or their high commission screen them from suffering.
 
 ## 5:11 :: calvin
 11 The patience of Job. Having spoken generally of the prophets, he now refers to an example remarkable above others; for no one, as far as we can learn from histories, has ever been overwhelmed with troubles so hard and so various as Job; and yet he emerged from so deep a gulf. Whosoever, then, will imitate his patience, will no doubt find God’s hand, which at length delivered him, to be the same. We see for what end his history has been written. God suffered not his servant Job to sink, because he patiently endured his afflictions. Then he will disappoint the patience of no one. If, however, it be asked, Why does the Apostle so much commend the patience of Job, as he had displayed many signs of impatience, being carried away by a hasty spirit? To this I reply, that though he sometimes failed through the infirmity of the flesh, or murmured within himself, yet he ever surrendered himself to God, and was ever willing to be restrained and ruled by him. Though, then, his patience was somewhat deficient, it is yet deservedly commended. The end of the Lord. By these words he intimates that afflictions ought ever to be estimated by their end. For at first God seems to be far away, and Satan in the meantime revels in the confusion; the flesh suggests to us that we are forsaken of God and lost. We ought, then, to extend our view farther, for near and around us there appears no light. Moreover, he has called it the end of the Lord, because it is his work to give a prosperous issue to adversities. If we do our duty in bearing evils obediently, he will by no means be wanting in performing his part. Hope directs us only to the end; God will then shew himself very merciful, how ever rigid and severe he may seem to be while afflicting us. James 5:12-13 12 But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay; lest ye fall into condemnation. 12 Ante omnia vero, fratres mei, Ne juretis, neque per coelum, neque per terram, neque aliud quodvis jusjurandum; sit autem vestrum. Est, est; Non, non: ne in judicium (vel, simulationem) incidatis. 13 Is any among you afflicted? let him pray. Is any merry? let him sing psalms. 13 Afflgitur quis inter vos? oret: hilari est animo? psallat.
@@ -2125,6 +6148,71 @@ that--ALFORD and others translate, "inasmuch as," "for."
 
 pitiful . . . of tender mercy--The former refers to the "feeling"; the latter, to the act. His pity is shown in not laying on the patient endurer more trials than he is able to bear; His mercy, in His giving a happy "end" to the trials [BENGEL].
 
+## 5:11 :: poole
+We count them happy which endure; we ourselves count them happy that endure, and therefore should be patient, and not count ourselves miserable if we endure too.
+
+Which endure; viz. patiently and constantly, Mat 5:10,11.
+
+Ye have heard of the patience of Job; for which he was as eminent as for his sufferings; and though some signs of impatience be showed, yet his patience and submission to God being prevalent, and most remarkable to him, that only is taken notice of, and his failings overlooked.
+
+And have seen the end of the Lord: Job’s patience is heard of, but God’s end seen: seeing being a clearer way of perception than hearing, is put in this latter clause, because God’s bounty and recompence was more evident than Job’s patience.
+
+The end of the Lord; the good issue God gave to all Job’s sufferings, in restoring him to his former state, and doubling his prosperity.
+
+That the Lord is very pitiful; full of bowels, Greek; the bowels being the seat of compassion, (in which we feel a stirring when strong affections are working in us), are frequently put to signify the most tender and movable affections, such as mothers have toward their children, Gen 43:30; 1Ki 3:26; Isa 43:15; Col 3:12; this seems to note the affection itself, or God’s readiness to show mercy, Luk 1:78.
+
+And of tender mercy: this may imply acts of mercy suitable to a merciful nature, the former mercy within, and this mercy breaking out.
+
+## 5:11 :: barnes
+Behold, we count them happy which endure - The word rendered “we count them happy” (μακαρίζομεν makarizomen,) occurs only here and in Luk 1:48, where it is rendered “shall call me blessed.” The word μακάριος makarios (blessed, or happy,) however, occurs often. See Mat 5:3-11; Mat 11:6; Mat 13:6, et soepe. The sense here is, we speak of their patience with commendation. They have done what they ought to do, and their name is honored and blessed.
+
+Ye have heard of the patience of Job - As one of the most illustrious instances of patient sufferers. See Job 1:21. The book of Job was written, among other reasons, to show that true religion would bear any form of trial to which it could be subjected. See Job 1:9-11; Job 2:5-6.
+
+And have seen the end of the Lord - That is, the end or design which the Lord had in the trials of Job, or the result to which he brought the case at last - to wit, that he showed himself to be very merciful to the poor sufferer; that he met him with the expressions of his approbation for the manner in which he bore his trials; and that he doubled his former possessions, and restored him to more than his former happiness and honor. See Job 13. Augustine, Luther, Wetstein, and others, understand this as referring to the death of the Lord Jesus, and as meaning that they had seen the manner in which he suffered death, as an example for us. But, though this might strike many as the true interpretation, yet the objections to it are insuperable.
+
+(1) It does not accord with the proper meaning of the word “end,” (τέλος telos). That word is in no instance applied to “death,” nor does it properly express death. It properly denotes an end, term, termination, completion; and is used in the following senses: -
+
+(a) To denote the end, the termination, or the last of anything, Mar 3:26; 1Co 15:24; Luk 21:9; Heb 7:3;
+
+(b) An event, issue, or result, Mat 26:58; Rom 6:21; 2Co 11:18;
+
+(c) The final purpose, that to which all the parts tend, and in which they terminate, 1Ti 1:5;
+
+(d) Tax, custom, or tribute - what is paid for public ends or purposes, Mat 17:25; Rom 13:7.
+
+(2) This interpretation, referring it to the death of the Saviour, would not accord with the remark of the apostle in the close of the verse, “that the Lord is very merciful.” That is, what he says was “seen,” or this was what was particularly illustrated in the ease referred to. Yet this was not particularly seen in the death of the Lord Jesus. He was indeed most patient and submissive in his death, and it is true that he showed mercy to the penitent malefactor; but this was not the particular and most prominent trait which he evinced in his death. Besides, if it had been, that would not have been the thing to which the apostle would have referred here. His object was to recommend patience under trials, not mercy shown to others; and this he does by showing:
+
+(a) That Job was an eminent instance of it, and,
+
+(b) That the result was such as to encourage us to be patient.
+
+The end or the result of the divine dealings in his case was, that the Lord was “very pitiful and of tender mercy;” and we may hope that it will be so in our case, and should therefore be encouraged to be patient under our trials.
+
+That the Lord is very pitiful - As he showed deep compassion in the case of Job, we have equal reason to suppose that he will in our own.
+
+## 5:11 :: clarke
+Verse 11. We count them happy which endure.] According to that saying of our blessed Lord, Blessed are ye when men shall persecute and revile you-for so persecuted they the prophets which were before you. Mat 5:11; Mat 5:12, c.
+
+Ye have heard of the patience of Job] Stripped of all his worldly possessions, deprived at a stroke of all his children, tortured in body with sore disease, tempted by the devil, harassed by his wife, and calumniated by his friends, he nevertheless held fast his integrity, resigned himself to the Divine dispensations, and charged not God foolishly.
+
+And have seen the end of the Lord] The issue to which God brought all his afflictions and trials, giving him children, increasing his property, lengthening out his life, and multiplying to him every kind of spiritual and secular good. This was God's end with respect to him but the devil's end was to drive him to despair, and to cause him to blaspheme his Maker. This mention of Job shows him to have been a real person; for a fictitious person would not have been produced as an example of any virtue so highly important as that of patience and perseverance. The end of the Lord is a Hebraism for the issue to which God brings any thing or business.
+
+The Lord is very pitiful, and of tender mercy.] Instead of πολυσπλαγχνος, which we translate very pitiful, and which might be rendered of much sympathy, from πολυς, much, and σπλαγχνον, a bowel, (because any thing that affects us with commiseration causes us to feel an indescribable emotion of the bowels,) several MSS. have πολυενσπλαγχνος, from παλυς, much, ευ, easily, and σπλαγχνον, a bowel, a word not easy to be translated; but it signifies one whose commiseration is easily excited, and whose commiseration is great or abundant.
+
+## 5:11 :: trapp
+11 Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy.
+
+Ver. 11. We count them happy] If they suffer as they should do, not else. Mithridates showed long patience, such as it was, forced and feigned. He was in a kind of fever called epialis, wherein men be cold without, but hot as fire within. This fever he quenched with his vital blood, shed with his own hand.
+
+Ye have heard of the patience of Job] His impatience is not once mentioned against him; but he is crowned and chronicled here for his patience. God passeth by infirmities, where the heart is upright.
+
+And have seen the end of the Lord] That is, how well it was with Job at the last. Or (as others will have it) what a sweet end the Lord Christ made; whereunto you were some of you eyewitnesses, and should be herein his followers.
+
+And of tender mercy] Having for his motto that of the Emperor Rupert, Miseria res digna misericordia, Misery calleth for mercy.
+
+## 5:11 :: wesley
+We count them happy that endured - That suffered patiently. The more they once suffered, the greater is their present happiness. Ye have seen the end of the Lord - The end which the Lord gave him.
+
 ## 5:12 :: calvin
 12 But above all things. It has been a common vice almost in all ages, to swear lightly and inconsiderately. For so bad is our nature that we do not consider what an atrocious crime it is to profane the name of God. For though the Lord strictly commands us to reverence his name, yet men devise various subterfuges, and think that they can swear with impunity. They imagine, then, that there is no evil, provided they do not openly mention the name of God; and this is an old gloss. So the Jews, when they swore by heaven or earth, thought that they did not profane God’s name, because they did not mention it. But while men seek to be ingenious in dissembling with God, they delude themselves with the most frivolous evasions. It was a vain excuse of this kind that Christ condemned in Matthew 5:34. James, now subscribing to the decree of his master, commands us to abstain from these indirect forms of swearing: for whosoever swears in vain and on frivolous occasions, profanes God’s name, whatever form he may give to his words. Then the meaning is, that it is not more lawful to swear by heaven or by the earth, than openly by the name of God. The reason is mentioned by Christ — because the glory of God is everywhere inscribed, and everywhere shines forth. Nay, men take the words, heaven and earth, in their oaths, in no other sense and for no other purpose, than if they named God himself; for by thus speaking they only designate the Worker by his works. But he says, above all things; because the profanation of God’s name is not a slight offense. The Anabaptists, building on this passage, condemn all oaths, but they only shew their ignorance. For James does not speak of oaths in general, nor does Christ in the passage to which I have referred; but both condemn that evasion which had been devised, when men took the liberty to swear without expressing the name of God, which was a liberty repugnant to the prohibition of the law. And this is what the words clearly mean, Neither by heaven, neither by the earth. For, if the question had been as to oaths in themselves, to what purpose were these forms mentioned? It then appears evident that both by Christ and by James the puerile astuteness of those is reproved who taught that they could swear with impunity, provided they adopted some circuitous expressions. That we may, then, understand the meaning of James, we must understand first the precept of the law, “Thou shalt not take the name of God in vain.” It hence appears clear, that there is a right and lawful use of God’s name. Now, James condemns those who did not indeed dare in a direct way to profane God’s name, but endeavored to evade the profanation which the law condemns, by circumlocutions. But let your yea be yea. He brings the best remedy to correct the vice which he condemns, that is, that they were habitually to keep themselves to truth and faithfulness in all their sayings. For whence is the wicked habit of swearing, except that such is the falsehood of men, that their words alone are not believed? For, if they observed faithfulness, as they ought, in their words, there would have been no necessity of so many superfluous oaths. As, then, the perfidy or levity of men is the fountain from which the vice of swearing flows, in order to take away the vice, James teaches us that the fountain ought to be removed; for the right way of healing is to begin with the cause of illness. Some copies have, “Let your word (or speech) be, yea, yea; no, no.” The true reading however, is what I have given, and is commonly received;
 
@@ -2155,6 +6243,49 @@ let your yea be yea--Do not use oaths in your everyday conversation, but let a s
 
 condemnation--literally, "judgment," namely, of "the Judge" who "standeth before the doors" (Jam 5:9).
 
+## 5:12 :: poole
+Because it is a great sin to swear upon every slight occasion, and it was very usual among the Jews, and it was the more difficult to bring them off from it who were so much accustomed to it; therefore the apostle commands them, that
+
+above all things they should not swear, i.e. should take special care they did not, and watch diligently against a sin so many were addicted to, and into which they might so easily fall.
+
+Swear not; all swearing is not forbidden, any more than Mat 5:34; (for oaths are made use of by holy men both in the Old and New Testament, Gen 21:23,24; 24:3; 26:28; 1Ki 17:1,2; 2Co 1:23; Gal 1:20; and the use of an oath is permitted and approved of by God himself, Psa 15:4; Heb 6:16); but such oaths as are false, rash, vain, without just cause, or customary and frequent in ordinary discourse, 1Ki 19:2; Jer 5:2; Mat 5:37.
+
+Neither by heaven, neither by the earth; by which the Jews thought they might lawfully swear, as likewise by other creatures, so the name of God were not interposed; not considering that where it is not expressed yet it is implied, Mat 23:20,21.
+
+Neither by any other oath; viz. of the like kind.
+
+But let your yea be yea; and your nay, nay: either:
+
+1. Let your speech be yea, yea, and nay, nay; i.e. by plain affirmations and negations, without the addition of any oath for confirmation, Mat 5:37; or:
+
+2. Let your yea be yea, and your nay, nay, i.e. let your words be in truth and sincerity, your speech seconded by your actions; accustom yourselves to truth and plainness in speaking, and that will take away the occasion of swearing. See the like, 2Co 1:17-19.
+
+Lest ye fall into condemnation; viz. for taking the name of God in vain, Exo 20:7, which is always done in an unwarrantable oath.
+
+## 5:12 :: barnes
+But above all things - That is be especially careful on this point; whatever else is done, let not this be. The manner in which James speaks of the practice referred to here, shows that he regarded it as a sin of a very heinous nature; one that was by all means to be avoided by those whom he addressed. The habit of swearing by various things was a very common one among the Jews, and it was important to guard those who from among them had been converted to Christianity on that subject.
+
+Swear not - See this command illustrated in the notes at Mat 5:33-34. Nearly the same things are mentioned here, as objects by which they were accustomed to swear, which are referred to by the Saviour.
+
+But let our yea be yea - Let there be a simple affirmation, unaccompanied by any oath or appeal to God or to any of his works. A man who makes that his common method of speech is the man who will be believed. See the notes at Mat 5:37.
+
+Lest you fall into condemnation - That is, for profaning the name of God. “The Lord will not hold him guiltless that taketh his name in vain,” Exo 20:7.
+
+## 5:12 :: clarke
+Verse 12. Above all things - swear not] What relation this exhortation can have to the subject in question, I confess I cannot see. It may not have been designed to stand in any connection, but to be a separate piece of advice, as in the several cases which immediately follow. That the Jews were notoriously guilty of common swearing is allowed on all hands; and that swearing by heaven, earth, Jerusalem, the temple, the altar, different parts of the body, was not considered by them as binding oaths, has been sufficiently proved. Rabbi Akiba taught that "a man might swear with his lips, and annul it in his heart; and then the oath was not binding." See Clarke on Mt 5:33, c., where the subject is considered in great detail.
+
+Let your yea be yea, c.] Do not pretend to say yea with your lips, and annul it in your heart let the yea or the nay which you express be bona fide such. Do not imagine that any mental reservation can cancel any such expressions of obligation in the sight of God.
+
+Lest ye fall into condemnation.] ιναμηυποκρισινπεσητε. Lest ye fall under judgment. Several MSS. join υπο and κρισιν together, υποκρισιν, and prefix εις, into, which makes a widely different reading: Lest ye fall into hypocrisy. Now, as it is a fact, that the Jews did teach that there might be mental reservation, that would annul the oath, how solemnly soever it was taken the object of St. James, if the last reading be genuine, and it is supported by a great number of excellent MSS., some versions, and some of the most eminent of the fathers, was to guard against that hypocritical method of taking an oath, which is subversive of all moral feeling, and must make conscience itself callous.
+
+## 5:12 :: trapp
+12 But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay; lest ye fall into condemnation.
+
+Ver. 12. But above all things] Swear not in jest, lest ye go to hell in earnest. {See Trapp on "Matthew 5:34"} {See Trapp on "Matthew 5:35"} {See Trapp on "Matthew 23:16"} {See Trapp on "Matthew 23:18"} Swear not in your passion (the apostle is here exhorting them to patience) as the Jews did ordinarily, and, so it were by the creature, held it no great sin, Matthew 5:33; Matthew 23:16. The swearer rends and tears God’s name as a draper rasheth out a piece of cloth to the buyer. He makes his tongue a grenado to shoot out oaths and blasphemies sgainst heaven. He shall one day smart for it in his tongue as Dives did, and be worse punished than the French were in the days of Louis XI, who punished swearing by searing the lips of the swearer with a hot iron.
+
+## 5:12 :: wesley
+Swear not - However provoked. The Jews were notoriously guilty of common swearing, though not so much by God himself as by some of his creatures. The apostle here particularly forbids these oaths, as well as all swearing in common conversation. It is very observable, how solemnly the apostle introduces this command: above all things, swear not - As if he had said, Whatever you forget, do not forget this. This abundantly demonstrates the horrible iniquity of the crime. But he does not forbid the taking a solemn oath before a magistrate. Let your yea be yea; and your nay, nay - Use no higher asseverations in common discourse; and let your word stand firm. Whatever ye say, take care to make it good.
+
 ## 5:13 :: calvin
 13 Is any among you afflicted? he means that there is no time in which God does not invite us to himself. For afflictions ought to stimulate us to pray; prosperity supplies us with an occasion to praise God. But such is the perverseness of men, that they cannot rejoice without forgetting God, and that when afflicted they are disheartened and driven to despair. We ought, then, to keep within due bounds, so that the joy, which usually makes us to forget God, may induce us to set forth the goodness of God, and that our sorrow may teach us to pray. For he has set the singing of psalms in opposition to profane and unbridled joy; and thus they express their joy who are led, as they ought to be, by prosperity to God. James 5:14-15 14 Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord: 14 Infirmatur quis inter vos? Advocet presbyteros ecclesiae, et orent super eum, unguentes oleo in nomine Domini: 15 And the prayer of faith shall save the sick, and the Lord shall raise him up; and if he have committed sins, they shall be forgiven him. 15 Et oratio fidei servabit aegrotum, et excitabit eum Dominus; et si peccata admiserit, remittentur illi.
 
@@ -2181,6 +6312,52 @@ let him pray--not "swear" in rash impatience.
 merry--joyous in mind.
 
 sing psalms--of praise. Paul and Silas sang psalms even in affliction.
+
+## 5:13 :: poole
+Is any among you afflicted? either troubled or afflicted in mind, as appears by the opposite being
+
+merry, or more generally afflicted any way. Not that we need not pray at other times, but when under afflictions God calls us more especially to it, and our own necessities put us upon it.
+
+Let him pray; for support, patience, sanctification of afflictions, &c.
+
+Is any merry? let him sing psalms; express his mirth in a holy manner, by praising God with psalms or spiritual songs for mercies received from him, 1Co 14:15; Eph 5:19; and so keep up his spiritual mirth by a spiritual exercise, lest his cheerfulness degenerate into vanity and frothiness.
+
+## 5:13 :: barnes
+Is any among you afflicted? - By sickness, bereavement, disappointment, persecutions, loss of health or property. The word used here refers to suffering evil of any kind, (κακοπαθεῖ kakopathei.)
+
+Let him pray - That is, prayer is appropriate to trial. The mind naturally resorts to it, and in every way it is proper. God only can remove the source of sorrow; he can grant unto us “a happy issue out of all our afflictions;” he can make them the means of sanctifying the soul. Compare 2Ch 33:12; Psa 34:4; Psa 107:6, Psa 107:13, Psa 107:28. It matters not what is the form of the trial, it is a privilege which all have to go to God in prayer. And it is an inestimable privilege. Health fails, friends die, property is lost, disappointments come upon us, danger threatens, death approaches - and to whom shall we go but to God? He ever lives. He never fails us or disappoints us if we trust in him, and his ear is ever open to our cries. This would be a sad world indeed, if it were not for the privilege of prayer. The last resource of millions who suffer - for millions suffer every day - would be taken away, if men were denied the access to the throne of grace. As it is, there is no one so poor that he may not pray; no one so disconsolate and forsaken that he may not find in God a friend; no one so broken-hearted that he is not able to bind up his spirit. One of the designs of affliction is to lead us to the throne of grace; and it is a happy result of trials if we are led by our trials to seek God in prayer.
+
+Is any merry? - The word merry now conveys an idea which is not properly found in the original word here. It refers now, in common usage, to light and noisy pleasure; to that which is jovial; to that which is attended with laughter, or which causes laughter, as a merry jest. In the Scriptures, however, the word properly denotes “cheerful, pleasant, agreeable,” and is applied to a state of mind free from trouble - the opposite of affliction - happy, Pro 15:13, Pro 15:15; Pro 17:22; Isa 24:7; Luk 15:23-24, Luk 15:29, Luk 15:32. The Greek word used here (εὐθυμεῖ euthumei) means, literally, “to have the mind well” (εῦ eu and θυμὸς thumos;) that is, to have it happy, or free from trouble; to be cheerful.
+
+Let him sing psalms - That is, if anyone is happy; if he is in health, and is prospered; if he has his friends around him, and there is nothing to produce anxiety; if he has the free exercise of conscience and enjoys religion, it is proper to express that in notes of praise. Compare Eph 5:19-20. On the meaning of the word here rendered “sing psalms,” see the notes at Eph 5:19, where it is rendered “making melody.” It does not mean to sing psalms in contradistinction from singing hymns, but the reference is to any songs of praise. Praise is appropriate to such a state of mind. The heart naturally gives utterance to its emotions in songs of thanksgiving. The sentiment in this verse is well expressed in the beautiful stanza:
+
+In every joy that crowns my days,
+
+In every pain I bear,
+
+My heart shall find delight in praise,
+
+Or seek relief in prayer.
+
+- Mrs. Williams.
+
+## 5:13 :: clarke
+Verse 13. Is any among you afflicted? let him pray] The Jews taught that the meaning of the ordinance, Le 13:45, which required the leper to cry, Unclean! unclean! was, "that thus making known his calamity, the people might be led to offer up prayers to God in his behalf," Sota, page 685, ed. Wagens. They taught also, that when any sickness or affliction entered a family, they should go to the wise men, and implore their prayers. Bava bathra, fol. 116, 1.
+
+In Nedarim, fol. 40, 1, we have this relation: "Rabba, as often as he fell sick, forbade his domestics to mention it for the first day; if he did not then begin to get well, he told his family to go and publish it in the highways, that they who hated him might rejoice, and they that loved him might intercede with God for him."
+
+Is any merry? let him sing psalms.] These are all general but very useful directions. It is natural for a man to sing when he is cheerful and happy. Now no subject can be more noble than that which is Divine: and as God alone is the author of all that good which makes a man happy, then his praise should be the subject of the song of him who is merry. But where persons rejoice in iniquity, and not in the truth, God and sacred things can never be the subject of their song.
+
+## 5:13 :: trapp
+13 Is any among you afflicted? let him pray. Is any merry? let him sing psalms.
+
+Ver. 13. Is any among you afflicted?] Any one may, for grace is no target against affliction.
+
+Let him pray] Not only because prayer is suitable to a sad disposition, but because it is the conduit of comfort, and hath virtutem pacativam, a settling efficacy. Besides there is no time for hearing of prayers like the time of affliction. Then the saints may have anything of God with reason, for then his heart is turned within him, his repentings are kindled together, Hosea 11:8. See Zechariah 13:9; Psalms 91:15. Then it was that Lot had Zoar given him; David, the lives of his enemies; Paul, all the souls in the ship, &c. See the promise, Psalms 50:15.
+
+Is any man merry?] Gr. ευθυμει, is he right set, well hung on, as we say? All true mirth is from the rectitude of the mind, from a right frame of soul that sets and shows itself in a cheerful countenance.
+
+Let him sing psalms] So that in all estates we must be doing somewhat for God. Tam Dei meminisse opus est, quam respirare. A Christian’s whole life is divided into praying and praising, as David’s Psalms are. If he begin with petition, he commonly concludes with thanksgiving. Thus, by a holy craft, he insinuates into God’s favour, driving a trade between earth and heaven, receiving and returning, importing one commodity and transporting another.
 
 ## 5:14 :: calvin
 14 Is any sick among you. As the gift of healing as yet continued, he directs the sick to have recourse to that remedy. It is, indeed, certain that they were not all healed; but the Lord granted this favor as often and as far as he knew it would be expedient; nor is it probable that the oil was indiscriminately applied, but only when there was some hope of restoration. For, together with the power there was given also discretion to the ministers, lest they should by abuse profane the symbol. The design of James was no other than to commend the grace of God which the faithful might then enjoy, lest the benefit of it should be lost through contempt or neglect. For this purpose he ordered the presbyters to be sent for, but the use of the anointing must have been confined to the power of the Holy Spirit. The Papists boast mightily of this passage, when they seek to pass off their extreme unction. But how different their corruption is from the ancient ordinance mentioned by James I will not at present undertake to shew. Let readers learn this from my Institutes. I will only say this, that this passage is wickedly and ignorantly perverted; when extreme unction is established by it, and is called a sacrament, to be perpetually observed in the Church. I indeed allow that it was used as a sacrament by the disciples of Christ, (for I cannot agree with those who think that it was medicine;) but as the reality of this sign continued only for a time in the Church, the symbol also must have been only for a time. And it is quite evident, that nothing is more absurd than to call that a sacrament which is void and does not really present to us that which it signifies. That the gift of healing was temporary, all are constrained to allow, and events clearly prove: then the sign of it ought not to be deemed perpetual. It hence follows, that they who at this day set anointing among the sacraments, are not the true followers, but the apes of the Apostles, except they restore the effect produced by it, which God has taken away from the world for more than fourteen hundred years. So we have no dispute, whether anointing was once a sacrament; but whether it has been given to be so perpetually. This latter we deny, because it is evident that the thing signified has long ago ceased. The presbyters, or elders, of the church. I include here generally all those who presided over the Church; for pastors were not alone called presbyters or elders, but also those who were chosen from the people to be as it were censors to protect discipline. For every Church had, as it were, its own senate, chosen from men of weight and of proved integrity. But as it was customary to choose especially those who were endued with gifts more than ordinary, he ordered them to send for the elders, as being those in whom the power and grace of the Holy Spirit more particularly appeared. Let them pray over him. This custom of praying over one was intended to shew, that they stood as it were before God; for when we come as it were to the very scene itself, we utter prayers with more feeling; and not only Elisha and Paul, but Christ himself, roused the ardor of prayer and commended the grace of God by thus praying over persons. (2 Kings 4:32; Acts 20:10; John 11:41.)
@@ -2217,6 +6394,71 @@ anointing him with oil--The usage which Christ committed to His apostles was aft
 
 in the name of the Lord--by whom alone the miracle was performed: men were but the instruments.
 
+## 5:14 :: poole
+Is any sick? Or infirm, though not desperately and incurably.
+
+Let him call for the elders; especially teaching elders, they being usually best furnished with gifts who labour in the word and doctrine, 1Ti 5:17. It is in the plural number, either by an enallage for the singular; q.d. Let him send for some or other of the elders; or, because there were in those times usually several elders (an ecclesiastical senate) in each church.
+
+And let them pray over him; as it were setting him before God, and presenting him to him, which might be a means to stir up the greater affection and warmth in prayer; see 1Ki 17:21; 2Ki 4:33,34; Joh 11:41; Act 20:10; 9:40; or laying on their hands, as Act 28:8, which yet seems to be for the same end.
+
+Anointing him with oil; an outward rite used in those times, in miraculous healing sick persons, which might then be kept up, while the gift whereof it was the symbol continued; but the gift ceasing, it is vainly used. These cures were sometimes wrought only with a word, Act 9:34; 14:10; 16:18; sometimes by taking by the hand, or embracing, Act 3:7; 20:10; sometimes by laying on of hands, Mar 16:18; Act 9:17; sometimes by anointing with oil, Mar 6:13; and so this is not an institution of a sacrament, but a command, that those elders that had the gift of healing, (as many in those days had), being called by the sick to come to them, should (the Spirit of the Lord so directing them) exercise that gift, as well as pray over them.
+
+In the name of the Lord; either, calling upon the Lord, and so joining prayer with their anointing; or, in the name, is by the authority of the Lord, from whom they had received that gift.
+
+## 5:14 :: barnes
+Is any sick among you? - In the previous verse the reference was to affliction in general, and the duty there urged was one that was applicable to all forms of trial. The subject of sickness, however, is so important, since it so often occurs, that a specific direction was desirable. That direction is to call in the aid of others to lead our thoughts, and to aid us in our devotions, because one who is sick is less able to direct his own reflections and to pray for himself than he is in other form of trial. Nothing is said here respecting the degree of sickness, whether it is that which would be fatal if these means were used or not; but the direction pertains to any kind of illness.
+
+Let him call for the elders of the church - Greek “presbyters.” See the notes at Act 15:2; Act 11:30. It cannot be supposed that this refers to the apostles, for it could not be that they would be always accessible; besides, instructions like this were designed to have a permanent character, and to be applicable to the church at all times and in all places. The reference, therefore, is doubtless to the ordinary religious teachers of the congregation; the officers of the church intrusted with its spiritual interests. The spirit of the command would embrace those who are pastors, and any others to whom the spiritual interests of the congregation are confided - ruling elders, deacons, etc. If the allusion is to the ordinary officers of the church, it is evident that the cure to be hoped for Jam 5:15 was not miraculous, but was that to be expected in the use of appropriate means accompanied by prayer.
+
+It may be added, as worthy of note, that the apostle says they should “call” for the elders of the church; that is, they should send for them. They should not wait for them to hear of their sickness, as they might happen to, but they should cause them to be informed of it, and give them an opportunity of visiting them and praying with them. Nothing is more common than for persons - even members of the church - to be sick a long time, and to presume that their pastor must know all about it; and then they wonder that he does not come to see them, and think hard of him because he does not. A pastor cannot be supposed to know everything; nor can it be presumed that he knows when persons are sick, any more than he can know anything else, unless he is apprized of it; and many hard thoughts, and many suspicions of neglect would be avoided, if, when persons are sick, they would in some way inform their pastor of it. It should always be presumed of a minister of the gospel that he is ready to visit the sick. But how can he go unless he is in some way apprized of the illness of those who need his counsel and his prayers? The sick send for their family physician; why should they presume that their pastor will know of their illness any more than that their physician will?
+
+And let them pray over him - With him, and for him. A man who is sick is often little capable of praying himself; and it is a privilege to have some one to lead his thoughts in devotion. Besides, the prayer of a good man may be of avail in restoring him to health, Jam 5:15. Prayer is always one important means of obtaining the divine favor, and there is no place where it is more appropriate than by the bed-side of sickness. That relief from pain may be granted; that the mind may be calm and submissive; that the medicines employed may be blessed to a restoration to health; that past sins may be forgiven; that he who is sick may be sanctified by his trials; that he may be restored to health, or prepared for his “last change” - all these are subjects of prayer which we feel to be appropriate in such a case, and every sick man should avail himself of the aid of those who “have an interest at the throne of grace,” that they may be obtained.
+
+Anointing him with oil - Oil, or unguents of various kinds, were much used among the ancients, both in health and in sickness. The oil which was commonly employed was olive oil. See the Isa 1:6 note; Luk 10:34 note. The custom of anointing the sick with oil still prevails in the East, for it is believed to have medicinal or healing properties. Niebuhr (Beschrieb. von Arabien, s. 131) says, “The southern Arabians believe that to anoint with oil strengthens the body, and secures it against the oppressive heat of the sun, as they go nearly naked. They believe that the oil closes the pores of the skin, and thus prevents the effect of the excessive heat by which the body is so much weakened; perhaps also they regard it as contributing to beauty, by giving the skin a glossy appearance. I myself frequently have observed that the sailors in the ships from Dsjidda and Loheia, as well as the common Arabs in Tehama, anointed their bodies with oil, in order to guard themselves against the heat. The Jews in Mocha assured Mr. Forskal, that the Mohammedans as well as the Jews, in Sana, when they were sick, were accustomed to anoint the body with oil.” Rosenmuller, Morgenland, in loc.
+
+In the name of the Lord - By the authority or direction of the Lord; or as an act in accordance with his will, and that will meet with his approbation. When we do anything that tends to promote virtue, to alleviate misery, to instruct ignorance, to save life, or to prepare others for heaven, it is right to feel that we are doing it in the name of the Lord Compare, for such uses of the phrase “in the name of the Lord,” and “in my name,” Mat 10:22; Mat 18:5, Mat 18:20; Mat 19:29; Mat 24:9; Mar 9:41; Mar 13:13; Luk 21:12, Luk 21:17; Rev 2:3; Col 3:17. There is no reason to think that the phrase is used here to denote any peculiar religious rite or “sacrament.” It was to be done in the name of the Lord, as any other good deed is.
+
+## 5:14 :: clarke
+Verse 14. Is any sick among you? let him call for the elders] This was also a Jewish maxim. Rabbi Simeon, in Sepher Hachaiyim, said: "What should a man do who goes to visit the sick? Ans. He who studies to restore the health of the body, should first lay the foundation in the health of the soul. The wise men have said, No healing is equal to that which comes from the word of God and prayer. Rabbi Phineas, the son of Chamma, hath said, 'When sickness or disease enters into a man's family, let him apply to a wise man, who will implore mercy in his behalf.'" See Schoettgen.
+
+St. James very properly sends all such to the elders of the Church, who had power with God through the great Mediator, that they might pray for them.
+
+Anointing him with oil] That St. James neither means any kind of incantation, any kind of miracle, or such extreme unction as the Romish Church prescribes, will be sufficiently evident from these considerations:
+
+1. Be was a holy man, and could prescribe nothing but what was holy.
+
+2. If a miracle was intended, it could have been as well wrought without the oil, as with it.
+
+3. It is not intimated that even this unction is to save the sick man, but the prayer of faith, Jas 5:15.
+
+4. What is here recommended was to be done as a natural means of restoring health, which, while they used prayer and supplication to God, they were not to neglect.
+
+5. Oil in Judea was celebrated for its sanative qualities; so that they scarcely ever took a journey without carrying oil with them, (see in the case of the Samaritan,) with which they anointed their bodies, healed their wounds, bruises, c.
+
+6. Oil was and in frequently used in the east as a means of cure in very dangerous diseases and in Egypt it is often used in the cure of the plague. Even in Europe it has been tried with great success in the cure of dropsy. And pure olive oil is excellent for recent wounds and bruises; and I have seen it tried in this way with the best effects.
+
+7. But that it was the custom of the Jews to apply it as a means of healing, and that St. James refers to this custom, is not only evident from the case of the wounded man ministered to by the good Samaritan, Lu 10:34, but from the practice of the Jewish rabbins. In Midrash Koheleth, fol. 73, 1, it is said: "Chanina, son of the brother of the Rabbi Joshua, went to visit his uncle at Capernaum; he was taken ill; and Rabbi Joshua went to him and anointed him with oil, and he was restored." They had, therefore, recourse to this as a natural remedy; and we find that the disciples used it also in this way to heal the sick, not exerting the miraculous power but in cases where natural means were ineffectual. And they cast out many devils, and anointed with oil many that were sick, and healed them; Mr 6:13. On this latter place I have supposed that it might have been done symbolically, in order to prepare the way for a miraculous cure: this is the opinion of many commentators; but I am led, on more mature consideration, to doubt its propriety, yet dare not decide. In short, anointing the sick with oil, in order to their recovery, was a constant practice among the Jews. See Lightfoot and Wetstein on Mr 6:13. And here I am satisfied that it has no other meaning than as a natural means of restoring health; and that St. James desires them to use natural means while looking to God for an especial blessing. And no wise man would direct otherwise.
+
+8. That the anointing recommended here by St. James cannot be such as the Romish Church prescribes, and it is on this passage principally that they found their sacrament of extreme unction, is evident from these considerations:
+
+1. St. James orders the sick person to be anointed in reference to his cure; but they anoint the sick in the agonies of death, when there is no prospect of his recovery; and never administer that sacrament, as it is called, while there is any hope of life.
+
+2. St James orders this anointing for the cure of the body, but they apply it for the cure of the soul; in reference to which use of it St. James gives no directions: and what is said of the forgiveness of sins, in Jas 5:15, is rather to be referred to faith and prayer, which are often the means of restoring lost health, and preventing premature death, when natural means, the most skillfully used, have been useless.
+
+3. The anointing with oil, if ever used as a means or symbol in working miraculous cures, was only applied in some cases, perhaps very few, if any; but the Romish Church uses it in every case; and makes it necessary to the salvation of every departing soul. Therefore, St. James' unction, and the extreme unction of the Romish Church, are essentially different. See below.
+
+## 5:14 :: trapp
+14 Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
+
+Ver. 14. Is any man sick?] "Behold, he whom thou lovest is sick," said Martha to our Saviour, John 11:3. Si amatur, quomodo infirmatur, saith Augustine. If Christ’s friend, how comes he to be sick? Well enough; it is no new thing for Christ’s best beloved to be much afflicted.
+
+Let him send for the elders] This help God hath provided for such as are by sickness disabled to pray for themselves. Sick Abimelech was sent to Abraham (a prophet) for prayers.
+
+Anointing him with oil] As an extraordinary sign of an extraordinary cure. From mistake of this text, the Church instead of pastors had ointers and painters in times of Popery, who did not only ungere, to annoint, but emungere, to wipe, anneal {inflame} men, but beguile them of their monies, and of their souls. Neither want there at this day, that hold this anointing the sick as a standing ordinance for Church members among us; and they tell of strange cures too effected thereby. I hope they aim better than Ptiugius and Sidonius, authors of that wicked piece called the Interim, did; for they defended the Popish chrism and extreme unction, ut ipsi discederent unctiores (as one saith), that they might get fat bishoprics thereby. The Popish ointment differeth much from St James’s oil, used as an outward symbol and sign till miracles ceased. See Mark 16:17; Acts 3:16. Proculus, a Christian, healed Severus the emperor on this wise, as Tertullian testifieth. (Advers. Scapulam.)
+
+## 5:14 :: wesley
+Having anointed him with oil - This single conspicuous gift, which Christ committed to his apostles, Mark 6:13, remained in the church long after the other miraculous gifts were withdrawn. Indeed, it seems to have been designed to remain always; and St. James directs the elders, who were the most, if not the only, gifted men, to administer at. This was the whole process of physic in the Christian church, till it was lost through unbelief. That novel invention among the Romanists, extreme unction, practised not for cure, but where life is despaired of, bears no manner of resemblance to this.
+
 ## 5:15 :: calvin
 15. But it must be observed, that he connects a promise with the prayer, lest it should be made without faith. For he who doubts, as one who does not rightly call on God, is unworthy to obtain anything, as we have seen in the first chapter. Whosoever then really seeks to be heard, must be fully persuaded that he does not pray in vain. As James brings before us this special gift, to which the external rite was but an addition, we hence learn, that the oil could not have been rightly used without faith. But since it appears that the Papists have no certainty as to their anointing, as it is manifest that they have not the gift, it is evident that their anointing is spurious. And if he have committed sins. This is not added only for the sake of amplifying, as though he had said, that God would give something more to the sick than health of body; but because diseases were very often inflicted on account of sins; and by speaking of their remission he intimates that the cause of the evil would be removed. And we indeed see that David, when afflicted with disease and seeking relief, was wholly engaged in seeking the pardon of his sins. Why did he do this, except that while he acknowledged the effect of his faults in his punishment, he deemed that there was no other remedy, but that the Lord should cease to impute to him his sins? The prophets are full of this doctrine, that men are relieved from their evils when they are loosed from the guilt of their iniquities. Let us then know that it is the only fit remedy for our diseases and other calamities, when we carefully examine ourselves, being solicitous to be reconciled to God, and to obtain the pardon of our sins. James 5:16-18 16 Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much. 16 Confitemini invicem peccata vestra, et orate invicem alii pro aliis, ut salvemini: multum valet precatio justi efficax. 17 Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months. 17 Elias homo erat passionibus similiter obnoxius ut nos; et precatione precatus est, ne plueret; et non pluit super terram annos tres et sex menses. 18 And he prayed again, and the heaven gave rain, and the earth brought forth her fruit. 18 Et rursum oravit, et coelum dedit pluviam, et terra protulit fructum suum.
 
@@ -2246,6 +6488,73 @@ have committed--literally, "be in a state of having committed sins," that is, be
 
 they--rather, "it": his having committed sins shall be forgiven him. The connection of sin and sickness is implied in Isa 33:24; Mat 9:2-5; Joh 5:14. The absolution of the sick, retained in the Church of England, refers to the sins which the sick man confesses (Jam 5:16) and repents of, whereby outward scandal has been given to the Church and the cause of religion; not to sins in their relation to God, the only Judge.
 
+## 5:15 :: poole
+And the prayer of faith; i.e. proceeding from faith; the cure is ascribed to prayer, the moral means, and standing ordinance, not to the anointing, which was but ceremonial and temporary; and to faith in prayer, to show that this remedy was effectual only when faith (requisite to the working of miracles) was active, viz. in a certain persuasion that the sick person should be healed.
+
+Shall save the sick; restore to health, (if God see it fit, and the health of the body be good for the soul), Mar 10:52; Luk 7:50; 18:42.
+
+And the Lord shall raise him up; the elders pray, but the Lord raiseth up, being prayed to in faith.
+
+Raise him up; the same as saving before, only the word seems to respect the sick man’s lying upon his bed, from which he riseth when he is healed, Mar 1:31.
+
+If he have committed sins; if he have by his sins procured his sickness; or, those sins for which particularly God visits him with sickness; sin being often the cause of sickness, Mat 9:2; Joh 5:14; 1Co 11:30, though not always, Joh 9:2.
+
+They shall be forgiven him; God will take away the cause as well as the effect, heal the soul as well as the body, and prayer is the means of obtaining both.
+
+## 5:15 :: barnes
+And the prayer of faith - The prayer offered in faith, or in the exercise of confidence in God. It is not said that the particular form of the faith exercised shall be that the sick man will certainly recover; but there is to be unwavering confidence in God, a belief that he will do what is best, and a cheerful committing of the cause into his hands. We express our earnest wish, and leave the case with him. The prayer of faith is to accompany the use of means, for all means would be ineffectual without the blessing of God.
+
+Shall save the sick, and the Lord shall raise him up - This must be understood, as such promises are everywhere, with this restriction, that they will be restored to health if it shall be the will of God; if he shall deem it for the best. It cannot be taken in the absolute and unconditional sense, for then, if these means were used, the sick person would always recover, no matter how often he might be sick, and he need never die. The design is to encourage them to the use of these means with a strong hope that it would be effectual. It may fairly be inferred from this statement:
+
+(1)That there would be cases in large numbers where these means would be attended with this happy result; and,
+
+(2)That there was so much encouragement to do it that it would be proper in any case of sickness so make use of these means.
+
+It may be added, that no one can demonstrate that this promise has not been in numerous instances fulfilled. There are instances, not a few, where recovery from sickness seems to be in direct answer to prayer, and no one can prove that it is not so. Compare the case of Hezekiah, in Isa 38:1-5.
+
+And if he have committed sins, they shall be forgiven him - Perhaps there may be a particular allusion here to sins which may have brought on the sickness as a punishment. In that case the removal of the disease in answer to prayer would be an evidence that the sin was pardoned. Compare Mat 9:2. But the promise may be understood in a more general sense as denoting that such sickness would be the means of bringing the sins of the past life to remembrance, especially if the one who was sick had been unfaithful to his Christian vows; and that the sickness in connection with the prayers offered would bring him to true repentance, and would recover him from his wanderings. On backsliding and erring Christians sickness often has this effect; and the subsequent life is so devoted and consistent as to show that the past unfaithfulness of him who has been afflicted is forgiven.
+
+This passage Jam 5:14-15 is important, not only for the counsel which it gives to the sick, but because it has been employed by the Roman Catholic communion as almost the only portion of the Bible referred to to sustain one of the peculiar rites of their religion - that of “extreme unction” - a “sacrament,” as they suppose, to be administered to those who are dying. It is of importance, therefore, to inquire more particularly into its meaning. There can be but three views taken of the passage:
+
+I. That it refers to a miraculous healing by the apostles, or by other early ministers of religion who were endowed with the power of healing diseases in this manner. This is the interpretation of Doddridge, Macknight, Benson, and others. But to this view the objections seem to me to be insuperable.
+
+(a) Nothing of this kind is said by the apostle, and this is not necessary to be supposed in order to a fair interpretation of the passage.
+
+(b) The reference, as already observed, is clearly not to the apostles, but to the ordinary officers of the church - for such a reference would be naturally understood by the word presbyters; and to suppose that this refers to miracles, would be to suppose that this was a common endowment of the ordinary ministers of religion. But there was no promise of this, and there is no evidence that they possessed it. In regard to the extent of the promise, “they shall lay hands on the sick, and they shall recover,” see the notes at Mar 16:17-18.
+
+(c) If this referred to the power of working miracles, and if the promise was absolute, then death would not have occurred at all among the early disciples. It would have been easy to secure a restoration to health in any instance where a minister of religion was at hand,
+
+II. It is supposed by the Roman Catholics to give sanction to the practice of “extreme unction,” and to prove that this was practiced in the primitive church. But the objections to this are still more obvious.
+
+(a) It was not to be performed at death, or in the immediate prospect of death, but in sickness at any time. There is no hint that it was to be only when the patient was past all hope of recovery, or in view of the fact that he was to die. But “extreme unction,” from its very nature, is to be practiced only where the patient is past all hope of recovery.
+
+(b) It was not with a view to his death, but to his living, that it was to be practiced at all. It was not that he might be prepared to die, but that he might be restored to health - “and the prayer of faith shall save the sick, and the Lord shall raise him up.” But “extreme unction” can be with no such reference, and no such hope. It is only with the expectation that the patient is about to die; and if there were any expectation that he would be raised up even by this ordinance, it could not be administered as “extreme unction.”
+
+(c) The ordinance practiced as “extreme unction” is a rite wholly unauthorized in the Scriptures, unless it be by this passage. There are instances indeed of persons being embalmed after death. It was a fact also that the Saviour said of Mary, when she poured ointment on his body, that she “did it for his burial,” or with reference to his burial, (Notes, Mat 26:12) but the Saviour did not say that it was with reference to his death or was designed in any way to prepare him to die, nor is there any instance in the Bible in which such a rite is mentioned. The ceremony of extreme unction has its foundation in two things: first, in superstition, in the desire of something that shall operate as a charm, or that shall possess physical efficiency in calming the apprehensions of a troubled conscience, and in preparing the guilty to die; and, second, in the fact that it gives immense power to the priesthood. Nothing is better adapted to impart such power than a prevalent belief that a minister of religion holds in his hands the ability to alleviate the pangs of the dying, and to furnish a sure passport to a world of bliss. There is deep philosophy in that which has led to the belief of this doctrine - for the dying look around for consolation and support, and they grasp at anything which will promise ease to a troubled conscience, and the hope of heaven. The gospel has made arrangements to meet this state of mind in a better way - in the evidence which the guilty may have that by repentance and faith their sins are blotted out through the blood of the cross.
+
+III. The remaining supposition, therefore, and, as it seems to me, the true one, is, that the anointing with oil was, in accordance with a common custom, regarded as medicinal, and that a blessing was to be invoked on this as a means of restoration to health. Besides what has been already said, the following suggestions may be made in addition:
+
+This was, as we have seen, a common usage in the East, and is to this day. This interpretation meets all that is demanded to a fair understanding of what is said by the apostle. Everything thus directed is rational and proper. It is proper to call in the ministers of religion in time of sickness, and to ask their counsels and their prayers. It is proper to make use of the ordinary means of restoration to health. It was proper then, as it is now, to do this “in the name of the Lord;” that is, believing that it is in accordance with his benevolent arrangements, and making use of means which he has appointed. And it was proper then, as it is now, having made use of those means, to implore the divine blessing on them, and to feel that their efficacy depends wholly on him. Thus used, there was ground of hope and of faith in regard to the recovery of the sufferer; and no one can show that in thousands of instances in the apostles” day, and since, the prayer of faith, accompanying the proper use of means, may not have raised up those who were on the borders of the grave, and who but for these means would have died.
+
+## 5:15 :: clarke
+Verse 15. And the prayer of faith; shall save the sick] That is, God will often make these the means of a sick man's recovery; but there often are cases where faith and prayer are both ineffectual, because God sees it will be prejudicial to the patient's salvation to be restored; and therefore all faith and prayer on such occasions should be exerted on this ground: "If it be most for thy glory, and the eternal good of this man's soul, let him be restored; if otherwise, Lord, pardon, purify him, and take him to thy glory."
+
+The Lord shall raise him up] Not the elders, how faithfully and fervently soever they have prayed.
+
+And if he have committed sins] So as to have occasioned his present malady, they shall be forgiven him; for being the cause of the affliction it is natural to conclude that, if the effect be to cease, the cause must be removed. We find that in the miraculous restoration to health, under the powerful hand of Christ, the sin of the party is generally said to be forgiven, and this also before the miracle was wrought on the body: hence there was a maxim among the Jews, and it seems to be founded in common sense and reason, that God never restores a man miraculously to health till he has pardoned his sins; because it would be incongruous for God to exert his miraculous power in saving a body, the soul of which was in a state of condemnation to eternal death, because of the crimes it had committed against its Maker and Judge. Here then it is GOD that remits the sin, not in reference to the unction, but in reference to the cure of the body, which he is miraculously to effect.
+
+## 5:15 :: trapp
+15 And the prayer of faith shall save the sick, and the Lord shall raise him up; and if he have committed sins, they shall be forgiven him.
+
+Ver. 15. And the prayer of faith] The Greek word for prayer hath its denomination from well pouring out the heart, or from well cleaving to God. {a} Afflictions (saith one) cause us to seek out God’s promise, the promise to seek faith, faith to seek prayer, and prayer to find God.
+
+They shall be forgiven him] And so he shall be cured on both sides. He shall be sure to have his prayer out, either in money or money’s worth, his labour shall not be in vain in the Lord.
+
+{a} ευχη παρα το ευ χεειν, vel or παρα το ευ εχεσθαι του Θειου
+
+## 5:15 :: wesley
+And the prayer offered in faith shall save the sick - From his sickness; and if any sin be the occasion of his sickness, it shall be forgiven him.
+
 ## 5:16 :: calvin
 16 Confess your faults one to another. In some copies the illative particle is given, nor is it unsuitable; for though when not expressed, it must be understood. He had said, that sins were remitted to the sick over whom the elders prayed: he now reminds them how useful it is to discover our sins to our brethren, even that we may obtain the pardon of them by their intercession. This passage, I know, is explained by many as referring to the reconciling of offenses; for they who wish to return to favor must necessarily know first their own faults and confess them. For hence it comes, that hatreds take root, yea, and increase and become irreconcilable, because every one perniciously defends his own cause. Many therefore think that James points out here the way of brotherly reconciliation, that is, by mutual acknowledgment of sins. But as it has been said, his object was different; for he connects mutual prayer with mutual confession; by which he intimates that confession avails for this end, that we may be helped as to God by the prayers of our brethren; for they who know our necessities, are stimulated to pray that they may assist us; but they to whom our diseases are unknown are more tardy to bring us help. Wonderful, indeed, is the folly or the insincerity of the Papists, who strive to build their whispering confession on this passage. For it would be easy to infer from the words of James, that the priests alone ought to confess. For since a mutual, or to speak more plainly, a reciprocal confession is demanded here, no others are bidden to confess their own sins, but those who in their turn are fit to hear the confession of others; but this the priests claim for themselves alone. Then confession is required of them alone. But since their puerilities do not deserve a refutation, let the true and genuine explanation already given be deemed sufficient by us. For the words clearly mean, that confession is required for no other end, but that those who know our evils may be more solicitous to bring us help. Availeth much. That no one may think that this is done without fruit, that is, when others pray for us, he expressly mentions the benefit and the effect of prayer. But he names expressly the prayer of a righteous or just man; because God does not hear the ungodly; nor is access to God open, except through a good conscience: not that our prayers are founded on our own worthiness, but because the heart must be cleansed by faith before we can present ourselves before God. Then James testifies that the righteous or the faithful pray for us beneficially and not without fruit. But what does he mean by adding effectual or efficacious? For this seems superfluous; for if the prayer avails much, it is doubtless effectual. The ancient interpreter has rendered it “assiduous;” but this is too forced. For James uses the Greek participle, ἐνεργούμεναι, which means “working.” And the sentence may be thus explained, “It avails much, because it is effectual.” As it is an argument drawn from this principle, that God will not allow the prayers of the faithful to be void or useless, he does not therefore unjustly conclude that it avails much. But I would rather confine it to the present case: for our prayers may properly be said to be ἐνεργούμεναι, working, when some necessity meets us which excites in us earnest prayer. We pray daily for the whole Church, that God may pardon its sins; but then only is our prayer really in earnest, when we go forth to succor those who are in trouble.
 
@@ -2271,6 +6580,73 @@ that ye may be healed--of your bodily sicknesses. Also that, if your sickness be
 
 effectual--intense and fervent, not "wavering" (Jam 1:6), [BEZA]. "When energized" by the Spirit, as those were who performed miracles [HAMMOND]. This suits the collocation of the Greek words and the sense well. A righteous man's prayer is always heard generally, but his particular request for the healing of another was then likely to be granted when he was one possessing a special charism of the Spirit. ALFORD translates, "Availeth much in its working." The "righteous" is one himself careful to avoid "faults," and showing his faith by works (Jam 2:24).
 
+## 5:16 :: poole
+Confess your faults; some copies have the illative particle, therefore, in the text, but even without that here seems to be a connexion between this and the former verse: he had said, the sick man’s sins should be forgiven upon the elders’ praying; and here he adds, that they must be confessed.
+
+One to another; either, that ye may be reconciled to one another when offended, or rather, confess when admonished or reproved for sin, or wounded in your consciences with the sense of it: and so this is not meant of auricular confession made to a priest, but such as should be made, though especially to ministers, yet, when need is, even to godly, experienced Christians, for the easing and disburdening men’s consciences, and getting the help of others’ prayers.
+
+And pray one for another; both in other ordinary cases, and chiefly npon occasion of your mutual confessions, and those soul-troubles that prompted you to them.
+
+That ye may be healed; not only recover bodily health when sick, but spiritual, when weakened or wounded by sin. Healing is often applied to the soul as well as the body, Mat 13:15; Luk 4:18; Heb 12:13; 1Pe 2:24.
+
+The effectual fervent prayer: our translators use two words (and little enough) to express the significancy of the Greek word in this place: some translate it inwrought; it seems to be a prayer wrought in the soul by the Holy Spirit, and so may imply both the efficiency of God’s Spirit, (the Spirit of supplications, Zec 12:10), and the vehemency of holy affections caused by him in prayer, Rom 8:26.
+
+Of a righteous man; one sincerely righteous, and in a gospel sense; the following instance of Elias shows that it is not to be understood of a man absolutely righteous.
+
+Availeth much; is very powerful with God for obtaining what is desired, 1Jo 5:14; whereas God heareth not sinners, Pro 15:8,29.
+
+## 5:16 :: barnes
+Confess your faults one to another - This seems primarily to refer to those who were sick, since it is added, “that ye may be healed.” The fair interpretation is, that it might be supposed that such confession would contribute to a restoration to health. The case supposed all along here (see Jam 5:15) is, that the sickness referred to had been brought upon the patient for his sins, apparently as a punishment for some particular transgressions. Compare the notes at 1Co 11:30. In such a case, it is said that if those who were sick would make confession of their sins, it would, in connection with prayer, be an important means of restoration to health. The duty inculcated, and which is equally binding on all now, is, that if we are sick, and are conscious that we have injured any persons, to make confession to them. This indeed is a duty at all times, but in health it is often neglected, and there is a special propriety that such confession should be made when we are sick. The particular reason for doing it which is here specified is, that it would contribute to a restoration to health - “that ye may be healed.” In the case specified, this might be supposed to contribute to a restoration to health from one of two causes:
+
+If the sickness had been brought upon them as a special act of divine visitation for sin, it might be hoped that when the confession was made the hand of God would be withdrawn; or (2)In any case, if the mind was troubled by the recollection of guilt, it might be hoped that the calmness and peace resulting from confession would be favorable to a restoration to health.
+
+The former case would of course be more applicable to the times of the apostles; the latter would pertain to all times. Disease is often greatly aggravated by the trouble of mind which arises from conscious guilt; and, in such a case, nothing will contribute more directly to recovery than the restoration of peace to the soul agitated by guilt and by the dread of a judgment to come. This may be secured by confession - confession made first to God, and then to those who are wronged. It may be added, that this is a duty to which we are prompted by the very nature of our feelings when we are sick, and by the fact that no one is willing to die with guilt on his conscience; without having done everything that he can to be at peace with all the world. This passage is one on which Roman Catholics rely to demonstrate the propriety of “auricular confession,” or confession made to a priest with a view to an absolution of sin. The doctrine which is held on that point is, that it is a duty to confess to a priest, at certain seasons, all our sins, secret and open, of which we have been guilty; all our improper thoughts, desires, words, and actions; and that the priest has power to declare on such confession that the sins are forgiven. But never was any text less pertinent to prove a doctrine than this passage to demonstrate that. Because:
+
+(1) The confession here enjoined is not to be made by a person in health, that he may obtain salvation, but by a sick person, that he may be healed.
+
+(2) As mutual confession is here enjoined, a priest would be as much bound to confess to the people as the people to a priest.
+
+(3) No mention is made of a priest at all, or even of a minister of religion, as the one to whom the confession is to be made.
+
+(4) The confession referred to is for “faults” with reference to “one another,” that is, where one has injured another; and nothing is said of confessing faults to those whom we have not injured at all.
+
+(5) There is no mention here of absolution, either by a priest or any other person.
+
+(6) If anything is meant by absolution that is Scriptural, it may as well be pronounced by one person as another; by a layman as a clergyman. All that it can mean is, that God promises pardon to those who are truly penitent, and this fact may as well be stated by one person as another. No priest, no man whatever, is empowered to say to another either that he is truly penitent, or to forgive sin. “Who can forgive sins but God only?” None but he whose law has been violated, or who has been wronged, can pardon an offence. No third person can forgive a sin which a man has committed against a neighbor; no one but a parent can pardon the offences of which his own children have been guilty towards him; and who can put himself in the place of God, and presume to pardon the sins which his creatures have committed against him?
+
+(7) The practice of “auricular confession” is “evil, and only evil, and that continually.” Nothing gives so much power to a priesthood as the supposition that they have the power of absolution. Nothing serves so much to pollute the soul as to keep impure thoughts before the mind long enough to make the confession, and to state them in words. Nothing gives a man so much power over a female as to have it supposed that it is required by religion, and appertains to the sacred office, that all that passes in the mind should be disclosed to him. The thought which but for the necessity of confession would have vanished at once; the image which would have departed as soon as it came before the mind, but for the necessity of retaining it to make confession - these are the things over which a man would seek to have control, and to which he would desire to have access, if he wished to accomplish purposes of villany. The very thing which a seducer would desire would be the power of knowing all the thoughts of his intended victim; and if the thoughts which pass through the soul could be known, virtue would be safe nowhere. Nothing probably under the name of religion has ever done more to corrupt the morals of a community than the practice of auricular confession.
+
+And pray one for another - One for the other; mutually. Those who have done injury, and those who are injured, should pray for each other. The apostle does not seem here, as in Jam 5:14-15, to refer particularly to the prayers of the ministers of religion, or the elders of the church, but refers to it as a duty pertaining to all Christians.
+
+That ye may be healed - Not with reference to death, and therefore not relating to “extreme unction,” but in order that the sick maybe restored again to health. This is said in connection with the duty of confession, as well as prayer; and it seems to be implied that both might contribute to a restoration to health. Of the way in which prayer would do this, there can be no doubt; for all healing comes from God, and it is reasonable to suppose that this might be bestowed in answer to prayer. Of the way in which confession might do this, see the remarks already made. We should be deciding without evidence if we should say that sickness never comes now as a particular judgment for some forms of sin, and that it might not be removed if the suffering offender would make full confession to God, or to him whom he has wronged, and should resolve to offend no more. Perhaps this is, oftener than we suppose, one of the methods which God takes to bring his offending and backsliding children back to himself, or to warn and reclaim the guilty. When, after being laid on a bed of pain, his children are led to reflect on their violated vows and their unfaithfulness, and resolve to sin no more, they are raised up again to health, and made eminently useful to the church. So calamity, by disease or in other forms, often comes upon the vicious and the abandoned. They are led to reflection and to repentance. They resolve to reform, and the natural effects of their sinful course are arrested, and they become examples of virtue and usefulness in the world.
+
+The effectual fervent prayer - The word effectual is not the most happy translation here, since it seems to do little more than to state a truism - that a prayer which is effectual is availing - that is, that it is effectual. The Greek word (ἐνεργουμένη energoumenē) would be better rendered by the word energetic, which indeed is derived from it. The word properly refers to that which has power; which in its own nature is fitted to produce an effect. It is not so much that it actually does produce an effect, as that it is fitted to do it. This is the kind of prayer referred to here. It is not listless, indifferent, cold, lifeless, as if there were no vitality in it, or power, but that which is adapted to be efficient - earnest, sincere, hearty, persevering. There is but a single word in the original to answer to the translation effectual fervent. Macknight and Doddridge suppose that the reference is to a kind of prayer “inwrought by the Spirit,” or the “inwrought prayer;” but the whole force of the original is expressed by the word energetic, or earnest.
+
+Of a righteous man - The quality on which the success of the prayer depends is not the talent, learning, rank, wealth, or office of the man who prays, but the fact that he is a “righteous man,” that is, a good man; and this may be found in the ranks of the poor, as certainly as the rich; among laymen, as well as among the ministers of religion; among slaves, as well as among their masters.
+
+Availeth much - ἰσχύει ischuei. Is strong; has efficacy; prevails. The idea of strength or power is that which enters into the word; strength that overcomes resistance and secures the object. Compare Mat 7:28; Act 19:16; Rev 12:8. It has been said that “prayer moves the arm that moves the world;” and if there is anything that can prevail with God, it is prayer - humble, fervent, earnest petitioning. We have no power to control him; we cannot dictate or prescribe to him; we cannot resist him in the execution of his purposes; but we may asK him for what we desire, and he has graciously said that such asking may effect much for our own good and the good of our fellow-men. Nothing has been more clearly demonstrated in the history of the world than that prayer is effectual in obtaining blessings from God, and in accomplishing great and valuable purposes. It has indeed no intrinsic power; but God has graciously purposed that his favor shall be granted to those who call upon him, and that what no mere human power can effect should be produced by his power in answer to prayer.
+
+## 5:16 :: clarke
+Verse 16. Confess your faults one to another] This is a good general direction to Christians who endeavour to maintain among themselves the communion of saints. This social confession tends much to humble the soul, and to make it watchful. We naturally wish that our friends in general, and our religious friends in particular, should think well of us; and when we confess to them offences which, without this confession, they could never have known, we feel humbled, are kept from self-applause, and induced to watch unto prayer, that we may not increase our offences before God, or be obliged any more to undergo the painful humiliation of acknowledging our weakness, fickleness, or infidelity to our religious brethren.
+
+It is not said, Confess your faults to the ELDERS that they may forgive them, or prescribe penance in order to forgive them. No; the members of the Church were to confess their faults to each other; therefore auricular confession to a priest, such as is prescribed by the Romish Church, has no foundation in this passage. Indeed, had it any foundation here it would prove more than they wish, for it would require the priest to confess his sins to the people, as well as the people to confess theirs to the priest.
+
+And pray one for another] There is no instance in auricular confession where the penitent and the priest pray together for pardon; but here the people are commanded to pray for each other that they may be healed.
+
+The effectual fervent prayer of a righteous man availeth much.] The words δεησις ενεργουμενη signify energetic supplication, or such a prayer as is suggested to the soul and wrought in it by a Divine energy. When God designs to do some particular work in his Church he pours out on his followers the spirit of grace and supplication; and this he does sometimes when he is about to do some especial work for an individual. When such a power of prayer is granted, faith should be immediately called into exercise, that the blessing may be given: the spirit of prayer is the proof that the power of God is present to heal. Long prayers give no particular evidence of Divine inspiration: the following was a maxim among the ancient Jews, שתפלת צדיקים קצדה the prayers of the righteous are short. This is exemplified in almost every instance in the Old Testament.
+
+## 5:16 :: trapp
+16 Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
+
+Ver. 16. Confess your faults] To any such godly friend, as can both keep counsel and give counsel. Oftentimes the very opening of men’s grievances easeth, the very opening of a vein cools the blood. Howbeit, it is neither wisdom nor mercy (saith a good divine) to put men upon the rack of confession, further than they can have no ease any way else. For by this means we raise a jealousy in them towards us, and often without cause; which weakeneth and tainteth that love that should unite hearts in one.
+
+The effectual fervent prayer] Gr. ενεργουμενη, the working prayer, that sets the whole man to work to do it as it should be done, and so works wonders in heaven and earth, being after a sort omnipotent, as Luther said. The word rendered "effectual fervent," is by one rendered a thoroughly wrought prayer. An allusion he maketh it to cloth, or such like, which we use to say is thoroughly well wrought, or but slightly wrought.
+
+Availeth much] Jamblicus, a profane writer, hath such a commendation of prayer as might well beseem a better man. He calleth it clavem qua Dei penetralia aperiuntur, rerum divinarum ducem et lucem. (Lib. v. c. 27.) The key of God’s treasury the guide to God. In the island called Taprobane; they sail not by any observation of the stars, they cannot see the north pole, but they carry birds along with them which they often let go, and so bend their course the same way, for the birds will make toward land. Let us often send up prayers to heaven, and let our hearts go along with them, and they will certainly speed. God will come, but he will have his people’s prayers lead him; Daniel 10:12, I came for thy word. He will help, but then we must work in prayer; and as a cart is stuck in a quagmire, if the horses feel it coming, they will pull the harder, so must we, when we find deliverance is coming, and that God is upon his way. Fervent prayer may fitly be resembled to the precious stone Pyrites, which if rubbed grows hot, and burneth the fingers; as, on the other side, dull prayers do little good, but are as the precious stone Diacletes, which having many virtues in it, loseth them all if put into a dead man’s mouth, as naturalists tell us.
+
+## 5:16 :: wesley
+Confess your faults - Whether ye are sick or in health. To one another - He does not say, to the elders: this may, or may not, be done; for it is nowhere commanded. We may confess them to any who can pray in faith: he will then know how to pray for us, and be more stirred up so to do. And pray one for another, that ye may be healed - Of all your spiritual diseases.
+
 ## 5:17 :: calvin
 17 Elias was a man. There are innumerable instances in Scripture of what he meant to prove; but he chose one that is remarkable above all others; for it was a great thing that God should make heaven in a manner subject to the prayers of Elias, so as to obey his wishes. Elias kept heaven shut by his prayers for three years and a half; he again opened it, so that it poured down abundance of rain. Hence appeared the wonderful power of prayer. Well known is this remarkable history, and is found in 1 Kings 17 and 1 Kings 18. And though it is not there expressly said, that Elias prayed for drought, it may yet be easily gathered, and that the rain also was given to his prayers. But we must notice the application of the example. James does not say that drought ought to be sought from the Lord, because Elias obtained it; for we may by inconsiderate zeal presumptuously and foolishly imitate the Prophet. We must then observe the rule of prayer, so that it may be by faith. He, therefore, thus accommodates this example, — that if Elias was heard, so also we shall be heard when we rightly pray. For as the command to pray is common, and as the promise is common, it follows that the effect also will be common. Lest any one should object and say, that we are far distant from the dignity of Elias, he places him in our own rank, by saying, that he was a mortal man and subject to the same passions with ourselves. For we profit less by the examples of saints, because we imagine them to have been half gods or heroes, who had peculiar intercourse with God; so that because they were heard, we receive no confidence. In order to shake off this heathen and profane superstition, James reminds us that the saints ought to be considered as having the infirmity of the flesh; so that we may learn to ascribe what they obtained from the Lord, not to their merits, but to the efficacy of prayer. It hence appears how childish the Papists are, who teach men to flee to the protection of saints, because they had been heard by the Lord. For thus they reason, “Because he obtained what he asked as long as he lived in the world, he will be now after death our best patron.” This sort of subtle refinement was altogether unknown to the Holy Spirit. For James on the contrary argues, that as their prayers availed so much, so we ought in like manner to pray at this day according to their example, and that we shall not do so in vain. James 5:19-20 19 Brethren, if any of you do err from the truth, and one convert him; 19 Fratres mei, si quis inter vos erraverit a veritate, et converterit quispiam eum; 20 Let him know, that he which converteth the sinner from the error of his way shall save a soul from death, and shall hide a multitude of sins. 20 Cognoscat quod qui converterit peccatorem ab errore viae suae, servabit animam a morte, et multitudinem operiet peccatorum.
 
@@ -2293,6 +6669,59 @@ prayed earnestly--literally, "prayed with prayer": Hebraism for prayed intensely
 
 three years, &c.--Compare Kg1 18:1, "The third year," namely, from Elijah's going to Zarephath; the prophecy (Jam 5:1) was probably about five or six months previously.
 
+## 5:17 :: poole
+Elias was a man subject to like passions as we are; both of body and mind, natural and moral; and so, though he were righteous, yet he was not perfect; though an eminent prophet, yet but a man.
+
+And he prayed earnestly; with that effectual, fervent prayer before mentioned. It is a Hebrew phrase, and notes vehemency, as Luk 22:15.
+
+That it might not rain; this is not expressly mentioned in the history, but this apostle might have it by revelation, or by certain tradition well known in his age. Other passages of the like nature we meet with in the New Testament which are not in the Old: see 1Ti 3:8; Heb 12:21; Jud 1:9.
+
+And it rained not on the earth; or, the land, viz. of the ten tribes, and the places bordering on them, as Sarepta, 1Ki 17:9; Luk 4:25,26.
+
+By the space of three years and six months: so Luk 4:25.
+
+Question. How doth this agree with 1Ki 18:1, where it is said, the word of the Lord came to Elijah in the third year?
+
+Answer. Most probably it was in the midst of the third year from his coming to Sarepta; and he was by the brook Cherith a year. 1Ki 17:7, where the margin reads it, according to the Hebrew, at the end of days, i.e. the days of a year, as the phrase is often used, Gen 4:3; Jdg 17:10; so that his time spent in both places may well make up the
+
+three years and six months.
+
+## 5:17 :: barnes
+Elias - The common way of writing the word “Elijah” in the New Testament, Mat 11:14; Mat 16:14; Mat 17:3, etc.
+
+Was a man subject to like passions as we are - This does not mean that Elijah was passionate in the sense in which that word is now commonly used; that is, that he was excitable or irritable, or that he was the victim of the same corrupt passions and propensities to which other men are subject; but that he was like affected; that he was capable of suffering the same things, or being affected in the same manner. In other words, he was a mere man, subject to the same weaknesses and infirmities as other men. Compare the notes at Act 14:15. The apostle is illustrating the efficacy of prayer. In doing this, he refers to an undoubted case where prayer had such efficacy. But to this it might be objected that Elijah was a distinguished prophet, and that it was reasonable to suppose that his prayer would be heard. It might be said that his example could not be adduced to prove that the prayers of those who were not favored with such advantages would be heard; and especially that it could not be argued from his case that the prayers of the ignorant, and of the weak, and of children and of servants, would be answered. To meet this, the apostle says that he was a mere man, with the same natural propensities and infirmities as other men, and that therefore his case is one which should encourage all to pray. It was an instance of the efficacy of prayer, and not an illustration of the power of a prophet.
+
+And he prayed earnestly - Greek, “He prayed with prayer” - a Hebraism, to denote that he prayed earnestly. Compare Luk 22:15. This manner of speaking is common in Hebrew. Compare 1Sa 26:25; Psa 118:18; Lam 1:2. The reference here is undoubtedly to 1Ki 17:1. In that place, however, it is not said that Elijah prayed, but that he said, “As the Lord God of Israel liveth, before whom I stand, there shall not be dew nor rain these three years, but according to my word.” Either James interprets this as a prayer, because it could be accomplished only by prayer, or he states what had been banded down by tradition as the way in which the miracle was effected. There can be no reasonable doubt that prayer was employed in the case, for even the miracles of the Saviour were accomplished in connection with prayer, Joh 11:41-42.
+
+That it might not rain - Not to gratify any private resentment of his, but as a punishment on the land for the idolatry which prevailed in the time of Ahab. Famine was one of the principal methods by which God punished his people for their sins.
+
+And it rained not on the earth - On the land of Palestine, for so the word earth is frequently understood in the Bible. See the notes at Luk 2:1. There is no reason to suppose that the famine extended beyond the country that was subject to Ahab.
+
+By the space - For the time.
+
+Of three years and six months - See this explained in the notes at Luk 4:25. Compare Lightfoot, Horae Hebraicae, on Luk 4:25.
+
+## 5:17 :: clarke
+Verse 17. Elias was a man subject to like passions] This was Elijah, and a consistency between the names of the same persons as expressed in the Old and the New Testaments should be kept up.
+
+The word ομοιοπαθης signifies of the same constitution, a human being just as ourselves are. See the same phrase and its explanation in Ac 14:15, and the note there. There was some reason to apprehend that because Elijah was translated, that therefore he was more than human, and if so, his example could be no pattern for us; and as the design of St. James was to excite men to pray, expecting the Divine interference whenever that should be necessary, therefore he tells them that Elijah was a man like themselves, of the same constitution, liable to the same accidents, and needing the same supports.
+
+And he prayed earnestly] προσευχη προσηυξατο. He prayed with prayer; a Hebraism for, he prayed fervently.
+
+That it might not rain] See this history, 1Kgs 17:1, c.
+
+And it rained not on the earth] επι της γης. On that land, viz. the land of Judea for this drought did not extend elsewhere.
+
+Three years and six months.] This is the term mentioned by our Lord, Lu 4:25; but this is not specified in the original history. In 1Kg 18:1, it is said, In the third year the word of the Lord came to Elijah, that is, concerning the rain; but this third year is to be computed from the time of his going to live at Zarephath, which happened many days after the drought began, as is plain from this, that he remained at the brook Cherith till it was dried up, and then went to Zarephath, in the country of Zidon; 1Kg 17:7-9. Therefore the three years and six months must be computed from his denouncing the drought, at which time that judgment commenced. Macknight.
+
+## 5:17 :: trapp
+17 Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months.
+
+Ver. 17. Subject to like passions] For he fled at the threats of Jezebel, Factus seipso imbecillior, saith one; and he would have died, when under the juniper, discontented.
+
+## 5:17 :: wesley
+Elijah was a man of like passions - Naturally as weak and sinful as we are. And he prayed - When idolatry covered the land.
+
 ## 5:18 :: gill
 And he prayed again,.... 1 Kings 18:42. Here also is no express mention of his prayer, but it may be concluded from his gestures; and so the Jewish interpreters understand these words, "Elijah went up to the top of Carmel",  "to pray, and he cast himself down upon the earth",  , "to pray for rain; and he put his face between his knees",  "and prayed, and said to his servant, go up now, look toward the sea"; and this he said while he was  "in his prayers" (i): and the effect of this his prayer was,
 
@@ -2306,6 +6735,29 @@ And the earth brought forth her fruit: which for the years past it had not; henc
 prayed . . . and--that is, "and so." Mark the connection between the prayer and its accomplishment.
 
 her fruit--her usual and due fruit, heretofore withheld on account of sin. Three and a half years is the time also that the two witnesses prophesy who "have power to shut and open heaven that it rain not."
+
+## 5:18 :: poole
+And he prayed again; after the destroying the prophets of Baal. Baal-worship especially gave occasion to his former prayer, which he puts up out of his zeal to God’s glory, then laid low by the Israelites’ idolatry, and a desire to have them by some exemplary punishment for their sin awakened to repentance. And the destruction of the idolaters, and reformation of the people, who now acknowledged the Lord to be God, might give occasion to this.
+
+And the heaven gave rain; i.e. the air or clouds, which had not been for three years before.
+
+## 5:18 :: barnes
+And he prayed again - The allusion here seems to be to 1Ki 18:42, 1Ki 18:45, though it is not expressly said there that he prayed. Perhaps it might be fairly gathered from the narrative that he did pray, or at least that would be the presumption, for he put himself into a natural attitude of prayer. “He cast himself down upon the earth, and put his face between his knees,” 1Ki 18:42. In such circumstances, it is to be fairly presumed that such a man would pray; but it is remarkable that it is not expressly mentioned, and quite as remarkable that James should have made his argument turn on a thing which is not expressly mentioned, but which seems to have been a matter of inference. It seems probable to me, therefore, that there was some tradition on which he relied, or that it was a common interpretation of the passage in 1 Kings, that Elijah prayed earnestly, and that this was generally believed by those to whom the apostle wrote. Of the fact that Elijah was a man of prayer, no one could doubt; and in these circumstances the tradition and common belief were sufficient to justify the argument which is employed here.
+
+And the heaven gave rain - The clouds gave rain. “The heaven was black with clouds and wind, and there was a great rain,” 1Ki 18:45.
+
+And the earth brought forth her fruit - The famine ceased, and the land again became productive. The case referred to here was indeed a miracle, but it was a case of the power of prayer, and therefore to the point. If God would work a miracle in answer to prayer, it is reasonable to presume that he will bestow upon us the blessings which we need in the same way.
+
+## 5:18 :: clarke
+Verse 18. And he prayed again] This second prayer is not mentioned in the history in express words, but as in 1Kgs 18:42, it is said, He cast himself down upon the earth, and put his face between his knees; that was probably the time of the second praying, namely, that rain might come, as this was the proper posture of prayer.
+
+## 5:18 :: trapp
+18 And he prayed again, and the heaven gave rain, and the earth brought forth her fruit.
+
+Ver. 18. And the earth brought forth] When the roots and fruits seemed all dried up, and the land past recovery. But prayer never comes too late, because God never doth.
+
+## 5:18 :: wesley
+He prayed again - When idolatry was abolished.
 
 ## 5:19 :: geneva
 (12) The taking away of an objection: all rebukes are not condemned, seeing that on the contrary there is nothing more acceptable to God than to call into the holy way, a brother that was wandering out of the way. (k) Has called him back from his way.
@@ -2326,6 +6778,29 @@ do err--more literally, "be led astray."
 the truth--the Gospel doctrine and precepts.
 
 one--literally, "any"; as "any" before. Everyone ought to seek the salvation of everyone [BENGEL].
+
+## 5:19 :: poole
+The truth; the truth of God revealed in the gospel as the complete rule of faith and life: see the gospel called the truth by way of eminency, Jam 1:18; Gal 2:5,14; 3:1; 5:7; Eph 1:13; 1Pe 1:22.
+
+And one; any one, minister or private believer, who may be an instrument in the conversion of others; though one acts by way of authority, the other by way of charity, yet both out of duty.
+
+Convert him; viz. ministerially or instrumentally, in subordination to God. The work is his, Eph 2:10, but often is ascribed to the instruments acting under him, and using means appointed by him, and by which he works, Act 26:18.
+
+## 5:19 :: barnes
+Brethren, if any of you do err from the truth - Either doctrinally and speculatively, by embracing error; or practically, by falling into sinful practices. Either of these may be called “erring from the truth,” because they are contrary to what the truth teaches and requires. What is here said does not appear to have any connection with what precedes, but the apostle seems to have supposed that such a case might occur; and, in the conclusion of the Epistle, he called their attention to the importance of endeavoring to save an erring brother, if such an instance should happen. The exhortation would be proper in addressing a letter to any church, or in publicly addressing any congregation.
+
+And one convert him - This does not mean “convert him as a sinner, or regenerate him,” but turn him from the error of his way; bring him back from his wanderings; re-establish him in the truth, and in the practice of virtue and religion. So far as the word used here is concerned, ἐπιστρέψῃ epistrepsē he who had erred from the truth, and who was to be converted, may have been a true Christian before. The word means simply to turn, sc., from his way of error. See the notes at Luk 22:32.
+
+## 5:19 :: clarke
+Verse 19. Err from the truth] Stray away from the Gospel of Christ; and one convert him-reclaim him from his error, and bring him back to the fold of Christ.
+
+## 5:19 :: trapp
+19 Brethren, if any of you do err from the truth, and one convert him;
+
+Ver. 19. If any do err from, &c.] Err about fundamentals, fall into deadly heresy, damnable, Peter calleth it, 2 Peter 2:1.
+
+## 5:19 :: wesley
+As if he had said, I have now warned you of those sins to which you are most liable; and, in all these respects, watch not only over yourselves, but every one over his brother also. Labour, in particular, to recover those that are fallen. If any one err from the truth - Practically, by sin.
 
 ## 5:20 :: calvin
 20 Let him know. I doubt whether this ought rather to have been written, γιςώσκετε, “know ye.” Both ways the meaning however is the same. For James recommends to us the correction of our brethren from the effect produced that we may more assiduously attend to this duty. Nothing is better or more desirable than to deliver a soul from eternal death; and this is what he does who restores an erring brother to the right way: therefore a work so excellent ought by no means to be neglected. To give food to the hungry, and drink to the thirsty, we see how much Christ values such acts; but the salvation of the soul is esteemed by him much more precious than the life of the body. We must therefore take heed lest souls perish through our sloth, whose salvation God puts in a manner in our hands. Not that we can bestow salvation on them; but that God by our ministry delivers and saves those who seem otherwise to be nigh destruction. Some copies have his soul, which makes no change in the sense. I, however, prefer the other reading, for it has more force in it. And shall hide a multitude of sins. He makes an allusion to a saying of Solomon, rather than a quotation. (Proverbs 10:12.) Solomon says that love covers sins, as hatred proclaims them. For they who hate burn with the desire of mutual slander; but they who love are disposed to exercise mutual forbearance. Love, then, buries sins as to men. James teaches here something higher, that is, that sins are blotted out before God; as though he had said, Solomon has declared this as the fruit of love, that it covers sins; but there is no better or more excellent way of covering them than when they are wholly abolished before God. And this is done when the sinner is brought by our admonition to the right way: we ought then especially and more carefully to attend to this duty. END OF THE EPISTLE OF JAMES THE ARGUMENT The doubts respecting this Epistle mentioned by Eusebius, ought not to keep us from reading it. For if the doubts rested on the authority of men, whose names he does not give, we ought to pay no more regard to it than to that of unknown men. And he afterwards adds, that it was everywhere received without any dispute. What Jerome writes influences me somewhat more, that some, induced by a difference in the style, did not think that Peter was the author. For though some affinity may be traced, yet I confess that there is that manifest difference which distinguishes different writers. There are also other probable conjectures by which we may conclude that it was written by another rather than by Peter. At the same time, according to the consent of all, it has nothing unworthy of Peter, as it shews everywhere the power and the grace of an apostolic spirit. If it be received as canonical, we must allow Peter to be the author, since it has his name inscribed, and he also testifies that he had lived with Christ: and it would have been a fiction unworthy of a minister of Christ, to have personated another individual. So then I conclude, that if the Epistle be deemed worthy of credit, it must have proceeded from Peter; not that he himself wrote it, but that some one of his disciples set forth in writing, by his command, those things which the necessity of the times required. For it is probable that he was now in extreme old age, for he says, that he was near his end.
@@ -2349,3 +6824,106 @@ shall save--future. The salvation of the one so converted shall be manifested he
 shall hide a multitude of sins--not his own, but the sins of the converted. The Greek verb in the middle voice requires this. Pro 10:12 refers to charity "covering" the sins of others before men; James to one's effecting by the conversion of another that that other's sins be covered before God, namely, with Christ's atonement. He effects this by making the convert partaker in the Christian covenant for the remission of all sins. Though this hiding of sins was included in the previous "shall save," James expresses it to mark in detail the greatness of the blessing conferred on the penitent through the converter's instrumentality, and to incite others to the same good deed.
 
 Next: 1 Peter Introduction
+
+## 5:20 :: poole
+Of his way; of his life and actions, which is contrary to the way which God hath prescribed.
+
+Shall save; men are said to save in the same way as to convert, viz. instrumentally.
+
+A soul; the soul of him that is thus converted, 1Ti 4:16; soul for person, as Jam 1:21.
+
+From death: eternal death, unto which he was hastening while he continued in the error of his way, which led him toward destruction.
+
+And shall hide a multitude of sins; in the same sense as before he is said to convert and save his soul, viz. in being instrumental to bring him to faith and repentance, upon which God pardons, i.e. hides his sins, {Psa 32:1} though not from the eye of his omniscience, yet from the eye of his vindictive justice, and so as not to bring them forth in judgment against him.
+
+## 5:20 :: barnes
+Let him know - Let him who converts the other know for his encouragement.
+
+That he which converteth the sinner from the error of his way - Any sinner; anyone who has done wrong. This is a general principle, applicable to this case and to all others of the same kind. It is a universal truth that he who turns a sinner from a wicked path does a work which is acceptable to God, and which will in some way receive tokens of his approbation. Compare Deu 12:3. No work which man can perform is more acceptable to God; none will be followed with higher rewards. In the language which is used here by the apostle, it is evidently intended not to deny that success in converting a sinner, or in reclaiming one from the error of his ways, is to be traced to the grace of God; but the apostle here refers only to the divine feeling towards the individual who shall attempt it, and the rewards which he may hope to receive. The reward bestowed, the good intended and done, would be the same as if the individual were able to do the work himself. God approves and loves his aims and efforts, though the success is ultimately to be traced to himself.
+
+Shall save a soul from death - It has been doubted whether this refers to his own soul, or to the soul of him who is converted. Several manuscripts, and the Vulgate, Syriac, Arabic, and Coptic versions, here read: “his soul.” The most natural interpretation of the passage is to refer it to the soul of the one converted, rather than of him who converts him. This accords better with the uniform teaching of the New Testament, since it is nowhere else taught that the method of saving our souls is by converting others; and this interpretation will meet all that the scope of the passage demands. The object of the apostle is to present a motive for endeavoring to convert one who has wandered away; and assuredly a sufficient motive for that is furnished in the fact, that by this means an immortal soul would be saved from eternal ruin. The word death here must refer to eternal death, or to future punishment. There is no other death which the soul is in danger of dying. The body dies and moulders away, but the soul is immortal. The apostle cannot mean that he would save the soul from annihilation, for it is in no danger of that. This passage proves, then, that there is a death which the soul may die; that there is a condition which may properly be called death as a consequence of sin; and that the soul will suffer that unless it is converted.
+
+And shall hide a multitude of sins - Shall cover them over so that they shall not be seen; that is, they shall not be punished. This must mean either the sins which he has committed who is thus converted and saved, or the sins of him who converts him. Whichever is the meaning, a strong motive is presented for endeavoring to save a sinner from the error of his ways. It is not easy to determine which is the true sense. Expositors have been about equally divided respecting the meaning. Doddridge adopts substantially both interpretations, paraphrasing it, “not only procuring the pardon of those committed by the convert, but also engaging God to look with greater indulgence on his own character, and to be less ready to mark severely what he has done amiss.” The Jews regarded it as a meritorious act to turn a sinner from the error of his ways, and it is possible that James may have had some of their maxims in his eye. Compare Clarke, in loc. Though it may not be possible to determine with certainty whether the apostle here refers to the sins of him who converts another, or of him who is converted, yet it seems to me that the reference is probably to the latter, for the following reasons:
+
+(1) Such an interpretation will meet all that is fairly implied in the language.
+
+(2) This interpretation will furnish a strong motive for what the apostle expects us to do. The motive presented is, according to this, that sin will not be punished. But this is always a good motive for putting forth efforts in the cause of religion, and quite as powerful when drawn from our doing good to others as when applied to ourselves.
+
+(3) This is a safe interpretation; the other is attended with danger. According to this, the effort would be one of pure benevolence, and there would be no danger of depending on what we do as a ground of acceptance with God. The other interpretation would seem to teach that our sins might be forgiven on some other ground than that of the atonement - by virtue of some act of our own.
+
+(4) And there might be danger, if it be supposed that this refers to the fact that our sins are to be covered up by this act, of supposing that by endeavoriug to convert others we may live in sin with impunity; that however we live, we shall be safe if we lead others to repentance and salvation.
+
+If the motive be the simple desire to hide the sins of others - to procure their pardon - to save a soul from death, without any supposition that by that we are making an atonement for our own sins - it is a good one, a safe one. But if the idea is that by this act we are making some atonement for our own offences, and that we may thus work out a righteousness of our own, the idea is one that is every way dangerous to the great doctrine of justification by faith, and is contrary to the whole teaching of the Bible. For these reasons it seems to me that the true interpretation is, that the passage refers to the sins of others, not our own; and that the simple motive here presented is, that in this way we may save a fellow-sinner from being punished for his sins. It may be added, in the conclusion of the notes at this Epistle, that this motive is one which is sufficient to stimulate us to great and constant efforts to save others. Sin is the source of all the evil in the universe: and the great object which a benevolent heart ought to have, should be that its desolating effects may be stayed; that the sinner may be pardoned; and that the guilty soul may be saved from its consequences in the future world. This is the design of God in the plan of redemption; this was the object of the Saviour in giving himself to die; this is the purpose of the Holy Spirit in renewing and sanctifying the soul; and this is the great end of all those acts of Divine Providence by which the sinner is warned and turned to God. When we come to die, as we shall soon, it will give us more pleasure to be able to recollect that we have been the means of saying one soul from death, than to have enjoyed all the pleasures which sense can furnish, or to have gained all the honor and wealth which the world can give.
+
+## 5:20 :: clarke
+Verse 20. Let him know] Let him duly consider, for his encouragement, that he who is the instrument of converting a sinner shall save a soul from eternal death, and a body from ruin, and shall hide a multitude of sins; for in being the means of his conversion we bring him back to God, who, in his infinite mercy, hides or blots out the numerous sins which he had committed during the time of his backsliding. It is not the man's sins who is the means of his conversion, but the sins of the backslider, which are here said to be hidden. See more below.
+
+1. MANY are of opinion that the hiding a multitude of sins is here to be understood of the person who converts the backslider: this is a dangerous doctrine, and what the Holy Spirit never taught to man. Were this true it would lead many a sinner to endeavour the reformation of his neighbour, that himself might continue under the influence of his own beloved sins and conversion to a particular creed would be put in the place of conversion to God, and thus the substance be lost in the shadow. Bishop Atterbury, (Ser. vol. i. p. 46,) and Scott, (Christian Life, vol. i. p. 368,) contend "that the covering a multitude of sins includes also, that the pious action of which the apostle speaks engages God to look with greater indulgence on the character of the person that performs it, and to be less severe in marking what he has done amiss." See Macknight. This from such authorities may be considered doubly dangerous; it argues however great ignorance of God, of the nature of Divine justice, and of the sinfulness of sin. It is besides completely antievangelical; it teaches in effect that something besides the blood of the covenant will render God propitious to man, and that the performance of a pious action will induce God's justice to show greater indulgence to the person who performs it, and to be less severe in marking what he has done amiss. On the ground of this doctrine we might confide that, had he a certain quantum of pious acts, we might have all the sins of our lives forgiven, independently of the sacrifice of Christ; for if one pious act can procure pardon for a multitude of sins, what may not be expected from many?
+
+2. The Jewish doctrine, to which it is possible St. James may allude, was certainly more sound than that taught by these Christian divines. They allowed that the man who was the means of converting another had done a work highly pleasing to God, and which should be rewarded; but they never insinuate that this would atone for sin. I shall produce a few examples: -
+
+In Synopsis Sohzar, p. 47, n. 17, it is said: Great is his excellence who persuades a sick person to turn from his sins.
+
+Ibid, p. 92, n. 18: Great is his reward who brings back the pious into the way of the blessed Lord.
+
+Yoma, fol. 87, 1: By his hands iniquity is not committed, who turns many to righteousness; i.e. God does not permit him to fall into sin. What is the reason? Ans. Lest those should be found in paradise, while their instructer is found in hell.
+
+This doctrine is both innocent and godly in comparison of the other. It holds out a motive to diligence and zeal, but nothing farther. In short, if we allow any thing to cover our sins beside the mercy of God in Christ Jesus, WE shall err most dangerously from the truth, and add this moreover to the multitude of OUR sins, that we maintained that the gift of God could be purchased by our puny acts of comparative righteousness.
+
+3. As one immortal soul is of more worth than all the material creation of God, every man who knows the worth of his own should labour for the salvation of others. To be the means of depriving hell of her expectation, and adding even one soul to the Church triumphant, is a matter of infinite moment; and he who is such an instrument has much reason to thank God that ever he was born. He who lays out his accounts to do good to the souls of men, will ever have the blessing of God in his own. Besides, God will not suffer him to labour in vain, or spend his strength for naught. At first he may see little fruit; but the bread cast upon the waters shall be found after many days: and if he should never see it in this life, he may take for granted that whatsoever he has done for God, in simplicity and godly sincerity, has been less or more effectual.
+
+After the last word of this epistle αμαρτιων, of sins, some versions add his, others theirs; and one MS. and the later Syriac have Amen. But these additions are of no authority.
+
+The subscriptions to this epistle, in the VERSIONS, are the following: The end of the Epistle of James the apostle. - SYRIAC. The catholic Epistle of James the apostle is ended. - SYRIAC PHILOXENIAN. The end. - AETHIOPIC. Praise be to God for ever and ever; and may his mercy be upon us. Amen. - ARABIC. The Epistle of James the son of Zebedee, is ended. - ITALA, one copy. Nothing. - COPTIC. Nothing. - Printed VULGATE. The Epistle of James is ended. - Bib. VULG. Edit. Eggestein. The Epistle of St. James the apostle is ended. - Complutensian.
+
+In the MANUSCRIPTS: Of James. - Codex Vaticanus, B. The Epistle of James. - Codex Alexandrinus. The end of the catholic Epistle of James. - Codex Vaticanus, 1210. The catholic Epistle of James the apostle. - A Vienna MS. The catholic Epistle of the holy Apostle James. - An ancient MS. in the library of the Augustins, at Rome. The end of the Epistle of the holy Apostle James, the brother of God. - One of Petavius's MSS., written in the thirteenth century. The same is found in a Vatican MS. of the eleventh century. The most ancient MSS. have little or no subscription.
+
+Two opinions relative to the author are expressed in these MSS. One copy of the Itala, the Codex Corbejensis, at Paris, which contains this epistle only, attributes it to James, the son of Zebedee; and two, comparatively recent, attribute it to James, our Lord's brother. The former testimony, taken in conjunction with some internal evidences, led Michaelis, and some others, to suppose it probable that James the elder, or the son of Zebedee, was the author. I should give it to this apostle, in preference to the other, had I not reason to believe that a James, different from either; was the author. But who or what he was, at this distance of time, it is impossible to say. Having now done with all comments on the text, I shall conclude with some particulars relative to James, our Lord's brother, and some general observations on the structure and importance of this epistle.
+
+I have entered but little into the history of this James, because I was not satisfied that he is the author of this epistle: however, observing that the current of modern authors are decided in their opinion that he was the author, I perceive I may be blamed unless I be more particular concerning his life; as some of the ancients have related several circumstances relative to him that are very remarkable, and, indeed, singular. Dr. Lardner has collected the whole; and, although the same authors from whom he has taken his accounts are before me, yet, not supposing that I can at all mend either his selections or arrangement, I shall take the accounts as he states them.
+
+"I should now proceed," says this learned man, "to write the history of this person (James) from ancient authors; but that is a difficult task, as I have found, after trying more than once, and at distant spaces of time. I shall therefore take DIVERS passages of Eusebius and others, and make such reflections as offer for finding out as much truth as we can.
+
+"Eusebius, in his chapter concerning our Saviour's disciples, (Eccl. Hist. lib. i., cap. 12,) speaks of James, to whom our Lord showed himself after his resurrection, 1Cor 15:7, as being one of the seventy disciples.
+
+"The same author has another chapter, (Hist. Eccl., lib. ii., cap. 1,) entitled, Of Things constituted by the Apostles after our Saviour's Ascension, which is to this purpose: -
+
+"The first is the choice of Matthias, one of Christ's disciples, into the apostleship, in the room of Judas; then the appointment of the seven deacons, one of whom was Stephen, who, soon after his being ordained, was stoned by those who had killed the Lord, and was the first martyr for Christ; then James, called the Lord's brother, because he was the son of Joseph, to whom the Virgin Mary was espoused. This James, called by the ancients the just, on account of his eminent virtue, is said to have been appointed the first bishop of Jerusalem; and Clement, in the sixth book of his Institutions, writes after this manner: That after our Lord's ascension, Peter, and James, and John, though they had been favoured by the Lord above the rest, did not contend for honour, but chose James the just to be bishop of Jerusalem; and in the seventh book of the same work he says, that after his resurrection the Lord gave to James the just, and Peter, and John, the gift of knowledge; and they gave it to the other apostles, and the other apostles gave it to the seventy, one of whom was Barnabas: for there were two named James, one the just, who was thrown down from the battlement of the temple and killed by a fuller's staff; the other is he who was beheaded. Of him who was called the just, Paul also makes mention, saying, Other of the apostles saw I none, save James the Lord's brother.
+
+"I would now take a passage from Origen, in the tenth vol. of his Commentaries upon Mat 13:55; Mat 13:56: Is not this the carpenter's son? Is not his mother called Mary? And his brethren, James, and Joses, and Simon, and Judas? And his sisters, are they not all with us? They thought, says Origen, that he was the son of Joseph and Mary. The brethren of Jesus, some say, upon the ground of tradition, and particularly of what is said in the gospel according to Peter, or the book of James, were the sons of Joseph by a former wife, who cohabited with him before Mary. They who say this are desirous of maintaining the honour of Mary's virginity to the last, (or her perpetual virginity,) that the body chosen to fulfil what is said, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee, Lu 1:35, might not know man after that: and I think it very reasonable that, as Jesus was the first fruits of virginity among men, Mary should be the same among women; for it would be very improper to give that honour to any besides her. This James is he whom Paul mentions in his Epistle to the Galatians, saying, Other of the apostles, saw I none, save James the Lord's brother. This James was in so great repute with the people for his virtue, that Josephus, who wrote twenty books of the Jewish antiquities, desirous to assign the reason of their suffering such things, so that even their temple was destroyed, says that those things were owing to the anger of God for what they did to James, the brother of Jesus, who is called Christ. And it is wonderful that he, who did not believe our Jesus to be the Christ, should bear such a testimony to James. He also says that the people thought they suffered those things on account of James. Jude, who wrote an epistle, of a few lines indeed, but filled with the powerful word of the heavenly grace, says, at the beginning, Jude, a servant of Jesus Christ, and brother of James. Of Joses and Simon we know nothing.
+
+"Origen, in his books against Celsus, quotes Josephus again as speaking of James; to the like purpose; but there are not now any such passages in Josephus, though they are quoted as from him by Eusebius also. As the death of James has been mentioned, I shall now immediately take the accounts of it which are in Eusebius, and I will transcribe a large part of the twenty-third chapter of the second book of his Ecclesiastical History: 'But when Paul had appealed to Caesar, and Festus had sent him to Rome, the Jews being disappointed in their design against him, turned their rage against James, the Lord's brother, to whom the apostles had consigned the episcopal chair of Jerusalem, and in this manner they proceeded against him: having laid hold of him, they required him, in the presence of all the people, to renounce his faith in Christ; but he, with freedom and boldness beyond expectation, before all the multitude declared our Lord and Saviour Jesus Christ to be the Son of God. They, not enduring the testimony of a man who was in high esteem for his piety, laid hold of the opportunity when the country was without a governor to put him to death; for Festus having died about that time in Judea, the province had in it no procurator. The manner of the death of James was shown before in the words of Clement, who said that he was thrown off the battlement of the temple, and then beat to death with a club. But no one has so accurately related this transaction as Hegesippus, a man in the first succession of the apostles, in the fifth book of his Commentaries, whose words are to this purpose: James, the brother of our Lord, undertook together with the apostles, the government of the Church. He has been called the just by all, from the time of our Saviour to ours: for many have been named James; but he was holy from his mother's womb. He drank neither wine nor strong drink, nor did he eat any animal food; there never came a razor upon his head; he neither anointed himself with oil, nor did he use a bath. To him alone was it lawful to enter the holy place. He wore no woollen, but only linen garments. He entered into the temple alone, where he prayed upon his knees; insomuch that his knees were become like the knees of a camel by means of his being continually upon them, worshipping God, and praying for the forgiveness of the people. Upon account of his virtue he was called the just, and Oblias, that is, the defence of the people, and righteousness. Some, therefore, of the seven sects which were among the Jews, of whom I spoke in the former part of these Commentaries, asked him, Which is the gate of Jesus? or, What is the gate of salvation? and he said, Jesus is the Saviour, or the way of salvation. Some of them therefore believed that Jesus is the Christ. And many of the chief men also believing, there was a disturbance among the Jews and among the scribes and Pharisees, who said there was danger lest all the people should think Jesus to be the Christ. Coming therefore to James they said, We beseech thee to restrain the error of this people; we entreat thee to persuade all who come hither at the time of passover to think rightly concerning Jesus, for all the people and all of us put confidence in thee. Stand therefore on the battlement of the temple, that being placed on high thou mayest be conspicuous, and thy words may be easily heard by all the people; for because of the passover all the tribes are come hither, and many Gentiles. Therefore the scribes and Pharisees before named placed James upon the battlement of the temple, and cried out to him and said, O Justus, whom we ought all to believe, since the people are in an error, following Jesus, who was crucified, tell us what is the gate of Jesus. And he answered with a loud voice, Why do you ask me concerning the Son of man? He even sitteth in the heaven, at the right hand of the great Power, and will come in the clouds of heaven. And many were fully satisfied and well pleased with the testimony of James, saying, Hosanna to the Son of David! But the same scribes and Pharisees said one to another, We have done wrong in procuring such a testimony to Jesus. Let us go up and throw him down, that the people may be terrified from giving credit to him. And they went up presently, and cast him down, and said, Let us stone James the just: and they began to stone him because he was not killed by the fall. But he turning himself, kneeled, saying, I entreat thee, O Lord God the Father, forgive them, for they know not what they do. As they were stoning him, one said, Give over. What do ye? The just man prays for you. And one of them, a fuller, took a pole, which was used to beat clothes with, and struck him on the head. Thus his martyrdom was completed. And they buried him in that place; and his monument still remains near the temple. This James was a true witness, both to Jews and Gentiles, that Jesus is the Christ. Soon after Judea was invaded by Vespasian, and the people were carried captive.' So writes Hegesippus at large, agreeably to Clement. For certain, James was an excellent man, and much esteemed by many for his virtue; insomuch that the most thoughtful men among the Jews were of opinion that his death was the cause of the siege of Jerusalem, which followed soon after his martyrdom: and that it was owing to nothing else but the wickedness committed against him. And Josephus says the same in these words: 'These things befell the Jews in vindication of James the just, who was brother of Jesus, called the Christ. For the Jews killed him; who was a most righteous man.'
+
+"The time of the death of James may be determined without much difficulty; he was alive when Paul came to Jerusalem at the pentecost, in the year of Christ 58, and it is likely that he was dead when St. Paul wrote the Epistle to the Hebrews at the beginning of the year 63. Theodoret, upon Heb 13:7 supposes the apostle there to refer to the martyrdoms of Stephen, James the brother of John, and James the just. According to Hegesippus, the death of James happened about the time of passover, which might be that of the year 62; and if Festus was then dead, and Albinus not arrived, the province was without a governor. Such a season left the Jews at liberty to gratify their licentious and turbulent disposition, and they were very likely to embrace it."
+
+I have said but little relative to the controversy concerning the apostleship of James, our Lord's brother; for, as I am still in doubt whether he was the author of this epistle, I do not judge it necessary to enter into the question. I proceed now to some general observations on the epistle itself, and the evidence it affords of the learning and science of its author.
+
+1. I have already conjectured that this epistle ranks among the most ancient of the Christian writings; its total want of reference to the great facts which distinguish the early history of the Church, viz., the calling of the Gentiles, the disputes between them and the Jews, the questions concerning circumcision, and the obligation of the law in connection with the Gospel c., c., shows that it must have been written before those things took place, or that they must have been wholly unknown to the author which is incredible, allowing him to have been a Christian writer.
+
+2. The style of this epistle is much more elevated than most other parts of the New Testament. It abounds with figures and metaphors, at once bold, dignified, just, and impressive. Many parts of it are in the genuine prophetic style, and much after the manner of the Prophet Zephaniah, to whom there is a near resemblance in several passages.
+
+3. An attentive reader of this epistle will perceive the author to be a man of deep thought and considerable learning. He had studied the Jewish prophets closely, and imitated their style but he appears also to have read the Greek poets: his language is such as we might expect from one who had made them his study, but who avoided to quote them. We find a perfect Greek hexameter in Jas 1:17, and another may be perceived in Jas 4:4; but these are probably not borrowed, but are the spontaneous, undesigned effort of his own well cultivated mind. His science may be noted in several places, but particularly in Jas 1:17, on which see the note and the diagram, and its explanation at the end of the chapter. Images from natural history are not unfrequent; and that in Jas 1:14; Jas 1:15 is exceedingly correct and appropriate, but will not bear a closely literal translation.
+
+4. His constant attention and reference to the writings and maxims of his own countrymen is peculiarly observable. Several of his remarks tend to confirm the antiquity of the Talmud; and the parallel passages in the different tracts of that work cast much light on the allusions of St. James. Without constant reference to the ancient Jewish rabbins, we should have sought for the meaning of several passages in vain.
+
+5. St. James is in many places obscure; this may arise partly from his own deep and strong conceptions, and partly from allusions to arts or maxims which are not come down to us, or which lie yet undiscovered in the Mishna or Talmud. To elucidate this writer I have taken more than common pains, but dare not say that I have been always successful, though I have availed myself of all the help within my reach. To Schoettgen's Horae Hebraicae I am considerably indebted, as also to Dr. Macknight, Kypke, Rosenmuller, c., but in many cases I have departed from all these, and others of the same class, and followed my own light.
+
+6. On the controversy relative to the doctrine of justification, as taught by Paul and James, I have not entered deeply I have produced in the proper places what appeared to me to be the most natural method of reconciling those writers. I believe St. James not to be in opposition to St. Paul, but to a corrupt doctrine taught among his own countrymen relative to this important subject. The doctrine of justification by faith in Christ Jesus, as taught by St. Paul, is both rational and true. St. James shows that a bare belief in the God of Israel justifies no man; and that the genuine faith that justifies works by love, and produces obedience to all the precepts contained in the moral law; and that this obedience is the evidence of the sincerity of that faith which professes to have put its possessor in the enjoyment of the peace and favour of God.
+
+7. This epistle ends abruptly, and scarcely appears to be a finished work. The author probably intended to have added more, but may have been prevented by death. James, our Lord's brother, was murdered by the Jews, as we have already seen. James, the son Zebedee, had probably a short race; but whether either of these were its author we know not. The work was probably posthumous, not appearing till after the author's death; and this may have been one reason why it was so little known in the earliest ages of the primitive Church.
+
+8. The spirit of Antinomianism is as dangerous in the Church as the spirit of Pharisaism; to the former the Epistle of James is a most powerful antidote; and the Christian minister who wishes to improve and guard the morals of his flock will bring its important doctrines, in due proportion, into his public ministry. It is no proof of the improved state of public morals that many, who call themselves evangelical teachers, scarcely ever attempt to instruct the public by texts selected from this epistle.
+
+For other particulars, relative to the time of writing this epistle, the author, his inspiration, apostleship, &c., I must refer to Michaelis and Lardner, and to the preface.
+
+Millbrook, Dec. 9, 1816 Finished correcting this epistle for a new edition, Dec. 31, 1831.
+
+## 5:20 :: trapp
+20 Let him know, that he which converteth the sinner from the error of his way shall save a soul from death, and shall hide a multitude of sins.
+
+Ver. 20. Shall save a soul] A high honour to have any hand in such a work.
+
+Cover a multitude] i.e. He shall be a means that God shall cover them.
+
+## 5:20 :: wesley
+He shall save a soul - Of how much more value than the body! Jas 5:14. And hide a multitude of sins - Which shall no more, how many soever they are, be remembered to his condemnation.

@@ -13,6 +13,183 @@ Observe here, 1. The author and penman of this epistle, described by his name, S
 ## 1:1 :: gill
 Simon Peter, a servant, and an apostle of Jesus Christ,.... The writer of this epistle is described first by his names, Simon Peter; the first of these was the name by which he was called from his infancy by his parents, and by which he was known when Christ called him to be a disciple and follower of him, and is the same with Simeon; and so it is read in most copies; see Acts 15:14 a name common with the Jews; the latter is what was given him by Christ at his conversion, John 1:4, and answers to Cephas in the Syriac language; and both signify a rock or stone, because he was built upon Christ, the rock and foundation, and chief corner stone, and with a view to his future solidity, firmness, and constancy: and he is next described by his character as a servant, not of sin, nor Satan, nor man, but Jesus Christ, whose servant he was, not only by creation, but by redemption and grace; and not merely a servant of his, in common with other believers, but in a ministerial way, as a preacher of the Gospel, which this phrase sometimes designs. The use of it shows the apostle's humility, his sense of obligation to Christ, and acknowledgment of him as his Lord, and that he esteemed it an honour to stand in such a relation to him: but to distinguish him from a common servant of Christ, and an ordinary minister of the word, it is added, "an apostle of Jesus Christ": one that was immediately sent by Christ, had his commission and doctrine directly from him, and a power of working miracles, in confirmation of his mission and ministry being divine, and an authority at large to go everywhere and preach the Gospel, plant churches, and put them in due order, and place proper persons over them. This is said to give weight and authority to his epistle: and further, in this inscription of the epistle, the persons are described to whom it is written, as follows,
 
+## 1:1 :: poole
+A servant and an apostle; i.e. such a servant as is likewise an apostle. The former agrees to all gospel ministers generally, the latter is a title of a greater eminency; and so he intimates, that he wrote to them not merely as an ordinary minister, but in the authority of an apostle, an officer of the highest degree in the church.
+
+Like precious faith; not in respect of the degree or strength of it, but in respect of the object, Christ, and the benefits that come by it, justification, sanctification, adoption, &c., in which respect the faith of the weakest believer is as precious as that of the strongest.
+
+With us; either with us apostles, or with us Jewish Christians, born or inhabiting in Judea.
+
+Through the righteousness of God; the Greek preposition which we render through, may likewise be rendered with, as 2Pe 1:5; Act 7:38, in the church, that is, with the church; and so the sense is either:
+
+1. Through the righteousness, i.e. truth and faithfulness, of Christ in his promises, whereof the faith of the saints was an effect: or:
+
+2. Through the righteousness of Christ, as the meritorious cause of their faith: or:
+
+3. With the righteousness of Christ imputed to them, and made theirs upon their believing. They had obtained like precious faith as the apostles themselves and others had, together with the righteousness of Christ, an interest in which always accompanies faith, Rom 4:22.
+
+And our Saviour Jesus Christ: there being but one article in the Greek, these words are to be understood conjunctly, the particle
+
+and being but an explicative, and the sense is: Through the righteousness of our God, even our Saviour Jesus Christ, who is God: see the like, 2Pe 1:11; 3:18; Joh 20:28; Tit 2:14.
+
+## 1:1 :: barnes
+Simon Peter - Margin, “Symeon.” The name is written either “Simon” or “Simeon” - Σίμων Simōn or Συμεών Sumeōn. Either word properly means “hearing;” and perhaps, like other names, was at first significant. The first epistle 1Pe 1:1 begins simply, “Peter, an apostle,” etc. The name Simon, however, was, his proper name - “Peter,” or “Cephas,” having been added to it by the Saviour, Joh 1:42. Compare Mat 16:18.
+
+A servant and an apostle of Jesus Christ - In the first epistle the word “apostle” only is used. Paul, however, uses the word “servant” as applicable to himself in Rom 1:1, and to himself and Timothy in the commencement of the epistle to the Philippians, Phi 1:1. See the notes at Rom 1:1.
+
+To them that have obtained like precious faith with us - With us who are of Jewish origin. This epistle was evidently written to the same persons as the former (Introduction, Section 3), and that was intended to embrace many who were of Gentile origin. Notes, 1Pe 1:1. The apostle addresses them all now, whatever was their origin, as heirs of the common faith, and as in all respects brethren.
+
+Through the righteousness of God - Through the method of justification which God has adopted. See this fully explained in the notes at Rom 1:17.
+
+(The original is ἐν δικαιοσυνη en dikaiosunē, in the righteousness, etc., which makes the righteousness the object of faith. We cannot but regard the author’s rendering of the famous phrase here used by Peter, and by Paul, Rom 1:17; Rom 3:21, as singularly unhappy. That Newcome used it and the Socinian version adopted it, would not make us reject it; but when the apostles state specially the ground of justification, why should they be made to speak indefinitely of its general “plan,” or method. The rendering of Stuart, namely, “justification of God,” is not more successful; it confounds the “thing itself” with the “ground” of it. Why not prefer the apostle’s own words to any change or periphrasis? See the supplementary note at Rom 1:17).
+
+God and our Saviour Jesus Christ - Margin, “our God and Saviour.” The Greek will undoubtedly bear the construction given in the margin; and if this be the true rendering, it furnishes an argument for the divinity of the Lord Jesus Christ. Middleton, Slade, Valpy, Bloomfield, and others, contend that this is the true and proper rendering. It is doubted, however, by Wetstein, Grotius, and others. Erasmus supposes that it may be taken in either sense. The construction, though certainly not a violation of the laws of the Greek language, is not so free from all doubt as to make it proper to use the passage as a proof-text in an argument for the divinity of the Saviour. It is easier to prove the doctrine from other texts that are plain, than to show that this must be the meaning here.
+
+## 1:1 :: clarke
+THE SECOND GENERAL EPISTLE OF PETER.
+
+Chronological Notes relative to this Epistle.
+
+-Year of the Constantinopolitan era of the world, or that used by the Byzantine historians, and other eastern writers, 5568.
+
+-Year of the Alexandrian era of the world, 5562.
+
+-Year of the Antiochian era of the world, 5552.
+
+-Year of the world, according to Archbishop Usher, 4064.
+
+-Year of the world, according to Eusebius, in his Chronicon, 4288.
+
+-Year of the minor Jewish era of the world, or that in common use, 3820.
+
+-Year of the Greater Rabbinical era of the world, 4419.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2408.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3162.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1000.
+
+-Year of the era of Nahonassar, king of Babylon, 809.
+
+-Year of the CCIXth Olympiad, 4.
+
+-Year from the building of Rome, according to Fabius Pictor, 807.
+
+-Year from the building of Rome, according to Frontinus, 811.
+
+-Year from the building of Rome, according to the Fasti Capitolini, 812.
+
+-Year from the building of Rome, according to Varro, which was that most generally used, 813.
+
+-Year of the era of the Seleucidae, 372.
+
+-Year of the Caesarean era of Antioch, 108.
+
+-Year of the Julian era, 105.
+
+-Year of the Spanish era, 98.
+
+-Year from the birth of Jesus Christ, according to Archbishop Usher, 64.
+
+-Year of the vulgar era of Christ's nativity, 60.
+
+-Year of Claudius Felix, governor of the Jews, 8.
+
+-Year of Vologesus, king of the Parthians, 11.
+
+-Jesus, high priest of the Jews, 1.
+
+-Year of the Dionysian period, or Easter Cycle, 61.
+
+-Year of the Grecian Cycle of nineteen years, or Common Golden Number, 4; or the second after the first embolismic.
+
+-Year of the Jewish Cycle of nineteen years, 1; or two years before the first embolismic.
+
+-Year of the Solar Cycle, 13.
+
+-Dominical Letter, it being the Bissextile, or Leap Year, FE.
+
+-Day of the Jewish Passover, the second of April, which happened in this year on the fourth day after the Jewish Sabbath.
+
+-Easter Sunday, the sixth of April.
+
+-Epact, or age of the moon on the 22d of March, (the day of the earliest Easter Sunday possible,) 3.
+
+-Epact, according to the present mode of computation, or the moon's age on New Year's day, or the Calends of January, 11.
+
+-Monthly Epacts, or age of the moon on the Calends of each month respectlvely, (beginning with January,) 11, 13, 12, 13, 14, 15, 16, 17, 19, 19, 21, 21.
+
+-Number of Direction, or the number of days from the twenty-first of March to the Jewish Passover, 12.
+
+-Year of the reign of Caius Tiberius Claudius Nero Caesar, the fifth Roman monarch, computing from Octavianus, or Augustus Caesar, properly the first Roman emperor, 7.
+
+-Roman Consuls, the Emperor Nero Augustus, the fourth time, and Cossus Cornelius Lentulus.
+
+CHAPTER I.
+
+The apostolical address, and the persons to whom the epistle
+
+was sent described by the state into which God had called, and
+
+in which he had placed, them, 1-4.
+
+What graces they should possess in order to be fruitful in the
+
+knowledge of God, 5-8.
+
+The miserable state of those who either have not these graces,
+
+or have fallen from them, 9.
+
+Believers should give diligence to make their calling and
+
+election sure, 10, 11.
+
+The apostle's intimations of his speedy dissolution, and his
+
+wish to confirm and establish those Churches in the true faith,
+
+12-15.
+
+The certainty of the Gospel, and the convincing evidence which
+
+the apostle had of its truth from being present at the
+
+transfiguration, by which the word of prophecy was made more
+
+sure, 16-19.
+
+How the prophecies came, and their nature, 20, 21.
+
+NOTES ON CHAP. I.
+
+Verse 1. Simon Peter] Symeon, συμεων, is the reading of almost all the versions, and of all the most important MSS. And this is the more remarkable, as the surname of Peter occurs upwards of seventy times in the New Testament, and is invariably read σιμον, Simon, except here, and in Ac 15:14, where James gives him the name of Symeon. Of all the versions, only the Armenian and Vulgate have Simon. But the edit. princ., and several of my own MSS. of the Vulgate, write Symon; and Wiclif has Symont.
+
+A servant] Employed in his Master's work.
+
+And an apostle] Commissioned immediately by Jesus Christ himself to preach to the Gentiles, and to write these epistles for the edification of the Church. As the writer was an apostle, the epistle is therefore necessarily canonical. All the MSS. agree in the title apostle; and of the versions, only the Syriac omits it.
+
+Precious faith] ισοτιμονπιστιν. Valuable faith; faith worth a great price, and faith which cost a great price. The word precious is used in the low religious phraseology for dear, comfortable, delightful, c. but how much is the dignity of the subject let down by expressions and meanings more proper for the nursery than for the noble science of salvation! It is necessary however to state, that the word precious literally signifies valuable, of great price, costly; and was not used in that low sense in which it is now employed when our translation was made. That faith must be of infinite value, the grace of which Christ purchased by his blood; and it must be of infinite value also when it is the very instrument by which the soul is saved unto eternal life.
+
+With us] God having given to you-believing Gentiles, the same faith and salvation which he had given to us-believing Jews.
+
+Through the righteousness of God] Through his method of bringing a lost world, both Jews and Gentiles, to salvation by Jesus Christ; through his gracious impartiality, providing for Gentiles as well as Jews. See the notes on Ro 3:21-26.
+
+Of God and our Saviour Jesus Christ] This is not a proper translation of the original τουθεουημωνκαισωτηροςιησου χριστου, which is literally, Of our God and Saviour Jesus Christ; and this reading, which is indicated in the margin, should have been received into the text; and it is an absolute proof that St. Peter calls Jesus Christ GOD, even in the properest sense of the word, with the article prefixed. It is no evidence against this doctrine that one MS. of little authority, and the Syriac and two Arabic versions have κυριου, Lord, instead of θεου, God, as all other MSS. and versions agree in the other reading, as well as the fathers. See in Griesbach.
+
+## 1:1 :: trapp
+1 Simon Peter, a servant and an apostle of Jesus Christ, to them that have obtained like precious faith with us through the righteousness of God and our Saviour Jesus Christ:
+
+Ver. 1. A servant] The pope, who will needs title himself, A servant of servants, is herein the successor not of Peter, but of cursed Ham. He stamps in his coin, that nation and country that will not serve thee shall be rooted out, and so exposes his putid hypocrisy.
+
+Like precious faith] Precious as gold tried in the fire; that maketh rich, Revelation 3:18. And like precious (though of different degrees) in regard of, 1. The Author, God. 2. The object, Christ. 3. The means of working it, the Spirit and Word. 4. The end of it, salvation. 5. The essential property of it, of handfasting us to Christ. A child may hold a ring in his hand, as well though not as fast as a man. Let it be our care to be faithful in weakness, though weak in faith: let that faith we have be right, be of price, though not of so great price, though not like precious to such and such eminent believers. Suppose a simple man should get a stone and strike fire with it, and thence conclude it a precious stone; why, every flint or ordinary stone will do that. So to think one hath precious faith because he can be sober, just, chaste, liberal, &c.; why, ordinary heathens can do this: a man may be undone by buying a false commodity at an unreasonable rate.
+
+Through the righteousness of God] i.e. of Christ; and it is so called, not because it is the righteousness of the Godhead, but of him that is God.
+
+## 1:1 :: wesley
+To them that have obtained - Not by their own works, but by the free grace of God. Like precious faith with us - The apostles. The faith of those who have not seen, being equally precious with that of those who saw our Lord in the flesh. Through the righteousness - Both active and passive. Of our God and Saviour - It is this alone by which the justice of God is satisfied, and for the sake of which he gives this precious faith.
+
 ## 1:2 :: calvin
 2. Grace and peace. By grace is designated God’s paternal favor towards us. We have indeed been once for all reconciled to God by the death of Christ, and by faith we come to the possession of this so great a benefit; but as we perceive the grace of God according to the measure of our faith, it is said to increase according to our perception when it becomes more fully known to us. Peace is added; for as the beginning of our happiness is when God receives us into favor; so the more he confirms his love in our hearts, the richer blessing he confers on us, so that we become happy and prosperous in all things, Through the knowledge, literally, in the knowledge; but the preposition ἐν often means “through” or “with:” yet both senses may suit the context. I am, however, more disposed to adopt the former. For the more any one advances in the knowledge of God, every kind of blessing increases also equally with the sense of divine love. Whosoever then aspires to the full fruition of the blessed life which is mentioned by Peter, must remember to observe the right way. He connects together at the same time the knowledge of God and of Christ; because God cannot be rightly known except in Christ, according to that saying, “No one knoweth the Father but the Son, and he to whom the Son will reveal him.” (Matthew 11:27)
 
@@ -36,6 +213,27 @@ knowledge--Greek, "full knowledge."
 
 of God, and of Jesus our Lord--The Father is here meant by "God," but the Son in Pe2 1:1 : marking how entirely one the Father and Son are (Joh 14:7-11). The Vulgate omits "of God and"; but oldest manuscripts support the words. Still the prominent object of Peter's exhortation is "the knowledge of Jesus our Lord" (a phrase only in Rom 4:24), and, only secondarily, of the Father through Him (Pe2 1:8; Pe2 2:20; Pe2 3:18).
 
+## 1:2 :: poole
+Through the knowledge of God; or acknowledgment, i.e. faith, whereby we are made partakers of all the saving graces of the Spirit; and whereby being justified, we are at peace with God, Rom 5:1.
+
+And of Jesus our Lord; there being no saving knowledge of God, or faith in him, but by Christ.
+
+## 1:2 :: barnes
+Grace and peace be multiplied unto you through the knowledge of God, and of Jesus our Lord - That is, grace and peace abound to us, or may be expected to be conferred on us abundantly, if we have a true knowledge of God and of the Saviour. Such a knowledge constitutes true religion: for in that we find “grace” - the grace that pardons and sanctifies; and “peace” - peace of conscience, reconciliation with God, and calmness in the trials of life. See the notes at Joh 17:3.
+
+## 1:2 :: clarke
+Verse 2. Grace] God's favour; peace-the effects of that favour in the communication of spiritual and temporal blessings.
+
+Through the knowledge of God] ενεπιγνωσει. By the acknowledging of God, and of Jesus our Lord. For those who acknowledge him in all their ways, he will direct their steps. Those who know Christ; and do not acknowledge him before men, can get no multiplication of grace and peace.
+
+## 1:2 :: trapp
+2 Grace and peace be multiplied unto you through the knowledge of God, and of Jesus our Lord,
+
+Ver. 2. Through the knowledge] There is not a new notion, or a further enlargement of saving knowledge, but it brings some grace and peace with it. All the grace that a man hath, it passeth through the understanding; and the difference of stature in Christianity grows from different degrees of knowledge. "Grace and truth came by Jesus Christ," John 1:17.
+
+## 1:2 :: wesley
+Through the divine, experimental knowledge of God and of Christ.
+
 ## 1:3 :: calvin
 3. According as his divine power. He refers to the infinite goodness of God which they had already experienced, that they might more fully understand it for the future. For he continues the course of his benevolence perpetually to the end, except when we ourselves break it off by our unbelief; for he possesses exhaustless power and an equal will to do good. Hence the Apostle justly animates the faithful to entertain good hope by the consideration of the former benefits of God. For the same purpose is the amplification which he makes; for he might have spoken more simply, “As he has freely given us all things.” But by mentioning “divine power,” he rises higher, that is, that God has copiously unfolded the immense resources of his power. But the latter clause may be referred to Christ as well as to the Father, but both are suitable. It may however be more fitly applied to Christ, as though he had said, that the grace which is conveyed to us by him, is an evidence of divinity, because it could not have done by humanity. That pertain to life and godliness, or, as to life and godliness. Some think that the present life is meant here, as godliness follows as the more excellent gift; as though by those two words Peter intended to prove how beneficent and bountiful God is towards the faithful, that he brought them to light, that he supplies them with all things necessary for the preservation of an earthly life, and that he has also renewed them to a spiritual life by adorning them with godliness. But this distinction is foreign to the mind of Peter, for as soon as he mentioned life, he immediately added godliness, which is as it were its soul; for God then truly gives us life, when he renews us unto the obedience of righteousness. So Peter does not speak here of the natural gifts of God, but only mentions those things which he confers peculiarly on his own elect above the common order of nature. That we are born men, that we are endued with reason and knowledge, that our life is supplied with necessary support, — all this is indeed from God. As however men, being perverted in their minds and ungrateful, do not regard these various things, which are called the gifts of nature, among God's benefits, the common condition of human life is not here referred to, but the peculiar endowments of the new and Spiritual life, which derive their origin from the kingdom of Christ. But since everything necessary for godliness and salvation is to be deemed among the supernatural gifts of God, let men learn to arrogate nothing to themselves, but humbly ask of God whatever they see they are wanting in, and to ascribe to him whatever good they may have. For Peter here, by attributing the whole of godliness, and all helps to salvation, to the divine power of Christ, takes them away from the common nature of men, so that he leaves to us not even the least particle of any virtue or merit. Through the knowledge of him. He now describes the manner in which God makes us partakers of so great blessings, even by making himself known to us by the gospel. For the knowledge of God is the beginning of life and the first entrance into godliness. In short, spiritual gifts cannot be given for salvation, until, being illuminated by the doctrine of the gospel, we are led to know God. But he makes God the author of this knowledge, because we never go to him except when called. Hence the effectual cause of faith is not the perspicacity of our mind, but the calling of God. And he speaks not of the outward calling only, which is in itself ineffectual;
 
@@ -58,6 +256,51 @@ life and godliness--Spiritual life must exist first before there can be true god
 called us-- (Pe2 1:10); "calling" (Pe1 2:9).
 
 to glory and virtue--rather, "through (His) glory." Thus English Version reads as one oldest manuscript. But other oldest manuscripts and Vulgate read, "By His own (peculiar) glory and virtue"; being the explanation of "His divine power"; glory and moral excellency (the same attribute is given to God in Pe1 2:9, "praises," literally, "virtues") characterize God's "power." "Virtue," the standing word in heathen ethics, is found only once in Paul (Phi 4:8), and in Peter in a distinct sense from its classic usage; it (in the heathen sense) is a term too low and earthly for expressing the gifts of the Spirit [TRENCH, Greek Synonyms of the New Testament].
+
+## 1:3 :: poole
+According as; this may refer either:
+
+1. To what goes before: Grace and peace be multiplied unto you, & c., according as his divine power hath given unto us, &c.; and then in these words the apostle shows what reason there was to hope, that grace and peace should be multiplied to them, and perfected in them, viz. because God hath already given them all things pertaining to life and godliness; q.d. He that hath done thus much for you, will do more, and finish his work in you. Or:
+
+2. To what follows; and then the Greek phrase rendered according as, is not a note of similitude, but of illation, and may be rendered, since, or seeing that, and so the words are not a part of the salutation, but the beginning of the body of the Epistle, and relate to 2Pe 1:5; Seeing that his Divine power hath given unto us all things that pertain, & c., add to your faith virtue, & c.; as God hath done his part, so do you yours in the diligent performance of what he hath enabled you unto.
+
+Divine power may relate either to God, or rather to Christ, immediately going before; and then it tends to the confirming their hope of the multiplication of grace and peace to them, not only from God, but from Christ, in that they had already experienced his Divine power in giving them all things pertaining to life and godliness, i.e. whatever may be helpful to it, the Spirit, faith, repentance, &c., Joh 7:39; 2Co 4:6; 2Ti 2:25.
+
+Unto life; either:
+
+1. Spiritual life, and then godliness may be added by way of explication, that life which consists in godliness, or a godly life; or, by life may be meant the inward, permanent principle of spiritual acts, and the exercise of them may be called godliness, as the perfection of that principle is called glory. Or:
+
+2. Eternal life, to which we attain through godliness, as the way; and then likewise they are understood distinctly, life as the end, and godliness as the means; and so life in this verse is the same as peace in the former, and godliness the same as grace.
+
+To glory and virtue: according to our translation, glory may be the same as life before, and virtue the same with godliness; and then the words set forth the end of God’s calling us, viz. unto glory or life hereafter, as well as virtue or godliness now. But the Greek preposition δια is no where (as some observe) in the New Testament found to signify to; for in Rom 6:4 (which some allege) it is best rendered by, glory being there put for God’s power; and therefore our margin here reads it by glory and virtue; which may either be, by an hendiadis, for glorious virtue, taking virtue for power, that glorious power of God which is put forth in calling us, Eph 1:18,19, or his goodness and mercy which appear in the same calling, in which sense the word may be understood; see Tit 3:4,5; 1Pe 2:9; or, (which comes to the same), glory being often taken for powe Joh 2:11, by glory and virtue may be meant God’s powe and goodness, or mercy.
+
+## 1:3 :: barnes
+According as his divine power hath given unto us - All the effects of the gospel on the human heart are, in the Scriptures, traced to the power of God. See the notes at Rom 1:16. There are no moral means which have ever been used that have such power as the gospel; none through which God has done so much in changing the character and affecting the destiny of man.
+
+All things that pertain unto life and godliness - The reference here in the word “life” is undoubtedly to the life of religion; the life of the soul imparted by the gospel. The word “godliness” is synonymous with piety. The phrase “according as” (ὡς hōs) seems to be connected with the sentence in 2Pe 1:5, “Forasmuch as he has conferred on us these privileges and promises connected with life and godliness, we are bound, in order to obtain all that is implied in these things, to give all diligence to add to our faith, knowledge,” etc.
+
+Through the knowledge of him - By a proper acquaintance with him, or by the right kind of knowledge of him. Notes, Joh 17:3.
+
+That hath called us to glory and virtue - Margin: “by.” Greek, “through glory,” etc. Doddridge supposes that it means that he has done this “by the strengthening virtue and energy of his spirit.” Rosenmuller renders it, “by glorious benignity.” Dr. Robinson (Lexicon) renders it, “through a glorious display of his efficiency.” The objection which anyone feels to this rendering arises solely from the word “virtue,” from the fact that we are not accustomed to apply that word to God. But the original word (ἀρετή aretē) is not as limited in its signification as the English word is, but is rather a word which denotes a good quality or excellence of any kind. In the ancient classics it is used to denote manliness, vigor, courage, valor, fortitude; and the word would rather denote “energy” or “power” of some kind, than what we commonly understand by virtue, and would be, therefore, properly applied to the “energy” or “efficiency” which God has displayed in the work of our salvation. Indeed, when applied to moral excellence at all, as it is in 2Pe 1:5, of this chapter, and often elsewhere, it is perhaps with a reference to the “energy, boldness, vigor,” or “courage” which is evinced in overcoming our evil propensities, and resisting allurements and temptations. According to this interpretation, the passage teaches that it is “by a glorious Divine efficiency” that we are called into the kingdom of God.
+
+## 1:3 :: clarke
+Verse 3. As his Divine power] His power, which no power can resist, because it is Divine-that which properly belongs to the infinite Godhead.
+
+Hath given unto us] δεδωρημενης. Hath endowed us with the gifts; or, hath gifted us, as Dr. Macknight translates it, who observes that it refers to the gifts which the Holy Spirit communicated to the apostles, to enable them to bring men to life and godliness; which were, 1. A complete knowledge of the doctrines of the Gospel. 2. Power to preach and defend their doctrines in suitable language, which their adversaries were not able to gainsay or resist. 3. Wisdom to direct them how to behave in all cases, where and when to labour; and the matter suitable to all different cases, and every variety of persons. 4. Miraculous powers, so that on all proper and necessary occasions they could work miracles for the confirmation of their doctrines and mission.
+
+By life and godliness we may understand, 1. a godly life; or, 2. eternal life as the end, and godliness the way to it; or, 3. what was essentially necessary for the present life, food, raiment, c., and what was requisite for the life to come. As they were in a suffering state, and most probably many of them strangers in those places, one can scarcely say that they had all things that pertained to life and yet so had God worked in their behalf, that none of them perished, either through lack of food or raiment. And as to what was necessary for godliness, they had that from the Gospel ministry, which it appears was still continued among them, and the gifts of the Holy Spirit which were not withdrawn; and what was farther necessary in the way of personal caution, comfort, and instruction, was supplied by means of these two epistles.
+
+That hath called us to glory and virtue] To virtue or courage as the means; and glory-the kingdom of heaven, as the end. This is the way in which these words are commonly understood, and this sense is plain enough, but the construction is harsh. Others have translated διαδοξηςκαιαρετης, by his glorious benignity, a Hebraism for διατηςενδοξουαρετης. and read the whole verse thus: God by his own power hath bestowed on us every thing necessary for a happy life and godliness, having called us to the knowledge of himself, by his own infinite goodness. It is certain that the word αρετη, which we translate virtue or courage, is used, 1Pet 2:9, to express the perfection of the Divine nature: That ye may show forth ταςαρετας, the virtues or PERFECTIONS, of him who hath called you from darkness into his marvellous light.
+
+But there is a various reading here which is of considerable importance, and which, from the authorities by which it is supported, appears to be genuine: τουκαλεσαντοςημαςιδιαδοξη καιαρετη, through the knowledge of him who hath called us by his own glory and power, or by his own glorious power. This is the reading of AC, several others; and, in effect, of the Coptic, Armenian, Syriac, AEthiopic, Vulgate, Cyril, Cassiodorus, &c.
+
+## 1:3 :: trapp
+3 According as his divine power hath given unto us all things that pertain unto life and godliness, through the knowledge of him that hath called us to glory and virtue:
+
+Ver. 3. To glory and virtue] To glory as the end, to virtue as the means. The very heathens made their passage to the temple of honour through the temple of virtue. Do worthily, and be famous, Ruth 4:11.
+
+## 1:3 :: wesley
+As his divine power has given us all things - There is a wonderful cheerfulness in this exordium, which begins with the exhortation itself. That pertain to life and godliness - To the present, natural life, and to the continuance and increase of spiritual life. Through that divine knowledge of him - Of Christ. Who hath called us by - His own glorious power, to eternal glory, as the end; by Christian virtue or fortitude, as the means.
 
 ## 1:4 :: calvin
 4. Whereby are given to us. It is doubtful whether he refers only to glory and power, or to the preceding things also. The whole difficulty arises from this, — that what is here said is not suitable to the glory and virtue which God confers on us; but if we read, “by his own glory and power,” there will be no ambiguity nor perplexity. For what things have been promised to us by God, ought to be properly and justly deemed to be the effects of his power and glory. At the same time the copies vary here also; for some have δι ᾿ ὃν, “on account of whom;” so the reference may be to Christ. Whichsoever of the two readings you choose, still the meaning will be, that first the promises of God ought to be most highly valued; and, secondly, that they are gratuitous, because they are offered to us as gifts. And he then shews the excellency of the promises, that they make us partakers of the divine nature, than which nothing can be conceived better. For we must consider from whence it is that God raises us up to such a height of honor. We know how abject is the condition of our nature; that God, then, should make himself ours, so that all his things should in a manner become our things, the greatness of his grace cannot be sufficiently conceived by our minds. Therefore this consideration alone ought to be abundantly sufficient to make us to renounce the world and to carry us aloft to heaven. Let us then mark, that the end of the gospel is, to render us eventually conformable to God, and, if we may so speak, to deify us. But the word nature is not here essence but quality. The Manicheans formerly dreamt that we are a part of God, and that, after having run the race of life we shall at length revert to our original. There are also at this day fanatics who imagine that we thus pass over into the nature of God, so that his swallows up our nature. Thus they explain what Paul says, that God will be all in all (1 Corinthians 15:28,) and in the same sense they take this passage. But such a delirium as this never entered the minds of the holy Apostles; they only intended to say that when divested of all the vices of the flesh, we shall be partakers of divine and blessed immortality and glory, so as to be as it were one with God as far as our capacities will allow. This doctrine was not altogether unknown to Plato, who everywhere defines the chief good of man to be an entire conformity to God; but as he was involved in the mists of errors, he afterwards glided off to his own inventions. But we, disregarding empty speculations, ought to be satisfied with this one thing, — that the image of God in holiness and righteousness is restored to us for this end, that we may at length be partakers of eternal life and glory as far as it will be necessary for our complete felicity. Having escaped We have already explained that the design of the Apostle was, to set before us the dignity of the glory of heaven, to which God invites us, and thus to draw us away from the vanity of this world. Moreover, he sets the corruption of the world in opposition to the divine nature; but he shews that this corruption is not in the elements which surround us, but in our heart, because there vicious and depraved affections prevail, the fountain and root of which he points out by the word lust. Corruption, then, is thus placed in the world, that we may know that the world is in us. 2 Peter 1:5-9 5. And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge; 5.
@@ -89,6 +332,91 @@ the divine nature--not God's essence, but His holiness, including His "glory" an
 escaped the corruption--which involves in, and with itself, destruction at last of soul and body; on "escaped" as from a condemned cell, compare Pe2 2:18-20; Gen 19:17; Col 1:13.
 
 through--Greek, "in." "The corruption in the world" has its seat, not so much in the surrounding elements, as in the "lust" or concupiscence of men's hearts.
+
+## 1:4 :: poole
+Whereby: this word may be rendered, in that, for that, inasmuch as, and then this is an explication of the things that pertain to life and godliness, to glory and virtue, all those things being contained in the promises; or whereby may be understood of the glory and virtue last mentioned, taking them in the latter sense explained, 2Pe 1:3; q.d. By which glorious goodness and mercy to us.
+
+Are given unto us exceeding great and precious promises: by promises we may understand either the matter of the promises, the things promised, Heb 10:36, such as redemption by Christ, reconciliation, adoption, &c., and then they are called
+
+exceeding great and precious, in comparison of all temporal and worldly things; or else the promises themselves, which are called great because of the excellency of the things contained in them, and precious in relation to us; great things being not only contained in the promises, but by them secured to us.
+
+That by these ye might be partakers of the Divine nature: we are said to be partakers of the Divine nature, not by any communication of the Divine essence to us, but by God’s impressing upon us, and infusing into us, those divine qualities and dispositions (knowledge, righteousness, and true holiness) which do express and resemble the perfections of God, and are called his image, Eph 4:24; Col 3:10. And we are said to be made partakers of this Divine nature by the promises of the gospel, because they are the effectual means of our regeneration, (in which that Divine nature is communicated to us), by reason of that quickening Spirit which accompanieth them, 2Co 3:6, works by them, and forms in us the image of that wisdom, righteousness, and holiness of God, which appear in them; or of that glory of the Lord, which when by faith we behold in the glass of gospel promises, we are changed into the same image, even as by the Spirit of the Lord, 2Co 3:18. Or,
+
+the Divine nature may be understood of the glory and immortality of the other life, wherein we shall be conformed to God, and whereof by the promises we are made partakers.
+
+Having escaped the corruption that is in the world through lust; either by
+
+corruption here we are to understand:
+
+1. Destruction, to which the greatest part of the world is obnoxious through lust, and then corruption must be opposed to life and peace before, and lust to virtue and godliness: or rather:
+
+2. All the pravity or wickedness of human nature, which is here said to be, i.e. to reign and prevail, in the world, or worldly men, through lust, or habitual concupiscence, which is the spring and root from which it proceeds; and then the sense is the same as Gal 5:24. This corruption through lust is opposed to the Divine nature before, and escaping this corruption agrees with being partakers of that Divine nature: see Eph 4:22-24; Col 3:9,10.
+
+## 1:4 :: barnes
+Whereby - Δἰ ὧν Di' hōn. “Through which” - in the plural number, referring either to the “glory” and “virtue” in the previous verse, and meaning that it was by that glorious divine efficiency that these promises were given; or, to all the things mentioned in the previous verse, meaning that it was through those arrangements, and in order to their completion, that these great and glorious promises were made. The promises given are in connection with the plan of securing “life and godliness,” and are a part of the gracious arrangements for that object.
+
+Exceeding great and precious promises - A “promise” is an assurance on the part of another of some good for which we are dependent on him. It implies:
+
+(1)That the thing is in his power;
+
+(2)That he may bestow it or not, as he pleases;
+
+(3)That we cannot infer from any process of reasoning that it is his purpose to bestow it on us;
+
+(4)That it is a favor which we can obtain only from him, and not by any independent effort of our own.
+
+The promises here referred to are those which pertain to salvation. Peter had in his eye probably all that then had been revealed which contemplated the salvation of the people of God. They are called “exceeding great and precious,” because of their value in supporting and comforting the soul, and of the honor and felicity which they unfold to us. The promises referred to are doubtless those which are made in connection with the plan of salvation revealed in the gospel, for there are no other promises made to man. They refer to the pardon of sin; strength, comfort, and support in trial; a glorious resurrection; and a happy immortality. If we look at the greatness and glory of the objects, we shall see that the promises are in fact exceedingly precious; or if we look at their influence in supporting and elevating the soul, we shall have as distinct a view of their value. The promise goes beyond our reasoning powers; enters a field which we could not otherwise penetrate - the distant future; and relates to what we could not otherwise obtain.
+
+All that we need in trial, is the simple promise of God that he will sustain us; all that we need in the hour of death, is the assurance of our God that we I shall be happy forever. What would this world be without a “promise?” How impossible to penetrate the future! How dark that which is to come would be! How bereft we should be of consolation! The past has gone, and its departed joys and hopes can never be recalled to cheer us again; the present may be an hour of pain, and sadness, and disappointment, and gloom, with perhaps not a ray of comfort; the future only opens fields of happiness to our vision, and everything there depends on the will of God, and all that we can know of it is from his promises. Cut off from these we have no way either of obtaining the blessings which we desire, or of ascertaining that they can be ours. For the promises of God, therefore, we should be in the highest degree grateful, and in the trials of life we should cling to them with unwavering confidence as the only things which can be an anchor to the soul.
+
+That by these - Greek, “through these.” That is, these constitute the basis of your hopes of becoming partakers of the divine nature. Compare the notes at 2Co 7:1.
+
+Partakers of the divine nature - This is a very important and a difficult phrase. An expression somewhat similar occurs in Heb 12:10; “That we might be partakers of his holiness.” See the notes at that verse. In regard to the language here used, it may be observed:
+
+(1) That it is directly contrary to all the notions of “Pantheism” - or the belief that all things are now God, or a part of God - for it is said that the object of the promise is, that we “may become partakers of the divine nature,” not that we are now.
+
+(2) It cannot be taken in so literal a sense as to mean that we can ever partake of the divine “essence,” or that we shall be “absorbed” into the divine nature so as to lose our individuality. This idea is held by the Budhists; and the perfection of being is supposed by them to consist in such absorption, or in losing their own individuality, and their ideas of happiness are graduated by the approximation which may be made to that state. But this cannot be the meaning here, because:
+
+(a) It is in the nature of the case” impossible. There must be forever an essential difference between a created and an uncreated mind.
+
+(b) This would argue that the Divine Mind is not perfect. If this absorption was necessary to the completeness of the character and happiness of the Divine Being, then he was imperfect before; if before perfect, he would not be after the absorption of an infinite number of finite and imperfect minds.
+
+(c) In all the representations of heaven in the Bible, the idea of “individuality” is one that is prominent. “Individuals” are represented everywhere as worshippers there, and there is no intimation that the separate existence of the redeemed is to be absorbed and lost in the essence of the Deity. Whatever is to be the condition of man hereafter, he is to have a separate and individual existence, and the number of intelligent beings is never to be diminished either by annihilation, or by their being united to any other spirit so that they shall become one.
+
+The reference then, in this place, must be to the “moral” nature of God; and the meaning is, that they who are renewed become participants of the same “moral” nature; that is, of the same views, feelings, thoughts, purposes, principles of action. Their nature as they are born, is sinful, and prone to evil Eph 2:3, their nature as they are born again, becomes like that of God. They are made like God; and this resemblance will increase more and more forever, until in a much higher sense than can be true in this world, they may be said to have become “partakers of the divine nature.” Let us remark, then,
+
+(a) That “man” only, of all the dwellers on the earth, is capable of rising to this condition. The nature of all the other orders of creatures here below is incapable of any such transformation that it can be said that they become “partakers of the divine nature.”
+
+(b) It is impossible now to estimate the degree of approximation to which man may yet rise toward God, or the exalted sense in which the term may yet be applicable to him; but the prospect before the believer in this respect is most glorious. Two or three circumstances may be referred to here as mere hints of what we may yet be:
+
+(1) Let anyone reflect on the amazing advances made by himself since the period of infancy. But a few, very few years ago, he knew nothing. He was in his cradle, a poor, helpless infant. He knew not the use of eyes, or ears, or hands, or feet. He knew not the name or use of anything, not even the name of father or mother. He could neither walk, nor talk, nor creep. He did not know even that a candle would burn him if he put his finger there. He knew not how to grasp or hold a rattle, or what was its sound, or whence that sound or any other sound came. Let him think what he is at twenty, or forty, in comparison with this; and then, if his improvement in every similar number of years hereafter “should” be equal to this, who can tell the height to which he will rise?
+
+(2) We are here limited in our own powers of learning about God or his works. We become acquainted with him through his works - by means of “the senses.” But by the appointment of this method of becoming acquainted with the external world, the design seems to have been to accomplish a double work quite contradictory - one to help us, and the other to hinder us. One is to give us the means of communicating with the external world - by the sight, the hearing, the smell, the touch, the taste; the other is to shut us out from the external world, except by these. The body is a casement, an enclosure, a prison in which the soul is incarcerated, from which we can look out on the universe only through these organs. But suppose, as may be the case in a future state, there shall be no such enclosure, and that the whole soul may look directly on the works of God - on spiritual existences, on God himself - who can then calculate the height to which man may attain in becoming a “partaker of the divine nature?”
+
+(3) We shall have an “eternity” before us to grow in knowledge, and in holiness, and in conformity to God. Here, we attempt to climb the hill of knowledge, and having gone a few steps - while the top is still lost in the clouds - we lie down and die. We look at a few things; become acquainted with a few elementary principles; make a little progress in virtue, and then all our studies and efforts are suspended, and “we fly away.” In the future world we shall have an “eternity” before us to make progress in knowledge, and virtue, and holiness, uninterrupted; and who can tell in what exalted sense it may yet be true that we shall be “partakers of the divine nature,” or what attainments we may yet make?
+
+Having escaped the corruption that is in the world through lust - The world is full of corruption. It is the design of the Christian plan of redemption to deliver us from that, and to make us holy; and the means by which we are to be made like God, is by rescuing us from its dominion.
+
+## 1:4 :: clarke
+Verse 4. Whereby are given unto us] By his own glorious power he hath freely given unto us exceeding great and invaluable promises. The Jews were distinguished in a very particular manner by the promises which they received from God; the promises to Abraham, Isaac, Jacob, Moses, and the prophets. God promised to be their God; to protect, support, and save them; to give them what was emphatically called the promised land; and to cause the Messiah to spring from their race. St. Peter intimates to these Gentiles that God had also given unto them exceeding great promises; indeed all that he had given to the Jews, the mere settlement in the promised land excepted; and this also he had given in all its spiritual meaning and force. And besides τα μεγισταεπαγγελματα, these superlatively great promises, which distinguished the Mosaic dispensation, he had given them τατιμια επαγγελματα; the valuable promises, those which came through the great price; enrolment with the Church of God, redemption in and through the blood of the cross, the continual indwelling influence of the Holy Ghost, the resurrection of the body, and eternal rest at the right hand of God. It was of considerable consequence to the comfort of the Gentiles that these promises were made to them, and that salvation was not exclusively of the Jews.
+
+That by these ye might be partakers] The object of all God's promises and dispensations was to bring fallen man back to the image of God, which he had lost. This, indeed, is the sum and substance of the religion of Christ. We have partaken of an earthly, sensual, and devilish nature; the design of God by Christ is to remove this, and to make us partakers of the Divine nature; and save us from all the corruption in principle and fact which is in the world; the source of which is lust, επιθυμια, irregular, unreasonable, in ordinate, and impure desire; desire to have, to do, and to be, what God has prohibited, and what would be ruinous and destructive to us were the desire to be granted.
+
+Lust, or irregular, impure desire, is the source whence all the corruption which is in the world springs. Lust conceives and brings forth sin; sin is finished or brought into act, and then brings forth death. This destructive principle is to be rooted out; and love to God and man is to be implanted in its place. This is every Christian's privilege; God has promised to purify our hearts by faith; and that as sin hath reigned unto death, even so shall grace reign through righteousness unto eternal life; that here we are to be delivered out of the hands of all our enemies, and have even "the thoughts of our hearts so cleansed by the inspiration of God's Holy Spirit, that we shall perfectly love him, and worthily magnify his holy name."
+
+This blessing may be expected by those who are continually escaping, αποφυγοντες, flying from, the corruption that is in the world and in themselves. God purifies no heart in which sin is indulged. Get pardon through the blood of the Lamb; feel your need of being purified in heart; seek that with all your soul; plead the exceeding great and invaluable promises that refer to this point; abhor your inward self; abstain from every appearance of evil; flee from self and sin to God; and the very God of peace will sanctify you through body, soul, and spirit, make you burning and shining lights here below, (a proof that he can save to the uttermost ail that come to him by Christ,) and afterwards, having guided you by his counsel through life, will receive you into his eternal glory.
+
+## 1:4 :: trapp
+4 Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.
+
+Ver. 4. Exceeding great and precious] Every precious stone hath an egregious virtue in it; so hath every promise. The promises, saith Cardan, are a precious book, every leaf drops myrrh and mercy. The weak Christian cannot open, read, apply it; Christ can, and will for him.
+
+That by these ye might be partakers] As the sun when it applies its beams to a filthy disposed matter, and stays upon it, begins to beget life and motion, and makes a living creature; so do the promises applied to the heart make a new creature. See 2 Corinthians 3:6.
+
+Of the divine nature] That is, of those divine qualities, called elsewhere "the image of God, the life of God," &c., whereby we resemble God, not only as a picture doth a man in outward lineaments, but as the child doth his father in countenance and conditions. It was no absurd speech of him that said, That the high parts that are seen in heroic persons, do plainly show that here is a God. Neither can I here but insert the saying of another, Well may grace be called the divine nature; for as God brings light out of darkness, comfort out of sorrow, riches out of poverty, and glory out of shame; so doth grace turn the dirt of disgrace into gold. As Moses’ hand, it turns a serpent into a rod. In fine, to be made partaker of the divine nature, noteth two things, saith a reverend man: 1. A fellowship with God in his holiness; the purity which is eminently and infinitely in God’s most holy nature, is formally of secundum modum creaturae, fashioned in us. 2. A fellowship with God in his blessedness, viz. in the beatific vision and brightness of glory. (Dr Reynolds.)
+
+## 1:4 :: wesley
+Through which - Glory and fortitude. He hath given us exceeding great, and inconceivably precious promises - Both the promises and the things promised, which follow in their due season, that, sustained and encouraged by the promises, we may obtain all that he has promised. That, having escaped the manifold corruption which is in the world - From that fruitful fountain, evil desire. Ye may become partakers of the divine nature - Being renewed in the image of God, and having communion with them, so as to dwell in God and God in you.
 
 ## 1:5 :: calvin
 5 And besides this. As it is a work arduous and of immense labor, to put off the corruption which is in us, he bids us to strive and make every effort for this purpose. He intimates that no place is to be given in this case to sloth, and that we ought to obey God calling us, not slowly or carelessly, but that there is need of alacrity; as though he had said, “Put forth every effort, and make your exertions manifest to all.” — For this is what the participle he uses imports. Add to your faith virtue, or, Supply to your faith virtue. He shews for what purpose the faithful were to strive, that is, that they might have faith adorned with good morals, wisdom, patience, and love. Then he intimates that faith ought not to be naked or empty, but that these are its inseparable companions. To supply to faith, is to add to faith. There is not here, however, properly a gradation as to the sense, though it appears as to the words; for love does not in order follow patience, nor does it proceed from it. Therefore the passage is to be thus simply explained, “Strive that virtue, prudence, temperance, and the things which follow, may be added to your faith.” I take virtue to mean a life honest and rightly formed; for it is not here ἐνέργεια, energy or courage, but ἀρετὴ, virtue, moral goodness. Knowledge is what is necessary for acting prudently; for after having put down a general term, he mentions some of the principal endowments of a Christian. Brotherly-kindness, φιλαδελφία, is mutual affection among the children of God. Love extends wider, because it embraces all mankind. It may, however, be here asked, whether Peter, by assigning to us the work of supplying or adding virtue, thus far extolled the strength and power of free-will? They who seek to establish free-will in man, indeed concede to God the first place, that is, that he begins to act or work in us; but they imagine that we at the same time co-operate, and that it is thus owing to us that the movements of God are not rendered void and inefficacious. But the perpetual doctrine of Scripture is opposed to this delirious notion: for it plainly testifies, that right feelings are formed in us by God, and are rendered by him effectual. It testifies also that all our progress and perseverance are from God. Besides, it expressly declares that wisdom, love, patience, are the gifts of God and the Spirit. When, therefore, the Apostle requires these things, he by no means asserts that they are in our power, but only shews what we ought to have, and what ought to be done. And as to the godly, when conscious of their own infirmity, they find themselves deficient in their duty, nothing remains for them but to flee to God for aid and help.
@@ -122,6 +450,61 @@ virtue--moral excellency; manly, strenuous energy, answering to the virtue (ener
 
 and to--Greek, "in"; "and in (the exercise of) your virtue knowledge," namely, practical discrimination of good and evil; intelligent appreciation of what is the will of God in each detail of practice.
 
+## 1:5 :: poole
+And beside this, giving all diligence: here the apostle begins his exhortation, that since God had done so much for them, 2Pe 1:3,4, they would likewise do their duty; and that their care and diligence in improving the grace they had received, might be added to his bounty in giving it them.
+
+Add to; or, minister unto; or it may be a metaphor taken from the ancient way of dancing, in which they joined hands one with another, thereby helping and holding up one another.
+
+Faith is here set forth as the first grace, and which (as it were) leads up, the rest following it, and attending upon it, yet all in conjunction one with another. Faith is set in the first place as the prime grace of a Christian, the foundation and root of all other, as being that without which nothing else can be pleasing to God, Heb 11:6. By
+
+virtue he seems to understand universal righteousness, or a complication of all those graces by which faith is wont to work; and this being more general, he proceeds from it to others that are more special.
+
+Knowledge; by this may be meant spiritual prudence, which governs and directs other virtues in their actings; and it is called knowledge, because it consists in the practical knowledge of the will of God: see 2Co 6:6; 1Pe 3:7.
+
+## 1:5 :: barnes
+And beside this - Καὶ αὐτὸ τοῦτο Kai auto touto. Something here is necessary to be understood in order to complete the sense. The reference is to 2Pe 1:3; and the connection is, since 2Pe 1:3 God has given us these exalted privileges and hopes, “in respect to this,” (κατὰ kata or διὰ dia being understood,) or as a “consequence” fairly flowing from this, we ought to give all diligence that we may make good use of these advantages, and secure as high attainments as we possibly can. We should add one virtue to another, that we may reach the highest possible elevation in holiness.
+
+Giving all diligence - Greek, “Bringing in all zeal or effort.” The meaning is, that we ought to make this a distinct and definite object, and to apply ourselves to it as a thing to be accomplished.
+
+Add to your faith virtue - It is not meant in this verse and the following that we are to endeavor particularly to add these things one to another “in the order” in which they are specified, or that we are to seek first to have faith, and then to add to that virtue, and then to add knowledge to virtue rather than to faith, etc. The order in which this is to be done, the relation which one of these things may have to another, is not the point aimed at; nor are we to suppose that any other order of the words would not have answered the purpose of the apostle as well, or that anyone of the virtues specified would not sustain as direct a relation to any other, as the one which he has specified. The design of the apostle is to say, in an emphatic manner, that we are to strive to possess and exhibit all these virtues; in other words, we are not to content ourselves with a single grace, but are to cultivate all the virtues, and to endeavor to make our piety complete in all the relations which we sustain. The essential idea in the passage before us seems to be, that in our religion we are not to be satisfied with one virtue, or one class of virtues, but that there is to be.
+
+(1)A diligent cultivation of our virtues, since the graces of religion are as susceptible of cultivation as any other virtues;
+
+(2)That there is to be progress made from one virtue to another, seeking to reach the highest possible point in our religion; and,
+
+(3)That there is to be an accumulation of virtues and graces - or we are not to be satisfied with one class, or with the attainments which we can make in one class.
+
+We are to endeavor to add on one after another until we have become possessed of all. Faith, perhaps, is mentioned first, because that is the foundation of all Christian virtues; and the other virtues are required to be added to that, because, from the place which faith occupies in the plan of justification, many might be in danger of supposing that if they had that they had all that was necessary. Compare Jam 2:14, following In the Greek word rendered “add,” ἐπιχορηγήσατε epichorēgēsate there is an allusion to a “chorus-leader” among the Greeks, and the sense is well expressed by Doddridge: “Be careful to accompany that belief with all the lovely train of attendant graces.” Or, in other words, “let faith lead on as at the head of the choir or the graces, and let all the others follow in their order.” The word here rendered “virtue” is the same which is used in 2Pe 1:3; and there ks included in it, probably, the same general idea which was noticed there. All the things which the apostle specifies, unless “knowledge” be an exception, are “virtues” in the sense in which that word is commonly used; and it can hardly be supposed that the apostle here meant to use a general term which would include all of the others. The probability is, therefore, that by the word here he has reference to the common meaning of the Greek word, as referring to manliness, courage, vigor, energy; and the sense is, that he wished them to evince whatever firmness or courage might be necessary in maintaining the principles of their religion, and in enduring the trials to which their faith might be subjected. True “virtue” is not a tame and passive thing. It requires great energy and boldness, for its very essence is firmness, manliness, and independence.
+
+And to virtue knowledge - The knowledge of God and of the way of salvation through the Redeemer, 2Pe 1:3. Compare 2Pe 3:8. It is the duty of every Christian to make the highest possible attainments in “knowledge.”
+
+## 1:5 :: clarke
+Verse 5. And beside this] Notwithstanding what God hath done for you, in order that ye may not receive the grace of God in vain;
+
+Giving all diligence] Furnishing all earnestness and activity: the original is very emphatic.
+
+Add to your faith] επιχορηγησατε. Lead up hand in hand; alluding, as most think, to the chorus in the Grecian dance, who danced with joined hands. 2Cor 9:10.
+
+Your faith - That faith in Jesus by which ye have been led to embrace the whole Gospel, and by which ye have the evidence of things unseen.
+
+Virtue] αρετην. Courage or fortitude, to enable you to profess the faith before men, in these times of persecution.
+
+Knowledge] True wisdom, by which your faith will be increased, and your courage directed, and preserved from degenerating into rashness.
+
+## 1:5 :: trapp
+5 And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge;
+
+Ver. 5. And besides this] q.d. As God hath given you all things pertaining to life and godliness, and hath granted you exceeding great and precious promises, so must you reciprocate, by giving all diligence, or making all haste, that ye be not taken with your task undone. Acti agamus.
+
+Add to your faith] Faith is the foundation of the following graces; indeed they are all in faith radically. Every grace is but faith exercised. To faith must be added virtue, i.e. holy conversation; lest we be counted and called Solifidians. It was the counsel of Francis Spira to those about him, Learn all of me, to take heed of severing faith and obedience. I taught justification by faith, but neglected obedience; therefore is this befallen me.
+
+And to virtue, knowledge] For the regulating of our obedience, that we go not blindling to work, that we may perform a reasonable or intelligible service. "For without knowledge the mind is not good; and he that (not understanding his way) hasteth with his feet, sinneth," Proverbs 19:2; the faster he runs, the further he is out. The Samaritans’ service was rejected, because they worshipped they knew not what. The Romans were full of goodness, because full of knowledge, Romans 15:14.
+
+Add] Gr. επεχορηγησατε, Link them hand in hand, as virgins in a dance. Or, provide yourselves of this rich furniture; one grace strengtheneth another, as stones do in an arch.
+
+## 1:5 :: wesley
+For this very reason - Because God hath given you so great blessings. Giving all diligence - It is a very uncommon word which we render giving. It literally signifies, bringing in by the by, or over and above: implying, that good works the work; yet not unless we are diligent. Our diligence is to follow the gift of God, and is followed by an increase of all his gifts. Add to - And in all the other gifts of God. Superadd the latter, without losing the former. The Greek word properly means lead up, as in dance, one of these after the other, in a beautiful order. Your faith, that "evidence of things not seen," termed before "the knowledge of God and of Christ," the root of all Christian graces. Courage - Whereby ye may conquer all enemies and difficulties, and execute whatever faith dictates. In this most beautiful connexion, each preceding grace leads to the following; each following, tempers and perfects the preceding. They are set down in the order of nature, rather than the order of time. For though every grace bears a relation to every other, yet here they are so nicely ranged, that those which have the closest dependence on each other are placed together. And to your courage knowledge - Wisdom, teaching how to exercise it on all occasions.
+
 ## 1:6 :: geneva
 (6) He brings up certain and other principal virtues, of which some pertain to the first table of the law, others to the last.
 
@@ -135,6 +518,41 @@ and to patience, godliness; either internal, which is distinguished from bodily 
 ## 1:6 :: jfb
 Greek, "And in your knowledge self-control." In the exercise of Christian knowledge or discernment of God's will, let there be the practical fruit of self-control as to one's lusts and passions. Incontinence weakens the mind; continence, or self-control, moves weakness and imparts strength And in your self-control patient endurance" amidst sufferings, so much dwelt on in the First Epistle, second, third, and fourth chapters. "And in your patient endurance godliness"; it is not to be mere stoical endurance, but united to [and flowing from] God-trusting [ALFORD].
 
+## 1:6 :: poole
+Temperance; a grace which represseth, and curbs in, not only sensual lusts, but all inordinate appetites, Gal 5:22; Tit 1:8.
+
+Patience; that Christian fortitude whereby we hear afflictions and injuries, so as to persevere in our duty without being moved by the evils that attend us in the doing of it.
+
+Godliness; which respects our immediate duty to God, and comprehends all the duties of the first table. This is joined to
+
+patience, as being that which teacheth us, in all we suffer, to acknowledge God’s providence, and promises of deliverance and recompence.
+
+## 1:6 :: barnes
+And to knowledge temperance - On the meaning of the word “temperance,” see the Act 24:25 note, and 1Co 9:25 note. The word here refers to the mastery over all our evil inclinations and appetites. We are to allow none of them to obtain control over us. See the notes at 1Co 6:12. This would include, of course, abstinence from intoxicating drinks; but it would also embrace all evil passions and propensities. Everything is to be confined within proper limits, and to no propensity of our nature are we to give indulgence beyond the limits which the law of God allows.
+
+And to temperance patience - Notes, Jam 1:4.
+
+And to patience godliness - True piety. Notes, 2Pe 1:3. Compare 1Ti 2:2; 1Ti 3:16; 1Ti 4:7-8; 1Ti 6:3, 1Ti 6:5-6, 1Ti 6:11.
+
+## 1:6 :: clarke
+Verse 6. Temperance] A proper and limited use of all earthly enjoyments, keeping every sense under proper restraints, and never permitting the animal part to subjugate the rational.
+
+Patience] Bearing all trials and difficulties with an even mind, enduring in all, and persevering through all.
+
+Godliness] Piety towards God; a deep, reverential, religious fear; not only worshipping God with every becoming outward act, but adoring, loving, and magnifying him in the heart: a disposition indispensably necessary to salvation, but exceedingly rare among professors.
+
+## 1:6 :: trapp
+6 And to knowledge temperance; and to temperance patience; and to patience godliness;
+
+Ver. 6. And to knowledge, temperance] That ye be wise to sobriety, not curiously searching into those things whereof ye can neither have proof nor profit. Some are as wise as Galileo, who used telescope to discover mountains on the moon; and lest they should not be reputed to know something unknown to others, they profess skill beyond the periphery of possible knowledge.
+
+And to temperance, patience] Those that will be temperate, as said before, and not pass the bounds of sobriety in searching after curiosities, shall be looked upon by the wits of the world as dull fellows (Mr Perkins was esteemed by Mr Bolton before his conversion, a dry preacher, &c.), and therefore they have need of patience. Only they must add to their
+
+Patience, godliness] In the power of it; not suffering themselves to be mocked out of their religion. Moderation in this case is but mopishness. And though in our own cause we must show all longsufferance, yet when God’s glory is concerned, it is our duty to be blessedly blown up with zeal for his name, as Moses was at the sight of the golden calf; and as Zuingllus told Servetus, taxing him for his sharp invectives against him: In other things, saith he, I can bear as much as another; but in case of God’s dishonour, I have no patience.
+
+## 1:6 :: wesley
+And to your knowledge temperance; and to your temperance patience - Bear and forbear; sustain and abstain; deny yourself and take up your cross daily. The more knowledge you have, the more renounce your own will; indulge yourself the less. "Knowledge puffeth up," and the great boasters of knowledge (the Gnostics) were those that "turned the grace of God into wantonness." But see that your knowledge be attended with temperance. Christian temperance implies the voluntary abstaining from all pleasure which does not lead to God. It extends to all things inward and outward: the due government of every thought, as well as affection. "It is using the world," so to use all outward, and so to restrain all inward things, that they may become a means of what is spiritual; a scaling ladder to ascend to what is above. Intemperance is to abuse the world. He that uses anything below, looking no higher, and getting no farther, is intemperate. He that uses the creature only so as to attain to more of the Creator, is alone temperate, and walks as Christ himself walked. And to patience godliness - Its proper support: a continual sense of God's presence and providence, and a filial fear of, and confidence in, him; otherwise your patience may be pride, surliness, stoicism; but not Christianity.
+
 ## 1:7 :: gill
 Without which, godliness, or external worship, or a profession of religion, is a vain show; for this is both the evidence of regeneration, and of the truth and power of real godliness; and also the beauty, comfort, and security of Christian society and worship, and without which they cannot be maintained with peace, profit, and honour:
 
@@ -142,6 +560,33 @@ and to brotherly kindness, charity: or "love"; that is, to all men, enemies, as 
 
 ## 1:7 :: jfb
 "And in your godliness brotherly kindness"; not suffering your godliness to be moroseness, nor a sullen solitary habit of life, but kind, generous, and courteous [ALFORD]. Your natural affection and brotherly kindness are to be sanctified by godliness. "And in your brotherly kindness love," namely, to all men, even to enemies, in thought, word, and deed. From brotherly kindness we are to go forward to love. Compare Th1 3:12, "Love one toward another (brotherly kindness), and toward all men (charity)." So charity completes the choir of graces in Col 3:14. In a retrograde order, he who has love will exercise brotherly kindness; he who has brotherly kindness will feel godliness needful; the godly will mix nothing stoical with his patience; to the patient, temperance is easy; the temperate weighs things well, and so has knowledge; knowledge guards against sudden impulse carrying away its virtue [BENGEL].
+
+## 1:7 :: poole
+Brotherly kindness; a love to those that are of the household of faith. This is joined to godliness, to show that it is in vain to pretend to true religion and yet be destitute of brotherly love.
+
+Charity; this is more general than the former, and relates to all men, even our enemies themselves.
+
+## 1:7 :: barnes
+And to godliness brotherly kindness - Love to Christians as such. See the Joh 13:34 note; Heb 13:1 note.
+
+And to brotherly kindness charity - Love to all mankind. There is to be a special affection for Christians as of the same family; there is to be a true and warm love, however, for all the race. See the notes at 1 Cor. 13.
+
+## 1:7 :: clarke
+Verse 7. Brotherly kindness] φιλαδελφιαν. Love of the brotherhood-the strongest attachment to Christ's flock; feeling each as a member of your own body.
+
+Charity] αγαπην. Love to the whole human race, even to your persecutors: love to God and the brethren they had; love to all mankind they must also have. True religion is neither selfish nor insulated; where the love of God is, bigotry cannot exist. Narrow, selfish people, and people of a party, who scarcely have any hope of the salvation of those who do not believe as they believe, and who do not follow with them, have scarcely any religion, though in their own apprehension none is so truly orthodox or religious as themselves.
+
+After αγαπην, love, one MS. adds these words, ενδετηαγαπη τηνπαρακλησιν, and to this love consolation; but this is an idle and useless addition.
+
+## 1:7 :: trapp
+7 And to godliness brotherly kindness; and to brotherly kindness charity.
+
+Ver. 7. And to godliness, brotherly kindness] Zeal for God should eat us up, but not eat up our love to God’s people. Fire purgeth gold, but burneth it not; the fire of zeal may be warming, comforting, not scalding or scorching. Moses was angry with the people, but prayed for them. Christ was angry with the Pharisees, but grieved also for the hardness of their hearts, Mark 3:5.
+
+And to brotherly kindness, &c.] Love we must all men, but especially the family of faith; as our Saviour loved the young man, but not so as he did Lazarus, Mark 10:21; John 11:3.
+
+## 1:7 :: wesley
+And to godliness brotherly kindness - No sullenness, sternness, moroseness: "sour godliness," so called, is of the devil. Of Christian godliness it may always be said, "Mild, sweet, serene, and tender is her mood, Nor grave with sternness, nor with lightness free: Against example resolutely good, Fervent in zeal, and warm in charity." And to brotherly kindness love - The pure and perfect love of God and of all mankind. The apostle here makes an advance upon the preceding article, brotherly kindness, which seems only to relate to the love of Christians toward one another.
 
 ## 1:8 :: calvin
 8. For if these things be in you. Then, he says, you will at length prove that Christ is really known by you, if ye be endued with virtue, temperance, and the other endowments. For the knowledge of Christ is an efficacious thing and a living root, which brings forth fruit. For by saying that these things would make them neither barren nor unfruitful, he shews that all those glory, in vain and falsely, that they have the knowledge of Christ, who boast of it without love, patience, and the like gifts, as Paul also says in Ephesians 4:20, “Ye have not so learned Christ, if so be that ye have heard him, and have been taught by him, as the truth is in Jesus, that ye put off the old man,” etc. For he means that those who possess Christ without newness of life, have never been rightly taught his doctrine. But he would not have the faithful to be only taught patience, godliness, temperance, love; but he requires a continual progress to be made as to these endowments, and that justly, for we are as yet far off from the goal. We ought, therefore, always to make advances, so that God’s gifts may continually increase in us.
@@ -170,6 +615,39 @@ barren--"inactive," and, as a field lying fallow and unworked (Greek), so barren
 
 unfruitful in--rather, . . . in respect to, "The full knowledge (Greek) of Christ" is the goal towards which all these graces tend. As their subsisting in us constitutes us not barren or idle, so their abounding in us constitutes us not unfruitful in respect to it. It is through doing His will, and so becoming like Him, that we grow in knowing Him (Joh 7:17).
 
+## 1:8 :: poole
+For if these things be in you, and abound; if ye not only have these graces in you, but abound or grow in them, both as to the inward degree and outward exercise of them.
+
+They make you; either they make you, or declare you, not to be barren, or both; they will be both the causes and evidences of your not being barren.
+
+Barren; or, slothful, idle, unactive.
+
+Nor unfruitful; void of good works, which are frequently compared to fruits, Mat 3:10; 7:17-19; Gal 5:22.
+
+In the knowledge of our Lord Jesus Christ; i.e. the faith of Christ. But more is implied here than expressed; q.d. They will make you be active and fruitful in the knowledge of Christ, and declare you to be so, and thereby make it appear that ye have not in vain learned Christ.
+
+## 1:8 :: barnes
+For if these things be in you, and abound - If they are in you in rich abundance; if you are eminent for these things.
+
+They make you that ye shall neither be barren nor unfruitful - They will show that you are not barren or unfruitful. The word rendered “barren,” is, in the margin, “idle.” The word “idle” more accurately expresses the sense of the original. The meaning is, that if they evinced these things, it would show.
+
+(1)That they were diligent in cultivating the Christian graces, and,
+
+(2)That it was not a vain thing to attempt to grow in knowledge and virtue.
+
+Their efforts would be followed by such happy results as to be an encouragement to exertion. In nothing is there, in fact, more encouragement than in the attempt to become eminent in piety. On no other efforts does God smile more propitiously than on the attempt to secure the salvation of the soul and to do good. A small part of the exertions which men put forth to become rich, or learned, or celebrated for oratory or heroism, would secure the salvation of the soul. In the former, also, men often fail; in the latter, never.
+
+## 1:8 :: clarke
+Verse 8. For if these things be in you and abound] If ye possess all there graces, and they increase and abound in your souls, they will make-show, you to be neither αργους, idle, nor ακαρπους, unfruitful, in the acknowledgment of our Lord Jesus Christ. The common translation is here very unhappy: barren and unfruitful certainly convey the same ideas; but idle or inactive, which is the proper sense of αργους, takes away this tautology, and restores the sense. The graces already mentioned by the apostle are in themselves active principles; he who was possessed of them, and had them abounding in him, could not be inactive; and he who is not inactive in the way of life must be fruitful. I may add, that he who is thus active, and consequently fruitful, will ever be ready at all hazard to acknowledge his Lord and Saviour, by whom he has been brought into this state of salvation.
+
+## 1:8 :: trapp
+8 For if these things be in you, and abound, they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.
+
+Ver. 8. If these things be in you] What God doth for us, he doth by grace in us. And it is the growing Christian that is the assured Christian. While we are yet adding to every heap, we shall be both aetuosi et fructuosi; and so get more abundant entrance, and farther into the kingdom of Christ.
+
+## 1:8 :: wesley
+For these being really in you - Added to your faith. And abounding - Increasing more and more, otherwise we fall short. Make you neither slothful nor unfruitful - Do not suffer you to be faint in your mind, or without fruit in your lives. If there is less faithfulness, less care and watchfulness, since we were pardoned, than there was before, and less diligence, less outward obedience, than when we were seeking remission of sin, we are both slothful and unfruitful in the knowledge of Christ, that is, in the faith, which then cannot work by love.
+
 ## 1:9 :: calvin
 9. But he that lacketh these things. He now expresses more clearly that they who profess a naked faith are wholly without any true knowledge. He then says that they go astray like the blind in darkness, because they do not see the right way which is shewn to us by the light of the gospel. This he also confirms by adding this reason, because such have forgotten that through the benefit of Christ they had been cleansed from sin, and yet this is the beginning of our Christianity. It then follows, that those who do not strive for a pure and holy life, do not understand even the first rudiments of faith. But Peter takes this for granted, that they who were still rolling in the filth of the flesh had forgotten their own purgation. For the blood of Christ has not become a washing bath to us, that it may be fouled by our filth. He, therefore, calls them old sins, by which he means, that our life ought to be otherwise formed, because we have been cleansed from our sins; not that any one can be pure from every sin while he lives in this world, or that the cleansing we obtain through Christ consists of pardon only, but that we ought to differ from the unbelieving, as God has separated us for himself. Though, then, we daily sin, and God daily forgives us, and the blood of Christ cleanses us from our sins, yet sin ought not to rule in us, but the sanctification of the Spirit ought to prevail in us; for so Paul teaches us in 1 Corinthians 6:11, “And such were some of you; but ye are washed,” etc. 2 Peter 1:10-15 10. Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall: 10. Quamobrem magis, fratres, studete firmam vestram vocationem et electionem facere: Haec enim si feceritis, non cadetis unquam: 11. For so an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ. 11. Sic enim abundè subministrabitur vobis ingressus in regnum eternum Domini nostri et Servatoris Jesu Christi. 12. Wherefore I will not be negligent to put you always in remembrance of these things, though ye know them, and be established in the present truth. 12. Itaque non negligam semper de iis commonefacere, etiamsi noveritis, et confirmati sitis in praesenti veritate. 13. Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance; 13. Justum autem arbitror, quandiu sum in hoc tabernaculo, vos admonitione; l4. Knowing that shortly I must put off this my tabernacle, even as our Lord Jesus Christ hath shewed me. 14. Quum sciam brevi me depositurum hoc tabernaculum, quemadmodum et Dominus Jesus manifestavit mihi. 15. Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance. 15. Dabo autem operam, ut etiam semper post meum discessum possitis horum habere memoriam.
 
@@ -195,6 +673,43 @@ and cannot see afar off--explanatory of "blind." He closes his eyes (Greek) as u
 forgotten--Greek, "contracted forgetfulness," wilful and culpable obliviousness.
 
 that he was purged--The continually present sense of one's sins having been once for all forgiven, is the strongest stimulus to every grace (Psa 130:4). This once-for-all accomplished cleansing of unbelievers at their new birth is taught symbolically by Christ, Joh 13:10, Greek, "He that has been bathed (once for all) needeth not save to wash his feet (of the soils contracted in the daily walk), but is clean every whit (in Christ our righteousness)." "Once purged (with Christ's blood), we should have no more consciousness of sin (as condemning us, Heb 10:2, because of God's promise)." Baptism is the sacramental pledge of this.
+
+## 1:9 :: poole
+But he that lacketh these things; he that doth not live in the exercise of the forementioned graces.
+
+Is blind; spiritually blind, as being destitute of saving knowledge.
+
+And cannot see afar off: the Greek word is variously translated; the most probable account of it is either:
+
+1. That it signifies to feel the way, or grope, as blind men do; and then the meaning is, he that lacketh these things is blind, and, as a blind man, gropes, not knowing which way to go; he is really destitute of the knowledge he pretends to: or:
+
+2. To be purblind, or short-sighted, so as to see things near hand, but not afar off, as our translation hath it; and then the sense is, That such a one sees only the things of the world, but cannot look so far as heaven to discern things there, which if he did, he would walk in the way that leads thither, viz. in the practice of the duties before prescribed.
+
+And hath forgotten that he was purged from his old sins: he is judged in the sight of God to forget a benefit received, that is not effectually mindful of it, in living suitably to it. And so here, he that professeth himself to have been purged from his old sins, in justification and sanctification, by the blood and Spirit of Christ, 1Co 6:11; Eph 5:25-27, and yet still lives in sin, and in the neglect of the duty he is engaged to, practically declares his forgetfulness of the mercy he professeth to have been vouchsafed him; and accordingly may be interpreted to have forgotten it, in that he acts like one that had. Or, if this be understood of one that is really purged from his old sins, yet he may be said to forget that so far as he returns again to them, or lives not up to the ends of his purgation, Luk 1:74,75.
+
+## 1:9 :: barnes
+But he that lacketh these things is blind - He has no clear views of the nature and the requirements of religion.
+
+And cannot see afar off - The word used here, which does not occur elsewhere in the New Testament, (μυωπάζων muōpazōn,) means to shut the eyes; i. e., to contract the eyelids, to blink, to twinkle, as one who cannot see clearly, and hence to be “near-sighted.” The meaning here is, that he is like one who has an indistinct vision; one who can see only the objects that are near him, but who has no correct apprehension of objects that are more remote. He sees but a little way into the true nature and design of the gospel. He does not take those large and clear views which would enable him to comprehend the whole system at a glance.
+
+And hath forgotten that he was purged from his old sins - He does not remember the obligation which grows out of the fact that a system has been devised to purify the heart, and that he has been so far brought under the power of that system as to have his sins forgiven. If he had any just view of that, he would see that he was under obligation to make as high attainments as possible, and to cultivate to the utmost extent the Christian graces.
+
+## 1:9 :: clarke
+Verse 9. But he that lacketh these things] He, whether Jew or Gentile, who professes to have FAITH in God, and has not added to that FAITH fortitude, knowledge, temperance, patience, godliness, brotherly kindness, and universal love; is blind-his understanding is darkened, and cannot see afar off, μυωπαζων, shutting his eyes against the light, winking, not able to look truth in the face, nor to behold that God whom he once knew was reconciled to him: and thus it appears he is wilfully blind, and hath forgotten that he was purged from his old sins-has at last, through his nonimprovement of the grace which he received from God, his faith ceasing to work by love, lost the evidence of things not seen; for, having grieved the Holy Spirit by not showing forth the virtues of him who called him into his marvellous light, he has lost the testimony of his sonship; and then, darkness and hardness having taken place of light and filial confidence, he first calls all his former experience into doubt, and questions whether he has not put enthusiasm in the place of religion. By these means his darkness and hardness increase, his memory becomes indistinct and confused, till at length he forgets the work of God on his soul, next denies it, and at last asserts that the knowledge of salvation, by the remission of sins, is impossible, and that no man can be saved from sin in this life. Indeed, some go so far as to deny the Lord that bought them; to renounce Jesus Christ as having made atonement for them; and finish their career of apostasy by utterly denying his Godhead. Many cases of this kind have I known; and they are all the consequence of believers not continuing to be workers together with God, after they had experienced his pardoning love.
+
+Reader, see that the light that is in thee become not darkness; for if it do, how great a darkness!
+
+## 1:9 :: trapp
+9 But he that lacketh these things is blind, and cannot see afar off, and hath forgotten that he was purged from his old sins.
+
+Ver. 9. But he that lacketh these] Those that add not to their stock of grace, shall have no comfort either from the time past, for they shall forget they were purged from their sins, or from thoughts of the time to come, for they shall not be able to see things far off, to sharpen their interests to the kingdom of heaven.
+
+Cannot see far off] μυωπαζοντες, Being purblind, blinking. Lusciosi, qui siquando oculorum aciem intendunt ut certius aliquid cernant, minus vident quam ante, saith Vives. If weak sighted men look wistly upon a thing, they see it no whit the better, but much the worse.
+
+And hath forgotten] As if he had been dipped in the lake of Lethe, and not in the laver of baptism. Various of the Spanish converts in America forget not only their vow, but their very names that they received when they were baptized.
+
+## 1:9 :: wesley
+But he that wanteth these - That does not add them to his faith. Is blind - The eyes of his understanding are again closed. He cannot see God, or his pardoning love. He has lost the evidence of things not seen. Not able to see afar off - Literally, purblind. He has lost sight of the precious promises: perfect love and heaven are equally out of his sight. Nay, he cannot now see what himself once enjoyed. Having, as it were, forgot the purification from his former sins - Scarce knowing what he himself then felt, when his sins were forgiven.
 
 ## 1:10 :: calvin
 10. Wherefore the rather, brethren, give diligence. He draws this conclusion, that it is one proof that we have been really elected, and not in vain called by the Lord, if a good conscience and integrity of life correspond with our profession of faith. And he infers, that there ought to be more labor and diligence, because he had said before, that faith ought not to be barren. Some copies have, “by good works;” but these words make no change in the sense, for they are to be understood though not expressed. He mentions calling first, though the last in order. The reason is, because election is of greater weight or importance; and it is a right arrangement of a sentence to subjoin what preponderates. The meaning then is, labor that you may have it really proved that you have not been called nor elected in vain. At the same time he speaks here of calling as the effect and evidence of election. If any one prefers to regard the two words as meaning the same thing, I do not object; for the Scripture sometimes merges the difference which exists between two terms. I have, however, stated what seems to me more probable. Now a question arises, Whether the stability of our calling and election depends on good works, for if it be so, it follows that it depends on us. But the whole Scripture teaches us, first, that God's election is founded on his eternal purpose; and secondly, that calling begins and is completed through his gratuitous goodness. The Sophists, in order to transfer what is peculiar to God's grace to ourselves, usually pervert this evidence. But their evasions may be easily refuted. For if any one thinks that calling is rendered sure by men, there is nothing absurd in that; we may however, go still farther, that every one confirms his calling by leading a holy and pious life. But it is very foolish to infer from this what the Sophists contend for; for this is a proof not taken from the cause, but on the contrary from the sign or the effect. Moreover, this does not prevent election from being gratuitous, nor does it shew that it is in our own hand or power to confirm election. For the matter stands thus, — God effectually calls whom he has preordained to life in his secret counsel before the foundation of the world; and he also carries on the perpetual course of calling through grace alone. But as he has chosen us, and calls us for this end, that we may be pure and spotless in his presence; purity of life is not improperly called the evidence and proof of election, by which the faithful may not only testify to others that they are the children of God, but also confirm themselves in this confidence, in such a manner, however, that they fix their solid foundation on something else. At the same time, this certainty, mentioned by Peter, ought, I think, to be referred to the conscience, as though the faithful acknowledged themselves before God to be chosen and called. But I take it simply of the fact itself, that calling appears as confirmed by this very holiness of life. It may, indeed, be rendered, Labor that your calling may become certain; for the verb ποιεῖσθαι is transitive or intransitive. Still, however you may render it, the meaning is nearly the same. The import of what is said is, that the children of God are distinguished from the reprobate by this mark, that they live a godly and a holy life, because this is the design and end of election. Hence it is evident how wickedly some vile unprincipled men prattle, when they seek to make gratuitous election an excuse for all licentiousness; as though, forsooth!
@@ -225,6 +740,65 @@ your calling and election sure--by ministering additionally in your faith virtue
 
 fall--Greek, "stumble" and fall finally (Rom 11:11). Metaphor from one stumbling in a race (Co1 9:24).
 
+## 1:10 :: poole
+Give diligence; viz. in the exercise of the forementioned graces.
+
+To make your calling, your effectual calling to the faith of Christ,
+
+and election, your eternal election to grace and glory,
+
+sure, not in respect of God, whose counsel is in itself sure and stable, Rom 11:29; 2Ti 2:19; but in respect of yourselves, who may best discern the cause by its effects, and so your election by your good works to which you were chosen, Eph 1:4, and which prove your calling, (as being the proper genuine fruits of it, Eph 4:1,2, &c.), as that doth election, from whence it proceeds, Act 13:48; Rom 8:30.
+
+For if ye do these things, the things prescribed, 2Pe 1:5-7,
+
+ye shall never fall; not wholly apostatize from God’s ways, nor so fall through temptation into any sin, as not to recover out of it.
+
+## 1:10 :: barnes
+Wherefore the rather, brethren, give diligence - 2Pe 1:5. “In view of these things, give the greater diligence to secure your salvation.” The considerations on which Peter based this appeal seem to have been the fact that such promises are made to us, and such hopes held out before us; the degree of uncertainty thrown over the whole matter of our personal salvation by low attainments in the divine life, and the dreadful condemnation which will ensue if in the end it shall be found that we are destitute of all real piety. The general thought is, that religion is of sufficient importance to claim our highest diligence, and to arouse us to the most earnest efforts to obtain the assurance of salvation.
+
+To make your calling and election sure - On the meaning of the word “calling,” see the notes at Eph 4:1. On the meaning of the word “election,” see the Rom 9:11 note; 1Th 1:4 note. Compare Eph 1:5. The word rendered “election” here, (ἐκλογήν eklogēn,) occurs only in this place and in Act 9:15; Rom 9:11; Rom 11:5, Rom 11:7,Rom 11:28; 1Th 1:4; though corresponding words from the same root denoting “the elect, to elect, to choose,” frequently occur. The word here used means “election,” referring to the act of God, by which those who are saved are “chosen” to eternal life. As the word “calling” must refer to the act of God, so the word “election” must; for it is God who both “calls” and “chooses” those who shall be saved. The word in the Scriptures usually refers to the actual choosing of those who shall be saved; that is, referring to the time when they, in fact, become the children of God, rather than to the purpose of God that it shall be done; but still there must have been an eternal purpose, for God makes no choice which he did not always intend to make.
+
+The word “sure,” means firm, steadfast, secure, (βεβαίαν bebaian.) Here the reference must be to “themselves;” that is, they were so to act as to make it certain to themselves that they had been chosen, and were truly called into the kingdom of God. It cannot refer to God, for no act of theirs could make it more certain on his part, if they had been actually chosen to eternal life. Still, God everywhere treats men as moral agents; and what may be absolutely certain in his mind from the mere purpose that it “shall” be so, is to be made certain to us only by evidence, and in the free exercise of our own powers. The meaning here is, that they were to obtain such evidences of personal piety as to put the question whether they were “called” and “chosen,” so far as their own minds were concerned, to rest; or so as to have undoubted evidence on this point. The Syriac, the Vulgate, and some Greek manuscripts, insert here the expression “by your good works;” that is, they were to make their calling sure “by” their good works, or by holy living.
+
+This clause, as Calvin remarks, is not authorized by the best authority, but it does not materially affect the sense. It was undoubtedly by their “good works” in the sense of holy living, or of lives consecrated to the service of God, that they were to obtain the evidence that they were true Christians; that is, that they had been really called into the kingdom of God, for there is nothing else on which we can depend for such evidence. God has given no assurance to us by name that he intends to save us. We can rely on no voice, or vision, or new revelation, to prove that it is so. No internal feeling of itself, no raptures, no animal excitement, no confident persuasion in our own minds that we are elected, can be proof in the case; and the only certain evidence on which we can rely is that which is found in a life of sincere piety. In view of the important statement of Peter in this verse, then, we may remark:
+
+(1) That he believed in the doctrine of election, for he uses language which obviously implies this, or such as they are accustomed to use who believe the doctrine.
+
+(2) The fact that God has chosen those who shall be saved, does not make our own efforts unnecessary to make that salvation sure to us. It can be made sure to our own minds only by our own exertions; by obtaining evidence that we are in fact the children of God. There can be no evidence that salvation will be ours, unless there is a holy life; that is, unless there is true religion. Whatever may be the secret purpose of God in regard to us, the only evidence that we have that we shall be saved is to be found in the fact that we are sincere Christians, and are honestly endeavoring to do his will.
+
+(3) It is possible to make our calling and election sure; that is, to have such evidence on the subject that the mind shall be calm, and that there will be no danger of deception. If we can determine the point that we are in fact true Christians, that settles the matter - for then the unfailing promise of God meets us that we shall be saved. In making our salvation sure to our own minds, if we are in fact true Christians, we have not to go into an argument to prove that we have sufficient strength to resist temptation, of that we shall be able in any way to keep ourselves. All that matter is settled by the promise of God, that if we are Christians we shall be kept by Him to salvation. The only question that is to be settled is, whether we are in fact true Christians, and all beyond that may be regarded as determined immutably. But assuredly it is possible for a man to determine the question whether he is or is not a true Christian.
+
+(4) If it can be done, it should be. Nothing is more important for us to do than this; and to this great inquiry we should apply our minds with unfaltering diligence, until by the grace of God we can say that there are no lingering doubts n regard to our final salvation.
+
+For if ye do these things - The things referred to in the previous verses. If you use all diligence to make as high attainments as possible in piety, and it you practice the virtues demanded by religion, 2Pe 1:5-7.
+
+Ye shall never fall - You shall never fall into perdition. That is, you shall certainly he saved.
+
+## 1:10 :: clarke
+Verse 10. Wherefore] Seeing the danger of apostasy, and the fearful end of them who obey not the Gospel, and thus receive the grace of God in vain; give all diligence, σπουδασατε, hasten, be deeply careful, labour with the most intense purpose of soul.
+
+To make your calling] From deep Gentile darkness into the marvellous light of the Gospel.
+
+And election] Your being chosen, in consequence of obeying the heavenly calling, to be the people and Church of God. Instead of κλησιν, calling, the Codex Alexandrinus has παρακλησιν, consolation.
+
+Sure] βεβαιαν. Firm, solid. For your calling to believe the Gospel, and your election to be members of the Church of Christ, will be ultimately unprofitable to you, unless you hold fast what you have received by adding to your faith virtue, knowledge, temperance, c.
+
+For if ye do these things] If ye be careful and diligent to work out your own salvation, through the grace which ye have already received from God ye shall never fall, ουμηπταισητε ποτε, ye shall at no time stumble or fall; as the Jews have done, and lost their election, Ro 11:11, where the same word is used, and as apostates do, and lose their peace and salvation. We find, therefore, that they who do not these things shall fall; and thus we see that there is nothing absolute and unconditional in their election. There is an addition here in some MSS. and versions which should not pass unnoticed: the Codex Alexandrinus, nine others, with the Syriac, Erpen's Arabic, Coptic, AEthiopic, Armenian, later Syriac with an asterisk, the Vulgate, and Bede, have ιναδιατωνκαλων (υμων) εργων, THAT BY (your) GOOD WORKS ye may make your calling and election firm. This clause is found in the edition of Colinaeus, Paris, 1534, and has been probably omitted by more recent editors on the supposition that the edition does not make a very orthodox sense. But on this ground there need be no alarm, for it does not state that the good works thus required merit either the calling and election, or the eternal glory, of God. He who does not by good works confirm his calling and election, will soon have neither; and although no good works ever did purchase or ever can purchase the kingdom of God, yet no soul can ever scripturally expect to see God who has them not. I was hungry, and ye gave me no meat; thirsty, and ye gave me no drink: go, ye cursed. I was hungry, and ye gave me meat; c., &c. come, ye blessed.
+
+## 1:10 :: trapp
+10 Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:
+
+Ver. 10. Give diligence] Say not here as Antipater king of Macedon did, when one presented him a book treating of happiness, ου σχολαζω, I am not at leisure. But do this one thing necessary, with all expedition. Do it also with all thy might, with utmost intention of affection and contention of action; so to show thy seriousness in a point of so great importance. Thy bed is very soft, or thy heart very hard, if thou canst sleep soundly in an uncertain condition; I mean till thy salvation be secured and settled to thee: till that "entrance be ministered unto thee abundantly into Christ’s everlasting kingdom," 2 Peter 1:11, that thou mayest go to heaven alacri animo, ac plena fiducia (as Luther speaketh), with a cheerful mind and full assurance; not of hope only (as the Papists ignorantly distinguish) but of faith too; of hope unfailable, and of faith unfeigned; the highest degree whereof is pleroloharia, or full assurance.
+
+Your calling and election] We must not go (saith one) to the university of election, before we have been at the grammar school of vocation; first, we are to begin below at our sanctification, before we can climb to the top of God’s counsel, to know our election. This must be calculated by that.
+
+Sure] Some copies have it, sure by good works; and indeed these settle the soul, 1 Corinthians 15:58; as a stake, the more it is stuck into the ground, the faster it sticks.
+
+Ye shall never fall] Stumble ye may; but he that stumbles and falls not, gets ground.
+
+## 1:10 :: wesley
+Wherefore - Considering the miserable state of these apostates. Brethren - St. Peter nowhere uses this appellation in either of his epistles, but in this important exhortation. Be the more diligent - By courage, knowledge, temperance, &c. To make your calling and election firm - God hath called you by his word and his Spirit; he hath elected you, separated you from the world, through sanctification of the Spirit. O cast not away these inestimable benefits! If ye are thus diligent to make your election firm, ye shall never finally fall.
+
 ## 1:11 :: calvin
 He explains the way or means of persevering, when he says, an entrance shall be ministered to you. The import of the words is this: “God, by ever supplying you abundantly with new graces, will lead you to his own kingdom.” And this was added, that we may know, that though we have already passed from death into life, yet it is a passage of hope; and as to the fruition of life, there remains for us yet a long journey. In the meantime we are not destitute of necessary helps. Hence Peter obviates a doubt by these words, “The Lord will abundantly supply your need, until you shall enter into his eternal kingdom.” He calls it the kingdom of Christ, because we cannot ascend to heaven except under his banner and guidance.
 
@@ -242,6 +816,33 @@ an entrance--rather as Greek, "the entrance" which ye look for.
 ministered--the same verb as in Pe2 1:5. Minister in your faith virtue and the other graces, so shall there be ministered to you the entrance into that heaven where these graces shine most brightly. The reward of grace hereafter shall correspond to the work of grace here.
 
 abundantly--Greek, "richly." It answers to "abound," Pe2 1:8. If these graces abound in you, you shall have your entrance into heaven not merely "scarcely" (as he had said, Pe1 4:18), nor "so as by fire," like one escaping with life after having lost all his goods, but in triumph without "stumbling and falling."
+
+## 1:11 :: poole
+Abundantly; or richly: while ye minister, or add one grace to another, one good work to another, 2Pe 1:5, &c., God likewise will minister, (the same word is here used as 2Pe 1:5), or add largely or richly, the supplies of the Spirit, in grace, and strength, and consolation, and whatsoever is needful for you in the way, whereby your faith may be increased, your joy promoted, and your perseverance secured, till ye come into the possession of the everlasting kingdom.
+
+## 1:11 :: barnes
+For so an entrance - In this manner you shall be admitted into the kingdom of God.
+
+Shall be ministered unto you - The same Greek word is here used which occurs in 2Pe 1:5, and which is there rendered “add.” See the notes at that verse. There was not improbably in the mind of the apostle a recollection of that word; and the sense may be, that “if they would lead on the virtues and graces referred to in their beautiful order, those graces would attend them in a radiant train to the mansions of immortal glory and blessedness.” See Doddridge in loc.
+
+Abundantly - Greek, “richly.” That is, the most ample entrance would be furnished; there would be no doubt about their admission there. The gates of glory would be thrown wide open, and they, adorned with all the bright train of graces, would be admitted there.
+
+Into the everlasting kingdom ... - Heaven. It is here called “everlasting,” not because the Lord Jesus shall preside over it as the Mediator (compare the notes at 1Co 15:24), but because, in the form which shall be established when “he shall have given it up to the Father,” it will endure forever, The empire of God which the Redeemer shall set up over the souls of his people shall endure to all eternity. The object of the plan of redemption was to secure their allegiance to God, and that will never terminate.
+
+## 1:11 :: clarke
+Verse 11. For so an entrance shall be ministered] If ye give diligence; and do not fall, an abundant, free, honourable, and triumphant entrance shall be ministered to you into the everlasting kingdom. There seems to be here an allusion to the triumphs granted by the Romans to their generals who had distinguished themselves by putting an end to a war, or doing some signal military service to the state. (See the whole account of this military pageant in Clarke's note on "2Co 2:14".) "Ye shall have a triumph, in consequence of having conquered your foes, and led captivity captive."
+
+Instead of everlasting kingdom, αιωνιονβασιλειαν, two MSS. have επουρανιον, heavenly kingdom; and several MSS. omit the word καισωτηρος, and Saviour.
+
+## 1:11 :: trapp
+11 For so an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ.
+
+Ver. 11. Ministered unto you abundantly] Ye shall go gallantly into heaven, not get thither as many do, with hard shift and much ado. A ship may make a shift to get into the harbour, but with anchors lost, cables rent, sails torn, mast broken; another comes in with sails and flags up, with trumpets sounding, and comes bravely into the haven: so do fruitful and active Christians into Christ’s kingdom.
+
+Into the everlasting kingdom] Not so into this world, which is like a candlestick, where ye may see orchards and gardens curiously drawn, but ye cannot enter into them.
+
+## 1:11 :: wesley
+For if ye do so, an entrance shall be ministered to you abundantly into the everlasting kingdom - Ye shall go in full triumph to glory.
 
 ## 1:12 :: calvin
 12. Wherefore I will not be negligent. As we seem to distrust either the memory or the attention of those whom we often remind of the same thing, the Apostle makes this modest excuse, that he ceased not to press on the attention of the faithful what was well known and fixed in their minds, because its importance and greatness required this. “Ye do, indeed,” he says, “fully understand what the truth of the gospel is, nor have I to confirm as it were the wavering, but in a matter so great, admonitions are never superfluous; and, therefore, they ought never to be deemed vexatious.” Paul also employs a similar excuse in Romans 15:14, “I am persuaded of you, brethren,” he says, “that ye are full of knowledge, so as to be able to admonish one another: but I have more confidently written to you, as putting you in mind.” He calls that the present truth, into the possession of which they had already entered by a sure faith. He, then, commends their faith, in order that they might remain fixed in it more firmly.
@@ -269,6 +870,33 @@ I will not be negligent--The oldest manuscripts read, "I will be about always to
 
 in the present truth--the Gospel truth now present with you: formerly promised to Old Testament believers as about to be, now in the New Testament actually present with, and in, believers, so that they are "established" in it as a "present" reality. Its importance renders frequent monitions never superfluous: compare Paul's similar apology, Rom 15:14-15.
 
+## 1:12 :: poole
+I will not be negligent; i.e. I will be diligent and careful.
+
+Though ye know them: he prevents an objection; q.d. Though ye know these things already, yet being things of great moment, and you being beset with temptations, encompassed about with infirmities, and, while you are on the earth, being in a land of forgetfulness, it is necessary to put you in mind of what you know, that ye may remember to do it. See the like, Rom 15:14,15; 1Jo 2:21.
+
+The present truth; the truth of the gospel now revealed to you; that which was the great subject of the apostles’ preaching and writings, that Jesus Christ was the Christ; that redemption was wrought by him; that he was risen from the dead; that whosoever believeth on him, should receive remission of sins, &c.; the promise made to the fathers being now fulfilled, Act 13:32,33, and what was future under the Old Testament being present under the New.
+
+## 1:12 :: barnes
+Wherefore I will not be negligent - That is, in view of the importance of these things.
+
+To put you always in remembrance - To give you the means of having them always in remembrance; to wit, by his writings.
+
+Though ye know them - It was of importance for Peter, as it is for ministers of the gospel now, to bring known truths to remembrance. Men are liable to forget them, and they do not exert the influence over them which they ought. It is the office of the ministry not only to impart to a people truths which they did not know before, but a large part of their work is to bring to recollection well-known truths. and to seek that they may exert a proper influence on the life. Amidst the cares, the business, the amusements, and the temptations of the world, even true Christians are prone to forget them; and the ministers of the gospel render them an essential service, even if they should do nothing more than remind them of truths which are well understood, and which they have known before. A pastor, in order to be useful, need not always aim at originality, or deem it necessary always to present truths which have never been heard of before. He renders an essential service to mankind who “reminds” them of what they know but are prone to forget, and who endeavors to impress plain and familiar truths on the heart and conscience, for these truths are most important for man.
+
+And be established in the present truth - That is, the truth which is with you, or which you have received - Robinson’s Lexicon on the word πάρειμι pareimi. The apostle did not doubt that they were now confirmed in the truth as far as it had been made known to them, but he felt that amidst their trials, and especially as they were liable to be drawn away by false teachers, there was need of reminding them of the grounds on which the truths which they had embraced rested, and of adding his own testimony to confirm their Divine origin. Though we may be very firm in our belief of the truth, yet there is a propriety that the grounds of our faith should be stated to us frequently, that they may be always in our remembrance. The mere fact that at present we are firm in the belief of the truth, is no certain evidence that we shall always continue to be; nor because we are thus firm should we deem it improper for our religious teachers to state the grounds on which our faith rests, or to guard us against the arts of those who would attempt to subvert our faith.
+
+## 1:12 :: clarke
+Verse 12. Wherefore I will not be negligent] He had already written one epistle, this is the second; and probably he meditated more should he be spared. He plainly saw that there was no way of entering into eternal life but that which he described from the 5th to the 10th verse; 2Pet 1:5-10 and although they knew and were established in the present truth, yet he saw it necessary to bring these things frequently to their recollection.
+
+## 1:12 :: trapp
+12 Wherefore I will not be negligent to put you always in remembrance of these things, though ye know them, and be established in the present truth.
+
+Ver. 12. I will not be negligent] Ministers must carefully watch and catch at all opportunities of benefiting the people. Dr Taylor, the martyr, preached at Hadleigh his charge on any day, as often as he could get the people together; and once a fortnight at least went to the almshouse, and there exercised his charity both spiritual and corporal.
+
+## 1:12 :: wesley
+Wherefore - Since everlasting destruction attends your sloth, everlasting glory your diligence, I will not neglect always to remind you of these things - Therefore he wrote another, so soon after the former, epistle. Though ye are established in the present truth - That truth which I am now declaring.
+
 ## 1:13 :: calvin
 13. Yea, I think it meet, or right. He expresses more clearly how useful and how necessary is admonition, because it is needful to arouse the faithful, for otherwise torpor will creep in from the flesh. Though, then, they might not have wanted teaching, yet he says that the goads of admonitions were useful, lest security and indulgence (as it is usually the case) should weaken what they had learned, and at length extinguish it. He adds another cause why he was so intent on writing to them, because he knew that a short time remained for him. “I must diligently employ my time,” he says; “for the Lord has made known to me that my life in this world will not be long.” We hence learn, that admonitions ought to be so given, that the people whom we wish to benefit may not think that wrong is done to them, and also that offenses ought to be so avoided, that yet the truth may have a free course, and exhortations may not be discontinued. Now, this moderation is to be observed towards those to whom a sharp reproof would not be suitable, but who ought on the contrary to be kindly helped, since they are inclined of themselves to do their duty. We are also taught by the example of Peter, that the shorter term of life remains to us, the more diligent ought we to be in executing our office. It is not commonly given to us to foresee our end; but they who are advanced in years, or weakened by illness, being reminded by such indications of the shortness of their life, ought to be more sedulous and diligent, so that they may in due time perform what the Lord has given them to do; nay, those who are the strongest and in the flower of their age, as they do not render to God so constant a service as it behooves them to do, ought to quicken themselves to the same care and diligence by the recollection of approaching death; lest the occasion of doing good may pass away, while they attend negligently and slothfully to their work. At the same time, I doubt not but that it was Peter’s object to gain more authority and weight to his teaching, when he said that he would endeavor to make them to remember these things after his death, which was then nigh at hand. For when any one, shortly before he quits this life, addresses us, his words have in a manner the force and power of a testament or will, and are usually received by us with greater reverence.
 
@@ -289,6 +917,29 @@ this tabernacle--soon to be taken down (Co2 5:1): I therefore need to make the m
 
 by--Greek, "in" (compare Pe2 3:1).
 
+## 1:13 :: poole
+In this tabernacle; in the body; q.d. Having not long to live, I would live to the best purpose, and so as I may do the most good. He calls his body a tabernacle both in respect of its short continuance, its mean structure, and his laborious life in it.
+
+To stir you up; to awaken and rouse you up, as ye have need, the flesh being slothful; and lest ye should by security and slightness lose the benefit of what ye have learned: where knowledge is not wanting, yet admonitions may be useful.
+
+## 1:13 :: barnes
+Yea, I think it meet - I think it becomes me as an apostle. It is my appropriate duty; a duty which is felt the more as the close of life draws near.
+
+As long as I am in this tabernacle - As long as I live; as long as I am in the body. The body is called a tabernacle, or tent, as that in which the soul resides for a little time. See the notes at 2Co 5:1.
+
+To stir you up, by putting you in remembrance - To excite or arouse you to a diligent performance of your duties; to keep up in your minds a lively sense of Divine things. Religion becomes more important to a man’s mind always as he draws near the close of life, and feels that he is soon to enter the eternal world.
+
+## 1:13 :: clarke
+Verse 13. As long as I am in this tabernacle] By tabernacle we are to understand his body; and hence several of the versions have σωματι, body, instead of σκηνωματι, tabernacle. Peter's mode of speaking is very remarkable: as long as I AM in this tabernacle, so then the body was not Peter, but Peter dwelt in that body. Is not this a proof that St. Peter believed his soul to be very distinct from his body? As a man's house is the place where he dwells, so the body is the house where the soul dwells.
+
+## 1:13 :: trapp
+13 Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance;
+
+Ver. 13. To stir you up] Gr. διεγειρειν, to rouse you and raise you, ex veterno torporis, teporis et oblivionis. Grace in the best is like a dull seacoal fire; which, if not stirred up, though it want no fuel, will yet easily go out of itself.
+
+## 1:13 :: wesley
+In this tabernacle - Or tent. How short is our abode in the body! How easily does a believer pass out of it!
+
 ## 1:14 :: calvin
 14 I must put off this my tabernacle. Literally the words are, “Short is the putting; away of this tabernacle.” By this mode of speaking, and afterwards by the word “departing,” he designates death, which it behooves us to notice; for we are here taught how much death differs from perdition. Besides, too much dread of death terrifies us, because we do not sufficiently consider how fading and evanescent this life is, and do not reflect on the perpetuity of future life. But what does Peter say? He declares that death is departing from this world, that we may remove elsewhere, even to the Lord. It ought not, then, to be dreadful to us, as though we were to perish when we die. He declares that it is the putting away of a tabernacle, by which we are covered only for a short time. There is, then, no reason why we should regret to be removed from it. But there is to be understood an implied contrast between a fading tabernacle and a perpetual habitation, which Paul explains in 2 Corinthians 5:1. When he says that it had been revealed to him by Christ, he refers not to the kind of death, but to the time. But if he received the oracle at Babylon respecting his death being near, how was he crucified at Rome? It certainly appears that he died very far from Italy, except he flew in a moment over seas and lands. But the Papists, in order to claim for themselves the body of Peter, make themselves Babylonians, and say that Rome is called Babylon by Peter: this shall be refuted in its proper place. What he says of remembering these things after his death, was intended to shew, that posterity ought to learn from him when dead. For the apostles had not regard only for their own age, but purposed to do us good also. Though, then, they are dead, their doctrine lives and prevails: and it is our duty to profit by their writings, as though they were manifestly present with. us. 2 Peter 1:16-18 16. For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty. 16. Neque enim fabulas subtiliter excogitatas (vel, arte compositas) sequuti, notam vobis fecimus Domini nostri Jesu Christi potentiam et adventum; sed spectatores facti ejus magnificentiae. 17. For he received from God the Father honour and glory, when there came such a voice to him from the excellent glory, This is my beloved Son, in whom I am well pleased. 17. Accepit enim à Deo Patre honorém et gloriam, allata illi à magnifica gloria hujusmodi voce, Hie Filius meus dilectus, in quo mihi complacui. 18. And this voice which came from heaven we heard, when we were with him in the holy mount. 18. Et hanc vocem nos audivimus, dum essemus in monte sancto cum illo.
 
@@ -299,6 +950,31 @@ Even as our Lord Jesus hath showed me; by some special revelation lately made to
 
 ## 1:14 :: jfb
 shortly I must put off--Greek, "the putting off (as a garment) of my tabernacle is speedy": implying a soon approaching, and also a sudden death (as a violent death is). Christ's words, Joh 21:18-19, "When thou art old," &c., were the ground of his "knowing," now that he was old, that his foretold martyrdom was near. Compare as to Paul, Ti2 4:6. Though a violent death, he calls it a "departure" (Greek for "decease," Pe2 1:15), compare Act 7:60.
+
+## 1:14 :: poole
+I must put off; a metaphor taken from garments; the soul, while in the body, is clothed with flesh, and death to the godly is but the putting off their clothes, and going to bed, Isa 57:2.
+
+This my tabernacle: see 2Co 5:1.
+
+Even as our Lord Jesus Christ hath showed me: Joh 21:18,19, Christ tells Peter of the kind of his death, that it should be violent, but speaks nothing there of the circumstance of the time; and therefore either this apostle had a twofold revelation of his death, the former as to the manner of it, and this latter concerning the time; or, if this here were no other but that, Joh 21:1-25, it may be said, that, Joh 21:18,22 Christ intimates that Peter’s death should be before John’s, who should live till he came, viz. in judgment against Jerusalem to destroy it, which Peter now (observing the affairs of the Jews, and considering his Master’s words, Mat 24:1-51) perceived to be nigh at hand; and thence infers, that his own death was not far off.
+
+## 1:14 :: barnes
+Knowing that shortly I must put off this my tabernacle - That I must die. This he knew, probably, because he was growing old, and was reaching the outer period of human life. It does not appear that he had any express revelation on the point.
+
+Even as our Lord Jesus Christ hath shewed me - See the notes at Joh 21:18-19. This does not mean that he had any new revelation on the subject, showing him that he was soon to die, as many of the ancients supposed; but the idea is, that the time drew near when he was to die “in the manner” in which the Saviour had told him that he would. He had said Joh 21:18 that this would occur when he should be “old,” and as he was now becoming old, he felt that the predicted event was drawing near. Many years had now elapsed since this remarkable prophecy was uttered. It would seem that Peter had never doubted the truth of it, and during all that time he had had before him the distinct assurance that he must die by violence; by having “his hands stretched forth;” and by being conveyed by force to some place of death to which he would not of himself go Joh 21:18, but, though the prospect of such a death must have been painful, he never turned away from it; never sought to abandon his Master’s cause; and never doubted that it would be so.
+
+This is one of the few instances that have occurred in the world, where a man knew distinctly, long beforehand, what would be the manner of his own death, and where he could have it constantly in his eye. we cannot foresee this in regard to ourselves, but we may learn to feel that death is not far distant, and may accustom ourselves to think upon it in whatever manner it may come upon us, as Peter did, and endeavor to prepare for it. Peter would naturally seek to prepare himself for death in the particular form in which he knew it would occur to him; we should prepare for it in whatever way it may occur to us. The subject of crucifixion would be one of special interest to him; to us death itself should be the subject of unusual interest - the manner is to be left to God. Whatever may be the signs of its approach, whether sickness or grey hairs, we should meditate much upon an event so solemn to us; and as these indications thicken we should be more diligent, as Peter was, in doing the work that God has given us to do. Our days, like the fabled Sybil’s leaves, become more valuable as they are diminished in number; and as the inevitable hour draws nearer to us, we should labor more diligently in our Master’s cause, gird our loins more closely, and trim our lamps. Peter thought of the cross, for it was such a death that he was led to anticipate. Let us think of the bed of languishing on which we may die, or of the blow that may strike us suddenly down in the midst of our way, calling us without a moment’s warning into the presence of our Judge.
+
+## 1:14 :: clarke
+Verse 14. Knowing that shortly I must put off] St. Peter plainly refers to the conversation between our Lord and himself, related Joh 21:18; Joh 21:19. And it is likely that he had now a particular intimation that he was shortly to seal the truth with his blood. But as our Lord told him that his death would take place when he should be old, being aged now he might on this ground fairly suppose that his departure was at hand.
+
+## 1:14 :: trapp
+14 Knowing that shortly I must put off this my tabernacle, even as our Lord Jesus Christ hath shewed me.
+
+Ver. 14. I must put off] {See Trapp on "2 Corinthians 5:1"} What is this life, but a spot of time between two eternities? Our tents shall he taken down.
+
+## 1:14 :: wesley
+Even as the Lord Jesus showed me - In the manner which had foretold, John 21:18, &c. It is not improbable, he had also showed him that the time was now drawing nigh.
 
 ## 1:15 :: gill
 Moreover, I will endeavour,.... He signifies, that he should not only use all diligence to stir them up to, and put them in remembrance of the necessary duties of their calling while he was alive, but should make it his study to concert some measures, and take some steps,
@@ -317,6 +993,49 @@ that ye may be able--by the help of this written Epistle; and perhaps also of Ma
 always--Greek, "on each occasion": as often as occasion may require.
 
 to have . . . in remembrance--Greek, "to exercise remembrance of." Not merely "to remember," as sometimes we do, things we care not about; but "have them in (earnest) remembrance," as momentous and precious truths.
+
+## 1:15 :: poole
+These things; the doctrine before delivered concerning faith in Christ, the practice of good works, and their continuance in both.
+
+Always; this may be joined either to
+
+endeavour, and so relate to the apostle himself; he would always be diligent, and do his part, that they might have these things in remembrance: or rather, (according to our translation), to having
+
+in remembrance, Peter being now near his end; and therefore this always may better refer to them that were to live after him, than to himself that was so soon to die.
+
+In remembrance; or, to commemorate them, viz. to the benefit and edification of the church; and this includes their having them in remembrance, but implies something more.
+
+## 1:15 :: barnes
+Moreover, I will endeavour - I will leave such a permanent record of my views on these subjects that you may not forget them. He meant not only to declare his sentiments orally, but to record them that they might be perused when he was dead. He had such a firm conviction of the truth and value of the sentiments which he held, that he would use all the means in his power that the church and the world should not forget them.
+
+After my decease - My “exodus,” (ἔξοδον exodon;) my journey out; my departure; my exit from life. This is not the usual word to denote death, but is rather a word denoting that he was going on a journey out of this world. He did not expect to cease to be, but he expected to go on his travels to a distant abode. This idea runs through all this beautiful description of the feelings of Peter as he contemplated death. Hence he speaks of taking down the “tabernacle” or “tent,” the temporary abode of the soul, that his spirit might be removed to another place 2Pe 1:13; and, hence, he speaks of an “exodus” from the present life - a journey to another world. This is the true notion of death; and if so, two things follow from it:
+
+(1)We should make preparation for it, as we do for a journey, and the more in proportion to the distance that we are to travel, and the time that we are to be absent; and,
+
+(2)When the preparation is made, we should not be unwilling to enter on the journey, as we are not now when we are prepared to leave our homes to visit some remote part of our own country, or a distant land,
+
+To have these things always in remembrance - By his writings. We may learn from this,
+
+(1) That when a Christian grows old, and draws near to death, his sense of the value of Divine truth by no means diminishes. As he approaches the eternal world; as from its borders he surveys the past, and looks on to what is to come; as he remembers what benefit the truths of religion have conferred on him in life, and sees what a miserable being he would now be if he had no such hope as the gospel inspires; as he looks on the whole influence of those truths on his family and friends, on his country and the world, their value rises before him with a magnitude which he never saw before, and he desires most earnestly that they should be seen and embraced by all. A man on the borders of eternity is likely to have a very deep sense of the value of the Christian religion; and is he not then in favorable circumstances to estimate this matter aright? Let anyone place himself in imagination in the situation of one who is on the borders of the eternal world, as all in fact soon will be, and can he have any doubt about the value of religious truth?
+
+(2) We may learn from what Peter says here, that it is the duty of those who are drawing near to the eternal world, and who are the friends of religion, to do all they can that the truths of Christianity “may be always had in remembrance.” Every man’s experience of the value of religion, and the results of his examination and observation, should be regarded as the property of the world, and should not be lost. As he is about to die, he should seek, by all the means in his power, that those truths should be perpetuated and propagated. This duty may be discharged by some in counsels offered to the young, as they are about to enter on life, giving them the results of their own experience, observation, and reflections on the subject of religion; by some, by an example so consistent that it cannot be soon forgotten - a legacy to friends and to the world of much more value than accumulated silver and gold; by some, by solemn warnings or exhortations on the bed of death; in other cases, by a recorded experience of the conviction and value of religion, and a written defense of its truth, and illustration of its nature - for every man who can write a good book owes it to the church and the world to do it: by others, in leaving the means of publishing and spreading good books in the world.
+
+He does a good service to his own age, and to future ages, who records the results of his observations and his reflections in favor of the truth in a book that shall be readable; and though the book itself may be ultimately forgotten, it may have saved some persons from ruin, and may have accomplished its part in keeping up the knowledge of the truth in his own generation. Peter, as a minister of the gospel, felt himself bound to do this, and no men have so good an opportunity of doing this now as ministers of the gospel; no men have more ready access to the press; no men have so much certainty that they will have the public attention, if they will write anything worth reading; no men, commonly, in a community are better educated, or are more accustomed to write; no individuals, by their profession, seem to be so much called to address their fellow-men in any way in favor of the truth; and it is matter of great marvel that men who have such opportunities, and who seem especially called to the work, do not do more of this kind of service in the cause of religion. Themselves soon to die, how can they help desiring that they may leave something that shall bear an honorable, though humble, testimony to truths which they so much prize, and which they are appointed to defend? A tract may live long after the author is in the grave; and who can calculate the results which have followed the efforts of Baxter and Edwards to keep up in the world the remembrance of the truths which they deemed of so much value? This little epistle of Peter has shed light on the path of men now for 1,800 years (circa 1880’s), and will continue to do it until the second coming of the Saviour.
+
+## 1:15 :: clarke
+Verse 15. Moreover, I will endeavour] And is not this endeavour seen in these two epistles? By leaving these among them, even after his decease, they had these things always in remembrance.
+
+After my decease] μετατηνεμηνεξοδον. After my going out, i.e. of his tabernacle. The real Peter was not open to the eye, nor palpable to the touch; he was concealed in that tabernacle vulgarly supposed to be Peter. There is a thought very similar to this in the last conversation of Socrates with his friends. As this great man was about to drink the poison to which he was condemned by the Athenian judges, his friend CRITO said, "But how would you be buried?-SOCRATES: Just as you please, if you can but catch me, and I do not elude your pursuit. Then, gently smiling, he said: I cannot persuade Crito, ωςεγωειμιουτοςοσωκρατηςο νυνιδιαλεγομεςος, that I AM that Socrates who now converses with you; but he thinks that I am he, ονοψεταιολιγονυστεροννεκρον καιερωταπωςεδιμεθαπτειν, whom he shall shortly see dead; and he asks how I would be buried? I have asserted that, after I have drunk the poison, I should no longer remain with you, but shall depart to certain felicities of the blessed." PLATONIS Phaedo, Oper., vol. i, edit. Bipont., p 260.
+
+## 1:15 :: trapp
+15 Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance.
+
+Ver. 15. After my decease] Gr. εξοδον, my exodus, or passage to heaven. The apostle in this expression hath respect doubtless to that, Luke 9:31; Daniel 6:15, refers to Psalms 2:1.
+
+To have these things always, &c.] Dilexi virum (said Theodosius concerning Ambrose), I could not but love the man exceedingly for this, that when he died he was more solicitous of the Churches than of his own dangers. And I am in no less care (saith Cicero) what the commonwealth will do when I am dead, than while I am yet alive. Luther in many places of his books tells us, he was much afraid that the true doctrine of justification by faith alone would be, after his death, much defaced if not utterly lost out of the Church. And it happened out accordingly in part, by the pestilent opinions and endeavours of Flacius, Osiander, and other busy broachers of errors, about that fundamental point. While Luther lived, they forbore to vent themselves. But when his head was laid, Osiander was heard to boast Leonem mortuum esse; vulpes a se flocci pendi: that the lion was dead; and for the foxes (meaning Melancthon and the rest), he cared not for them. (Melch. in Vit. Osiand.)
+
+## 1:15 :: wesley
+That ye may be able - By having this epistle among you.
 
 ## 1:16 :: calvin
 16. For we have not followed cunningly devised fables. It gives us much courage, when we know that we labor in a matter that is certain. Lest, then, the faithful should think that in these labors they were beating the air, he now comes to set forth the certainty of the gospel; and he denies that anything had been delivered by him but what was altogether true and indubitable: and they were encouraged to persevere, when they were sure of the prosperous issue of their calling. In the first place, Peter indeed asserts that he had been an eyewitness; for he had himself seen with his own eyes the glory of Christ, of which he speaks. This knowledge he sets in opposition to crafty fables, such as cunning men are wont to fabricate to ensnare simple minds. The old interpreter renders the word “feigned,” (fictas;) Erasmus, “formed by art.” It seems to me that what is subtle to deceive is meant: for the Greek word here used, σοφίζεσθαι, sometimes means this. And we know how much labor men bestow on frivolous refinements, and only that they may have some amusement. Therefore no less seriously ought our minds to be applied to know the truth which is not fallacious, and the doctrine which is not nugatory, and which discovers to us the glory of the Son of God and our own salvation. The power and the coming. No doubt he meant in these words to include the substance of the gospel, as it certainly contains nothing except Christ, in whom are hid all the treasures of wisdom. But he distinctly mentions two things, — that Christ had been manifested in the flesh, — and also that power was exhibited by him. Thus, then, we have the whole gospel; for we know that he, the long-promised Redeemer, came from heaven, put on our flesh, lived in the world, died and rose again; and, in the second place, we perceive the end and fruit of all these things, that is, that he might be God with us, that he might exhibit in himself a sure pledge of our adoption, that he might cleanse us from the defilement’s of the flesh by the grace of his Spirit, and consecrate us temples to God, that he might deliver us from hell, and raise us up to heaven, that he might by the sacrifice of his death make an atonement for the sins of the world, that he might reconcile us to the Father, that he might become to us the author of righteousness and of life. He who knows and understands these things, is fully acquainted with the gospel. Were eyewitnesses, or beholders We hence conclude, that they by no means serve Christ, nor are like the apostles, who presumptuously mount the pulpit to prattle of speculations unknown to themselves; for he alone is the lawful minister of Christ, who knows the truth of the doctrine which he delivers: not that all obtain certainty in the same way; for what Peter says is that he himself was present, when Christ was declared by a voice from heaven to be the Son of God. Three only were then present, but they were sufficient as witnesses; for they had through many miracles seen the glory of Christ, and had a remarkable evidence of his divinity in his resurrection. But we now obtain certainty in another way; for though Christ has not risen before our eyes, yet we know by whom his resurrection has been handed down to us. And added to this is the inward testimony of conscience, the sealing of the Spirit, which far exceeds all the evidence of the senses. But let us remember that the gospel was not at the beginning made up of vague rumors, but that the apostles were the authentic preachers of what they had seen.
@@ -354,6 +1073,43 @@ eye-witnesses--As initiated spectators of mysteries (so the Greek), we were admi
 
 his--emphatical (compare Greek): "THAT great ONE'S majesty."
 
+## 1:16 :: poole
+Cunningly devised fables; human figments artificially contrived, either to please and gratify men’s fancies, or to deceive and pervert their judgment: q.d. The things we have preached unto you (the sum of which is the power and coming of our Lord Jesus Christ) are the true sayings of God, not the fictions of men: and so he may have respect both to heathenish and Jewish fables. See 1Ti 1:4; 4:7; 2Ti 4:4; Tit 1:14.
+
+The power; this relates to the Divine nature of Christ with its glorious effects, the efficacy of his doctrine, the miracles whereby he confirmed it, and especially his resurrection from the dead, Rom 1:4.
+
+And coming of our Lord Jesus Christ; this respects his human nature, his coming in the flesh, in which he manifested the power before mentioned; both together contain the sum of the whole gospel, viz. that Christ, the promised Messiah, is come in the flesh, and that he was furnished with power sufficient and ability to save sinners to the utmost. Or, Christ’s coming here may be his second coming, to which the word here used is for the most part applied in the New Testament, and whereof his transfiguration, in the following verse, was a representation and a forerunner; and in the belief of which the apostle would confirm these saints against those that scoffed at it, 2Pe 3:3,4.
+
+But were eye-witnesses of his majesty: by Christ’s majesty may be understood all that glory which did shine out in him during the whole time of his abode upon earth, Joh 1:14, but especially that more eminent manifestation of it in his transfiguration, in the next verse.
+
+## 1:16 :: barnes
+For we have not followed cunningly devised fables - That is, fictions or stories invented by artful men, and resting on no solid foundation. The doctrines which they held about the coming of the Saviour were not, like many of the opinions of the Greeks, defended by weak and sophistical reasoning, but were based on solid evidence - evidence furnished by the personal observation of competent witnesses. It is true of the gospel, in general, that it is not founded on cunningly devised fables; but the particular point referred to here is the promised coming of the Saviour. The evidence of that fact Peter proposes now to adduce.
+
+When we made known unto you - Probably Peter here refers particularly to statements respecting the coming of the Saviour in his first epistle, 1Pe 1:5, 1Pe 1:13; 1Pe 4:13; but this was a common topic in the preaching, and in the epistles, of the apostles. It may, therefore, have referred to statements made to them at some time in his preaching, as well as to what he said in his former epistle. The apostles laid great stress on the second coming of the Saviour, and often dwelt upon it. Compare 1Th 4:16; Notes, Act 1:11.
+
+The power and coming - These two words refer to the same thing; and the meaning is, his “powerful coming,” or his “coming in power.” The advent of the Saviour is commonly represented as connected with the exhibition of power. Mat 24:30, “coming in the clouds of heaven, with power.” See the notes at that verse. Compare Luk 22:69; Mar 3:9. The “power” evinced will be by raising the dead; summoning the world to judgment; determining the destiny of men, etc. When the coming of the Saviour, therefore, was referred to by the apostles in their preaching, it was probably always in connection with the declaration that it would be accompanied by exhibitions of great power and glory - as it undoubtedly will be. The fact that the Lord Jesus would thus return, it is clear, had been denied by some among those to whom this epistle was addressed, and it was important to state the evidence on which it was to be believed. The grounds on which they denied it 2Pe 3:4 were, that there were no appearances of his approach; that the premise had not been fulfilled; that all things continued as they had been; and that the affairs of the world moved on as they always had done. To meet and counteract this error - an error which so prevailed that many were in danger of “falling from their own steadfastness” 2Pe 3:17 - Peter states the proof on which he believed in the coming of the Saviour.
+
+But were eye-witnesses of his majesty - On the mount of transfiguration, Mat 17:1-5. See the notes at that passage. That transfiguration was witnessed only by Peter, James, and John. But it may be asked, how the facts there witnessed demonstrate the point under consideration - that the Lord Jesus will come with power? To this it may be replied:
+
+(1) That these apostles had there such a view of the Saviour in his glory as to convince them beyond doubt that he was the Messiah.
+
+(2) That there was a direct attestation given to that fact by a voice from heaven, declaring that he was the beloved Son of God.
+
+(3) That that transfiguration was understood to have an important reference to the coming of the Saviour in his kingdom and his glory, and was designed to be a representation of the manner in which he would then appear. This is referred to distinctly by each one of the three evangelists who have mentioned the transfiguration. Mat 16:28, “there be some standing here which shall not taste of death until they see the Son of man coming in his kingdom;” Mar 9:1-2; Luk 9:27-28. The transfiguration which occurred soon after these words were spoken was designed to show them what he would be in his glory, and to furnish to them a demonstration which they could never forget, that he would yet set up his kingdom in the world.
+
+(4) They had in fact such a view of him as he would be in his kingdom, that they could entertain no doubt on the point; and the fact, as it impressed their own minds, they made known to others. The evidence as it lay in Peter’s mind was, that that transfiguration was designed to furnish proof to them that the Messiah would certainly appear in glory, and to give them a view of him as coming to reign which would never fade from their memory. As that had not yet been accomplished, he maintained that the evidence was clear that it must occur at some future time. As the transfiguration was with reference to his coming in his kingdom, it was proper for Peter to use it with that reference, or as bearing on that point.
+
+## 1:16 :: clarke
+Verse 16. Cunningly devised fables] σεσοφισμενοιςμυθοις. I think, with Macknight and others, from the apostle's using εποπται, eye witnesses, or rather beholders, in the end of the verse, it is probable that he means those cunningly devised fables among the heathens, concerning the appearance of their gods on earth in human form. And to gain the greater credit to these fables, the priests and statesmen instituted what they called the mysteries of the gods, in which the fabulous appearance of the gods was represented in mystic shows. But one particular show none but the fully initiated were permitted to behold; hence they were entitled εποπται, beholders. This show was probably some resplendent image of the god, imitating life, which, by its glory, dazzled the eyes of the beholders, while their ears were ravished by hymns sung in its praise; to this it was natural enough for St. Peter to allude, when speaking about the transfiguration of Christ. Here the indescribably resplendent majesty of the great God was manifested, as far as it could be, in conjunction with that human body in which the fulness of the Divinity dwelt. And we, says the apostle, were εποπται, beholders, τηςεκεινου μεγαλειοτητος, of his own majesty. Here was no trick, no feigned show; we saw him in his glory whom thousands saw before and afterwards; and we have made known to you the power and coming, παρουσιαν, the appearance and presence, of our Lord Jesus; and we call you to feel the exceeding greatness of this power in your conversion, and the glory of this appearance in his revelation by the power of his Spirit to your souls. These things we have witnessed, and these things ye have experienced: and therefore we can confidently say that neither you nor we have followed cunningly devised fables, but that blessed Gospel which is the power of God to the salvation of every one that believes.
+
+## 1:16 :: trapp
+16 For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty.
+
+Ver. 16. Cunningly devised fables] σεσοφισμενοις. Artificially composed and compiled, not without a show of wisdom and truth, to deceive silly people. The Jesuits confess that the legend of miracles of their saints is for the most part false; but it was made, say they, for good intention, that the common people (the females especially) might be drawn with greater zeal to serve God and his saints. And what shaft we think of their Dominic’s holy hypocrisy which he commended to his novices; and for the which he is so highly commended by Vincentius Episcopus Beluacensis in his life?
+
+## 1:16 :: wesley
+These things are worthy to be always had in remembrance For they are not cunningly devised fables - Like those common among the heathens. While we made known to you the power and coming - That is, the powerful coming of Christ in glory. But if what they advanced of Christ was not true, if it was of their own invention, then to impose such a lie on the world as it was, in the very nature of things, above all human power to defend, and to do this at the expense of life and all things only to enrage the whole world, Jews and gentiles, against them, was no cunning, but was the greatest folly that men could have been guilty of. But were eyewitnesses of his majesty - At his transfiguration, which was a specimen of his glory at the last day.
+
 ## 1:17 :: calvin
 17. For he received from God the Father. He chose one memorable example out of many, even that of Christ, when, adorned with celestial glory, he conspicuously displayed his divine majesty to his three disciples. And though Peter does not relate all the circumstances, yet he sufficiently designates them when he says, that a voice came from the magnificent glory. For the meaning is, that nothing earthly was seen there, but that a celestial majesty shone on every side. We may hence conclude what those displays of greatness were which the evangelists relate. And it was necessarily thus done, in order that the authority of that voice which came might be more awful and solemn, as we see that it was done all at once by the Lord. For when he spoke to the fathers, he did not only cause his words to sound in the air, but by adding some symbols or tokens of his presence, he proved the oracles to be his. This is my beloved Son. Peter then mentions this voice, as though it was sufficient alone, as a full evidence for the gospel, and justly so. For when Christ is acknowledged by us to be him whom the Father has sent, this is our highest wisdom. There are two parts to this sentence. When he says, “This is,” the expression is very emphatical, intimating, that he was the Messiah who had been so often promised. Whatever, then, is found in the Law and the Prophets respecting the Messiah, is declared here, by the Father, to belong to him whom he so highly commended. In the other part of the sentence, he announces Christ as his own Son, in whom his whole love dwells and centres. It hence follows that we are not otherwise loved than in him, nor ought the love of God to be sought anywhere else. It is sufficient for me now only to touch on these things by the way.
 
@@ -379,6 +1135,37 @@ in whom--Greek, "in regard to whom" (accusative case); but Mat 17:5, "in whom" (
 
 I am--Greek aorist, past time, "My good pleasure rested from eternity."
 
+## 1:17 :: poole
+Either honour and glory for glorious honour; or
+
+glory may relate to that lustre which appeared in the body of Christ at his transfiguration, Mat 17:2, and
+
+honour to the voice which came to him from his Father, and the honourable testimony thereby given him.
+
+From the excellent glory; either from heaven, or from the glorious God, the Father of Christ, who, by this voice, did in a special manner manifest his glorious presence.
+
+This is my beloved Son; i.e. This is the Messiah so often promised, and therefore all that was spoken of the Messiah in the law and the prophets centres in him.
+
+In whom I am well pleased: this implies not only that Christ is peculiarly the Beloved of the Father, but that all they that are adopted to God by faith in Christ, are beloved, and graciously accepted, in and through him, Mat 3:17; Joh 17:26; Eph 1:6.
+
+## 1:17 :: barnes
+For he received from God the Father honour and glory - He was honored by God in being thus addressed.
+
+When there came such a voice to him from the excellent glory - The magnificent splendor; the bright cloud which overshadowed them, Mat 17:5.
+
+This is my beloved Son, in whom I am well pleased - See the notes at Mat 17:5; Mat 3:17. This demonstrated that he was the Messiah. Those who heard that voice could not doubt this; they never did afterwards doubt.
+
+## 1:17 :: clarke
+Verse 17. For he received honour and glory] In his transfiguration our Lord received from the Father honour in the voice or declaration which said, This is my Son, the beloved One, in whom I have delighted. And he received glory, when, penetrated with, and involved in, that excellent glory, the fashion of his countenance was altered, for his face did shine as the sun, and his raiment was white and glistening, exceeding white like snow; which most glorious and preternatural appearance was a confirmation of the supernatural voice, as the voice was of this preternatural appearance: and thus his Messiahship was attested in the most complete and convincing manner.
+
+## 1:17 :: trapp
+17 For he received from God the Father honour and glory, when there came such a voice to him from the excellent glory, This is my beloved Son, in whom I am well pleased.
+
+Ver. 17. This is my beloved Son.] {See Trapp on "Matthew 3:17"} {See Trapp on "Matthew 17:5"}
+
+## 1:17 :: wesley
+For he received divine honour and inexpressible glory - Shining from heaven above the brightness of the sun. When there came such a voice from the excellent glory - That is, from God the Father. Matt 17:5.
+
 ## 1:18 :: calvin
 18. In the holy mount. He calls it the holy mount, for the same reason that the ground was called holy where God appeared to Moses. For wherever the Lord comes, as he is the fountain of all holiness, he makes holy all things by the odor of his presence. And by this mode of speaking we are taught, not only to receive God reverently wherever he shews himself, but also to prepare ourselves for holiness, as soon as he comes nigh us, as it was commanded the people when the law was proclaimed on Mount Sinai. And it is a general truth, “Be ye holy, for I am holy, who dwell in the midst of you.” (Leviticus 11:44; 19:2.) 2 Peter 1:19-21 19. We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts: 19. Et habemus firmiorem propheticum sermonem, cui bene facitis attendentes, tanquam lucernae apparenti in caliginoso loco, donee illuceat dies, et lucifer oriatur in cordibus vestris; 20. Knowing this first, that no prophecy of the scripture is of any private interpretation. 20. Hoc primùm cognito, quòd omnis prophetia scripturae privatae (vel, proprii motus) interpretationis non est: 21. For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost. 21. Neque enim voluntate hominis allata est quondam prophetia; sed à Spiritu Sancto impulsi, loquuti sunt sancti Dei homines.
 
@@ -395,6 +1182,31 @@ which came--rather as Greek, "we heard borne from heaven."
 holy mount--as the Transfiguration mount came to be regarded, on account of the manifestation of Christ's divine glory there.
 
 we--emphatical: we, James and John, as well as myself.
+
+## 1:18 :: poole
+We; I, and James, and John.
+
+Heard: the apostle avoucheth himself to have been an ear-witness, as well as eye-witness, of Christ’s glory, hereby intimating that there was as much certainty of the gospel, even in a human way, as could possibly be obtained of any thing that is done in the world, seeing men can be humanly certain of nothing more than of what they perceive by their senses: compare 1Jo 1:1,3.
+
+The holy mount; so called, not because of any inherent holiness in it, but because of the extraordinary manifestation of God’s presence there; in the same sense as the ground is called holy where God appeared to Moses and to Joshua, Exo 3:5; Jos 5:15.
+
+## 1:18 :: barnes
+And this voice which came from heaven we heard - To wit, Peter, and James, and John.
+
+When we were with him in the holy mount - Called “holy” on account of the extraordinary manifestation of the Redeemer’s glory there. It is not certainly known what mountain this was, but it has commonly been supposed to be Mount Tabor. See the notes at Mat 17:1.
+
+## 1:18 :: clarke
+Verse 18. And this voice - we heard] That is, himself, James, and John heard it, and saw this glory; for these only were the εποπται, beholders, on the holy mount. It is worthy of remark that our blessed Lord, who came to give a new law to mankind, appeared on this holy mount with splendour and great glory, as God did when he came on the holy mount, Sinai, to give the old law to Moses. And when the voice came from the excellent glory, This is my Son, the beloved One, in whom I have delighted; hear him: the authority of the old law was taken away. Neither Moses nor Elijah, the law nor the prophets, must tabernacle among men, as teaching the whole way of salvation, and affording the means of eternal life; these things they had pointed out, but these things they did not contain; yet the fulfilment of their types and predictions rendered their declarations more firm and incontestable. See below.
+
+## 1:18 :: trapp
+18 And this voice which came from heaven we heard, when we were with him in the holy mount.
+
+Ver. 18. When we were with him] Witnesses of his glory, and the same were shortly after witnesses of his agony. Envy not the gifts or honours of others, since they have them upon no other terms than to undergo the sorer trials.
+
+In the holy mount] Holy for the while, as are our churches, during the public assemblies, viz. with a relative, not an inherent holiness.
+
+## 1:18 :: wesley
+And we - Peter, James, and John. St. John was still alive. Being with him in the holy mount - Made so by that glorious manifestation, as mount Horeb was of old, Exod 3:4,5.
 
 ## 1:19 :: calvin
 19. We have also. He now shews that the truth of the gospel is founded on the oracles of the prophets, lest they who embraced it should hesitate to devote themselves wholly to Christ: for they who waver cannot be otherwise than remiss in their minds. But when he says, “We have,” he refers to himself and other teachers, as well as to their disciples. The apostles had the prophets as the patrons of their doctrine; the faithful also sought from them a confirmation of the gospel. I am the more disposed to take this view, because he speaks of the whole Church, and makes himself one among others. At the same time, he refers more especially to the Jews, who were well acquainted with the doctrine of the prophets. And hence, as I think, he calls their word more sure or firmer For they who take the comparative for a positive, that is, “more sure,” for “sure,” do not sufficiently consider the whole context. The sense also is a forced one, when it is said to be “more sure,” because God really completed what he had promised concerning his Son. For the truth of the gospel is here simply proved by a twofold testimony, — that Christ had been highly approved by the solemn declaration of God, and, then, that all the prophecies of the prophets confirmed the same thing. But it appears at first sight strange, that the word of the prophets should be said to be more sure or firmer than the voice which came from the holy mouth of God himself; for, first, the authority of God's word is the same from the beginning; and, secondly, it was more confirmed than previously by the coming of Christ. But the solution of this knot is not difficult: for here the Apostle had a regard to his own nation, who were acquainted with the prophets, and their doctrine was received without any dispute. As, then, it was not doubted by the Jews but that all the things which the prophets had taught, came from the Lord, it is no wonder that Peter said that their word was more sure. Antiquity also gains some reverence. There are, besides, some other circumstances which ought to be noticed; particularly, that no suspicion could be entertained as to those prophecies in which the kingdom of Christ had so long before been predicted. The question, then, is not here, whether the prophets deserve more credit than the gospel; but Peter regarded only this, to shew how much deference the Jews paid to those who counted the prophets as God's faithful ministers, and had been brought up from childhood in their school. Whereunto ye do well. This passage is, indeed, attended with some more difficulty; for it may be asked, what is the day which Peter mentions? To some it seems to be the clear knowledge of Christ, when men fully acquiesce in the gospel; and the darkness they explain as existing, when they, as yet, hesitate in suspense, and the doctrine of the gospel is not received as indubitable; as though Peter praised those Jews who were searching for Christ in the Law and the Prophets, and were advancing, as by this preceding light towards Christ, the Sun of righteousness, as they were praised by Luke, who, having heard Paul preaching, searched the Scripture to know whether what he said was true. (Acts 17:11) But in this view there is, first, an inconsistency, because it thus seems that the use of the prophecies is confined to a short time, as though they would be superfluous when the gospel-light is seen. Were one to object and say, that this does not necessarily follow, because until does not always denote the end.
@@ -426,6 +1238,69 @@ day star--Greek, the morning star," as Rev 22:16. The Lord Jesus.
 
 in your hearts--Christ's arising in the heart by His Spirit giving full assurance, creates spiritually full day in the heart, the means to which is prayerfully giving heed to the word. This is associated with the coming of the day of the Lord, as being the earnest of it. Indeed, even our hearts shall not fully realize Christ in all His unspeakable glory and felt presence, until He shall come (Mal 4:2). Isa 66:14-15, "When you see this, your heart shall rejoice . . . For, behold, the Lord will come." However, TREGELLES' punctuation is best, "whereunto ye do well to take heed (as unto a light shining in a dark place, until the day have dawned and the morning star arisen) in your hearts." For the day has already dawned in the heart of believers; what they wait for is its visible manifestation at Christ's coming.
 
+## 1:19 :: poole
+Peter having proved the certainty of the evangelical doctrine, by their testimony that had seen Christ’s glory in his transfiguration, and heard the Father’s testimony of him, now proves the same by the testimony of the prophets under the Old Testament, and calls the
+
+word of prophecy a more sure word, comparing it either:
+
+1. With the voice from heaven, than which he calls the word of prophecy more firm or sure, not in respect of truth, (which was equal in both), but in respect of the manner of its revelation; the voice from heaven being transient, and heard only by three apostles; whereas the word of prophecy was not only received by the prophets from God, but by his command committed to writing, confirmed by a succession of their fellow prophets in their several generations, and approved by Christ himself, and by him preferred before miracles themselves, Luk 16:29,31. Or:
+
+2. With the testimony of Peter and the other two apostles concerning that voice which came to Christ, than which testimony the word of prophecy is said to be more sure; not simply and in itself, but in respect of those to whom the apostle wrote; it was more firm in their minds who had received it; or, more sure as to them that were Jews, and had so fully entertained the writings of the prophets, and had them in so great veneration, being confirmed by the consent of so many ages; whereas the testimony of these apostles did not so fully appear to them to be Divine, as not being heretofore expressed in Scripture.
+
+Whereunto ye do well that ye take heed; i.e. that ye search and study it, subject your consciences to the power of it, and order your conversations according to it.
+
+A light; or, lamp, to which the word is often compared, Psa 119:105; Pro 6:23; because, as a lamp or candle lighted dispels the darkness, and gives light to those that are in the house or room where it is; so the word gives light to all that are in God’s house, as the church is called, 1Ti 3:15.
+
+A dark place; or, dirty, squalid, because places that have no light are usually filthy; the dirt which is not seen is not removed.
+
+Until the day dawn, and the day star arise in your hearts; either,
+
+1. The last day, called the day by way of excellency, because when it once begins it will never end, and will be all light without any darkness: and then what is said of the word of prophecy is to be understood of the whole Scripture; and the sense is, that whereas the whole time of this life is but a kind of night of error and ignorance, God hath set up his candle, given us the light of the Scripture to guide us and lead us, till we come to the glorious light of the future life, in which we shall have no need of the light of the Scripture to direct us, but shall see God as he is, and face to face, 1Co 13:12. According to this exposition, the dawning of the day, and the day-star arising, do not signify different parts of the same day, but rather the whole day, as opposed to that darkness which would totally overspread us, were it not for the light the word affords us: our minds of themselves are dark, in them the light of the word shines, and dispels the darkness by degrees, according as the Spirit gives us more understanding of it; but yet the darkness will not be wholly removed, till the day of eternal life dawn upon us, and the day-star of the perfect knowledge of God in the beatifical vision arise in our hearts. Or:
+
+2. By the day dawning, and the day-star arising, may be understood a more full, clear, and explicit knowledge of Christ, and the mysteries of the gospel; and then this relates particularly to the prophecies of The Old Testament; and, as Paul calls the times of the Old Testament a night, Rom 13:12, as being a time of darkness and shadows, in comparison of the light and knowledge of Christ under the New Testament; so Peter here compares the writings of the prophets to a candle, which gives some, but less light, and the preaching of the gospel to the dawning day, and day-star arising; and commends these Christian Jews to whom he wrote, for making use of and attending to even this lesser light, till they attained to greater degrees of illumination, and the day-star of a more full and clear knowledge of Christ, as revealed in the gospel, did arise in their hearts. This exposition is favoured by Act 17:11; they there, and so the Jewish converts here, did search the Scriptures, to see if the things spoken by the apostles did agree with what was before written by the prophets; and as they there, so these here, are commended for their diligence in so doing, and intimation given them, that they must attend to the light of the Old Testament prophecies, till they were thereby led into a greater knowledge and understanding of the gospel revelation.
+
+## 1:19 :: barnes
+We have also a more sure word of prophecy - That is, a prophecy pertaining to the coming of the Lord Jesus; for that is the point under discussion. There has been considerable diversity of opinion in regard to the meaning of this passage. Some have supposed that the apostle, when he says, “a more sure word,” did not intend to make any comparison between the miracle of the transfiguration and prophecy, but that he meant to say merely that the word of prophecy was very sure, and could certainly be relied on. Others have supposed that the meaning is, that the prophecies which foretold his coming into the world having been confirmed by the fact of his advent, are rendered more sure and undoubted than when they were uttered, and may now be confidently appealed to. So Rosenmuller, Benson, Macknight, Clarke, Wetstein, and Grotius. Luther renders it, “we have a firm prophetic word;” omitting the comparison.
+
+A literal translation of the passage would be,” and we have the prophetic word more firm.” If a comparison is intended, it may be either that the prophecy was more sure than the fables referred to in 2Pe 1:16; or than the miracle of the transfiguration; or than the word which was heard in the holy mount; or than the prophecies even in the time when they were first spoken. If such a comparison was designed, the most obvious of these interpretations would be, that the prophecy was more certain proof than was furnished in the mount of transfiguration. But it seems probable that no comparison was intended, and that the thing on which Peter intended to fix the eye was not that the prophecy was a better evidence respecting the advent of the Messiah than other evidences, but that it was a strong proof which demanded their particular attention, as being of a firm and decided character. There can be no doubt that the apostle refers here to what is contained in the Old Testament; for, in 2Pe 1:21, he speaks of the prophecy as that which was spoken “in old time, by men that were moved by the Holy Ghost.” The point to which the prophecies related, and to which Peter referred, was the great doctrine respecting the coming of the Messiah, embracing perhaps all that pertained to his work, or all that he designed to do by his advent.
+
+They had had one illustrious proof respecting his advent as a glorious Saviour by his transfiguration on the mount; and the apostle here says that the prophecies abounded with truths on these points, and that they ought to give earnest heed to the disclosures which they made, and to compare them diligently with facts as they occurred, that they might be confirmed more and more in the truth. If, however, as the more obvious sense of this passage seems to be, and as many suppose to be the correct interpretation (see Doddridge, in loc., and Professor Stuart, on the Canon of the Old Testament, p. 329), it means that the prophecy was more sure, more steadfast, more to be depended on than even what the three disciples had seen and heard in the mount of transfiguration, this may be regarded as true in the following respects:
+
+(1) The prophecies are numerous, and by their number they furnish a stronger proof than could be afforded by a single manifestation. however clear and glorious.
+
+(2) They were “recorded,” and might be the subject of careful comparison with the events as they occurred.
+
+(3) They were written long beforehand, and it could not be urged that the testimony which the prophets bore was owing to any illusion on their minds, or to any agreement among the different writers to impose on the world. Though Peter regarded the testimony which he and James and John bore to the glory of the Saviour, from what they saw on the holy mount, as strong and clear confirmation that he was the Son of God, yet he could not but be aware that it might be suggested by a caviller that they might have agreed to impose on others, or that they might have been dazzled and deceived by some natural phenomenon occurring there. Compare Kuinoel on Mat 17:1, following.
+
+(4) Even supposing that there was a miracle in the case, the evidence of the prophecies, embracing many points in the same general subject, and extending through a long series of years, would be more satisfactory than any single miracle whatever. See Doddridge, in loc. The general meaning is, that the fact that he had come as the Messiah was disclosed in the mount by such a manifestation of his glory, and of what he would be, that they who saw it could not doubt it; the same thing the apostle says was more fully shown also in the prophecies, and these prophecies demanded their close and prolonged attention.
+
+Whereunto ye do well that ye take heed - They are worthy of your study, of your close and careful investigation. There is perhaps no study more worthy of the attention of Christians than that of the prophecies.
+
+As unto a light that shineth in a dark place - That is, the prophecies resemble a candle, lamp, or torch, in a dark room, or in an obscure road at night. They make objects distinct which were before unseen; they enable us to behold many things which would be otherwise invisible. The object of the apostle in this representation seems to have been, to state that the prophecies do not give a perfect light, or that they do not remove all obscurity, but that they shed some light on objects which would otherwise be entirely dark, and that the light which they furnished was so valuable that we ought by all means to endeavor to avail ourselves of it. Until the day shall dawn, and we shall see objects by the clear light of the sun, they are to be our guide. A lamp is of great value in a dark night, though it may not disclose objects so clearly as the light of the sun. But it may be a safe and sure guide; and a man who has to travel in dark and dangerous places, does well to “take heed” to his lamp.
+
+Until the day dawn - Until you have the clearer light which shall result from the dawning of the day. The reference here is to the morning light as compared with a lamp; and the meaning is, that we should attend to the light furnished by the prophecies until the truth shall be rendered more distinct by the events as they shall actually be disclosed - until the brighter light which shall be shed on all things by the glory of the second advent of the Saviour, and the clearing up of what is now obscure in the splendors of the heavenly world. The point of comparison is between the necessary obscurity of prophecy, and the clearness of events when they actually occur - a difference like that which is observable in the objects around us when seen by the shining of the lamp and by the light of the sun. The apostle directs the mind onward to a period when all shall be clear - to that glorious time when the Saviour shall return to receive his people to himself in that heaven where all shall be light. Compare Rev 21:23-25; Rev 22:5. Meantime we should avail ourselves of all the light which we have, and should apply ourselves diligently to the study of the prophecies of the Old Testament which are still unfulfilled, and of those in the New Testament which direct the mind onward to brighter and more glorious scenes than this world has yet witnessed. In our darkness they are a cheering lamp to guide our feet, till that illustrious day shall dawn. Compare the notes at 1Co 13:9-10.
+
+And the day-star - The morning star - the bright star that at certain periods of the year leads on the day, and which is a pledge that the morning is about to dawn. Compare Rev 2:28; Rev 22:16.
+
+Arise in your hearts - on your hearts; that is, sheds its beams on your hearts. Until you see the indications of that approaching day in which all is light. The period referred to here by the approaching day that is to diffuse this light, is when the Saviour shall return in the full revelation of his glory - the splendor of his kingdom. Then all will be clear. Until that time, we should search the prophetic records, and strengthen our faith, and comfort our hearts, by the predictions of the future glory of his reign. Whether this refers, as some suppose, to his reign on earth, either personally or by the principles of his religion universally prevailing, or, as others suppose, to the brighter revelations of heaven when he shall come to receive his people to himself, it is equally clear that a brighter time than any that has yet occurred is to dawn on our race, and equally true that we should regard the prophecies, as we do the morning star, as the cheering harbinger of day.
+
+## 1:19 :: clarke
+Verse 19. We have also a more sure word of prophecy] εχομεν βεβαιοτεροντονπροφητικονλογον. We have the prophetic doctrine more firm or more confirmed; for in this sense the word βεβαιοω is used in several places in the New Testament. See 1Cor 1:6: Even as the testimony of Christ εβεβαιωθη, was CONFIRMED, among you. 2Pet 1:2; 2Cor 1:21: Now he which stablisheth us, οδεβεβαιωνημας, who CONFIRMETH US. Col 2:7: Rooted and built up in him, and established in the faith, βεβαιουμενοι, CONFIRMED in the faith. Heb 2:3: How shall we escape if we neglect so great salvation ητιςεβεβαιωτη, which was CONFIRMED to us. Heb 6:16: And an oath, ειςβεβαιωσιν, for CONFIRMATION. This is the literal sense of the passage in question; and this sense removes that ambiguity from the text which has given rise to so many different interpretations. Taken according to the common translation, it seems to say that prophecy is a surer evidence of Divine revelation than miracles; and so it has been understood. The meaning of the apostle appears to be this: The law and the prophets have spoken concerning Jesus Christ, and Isaiah has particularly pointed him out in these words: Behold my servant whom I uphold, my CHOSEN IN WHOM MY SOUL DELIGHTETH; I have put my Spirit upon him, and he shall bring forth judgment to the Gentiles; to open the blind eyes, to bring out the prisoners from the prison, and THEM THAT SIT IN DARKNESS out of the prison house, Isa 42:1; Isa 42:7. Now both at his baptism, Mt 3:17, and at his transfiguration, Jesus Christ was declared to be this chosen person, God's only Son, the beloved One in WHOM HE DELIGHTED. The voice, therefore, from heaven, and the miraculous transfiguration of his person, have confirmed the prophetic doctrine concerning him. And to this doctrine, thus confirmed, ye do well to take heed; for it is that light that shines in the dark place-in the Gentile world, as well as among the Jews; giving light to them that sit in darkness, and bringing the prisoners out of the prison house: and this ye must continue to do till the day of his second, last, and most glorious appearing to judge the world comes; and the day star, φωσφορος, this light-bringer, arise in your hearts-manifest himself to your eternal consolation. Or perhaps the latter clause of the verse might be thus understood: The prophecies concerning Jesus, which have been so signally confirmed to us on the holy mount, have always been as a light shining in a dark place, from the time of their delivery to the time in which the bright day of Gospel light and salvation dawned forth, and the Son of righteousness has arisen in our souls, with healing in his rays. And to this all who waited for Christ's appearing have taken heed. The word φωσφορος, phosphorus, generally signified the planet Venus, when she is the morning star; and thus she is called in most European nations.
+
+## 1:19 :: trapp
+19 We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts:
+
+Ver. 19. A more sure word] The authority of the Scriptures is greater than an angel’s voice, of equal command to God’s audible and immediate voice, and of greater perspicuity and certainty to us; for besides inspiration, it is both written and sealed.
+
+As unto a light] As the governor of a ship hath his hand on the stern, his eye on the pole star; so should we on Christ the day star, Revelation 2:28; Revelation 22:12.
+
+Until the day dawn] Till there be a more full gospel light.
+
+And the day star] Christ the star of Jacob, the bright morning star, Revelation 22:16, the Sun of righteousness, Malachi 4:2;
+
+## 1:19 :: wesley
+And we - St. Peter here speaks in the name of all Christians. Have the word of prophecy - The words of Moses, Isaiah, and all the prophets, are one and the same word, every way consistent with itself. St. Peter does not cite any particular passage, but speaks of their entire testimony. More confirmed - By that display of his glorious majesty. To which word ye do well that ye take heed, as to a lamp which shone in a dark place - Wherein there was neither light nor window. Such anciently was the whole world, except that little spot where this lamp shone. Till the day should dawn - Till the full light of the gospel should break through the darkness. As is the difference between the light of a lamp and that of the day, such is that between the light of the Old Testament and of the New. And the morning star - Jesus Christ, Rev 22:16. Arise in your hearts - Be revealed in you.
+
 ## 1:20 :: calvin
 20. Knowing this first. Here Peter begins to shew how our minds are to be prepared, if we really wish to make progress in scriptural knowledge. There may at the same time be two interpretations given, if you read ἐπηλύσεως as some do, which means occurrence, impulse; or, as I have rendered it, interpretation, ἐπιλύσεως. But almost all give this meaning, that we ought not to rush on headlong and rashly when we read Scripture, confiding in our own understanding. They think that a confirmation of this follows, because the Spirit, who spoke by the prophets, is the only true interpreter of himself. This explanation contains a true, godly, and useful doctrine, that then only are the prophecies read profitably, when we renounce the mind and feelings of the flesh, and submit to the teaching of the Spirit, but that it is an impious profanation of it; when we arrogantly rely on our own acumen, deeming that sufficient to enable us to understand it, though the mysteries contain things hidden to our flesh, and sublime treasures of life far surpassing our capacities. And this is what we have said, that the light which shines in it, comes to the humble alone. But the Papists are doubly foolish, when they conclude from this passage, that no interpretation of a private man ought to be deemed authoritative. For they pervert what Peter says, that they may claim for their own councils the chief right of interpreting Scripture; but in this they act indeed childishly; for Peter calls interpretation private, not that of every individual, in order to prohibit each one to interpret; but he shews that whatever men bring of their own is profane. Were, then, the whole world unanimous, and were the minds of all men united together, still what would proceed from them, would be private or their own; for the word is here set in opposition to divine revelation; so that the faithful, inwardly illuminated by the Holy Spirit, acknowledge nothing but what God says in his word. However, another sense seems to me more simple, that Peter says that Scripture came not from man, or through the suggestions of man. For thou wilt never come well prepared to read it, except thou bringest reverence, obedience, and docility; but a just reverence then only exists when we are convinced that God speaks to us, and not mortal men. Then Peter especially bids us to believe the prophecies as the indubitable oracles of God, because they have not emanated from men's own private suggestions. To the same purpose is what immediately follows, —
 
@@ -448,6 +1323,49 @@ is of any private interpretation: not that this is levelled against the right of
 first--the foremost consideration in studying the word of prophecy. Laying it down as a first principle never to be lost sight of.
 
 is--Greek, not the simple verb, to be, but to begin to be, "proves to be," "becometh." No prophecy is found to be the result of "private (the mere individual writer's uninspired) interpretation" (solution), and so origination. The Greek noun epilusis, does not mean in itself origination; but that which the sacred writer could not always fully interpret, though being the speaker or writer (as Pe1 1:10-12 implies), was plainly not of his own, but of God's disclosure, origination, and inspiration, as Peter proceeds to add, "But holy men . . . spake (and afterwards wrote) . . . moved by the Holy Ghost": a reason why ye should "give" all "heed" to it. The parallelism to Pe2 1:16 shows that "private interpretation," contrasted with "moved by the Holy Ghost," here answers to "fables devised by (human) wisdom," contrasted with "we were eye-witnesses of His majesty," as attested by the "voice from God." The words of the prophetical (and so of all) Scripture writers were not mere words of the individuals, and therefore to be interpreted by them, but of "the Holy Ghost" by whom they were "moved." "Private" is explained, Pe2 1:21, "by the will of man" (namely, the individual writer). In a secondary sense the text teaches also, as the word is the Holy Spirit's, it cannot be interpreted by its readers (any more than by its writers) by their mere private human powers, but by the teaching of the Holy Ghost (Joh 16:14). "He who is the author of Scripture is its supreme interpreter" [GERHARD]. ALFORD translates, "springs not out of human interpretation," that is, is not a prognostication made by a man knowing what he means when he utters it, but," &c. (Joh 11:49-52). Rightly: except that the verb is rather, doth become, or prove to be. It not being of private interpretation, you must "give heed" to it, looking for the Spirit's illumination "in your hearts" (compare Note, see on Pe2 1:19).
+
+## 1:20 :: poole
+Knowing this first; either, principally and above other things, as being most worthy to be known; or, knowing this as the first principle of faith, or the first thing to be believed.
+
+That no prophecy of the Scripture is of any private interpretation: the Greek word here used may be rendered, either:
+
+1. As our translators do, interpretation, or explication; and then the meaning is, not that private men are not to interpret the Scripture, only refer all to the church; but that no man nor company of men, no church nor public officers, are to interpret the Scripture of their own heads, according to their own minds, so as to make their private sense be the sense of the Scripture, but to seek the understanding of it from God, who shows them the meaning of the word in the word itself, (the more obscure places being expounded by the more clear), and by his Spirit leads believers, in their searching the Scripture, into the understanding of his mind in it: God himself being the author of the word, as 2Pe 1:21, is the best interpreter of it. Or:
+
+2. Mission or dismission; a metaphor taken from races, where they that ran were let loose from the stage where the race began, that they might run their course. The prophets in the Old Testament are said to run, as being God’s messengers, Jer 23:21, and God is said to send them, Eze 13:6,7. And then this doth not immediately concern the interpretation of the Scripture, but the first revelation of it, spoken of in the next verse; and the question is not: Who hath authority to interpret the Scripture now written? But: What authority the penmen had to write it? And consequently, what respect is due to it? And why believers are so carefully to take heed to it? And then the meaning is, that it is the first principle of our faith, that the Scripture is not of human invention, but Divine inspiration; that the prophets wrote not their own private sense in it, but the mind of God; and at his command, not their own pleasure.
+
+## 1:20 :: barnes
+Knowing this first - Bearing this steadily in mind as a primary and most important truth.
+
+That no prophecy of the Scripture - No prophecy contained in the inspired records. The word “scripture” here shows that the apostle referred particularly to the prophecies recorded in the Old Testament. The remark which he makes about prophecy is general, though it is designed to bear on a particular class of the prophecies.
+
+Is of any private interpretation - The expression here used (ἰδίας ἐπιλύσεως idias epiluseōs) has given rise to as great a diversity of interpretation, and to as much discussion, as perhaps any phrase in the New Testament; and to the present time there is no general agreement among expositors as to its meaning. It would be foreign to the design of these notes, and would be of little utility, to enumerate the different interpretations which have been given of the passage, or to examine them in detail. It will be sufficient to remark, preparatory to endeavoring to ascertain the true sense of the passage, that some have held that it teaches that no prophecy can be interpreted of itself, but can be understood only by comparing it with the event; others, that it teaches that the prophets did not themselves understand what they wrote, but were mere passive organs under the dictation of the Holy Spirit to communicate to future times what they could not themselves explain; others, that it teaches that “no prophecy is of self-interpretation,” (Horsley;) others, that it teaches that the prophecies, besides having a literal signification, have also a hidden and mystical sense which cannot be learned from the prophecies themselves, but is to be perceived by a special power of insight imparted by the Holy Spirit, enabling men to understand their recondite mysteries.
+
+It would be easy to show that some of these opinions are absurd, and that none of them are sustained by the fair interpretation of the language used, and by the drift of the passage. The more correct interpretation, as it seems to me, is that which supposes that the apostle teaches that the truths which the prophets communicated were not originated by themselves; were not of their own suggestion or invention; were not their own opinions, but were of higher origin, and were imparted by God; and according to this the passage may be explained, “knowing this as a point of first importance when you approach the prophecies, or always bearing this in mind, that it is a great principle in regard to the prophets, that what they communicated “was not of their own disclosure;” that is, was not revealed or originated by them.” That this is the correct interpretation will be apparent from the following considerations:
+
+(1) It accords with the design of the apostle, which is to produce an impressive sense of the importance and value of the prophecies, and to lead those to whom he wrote to study them with diligence. This could be secured in no way so well as by assuring them that the writings which he wished them to study did not contain truths originated by the human mind, but that they were of higher origin.
+
+(2) This interpretation accords with what is said in the following verse, and is the only one of all those proposed that is consistent with that, or in connection with which that verse will have any force. In that verse 2Pe 1:21, a reason is given for what is said here: “For (γὰρ gar) the prophecy came not in old time “by the will of man,”” etc. But this can be a good reason for what is said here only on the supposition that the apostle meant to say that what they communicated was not originated by themselves; that it was of a higher than human origin; that the prophets spake “as they were moved by the Holy Ghost.” This fact was a good reason why they should show profound respect for the prophecies, and study them with attention. But how could the fact that “they were moved by the Holy Ghost” be a reason for studying them, if the meaning here is that the prophets could not understand their own language, or that the prophecy could be understood only by the event, or that the prophecy had a double meaning, etc.? If the prophecies were of Divine origin, then “that” was a good reason why they should be approached with reverence, and should be profoundly studied.
+
+(3) This interpretation accords as well, to say the least, with the fair meaning of the language employed, as either of the other opinions proposed. The word rendered “interpretation” (ἐπίλυσις epilusis) occurs nowhere else in the New Testament. It properly means “solution” (Robinson’s Lexicon), “disclosure,” (Prof. Stuart on the Old Testament, p. 328,) “making free (Passow,)” with the notion that what is thus released or loosed was before bound, entangled obscure. The verb from which this word is derived (ἐπιλύω epiluō) means, “to let loose upon,” as dogs upon a hare, (Xen. Mem. 7, 8; ib 9, 10;) to loose or open letters; to loosen a band; to loose or disclose a riddle or a dark saying, and then to enlighten, illustrate, etc. - Passow. It is twice used in the New Testament. Mar 4:34, “he expounded all things to his disciples”; Act 19:39, “It shall be determined in a lawful assembly.”
+
+The verb would be applicable to loosing anything which is bound or confined, and thence to the explanation of a mysterious doctrine or a parable, or to a disclosure of what was before unknown. The word, according to this, in the place before us, would mean the disclosure of what was before bound, or retained, or unknown; either what had never been communicated at all, or what had been communicated obscurely; and the idea is, “no prophecy recorded in the Scripture is of, or comes from, any exposition or disclosure of the will and purposes of God by the prophets themselves.” It is not a thing of their own, or a private matter originating with themselves, but it is to be traced to a higher source. If this be the true interpretation, then it follows that the prophecies are to be regarded as of higher than any human origin; and then, also, it follows that this passage should not be used to prove that the prophets did not understand the nature of their own communications, or that they were mere unconscious and passive instruments in the hand of God to make known his will. Whatever may be the truth on those points, this passage proves nothing in regard to them, any mare than the fact that a minister of religion now declares truth which he did not originate, but which is to be traced to God as its author, proves that he does not understand what he himself says. It follows, also, that this passage cannot be adduced by the Papists to prove that the people at large should not have free access to the word of God, and should not be allowed to interpret it for themselves. It makes no affirmation on that point, and does not even contain any “principle” of which such a use can be made; for:
+
+(1) Whatever it means, it is confined to “prophecy;” it does not embrace the whole Bible.
+
+(2) Whatever it means, it merely states a fact; it does not enjoin a duty. It states, as a fact, that there was something about the prophecies which was not of private solution, but it does not state that it is the duty of the church to prevent any private explanation or opinion even of the prophecies.
+
+(3) It says nothing about “the church” as empowered to give a public or authorized interpretation of the prophecies. There is not a hint, or an intimation of any kind, that the church is intrusted with any such power whatever. There never was any greater perversion of a passage of Scripture than to suppose that this teaches that any class of people is not to have free access to the Bible. The effect of the passage, properly interpreted, should be to lead us to study the Bible with profound reverence, as having a higher than any human origin, not to turn away from it as if it were unintelligible, nor to lead us to suppose that it can be interpreted only by one class of men. The fact that it discloses truths which the human mind could not of itself have originated, is a good reason for studying it with diligence and with prayer - not for supposing that it is unlawful for us to attempt to understand it; a good reason for reverence and veneration for it - not for sanctified neglect.
+
+## 1:20 :: clarke
+Verse 20. Knowing this first] Considering this as a first principle, that no prophecy of the Scripture, whether that referred to above, or any other, is of any private interpretation-proceeds from the prophet's own knowledge or invention, or was the offspring of calculation or conjecture. The word επιλυσις signifies also impetus, impulse; and probably this is the best sense here; not by the mere private impulse of his own mind.
+
+## 1:20 :: trapp
+20 Knowing this first, that no prophecy of the scripture is of any private interpretation.
+
+Ver. 20. Of any private interpretation] That is, of human interpretation: private is not here opposed to public, but to divine, or to the Holy Ghost. The old prophet may bring a man into the lion’s mouth, by telling him of an angel that spake to him. How many have we in these days that dream their Midianitish dreams, and then tell it for gospel to their neighhours!
+
+## 1:20 :: wesley
+Ye do well, as knowing this, that no scripture prophecy is of private interpretation - It is not any man's own word. It is God, not the prophet himself, who thereby interprets things till then unknown.
 
 ## 1:21 :: calvin
 But holy men of God spake as they were moved by the Holy Ghost. They did not of themselves, or according to their own will, foolishly deliver their own inventions. The meaning is, that the beginning of right knowledge is to give that credit to the holy prophets which is due to God. He calls them the holy men of God, because they faithfully executed the office committed to them, having sustained the person of God in their ministrations. He says that they were — not that they were bereaved of mind, (as the Gentiles imagined their prophets to have been,) but because they dared not to announce anything of their own, and obediently followed the Spirit as their guide, who ruled in their mouth as in his own sanctuary. Understand by prophecy of Scripture that which is contained in the holy Scriptures. CHAPTER 2 2 Peter 2:1-3 1. But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction. 1. Fuerunt autem et falsi prophetae in populo, sicuti et inter vos erunt falsi doctores, qui subinducent sectas perditionis, et etiam Dominum qui eos redemit abnegantes, accersentes sibi celerem interitum. 2. And many shall follow their pernicious ways; by reason of whom the way of truth shall be evil spoken of. 2. Et multi sequentur eorum exitia, per quos via veritatis blasphemabitur; 3. And through covetousness shall they with feigned words make merchandise of you: whose judgment now of a long time lingereth not, and their damnation slumbereth not. 3. Et in avaritia fictis sermonibus de vobis negotiabuntur; quorum judicium pridem non cessat, et quorum perditio non dormitat.
@@ -481,6 +1399,47 @@ moved--Greek, "borne" (along) as by a mighty wind: Act 2:2, "rushing (the same G
 
 Next: 2 Peter Chapter 2
 
+## 1:21 :: poole
+The prophecy; the prophetical writings, or word of prophecy, 2Pe 1:19.
+
+Came not in old time by the will of man; the prophets spake not of themselves what and when they pleased.
+
+But holy men of God; prophets, called men of God, 1Sa 2:27; 9:6; 1Ki 17:18, and elsewhere. They are here called holy, not only because of their lives, wherein they were examples to others, but because they were the special instruments of the Holy Ghost, who sanctified them to the work of preaching, and penning what he dictated to them.
+
+Spake as they were moved; or, carried out, or acted, i.e. elevated above their own natural abilities. This may imply the illumination of their minds with the knowledge of Divine mysteries, the gift of infallibility, that they might not err, of prophecy, to foretell things to come, and a peculiar instinct of
+
+the Holy Ghost, whereby they were moved to preach or write.
+
+## 1:21 :: barnes
+For the prophecy came not in old time - Margin, or, “at any.” The Greek word (ποτὲ pote) will bear either construction. It would be true in either sense, but the reference is particularly to the recorded prophecies in the Old Testament. What was true of them, however, is true of all prophecy, that it is not by the will of man. The word “prophecy” here is without the article, meaning prophecy in general - all that is prophetic in the Old Testament; or, in a more general sense still, all that the prophets taught, whether relating to future events or not.
+
+By the will of man - It was not of human origin; not discovered by the human mind. The word “will,” here seems to be used in the sense of “prompting” or “suggestion;” men did not speak by their own suggestion, but as truth was brought to them by God.
+
+But holy men of God - Pious men commissioned by God, or employed by him as his messengers to mankind.
+
+Spake as they were moved by the Holy Ghost - Compare 2Ti 3:16. The Greek phrase here (ὑπὸ Πνεύματος Ἁγίου φερόμενος hupo Pneumatos Hagiou pheromenos) means “borne along, moved, influenced” by the Holy Ghost. The idea is, that in what they spake they were “carried along” by an influence from above. They moved in the case only as they were moved; they spake only as the influence of the Holy Ghost was upon them. They were no more self-moved than a vessel at sea is that is impelled by the wind; and as the progress made by the vessel is to be measured by the impulse bearing upon it, so the statements made by the prophets are to be traced to the impulse which bore upon their minds. They were not, indeed, in all respects like such a vessel, but only in regard to the fact that all they said as prophets was to be traced to the foreign influence that bore upon their minds.
+
+There could not be, therefore, a more decided declaration than this in proof that the prophets were inspired. If the authority of Peter is admitted, his positive and explicit assertion settles the question. if this be so, also, then the point with reference to which he makes this observation is abundantly confirmed, that the prophecies demand our earnest attention, and that we should give all the heed to them which we would to a light or lamp when traveling in a dangerous way, and in a dark night. In a still more general sense, the remark here made may also be applied to the whole of the Scriptures. We are in a dark world. We see few things clearly; and all around us, on a thousand questions, there is the obscurity of midnight. By nature there is nothing to cast light on those questions, and we are perplexed, bewildered, embarrassed. The Bible is given to us to shed light on our way.
+
+It is the only light which we have respecting the future, and though it does not give all the information which we might desire in regard to what is to come, yet it gives us sufficient light to guide us to heaven. It teaches us what it is necessary to know about God, about our duty, and about the way of salvation, in order to conduct us safely; and no one who has committed himself to its direction, has been suffered to wander finally away from the paths of salvation. It is, therefore, a duty to attend to the instructions which the Bible imparts, and to commit ourselves to its holy guidance in our journey to a better world: for soon, if we are faithful to its teachings, the light of eternity will dawn upon us, and there, amidst its cloudless splendor, we shall see as we are seen, and know as we are known; then we shall “need no candle, neither light of the sun; for the Lord God shall give us light, and we shall reign forever and ever.” Compare Rev 21:22-24; Rev 22:5.
+
+## 1:21 :: clarke
+Verse 21. For the prophecy came not in old time] That is, in any former time, by the will of man-by a man's own searching, conjecture, or calculation; but holy men of God-persons separated from the world, and devoted to God's service, spake, moved by the Holy Ghost. So far were they from inventing these prophetic declarations concerning Christ, or any future event, that they were φερομενοι, carried away, out of themselves and out of the whole region, as it were, of human knowledge and conjecture, by the Holy Ghost, who, without their knowing any thing of the matter, dictated to them what to speak, and what to write; and so far above their knowledge were the words of the prophecy, that they did not even know the intent of those words, but searched what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. See 1Pet 1:11-12, and the notes there.
+
+1. As the writer of this epistle asserts that he was on the holy mount with Christ when he was transfigured, he must be either Peter, James, or John, for there was no other person present on that occasion except Moses and Elijah, in their glorious bodies. The epistle was never attributed to James nor John; but the uninterrupted current, where its Divine inspiration was granted, gave it to Peter alone. See the preface.
+
+2. It is not unfrequent for the writers of the New Testament to draw a comparison between the Mosaic and Christian dispensations; and the comparison generally shows that, glorious as the former was, it had no glory in comparison of the glory that excelleth. St. Peter seems to touch here on the same point; the Mosaic dispensation, with all the light of prophecy by which it was illustrated, was only as a lamp shining in a dark place. There is a propriety and delicacy in this image that are not generally noticed: a lamp in the dark gives but a very small portion of light, and only to those who are very near to it; yet it always gives light enough to make itself visible, even at a great distance; though it enlightens not the space between it and the beholder, it is still literally the lamp shining in a dark place. Such was the Mosaic dispensation; it gave a little light to the Jews, but shone not to the Gentile world, any farther than to make itself visible. This is compared with the Gospel under the emblem of daybreak, and the rising of the sun. When the sun is even eighteen degrees below the horizon daybreak commences, as the rays of light begin then to diffuse themselves in our atmosphere, by which they are reflected upon the earth. By this means a whole hemisphere is enlightened, though but in a partial degree; yet this increasing every moment, as the sun approaches the horizon, prepares for the full manifestation of his resplendent orb: so the ministry of John Baptist, and the initiatory ministry of Christ himself, prepared the primitive believers for his full manifestation on the day of pentecost and afterwards. Here the sun rose in his strength, bringing light, heat, and life to all the inhabitants of the earth. So far, then, as a lantern carried in a dark night differs from and is inferior to the beneficial effects of daybreak, and the full light and heat of a meridian sun; so far was the Mosaic dispensation, in its beneficial effects, inferior to the Christian dispensation.
+
+3. Perhaps there is scarcely any point of view in which we can consider prophecy which is so satisfactory and conclusive as that which is here stated; that is, far from inventing the subject of their own predictions, the ancient prophets did not even know the meaning of what themselves wrote. They were carried beyond themselves by the influence of the Divine Spirit, and after ages were alone to discover the object of the prophecy; and the fulfilment was to be the absolute proof that the prediction was of God, and that it was of no private invention-no discovery made by human sagacity and wisdom, but by the especial revelation of the all-wise God. This is sufficiently evident in all the prophecies which have been already fulfilled, and will be equally so in those yet to be fulfilled; the events will point out the prophecy, and the prophecy will be seen to be fulfilled in that event.
+
+## 1:21 :: trapp
+21 For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.
+
+Ver. 21. As they were moved] φερομενοι. Forcibly moved, acted, carried out of themselves to say and do what God would have them.
+
+## 1:21 :: wesley
+For prophecy came not of old by the will of man - Of any mere man whatever. But the holy men of God - Devoted to him, and set apart by him for that purpose, spake and wrote. Being moved - Literally, carried. They were purely passive therein.
+
 ## 2:1 :: calvin
 1. But there were. As weak consciences are usually very grievously and dangerously shaken, when false teachers arise, who either corrupt or mutilate the doctrine of faith, it was necessary for the Apostle, while seeking to encourage the faithful to persevere, to remove out of the way an offense of this kind. He, moreover, comforted those to whom he was writing, and confirmed them by this argument, that God has always tried and proved his Church by such a temptation as this, in order that novelty might not disturb their hearts. “Not different,” he says, “will be the condition of the Church under the gospel, from what it was formerly under the law; false prophets disturbed the ancient Church; the same thing must also be expected by us.” It was necessary expressly to shew this, because many imagined that the Church would enjoy tranquillity under the rein of Christ; for as the prophets had promised that at his coming there would be real peace, the highest degree of heavenly wisdom, and the full restoration of all things, they thought that the Church would be no more exposed to any contests. Let us then remember that the Spirit of God hath once for all declared, that the Church shall never be free from this intestine evil; and let this likeness be always borne in mind, that the trial of our faith is to be similar to that of the fathers, and for the same reason — that in this way it may be made evident, whether we really love God, as we find it written in Deuteronomy 13:3. But it is not necessary here to refer to every example of this kind; it is enough, in short, to know that, like the fathers, we must contend against false doctrines, that our faith ought by no means to be shaken on account of discords and sects, because the truth of God shall remain unshaken notwithstanding the violent agitations by which Satan strives often to upset all things. Observe also, that no one time in particular is mentioned by Peter, when he says there shall be false teachers, but that all ages are included; for he makes here a comparison between Christians and the ancient people. We ought, then, to apply this truth to our own time, lest, when we see false teachers rising up to oppose the truth of God, this trial should break us down. But the Spirit reminds us, in order that we may take the more heed; and to the same purpose is the whole description which follows. He does not, indeed, paint each sect in its own colors, but particularly refers to profane men who manifested contempt towards God. The advice, indeed, is general, that we ought to beware of false teachers; but, at the same time, he selected one kind of such from whom the greater danger arose. What is said here will hereafter become more evident from the words of Jude, [Jude 1:4,] who treats exactly of the same subject. Who privily shall bring in. By these words he points out the craftiness of Satan, and of all the ungodly who militate under his banner, that they would creep in by oblique turnings, as through burrows under ground. The more watchful, then, ought the godly to be, so that they may escape their hidden frauds: for however they may insinuate themselves, they cannot circumvent those who are carefully vigilant. He calls them opinions of perdition, or destructive opinions, that every one, solicitous for his salvation, might dread such opinions as the most noxious pests. As to the word opinions or heresies, it has not, without reason, been always deemed infamous and hateful by the children of God; for the bond of holy unity is the simple truth.
 
@@ -497,6 +1456,149 @@ Observe here, 1. How the apostle foretels the coming of false teachers into the 
 But there were false prophets also among the people,.... As well as holy men of God, who gave out prophecies, by the inspiration and impulse of the Holy Spirit; that is, among the people of the Jews, God's professing people, whose God was the Lord, and who had chosen them to be a special and peculiar people, above all people of the earth; and had distinguished them by his favours from all others: among these, though the Syriac version reads "in the world", there were false prophets, who ran, and were not sent; and who prophesied, and the Lord spake not to them: of these there were many in Jeremiah's time, and in the times of Ezekiel; and in Ahab's time, besides the four hundred and fifty prophets of Baal, slain by Elijah, there were four hundred that called themselves the prophets of the Lord; among whom went forth a lying spirit, encouraging Ahab to go up to Ramoth Gilead, promising him prosperity and success; Zedekiah the son of Chenaanah, with whom Micaiah, the true prophet, had much contention, was at the head of them; and such there were among that people in all ages, until the times of Christ, and in his likewise; see Matthew 7:15 now from these, by an easy transition, the apostle proceeds to another part of his design in this epistle, to describe the characters of false teachers under the present dispensation, that saints may beware, and avoid their pernicious principles and practices:
 
 even as there shall be false teachers among you; which need not to be wondered at, or stumble any, it being no new or strange thing, but what was always more or less the case of the people of God. This is a prophecy of what should be, and agrees with the prediction of our Lord, Matthew 24:11 and which regards not only the times immediately following, in which it had a remarkable fulfilment, for false teachers now began to arise, and appeared in great numbers in the age succeeding the apostles, but to all periods of time from hence, to the second coming of Christ; and these were to spring from, and be among such that bore the Christian name, and so regards not Mahometans and Deists; and it is to be observed, that the phrase is varied in this clause, and these are called not "prophets" but "teachers": because as prophecy was more peculiar to the former dispensation, so is teaching to the present:
+
+## 2:1 :: poole
+But there were false prophets also: the apostle having been exhorting them to continuance and progress in faith, admonishes them here of such as might labour to draw them from it; and having made mention of the Old Testament prophets, holy men of God, he hereby takes occasion to tell them of, and caution them against, false teachers which would be among themselves. This also in the text plainly relates to what went before: q.d. Together with those prophets which were sent by God, there were likewise false prophets, such as were not sent of him.
+
+Among the people; the people of Israel.
+
+Even as there shall be false teachers; teachers of false doctrine, Mat 7:15; Act 20:29.
+
+Among you; among you Jewish, as well as among the Gentile Christians; or, among you as Christians and God’s people under the New Testament, in opposition to the people of God under the Old.
+
+Who shall privily bring in: the Greek word signifies either to bring in slily and craftily, under specious pretences, and without being observed, Gal 2:4; Jud 1:4; or, to bring in over and above, or beside the doctrine of the gospel, which they did not renounce; or both may be implied.
+
+Damnable heresies; Greek, heresies of destruction, i.e. destructive, such as lead to destruction, viz. eternal, or damnation.
+
+Even denying; either in their words or their practices, either directly, or by consequence of their doctrines or actions; they that profess they know God, but contradict that profession in their lives, are said to deny him, Tit 1:16.
+
+The Lord; either:
+
+1. God the Father, so called, Luk 2:29; Act 4:24, &c., and probably Rev 6:10; nor is there any necessity, but, Jud 1:4, the word may be understood of God the Father. Or rather:
+
+2. Christ.
+
+That bought them: if we understand it of God the Father, the sense is, either:
+
+1. Denying God that bought them, or acquired them and made them his, viz. by calling them out of the darkness and gross wickedness of the world, to the knowledge of Christ and the gospel, and the fellowship of his church. In this general sense the word buying is sometimes taken, Isa 55:1; Rev 3:18. Or:
+
+2. Denying God that bought the people of Israel (whereof these false teachers that should be among the Christian Jews were to be a part) out of Egypt, to make them his peculiar people, whereof they would boast themselves, and yet by their wicked practices deny that God that bought them; the words seem to be taken out of Deu 32:6; Is not he thy Father that hath bought thee? As likewise from 2Pe 2:5 of that chapter. Peter calls them spots, 2Pe 2:13 of this chapter.
+
+But if we understand it of Christ, which seems most probable, the sense is, either:
+
+1. That Christ bought or redeemed them, (in which sense the word is sometimes taken), in that by his death he purchased the continuance of their lives, and the staying of their execution, and rescued them from that present destruction which, without Christ’s interposition, had seized on them, as it had likewise on the whole visible creation immediately upon the apostacy of mankind. Or:
+
+2. This is spoken not only of their pretences, that they should profess themselves redeemed by Christ, but in the style of the visible church, which should judge them to be so till they declared the contrary by their wicked actions; and it likewise holds true in a forensical or judicial style, according to which whosoever professeth himself to be redeemed by Christ, and yet denies him in his deeds, is said to deny the Lord that bought him; it being alike as to the greatness of the crime, whether he be really redeemed, or, professing himself to be so, denies his Redeemer.
+
+And bring upon themselves swift destruction; shall hasten their own destruction, it may be temporal in this world; to be sure, eternal in the other. It may be called
+
+swift, as coming upon them unawares, and when they think least of it, as 1Th 5:3.
+
+## 2:1 :: barnes
+But there were false prophets also among the people - In the previous chapter, 2Pe 2:19-21, Peter had appealed to the prophecies as containing unanswerable proofs of the truth of the Christian religion. He says, however, that he did not mean to say that all who claimed to be prophets were true messengers of God. There were many who pretended to be such, who only led the people astray. It is unnecessary to say, that such men have abounded in all ages where there have been true prophets.
+
+Even as there shall be false teachers among you - The fact that false teachers would arise in the church is often adverted to in the New Testament. Compare Mat 24:5, Mat 24:24; Act 20:29-30.
+
+Who privily - That is, in a secret manner, or under plausible arts and pretences. They would not at first make an open avowal of their doctrines, but would, in fact, while their teachings seemed to be in accordance with truth, covertly maintain opinions which would sap the very foundations of religion. The Greek word here used, and which is rendered “who privily shall bring in,” (παρεισάγω pareisagō,) means properly “to lead in by the side of others; to lead in along with others.” Nothing could better express the usual way in which error is introduced. It is “by the side,” or “along with,” other doctrines which are true; that is, while the mind is turned mainly to other subjects, and is off its guard, gently and silently to lay down some principle, which, being admitted, would lead to the error, or from which the error would follow as a natural consequence. Those who inculcate error rarely do it openly. If they would at once boldly “deny the Lord that bought them,” it would be easy to meet them, and the mass of professed Christians would be in no danger of embracing the error. But when principles are laid down which may lead to that; when doubts on remote points are suggested which may involve it; or when a long train of reasoning is pursued which may secretly tend to it; there is much more probability that the mind will be corrupted from the truth.
+
+Damnable heresies - αἱρέσεις ἀπωλείας haireseis apōleias. “Heresies of destruction;” that is, heresies that will be followed by destruction. The Greek word which is rendered “damnable,” is the same which in the close of the verse is rendered “destruction.” It is so rendered also in Mat 7:13; Rom 9:22; Phi 3:19; 2Pe 3:16 - in all of which places it refers to the future loss of the soul The same word also is rendered “perdition” in Joh 17:12; Phi 1:28; 1Ti 6:9; Heb 10:39; 2Pe 3:7; Rev 17:8, Rev 17:11 - in all which places it has the same reference. On the meaning of the word rendered “heresies,” see the Act 24:14 note; 1Co 11:19 note. The idea of “sect” or “party” is that which is conveyed by this word, rather than doctrinal errors; but it is evident that in this case the formation of the sect or party, as is the fact in most cases, would be founded on error of doctrine.
+
+The thing which these false teachers would attempt would be divisions, alienations, or parties, in the church, but these would be based on the erroneous doctrines which they would promulgate. What would be the particular doctrine in this case is immediately specified, to wit, that they “would deny the Lord that bought them.” The idea then is, that these false teachers would form sects or parties in the church, of a destructive or ruinous nature, founded on a denial of the Lord that bought them. Such a formation of sects would be ruinous to piety, to good morals, and to the soul. The authors of these sects, holding the views which they did, and influenced by the motives which they would be, and practicing the morals which they would practice, as growing out of their principles, would bring upon themselves swift and certain destruction. It is not possible now to determine to what particular class of errorists the apostle had reference here, but it is generally supposed that it was to some form of the Gnostic belief. There were many early sects of so-called “heretics” to whom what he here says would be applicable.
+
+Even denying the Lord that bought them - This must mean that they held doctrines which were in fact a denial of the Lord, or the tendency of which would be a denial of the Lord, for it cannot be supposed that, while they professed to be Christians, they would openly and avowedly deny him. To “deny the Lord” may be either to deny his existence, his claims, or his attributes; it is to withhold from him, in our belief and profession, anything which is essential to a proper conception of him. The particular thing, however, which is mentioned here as entering into that self-denial, is something connected with the fact that he had ““bought”” them. It was such a denial of the Lord “as having bought them,” as to be in fact a renunciation of the uniqueness of the Christian religion. There has been much difference of opinion as to the meaning of the word “Lord” in this place - whether it refers to God the Father. or to the Lord Jesus Christ. The Greek word is Δεσπότης Despotēs. Many expositors have maintained that it refers to the Father, and that when it is said that he had “bought” them, it means in a general sense that he was the Author of the plan of redemption, and had causeD them to be purchased or redeemed. Michaelis supposes that the Gnostics are referred to as denying the Father by asserting that he was not the Creator of the universe, maintaining that it was created by an inferior being - Introduction to New Testament, iv. 360. Whitby, Benson, Slade, and many others, maintain that this refers to the Father as having originated the plan by which men are redeemed; and the same opinion is held, of necessity, by those who deny the doctrine of general atonement. The only arguments to show that it refers to God the Father would be,
+
+(1)That the word used here Δεσπότην Despotēn is not the usual term (κύριος kurios) by which the Lord Jesus is designated in the New Testament; and,
+
+(2)That the admission that it refers to the Lord Jesus would lead inevitably to the conclusion that some will perish for whom Christ died.
+
+That it does, however, refer to the Lord Jesus, seems to me to be plain from the following considerations:
+
+(1) It is the obvious interpretation; that which would be given by the great mass of Christians, and about which there could never have been any hesitancy if it had not been supposed that it would lead to the doctrine of general atonement. As to the alleged fact that the word used, Δεσπότης Despotēs, is not that which is commonly applied to the Lord Jesus, that may be admitted to be true, but still the word here may be understood as applied to him. It properly means “a master” as opposed to a servant; then it is used as denoting supreme authority, and is thus applied to God, and may be in that sense to the Lord Jesus Christ, as head over all things, or as having supreme authority over the church. It occurs in the New Testament only in the following places: 1Ti 6:1-2; Tit 2:9; 1Pe 2:18, where it is rendered “masters;” Luk 2:29; Act 4:24,; Rev 6:10, where it is rendered “Lord,” and is applied to God; and in Jud 1:4, and in the passage before us, in both which places it is rendered “Lord,” and is probably to be regarded as applied to the Lord Jesus. There is nothing in the proper signification of the word which would forbid this.
+
+(2) The phrase is one that is properly applicable to the Lord Jesus as having “bought” us with his blood. The Greek word is ἀγοράζω agorazō - a word which means properly “to market, to buy, to purchase,” and then to redeem, or acquire for oneself by a price paid, or by a ransom. It is rendered “buy” or “bought” in the following places in the New Testament: Mat 13:44, Mat 13:46; Mat 14:15; Mat 21:12; Mat 25:9-10; Mat 27:7; Mar 6:36-37; Mar 11:15; Mar 15:46; Mar 16:1; Luk 9:13; Luk 14:18-19; Luk 17:28; Luk 19:45; Luk 22:36; Joh 4:8; Joh 6:5; Joh 13:29; 1Co 7:30; Rev 3:18; Rev 13:17; Rev 18:11 - in all which places it is applicable to ordinary transactions of “buying.” In the following places it is also rendered “bought,” as applicable to the redeemed, as being bought or purchased by the Lord Jesus: 1Co 6:20; 1Co 7:23, “Ye are ‘bought’ with a price;” and in the following places it is rendered “redeemed,” Rev 5:9; Rev 14:3-4. It does not elsewhere occur in the New Testament. It is true that in a large sense this word might be applied to the Father as having caused his people to be redeemed, or as being the Author of the plan of redemption; but it is also true that the word is more properly applicable to the Lord Jesus, and that, when used with reference to redemption, it is uniformly given to him in the New Testament. Compare the passages referred to above.
+
+It is strictly and properly true only of the Son of God that he has “bought” us. The Father indeed is represented as making the arrangement, as giving his Son to die, and as the great Source of all the blessings secured by redemption; but the “purchase” was actually made by the Son of God by his sacrifice on the cross. Whatever there was of the nature of “a price” was paid by him; and whatever obligations may grow out of the fact that we are purchased or ransomed are due particularly to him; 2Co 5:15. These considerations seem to me to make it clear that Peter referred here to the Lord Jesus Christ, and that he meant to say that the false teachers mentioned held doctrines which were in fact a “denial” of that Saviour. He does not specify particularly what constituted such a denial; but it is plain that any doctrine which represented him, his person, or his work, as essentially different from what was the truth, would amount to such a denial.
+
+If he were Divine, and that fact was denied, making him wholly a different being; if he actually made an expiatory sacrifice by his death, and that fact was denied, and he was held to be a mere religious teacher, changing essentially the character of the work which he came to perform; if he, in some proper sense, “bought” them with his blood, and that fact was denied in such a way that according to their views it was not strictly proper to speak of him as having bought them at all, which would be the case if he were a mere prophet or religious teacher, then it is clear that such a representation would be in fact a denial of his true nature and work. That some of these views entered into their denial of him is clear, for it was with reference to the fact that he had bought them, or redeemed them, that they denied him.
+
+And bring upon themselves swift destruction - The destruction here referred to can be only that which will occur in the future world, for there can be no evidence that Peter meant to say that this would destroy their health, their property, or their lives. The Greek word (ἀπώλειαν apōleian) is the same which is used in the former part of the verse, in the phrase “damnable heresies.” See the notes. In regard, then, to this important passage, we may remark:
+
+(1) That the apostle evidently believed that some would perish for whom Christ died.
+
+(2) If this is so, then the same truth may be expressed by saying that he died for others besides those who will be saved that is, that the atonement was not confined merely to the elect. This one passage, therefore, demonstrates the doctrine of general atonement. This conclusion would be drawn from it by the great mass of readers, and it may be presumed, therefore, that this is the fair interpretation of the passage.
+
+(See the supplementary 2Co 5:14 note; Heb 2:9 note for a general view of the question regarding the extent of the atonement. On this text Scott has well observed: “Doubtless Christ intended to redeem those, and those only, who he foresaw would eventually be saved by faith in him; yet his ransom was of infinite sufficiency, and people are continually addressed according to their profession.” Christ has indeed laid down such a price as that all the human family may claim and find salvation in him. An unhappy ambiguity of terms has made this controversy very much a war of words. When the author here says, “Christ died for others besides those who will be saved,” he does not use the words in the common sense of an actual design, on the part of Christ to save everyone. The reader will see, by consulting the notes above referred to, how much disputing might be saved by a careful definition of terms.)
+
+(3) It follows that people may destroy themselves by a denial of the great and vital “doctrines” of religion. It cannot be a harmless thing, then, to hold erroneous opinions; nor can men be safe who deny the fundamental doctrines of Christianity. It is truth, not error, that saves the soul; and an erroneous opinion on any subject may be as dangerous to a man’s ultimate peace, happiness, and prosperity, as a wrong course of life. How many men have been ruined in their worldly prospects, their health, and their lives, by holding false sentiments on the subject of morals, or in regard to medical treatment! Who would regard it as a harmless thing if a son should deny in respect to his father that he was a man of truth, probity, and honesty, or should attribute to him a character which does not belong to him - a character just the reverse of truth? Can the same thing be innocent in regard to God our Saviour?
+
+(4) People bring destruction “on themselves.” No one compels them to deny the Lord that bought them; no one forces them to embrace any dangerous error. If people perish, they perish by their own fault, for:
+
+(a)Ample provision was made for their salvation as well as for others;
+
+(b)They were freely invited to be saved;
+
+(c)It was, in itself, just as easy for them to embrace the truth as it was for others; and,
+
+(d)It was as easy to embrace the truth as to embrace error.
+
+## 2:1 :: clarke
+CHAPTER II.
+
+False teachers foretold, who shall bring in destructive
+
+doctrines and shall pervert many, but at last be destroyed by
+
+the judgments of God, 1-3.
+
+Instances of God's judgments in the rebellious angels, 4.
+
+In the antediluvians, 5.
+
+In the cities of Sodom and Gomorrha, 6-8.
+
+The Lord knoweth how to deliver the godly, as well as to punish
+
+the ungodly, 9.
+
+The character of those seducing teachers and their disciples;
+
+they are unclean, presumptuous, speak evil of dignities,
+
+adulterous, covetous, and cursed, 10-14.
+
+Have forsaken the right way, copy the conduct of Balaam, speak
+
+great swelling words, and pervert those who had escaped from
+
+error, 15-19.
+
+The miserable state of those who, having escaped the corruption
+
+that is in the world, have turned back like the dog to his
+
+vomit, and the washed swine to her wallowing in the mire,
+
+20-22.
+
+NOTES ON CHAP. II.
+
+Verse 1. But there were false prophets] There were not only holy men of God among the Jews, who prophesied by Divine inspiration, but there were also false prophets, whose prophecies were from their own imagination, and perverted many.
+
+As there shall be false teachers among you] At a very early period of the Christian Church many heresies sprung up; but the chief were those of the Ebionites, Cerinthians, Nicolaitans, Menandrians, and Gnostics, of whom many strange things have been spoken by the primitive fathers, and of whose opinions it is difficult to form any satisfactory view. They were, no doubt, bad enough, and their opponents in general have doubtless made them worse. By what name those were called of whom the apostle here speaks, we cannot tell. They were probably some sort of apostate Jews, or those called the Nicolaitans. See the preface.
+
+Damnable heresies] αιρεσεις απωλειας. Heresies of destruction; such as, if followed, would lead a man to perdition. And these παρεισαξουσιν, they will bring in privately-cunningly, without making much noise, and as covertly as possible. It would be better to translate destructive heresies than damnable.
+
+Denying the Lord that bought them] It is not certain whether God the Father be intended here, or our Lord Jesus Christ; for God is said to have purchased the Israelites, Ex 15:16, and to be the Father that had bought them, De 32:6, and the words may refer to these or such like passages; or they may point out Jesus Christ, who had bought them with his blood; and the heresies, or dangerous opinions, may mean such as opposed the Divinity of our Lord, or his meritorious and sacrificial death, or such opinions as bring upon those who hold them swift destruction. It seems, however, more natural to understand the Lord that bought them as applying to Christ, than otherwise; and if so, this is another proof, among many, 1. That none can be saved but by Jesus Christ. Z. That through their own wickedness some may perish for whom Christ died.
+
+## 2:1 :: trapp
+1 But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
+
+Ver. 1. Who privily shall bring in] παρεισαξουσιν, or, fraudulently foist in false doctrines under the title of truth, and pretext of piety. Some truths shall teach, the better to persuade to their falsehoods. Together with the gold, silver, and ivory, orthodox tenets, they have store of apes and peacocks, as Solomon’s ships had. Sunt mala mista bonis, sunt bona mista malis.
+
+Denying the Lord that bought them] Or, freed them, viz. from their former idolatries and enormities, ut verbum αγοραζειν frequentius significat, saith one. Or that bought them, as they conceited, and others charitably imagined; but it proved otherwise, as appeared by their apostasy. Christ is said to buy reprobates, in the same sense wherein it is said that the gods of Damascus smote or plagued Ahaz, 2 Chronicles 28:23, that is, in his opinion they did so: for an idol is nothing in the world, and can do neither good nor evil, Jeremiah 10:5; 1 Corinthians 8:4. Or, that bought them, viz. in laying down a sufficient price for all sinners, in taking upon him the common nature of all men, and in preaching to them in the gospel that he died for sinners indefinitely, offering salvation, and beseeching them to receive it.
+
+## 2:1 :: wesley
+But there were false prophets also - As well as true. Among the people - Of Israel. Those that spake even the truth, when God had not sent them; and also those that were truly sent of him, and yet corrupted or softened their message, were false prophets. As there shall be false - As well as true. Teachers among you, who will privately briny in - Into the church. Destructive heresies - They first, by denying the Lord, introduced destructive heresies, that is, divisions; or they occasioned first these divisions, and then were given up to a reprobate mind, even to deny the Lord that bought them. Either the heresies are the effect of denying the Lord, or the denying the Lord was the consequence of the heresies. Even denying - Both by their doctrine and their works. The Lord that bought them - With his own blood. Yet these very men perish everlastingly. Therefore Christ bought even them that perish.
 
 ## 2:2 :: calvin
 2. And many shall follow. It is, indeed, no slight offense to the weak, when they see that false doctrines are received by the common consent of the world, that a large number of men are led astray, so that few continue in true obedience to Christ. So, at this day, there is nothing that more violently disturbs pious minds than such a defection. For hardly one in ten of those who have once made a profession of Christ, retains the purity of faith to the end. Almost all turn aside into corruptions, and being deluded by the teachers of licentiousness, they become profane. Lest this should make our faith to falter, Peter comes to our help, and in due time foretells that this very thing would be, that is, that false teachers would draw many to perdition. But there is a double reading even in the Greek copies; for some read, “lasciviousness,” and others, “perdition.” I have, however, followed what has been mostly approved. By reason of whom the way of truth. This I consider to have been said for this reason, because as religion is adorned when men are taught to fear God, to maintain uprightness of life, a chaste and virtuous conduct, or when at least the mouth of the wicked is closed, that they do not speak evil of the gospel; so when the reins are let loose, and every kind of licentiousness is practiced, the name and the doctrine of Christ are exposed to the reproaches of the ungodly. Others give a different explanation — that these false teachers, like filthy dogs, barked at sound doctrine. But the words of Peter appear to me on the contrary to intimate, that these would give occasion to enemies insolently to assail the truth of God. Though then they would not themselves assail the Christian faith with calumnies, yet they would arm others with the means of reproaching it.
@@ -520,6 +1622,43 @@ pernicious ways--The oldest manuscripts and Vulgate read, "licentiousness" (Jde 
 by reason of whom--"on account of whom," namely, the followers of the false teachers.
 
 the way of truth shall be evil spoken of--"blasphemed" by those without, who shall lay on Christianity itself the blame of its professors' evil practice. Contrast Pe1 2:12.
+
+## 2:2 :: poole
+And many shall follow their pernicious ways; Greek, their destructions, i.e. those ways of error which are attended with destruction (the effect being put for the cause by a metonymy); and the sense is, that as these false teachers shall bring destruction upon themselves by their heresies; so others, running with them into the same errors, shall fall into the same destruction.
+
+By reason of whom; or, by whom, viz. these false teachers, or their followers, or both.
+
+The way of truth; the gospel, so called, as being the doctrine of saving truth. It is called the way, Act 9:2; 19:9; 22:4; the way of salvation, Act 16:17; the way of God, Act 18:26.
+
+Shall be evil spoken of; blasphemed, whether by false teachers themselves and their followers, or by others taking occasion by them: see Rom 2:24; 1Ti 6:1; Tit 2:5.
+
+## 2:2 :: barnes
+And many shall follow their pernicious ways - Margin: “lascivious.” A large number of manuscripts and versions read “lascivious” here - ἀσελγείαις aselgeiais - instead of “pernicious” - ἀπωλείαις apōleiais (see Wetstein), and this reading is adopted in the editions of the Greek Testament by Tittman, Griesbach, and Hahn, and it seems probable that this is the correct reading. This will agree well with the account elsewhere given of these teachers, that their doctrines tended to licentiousness, 2Pe 2:10, 2Pe 2:14, 2Pe 2:18-19. It is a very remarkable circumstance, that those who have denied the essential doctrines of the gospel have been so frequently licentious in their own conduct, and have inculcated opinions which tended to licentiousness. Many of the forms of religious error have somehow had a connection with this vice. People who are corrupt at heart often seek to obtain the sanction of religion for their corruptions.
+
+By reason of whom the way of truth shall be evil spoken of -
+
+(1)Because they were professors of religion, and religion would seem to be held responsible for their conduct; and,
+
+(2)Because they were professed teachers of religion, and, by many, would be understood as expounding the true doctrines of the gospel.
+
+## 2:2 :: clarke
+Verse 2. Many shall follow] WILL follow, because determined to gratify their sinful propensities.
+
+Pernicious ways] ταις απωλειαις. Their destructions; i.e. the heresies of destruction, or destructive opinions, mentioned above. But instead of απωλειαις, destructions, ασελγειαις, lasciviousnesses or uncleannesses, is the reading of ABC, and upwards of sixty others, most of which are among the most ancient, correct, and authentic. This is the reading also of both the Syriac, all the Arabic, the Coptic, AEthiopic, Armenian, Slavonic, Vulgate, Chrysostom, Theophylact, OEcumenius, and Jerome. A very few, and those of little repute, have the word in the text.
+
+The word lasciviousnesses is undoubtedly the true reading, and this points out what the nature of the heresies was: it was a sort of Antinomianism; they pampered and indulged the lusts of the flesh; and, if the Nicolaitans are meant, it is very applicable to them, for they taught the community of wives, c. Griesbach has received this reading into the text.
+
+By reason of whom] These were persons who professed Christianity and because they were called Christians, and followed such abominable practices, the way of truth-the Christian religion, βλασφημηθησεται, was blasphemed. Had they called themselves by any name but that of Christ, his religion would not have suffered.
+
+## 2:2 :: trapp
+2 And many shall follow their pernicious ways; by reason of whom the way of truth shall be evil spoken of.
+
+Ver. 2. The way of truth shall be, &c.] The ancient Christians were generally hated and hooted at by the heathens for the heretics’ sake, who were also a kind of Christians, as Augustine complaineth (De Cir. Dei). And Epiphanius addeth that many Pagans refused to come near the Christians to join with them in any good exercise, Improbis scelestorum illorum factis consternati, as being offended at the unclean conversation of various heretics, the Priscillianists especially, whose doctrine was,
+
+" Iura, periura, secretum prodere noli."
+
+## 2:2 :: wesley
+The way of truth will be evil spoken of - By those who blend all false and true Christians together.
 
 ## 2:3 :: calvin
 3. With feigned words. Peter endeavors by all means to render the faithful displeased with ungodly teachers, that they might resist them more resolutely and more constantly. It is especially an odious thing that we should be exposed to sale like vile slaves. But he testifies that this is done, when any one seduces us from the redemption of Christ. He calls those feigned words which are artfully formed for the purpose of deceiving. Unless then one is so mad as to sell the salvation of his soul to false teachers, let him close up every avenue that may lead to their wicked inventions. For the same purpose as before he repeats again, that their destruction delayed not, that is, that he might frighten the good from their society. For since they were given up to a sudden destruction, every one who connected himself with them, must have perished with them. 2 Peter 2:4-8 4. For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment; 4. Si enim Angelis qui peccaverant, Deus non perpercit, sed catenis caliginis in tartarum praecipitatos tradidit servandos in judicium; 5. And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly; 5. Et prisco mundo non pepercit, sed octavum justitiae praeconem Noe servavit, diluvio in mundum impiorum inducto; 6. And turning the cities of Sodom and Gomorrha into ashes, condemned them with an overthrow, making them an ensample unto those that after should live ungodly; 6. Et civitates Sodomorum et Gomorrae in cinerem redactas, subversione damnavit, easque statuit exemplum iis qui impia acturi forent; 7. And delivered just Lot, vexed with the filthy conversation of the wicked: 7. Et justum Lot qui opprimebatur à nefariis per libidinosam conversationem eripuit; 8. (For that righteous man dwelling among them, in seeing and hearing, vexed his righteous soul from day to day with their unlawful deeds;) 8. Nam oculis et auribus justus ille, quum habitaret inter ipsos quotidie animam justam iniquis illorum operibus excruciabat;
@@ -555,6 +1694,47 @@ damnation--Greek, "destruction" (see on Pe2 2:1). Personified.
 
 slumbereth not--though sinners slumber.
 
+## 2:3 :: poole
+With feigned words; deceitful speeches, which have a show of truth to hide their errors.
+
+Make merchandise of you; as of slaves or beasts: it seems to be a metaphor taken from merchants that speak great things of bad wares, the better to vend them; the sense is, with specious words, and pious pretences, they shall deceive you to make a gain of you.
+
+Whose judgment; or, condemnation.
+
+Now of a long time; being of old determined by God, and foretold in the Scripture, and so nearer than they themselves imagine.
+
+Lingereth not; i.e. goes on apace, and hastens on them.
+
+And their damnation; or, destruction.
+
+Slumbereth not: i.e. watcheth, as ready to overtake them in its time: it may be a metaphor taken from a traveller, as Pro 6:11; or the apostle alludes to Deu 32:35, where the like expression is found: see 2Pe 2:1.
+
+## 2:3 :: barnes
+And through covetousness - This shows what one of the things was by which they were influenced - a thing which, like licentiousness, usually exerts a powerful influence over the teachers of error. The religious principle is the strongest that is implanted in the human bosom: and men who can obtain a livelihood in no other way, or who are too unprincipled or too indolent to labor for an honest living, often turn public teachers of religion, and adopt the kind of doctrines that will be likely to give them the greatest power over the purses of others. True religion, indeed, requires of its friends to devote all that they have to the service of God and to the promotion of his cause; but it is very easy to pervert this requirement, so that the teacher of error shall take advantage of it for his own aggrandizement.
+
+Shall they with feigned words - Greek formed, fashioned; then those which are formed for the occasion - feigned, false, deceitful. The idea is, thug the doctrines which they would defend were not maintained by solid and substantial arguments, but that they would make use of plausible reasoning made up for the occasion.
+
+Make merchandise of you - Treat you not as rational beings but as a bale of goods, or any other article of traffic. That is, they would endeavor to make money out of them, and regard them only as fitted to promote that object.
+
+Whose judgment - Whose condemnation.
+
+Now of a long time lingereth not - Greek, “of old; long since.” The idea seems to be, that justice had been long attentive to their movements, and was on its way to their destruction. It was not a new thing - that is, there was no new principle involved in their destruction; but it was a principle which had always been in operation, and which would certainly be applicable to them, and of a long time justice had been impatient to do the work which it was accustomed to do. What had occurred to the angels that sinned, 2Pe 2:4 to the old world, 2Pe 2:5 and to Sodom and Gomorrah, 2Pe 2:6 would occur to them; and the same justice which had overthrown them might be regarded as on its way to effect their destruction. Compare the notes at Isa 18:4.
+
+And their damnation slumbereth not - Their condemnation, (Notes, 1Co 11:29) yet here referring to future punishment. “Mr. Blackwell observes, that this is a most beautiful figure, representing the vengeance that shall destroy such incorrigible sinners as an angel of judgment pursuing them on the wing, continually approaching nearer and nearer, and in the mean time keeping a watchful eye upon them, that he may at length discharge an unerring blow” - Doddridge. It is not uncommon to speak of “sleepless justice;” and the idea here is, that however justice may have seemed to slumber or to linger, it was not really so, but that it had on them an everwatchful eye, and was on its way to do that which was right in regard to them. A sinner should never forget that there is an eye of unslumbering vigilance always upon him, and that everything that he does is witnessed by one who will yet render exact justice to all men. No person, however careful to conceal his sins, or however bold in transgression, or however unconcerned he may seem to be, can hope that justice will always linger, or destruction always slumber.
+
+## 2:3 :: clarke
+Verse 3. And through covetousness] That they might get money to spend upon their lusts, with feigned words, πλαστοις λογοις, with counterfeit tales, false narrations, of pretended facts, lying miracles, fabulous legends. "In this single sentence," says Dr. Macknight, "there is a clear prediction of the iniquitous practices of those great merchants of souls, the Romish clergy, who have rated all crimes, even the most atrocious, at a fixed price; so that if their doctrine be true, whoever pays the price may commit the crime without hazarding his salvation." How the popish Church has made merchandise of souls, needs no particular explanation here. It was this abominable doctrine that showed to some, then in that Church, the absolute necessity of a reformation.
+
+Whose judgment now of a long time] From the beginning God has condemned sin, and inflicted suitable punishments on transgressors; and has promised in his word, from the earliest ages, to pour out his indignation on the wicked. The punishment, therefore, so long ago predicted, shall fall on these impure and incorrigible sinners; and the condemnation which is denounced against them slumbers not-it is alert, it is on its way, it is hurrying on, and must soon overtake them.
+
+## 2:3 :: trapp
+3 And through covetousness shall they with feigned words make merchandise of you: whose judgment now of a long time lingereth not, and their damnation slumbereth not.
+
+Ver. 3. With feigned words] Covetousness is never without a cloak and flattering words {1 Thessalonians 2:5} for a colour; as, what wool is so coarse, but will take some or other colour? Seducers pretend the glory of God and good of souls to their worldly and wicked practices, Philippians 3:18-19. And hereunto they want not fine set words, forms of speech, whereby they first carry captive silly souls, and then make price or merchandise of them; driving a trade with hell, and being factors for the devil, who will thank them well one day for their diligence; like as in the days of Hildebrand letters of thanks were said to be sent from hell to the Popish clergy for those great numbers of souls every day sent thither by their means. (Mat. Paris, 4. D. 1072.)
+
+## 2:3 :: wesley
+They will make merchandise of you - Only use you to gain by you, as merchants do their wares. Whose judgment now of a long time lingereth not - Was long ago determined, and will be executed speedily. All sinners are adjudged to destruction; and God's punishing some proves he will punish the rest.
+
 ## 2:4 :: calvin
 4. For if. We have stated how much it behoves us to know that the ungodly, who by their mischievous opinions corrupt the Church, cannot escape God’s vengeance; and this he proves especially by three remarkable examples of God's judgment, — that he spared not even angels, that he once destroyed the whole world by a deluge, that he reduced Sodom to ashes, and other neighboring cities. But Peter thought it sufficient to take as granted what ought to be never doubted by us, that is, that God is the judge of the whole world. It hence follows that the punishment he formerly inflicted on the ungodly and wicked, he will now also inflict on the like characters. For he can never be unlike himself, nor does he shew respect of persons, so as to forgive the same wickedness in one which he has punished in another; but he hates injustice and wrong equally, whenever it is found. For we must always bear in mind that there is a difference between God and men; for men indeed judge unequally, but God keeps the same course in judging. For that he forgives sins, this is done because he blots them out through repentance and faith. He therefore does not otherwise reconcile himself to us than by justifying us; for until sin is taken away, there is always an occasion of discord between us and Him. As to the angels. The argument is from the greater to the less; for they were far more excellent than we are, and yet their dignity did not preserve them from the hand of God; much less then can mortal men escape, when they follow them in their impiety. But as Peter mentions here but briefly the fall of angels, and as he has not named the time and the manner and other circumstances, it behoves us soberly to speak on the subject. Most men are curious and make no end of inquiries on these things; but since God in Scripture has only sparingly touched on them, and as it were by the way, he thus reminds us that we ought to be satisfied with this small knowledge. And indeed they who curiously inquire, do not regard edification, but seek to feed their souls with vain speculations. What is useful to us, God has made known, that is, that the devils were at first created, that they might serve and obey God, but that through their own fault they apostatized, because they would not submit to the authority of God; and that thus the wickedness found in them was accidental, and not from nature, so that it could not be ascribed to God. All this Peter declares very clearly, when he says that angels fell, though superior to men; and Jude is still more express when he writes, that they kept not their first estate, or their pre-eminence. [Jude 1:6.] Let those who are not satisfied with these testimonies have recourse to the Sorbonian theology, which will teach them respecting angels to satiety, so as to precipitate them to hell together with the devils. Chains of darkness. This metaphor intimates that they are held bound in darkness until the last day. And the comparison is taken from malefactors, who, after having been condemned, suffer half of their punishment by the severity of the prison, until they are drawn forth to their final doom. We may hence learn, not only what punishment the wicked suffer after death, but also what is the condition of the children of God: for they calmly acquiesce in the hope of sure and perfect blessedness, though they do not as yet enjoy it; as the former suffer dreadful agonies on account of the vengeance prepared for them.
 
@@ -582,6 +1762,111 @@ delivered--as the judge delivers the condemned prisoner to the officers (Rev 20:
 
 into chains-- (Jde 1:6). The oldest manuscripts read, "dens," as ALFORD translates: the Greek, however, may, in Hellenistic Greek, mean "chains," as Jude expresses it. They are "reserved" unto hell's "mist of darkness" as their final "judgment" or doom, and meanwhile their exclusion from the light of heaven is begun. So the ungodly were considered as virtually "in prison," though at large on the earth, from the moment that God's sentence went forth, though not executed till one hundred twenty years after.
 
+## 2:4 :: poole
+For if God spared not the angels that sinned, but cast them down to hell: elsewhere called the deep, Luk 8:31, and the bottomless pit, Rev 9:1; 11:7; 17:8; 20:1,3. This implies a change:
+
+1. Of the state of those sinning angels, that whereas before it was the highest among the creatures, now it is the lowest.
+
+2. Of their place, that whereas they were before the throne of God with the rest of the angels, they are now thrust down into a lower place, agreeable to their sin and misery. What place that is we find not expressed in Scripture, and therefore we are not to be over curious in our inquiries after it; but may rest satisfied, that they are excluded from the place of their primitive happiness, and are in a place where they are afflicted with the pain both of loss and sense.
+
+And delivered them into chains of darkness: either to be bound, or held with darkness as with chains; or kept in chains under darkness, as Jud 1:6; where darkness may imply the misery and horror of their condition, and chains, their obduracy in their wickedness, their despair of deliverance, their expectation of future judgment, Heb 10:27, together with the providence and power of God, watching over and holding them in that condition, till final vengeance come upon them. It is a metaphor taken from malefactors condemned, who are bound in chains, and kept in the dungeon till execution.
+
+To be reserved; so kept that they cannot escape.
+
+Unto judgment; viz. that of the last day, the time of their full torment, in which the wrath of God, which they feel in a great measure now, will come upon them to the utmost.
+
+## 2:4 :: barnes
+For if God spared not the angels that sinned - The apostle now proceeds to the proof of the proposition that these persons would be punished. It is to be remembered that they had been, or were even then, professing Christians, though they had really, if not in form, apostatized from the faith 2Pe 2:20-22, and a part of the proofs, therefore, are derived from the cases of those who had apostatized from the service of God. He appeals, therefore, to the case of the angels that had revolted. Neither their former rank, their dignity, nor their holiness, saved them from being thrust down to hell; and if God punished them so severely, then false teachers could not hope to escape. The apostle, by the “angels” here, refers undoubtedly to a revolt in heaven - an event referred to in Jud 1:6, and everywhere implied in the Scriptures. When that occurred, however - why they revolted, or what was the number of the apostates - we have not the slightest information, and on these points conjecture would be useless. In the supposition that it occurred, there is no improbability; for there is nothing more absurd in the belief that angels have revolted than that men have; and if there are evil angels, as there is no more reason to doubt than that there are evil men, it is morally certain that they must have fallen at some period from a state of holiness, for it cannot be believed that God made them wicked.
+
+But cast them down to hell - Greek ταρταρώσας tartarōsas - “thrusting them down to Tartarus.” The word here used occurs nowhere else in the New Testament, though it is common in the Classical writers. It is a verb formed from Τάρταρος Tartaros, Tartarus, which in Greek mythology was the lower part, or abyss of Hades, ᾍδης Hadēs, where the shades of the wicked were supposed to be imprisoned and tormented, and corresponded to the Jewish word Γεέννα Geenna - “Gehenna.” It was regarded, commonly, as beneath the earth; as entered through the grave; as dark, dismal, gloomy; and as a place of punishment. Compare the Job 10:21-22 notes, and Mat 5:22 note. The word here is one that properly refers to a place of punishment, since the whole argument relates to that, and since it cannot be pretended that the “angels that sinned” were removed to a place of happiness on account of their transgression. It must also refer to punishment in some other world than this, for there is no evidence that This world is made a place of punishment for fallen angels.
+
+And delivered them into chains of darkness - “Where darkness lies like chains upon them” - Robinson, Lexicon. The meaning seems to be, that they are confined in that dark prisonhouse as if by chains. We are not to suppose that spirits are literally bound; but it was common to bind or fetter prisoners who were in dungeons, and the representation here is taken from that fact. This representation that the mass of fallen angels are confined in “Tartarus,” or in hell, is not inconsistent with the representations which elsewhere occur that their leader is permitted to roam the earth, and that even many of those spirits are allowed to tempt men. It may be still true that the mass are con fined within the limits of their dark abode; and it may even be true also that Satan and those who axe permitted to roam the earth are under bondage, and are permitted to range only within certain bounds, and that they are so secured that they will be brought to trial at the last day.
+
+To be reserved unto judgment - Jud 1:6, “to the judgment of the great day.” They will then, with the revolted inhabitants of this world, be brought to trial for their crimes. That the fallen angels will be punished after the judgment is apparent from Rev 20:10. The argument in this verse is, that if God punished the angels who revolted from Him, it is a fair inference that He will punish wicked people, though they were once professors of religion.
+
+## 2:4 :: clarke
+Verse 4. For if God spared not the angels] The angels were originally placed in a state of probation; some having fallen and some having stood proves this. How long that probation was to last to them, and what was the particular test of their fidelity, we know not; nor indeed do we know what was their sin; nor when nor how they fell. St. Jude says they kept not their first estate, but left their own habitation; which seems to indicate that they got discontented with their lot, and aspired to higher honours, or perhaps to celestial domination. The tradition of their fall is in all countries and in all religions, but the accounts given are various and contradictory; and no wonder, for we have no direct revelation on the subject. They kept not their first estate, and they sinned, is the sum of what we know on the subject; and here curiosity and conjecture are useless.
+
+But cast them down to hell, and delivered them into chains of darkness] Αλλα σειραις ζοφου ταρταρωσας παρεδωκεν εις κρισιν τετηρημενους· But with chains of darkness confining them in Tartarus, delivered them over to be kept to judgment; or, sinking them into Tartarus, delivered them over into custody for punishment, to chains of darkness. Chains of darkness is a highly poetic expression. Darkness binds them on all hands; and so dense and strong is this darkness that it cannot be broken through; they cannot deliver themselves, nor be delivered by others.
+
+As the word Tartarus is found nowhere else in the New Testament, nor does it appear in the Septuagint, we must have recourse to the Greek writers for its meaning. Mr. Parkhurst, under the word ταρταροω, has made some good collections from those writers, which I here subjoin.
+
+"The Scholiast on AESCHYLUS, Eumen., says: Pindar relates that Apollo overcame the Python by force; wherefore the earth endeavoured ταρταρωσαι, to cast him into Tartarus. Tzetzes uses the same word, ταρταροω, for casting or sending into Tartarus; and the compound verb καταταρταρουν, is found in Apollodorus; in Didymus' Scholia on Homer; in Phurnutus, De Nat, Deor., p. 11, edit. Gale; and in the book περι ποταμων, which is extant among the works of Plutarch. And those whom Apollodorus styles καταταρταρωθεντας, he in the same breath calls ριφθεντας εις ταρταρον, cast into Tartarus. Thus the learned Windet, in Pole's Synopsis. We may then, I think, safely assert that ταρταρωσας, in St. Peter, means not, as Mede (Works, fol., p. 23) interprets it, to adjudge to, but to cast into, Tartarus; ριπτειν εις ταρταρον, as in Homer, cited below. And in order to know what was the precise intention of the apostle by this expression, we must inquire what is the accurate import of the term ταρταρος. Now, it appears from a passage of Lucian, that by ταρταρος was meant, in a physical sense, the bounds or verge of this material system; for, addressing himself to ΕΡΩΣ, Cupid or Love, he says: Συ γαρ εξ αφανους και κεχυμενης αμορφιας ΤΟ ΠΑΝ εμορφωσας, κ. τ. λ. 'Thou formedst the universe from its confused and chaotic state; and, after separating and dispersing the circumfused chaos, in which, as in one common sepulchre, the whole world lay buried, thou drovest it to the confines or recesses of outer Tartarus -
+
+'Where iron gates and bars of solid brass
+
+Keep it in durance irrefrangible,
+
+And its return prohibit.'
+
+"The ancient Greeks appear to have received, by tradition, an account of the punishment of the 'fallen angels,' and of bad men after death; and their poets did, in conformity I presume with that account, make Tartarus the place where the giants who rebelled against Jupiter, and the souls of the wicked, were confined. 'Here,' saith Hesiod, Theogon., lin. 720, 1, 'the rebellious Titans were bound in penal chains.'
+
+Τοσσον ενερθ 'ὑπο γης, ὁσον ουρανος εστ 'απο γαιης.
+
+Ισον γαρ τ 'απο γης ες ΤΑΡΤΑΡΟΝ ηεροεντα.
+
+'As far beneath the earth as earth from heaven;
+
+For such the distance thence to Tartarus.'
+
+Which description will very well agree with the proper sense of Tartarus, if we take the earth for the centre of the material system, and reckon from our zenith, or the extremity of the heavens that is over our heads. But as the Greeks imagined the earth to be of a boundless depth, so it must not be dissembled that their poets speak of Tartarus as a vast pit or gulf in the bowels of it. Thus Hesiod in the same poem, lin. 119, calls it -
+
+ΤΑΡΤΑΡΑ τ 'ηεροεντα μυχῳ χθονος ευρυοδειης·
+
+'Black Tartarus, within earth's spacious womb.'
+
+"And Homer, Iliad viii., lin. 13, c., introduces Jupiter threatening any of the gods who should presume to assist either the Greeks or the Trojans, that he should either come back wounded to heaven, or be sent to Tartarus.
+
+Η μιν ἑλων ῥιψω ες ΤΑΡΤΑΡΟΝ ηεροεντα,
+
+Τηλε μαλ', ἡχι βαθιστον ὑπο χθονος εστι βερεθρον,
+
+Ενθα σιδηρειαι τε πυλαι, και χαλκεος ουδος,
+
+Τοσσον ενερθ' αιδεω, ὁσον ονρανος εστ' απο γαιης.
+
+'Or far, O far, from steep Olympus thrown,
+
+Low in the deep Tartarean gulf shall groan.
+
+That gulf which iron gates and brazen ground
+
+Within the earth inexorably bound
+
+As deep beneath th' infernal centre hurl'd,
+
+As from that centre to the ethereal world.'
+
+POPE.
+
+'Where, according to Homer's description, Iliad viii., lin. 480, 1, -
+
+- - Ουτ' αυγης ὑπεριονος ηελιοιο
+
+Τερποντ', ουτ' ανεμοισι· βαθυς δε τε ΤΑΡΤΑΡΟΣ αμφις.
+
+'No sun e'er gilds the gloomy horrors there,
+
+No cheerful gales refresh the lazy air,
+
+But murky Tartarus extends around.' POPE.
+
+"Or, in the language of the old Latin poet, (cited by Cicero, Tuscul., lib. i. cap. 15,)
+
+Ubi rigida constat crassa caligo inferum.
+
+"On the whole, then, ταρταρουν, in St. Peter, is the same as ριπτειν ες ταρταρον, to throw into Tartarus, in Homer, only rectifying the poet's mistake of Tartarus being in the bowels of the earth, and recurring to the original sense of that word above explained, which when applied to spirits must be interpreted spiritually; and thus ταρταρωσας will import that God cast the apostate angels out of his presence into that ζοφος του σκοτους, blackness of darkness, (2Pet 2:17; Jude 1:13,) where they will be for ever banished from the light of his countenance, and from the beatifying influence of the ever blessed Three, as truly as a person plunged into the torpid boundary of this created system would be from the light of the sun and the benign operations of the material heavens."
+
+By chains of darkness we are to understand a place of darkness and wretchedness, from which it is impossible for them to escape.
+
+## 2:4 :: trapp
+4 For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment;
+
+Ver. 4. If God spared not the angels] Though but for one sin only, and that in thought only. It sprang from the admiration of their own gifts, it was confirmed by pride and ambition, it was perfected by envy, stirred by the decree of exalting man’s nature above angels in and by Christ. Some say it was a transgression of some commandment in particular (not expressed), as Adam was.
+
+## 2:4 :: wesley
+Cast them down to hell - The bottomless pit, a place of unknown misery. Delivered them - Like condemned criminals to safe custody, as if bound with the strongest chains in a dungeon of darkness, to be reserved unto the judgment of the great day. Though still those chains do not hinder their often walking up and down seeking whom they may devour.
+
 ## 2:5 :: calvin
 5. The old world. The import of what he says is, that God, after having drowned the human race, formed again as it were a new world. This is also an argument from the greater to the less; for how can the wicked escape the deluge of divine wrath, since the whole world was once destroyed by it? For by saying that eight only were saved, he intimates that a multitude would not be a shield against God to protect the wicked; but that as many as sin shall be punished, be they few or many in number. But it may be asked why he calls Noah the preacher of righteousness. Some understand that he was the preacher of the righteousness of God, inasmuch as Scripture commends God's righteousness, because he defends his own and restores them, when dead, to life. But I rather think that he is called the preacher of righteousness, because he labored to restore a degenerated world to a sound mind, and this not only by his teaching and godly exhortations, but also by his anxious toil in building the ark for the term of a hundred and twenty years. Now, the design of the Apostle is to set before our eyes God’s wrath against the wicked, so as to encourage us at the same time to imitate the saints.
 
@@ -603,6 +1888,47 @@ but though Noah, a preacher of righteousness, was saved, false teachers cannot e
 eighth--that is, Noah, and seven others. Contrasted with the densely peopled "world of the ungodly."
 
 preacher--not only "righteous" himself (compare Pe2 2:8), but also "a preacher of righteousness": adduced by Peter against the licentiousness of the false teachers (Pe2 2:2) who have no prospect before them but destruction, even as it overtook the ungodly world in Noah's days.
+
+## 2:5 :: poole
+And spared not the old world: the world, for men in the world, viz. those that lived in it before the flood.
+
+But saved Noah the eighth person; viz. together with the other seven, his wife, three sons, and their wives, 1Pe 3:20. Noah may be particularly named, because God had a special respect to him, and for his sake spared others.
+
+A preacher: constituted to be so by Divine authority and commission.
+
+Of righteousness: i.e. not only:
+
+1. Of the righteousness of God, who had threatened to destroy the world for its wickedness; but:
+
+2. Of the righteousness of Christ upon all them that should believe. It is not to be doubted but he preached the same righteousness whereof he himself was heir, and that was the righteousness of faith, Heb 11:7; and this he did not in words only, but in his actions; in that he built the ark for the saving himself and his household, which was a type of the salvation of believers by Christ. And:
+
+3. Of the righteousness of sanctification, in his exhorting the men that then were to repentance and holiness, if possibly thereby they might prevent the approaching deluge.
+
+Bringing in the flood upon the world of the ungodly; the whole multitude of wicked men then living in the world.
+
+## 2:5 :: barnes
+And spared not the old world - The world before the flood. The argument here is, that he cut off that wicked race, and thus showed that he would punish the guilty. By that awful act of sweeping away the inhabitants of a world, he showed that people could not sin with impunity, and that the incorrigibly wicked must perish.
+
+But saved Noah the eighth person - This reference to Noah, like the reference to Lot in 2Pe 2:7, seems to have been thrown in in the progress of the argument as an incidental remark, to show that the righteous, however few in number, would be saved when the wicked were cut off. The phrase “Noah the eighth,” means Noah, one of eight; that is, Noah and seven others. This idiom is found, says Dr. Bloomfield, in the best writers - from Herodotus and Thucydides downward. See examples in Wetstein. The meaning in this place then is, that eight persons, and eight only of that race, were saved; thus showing, that while the wicked would be punished, however numerous they might be, the righteous, however few, would be saved.
+
+A preacher of righteousness - In Gen 6:9, it is said of Noah that he was “a just man and perfect in his generations, and Noah walked with God;” and it may be presumed that during his long life he was faithful in reproving the wickedness of his age, and warned the world of the judgment that was preparing for it. Compare the notes at Heb 11:7.
+
+Bringing in the flood upon the world of the ungodly - Upon all the world besides that pious family. The argument here is, that if God would cut off a wicked race in this manner, the principle is settled that the wicked will not escape.
+
+## 2:5 :: clarke
+Verse 5. Spared not the old world] The apostle's argument is this: If God spared not the rebellious angels, nor the sinful antediluvians, nor the cities of Sodom and Gomorrha, he will not spare those wicked teachers who corrupt the pure doctrines of Christianity.
+
+Saved Noah the eighth] Some think that the words should be translated, Noah the eighth preacher of righteousness; but it seems most evident, from 1Pet 3:20, that eight persons are here meant, which were the whole that were saved in the ark, viz. Shem, Ham, Japhet, and their three wives, six; Noah's wife seven; and Noah himself the eighth. The form of expression, ογδοον Νωε, Noah the eighth, i.e. Noah and seven more, is most common in the Greek language. So in APPIAN, Bell. Pun., p. 12, Τριτος δε ποτε εν σπηλαιῳ κρυπτομενος ελαθε, sometimes he the third (i.e. he with two others) lay hid in a cave. ANDOCIDES, Orat. iv. p. 295: Αἱρεθεις επι τουτῳ δεκατος αυτος, he himself the tenth (i.e. he and nine others) were chosen to this. See a number of other examples in Kypke.
+
+World of the ungodly] A whole race without God-without any pure worship or rational religion.
+
+## 2:5 :: trapp
+5 And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly;
+
+Ver. 5. Bringing in the flood] And so burying them all in one universal grave of waters. In this universal deluge God swept away all: as if he had blotted that out of his title, Exodus 34:6, and now took up that emperor’s motto, Fiat iustitia et pereat mundus, Let justice be done, though the whole world be undone.
+
+## 2:5 :: wesley
+And spared not the old, the antediluvian, world, but he preserved Noah the eighth person - that is, Noah and seven others, a preacher as well as practiser, of righteousness. Bringing a flood on the world of the ungodly - Whose numbers stood them in no stead.
 
 ## 2:6 :: calvin
 6 The cities of Sodom. This was so memorable an example of Divine vengeance, that when the Scripture speaks of the universal destruction of the ungodly, it alludes commonly to this as the type. Hence Peter says, that these cities were made an example. This may, indeed, be truly said of others; but Peter points out something singular, because it was the chief and a lively image; yea, rather, because the Lord designed that his wrath against the ungodly should be made known to all ages; as when he redeemed his people from Egypt, he has set forth to us by that one favor the perpetual safety of his Church. Jude has also expressed the same thing, calling it the punishment of eternal fire. [Jude 1:7.]
@@ -633,6 +1959,32 @@ with, &c.--"TO overthrow" [ALFORD].
 
 ensample--"of (the fate that should befall) those who in after-time should live ungodly." Compare Jde 1:7, "set forth for an example."
 
+## 2:6 :: poole
+The cities of Sodom and Gomorrha; which being the chief of the five, include Admah and Zeboim, Zoar, the fifth, being spared for Lot’s sake, Gen 14:18, compared with Gen 19:25.
+
+Condemned them with an overthrow; i.e. punished them with a total subversion, or brought that destruction upon them to which he had condemned them.
+
+Making them an ensample unto those that after should live ungodly; of his wrath and vengeance ready to be poured out upon others that should live ungodly, to deter them from the imitation of the sins of those that had so miserably perished. The word may be rendered a type, (as it is, Heb 8:5, and Heb 9:23), viz. of hell-fire, which is to be the punishment of wicked men at the last day: Jud 1:7 implies as much. As the deliverance of the Israelites out of Egypt was a kind of type of the deliverance of all God’s people to the end of the world; so the subversion of these cities was so memorable an instance of Divine vengeance, that the Scripture frequently alludes to it, as a type or pattern, when it speaks of the general destruction of the wicked of the world.
+
+## 2:6 :: barnes
+And turning the cities of Sodom and Gomorrha into ashes - Gen 19:24-25. This is a third example to demonstrate that God will punish the wicked. Compare the notes at Jud 1:7. The word here rendered “turning into ashes” τεφρωσας tephrōsas, occurs nowhere else in the New Testament. It is from τέφρα tefra, ashes, and means to reduce to ashes, and then to consume or destroy.
+
+Condemned them with an overthrow - By the fact of their being overthrown, he showed that they were to be condemned, or that he disapproved their conduct. Their calamity came expressly on account of their enormous sins; as it is frequently the case now that the awful judgments that come upon the licentious and the intemperate, are as plain a proof of the divine disapprobation as were the calamities that came upon Sodom and Gomorrah.
+
+Making them an ensample ... - That is, they were a demonstration that God disapproved of the crimes for which they were punished, and would disapprove of the same crimes in every age and in every land. The punishment of one wicked man or people always becomes a warning to all others.
+
+## 2:6 :: clarke
+Verse 6. The cities of Sodom and Gomorrha] See the notes on Gen. 19, for an account of the sin and punishment of these cities.
+
+Making them an ensample] These three words, υποδειγμα παραδειγμα, and δειγμα, are used to express the same idea; though the former may signify an example to be shunned, the second an example to be followed, and the third a simple exhibition. But these differences are not always observed.
+
+## 2:6 :: trapp
+6 And turning the cities of Sodom and Gomorrha into ashes condemned them with an overthrow, making them an ensample unto those that after should live ungodly;
+
+Ver. 6. And turning the cities] Burying them likewise in the Dead Sea, after that he had rained down hell from heaven upon them. {See Trapp on "Genesis 19:24"} {See Trapp on "Genesis 19:25"}
+
+Making them an ensample] Hanging them up in gibbets, as it were, that others might hear and fear.
+
 ## 2:7 :: henry
 When God sends destruction on the ungodly, he commands deliverance for the righteous; and, if he rain fire and brimstone on the wicked, he will cover the head of the just, and they shall be hid in the day of his anger. This we have an instance of in his preserving Lot. Here observe, 1. The character given of Lot; he is called a just man; this he was as to the generally prevailing bent of his heart and through the main of his conversation. God does not account men just or unjust from one single act, but from their general course of life. And here is a just man in the midst of a most corrupt and profligate generation universally gone off from all good. He does not follow the multitude to do evil, but in a city of injustice he walks uprightly. 2. The impression the sins of others made upon this righteous man. Though the sinner takes pleasure in his wickedness, it is a grief and vexation to the soul of the righteous. In bad company we cannot escape either guilt or grief. Let the sins of others be a trouble to us, otherwise it will not be possible for us to keep ourselves pure. 3. Here is a particular mention of the duration and continuance of this good man's grief and vexation: it was from day to day. Being accustomed to hear and see their wickedness did not reconcile him to it, nor abate of the horror that was occasioned by it. This is the righteous man whom God preserved from the desolating judgment that destroyed all round about him. From this instance we are taught to argue that God knows how to deliver his people and punish his enemies. It is here presupposed that the righteous must have their temptations and trials. The devil and his instruments will thrust sore at them, that they may fall; and, if we will get to heaven, it must be through many tribulations. It is therefore our duty to reckon upon and prepare for them. Observe here, (1.) The Lord knows those that are his. He has set apart him who is godly for himself; and, if there is but one in five cities, he knows him; and where there is a greater number he cannot be ignorant of nor overlook any one of them. (2.) The wisdom of God is never at a loss about ways and means to deliver his people. They are often utterly at a loss, and can see no way; he can deliver a great many. (3.) The deliverance of the godly is the work of God, that which he concerns himself in, both his wisdom to contrive the way and his power to work out the deliverance out of temptation, to prevent their falling into sin and their being ruined by their troubles. And surely, if he can deliver out of temptation, he could keep from falling into it if he did not see such trials to be necessary. (4.) God makes a very great difference in his dealings with the godly and the wicked. When he saves his people from destruction, he delivers over his enemies to deserved ruin. The unjust has no share in the salvation God works out for the righteous. The wicked are reserved to the day of judgment. Here we see, [1.] There is a day of judgment. God has appointed a day wherein he will judge the world. [2.] The preservation of impenitent sinners is only a reserving of them to the day of the revelation of the righteous judgment of God.
 
@@ -657,6 +2009,24 @@ filthy conversation--literally, "behavior in licentiousness" (Gen 19:5).
 
 the wicked--Greek, "lawless": who set at defiance the laws of nature, as well as man and God. The Lord reminds us of Lot's faithfulness, but not of his sin in the cave: so in Rahab's case.
 
+## 2:7 :: poole
+Vexed; grievously afflicted or wearied.
+
+The wicked; unjust, lawless, (understand men), such as had no respect to law or justice, in opposition to Lot, whom he calls just and righteous.
+
+## 2:7 :: barnes
+And delivered just Lot - Gen 19:16. This case is incidentally referred to, to show that God makes a distinction between the righteous and the wicked; and that while the latter will be destroyed, the former will be saved. See 2Pe 2:9. Lot is called “just,” because he preserved himself uncontaminated amidst the surrounding wickedness. As long as he lived in Sodom he maintained the character of an upright and holy man.
+
+Vexed with the filthy conversation of the wicked - By the corrupt and licentious conduct of the wicked around him. On the word “conversation,” see the notes at Phi 1:27. The original phrase, which is rendered “filthy,” has reference to licentiousness. The corruption of Sodom was open and shameless; and as Lot was compelled to see much of it, his heart was pained. The word here rendered “vexed,” means that he was wearied or burdened. The crimes of those around him he found it hard to bear with.
+
+## 2:7 :: clarke
+Verse 7. Vexed with the filthy conversation] Καταπονουμενον ὑπο της των αθεσμων εν ασελγεια αναστροφης· Being exceedingly pained with the unclean conduct of those lawless persons. What this was, see in the history, Gen. 19., and the notes there.
+
+## 2:7 :: trapp
+7 And delivered just Lot, vexed with the filthy conversation of the wicked:
+
+Ver. 7. Vexed] Gr. καταπονουμενοι, labouring under it, as under a heavy burden, and as much tortured as if he had been set upon a rack, as it is 2 Peter 2:8.
+
 ## 2:8 :: calvin
 8. In seeing and hearing. The common explanation is, that Lot was just in his eyes and ears, because all his senses abhorred the crimes of Sodom. However, another view may be taken of his seeing and hearing, so as to make this the meaning, that when the just man lived among the Sodomites, he tormented his soul by seeing and hearing; for we know that he was constrained to see and hear many things which greatly vexed his mind. The purport of what is said then is, that though the holy man was surrounded with every kind of monstrous wickedness, he yet never turned aside from his upright course. But Peter expresses more than before, that is, that just Lot underwent voluntary sorrows; as it is right that all the godly should feel no small grief when they see the world rushing into every kind of evil, so the more necessary it is that they should groan for their own sins. And Peter expressly mentioned this, lest when impiety everywhere prevails, we should be captivated and inebriated by the allurements of vices, and perish together with others, but that we might prefer this grief, blessed by the Lord, to all the pleasures of the world. 2 Peter 2:9-11 9. The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished: 9. Novit Dominus pios ex tentatione eripere; injustos autem in diem judicii puniendos servare; 10. But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities. 10. Praesertim verò eos qui post carnem in concupiscentia pollutionis ambulant, dominationem despiciunt, audaces, praefracti, qui excellentias non verentur probro afficere; 11. Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord. 11. Quum angeli, qui sunt robore et potentia majores, non ferant adversus illas coram Domino contumeliosum judicium.
 
@@ -676,6 +2046,42 @@ vexed his righteous soul from, day today with their unlawful deeds; either "they
 
 ## 2:8 :: jfb
 vexed--Greek, "tormented."
+
+## 2:8 :: poole
+Seeing and hearing: their wickedness was so open and shameless, that he not only heard the report of it, but saw them commit it, Isa 3:9.
+
+Vexed; Greek, tormented, i.e. extremely afflicted and troubled his own soul, provoking himself to godly sorrow at the sight and fame of their unlawful deeds. His grief was voluntary, and he active in it; the like is said of Christ, on occasion of Lazarus’s death, Joh 11:33, where the margin reads, he troubled himself.
+
+## 2:8 :: barnes
+For that righteous man dwelling among them - The Latin Vulgate renders this, “For in seeing and hearing he was just;” meaning that he maintained his uprightness, or that he did not become contaminated by the vices of Sodom. Many expositors have supposed that this is the correct rendering; but the most natural and the most common explanation is that which is found in our version. According to that, the meaning is, that compelled as he was, while living among them, to see and to hear what was going on, his soul was constantly troubled.
+
+In seeing and hearing - Seeing their open acts of depravity, and hearing their vile conversation. The effect which this had on the mind of Lot is not mentioned in Genesis, but nothing is more probable than the statement here made by Peter. Whether this statement was founded on tradition, or whether it is a suggestion of inspiration to the mind of Peter, cannot be determined. The words rendered “seeing” and “hearing” may refer to the ACT of seeing, or to the object seen. Wetstein and Robinson suppose that they refer here to the latter, and that the sense is, that he was troubled by what he saw and heard. The meaning is not materially different. Those who live among the wicked are compelled to see and hear much that pains their hearts, and it is well if they do not become indifferent to it, or contaminated by it. “Vexed” his “righteous soul from day to day with” their “unlawful deeds.”
+
+Tortured or tormented his soul - ἐβασάνιζεν ebasanizen Compare Mat 8:6, Mat 8:29; Luk 8:28; Rev 9:5; Rev 11:10; Rev 14:10; Rev 20:10, where the same word is rendered “tormented.” The use of this word would seem to imply that there was something active on the part of Lot which produced this distress on account of their conduct. He was not merely troubled as if his soul were passively acted on, but there were strong mental exercises of a positive kind, arising perhaps from anxious solicitude how he might prevent their evil conduct, or from painful reflections on the consequences of their deeds to themselves, or from earnest pleadings in their behalf before God, or from reproofs and warnings of the wicked. At all events, the language is such as would seem to indicate that he was not a mere passive observer of their conduct. This, it would seem, was “from day to day,” that is, it was constant. There were doubtless reasons why Lot should remain among such a people, and why, when he might so easily have done it, he did not remove to another place.
+
+Perhaps it was one purpose of his remaining to endeavor to do them good, as it is often the duty of good men now to reside among the wicked for the same purpose. Lot is supposed to have resided in Sodom - then probably the most corrupt place on the earth - for 16 years; and we have in that fact an instructive demonstration that a good man may maintain the life of religion in his soul when surrounded by the wicked, and an illustration of the effects which the conduct of the wicked will have on a man of true piety when he is compelled to witness it constantly. We may learn from the record made of Lot what those effect will be, and what is evidence that one is truly pious who lives among the wicked.
+
+(1) He will not be contaminated with their wickedness, or will not conform to their evil customs.
+
+(2) He will not become indifferent to it, but his heart will be more and more affected by their depravity. Compare Psa 119:136; Luk 19:41; Act 17:16.
+
+(3) He will have not only constant, but growing solicitude in regard to it - solicitude that will be felt every day: “He vexed his soul from day to day.” It will not only be at intervals that his mind will be affected by their conduct, but it will be an habitual and constant thing. True piety is not fitful, periodical, and spasmodic; it is constant and steady. It is not a “jet” that occasionally bursts out; it is a fountain always flowing.
+
+(4) He will seek to do them good. We may suppose that this was the case with Lot; we are certain that it is a characteristic of true religion to seek to do good to all, however wicked they may be.
+
+(5) He will secure their confidence. He will practice no improper arts to do this, but it will be one of the usual results of a life of integrity, that a good man will secure the confidence of even the wicked. It does not appear that Lot lost that confidence, and the whole narrative in Genesis leads us to suppose that even the inhabitants of Sodom regarded him as a good man. The wicked may hate a good man because he is good; but if a man lives as he should, they will regard him as upright, and they will give him the credit of it when he dies, if they should withhold it while he lives.
+
+## 2:8 :: clarke
+Verse 8. That righteous man dwelling among them] Lot, after his departure from Abraham, A. M. 2086, lived at Sodom till A. M. 2107, a space of about twenty years; and, as he had a righteous soul, he must have been tormented with the abominations of that people from day to day.
+
+The word εβασανιζεν, tormented, is not less emphatic than the word καταπονουμενον, grievously pained, in the preceding verse, and shows what this man must have felt in dwelling so long among a people so abandoned.
+
+## 2:8 :: trapp
+8 (For that righteous man dwelling among them, in seeing and hearing, vexed his righteous soul from day to day with their unlawful deeds;)
+
+Ver. 8. In seeing and hearing] Every sinful Sodomite was a Hazael to his eyes, a Hadadrimmon to his heart.
+
+Vexed his righteous soul] Guilt or grief is all that the good soul gets by conversing with the wicked.
 
 ## 2:9 :: calvin
 9. The Lord knoweth. What first offends the weak is, that when the faithful anxiously seek aid, they are not immediately helped by God; but on the contrary he suffers them sometimes as it were to pine away through daily weariness and languor; and secondly, when the wicked grow wanton with impunity and God in the meantime is silent, as though he connived at their evil deeds. This double offense Peter now removes; for he testifies that the Lord knows when it is expedient to deliver the godly from temptation. By these words he reminds us that this office ought to be left to him, and that therefore we ought to endure temptations, and not to faint, when at any time he defers his vengeance against the ungodly. This consolation is very necessary for us, for this thought is apt to creep in, “If the Lord would have his own to be safe, why does he not gather them all into some corner of the earth, that they may mutually stimulate one another to holiness? why does he mingle them with the wicked by whom they may be defiled?” But when God claims to himself the office of helping, and protecting his own, that they may not fail in the contest, we gather courage to fight more strenuously. The meaning of the first clause is, that this law is prescribed by the Lord to all the godly, that they are to be proved by various temptations, but that they are to entertain good hope of success, because they are never to be deprived of his aid and help. And to reserve the unjust. By this clause he shews that God so regulates his judgments as to bear with the wicked for a time, but not to leave them unpunished. Thus he corrects too much haste, by which we are wont to be carried headlong, especially when the atrocity of wickedness grievously wounds us, for we then wish God to fulminate without delay; when he does not do so, he seems no longer to be the judge of the world. Lest, then, this temporary impunity of wickedness should disturb us, Peter reminds us that a day of judgment has been appointed by the Lord; and that, therefore, the wicked shall by no means escape punishment, though it be not immediately inflicted. There is an emphasis in the word reserve, as though he had said, that they shall not escape the hand of God, but be held bound as it were by hidden chains, that they may at a certain time be drawn forth to judgment. The participle κολαζομένους, though in the present tense, is yet to be thus explained, that they are reserved or kept to be punished, or, that they may be punished. For he bids us to rely on the expectation of the last judgment, so that in hope and patience we may fight till the end of life.
@@ -701,6 +2107,35 @@ out of--not actually from.
 temptations--trials.
 
 to be punished--Greek, "being punished": as the fallen angels (Pe2 2:4), actually under sentence, and awaiting its final execution. Sin is already its own penalty; hell will be its full development.
+
+## 2:9 :: poole
+The Lord knoweth; according to the common rule, that words of knowledge in Scripture connote affections, as Psa 1:6. God’s knowing here implies not only his infinite wisdom, whereby he is never at a loss, but knows all the various ways whereby the godly may be delivered; but likewise his love and good will to them, whereby he is ready to do it, hath a heart for it: so the word is taken, Ecc 4:13; Amo 3:10; the text reads, will no more be admonished, the margin, knows not, &c.
+
+How to deliver the godly; those that walk in the steps of just Lot and Noah, who was perfect in his generation. This concludes what the apostle began, 2Pe 2:4; the sum is: If God spared neither wicked angels nor wicked men, destroying the old world and Sodom, but delivered Lot and Noah, righteous persons; he still hath wisdom, power, and will to deliver other godly men, and punish other wicked men.
+
+Out of temptations; afflictions, Jam 1:2,12.
+
+And to reserve the unjust unto the day of judgment to be punished: the Greek word is in the present tense, which may be understood, either:
+
+1. As put for the future, and then the sense is as in our translation, that though God many times lets the wicked alone in this world, so that they escape present punishment, yet they shall not escape future torment; they are a while spared, but never pardoned; and when free from temporal evils, are reserved for eternal vengeance. Or:
+
+2. It may be understood as in the present tense, which agrees well with the instances of God’s vengeance before mentioned, which was executed on wicked men in this world; and then the sense is: The Lord knows how to deliver the godly out of temptations when he sees fit, even in this life, and how to reserve those wicked men, whom he punisheth with temporal judgments here, to a much more severe and dreadful punishment at the day of judgment hereafter.
+
+## 2:9 :: barnes
+The Lord knoweth ... - That is, the cases referred to show that God is able to deliver his people when tempted, and understands the best way in which it should be done. He sees a way to do it when we cannot, though it is often a way which we should not have thought of. He can send an angel to take his tempted people by the hand; he can interpose and destroy the power of the tempter; he can raise up earthly friends; he can deliver his people completely and forever from temptation, by their removal to heaven.
+
+And to reserve the unjust - As he does the rebel angels, 2Pe 2:4. The case of the angels shows that God can keep wicked men, as if under bonds, reserved for their final trial at his bar. Though they seem to go at large, yet they are under his control, and are kept by him with reference to their ultimate arraignment.
+
+## 2:9 :: clarke
+Verse 9. The Lord knoweth how to deliver the godly] The preservation and deliverance of Lot gave the apostle occasion to remark, that God knew as well to save as to destroy; and that his goodness led him as forcibly to save righteous Lot, as his justice did to destroy the rebellious in the instances already adduced. And the design of the apostle in producing these examples is to show to the people to whom he was writing that, although God would destroy those false teachers, yet he would powerfully save his faithful servants from their contagion and from their destruction. We should carefully observe, 1. That the godly man is not to be preserved from temptation. 2. That he will be preserved in temptation. 3. That he will be delivered out of it.
+
+## 2:9 :: trapp
+9 The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished:
+
+Ver. 9. The Lord knoweth how] He hath ways of his own, and commonly goeth a way by himself, such as we think not of; helping them that are forsaken of their hopes. Peter (if any man) might well say, "The Lord knoweth how to deliver his;" for he had been strangely delivered, Acts 12:4-11.
+
+## 2:9 :: wesley
+It plainly appears, from these instances, that the Lord knoweth, hath both wisdom and power and will, to deliver the godly out of all temptations, and to punish the ungodly.
 
 ## 2:10 :: calvin
 10. But chiefly them. He comes here to particulars, accommodating a general doctrine to his own purpose; for he had to do with men of desperate wickedness. He then shews that dreadful vengeance necessarily awaited them. For since God will punish all the wicked, how can they escape who abandon themselves like brute beasts to every kind of iniquity? To walk after the flesh, is to be given up to the flesh, like brute animals, who are not led by reason and judgment, but have the natural desire of their flesh as their chief guide. By the lust of uncleanness understand filthy and unbridled gratifications, when men, having cast away every virtuous feeling, and shaken off shame, are carried away into every uncleanness. This is the first mark by which he brands them, that they are impure men, given up to wickedness. Other marks follow, that they despised government, and feared not to calumniate and reproach men whom God had favored with honorable stations in life. But these words refer to the same thing; for after having said that they held government in contempt, he immediately points out the fountain of this evil, that they were presumptuous, or audacious, and self-willed, or refractory; and lastly, that he might more fully exhibit their pride, he says that they did not fear nor tremble when they treated dignities with contempt. For it is a monstrous arrogance to regard as nothing the glory which shines forth in dignities appointed by God. But there is no doubt but that in these words he refers to the imperial and magisterial power; for though there is no lawful station in life which is not worthy of respect, yet we know that the magisterial office excels every other, because in governing mankind God himself is represented. Then truly glorious is that power in which God himself appears. We now perceive what the Apostle meant in this second clause, even that they of whom he speaks were frantic men, lovers of tumults and confusion; for no one can introduce anarchy (ἀναρχίαν) into the world without introducing disorder (ἀταξίαν.) Now, these with bold effrontery vomited forth reproaches against magistrates, that they might take away every respect for public rights; and this was openly to fight against God by their blasphemies. There are also many turbulent men of this sort at the present day, who proudly declare that the power of the sword is heathen and unlawful, and furiously attempt to subvert all government. Such furies Satan excites, in order to disturb and prevent the progress of the gospel. But the Lord hath dealt favorably with us; for he hath not only warned us to beware of this deadly poison, but hath also by this ancient example fortified us against this scandal. Hence the Papists act very dishonestly, when they accuse us, and say that seditious men are made so by our doctrine. The same thing might indeed have been alleged against the apostles formerly; and yet they were as far as possible from encouraging any such wickedness.
@@ -744,6 +2179,69 @@ speak evil of--Greek, "blaspheme."
 
 dignities--Greek, "glories."
 
+## 2:10 :: poole
+But chiefly them: the apostle here applies the general doctrine delivered to false teachers, whose character he gives in several particulars; the sense is, that God reserves all wicked men to the day of judgment, but those especially that second their corrupt doctrine with a wicked conversation. The verb
+
+reserve is to be repeated from the former verse.
+
+That walk after the flesh; to walk after the flesh is either:
+
+1. To follow the conduct of the sensual appetite, like brute beasts, which are led by sense, not by reason or judgment: or:
+
+2. More especially it implies their giving up themselves to filthy lusts, probably unnatural ones, Jud 1:7, going after strange flesh.
+
+In the lust of; i.e. through, or out of, implying the cause or spring from whence their actual uncleanness came, viz. their own lust.
+
+Uncleanness; or, pollution; q.d. In the lust whereby they are polluted, or in their impure lusts.
+
+And despise government; i.e. governors, or magistrates; as brotherhood for brethren, 1Pe 2:17.
+
+Presumptuous; Greek, bold, or daring, viz. because
+
+they are not afraid to speak evil of dignities.
+
+Self-willed; stubborn, refractory, addicted to their own ways, and therfore will not be ruled by others.
+
+Dignities; or, glories, viz. rulers and magistrates, whom God hath made glorious, or on whom he hath put the honour of being above others, and made them his own lieutenants and vicegerents upon earth.
+
+## 2:10 :: barnes
+But chiefly - That is, it may be presumed that the principles just laid down would be applicable in an eminent degree to such persons as he proceeds to designate.
+
+That walk after the flesh - That live for the indulgence of their carnal appetites. Notes, Rom 8:1.
+
+In the lust of uncleanness - In polluted pleasures. Compare the notes at 2Pe 2:2.
+
+And despise government - Margin: “dominion.” That is, they regard all government in the state, the church, and the family, as an evil. Advocates for unbridled freedom of all sorts; declaimers on liberty and on the evils of oppression; defenders of what they regard as the rights of injured man, and yet secretly themselves lusting for the exercise of the very power which they would deny to others - they make no just distinctions about what constitutes true freedom, and in their zeal array themselves against government in all forms. No topic of declamation would be more popular than this, and from none would they hope to secure more followers; for if they could succeed in removing all respect for the just restraints of law, the way would be open for the accomplishment of their own purposes, in setting up a dominion ever the minds of others. It is a common result of such views, that men of this description become impatient of the government of God himself, and seek to throw off all authority, and to live in the unrestrained indulgence of their vicious propensities.
+
+Presumptuous are they - Τολμηταὶ Tolmētai - daring, bold, audacious, presumptuous men.
+
+Self-willed - αὐθάδεις authadeis. See the notes at Tit 1:7.
+
+They are not afraid to speak evil of dignities - The word rendered “dignities” here, (δόξας doxas,) means properly honor, glory, splendor; then that which is fitted to inspire respect; that which is dignified or exalted. It is applied here to men of exalted rank; and the meaning is, that they did not regard rank, or station, or office - thus violating the plainest rules of propriety and of religion. See the notes at Act 23:4-5. Jude, between whose language and that of Peter in this chapter there is a remarkable resemblance, has expressed this more fully. He says, 2Pe 2:8, “These filthy dreamers defile the flesh, despise dominion, and speak evil of dignities.” It is one of the effects of religion to produce respect for superiors; but when men are self-willed, and when they purpose to give indulgence to corrupt propensities, it is natural for them to dislike all government. Accordingly, it is by no means an unfrequent effect of certain forms of error to lead men to speak disrespectfully of those in authority, and to attempt to throw off all the restraints of law. It is a very certain indication that men hold wrong opinions when they show disrespect to those in authority, and despise the restraints of law.
+
+## 2:10 :: clarke
+Verse 10. But chiefly them that walk] That is, God will in the most signal manner punish them that walk after the flesh- addict themselves to sodomitical practices, and the lust of pollution; probably alluding to those most abominable practices where men abuse themselves and abuse one another.
+
+Despise government.] They brave the power and authority of the civil magistrate, practising their abominations so as to keep out of the reach of the letter of the law; and they speak evil of dignities-they blaspheme civil government, they abhor the restraints laid upon men by the laws, and would wish all governments destroyed that they might live as they list.
+
+Presumptuous are they] τολμηται. They are bold and daring, headstrong, regardless of fear.
+
+Self-willed] αυθαδεις. Self-sufficient; presuming on themselves; following their own opinions, which no authority can induce them to relinquish.
+
+Are not afraid to speak evil of dignities.] They are lawless and disobedient, spurn all human authority, and speak contemptuously of all legal and civil jurisdiction. Those in general despise governments, and speak evil of dignities, who wish to be under no control, that they may act as freebooters in the community.
+
+## 2:10 :: trapp
+10 But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
+
+Ver. 10. But chiefly] {See Trapp on "Hebrews 13:4"}
+
+That walk after the flesh] That is, the harlot; as filthy dogs follow after a salt bitch: so the harlot is called, Deuteronomy 23:18. The Helvetians had an old custom in their towns and villages, that when they received any new priest into their churches, they used to premonish him before, to take his concubine, lest he should attempt any misuse of their wives and daughters.
+
+To speak evil of dignities] Here we have a lively picture of the Popish clergy. Aretius, by a longer custom of libellous and contumelious speaking against princes, had got such a habit, that at last he came to diminish and disesteem God himself. How boldly and basely doth Baronius bellow against the king of Spain his sovereign! and he defends himself against another cardinal, reprehending his fierceness, thus, An imperious (impetuous he should have said) zeal hath no power to spare God himself.
+
+## 2:10 :: wesley
+Chiefly them that walk after the flesh - Corrupt nature; particularly in the lust of uncleanness. And despise government - The authority of their governors. Dignities - Persons in authority.
+
 ## 2:11 :: calvin
 11. Whereas angels. He hence shews their rash arrogance, because they dared to assume more liberty than even angels. But it seems strange that he says that angels do not bring a railing accusation against magistrates; for why should they be adverse to that sacred order, the author of which they know to be God? Why should they oppose rulers whom they know to be exercising the same ministry with themselves? This reasoning has made some to think that the devils are meant; but they do not thus by any means escape the difficulty. For how could Satan be so moderate as to spare men, since he is the author of every blasphemy against God? And further, their opinion is refuted by what Jude says. [Jude 1:9.] But when we consider the circumstances of the time, what is said applies very suitably to holy angels. For all the magistrates were then ungodly, and bloody enemies to the gospel. They must, therefore, have been hateful to angels, the guardians of the Church. He, however, says, that men deserving hatred and execration, were not condemned by them in order that they might shew respect to a power divinely appointed. While such moderation, he says, is shewn by angels, these men fearlessly give vent to impious and unbridled blasphemies. 2 Peter 2:12-16 12. But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption; 12. Isti autem tanquam bruta animalia, naturaliter genita in capturam et perniciem, in quibus nihil intelligunt maledicentes, in sua corruptione peribunt 13. And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you; 13. Recipientes mercedem injustitiae, pro voluptate ducentes in diem frui deliciis, labes et maculae, deliciantes in erroribus suis, conviventes vobiscum; 14. Having eyes full of adultery, and that cannot cease from sin; beguiling unstable souls: an heart they have exercised with covetous practices; cursed children: 14. Oculos habentes plenos adulterae, et inquietos ad peccandum, inescantes animas instabiles, cor habentes exercitatum cupiditatibus, execrabiles: filii; 15. Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who loved the wages of unrighteousness; 15. Qui relicta via aberraverunt, sequuti viam Balaam, filii Bozor, qui mercedem injustitiae dilexit; 16. But was rebuked for his iniquity: the dumb ass speaking with man’s voice forbade the madness of the prophet. 16. Sed redargutus fuit de sua iniquitate; animal subjugale mutum, humana voce loquens, prohibuit prophetae dementiam. (Numbers 23:16, 28.)
 
@@ -765,6 +2263,45 @@ railing accusation--Greek, "blaspheming judgment" (Jde 1:9).
 against them--against "dignities," as for instance, the fallen angels: once exalted, and still retaining traces of their former power and glory.
 
 before the Lord--In the presence of the Lord, the Judge, in reverence, they abstain from judgment [BENGEL]. Judgment belongs to God, not the angels. How great is the dignity of the saints who, as Christ's assessors, shall hereafter judge angels! Meanwhile, railing judgments, though spoken with truth, against dignities, as being uttered irreverently, are of the nature of "blasphemies" (Greek, Co1 4:4-5). If superior angels dare not, as being in the presence of God, the Judge, speak evil even of the bad angels, how awful the presumption of those who speak evil blasphemously of good "dignities." Sa2 16:7-8, Shimei; Num 16:2-3, Korah, &c., referred to also in Jde 1:11; Num 12:8, "Were ye (Aaron and Miriam) not afraid to speak evil of My servant Moses?" The angels who sinned still retain the indelible impress of majesty. Satan is still "a strong man": "prince of this world"; and under him are "principalities, powers, rulers of the darkness of this world." We are to avoid irreverence in regard to them, not on their account, but on account of God. A warning to those who use Satan's name irreverently and in blasphemy. "When the ungodly curseth Satan, he curseth his own soul."
+
+## 2:11 :: poole
+Angels; good angels, Jud 1:9.
+
+Greater; either greater than these audacious false teachers, or else greater than the forementioned dignities.
+
+In power and might; i.e. greater in their natural strength, and in their dignity.
+
+Bring not railing accusation; use not reviling, reproachful language; the same with speaking evil in the former verse.
+
+Against them; either:
+
+1. Against dignities, 2Pe 2:10; and then the meaning is, that good angels, great and powerful as they are, yet bring not a railing accusation before the Lord against magistrates and princes, but when they have had any thing against them, yet have carried themselves with modesty, and due respect to that dignity in which God had placed such, having a regard to civil government as God’s constitution, and being themselves, at God’s appointment, guardians and keepers, even of wicked kingdoms, as Dan 10:1-21 and Dan 11:1-45. Or:
+
+2. Against themselves, as in the margin; and then the sense is, that angels do not reproach nor revile each other, nay, not the devil himself as appears, Jud 1:9, which place may explain this; and therefore it did ill become these false teachers, who were so much below angels, to contemn, revile, or rail on princes and civil magistrates, who were so much above themselves, and had their authority from God.
+
+## 2:11 :: barnes
+Whereas angels - The object, by the reference to angels here, is to show that they, even when manifesting the greatest zeal in a righteous cause, and even when opposing others, did not make use of reproachful terms, or of harsh and violent language. It is not known precisely to what Peter alludes here, nor on what the statement here is based. There can be little doubt, however, as Benson has remarked, that, from the strong resemblance between what Peter says and what Jude says, Jud 1:9-10, there is allusion to the same thing, and probably both referred to some common tradition among the Jews respecting the contention of the archangel Michael with the devil about the body of Moses. See the notes at Jud 1:9. As the statement in Jude is the most full, it is proper to explain the passage before us by a reference to that; and we may suppose that, though Peter uses the plural term, and speaks of “angels,” yet that he really had the case of Michael in his eye, and meant to refer to that as an example of what the angels do. Whatever may have been the origin of this tradition, no one can doubt that what is here said of the angels accords with probability, and no one can prove that it is not true.
+
+Which are greater in power and might - And who might, therefore, if it were in any case proper, speak freely of things of an exalted rank and dignity. It would be more becoming for them than for men. On this difficult passage, see the notes at Jud 1:9.
+
+Bring not railing accusation - They simply say, “The Lord rebuke thee,” Jud 1:9. Compare Zec 3:2. The Greek here is, “bring not blasphemous or reproachful judgment, or condemnation” - βλάσφημον κρίσιν blasphēmon krisin. They abhor all scurrility and violence of language; they simply state matters as they are. No one can doubt that this accords with what we should expect of the angels; and that if they had occasion to speak of those who were opposers, it would be in a calm and serious manner, not seeking to overwhelm them by reproaches.
+
+Against them - Margin, “against themselves.” So the Vulgate. The more correct reading is “against them;” that is, against those who might be regarded as their adversaries, Jud 1:9, or those of their own rank who had done wrong - the fallen angels.
+
+Before the Lord - When standing before the Lord; or when represented as reporting the conduct of evil spirits. Compare Zec 3:1-2. This phrase, however, is missing in many manuscripts. See Wetstein.
+
+## 2:11 :: clarke
+Verse 11. Whereas angels, c.] This is a difficult verse, but the meaning seems to be this: The holy angels, who are represented as bringing an account of the actions of the fallen angels before the Lord in judgment, simply state the facts without exaggeration, and without permitting any thing of a bitter, reviling, or railing spirit, to enter into their accusations. See Zec 3:1, and Jude 1:9 to the former of which St. Peter evidently alludes. But these persons, not only speak of the actions of men which they conceive to be wrong, but do it with untrue colourings, and the greatest malevolence. Michael, the archangel, treated a damned spirit with courtesy; he only said, The Lord rebuke thee, Satan! but these treat the rulers of God's appointment with disrespect and calumny.
+
+Before the Lord.] παρακυριω is wanting in a number of MSS. and most of the versions.
+
+## 2:11 :: trapp
+11 Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord.
+
+Ver. 11. Which are greater in power] viz. Than the mightiest monarch, Daniel 10:20, and are therefore called principalities and powers, 1 Peter 3:22. Mighty ones, Isaiah 10:34. See 2 Thessalonians 1:7; Exodus 12:23-27 2 Samuel 24:15; 2 Kings 19:35. This is all for our comfort, they being our guardians. See my Common Place of Angels.
+
+## 2:11 :: wesley
+Whereas angels - When they appear before the Lord, Job 1:6, Job 2:1, to give an account of what they have seen and done on the earth.
 
 ## 2:12 :: calvin
 12. But these. He proceeds with what he had begun to say respecting impious and wicked corrupters. And, first, he condemns their loose manners and the obscene wickedness of their whole life; and then he says that they were audacious and perverse, so that by their scurrilous garrulity they insinuated themselves into the favor of many. He especially compares them to those brute animals, which seem to have come to existence to be ensnared, and to be driven to their own ruin by their own instinct; as though he had said, that being induced by no allurements, they of themselves hasten to throw themselves into the snares of Satan and of death. For what we render, naturally born, Peter has literally, “natural born.” But there is not much difference in the sense, whether one of the two has been by somebody else supplied, or by putting down both he meant more fully to express his meaning. What he adds, speaking evil of the things that they understand not, refers to the pride and presumption he mentioned in the preceding verse. He then says that all excellency was insolently despised by them, because they were become wholly stupefied, so that they differed nothing from beasts. But the word I have rendered for destruction, and afterwards in corruption, is the same, φθορὰ; but it is variously taken: but when he says that they would perish in their own corruption, he shews that their corruptions would be ruinous or destructive.
@@ -796,6 +2333,41 @@ beasts--Greek, "animals" (compare Psa 49:20).
 natural--transposed in the oldest manuscripts, "born natural," that is, born naturally so: being in their very nature (that is, naturally) as such (irrational animals), born to be taken and destroyed (Greek, "unto capture and destruction," or corruption, see on Gal 6:8; compare end of this verse, "shall perish," literally, "shall be corrupted," in their own corruption. Jde 1:10, naturally . . . corrupt themselves," and so destroy themselves; for one and the same Greek word expresses corruption, the seed, and destruction, the developed fruit).
 
 speak evil of--Greek, "in the case of things which they understand not." Compare the same presumption, the parent of subsequent Gnostic error, producing an opposite, though kindred, error, the worshipping of good angels": Col 2:18, "intruding into those things which he hath not seen."
+
+## 2:12 :: poole
+But these; the false teachers before mentioned.
+
+As natural brute beasts; beasts which are void of reason, and follow only their sensual inclination.
+
+Made to be taken and destroyed; being made for men’s use, and so to be a prey to them; while they hasten after their food, they are taken in nets and snares, and being taken are destroyed.
+
+Speak evil of the things that they understand not; either the great mysteries of religion, whereof they are stupidly ignorant; or rather, dignities, before mentioned, which they, (not knowing, or not considering, them to be of God, and of so great use to men), following the inclination of their own corrupt natures, speak against.
+
+And shall utterly perish in their own corruption; or, shall be corrupted in their own corruption, i.e. shall be utterly destroyed by their own fault and folly; penal corruption (or perdition) following upon sinful. The sum is: That as brute beasts, which have no reason, follow their brutish appetite, till it lead them into destruction, and where they sought their meat they find their death, Pro 7:23; so these false teachers, not being guided by reason, much less by the light of the Spirit, but merely by sway of their natural inclinations, in speaking evil of that ordinance which God hath honoured, shall bring upon themselves that destruction they have deserved.
+
+## 2:12 :: barnes
+But these, as natural brute beasts - These persons, who resemble so much irrational animals which are made to be taken and destroyed. The point of the comparison is, that they are like fierce and savage beasts that exercise no control over their appetites, and that seeM to be made only to be destroyed. These persons, by their fierce and ungovernable passions, appear to be made only for destruction, and rush blindly on to it. The word rendered “natural,” (which, however, is lacking in several manuscripts), means “as they are by nature,” following the bent of their natural appetites and passions. The idea is, that they exercised no more restraint over their passions than beasts do over their propensities. They were entirely under the dominion of their natural appetites, and did not allow their reason or conscience to exert any constraint. The word rendered “brute,” means without reason; irrational. Man has reason, and should allow it to control his passions; the brutes have no rational nature, and it is to be expected that they will act out their propensities without restraint. Man, as an animal, has many passions and appetites resembling those of the brute creation, but he is also endowed with a higher nature, which is designed to regulate and control his inferior propensities, and to keep them in subordination to the requirements of law. If a man sinks himself to the level of brutes, he must expect to be treated like brutes; and as wild and savage animals - lions, and panthers, and wolves, and bears - are regarded as dangerous, and as “made to be taken and destroyed,” so the same destiny must come upon men who make themselves like them.
+
+Made to be taken and destroyed - They are not only useless to society, but destructive; and men feel that it is right to destroy them. We are not to suppose that this teaches that the only object which God had in view in making wild animals was that they might be destroyed; but that people so regard them.
+
+Speak evil of the things that they understand not - Of objects whose worth and value they cannot appreciate. This is no uncommon thing among people, especially in regard to the works and ways of God.
+
+And shall utterly perish in their own corruption - Their views will be the means of their ruin; and they render them fit for it, just as much as the fierce passions of the wild animals do.
+
+## 2:12 :: clarke
+Verse 12. But these, as natural brute beasts] ωςαλογαζωα φυσικα. As those natural animals void of reason, following only the gross instinct of nature, being governed neither by reason nor religion.
+
+Made to be taken and destroyed] Intended to be taken with nets and gins, and then destroyed, because of their fierce and destructive nature; so these false teachers and insurgents must be treated; first incarcerated, and then brought to judgment, that they may have the reward of their doings. And thus, by blaspheming what they do not understand, they at last perish in their own corruption; i.e. their corrupt doctrines and vicious practices.
+
+## 2:12 :: trapp
+12 But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption;
+
+Ver. 12. As natural brute beasts] Some men put off all manhood, fall beneath the stirrup of reason, and are bestialized, yea, satanized. Such a one was that man mentioned by Luther, who was so possessed with an unclean spirit, a vehement impetus, a spirit of whoredom (as the prophet calleth it), that he was not ashamed to spew out of his foulest mouth these filthiest words, If I might be sure that this life would always last with me, I would wish no other heaven but to be carried from one brothel-house to another, from one harlot to another, Voe dementioe, et impietati. (Horndorf. Theatr.)
+
+Speak evil of the things] Dare to reprehend what they do not comprehend, dispraise sound doctrine; yea, the Holy Scriptures, blaspheming them and their priests, as Sanctius doth the prophet Ezekiel; calling the description of the temple made by him, Ezekiel 48:21-23, &c., insulsam descriptionem, a senseless description. See his argument upon Eze. xl.
+
+## 2:12 :: wesley
+Savage as brute beasts - Several of which in the present disordered state of the world, seem born to be taken and destroyed.
 
 ## 2:13 :: calvin
 13. Count it pleasure As though he had said, “They place their happiness in their present enjoyments.” We know that men excel brute animals in this, that they extend their thoughts much farther. It is, then, a base thing in man to be occupied only with present things. Here he reminds us that our minds ought to be freed from the gratifications of the flesh, except we wish to be reduced to the state of beasts. The meaning of what follows is this, “These are filthy spots to you and your assembly; for while they feast with you, they at the same time luxuriate in their errors, and shew by their eyes and gestures their lascivious lusts and detestable incontinency.” Erasmus has rendered the words thus, “Feasting in their errors, they deride you.” But this is too forced. It may not unaptly be thus explained, “Feasting with you, they insolently deride you by their errors.” I, however, have given the version which seems the most probable, “luxuriating in their errors, feasting with you.” He calls the libidinous such as had eyes full of adultery, and who were incessantly led to sin without restraint, as it appears from what is afterwards said.
@@ -833,6 +2405,55 @@ sporting themselves--Greek, "luxuriating."
 with--Greek, "in."
 
 deceivings--or else passively, "deceits": luxuries gotten by deceit. Compare Mat 13:22, "Deceitfulness of riches"; Eph 4:22, "Deceitful lusts." While deceiving others, they are deceived themselves. Compare with English Version, Phi 3:19, "Whose glory is in their shame." "Their own" stands in opposition to "you": "While partaking of the love-feast (compare Jde 1:12) with you," they are at the same time "luxuriating in their own deceivings," or "deceits" (to which latter clause answers Jde 1:12, end: Peter presents the positive side, "they luxuriate in their own deceivings"; Jude, the negative, "feeding themselves without fear"). But several of the oldest manuscripts, Vulgate, Syriac, and Sahidic Versions read (as Jude), "In their own love-feasts": "their own" will then imply that they pervert the love-feasts so as to make them subserve their own self-indulgent purposes.
+
+## 2:13 :: poole
+And shall receive the reward of unrighteousness: under this general term, all the several sins they are charged with are comprehended.
+
+As they that count it pleasure to riot in the day time; this is said to aggravate their sin, and signifies either their impudence in it, that they had cast off all shame, and practised their luxury by day light, whereas ordinary sinners are wont to choose the night for such works of darkness, Rom 13:12,13; 1Th 5:7; or their security, that they spent the day of their life in their pleasures, placing their happiness in present enjoyments, unmindful of a future reckoning and an eternal state.
+
+Spots they are and blemishes; not only altogether polluted themselves, but such as defile others, and are blemishes to the church whereof they profess themselves members.
+
+Sporting themselves with their own deceivings: some read αγαπαις instead of απαταις, leaving out the pronoun, rendered their own; and understand this of the love feasts, in which they luxuriously gorged themselves. This might well agree with Jud 1:12, but that the generality of Greek copies read απαταις, which we turn deceivings, i.e. either errors, taking the word passively; q.d. They do but make a sport of sin, and please themselves with it; and this agrees too with Jud 1:12, feeding themselves without fear: or cheatings, or imposings upon others, taking
+
+deceivings actively; q.d. They sport themselves while they so finely deceive you, pretending love in their feasting with you, when they do it only to gratify their appetites; or sporting themselves, and making merry, with what they have cheated you of.
+
+While they feast with you; viz. in your feasts of charity, with the specious pretence of which they covered their naughtiness.
+
+## 2:13 :: barnes
+And shall receive the reward of unrighteousness - The appropriate recompense of their wickedness in the future world. Such people do not always receive the due recompense of their deeds in the present life; and as it is a great and immutable principle that all will be treated, under the government of God, as they deserve, or that justice will be rendered to every rational being, it follows that there must be punishment in the future state.
+
+As they that count it pleasure to riot in the day-time - As especially wicked, shameless, and abandoned men; for only such revel in open day. Compare the Act 2:15 note; 1Th 5:7 note.
+
+Spots they are and blemishes - That is, they are like a dark spot on a pure garment, or like a deformity on an otherwise beautiful person. They are a scandal and disgrace to the Christian profession.
+
+Sporting themselves - The Greek word here means to live delicately or luxuriously; to revel. The idea is not exactly that of sporting, or playing, or amusing themselves; but it is that they take advantage of their views to live in riot and luxury. Under the garb of the Christian profession, they give indulgence to the most corrupt passions.
+
+With their own deceivings - Jude, in the parallel place, Jud 1:12, has, “These are spots in your feasts of charity, when they feast with you.” Several versions, and a few manuscripts also, here read “feasts” instead of “deceivings,” (ἀγάπαῖς agapais for ἀπάταις apatais.) The common reading, however, is undoubtedly the correct one, (see Wetstein, in loc.); and the meaning is, that they took advantage of their false views to turn even the sacred feasts of charity, or perhaps the Lord’s Supper itself, into an occasion of sensual indulgence. Compare the notes at 1Co 11:20-22. The difference between these persons, and those in the church at Corinth, seems to have been that these did it at design, and for the purpose of leading others into sin; those who were in the church at Corinth erred through ignorance.
+
+While they feast with you - συνευωχούμενοι suneuōchoumenoi. This word means to feast several together; to feast with anyone; and the reference seems to be to some festival which was celebrated by Christians, where men and women were assembled together, 2Pe 2:14, and where they could convert the festival into a scene of riot and disorder. If the Lord’s Supper was celebrated by them as it was at Corinth, that would furnish such an occasion; or if it was preceded by a “feast of charity” (notes, Jud 1:12), that would furnish such an occasion. It would seem to be probable that a festival of some kind was connected with the observance of the Lord’s Supper (notes, 1Co 11:21), and that this was converted by these persons into a scene of riot and disorder.
+
+## 2:13 :: clarke
+Verse 13. They that count it pleasure to riot in the day time.] Most sinners, in order to practise their abominable pleasures, seek the secrecy of the night; but these, bidding defiance to all decorum, decency, and shame, take the open day, and thus proclaim their impurities to the sun.
+
+Spots - and blemishes] They are a disgrace to the Christian name.
+
+Sporting themselves] Forming opinions which give license to sin, and then acting on those opinions; and thus rioting in their own deceits.
+
+With their own deceivings] εν ταις απαταις. But instead of this, AB, and almost all the versions and several of the fathers, have εν ταις αγαπαις, in your love feasts, which is probably the true reading.
+
+While they feast with you] It appears they held a kind of communion with the Church, and attended sacred festivals, which they desecrated with their own unhallowed opinions and conduct.
+
+## 2:13 :: trapp
+13 And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you;
+
+Ver. 13. To riot in the day time] {See Trapp on "1 Thessalonians 5:7"} The word here rendered riot, comes of a root that signifies to break, for there is nothing that doth so break and emasculate the minds of men as rioting and revelling; luxury draws out a man’s spirits, and dissolves him. (τρυφη, a θρυπτω, frango.) Hence Venus is called λυσιμελης by the ancients, and harlots are called cruces, crosses, by the young man in Terence. Solomon’s prodigal found them no better, Proverbs 5:11, after he had paid for his learning.
+
+Spots they are] σπιλοι, blots of goodness, botches of Christian society. Such are the Jesuits, who tell us they can daily be with the fairest women and yet not lust after them. Such was that profligate priest, who persuaded many maids and matrons to lie with him under a pretence of religion; asserens impietatis et hypocriseos plenam esse fiduciam, qua castitate et pudicitia sua potius quam Christi gratia niterentur, telling them that that faith of theirs was naught and counterfeit, whereby they were drawn to rest more upon their chastity and modesty than upon Christ’s grace and merits. (Theatr. Histor. Horndorf.) I much doubt we have many such merchants, such marcidi bibauldi, rascal ribalds {a} (as Math. Paris calls them), now abroad among us, in these last and loosest times.
+
+{a} One of an irregular class of retainers who performed the lowest offices in royal or baronial households, especially in France during the 14th and 15th centuries, and were employed in warfare as irregular troops; hence, a menial or dependent of low birth. Obs. ŒD
+
+## 2:13 :: wesley
+They count it pleasure to riot in the day time - They glory in doing it in the face of the sun. They are spots in themselves, blemishes to any church. Sporting themselves with their own deceivings - Making a jest of those whom they deceive and even jesting while they are deceiving their own souls.
 
 ## 2:14 :: calvin
 14. Beguiling, or baiting, unstable souls. By the metaphor of baiting he reminds the faithful to beware of their hidden and deceitful arts; for he compares their impostures to hooks which may catch the unwary to their destruction. By adding unstable souls he shews the reason for caution, that is, when we have not struck firm roots in faith and in the fear of the Lord: and he intimates at the same time, that they have no excuse who suffer themselves to be baited or lured by such flatteries; for this must have been ascribed to their levity. Let there be then a stability of faith, and we shall be safe from the artifices of the ungodly. An heart they have exercised with covetous practices, or, with lusts. Erasmus renders the last word, “rapines.” The word is of a doubtful meaning. I prefer “lusts.” As he had before condemned incontinence in their eyes, so he now seems to refer to the vices latent in their hearts. It ought not, however, to be confined to covetousness. By calling them cursed or execrable children, he may be understood to mean, that they were so either actively or passively, that is, that they brought a curse with them wherever they went, or that they deserved a curse.
@@ -872,6 +2493,56 @@ covetous practices--The oldest manuscripts read singular, "covetousness."
 
 cursed children--rather as Greek, "children of curse," that is, devoted to the curse. Cursing and covetousness, as in Balaam's case, often go together: the curse he designed for Israel fell on Israel's foes and on himself. True believers bless, and curse not, and so are blessed.
 
+## 2:14 :: poole
+Having eyes; he mentions the eyes, both because they let in the objects of lust into the heart, Job 31:1; Mat 5:28, and because the signs of lust in the heart appear especially in the eyes, Gen 39:7; Pro 6:25.
+
+Full of adultery; full of an adulteress, which either may be a Hebraism, the concrete being put for the abstract, as drunken for drunkenness, and thirsty for thirst, Deu 29:19; or it may be a proverbial expression of the wretchedness of such men’s hearts, when they still carried an adulteress in their eyes.
+
+That cannot cease from sin; never satisfied with looking upon, or still looking about for, such objects as might inflame their lusts; or still seeking with wanton looks to entice others to folly.
+
+Beguiling; either alluring them by their wantonness to embrace their false doctrines, promising them pleasures and carnal liberties, 2Pe 2:18; or enticing them to lewdness, by instilling false doctrines into them, which tend to licentiousness.
+
+Unstable souls; those that were not well grounded in the faith and doctrine of holiness, who might therefore easily be drawn aside.
+
+An heart they have exercised with covetous practices; a heart wholly intent upon getting gain, accustomed to it, and skilful in it.
+
+Practices; the word is in the plural number, to show that the seducers had several arts and ways of exercising their covetousness.
+
+Cursed children; Greek, children of the curse. It may be taken either actively, for such as were causes of a curse, brought a curse with them; or passively, for such as were worthy of a curse, or obnoxious to it; as children of wrath, Eph 2:3.
+
+## 2:14 :: barnes
+Having eyes full of adultery - Margin, as in the Greek, “an adulteress;” that is, gazing with desire after such persons. The word “full” is designed to denote that the corrupt passion referred to had wholly seized and occupied their minds. The eye was, as it were, full of this passion; it saw nothing else but some occasion for its indulgence; it expressed nothing else but the desire. The reference here is to the sacred festival mentioned in the previous verse; and the meaning is, that they celebrated that festival with licentious feelings, giving free indulgence to their corrupt desires by gazing on the females who were assembled with them. In the passion here referred to, the “eye” is usually the first offender, the inlet to corrupt desires, and the medium by which they are expressed. Compare the notes at Mat 5:28. The wanton glance is a principal occasion of exciting the sin; and there is much often in dress, and mien, and gesture, to charm the eye and to deepen the debasing passion.
+
+And that cannot cease from sin - They cannot look on the females who may be present without sinning. Compare Mat 5:28. There are many men in whom the presence of the most virtuous woman only excites impure and corrupt desires. The expression here does not mean that they have no natural ability to cease from sin, or that they are impelled to it by any physical necessity, but only that they are so corrupt and unprincipled that they certainly will sin always.
+
+Beguiling unstable souls - Those who are not strong in Christian principle, or who are naturally fluctuating and irresolute. The word rendered beguiling means to bait, to entrap, and would be applicable to the methods practiced in hunting. Here it means that it was one of their arts to place specious allurements before those who were known not to have settled principles or firmness, in order to allure them to sin. Compare 2Ti 3:6.
+
+An heart they have exercised with covetous practices - Skilled in the arts which covetous men adopt in order to cheat others out of their property. A leading purpose which influenced these men was to obtain money. One of the most certain ways for dishonest men to do this is to make use of the religious principle; to corrupt and control the conscience; to make others believe that they are eminently holy, or that they are the special favorites of heaven; and when they can do this, they have the purses of others at command. For the religious principle is the most powerful of all principles; and he who can control that, can control all that a man possesses. The idea here is that these persons had made this their study, and had learned the ways in which men could be induced to part with their money under religious pretences. We should always be on our guard when professedly religious teachers propose to have much to do with money matters. While we should always be ready to aid every good cause, yet we should remember that unprincipled and indolent men often assume the mask of religion that they may practice their arts on the credulity of others, and that their real aim is to obtain their property, not to save their souls.
+
+Cursed children - This is a Hebraism, meaning literally, “children of the curse,” that is, persons devoted to the curse, or who will certainly be destroyed.
+
+## 2:14 :: clarke
+Verse 14. Having eyes full of adultery] μοιχαλιδος. Of an adulteress; being ever bent on the gratification of their sensual desires, so that they are represented as having an adulteress constantly before their eyes, and that their eyes can take in no other object but her. But instead of μοιχαλιδος of an adulteress, the Codex Alexandrinus, three others, with the Coptic, Vulgate, and one copy of the Itala, together with several of the fathers, have μοιχαλιας, of adultery.
+
+Cannot cease from sin] Which cease not from sin; they might cease from sin, but they do not; they love and practise it. Instead of ακαταπαυστους, which cannot cease, several MSS. and versions have ακαταπαυστου, and this requires the place to be read, Having eyes full of adultery and incessant sin. The images of sinful acts were continually floating before their disordered and impure fancy. This figure of speech is very common in the Greek writers; and Kypke gives many instances of it, which indeed carry the image too far to be here translated.
+
+Beguiling unstable souls] The metaphor is taken from adulterers seducing unwary, inexperienced, and light, trifling women; so do those false teachers seduce those who are not established in righteousness.
+
+Exercised with covetous practices] The metaphor is taken from the agonistae in the Grecian games, who exercised themselves in those feats, such as wrestling, boxing, running, c., in which they proposed to contend in the public games. These persons had their hearts schooled in nefarious practices they had exercised themselves till they were perfectly expert in all the arts of seduction, overreaching, and every kind of fraud.
+
+Cursed children] Such not only live under God's curse here, but they are heirs to it hereafter.
+
+## 2:14 :: trapp
+14 Having eyes full of adultery, and that cannot cease from sin; beguiling unstable souls: an heart they have exercised with covetous practices; cursed children:
+
+Ver. 14. Having eyes full of adultery] Gr. Of the adulteress, as if she were seen sitting in the eyes of the adulterer. The wanton Greek was said to have in his eyes ου κορας αλλα πορνας, non virgines sed meretrices, not maids but minions. {a} Archilaus the philosopher told a young wanton, Nihil interest quibus membris cinaedi sitis, posterioribus an prioribus. The leper was to shave his eyebrows, to teach us to take away the lust of the eyes, Leviticus 14:9. These, like Jacob’s sheep, too firmly fixed on beautiful objects, make the affections bring forth spotted fruit. And it is as easy to quench the fire of Etna as the thought fixed by lust.
+
+And that cannot cease to sin] Though they have made many covenants with God, promises to men. So Proverbs 19:19. They break all, as easily as Samson did the new ropes.
+
+Exercised with covetous practices] Which they constantly follow, as the artificer doth his trade.
+
+{a} Plutarch. Κορη puellam et pupillam oculi significat. Vitiis nobis in animum per oculos est via. Quintil.
+
 ## 2:15 :: calvin
 As he has hitherto referred to the injury they did by the example of a perverse and corrupt life, so he again repeats, that they spread by their teaching the deadly poison of impiety, in order that they might destroy the simple. He compares them to Balaam, the son of Bozor, who employed a venal tongue to curse God’s people. And to shew that they were not worthy of a long refutation, he says that Balaam was reproved by an ass, and that thus his madness was condemned. But by this means also he restrains the faithful from associating with them. For it was a dreadful judgment of God, that the angel made himself known to the ass before he did to the prophet, so that the ass, perceiving God displeased, dared not to advance farther, but went back, when the prophet, under the blind impulse of his own avarice, pushed forward against the evident prohibition of the Lord. For what was afterwards answered to him, that he was to proceed, was an evidence of God's indignation rather than a permission. In short, as the greatest indignity to him, the mouth of the ass was opened, that he who had been unwilling to submit to God's authority might have that as his teacher. And by this miracle the Lord designed to shew how monstrous a thing it was to change the truth to a lie.
 
@@ -898,6 +2569,65 @@ son of Bosor--the same as Beor (Num 22:5). This word was adopted, perhaps, becau
 
 loved the wages of unrighteousness--and therefore wished (in order to gain them from Balak) to curse Israel whom God had blessed, and at last gave the hellish counsel that the only way to bring God's curse on Israel was to entice them to fleshly lust and idolatry, which often go together.
 
+## 2:15 :: poole
+The right way; the way of truth, 2Pe 2:2, i.e. the way of faith and holiness, which is the only right way to happiness.
+
+Are gone astray; into the by-paths of error. There is but one right way, and many wrong, in which they wander that leave the right. He seems to allude to Balaam, Num 22:1-41, who left the way of God, which was, to be obedient to God, and not go beyond his word, Num 2:18, and ran into the way of sin, when he went with Balak’s messengers to curse God’s people; and therefore his way is said to be perverse, Num 2:32.
+
+Following the way of Balaam;
+
+1. In respect of their false doctrine: for, as Balaam was disobedient to God, and, against his command, went to Balak; so these men forsook the way of truth prescribed by God in his word.
+
+2. In respect of their wicked lives: Balaam taught Balak to entice the children of Israel to commit fornication, and eat things sacrificed unto idols, Rev 2:14; and these taught men to commit lewdness, and indulge themselves in their sensualities.
+
+3. Chiefly in respect of their covetousness, as follows.
+
+Of Bosor; either this is the name of his country, called Pethor, Num 22:5, and by change of two letters, P into B, and th into s, ( frequent in the Syriac language), Besor, or Bosor: or, the name of his father, called Beor, in Numbers, having two names; unless the apostle call him Bosor in allusion to Basar, flesh, as being of a fleshly mind, as the false teachers here were. Thus Beth-el was called Beth-aven, Hos 4:15; and Beelzebub called Beelzebul, the god of dung, Mat 10:25.
+
+Who loved the wages of unrighteousness; the reward which Balak offered him for an unrighteous act, viz. the cursing of God’s people.
+
+## 2:15 :: barnes
+Which have forsaken the right way - The straight path of honesty and integrity. Religion is often represented as a straight path, and to do wrong is to go out of that path in a crooked way.
+
+Following the way of Balaam the son of Bosor - See Num 22:5, following. In the Book of Numbers, Balaam is called the son of “Beor.” Perhaps the name Beor was corrupted into Bosor; or, as Rosenmuller suggests, the father of Balaam may have had two names. Schleusner (Lexicon) supposes that it was changed by the Greeks because it was more easily pronounced. The Septuagint, however, reads it as Βεὼρ Beōr - “Beor.” The meaning here is, that they IMitAted Balaam. The particular point to which Peter refers in which they imitated him, seems to have been the love of gain, or covetousness. Possibly, however, he might have designed to refer to a more general resemblance, for in fact they imitated him in the following things:
+
+(1)In being professed religious teachers, or the servants of God;
+
+(2)In their covetousness;
+
+(3)In inducing others to sin, referring to the same kind of sins in both cases.
+
+Balaam counselled the Moabites to entice the children of Israel to illicit connection with their women, thus introducing licentiousness into the camp of the Hebrews (Num 31:16; compare Num 25:1-9); and in like manner these teachers led others into licentiousness, thus corrupting the church.
+
+Who loved the wages of unrighteousness - Who was supremely influenced by the love of gain, and was capable of being employed, for a price, in a wicked design; thus prostituting his high office, as a professed prophet of the Most High, to base and ignoble ends. That Balaam, though he professed to be influenced by a supreme regard to the will of God Num 22:18, Num 22:38, was really influenced by the desire of reward, and was willing to prostitute his great office to secure such a reward, there can be no doubt.
+
+(1) The elders of Moab and of Midian came to Balaam with “the rewards of divination in their hand” Num 22:7, and with promises from Balak of promoting him to great honor, if he would curse the children of Israel, Num 22:17.
+
+(2) Balaam was disposed to go with them, and was restrained from going at once only by a direct and solemn prohibition from the Lord, Num 22:11.
+
+(3) Notwithstanding this solemn prohibition, and not with standing he said to the ambassadors from Balak that he would do only as God directed, though Balak should give him his house full of silver and gold, Num 22:18, yet he did not regard the matter as settled, but proposed to them that they should wait another night, with the hope that the Lord would give a more favourable direction in reference to their request, thus showing that his heart was in the service which they required, and that his inclination was to avail himself of their offer, Num 22:19.
+
+(4) When he did obtain permission to go, it was only to say that which the Lord should direct him to say, Num 22:20; but he went with a perverse heart, with a secret wish to comply with the desire of Balak, and with a knowledge that he was doing wrong, Num 22:34, and was restrained from uttering the curse which Balak desired only by an influence from above which he could not control. Balaam was undoubtedly a wicked man, and was constrained by a power from on high to utter sentiments which God meant should be uttered, but which Balaam would never have expressed of his own accord.
+
+## 2:15 :: clarke
+Verse 15. Which have forsaken the right way] As Balaam did, who, although God showed him the right way, took one contrary to it, preferring the reward offered him by Balak to the approbation and blessing of God.
+
+The way of Balaam] Is the counsel of Balaam. He counselled the Moabites to give their most beautiful young women to the Israelitish youth, that they might be enticed by them to commit idolatry. See Clarke on Nu 22:5, c., and "Nu 23:1", &c.
+
+The son of Bosor] Instead of βοσορ, BOSOR two ancient MSS. and some of the versions have βεωρ, Beor, to accommodate the word to the Hebrew text and the Septuagint. The difference in this name seems to have arisen from mistaking one letter for another in the Hebrew name, בעור Beor, for בצור Betsor or Bosor tsaddi צ and ain ע, which are very like each other, being interchanged.
+
+## 2:15 :: trapp
+15 Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who loved the wages of unrighteousness;
+
+Ver. 15. The wages of unrighteousness] The mammon of unrighteousness, wages of wickedness.
+
+" Lucra iniusta putes iustis aequalia damnis.
+
+Dum peritura paras, per male parta peris."
+
+## 2:15 :: wesley
+The way of Balaam the son of Bosor - So the Chaldeans pronounced what the Jews termed Beor; namely, the way of covetousness. Who loved - Earnestly desired, though he did not dare to take, the reward of unrighteousness - The money which Balak would have given him for cursing Israel.
+
 ## 2:16 :: calvin
 It may be here asked, by what right Balaam had the name of a prophet, when it appears that he was addicted to many wicked superstitions. To this I reply, that the gift of prophecy was so special, that though he did not worship the true God, and had not true religion, he might yet have been endued with it. Besides, God has sometimes caused prophecy to exist in the midst of idolatry, in order that men might have less excuse. Now, if any one considers the chief things which Peter says, he will see that his warning is equally suitable to the present age; for it is an evil which prevails everywhere, that men use scurrilous raillery for the purpose of deriding God and the Savior; nay, they ridicule all religion under the cloak of wit; and when addicted, like beasts, to their own lusts, they will mingle with the faithful; they prattle something about the gospel, and yet they prostitute their tongue to the service of the devil, that they may bring the whole world, as far as they can, to eternal perdition. They are in this respect worse than Balaam himself, because they gratuitously pour forth their maledictions, when he, induced by reward, attempted to curse. 2 Peter 2:17-19 17. These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever. 17. Ii sunt fontes sine aqua, nebulae quae turbine aguntur; quibus caligo tenebrarum in aeternum parata est. 18. For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error. 18. Nam ubi plusqum fastuosa vanitatis verba sonuerint, inescant per concupiscentias carnis, lasciviis, eos qui verè aufugerant ab iis qui in errore versantur. 19. While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage. 19. Dum libertatem illis promittunt, quum ipsi sint servi corruptionis: a quo enim quis superatus est, huie in servitutem est addictus.
 
@@ -922,6 +2652,53 @@ ass--literally, "beast of burden"; the ass was the ordinary animal used in ridin
 dumb--Greek, "voiceless-speaking in man's voice"; marking the marvellous nature of the miracle.
 
 forbade--literally, "hindered." It was not the words of the ass (for it merely deprecated his beating it), but the miraculous fact of its speaking at all, which withstood Balaam's perversity in desiring to go after God had forbidden him in the first instance. Thus indirectly the ass, and directly the angel, rebuked his worse than asinine obstinacy; the ass turned aside at the sight of the angel, but Balaam, after God had plainly said, Thou shalt not go, persevered in wishing to go for gain; thus the ass, in act, forbade his madness. How awful a contrast--a dumb beast forbidding an inspired prophet!
+
+## 2:16 :: poole
+But was rebuked; not only by the angel’s speaking to him, but by the ass’s, as follows.
+
+The dumb ass speaking with man’s voice, forbade; not in express words, that we read of, but the ass’s speaking with human voice, discerning the angel before Balaam did, and going back, when he, carried out by the power of his covetousness, would needs go forward, were so prodigious things as might sufficiently convince him of his sin, in going to Balak contrary to God’s command at first given; and it was no small dishonour put upon him, that he who would not hearken to God, should have an ass for his teacher.
+
+The madness; in going against God’s command, and to curse those who, God had told him, were blessed.
+
+Objection. Balaam had leave given him to go with Balak’s messengers, Num 22:20, and refused Balak’s offers, 2Pe 2:18.
+
+Answer.
+
+1. Balaam did not contemn the gifts offered, but had a desire after them, as appears by his inquiring of God the second time, 2Pe 2:19, though God had fully revealed his will to him before, 2Pe 2:12.
+
+2. God bade him go that he might bless the people, 2Pe 2:12, compared with 2Pe 2:20, whereas he went not out of a respect to God’s answer, but out of a covetous mind, and a desire to curse Israel, as appears by Jos 24:9,10, and by the cursed counsel he gave, Num 25:1, compared with Num 31:16, and Rev 2:14.
+
+Of the prophet: Balaam is called a prophet here, either:
+
+1. Because he pretended to be so: thus the false prophets are sometimes called absolutely prophets, Jer 6:13; 26:7,8,11. Or:
+
+2. Because he really was a prophet, though a wicked and covetous one; for he inquired of God, and had answers from him, Num 6:22; 8:9,10,18,19; and Moses says expressly, that the Lord put a word in Balaam’s mouth, Num 23:5,16; and that prophecy concerning the Messiah, Num 24:17, could not but be of God, yet it is probable that Balaam, out of covetousness, might sometimes use divination, nay, it is plain in some cases he did, Num 24:1.
+
+## 2:16 :: barnes
+But was rebuked for his iniquity - The object of Peter in this seems to be to show that God employed the very extraordinary means of causing the ass on which he rode to speak, because his iniquity was so monstrous. The guilt of thus debasing his high office, and going forth to curse the people of God - a people who had done him no wrong, and given no occasion for his malediction - was so extraordinary, that means as extraordinary were proper to express it. If God employed means so extraordinary to rebuke “his” depravity, it was to be expected that in some appropriate way he would express his sense of the wickedness of those who resembled him.
+
+The dumb ass, speaking with man’s voice - Num 22:28. God seems to have designed that both Balsam and Balak should be convinced that the children of Israel were his people; and so important was it that this conviction should rest fully on the minds of the rations through whom they passed, that he would not suffer even a pretended prophet to make use of his influence to curse them. He designed that all that influence should be in favor of the cause of truth, thus furnishing a striking instance of the use which he often makes of wicked men. To convince Balaam of the error of his course, and to make him sensible that God was an observer of his conduct, and to induce him to utter only what he should direct, nothing would be better suited than this miracle. The very animal upon which he rode, mute and naturally stupid, was made to utter a reproof; a reproof as directly from heaven as though the stones had cried out beneath his feet, or the trees of the wood had uttered the language of remonstrance. As to the nature of the miracle here referred to, it may be remarked:
+
+(1)That it was as easy for God to perform this miracle as any other; and,
+
+(2)That it was a miracle that would be as likely to be effectual, and to answer the purpose, as any other.
+
+No one can show that it could not have occurred; and the occasion was one in which some decided rebuke, in language beyond that of conscience, was necessary.
+
+Forbade the madness of the prophet - That is, the mad or perverse design of the prophet. The word here rendered “madness” means, properly, being aside from a right mind. It is not found elsewhere in the New Testament. It is used here to denote that Balaam was engaged in an enterprise which indicated a headstrong disposition; an acting contrary to reason and sober sense. He was so under the influence of avarice and ambition that his sober sense was blinded, and he acted like a madman. He knew indeed what was right, and had professed a purpose to do what was right, but he did not allow that to control him; but, for the sake of gain, went against his own sober conviction, and against what he knew to be the will of God. He was so mad or infatuated that he allowed neither reason, nor conscience, nor the will of God, to control him!
+
+## 2:16 :: clarke
+Verse 16. The dumb ass, speaking with man's voice] See Clarke on Nu 22:28.
+
+The madness of the prophet.] Is not this a reference to the speech of the ass, as represented in the Targums of Jonathan ben Uzziel and Jerusalem? "Wo to thee, Balaam, thou sinner, thou madman: there is no wisdom found in thee." These words contain nearly the same expressions as those in St. Peter.
+
+## 2:16 :: trapp
+16 But was rebuked for his iniquity: the dumb ass speaking with man’s voice forbad the madness of the prophet.
+
+Ver. 16. The dumb ass speaking] The angel (some think) spake in the ass, as the devil had done in the serpent. Who now can complain of his own inability and rudeness to reply in a good cause, when the dumb ass is enabled by God to convince his master? There is no mouth into which God cannot put words; and how often doth he choose the weak and unwise to confound the learned and mighty! (Dr Hall’s Contempl.) Benedictus the Sorbonist affirmeth, that the ass in Balaam’s history signifieth their Church, An quia Pontifex Balaam est qui ei insidet? saith Dr Reynolds. Meaneth the man that the pope is that Balaam that rideth on the ass?
+
+## 2:16 :: wesley
+The beast - Though naturally dumb.
 
 ## 2:17 :: calvin
 17. These are wells, or fountains, without water. He shews by these two metaphors, that they had nothing within, though they made a great display. A fountain, by its appearance, draws men to itself, because it promises them water to drink, and for other purposes; as soon as clouds appear, they give hope of immediate rain to irrigate the earth. He then says that they were like fountains, because they excelled in boasting, and displayed some acuteness in their thoughts and elegance in their words; but that yet they were dry and barren within: hence the appearance of a fountain was fallacious. He says that they were clouds carried by the wind, either without rain, or which burst forth into a calamitous storm. He thereby denotes that they brought nothing useful, and that often they were very hurtful. He afterwards denounces on them the dreadful judgment of God, that fear might restrain the faithful. By naming the mist or the blackness of darkness, he alludes to the clouds which obscure the air; as though he had said, that for the momentary darkness which they now spread, there is prepared for them a much thicker darkness which is to continue for ever.
@@ -948,6 +2725,45 @@ clouds--The oldest manuscripts and versions read, "mists," dark, and not transpa
 
 mist--blackness; "the chilling horror accompanying darkness" [BENGEL].
 
+## 2:17 :: poole
+These are wells without water: he compares seducers:
+
+1. To wells without water; because as a well invites a traveller to it in hope of quenching his thirst, but being without water, mocks his expectation; so false teachers, making a show of true wisdom and saving knowledge, draw men to them, but being destitute of it, delude them, and make them no wiser than they were.
+
+Clouds that are carried with a tempest;
+
+2. To clouds, & c.; because as clouds many times, promising rain and refreshment, either are scattered by the wind, or break out into a tempest; so these, when they promise to refresh their hearers’ souls with the truth of God, being themselves destitute of it, do them no good, or with their pernicious errors, or corrupt manners, do them much harm. By this comparison he sets forth:
+
+(1.) Their inconstancy, that, like clouds driven with the wind, they are tossed to and fro, from one doctrine to another, Eph 4:14. And:
+
+(2.) Their deceitfulness, that they make a show of what they have not, as clouds do of rain, when yet they are scattered, without yielding any.
+
+The mist of darkness; i.e. the darkest darkness, called outer darkness, Mat 8:12; 22:13; 25:30; by which the torments of hell are sometimes set forth, as well as sometimes by fire.
+
+## 2:17 :: barnes
+These are wells without water - Jud 1:12-13 employs several other epithets to describe the same class of persons. The language employed both by Peter and Jude is singularly terse, pointed, and emphatic. Nothing to an oriental mind would be more expressive than to say of professed religious teachers, that they were “wells without water.” It was always a sad disappointment to a traveler in the hot sands of the desert to come to a well where it was expected that water might be found, and to find it dry. It only aggravated the trials of the thirsty and weary traveler. Such were these religious teachers. In a world, not unaptly compared, in regard to its real comforts, to the wastes and sands of the desert, they would only grievously disappoint the expectations of all those who were seeking for the refreshing influences of the truths of the gospel. There are many such teachers in the world.
+
+Clouds that are carried with a tempest - Clouds that are driven about by the wind, and that send down no rain upon the earth. They promise rain, only to be followed by disappointment. Substantially the same idea is conveyed by this as by the previous phrase. “The Arabs compare persons who put on the appearance of virtue, when yet they are destitute of all goodness, to a light cloud which makes a show of rain, and afterward vanishes” - Benson. The sense is this: The cloud, as it rises, promises rain. The expectation of the farmer is excited that the thirsty earth is to be refreshed with needful showers. Instead of this, however, the wind “gets into” the cloud; it is driven about, and no rain falls, or it ends in a destructive tornado which sweeps everything before it. So of these religious teachers. Instruction in regard to the way of salvation was expected from them; but, instead of that, they disappointed the expectations of those who were desirous of knowing the way of life, and their doctrines only tended to destroy.
+
+To whom the mist of darkness is reserved for ever - The word rendered “mist” here, (ζόφος zophos,) means properly muskiness, thick gloom, darkness, (see 2Pe 2:4); and the phrase “mist of darkness” is designed to denote “intense” darkness, or the thickest darkness. It refers undoubtedly to the place of future punishment, which is often represented as a place of intense darkness. See the notes at Mat 8:12. When it is said that this is “reserved” for them, it means that it is prepared for them, or is kept in a state of readiness to receive them. It is like a jail or penitentiary which is built in anticipation that there will be criminals, and with the expectation that there will be a need for it. So God has constructed the great prison-house of the universe, the world where the wicked are to dwell, with the knowledge that there would be occasion for it; and so he keeps it from age to age that it may be ready to receive the wicked when the sentence of condemnation shall be passed upon them. Compare Mat 25:41. The word “forever” is a word which denotes properly eternity, (εἰς αἰώνα eis aiōna,) and is such a word as could not have been used if it had been meant that they would not suffer forever. Compare the notes at Mat 25:46.
+
+## 2:17 :: clarke
+Verse 17. These are wells without water] Persons who, by their profession, should furnish the water of life to souls athirst for salvation; but they have not this water; they are teachers without ability to instruct; they are sowers, and have no seed in their basket. Nothing is more cheering in the deserts of the east than to meet with a well of water; and nothing more distressing, when parched with thirst, than to meet with a well that contains no water.
+
+Clouds that are carried with a tempest] In a time of great drought, to see clouds beginning to cover the face of the heavens raises the expectation of rain; but to see these carried off by a sudden tempest is a dreary disappointment. These false teachers were equally as unprofitable as the empty well, or the light, dissipated cloud.
+
+To whom the mist of darkness is reserved] That is, an eternal separation from the presence of God, and the glory of his power. They shall be thrust into outer darkness, Mt 8:12; into the utmost degrees of misery and despair. False and corrupt teachers will be sent into the lowest hell; and be "the most downcast, underfoot vassals of perdition."
+
+It is scarcely necessary to notice a various reading here, which, though very different in sound, is nearly the same in sense. Instead of νεφελαι, clouds, which is the common reading, καιομιχλαι, and mists, or perhaps more properly thick darkness, from ομου, together, and αχλυς, darkness, is the reading in ABC, sixteen others, Erpen's Arabic, later Syriac, Coptic, AEthiopic, and Vulgate, and several of the fathers. This reading Griesbach has admitted into the text.
+
+## 2:17 :: trapp
+17 These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
+
+Ver. 17. These are wells, &c.] Not fitted nor filled with wholesome doctrine, but as the brooks of Tema, Job 6:17, in a moisture they swell, in a drought they fail. The river Novanus in Lombardy at every midsummer solstice swelleth, and runneth over the banks; but in midwinter is clean dry. So these.
+
+## 2:17 :: wesley
+Fountains and clouds promise water: so do these promise, but do not perform.
+
 ## 2:18 :: calvin
 18. For when they speak great swelling words of vanity. He means that they dazzled the eyes of the simple by high-flown stuff of words, that they might not perceive their deceit, for it was not easy to captivate their minds with such dotages, except they were first besotted by some artifice. He then says that they used an inflated kind of words and speech, that they might fill the unwary with admiration. And then this grandiloquence, which the ample lungs of the soul send forth, (as Persius says, ) was very suitable to cover their shifts and trumperies. There was formerly a craft of this kind in Valentinus, and in those like him, as we learn from the books of Irenaeus. They made words unheard of before, by the empty sound of which, the unlearned being smitten, they were ensnared by their reveries. There are fanatics of a similar kind at this day, who call themselves by the plausible title of Libertines or free-men. For they talk most confidently of the Spirit and of spiritual things, as though they roared out from above the clouds, and fascinate many by their tricks and wiles, so that you may say that the Apostle has correctly prophesied of them. For they treat all things jocosely and scoffingly; and though they are great simpletons, yet as they indulge in all vices, they find favor with their own people by a sort of drollery. The state of the case is this, that when the difference between good and evil is removed, everything becomes lawful; and men, loosed from all subjection to laws, obey their own lusts. This Epistle, therefore, is not a little suitable to our age. They allure, or bait, through the lusts of the flesh. He strikingly compares to hooks the allurements of the ungodly, when they make anything they please lawful; for as the lusts of men are headstrong and craving, as soon as liberty is offered, they lay hold on it with great avidity; but soon afterwards the strangling hook within is perceived. But we must consider the whole sentence of the Apostle. He says that they who had really escaped from the society of those in error were again deceived by a new kind of error, even when the reins were let loose to them for the indulgence of every sort of intemperance. He hereby reminds us how dangerous are the wiles of these men. For it was already a dreadful thing that blindness and thick darkness possessed almost all mankind. It was, therefore, in a manner a double prodigy, that men, freed from the common errors of the world, should, after having received the light of God, be brought back to a beastly indifference. Let us be reminded of what we ought especially to beware of, after having been once enlightened, that is, lest Satan entice us under the pretense of liberty, so as to give ourselves up to lasciviousness to gratify the lusts of the flesh. But they are safe from this danger who seriously attend to the study of holiness.
 
@@ -971,6 +2787,49 @@ much wantonness--Greek, "by licentiousness"; the bait which they lay.
 
 clean escaped--Greek, "really escaped." But the oldest manuscripts and Vulgate read, "scarcely," or "for but a little time"; scarcely have they escaped from them who live in error (the ungodly world), when they are allured by these seducers into sin again (Pe2 2:20).
 
+## 2:18 :: poole
+Great swelling words of vanity; i.e. big words, full of sound, and void of sense, at least of truth. He seems to tax the affected, vain speech of seducers, who were wont to clothe their erroneous doctrines (if not disguise the truths of God) with strange, uncouth phrases, which made a show of some rare discoveries, or deep mysteries, whereas indeed they were empty of any thing solid, or tending to edification.
+
+They allure: as with a bait; a metaphor taken from the manner of taking fish.
+
+Through the lusts of the flesh; to which they give liberty, as a bait to draw men after them.
+
+Through much wantonness; this explains the former, and shows what lusts they indulge men in, viz. wantonness and uncleanness.
+
+Those that were clean escaped; truly, or really, which seems the better reading than that in the margin: and this is said of them:
+
+1. In respect of the profession they made of a real conversion.
+
+2. In respect of the assent they gave to the word by which they were called.
+
+3. In respect of the change that appeared in their outward conversation.
+
+From them who live in error: whether the error of Judaism, or heathenism, wherein they had been formerly involved, and others still were. This might be the case of some in whom yet there was no saving change wrought; that they might be brought off from these more foul ways of sin and error in which they had walked and yet might afterward return to the same, or as bad, Mat 12:43; 13:21.
+
+## 2:18 :: barnes
+For when they speak great swelling words of vanity - When they make pretensions to wisdom and learning, or seem to attach great importance to what they say, and urge it in a pompous and positive manner. Truth is simple, and delights in simple statements. It expects to make its way by its own intrinsic force, and is willing to pass for what it is worth. Error is noisy and declamatory, and hopes to succeed by substituting sound for sense, and by such tones and arts as shall induce men to believe that what is said is true, when it is known by the speaker to be false.
+
+They allure through the lusts of the flesh - The same word is used here which in 2Pe 2:14 is rendered “beguiling,” and in Jam 1:14 “enticed.” It does not elsewhere occur in the New Testament. It means that they make use of deceitful arts to allure, ensnare, or beguile others. The “means” which it is here said they employed, were “the lusts of the flesh;” that is, they promised unlimited indulgence to the carnal appetites, or taught such doctrines that their followers would feel themselves free to give unrestrained liberty to such propensities. This has been quite a common method in the world, of inducing people to embrace false doctrines.
+
+Through much wantonness - See the notes at 2Ti 3:6. The meaning here is, that they made use of every variety of lascivious arts to beguile others under religious pretences. This has been often done in the world; for religion has been abused to give seducers access to the confidence of the innocent, only that they might betray and ruin them. It is right that for all such the “mist of darkness should be reserved forever;” and if there were not a place of punishment prepared for such men, there would be defect in the moral administration of the universe.
+
+Those that were clean escaped from them who live in error - Margin, “for a little while.” The difference between the margin and the text here arises from a difference of reading in the Greek. Most of the later editions of the Greek Testament coincide with the reading in the margin, (ὀλίγως oligōs,) meaning “little, but a little, scarcely.” This accords better with the scope of the passage; and, according to this, it means that they had “almost escaped” from the snares and influences of those who live in error and sin. They had begun to think of their ways; they had broken off many of their evil habits; and there was hope that they would be entirely reformed, and would become decided Christians, but they were allured again to the sins in which they had so long indulged. This seems to me to accord with the design of the passage, and it certainly accords with what frequently occurs, that those who are addicted to habits of vice become apparently interested in religion, and abandon many of their evil practices, but are again allured by the seductive influences of sin, and relapse into their former habits. In the case referred to here it was by professedly religious teachers - and is this never done now? Are there none for example, who have been addicted to habits of intemperance, who had been almost reformed, but who are led back again by the influence of religious teachers? Not directly and openly, indeed, would they lead them into habits of intemperance. But, when their reformation is begun, its success and its completion depend on total abstinence from all that intoxicates. In this condition, nothing more is necessary to secure their entire reformation and safety than mere abstinence; and nothing more may be necessary to lead them into their former practices than the example of others who indulge in moderate drinking, or than the doctrine inculcated by a religious teacher that such moderate drinking is not contrary to the spirit of the Bible.
+
+## 2:18 :: clarke
+Verse 18. They speak great swelling words of vanity] The word υπερογκα signifies things of great magnitude, grand, superb, sublime; it sometimes signifies inflated, tumid, bombastic. These false teachers spoke of great and high things, and no doubt promised their disciples the greatest privileges, as they themselves pretended to a high degree of illumination; but they were all false and vain, though they tickled the fancy and excited the desires of the flesh; and indeed this appears to have been their object. And hence some think that the impure sect of the Nicolaitans is meant. See the preface.
+
+Those that were clean escaped] Those who, through hearing the doctrines of the Gospel, had been converted, were perverted by those false teachers.
+
+## 2:18 :: trapp
+18 For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error.
+
+Ver. 18. Great swelling words] Gr. υπερογκα, bubbles of words, full of wind, big swollen fancies, sesquipedalia verba. Swenckfeldius the heretic bewitched many with those big words (ever in his mouth) of illumination, revelation, deification, the inward and spiritual man, &c. Faith, he said, was nothing else but God himself indwelling in us. And have we not those now that tell their disciples they shall be Christed, Godded, &c.?
+
+Through much wantonness] As Hetserus and Monetarius the Anabaptists, who corrupted many matrons whom they had drawn to their side. (Joh. Manl. loc. com.) David George, a ringleader among them, was so far from accounting adulteries, fornications, incest, &c., to be sins, that he did recommend them to his most perfect scholars, as acts of grace and mortification. This man (or monster rather) was confident that the whole world would in time submit to him, and be of his mind. And are not our Ranters (as they call themselves) come up to him, and gone beyond him in their most prodigious opinions and practices?
+
+## 2:18 :: wesley
+They ensnare in the desires of the flesh - Allowing them to gratify some unholy desire. Those who were before entirely escaped from the spirit, custom, and company of them that live in error - In sin.
+
 ## 2:19 :: calvin
 19. While they promise them liberty. He shews their inconsistency, that they falsely promised liberty, while they themselves served sin, and were in the worst bondage; for no one can give what he has not. This reason, however, does not seem to be sufficiently valid, because it sometimes happens that wicked men, and wholly unacquainted with Christ, preach usefully concerning the benefits and blessings of Christ. But we must observe, that what is condemned here is vicious doctrine, connected with impurity of life; for the Apostle's design was to obviate the deceptive allurements by which they ensnared the foolish. The name of liberty is sweet, and they abused it for this end, that the hearer, being loosed from the fear of the divine law, might abandon himself unto unbridled licentiousness. But the liberty which Christ has procured for us, and which he offers daily by the gospel, is altogether different, for he has exempted us from the yoke of the law as far as it subjects us to a curse, that he might also deliver us from the dominion of sin, as far as it subjects us to its own lusts. Hence, where lusts reign, and therefore where the flesh rules, there the liberty of Christ has no place whatever. The Apostle then declares this to all the godly, that they might not desire any other liberty but that which leads those, who are set free from sin, to a willing obedience to righteousness. We hence learn that there have ever been depraved men who made a false pretense to liberty, and that this has been an old cunning trick of Satan. We need not wonder that at this day the same filth is stirred up by fanatical men. The Papists turn and twist this passage against us, but they thereby betray their ridiculous impudence. For in the first place, men of the filthiest life, in public-houses and brothels, belch out this charge, that we are the servants of corruption, in the life of whom they cannot point out anything reproachful. In the second place, since we teach nothing respecting Christian liberty but what is derived from Christ and his Apostles, and at the same time require the mortification of the flesh, and the proper exercises for subduing it, much more strictly than they do who slander us, they vomit forth their curses, not so much against us as against the Son of God, whom we have as our certain teacher and authority. For of whom a man is overcome. This sentence is derived from military law; but yet it is a common saying among heathen writers, that there is no harder or a more miserable bondage than when lusts rule and reign. What then ought to be done by us, on whom the Son of God has bestowed his Spirit, not only that we may be freed from the dominion of sin, but that we may also become the conquerors of the flesh and the world? 2 Peter 2:20-22 20. For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning. 20. Nam si ii qui sufugerant ab inquinamentis mundi per cognitionem Domini et Servatoris Jesu Christi, rursum iisdem impliciti superantur, facta sunt illis postrema pejora prioribus. 21. For it had been better for them not to have known the way of righteousness, than, after they have known it, to turn from the holy commandment delivered unto them. 21. Melius enim ipsis esset non cognovisse viam justitiae, qum ubi cognoverunt converti ab eo, quod illis traditum fuit, sancto praecepto. 22.
 
@@ -990,6 +2849,33 @@ promise . . . liberty--(Christian)--These promises are instances of their "great
 corruption--(See on Pe2 2:12); "destroyed . . . perish . . . corruption."
 
 of whom--"by whatever . . . by the same," &c.
+
+## 2:19 :: poole
+While they promise them liberty; liberty for their lusts, and so from the yoke of the Divine law. They abused the name of Christian liberty, and extended it to licentiousness.
+
+They themselves are the servants of corruption; under the power and dominion of sin.
+
+For of whom a man is overcome, of the same is he brought in bondage: he alludes to the law of war, according to which, he that is overcome, and taken captive by his enemy, becomes his servant. These false teachers, that talked so much of Christian liberty, yet being overcome by their own lusts, and kept under by them, were the worst of slaves.
+
+## 2:19 :: barnes
+While they promise them liberty - True religion always promises and produces liberty (see the notes at Joh 8:36), but the particular liberty which these persons seem to have promised, was freedom from what they regarded as needless restraint, or from strict and narrow views of religion.
+
+They themselves are the servants of corruption - They are the slaves of gross and corrupt passions, themselves utter strangers to freedom, and bound in the chains of servitude. These passions and appetites have obtained the entire mastery over them, and brought them into the severest bondage. This is often the case with those who deride the restraints of serious piety. They are themselves the slaves of appetite, or of the rules of fashionable life, or of the laws of honor, or of vicious indulgences. “He is a freeman whom the truth makes free, and all are slaves besides.” Compare the notes at 2Co 3:17.
+
+For of whom a man is overcome ... - Or rather “by what (ᾧ hō) anyone is overcome;” that is, “whatever” gets the mastery of him, whether it be avarice, or sensuality, or pride, or any form of error. See the notes at Rom 6:16, where this sentiment is explained.
+
+## 2:19 :: clarke
+Verse 19. While they promise them liberty] Either to live in the highest degrees of spiritual good, or a freedom from the Roman yoke; or from the yoke of the law, or what they might term needless restraints. Their own conduct showed the falsity of their system; for they were slaves to every disgraceful lust.
+
+For of whom a man is overcome] This is an allusion to the ancient custom of selling for slaves those whom they had conquered and captivated in war. The ancient law was, that a man might either kill him whom he overcame in battle, or keep him for a slave. These were called servi, slaves, from the verb servare, to keep or preserve. And they were also called mancipia, from manu capiuntur, they are taken captive by the hand of their enemy. Thus the person who is overcome by his lusts is represented as being the slave of those lusts. See Ro 6:16, and the note there.
+
+## 2:19 :: trapp
+19 While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage.
+
+Ver. 19. Promise them liberty] As Mahometism, and Popery, which is an alluring, tempting, bewitching religion. Sir Walter Raleigh knew what he said, that were he to choose a religion for licentious liberty and lasciviousness, he would choose the Popish religion. No sin past, but the pope can pardon; no sin to come, but he can dispense for it. No matter how long men have lived in any sin (though it be the sin against the Holy Ghost), extreme unction at last will salve all.
+
+## 2:19 :: wesley
+While they promise them liberty - From needless restraints and scruples; from the bondage of the law. Themselves are slaves of corruption - Even sin, the vilest of all bondage.
 
 ## 2:20 :: calvin
 20. For if after. He again shews how pernicious was the sect which led men consecrated to God back again to their old filth and the corruptions of the world. And he exhibits the heinousness of the evil by a comparison; for it was no common sin to depart from the holy doctrine of God. It would have been better for them, he says, not to have known the way of righteousness; for though there is no excuse for ignorance, yet the servant who knowingly and wilfully despises the commands of his lord, deserves a twofold punishment. There was besides ingratitude, because they wilfully extinguished the light of God, rejected the favor conferred on them, and having shaken off the yoke, became perversely wanton against God; yea, as far as they could, they profaned and abrogated the inviolable covenant of God, which had been ratified by the blood of Christ. The more earnest then ought we to be, to advance humbly and carefully in the course of our calling. We must now consider each sentence. By naming the pollutions of the world, he shews that we roll in filth and are wholly polluted, until we renounce the world. By the knowledge of Christ he no doubt understands the gospel. He testifies that the design of it is, to deliver us from the defilements of the world, and to lead us far away from them. For the same reason he afterwards calls it the way of righteousness. He then alone makes a right progress in the gospel who faithfully learns Christ; and he truly knows Christ, who has been taught by him to put off the old man and to put on the new man, as Paul reminds us in Ephesians 4:22
@@ -1032,6 +2918,45 @@ the Lord and Saviour Jesus Christ--solemnly expressing in full the great and gra
 
 latter end is worse . . . than the beginning--Peter remembers Christ's words. "Worse" stands opposed to "better" (Pe2 2:21).
 
+## 2:20 :: poole
+The pollutions of the world; those more gross wickednesses in which most of the world still lieth, 1Jo 5:19.
+
+Through the knowledge of the Lord and Saviour Jesus Christ; such a knowledge of Christ as brings with it an outward reformation of life, though it do not purify the heart. For that the apostle doth not here speak of those that were rooted in Christ by a saving and heart purifying faith, appears by 2Pe 2:14, where he calls them
+
+unstable souls.
+
+They are again entangled therein, and overcome; return to their old sins, yield up themselves to them, and continue in them.
+
+## 2:20 :: barnes
+For if after they have escaped the pollutions of the world - This does not necessarily mean that they had been true Christians, and had fallen from grace. People may outwardly reform, and escape from the open corruptions which prevail around them, or which they had themselves practiced, and still have no true grace at heart.
+
+Through the knowledge of the Lord and Saviour Jesses Christ - Neither does This imply that they were true Christians, or that they had ever had any saving knowledge of the Redeemer. There is a knowledge of the doctrines and duties of religion which may lead sinners to abandon their outward vices, which has no connection with saving grace. They may profess religion, and may Know enough of religion to understand that it requires them to abandon their vicious habits, and still never be true Christians.
+
+They are again entangled therein and overcome - The word rendered “entangled,” (ἐμπλέκω emplekō,) from which is derived our word “implicate,” means to braid in, to interweave; then to involve in, to entangle. It means here that they become implicated in those vices like an animal that is entangled in a net.
+
+The latter end is worse with them than the beginning - This is usually the case. Apostates become worse than they were before their professed conversion. “Reformed” drunkards, if they go back to their “cups” again, become more abandoned than ever. Thus, it is with those who have been addicted to any habits of vice, and who profess to become religious, and then fall away. The “reasons” for this may be:
+
+(1)That they are willing now to show to others that they are no longer under the restraints by which they had professedly bound themselves;
+
+(2)That God gives them up to indulgence with fewer restraints than formerly; and,
+
+(3)Their old companions in sin may be at special pains to court their society, and to lead them into temptation, in order to obtain a triumph over virtue and religion.
+
+## 2:20 :: clarke
+Verse 20. The pollutions of the world] Sin in general, and particularly superstition, idolatry, and lasciviousness. These are called μιασματα, miasmata, things that infect, pollute, and defile. The word was anciently used, and is in use at the present day, to express those noxious particles of effluvia proceeding from persons infected with contagious and dangerous diseases; or from dead and corrupt bodies, stagnant and putrid waters, marshes c., by which the sound and healthy may be infected and destroyed.
+
+The world is here represented as one large, putrid marsh, or corrupt body, sending off its destructive miasmata everywhere and in every direction, so that none can escape its contagion, and none can be healed of the great epidemic disease of sin, but by the mighty power and skill of God. St. Augustine has improved on this image: "The whole world," says he, "is one great diseased man, lying extended from east to west, and from north to south and to heal this great sick man, the almighty Physician descended from heaven." Now, it is by the knowledge of the Lord and Saviour Jesus Christ, as says St. Peter, that we escape the destructive influence of these contagious miasmata. But if, after having been healed, and escaped the death to which we were exposed, we get again entangled, εμπλακεντες, enfolded, enveloped with them; then the latter end will be worse than the beginning: forasmuch as we shall have sinned against more light, and the soul, by its conversion to God, having had all its powers and faculties greatly improved, is now, being repolluted, more capable of iniquity than before, and can bear more expressively the image of the earthly.
+
+## 2:20 :: trapp
+20 For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
+
+Ver. 20. Again entangled] As a bird in a gin, as a beast in a snare. Saepe familiaritas implicavit, saepe occasio peccandi voluntatem fecit. (Isidor. solil, ii.)
+
+The latter end is worse] They fall ab equis ad asinos, from high hopes of heaven into hell’s mouth, where they shall have a deeper damnation, because they disgrace God’s housekeeping, as if they did not find what they looked for in religion.
+
+## 2:20 :: wesley
+For if after they - Who are thus ensnared. Have escaped the pollutions of the world - The sins which pollute all who know not God. Through the knowledge of Christ - That is, through faith in him, 2Peter 1:3. They are again entangled therein, and overcome, their last state is worse than the first - More inexcusable, and causing a greater damnation.
+
 ## 2:21 :: calvin
 21. By saying that having forsaken the commandment delivered unto them, they returned to their own pollutions, he intimates first, how inexcusable they were; and secondly, he reminds us that the doctrine of a holy and virtuous life, though common to all and indiscriminately belonging to all, is yet peculiarly taught to those whom God favors with the light of his gospel. But he declares that they who make themselves slaves again to the pollutions of the world fall away from the gospel. The faithful also do indeed sin; but as they allow not dominion to sin, they do not fall away from the grace of God, nor do they renounce the profession of sound doctrine which they have once embraced. For they are not to be deemed conquered, while they strenuously resist the flesh and its lusts.
 
@@ -1058,6 +2983,37 @@ from the holy commandment--the Gospel which enjoins holiness; in opposition to t
 
 delivered--once for all; admitting no turning back.
 
+## 2:21 :: poole
+It had been better for them not to have known; their sin had been less if they had not known the truth, but now they sin against knowledge, and therein their apostacy is much worse than their ignorance would have been.
+
+The way of righteousness; the way of obtaining righteousness by Christ, and of living godly in Christ, 2Ti 3:12, prescribed in the gospel; the same which is called the right way, 2Pe 2:15, and the way of truth, 2Pe 2:2.
+
+The holy commandment; the same in other words. It is called holy, not only as proceeding from God, who is holy, but as teaching nothing but what is holy, and being the means God useth in making men holy, and as being opposed to the pollutions of the world before mentioned.
+
+## 2:21 :: barnes
+For it had been better for them ... - Compare the notes at Mat 26:24. It would have been better for them, for:
+
+(1)Then they would not have dishonored the cause of religion as they have now done;
+
+(2)They would not have sunk so deep in profligacy as they now have; and,
+
+(3)They would not have incurred so aggravated a condemnation in the world of woe. If people are resolved on being wicked, they had better never pretend to be good. If they are to be cast off at last, it had better not be as apostates from the cause of virtue and religion.
+
+## 2:21 :: clarke
+Verse 21. For it had been better for them not to have known] For the reasons assigned above; because they have sinned against more mercy, are capable of more sin, and are liable to greater punishment.
+
+The holy commandment] The whole religion of Christ is contained in this one commandment, "Thou shalt love the Lord thy God with all thy heart, with all thy soul, with all thy mind, and with all thy strength; and thy neighbour as thyself." He who obeys this great commandment, and this by the grace of Christ is possible to every man, is saved from sinning either against his God or against his neighbour. Nothing less than this does the religion of Christ require.
+
+## 2:21 :: trapp
+21 For it had been better for them not to have known the way of righteousness, than, after they have known it, to turn from the holy commandment delivered unto them.
+
+Ver. 21. It had been better] Nocuit sane Iudae fuisse apostolum, et Iuliano Christianum. To begin well and not to proceed is but to aspire to a higher pitch, that the fall may be the more desperate. Non quaeruntur in Christianis initia, sed finis, The begining of a Christian is not to be sought but the end, saith Jerome. Bp Bonner seemed at first to be a good man, and a favourer of Luther’s doctrines. Harding was once a powerful preacher against Popery, afterwards a cruel persecutor of the truth. Dr Shaxton, bishop of Salisbury, said to William Wolsey, martyr, and to others brought before him, Good brethren, remember yourselves and become new men. For I myself was in this fond opinion that you are now in, but I am now become a new man. Ah, said Wolsey, are you become a new man? woe be to thee, thou wicked new man! for God shall justly judge thee for an apostate. {a} Islebius Agricola, that first Antinomian, condemned his error, publicly recanted it, and printed his revocation. Yet, when Luther was dead, he relapsed into that error.
+
+{a} Queen Ann Boleyn procured Latimer and Shaxton to be made bishops, for the good opinion she had of them both. Acts and Mon. 1558.
+
+## 2:21 :: wesley
+The commandment - The whole law of God, once not only delivered to their ears, but written in their hearts.
+
 ## 2:22 :: calvin
 22. But it has happened unto them. As the example disturbs many, when men who had submitted to the obedience of Christ, rush headlong into vices without fear or shame, the Apostle, in order to remove the offense, says that this happens through their own fault, and that because they are pigs and dogs. It hence follows that no part of the sin can be ascribed to the gospel. For this purpose he quotes two ancient proverbs, the first of which is found as the saying of Solomon in Proverbs 26:11. But what Peter meant is briefly this, that the gospel is a medicine which purges us by wholesome vomiting, but that there are many dogs who swallow again what they have vomited to their own ruin; and that the gospel is also a laver which cleanses all our uncleanness, but that there are many swine who, immediately after washing, roll themselves again in the mud. At the same time the godly are reminded to take heed to themselves, except they wish to be deemed dogs or swine. CHAPTER 3 2 Peter 3:1-4 1. This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance: 1. Hane jam, dilecti, secundam vobis scribo epistolam, in quibus excito per commonefactionem vestram puram mentem; 2. That ye may be mindful of the words which were spoken before by the holy prophets, and of the commandment of us the apostles of the Lord and Saviour: 2. Ut memores sitis verborum quae predicta sunt a sanctis prophetis, et praecepti nostri, qui sumus apostoli Domini et Servatoris; 3. Knowing this first, that there shall come in the last days scoffers, walking after their own lusts, 3. Hoc primum scientes, quòd venient in extremo dierum illusores, secundum suas ipsorum concupiscentias ambulantes, 4. And saying, Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation. 4. Ac dicentes, Ubi est promissio adventus ejus? Ex quo enim patres dormierunt, omnia sic permanent ab initio creationis.
 
@@ -1078,6 +3034,41 @@ But--You need not wonder at the event; for dogs and swine they were before, and 
 
 Next: 2 Peter Chapter 3
 
+## 2:22 :: poole
+But it is happened unto them according to the true proverb: this is added, to prevent the scandal that might arise from their apostacy; q.d. It is not to be wondered at that they are again entangled in and overcome by their former pollutions, when there never was a thorough change wrought in their hearts. Dogs and swine (beasts unclean by the law) they still were, under the greatest appearances of reformation, and such they now show themselves to be by their vile apostacy.
+
+The dog is turned to his own vomit again: as dogs vomit up what is burdensome to them, but, still being dogs, and not having changed their natures by easing their stomachs, lick up their own vomit again; so these, under a fit of conviction, through the power of the word, disgorge those sins which burdened their consciences, but having thereby gotten some ease, and their old nature and love to their former lusts still remaining, they again return to the same sins they had for a time forsaken.
+
+The sow that was washed to her wallowing in the mire: as swine, that naturally love the dirt and mire, if sometimes they be washed from it, yet, still retaining their former disposition, return again to it; so likewise these here mentioned, however they may be washed from the pollutions of the world, and by the preaching of the gospel brought off from their former ways of sin, and brought into a profession of holiness, yet, still retaining their old nature and corrupt dispositions, they are easily prevailed over by them, and so relapse into their former abominations.
+
+## 2:22 :: barnes
+But it is happened unto them according to the true proverb - The meaning of the proverbs here quoted is, that they have returned to their former vile manner of life. Under all the appearances of reformation, still their evil nature remained, as really as that of the dog or the swine, and that nature finally prevailed. There was no thorough internal change, any more than there is in the swine when it is washed, or in the dog. This passage, therefore, would seem to demonstrate that there never had been any real change of heart, and of course there had been no falling away from true religion. It should not, therefore, he quoted to prove that true Chrisfinns may fall from grace and perish. The dog and the swine had never been anything else than the dog and the swine, and these persons had never been anything else than sinners.
+
+The dog is turned to his own vomit again - That is, to eat it up. The passage would seem to imply, that whatever pains should be taken to change the habits of the dog, he would return to them again. The quotation here is from Pro 26:11; “As a dog returneth to his vomit, so a feel returneth to his folly.” A similar proverb is found in the Rabbinical writers. Of the truth of the disgusting fact here affirmed of the dog, there can be no doubt. Phaedrus (Fab. 27.) states a fact still more offensive respecting its habits. In the view of the Orientals, the dog was reckoned among the most vile and disgusting of all animals. Compare Deu 23:18; 1Sa 17:43; 2Sa 3:8; 2Sa 9:8; 2Sa 16:9; Mat 7:6; Phi 3:2. See also Horace, II. Epis. 1, 26:
+
+Vixisset canis immundus, vel amica luto sus.
+
+On the use of this proverb, see Wetstein, in loc.
+
+And the sow that was washed ... - This proverb is not found in the Old Testament, but it was common in the Rabbinical writings, and is found in the Greek classics. See Wetstein, in loc. Its meaning is plain, and of the truth of what is affirmed no one can have any doubt. No matter how clean the swine is made by washing, this would not prevent it, in the slightest degree, from rolling in filth again. It will act out its real nature. So it is with the sinner. No external reformation will certainly prevent his returning to his former habits; and when he does return, we can only say that he is acting according to his real nature - a nature which has never been changed, any more than the nature of the dog or the swine. On the characteristics of the persons referred to in this chapter, 2Pe 2:9-19, see the introduction, Section 3.
+
+This passage is often quoted to prove “the possibility of falling from grace, and from a very high degree of it too.” But it is one of the last passages in the Bible that should be adduced to prove that doctrine. The true point of this passage is to show that the persons referred to never “were changed;” that whatever external reformation might have occurred, their nature remained the same; and that when they apostatized from their outward profession, they merely acted out their nature, and showed that in fact there had been “no” real change. This passage will prove - what there are abundant facts to confirm - that persons may reform externally, and then return again to their former corrupt habits; it can never be made to prove that one true Christian will fall away and perish. It will also prove that we should rely on no mere external reformation, no outward cleansing, as certain evidence of piety. Thousands who have been externally reformed have ultimately shown that they. had no religion, and there is nothing in mere outward reformation that can suit us for heaven. God looks upon the heart; and it is only the religion that has its seat there, that can secure our final salvation.
+
+## 2:22 :: clarke
+Verse 22. According to the true proverb] This seems to be a reference to Pr 26:11: קאו אל שב ככלב kekeleb shab al keo; as the dog returneth to his vomit, so a fool repeateth his folly. In substance this proverb is found among the rabbins; so Midrash Ruth, in Sohar Chadash, fol. 62: Orphah is returned to her mire, Ruth persevered in spirit; and again, Ibid. fol. 64: "Orphah, which is הבהמית נפש nephesh habbehemith, the bestial soul, is returned to her mire."
+
+The Greeks have something like it; so Arrian, Dissert. Epict. l. iv. c. 11, says: Απελθε και χοιρῳ διαλεγου, ἱν 'εν βορβορῳ μη κυλιηται, "Go and reason with the swine, lest he be rolled in the mire." This is called a true proverb: for it is a fact that a dog will eat up his own vomit; and the swine, howsoever carefully washed, will again wallow in the mire. As applied here it is very expressive: the poor sinner, having heard the Gospel of Christ, was led to loathe and reject his sin; and, on his application to God for mercy, was washed from his unrighteousness. But he is here represented as taking up again what he had before rejected, and defiling himself in that from which he had been cleansed.
+
+Here is a sad proof of the possibility of falling from grace, and from very high degrees of it too. These had escaped from the contagion that was in the world; they had had true repentance, and cast up "their soursweet morsel of sin;" they had been washed from all their filthiness, and this must have been through the blood of the Lamb; yet, after all, they went back, got entangled with their old sins, swallowed down their formerly rejected lusts, and rewallowed in the mire of corruption. It is no wonder that God should say, the latter end is worse with them than the beginning: reason and nature say it must be so; and Divine justice says it ought to be so; and the person himself must confess that it is right that it should be so. But how dreadful is this state! How dangerous when the person has abandoned himself to his old sins! Yet it is not said that it is impossible for him to return to his Maker; though his case be deplorable, it is not utterly hopeless; the leper may yet be made clean, and the dead may be raised. Reader, is thy backsliding a grief and burden to thee? Then thou art not far from the kingdom of God; believe on the Lord Jesus, and thou shalt be saved.
+
+## 2:22 :: trapp
+22 But it is happened unto them according to the true proverb, The dog is turned to his own vomit again; and the sow that was washed to her wallowing in the mire.
+
+Ver. 22. The dog is turned] Proverbia haec sunt Canonica, quae Christiano nauseam commoverent. God will spew out apostates for ever, teaching them how they should have spewed out their sin.
+
+## 2:22 :: wesley
+The dog, the sow - Such are all men in the sight of God before they receive his grace, and after they have made shipwreck of the faith. Prov 26:11.
+
 ## 3:1 :: calvin
 1. Lest they should be wearied with the Second Epistle as though the first was sufficient, he says that it was not written in vain, because they stood in need of being often stirred up. To make this more evident, he shews that they could not be beyond danger, except they were well fortified, because they would have to contend with desperate men, who would not only corrupt the purity of the faith, by false opinions, but do what they could to subvert entirely the whole faith. By saying, I stir up your pure mind, he means the same as though he had said, “I wish to awaken you to a sincerity of mind.” And the words ought to be thus explained, “I stir up your mind that it may be pure and bright.” For the meaning is, that the minds of the godly become dim, and as it were contract rust, when admonitions cease. But we also hence learn, that men even endued with learning, become, in a manner, drowsy, except they are stirred up by constant warnings. It now appears what is the use of admonitions, and how necessary they are; for the sloth of the flesh smothers the truth once received, and renders it inefficient, except the goads of warnings come to its aid. It is not then enough, that men should be taught to know what they ought to be, but there is need of godly teachers, to do this second part, deeply to impress the truth on the memory of their hearers. And as men are, by nature, for the most part, fond of novelty and thus inclined to be fastidious, it is useful for us to bear in mind what Peter says, so that we may not only willingly suffer ourselves to be admonished by others, but that every one may also exercise himself in calling to mind continually the truth, so that our minds may become resplendent with the pure and clear knowledge of it.
 
@@ -1095,6 +3086,68 @@ This second epistle, beloved, I now write unto you,.... This is a transition to 
 
 in both which I stir up your pure minds by way of remembrance; that this was his view both in this and the former epistle, appears from 1 Peter 1:13; he calls their minds pure; not that they were so naturally, for the minds and consciences of men are universally defiled with sin; nor are the minds of all men pure who seem to be so in their own eyes, or appear so to others; nor can any man, by his own power or works, make himself pure from sin; only the blood of Christ purges and cleanses from it; and a pure mind is a mind sprinkled with that blood, and which receives the truth as it is in Jesus, in the power and purity of it, and that holds the mystery of the faith in a pure conscience. Some versions, as the Vulgate Latin and Arabic, render the word "sincere", as it is in Philippians 1:10; and may design the sincerity of their hearts in the worship of God, in the doctrines of Christ, and to one another, and of the grace of the Spirit of God in them; as that their faith was unfeigned, their hope without hypocrisy, and their love without dissimulation, and their repentance real and genuine; but yet they needed to be stirred up by way of remembrance, both of the truth of the Gospel, and the duties of religion; for saints are apt to be forgetful of the word, both of its doctrines and its exhortations; and it is the business of the ministers of the word to put them in mind of them, either by preaching or by writing; and which shows the necessity and usefulness of the standing ministry of the Gospel: the particulars he put them in mind of next follow.
 
+## 3:1 :: poole
+This second epistle: this confirms what has been said, that this Epistle was written by Peter, as well as the former.
+
+I stir up your pure minds; or, sincere minds: the sense is either:
+
+1. I stir up your minds, that they may be pure and sincere; and then he doth not so much commend them for what they were, as direct and exhort them to what they should be, that they might receive benefit by what he wrote, there being nothing that contributes more to the fruitful entertaining of the word, than sincerity and honesty of heart, when men lay aside those things which are contrary to it, and might hinder its efficacy, 1Pe 2:1,2. Or:
+
+2. I stir up your minds, though pure and sincere, to continuance and constancy in that pure doctrine ye have received.
+
+By way of remembrance: see 2Pe 1:13.
+
+## 3:1 :: barnes
+This second epistle, beloved, I now write unto you - This expression proves that he had written a former epistle, and that it was addressed to the same persons as this. Compare Introduction, Section 3.
+
+In both which I stir up your pure minds ... - That is, the main object of both epistles is the same - to call to your remembrance important truths which you have before heard, but which you are in danger of forgetting, or from which you are in danger of being turned away by prevailing errors. Compare the notes at 2Pe 1:12-15. The word rendered “pure” (εἰλικρινής eilikrinēs) occurs only here and in Phi 1:10, where it is rendered “sincere.” The word properly refers to “that which may be judged of in sunshine;” then it means “clear, manifest;” and then “sincere, pure” - as that in which there is no obscurity. The idea here perhaps is, that their minds were open, frank, candid, sincere, rather than that they were “pure.” The apostle regarded them as “disposed” to see the truth, and yet as liable to be led astray by the plausible errors of others. Such minds need to have truths often brought fresh to their remembrance, though they are truths with which they had before been familiar.
+
+## 3:1 :: clarke
+CHAPTER III.
+
+The apostle shows his design in writing this and the preceding
+
+epistle, 1, 2.
+
+Describes the nature of the heresies which should take place in
+
+the last times, 3-8.
+
+A thousand years with the Lord are but as a day, 9.
+
+He will come and judge the world as he has promised, and the
+
+heavens and the earth shall be burnt up, 10.
+
+How those should live who expect these things, 11, 12.
+
+Of the new heavens and the new earth, and the necessity of being
+
+prepared for this great change, 13, 14.
+
+Concerning some difficult things in St. Paul 's epistles,
+
+15, 16.
+
+We must watch against the error of the wicked, grow in grace,
+
+and give all glory to God, 17, 18.
+
+NOTES ON CHAP. III.
+
+Verse 1. This second epistle] In order to guard them against the seductions of false teachers, he calls to their remembrance the doctrine of the ancient prophets, and the commands or instructions of the apostles, all founded on the same basis.
+
+He possibly refers to the prophecies of Enoch, as mentioned by Jude, Jude 1:14-15; of David, Ps 1:1, c. and of Daniel, Da 12:2, relative to the coming of our Lord to judgment: and he brings in the instructions of the apostles of Christ, by which they were directed how to prepare to meet their God.
+
+## 3:1 :: trapp
+1 This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance:
+
+Ver. 1. This second epistle] So must ministers with one sermon peg in another, and never cease beating and repeating the same point, saith St Augustine (de Doct. Christian.), till they perceive by the gesture and countenance of the hearers, that they understand it and are affected with it.
+
+I stir up] Gr. διεγειρω, I rouse you, who perhaps are nodding with the wise virgins, Matthew 25:5.
+
+Your pure minds] Gr. Pure as the sun. Chrysostom saith of some in his time that they were ipso caelo puriores, more pure than the visible heavens; and that they were more like angels than mortals. Hom. lv. in Matt.
+
 ## 3:2 :: calvin
 2. That ye may be mindful. By these words he intimates that we have enough in the writings of the prophets, and in the gospel, to stir us up, provided we be as diligent as it behoves us, in meditating on them; and that our minds sometimes contract a rust, or become bedimmed through darkness, is owing to our sloth. That God may then continually shine upon us, we must devote ourselves to that study: let our faith at the same time acquiesce in witnesses so certain and credible. For when we have the prophets and apostles agreeing with us, nay, as the ministers of our faith, and God as the author, and angels as approvers, there is no reason that the ungodly, all united, should move us from our position. By the commandment of the apostles he means the whole doctrine in which they had instructed the faithful.
 
@@ -1109,6 +3162,28 @@ and of the commandment of us the apostles of the Lord and Saviour; that is, Jesu
 prophets--of the Old Testament.
 
 of us--The oldest manuscripts and Vulgate read, "And of the commandment of the Lord and Saviour (declared) by YOUR apostles" (so "apostle of the Gentiles," Rom 11:13) --the apostles who live among you in the present time, in contrast to the Old Testament "prophets."
+
+## 3:2 :: poole
+The words which were spoken before by the holy prophets; the word of prophecy, 2Pe 1:19; he joins the prophets and apostles together, as concurring in their doctrine, and so useth it as an argument to persuade them to constancy in the faith of the gospel, that what the apostles preached to them was confirmed by what the prophets under the Old Testament had taught before, Act 26:22; Eph 2:20.
+
+And of the commandment of us; by this he means the whole doctrine of the gospel preached by him and the other apostles: see 2Pe 2:21; 1Jo 3:23.
+
+The apostles of the Lord and Saviour; who was the author of this commandment, and the principal in giving it, and from whom the apostles received it, who were but ministers and instruments in delivering it to others.
+
+## 3:2 :: barnes
+That ye may be mindful of the words - Of the doctrines, the truths; the prophetic statements. Jude Jud 1:18 says that it had been foretold by the apostles, that in the last days there would be scoffers. Peter refers to the instructions of the apostles and prophets in general, though evidently designing that his remarks should bear particularly on the fact that there would be scoffers.
+
+Which were spoken before by the holy prophets - The predictions of the prophets before the advent of the Saviour, respecting his character and work. Peter had before appealed to them 2Pe 1:19-21, as furnishing important evidence in regard to the truth of the Christian religion, and valuable instruction in reference to its nature. See the notes at that passage. Many of the most important doctrines respecting the kingdom of the Messiah are stated as clearly in the Old Testament as in the New Testament (compare Isa 53:1-12), and the prophecies therefore deserve to be studied as an important part of divine revelation. It should be added here, however, that when Peter wrote there was this special reason why he referred to the prophets, that the canon of the New Testament was not then completed, and he could not make his appeal to that. To some parts of the writings of Paul he could and did appeal 2Pe 3:15-16, but probably a very small part of what is now the New Testament was known to those to whom this epistle was addressed.
+
+And of the commandment of us the apostles of the Lord and Saviour - As being equally entitled with the prophets to state and enforce the doctrines and duties of religion. It may be observed, that no man would have used this language who did not regard himself and his fellow apostles as inspired, and as on a level with the prophets.
+
+## 3:2 :: trapp
+2 That ye may be mindful of the words which were spoken before by the holy prophets, and of the commandment of us the apostles of the Lord and Saviour:
+
+Ver. 2. Mindful of the words] {See Trapp on "1 Corinthians 15:2"} Run to this armoury of the Scriptures for weapons against seducers and epicures.
+
+## 3:2 :: wesley
+Be the more mindful thereof, because ye know scoffers will come first - Before the Lord comes. Walking after their own evil desires - Here is the origin of the error, the root of libertinism. Do we not see this eminently fulfilled?
 
 ## 3:3 :: calvin
 3. Knowing this first. The participle knowing may be applied to the Apostle, and in this way, “I labor to stir you up for this reason, because I know what and how great is your impending danger from scoffers.” I however prefer this explanation, that the participle is used in place of a verb, as though he had said, “Know ye this especially.” For it was necessary that this should have been foretold, because they might have been shaken, had impious men attacked them suddenly with scoffs of this kind. He therefore wished them to know this, and to feel assured on the subject, that they might be prepared to oppose such men. But he calls the attention of the faithful again to the doctrine which he touched upon in the second chapter. For by the last days is commonly meant the kingdom of Christ, or the days of his kingdom, according to what Paul says, “Upon whom the ends of the world are come.” (1 Corinthians 10:11.) The meaning is, that the more God offers himself by the gospel to the world, and the more he invites men to his kingdom, the more audacious on the other hand will ungodly men vomit forth the poison of their impiety. He calls those scoffers, according to what is usual in Scripture, who seek to appear witty by shewing contempt to God, and by a blasphemous presumption. It is, moreover, the very extremity of evil, when men allow themselves to treat the awful name of God with scoffs. Thus, the first Psalm speaks of the seat of scoffers. So David, in Psalms 119:51, complains that he was derided by the proud, because he attended to God’s law. So Isaiah, in the 28th chapter, having referred to them, describes their supine security and insensibility. Let us therefore bear in mind, that there is nothing to be feared more than a contest with scoffers. On this subject we said something while explaining the third chapter of the Epistle to the Galatians. As, however, the Holy Scripture has foretold that they would come, and has also given us a shield by which we may defend ourselves, there is no excuse why we should not boldly resist them whatever devices they may employ.
@@ -1135,6 +3210,40 @@ shall come--Their very scoffing shall confirm the truth of the prediction.
 scoffers--The oldest manuscripts and Vulgate add, "(scoffers) in (that is, 'with') scoffing." As Rev 14:2, "harping with harps."
 
 walking after their own lusts-- (Pe2 2:10; Jde 1:16, Jde 1:18). Their own pleasure is their sole law, unrestrained by reverence for God.
+
+## 3:3 :: poole
+Knowing this first; especially, as being very necessary to be known. The apostle having in the former chapter cautioned these saints against the more close enemies of the gospel, seducers and false teachers, here he foretells them of more open enemies, profane scoffers.
+
+In the last days: see 1Co 10:11; 2Ti 3:1.
+
+Scoffers; profane contemners of God, and deriders of his truth, Psa 1:1; 119:51; Isa 28:14,22.
+
+Walking after their own lusts; such as are natural to them; lusts of ungodliness, Jud 1:18.
+
+## 3:3 :: barnes
+Knowing this first - As among the first and most important things to be attended to - as one of the predictions which demand your special regard. Jude Jud 1:18 says that the fact that there would be “mockers in the last time,” had been particularly foretold by thom. It is probable that Peter refers to the same thing, and we may suppose that this was so well understood by all the apostles that they made it a common subject of preaching.
+
+That there shall come in the last days - In the last dispensation; in the period during which the affairs of the world shall be wound up. The apostle does not say that that was the last time in the sense that the world was about to come to an end; nor is it implied that the period called “the last day” might not be a very long period, longer in fact than either of the previous periods of the world. He says that during that period it had been predicted there would arise those whom he here calls “scoffers.” On the meaning of the phrase “in the last days,” as used in the Scriptures, see the Act 2:17 note; Heb 1:2 note; Isa 2:2 note.
+
+Scoffers - In Jude Jud 1:18 the same Greek word is rendered “mockers.” The word means those who deride, reproach, ridicule. There is usually in the word the idea of contempt or malignity toward an object. Here the sense seems to be that they would treat with derision or contempt the predictions respecting the advent of the Saviour, and the end of the world. It would appear probable that there was a particular or definite class of men referred to; a class who would hold special opinions, and who would urge plausible objections against the fulfillment of the predictions respecting the end of the world, and the second coming of the Saviour - for those are the points to which Peter particularly refers. It scarcely required inspiration to foresee that there would be “scoffers” in the general sense of the term - for they have so abounded in every age, that no one would hazard much in saying that they would be found at any particular time; but the eye of the apostle is evidently on a particular class of people, the special form of whose reproaches would be the ridicule of the doctrines that the Lord Jesus would return; that there would be a day of judgment; that the world would be consumed by fire, etc. Tillotson explains this of the Carpocratians, a large sect of the Gnostics, who denied the resurrection of the dead, and the future judgment.
+
+Walking after their own lusts - Living in the free indulgence of their sensual appetites. See the notes at 2Pe 2:10, 2Pe 2:12, 2Pe 2:14, 2Pe 2:18-19.
+
+## 3:3 :: clarke
+Verse 3. Knowing this first] Considering this in an especial manner, that those prophets predicted the coming of false teachers: and their being now in the Church proved how clearly they were known to God, and showed the Christians at Pontus the necessity of having no intercourse or connection with them.
+
+There shall come-scoffers] Persons who shall endeavour to turn all religion into ridicule, as this is the most likely way to depreciate truth in the sight of the giddy multitude. The scoffers, having no solid argument to produce against revelation, endeavour to make a scaramouch of some parts; and then affect to laugh at it, and get superficial thinkers to laugh with them.
+
+Walking after their own lusts] Here is the true source of all infidelity. The Gospel of Jesus is pure and holy, and requires a holy heart and holy life. They wish to follow their own lusts, and consequently cannot brook the restraints of the Gospel: therefore they labour to prove that it is not true, that they may get rid of its injunctions, and at last succeed in persuading themselves that it is a forgery; and then throw the reins on the neck of their evil propensities. Thus their opposition to revealed truth began and ended in their own lusts.
+
+There is a remarkable addition here in almost every MS. and version of note: There shall come in the last days, IN MOCKERY, εν εμπαιγμονη, scoffers walking after their own lusts. This is the reading of ABC, eleven others, both the Syriac, all the Arabic, Coptic, AEthiopic, Vulgate, and several of the fathers. They come in mockery; this is their spirit and temper; they have no desire to find out truth; they take up the Bible merely with the design of turning it into ridicule. This reading Griesbach has received into the text.
+
+The last days] Probably refer to the conclusion of the Jewish polity, which was then at hand.
+
+## 3:3 :: trapp
+3 Knowing this first, that there shall come in the last days scoffers, walking after their own lusts,
+
+Ver. 3. Scoffers] Those worst kind of sinners, Psalms 1:1; those abjects of the people, Psalms 35:15; those pests (λοιμος), as the Septuagint render them, LXXE Psalms 1:1; those atheists that jeer when they should fear, and put far away the evil day, that make no more matter of God’s direful and dreadful menaces than Leviathan doth of a sword; he laugheth at the shaking of a spear, Job 41:29. They make children’s play of them, as the word here used importeth, εμπαικται.
 
 ## 3:4 :: calvin
 4. Where is the promise. It was a dangerous scoff when they insinuated a doubt as to the last resurrection; for when that is taken away, there is no gospel any longer, the power of Christ is brought to nothing, the whole of religion is gone. Then Satan aims directly at the throat of the Church, when he destroys faith in the coming of Christ. For why did Christ die and rise again, except that he may some time gather to himself the redeemed from death, and give them eternal life? All religion is wholly subverted, except faith in the resurrection remains firm and immovable. Hence, on this point Satan assails us most fiercely. But let us notice what the scoff was. They set the regular course of nature, such as it seems to have been from the beginning, in opposition to the promise of God, as though these things were contrary, or did not harmonize together. Though the faith of the fathers, they said, was the same, yet no change has taken place since their death, and it is known that many ages have passed away. Hence they concluded that what was said of the destruction of the world was a fable; because they conjectured, that as it had lasted so long, it would be perpetual. 2 Peter 3:5-8 5. For this they willingly are ignorant of, that by the word of God the heavens were of old, and the earth standing out of the water and in the water: 5. Nam hoe nesciunt volentes. quòd caeli jam olim fuerint, et terra ex aqua, et per aquam consistens, Dei sermone; 6. Whereby the world that then was, being overflowed with water, perished: 6. Per quae mundus qui tunc erat, aqua inundatus periit: 7. But the heavens and the earth, which are now, by the same word are kept in store, reserved unto fire against the day of judgment and perdition of ungodly men. 7. Qui autem nunc sunt coeli et terra, ejusdem sermone repositi sunt, et servantur igni in diem judicii et perditionis impiorum. 8. But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day. 8. Porri, ne hoc unum nos lateat, dilecti, quòd unus dies apud Dominum perinde est ut mille anni, et mille anni ut dies unus.
@@ -1163,6 +3272,41 @@ the fathers--to whom the promise was made, and who rested all their hopes on it.
 all things--in the natural world; skeptics look not beyond this.
 
 as they were--continue as they do; as we see them to continue. From the time of the promise of Christ's coming as Saviour and King being given to the fathers, down to the present time, all things continue, and have continued, as they now are, from "the beginning of creation." The "scoffers" here are not necessarily atheists, nor do they maintain that the world existed from eternity. They are willing to recognize a God, but not the God of revelation. They reason from seeming delay against the fulfilment of God's word at all.
+
+## 3:4 :: poole
+And saying, Where is the promise? Questioning or denying the great truths of the gospel, thereby to encourage themselves in walking after their own lusts.
+
+Of his coming; viz. Christ’s, mentioned 2Pe 3:2. Possibly these scoffers might drop the name of Christ by way of contempt, not vouchsafing to mention it, as the Jews did, Joh 9:29; q.d. Where is the promise of his coming whom you expect?
+
+His coming, to judge the world; q.d. His promised coming doth not appear, the promise of it is not fulfilled.
+
+For since the fathers, who died in the faith of Christ’s coming, and had the promise of it,
+
+fell asleep; i.e. died; the usual phrase of Scripture, which these scoffers seem to speak in derision; q.d. It is so long since the fathers fell asleep, (as you call it), that it were more than time for them to be awakened, whereas we see the contrary.
+
+All things continue as they were from the beginning of the
+
+creation; i.e. the world continues to be the same it was, and hath the same parts it had; we see nothing changed, nothing abolished, but still nature keeps its old course. Thus they argue, that because there had been no such great change, therefore there should be none; because Christ was not yet come to judgment, therefore he should not come at all; not considering the power of God, who is as able to destroy the world as to make it, nor the will of God revealed in his word concerning the end of it.
+
+## 3:4 :: barnes
+And saying, Where is the promise of his coming? - That is, either, Where is the “fulfillment” of that promise; or, Where are the “indications” or “signs” that he will come? They evidently meant to imply that the promise had utterly failed; that there was not the slightest evidence that it would be accomplished; that they who had believed this were entirely deluded. It is possible that some of the early Christians, even in the time of the apostles, had undertaken to fix the time when these events would occur, as many have done since; and that as that time had passed by, they inferred that the prediction had utterly failed. But whether this were so or not, it was easy to allege that the predictions respecting the second coming of the “Saviour” seemed to imply that the end of the world was near, and that there were no indications that they would be fulfilled. The laws of nature were uniform, as they had always been, and the alleged promises had failed.
+
+For since the fathers fell asleep - Since they “died” - death being often, in the Scriptures, as elsewhere, represented as sleep. Joh 11:11 note; 1Co 11:30 note. This reference to the “fathers,” by such scoffers, was probably designed to be ironical and contemptuous. Perhaps the meaning may be thus expressed: “Those old men, the prophets, indeed foretold this event. They were much concerned and troubled about it; and their predictions alarmed others, and filled their bosoms with dread. They looked out for the signs of the end of the world, and expected that that day was drawing near. But those good men have died. They lived to old age, and then died as others; and since they have departed, the affairs of the world have gone on very much as they did before. The earth is suffered to have rest, and the laws of nature operate in the same way that they always did.” It seems not improbable that the immediate reference in the word “fathers” is not to the prophets of former times, but to aged and pious men of the times of the apostles, who had dwelt much on this subject, and who had made it a subject of conversation and of preaching. Those old men, said the seeing objector, have died like others; and, notwithstanding their confident predictions, things now move on as they did from the beginning.
+
+All things continue as they were, from the beginning of the creation - That is, the laws of nature are fixed and settled. The argument here - for it was doubtless designed to be an argument - is based on the stability of the laws of nature, and the uniformity of the course of events. Thus far, all these predictions had failed. Things continued to go on as they had always done. The sun rose and set; the tides ebbed and flowed; the seasons followed each other in the usual order; one generation succeeded another, as had always been the case; and there was every indication that those laws would continue to operate as they had always done. This argument for the stability of the earth, and against the prospect of the fulfillment of the predictions of the Bible, would have more force with many minds now than it had then, for 1,800 years (circa 1880’s) more have rolled away, and the laws of nature remain the same. Meantime, the expectations of those who have believed that the world was coming to an end have been disappointed; the time set for this by many interpreters of Scripture has passed by; men have looked out in vain for the coming of the Saviour, and sublunary affairs move on as they always have done. Still there are no indications of the coming of the Saviour; and perhaps it would be said that the farther men search, by the aid of science, into the laws of nature, the more they become impressed with their stability, and the more firmly they are convinced of the improbability that the world will be destroyed in the manner in which it is predicted in the Scriptures that it will be. The specious and plausible objection arising from this source, the apostle proposes to meet in the following verses.
+
+## 3:4 :: clarke
+Verse 4. Where is the promise of his coming?] Perhaps the false teachers here referred to were such as believed in the eternity of the world: the prophets and the apostles had foretold its destruction, and they took it for granted, if this were true, that the terrestrial machine would have begun long ago to have shown some symptoms of decay; but they found that since the patriarchs died all things remained as they were from the foundation of the world; that is, men were propagated by natural generation, one was born and another died, and the course of nature continued regular in the seasons, succession of day and night, generation and corruption of animals and vegetables, c. for they did not consider the power of the Almighty, by which the whole can be annihilated in a moment, as well as created. As, therefore, they saw none of these changes, they presumed that there would be none, and they intimated that there never had been any. The apostle combats this notion in the following verse.
+
+## 3:4 :: trapp
+4 And saying, Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation.
+
+Ver. 4. Where is the promise, &c.] The sleeping of vengeance causeth the overflow of sin (the sinner thinks himself hail-fellow {a} with God, Psalms 50:21), and the overflow of sin causeth the awakening of vengeance.
+
+{a} On such terms, or using such freedom with another, as to accost him with ‘hail, fellow!’; on a most intimate footing; over familiar or unduly intimate. ŒD
+
+## 3:4 :: wesley
+Saying, Where is the promise of his coming - To judgment (They do not even deign to name him.) We see no sign of any such thing. For ever since the fathers - Our first ancestors. Fell asleep, all things - Heaven. water, earth. Continue as they were from the beginning of the creation - Without any such material change as might make us believe they will ever end.
 
 ## 3:5 :: calvin
 5. For this they willingly are ignorant of. By one argument only he confutes the scoff of the ungodly, even by this, that the world once perished by a deluge of waters, when yet it consisted of waters. (Genesis 1:2.) And as the history of this was well known, he says that they willingly, or of their own accord, erred. For they who infer the perpetuity of the world from its present state, designedly close their eyes, so as not to see so clear a judgment of God. The world no doubt had its origin from waters, for Moses calls the chaos from which the earth emerged, waters; and further, it was sustained by waters; it yet pleased the Lord to use waters for the purpose of destroying it. It hence appears that the power of nature is not sufficient to sustain and preserve the world, but that on the contrary it contains the very element of its own ruin, whenever it may please God to destroy it. For it ought always to be borne in mind, that the world stands through no other power than that of God's word, and that therefore inferior or secondary causes derive from him their power, and produce different effects as they are directed. Thus through water the world stood, but water could have done nothing of itself, but on the contrary obeyed God's word as an inferior agent or element. As soon then as it pleased God to destroy the earth, the same water obeyed in becoming a ruinous inundation. We now see how egregiously they err, who stop at naked elements, as though there was perpetuity in them, and their nature were not changeable according to the bidding of God. By these few words the petulance of those is abundantly refuted, who arm themselves with physical reasons to fight against God. For the history of the deluge is an abundantly sufficient witness that the whole order of nature is governed by the sole power of God. (Genesis 7:17.)
@@ -1195,6 +3339,57 @@ earth standing out of--Greek, "consisting of," that is, "formed out of the water
 
 in, &c.--rather, "by means of the water," as a great instrument (along with fire) in the changes wrought on the earth's surface to prepare it for man. Held together BY the water. The earth arose out of the water by the efficacy of the water itself [TITTMANN].
 
+## 3:5 :: poole
+For this they willingly are ignorant of; they will not know what they ought to know, and, if they would search the Scripture, might know.
+
+That by the word of God; the command of God, or word of his power, as it is called, Heb 1:3; see Gen 1:6,9; Psa 33:6; 148:5.
+
+The heavens were; were created, or had a being given them, Gen 1:6.
+
+Of old; from the beginning of the world.
+
+And the earth; the globe of the earth, which comprehends likewise the seas and rivers, as parts of the whole.
+
+Standing out of the water and in the water: according to our translation, the sense of these words may be plainly this, that the earth, standing partly out of the water, (as all the dry land doth, whose surface is higher than the water), and partly in the water, (as those parts do which are under it), or in the midst of the water, as being covered and encompassed by seas and rivers. But most expositors follow the marginal reading, and render the Greek word by consisting; and then the meaning may be, either:
+
+1. That the earth consisting of water, as the matter out of which it was formed, (Moses calling the chaos which was that matter, waters, Gen 1:2), and by water, from which it hath its compactness and solidity, and without which it would be wholly dry, mere useless dust, unfit for the generation and production of natural things. If we understand the words thus, the argument lies against the scoffers; for the earth thus consists of and by water, yet God made use of the water for the destroying of the world; and so natural causes are not sufficient for its preservation without the power of God sustaining it in its being; and whenever he withdraws that power, in spite of all inferior causes, it must perish. Or:
+
+2. The words may thus be read, the heavens were of old, and the earth (supply from the former clause) was out of the water, and consisting by, or in, the water; and the meaning is, that the earth did emerge, or appear out of, or above, the water, viz. when God gathered the waters together, and made the dry land appear; and doth consist by, or among, or in, the midst of the waters, as was before explained.
+
+## 3:5 :: barnes
+For this they willingly are ignorant of - Λαιθάνει γὰρ αὐτοὺς τοῦτο θέλοντας Laithanei gar autous touto thelontas. There is some considerable variety in the translation of this passage. In our common version the Greek word (θέλοντας thelontas) is rendered as if it were an adverb, or as if it referred to their “ignorance” in regard to the event; meaning, that while they might have known this fact, they took no pains to do it, or that they preferred to have its recollection far from their minds. So Beza and Luther render it. Others, however, take it as referring to what follows, meaning, “being so minded; being of that opinion; or affirming.” So Bloomfield, Robinson (Lexicon), Mede, Rosenmuller, etc. According to this interpretation the sense is, “They who thus will or think; that is, they who hold the opinion that all things will continue to remain as they were, are ignorant of this fact that things have not always thus remained; that there has been a destruction of the world once by water.”
+
+The Greek seems rather to demand this interpretation; and then the sense of the passage will be, “It is concealed or hidden from those who hold this opinion, that the earth has been once destroyed.” It is implied, whichever interpretation is adopted, that the will was concerned in it; that they were influenced by that rather than by sober judgment and by reason; and whether the word refers to their “ignorance,” or to their “holding that opinion,” there was obstinacy and perverseness about it. The “will” has usually more to do in the denial and rejection of the doctrines of the Bible than the “understanding” has. The argument which the apostle appeals to in reply to this objection is a simple one. The adversaries of the doctrine affirmed that the laws of nature had always remained the same, and they affirmed that they always would. The apostle denies the fact which they assumed, in the sense in which they affirmed it, and maintains that those laws have not been so stable and uniform that the world has never been destroyed by an overwhelming visitation from God. It has been destroyed by a flood; it may be again by fire. There was the same improbability that the event would occur, so far as the argument from the stability of the laws of nature is concerned, in the one case that there is in the other, and consequently the objection is of no force.
+
+That by the word of God - By the command of God. “He spoke, and it was done.” Compare Gen 1:6, Gen 1:9; Psa 33:9. The idea here is, that everything depends on his word or will. As the heavens and the earth were originally made by his command, so by the same command they can be destroyed.
+
+The heavens were of old - The heavens were formerly made, Gen 1:1. The word “heaven” in the Scriptures sometimes refers to the atmosphere, sometimes to the starry worlds as they appear above us, and sometimes to the exalted place where God dwells. Here it is used, doubtless, in the popular signification, as denoting the heavens as they “appear,” embracing the sun, moon, and stars.
+
+And the earth standing out of the water and in the water - Margin, “consisting.” Greek, συνεστῶσα sunestōsa. The Greek word, when used in an intransitive sense, means “to stand with,” or “together;” then tropically, “to place together,” to constitute, place, bring into existence - Robinson. The idea which our translators seem to have had is, that, in the formation of the earth, a part was out of the water, and a part under the water; and that the former, or the inhabited portion, became entirely submerged, and that thus the inhabitants perished. This was not, however, probably the idea of Peter. He doubtless has reference to the account given in Gen. 1: of the creation of the earth, in which water performed so important a part. The thought in his mind seems to have been, that “water” entered materially into the formation of the earth, and that in its very origin there existed the means by which it was destroyed afterward.
+
+The word which is rendered “standing” should rather be rendered “consisting of,” or “constituted of;” and the meaning is, that the creation of the earth was the result of the divine agency acting on the mass of elements which in Genesis is called “waters,” Gen 1:2, Gen 1:6-7, Gen 1:9. There was at first a vast fluid, an immense unformed collection of materials, called “waters,” and from that the earth arose. The point of time, therefore, in which Peter looks at the earth here, is not when the mountains, and continents, and islands, seem to be standing partly out of the water and partly in the water, but when there was a vast mass of materials called “waters” from which the earth was formed. The phrase “out of the water” (ἐξ ὕδατος ex hudatos) refers to the origin of the earth. It was formed “from,” or out of, that mass. The phrase “in the water” (δἰ ὕδατος di' hudatos) more properly means “through” or “by.” It does not mean that the earth stood in the water in the sense that it was partly submerged; but it means not only that the earth arose “from” that mass that is called “water” in Gen. 1, but that that mass called “water” was in fact the grand material out of which the earth was formed. It was “through” or “by means of” that vast mass of mingled elements that the earth was made as it was. Everything arose out of that chaotic mass; through that, or by means of that, all things were formed, and from the fact that the earth was thus formed out of the water, or that water entered so essentially into its formation, there existed causes which ultimately resulted in the deluge.
+
+## 3:5 :: clarke
+Verse 5. For this they willingly are ignorant of] They shut their eyes against the light, and refuse all evidence; what does not answer their purpose they will not know. And the apostle refers to a fact that militates against their hypothesis, with which they refused to acquaint themselves; and their ignorance he attributes to their unwillingness to learn the true state of the case.
+
+By the word of God the heavens were of old] I shall set down the Greek text of this extremely difficult clause: ουπανοιησαν Ουρανοι ησαν εκπαλαι, και γη εξ ὑδατος και δι' ὑδατος συνεστωσα, τῳ του Θεου λογῳ· translated thus by Mr. Wakefield: "A heaven and an earth formed out of water, and by means of water, by the appointment of God, had continued from old time." By Dr. Macknight thus; "The heavens were anciently, and the earth of water: and through water the earth consists by the word of God." By Kypke thus: "The heavens were of old, and the earth, which is framed, by the word of God, from the waters, and between the waters." However we take the words, they seem to refer to the origin of the earth. It was the opinion of the remotest antiquity that the earth was formed out of water, or a primitive moisture which they termed υλη, hule, a first matter or nutriment for all things; but Thales pointedly taught αρχην δε των παντως ὑδωρ ειναι, that all things derive their existence from water, and this very nearly expresses the sentiment of Peter, and nearly in his own terms too. But is this doctrine true? It must be owned that it appears to be the doctrine of Moses: In the beginning, says he, God made the heavens and the earth; and the earth was without form and void; and darkness was upon the face of the deep. Now, these heavens and earth which God made in the beginning, and which he says were at first formless and empty, and which he calls the deep, are in the very next verse called waters; from which it is evident that Moses teaches that the earth was made out of some fluid substance, to which the name of water is properly given. And that the earth was at first in a fluid mass is most evident from its form; it is not round, as has been demonstrated by measuring some degrees near the north pole, and under the equator; the result of which proved that the figure of the earth was that of an oblate spheroid, a figure nearly resembling that of an orange. And this is the form that any soft or elastic body would assume if whirled rapidly round a centre, as the earth is around its axis. The measurement to which I have referred shows the earth to be flatted at the poles, and raised at the equator. And by this measurement it was demonstrated that the diameter of the earth at the equator was greater by about twenty-five miles than at the poles.
+
+Now, considering the earth to be thus formed εξυδατος, of water, we have next to consider what the apostle means by δι υδατος, variously translated by out of, by means of, and between, the water.
+
+Standing out of the water gives no sense, and should be abandoned. If we translate between the waters, it will bear some resemblance to Ge 1:6-7: And God said, Let there be a firmament in the midst of, bethoch, between, the waters; and let it divide the waters from the waters: and God divided the waters which were under the firmament from the waters which were above the firmament; then it may refer to the whole of the atmosphere, with which the earth is everywhere surrounded, and which contains all the vapours which belong to our globe, and without which we could neither have animal nor vegetative life. Thus then the earth, or terraqueous globe, which was originally formed out of water, subsists by water; and by means of that very water, the water compacted with the earth-the fountains of the great deep, and the waters in the atmosphere-the windows of heaven, Ge 7:11, the antediluvian earth was destroyed, as St. Peter states in the next verse: the terraqueous globe, which was formed originally of water or a fluid substance, the chaos or first matter, and which was suspended in the heavens-the atmosphere, enveloped with water, by means of which water it was preserved; yet, because of the wickedness of its inhabitants, was destroyed by those very same waters out of which it was originally made, and by which it subsisted.
+
+## 3:5 :: trapp
+5 For this they willingly are ignorant of, that by the word of God the heavens were of old, and the earth standing out of the water and in the water:
+
+Ver. 5. Willingly ignorant of] A carnal heart is not willing to know what it should do, lest it should do what it would not, Acts 28:27. Ut liberius peccent, libenter ignorant, saith Bernard of such: That they may sin the more freely, they are willingly ignorant. They wink wilfully that they may not see, when some unsavoury potion is ministered to them, as Justin Martyr expresseth it.
+
+That by the word of God] And that by the same word again they may as soon be dissolved, yea, reduced to their first original, nothing. A learned man propoundeth this question, How did the Lord employ himself before the world? And his answer is this: A thousand years to him are but as one day, and one day as a thousand years. Again, Who knoweth (saith he) what the Lord hath done? Indeed, he made but one world to our knowledge; but who knoweth what he did before, and what he will do after? Thus he. (Dr Preston of God’s Attrib.)
+
+And the earth standing, &c.] God hath founded the earth upon the seas, and established it upon the floods, Psalms 24:2. This Aristotle reckons among the wonders in nature, and well he may. (Lib. de Mirab.) God hath set the solid earth upon the liquid waters for our convenience, Psalms 104:6-7. This, if wicked atheists would well weigh, it would make them tremble, Jeremiah 5:22. But they have either so much to do, or so little to do, that they think not at all on these standing miracles. Or, if they do, yet for want of grace all their thoughts of this nature soon vanish; they are but like prints made on the water; as soon as the finger is off, all is out.
+
+## 3:5 :: wesley
+For this they are willingly ignorant of - They do not care to know or consider. That by the almighty word of God - Which bounds the duration of all things, so that it cannot be either longer or shorter. Of old - Before the flood. The aerial heavens were, and the earth - Not as it is now, but standing out of the water and in the water - Perhaps the interior globe of earth was fixed in the midst of the great deep, the abyss of water; the shell or exterior globe standing out of the water, covering the great deep. This, or some other great and manifest difference between the original and present constitution of the terraqueous globe, seems then to have been so generally known, that St. Peter charges their ignorance of it totally upon their wilfulness.
+
 ## 3:6 :: calvin
 It seems, however, strange that he says that the world perished through the deluge, when he had before mentioned the heaven and the earth. To this I answer, that the heaven was then also submerged, that is, the region of the air, which stood open between the two waters. For the division or separation, mentioned by Moses, was then confounded. (Genesis 1:6;) and the word heaven is often taken in this sense. if any wishes for more on this subject, let him read Augustine on the City of God. Lib. 20.
 
@@ -1210,6 +3405,24 @@ perished; not as to the substance of it, whatever alteration there might be in i
 
 ## 3:6 :: jfb
 Whereby--Greek, "By which" (plural). By means of which heavens and earth (in respect to the WATERS which flowed together from both) the then world perished (that is, in respect to its occupants, men and animals, and its then existing order: not was annihilated); for in the flood "the fountains of the great deep were broken up" from the earth (1) below, and "the windows of heaven" (2) above "were opened." The earth was deluged by that water out of which it had originally risen.
+
+## 3:6 :: poole
+Whereby; by which heavens and water, mentioned in the former verse, the fountains of the great deep being broken up, and the windows of heaven opened, Gen 7:11. Or, by the word of God, as the principal cause, and the water as the instrumental, which, at his command, was poured out upon the earth both from above and below.
+
+The world; the earth, with all the inhabitants of it, eight persons excepted. This the apostle allegeth against the forementioned scoffers, who said that all things continued as they were, when yet the flood had made so great a change in the face of the lower creation.
+
+## 3:6 :: barnes
+Whereby - Δι ̓ ὧν Di' hōn. Through which, or by means of which. The pronoun here is in the plural number, and there has been much difference of opinion as to what it refers. Some suppose that it refers to the heavens mentioned in the preceding verse, and to the fact that the windows of heaven were opened in the deluge (Doddridge), others that the Greek phrase is taken in the sense of (διὸ dio) “whence.” Wetstein supposes that it refers to the “heavens and the earth.” But the most obvious reference, though the plural number is used, and the word “water” in the antecedent is in the singular, is to “water.” The fact seems to be that the apostle had the “waters” mentioned in Genesis prominently in his eye, and meant to describe the effect produced “by” those waters. He has also twice, in the same sentence, referred to “water” - “out of the water and in the water.” It is evidently to these “waters” mentioned in Genesis, out of which the world was originally made, that he refers here. The world was formed from that fluid mass; by these waters which existed when the earth was made, and out of which it arose, it was destroyed. The antecedent to the word in the plural number is rather that which was in the mind of the writer, or that of which he was thinking, than the word which he had used.
+
+The world that then was ... - Including all its inhabitants. Rosenmuller supposes that the reference here is to some universal catastrophe which occurred before the deluge in the time of Noah, and indeed before the earth was fitted up in its present form, as described by Moses in Gen. 1. It is rendered more than probable, by the researches of geologists in modern times, that such changes have occurred; but there is no evidence that Pater was acquainted with them, and his purpose did not require that he should refer to them. All that his argument demanded was the fact that the world had been once destroyed, and that therefore there was no improbability in believing that it would be again. They who maintained that the prediction that the earth would be destroyed was improbable, affirmed that there were no signs of such an event; that the laws of nature were stable and uniform; and that as those laws had been so long and so uniformly unbroken, it was absurd to believe that such an event could occur. To meet this, all that was necessary was to show that, in a case where the same objections substantially might be urged, it had actually occurred that the world had been destroyed. There was, in itself considered, as much improbability in believing that the world could be destroyed by water as that it would be destroyed by fire, and consequently the objection had no real force. Notwithstanding the apparent stability of the laws of nature, the world had been once destroyed; and there is, therefore, no improbability that it may be again. On the objections which might have been plausibly urged against the flood, see the notes at Heb 11:7.
+
+## 3:6 :: trapp
+6 Whereby the world that then was, being overflowed with water, perished:
+
+Ver. 6. Being overflowed with water] Therefore that is not altogether true, that all things continue as they were at first, as the scoffers affirmed, 2 Peter 3:4.
+
+## 3:6 :: wesley
+Through which - Heaven and earth, the windows of heaven being opened, and the fountains of the great deep broken up. The world that then was - The whole antediluvian race. Being overflowed with water, perished - And the heavens and earth themselves, though they did not perish, yet underwent a great change. So little ground have these scoffers for saying that all things continue as they were from the creation.
 
 ## 3:7 :: calvin
 7. But the heavens and the earth which are now. He does not infer this as the consequence; for his purpose was no other than to dissipate the craftiness of scoffers respecting the perpetual state of nature, and we see many such at this day who being slightly embued with the rudiments of philosophy, only hunt after profane speculations, in order that they may pass themselves off as great philosophers. But it now appears quite evident from what has been said, that there is nothing unreasonable in the declaration made by the Lord, that the heaven and the earth shall hereafter be consumed by fire, because the reason for the fire is the same as that for the water. For it was a common saying even among the ancients, that from these two chief elements all things have proceeded. But as he had to do with the ungodly, he speaks expressly of their destruction.
@@ -1236,6 +3449,43 @@ the same--Other oldest manuscripts read, "His" (God's).
 kept in store--Greek, "treasured up."
 
 reserved--"kept." It is only God's constantly watchful providence which holds together the present state of things till His time for ending it.
+
+## 3:7 :: poole
+The heavens; the ethereal, or starry heaven, as well as aerial; for, 2Pe 3:10,12, he distinguisheth the heavens that are to perish by fire, from the elements; and 2Pe 3:13, he opposeth a new heaven to that heaven which is to be consumed; but the new heaven is not meant merely of the aerial heaven. And why should not this be meant of the same heavens, which elsewhere in Scripture are said to perish? Job 14:12; Psa 102:26; All of them wax old, & c.
+
+By the same word; the same as 2Pe 3:5.
+
+Are kept in store; are kept safe as in a treasury, and untouched for a time, that they may be destroyed at last.
+
+Reserved unto fire; that they may be consumed by it. The destruction of the world by fire at the last day, is opposed to the destruction of it by water in the flood.
+
+Against the day of judgment; the general judgment.
+
+And perdition of ungodly men; this the apostle speaks with an emphasis, because they were ungodly against whom he here bends his discourse.
+
+## 3:7 :: barnes
+But the heavens and the earth which are now - As they now exist. There is no difficulty here respecting what is meant by the word “earth,” but it is not so easy to determine precisely how much is included in the word “heavens.” It cannot be supposed to mean “heaven” as the place where God dwells; nor is it necessary to suppose that Peter understood by the word all that would now be implied in it, as used by a modern astronomer. The word is doubtless employed in a popular signification, referring to the “heavens as they appear to the eye;” and the idea is, that the conflagration would not only destroy the earth, but would change the heavens as they now appear to us. If, in fact, the earth with its atmosphere should be subjected to an universal conflagration, all that is properly implied in what is here said by Peter would occur.
+
+By the same word - Dependent solely on the will of God. He has only to give command, and all will be destroyed. The laws of nature have no stability independent of his will, and at his pleasure all things could be reduced to nothing, as easily as they were made. A single word, a breath of command, from one Being, a Being over whom we have no control, would spread universal desolation through the heavens and the earth. Notwithstanding the laws of nature, as they are called, and the precision, uniformity, and power with which they operate, the dependence of the universe on the Creator is as entire as though there were no such laws, and as though all were conducted by the mere will of the Most High, irrespective of such laws. In fact, those laws have no efficiency of their own, but are a mere statement of the way in which God produces the changes which occur, the methods by which He operates who “works all in all.” At any moment he could suspend them; that is, he could cease to act, or withdraw his efficiency, and the universe would cease to be.
+
+Are kept in store - Greek, “Are treasured up.” The allusion in the Greek word is to anything that is treasured up, or reserved for future use. The apostle does not say that this is the only purpose for which the heavens and the earth are preserved, but that this is one object, or this is one aspect in which the subject may be viewed. They are like treasure reserved for future use.
+
+Reserved unto fire - Reserved or kept to be burned up. See the notes at 2Pe 3:10. The first mode of destroying the world was by water, the next will be by fire. That the world would at some period be destroyed by fire was a common opinion among the ancient philosophers, especially the Greek Stoics. What was the foundation of that opinion, or whence it was derived, it is impossible now to determine; but it is remarkable that it should have accorded so entirely with the statements of the New Testament. The authorities in proof that this opinion was entertained may be seen in Wetstein, in loc. See Seneca, N. Q. iii. 28; Cic. N. D. ii. 46; Simplicius in Arist. de Coelo i. 9; Eusebius, P. xv. 18. It is quite remarkable that there have been among the pagan in ancient and modern times so many opinions that accord with the statements of revelation - opinions, many of them, which could not have been founded on any investigations of science among them, and which must, therefore, have been either the result of conjecture, or handed down by tradition. Whatever may have been their origin, the fact that such opinions prevailed and were believed, may be allowed to have some weight in showing that the statements in the Bible are not improbable.
+
+Against the day of judgment and perdition of ungodly men - The world was destroyed by a flood on account of the wickedness of its inhabitants. It would seem from this passage that it will be destroyed by fire with reference to the same cause; at least, that its destruction by fire will involve the perdition of wicked men. It cannot be inferred from this passage that the world will be as wicked at the general conflagration as it was in the time of Noah; but the idea in the mind of Peter seems to have been, that in the destruction of the world by fire the perdition of the wicked will be involved, or will at that time occur. It also seems to be implied that the fire will accomplish an important agency in that destruction, as the water did on the old world. It is not said, in the passage before us, whether those to be destroyed will be living at that time, or will be raised up from the dead, nor have we any means of determining what was the idea of Peter on that point. All that the passage essentially teaches is, that the world is reserved now with reference to such a consummation by fire; that is, that there are elements kept in store that may be enkindled into an universal conflagration, and that such a conflagration will be attended with the destruction of the wicked.
+
+## 3:7 :: clarke
+Verse 7. But the heavens and the earth, which are now] The present earth and its atmosphere, which are liable to the same destruction, because the same means still exist, (for there is still water enough to drown the earth, and there is iniquity enough to induce God to destroy it and its inhabitants,) are nevertheless kept in store, τεθησαυρισμενοι, treasured up, kept in God's storehouse, to be destroyed, not by water, but by fire at the day of judgment.
+
+From all this it appears that those mockers affected to be ignorant of the Mosaic account of the formation of the earth, and of its destruction by the waters of the deluge; and indeed this is implied in their stating that all things continued as they were from the creation. But St. Peter calls them back to the Mosaic account, to prove that this was false; for the earth, c., which were then formed, had perished by the flood and that the present earth, &c., which were formed out of the preceding, should, at the day of judgment, perish by the fire of God's wrath.
+
+## 3:7 :: trapp
+7 But the heavens and the earth, which are now, by the same word are kept in store, reserved unto fire against the day of judgment and perdition of ungodly men.
+
+Ver. 7. Reserved unto fire] The old world was destroyed with water, propter ardorem libidinis, for the heat of their lust, saith Ludolphus; the world that is now shall be destroyed with fire, propter teporem charitatis, for their lack of love. This latter age of the world is so filthy (saith another) that it cannot be washed with water, and shall therefore be wasted with fire.
+
+## 3:7 :: wesley
+But the heavens and the earth, that are now - Since the flood. Are reserved unto fire at the day wherein God will judge the world, and punish the ungodly with everlasting destruction.
 
 ## 3:8 :: calvin
 8. But be not ignorant of this one thing. He now turns to speak to the godly; and he reminds them that when the coming of Christ is the subject, they were to raise upwards their eyes, for by so doing, they would not limit, by their unreasonable wishes, the time appointed by the Lord. For waiting seems very long on this account, because we have our eyes fixed on the shortness of the present life, and we also increase weariness by computing days, hours, and minutes. But when the eternity of God's kingdom comes to our minds, many ages vanish away like so many moments. This then is what the Apostle calls our attention to, so that we may know that the day of resurrection does not depend on the present flow of time, but on the hidden purpose of God, as though he had said, “Men wish to anticipate God for this reason, because they measure time according to the judgment of their own flesh; and they are by nature inclined to impatience, so that celerity is even delay to them: do ye then ascend in your minds to heaven, and thus time will be to you neither long nor short.” 2 Peter 1:9-13 9. The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance. 9. Non tardat Dominus in promissione, sicuti quidam tarditatem slackness; existimant; sed tolerantem se praebet erga nos, nolens ullos perire, sed omnes ad poenitentiam recipere (aut, colligi, vel, aggregari.) 10. But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burnt up. 10. Veniet autem dies Domini tanquam fur in nocte, in qua coeli in modum procellae transibunt, elementa autem ardore solventur; et terra, quaeque in ea sunt opera ardebunt. 11. Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness, 11. Quum Haec igitur omnia solvantur, quales oportet nos esse in sanctis conversationibus et pietatibus; 12. Looking for and hasting unto the coming of the day of God, wherein the heavens being on fire shall be dissolved, and the elements shall melt with fervent heat? 12. Expectantes properando adventum diei Dei, propter quem coeli solventur, et elementa ardore consumentur? 13. Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness. 13. Novos autem coelos et terram novam juxta promissum ejus expectamus, ín quibus habitat justitia.
@@ -1283,6 +3533,29 @@ one day . . . thousand years-- (Psa 90:4): Moses there says, Thy eternity, knowi
 
 thousand years as one day--No delay which occurs is long to God: as to a man of countless riches, a thousand guineas are as a single penny. God's Å“onologe (eternal-ages measurer) differs wholly from man's horologe (hour-glass). His gnomon (dial-pointer) shows all the hours at once in the greatest activity and in perfect repose. To Him the hours pass away, neither more slowly, nor more quickly, than befits His economy. There is nothing to make Him need either to hasten or delay the end. The words, "with the Lord" (Psa 90:4, "In Thy sight"), silence all man's objections on the ground of his incapability of understanding this [BENGEL].
 
+## 3:8 :: poole
+Be not ignorant of this one thing; i.e. be sure of it: the same word is here used as 2Pe 3:5; and so he cautions them against the ignorance of scoffers, and to prevent it, would have them certainly know this one thing, which is extant in the Scripture, which foretells Christ’s coming.
+
+That one day is with the Lord; the Lord Jesus Christ, of whose coming he speaks.
+
+As a thousand years; by a synecdoche, a thousand years is put for any, even the longest revolution of time; and the sense is, that though there be great difference of time, long and short, with us, who are subject to time, and are measured by it; yet with Him who is eternal, without succession, to whom nothing is past, nothing future, but all things present, there is no difference of time, none long, none short, but a thousand years, nay, all the time that hath run out since the creation of the world, is but as a day; and we are not to judge of the Lord’s delay in coming by our own sense, but by God’s eternity.
+
+## 3:8 :: barnes
+But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years - This 2Pe 3:8-9 is the second consideration by which the apostle meets the objection of scoffers against the doctrine of the second coming of the Saviour. The objection was, that much time, and perhaps the time which had been supposed to be set for his coming, had passed away, and still all things remained as they were. The reply of the apostle is, that no argument could be drawn from this, for that which may seem to be a long time to us is a brief period with God. In the infinity of his own duration there is abundant time to accomplish his designs, and it can make no difference with him whether they are accomplished in one day or extended to one thousand years. Man has but a short time to live, and if he does not accomplish his purposes in a very brief period, he never will. But it is not so with God. He always lives; and we cannot therefore infer, because the execution of His purposes seems to be delayed, that they are abandoned. With Him who always lives it will be as easy to accomplish them at a far distant period as now. If it is His pleasure to accomplish them in a single day, He can do it; if He chooses that the execution shall be deferred to one thousand years, or that one thousand years shall be consumed in executing them, He has power to carry them onward through what seems, to us, to be so vast a duration. The wicked, therefore, cannot infer that they will escape because their punishment is delayed; nor should the righteous fear that the divine promises will fail because ages pass away before they are accomplished. The expression here used, that “one day is with the Lord as a thousand years, etc.,” is common in the Rabbinical writings. See Wetstein in loc. A similar thought occurs in Psa 90:4; “For a thousand years in thy sight are but as yesterday when it is past, and as a watch in the night.”
+
+## 3:8 :: clarke
+Verse 8. Be not ignorant] Though they are wilfully ignorant, neglect not ye the means of instruction.
+
+One day is with the Lord as a thousand years] That is: All time is as nothing before him, because in the presence as in the nature of God all is eternity; therefore nothing is long, nothing short, before him; no lapse of ages impairs his purposes, nor need he wait to find convenience to execute those purposes. And when the longest period of time has passed by, it is but as a moment or indivisible point in comparison of eternity. This thought is well expressed by PLUTARCH, Consol. ad Apoll.: "If we compare the time of life with eternity, we shall find no difference between long and short. Τα γαρ χιλια, και τα μυρια ετη, στιγμη τις εστιν αοριστος, μαλλον δε μοριον τι βραχυτατον στιγμης· for a thousand or ten thousand years are but a certain indefinite point, or rather the smallest part of a point." The words of the apostle seem to be a quotation from Ps 90:4.
+
+## 3:8 :: trapp
+8 But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.
+
+Ver. 8. One day is with the Lord, &c.] Nullum tempus occurrit regi; how much less to the Ancient of days! In God there is no motion or flux; therefore a thousand years to him are but as one day.
+
+## 3:8 :: wesley
+But be not ye ignorant - Whatever they are. Of this one thing - Which casts much light on the point in hand. That one day is with the Lord as a thousand years, and a thousand years as one day - Moses had said, Psalm 90:4, "A thousand years in thy sight are as one day;" which St. Peter applies with regard to the last day, so as to denote both his eternity, whereby he exceeds all measure of time in his essence and in his operation; his knowledge, to which all things past or to come are present every moment; his power, which needs no long delay, in order to bring its work to perfection; and his longsuffering, which excludes all impatience of expectation, and desire of making haste. One day is with the Lord as a thousand years - That is, in one day, in one moment he can do the work of a thousand years. Therefore he "is not slow:" he is always equally ready to fulfil his promise. And a thousand years are as one day - That is, no delay is long to God. A thousand years are as one day to the eternal God. Therefore "he is longsuffering:" he gives us space for repentance, without any inconvenience to himself. In a word, with God time passes neither slower nor swifter than is suitable to him and his economy; nor can there be any reason why it should be necessary for him either to delay or hasten the end of all things. How can we comprehend this? If we could comprehend it, St. Peter needed not to have added, with the Lord.
+
 ## 3:9 :: calvin
 9. But the Lord is not slack, or, delays not. He checks extreme and unreasonable haste by another reason, that is, that the Lord defers his coming that he might invite all mankind to repentance. For our minds are always prurient, and a doubt often creeps in, why he does not come sooner. But when we hear that the Lord, in delaying, shews a concern for our salvation, and that he defers the time because he has a care for us, there is no reason why we should any longer complain of tardiness. He is tardy who allows an occasion to pass by through slothfulness: there is nothing like this in God, who in the best manner regulates time to promote our salvation. And as to the duration of the whole world, we must think exactly the same as of the life of every individual; for God by prolonging time to each, sustains him that he may repent. In the like manner he does not hasten the end of the world, in order to give to all time to repent. This is a very necessary admonition, so that we may learn to employ time aright, as we shall otherwise suffer a just punishment for our idleness. Not willing that any should perish. So wonderful is his love towards mankind, that he would have them all to be saved, and is of his own self prepared to bestow salvation on the lost. But the order is to be noticed, that God is ready to receive all to repentance, so that none may perish; for in these words the way and manner of obtaining salvation is pointed out. Every one of us, therefore, who is desirous of salvation, must learn to enter in by this way. But it may be asked, If God wishes none to perish, why is it that so many do perish? To this my answer is, that no mention is here made of the hidden purpose of God, according to which the reprobate are doomed to their own ruin, but only of his will as made known to us in the gospel. For God there stretches forth his hand without a difference to all, but lays hold only of those, to lead them to himself, whom he has chosen before the foundation of the world. But as the verb χωρὢσαι is often taken passively by the Greeks, no less suitable to this passage is the verb which I have put in the margin, that God would have all, who had been before wandering and scattered, to be gathered or come together to repentance.
 
@@ -1313,6 +3586,69 @@ to us-ward--The oldest manuscripts, Vulgate, Syriac, &c., read, "towards YOU."
 any--not desiring that any, yea, even that the scoffers, should perish, which would be the result if He did not give space for repentance.
 
 come--go and be received to repentance: the Greek implies there is room for their being received to repentance (compare Greek, Mar 2:2; Joh 8:37).
+
+## 3:9 :: poole
+The Lord is not slack concerning his promise; i.e. doth not defer the fulfilling of it beyond the appointed time, Isa 60:22.
+
+As some men count slackness; either the scoffers here mentioned, who, because of Christ’s not yet coming, questioned whether he would come at all, as if God had changed his purpose, or would not fulfil it: or believers themselves, who, through the weakness of their faith, and greatness of their sufferings, might grow into some degree of impatience, and think Christ slow in coming to avenge their cause, and give them their reward. So much may be gathered from Rev 6:10.
+
+But is long-suffering to usward; to us believers, or us elect.
+
+Not willing that any should perish; any that he hath ordained to life, though not yet called.
+
+But that all should come to repentance; all whom he hath elected; he would have the whole number of them filled up, and defers the day of judgment till it be so: or this may be meant not of God’s secret and effectual will, but of his revealed will, whereby he calls all to repentance promiscuously that hear the gospel preached, hath made it their duty, approves of it, hath prescribed it as the way of salvation, commanded them to seek salvation in that way, and is ready to receive and save them upon their repenting: see 1Ti 2:4.
+
+## 3:9 :: barnes
+The Lord is not slack concerning his promise - That is, it should not be inferred because His promise seems to be long delayed that therefore it will fail. When people, after a considerable lapse of time, fail to fulfil their engagements, we infer that it is because they have changed their plans, or because they have forgotten their promises, or because they have no ability to perform them, or because there is a lack of principle which makes them fail, regardless of their obligations. But no such inference can be drawn from the apparent delay of the fulfillment of the divine purposes. Whatever may be the reasons why they seem to be deferred, with God, we may be sure that it is from no such causes as these.
+
+As some men count slackness - It is probable that the apostle here had his eye on some professing Christians who had become disheartened and impatient, and who, from the delay in regard to the coming of the Lord Jesus, and from the representations of those who denied the truth of the Christian religion, arguing from that delay that it was false, began to fear that his promised coming would indeed never occur. To such he says that it should not be inferred from his delay that he would not return, but that the delay should be regarded as an evidence of his desire that men should have space for repentance, and an opportunity to secure their salvation. See the notes at 2Pe 3:15.
+
+But is long-suffering to us-ward - Toward us. The delay should be regarded as a proof of His forbearance, and of His desire that all human beings should be saved. Every sinner should consider the fact that he is not cut down in his sins, not as a proof that God will not punish the wicked, but as a demonstration that He is now forbearing, and is willing that he should have an ample opportunity to obtain eternal life. No one should infer that God will not execute His threats, unless he can look into the most distant parts of a coming eternity, and demonstrate that there is no suffering appointed for the sinner there; anyone who sins, and who is spared even for a moment, should regard the respite as only a proof that God is merciful and forbearing now.
+
+Not willing that any should perish - That is, He does not desire it or wish it. His nature is benevolent, and He sincerely desires the eternal happiness of all, and His patience toward sinners “proves” that He is willing that they should be saved. If He were not willing, it would be easy for Him to cut them off, and exclude them from hope immediately. This passage, however, should not be adduced to prove:
+
+(1) That sinners never will in fact perish; because:
+
+(a) the passage does not refer to what God will do as the final Judge of mankind, but to what are His feelings and desires now toward men.
+
+(b) One may have a sincere desire that others should not perish, and yet it may be that, in entire consistency with that, they will perish. A parent has a sincere wish that his children should not be punished, and yet he himself may be under a moral necessity to punish them. A lawgiver may have a sincere wish that no one should ever break the laws, or be punished, and yet he himself may build a prison, and construct a gallows, and cause the law to be executed in a most rigorous manner. A judge on the bench may have a sincere desire that no man should be executed, and that everyone arraigned before him should be found to be innocent, and yet even he, in entire accordance with that wish, and with a most benevolent heart, even with tears in his eyes, may pronounce the sentence of the law.
+
+(c) It cannot be inferred that all that the heart of infinite benevolence would desire will be accomplished by his mere will. It is evidently as much in accordance with the benevolence of God that no one should be miserable in this world, as it is that no one should suffer in the next, since the difficulty is not in the question Where one shall suffer, but in the fact itself that any should suffer; and it is just as much in accordance with His nature that all should be happy here, as that they should be happy hereafter. And yet no man can maintain that the fact that God is benevolent proves that no one will suffer here. As little will that fact prove that none will suffer in the world to come.
+
+(2) The passage should not be adduced to prove that God has no purpose, and has formed no plan, in regard to the destruction of the wicked; because:
+
+(a)The word here used has reference rather to His disposition, or to His nature, than to any act or plan.
+
+There is a sense, as is admitted by all, in which He does will the destruction of the wicked - to wit, if they do not repent - that is, if they deserve it. Such an act is as inconsistent with His general benevolence as an eternal purpose in the matter, since His eternal purpose can only have been to do what He actually does; and if it be consistent with a sincere desire that sinners should be saved to do this, then it is consistent to determine beforehand to do it - for to determine beforehand to do what is in fact right, can only be a lovely trait in the character of anyone. (3) The passage then proves:
+
+(a)That God has a sincere desire that people should be saved;
+
+(b)That any purpose in regard to the destruction of sinners is not founded on mere will, or is not arbitrary;
+
+(c)That it would be agreeable to the nature of God, and to His arrangements in the plan of salvation, if all human beings should come to repentance, and accept the offers of mercy;
+
+(d)That if any come to Him truly penitent, and desirous to be saved, they will not be cast off;
+
+(e)That, since it is in accordance with His nature, that He should desire that all people may be saved, it may be presumed that He has made an arrangement by which it is possible that they should be; and,
+
+(f)That, since this is His desire, it is proper for the ministers of religion to offer salvation to every human being. Compare Eze 33:11.
+
+## 3:9 :: clarke
+Verse 9. The Lord is not slack] They probably in their mocking said, "Either God had made no such promise to judge the world, destroy the earth, and send ungodly men to perdition; or if he had, he had forgotten to fulfil it, or had not convenient time or leisure." To some such mocking the apostle seems to refer: and he immediately shows the reason why deserved punishment is not inflicted on a guilty world.
+
+But is long-suffering] It is not slackness, remissness, nor want of due displacence at sin, that induced God to prolong the respite of ungodly men; but his long-suffering, his unwillingness that any should perish: and therefore he spared them, that they might have additional offers of grace, and be led to repentance-to deplore their sins, implore God's mercy, and find redemption through the blood of the Lamb.
+
+As God is not willing that any should perish, and as he is willing that all should come to repentance, consequently he has never devised nor decreed the damnation of any man, nor has he rendered it impossible for any soul to be saved, either by necessitating him to do evil, that he might die for it, or refusing him the means of recovery, without which he could not be saved.
+
+## 3:9 :: trapp
+9 The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
+
+Ver. 9. Not willing that any one should perish] {See Trapp on "1 Timothy 2:4"} Not willing that any of his should perish.
+
+But that all should come to repentance] Gr. χωρησαι, withdraw, go aside, retire into some private place for the purpose of repentance. It is a great work and requires privacy. He that will make verses or do anything serious that requires study, will get alone, sequester himself from company. He that would commune with his own heart, pour forth his soul, and make his peace with God, must get into a corner. "He sitteth alone, and keepeth silence," Lamentations 3:28; he summons the sobriety of his senses before his own judgment, and thinking seriously on his evil ways, "he turneth his feet to God’s testimonies," Psalms 119:59.
+
+## 3:9 :: wesley
+The Lord is not slow - As if the time fixed for it were past. Concerning his promise - Which shall surely be fulfilled in its season. But is longsuffering towards us - Children of men. Not willing that any soul, which he hath made should perish.
 
 ## 3:10 :: calvin
 10. But the day of the Lord will come. This has been added, that the faithful might be always watching, and not promise to-morrow to themselves. For we all labor under two very different evils — too much haste, and slothfulness. We are seized with impatience for the day of Christ already expected; at the same time we securely regard it as afar off. As, then, the Apostle has before reproved an unreasonable ardor, so he now shakes off our sleepiness, so that we may attentively expect Christ at all times, lest we should become idle and negligent, as it is usually the case. For whence is it that flesh indulges itself except that there is no thought of the near coming of Christ? What afterwards follows, respecting the burning of heaven and earth, requires no long explanation, if indeed we duly consider what is intended. For it was not his purpose to speak refinedly of fire and storm, and other things, but only that he might introduce an exhortation, which he immediately adds, even that we ought to strive after newness of life. For he thus reasons, that as heaven and earth are to be purged by fire, that they may correspond with the kingdom of Christ, hence the renovation of men is much more necessary. Mischievous, then, are those interpreters who consume much labor on refined speculations, since the Apostle applies his doctrine to godly exhortations.
@@ -1349,6 +3685,77 @@ melt--be dissolved, as in Pe2 3:11.
 
 the works . . . therein--of nature and of art.
 
+## 3:10 :: poole
+But the day of the Lord; the day of judgment is here called the day of the Lord by way of eminence, as the great day, Jud 1:6, and the great day of God Almighty, Rev 16:14, and the day of the Lord Jesus, 1Co 1:8; 5:5; 2Co 1:14; Phi 1:6,10.
+
+Will come as a thief in the night; as a thief comes suddenly and unexpectedly, when he thinks all in the house are most secure.
+
+In the which the heavens; viz. those that are visible, in distinction from the empyreal heaven, or place of glorified spirits.
+
+Shall pass away; either wholly, so as to cease to be; or rather, as to their present being and condition, so as to cease to be what they now are, and to give place to the new heaven, Rev 21:1. The same word is used, Mat 24:35; Luk 16:17.
+
+With a great noise; either swiftly and violently, or with such a noise as is usually caused by such violent and speedy motions.
+
+The elements, in a natural sense, as integral parts of the universe, air, water, earth.
+
+Shall melt with fervent heat; so 2Pe 3:12, where another word is used in the Greek, which properly signifies melting, or being on fire, or burning, shall be dissolved or destroyed. So the word signifies, Joh 2:19; 1Jo 3:8.
+
+The earth also; the habitable part of the world. Though the earth, as a part of the world, be included in the elements before mentioned, yet here it may be taken with respect to its inhabitants, and the things contained in it.
+
+And the works that are therein shall be burned up; not only artificial, men’s works, but natural, all that variety of creatures, animate and inanimate, wherewith God hath stored this lower world for the present use of man; and so all those delectable things in which carnal men seek their happiness.
+
+## 3:10 :: barnes
+But the day of the Lord - The day of the Lord Jesus. That is, the day in which he will be manifested. It is called his day, because he will then be the grand and prominent object as the Judge of all. Compare Luk 17:27.
+
+Will come as a thief in the night - Unexpectedly; suddenly. See the notes at 1Th 5:2.
+
+In the which the heavens shall pass away with a great noise - That is, what seems to us to be the heavens. It cannot mean that the holy home where God dwells will pass away; nor do we need to suppose that this declaration extends to the starry worlds and systems as disclosed by modern astronomy. The word is doubtless used in a popular sense - that is, as things appear to us; and the fair interpretation of the passage would demand only such a change as would occur by the destruction of this world by fire. If a conflagration should take place, embracing the earth and its surrounding atmosphere, all the phenomena would occur which are here described; and, if this would be so, then this is all that can be proved to be meant by the passage. Such a destruction of the elements could not occur without “a great noise.”
+
+And the elements shall melt with fervent heat - Greek: “the elements being burned, or burning, (καυσούμενα kausoumena,) shall be dissolved.” The idea is, that the cause of their being “dissolved” shall be fire; or that there will be a conflagration extending to what are here called the “elements,” that shall produce the effects here described by the word “dissolved.” There has been much difference of opinion in regard to the meaning of the word here rendered “elements,” (στοιχεῖα stoicheia.) The word occurs in the New Testament only in the following places: Gal 4:3, Gal 4:9; 2Pe 3:10, 2Pe 3:12, in which it is rendered “elements;” Col 2:8, Col 2:20, in which it is rendered “rudiments;” and in Heb 5:12, where it is rendered “principles.” For the general meaning of the word, see the notes at Gal 4:3. The word denotes the “rudiments” of anything; the minute parts or portions of which anything is composed, or which constitutes the simple portions out of which anything grows, or of which it is compounded.
+
+Here it would properly denote the component parts of the material world; or those which enter into its composition, and of which it is made up. It is not to be supposed that the apostle used the term with the same exact signification with which a chemist would use it now, but in accordance with the popular use of the term in his day. In all ages, and in all languages, some such word, with more or less scientific accuracy, has been employed to denote the primary materials out of which others were formed, just as, in most languages, there have been characters or letters to denote the elementary sounds of which language is composed. In general, the ancients supposed that the elements out of which all things were formed were four in number - air, earth, fire, and water. Modern science has overturned this theory completely, and has shown that these, so far from being simple elements, are themselves compounds; but the tendency of modern science is still to show that the elements of all things are in fact few in number.
+
+The word, as used here by Peter, would refer to the elements of things as then understood in a popular sense; it would now not be an improper word to be applied to the few elements of which all things are composed, as disclosed by modern chemistry. In either case, the use of the word would be correct. Whether applied to the one or the other, science has shown that all are capable of combustion. Water, in its component parts, is inflammable in a high degree; and even the diamond has been shown to be combustible. The idea contained in the word “dissolved,” is, properly, only the change which heat produces. Heat changes the forms of things; dissolves them into their elements; dissipates those which were solid by driving them off into gases, and produces new compounds, but it annihilates nothing. It could not be demonstrated from this phrase that the world would be annihilated by fire; it could be proved only that it will undergo important changes. So far as the action of fire is concerned, the form of the earth may pass away, and its aspect be changed; but unless the direct power which created it interposes to annihilate it, the matter which now composes it will still be in existence.
+
+The earth also, and the works that are therein, shall be burned up - That is, whether they are the works of God or man - the whole vegetable and animal creation, and all the towers, the towns, the palaces, the productions of genius, the paintings, the statuary, the books, which man has made:
+
+“The cloud-capp’d towers, the gorgeous palaces,
+
+The solemn temples, the great globe itself,
+
+And all that it inherits, shall dissolve,
+
+And, like the baseless fabric of a vision,
+
+Leave not one wreck behind.”
+
+The word rendered “burned up,” like the word just before used and rendered “fervent heat” - a word of the same origin, but here intensive - means that they will undergo such a change as fire will produce; not, necessarily, that the matter composing them will be annihilated. If the matter composing the earth is ever to be destroyed entirely, it must be by the immediate power of God, because only He who created can destroy. There is not the least evidence that a particle of matter originally made has been annihilated since the world began; and there are no fires so intense, no chemical powers so mighty, as to cause a particle of matter to cease wholly to exist. So far as the power of man is concerned, and so far as one portion of matter can prey on another, matter is as imperishable as mind, and neither can be destroyed unless God destroys it. Whether it is His purpose to annihilate any portion of the matter which He has made, does not appear from His Word; but it is clear that He intends that the universe shall undergo important changes. As to the possibility or probability of such a destruction by fire as is predicted here, no one can have any doubt who is acquainted with the disclosures of modern science in regard to the internal structure of the earth.
+
+Even the ancient philosophers, from some cause, supposed that the earth would still be destroyed by fire (see my notes at 2Pe 3:7), and modern science has made it probable that the interior of the earth is a melted and intensely-heated mass of burning materials; that the habitable world is only a comparatively thin crust (shell) over those internal fires; that earthquakes are caused by the vapors engendered by that heated mass when water comes in contact with it; and that volcanoes are only openings and vent-holes through which those internal flames make their way to the surface. Whether these fires will everywhere make their way to the surface, and produce an universal conflagration, perhaps could not be determined by science, but no one can doubt that the simple command of God would be all that is necessary to pour those burning floods over the earth, just as He once caused the waters to roll over every mountain and through every valley.
+
+As to the question whether it is probable that such a change will be produced by fire, bringing the present order of things to a close, it may be further remarked that there is reason to believe that such changes are in fact taking place in other worlds. “During the last two or three centuries, upwards of thirteen fixed stars have disappeared. One of them, situated in the northern hemisphere, presented a special brilliancy, and was so bright as to be seen by the naked eye at mid-day. It seemed to be on fire, appearing at first of a dazzling white, then of a reddish yellow, and lastly of an ashy pale color. LaPlace supposes that it was burned up, as it has never been seen since. The conflagration was visible about sixteen months.” The well-known astronomer, Von Littrow, in the section of his work on “New and Missing Stars” (entitled, Die Wunder der Himmels oder Gemeinfassliche Darstellung der Weltsystems, Stuttgart, 1843, Section 227), observes: “Great as may be the revolutions which take place on the surface of those fixed stars, which are subject to this alternation of light, what entirely different changes may those others have experienced, which in regions of the firmament where no star had ever been before, appeared to blaze up in clear flames, and then to disappear, perhaps forever.”
+
+He then gives a brief history of those stars which have excited the particular attention of astronomers. “In the year 1572, on the 11th of November,” says he, “Tycho, on passing from his chemical laboratory to the observatory, through the court of his house, observed in the constellation Cassiopeia, at a place where before he had only seen very small stars, a new star of uncommon magnitude. It was so bright that it surpassed even Jupiter and Venus in splendor, and was visible even in the daytime. During the whole time in which it was visible, Tycho could observe no parallax or change of position. At the end of the year, however, it gradually diminished; and at length, in March 1574, sixteen months after its discovery, entirely disappeared, since which all traces of it have been lost. When it first appeared, its light was of a dazzling white color; in January 1573, two months after its reviving, it became yellowish; in a few months it assumed a reddish hue, like Mars or Aldebaran; and in the beginning of the year 1574, two or three months before its total disappearance, it glimmered only with a gray or lead-colored light, similar to that of Saturn.” See Bibliotheca Sacra, III., p. 181. If such things occur in other worlds, there is nothing improbable or absurd in the supposition that they may yet occur on the earth.
+
+## 3:10 :: clarke
+Verse 10. The day of the Lord will come] See Mt 24:43, to which the apostle seems to allude.
+
+The heavens shall pass away with a great noise] As the heavens mean here, and in the passages above, the whole atmosphere, in which all the terrestrial vapours are lodged; and as water itself is composed of two gases, eighty-five parts in weight of oxygen, and fifteen of hydrogen, or two parts in volume of the latter, and one of the former; (for if these quantities be put together, and several electric sparks passed through them, a chemical union takes place, and water is the product; and, vice versa, if the galvanic spark be made to pass through water, a portion of the fluid is immediately decomposed into its two constituent gases, oxygen and hydrogen;) and as the electric or ethereal fire is that which, in all likelihood, God will use in the general conflagration; the noise occasioned by the application of this fire to such an immense congeries of aqueous particles as float in the atmosphere, must be terrible in the extreme. Put a drop of water on an anvil, place over it a piece of iron red hot, strike the iron with a hammer on the part above the drop of water, and the report will be as loud as a musket; when, then, the whole strength of those opposite agents is brought together into a state of conflict, the noise, the thunderings, the innumerable explosions, (till every particle of water on the earth and in the atmosphere is, by the action of the fire, reduced into its component gaseous parts,) will be frequent, loud, confounding, and terrific, beyond every comprehension but that of God himself.
+
+The elements shalt melt with fervent heat] When the fire has conquered and decomposed the water, the elements, στοιχεια, the hydrogen and oxygen airs or gases, (the former of which is most highly inflammable, and the latter an eminent supporter of all combustion,) will occupy distinct regions of the atmosphere, the hydrogen by its very great levity ascending to the top, while the oxygen from its superior specific gravity will keep upon or near the surface of the earth; and thus, if different substances be once ignited, the fire, which is supported in this case, not only by the oxygen which is one of the constituents of atmospheric air, but also by a great additional quantity of oxygen obtained from the decomposition of all aqueous vapours, will rapidly seize on all other substances, on all terrestrial particles, and the whole frame of nature will be necessarily torn in pieces, and thus the earth and its works be burned up.
+
+## 3:10 :: trapp
+10 But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.
+
+Ver. 10. The heavens shall pass, &c.] The very visible heavens are defiled with men’s sins, Revelation 18:5, and must therefore be purged by fire; as the vessel that held the sin offering was in the time of the law.
+
+With a great noise] ροιζηδον, such a noise as the sea makes in a great storm, or like the hissing of parchment shrivelled up with heat, as others make the comparison.
+
+Shall be burnt up] This the very heathens knew in part, as appears by the writings of Lucretius, Cicero do Natura Deorum, Ovid’s Metam. lib. i.
+
+## 3:10 :: wesley
+But the day of the Lord will come as a thief - Suddenly, unexpectedly. In which the heavens shall pass away with a great noise - Surprisingly expressed by the very sound of the original word. The elements shall melt with fervent heat - The elements seem to mean, the sun, moon, and stars; not the four, commonly so called; for air and water cannot melt, and the earth is mentioned immediately after. The earth and all the works - Whether of nature or art. That are therein shall be burned up - And has not God already abundantly provided for this? 1. By the stores of subterranean fire which are so frequently bursting out at Aetna, Vesuvius, Hecla, and many other burning mountains. 2. By the ethereal (vulgarly called electrical) fire, diffused through the whole globe; which, if the secret chain that now binds it up were loosed, would immediately dissolve the whole frame of nature. 3. By comets, one of which, if it touch the earth in its course toward the sun, must needs strike it into that abyss of fire; if in its return from the sun, when it is heated, as a great man computes, two thousand times hotter than a red - hot cannonball, it must destroy all vegetables and animals long before their contact, and soon after burn it up.
+
 ## 3:11 :: calvin
 Heaven and earth, he says, shall pass away for our sakes; is it meet, then, for us to be engrossed with the things of earth, and not, on the contrary, to attend to a holy and godly life? The corruptions of heaven and earth will be purged by fire, while yet as the creatures of God they are pure; what then ought to be done by us who are full of so many pollutions? As to the word godlinesses (pietatibus,) the plural number is used for the singular, except you take it as meaning the duties of godliness. Of the elements of the world I shall only say this one thing, that they are to be consumed, only that they may be renovated, their substance still remaining the same, as it may be easily gathered from Romans 8:21, and from other passages.
 
@@ -1379,6 +3786,35 @@ to be--not the mere Greek substantive verb of existence (einai), but (huparchein
 
 conversation . . . godliness--Greek, plural: behaviors (towards men), godlinesses (or pieties towards God) in their manifold modes of manifestation.
 
+## 3:11 :: poole
+Seeing then that all these things shall be dissolved; seeing the coming of the Lord will be so terrible, as to bring with it the consumption of the world, and the destruction of these things here below, upon which we are so apt to set our affections.
+
+What manner of persons ought ye to be; how prudent, accurate, diligent, zealous, and every way excellent persons! The Greek word is often used by way of admiration of some singular excellency in persons or things, Mat 8:27; Mar 13:1; Luk 1:29.
+
+In all holy conversation and godliness: the words in the Greek are both in the plural number, and may imply not only a continued course of holy walking throughout our whole time, but likewise diligence in the performance of all sorts of duties, and exercise of all those various graces wherewith the Spirit of God furnisheth believers in order thereto.
+
+## 3:11 :: barnes
+Seeing then that all these things shall be dissolved - Since this is an undoubted truth.
+
+What manner of persons ought ye to be in all holy conversation and godliness - In holy conduct and piety. That is, this fact ought to be allowed to exert a deep and abiding influence on us, to induce us to lead holy lives. We should feel that there is nothing permanent on the earth that this is not our abiding home; and that our great interests are in another world. We should be serious, humble, and prayerful; and should make it our great object to be prepared for the solemn scenes through which we are soon to pass. An habitual contemplation of the truth, that all that we see is soon to pass away, would produce a most salutary effect on the mind. It would make us serious. It would repress ambition. It would lead us not to desire to accumulate what must so soon be destroyed. It would prompt us to lay up our treasures in heaven. It would cause us to ask with deep earnestness whether we are prepared for these amazing scenes, should they suddenly burst upon us.
+
+## 3:11 :: clarke
+Verse 11. All these things shall be dissolved] They will all be separated, all decomposed; but none of them destroyed. And as they are the original matter out of which God formed the terraqueous globe, consequently they may enter again into the composition of a new system; and therefore the apostle says, 2Pe 3:13: we look for new heavens and a new earth-the others being decomposed, a new system is to be formed out of their materials. There is a wonderful philosophic propriety in the words of the apostle in describing this most awful event.
+
+What manner of persons ought ye to be] Some put the note of interrogation at the end of this clause, and join the remaining part with the 12th verse, 2Pe 3:12 thus: Seeing then that all these things shall be dissolved, what manner of persons ought ye to be? By holy conversation and godliness, expecting and earnestly desiring the coming of the day of God, c. Only those who walk in holiness, who live a godly and useful life, can contemplate this most awful time with joy.
+
+The word σπευδοντας, which we translate hasting unto, should be tendered earnestly desiring, or wishing for which is a frequent meaning of the word in the best Greek writers.
+
+## 3:11 :: trapp
+11 Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness,
+
+Ver. 11. What manner of men] ποταπους, even to admiration, quales et quanti, as the word signifies, Mark 13:1. How accurate, and how elevated above the ordinary strain!
+
+In all holy conversation and godliness] Gr. εν αγιαις αναστροφαις και ευσεβειαις, in holy conversations and godlinesses, in the plural; to show that godliness should run through our whole conversation, as the warp runs through the woof.
+
+## 3:11 :: wesley
+Seeing then that all these things are dissolved - To the eye of faith it appears as done already. All these things - Mentioned before; all that are included in that scriptural expression, "the heavens and the earth;" that is, the universe. On the fourth day God made the stars, Gen 1:16, which will be dissolved together with the earth. They are deceived, therefore, who restrain either the history of the creation, or this description of the destruction, of the world to the earth and lower heavens; imagining the stars to be more ancient than the earth, and to survive it. Both the dissolution and renovation are ascribed, not to the one heaven which surrounds the earth, but to the heavens in general, 2Peter 3:10,13, without any restriction or limitation. What persons ought ye to be in all holy conversation - With men. And godliness - Toward your Creator.
+
 ## 3:12 :: calvin
 12 Looking for and hasting unto, or, waiting for by hastening; so I render the words, though they are two participles; for what we had before separately he gathers now into one sentence, that is, that we ought hastily to wait. Now this contrarious hope possesses no small elegance, like the proverb, “Hasten slowly,” (festina lente.) When he says, “Waiting for,” he refers to the endurance of hope; and he sets hastening in opposition to topor; and both are very apposite. For as quietness and waiting are the peculiarities of hope, so we must always take heed lest the security of the flesh should creep in; we ought, therefore, strenuously to labor in good works, and run quickly in the race of our calling. What he before called the day of Christ (as it is everywhere called in Scripture) he now calls the day of God, and that rightly, for Christ will then restore the kingdom to the Father, that God may be all in all. 2 Peter 3:14-18 14. Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless. 14. Quare, dilecti, quum Haec expectetis, studete incontaminati et irreprehensibiles ab eo inyeniri in pace: 15. And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you; 15. Et Domini nostri tolerantiam salutem existimate, quemadmodum et dilectus frater noster Paulus, secundum datam sibi sapientiam scripsit vobis; 16. As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction. 16. Sicuti in omnibus Epistolis, loquens de iis in quibus sunt quaedam difficilia intellectu, quae indocti et instabiles invertunt (ut et caeteras Scripturas) ad suam perniciem. 17. Ye therefore, beloved, seeing ye know these things before, beware lest ye also, being led away with the error of the wicked, fall from your own stedfastness. 17. Vos igitur, dilecti, praemoniti cavete, ut ne simul nefariorum errore abacti, excidatis à vestra firmitate. 18. But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen. 18. Crescite autem in gratia et notitia Domini nostri et Servatoris Jesu Christi; ipsi gloria et nunc et in diem seternitatis
 
@@ -1406,6 +3842,55 @@ heavens--the upper and lower regions of the sky.
 
 melt--Our igneous rocks show that they were once in a liquid state.
 
+## 3:12 :: poole
+Looking for; patiently waiting for, and expecting.
+
+And hasting unto; by fervent desire of it, and diligent preparation for it.
+
+The coming of the day of God; the day of the Lord, 2Pe 3:10.
+
+## 3:12 :: barnes
+Looking for - Not knowing when this may occur, the mind should be in that state which constitutes “expectation;” that is, a belief that it will occur, and a condition of mind in which we would not be taken by surprise should it happen at any moment. See the notes at Tit 2:13.
+
+And hasting unto the coming - Margin, as in Greek: ““hasting the coming.”” The Greek word rendered “hasting,” (σπεύδω speudō,) means to urge on, to hasten; and then to hasten after anything, to await with eager desire. This is evidently the sense here - Wetstein and Robinson. The state of mind which is indicated by the word is that when we are anxiously desirous that anything should occur, and when we would hasten or accelerate it if we could. The true Christian does not dread the coming of that day. He looks forward to it as the period of his redemption, and would welcome, at any time, the return of his Lord and Saviour. While he is willing to wait as long as it shall please God for the advent of His Redeemer, yet to Him the brightest prospect in the future is that hour when he shall come to take him to Himself.
+
+The coming of the day of God - Called “the day of God,” because God will then be manifested in his power and glory.
+
+## 3:12 :: clarke
+Verse 12. The heavens being on fire] 2Pet 3:10. It was an ancient opinion among the heathens that the earth should be burnt up with fire; so OVID, Met., lib. i. v. 256.
+
+Esse quoque in fatis reminiscitur, adfore tempus,
+
+Quo mare, quo tellus, correptaque regia coeli
+
+Ardeat; et mundi moles operosa laboret.
+
+"Remembering in the fates a time when fire
+
+Should to the battlements of heaven aspire,
+
+And all his blazing world above should burn,
+
+And all the inferior globe to cinders turn."
+
+DRYDEN.
+
+Minucius Felix tells us, xxxiv. 2, that it was a common opinion of the Stoics that, the moisture of the earth being consumed, the whole world would catch fire. The Epicureans held the same sentiment; and indeed it appears in various authors, which proves that a tradition of this kind has pretty generally prevailed in the world. But it is remarkable that none have fancied that it will be destroyed by water. The tradition, founded on the declaration of God, was against this; therefore it was not received.
+
+## 3:12 :: trapp
+12 Looking for and hasting unto the coming of the day of God, wherein the heavens being on fire shall be dissolved, and the elements shall melt with fervent heat?
+
+Ver. 12. Looking for] As Sisera’s mother looked out at a window, and expecting the return of her son, said, "Why are his chariots so long in coming?" so should we look up and long for Christ coming in the clouds, those chariots that carried him up, and shall bring him back again.
+
+And hasting unto] Votis accelerantes, speeding and accelerating. True it is that God hath set the day wherein he will judge the world in righteousness, Acts 17:31, and we cannot alter it; yet we may be said to hasten it by our preparations and prayers. O mora! Christe, veni, " Come, Lord Jesus, come quickly."
+
+The heavens being on fire, &c.] A far greater fire than that at Constantinople, where 7000 houses are said to have been on fire at once, A. D. 1633. (Blount’s Voyage.)
+
+And the elements shall melt] And fall like scalding lead or burning bell metal on the heads of the wicked, who shall give a terrible account with the world all on fire about their ears. Whether this shall happen in the year 1657 (as some conjecture, because in the year of the world 1657 the old world was drowned, and because the numeral letters in MU-n-DI Conf-L-agrat-I-o, MDCLVII make up the same number), I have nothing to affirm. (Alsted Chron.) Sure it is, the saints shall take no hurt at all by this last fire, but a great deal of benefit. Methodius writeth that Pyragnus (a certain plant so called) grows green and flourishes in the midst of the flames of burning Olympus, as much as if it grew by the banks of a pleasant river. And of this he saith that himself was an eyewitness. Praeclarum sane novissimi diei indicium et documentum.
+
+## 3:12 :: wesley
+Hastening on - As it were by your earnest desires and fervent prayers. The coming of the day of God - Many myriads of days he grants to men: one, the last, is the day of God himself.
+
 ## 3:13 :: geneva
 (f) In which heavens.
 
@@ -1425,6 +3910,71 @@ his promise-- (Isa 65:17; Isa 66:22). The "we" is not emphatical as in English V
 new heavens--new atmospheric heavens surrounding the renovated earth.
 
 righteousness--dwelleth in that coming world as its essential feature, all pollutions having been removed.
+
+## 3:13 :: poole
+Nevertheless we, according to his promise: see Isa 65:17; Isa 66:22; Rev 21:1,27, to which this text seems to refer, speak of a new state of the church here in the world, yet by way of allusion to the renovation of the world, which is ultimately there promised, and the perpetuity of the gospel church till then is thereby assured.
+
+Look for new heavens and a new earth; instead of the present world, which is to be consumed by fire, 2Pe 3:10,12, or the first heaven and earth, which pass away, Rev 21:1. These will be new heavens and a new earth, either as to their substance, or as to their qualities, refined and purified from all defilement, and free from all that vanity to which the creature was made subject by the sin of man, Rom 8:20,21.
+
+Wherein dwelleth; i.e. perpetually abideth, and not only for a time, Rom 8:11; 2Co 6:16; 2Ti 1:14.
+
+Righteousness; either this may be understood of righteousness in the abstract, that together with the destruction of the world the kingdom of sin shall be destroyed, and God’s elect, the inhabitants of the new world, shall be filled with righteousness, whereas before sin had dwelt in them: or else the abstract may be put for the concrete, and by righteousness may be meant righteous persons, who only shall be the inhabitants of the new world, the wicked being turned into hell, Rev 21:27; and by this way of expressing it may be implied the perfection of the righteousness of such. Not only the new heaven is mentioned, but the new earth, because the whole world will then be the possession and kingdom of the saints, who follow Christ wherever he goes.
+
+## 3:13 :: barnes
+Nevertheless we, according to his promise - The allusion here seems to be, beyond a doubt, to two passages in Isaiah, in which a promise of this kind is found. Isa 65:17; “for, behold, I create new heavens, and a new earth: and the former shall not be remembered, nor come into mind.” Isa 66:22; “for as the new heavens and the new earth, which I will make, shall remain before me, saith the Lord,” etc. Compare Rev 21:1, where John says he had a vision of the new heaven and the new earth which was promised: “And I saw a new heaven and a new earth; for the first heaven and the first earth were passed away, and there was no more sea.” See the notes at Isa 65:17.
+
+Look for new heavens and a new earth - It may not be easy to answer many of the questions which might be asked respecting the “new heaven and earth” here mentioned. One of those which are most naturally asked is, whether the apostle meant to say that this earth, after being purified by fire, would be suited again for the home of the redeemed; but this question it is impossible to answer with certainty. The following remarks may perhaps embrace all that is known, or that can be shown to be probable, on the meaning of the passage before us.
+
+I. The “new heavens and the new earth” referred to will be such as will exist after the world shall have been destroyed by fire; that is, after the general judgment. There is not a word expressed, and not a hint given, of any “new heaven and earth” previous to this, in which the Saviour will reign personally over his saints, in such a renovated world, through a long millennial period. The order of events, as stated by Peter, is:
+
+(a)That the heavens and earth which are now, are “kept in store, reserved unto fire “against the day of judgment,” and perdition of ungodly men,” 2Pe 3:7;
+
+(b)That the day of the Lord will come suddenly and unexpectedly, 2Pe 3:10; that then the heavens and earth will pass away with a great noise, the elements will melt, and the earth with all its works be burned up, 2Pe 3:10; and,
+
+(c)That after this 2Pe 3:13 we are to expect the “new heavens and new earth.”
+
+Nothing is said of a personal reign of Christ; nothing of the resurrection of the saints to dwell with him on the earth; nothing of the world’s being fitted up for their home previous to the final judgment. If Peter had any knowledge of such events, and believed that they would occur, it is remarkable that he did not even allude to them here. The passage before us is one of the very few places in the New Testament where allusion is made to the manner in which the affairs of the world will be closed; and it cannot be explained why, if he looked for such a glorious personal reign of the Saviour, the subject should have been passed over in total silence.
+
+II. The word “new,” applied to the heavens and the earth that are to succeed the present, might express one of the following three things - that is, either of these things would correspond with all that is fairly implied in that word:
+
+(a) If a new world was literally created out of nothing after this world is destroyed; for that would be in the strictest sense “new.” That such an event is possible no one can doubt, though it is not revealed.
+
+(b) If an inhabitant of the earth should dwell after death In any other of the worlds now existing, it would be to him a “new” abode, and everything would appear new. Let him, for instance, be removed to the planet “Saturn,” with its wonderful ring, and its seven moons, and the whole aspect of the heavens, and of the world on which he would then dwell, would be new to him. The same thing would occur if he were to dwell on any other of the heavenly bodies, or if he were to pass from world to world. See this illustrated at length in the works of Thomas Dick, LL. D. - “Celestial Scenery,” etc. Compare the notes at 1Pe 1:12.
+
+(c) If the earth should be renovated, and suited for the home of man after the universal conflagration, it would then be a new abode.
+
+III. This world, thus renovated, may be, from time to time, the temporary abode of the redeemed, after the final judgment. No one can prove that this may not be, though there is no evidence that it will be their permanent and eternal home or that even all the redeemed will at any one time find a home on this globe, for no one can suppose that the earth is spacious enough to furnish a dwelling-place for all the unnumbered millions that are to be saved. But that the earth may again be revisited from time to time by the redeemed; that in a purified and renovated form it may be one of the “many mansions” which are to be fitted up for them Joh 14:2, may not appear wholly improbable from the following suggestions:
+
+(1) It seems to have been a law of the earth that in its progress it should be “prepared” at one period for the dwelling-place of a higher order of beings at another period. Thus, according to the disclosures of geology, it existed perhaps for countless ages before it was fitted to be an abode for man; and that it was occupied by the monsters of an inferior order of existence, who have now passed away to make room for a nobler race. Who can tell but the present order of thing may pass away to make place for the manifestations of a more exalted mode of being?
+
+(2) There is no certain evidence that any world has been annihilated, though some have disappeared from human view. Indeed, as observed above, (see the notes at 2Pe 3:10) there is no proof that a single particle of matter ever has been annihilated, or ever will be. It may change its form, but it may still exist.
+
+(3) It seems also to accord most with probability, that, though the earth may undergo important changes by flood or fire, it will not be annihilated. It seems difficult to suppose that, as a world, it will be wholly displaced from the system of which it is now a part, or that the system itself will disappear. The earth, as one of the worlds of God, has occupied too important a position in the history of the universe to make it to be easily believed that the place where the Son of God became incarnate and died, shall be utterly swept away It would, certainly, accord more with all the feelings which we can have on such a subject, to suppose that a world once so beautiful when it came from the hand of its Maker. should be restored to primitive loveliness; that a world which seems to have been made primarily (see the notes at 1Pe 1:12) with a view to illustrate the glory of God in redemption, should be preserved in some appropriate form to be the theater of the exhibition of the developement of that plan in far distant ages to come.
+
+(4) To the redeemed, it would be most interesting again to visit the spot where the great work of their redemption was accomplished; where the Son of God became incarnate and made atonement for sin; and where there would be so many interesting recollections and associations, even after the purification by fire, connected with the infancy of their existence, and their preparation for eternity. Piety would at least “wish” that the world where Gethsemane and Calvary are should never be blotted out from the universe.
+
+(5) However, if, after their resurrection and reception into heaven, the redeemed shall ever revisit a world so full of interesting recollections and associations, where they began their being, where their Redeemer lived and died, where they were renewed and sanctified, and where their bodies once rested in the grave, there is no reason to suppose that this will be their permanent and unchanging home. It may be mere speculation, but it seems to accord best with the goodness of God, and with the manner in which the universe is made, to suppose that every portion of it may be visited, and become successively the home of the redeemed; that they may pass from world to world, and survey the wonders and the works of God as they are displayed in different worlds. The universe, so vast, seems to have been suited for such a purpose, and nothing else that we can conceive of will be so adapted to give employment without weariness to the minds that God has made, in the interminable duration before them.
+
+IV. The new heavens and earth will be “holy.” They will be the home of righteousness forever.
+
+(a) This fact is clearly revealed in the verse before us; “wherein dwelleth righteousness.” It is also the correct statement of the Scriptures, Rev 21:27; 1Co 6:9-10; Heb 12:14.
+
+(b) This will be in strong contrast with what has occurred on earth, The history of this world has been almost entirely a history of sin - of its nature, developements, results. There have been no perfectly holy beings on the earth, except the Saviour, and the angels who have occasionally visited it. There has been no perfectly holy place - city, village, hamlet; no perfectly holy community. But the future world, in strong contrast with this, will be perfectly pure, and will be a fair illustration of what religion in its perfect form will do.
+
+(c) It is for this that the Christian desires to dwell in that world, and waits for the coming of his Saviour. It is not primarily that he may be happy, desirable as that is, but that he may be in a world where he himself will be perfectly pure, and where all around him will be pure; where every being that he meets shall be “holy as God is holy,” and every place on which his eye rests, or his foot treads, shall be uncontaminated by sin. To the eye of faith and hope, how blessed is the prospect of such a world!
+
+## 3:13 :: clarke
+Verse 13. We, according to his promise, look for new heavens] The promise to which it is supposed the apostle alludes, is found Isa 65:17: Behold, I create new heavens and a new earth; and the former shall not be remembered, nor come into mind; and Isa 66:22: For as the new heavens and the new earth which I will make shall remain before me, saith the Lord, so shall your seed, c. Now, although these may be interpreted of the glory of the Gospel dispensation, yet, if St. Peter refer to them, they must have a more extended meaning.
+
+It does appear, from these promises, that the apostle says here, and what is said Rev 21:27; Rev 22:14-15, that the present earth, though destined to be burned up, will not be destroyed, but be renewed and refined, purged from all moral and natural imperfection, and made the endless abode of blessed spirits. But this state is certainly to be expected after the day of judgment; for on this the apostle is very express, who says the conflagration and renovation are to take place at the judgment of the great day; see 2Pet 3:7-8; 2Pet 3:10; 2Pet 3:12. That such an event may take place is very possible; and, from the terms used by St. Peter, is very probable. And, indeed, it is more reasonable and philosophical to conclude that the earth shall be refined and restored, than finally destroyed. But this has nothing to do with what some call the millennium state; as this shall take place when time, with the present state and order of things, shall be no more.
+
+## 3:13 :: trapp
+13 Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.
+
+Ver. 13. According to his promise] Which is good sure hold. For he pays not his promises with fair words, as Sertorius did, but with real performances.
+
+## 3:13 :: wesley
+We look for new heavens and a new earth - Raised as it were out of the ashes of the old; we look for an entire new state of things. Wherein dwelleth righteousness - Only righteous spirits. How great a mystery!
 
 ## 3:14 :: calvin
 14. Wherefore. He justly reasons from hope to its effect, or the practice of a godly life; for hope is living and efficacious; therefore it cannot be but that it will attract us to itself. He, then, who waits for new heavens, must begin with renewal as to himself, and diligently aspire after it; but they who cleave to their own filth, think nothing, it is certain, of God's kingdom, and have no taste for anything but for this corrupt world. But we must notice that he says, that we ought to be found blameless by Christ; for by these words he intimates, that while the world engages and engrosses the minds of others, we must cast our eyes on the Lord, and he shews at the same time what is real integrity, even that which is approved by his judgment, and not that which gains the Praise of men. The word peace seems to be taken for a quiet state of conscience, founded on hope and patient waiting. For as so few turn their attention to the judgment of Christ, hence it is, that while they are carried headlong by their importunate lusts, they are at the same time in a state of disquietude. This peace, then, is the quietness of a peaceable soul, which acquiesces in the word of God. It may be asked, how any one can be found blameless by Christ, when we all labor under so many deficiencies. But Peter here only points out the mark at which the faithful ought all to aim, though they cannot reach it, until having put off their flesh they become wholly united to Christ.
@@ -1449,6 +3999,37 @@ without spot--at the coming marriage feast of the Lamb, in contrast to Pe2 2:13,
 blameless-- (Co1 1:8; Phi 1:10; Th1 3:13; Th1 5:23).
 
 in peace--in all its aspects, towards God, your own consciences, and your fellow men, and as its consequence eternal blessedness: "the God of peace" will effect this for you.
+
+## 3:14 :: poole
+Such things; Christ’s coming to judgment; the destruction of this world; a new heaven and a new earth, in which dwells righteousness.
+
+Of him; Christ the Judge.
+
+In peace; at peace with God, from whence proceeds peace of conscience, and an amicable, peaceable disposition toward others; all which may here be comprehended.
+
+Without spot, and blameless: either:
+
+1. By these words he means absolute perfection; and then he shows what we are to design and aim at in this life, though we attain it not till we come into the other: or:
+
+2. A thorough sanctification through faith in Christ, a being got above fleshly lusts, and the pollutions of the world, and any such carriage as our hearts may reproach us for, 1Ti 6:14. If it be objected, that such, having sin still in them, cannot be said to be without spot, and blameless, in the sight of God; it may be answered, that though they have sin in them, yet being, through the righteousness of Christ imputed to them, justified in the sight of God, and accepted in the Beloved, Eph 1:6, he overlooks their infirmities, and imputes no sin to them, sees no spot in them, so as to condemn them for it. The apostle seems here to reflect on the seducers before mentioned, whom, 2Pe 2:13, he had called spots and blemishes; and he persuades these saints to look to themselves, that they might be found of Christ (not such as the other were, but) without spot, and blameless; or, as it is translated, Eph 5:27, without blemish, i.e. in a state of sanctification, as well as justification.
+
+## 3:14 :: barnes
+Wherefore, beloved, seeing that ye look for such things, be diligent - That is, in securing your salvation. The effect of such hopes and prospects should be to lead us to an earnest inquiry whether we are prepared to dwell in a holy world, and to make us diligent in performing the duties, and patient in bearing the trials of life. He who has such hopes set before him, should seek earnestly that he may be enabled truly to avail himself of them, and should make their attainment the great object of his life. He who is so soon to come to an end of all weary toil, should be willing to labor diligently and faithfully while life lasts. He who is so soon to be relieved from all temptation and trial, should he willing to bear a little longer the sorrows of the present world. What are all these compared with the glory that awaits us? Compare the 1Co 15:58 note; Rom 8:18 note, following; 2Co 4:16-18 notes.
+
+That ye may be found of him in peace - Found by him when he returns in such a state as to secure your eternal peace.
+
+Without spot, and blameless - See the notes at Eph 5:27. It should be an object of earnest effort with us to have the last stain of sin and pollution removed from our souls. A deep feeling that we are soon to stand in the presence of a holy God, our final Judge, cannot but have a happy influence in making us pure.
+
+## 3:14 :: clarke
+Verse 14. Seeing that ye look for such things] As ye profess that such a state of things shall take place, and have the expectation of enjoying the blessedness of it, be diligent in the use of every means and influence of grace, that ye may be found of him-the Lord Jesus, the Judge of quick and dead, without spot-any contagion of sin in your souls, and blameless-being not only holy and innocent, but useful in your lives.
+
+## 3:14 :: trapp
+14 Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless.
+
+Ver. 14. That ye may be found of him] Watching, working, well doing. {See Trapp on "Matthew 24:42"} {See Trapp on "Matthew 24:44"}
+
+## 3:14 :: wesley
+Labour that whenever he cometh ye may be found in peace - May meet him without terror, being sprinkled with his blood, and sanctified by his Spirit, so as to be without spot and blameless. Isaiah 65:17; Isaiah 66:22.
 
 ## 3:15 :: calvin
 15. The long-suffering of our Lord. He takes it as granted that Christ defers the day of his coming, because he has a regard for our salvation. He hence animates the faithful, because in a longer delay they have an evidence as to their own salvation. Thus, what usually disheartens others through weariness, he wisely turns to a contrary purpose. Even as our beloved brother Paul. We may easily gather from the Epistle to the Galatians, as well as from other places, that unprincipled men, who went about everywhere to disturb the churches, in order to discredit Paul, made use of this pretense, that he did not well agree with the other Apostles. It is then probable that Peter referred to Paul in order to shew their consent; for it was very necessary to take away the occasion for such a calumny. And yet, when I examine all things more narrowly, it seems to me more probable that this Epistle was composed by another according to what Peter communicated, than that it was written by himself, for Peter himself would have never spoken thus. But it is enough for me that we have a witness of his doctrine and of his goodwill, who brought forward nothing contrary to what he would have himself said.
@@ -1476,6 +4057,71 @@ according to the wisdom given unto him--adopting Paul's own language, Co1 3:10, 
 hath written--Greek aorist, "wrote," as a thing wholly past: Paul was by this time either dead, or had ceased to minister to them.
 
 to you--Galatians, Ephesians, Colossians, the same region as Peter addresses. Compare "in peace," Pe2 3:14, a practical exhibition of which Peter now gives in showing how perfectly agreeing Paul (who wrote the Epistle to the Galatians) and he are, notwithstanding the event recorded (Gal 2:11-14). Col 3:4 refers to Christ's second coming. The Epistle to the Hebrews, too (addressed not only to the Palestinian, but also secondarily to the Hebrew Christians everywhere), may be referred to, as Peter primarily (though not exclusively) addresses in both Epistles the Hebrew Christians of the dispersion (see on Pe1 1:1). Heb 9:27-28; Heb 10:25, Heb 10:37, "speak of these things" (Pe2 3:16) which Peter has been handling, namely, the coming of the day of the Lord, delayed through His "long-suffering," yet near and sudden.
+
+## 3:15 :: poole
+And account; reckon with yourselves, and be confidently persuaded; or take for granted.
+
+The longsuffering of our Lord; viz. in his not yet coming to judgment, and bearing with so much sin in the world without presently punishing it.
+
+Is salvation; i.e. tends or conduceth to salvation, in that hereby he gives space for repentance to the elect unconverted, and alloweth time for the building up and perfecting those that are converted, 2Pe 3:9.
+
+Even as our beloved brother Paul; not only brother in Christ, as a saint, but in office, as an apostle.
+
+According to the wisdom given unto him; that eminent and profound knowledge in the mysteries of the gospel in which Paul did excel, 1Co 2:6,7; Eph 3:3,4. Peter makes such honourable mention of Paul:
+
+1. That he might commend to the Jewish Christians the doctrine Paul had preached, though a minister of the uncircumcision;
+
+2. To show that he had nothing the worse thoughts of him for being so sharply reproved by him, Gal 2:1-21; and:
+
+3. That he might arm the saints against those heretics that abused Paul’s writings, and wrested them to their own meaning, probably, to patronize their errors.
+
+Hath written unto you; unto you Jewish believers, viz. either:
+
+1. In his Epistle to the Romans, Rom 2:4, where is a passage very like this: or:
+
+2. In his Epistle to the Hebrews, which, though it were not entitled to the Jews of the dispersion, yet was written to their nation; and in that Epistle several places there are of the same purport with this here; {see Heb 9:28 ;10:23,25,36,37} and other Epistle of Paul to the Jews we have none: and in this he shows much of that wisdom God gave him in the mystery of the gospel; and in this likewise are many things hard to be understood.
+
+## 3:15 :: barnes
+And account - that “the long-suffering of our Lord” is “salvation.” Regard his delay in coming to judge the world, not as an evidence that he never will come, but as a proof of his desire that we should be saved. Many had drawn a different inference from the fact that the Saviour did not return, and had supposed that it was a proof that he would never come, and that his promises had failed. Peter says that that conclusion was not authorized, but that we should rather regard it as an evidence of his mercy, and of his desire that we should be saved. This conclusion is as proper now as it was then. Wicked men should not infer, because God does not cut them down, that therefore they never will be punished, or that God is not faithful to his threatenings. They should rather regard it as a proof that he is willing to save them; because:
+
+He might justly cut them off for their sins; (2)The only reason of which we have knowledge why he spares the wicked is to give them space for repentance; and,
+
+(3)As long as life is prolonged a sinner has the opportunity to repent, and may turn to God. We may therefore, in our own case, look on all the delays of God to punish - on all his patience and forbearance toward us, notwithstanding our sins and provocations - on the numberless tokens of his kindness scattered along our way, as evidence that he is not willing that we should perish.
+
+What an accumulated argument in any case would this afford of the willingness of God to save! Let any man look on his own sins, his pride, and selfishness, and sensuality; let him contemplate the fact that he has sinned through many years, and against many mercies; let him endeavor to estimate the number and magnitude of his offences, and upon God’s patience in bearing with him while these have been committed, and who can overrate the force of such an argument in proof that God is slow to anger, and is willing to save? Compare the notes at Rom 2:4.
+
+Even as our beloved brother Paul also - From this reference to Paul the following things are clear:
+
+(1)That Peter was acquainted with his writings;
+
+(2)That Peter presumed that those to whom he wrote were also acquainted with them;
+
+(3)That Peter regarded Paul as a “beloved brother,” notwithstanding the solemn rebuke which Paul had had occasion to administer to him, Gal 2:2 ff.
+
+(4)That Peter regarded Paul as an authority in inculcating the doctrines and duties of religion; and,
+
+(5)That Peter regarded Paul as an inspired man, and his writings as a part of divine truth. See the notes at 2Pe 3:16.
+
+That Peter has shown in his Epistles that he was acquainted with the writings of Paul, has been abundantly proved by Eichhorn (Einleitung in das N. Tes. viii. 606ff), and will be apparent by a comparison of the following passages: Eph 1:3, with 1Pe 3:1; Col 3:8, with 1Pe 2:1; Eph 5:22, with 1Pe 3:1; Eph 5:21, with 1Pe 5:5; 1Th 5:6, with 1Pe 5:8; 1Co 16:20, with 1Pe 5:14; Rom 8:18, with 1Pe 5:1; Rom 4:24, with 1Pe 1:21; Rom 13:1, Rom 13:3-4, with 1Pe 2:13-14; 1Ti 2:9, with 1Pe 3:3; 1Ti 5:5, with 1Pe 3:5. The writings of the apostles were doubtless extensively circulated; and one apostle, though himself inspired, could not but feel a deep interest in the writings of another. There would be cases also, as in the instance before us, in which one would wish to confirm his own sentiments by the acknowledged wisdom, experience, and authority of another.
+
+According to the wisdom given unto him - Peter evidently did not mean to disparage that wisdom, or to express a doubt that Paul was endowed with wisdom; he meant undoubtedly that, in regard to Paul, the same thing was true which he would have affirmed of himself or of any other man, that whatever wisdom he had was to be traced to a higher than human origin. This would at the same time tend to secure more respect for the opinion of Paul than if he had said it was his own, and would keep up in the minds of those to whom he wrote a sense of the truth that all wisdom is from above. In reference to ourselves, to our friends, to our teachers, and to all men, it is proper to bear in remembrance the fact that all true wisdom is from the “Father of lights.” Compare the notes at Jam 1:5, Jam 1:17.
+
+Hath written unto you - It is not necessary to suppose that Paul had written any epistles addressed specifically, and by name, to the persons to whom Peter wrote. It is rather to be supposed that the persons to whom Peter wrote 1Pe 1:1 lived in the regions to which some of Paul’s epistles were addressed, and that they might be regarded as addressed to them. The epistles to the Galatians, Ephesians, and Colossians were of this description, all addressed to churches in Asia Minor, and all, therefore, having reference to the same people to whom Peter addressed his epistles.
+
+## 3:15 :: clarke
+Verse 15. And account that the long-suffering of our Lord] Conclude that God's long-suffering with the world is a proof that he designs men to be saved; even as our beloved brother Paul. "This epistle being written to those to whom the first epistle was sent, the persons to whom the Apostle Paul wrote concerning the long-suffering of God were the Jewish and Gentile Christians in Pontus, Galatia, Cappadocia, Asia, and Bithynia. Accordingly, we know he wrote to the Ephesians, (Eph 2:3-5,) to the Colossians, (Col 1:21,) and to Timothy, (1Ti 2:3-4) things which imply that God's bearing with sinners is intended for their salvation. The persons to whom Peter's epistles were sent were, for the most part, Paul's converts."-Macknight.
+
+According to the wisdom given unto him] That is, according to the measure of the Divine inspiration, by which he was qualified for the Divine work, and by which he was so capable of entering into the deep things of God. It is worthy of remark that Paul's epistles are ranked among the Scriptures; a term applied to those writings which are divinely inspired, and to those only.
+
+## 3:15 :: trapp
+15 And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
+
+Ver. 15. That the longsuffering, &c.] Romans 2:4, which sentence Peter picks out of Paul’s Epistles, as one of the choicest, and urgeth it here.
+
+Even as our beloved brother, &c.] Ingenium est profiteri per quos profeceris, saith Pliny. St Peter makes honourable mention of St Paul; so Ezekiel of his contemporary Daniel.
+
+## 3:15 :: wesley
+And account the longsuffering of the Lord salvation - Not only designed to lead men to repentance, but actually conducing thereto: a precious means of saving many more souls. As our beloved brother Paul also hath written to you - This refers not only to the single sentence preceding, but to all that went before. St. Paul had written to the same effect concerning the end of the world, in several parts of his epistles, and particularly in his Epistle to the Hebrews. Rom 2:4.
 
 ## 3:16 :: calvin
 16. In which are some things. The relative which does not refer to epistles, for it is in the neuter gender. The meaning is, that in the things which he wrote there was sometimes an obscurity, which gave occasion to the unlearned to go astray to their own ruin. We are reminded by these words, to reason soberly on things so high and obscure; and further, we are here strengthened against this kind of offense, lest the foolish or absurd speculations of men should disturb us, by which they entangle and distort simple truth, which ought to serve for edification. But we must observe, that we are not forbidden to read Paul's Epistles, because they contain some things hard and difficult to be understood, but that, on the contrary, they are commended to us, provided we bring a calm and teachable mind. For Peter condemns men who are trifling and volatile, who strangely turn to their own ruin what is useful to all. Nay, he says that this is commonly done as to all the Scripture: and yet he does not hence conclude, that we are not to read it, but only shews, that those vices ought to be corrected which prevent improvement, and not only so, but render deadly to us what God has appointed for our salvation. It may, however, be asked, Whence is this obscurity, for the Scripture shines to us like a lamp, and guides our steps? To this I reply, that it is nothing to be wondered at, if Peter ascribed obscurity to the mysteries of Christ's kingdom, and especially if we consider how hidden they are to the perception of the flesh. However the mode of teaching which God has adopted, has been so regulated, that all who refuse not to follow the Holy Spirit as their guide, find in the Scripture a clear light. At the same time, many are blind who stumble at mid-day; others are proud, who, wandering through devious paths, and flying over the roughest places, rush headlong into ruin.
@@ -1513,6 +4159,83 @@ other scriptures--Paul's Epistles were, therefore, by this time, recognized in t
 
 unto their own destruction--not through Paul's fault (Pe2 2:1).
 
+## 3:16 :: poole
+As also in all his epistles; to make the sense complete, we must supply here from the former verse, he hath written.
+
+Speaking in them of these things; viz. concerning the second coming of Christ, and end of the world, the patience that should be exercised in waiting for it; about avoiding scoffers that deny these truths, and the other instructions contained in these two Epistles, but especially in the two latter chapters of this Second Epistle.
+
+In which are some things hard to be understood; in which Epistles, or rather, in which things contained in Paul’s Epistles, for the Greek relative is of a different gender, and cannot agree with Epistles: q.d. Some of the doctrines delivered by Paul in his Epistles are hard to be understood. And so this doth not prove Paul’s Epistles, much less the whole Scripture, to be obscure and dark: the style and expression may be as clear as the nature of the things will bear, and yet the things themselves so expressed may be hard to be understood, either by reason of their own obscurity, as prophecies, the excellency and sublimeness of them, as some mysterious doctrines, or the weakness of men’s minds, and their incapacity of apprehending spiritual things, 1Co 2:14, compared with 1Co 13:9,10.
+
+Which they that are unlearned; they that are ignorant of the Scripture, unskilful in the word of righteouness, Heb 5:13; or indocible, that will not be instructed.
+
+And unstable; such as are ill grounded, and therefore unstedfast, and easily deceived, 2Pe 2:14; see Eph 4:14.
+
+Wrest; pervert the Scripture, and offer violence to it, and, as it were, rack and torture it to make it confess what it never meant.
+
+To their own destruction; eternal destruction, viz. while they use the Scriptures to countenance their errors; or stumble at some things in them, which are obscure, thereby taking occasion to deny the truth of God; and so make the Scripture the instrument of their perdition, which God appointed to be the means of salvation.
+
+## 3:16 :: barnes
+As also in all his epistles - Not only in those which he addressed to the churches in Asia Minor, but in his epistles generally. It is to be presumed that they might have had an acquaintance with some of the other epistles of Paul, as well as those sent to the churches in their immediate vicinity.
+
+Speaking in them of these things - The things which Peter had dwelt upon in his two epistles. The great doctrines of the cross; of the depravity of man; of the divine purposes; of the new birth; of the consummation of all things; of the return of the Saviour to judge the world, and to receive his people to himself; the duty of a serious, devout and prayerful life, and of being prepared for the heavenly world. These things are constantly dwelt upon by Paul, and to his authority in these respects Peter might appeal with the utmost confidence.
+
+In which - The common reading in this passage is ἐν οἷς en hois, and according to this the reference is to the “subjects” treated of - “in which things” - referring to what he had just spoken of - “speaking of these things.” This reading is found in the common editions of the New Testament, and is supported by far the greater number of mss., and by most commentators and critics. It is found in Griesbach, Tittman, and Hahn, and has every evidence of being the genuine reading. Another reading, however, (ἐν αἷς en hais,) is found in some valuable mss., and is supported by the Syriac and Arabic versions, and adopted by Mill (Prolegomena 1484), and by Beza. According to this, the reference is to the “epistles” themselves - as would seem to be implied in our common version. The true construction, so far as the evidence goes, is to refer it not directly to the “epistles,” but to the “things” of which Peter says Paul wrote; that is, not to the style and language of Paul, but to the great truths and doctrines which he taught. Those doctrines were indeed contained in his epistles, but still, according to the fair construction of the passage before us, Peter should not be understood as accusing Paul of obscurity of style. He refers not to the difficulty of understanding what Paul meant, but to the difficulty of comprehending the great truths which he taught. This is, generally, the greatest difficulty in regard to the statements of Paul. The difficulty is not that the meaning of the writer is not plain, but it is either:
+
+(a)That the mind is overpowered by the grandeur of the thought, and the incomprehensible nature of the theme, or
+
+(b)That the truth is so unpalatable, and the mind is so prejudiced against it, that we are unwilling to receive it.
+
+Many a man knows well enough what Paul means, and would receive his doctrines without hesitation if the heart was not opposed to it; and in this state of mind Paul is charged with obscurity, when the real difficulty lies only in the heart of him who makes the complaint. If this be the true interpretation of this passage, then it should not be adduced to prove that Paul is an obscure writer, whatever may be true on that point. There are, undoubtedly, obscure things in his writings, as there are in all other ancient compositions, but this passage should not be adduced to prove that he had not the faculty of making himself understood. An honest heart, a willingness to receive the truth, is one of the best qualifications for understanding the writings of Paul; and when this exists, no one will fail to find truth that may be comprehended, and that will be eminently adapted to sanctify and save the soul.
+
+Are some things hard to be understood - Things pertaining to high and difficult subjects, and which are not easy to be comprehended. Peter does not call in question the truth of what Paul had written; he does not intimate that he himself would differ from him His language is rather that which a man would use who regarded the writings to which he referred as true, and what he says here is an honorable testimony to the authority of Paul. It may be added,
+
+(1) That Peter does not say that all the doctrines of the Bible, or even all the doctrines of Paul, are hard to be understood, or that nothing is plain.
+
+(2) He says nothing about withholding the Bible, or even the writings of Paul, from the mass of Christians, on the ground of the difficulty of understanding the Scriptures; nor does he intimate that that was the design of the Author of the Bible.
+
+(3) It is perfectly manifest, from this very passage, that the writings of Paul were in fact in the hands of the people, else how could they wrest and pervert them?
+
+(4) Peter says nothing about an infallible interpreter of any kind, nor does he intimate that either he or his “successors” were authorized to interpret them for the church.
+
+(5) With what propriety can the pretended successor of Peter - the pope - undertake to expound those difficult doctrines in the writings of Paul, when even Peter himself did not undertake it, and when he did not profess to be able to comprehend them? Is the Pope more skilled in the knowledge of divine things than the apostle Peter? Is he better qualified to interpret the sacred writings than an inspired apostle was?
+
+(6) Those portions of the writings of Paul, for anything that appears to the contrary, are just as “hard to be understood” now, as they were before the “infallible” church undertook to explain them. The world is Little indebted to any claims of infallibility in explaining the meaning of the oracles of God. It remains yet to be seen that any portion of the Bible has been made clearer by “any” mere authoritative explanation. And,
+
+(7) It should be added, that without any such exposition, the humble inquirer after truth may find enough in the Bible to guide his feet in the paths of salvation. No one ever approached the sacred Scriptures with a teachable heart, who did not find them “able to make him wise unto salvation.” Compare the notes at 2Ti 3:15.
+
+Which they that are unlearned - The evil here adverted to is that which arises in cases where those without competent knowledge undertake to become expounders of the word of God. It is not said that it is not proper for them to attempt to become instructed by the aid of the sacred writings; but the danger is, that without proper views of interpretation, of language, and of ancient customs, they might be in danger of perverting and abusing certain portions of the writings of Paul. Intelligence among the people is everywhere in the Bible presumed to be proper in understanding the sacred Scriptures; and ignorance may produce the same effects in interpreting the Bible which it will produce in interpreting other writings. Every good thing is liable to abuse; but the proper way to correct this evil, and to remove this danger, is not to keep the people in ignorance, or to appoint some one to be an infallible interpreter; it is to remove the ignorance itself by enlightening the people, and rendering them better qualified to understand the sacred oracles. The way to remove error is not to perpetuate ignorance it is to enlighten the mind, so that it may be qualified to appreciate the truth.
+
+And unstable - Who have no settled principles and views. The evil here adverted to is that which arises where those undertake to interpret the Bible who have no established principles. They regard nothing as settled. They have no landmarks set up to guide their inquiries. They have no stability in their character, and of course nothing can be regarded as settled in their methods of interpreting the Bible. They are under the control of feeling and emotion, and are liable to embrace one opinion to-day, and another directly opposite to-morrow. But the way to prevent This evil is not by attempting to give to a community an authoritative interpretation of the Bible; it is to diffuse abroad just principles, that men may obtain from the Bible an intelligent view of what it means.
+
+Wrest - Pervert - στρεβλοῦσιν streblousin. The word here used occurs nowhere else in the New Testament. It is derived from a word meaning a windlass, winch, instrument of torture στρεβλή streblē and means to roll or wind on a windlass; then to wrench, or turn away, as by the force of a windlass; and then to wrest or pervert. It implies a turning out of the way by the application of force. Here the meaning is, that they apply those portions of the Bible to a purpose for which they were never intended. It is doubtless true that this may occur. Men may abuse and pervert anything that is good. But the way to prevent this is not to set up a pretended infallible interpreter. With all the perversities arising from ignorance in the interpretation of the Bible; in all the crude, and weak, and fanciful expositions which could be found among those who have interpreted the Scriptures for themselves - and they are many - if they were all collected together, there would not be found so many adapted to corrupt and ruin the soul, as have come from the interpretations attempted to be palmed upon the world by the one church that claims to be the infallible expounder of the word of God.
+
+As they do also the other scriptures - This is an unequivocal declaration of Peter that he regarded the writings of Paul as a part of the holy Scriptures, and of course that he considered him as inspired. The word “Scriptures,” as used by a Jew, had a technical signification - meaning the inspired writings, and was the common word which was applied to the sacred writings of the Old Testament. As Peter uses this language, it implies that he regarded the writings of Paul as on a level with the Old Testament; and as far as the testimony of one apostle can go to confirm the claim of another to inspiration, it proves that the writings of Paul are entitled to a place in the sacred canon. It should be remarked, also, that Peter evidently speaks here of the common estimate in which the writings of Paul were held. He addresses those to whom he wrote, not in such a way as to declare to them that the writings of Paul were to be regarded as a part of the inspired volume, but as if this were already known, and were an admitted point.
+
+Unto their own destruction - By embracing false doctrines. Error destroys the soul; and it is very possible for a man so to read the Bible as only to confirm himself in error. He may find passages which, by a perverted interpretation, shall seem to sustain his own views; and, instead of embracing the truth, may live always under delusion, and perish at last. It is not to be inferred that every man who reads the Bible, or even every one who undertakes to be its public expounder, will certainly be saved.
+
+## 3:16 :: clarke
+Verse 16. As also in all his epistles, speaking in them of these things] Paul, in all his epistles, says Dr. Macknight, has spoken of the things written by Peter in this letter. For example, he has spoken of Christ's coming to judgment; 1Th 3:13; 1Th 4:14-18; 2Th 1:7-10; Tit 2:13. And of the resurrection of the dead, 1Co 15:22; Phil 3:20-21. And of the burning of the earth; 2Th 1:8. And of the heavenly country; 2Co 5:1-10. And of the introduction of the righteous into that country; 1Th 4:17; Heb 4:9; Heb 12:14; Heb 12:18; Heb 12:24. And of the judgment of all mankind by Christ; Ro 14:10.
+
+In which are some things hard to be understood] δυσνοητα τινα. That is, if we retain the common reading ενοις, in or among which things, viz., what he says of the day of judgment, the resurrection of the body c., c., there are some things difficult to be comprehended, and from which a wrong or false meaning may be taken. But if we take the reading of AB, twelve others, with both the Syriac, all the Arabic, and Theophylact, εναις, the meaning is more general, as εναις must refer to επιστολαις, epistles, for this would intimate that there were difficulties in all the epistles of St. Paul and indeed in what ancient writings are there not difficulties? But the papists say that the decision of all matters relative to the faith is not to be expected from the Scriptures on this very account, but must be received from the Church i.e. the Popish or Romish Church. But what evidence have we that that Church can infallibly solve any of those difficulties? We have none! And till we have an express, unequivocal revelation from heaven that an unerring spirit is given to that Church, I say, for example, to the present Church of Rome, with the pope called Pius VII. at its head, we are not to receive its pretensions. Any Church may pretend the same, or any number of equally learned men as there are of cardinals and pope in the conclave; and, after all, it would be but the opinion of so many men, to which no absolute certainty or infallibility could be attached.
+
+This verse is also made a pretext to deprive the common people of reading the word of God; because the unlearned and unstable have sometimes wrested this word to their own destruction: but if it be human learning, and stability in any system of doctrine, that qualifies men to judge of these difficult things, then we can find many thousands, even in Europe, that have as much learning and stability as the whole college of cardinals, and perhaps ten thousand times more; for that conclave was never very reputable for the learning of its members: and to other learned bodies we may, with as much propriety, look up as infallible guides, as to this conclave.
+
+Besides, as it is only the unlearned and the unestablished (that is, young Christian converts) that are in danger of wresting such portions; the learned, that is, the experienced and the established in the knowledge and life of God, are in no such danger; and to such we may safely go for information: and these abound everywhere, especially in Protestant countries; and by the labours of learned and pious men on the sacred writings there is not one difficulty relative to the things which concern our salvation left unexplained. If the members of the Romish Church have not these advantages, let them go to those who have them; and if their teachers are afraid to trust them to the instruction of the Protestants, then let them who pretend to have infallibly written their exposition of these difficult places, also put them, with a wholesome text in the vulgar language, into the hands of their people, and then the appeal will not lie to Rome, but to the Bible, and those interpretations will be considered according to their worth, being weighed with other scriptures, and the expositions of equally learned and equally infallible men.
+
+We find, lastly, that those who wrest such portions, are those who wrest the other scriptures to their destruction; therefore they are no patterns, nor can such form any precedent for withholding the Scriptures from the common people, most of whom, instead of wresting them to their destruction, would become wise unto salvation by reading them. We may defy the Romish Church to adduce a single instance of any soul that was perverted, destroyed, or damned, by reading of the Bible; and the insinuation that they may is blasphemous. I may just add that the verb στρεβλοω, which the apostle uses here, signifies to distort, to put to the rack, to torture, to overstretch and dislocate the limbs; and hence the persons here intended are those who proceed according to no fair plan of interpretation, but force unnatural and sophistical meanings on the word of God: a practice which the common simple Christian is in no danger of following. I could illustrate this by a multitude of interpretations from popish writers.
+
+## 3:16 :: trapp
+16 As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
+
+Ver. 16. Hard to be understood] See my True Treasure. In things necessary the Scripture is plain and easy; and the very entrance thereinto giveth light, saith David, Psalms 119:30; yea, subtilty and sagacity, saith Solomon, Proverbs 1:4. And for the more dark and difficult places, Legum obscuritates non assignemus culpae scribentium, sed inscitiae non assequentium, saith he in Gellius, the fault is not to be laid upon the Scriptures, but upon our uuskilfulness and inability to understand them.
+
+Which they that are unlearned and unstable] That for want of sacred learning are unsettled, ill-bottomed; and do therefore, like Peter on the water, walk one step and sink another. Our forefathers (saith Speed out of Walsingham) did not without great reason distinguish the people into learned and lewd; because such are commonly lewd who are not learned. Sure we are out of this text, that they are unstable that are unlearned; and that men therefore err because they know not the Scriptures in the right sense of them, Matthew 2:2; they err in heart because they know not God’s ways, and become a prey to seducers, because "ever learning, but never come to the knowledge of the truth," 2 Timothy 3:7; "The simple believeth every word," saith Solomon, Proverbs 14:1. The blind man swalloweth many a fly, saith our English proverb. The god of this world blinds the minds of his vassals, keeps them ignorant, and then doth what he will with them, as the Philistines did with Samson when they had digged out his eyes. He useth the same method ordinarily to carry on his designs, that he took in the Parlamentum iudoctum, the lack learning Parliament, held here A. D. 1404, in the reign of Henry IV (Speed, 775); or as in the Council of Ariminum. The Arians have procured the exile of the orthodox learned bishops, and perceiving the company that was left, though they were very unlearned, yet they would not be persuaded directly to disannul anything that had been before concluded in the Council of Nice, did abuse their ignorance in proposing the matter, and drawing them to their side. For they demanded of them whether they would worship ομοουσιον, or Christ? These not understanding the Greek word, rejected it with execration, being, as they thought, opposed unto Christ, (Ruffin. Eccles. Hist. lib. x.)
+
+Wrest, as they do, &c.] When we strive to give unto the Scriptures, and not to receive from it the sense, when we factiously contend to fasten our conceits on God, like the harlot, take our dead and putrefied fancies, and lay them in the bosom of the Scriptures, as of a mother, when we compel them to go two miles which of themselves would go but one, when we put words into the mouths of these oracles by mis-inferences or mis-applications, then are we guilty of this sin of wresting the Scriptures. Tertullian speaketh of some that murder the Scriptures to serve their own purposes. And the same author fitly calleth Marcion, the heretic, Murem Ponticum, the rat of Pontus, because of his gnawing and tawing the Scripture to make it serviceable to his errors ( Caedem Scripturarum faciunt); this is a very dangerous sin, when men shall writhe the Scripture, and set it on the tenters to fit it to their fancies, as Scyron and Procrustes are said to have fitted their guests to the bed of brass which they had framed to their own size.
+
+## 3:16 :: wesley
+As also in all his epistles - St. Peter wrote this a little before his own and St. Paul's martyrdom. St. Paul therefore had now written all his epistles; and even from this expression we may learn that St. Peter had read them all, perhaps sent to him by St. Paul himself. Nor was he at all disgusted by what St. Paul had written concerning him in the Epistle to the Galatians. Speaking of these things - Namely, of the coming of our Lord, delayed through his longsuffering, and of the circumstances preceding and accompanying it. Which things the unlearned - They who are not taught of God. And the unstable - Wavering, double - minded, unsettled men. Wrest - As though Christ would not come. As they do also the other scriptures - Therefore St Paul's writings were now part of the scriptures. To their own destruction - But that some use the scriptures ill, is no reason why others should not use them at all.
+
 ## 3:17 :: calvin
 17. Ye, therefore, beloved. After having shewn to the faithful the dangers of which they were to beware, he now concludes by admonishing them to be wise. But he shews that there was need of being watchful, lest they should be overwhelmed. And, doubtless, the craft of our enemy, the many and various treacheries which he employs against us, the cavils of ungodly men, leave no place for security. Hence, vigilance must be exercised, lest the devices of Satan and of the wicked should succeed in circumventing us. It, however seems that we stand on slippery ground, and the certainty of our salvation is suspended, as it were, on a thread, since he declares to the faithful, that they ought to take heed lest they should fall from their own steadfastness. What, then, will become of us, if we are exposed to the danger of falling? To this I answer, that this exhortation, and those like it, are by no means intended to shake the firmness of that faith which recumbs on God, but to correct the sloth of our flesh. If any one wishes to see more on this subject, let him read what has been said on the tenth chapter of the First Epistle to the Corinthians. The meaning is this, that as long as we are in the flesh, our tardiness must be roused, and that this is fitly done by having our weakness, and the variety of dangers which surround us, placed before our eyes; but that the confidence which rests on God's promises ought not to be thereby shaken.
 
@@ -1537,6 +4260,34 @@ wicked--"lawless," as in Pe2 2:7.
 
 fall from--(grace, Gal 5:4 : the true source of) "steadfastness" or stability in contrast with the "unstable" (Pe2 3:16): "established" (Pe2 1:12): all kindred Greek terms. Compare Jde 1:20-21.
 
+## 3:17 :: poole
+Seeing ye know these things, which I have been now writing to you of, viz. That the Judge will certainly come; or, that heretics, deceivers, and scoffers will come; or both may be comprehended.
+
+Beware lest ye also; as well as others have been.
+
+Fall from your own stedfastness; the stedfastness of your faith. This admonition he gives them, not to discourage them with fear of apostacy, but to awaken them to that holy care which would be a means to prevent it; and so to keep them from security, and trust in themselves, not to weaken their faith, and reliance on the promise.
+
+## 3:17 :: barnes
+Seeing that ye know these things before - Being aware of this danger, and knowing that such results may follow. People should read the Bible with the feeling that it is possible that they may fall into error, and be deceived at last. This apprehension will do much to make them diligent, and candid, and prayerful, in studying the Word of God.
+
+With the error of the wicked - Wicked men. Such as he had referred to in 2 Pet. 2, who became public teachers of religion.
+
+Fall from your own steadfastness - Your firm adherence to the truth. The particular danger here referred to is not that of falling from grace, or from true religion, but from the firm and settled principles of religious truth into error.
+
+## 3:17 :: clarke
+Verse 17. Seeing ye know - before] Seeing that by prophets and apostles you have been thus forewarned, beware, φυλασσεσθε, keep watch, be on your guard; cleave to God and the word of his grace, lest ye be led away from the truth delivered by the prophets and apostles, by the error of the wicked, αθεσμων, of the lawless- those who wrest the Scriptures to make them countenance their lusts, exorbitant exactions, and lawless practices.
+
+Fall from your own steadfastness.] From that faith in Christ which has put you in possession of that grace which establishes the heart.
+
+## 3:17 :: trapp
+17 Ye therefore, beloved, seeing ye know these things before, beware lest ye also, being led away with the error of the wicked, fall from your own stedfastness.
+
+Ver. 17. Beware lest] Cavebis autem si pavebis. Let him that stands take heed lest he fall. Be not high minded, but fear. Fear a snake under every flower, a snare under every new truth. Try the spirits whether they be of God or not, because many false prophets are abroad, who deceive the hearts of the simple, and make them fall from their own stedfastness. Try therefore before ye trust; look before ye leap. Alioqui saliens antequam videas, casuals es antequam debeas, i.e. If ye look not before ye leap, ye will fall before ye would. (Bernard.) Therefore walk circumspectly, tread gingerly, step warily, lift not up one foot till ye have found sure footing for the other, as those, Psalms 35:6. Take the apostle’s counsel here: never more needed than today, quando facta est fided Evangeliorum fides temporum. Nam aut scrb buntur tides ut volumus; aut, ut volumus intelliguntur, as Hilary complains of those better times, {a} It is grown a witty thing now among such variety of opinions to hold the truth, and to be a sound believer, as Erasmus once said. Beware therefore (every man for himself) lest ye also, swimming down the stream of the times, "and led away with the error of the wicked, fall from your own stedfastness." And (for a sovereign preservative) "grow in grace, and in the knowledge," &c.: grow downward howsoever; grow in humility, and God will both teach and "save the humble person," Psalms 25:1-22 Job 22:2.
+
+Fall] As leaves fall from the trees in autumn.
+
+{a} Hil. ad Constant. in libro, quem illi exhibuit.
+
 ## 3:18 :: calvin
 18. But grow in grace. He also exhorts us to make progress; for it is the only way of persevering, to make continual advances, and not to stand still in the middle of our journey; as though he had said, that they only would be safe who labored to make progress daily. The word grace, I take in a general sense, as meaning those spiritual gifts we obtain through Christ. But as we become partakers of these blessings according to the measure of our faith, knowledge is added to grace; as though he had said, that as faith increases, so would follow the increase of grace. To him be glory. This is a remarkable passage to prove the divinity of Christ; for what is said cannot belong to any but to God alone. The adverb of the present time, now, is designed for this end, that we may not rob Christ of his glory, during our warfare in the world. He then adds, for ever, that we may now form some idea of his eternal kingdom, which will make known to us his full and perfect glory. END OF THE SECOND EPISTLE OF PETER THE ARGUMENT Though there was a dispute among the ancients respecting this Epistle, yet as the reading of it is useful, and as it contains nothing inconsistent with the purity of apostolic doctrine, and was received as authentic formerly, by some of the best, I willingly add it to the others. Its brevity, moreover, does not require a long statement of its contents; and almost the whole of it is nearly the same with the second chapter of the last Epistle. As unprincipled men, under the name of Christians, had crept in, whose chief object was to lead the unstable and weak to a profane contempt of God, Jude first shews, that the faithful ought not to have been moved by agents of this kind, by which the Church has always been assailed; and yet he exhorts them carefully to beware of such pests. And to render them more hateful and detestable, he denounces on them the approaching vengeance of God, such as their impiety deserved. Now, if we consider what Satan has attempted in our age, from the commencement of the revived gospel, and what arts he still busily employs to subvert the faith, and the fear of God, what was a useful warning in the time of Jude, is more than necessary in our age. But this will appear more fully as we proceed in reading the Epistle. The Epistle of jude Jude 1-2 1. Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called: 1. Judas Jesu Christi servus, frater autem Jacobi,, vocatis qui in Deo Patre sanctificati sunt, et in Jesu Christo custoditi, 2. Mercy unto you, and peace, and love, be multiplied. 2. Misericordia vobis et pax et dilectio augeatur.
 
@@ -1557,3 +4308,62 @@ grace and . . . knowledge of . . . Christ--"the grace and knowledge of Christ" [
 for ever--Greek, "to the day of eternity": the day that has no end: "the day of the Lord," beginning with the Lord's coming.
 
 Next: 1 John Introduction
+
+## 3:18 :: poole
+But grow in grace; in all those spiritual gifts ye have received from Christ, especially sanctifying.
+
+And in the knowledge of our Lord and Savior Jesus Christ; in faith, whereby ye are sanctified, and made partakers of that grace.
+
+To him be glory both now and for ever; which belongs only to God; and therefore this proves Christ to be God.
+
+## 3:18 :: barnes
+But grow in grace - Compare Col 1:10. Religion in general is often represented as “grace,” since every part of it is the result of grace, or of unmerited favor; and to “grow in grace” is to increase in that which constitutes true religion. Religion is as susceptible of cultivation and of growth as any other virtue of the soul. It is feeble in its beginnings, like the grain of mustard seed, or like the germ or blade of the plant, and it increases as it is cultivated. There is no piety in the world which is not the result of cultivation, and which cannot be measured by the degree of care and attention bestowed upon it. No one becomes eminently pious, any more than one becomes eminently learned or rich, who does not intend to; and ordinarily men in religion are what they design to be. They have about as much religion as they wish, and possess about the character which they intend to possess. When men reach extraordinary elevations in religion, like Baxter, Payson, and Edwards, they have gained only what they meant to gain; and the gay and worldly professors of religion who have little comfort and peace, have in fact the characters which they designed to have. If these things are so, then we may see the propriety of the injunction “to grow in grace;” and then too we may see the reason why so feeble attainments are made in piety by the great mass of those who profess religion.
+
+And in the knowledge of our Lord and Saviour Jesus Christ - See the notes at Joh 17:3. Compare the notes at Col 1:10. To know the Lord Jesus Christ - to possess just views of his person, character, and work - is the sum and essence of the Christian religion; and with this injunction, therefore, the apostle appropriately closes this epistle. He who has a saving knowledge of Christ, has in tact all that is essential to his welfare in the life that is, and in that which is to come; he who has not this knowledge, though he may be distinguished in the learning of the schools, and may be profoundly skilled in the sciences, has in reality no knowledge that will avail him in the great matters pertaining to his eternal welfare.
+
+To him be glory ... - Compare the Rom 16:27 note; 2Ti 4:18 note. With the desire that honor and glory should be rendered to the Redeemer, all the aspirations of true Christians appropriately close. There is no wish more deeply cherished in their hearts than this; there is nothing that will enter more into their worship in heaven. Compare Rev 1:5-6; Rev 5:12-13.
+
+## 3:18 :: clarke
+Verse 18. But grow in grace] Increase in the image and favour of God; every grace and Divine influence which ye have received is a seed, a heavenly seed, which, if it be watered with the dew of heaven from above, will endlessly increase and multiply itself. He who continues to believe, love, and obey, will grow in grace, and continually increase in the knowledge of Jesus Christ, as his sacrifice, sanctifier, counsellor, preserver, and final Saviour. The life of a Christian is a growth; he is at first born of God, and is a little child; becomes a young man, and a father in Christ. Every father was once an infant; and had he not grown, he would have never been a man. Those who content themselves with the grace they received when converted to God, are, at best, in a continual state of infancy: but we find, in the order of nature, that the infant that does not grow, and grow daily, too, is sickly and soon dies; so, in the order of grace, those who do not grow up into Jesus Christ are sickly, and will soon die, die to all sense and influence of heavenly things.
+
+There are many who boast of the grace of their conversion; persons who were never more than babes, and have long since lost even that grace, because they did not grow in it. Let him that readeth understand.
+
+To him.] The Lord Jesus, be glory - all honour and excellency attributed, both now - in this present state, and for ever, εις ημεραναιωνος, to the day of eternity - that in which death, and misery, and trial, and darkness, and change, and time itself, are to the righteous for ever at an end: it is eternity; and this eternity is one unalterable, interminable, unclouded, and unchangeable DAY!
+
+Amen.] So let it be! and so it shall be! Though this word is wanting in some reputable MSS., get it should be retained, as it has here more than usual authority in its support.
+
+Subscriptions to this epistle in the VERSIONS:
+
+The end of the Second Epistle of Peter the apostle. - SYRIAC.
+
+The Second Epistle of Peter the apostle is ended. - SYRIAC PHILOXENIAN.
+
+Nothing in the printed Vulgate.
+
+The end of the epistles of blessed Peter the apostle, the rock of the faith. - ARABIC.
+
+The Second Epistle of Peter is ended; and glory be to God for ever and ever! - AETHIOPIC.
+
+Nothing in the COPTIC.
+
+The end of the Second catholic Epistle of St. Peter. - COMPLUTENSIAN POLYGLOT.
+
+The end of the Second Epistle of St. Peter. - BIB. LAT., edit. antiq.
+
+Subscriptions in the MANUSCRIPTS;
+
+Of the second of Peter. - CODEX ALEXANDRIUS, and CODEX VATICANUS.
+
+Of the catholic epistle of Peter. - CODEX EPHREM.
+
+The Second Epistle of the holy Apostle Peter. - Other MSS.
+
+WE have now passed over all the canonical writings of Peter that are extant; and it is worthy of remark that, in no place of the two epistles already examined, nor in any of this apostle's sayings in any other parts of the sacred writings do we find any of the peculiar tenets of the Romish Church: not one word of his or the pope's supremacy; not one word of those who affect to be his successors; nothing of the infallibility claimed by those pretended successors; nothing of purgatory, penances, pilgrimages, auricular confession, power of the keys, indulgences, extreme unction, masses, and prayers for the dead; and not one word on the most essential doctrine of the Romish Church, transubstantiation. Now, as all these things have been considered by themselves most essential to the being of that Church; is it not strange that he, from whom they profess to derive all their power, authority, and influence, in spiritual and secular matters, should have said nothing of these most necessary things? Is it not a proof that they are all false and forged; that the holy apostle knew nothing of them; that they are no part of the doctrine of God; and, although they distinguish the Church of Rome, do not belong to the Church of Christ? It is no wonder that the rulers of this Church endeavour to keep the Scriptures from the common people; for, were they permitted to consult these, the imposture would be detected, and the solemn, destructive cheat at once exposed.
+
+## 3:18 :: trapp
+18 But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.
+
+Ver. 18. But grow] In firmness at least, as an apple doth in mellowness; as oaks grow more slowly than willows and bulrushes, yet more solidly, and in the end to a greater bulk and size.
+
+## 3:18 :: wesley
+But grow in grace - That is, in every Christian temper. There may be, for a time, grace without growth; as there may be natural life without growth. But such sickly life, of soul or body, will end in death, and every day draw nigher to it. Health is the means of both natural and spiritual growth. If the remaining evil of our fallen nature be not daily mortified, it will, like an evil humour in the body, destroy the whole man. But "if ye through the Spirit do mortify the deeds of the body," (only so far as we do this,) "ye shall live" the life of faith, holiness, happiness. The end and design of grace being purchased and bestowed on us, is to destroy the image of the earthy, and restore us to that of the heavenly. And so far as it does this, it truly profits us; and also makes way for more of the heavenly gift, that we may at last be filled with all the fulness of God. The strength and well - being of a Christian depend on what his soul feeds on, as the health of the body depends on whatever we make our daily food. If we feed on what is according to our nature, we grow; if not, we pine away and die. The soul is of the nature of God, and nothing but what is according to his holiness can agree with it. Sin, of every kind, starves the soul, and makes it consume away. Let us not try to invert the order of God in his new creation: we shall only deceive ourselves. It is easy to forsake the will of God, and follow our own; but this will bring leanness into the soul. It is easy to satisfy ourselves without being possessed of the holiness and happiness of the gospel. It is easy to call these frames and feelings, and then to oppose faith to one and Christ to the other. Frames (allowing the expression) are no other than heavenly tempers, "the mind that was in Christ." Feelings are the divine consolations of the Holy Ghost shed abroad in the heart of him that truly believes. And wherever faith is, and wherever Christ is, there are these blessed frames and feelings. If they are not in us, it is a sure sign that though the wilderness became a pool, the pool is become a wilderness again. And in the knowledge of Christ - That is, in faith, the root of all. To him be the glory to the day of eternity - An expression naturally flowing from that sense which the apostle had felt in his soul throughout this whole chapter. Eternity is a day without night, without interruption, without end.

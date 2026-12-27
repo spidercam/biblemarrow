@@ -12,6 +12,195 @@ The elder unto the well beloved Gaius,.... The elder is the writer of the epistl
 
 whom I love in the truth; as being in it, or for the sake of it, or truly and sincerely; See Gill on 2 John 1:1.
 
+## v1 :: poole
+This Gaius was well known by the apostle, not only to be a stedfast professor of the truly Christian, uncorrupted faith, (which is implied in his avowing his love to him in the truth, or upon the Christian account), but to be so improved and well-grown a Christian, that he reckons he might well make the prosperous state of his soul the measure of all the other prosperity he could wish unto him.
+
+## v1 :: barnes
+This brief Epistle, written to a Christian whose name was Gaius, of whom nothing more is known (compare the notes at 3Jo 1:1), and in respect to which the time and place of writing it are equally unknown, embraces the following subjects:
+
+I. The address, with an expression of tender attachment, and an earnest wish for his welfare and happiness, 3Jo 1:1-2.
+
+II. A commendation of his character and doings, as the writer had learned it from some brethren who had visited him particularly;
+
+(a)For his attachment to the truth, and,
+
+(b)For his kindness shown to the members of his own church, and to strangers who had gone forth to some work of charity, 3Jo 1:3-8.
+
+III. The writer then adverts to the fact that he had written upon this subject to the church, commending these strangers to their attention, but that Diotrephes would not acknowledge his authority, or receive those whom he introduced to them. This conduct, he said, demanded rebuke; and he says that when he himself came, he would take proper measures to assert his own authority, and show to him and to the church the duty of receiving Christian brethren commended to them from abroad, 3Jo 1:9-10.
+
+IV. He exhorts Gaius to persevere in that which was good - in a life of love and kindness, in an imitation of the benevolent God, 3Jo 1:11.
+
+V. Of another person - Demetrius - who, it would seem, had been associated with Gaius in the honorable course which he had pursued, in opposition to what the church had done, he also speaks in terms of commendation, and says that the same honorable testimony had been borne of him which had been of Gaius, 3Jo 1:12.
+
+VI. As in the second Epistle, he says, in the close, that there were many things which he would be glad to say to him, but there were reasons why they should not be set down “with ink and pen,” but he hoped soon to confer with him freely on those subjects face to face, and the Epistle is closed by kind salutations, 3Jo 1:13-14.
+
+The occasion upon which the Epistle was written is no further known than appears from the Epistle itself. From this, the following facts are all that can now be ascertained:
+
+(1) That Gaius was a Christian man, and evidently a member of the church, but of what church is unknown.
+
+(2) That there were certain persons known to the writer of the Epistle, and who either lived where he did, or who had been commended to him by others who proposed to travel to the place where Gaius lived. Their particular object is not known, further than that it is said 3Jo 1:7 that they “went for his name’s sake;” that is, in the cause of religion. It further appears that they had resolved not to be dependent upon the pagan for their support, but wished the favor and friendship of the church - perhaps designing to preach to the pagan, and yet apprehending that if they desired their maintenance from them, it would be charged on them that they were mercenary in their ends.
+
+(3) In these circumstances, and with this view, the author of this Epistle wrote to the church, commending these brethren to their kind and fraternal regards.
+
+(4) This recommendation, so far as appears, would have been successful, had it not been for one man, Diotrephes, who had so much influence, and who made such violent opposition, that the church refused to receive them, and they became dependent upon private charity. The ground of the opposition of Diotrephes is not fully stated, but it seems to have arisen from two sources:
+
+(a)A desire to rule in the church; and,
+
+(b)A particular opposition to the writer of this Epistle, and a denial of any obligation to recognize his instructions or commendations as binding. The idea seems to have been that the church was entirely independent, and might receive or reject any whom it pleased, though they were commended to them by an apostle.
+
+(5) In these circumstances, Gaius, as an individual, and against the action of the church, received and hospitably entertained these strangers, and aided them in the prosecution of their work. In this office of hospitality another member of the church, Demetrius, also shared; and to commend them for this work, particularly Gaius, at whose house probably they were entertained, is the design of this Epistle.
+
+(6) After having returned to the writer of this Epistle, who had formerly commended them to the church, and having borne honorable testimony to the hospitality of Gaius, it would seem that they resolved to repeat their journey for the same purpose, and that the writer of the Epistle commended them now to the renewed hospitality of Gaius. On this occasion, probably, they bore this Epistle to him. See the notes at 3Jo 1:6-7. Nothing more is known of Diotrephes than is here specified. Erasmus and Bede supposed that he was the author of a new sect; but of this there is no evidence, and if he had been, it is probable that John would have cautioned Gaius against his influence. Many have supposed that he was a self-appointed “Bishop” or “Pastor” in the church where he resided; but there is no evidence of this, and, since John wrote to “the church,” commending the strangers to “them,” this would seem to be hardly probable. Compare Rev 2:1, Rev 2:8,Rev 2:12, Rev 2:18; Rev 3:1, Rev 3:7,Rev 3:14. Others have supposed that he was a deacon, and had charge of the funds of the church, and that he refused to furnish to these strangers the aid out of the public treasury which they needed, and that by so doing he hindered them in the prosecution of their object. But all this is mere conjecture, and it is now impossible to ascertain what office he held, if he held any. That he was a man of influence is apparent; that he was proud, ambitious, and desirous of ruling, is equally clear; and that he prevailed upon the church not to receive the strangers commended to them by the apostle is equally manifest.
+
+Of the rank and standing of Demetrius nothing more is known. Benson supposes that he was the bearer of this letter, and that he had gone with the brethren referred to in order to preach to the Gentiles. But it seems more probable that he was a member of the church to which Gaius belonged, and that he had concurred with him in rendering aid to the strangers who had been rejected by the influence of Diotrephes. If he had gone with these strangers, and had carried this letter, it would have been noticed, and it would have been in accordance with the apostolic custom, that he should have been commended to the favorable attentions of Gaius. In regard to the authenticity and the canonical authority of this Epistle, see the introduction at the beginning of the Second Epistle.
+
+The elder - See the notes at 2Jo 1:1.
+
+Unto the well-beloved Gaius - Three persons of this name are elsewhere mentioned in the New Testament - Gaius, whom Paul in Rom 16:23 calls “his host,” and whom he says 1Co 1:15 he baptized, residing at Corinth, (see the notes at Rom 16:23); Gaius of Macedonia, one of Paul’s companions in travel, who was arrested by an excited mob at Ephesus, Act 19:29; and Gaius of Derbe, who went with Paul and Timothy into Asia, Act 20:4. Whether either of these persons is referred to here, cannot with certainty be determined. If it were any of them it was probably the last mentioned - Gaius of Derbe. There is no objection to the supposition that he was the one unless it is from the fact that this Epistle was probably written many years after the transaction mentioned in Act 20:4, and the probability that Gaius might not have lived so long. The name was not an uncommon one, and it cannot be determined now who he was, or where he lived. Whether he had any office in the church is unknown, but he seems to have been a man of wealth and influence. The word translated “well-beloved,” means simply “beloved.” It shows that he was a personal friend of the writer of this Epistle.
+
+Whom I love in the truth - Margin, “or truly.” See the notes at 2Jo 1:1.
+
+## v1 :: clarke
+THE THIRD EPISTLE OF JOHN.
+
+Chronological Notes relative to this Epistle.
+
+-Year of the Constantinopolitan era of the world, or that used by the Byzantine historians, and other eastern writers, 5593.
+
+-Year of the Alexandrian era of the world, 5587.
+
+-Year of the Antiochian era of the world, 5577.
+
+-Year of the world, according to Archbishop Usher, 4089.
+
+-Year of the world, according to Eusebius, in his Chronicon, 4311.
+
+-Year of the minor Jewish era of the world, or that in common use, 3845.
+
+-Year of the Greater Rabbinical era of the world, 4444.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2433.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3187.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1025.
+
+-Year of the era of Nabonassar, king of Babylon, 834.
+
+-Year of the CCXVIth Olympiad, 1.
+
+-Year from the building of Rome, according to Fabius Pictor, 832.
+
+-Year from the building of Rome, according to Frontinus, 836.
+
+-Year from the building of Rome, according to the Fasti Capitolini, 837.
+
+-Year from the building of Rome, according to Varro, which was that most generally used, 838.
+
+-Year of the era of the Seleucidae, 397.
+
+-Year of the Caesarean era of Antioch, 133.
+
+-Year of the Julian era, 130.
+
+-Year of the Spanish era, 123.
+
+-Year from the birth of Jesus Christ, according to Archbishop Usher, 89.
+
+-Year of the vulgar era of Christ's nativity, 85.
+
+-Year of Artabanus IV., king of the Parthians, 4.
+
+-Year of the Dionysian period, or Easter Cycle, 86.
+
+-Year of the Grecian Cycle of nineteen years, or Common Golden Number, 10; or the year before the fourth embolismic.
+
+-Year of the Jewish Cycle of nineteen years, 7; or the year before the third embolismic.
+
+-Year of the Solar Cycle, 10.
+
+-Dominical Letter, it being the first year after the Bissextile, or Leap Year, B.
+
+-Day of the Jewish Passover, the twenty-seventh of March, which happened in this year on the Jewish Sabbath.
+
+-Easter Sunday, the third of April.
+
+-Epact, or age of the moon on the 22d of March, (the day of the earliest Easter Sunday possible,) 9.
+
+-Epact, according to the present mode of computation, or the moon's age on New Year's day, or the Calends of January, 17.
+
+-Monthly Epacts, or age of the moon on the Calends of each month respectively, (beginning with January,) 17, 19, 18, 19, 20, 21, 22, 24, 24, 25, 27, 27.
+
+-Number of Direction, or the number of days from the twenty-first of March to the Jewish Passover, 6.
+
+-Year of the Emperor Flavius Domitianus Caesar, the last of those usually styled the Twelve Caesars, 5.
+
+-Roman Consuls, Domitianus Augustus Caesar, the eleventh time, and T. Aurelius Fulvus or Fulvius.
+
+-The years in which Domitian had been consul before were, A. D. 71, 73, 74, 75, 76, 77, 80, 82, 83, and 84.
+
+It should be observed that the date of this epistle is very uncertain. The above is only upon the supposition that it was written about A. D. 85.
+
+III JOHN.
+
+The apostle's address to Caius, and his good wishes for his
+
+prosperity in body and soul, 1, 2.
+
+He commends him for his steadiness in the truth, and his general
+
+hospitality, especially to the itinerant evangelists, 3-8.
+
+Speaks of the bad conduct of Diotrephes; his abuse of his power
+
+in the Church; and his slander of the apostles, 9, 10.
+
+Exhorts Caius to avoid his example, and to follow what is good,
+
+11.
+
+Commends Demetrius, 12.
+
+Excuses himself from writing more fully, and proposes to pay him
+
+a visit shortly, 13, 14.
+
+This epistle being of nearly the same complexion with the former, and evidently written about the same time, and incontestably by the same person, it is not necessary to give it any particular preface; as the subject of the authenticity of all the three epistles has been treated already so much at large, not only in the introduction to them, but in the notes in general.
+
+This and the preceding epistle are, by Dr. Lardner, supposed to have been written between A. D. 80 and 90. There are no notes of time in the epistles themselves to help us to fix any date, therefore all is conjecture concerning the time in which they were written: but to me it appears as likely that they were written before the destruction of Jerusalem as after; for it is scarcely to be supposed that so signal a display of the justice of God, and such a powerful argument in favour of Christianity and of the truth of Christ's predictions, could be passed unnoticed and unappealed to by any of the inspired persons who wrote after that event. However, where there is no positive evidence, conjecture is useless.
+
+NOTES ON III. JOHN.
+
+Verse 1. The elder] See on the first verse of the preceding epistle, and also the preface.
+
+The well-beloved Gaius] γαιος Gaius, is the Greek mode of writing the Roman name Caius; and thus it should be rendered in European languages.
+
+Several persons of the name of Caius occur in the New Testament.
+
+1. In the Epistle to the Romans, Ro 16:23, St. Paul mentions a Caius who lived at Corinth, whom he calls his host, and the host of the whole Church.
+
+2. In 1Co 1:14, St. Paul mentions a Caius who lived at Corinth, whom he had baptized; but this is probably the same with the above.
+
+3. In Ac 19:29, mention is made of a Caius who was a native of Macedonia, who accompanied St. Paul, and spent some time with him at Ephesus. This is probably a different person from the preceding; for the description given of the Caius who lived at Corinth, and was the host of the whole Church there, does not accord with the description of the Macedonian Caius, who, in the very same year, travelled with St. Paul, and was with him at Ephesus.
+
+4. In Ac 20:4, we meet a Caius of Derbe, who was likewise a fellow traveller of St. Paul. This person cannot be the Corinthian Caius, for the host of the Church at Corinth would hardly leave that city to travel into Asia: and he is clearly distinguishable from the Macedonian Caius by the epithet δερβαιος, of Derbe.
+
+5. And lastly, there is the Caius who is mentioned here, and who is thought by some critics to be different from all the above; for, in writing to him, St. John ranks him among his children, which seems, according to them, to intimate that he was converted by this apostle.
+
+Now, whether this Caius was one of the persons just mentioned, or whether he was different from them all, is difficult to determine; because Caius was a very common name. Yet if we may judge from the similarity of character, it is not improbable that he was the Caius who lived at Corinth, and who is styled by St. Paul the host of the whole Church; for hospitality to his Christian brethren was the leading feature in the character of this Caius to whom St. John wrote, and it is on this very account that he is commended by the apostle. Besides, St. John's friend lived in a place where this apostle had in Diotrephes a very ambitious and tyrannical adversary; and that there were men of this description at Corinth is evident enough from the two epistles to the Corinthians, though St. Paul has not mentioned their names. See Michaelis.
+
+The probability of this Caius being the same with the Corinthian Caius has suggested the thought that this epistle was sent to Corinth; and consequently that the second epistle was sent to some place in the neighbourhood of that city. But I think the distance between Ephesus, where St. John resided, and Corinth, was too considerable for such an aged man as St. John is represented to be to travel, whether by land or water. If he went by land, he must traverse a great part of Asia, go through Thrace, Macedonia, Thessaly, and down through Greece, to the Morea, a most tedious and difficult journey. If he went by water, he must cross the AEgean Sea, and navigate among the Cyclades Islands, which was always a dangerous voyage. Now as the apostle promises, both in the second and in this epistle, to see the persons shortly to whom he wrote, I take it for granted that they could not have lived at Corinth, or anywhere in the vicinity of that city. That St. John took such a voyage Michaelis thinks probable; "for since Corinth lay almost opposite to Ephesus, and St. John, from his former occupation, before he became an apostle, was accustomed to the sea, it is not improbable that the journey or voyage which he proposed to make was from Ephesus to Corinth."
+
+In answer to this I would just observe, 1. That the voyage was too long and dangerous for a man at John's advanced age to think of taking. 2. That John had never been accustomed to any such sea as the AEgean, for the sea of Galilee, or sea of Tiberias, on which, as a fisherman, he got his bread, was only an inconsiderable fresh water lake; and his acquaintance with it could give him very few advantages for the navigation of the AEgean Sea, and the danger of coasting the numerous islands dispersed through it.
+
+## v1 :: trapp
+1 The elder unto the wellbeloved Gaius, whom I love in the truth.
+
+Ver. 1. Unto the wellbeloved Gaius] A rich Corinthian, rich in this world and rich in good works; a rare bird, at Corinth especially, where St Paul found them the richer the harder, and far behind the poor Macedonians in works of charity, Romans 16:23; 1 Corinthians 1:14.
+
+## v1 :: wesley
+Caius was probably that Caius of Corinth whom St. Paul mentions, Rom 16:23. If so, either he was removed from Achaia into Asia, or St. John sent this letter to Corinth.
+
 ## v2 :: burkitt
 Observe here, 1. This holy man, Gaius who was so hospitable an host to the ministers and members of Christ, had but a weak and sickly body, and wanted health; strength of grace and dearness of respect, even from God himself, cannot prevail against diseases; such as are most holy are sometimes most weak and sickly. Observe, 2. That though Gaius had but a weak and consumptive body, yet had he a very thriving and vigorous soul; it is a very common, yet a very sad and true, observation, that men of strong, healthy, and active bodies, have weak, lame, sickly, and sinful souls. Ah, wretched sinner! when under obligations to serve thy God best, thou forgettest him most, and prostitutest thy health to the service of thy lusts: how does the health and ease of one day deserve the service and thankfulness of thy whole life! But, alas! instead of that, thou makest him to serve with thy sins, and layest the first fruits of thy time and strength upon the devil's altar. Observe, 3. Our apostle's wish on the behalf of Gaius, namely, that his body were as healthful as his soul was holy, that he had as much health in the one, as he had grace in the other; I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth. Behold here, such an improved and well-grown Christian was this holy man Gaius, that our apostle makes the properous state of his soul the measure of all that prosperity which the one could wish, or the other desire; as thy soul prospereth, so may thy bodily health, for the service of God and of thy soul.
 
@@ -28,6 +217,27 @@ above all things--Greek, "concerning all things": so ALFORD: in all respects. Bu
 prosper--in general.
 
 be in health--in particular.
+
+## v2 :: barnes
+Beloved, I wish above all things - Margin, “pray.” The word used here commonly means in the New Testament to pray; but it is also employed to express a strong and earnest desire for anything, Act 27:29; Rom 9:3; 2Co 13:9. This is probably all that is implied here. The phrase rendered “above all things” - περὶ πάντων peri pantōn - would be more correctly rendered here “concerning, or in respect to all things;” and the idea is, that John wished earnestly that “in all respects” he might have the same kind of prosperity which his soul had. The common translation “above all things” would seem to mean that John valued health and outward prosperity more than he did anything else; that he wished that more than his usefulness or salvation. This cannot be the meaning, and is not demanded by the proper interpretation of the original. See this shown by Lucke, in loc. The sense is, “In every respect, I wish that it may go as well with you as it does with your soul; that in your worldly prosperity, your comfort, and your bodily health, you may be as prosperous as you are in your religion.” This is the reverse of the wish which we are commonly constrained to express for our friends; for such is usually the comparative want of prosperity and advancement in their spiritual interests, that it is an expression of benevolence to desire that they might prosper in that respect as much as they do in others.
+
+That thou mayest prosper - εὐοδοῦσθαι euodousthai. This word occurs in the New Testament only in the following places: Rom 1:10, rendered “have a prosperous journey;” 1Co 16:2, rendered “hath prospered;” and in the passage before us. It means, properly, “to lead in a good way; to prosper one’s journey;” and then to make prosperous; to give success to; to be prospered. It would apply here to any plan or purpose entertained. It would include success in business, happiness in domestic relations, or prosperity in any of the engagements and transactions in which a Christian might lawfully engage. It shows that it is right to wish that our friends may have success in the works of their hands and their plans of life.
+
+And be in health - To enjoy bodily health. It is not necessary to to suppose, in order to a correct interpretation of this, that Gaius was at that time suffering from bodily indisposition, though perhaps it is most natural to suppose that, as John makes the wish for his health so prominent. But it is common, in all circumstances, to wish for the health and prosperity of our friends; and it is as proper as it is common, if we do not give that a degree of prominence above the welfare of the soul.
+
+Even as thy soul prospereth - John had learned, it would seem, from the “brethren” who had come to him, 3Jo 1:3, that Gaius was living as became a Christian; that he was advancing in the knowledge of the truth, and was exemplary in the duties of the Christian life; and he prays that in all other respects he might be prospered as much as he was in that. It is not very common that a man is more prospered in his spiritual interests than he is in his other interests, or that we can, in our wishes for the welfare of our friends, make the prosperity of the soul, and the practice and enjoyment of religion, the standard of our wishes in regard to other things. It argues a high state of piety when we can, as the expression of our highest desire for the welfare of our friends, express the hope that they may be in all respects as much prospered as they are in their spiritual concerns.
+
+## v2 :: clarke
+Verse 2. I wish above all things] περι παντων ευχομαι. Above all things I pray that thou mayest prosper, and be in health, και υγιαινειν. to which one MS. adds εν αληθεια, which gives it a different meaning, viz., that thou mayest be sound in the truth. The prayer of St. John for Caius includes three particulars: 1. Health of body; 2. Health of soul; and 3. Prosperity in secular affairs. That thou mayest PROSPER and be in HEALTH, as thy SOUL PROSPERETH. These three things, so necessary to the comfort of life, every Christian may in a certain measure expect, and for them every Christian is authorized to pray; and we should have more of all three if we devoutly prayed for them.
+
+It appears from the last clause that the soul of Caius was in a very prosperous state.
+
+## v2 :: trapp
+2 Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.
+
+Ver. 2. That thou mayest prosper] Gr. ευοδουσθαι, that thou mayest make a good voyage of it, and come safe and sound to thy journey’s end.
+
+Even as thy soul prospereth] By the blessing of him that dwelt in the bush, Deuteronomy 33:16. Now the soul prospereth when it hath close communion with God, and enjoys the light of his loving countenance, preferring his favour before the world’s warm sun.
 
 ## v3 :: henry
 I. John receives a good report of Gaius's faith and charity from the brethren. Gaius’s love for the brethren and hospitality to strangers proves his sincerity in the faith. II. Gaius is commended for his hospitality, a virtue extended to strangers and those of different churches. III. John expresses great joy in hearing of Gaius's walk in truth. This reflects the joy of ministers when they see their followers living out their faith. IV. John advises Gaius to continue supporting the brethren by aiding them on their journeys in a godly manner, reflecting Christian generosity. V. The brethren went forth preaching for God's sake, taking nothing from the Gentiles. John emphasizes the need for the church to support such ministers, as they help propagate the truth.
@@ -47,6 +257,31 @@ testified of the truth that is in thee--Greek, "of" (or 'to') thy truth": thy sh
 
 even as thou--in contrast to Diotrephes (Jo3 1:9).
 
+## v3 :: poole
+The truth is familiarly used to signify the pure doctrine of Christianity, which in its principal design aims at correspondent practice. That his children, i.e. such as had been converted to Christ by his ministry, {as 1Co 4:15} of whom it appears Gaius was one, did
+
+walk in the truth; ( an apt expression of such correspondent practice); was greatest matter of joy to this holy apostle, especially when the godly lives of such, to whose conversion he had been instrumental, were so observable, as to gain them a testimony from all others that knew them, as it was in the present instance.
+
+## v3 :: barnes
+For I rejoiced greatly when the brethren came - Who these were is not certainly known. They may have been members of the same church with Gaius, who, for some reason, had visited the writer of this Epistle; or they may have been the “brethren” who had gone from him with a letter of commendation to the church, 3Jo 1:9, and had been rejected by the church through the influence of Diotrephes, and who, after having been hospitably entertained by Gaius, had again returned to the writer of this Epistle. In that case, they would of course bear honorable testimony to the kindness which they had received from Gaius, and to his Christian character.
+
+And testified of the truth that is in thee - That you adhere steadfastly to the truth, notwithstanding the fact that errors abound, and that there are many false teachers in the world.
+
+Even as thou walkest in the truth - Livest in accordance with the truth. The writer had made the same remark of the children of Cyria, to whom the second Epistle was directed. See the notes at 2Jo 1:4.
+
+## v3 :: clarke
+Verse 3. When the brethren came] Probably the same of whom he speaks in the fifth 3Jo 1:5 and following verses, and who appear to have been itinerant evangelists.
+
+The truth that is in thee] The soundness of thy faith and the depth of thy religion.
+
+## v3 :: trapp
+3 For I rejoiced greatly, when the brethren came and testified of the truth that is in thee, even as thou walkest in the truth.
+
+Ver. 3. Testified of the truth] This was their ingenuity, thus, at least, to requite their host by giving testimony of his liberality, and this his liberality proved the truth of his faith, and his good estate to Godward, as did Dorcas’s garments made for the poor. Lipsius conqueritur desiisse homines non modo laudanda facere, sed laudare. (l. ii. Epis. 70.)
+
+## v3 :: wesley
+For - I know thou usest all thy talents to his glory. The truth that is in thee - The true faith and love.
+
 ## v4 :: geneva
 (a) Than these joys.
 
@@ -57,6 +292,28 @@ than to hear that my children walk in truth; meaning his spiritual children, tho
 
 ## v4 :: jfb
 my children--members of the Church: confirming the view that the "elect lady" is a Church.
+
+## v4 :: barnes
+I have no greater joy than to hear that my children walk in truth - That they adhere steadfastly to the truth, and that they live in accordance with it. This is such language as would be used by an aged apostle when speaking of those who had been converted by his instrumentality, and who looked up to him as a father; and we may, therefore, infer that Gaius had been converted under the ministry of John, and that he was probably a much younger man than he was. John, the aged apostle, says that he had no higher happiness than to learn, respecting those who regarded him as their spiritual father, that they were steadfast in their adherence to the doctrines of religion. The same thing may be:
+
+(a) of all the ministers of the gospel, that their highest comfort is found in the fact that those to whom they minister, whether still under their care or removed from them, persevere in a steadfast attachment to the true doctrines of religion, and live accordingly; and,
+
+(b) of all Christian parents respecting their own children. the highest joy that a Christian parent can have is to know that his children, whether at home or abroad, adhere to the truths of religion, and live in accordance with the requirements of the gospel of Christ.
+
+If a child wished to confer the highest possible happiness upon his parents when with them, it would be by becoming a decided Christian; if, when abroad, in foreign lands or his own, he wished to convey intelligence to them that would most thrill their hearts with joy, it would be to announce to them that he had given his heart to God. There is no joy in a family like that when children are converted; there is no news that comes from abroad that diffuses so much happiness through the domestic circle as the intelligence that a child is truly converted to the Saviour. There is nothing that would give more peace to the dying pillow of the Christian parent, than to be able to leave the world with the assurance that his children would always walk in truth.
+
+## v4 :: clarke
+Verse 4. To hear that my children] From this it has been inferred that Caius was one of St. John's converts, and consequently not the Corinthian Caius, who was converted, most probably, by St. Paul. But the apostle might use the term children here as implying those who were immediately under his pastoral care, and, being an old man, he had a right to use such terms in addressing his juniors both in age and grace; and there is much both of propriety and dignity in the appellation coming from such a person.
+
+## v4 :: trapp
+4 I have no greater joy than to hear that my children walk in truth.
+
+Ver. 4. I have no greater joy] {See Trapp on "2 John 1:4"}
+
+Walk in truth] Not walk to the alehouse, walk about with tales to shed blood, walk after the flesh, as too many of our hearers do, to our singular heartbreak.
+
+## v4 :: wesley
+I have no greater joy than this - Such is the spirit of every true Christian pastor. To hear that my children walk in the truth - Caius probably was converted by St. Paul. Therefore when St. John speaks of him. with other believers, as his children, it may be considered as the tender style of paternal love, whoever were the instruments of their conversion. And his using this appellation, when writing under the character of the elder, has its peculiar beauty.
 
 ## v5 :: geneva
 (b) As becomes a believer and a Christian.
@@ -75,6 +332,33 @@ faithfully--an act becoming a faithful man.
 whatsoever thou doest--a distinct Greek word from the former "doest": translate, "workest": whatsoever work, or labor of love, thou dost perform. So Mat 26:10, "She hath wrought a good work upon me."
 
 and to strangers--The oldest manuscripts, "and that (that is, and those brethren) strangers." The fact of the brethren whom thou didst entertain being "strangers," enhances the love manifested in the act.
+
+## v5 :: poole
+Charity to Christians is reckoned fidelity to Christ, being shown to them upon the Christian account, which is intimated to have been done by this pious person, who so kindly treated
+
+the brethren, and strangers, i.e. even though they were strangers.
+
+## v5 :: barnes
+Beloved, thou doest faithfully - In the previous verses the writer had commended Gaius for his attachment to truth, and his general correctness in his Christian life. He now speaks more particularly of his acts of generous hospitality, and says that he had fully, in that respect, done his duty as a Christian.
+
+Whatsoever thou doest - In all your contact with them, and in all your conduct toward them. The particular thing which led to this remark was his hospitality; but the testimony respecting his general conduct had been such as to justify this commendation.
+
+To the brethren - Probably to Christians who were well known to him - perhaps referring to Christians in his own church.
+
+And to strangers - Such as had gone to the church of which he was a member with a letter of commendation from John. Compare the Rom 12:13 note, and Heb 13:2 note.
+
+## v5 :: clarke
+Verse 5. Thou doest faithfully] πιστον ποιεις. Kypke thinks that πιστον is put here for πιστιν, and that the phrase signifies to keep or preserve the faith, or to be bound by the faith, or to keep one's engagements. Thou hast acted as the faith-the Christian religion, required thee to act, in all that thou hast done, both to the brethren at home, and to the strangers-the itinerant evangelists, who, in the course of their travels, have called at thy house. There is not a word here about the pilgrims and penitential journeys which the papists contrive to bring out of this text.
+
+## v5 :: trapp
+5 Beloved, thou doest faithfully whatsoever thou doest to the brethren, and to strangers;
+
+Ver. 5. Thou dost faithfully] That is, out of faith, and as beseemeth a faithful Christian. They that give alms, &c., and not out of faith, they do worse than lose their labour, for they commit sin.
+
+And to strangers] Though they be not yet converted to the faith, and made brethren, thy liberality may work upon them, and win them, as Alban.
+
+## v5 :: wesley
+Faithfully - Uprightly and sincerely.
 
 ## v6 :: geneva
 (c) He commends to Gaius, either those same men whom he had entertained before returning to him, about the affairs of the Church, or else some other who had similar business.
@@ -95,6 +379,37 @@ bring forward on their journey--"If thou (continue to) forward on their journey"
 
 after a godly sort--Greek, "in a manner worthy of God," whose ambassadors they are, and whose servant thou art. He who honors God's missionary servants (Jo3 1:7), honors God.
 
+## v6 :: poole
+After a godly sort; i.e. after a manner (as the Greek expression is) worthy of God, viz. as becomes them who bear the name of God, as thou dost, or are intent upon his work, as they are; which latter notion is confirmed by what follows.
+
+## v6 :: barnes
+Which have borne witness of thy charity before the church - It would seem that they had returned to John, and borne honorable testimony to the love manifested to them by Gaius. Before what church they had borne this testimony is unknown. Perhaps it was the church in Ephesus.
+
+Whom if thou bring forward on their journey - οὕς προπέμψας hous propempsas. “Whom bringing forward, or having brought forward.” The word refers to aid rendered to them in their journey, in facilitating their travels, either by personally accompanying them, by furnishing them the means of prosecuting their journey, or by hospitably entertaining them. Gaius probably aided them in every way in which it was practicable. It has been made a question whether this refer, to the fact that he had thus aided them in some visit which they had made to the church where Gaius was, or to a visit which they purposed to make. The Greek would seem to favor the latter construction, and yet it would appear from the Epistle, that the “brethren and strangers” actually had been with him that they had been rejected by the church through the influence of Diotrephes, and had been thrown upon the hospitality of Gaius, and that they had returned, and had borne honorable testimony to his hospitality. These views can be reconciled by supposing, as Lucke does, that having been once on their travels, and having shared the hospitality of Gaius, they were purposing to visit that region again, and that John, praising him for his former hospitality, commends them again to him, stating the reason 3Jo 1:9-10 why he did not, in accordance with the usual custom, recommend them to the care of the church. They had now gone out 3Jo 1:7 on the same errand upon which they had formerly gone, and they had now equal claims to the hospitality of the friends of religion.
+
+After a godly sort - Margin, as in Greek, “worthy of God.” The meaning is, As becomes those who serve God; or as becomes those who are professors of his religion.
+
+Thou shalt do well - You will do what religion requires in these circumstances.
+
+## v6 :: clarke
+Verse 6. Which have borne witness of thy charity] Of thy love and benevolence.
+
+Before the Church] The believers at Ephesus; for to this Church the apostle seems to refer.
+
+Whom if thou bring forward] If thou continue to assist such, as thou hast done, thou shalt do well.
+
+The brethren of whom St. John speaks might have been apostles; the strangers, assistants to these apostles, as John Mark was to Barnabas. Both were itinerant evangelists.
+
+After a godly sort] αξιως του θεου. Worthy of God; and in such a way as he can approve. Let all Churches, all congregations of Christians, from whom their ministers and preachers can claim nothing by law, and for whom the state makes no provision, lay this to heart; let them ask themselves, Do we deal with these in a manner worthy of God, and worthy of the profession we make? Do we suffer them to lack the bread that perisheth, while they minister to us with no sparing hand the bread of life? Let a certain class of religious people, who will find themselves out when they read this note, consider whether, when their preachers have ministered to them their certain or stated time, and are called to go and serve other Churches, they send them forth in a manner worthy of God, making a reasonable provision for the journey which they are obliged to take. In the itinerant ministry of the apostles it appears that each Church bore the expenses of the apostle to the next Church or district to which he was going to preach the word of life. So it should be still in the mission and itinerant ministry.
+
+## v6 :: trapp
+6 Which have borne witness of thy charity before the church: whom if thou bring forward on their journey after a godly sort, thou shalt do well:
+
+Ver. 6. After a godly sort] Gr. αξιως του Θεου, worthy of God, as seeing God in them, and as beseemeth his servants, who are princes in all lands, Psalms 45:16.
+
+## v6 :: wesley
+Who have testified of thy love before the church - The congregation with whom I now reside. Whom if thou send forward on their journey - Supplied with what is needful. Thou shalt do well - How tenderly does the apostle enjoin this!
+
 ## v7 :: gill
 Because that for his name's sake they went forth,.... From Judea; either of their own accord to preach the Gospel, or being drove out by the unbelieving Jews, for professing the name of Christ; and be it which it will, there was good reason why they should be regarded, and especially since they did as follows,
 
@@ -108,6 +423,31 @@ went forth--as missionaries.
 taking nothing--refusing to receive aught by way of pay, or maintenance, though justly entitled to it, as Paul at Corinth and at Thessalonica.
 
 Gentiles--the Christians just gathered out by their labors from among the heathen. As Gaius himself was a Gentile convert, "the Gentiles" here must mean the converts just made from the heathen, the Gentiles to whom they had gone forth. It would have been inexpedient to have taken aught (the Greek "meden" implies, not that they got nothing, though they had desired it, but that it was of their own choice they took nothing) from the infant churches among the heathen: the case was different in receiving hospitality from Gaius.
+
+## v7 :: poole
+They went forth, taking nothing of the Gentiles; it thence appears these were Jews, who went out from their own country to serve the interest of the gospel, which therefore he should serve in helping them.
+
+## v7 :: barnes
+Because that for his name’s sake - The word “his” here refers to God; and the idea is, that they had undertaken this journey not on their own account, but in the cause of religion.
+
+They went forth - Or, “they have gone forth” - ἐξῆλθον exēlthon - referring to the journey which they had then undertaken; not to the former one.
+
+Taking nothing of the Gentiles - The term “Gentile” embraced all who were not “Jews,” and it is evident that these persons went forth particularly to labor among the pagan. When they went, they resolved, it seems, to receive no part of their support from them, but to depend upon the aid of their Christian brethren, and, hence, they were at first commended to the church of which Gaius and Diotrephes were members, and on this second excursion were commended particularly to Gaius. Why they, resolved to take nothing of the Gentiles is not stated, but it was doubtless from prudential considerations, lest it should hinder their success among them, and expose them to the charge of being actuated by a mercenary spirit. There were circumstances in the early propagation of Christianity which made it proper, in order to avoid this reproach, to preach the gospel “without charge,” those to whom it is preached to contribute to its maintenance, and that it is the right of those who preach to expect and receive a support. On this subject, see the 1 Cor. 9 notes, particularly 1Jo 1:15, 1Jo 1:18 notes.
+
+## v7 :: clarke
+Verse 7. For his name's sake they went forth] For the sake of preaching the Gospel of the grace of God, and making known JESUS to the heathen.
+
+Taking nothing of the Gentiles.] Receiving no emolument for their labour, but in every respect showing themselves to be truly disinterested. Sometimes, and on some special occasions, this may be necessary; but the labourer is worthy of his hire is the maxim of the author of Christianity. And those congregations of Christians are ever found to prize the Gospel most, and profit most by it, who bear all expenses incident to it, and vice versa.
+
+But some construe εξηλθον, they went out, with αποτωνεθνων, from the Gentiles, or rather by the Gentiles, and give the passage this sense: They went out, i.e., were driven out by the Gentiles, taking nothing with them, i.e., leaving all their property behind, so that they were in a state of great destitution. A curious reading here, εθνικων, heathenish men, for εθνων, Gentiles, which latter might imply those who were converted from among the Gentiles, while the sense of the other term seems to be restrained to those who were still unconverted, may seem to strengthen the above interpretation; and although the construction seems rather harsh, yet it is not, on the whole, unlikely. The reading above referred to is that of the most ancient and reputable MSS. That to be driven out or expelled is one scriptural meaning of the verb εξερχομαι, see Mt 8:32: And when they were come out, οι δε εξελθοντεςς, and when they were DRIVEN OUT. Mt 12:43: When the unclean spirit is gone out, εξελθη, is DRIVEN OUT. See Mr 5:13; Mr 7:29: The devil is gone out of thy daughter, εξεληλυθε, is EXPELLED. Mr 9:29: This kind can come forth by nothing εν ουδενι δυναται εξελθειν, can be DRIVEN OUT by nothing, but by prayer and fasting. Lu 8:2: Mary Magdalene; out of whom went, αφ ης δαιμονια επτα εξεληλυθει, out of whom were CAST, seven demons. See also 1Jo 2:19; Re 3:12; and Schleusner, in voc. εξερχομαι.
+
+## v7 :: trapp
+7 Because that for his name’s sake they went forth, taking nothing of the Gentiles.
+
+Ver. 7. They went forth] To preach and gain souls to God. And this they did gratis, as Paul, because the false apostles did so at Corinth, seeking occasion against the true teachers, 2 Corinthians 11:12.
+
+## v7 :: wesley
+They went forth - To preach the gospel.
 
 ## v8 :: geneva
 (d) That we ourselves may help the preaching of the truth.
@@ -127,6 +467,24 @@ receive--The oldest manuscripts read, "take up." As they "take" nothing from the
 fellow helpers--with them.
 
 to the truth--that is, to promote the truth.
+
+## v8 :: barnes
+We therefore ought to receive such - All of us ought hospitably to entertain and help such persons. The work in which they are engaged is one of pure benevolence. They have no selfish aims and ends in it. They do not even look for the supplies of their own needs among the people to whom they go to minister; and we ought, therefore, to help them in their work, and to contribute to their support. Doubtless, the apostle meant to urge this duty particularly upon Gaius; but, in order to show that he recognized the obligation himself, he uses the term “we,” and speaks of it as a duty binding on all Christians.
+
+That we might be fellow-helpers to the truth - All Christians cannot go forth to preach the gospel, but all may contribute something to the support of those who do; and in this case they would have a joint participation in the work of spreading the truth. The same reasoning which was applicable to that case, is also applicable now in regard to the duty of supporting those who go forth to preach the gospel to the destitute.
+
+## v8 :: clarke
+Verse 8. We therefore ought to receive such] Those who are persecuted for righteousness' sake, and have professed the truth at the hazard of their lives, and the loss of all their worldly substance. Instead of απολαμβανειν, to receive, the most ancient and reputable MSS. have υπολαμβανειν, to take up, undertake for, or kindly receive.
+
+Fellow helpers to the truth] And thus encourage the persecuted, and contribute to the spread and maintenance of the Gospel.
+
+## v8 :: trapp
+8 We therefore ought to receive such, that we might be fellowhelpers to the truth.
+
+Ver. 8. That we might be fellowhelpers] And so receive a prophet’s reward. {See Trapp on "Matthew 10:41"}
+
+## v8 :: wesley
+To receive - With all kindness. The truth - Which they preach.
 
 ## v9 :: geneva
 (2) Ambition and covetousness, two pestilent sins (especially in those who have any church responsibilities) are condemned in Diotrephes.
@@ -157,6 +515,43 @@ among them--over the members of the Church.
 
 receiveth us not--virtually, namely, by not receiving with love the brethren whom we recommended to be received (Jo3 1:8, Jo3 1:10; compare Mat 10:40).
 
+## v9 :: poole
+I wrote unto the church; this was probably some church of which Gaius was.
+
+Diotrephes, one who had received or usurped some office or authority in it, to so ill a purpose, as when he had no inclination to be hospitable himself to fellow Christians, prevented others from being so; and upon pretence of the little differences of these Jewish from the Gentile Christians, excluded them their communion.
+
+## v9 :: barnes
+I wrote unto the church - That is on the former occasion when they went forth. At that time, John naturally commended them to the kind attentions of the church, not doubting but that aid would be rendered them in prosecuting their benevolent work among the Gentiles. The Epistle which was written on that occasion is now lost, and its contents cannot now be ascertained. It was, probably, however, a letter of mere commendation, perhaps stating the object which these brethren had in view, and soliciting the aid of the church. The Latin Vulgate renders this: “scripsissem forsan ecclesiae, “I would have written, perhaps, to the church, but Diotrephes,” etc. Macknight also renders this, “I would have written,” supposing the sense to be, that John would have commended them to the whole church rather than to a private member, if he had not been aware of the influence and opposition of Diotrephes. The Syriac version also adopts the same rendering. Several manuscripts also, of later date, introduced a particle, (αν an,) by which the same rendering would be demanded in the Greek, though that reading is not sustained by good authority. Against this mode of rendering the passage, the reasons seem to me to be clear.
+
+(1)As already remarked, the reading in the Greek which would require it is not sustained by good authority.
+
+(2)The fair and obvious interpretation of the Greek word used by the apostle, (ἔγραψα egrapsa,) without that particle, is, I “wrote” - implying that it had been already done.
+
+(3)It is more probable that John had written to the church on some former occasion, and that his recommendation had been rejected by the influence of Diotrephes, than that he would be deterred by the apprehension that his recommendation would be rejected.
+
+It seems to me, therefore, that the fair interpretation of this passage is, that these brethren had gone forth on some former occasion, commended by John to the church, and had been rejected by the influence of Diotrephes, and that now he commends them to Gains, by whom they had been formerly entertained, and asks him to renew his hospitality to them.
+
+But Diotrephes, who loveth to have the pre-eminence among them, receiveth us not - Does not admit our authority, or would not comply with any such recommendation. The idea is, that he rejected his interference in the matter, and was not disposed to acknowledge him in any way. Of Diotrephes, nothing more is known than is here specified. Compare the analysis of the Epistle. If he was an officer in the church - a pastor, a ruling elder, a deacon, a vestry-man, a warden, or a private individual - we have no means of ascertaining. The presumption, from the phrase “who loveth to have the pre-eminence,” would rather seem to be that he was an aspiring man, arrogating rights which he did not have, and assuming authority to which he was not entitled by virtue of any office. Still he might have held an office, and might have arrogated authority, as many have done, beyond what properly belonged to it.
+
+The single word rendered “who loveth to have the pre-eminence,” φιλοπρωτεύων philoprōteuōn, occurs nowhere else in the New Testament. It means simply, “who loves to be first” - meaning that he loved to be at the head of all things, to rule, to lord it over others. It is clearly supposed here, that the church would have complied with the request of the writer if it had not been for this man. What were the alleged grounds for the course which he constrained the church to take, we are not informed; the real ground, the apostle says, was his desire to rule. There may have been at the bottom of it some secret dislike of John, or some private grudge; but the alleged ground may have been, that the church was independent, and that it should reject all foreign interference; or that the church was unable to support those men; or that the work in which they were engaged was one of doubtful propriety.
+
+Whatever was the cause, the case furnishes an illustration of the bad influence of one ambitious and arrogant man in a church. It is often in the power of one such man to bring a whole church under his control, and effectually to embarrass all its movements, and to prevent all the good which it would otherwise accomplish. When it is said, “but Diotrephes receiveth us not,” the reference is doubtless to John, and the meaning is, either that he did not acknowledge him as an apostle, or that he did not recognize his right to interfere in the affairs of the church, or that he did not regard his recommendation of these brethren. The first of these suppositions is hardly probable; but, though he may have admitted that he was an apostle, there were perhaps some reasons operating in this particular case why he prevailed on the church to reject those who had been thus commended to their hospitality.
+
+## v9 :: clarke
+Verse 9. I wrote unto the Church.] The Church where Caius was; but Diotrephes, who loveth to have the pre-eminence, φιλοπρωτευων, who loves the presidency, or chief place in the Church. He was doubtless an officer in the Church, at least a deacon, probably a bishop; and, being one, he magnified himself in his office; he loved such eminence, and behaved himself haughtily in it.
+
+Receiveth us not.] Does not acknowledge the apostolical authority. As some MSS. supply αν after εγραψα, and several judicious critics believe it is implied, the translation will run thus: I would have written to the Church to receive these men kindly, but Diotrephes, who affects the presidency; and into whose hands, if I wrote to the Church, my letter must come, receiveth us not-would not acknowledge my authority to interfere with any of the matters of his Church; and therefore I have written unto thee, whose love to the brethren and general hospitality are well known, that thou wouldst receive those strangers and persecuted followers of our common Lord.
+
+## v9 :: trapp
+9 I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
+
+Ver. 9. I wrote unto the church] sc. Of Corinth, where Paul baptized Gaius, and where Diotrephes seems to have been a great sect-master, and chief of those deceitful workers that there so much disparaged Paul.
+
+Diotrephes, who loveth, &c.] Ambition is like the crocodile, which groweth as long as it liveth. What stirs made proud Paulus Samosatenus in the primitive Church! What continual quarrelings were there between the bishops of Constantinople and of Rome for the primacy, and between the archbishops of Canterbury and of York for precedence! What a deal suffered learned Zanchy at Argentina from his ambitious colleagues; and various of our English divines and others, from the lordly prelates! Pareus was wont to say that the chief cause of all the Church’s troubles was the Churchmen’s affectation of dominion. This trouble town if we could cast out of the Church, said he, great hopes there were that we should all εις το θειον κηρυγμα ομοφρονως και ορθοδοξως συνδραμειν, concur and consent in one and the same truth. (Isidor. Pelus. iv. eph 54.)
+
+## v9 :: wesley
+I wrote to the church - Probably that to which they came. But Diotrephes - Perhaps the pastor of it. Who loveth to have the preeminence among them - To govern all things according to his own will. Receiveth us not - Neither them nor me. So did the mystery of iniquity already work!
+
 ## v10 :: gill
 Wherefore, if I come,.... Where both Gaius and Diotrephes lived, as he trusted he should shortly, 3 John 1:14;
 
@@ -185,6 +580,38 @@ forbiddeth them that would--receive them.
 
 casteth them--those that would receive the brethren, by excommunication from the Church, which his influence, as a leading man (Jo3 1:9) in it, enabled him to do. NEANDER thinks that the missionaries were JEWS by birth, whence it is said in their praise they took nothing from THE GENTILES: in contrast to other Jewish missionaries who abused ministers' right of maintenance elsewhere, as Paul tells us, Co2 11:22; Phi 3:2, Phi 3:5, Phi 3:19. Now in the Gentile churches there existed an ultra-Pauline party of anti-Jewish tendency, the forerunners of Marcion: Diotrephes possibly stood at the head of this party, which fact, as well as this domineering spirit, may account for his hostility to the missionaries, and to the apostle John, who had, by the power of love, tried to harmonize the various elements in the Asiatic churches. At a later period, Marcion, we know, attached himself to Paul alone, and paid no deference to the authority of John.
 
+## v10 :: barnes
+Wherefore, if I come - He was evidently expecting soon to make a visit to Gaius, and to the church, 3Jo 1:14.
+
+I will remember his deeds which he doeth - That is, he would punish his arrogance and presumption; would take measures that he should be dealt with in a proper manner. There is no evidence whatever that this is said in a vindictive or revengeful spirit, or that the writer spoke of it merely as a personal matter. From anything that can be shown to the contrary, if it had been a private and personal affair merely, the matter might have been dropped, and never referred to again. But what had been done was public. It pertained to the authority of the apostle, the duty of the church, and the character of the brethren who had been commended to them. If the letter was written, as is supposed by the aged John, and his authority had been utterly rejected by the influence of this one man, then it was proper that that authority should be asserted. If it was the duty of the church to have received these men, who had been thus recommended to them, and it had been prevented from doing what it would otherwise have done, by the influence of one man, then it was proper that the influence of that man should be restrained, and that the church should see that he was not to control it. If the feelings and the character of these brethren had been injured by being rudely thrust out of the church, and held up as unworthy of public confidence, then it was proper that their character should be vindicated, and that the author of the wrong should be dealt with in a suitable manner. No one can show that this was not all that the apostle proposed to do, or that any feelings of private vindictiveness entered into his purpose to remember what Diotrephes had done; and the existence of any such feelings should not be charged on the apostle without proof. There is no more reason to suppose this in his case than there was in the case of Paul, in administering discipline in the church of Corinth, 1Co 5:3-5, or than there is in any instance of administering discipline now.
+
+Prating against us - The word “prate,” (φλυαρέω phluareō,) occurring nowhere else in the New Testament, means to “overflow with talk,” (Greek φλύω phluō, Latin: “fluo,” flow;) to talk much without weight, or to little purpose; to be loquacious; to trifle; or, to use an expression common among us, and which accords well with the Greek, to run on in talk, without connection or sense. The word does not properly imply that there was malignity or ill-feeling in what was said, but that the talk was of an idle, foolish, and unpprofitable character. As John here, however, specifies that there was a bad spirit in the manner in which Diotrephes expressed himself, the real thing which is implied in the use of the word here is, that there were much talk of that kind; that he was addicted to this habit of “running on” against the apostle; and that he was thus constantly undermining his influence, and injuring his character.
+
+With malicious words - Greek, “evil words;” words that were fitted to do injury.
+
+And not content therewith - Not satisfied with venting his private feelings in talk. Some persons seem to be satisfied with merely talking against others, and take no other measures to injure them; but Diotrephes was not. He himself rejected the brethren, and persuaded the church to do the same thing. Bad as evil talking is, and troublesome as a man may be who is always “prating” about matters that do not go according to his mind, yet it would be comparatively well if things always ended with that, and if the loquacious and the dissatisfied never took measures openly to wrong others.
+
+Neither doth he himself receive the brethren - Does not himself treat them as Christian brethren, or with the hospitality which is due to them. He had not done it on the former visit, and John evidently supposed that the same thing would occur again.
+
+And forbiddeth them that would - From this it is clear that there were those in the church who were disposed to receive them in a proper manner; and from anything that appears, the church, as such, would have been inclined to do it, if it had not been for the influence of this one man.
+
+And casteth them out of the church - Compare Luk 6:22. It has been made a question whether the reference here is to the members of the church who were disposed to receive these brethren, or to the brethren themselves. Lucke, Macknight, and some others, suppose that it refers to those in the church who were willing to receive them, and whom Diotrephes had excommunicated on that account. Heumann, Carpzoviius, Rosenmuller, Bloomfield, and others, suppose that it refers to these strangers, and that the meaning is, that Diotrephes would not receive them into the society of Christians, and thus compelled them to go to another place. That this latter is the correct interpretation seems to me to be evident, for it was of the treatment which they had received that the apostle was speaking.
+
+## v10 :: clarke
+Verse 10. If I come, I will remember] I will show him the authority which, as an apostle of Jesus Christ, I possess.
+
+Prating against us] Diotrephes might have been a converted Jew, who was unwilling that the Gentiles should be received into the Church; or a Judaizing Christian, who wished to incorporate the law with the Gospel, and calumniated the apostles who taught otherwise. This haughty and unfeeling man would give no countenance to the converted Gentiles; so far from it, that he would not receive any of them himself, forbade others to do it, and excommunicated those who had been received into the Church by the apostles. This appears to be the meaning of neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the Church. He had the complete dog in the manger principle: he would neither do, nor let do; and when good was done that he did not approve, he endeavoured to undo it.
+
+## v10 :: trapp
+10 Wherefore, if I come, I will remember his deeds which he doeth, prating against us with malicious words: and not content therewith, neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church.
+
+Ver. 10. Prating against us] One would wonder what he could prate against St John, and yet he did, and that maliciously. True it is, he did but trifle and play the fool (as the Greek word φλυαρων signifies) in that he prated; but he showed his malice nevertheless. So do the Jesuits, as in many other their practices, so in this, that in their writings against us they confirm that with glorious words and arguments which we stick not at; to make the world believe that we deny all that which they so busily and so bravely prove, and so to make us odious; whereas they leave the main matter in controversy utterly unproven, thinking to carry it away with outfacing and great words. The word signifieth pompose sed nugaciter loqui, to talk big bubbles of words, saith Aretius; who also telleth us that it is a metaphor taken from over-seething pots, that send forth a foam; or (as others will have it) from overcharged stomachs, that must needs belch.
+
+Forbiddeth them that would] Such as Gaius was; that himself only might have the prick and the praise. This is the property of envy, as we see in Saul, in the Pharisees, in Tiberius Caesar, who, tiger-like, laid hold with his teeth on all the excellent spirits of his times. Nero etiam omnium erat aemulus, &c. He forbad Lucan the poet to make verses, only because he could do it very excellently.
+
+## v10 :: wesley
+He prateth against us - Both them and me, thereby endeavouring to excuse himself.
+
 ## v11 :: geneva
 (e) Has not known God.
 
@@ -208,6 +635,37 @@ but . . . good--as manifested in Demetrius (Jo3 1:12).
 is of God--is born of God, who is good.
 
 hath not seen God--spiritually, not literally.
+
+## v11 :: poole
+Follow not; Mη μιμου by following here he means imitation, i.e. the deformity of evil appearing in the practice of some, and the beauty of true goodness in others, (examples being given of both sorts, 3Jo 1:9, and 3Jo 1:12), he exhorts to decline the former, and imitate the other; and enforces the exhortation by the weightiest arguments.
+
+He that doeth good; a doer of good, one made up of kindness and benignity (as the contest draws the sense to that special kind of goodness); αγαθοποιων and ο κακοποιων, signify doing well or ill, from a fixed, prevailing habit, 1Jo 3:7,8.
+
+Is of God; is allied to heaven, born of God, his offspring.
+
+But he that doeth evil hath not seen God; an evil-doer, on the other hand, such a one as is a composition of spite, envy, and malice, is a mere stranger to him, hath not been, or known, or had to do with him.
+
+## v11 :: barnes
+Beloved, follow not that which is evil, but that which is good - There can be no doubt that in this exhortation the writer had Diotrephes particularly in his eye, and that he means to exhort Gaius not to imitate his example. He was a man of influence in the church, and though Gaius had shown that he was disposed to act in an independent manner, yet it was not improper to exhort him not to be influenced by the example of any one who did wrong. John wished to excite him to acts of liberal and generous hospitality.
+
+He that doeth good is of God - He shows that he resembles God, for God continually does good. See the sentiment explained in the notes at 1Jo 3:7.
+
+He that doeth evil hath not seen God - See the notes at 1Jo 3:8-10.
+
+## v11 :: clarke
+Verse 11. Follow not that which is evil] Μμ μιμου το κακον· Do not imitate that wicked man, i.e., the conduct of Diotrephes; be merciful, loving, and kind. For whatever profession any man may make, it will ever appear that he who doeth good is of God - he alone is the person who uses rightly the grace received from God, and he alone shall enjoy the Divine approbation;
+
+While he that doeth evil] He who is unfeeling, unmerciful, unkind, hath not seen God - has no proper knowledge of that God whose NAME is mercy, and whose NATURE is love.
+
+## v11 :: trapp
+11 Beloved, follow not that which is evil, but that which is good. He that doeth good is of God: but he that doeth evil hath not seen God.
+
+Ver. 11. Follow not] Make not such a man as Diotrephes your pattern for imitation; though he ruffle it among you, and will needs be the only man.
+
+Hath not seen God] sc. With the eyes of his mind, whatever he may boast of visions or revelations; believe him not.
+
+## v11 :: wesley
+Follow not that which is evil - In Diotrephes. But that which is good - In Demetrius. He hath not seen God - Is a stranger to him.
 
 ## v12 :: henry
 I. Demetrius, on the other hand, has a good report from all and of the truth itself. John and others also bear witness to his character, and Gaius can trust this testimony. Demetrius was likely well known to both John’s church and Gaius's. II. John closes the letter expressing a desire to see Gaius soon and wishing him peace. He also sends greetings from mutual friends and instructs Gaius to greet their friends by name, indicating a personal connection.
@@ -233,6 +691,35 @@ we also--besides the testimony of "all men," and "of the truth itself."
 
 ye know--The oldest manuscripts read, "thou knowest."
 
+## v12 :: poole
+Some eminent Christian, whom he could with confidence recommend as a pattern.
+
+## v12 :: barnes
+Demetrius hath good report of all men - Little is known of Demetrius. Lucke supposes that he resided near the place where the author of this Epistle lived, and was connected with the church there, and was probably the bearer of this Epistle. It is impossible to determine with certainty on this point, but there is one circumstance which seems to make it probable that he was a member of the same church with Gaius, and had united with him in showing Christian hospitality to these strangers. It is the use of the phrase “hath good report of all,” implying that some testimony was borne to his character beyond what the writer personally knew. It is possible, indeed, that the writer would have used this term respecting him if he lived in the same place with himself, as expressing the fact that he bore a good character, but it is a phrase which would be more appropriately used if we suppose that he was a member of the same church with Gaius, and that John means to say than an honorable testimony was borne of his character by all those brethren, and by all others as far as he knew.
+
+And of the truth itself - Not only by men, who might possibly be deceived in the estimate of character, but by fact. It was not merely a reputation founded on what “appeared” in his conduct, but in truth and reality. His deportment, his life, his deeds of benevolence, all concurred with the testimony which was borne by men to the excellency of his character. There is, perhaps, particular reference here to his kind and hospitable treatment of those brethren.
+
+Yea, and we also bear record - John himself had personally known him. He had evidently visited the place where he resided on some former occasion, and could now add his own testimony, which no one would call in question, to his excellent character.
+
+And ye know that our record is true - This is in the manner of John, who always spoke of himself as having such character for truth that no one who knew him would call it in question. Every Christian should have such a character; every man might if he would. Compare the notes at Joh 19:35; Joh 21:24.
+
+## v12 :: clarke
+Verse 12. Demetrius hath good report] Perhaps another member of the Church where Caius was; or he might have been one of those whom the apostle recommends to Caius; or, possibly, the bearer of this letter from John to Caius. He seems to have been an excellent person: all testified of his righteousness; the truth - Christianity, itself bore testimony to him; and the apostles themselves added theirs also.
+
+## v12 :: trapp
+12 Demetrius hath good report of all men, and of the truth itself: yea, and we also bear record; and ye know that our record is true.
+
+Ver. 12. Of all men] Of all good men; for God reckons of men according to their goodness. As a good name only is a name, Ecclesiastes 7:1, and a good wife only a wife, Proverbs 8:22.
+
+And of the truth itself] That is enough. Doth the truth report well of a man? then he needs not care what the world can say.
+
+And ye know that our record is true] This is one of John the Evangelist’s praises, John 21:24, and may confirm that he was the author of this and the two former Epistles. For this truth, we may better say of him than Sophronius doth of John Chrysostom, Nunquam eum mentitum fuisse, that he never told lie; and that he was eximium orbis terrarum luminare, as Theodoret styles him.
+
+Yea, and we also] Which we do not use to do without special caution. It is a fault to be too forward to testify of any.
+
+## v12 :: wesley
+And from the truth itself - That is, what they testify is the very truth. Yea, we also bear testimony - I and they that are with me.
+
 ## v13 :: burkitt
 Thus our apostle concludes his epistle with an apology for the brevity of it, hoping in a short time to see him, and to speak face to face unto him; he concludes with his apostolic valediction, Peace be to thee; unto which adding the brethren's salutations, it teaches us, that kind remembrances and greetings are suitable to Christian friendship: Our friends salute thee. Greet the friends by name.
 
@@ -243,6 +730,24 @@ but I will not with ink and pen write unto thee; suggesting he should take anoth
 
 ## v13 :: jfb
 I will not--rather as Greek, "I wish not . . . to write" more.
+
+## v13 :: poole
+Having much more to say, as 2Jo 1:12, he resolved on a more immediate, grateful, and effectual way of imparting and even impressing his sense, as the term, writing, is used in a greater latitude, Pro 3:3, and elsewhere.
+
+## v13 :: barnes
+I had many things to write ... - This Epistle closes, as the second does, with a statement that he had many things to say, but that he preferred waiting until he should see him rather than put them on paper. Perhaps there were some things which he wished to say which he would not like to have exposed to the possibility of being seen by the public eye.
+
+But I will not with ink and pen ... - Notes at 2Jo 1:12.
+
+## v13 :: clarke
+Verse 13. I had many things to write] That is, I have many things that I might write; but having the hope of seeing thee shortly, I will not commit them to paper. Ink and pen are here mentioned; paper and ink in the preceding epistle.
+
+## v13 :: trapp
+13 I had many things to write, but I will not with ink and pen write unto thee:
+
+Ver. 13. I will not with ink] In vain is the word written in books, unless it be also written in our hearts, Jeremiah 31:33.
+
+With paper] Which was of old made of a certain plant of Nile called Papyrus, but now it is made of rags, miro ingenio, et utili rebus mortalium, to the great benefit of mankind. (Aretius.)
 
 ## v14 :: gill
 But I trust I shall shortly see thee,.... Either at Ephesus, where John was, or rather at the place where Gaius lived, see 3 John 1:10;
@@ -265,3 +770,82 @@ friends--a title seldom used in the New Testament, as it is absorbed in the high
 by name--not less than if their names were written [BENGEL].
 
 Next: Jude Introduction
+
+## v14 :: poole
+Speak face to face; otoma prov stoma, viz. by oral conference, which he hoped ere long to have opportunity for. He concludes with the usual Christian salutations.
+
+## v14 :: barnes
+But I trust I shall shortly see thee ... - Notes at 2Jo 1:12.
+
+Our friends salute thee - That is, your friends and mine. This would seem rather to refer to private friends of John and Gaius than to Christians as such. They had, doubtless, their warm personal friends in both places.
+
+Greet the friends by name - That is, each one individually. He remembered them as individuals, but did not deem it proper to specify them.
+
+Practical Remarks On 3 John
+
+(1) It is proper to desire for our friends all temporal good; to wish their happiness in every respect, 3Jo 1:2. The welfare of the soul is indeed the great object, and the first desire in regard to a friend should be that his salvation may be secured; but in connection with that we may properly wish them health of body, and success in their lawful undertakings. It is not common that in their spiritual interests they are so much more prosperous than they are in other respects, that we can make that the standard of our wishes in regard to them, but it sometimes does occur, as in the case of Gaius. In such cases we may indeed rejoice with a friend, and feel that all will be well with him. But in how few cases, even among professed Christians, can we (with propriety) make the prosperity of the soul the standard by which to measure the happiness which we desire for them in other respects! Doddridge says, “What a curse would this bring upon many to wish that they might prosper even as their souls prospered!” Of how much property would they at once be deprived; how embarrassed would be their affairs; how pale, and wan, and sickly would they be, if they should be in all respects as they are in their spiritual interests!
+
+(2) It is an unspeakable pleasure to a Christian to learn that his friends are living and acting as becomes sincere Christians; that they love what is true, and abound in the duties of hospitality charity, and benevolence, 3Jo 1:3-6. When a friend learns this of a distant friend; when a pastor learns this of his people from whom be may be for a time separated; when those who have been instrumental in converting others learn this of their spiritual children; when a parent learns it of a son or daughter separated from him; when a teacher learns it of those who were formerly under his care, there is no joy that goes more directly to the heart than this - nothing that fills the soul with more true thankfulness and peace.
+
+(3) It is the duty and the privilege of those who love the cause of religion to go and preach the gospel to those who are destitute, expecting to receive nothing from them, and doing it as a work of pure benevolence, 3Jo 1:7. The missionary spirit existed early in the Christian church, and indeed may be regarded as the “prevailing” spirit in those times. It has always been the prevailing spirit when religion has flourished in the church. At such times there have been many who were willing to leave their own quiet homes, and the religious privileges connected with a well-organized church, and to break away from the ties which bind to country and kindred, and to go among a distant people to publish salvation. In this cause, and with this spirit, the apostles spent their lives. In this cause, the “brethren” referred to by John went forth to labor. In this cause, thousands have labored in former times, and to the fact that they were “willing” to do it is to be traced all the happy influence of religion in the world. Our own religious privileges now we owe to the fact that in former times there were those who were willing to “go forth taking nothing of the Gentiles,” devoting themselves, without hope of reward or fame, to the business of making known the name of the Saviour in what were then the dark places of the earth. The same principle is acted on now in Christian missions, and with the same propriety; and as we in Christian lands owe the blessings which we enjoy to the fact that in former times there were those who were willing thus to go forth, so it will be true that the richest blessings which are to descend upon India, and Africa, and the islands of the sea, will be traced in future times to the fact that there are in our age those who are willing to follow the example of the apostles in going forth to do good to a dying world.
+
+(4) It is our duty to contribute to the support of those who thus go among the pagan, and to help them in every way in which we can promote the object which they have in view. So John felt it to be the duty of the church in regard to those who went forth in his time; and so, when the church, under the influence of Diotrephes, had refused to do it, he commended Gaius for performing that duty, 3Jo 1:6, 3Jo 1:8. Now, as then, from the nature of the case, missionaries to the pagan must go “taking nothing” of those among whom they labor, and expecting that, for a long time at least, they will do nothing for their support. They go as strangers. They go to those who do not believe the truth of the gospel; who are attached to their own superstitions; who contribute largely to the support of their own temples, and altars, and priesthood; who are, as yet, incapable of appreciating the value of a purer religion; who have no desire for it, and who are disposed to reject it. In many cases, the pagan to whom the missionary goes are miserably poor, and it is only this religion, which as yet they are not disposed to receive, that can elevate them to habits of industry, and furnish them with the means of supporting religious teachers from abroad. Under these circumstances, no duty is more obvious than that of contributing to the support of those who go to such places as Christian missionaries. If the churches value the gospel enough to send their brethren among the pagan to propagate it. they should value it enough to minister to their needs while there; if they regard it as the duty of any of their number to leave their comfortable homes in a Christian land in order to preach to the pagan, they should feel that those who go make far greater sacrifices than those who contribute to their support. they give up all; we give only the small sum, not diminishing our own comforts, which is necessary to sustain them.
+
+(5) For the same reason it is our duty to contribute to the support of missionaries in the destitute places of our own land, 3Jo 1:8. They often go among a people who are as destitute, and who will as little appreciate the gospel, and who are as much prejudiced against it, and who are as poor, as the pagan. They are as likely to be charged with being actuated by mercenary motives, if they ask for support, as missionaries among the pagan are. They often go among people as little able and disposed to build churches and school-houses as the pagan are. Nothing is more obvious, therefore, than that those who have the gospel, and who have learned to prize and value it in some measure is it should be, should contribute to the support of those who go to convey its blessings to others, until those to whom they go shall so learn to prize it as to be able and willing to maintain it. That, under a faithful ministry, and with the Divine blessing, will not be long; always for the gospel, when it secures a hold in a community, makes men feel that it confers infinitely more blessings than it takes away, and that, even in a pecuniary point of view, it contributes more by far than it takes. What community is more prospered, or is more rich in all that promotes the temporal welfare of man, than that where the gospel has the most decided influence?
+
+(6) We may see from this Epistle that churches “ought” to be united in promoting the cause of religion, 3Jo 1:8-9. They should regard it as a common cause in which one has as much concern as another, and where each should feel it a privilege to cooperate with his brethren. One church, in proportion to its ability, has as much interest in the spread of Christianity as another, and should feel that it has much responsibility in doing it. Between different churches there should be that measure of confidence and love that they will deem it a privilege to help each other in the common cause, and that one shall be ready to further the benevolent designs undertaken by another. In every Christian land, and among the people of every Christian denomination, missionaries of the gospel should find friends who will be willing to cooperate with them in advancing the common cause, and who, though they may bear a different name, and may speak a different language, should cheerfully lend their aid in spreading the common Christianity.
+
+(7) We may see, from this Epistle, the evil of having one troublesome man in the church, 3Jo 1:10. Such a man, by his talents, his address, his superior learning, his wealth, or by his arrogance, pride, and self-confidence, may control a church, and effectually hinder its promoting the work of religion. The church referred to by the apostle would have done its duty well enough, if it had not been for one ambitious and worldly man. No one can properly estimate the evil which one such man can do, nor the calamity which comes upon a church when such a man places himself at its head. As a man of wealth, of talents, and of learning, may do great good, if his heart is right, so may a man similarly endowed do proportionate evil if his heart is wicked. Yet how often has the spirit which actuated Diotrephes prevailed in the church! There is nothing that confers so much power on men as the control in religious matters; and hence, in all ages, proud and ambitious men have sought dominion over the conscience, and have sought to bring the sentiments of people on religion to subjection to their will.
+
+(8) There may be circumstances where it is proper - where it is a duty - to receive those who have been cast out of the church, 3Jo 1:8. The decisions of a church, under some proud and ambitious partisan leader, are often eminently unjust and harsh. The most modest, humble, devoted, and zealous men, under a charge of heresy, or of some slight aberration from the formulas of doctrine, may be cast out as unworthy to be recognized as ministers of the gospel, or even as unworthy to have a place at the table of the Lord. Some of the best men on earth have been thus disowned by the church; and it is no certain evidence against a man when he is denounced as a heretic, or disowned as a member, by those who bear the Christian name. If we are satisfied that a man is a Christian, we should receive him as such, however he may be regarded by others; nor should we hesitate to help him forward in his Christian course, or in any way to assist him to do good.
+
+(9) Finally, let us learn from the examples commended in this brief Epistle, to do good. Let us follow the example of Gaius - the hospitable Christian; the large-hearted philanthropist; the friend of the stranger; the helper of those who were engaged in the cause of the Lord - a man who opened his heart and his house to welcome them when driven out and disowned by others. Let us imitate Demetrius, in obtaining a good report of those who know us; in so living that, if the aged apostle John were still on earth, we might be worthy of his commendation, and more than all, of the approbation of that gracious Saviour before whom these good men have long since gone, and in whose presence we also must soon appear.
+
+## v14 :: clarke
+Verse 14. Peace be to thee.] Mayest thou possess every requisite good, both of a spiritual and temporal kind.
+
+Our friends salute thee.] Desire to be affectionately remembered to thee. Greet the friends by name - remember me to all those with whom I am acquainted, as if I had specified them by name. This is a proof to me that this epistle was not sent to Corinth, where it is not likely John ever was; and where it is not likely he had any particular acquaintances, unless we could suppose he had seen some of them when he was an exile in Patmos, an island in the AEgean Sea.
+
+For other particulars concerning John, the reader is requested to refer to the preface to his gospel.
+
+Instead of φιλοι and φιλους, friends, the Codex Alexandrinus and several others read αδελφοι and αδελφους, brethren. The former (friends) is a very singular appellation, and nowhere else found in Scripture; the latter is of frequent occurrence.
+
+Subscriptions in the VERSIONS: -
+
+In the ancient SYRIAC. - Nothing.
+
+The Third Epistle of John the apostle is ended. - SYRIAC Philoxenian.
+
+AETHIOPIC. - Nothing.
+
+VULGATE. - Nothing.
+
+The end of the epistles of the pure Apostle and Evangelist John. - ARABIC.
+
+The Third Epistle of St. John the apostle is ended. - Latin text of the COMPLUTENSIAN.
+
+The end of the Third catholic Epistle of St John. - DITTO, Greek text.
+
+Subscriptions in the Manuscripts: -
+
+The third of John. - CODD. ALEX. and VATICAN.
+
+The Third catholic Epistle of John the evangelist and divine.
+
+The third of John to Caius concerning Demetrius, of whom he witnesses the most excellent things.
+
+I have already shown in the preface to those epistles termed catholic, that the word καθολικος is not to be taken here, and elsewhere in these epistles, as signifying universal, but canonical; for it would be absurd to call an epistle universal that was written to a private individual.
+
+We seldom hear this epistle quoted but in the reproof of lordly tyrants, or prating troublesome fellows in the Church. And yet the epistle contains many excellent sentiments, which, if judiciously handled, might be very useful to the Church of God. But it has been the lot both of the minor prophets and the minor epistles to be generally neglected; for with many readers bulk is every thing; and, no magnitude no goodness.
+
+This and the preceding epistle both read over in reference to a new edition, Jan. 3rd, 1832. - A. C.
+
+## v14 :: trapp
+14 But I trust I shall shortly see thee, and we shall speak face to face. Peace be to thee. Our friends salute thee. Greet the friends by name.
+
+Ver. 14. But I trust] He could promise nothing peremptorily, but submits to God. {See Trapp on "James 4:15"}
+
+Face to face] As iron whets iron, so doth the face of a man his friend.
+
+## v14 :: wesley
+Salute the friends by name - That is, in the same manner as if I had named them one by one. The word friend does not often occur in the New Testament, being swallowed up in the more endearing one of brother.

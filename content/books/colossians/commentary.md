@@ -34,6 +34,140 @@ Before advancing to the consideration of these verses, we must deal with one or 
 
 Perhaps too much has been made of late years of geographical and topographical elucidations of Paul’s epistles. A knowledge of the place to which a
 
+## 1:1 :: poole
+Paul; he who of a persecutor was become a preacher, and that amongst the Gentiles laid aside his Hebrew name Saul and made use of this, which was more familiar amongst the Gentiles, viz. Paul, Act 13:2,3,9.
+
+An apostle of Jesus Christ by the will of God; one of those extraordinary persons immediately deputed by the special command of our Lord himself, with sovereign authority to preach the gospel, and establish his church, which is the highest charge God ever gave to men, Mat 10:2; Luk 6:13; 1Co 12:28; Gal 1:12; See Poole on "Eph 1:1". See Poole on "Eph 4:11".
+
+And Timotheus our brother; he joins Timothy, as elsewhere Sosthenes, 1Co 1:1, by the title of
+
+brother, as being of the same faith, labouring in one and the same work, which might be more for their satisfaction.
+
+## 1:1 :: barnes
+Paul, an apostle of Jesus Christ - See the notes. at Rom 1:1
+
+By the will of God - Notes, 1Co 1:1.
+
+And Timotheus our brother - On the question as to why Paul associated others with him in his epistles, see the notes at 1Co 1:1. There was a particular reason why Timothy should be associated with him in writing this Epistle. He was a native of the region where the church was situated Act 16:1-3, and had been with Paul when be preached there, and was doubtless well known to the church there; Act 16:6. It is evident, however, from the manner in which Paul mentions him here, that he did not regard him as “an apostle,” and did not wish the church at Colosse to consider him as such. It is not “Paul and Timothy, apostles of Jesus Christ,” but “Paul, an apostle of Jesus Christ, and Timothy our brother.” Paul is careful never to apply the term “apostle” to Timothy; Phi 1:1. “Paul and Timotheus, the servants of Jesus Christ;” compare 1Th 1:1; 2Th 1:1. If he had regarded Timothy as an apostle, or as having apostolic authority, it is not easy to conceive why he should not have referred to him as such in these letters to the churches. Could he have failed to see that the manner in which he referred to him was adapted to produce a very important difference in file estimate in which he and Timothy would be held by the Colossians?
+
+## 1:1 :: clarke
+THE EPISTLE OF PAUL THE APOSTLE TO THE COLOSSIANS.
+
+Chronological Notes relative to this Epistle.
+
+Usherian year of the world, 4066.
+
+-Alexandrian era of the world, 5564.
+
+-Antiochian era of the world, 5554.
+
+-Constantinopolitan era of the world, 5570.
+
+-Year of the Eusebian epocha of the Creation, 4290.
+
+-Year of the Julian period, 4772.
+
+-Year of the minor Jewish era of the world, 3822.
+
+-Year of the Greater Rabbinical era of the world, 4421.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2410.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3164.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1002.
+
+-Year of the Nabonassarean era, 809.
+
+-Year of the era of the Seleucidae, 374.
+
+-Year of the Spanish era, 100.
+
+-Year of the Actiac or Actian era, 93.
+
+-Year from the birth of Christ, 66.
+
+-Year of the vulgar era of Christ's nativity, 62.
+
+-Year from the building of Rome, according to Varro, 814.
+
+-Year of the CCXth Olympiad, 2.
+
+-Jesus, high priest of the Jews.
+
+-Common Golden Number, 6.
+
+-Jewish Golden Number, 3.
+
+-Year of the Solar Cycle, 15.
+
+-Dominical Letter, C.
+
+-Jewish Passover, April 10th.
+
+-Easter Sunday, April 11th.
+
+-Epact, or the moon's age on the 22d of March, or the Xth of the Calends of April, 25.
+
+-Year of the reign of Nero Caesar, the sixth emperor of the Romans, 9.
+
+-In the first year of Albinus, governor of the Jews.
+
+-Year of Vologesus, king of the Parthians, 12.
+
+-Year of Domitius Corbulo, governor of Syria, 3.
+
+-Roman Consuls, P. Marius Celsus, and L. Asinius Gallus, from Jan. 1st to July 1st; and L. Annaeus Seneca, the philosopher, and Trebellius Maximus, for the remainder of the year.
+
+CHAPTER I.
+
+The salutation of Paul and Timothy to the Church at Colosse,
+
+1, 2.
+
+They give thanks to God for the good estate of that Church, and
+
+the wonderful progress of the Gospel in every place, 3-6;
+
+having received particulars of their state from Epaphroditus,
+
+which not only excited their gratitude, but led them to pray to
+
+God that they might walk worthy of the Gospel; and they give
+
+thanks to Him who had made them meet for an inheritance among
+
+the saints in light, 7-12.
+
+This state is described as a deliverance from the power of
+
+darkness, and being brought into the kingdom of God's dear Son,
+
+13, 14.
+
+The glorious character of Jesus Christ, and what He has done for
+
+mankind, 15-20.
+
+The salvation which the Colossians had received, and of which
+
+the apostle had been the minister and dispenser, 21-26.
+
+The sum and substance of the apostle's preaching, and the manner
+
+in which he executed his ministry, 27-29.
+
+NOTES ON CHAP. I.
+
+Verse 1. Paul, an apostle - by the will of God] As the word αποστολος, apostle, signifies one sent, an envoy or messenger, any person or persons may be the senders: but the word is particularly restrained to the messengers of the everlasting Gospel, sent immediately from God himself; and this is what St. Paul particularly remarks here when he calls himself an apostle by the will of God; signifying that he had derived his commission from an express volition or purpose of the Almighty.
+
+And Timotheus] Though Timothy is here joined in the salutation, yet he has never been understood as having any part in composing this epistle. He has been considered as the amanuensis or scribe of the apostle.
+
+## 1:1 :: trapp
+1 Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother,
+
+Ver. 1. Paul an apostle, &c.] This golden Epistle is an epitome, as it were, of that other to the Ephesians; like as that he writeth to the Galatians is an abstract of that other to the Romans.
+
 ## 1:2 :: geneva
 (b) Colosse is situated in Phrygia, not far from Hierapolis and Laodicea, on that side that faces toward Lycia and Pamphylia.
 
@@ -48,6 +182,35 @@ grace be unto you, and peace from God our Father, and the Lord Jesus Christ. Thi
 Colosse--written in the oldest manuscripts, "Colasse." As "saints" implies union with God, so "the faithful brethren" union with Christian men [BENGEL].
 
 and the Lord Jesus Christ--supported by some oldest manuscripts omitted by others of equal antiquity.
+
+## 1:2 :: poole
+To the saints: See Poole on "Phi 1:1".
+
+And faithful brethren in Christ: See Poole on "Phi 4:21".
+
+Which are at Colosse: see the Argument: (See Poole on "Col 1:1".)
+
+Grace be unto you, and peace, from God our Father and the Lord Jesus Christ: See Poole on "Eph 1:2", and See Poole on "Phi 1:2".
+
+## 1:2 :: barnes
+Grace be unto you - See the notes at Rom 1:7.
+
+## 1:2 :: clarke
+Verse 2. To the saints] Those who professed Christianity. See Clarke on Eph 1:1.
+
+Which are at Colosse] Instead of εν κολοσσαις, at Colosse, or among the Colossians, ABC, and many other excellent MSS., with both the Syriac, Coptic, Slavonic, Origen, Gregory Nyssen, Amphilochus, Theodoret, Damascenus, Theophylact, and others, read εν κολασσαις in Colassa, or among the Colassians; and this is most probably the true reading. That this city perished by an earthquake, a short time after the date of this epistle, we have the testimony of Eusebius. That which at present is supposed to occupy the site of this ancient city is called Konos. For other particulars see the preface to this epistle. See Clarke on Col 1:1
+
+Grace be unto you] See Clarke on Ro 1:7.
+
+And the Lord Jesus Christ.] This clause is omitted by many MSS., several versions, and some of the fathers. Griesbach has left it out of the text, not, in my opinion, on sufficient evidence.
+
+## 1:2 :: trapp
+2 To the saints and faithful brethren in Christ which are at Colosse: Grace be unto you, and peace, from God our Father and the Lord Jesus Christ.
+
+Ver. 2. Which are at Colosse] A city in Phrygia, swallowed up by an earthquake not long after this Epistle was written. God’s judgments are sometimes secret, but ever just. It may be that these Colossians, being led away with the error of these false teachers (who sought to entangle them with many pharisaical observations and philosophical speculations, Colossians 2:16-23), had fallen from their own stedfastness, 2 Peter 2:17, had suffered a heartquake, being shaken in mind, 2 Thessalonians 2:2, and were sucked in by the whirlpool of divers and strange doctrines, μη περιφερεσθε, Hebrews 13:9. I affirm nothing, but God sometimes speaks from heaven against heretics: as he did against Arius, Nestorius, Stephen Langton, Stephen Gardiner, Arminius (who craftily revived the Pelagian heresy), all which died miserably; that I speak not of those two monsters in New England brought forth by Mistress Hutchinson and Mistress Dyer, and the fearful end that the former of these two women came to, being burnt with her family by the savages of that country. Aliorum perditio tua sit cautio. Christ will have all the Churches know, Revelation 2:23, that he is jealous of his glory, and will revenge the quarrel of his covenant. Those primitive Churches sinned away their light, and are therefore now given up to darkness. Infatuati seducebantur, et seducti iudicabantur, saith Austin; that is, being infatuated, they were seduced; and being seduced, they were justly punished. (Melancth.) They were first overspread with Arianism, and therefore now with Mahometism, which is nothing else but Arii stercus, the odour of Arius, as one rightly calleth it.
+
+## 1:2 :: wesley
+The saints - This word expresses their union with God. And brethren - This, their union with their fellow - Christians.
 
 ## 1:3 :: calvin
 3. We give thanks to God. He praises the faith and love of the Colossians, that it may encourage them the more to alacrity and constancy of perseverance. Farther, by shewing that he has a persuasion of this kind respecting them, he procures their friendly regards, that they may be the more favourably inclined and teachable for receiving his doctrine. We must always take notice that he makes use of thanksgiving in place of congratulation, by which he teaches us, that in all our joys we must readily call to remembrance the goodness of God, inasmuch as everything that is pleasant and agreeable to us is a kindness conferred by him. Besides, he admonishes us, by his example, to acknowledge with gratitude not merely those things which the Lord confers upon us, but also those things which he confers upon others. But for what things does he give thanks to the Lord? For the faith and love of the Colossians. He acknowledges, therefore, that both are conferred by God: otherwise the gratitude were pretended. And what have we otherwise than through his liberality? If, however, even the smallest favors come to us from that source, how much more ought this same acknowledgment to be made in reference to those two gifts, in which the entire sum of our excellence consists? To the God and Father. Understand the expression thus — To God who is the Father of Christ. For it is not lawful for us to acknowledge any other God than him who has manifested himself to us in his Son. And this is the only key for opening the door to us, if we are desirous to have access to the true God. For on this account, also, is he a Father to us, because he has embraced us in his only begotten Son, and in him also sets forth his paternal favor for our contemplation. Always for you, Some explain it thus — We give thanks to God always for you, that is, continually. Others explain it to mean — Praying always for you. It may also be interpreted in this way, “Whenever we pray for you, we at the same time give thanks to God;” and this is the simple meaning, “We give thanks to God, and we at the same time pray.” By this he intimates, that the condition of believers is never in this world perfect, so as not to have, invariably, something wanting. For even the man who has begun admirably well, may fall short in a hundred instances every day; and we must ever be making progress while we are as yet on the way. Let us therefore bear in mind that we must rejoice in the favors that we have already received, and give thanks to God for them in such a manner, as to seek at the same time from him perseverance and advancement.
@@ -95,6 +258,29 @@ and the Father--So some of the oldest manuscripts read. But others better omit t
 
 praying always for you--with thanksgiving (Phi 4:6). See Col 1:4.
 
+## 1:3 :: poole
+We give thanks to God: See Poole on "Phi 1:3". He doth here take in Timothy and others, in acknowledging of God’s grace to them, which might express his great good-will to them.
+
+And the Father of our Lord Jesus Christ; describing God, to whom they render thanks both absolutely and relatively, as the Father of Jesus Christ, according to both natures: See Poole on "2Co 1:3", and See Poole on "Eph 1:3".
+
+Praying always for you; always when they did address themselves to God by prayer making mention of them, as he also wrote to the Philippians: See Poole on "Phi 1:3,4".
+
+## 1:3 :: barnes
+We give thanks to God - See the notes at the parallel place in Eph 1:15-16.
+
+Praying always for you - See the Rom 1:9, note; Eph 1:16, note; compare 1Th 1:2.
+
+## 1:3 :: clarke
+Verse 3. We give thanks to God] Who is the author of all good; and from whom the grace, which has produced your conversion, has sprung by his mission of Christ Jesus. See the note on Eph 1:15; Eph 1:16.
+
+## 1:3 :: trapp
+3 We give thanks to God and the Father of our Lord Jesus Christ, praying always for you,
+
+Ver. 3. We give thanks-praying, &c.] Prayer and thanks (saith one) are like the double motion of the lungs; the air that is sucked in by prayer is breathed out again by thanks.
+
+## 1:3 :: wesley
+We give thanks - There is a near resemblance between this epistle, and those to the Ephesians and Philippians.
+
 ## 1:4 :: calvin
 4. Having heard of your faith. This was a means of stirring up his love towards them, and his concern for their welfare, when he heard it that they were distinguished by faith and love. And, unquestionably, gifts of God that are so excellent ought to have such an effect upon us as to stir us up to love them wherever they appear. He uses the expression, faith in Christ, that we may always bear in mind that Christ is the proper object of faith. He employs the expression, love towards the saints, not with the view of excluding others, but because, in proportion as any one is joined to us in God, we ought to embrace him the more closely with special affection. True love, therefore, will extend to mankind universally, because they all are our flesh, and created in the image of God, (Genesis 9:6;) but in respect of degrees, it will begin with those who are of the household of faith. (Galatians 6:10.)
 
@@ -107,6 +293,22 @@ And of love which ye have to all the saints; this is another thing for which tha
 Since we heard--literally, "Having heard." The language implies that he had only heard of, and not seen, them (Col 2:1). Compare Rom 1:8, where like language is used of a Church which he had not at the time visited.
 
 love . . . to all--the absent, as well as those present [BENGEL].
+
+## 1:4 :: poole
+He instanceth in principal graces, as the matter of his thanksgiving, beginning with faith, described and differenced from the special object of it, Christ Jesus, implying not a bare knowledge or assent, but a trust in him alone for salvation; so Rom 1:8. Understanding this saving grace with the consequent was wrought in them, as he heard it was in the Ephesians, and Philemon, it, was a cogent motive to engage them in solemn thankfulness to God: see on Eph 1:15, compared with Phm 1:5. He joins love, or charity, to all the saints, with faith to our Saviour, because they are in effect inseparable, there being no real embracing of Christ without loving of him, and all his members for his sake, Gal 5:6; 2Ti 1:13; not as if believers were not to show love or charity to others, who are of the same nature, and so bear the image of God, for this Christ requires of them, Mat 5:44,45; but by how much the nearer any are brought to God by sanctification, by so much the more a special love is to be showed to them, as fellow citizens, of the household of God, and the hosehold of faith, Rom 15:26, with Gal 6:10; Eph 2:19.
+
+## 1:4 :: barnes
+Since we heard of your faith in Christ Jesus - To wit, by Epaphras, who had informed Paul of the steadfastness of their faith and love; Col 1:7-8. This does not prove that Paul had never been at Colossae, or that he did not establish the church there, for he uses a similar expression respecting the church at Ephesus Eph 1:15, of which he was undoubtedly the founder. The meaning is, that he had heard of their faith at that time, or of their perseverance in faith and love.
+
+Which ye have to all the saints - In what way they had manifested this is not known. It would seem that Paul had been informed that this was a character of their piety, that they had remarkable love for all who bore the Christian name. Nothing could be more acceptable information respecting them to one who himself so ardently loved the church; and nothing could have furnished better evidence that they were influenced by the true spirit of religion; compare 1Jo 3:14.
+
+## 1:4 :: clarke
+Verse 4. Since we heard of your faith] This is very similar to Eph 1:15. And it is certain that the apostle seems to have considered the Church at Ephesus, and that at Colassa to have been nearly in the same state, as the two epistles are very similar in their doctrine and phraseology.
+
+## 1:4 :: trapp
+4 Since we heard of your faith in Christ Jesus, and of the love which ye have to all the saints,
+
+Ver. 4. And of the love, &c.] Faith in Christ Jesus maketh love to all the saints. Therefore they go commonly coupled in Paul’s Epistles. And therefore when the disciples heard how often they must forgive an offending brother, "Lord, increase our faith," say they, Luke 17:5. {See Trapp on "Luke 17:5"}
 
 ## 1:5 :: calvin
 5. For the hope which is laid up for you in heaven. For the hope of eternal life will never be inactive in us, so as not to produce love in us. For it is of necessity, that the man who is fully persuaded that a treasure of life is laid up for him in heaven will aspire thither, looking down upon this world. Meditation, however, upon the heavenly life stirs up our affections both to the worship of God, and to exercises of love. The Sophists pervert this passage for the purpose of extolling the merits of works, as if the hope of salvation depended on works. The reasoning, however, is futile. For it does not follow, that because hope stimulates us to aim at upright living, it is therefore founded upon works, inasmuch as nothing is more efficacious for this purpose than God’s unmerited goodness, which utterly overthrows all confidence in works. There is, however, an instance of metonymy in the use of the term hope, as it is taken for the thing hoped for. For the hope that is in our hearts is the glory which we hope for in heaven. At the same time, when he says, that there is a hope that is laid up for us in heaven, he means, that believers ought to feel assured as to the promise of eternal felicity, equally as though they had already a treasure laid up in a particular place. Of which ye heard before. As eternal salvation is a thing that surpasses the comprehension of our understanding, he therefore adds, that the assurance of it had been brought to the Colossians by means of the gospel; and at the same time he says in the outset, that he is not to bring forward anything new, but that he has merely in view to confirm them in the doctrine which they had previously received. Erasmus has rendered — it the true word of the gospel. I am also well aware that, according to the Hebrew idiom, the genitive is often made use of by Paul in place of an epithet; but the words of Paul here are more emphatic. For he calls the gospel, καψ ἐξοχήν, (by way of eminence,) the word of truth, with the view of putting honor upon it, that they may more steadfastly and firmly adhere to the revelation which they have derived from that source. Thus the term gospel is introduced by way of apposition
@@ -133,6 +335,26 @@ whereof ye heard before--namely, at the time when it was preached to you.
 
 in the word, &c.--That "hope" formed part of "the word of the truth of the Gospel" (compare Eph 1:13), that is, part of the Gospel truth preached unto you.
 
+## 1:5 :: poole
+For the hope which is laid up for you in heaven: hope here, in this description of it, seems chiefly by a metonymy to be put for the glorious eternal salvation hoped for, Rom 8:24; Eph 1:18 which may also include that lively grace whereby we lay hold of eternal life contained in the promise, Tit 1:2. This indeed is set before believers here to encourage them to fly unto Christ for refuge, Heb 6:18, and reserved in heaven for them, 1Pe 1:4; which may well quicken in Christian love all the members of Christ in every condition; yet not with a mercenary of affection, 2Co 5:14, as if any by offices of Christian love to brethren could merit what is laid up for those who exercise faith, love, and hope, but that God of his mere grace and undeserved love is pleased to reward such as diligently seek him, and thereby gives an exact evidence of his admirable liberality, Heb 11:6, which will abundantly weigh down those light afflictions they sustain here, 2Co 4:17.
+
+Whereof ye heard before in the word of the truth of the gospel; hereupon he puts them in mind of the means whereby they attained to this good hope when they first embraced the gospel, viz. by hearing, Rom 10:14, the word of truth, eminently, 2Co 6:7; Eph 1:13; not only because it is the word of Jesus Christ, who is the truth, and the life, Joh 14:6, but because the gospel (which is here put appositively) is the most excellent of all truths, surpassing all in philosophy, and the law, Joh 1:17.
+
+## 1:5 :: barnes
+For the hope which is laid up for you in heaven - That is, “I give thanks that there is such a hope laid up for you.” The evidence which he had that this hope was theirs, was founded on the faith and love to the saints which he heard they had evinced. He fully believed that where there was such faith and love, there was a well-founded hope of heaven. The word “hope” here is used, as it often is, for the thing hoped for. The object of hope - to wit, eternal happiness, was reserved for them in heaven.
+
+Whereof ye heard before - When the gospel was first preached to you. You were told of the blessed rewards of a life of faith, in heaven.
+
+In the word of the truth of the gospel - In the true word of the gospel.
+
+## 1:5 :: trapp
+5 For the hope which is laid up for you in heaven, whereof ye heard before in the word of the truth of the gospel;
+
+Ver. 5. For the hope] It is hope (saith an interpreter here) that plucks up the heart of a man to a constant desire of union by faith with God and of communion by love with man. But by "hope" is here meant the "object of hope."
+
+## 1:5 :: wesley
+Ye heard before - I wrote to you. In the word of truth, of the gospel - The true gospel preached to you.
+
 ## 1:6 :: calvin
 6 As also in all the world it brings forth fruit. This has a tendency both to confirm and to comfort the pious — to see the effect of the gospel far and wide in gathering many to Christ. The faith of it does not, it is true, depend on its success, as though we should believe it on the ground that many believe it. Though the whole world should fail, though heaven itself should fall, the conscience of a pious man must not waver, because God, on whom it is founded, does nevertheless remain true. This, however, does not hinder our faith from being confirmed, whenever it perceives God’s excellence, which undoubtedly shews itself with more power in proportion to the number of persons that are gained over to Christ. In addition to this, in the multitude of the believers at that time there was beheld an accomplishment of the many predictions which extend the reign of Christ from the East to the West. Is it a trivial or common aid to faith, to see accomplished before our eyes what the Prophets long since predicted as to the extending of the kingdom of Christ through all countries of the world? What I speak of, there is no believer that does not experience in himself. Paul accordingly had it in view to encourage the Colossians the more by this statement, that, by seeing in various places the fruit and progress of the gospel, they might embrace it with more eager zeal. Αὐξανόμενον, which I have rendered propagatur, (is propagated,) does not occur in some copies; but, from its suiting better with the context, I did not choose to omit it. It also appears front the commentaries of the ancients that this reading was always the more generally received. Since the day ye heard it, and knew the grace. Here he praises them on account of their docility, inasmuch as they immediately embraced sound doctrine; and he praises them on account of their constancy, inasmuch as they persevered in it. It is also with propriety that the faith of the gospel is called the knowledge of God’s grace; for no one has ever tasted of the gospel but the man that knew himself to be reconciled to God, and took hold of the salvation that is held forth in Christ. In truth means truly and without pretense; for as he had previously declared that the gospel is undoubted truth, so he now adds, that it had been purely administered by them, and that by Epaphras. For while all boast that they preach the gospel, and yet at the same time there are many evil workers, (Philippians 3:2,) through whose ignorance, or ambition, or avarice, its purity is adulterated, it is of great importance that faithful ministers should be distinguished from the less upright. For it is not enough to hold the term gospel, unless we know that this is the true gospel — what was preached by Paul and Epaphras. Hence Paul confirms the doctrine of Epaphras by giving it his approbation, that he may induce the Colossians to adhere to it, and may, by the same means, call them back from those profligates who endeavored to introduce strange doctrines. He at the same time dignifies Epaphras with a special distinction, that he may have more authority among them; and lastly, he presents him to the Colossians in an amiable aspect, by saying that he had borne testimony to him of their love. Paul everywhere makes it his particular aim, that he may, by his recommendation, render those who he knows serve Christ faithfully, very dear to the Churches; as, on the other hand, the ministers of Satan are wholly intent on alienating, by unfavourable representations, the minds of the simple from faithful pastors.
 
@@ -151,6 +373,49 @@ heard of it--rather, "heard it."
 and knew--rather, "came to know"; became fully experimentally acquainted with.
 
 the grace of God in truth--that is, in its truth, and with true knowledge [ALFORD].
+
+## 1:6 :: poole
+Which is come unto you, as it is in all the world; and passing the narrow bounds of Judea, unto all or most of the regions of the world, Col 1:23; Mat 24:14; Act 2:5; Rom 1:8; 10:18. So admirable was the progress of it east, west, north, and south, well nigh over the world as it was then known to the Greeks and Romans; whereupon the apostle might well write, Christ was
+
+believed on in the world, 1Ti 3:16; as Christ had said he was the light of the world, and, by a figure of part for the whole, would upon his death draw all men to him, Joh 12:32,46. Yet let not the Rhemists, or any other Romanist, think that the promulgation of the mysteries of the gospel then is any proof of the verity of the Romish religion in these latter ages, when by tyranny they impose for doctrines the traditions of men: they do not bring forth that genuine fruit which the Colossians did.
+
+And bringeth forth fruit; viz. becoming the gospel, (as the Philipplans did, Phi 1:27), and true repentance, Mat 3:8; 13:23; Joh 15:16; and real holiness, abiding in the hearts and lives of men, and effectually working in them that believe it, Isa 55:10 Act 5:14; Act 6:7; 12:24,16,17,20; 1Th 2:13; which the practical religion of the papists generally bears no proportion to, being contrary to that.
+
+As it doth also in you, since the day ye heard of it; which from the first receiving of the gospel, was found growing amongst the true converts at Colosse, though it should seem false teachers crept in to choke the good fruit with their tares.
+
+And knew the grace of God in truth; however, they who had real experience of the grace of God and the excellency of the knowledge of Christ, Psa 3:8, did hold, bringing forth fruit in old age, Psa 92:14.
+
+## 1:6 :: barnes
+Which is come unto you - It has not been confined to the Jews, or limited to the narrow country where it was first preached, but has been sent abroad to the Gentile world. The object of the apostle here seems to be, to excite in them a sense of gratitude that the gospel had been sent to them. It was owing entirely to the goodness of God in sending them the gospel, that they had this hope of eternal life.
+
+As it is in all the world - It is confined to no place or people, but is designed to be a universal religion. It offers the same blessedness in heaven to all; compare the notes at Col 1:23.
+
+And bringing forth fruit - The fruits of righteousness or good living; see the notes at 2Co 9:10. The meaning is, that the gospel was not without effect wherever it was preached. The same results were observable everywhere else as in Colossae, that it produced most salutary influences on the hearts and lives of those who received it. On the nature of the “fruits” of religion, see the notes at Gal 5:22-23.
+
+Since the day ye heard of it - It has constantly been producing these fruits since you first heard it preached.
+
+And knew the grace of God in truth - Since the time ye knew the true grace of God; since you became acquainted with the real benevolence which God has manifested in the gospel. The meaning is, that ever since they had heard the gospel it had been producing among them abundantly its appropriate fruit, and that the same thing had also characterized it wherever it had been dispensed.
+
+## 1:6 :: clarke
+Verse 6. Which is come unto you] The doctrine of the Gospel is represented as a traveller, whose object it is to visit the whole habitable earth; and, having commenced his journey in Judea, had proceeded through Syria and through different parts of Asia Minor, and had lately arrived at their city, every where proclaiming glad tidings of great joy to all people.
+
+As it is in all the world] So rapid is this traveller in his course, that he had already gone nearly through the whole of the countries under the Roman dominion; and will travel on till he has proclaimed his message to every people, and kindred, and nation, and tongue.
+
+In the beginning of the apostolic age, the word of the Lord had certainly free course, did run and was glorified. Since that time the population of the earth has increased greatly; and, to follow the metaphor, the traveller still continues in his great journey. It is, the glory of the present day that, by means of the British and Foreign Bible Society, Bibles are multiplied in all the languages of Europe; and by means of the Christian missionaries, Carey, Marshman, and Ward, whose zeal, constancy, and ability, have been rarely equalled, and perhaps never surpassed, the sacred writings have been, in the compass of a few years, translated into most of the written languages of India, in which they were not previously extant. In this labour they have been ably seconded by the Rev. Henry Martyn, one of the East India Company's chaplains, who was taken to his great reward just when he had completed a pure and accurate version of the New Testament into Persian. The Rev. R. Morrison, at Canton, has had the honour to present the whole of the New Testament, in Chinese, to the immense population of that greatest empire of the earth. May that dark people receive it, and walk in the light of the Lord! And, by means of the Wesleyan missionaries, the sacred writings have been printed and widely circulated in the Singhalese and Indo- Portuguese, through the whole of the island of Ceylon, and the pure word of the Gospel has been preached there, and also on the whole continent of India, to the conversion of multitudes. Let every reader pray that all these noble attempts may be crowned with unlimited success, till the earth is filled both with the knowledge and glory of the Lord. Talia secla currite! Amen.
+
+And bringeth forth fruit] Wherever the pure Gospel of Christ is preached, it is the seed of the kingdom, and must be fruitful in all those who receive it by faith, in simplicity of heart.
+
+After καρποφορουμενον, bringeth forth fruit, ABCD*EFG, many others, both the Syriac, Erpen's Arabic, the Coptic, Sahidic, AEthiopic, Armenian, Slavonic, Vulgate, and Itala, together with many of the fathers, add και αυξανομενον, and increaseth. It had not only brought forth fruit, but was multiplying its own kind; every fruit containing seed, and every seed producing thirty, sixty, or a hundredfold. This reading is very important, and is undoubtedly genuine.
+
+The grace of God in truth] Ye were fruitful, and went on increasing in the salvation of God, from the time that ye heard and acknowledged this doctrine to be of God, to spring from the grace or benevolence of God; and received it in truth, sincerely and uprightly, as his greatest gift to man.
+
+## 1:6 :: trapp
+6 Which is come unto you, as it is in all the world; and bringeth forth fruit, as it doth also in you, since the day ye heard of it, and knew the grace of God in truth:
+
+Ver. 6. As it is in all the world] Eusebius saith that the gospel spread at first through the world like a sunbeam, Αθροως οια τις ηλιου Βολη. The reformation begun by Luther in Germany went on abroad Christendom, as if he had been carried upon angels’ wings. That of the Church of England is such as former ages despaired of, the present admireth, and the future shall stand amazed at. It is that miracle, saith one, which we are in these times to look for. (Spec. Europ.)
+
+## 1:6 :: wesley
+It bringeth forth fruit in all the world - That is, in every place where it is preached. Ye knew the grace of God in truth - Truly experienced the gracious power of God.
 
 ## 1:7 :: burkitt
 Observe here, 1. The person who first preached the gospel of Christ to the Colossians, and converted them to the Christian faith, it was Epaphras; As ye learned of Epaphras. Observe, 2. The commendation given to Epaphras, and his character by St. Paul; he was regularly called to the work, and a diligent fellow-labourer with St. Paul in the work of preaching and dispensing the mysteries of the everlasting gospel to a lost world; who is for you a faithful minister of Christ. Learn hence, That the knowledge of life and salvation is ordinarily wrought in persons by the preaching of the gospel, by men called of God to that sacred function. Observe, 3. A particular instance of the faithfulness of Epaphras towards the Colossians, he declared unto St. Paul their love in the Spirit; that is, their spiritual love and fervent affection to him, though they had never seen his face nor heard his voice. The faithful ministers and members of Jesus Christ do affectionately love one another though they see not the face of each other; there is no such loadstone of love as the grace of God. This will draw forth the heart and affections of a believer to the ends of the earth, to pray for, to mourn over, and to rejoice with such of their brethren as they never saw, but of whose condition they have heard. Observe, 4. The kind return which St. Paul makes to them, for their love in the Spirit towards him; For this cause we do not cease to pray for you: there is no such way to attain an interest in, and to obtain constant benefit and advantage by the prayers of the ministers of God, as to be expressive of our love and affection both to God and them. Observe, 5. The especial blessings which he prays for on the Colossians' behalf, namely, that they might be filled with the knowledge of his will, that is, attain to a more perfect and comprehensive knowledge of God's will and their duty, furnished with all divine wisdom and spiritual understanding, to regulate their lives according to their knowledge. Learn from hence, That there is a fulness of divine knowledge, which is attained by none, but should be aimed at by all, seeing they that know most of God's word and revealed will, come far short of what they should know. Learn, 2. That the knowledge wisdom, and understanding, which Christians should especially labour after, and attain unto, is of things spiritual: that ye be filled with knowledge and spiritual understanding. O let divine and spiritual knowledge be our chief care and principal business! It is called here spiritual understanding, because it is from the holy spirit, and conversant about spiritual things, which far exceeds the most refined notions concerning other things; and Christ tells us, that eternal life depends upon it, Joh 17:3. Spiritual knowledge fits us for the service of God on earth, for the sight of God in heaven: And Christ has told us, that he will take a second journey from heaven, to render vengeance on them which know not God, and on them which do know (notionally) but obey not practically the gospel of our Lord Jesus, 2Thess 1:8.
@@ -173,6 +438,31 @@ fellow servant--namely, of Christ. In Plm 1:23 he calls him "my fellow prisoner.
 
 who is for you, &c.--Translate, "who is faithful in your behalf as a minister of Christ"; hinting that he is one not to be set aside for the new and erroneous teachers (Col. 2:1-23). Most of the oldest manuscripts read, "for (or 'in behalf of') US." Vulgate, however, with one of the oldest manuscripts, supports English Version.
 
+## 1:7 :: poole
+As ye also learned of Epaphras: to maintain the truth, it did much concern them to have a good opinion of him, who was an eminent instrument in communicating it to them, and therefore Paul doth here very opportunely commend Epaphras, in opposition to those false teachers, who likely might insinuate somewhat to his disparagement.
+
+Our dear fellow servant; the respect they bare, and relation he stood in to them, being dearly beloved of him for his sincerity in promulgating the gospel; and being engaged with them in the service of the same Master, Col 4:7; Rev 6:11.
+
+Who is for you a faithful minister of Christ; his office, which he discharged with fidelity and affection unto them. He did with all honesty and integrity, as became one intrusted by his Master Christ, discharge what was incumbent on him for their good, Col 4:13; Joh 12:26; 1Co 4:1,2; Eph 4:12; 1Ti 4:6; Heb 13:17.
+
+## 1:7 :: barnes
+As ye also learned of Epaphras - Epaphras was then with Paul. Phm 1:23. He had probably been sent to him by the church at Colossae to consult him in reference to some matters pertaining to the church there. It is evident from this, that Epaphras was a minister of the church at Colossae, though there is no evidence, as has been often supposed, that he was the founder of the church. The apostle here says, that they had learned from Epaphras the true nature of the gospel, and he designs undoubtedly to confirm what he had taught them in opposition to the teachings of errorists; see the Introduction, Section 4. He had doubtless conferred with Epaphras respecting the doctrines which he had taught there.
+
+Our dear fellow-servant - This shows that Paul had contracted a strong friendship for Epaphras. There is no reason to believe that he had known him before, but his acquaintance with him now had served to attach him strongly to him. It is possible, as has been conjectured (see the Introduction), that there was a party in the church at Colossae opposed to Epaphras and to the doctrines which he preached, and if this were so, Paul’s strong expression of attachment for him would do much to silence the opposition.
+
+Who is for you a faithful minister of Christ - “For you,” when he is with you, and in managing your interests here.
+
+## 1:7 :: clarke
+Verse 7. As ye also learned of Epaphras - who is for you] Who this Epaphras was we cannot tell; only it is likely that he was a Colossian, and became, by the call and grace of Christ, a deacon of this Church, faithfully labouring with the apostle, to promote its best interests. Some think that he is the same with Epaphroditus, Epaphras being a contraction of that name, as Demas is of Demetrius; and it is remarkable that one of the Slavonic versions has Epaphroditus in this place. That he was a Colossian is evident from Col 4:12: Epaphras, who is one of you, οεξυμων. some think that he was the first who preached the Gospel among this people, and hence called an apostle. He was raised up among themselves to be their minister in the absence of the apostle, and he showed himself to be worthy of this calling by a faithful discharge of his ministry, and by labouring fervently for them all, and pressing them forward, that they might stand perfect and complete in all the will of God.
+
+## 1:7 :: trapp
+7 As ye also learned of Epaphras our dear fellowservant, who is for you a faithful minister of Christ;
+
+Ver. 7. Who is for you a faithful minister] Epaphras was their city preacher; whom therefore the apostle here so highly commendeth. Luther is much blamed by his best friends for opposing and disparaging Carolostadius among his own charge at Orlamund, A.D. 1524. (Scultet. Annul.) A faithful minister should have all good respect, before his own people especially.
+
+## 1:7 :: wesley
+The fellowservant - Of Paul and Timotheus.
+
 ## 1:8 :: calvin
 Love in the Spirit I take to mean, spiritual love, according to the view of Chrysostom, with whom, however, I do not agree in the interpretation of the preceding words. Now, spiritual love is of such a nature as has no view to the world, but is consecrated to the service of piety, and has, as it were, an internal root, while carnal friendships depend on external causes. Colossians 1:9-11 9. For this cause we also, since the day we heard it, do not cease to pray for you, and to desire that ye might be filled with the knowledge of his will in all wisdom and spiritual understanding; 9. Propterea nos quoque, ex quo die audivimus, non cessamus pro vobis orare, et petere ut impleamini cognitione voluntatis ipsius, in omni sapientia et prudentia spirituali: 10. That ye might walk worthy of the Lord unto all pleasing, being fruitful in every good work, and increasing in the knowledge of God; 10. Ut ambuletis digne Deo, in omne obsequium, in omni bono opere fructificantes, et crescentes in cognitione Dei: 11. Strengthened with all might, according to his glorious power, unto all patience and longsuffering with joyfulness; 11. Omni robore roborati, secundum potentiam gloriae ipsius, in omnem tolerantiam et patientiam, cum gaudio.
 
@@ -186,6 +476,23 @@ Who also declared unto us your love in the Spirit. Not only their love to God, a
 your love-- (Col 1:4); "to all the saints."
 
 in the Spirit--the sphere or element IN which alone true love is found; as distinguished from the state of those "in the flesh" (Rom 8:9). Yet even they needed to be stirred up to greater love (Col 3:12-14). Love is the first and chief fruit of the Spirit (Gal 5:22).
+
+## 1:8 :: poole
+Having with kindness and delight reported to Paul and Timothy, &c., what a spiritually fervent affection, not moved by carnal considerations, but inwrought by the Spirit, Gal 5:6,22, arising from a renewed heart, 1Ti 1:5; 2Ti 1:7, they had for Christ, for the gospel, the apostle, and all that did love the Lord Jesus in sincerity, Gal 6:10; 1Pe 1:22,23.
+
+## 1:8 :: barnes
+Who also declared unto us your love in the Spirit - The love wrought in you by the Holy Spirit. It was not mere natural affection, but love worked in their hearts by the agency of the Holy Spirit.
+
+## 1:8 :: clarke
+Verse 8. Your love in the Spirit.] So we preached, and so ye believed. The heavenly flame in the heart of this minister communicated itself to those who heard him; it was like priest like people. They enjoyed a spiritual, energetic ministry, and they were a spiritual people; they had a loving spirit, and love through the Spirit of God which dwelt in them. And of this love of theirs in the Spirit, and particularly towards the apostle, Epaphras gave full proof, not only by describing to the apostle the affection they felt for him, but in presenting to him those supplies which their love to him caused them to furnish.
+
+## 1:8 :: trapp
+8 Who also declared unto us your love in the Spirit.
+
+Ver. 8. Who also declared unto us] His heart was over joyed with his people’s forwardness, and he could not but impart it to the apostle. It was a pride in Montanus to overly ween his Pepuza and Tymium, two pelting parishes not far from Colosse, and to call them Jerusalem, as if they had been the only churches in the world. But this was a commendable practice of Epaphras to relate to St Paul the good he found in his people, that he by an Epistle might further encourage and quicken them.
+
+## 1:8 :: wesley
+Your love in the Spirit - Your love wrought in you by the Spirit.
 
 ## 1:9 :: calvin
 9. For this cause we also. As he has previously shewn his affection for them in his thanksgivings, so he now shews it still farther in the earnestness of his prayers in their behalf. And, assuredly, the more that the grace of God is conspicuous in any, we ought in that proportion specially to love and esteem them, and to be concerned as to their welfare. But what does he pray for in their behalf? That they may know God more fully; by which he indirectly intimates, that something is still wanting in them, that he may prepare the way for imparting instruction to them, and may secure their attention to a fuller statement of doctrine. For those who think that they have already attained everything that is worthy of being known, despise and disdain everything farther that is presented to them. Hence he removes from the Colossians an impression of this nature, lest it should be a hinderance in the way of their cheerfully making progress, and allowing what had been begun in them to receive an additional polish. But what knowledge does he desire in their behalf? The knowledge of the divine will, by which expression he sets aside all inventions of men, and all speculations that are at variance with the word of God. For his will is not to be sought anywhere else than in his word. He adds — in all wisdom; by which he intimates that the will of God, of which he had made mention, was the only rule of right knowledge. For if any one is desirous simply to know those things which it has pleased God to reveal, that is the man who accurately knows what it is to be truly wise. If we desire anything beyond that, this will be nothing else than to be foolish, by not keeping within due bounds. By the word συνέσεως which we render prudentiam, (prudence,) I understand — that discrimination which proceeds from intelligence. Both are called spiritual by Paul, because they are not attained in any other way than by the guidance of the Spirit. For the animal man does not perceive the things that are of God. (1 Corinthians 2:14.) So long as men are regulated by their own carnal perceptions, they have also their own wisdom, but it is of such a nature as is mere vanity, however much they may delight themselves in it. We see what sort of theology there is under the Papacy, what is contained in the books of philosophers, and what wisdom profane men hold in estimation. Let us, however, bear in mind, that the wisdom which is alone commended by Paul is comprehended in the will of God.
@@ -233,6 +540,39 @@ wisdom--often mentioned in this Epistle, as opposed to the (false) "philosophy" 
 
 understanding--sagacity to discern what on each occasion is suited to the place and the time; its seat is "the understanding" or intellect; wisdom is more general and has its seat in the whole compass of the faculties of the soul [BENGEL]. "Wouldst thou know that the matters in the word of Christ are real things? Then never read them for mere knowledge sake" [Quoted by GAUSSEN.] Knowledge is desirable only when seasoned by "spiritual understanding."
 
+## 1:9 :: poole
+For this cause we also; he doth here suggest the motive mentioned in the precedent verses, viz. their faith and love, Col 1:4,5, and their special love to him, Col 1:8, why he and his brethren had them so much upon their hearts: See Poole on "Eph 1:15-17".
+
+Since the day we heard it, do not cease to pray for you: it seems, from the time they were refreshed with these things they did (as he exhorts the Colossians here, Col 4:2) always upon all solemn occasions wait upon God for the Colossians’ spiritual prosperity, as Paul himself did for the Philippians: See Poole on "Luk 18:1". See Poole on "Rom 12:12". See Poole on "Phi 1:4". See Poole on "Phi 1:9". See Poole on "1Th 5:17".
+
+And to desire that ye might be filled with the knowledge of his will; and the subject matter of their instant prayer was, that they might attain to a more distinct, clear, and practical knowledge of the mind of God in Christ, and a greater measure of conformity to what he requires in the gospel, Col 1:6; Eph 5:15-17.
+
+In all wisdom; in (rather than with) all necessary knowledge of the things of faith and manners, according to the prescript of the gospel: for sapience or wisdom doth properly respect the most excellent things, and such we learn most distinctly and satisfactorily from the revealed will of God, which we have in the Bible: this is that which Paul and other holy men spoke as taught of God amongst the perfect or grown Christians, in opposition both to the wisdom of man and of the world, 1Co 2:4,6, being agreeable to the will of God, Job 28:28; Pro 28:7; Joh 6:40; 1Th 4:3. And with this Christian wisdom some would render the following words, in
+
+spiritual prudence, but if we render it understanding, or intelligence, it may be expounded to the same sense; for which there may be very good reason, for the philosopher doth sometimes by the Greek word mean that power or habit whereby men judge aright of things presented conducing to happiness, so as upon a due expense of circumstances to discern the good from the evil, the true from the false, and the real from the apparent: such a gift as Paul prays the Lord would give unto Timothy, 2Ti 2:7, compared with 1Co 1:5, that they might rightly distinguish between the simplicity and purity of the gospel, and those false glosses and colours that false teachers went about to sophisticate it with; not be without understanding his some who followed our Saviour, Mat 15:16 what course they should take in the practice of piety, but be able to discern the times, 1Ch 12:32, and other circumstances, Psa 39:1; 50:23; Ecc 5:1; Luk 8:18; for the ordering their actions aright, so as they may adorn the doctrine of God our Saviour in all things, as becomes the gospel, Eph 1:8, with Phi 1:10,27; Col 4:5; Tit 2:10. Ignorance then can be no mother of true devotion, nor the inventions of men acceptable service to the living God, whose will alone is the rule of his worship.
+
+## 1:9 :: barnes
+Do not cease to pray for you - Col 1:3. The progress which they had already made, and the love which they had shown, constituted an encouragement for prayer, and a reason why higher blessings still should be sought. We always feel stimulated and encouraged to pray for those who are doing well.
+
+That ye might be filled with the knowledge of his will - They had shown by their faith and love that they were disposed to do his will, and the apostle now prays that they might be fully acquainted with what he would have them do. He offered a similar prayer in behalf of the Ephesians; see the parallel place in Eph 1:17-19, and the notes at those verses.
+
+In all wisdom - That you may be truly wise in all things; Eph 1:17.
+
+And spiritual understanding - In understanding those things that pertain to the “Spirit;” that is, those things taught by the Holy Spirit, and those which he produces in the work of salvation; see the notes at 1Co 2:12-13; compare 1Jo 2:20; 1Jo 5:20.
+
+## 1:9 :: clarke
+Verse 9. For this cause] See on Eph 1:15-16 (note), where the same sentiment occurs.
+
+That ye might be filled] Nothing could satisfy the apostle, either for himself or his hearers, but the fulness of the blessing of the Gospel of peace. The Colossians had knowledge, but they must have more; it is their privilege to be filled with it. As the bright shining of the sun in the firmament of heaven fills the whole world with light and heat, so the light of the Sun of righteousness is to illuminate their whole souls, and fill them with Divine splendour, so that they might know the will of God, in all wisdom and spiritual understanding; in a word, that they might have such a knowledge of Divine things as the Spirit of truth can teach to the soul of man.
+
+## 1:9 :: trapp
+9 For this cause we also, since the day we heard it, do not cease to pray for you, and to desire that ye might be filled with the knowledge of his will in all wisdom and spiritual understanding;
+
+Ver. 9. In all wisdom and spiritual] {See Trapp on "Ephesians 1:8"} There you have the same expression. And indeed this Epistle hath many passages common with that, and seemeth to have been written soon after that, cum adhuc qua ad Ephesios scripserat, in animo haererent, while the things that he had written to the Ephesians were yet fresh in his mind and memory. (Grotius.)
+
+## 1:9 :: wesley
+We pray for you - This was mentioned in general, Col 1:3, but now more particularly. That ye may be filled with the knowledge of his will - Of his revealed will. In all wisdom - With all the wisdom from above. And spiritual understanding - To discern by that light whatever agrees with, or differs from, his will.
+
 ## 1:10 :: calvin
 10. That ye may walk worthy of God. In the first place he teaches, what is the end of spiritual understanding, and for what purpose we ought to make proficiency in God’s school — that we may walk worthy of God, that is, that it may be manifest in our life, that we have not in vain been taught by God. Whoever they may be that do not direct their endeavors towards this object, may possibly toil and labor much, but they do nothing better than wander about in endless windings, without making any progress. Farther, he admonishes us, that if we would walk worthy of God, we must above all things take heed that we regulate our whole course of life according to the will of God, renouncing our own understanding, and bidding farewell to all the inclinations of our flesh. This also he again confirms by saying — unto all obedience, or, as they commonly say, well-pleasing. Hence if it is asked, what kind of life is worthy of God, let us always keep in view this definition of Paul — that it is such a life as, leaving the opinions of men, and leaving, in short, all carnal inclination, is regulated so as to be in subjection to God alone. From this follow good works, which are the fruits that God requires from us. Increasing, in the knowledge of God. He again repeats, that they have not arrived at such perfection as not to stand in need of farther increase; by which admonition he prepares them, and as it were leads them by the hand, to an eagerness for proficiency, that they may shew themselves ready to listen, and teachable. What is here said to the Colossians, let all believers take as said to themselves, and draw from this a common exhortation that we must always make progress in the doctrine of piety until death.
 
@@ -258,6 +598,59 @@ unto--so as in every way to be well-pleasing to God.
 pleasing--literally, "desire of pleasing."
 
 being fruitful--Greek, "bearing fruit." This is the first manifestation of their "walking worthy of the Lord." The second is, "increasing (growing) in the knowledge of God (or as the oldest manuscripts read, 'growing BY the full knowledge of God')"; thus, as the Gospel word (Col 1:6) was said to "bring forth fruit," and to "grow" in all the world, even as it did in the Colossians, ever since the day they knew the grace of God, so here it is Paul's prayer that they might continue to "bring forth fruit," and "grow" more and more by the full knowledge of God, the more that "knowledge" (Col 1:9) was imparted to them. The full knowledge of God is the real instrument of enlargement in soul and life of the believer [ALFORD]. The third manifestation of their walk is (Col 1:11), "Being strengthened with all might," &c. The fourth is (Col 1:12), "Giving thanks unto the Father," &c.
+
+## 1:10 :: poole
+That ye might walk worthy of the Lord: they prayed for the above mentioned gracious habits, that the Colossians might exercise them in a course of life as it becomes those who are effectually called by the gospel to be the sons of God, and the servants of Christ; suitable to the members of the body of Christ: See Poole on "Eph 4:1". See Poole on "Phi 1:27"; compared with Rom 16:2; 1Th 2:12; 2Th 1:11. As the word God alone ordinary connotes the Father, so Lord doth Christ; answerable to whose wisdom, holiness, and example, Christians professing a relation to him, and expecting benefit by his purchase, should behave themselves; so that the papists cannot from this walking
+
+worthy of the Lord justly infer a merit of condignity, behaving ourselves as Christians being so far from any merit or desert of ours, that it is a debt, we being indispensably obliged to do so, practice being the end of our knowledge. And this end we are to respect
+
+unto all pleasing, i.e. designing and endeavouring not in one thing only, or in few things, but in all things whatsoever are incmnbent on us, we may find aceptance with our Lord and Master, Col 3:20; 1Co 7:32; 10:31; 1Th 2:4; Heb 12:28; all should be great and generous, such as may best like our Lord, keeping themselves from the defilements of the age, Rev 3:4.
+
+Being fruitful in every good work; particularly fructifying, which in the sense may be joined with being filled, Col 1:8; being fruitful is a metaphorical expression borrowed from fruit-bearing trees, unto which godly men and real Christians are compared, Psa 1:3; Joh 15:8; and
+
+every good work is the fruit which these plants of the Lord, having his Spirit as the seed remaining in them, 1Jo 3:9, do bring forth of every sort from a right principle, 1Ti 1:5, according to rule warranted by God, Isa 29:13; Gal 6:16; or having a call from him, for his glory: see 2Co 9:8; Phi 1:11; 2Th 2:17; Heb 13:21.
+
+And increasing in the knowledge of God: the Colossians were not yet perfect in knowledge, and therefore they prayed that they might go on, and grow in grace and knowledge of God and Christ, 2Pe 3:18, the best here knowing but in part, 1Co 13:9; therefore they desired these Christians, as the Philippians, Phi 3:10,12, and the Ephesians, Eph 4:13, might come to their stature: see on the texts.
+
+## 1:10 :: barnes
+That ye might walk worthy of the Lord - That you may live as becomes the followers of the Lord. How this was to be done he states in this and the following verses.
+
+Unto all pleasing - So as to please him in all things; compare Heb 11:5.
+
+Being fruitful in every good work - This is one way in which we are to walk worthy of the Lord, and so as to please him; see the notes at Joh 15:8.
+
+And increasing in the knowledge of God - This is another way in which we may walk worthy of the Lord, and so as to please him. It is by endeavoring to become better acquainted with his true character. God is pleased with those who desire to understand what he is; what he does; what he purposes; what he commands. Hence he not only commands us to study his works (compare Psa 111:2), but he has made a world so beautiful as to invite us to contemplate his perfections as reflected in that world. All good beings desire that others should understand their character, and God delights in those who are sincerely desirous of knowing what he is, and who inquire with humility and reverence into his counsels and his will. People are often displeased when others attempt to look into their plans, for they are sensible they will not bear the light of investigation. God has no plans which would not be seen to be, in the highest degree, glorious to him.
+
+## 1:10 :: clarke
+Verse 10. That ye might walk worthy of the Lord] Suitably to your Christian profession, exemplifying its holy doctrines by a holy and useful life. See Clarke on Eph 4:1; and on "Php 1:27".
+
+Unto all pleasing] Doing every thing in the best manner, in the most proper time, and in a becoming spirit. Even a good work may be marred and rendered fruitless by being done improperly, out of season, or in a temper of mind that grieves the Holy Spirit.
+
+Being fruitful in every good work] See Clarke on Col 1:6.
+
+St. Paul exhorts the Christians at Colosse,
+
+1. To walk-to be active in their Christian calling.
+
+2. To walk worthily-suitably to the dignity of that calling, and to the purity of that God who had called them into this state of salvation.
+
+3. To do every thing unto all pleasing; that God might be pleased with the manner, the time, the motive, disposition, design, and object of every act.
+
+4. That they should be fruitful; mere harmlessness would not be sufficient; as God had sown good seed, he expected good fruit.
+
+5. That every work should be good; they must not be fruitful in some works and fruitless in others.
+
+6. That they should increase in religious knowledge as time rolled on, knowing, by genuine Christian experience, more of God, of his love, and of his peace, day by day.
+
+## 1:10 :: trapp
+10 That ye might walk worthy of the Lord unto all pleasing, being fruitful in every good work, and increasing in the knowledge of God;
+
+Ver. 10. That ye might walk worthy] By walking before God, with God, after God, according to God, as it is phrased in several Scriptures, all to one purpose. See the note on Ephesians 4:1.
+
+Unto all pleasing] As Enoch walked with God, and thereby got this testimony, that he "pleased God," Hebrews 11:5. So David did all his wills, and was therefore a "man after his heart," Acts 13:22. The many alls here used in Colossians 1:9-11 show that he that will please God must be a "throughout Christian." Now he, and only he, is such, whose whole nature is elevated by the spirit of grace; and all whose principles, practices, and aims are divine and supernatural.
+
+## 1:10 :: wesley
+That, knowing his whole will, ye may walk worthy of the Lord, unto all pleasing - So as actually to please him in all things; daily increasing in the living, experimental knowledge of God, our Father, Saviour, Sanctifier.
 
 ## 1:11 :: calvin
 11. Strengthened with all might. As he has previously prayed that they might have both a sound understanding and the right use of it, so also now he prays that they may have courage and constancy. In this manner he puts them in mind of their own weakness, for he says, that they will not be strong otherwise than by the Lord’s help; and not only so, but with the view of magnifying this exercise of grace the more, he adds, according to his glorious power. “So far from any one being able to stand, through dependence on his own strength, the power of God shews itself illustriously in helping our infirmity.” Lastly, he shews in what it is that the strength of believers ought to display itself — in all patience and long-suffering. For they are constantly, while in this world, exercised with the cross, and a thousand temptations daily present themselves, so as to weigh them down, and they see nothing of what God has promised. They must, therefore, arm themselves with an admirable patience, that what Isaiah says may be accomplished, In hope and in silence shall be your strength. (Isaiah 30:15.) It is preferable to connect with this sentence the clause, with joy. For although the other reading is more commonly to be met with in the Latin versions, this is more in accordance with the Greek manuscripts, and, unquestionably, patience is not sustained otherwise than by alacrity of mind, and will never be maintained with fortitude by any one that is not satisfied with his condition. Colossians 1:12-17 12. Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light: 12. Gratias agentes Deo et Patri, qui nos fecit idoneos ad participationem hereditatis sanctorum in lumine. 13. Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son: 13. Qui eripuit nos ex potestate tenebrarum, et transtulit in regnum Filii sui dilecti: 14. In whom we have redemption through his blood, even the forgiveness of sins: 14. In quo habemus redemptionem per sanguinem eius, remissionem peccatorum: 15. Who is the image of the invisible God, the firstborn of every creature: 15. Qui est imago Dei invisibilis, primogenitus universae creaturae. 16. For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: 16. Quoniam in ipso creata sunt omnia, tum quae in coelis sunt, tum quae super terram; visibilia et invisibilia; sive throni, sive dominationes, sive principatus, sive potestates. 17. And he is before all things, and by him all things consist. 17. Omnia per ipsum, et in ipsum creata sunt: et ipse est ante omnia, et omnia in ipso constant.
@@ -287,6 +680,41 @@ unto all patience--so as to attain to all patient endurance; persevering, enduri
 long-suffering--towards those whom one could repel. "Patience," or "endurance," is exercised in respect to those whom one cannot repel [CHRYSOSTOM].
 
 with joyfulness--joyful endurance (Act 16:25; Rom 5:3, Rom 5:11).
+
+## 1:11 :: poole
+Strengthened with all might, according to his glorious power: whereunto that they might be enabled, it was needful to pray for a power from above, for the best Christians here below are but infirm as well as imperfect, not able to perform what is required of them for doing and suffering the will of God till strengthened: See Poole on "Phi 4:13", compared with Rev 7:17. We have here great need of all might, special aids of God, to discharge difficult duties, to mortify strong corruptions, to contemn worldly allurements, to repulse frequent temptations, to bear manifold crosses, and to improve daily mercies, derived from exceeding great and mighty power; See Poole on "Eph 1:19". See Poole on "Eph 1:20". See Poole on "Eph 3:16"; an excellent glorious power, 2Co 4:7,13, needful to consummate and complete, as well as begin, the work of grace, 2Th 1:11; a great reality (and not a metaphor) to sincere converts and sound believers.
+
+Unto all patience; every way to bear the things which come hard upon them or continue long. Philosophy, with all its prescriptions, is ineffectual to form the soul to true patience and contentment under sufferings, it must be given on the behalf of Christ, Phi 1:29, to a believer, to suffer patiently in tongue and heart, without a prevailing mixture of passion, so that evils do not make all impression upon him, but he doth possess his soul with patience to the end.
+
+And long-suffering with joyfulness; which he could not do with a becoming Christian cheerfulness, when, surcharged with a weight of troubles, he finds himself sinking, if he were not supported with the hands of Heaven, which relieve with present comfort, and raise up to believe a future reward, Mat 5:12; Act 5:41; Rom 5:3; 1Co 11:32; 2Co 1:5; Heb 11:27; 12:10,12; Jas 1:2,4.
+
+## 1:11 :: barnes
+Strengthened with all might - This was also an object of Paul’s earnest prayer. He desired that they might be strengthened for the performance of duty; to meet temptations; and to bear up under the various trials of life.
+
+According to his glorious power - Not by any human means, but by the power of God. There is a manifestation of power in the spirit with which Christians are enabled to bear up under trials, which shows that it is not of human origin. It is the power which God gives them in the day of trial. This power is “glorious,” or, as it is in the Greek, it is the “power of his glory.” It is manifestly the power of the great and glorious God, and it tends to promote his glory, and to show forth his praise.
+
+Unto all patience - So that you may be enabled to bear all your trials without complaining. It is only the power of God that can enable us to do that.
+
+And long-suffering - Notes, 1Co 13:4.
+
+With joyfulness - Rom 5:3, note; 2Co 7:4, note. The Syriac version, Chrysostom, and a few manuscripts attach this to the following verse, and read it: “With joyfulness giving thanks to the Father,” etc. The only difference is in the pointing, and either reading makes good sense.
+
+## 1:11 :: clarke
+Verse 11. Strengthened with all might] That they might be able to walk worthy of the Lord, bring forth fruit, &c. See Clarke on Eph 3:13, &c.
+
+According to his glorious power] According to that sufficiency of strength which may be expected from him who has all power both in the heavens and in the earth.
+
+Unto all patience] Relieving, hoping, and enduring all things.
+
+With joyfulness] Feeling the continual testimony that ye please God, which will be a spring of perpetual comfort. See Clarke on Eph 4:2.
+
+## 1:11 :: trapp
+11 Strengthened with all might, according to his glorious power, unto all patience and longsuffering with joyfulness;
+
+Ver. 11. And longsuffering with joyfulness] The joy of the Lord is the strength of the soul, Nehemiah 8:10, as true gold comforts and strengthens the heart, that alchemy doth not. At the death of Francis Gamba, a Lombard, that suffered martyrdom, the friars brought in their hands a cross for him to behold, to keep him from desperation at the feeling of the fire. But his mind, he said, was so replenished with joy and comfort in Christ, that he needed neither their cross nor them.
+
+## 1:11 :: wesley
+Strengthened unto all patience and longsuffering with joyfulness - This is the highest point: not only to know, to do, to suffer, the whole will of God; but to suffer it to the end, not barely with patience, but with thankful joy.
 
 ## 1:12 :: calvin
 12. Giving thanks. Again he returns to thanksgiving, that he may take this opportunity of enumerating the blessings which had been conferred upon them through Christ, and thus he enters upon a full delineation of Christ. For this was the only remedy for fortifying the Colossians against all the snares, by which the false Apostles endeavored to entrap them — to understand accurately what Christ was. For how comes it that we are carried about with so many strange doctrines, (Hebrews 13:9) but because the excellence of Christ is not perceived by us? For Christ alone makes all other things suddenly vanish. Hence there is nothing that Satan so much endeavors to accomplish as to bring on mists with the view of obscuring Christ, because he knows, that by this means the way is opened up for every kind of falsehood. This, therefore, is the only means of retaining, as well as restoring pure doctrine — to place Christ before the view such as he is with all his blessings, that his excellence may be truly perceived. The question here is not as to the name. Papists in common with us acknowledge one and the same Christ; yet in the mean time how great a difference there is between us and them, inasmuch as they, after confessing Christ to be the Son of God, transfer his excellence to others, and scatter it hither and thither, and thus leave him next to empty, or at least rob him of a great part of his glory, so that he is called, it is true, by them the Son of God, but, nevertheless, he is not such as the Father designed he should be towards us. If, however, Papists would cordially embrace what is contained in this chapter, we would soon be perfectly agreed, but the whole of Popery would fall to the ground, for it cannot stand otherwise than through ignorance of Christ. This will undoubtedly be acknowledged by every one that will but consider the main article of this first chapter; for his grand object here is that we may know that Christ is the beginning, middle, and end — that it is from him that all things must be sought — that nothing is, or can be found, apart from him. Now, therefore, let the readers carefully and attentively observe in what colors Paul depicts Christ to us. Who hath made us meet. He is still speaking of the Father, because he is the beginning, and efficient cause (as they speak) of our salvation. As the term God is more distinctly expressive of majesty, so the term Father conveys the idea of clemency and benevolent disposition. It becomes us to contemplate both as existing in God, that his majesty may inspire us with fear and reverence, and that his fatherly love may secure our full confidence. Hence it is not without good reason that Paul has conjoined these two things, if, after all, you prefer the rendering which the old interpreter has followed, and which accords with some very ancient Greek manuscripts. At the same time there will be no inconsistency in saying, that he contents himself with the single term, Father. Farther, as it is necessary that his incomparable grace should be expressed by the term Father, so it is also not less necessary that we should, by the term God, be roused up to admiration of so great goodness, that he, who is God, has condescended thus far. But for what kindness does he give thanks to God? For his having made him, and others, meet to be partakers of the inheritance of the saints. For we are born children of wrath, exiles from God’s kingdom. It is God’s adoption that alone makes us meet. Now, adoption depends on an unmerited election. The Spirit of regeneration is the seal of adoption.
@@ -327,6 +755,45 @@ which hath made us meet--Greek, "who made us meet." Not "is making us meet" by p
 
 to be partakers, &c.--Greek, "for the (or 'our') portion of the inheritance (Act 20:32; Act 26:18; Eph 1:11) of the saints in light." "Light" begins in the believer here, descending from "the Father of lights" by Jesus, "the true light," and is perfected in the kingdom of light, which includes knowledge, purity, love, and joy. It is contrasted here with the "darkness" of the unconverted state (Col 1:13; compare Pe1 2:9).
 
+## 1:12 :: poole
+Giving thanks unto the Father; he passeth from petitioning, Col 1:9, to thanksgiving to God the Father, upon the consideration of his grace manifested in his Son for our redemption. In the Ephesians, Eph 1:3,4, he began with election, here with effectual vocation; he acknowledgeth God the Father to be the object and author of what was wrought for us by his Son, and in us by his Spirit.
+
+Which hath made us meet; who hath made us capable of communion with himself, or ready and fit, which implies that by nature we are unready and unfit; so that merit cannot be drawn hence, and the Rhemists have done ill, contrary to the translation of the Syriac, to translate it, made us worthy: one copy hath, who hath called us. The original word, in that we follow, seems to be an idiom of the apostle (as the learned think) borrowed from the Hebrew; we find it used only in one other text by the apostle, 2Co 3:5,6; and there he shows we are insufficient for, and incapable of, saying good things, till God do capacitate us by making us accepted in the beloved, Eph 1:6; we cannot understand things of the Spirit of God, nor affect God, Joh 12:39; Rom 8:5; 1Co 2:14, till God do draw and capacitate us, Joh 6:44,45; Phm 2:13, and form and work us by his Spirit unto this selfsame thing, Rom 4:17; 2Co 5:5.
+
+To be partakers of the inheritance of the saints in light; to have a part in the lot of the purchased inheritance with them that are sanctified, Act 26:18; Eph 1:14. The apostle seems to allude to the land of Canaan, wherein a portion was assigned to every one by lot for his inheritance, that being a type of the rest which remaineth to the people of God, Heb 4:9; and this is here said to be
+
+of the saints in light, as allegorically connoting the joy and glory of that state and place, in opposition to the power of darkness.
+
+## 1:12 :: barnes
+Giving thanks to the Father - This is another mode by which we may “walk worthy of the Lord unto all pleasing” Col 1:10; to wit, by rendering appropriate thanks to God for his mercy. The particular point which the apostle here says demanded thanksgiving was, that they had been called from the kingdom of darkness to the kingdom of light. This had been done by the special mercy of the Father who had provided the plan of salvation, and had sent his Son to redeem them. The connection shows that the word “Father” refers, in this place, not to God as the Father of his creatures, but to the Father as distinguished from the Son. It is the “Father” who has translated us into the kingdom of the “Son.” Our special thanks are due to the “Father” in this, as he is represented as the great Author of the whole plan of salvation - as he who sent his Son to redeem us.
+
+Who hath made us meet - The word used here - ἱκανόω hikanoō - means properly to make sufficient, from ἱκανός hikanos - sufficient, abundant, much. The word conveys the idea of having sufficient or enough to accomplish anything; see it explained in the notes at 2Co 3:6. The verb is not elsewhere used in the New Testament. In its use here, there seems to be implied the idea of conferring the privilege or the ability to be thus made the partakers of the kingdom, and the idea also of rendering us fit for it. The sense is, he has conferred on us grace sufficient to make it proper that we should partake of the blessings of his kingdom. In regard to this “fitness” or “meetness” for that kingdom, we may remark:
+
+(1) That it does not mean that we are rendered fit by our own merits, or by anything which we have done; for it is expressly said that it is God who has thus rendered us “meet” for it. No one, by his own merits, even made himself fit for heaven. His good works cannot be an equivalent for the eternal rewards of heaven; nor is the heart when unrenewed, even in the best state, fit for the society and the employments of heaven. There is no adaptedness of such a heart, however amiable and however refined, to the pure spiritual joys of the upper world. Those joys are the joys of religion, of the love of God, of pleasure in holiness; and the unrenewed heart can never be wrought up to a fitness to enter into those joys. Yet.
+
+(2) There is a fitness or meetness which Christians possess for heaven. It consists in two things. First, in their having complied with the conditions on which God promises heaven, so that, although they have no merit in themselves, and no fitness by their own works, they have that meetness which results from having complied with the terms of favor. They have truly repented of their sins, and believed in the Redeemer; and they are thus in the proper state of mind to receive the mercy of God; for, according to the terms of mercy, there is a propriety that pardon should be bestowed on the penitent, and peace on the believing. A child that is truly brokenhearted for a fault, is in a fit state of mind to be forgiven; a proud, and obstinate, and rebellious child, is not. Secondly, there is, in fact, a fitness in the Christian for the participation of the inheritance of the saints in light. He has a state of feeling that is adapted to that. There is a congruity between his feelings and heaven - a state of mind that can be satisfied with nothing but heaven. He has in his heart substantially the same principles which reign in heaven; and he is suited to find happiness only in the same objects in which the inhabitants of heaven do, He loves the same God and Saviour; has pleasure in the same truths; prefers, as they do, holiness to sin; and, like the inhabitants of heaven, he would choose to seek his pleasure in holy living, rather than in the ways of vanity. His preferences are all on the side of holiness and virtue; and, with such preferences, he is fitted for the enjoyments of heaven. In character, views, feelings, and preferences, therefore, the Christian is made suitable to participate in the employments and joys of the saints in light.
+
+To be partakers of the inheritance - The privileges of religion are often represented as an heirship, or an inheritance; see the notes at Rom 8:17.
+
+Of the saints in light - Called in Col 1:13, “the kingdom of his dear Son.” This is a kingdom of light, as opposed to the kingdom of darkness in which they formerly were. In the East, and particularly in Persia, there prevailed early the belief that there were two great kingdoms in the universe - that of light, and that of darkness. We find traces of this opinion in the Scriptures, where the kingdom of God is called “light,” and that of Satan is called “darkness.” These are, of course, figurative expressions; but they convoy important truth. Light, in the Scriptures, is the emblem of holiness, knowledge, happiness; and all these are found in the kingdom over which God presides, and of which Christians are the heirs. Accordingly, we find the word “light” often used to describe this kingdom. Thus, it is said of God, who presides over it, that he “is light, and in him is no darkness at all,” 1Jo 1:5; of Christ, that he is “the light of man,” Joh 1:4; that he is “the true light,” Joh 1:9; that he is “the light of the world,” Joh 8:12; compare Joh 12:35; Luk 2:32. The angels of that kingdom are “angels of light,” 2Co 11:14. Those who compose that kingdom on earth are “the children of light,” Luk 16:8; 1Th 5:5. And all the descriptions of that kingdom in heaven represent it as filled with light and glory, Isa 60:19; Rev 21:23; Rev 22:5.
+
+## 1:12 :: clarke
+Verse 12. Giving thanks unto the Father] Knowing that ye have nothing but what ye have received from his mere mercy, and that in point of merit ye can never claim any thing from him.
+
+Which hath made us meet] ικανωσαντι. Who has qualified us to be partakers, c. Instead of ικανωσαντι, some MSS. and versions have καλεσαντι, called and B (the Codex Vaticanus) has both readings. Giving thanks unto the Father, who hath called and qualified us to be partakers.
+
+Of the inheritance] εις την μεριδα του κληρου. A plain allusion to the division of the promised land by lot among the different families of the twelve Israelitish tribes. The κληρος was the lot or inheritance belonging to the tribe; the μερις was the portion in that lot which belonged to each family of that tribe. This was a type of the kingdom of God, in which portions of eternal blessedness are dispensed to the genuine Israelites; to them who have the circumcision of the heart by the Spirit, whose praise is of God, and not of man.
+
+Of the saints in light] Light, in the sacred writings, is used to express knowledge, felicity, purity, comfort, and joy of the most substantial kind; here it is put to point out the state of glory at the right hand of God. As in Egypt, while the judgments of God were upon the land, there was a darkness which might be felt yet all the Israelites had light in their dwellings; so in this world, while the darkness and wretchedness occasioned by sin remain, the disciples of Christ are light in the Lord, walk as children of the light and of the day, have in them no occasion of stumbling, and are on their way to the ineffable light at the right hand of God. Some think there is an allusion here to the Eleusinian mysteries, celebrated in deep caves and darkness in honour of Ceres; but I have already, in the notes to the Epistle to the Ephesians, expressed my doubts that the apostle has ever condescended to use such a simile. The phraseology of the text is frequent through various parts of the sacred writings, where it is most obvious that no such allusion could possibly be intended.
+
+## 1:12 :: trapp
+12 Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light:
+
+Ver. 12. Of the saints in light] So that though cast into a dark dungeon, the saints may clap their hands upon their bosoms, as Oecolampadius upon his death bed did, and say, Hic sat lucis, Here within is plenty of divine light.
+
+## 1:12 :: wesley
+Who, by justifying and sanctifying us, hath made us meet for glory.
+
 ## 1:13 :: calvin
 13. Who hath delivered us. Mark, here is the beginning of our salvation — when God delivers us from the depth of ruin into which we were plunged. For wherever his grace is not, there is darkness, as it is said in Isaiah 60:2 Behold darkness shall cover the earth, and thick darkness the nations; but the Lord shall arise upon thee, and his glory shall be seen upon thee. In the first place, we ourselves are called darkness, and afterwards the whole world, and Satan, the Prince of darkness, under whose tyranny we are held captive, until we are set free by Christ’s hand. From this you may gather that the whole world, with all its pretended wisdom and righteousness, is regarded as nothing but darkness in the sight of God, because, apart from the kingdom of Christ, there is no light. Hath translated us into the kingdom. These form already the beginnings of our blessedness — when we are translated into the kingdom of Christ, because we pass from death into life. (1 John 3:14.) This, also, Paul ascribes to the grace of God, that no one may imagine that he can attain so great a blessing by his own efforts. As, then, our deliverance from the slavery of sin and death is the work of God, so also our passing into the kingdom of Christ. He calls Christ the Son of his love, or the Son that is beloved by God the Father, because it is in him alone that his soul takes pleasure, as we read in Matthew 17:5, and in whom all others are beloved. For we must hold it as a settled point, that we are not acceptable to God otherwise than through Christ. Nor can it be doubted, that Paul had it in view to censure indirectly the mortal enmity that exists between men and God, until love shines forth in the Mediator.
 
@@ -344,6 +811,39 @@ darkness--blindness, hatred, misery [BENGEL].
 translated--Those thus translated as to state, are also transformed as to character. Satan has an organized dominion with various orders of powers of evil (Eph 2:2; Eph 6:12). But the term "kingdom" is rarely applied to his usurped rule (Mat 12:26); it is generally restricted to the kingdom of God.
 
 his dear Son--rather as Greek, "the Son of His love": the Son on whom His love rests (Joh 17:26; Eph 1:6): contrasted with the "darkness" where all is hatred and hateful.
+
+## 1:13 :: poole
+The power of darkness, which signifies the sadness and despair of the damned, Eph 6:12; Jud 1:8, that they who are made meet to walk in the light as children of the light, Eph 5:8, are eternally freed from. The word which the apostle useth to express God’s delivering of believers from the power of sin and Satan is very emphatical, signifying a gratuitous freedom, where a stranger hath delivered him from slavery who did not deserve it, nor then desire it, Mar 3:27; Luk 1:74,79; Eph 2:2,5,6; Heb 2:14,15, though he was held fast as in fetters of iron. And which is more, he adds another word,
+
+hath translated us into the kingdom of his dear Son; intimating he did not leave us as Adam was before the fall, but transport us without any precedent will of ours, by the effectual call of his insuperable grace, Joh 6:44; 1Th 2:12; 1Pe 2:9, from the dominion of Satan, into that of his own Son, the Son of his love, Mat 3:17; 17:5; Eph 1:6, amongst his subjects and servants, where he reigns, in his kingdom of grace, Mat 13:11, where Christ dwells in the heart by his Spirit, that is united to him by faith, Eph 3:17; Eph 4:12,13; Heb 12:22,23; and of glory indeed in our Head, Col 1:24, with Eph 2:6, by right of adoption, Rom 8:17, and hope of salvation through him promised by the omnipotent and true God, Rom 8:24; 1Th 5:23,24; Tit 1:2; who may well call it the kingdom of his dear Son, in that he admits none into it but by the mediation of his Son, who makes his subjects willing, Psa 110:3, and received this government of his Father, Mat 28:18; Luk 22:29; Eph 1:6,7; of whose dear Son Paul hath more to say, to the comfort of his faithful subjects at Colosse, and every where.
+
+## 1:13 :: barnes
+Who hath delivered us from the power of darkness - The power exerted over us in that dark kingdom to which we formerly belonged - the kingdom of Satan. The characteristic of this empire is darkness - the emblem of:
+
+(1)Sin;
+
+(2)Error;
+
+(3)Misery and death.
+
+Over us, by nature, these things had uncontrollable power; but now we are delivered from them, and brought to the enjoyment of the privileges of those who are connected with the kingdom of light. Darkness is often used to represent the state in which men are by nature; compare Luk 1:79; Act 26:18; Rom 13:12; 1Pe 2:9; 1Jo 2:8.
+
+And hath translated us - The word rendered here “translated” is often used in the sense of removing a people from one country to another; see Josephus, Ant. ix. 11. 1. It means, here, that they who are Christians have been transferred from one kingdom to another, as if a people were thus removed. They become subjects of a new kingdom, are under different laws, and belong to a different community. This change is made in regeneration, by which we pass from the kingdom of darkness to the kingdom of light; from the empire of sin, ignorance, and misery, to one of holiness, knowledge, and happiness. No change, therefore, in a man’s life is so important as this; and no words can suitably express the gratitude which they should feel who are thus transferred from the empire of darkness to that of light.
+
+## 1:13 :: clarke
+Verse 13. Delivered us from the power of darkness] Darkness is here personified, and is represented as having εξουσια, power, authority, and sway; all Jews and Gentiles, which had not embraced the Gospel, being under this authority and power. And the apostle intimates here that nothing less than the power of God can redeem a man from this darkness, or prince of darkness, who, by means of sin and unbelief, keeps men in ignorance, vice, and misery.
+
+Translated us into the kingdom, c.] He has thoroughly changed our state, brought us out of the dark region of vice and impiety, and placed us in the kingdom under the government of his dear Son, υιου της αγαπης αυτου, the Son of his love the person whom, in his infinite love, he has given to make an atonement for the sin of the world.
+
+## 1:13 :: trapp
+13 Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:
+
+Ver. 13. And hath translated us] A word taken from those that plant colonies, and cause the people to translate their dwellings into another country, μετεστησεν. (Bishop Davenant.)
+
+From the power of darkness] Every natural man is under the power of darkness, nay, of the devil, Acts 26:18; as the malefactor that goes bound and pinioned up the ladder is under the power of the executioner. Imagine (saith one) a man driven out of the light by devils, where he should see nothing but his tormentors, and that he were made to stand upon snares and gins with iron teeth ready to strike up and grind him to pieces, and that he had gall poured down to his belly, and an instrument raking in his bowels, and the pains of a travailing woman upon him, and a hideous noise of horror in his ears, and a great giant with a spear running upon his neck, and a flame burning upon him round about. Alas, alas, this is the state of every one that is out of Christ, as these places show, whence these comparisons are taken, Job 18:7-8; Job 20:24; Job 20:15; Job 15:20-21; Job 15:26; Job 15:30.
+
+## 1:13 :: wesley
+Power detains reluctant captives, a kingdom cherishes willing subjects. His beloved Son - This is treated of in the fifteenth and following verses. Col 1:15
 
 ## 1:14 :: calvin
 14. In whom we have redemption. He now proceeds to set forth in order, that all parts of our salvation are contained in Christ, and that he alone ought to shine forth, and to be seen conspicuous above all creatures, inasmuch as he is the beginning and end of all things. In the first place, he says that we have redemption and immediately explains it as meaning the remission of sins; for these two things agree together by apposition For, unquestionably, when God remits our transgressions, he exempts us from condemnation to eternal death. This is our liberty, this our glorying in the face of death — that our sins are not imputed to us. He says that this redemption was procured through the blood of Christ, for by the sacrifice of his death all the sins of the world have been expiated. Let us, therefore, bear in mind, that this is the sole price of reconciliation, and that all the trifling of Papists as to satisfactions is blasphemy.
@@ -365,6 +865,35 @@ redemption--rather as Greek, "our redemption."
 through his blood--omitted in the oldest manuscripts; probably inserted from Eph 1:7.
 
 sins--Translate as Greek, "our sins." The more general term: for which Eph 1:7, Greek, has, "our transgressions," the more special term.
+
+## 1:14 :: poole
+In whom; i.e. in the person of Christ alone God-man, deputed of his Father to die for our salvation, Act 4:12; 20:28.
+
+We; as we are in him, made meet, Col 1:12.
+
+Have redemption; we have eternal deliverance, Heb 9:12, effected by a full ransom paid, 1Co 6:20; 7:23; 1Pe 1:18,19. For the freeing us indeed out of a state of sin and misery, Joh 8:36, or eternal death the wages of sin, Rom 6:23; 16:20; so that by redemption here is not meant barely laying down the price, Luk 2:38, nor consummate redemption at the last, Eph 1:14; 4:30, but efficacious redemption.
+
+Through his blood; upon the account of Christ’s offering himself an expiatory sacrifice to God, without which is no remission, Heb 9:22; Rev 5:9; effusion of his blood, by a synecdoche, takes in his humiliation to the death of the cross, and the pains of the second death he underwent for us, Isa 53:5,6; Ac 2:24; Gal 3:13; Phi 2:8.
+
+Even the forgiveness of sins; plenary remission of offences is by apposition to, or follows, redemption as a necessary effect, Col 2:13; Luk 1:77; Act 10:43, by a metonymy transferring the cause to the effect: to see more: See Poole on "Eph 1:7".
+
+## 1:14 :: barnes
+In whom we have redemption; - See this explained in the notes at Eph 1:7. The passage here proves that we obtain forgiveness of sins through the blood of Christ; but it does not prove that this is all that we obtain through that blood.
+
+## 1:14 :: clarke
+Verse 14. In whom we have redemption] Who has paid down the redemption price, even his own blood, that our sins might be cancelled, and we made fit to be partakers of the inheritance among the saints in light.
+
+The clause, δια του αιματος αυτου, Through his blood, is omitted by ABCDEFG, and by most others of weight and importance; by the Syriac, Arabic of Erpen, Coptic, AEthiopic, Sahidic, some copies of the Vulgate and by the Itala; and by most of the Greek fathers. Griesbach has left it out of the text. It is likely that the reading here is not genuine; yet that we have redemption any other way than through the sacrifice of Christ, the Scriptures declare not. The same phrase is used Eph 1:7, where there is no various reading in any of the MSS., versions, or fathers.
+
+The forgiveness of sins] αφεσιν των αμαρτιων. The taking away of sins; all the power, guilt, and infection of sin. All sin of every kind, with all its influence and consequences.
+
+## 1:14 :: trapp
+14 In whom we have redemption through his blood, even the forgiveness of sins:
+
+Ver. 14. Even the forgiveness, &c.] {See Trapp on "Matthew 1:21"} Sin is the greatest evil; as that which sets us farthest from God the chiefest good; and as that which procureth and embittereth all other evils that befall us. Christ therefore redeemeth his "Israel from their iniquities," Psalms 130:8; he crosseth out of God’s debtbook the black lines of their sins with the red lines of his own blood, and so "redeemeth his Israel out of all their troubles," Psalms 25:22.
+
+## 1:14 :: wesley
+In whom we have redemption - This is treated of from the middle of Col 1:18. The voluntary passion of our Lord appeased the Father's wrath, obtained pardon and acceptance for us, and, consequently, dissolved the dominion and power which Satan had over us through our sins. So that forgiveness is the beginning of redemption, as the resurrection is the completion of it.
 
 ## 1:15 :: calvin
 15. Who is the image of the invisible God. He mounts up higher in discoursing as to the glory of Christ. He calls him the image of the invisible God, meaning by this, that it is in him alone that God, who is otherwise invisible, is manifested to us, in accordance with what is said in John 1:18, — No man hath ever seen God: the only begotten Son, who is in the bosom of the Father, hath himself manifested him to us. I am well aware in what manner the ancients were accustomed to explain this; for having a contest to maintain with Arians, they insist upon the equality of the Son with the Father, and his (ὁμοουσίαν) identity of essence, while in the mean time they make no mention of what is the chief point — in what manner the Father makes himself known to us in Christ. As to Chrysostom’s laying the whole stress of his defense on the term image, by contending that the creature cannot be said to be the image of the Creator, it is excessively weak; nay more, it is set aside by Paul in 1 Corinthians 11:7, whose words are — The man is the IMAGE and glory of God That, therefore, we may not receive anything but what is solid, let us take notice, that the term image is not made use of in reference to essence, but has a reference to us; for Christ is called the image of God on this ground — that he makes God in a manner visible to us. At the same time, we gather also from this his (ὁμοουσία) identity of essence, for Christ would not truly represent God, if he were not the essential Word of God, inasmuch as the question here is not as to those things which by communication are suitable also to creatures, but the question is as to the perfect wisdom, goodness, righteousness, and power of God, for the representing of which no creature were competent. We shall have, therefore, in this term, a powerful weapon in opposition to the Arians, but, notwithstanding, we must begin with that reference that I have mentioned; we must not insist upon the essence alone. The sum is this — that God in himself, that is, in his naked majesty, is invisible, and that not to the eyes of the body merely, but also to the understandings of men, and that he is revealed to us in Christ alone, that we may behold him as in a mirror. For in Christ he shews us his righteousness, goodness, wisdom, power, in short, his entire self. We must, therefore, beware of seeking him elsewhere, for everything that would set itself off as a representation of God, apart from Christ, will be an idol. The first-born of every creature. The reason of this appellation is immediately added — For in him all things are created, as he is, three verses afterwards, called the first-begotten from the dead, because by him we all rise again. Hence, he is not called the first-born, simply on the ground of his having preceded all creatures in point of time, but because he was begotten by the Father, that they might be created by him, and that he might be, as it were, the substance or foundation of all things. It was then a foolish part that the Arians acted, who argued from this that he was, consequently, a creature. For what is here treated of is, not what he is in himself, but what he accomplishes in others.
@@ -403,6 +932,59 @@ image--exact likeness and perfect Representative. Adam was made "in the image of
 
 first-born of every creature-- (Heb 1:6), "the first-begotten": "begotten of His Father before all worlds" [Nicene Creed]. Priority and superlative dignity is implied (Psa 89:27). English Version might seem to favor Arianism, as if Christ were a creature. Translate, "Begotten (literally, 'born') before every creature," as the context shows, which gives the reason why He is so designated. "For," &c. (Col 1:16-17) [TRENCH]. This expression is understood by ORIGEN (so far is the Greek from favoring Socinian or Arian views) as declaring the Godhead of Christ, and is used by Him as a phrase to mark that Godhead, in contrast with His manhood [Book 2, sec. Against Celsus]. The Greek does not strictly admit ALFORD'S translation, "the first-born of all creation."
 
+## 1:15 :: poole
+Having touched on the benefit of Christ’s sacrifice, which implies his human nature, he doth here rise higher, to set forth the dignity of his person, (which made it satisfactory), both with respect to his Father and the creature. As to the former, he styles him his image, which is not to be understood of an artificial, accidental, or imperfect image, as that of the king on his coin, or as man was the feeble image of God, Gen 9:6; 1Co 11:7; Col 3:10; for the apostle’s arguing Christ’s dignity to redeem, would have no force in it, if Christ were no more than a mere man; but of a natural, substantial, and perfect image: as Seth was the natural image of his father Adam, of the same substance with him, Gen 5:3; so Christ, the eternal Word, the only begotten Son of God by nature, Joh 1:1,18, (See Poole on "Phi 2:6"), very God of very God, Joh 17:3,5, doth exactly resemble, perfectly and adequately represent, his Father, of whose person he is the express character, or perfect image, Heb 1:3. Yet more distinctly Christ is the image of God, either:
+
+1. As he is the Second Person in the blessed Trinity, from an intrinsical relation to the Father, in regard of the same essence with him by eternal generation before the world was made. He being eternally in the Father, and the Father in him, Joh 14:10; so he is in respect of his Father his essential image, and in regard to us as invisible as the Father himself; no creature could be the eternal image of the Creator, as that Son of the only true God, the living God, was, and is, Mat 16:16; Joh 6:69, in respect of his Father.
+
+2. As he is God-man, in whom the fulness of the Godhead dwells bodily, Col 2:9, whereby he doth infinitely exceed and surpass angels and men at first, Heb 1:5,6; 2:5. The apostle in this place doth not say simply Christ the image of God, but of the invisible God, ( considered personally), i.e. the Father; because the Father cannot be known to us but in his Son, as in an image, in which he would represent or manifest himself to be seen or known, Joh 1:14,18; Joh 14:8,9; 2Co 4:4. And in this latter respect (which imports the manifestative, not essential image) is Christ the image of his invisible Father unto us; unto whom, in all his offices and works of mediation, the attributes, affections, and excellencies of God clearly shine forth, they being otherwise incomprehensible and invisible by a creature: but Christ is the complete image of them, in a transcendent way; for as they are in him, they are incommunicable to any mere creature, and therefore he is the image of the invisible God, in that he makes him visible unto us. God is a pure Spirit, without body, or bodily parts, but yet was clearly manifested in Christ tabernacling amongst us, Joh 1:14; 1Ti 3:16; he represents him to us in his understanding and wisdom, Pro 8:14,15; almightiness and eternity, Isa 9:6; Joh 1:1; 8:58, permanency and unchangeableness, Heb 1:11,12; 13:8, omnipresence and omnisciency, Joh 2:24,25; 13:18; Rev 2:13. Not (as the Lutherans strangely imagine) that Christ is omnipotent with the omnipotency of the Divine nature, or omniscient with that omnisciency, as if the manhood did instrumentally use the attributes of the Godhead; but such perfections are really inherent in and appertaining to the manhood, by virtue of its union with the Divine nature in the Second Person of the Trinity, that though they are vastly short of the attributes which are essential to the Godhead, yet they are the completest image of them, and such as no mere creature is capable of. Hence it is said, we beheld his glory, the glory of the only begotten Son of God, who did further represent and manifest his Father to us, in the works of creation and preservation which he did, Joh 1:3; 5:19; Heb 1:10. Hence the apostle in this verse considers the dignity of Christ, with respect to the creature, adding to the forementioned intrinsic, an extrinsic royalty, the first-born of every creature, which a learned man would render, begotten before all the creation, or born before every creature, which is a Hebrew phrase. The Greek scholiast and several of the Greek fathers go this way; not as if the ineffable generation of Christ had any beginning, as some falsely conceited Christ to be made in time, just in the beginning before the world, by whom as an instrument all the rest were created; but the apostle doth not say he was first made, or first created; but, Col 1:17, was, or did exist, before all things besides; (as John Baptist said, he was before me, Joh 1:15); and therefore none of the rank of all them, but of another, viz. equal with his Father, whose image he was, above all that was made or created: he was not created at all, though first-born, or first-begotten, yet not first-created, (being distinguished here from created, as the cause from the effect), as it refers to him that begets, so it may to only begotten, Christ being so begotten as no other was or could be, Pro 8:22; Mic 5:2; Heb 1:5,6, even from eternity. The word first may either respect what follows, and so notes order in the things spoken of, he who is first being one of them, 1Co 15:47; or things going before, in which sense it denies all order or series of things in the same kind: as God is first before whom none, Isa 41:4; 43:11; Rev 21:6; so Christ may be said to be first-born because the only begotten Son of his Father, Joh 1:14; so the apostle may consider him here in order to establish the consideration of him as Mediator and Head of his church, Col 1:18; he speaking before, Col 1:16, of those things more generally whose creation are assigned to him, in contradistinction to those of the church or new creation, Col 1:18. Agreeably to our translation, first-born of every creature, ( note, here is a difference in the Greek, between first-born of and for, Col 1:18), we may consider:
+
+1. Negatively. It is not to be understood properly for the first in order, so as to be one of them, in reference to whom he is said to be the first-born. But:
+
+2. Positively, yet figuratively in a borrowed speech: so primacy and primogeniture may be attributed to him in regard of the creatures:
+
+a) By a metonymy of the antecedent for the consequent; he who hath the privileges of enjoying and disposing of his father’s goods and inheritance, is accounted the first-born, Gen 27:29; Gal 4:1; so is Christ, being Owner, Lord, and Prince of every creature, as he is God-man, or ordained to human nature, he hath the preeminence of the whole creation, and is the chief, Psa 2:7,8
+
+Heb 1:2,6. The heir amongst the Hebrews was reckoned the prince of the family, and so amongst the Romans the heir was taken for the lord: so God said he would make David his first-born, Psa 89:27, compared with Job 18:13; Isa 14:30
+
+Jer 31:9. This sovereign empire which Christ hath over all the creation, and the parts of it, is by his primogeniture, or that he is first-born, since there is left nothing that is not under him, Heb 2:8, (as Adam in this lower world, in regard of his dominion, the state of innocency, might be first-born of them created for him), for the apostle brings in the next verse as the fundamental reason of this assertion.
+
+b) By a consideration of Christ in God’s eternal decree and purpose, as the common womb of him who is God-man, and all creatures; being fore-ordained before the foundation of the world, 1Pe 1:20, he may be looked upon as the first-born amongst those who are predestinated to be conformed to his image, Rom 8:29, with Eph 1:4,5; for upon this account he is the first-born of the first-born creatures or church, (but this, as hinted before, is considered more specially, Col 1:18), Heb 12:23, therefore the first-born of all others: and this may be one respect in which he is before them, Col 1:17, with Pro 8:22; yea, all of them of the old, as well as the new creation. The Socinians are so daringly bold as to restrain this extensive expression of
+
+every creature, or all the creation, to the new creation of men or the faithtful only, by perverting some texts of Scripture to strain them that way; when it is plain by what follows, the Spirit of God means all created beings, either in the first or second world, Christ being the principal cause both of the one and the other; the apostle, by the general term every creature simply, without any additament, doth import all created things, viz. the heavens and the earth, with all that is made in them: neither angels, nor inanimate and irrational creatures, are excluded; as in the apostle’s reason immediately following this expression.
+
+## 1:15 :: barnes
+Who is the image of the invisible God - εἰκὼν τοῦ Θεοῦ τοῦ ἀοράτου eikōn tou Theou tou aoratou. The objects. here, as it is in the parallel place in Eph 1:20-23, is to give a just view of the exaltation of the Redeemer. It is probable that, in both cases, the design is to meet some erroneous opinion on this subject that prevailed in those churches, or among those that claimed to be teachers there. See the Introduction to this Epistle, and compare the notes at Eph 1:20-23. For the meaning of the phrase occurring here, “the image of the invisible God,” see the Heb 1:3, note, and 2Co 4:4, note. The meaning is, that he represents to mankind the perfections of God, as an image, figure, or drawing does the object which it is made to resemble. See the word “image” - εἰκὼν eikōn - explained in the notes at Heb 10:1. It properly denotes that which is a copy or delineation of a thing; which accurately and fully represents it, in contradistinction from a rough sketch, or outline; compare Rom 8:29; 1Co 11:7; 1Co 15:49.
+
+The meaning here is, that the being and perfections of God are accurately and fully represented by Christ. In what respects particularly he was thus a representative of God, the apostle proceeds to state in the following verses, to wit, in his creative power, in his eternal existence, in his heirship over the universe, in the fulness that dwelt in him. This cannot refer to him merely as incarnate, for some of the things affirmed of him pertained to him before his incarnation; and the idea is, that in all things Christ fairly represents to us the divine nature and perfections. God is manifest to us through him; 1Ti 3:16. We see God in him as we see an object in that which is in all respects an exact copy of it. God is invisible. No eye has seen him, or can see him; but in what Christ is, and has done in the works of creation and redemption, we have a fair and full representation of what God is; see the notes at Joh 1:18; Joh 14:9, note.
+
+The first-born of every creature - Among all the creatures of God, or over all his creation, occupying the rank and pro-eminence of the first-born. The first-born, or the oldest son, among the Hebrews as elsewhere, had special privileges. He was entitled to a double portion of the inheritance. It has been, also, and especially in oriental countries, a common thing for the oldest son to succeed to the estate and the title of his father. In early times, the first-born son was the officiating priest in the family, in the absence or on the death of the father. There can be no doubt that the apostle here has reference to the usual distinctions and honors conferred on the first-born, and means to say that, among all the creatures of God, Christ occupied a pre-eminence similar to that. He does not say that, in all respects, he resembled the first-born in a family; nor does he say that he himself was a creature, for the point of his comparison does not turn on these things, and what he proceeds to affirm respecting him is inconsistent with the idea of his being a created being himself.
+
+He that “created all things that are in heaven and that are in earth,” was not himself created. That the apostle did not mean to represent him as a creature, is also manifest from the reason which he assigns why he is called the first-born. “He is the image of God, and the first-born of every creature, for - ὅτι hoti - by him were all things created.” That is, he sustains the elevated rank of the first-born, or a high eminence over the creation, because by him “all things were created in heaven and in earth.” The language used here, also, does not fairly imply that he was a creature, or that he was in nature and rank one of those in relation to whom it is said he was the first-born. It is true that the word “first-born” - πρωτότοκος prōtotokos - properly means the first-born child of a father or mother, Mat 1:25; Luk 2:7; or the first-born of animals. But two things are also to be remarked in regard to the use of the word:
+
+(1) It does not necessarily imply that anyone is born afterward in the family, for it would be used of the first-born, though an only child; and,
+
+(2) It is used to denote one who is chief, or who is highly distinguished and pre-eminent. Thus, it is employed in Rom 8:29, “That he might be the first-born among many brethren.” So, in Col 1:18, it is said that he was “the first-born from the dead;” not that he was literally the first that was raised from the dead, which was not the fact, but that he might be pre-eminent among those that are raised; compare Exo 4:22. The meaning, then, is, that Christ sustains the most exalted rank in the universe; he is pre-eminent above all others; he is at the head of all things. The expression does not mean that he was “begotten before all creatures,” as it is often explained, but refers to the simple fact that he sustains the highest rank over the creation. He is the Son of God. He is the heir of all things. All other creatures are also the “offspring of God;” but he is exalted as the Son of God above all.
+
+(This clause has been variously explained. The most commonly received, and, as we think, best supported opinion, is that which renders πρωτοτοκος πασης κτισεως prōtotokos pasēs ktiseōs; “begotten before all creation.” This most natural and obvious sense would have been more readily admitted, had it not been supposed hostile to certain views on the sonship of Christ. Some explain πρωτότοκος prōtotokos actively, and render “first begetter or producer of all things,” which gives, at all events, a sense consistent with truth and with the context, which immediately assigns as the reason of Christ being styled πρωτότοκος prōtotokos, the clause beginning ὁτι εν αυτω εκτισθη hoti en autō ektisthē, “For by him were all things created.” Others, with the author explain the word figuratively, of pre-eminence or lordship. To this view however, there are serious objections.
+
+It seems not supported by sufficient evidence. No argument can be drawn from Col 1:18 until it is proved that “firstborn from the dead,” does not mean the first that was raised to die no more, which Doddridge affirms to be “the easiest, surest, most natural sense, in which the best commentators are agreed.” Nor is the argument from Rom 8:29 satisfactory. “Πρωτότοκος Prōtotokos,” says Bloomfield, at the close of an admirable note on this verse, “is not well taken by Whitby and others, in a figurative sense, to denote ‘Lord of all things, since the word is never so used, except in reference to primogeniture. And although, in Rom 8:29, we have τον ρωτοτοκος εν πολλοις αδελφοις ton prōtotokos en pollois adelphois, yet there his followers are represented not as his creatures, but as his brethren. On which, and other accounts, the interpretation, according to which we have here a strong testimony to the eternal filiation of our Saviour is greatly preferable; and it is clear that Col 1:15, Col 1:18 are illustrative of the nature, as Col 1:16-17 are an evidence of the pre-existence and divinity of Christ.”)
+
+## 1:15 :: clarke
+Verse 15. Who is the image of the invisible God] The counterpart of God Almighty, and if the image of the invisible God, consequently nothing that appeared in him could be that image; for if it could be visible in the Son, it could also be visible in the Father; but if the Father be invisible, consequently his image in the Son must be invisible also. This is that form of God of which he divested himself; the ineffable glory in which he not only did not appear, as to its splendour and accompaniments, but concealed also its essential nature; that inaccessible light which no man, no created being, can possibly see. This was that Divine nature, the fulness of the Godhead bodily, which dwelt in him.
+
+The first-born of every creature] I suppose this phrase to mean the same as that, Php 2:9: God hath given him a name which is above every name; he is as man at the head of all the creation of God; nor can he with any propriety be considered as a creature, having himself created all things, and existed before any thing was made. If it be said that God created him first, and that he, by a delegated power from God, created all things, this is most flatly contradicted by the apostle's reasoning in the 16th and 17th verses. Col 1:16; Col 1:17 As the Jews term Jehovah בכורו של עולם becoro shel olam, the first-born of all the world, or of all the creation, to signify his having created or produced all things; (see Wolfius in loc.) so Christ is here termed, and the words which follow in the 16th and 17th Col 1:16; Col 1:17 verses are the proof of this. The phraseology is Jewish; and as they apply it to the supreme Being merely to denote his eternal pre-existence, and to point him out as the cause of all things; it is most evident that St. Paul uses it in the same way, and illustrates his meaning in the following words, which would be absolutely absurd if we could suppose that by the former he intended to convey any idea of the inferiority of Jesus Christ.
+
+## 1:15 :: trapp
+15 Who is the image of the invisible God, the firstborn of every creature:
+
+Ver. 15. Who is the image] The express image of his person, Hebrews 1:2. Milk is not so like milk as this Son is like the Father. By whom also God (otherwise invisible) is manifested to us. And here, he that would see God must set the eyes of faith upon the manhood of Christ; for he "that seeth the Son, seeth the Father." When a man looketh into a crystal glass, it casteth no reflex to him; but put steel upon the back of it, it will cast a reflex. So put the humanity (as a back of steel) to the glass of the Godhead, and it casteth a comfortable reflex to us. As without this, if we look upon God, we see indeed some small sparks of his glory to terrify and amaze us; but in Christ (God and man) we behold the lively and express face of God; not any more as a fearful and terrible Judge, but a most gracious and loving Father to comfort and refresh us.
+
+The firstborn of every creature] As being begotten of the substance of the Father, after a wonderful manner, before all beginnings, and as being the heir of all his Father’s goods. And so this text is parallel to that Hebrews 1:2.
+
+## 1:15 :: wesley
+Who is - By describing the glory of Christ, and his pre - eminence over the highest angels, the apostle here lays a foundation for the reproof of all worshippers of angels. The image of the invisible God - Whom none can represent, but his only begotten Son; in his divine nature the invisible image, in his human the visible image, of the Father. The first begotten of every creature - That is, begotten before every creature; subsisting before all worlds, before all time, from all eternity.
+
 ## 1:16 :: calvin
 16. Visible and invisible. Both of these kinds were included in the foregoing distinction of heavenly and earthly things; but as Paul meant chiefly to make that affirmation in reference to Angels, he now makes mention of things invisible. Not only, therefore, have those heavenly creatures which are visible to our eyes, but spiritual creatures also, been created by the Son of God. What immediately follows, whether thrones, etc., is as though he had said — “by whatever name they are called.” By thrones some understand Angels. I am rather, however, of opinion, that the heavenly palace of God’s majesty is meant by the term, which we are not to imagine to be such as our mind can conceive of, but such as is suitable to God himself. We see the sun and moon, and the whole adorning of heaven, but the glory of God’s kingdom is hid from our perception, because it is spiritual, and above the heavens. In fine, let us understand by the term thrones that seat of blessed immortality which is exempted from all change. By the other terms he undoubtedly describes the angels. He calls them powers, principalities, and dominions, not, as if they swayed any separate kingdom, or were endowed with peculiar power, but because they are the ministers of Divine power and dominion. It is customary, however, that, in so far as God manifests his power in creatures, his names are, in that proportion, transferred to them. Thus he is himself alone Lord and Father, but those are also called lords and fathers whom he dignifies with this honor. Hence it comes that angels, as well as judges, are called gods. Hence, in this passage also, angels are signalized by magnificent titles, which intimate, not what they can do of themselves, or apart from God, but what God does by them, and what functions he has assigned to them. These things it becomes us to understand in such a manner as to detract nothing from the glory of God alone; for he does not communicate his power to angels as to lessen his own; he does not work by them in such a manner as to resign his power to them; he does not desire that his glory should shine forth in them, so as to be obscured in himself. Paul, however, designedly extols the dignity of angels in terms thus magnificent, that no one may think that it stands in the way of Christ alone having the pre-eminence over them. He makes use, therefore, of these terms, as it were by way of concession, as though he had said, that all their excellence detracts nothing from Christ, however honorable the titles with which they are adorned. As for those who philosophize on these terms with excessive subtlety, that they may draw from them the different orders of angels, let them regale themselves with their dainties, but they are assuredly very remote from Paul’s design.
 
@@ -438,6 +1020,107 @@ by him--as the instrumental Agent (Joh 1:3).
 
 for him--as the grand End of creation; containing in Himself the reason why creation is at all, and why it is as it is [ALFORD]. He is the final cause as well as the efficient cause. LACHMANN'S punctuation of Col 1:15-18 is best, whereby "the first-born of every creature" (Col 1:15) answers to "the first-born from the dead" (Col 1:18), the whole forming one sentence with the words ("All things were created by Him and for Him, and He is before all things, and by Him all things consist, and He is the Head of the body, the Church") intervening as a parenthesis. Thus Paul puts first, the origination by Him of the natural creation; secondly, of the new creation. The parenthesis falls into four clauses, two and two: the former two support the first assertion, "the first-born of every creature"; the latter two prepare us for "the first-born from the dead"'; the former two correspond to the latter two in their form--"All things by Him . . . and He is," and "By Him all things . . . and He is."
 
+## 1:16 :: poole
+For by him were all things created: he proves Christ to be before and Lord over every creature, more excellent than them all, with a prerogative other princes want, for none of them is a creator of his subjects, who were not made by him or for him, as all creatures without exception were made by and for Christ. The apostle here is as cautious as may be, lest by speaking of Christ as
+
+the firstborn of every creature, he should seem to put him in the order of creatures, which he shows do depend upon him for their creation and preservation, since he brought them out of nothing into being, and therein doth sustain them.
+
+By him; in whom they have their beings, live and move, Act 17:28. Some render the particle in, rather than by. But they disclaim the philosophical notions about Platonic ideas, only conceive all to be made in Christ, as the exemplary cause, whom God had in his eternal decree set up as the pattern of all perfections, being his image, according to which it was agreed, in the council of the Trinity, man should be made, Gen 1:26. But the most do, according to our translation, render it (as a Hebrew phrase) by, ( being of the same import with that in the end of the verse), or through, which is expressive of the principal efficient, not the instrumental cause, for all the things made were produced out of nothing into being immediately by him, Joh 1:3,10; Heb 1:8,10; he might well be Lord over them all, who was the first founder of them, Act 10:36; 1Co 8:6; and whatever the adversaries allege, it is plain in Scripture that by is used of the principal cause, Col 1:1; Rom 11:31,36; 1Co 1:1; 1Co 12:8,9; 2Co 1:1; Gal 1:1; 1Th 4:2; 2Th 3:12.
+
+Were all things created: creation is simply, universally, and absolutely attributed to him; for whatever subtilties some would suggest,
+
+all things created by him is equivalent to he created all things; compare Psa 96:5; 102:25, with Isa 44:24; 48:13; Jer 10:12; Act 17:24, with Rom 11:36; (like 1Co 1:9, with 1Th 2:12).
+
+That are in heaven, and that are in earth: the apostle speaks extensively of all proceeding from not being into being, both generally and distributively, agreeably to the common expression of
+
+all things that were made at the beginning, Act 4:24; though in Scripture, where mention is made of the creation, heaven and earth be not always expressed, Isa 40:26; Mar 10:6; 13:19; Act 17:24; Rom 1:20; 2Pe 3:4; Rev 4:11; but here, where all things in heaven and earth, visible and invisible, are expressed, it is evident that heaven and earth are together comprehended.
+
+Visible and invisible: these two adjuncts of visible and invisible do divide all creatures whatsoever, there being nothing made that is not one or the other.
+
+Whether they be; all enumeration is particularly made of the latter, which for their excellency (if any) might seem to be exempted (by those in danger of being beguiled to the worshipping of angels) from the state and condition of being created by Jesus Christ; particularly,
+
+thrones, or dominions, or principalities, or powers; those he here names, as elsewhere, Rom 8:38; Eph 1:20,21; 3:10; 6:12, in the abstracts for the concretes, the invisible inhabitants of the world. I know some would have dignities in human policy to be meant, as Tit 3:1; 2Pe 2:10; Jud 1:8; but it is more rational, with the generality of ancient and modern interpreters, as Col 2:15, to expound these titles of incorporeal and angelical creatures, whether by an emphatical synonyme, angels generally, by a metonymy, being ministers of the heavenly state; or more probably, as should seem from the scope of the place, by such a subdivision of invisibles as the apostle did conceive there was, according to the properties wherein they were eminent, and the offices whereunto they were delegated of God, which he expressed disjunctively by borrowed titles from the distinctions of men in dignities and offices here below, as dukes, earls, lords, and other magistrates; the Scriptures elsewhere initmating distinctions amongst the spiritual ministers attending the commands of the heavenly Majesty upon his throne, represented shadowed by the cherubims, Gen 3:24; Exo 25:18,22; 1Sa 4:4; 2Sa 6:2; 1Ch 28:18; Psa 80:1; Isa 37:16; Eze 1:13; denominated archangels and princes, Dan 10:13,21; 1Th 4:16; Jud 1:9; which imply some distinctions and orders amongst angelical beings, but what that is we know not, (whatever is disputed in the Roman schools from the spurious Denys), and therefore having no ground from Scripture, account it no better than curiosity to inquire, and rashness to determine.
+
+All things were created by him: after his enumeration and distribution of things created, the apostle doth, for further confirmation, repeat the universal proposition or assumption, with a preposition expressive of the same absolute efficiency of causality that is attributed to God the Father and the Holy Ghost; all created things being made by him, i.e. by Christ, whose works without are undivided from those of the other Persons in the Trinity; they were all brought out of nothing into being by him, not by angels.
+
+And for him; which is more fully proved from his being the final (as well as efficient) cause of them; they all had their being in respect of him or for him, i.e. his glory, Rom 11:36, to manifest his Divine power and infinite goodness, Joh 5:17,23; Joh 17:5; he is their end as well as founder, Rev 5:13; the apostle affirms the same of him that is affirmed of the Father, Job 9:8; Pro 16:4; Isa 44:24; he made them all for his own sake. The Socinians, in derogation to Christ’s Divinity, would restrain, limit, and narrow what Christ saith here in this verse to the new creation, or reparation, but against manifest reason. For:
+
+1. The words creature and creation in the foregoing verse and this, are used absolutely, as was before suggested, and so created here repeated twice, and joined with the word all, and therefore to be understood, as elsewhere, absolutely of the old or first creation, Mar 10:6; 13:19; 16:15; Rom 1:20,25; 1Co 11:9; 1Ti 4:3; Heb 4:13; 2Pe 3:4; Rev 10:6; for when it is used of the second creation, or restoration, the restrictive additament of new is joined with it, Isa 65:17,18; 2Co 5:17; Gal 6:15; Eph 2:15; 4:24, not left indefinitely as here.
+
+2. In parallel places, the making and founding of the old creation is ascribed to Christ, both negatively and positively, Joh 1:3; Heb 1:3,10; not one thing is excepted, and therefore should not be restrained to men.
+
+3. It is most evident from the context the apostle doth in this verse discourse of creation, in contradistinction to what he speaks of afterwards in, {Col 1:18,20} when he comes to treat of Christ as Head of his church, and we have no reason to charge the apostle with a useless repetition further.
+
+4. The apostle’s significant enumeration and distinction of things created, doth evidence that he understood the subject, the creation, in the most extensive and unlimited consideration of it. He reckons up material as well as immaterial things, and those in heaven, which needed no restoration, as well as those on earth, which did, being polluted with sin. Those angels who had not put off the honour of the first, did not belong to the new creation; having not divested themselves of their original integrity, they needed not to be reinvested with that they never lost: and devils cannot be ranked among new creatures, neither can wicked souls, Mat 25:41; Rev 22:15; neither are there new and old orders of angels; so that the dominion Christ is here (as elsewhere) asserted as founder of, is the whole, not only the new creation, Rev 5:13.
+
+## 1:16 :: barnes
+For by him were all things created - This is one of the reasons why he is called “the image of God,” and the “first-born.” He makes God known to us by his creative power, and by the same power in creation shows that he is exalted over all things as the Son of God. The phrase which is used here by the apostle is universal. He does not declare that he created all things in the spiritual kingdom of God, or that he arranged the events of the gospel dispensation, as Socinians suppose (see Crellius); but that every thing was created by him. A similar form of expression occurs in Joh 1:3; see the notes at that verse. There could not possibly be a more explicit declaration that the universe was created by Christ, than this. As if the simple declaration in the most comprehensive terms were not enough, the apostle goes into a specification of things existing in heaven and earth, and so varies the statement as if to prevent the possibility of mistake.
+
+That are in heaven - The division of the universe into “heaven and earth” is natural and obvious, for it is the one that is apparent; see Gen 1:1. Heaven, then, according to this division, will embrace all the universe, except the earth; and will include the heavenly bodies and their inhabitants, the distant worlds, as well as heaven, more strictly so called, where God resides. The declaration, then, is, that all things that were in the worlds above us were the work of his creative power.
+
+And that are in earth - All the animals, plants, minerals, waters, hidden fires, etc. Everything which the earth contains.
+
+Visible and invisible - We see but a small part of the universe. The angels we cannot see. The inhabitants of distant worlds we cannot see. Nay, there are multitudes of worlds which, even with the best instruments, we cannot see. Yet all these things are said to have been created by Christ.
+
+Whether they be thrones - Whether those invisible things be thrones. The reference is to the ranks of angels, called here thrones, dominions, etc.; see the notes at Eph 1:21. The word “thrones” does not occur in the parallel place in Ephesians; but there can be no doubt that the reference is to an order of angelic beings, as those to whom dominion and power were intrusted. The other orders enumerated here are also mentioned in Eph 1:21.
+
+All things were created by him - The repetition, and the varied statement here, are designed to express the truth with emphasis, and so that there could not be the possibility of mistake or misapprehension; compare the notes at Joh 1:1-3. The importance of the doctrine, and the fact that it was probably denied by false teachers, or that they held philosophical opinions that tended to its practical denial, are the reasons why the apostle dwells so particularly on this point.
+
+And for him - For his glory; for such purposes as he designed. There was a reference to himself in the work of creation, just as, when a man builds a house, it is with reference to some important purposes which he contemplates, pertaining to himself. The universe was built by the Greater to be his own property; to be the theater on which he would accomplish his purposes, and display his perfections. Particularly the earth was made by the Son of God to be the place where he would become incarnate, and exhibit the wonders of redeeming love. There could not be a more positive declaration than this, that the universe was created by Christ; and, if so, he is divine. The work of creation is the exertion of the highest power of which we can form a conception, and is often appealed to in the Scriptures by God to prove that he is divine, in contradistinction from idols. If, therefore, this passage be understood literally, it settles the question about the divinity of Christ. Accordingly, Unitarians have endeavored to show that the creation here referred to is a moral creation; that it refers to the arrangement of affairs in the Christian church, or to the kingdom of God on earth, and not to the creation of the material universe. This interpretation has been adopted even by Grotius, who supposes that it refers to the arrangement by which all things are fitted up in the new creation, and by which angels and men are reconciled. By “the things in heaven and in earth,” some Unitarian expositors have understood the Jews and the Gentiles, who are reconciled by the gospel; others, by the things in heaven, understand the angels, and, by the things on earth, men, who are brought into harmony by the gospel plan of salvation. But the objections to this interpretation are insuperable:
+
+(1) The word “created” is not used in this sense properly, and cannot be. That it may mean to arrange, to order, is true; but it is not used in the sense of reconciling, or of bringing discordant things into harmony. To the great mass of men, who have no theory to support, it would be understood in its natural and obvious sense, as denoting the literal creation.
+
+(2) The assertion is, that the “creative” power of Christ was exerted on “all things.” It is not in reference to angels only, or to men, or to Jews, or to Gentiles; it is in relation to “everything in heaven and in earth;” that is, to the whole universe. Why should so universal a declaration be supposed to denote merely the intelligent creation?
+
+(3) With what propriety, or in what tolerable sense, can the expression “things in heaven and things in earth” be applied to the Jews and Gentiles? In what sense can it be said that they are “visible and invisible?” And, if the language could be thus used, how can the fact that Christ is the means of reconciling them be a reason why he should be called “the image of the invisible God?”
+
+(4) If it be understood of a moral creation, of a renovation of things, of a change of nature, how can this be applied to the angels? Has Christ created them anew? Has he changed their nature and character? Good angels cannot need a spiritual renovation; and Christ did not come to convert fallen angels, and to bring them into harmony with the rest of the universe.
+
+(5) The phrase here employed, of “creating all things in heaven and on earth,” is never used elsewhere to denote a moral or spiritual creation. It appropriately expresses the creation of the universe. It is language strikingly similar to that used by Moses, Gen 1:1; and it would be so understood by the great mass of mankind. If this be so, then Christ is divine, and we can see in this great work a good reason why he is called “the image of the invisible God,” and why he is at the head of the universe - the first-born of the creation. It is because, through him, God is made known to us in the work of creation; and because, being the great agent in that work, there is a propriety that he should occupy this position at the head of all things.
+
+## 1:16 :: clarke
+Verse 16. 17. For by him were all things created, c.] These two verses contain parts of the same subject. I shall endeavour to distinguish the statements of the apostle, and reason from them in such a way as the premises shall appear to justify, without appealing to any other scripture in proof of the doctrine which I suppose these verses to vindicate.
+
+Four things are here asserted:
+
+1. That Jesus Christ is the Creator of the universe of all things visible and invisible of all things that had a beginning, whether they exist in time or in eternity.
+
+2. That whatsoever was created was created FOR himself; that he was the sole end of his own work.
+
+3. That he was prior to all creation, to all beings, whether in the visible or invisible world.
+
+4. That he is the preserver and governor of all things; for by him all things consist.
+
+Now, allowing St. Paul to have understood the terms which he used, he must have considered Jesus Christ as being truly and properly God.
+
+I. Creation is the proper work of an infinite, unlimited, and unoriginated Being; possessed of all perfections in their highest degrees; capable of knowing, willing, and working infinitely, unlimitedly, and without control: and as creation signifies the production of being where all was absolute nonentity, so it necessarily implies that the Creator acted of and from himself; for as, previously to this creation, there was no being, consequently he could not be actuated by any motive, reason, or impulse, without himself; which would argue there was some being to produce the motive or impulse, or to give the reason. Creation, therefore, is the work of him who is unoriginated, infinite, unlimited, and eternal. But Jesus Christ is the Creator of all things, therefore Jesus Christ must be, according to the plain construction of the apostle's words, truly and properly GOD.
+
+II. As, previously to creation, there was no being but God, consequently the great First Cause must, in the exertion of his creative energy, have respect to himself alone; for he could no more have respect to that which had no existence, than he could be moved by nonexistence, to produce existence or creation. The Creator, therefore, must make every thing FOR himself.
+
+Should it be objected that Christ created officially or by delegation, I answer: This is impossible; for, as creation requires absolute and unlimited power, or omnipotence, there can be but one Creator; because it is impossible that there can be two or more Omnipotents, Infinites, or Eternals. It is therefore evident that creation cannot be effected officially, or by delegation, for this would imply a Being conferring the office, and delegating such power; and that the Being to whom it was delegated was a dependent Being; consequently not unoriginated and eternal; but this the nature of creation proves to be absurd.
+
+1. The thing being impossible in itself, because no limited being could produce a work that necessarily requires omnipotence.
+
+2. It is impossible, because, if omnipotence be delegated, he to whom it is delegated had it not before, and he who delegates it ceases to have it, and consequently ceases to be GOD; and the other to whom it was delegated becomes God, because such attributes as those with which he is supposed to be invested are essential to the nature of God. On this supposition God ceases to exist, though infinite and eternal, and another not naturally infinite and eternal becomes such; and thus an infinite and eternal Being ceases to exist, and another infinite and eternal Being is produced in time, and has a beginning, which is absurd. Therefore, as Christ is the Creator, he did not create by delegation, or in any official way.
+
+Again, if he had created by delegation or officially, it would have been for that Being who gave him that office, and delegated to him the requisite power; but the text says that all things were made BY him and FOR him, which is a demonstration that the apostle understood Jesus Christ to be truly and essentially God.
+
+III. As all creation necessarily exists in time, and had a commencement, and there was an infinite duration in which it did not exist, whatever was before or prior to that must be no part of creation; and the Being who existed prior to creation, and before all things - all existence of every kind, must be the unoriginated and eternal God: but St. Paul says, Jesus Christ was before all things; ergo, the apostle conceived Jesus Christ to be truly and essentially God.
+
+IV. As every effect depends upon its cause, and cannot exist without it; so creation, which is an effect of the power and skill of the Creator, can only exist and be preserved by a continuance of that energy that first gave it being. Hence, God, as the Preserver, is as necessary to the continuance of all things, as God the Creator was to their original production. But this preserving or continuing power is here ascribed to Christ, for the apostle says, And by him do all things consist; for as all being was derived from him as its cause, so all being must subsist by him, as the effect subsists by and through its cause. This is another proof that the apostle considered Jesus Christ to be truly and properly God, as he attributes to him the preservation of all created things, which property of preservation belongs to God alone; ergo, Jesus Christ is, according to the plain obvious meaning of every expression in this text, truly, properly, independently, and essentially God.
+
+Such are the reasonings to which the simple letter of these two verses necessarily leads me. I own it is possible that I may have misapprehended this awful subject, for humanum est errare et nescire; but I am not conscious of the slightest intentional flaw in the argument. Taking, therefore, the apostle as an uninspired man, giving his own view of the Author of the Christian religion, it appears, beyond all controversy, that himself believed Christ Jesus to be God; but considering him as writing under the inspiration of the Holy Ghost, then we have, from the plain grammatical meaning of the words which he has used, the fullest demonstration (for the Spirit of God cannot lie) that he who died for our sins and rose again for our justification, and in whose blood we have redemption, was GOD over all. And as God alone can give salvation to men, and God only can remit sin; hence with the strictest propriety we are commanded to believe on the Lord Jesus, with the assurance that we shall be saved. Glory be to God for this unspeakable gift! See my discourse on this subject.
+
+## 1:16 :: trapp
+16 For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him:
+
+Ver. 16. For by him were all things] This is a high praise to Christ, Revelation 4:11. {See Trapp on "John 1:3"}
+
+Whether they be thrones or dominions] i.e. angels with their several degrees or dignities. But what difference there is between these four words, let them tell us that are able (saith Austin), so they prove what they tell us; for my part, I confess I know it not.
+
+## 1:16 :: wesley
+For - This explains the latter part of the preceding verse. Through implies something prior to the particles by and for; so denoting the beginning, the progress, and the end. Him - This word, frequently repeated, signifies his supreme majesty, and excludes every creature. Were created all things that are in heaven - And heaven itself. But the inhabitants are named, because more noble than the house. Invisible - The several species of which are subjoined. Thrones are superior to dominions; principalities, to powers. Perhaps the two latter may express their office with regard to other creatures: the two former may refer to God, who maketh them his chariots, and, as it were, rideth upon their wings.
+
 ## 1:17 :: calvin
 17. All things were created by him, and for him. He places angels in subjection to Christ, that they may not obscure his glory, for four reasons: In the first place, because they were created by him; secondly, because their creation ought to be viewed as having a relation to him, as their legitimate end; thirdly, because he himself existed always, prior to their creation; fourthly, because he sustains them by his power, and upholds them in their condition. At the same time, he does not affirm this merely as to angels, but also as to the whole world. Thus he places the Son of God in the Highest seat of honor, that he may have the pre-eminence over angels as well as men, and may bring under control all creatures in heaven and in earth. Colossians 1:18-20 18. And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence: 18. Et ipse est caput corporis Ecclesiae, ipse principium, primogenitus mortuis, ut sit in omnibus ipse primas tenens: 19. For it pleased the Father that in him should all fulness dwell; 19. Quoniam in ipso placuit omnem plenitudinem inhabitare. 20. And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven. 20. Et per ipsum reconciliare omnia sibi, pacificando per sanguinem crucis eius, per ipsum, tam quae sunt super terram, quam quae sunt in coelis.
 
@@ -452,6 +1135,27 @@ and by him all things consist; he upholds all things by the word of his power; t
 by him--Greek, "IN Him" (as the conditional element of existence, Col 1:16) [ALFORD].
 
 consist--"subsist." Not only are called into being from nothing, but are maintained in their present state. The Son of God is the Conserver, as well as the Creator of all things [PEARSON]. BENGEL less probably explains, "All things in Him come together into one system: the universe found its completion in Him" (Isa 41:4; Rev 22:13). Compare as to GOD, Rom 11:36 : similar language; therefore Christ must be God.
+
+## 1:17 :: poole
+And he is before all things: to obviate all exceptions to what he had said before, the apostle doth expressly assert (what was implied before) Christ’s pre-existence to all the things that were created, and therefore that he himself was not made, but eternally begotten, and so did exist, and was actually before all creatures in causality, dignity, and time; which proves his eternity, (consonant to other scriptures, Pro 8:22; Isa 44:6; Mic 5:2; Joh 1:1; 17:5; Rev 1:8,11,17; Re 22:13), because before all things there was nothing but proper eternity, Psa 90:2.
+
+And by him all things consist: then follows this further argument of Christ’s excellency and perfection, that he is not only the Creator or Founder, but likewise the Supporter or Upholder, of all things whatsoever are created, yea, even of the most excellent and useful of them, who in him do live and move, Act 17:28; Heb 1:3; he being the conservant as well as procreant cause of the heavens and earth, with all things therein, because in respect of God it is the same action which is continued in conservation and providence whielt was in creation, not breaking off the same influence which was exerted in producing them out of nothing into being, Isa 46:4; Joh 5:19.
+
+## 1:17 :: barnes
+And he is before all things - As he must be, if he created all things. Those who regard this as referring to a moral creation, interpret it as meaning that he has the pre-eminence over all things; not as referring to his pre-existence. But the fair and proper meaning of the word “before” (πρὸ pro) is, that he was before all things in the order of existence; compare Mat 8:29; Joh 11:55; Joh 13:1; Act 5:36; Act 21:38; 2Co 12:2. It is equivalent to saying that he was eternal - for he that had an existence before any thing was created, must be eternal. Thus, it is equivalent to the phrase, “In the beginning;” Gen 1:1; compare the notes at Joh 1:1.
+
+And by him all things subsist - Or are sustained; see the notes at Heb 1:3. The meaning is, that they are kept in the present state; their existence, order, and arrangement are continued by his power. If unsupported by him, they would fall into disorder, or sink back to nothing. If this be the proper interpretation, then it is the ascription to Christ of infinite power - for nothing less could be sufficient to uphold the universe; and of infinite wisdom - for this is needed to preserve the harmonious action of the suns and systems of which it is composed. None could do this but one who is divine; and hence we see the reason why he is represented as the image of the invisible God. He is the great and glorious and everactive agent by whom the perfections of God are made known.
+
+## 1:17 :: clarke
+Verse 17. See Clarke on Col 1:16
+
+## 1:17 :: trapp
+17 And he is before all things, and by him all things consist.
+
+Ver. 17. By him all things consist] They would soon fall asunder, had not Christ undertaken to uphold the shattered condition thereof, by the word of his power.
+
+## 1:17 :: wesley
+And he is before all things - It is not said, he was: he is from everlasting to everlasting. And by him all things consist - The original expression not only implies, that he sustains all things in being, but more directly, All things were and are compacted in him into one system. He is the cement, as well as support, of the universe. And is he less than the supreme God?
 
 ## 1:18 :: calvin
 18. The head of the body. Having discoursed in a general way of Christ’s excellence, and of his sovereign dominion over all creatures, he again returns to those things which relate peculiarly to the Church. Under the term head some consider many things to be included. And, unquestionably, he makes use afterwards, as we shall find, of the same metaphor in this sense — that as in the human body it serves as a root, from which vital energy is diffused through all the members, so the life of the Church flows out from Christ, etc. (Colossians 2:19.) Here, however, in my opinion, he speaks chiefly of government. He shews, therefore, that it is Christ that alone has authority to govern the Church, that it is he to whom alone believers ought to have an eye, and on whom alone the unity of the body depends. Papists, with the view of supporting the tyranny of their idol, allege that the Church would be (ἀκέφαλον) without a head, if the Pope did not, as a head, exercise rule in it. Paul, however, does not allow this honor even to angels, and yet he does not maim the Church, by depriving her of her head; for as Christ claims for himself this title, so he truly exercises the office. I am also well aware of the cavil by which they attempt to escape — that the Pope is a ministerial head. The name, however, of head is too august to be rightfully transferred to any mortal man, under any pretext, especially without the command of Christ. Gregory shews greater modesty, who says (in his 92nd Epistle, 4th Book) that Peter was indeed one of the chief members of the Church, but that he and the other Apostles were members under one head. He is the beginning. As ἀρχὴ is sometimes made use of among the Greeks to denote the end, to which all things bear a relation, we might understand it as meaning, that Christ is in this sense (ἀρχὴ) the end. I prefer, however, to explain Paul’s words thus — that he is the beginning, because he is the first-born from the dead; for in the resurrection there is a restoration of all things, and in this manner the commencement of the second and new creation, for the former had fallen to pieces in the ruin of the first man. As, then, Christ in rising again had made a commencement of the kingdom of God, he is on good grounds called the beginning; for then do we truly begin to have a being in the sight of God, when we are renewed, so as to be new creatures. He is called the first-begotten from the dead, not merely because he was the first that rose again, but because he has also restored life to others, as he is elsewhere called the first-fruits of those that rise again. (1 Corinthians 15:20.) That he may in all things. From this he concludes, that supremacy belongs to him in all things. For if he is the Author and Restorer of all things, it is manifest that this honor is justly due to him. At the same time the phrase in omnibus (in all things) may be taken in two ways — either over all creatures, or, in everything. This, however, is of no great importance, for the simple meaning is, that all things are subjected to his sway.
@@ -483,6 +1187,57 @@ the beginning--namely, of the new creation, as of the old (Pro 8:22; Joh 1:1; co
 that in all things--He resumes the "all things" (Col 1:20).
 
 he might have the pre-eminence--Greek, "He HIMSELF may (thus) become the One holding the first place," or, "take the precedency." Both ideas are included, priority in time and priority in dignity: now in the regenerated world, as before in the world of creation (Col 1:15). "Begotten before every creature, or "first-born of every creature" (Psa 89:27; Joh 3:13).
+
+## 1:18 :: poole
+And he is the head of the body, the church: having spoken of Christ in reference to the creatures in general, or old creation, showing how he is the Creator, Preserver, and Governor thereof, the apostle doth here speak of him with a special reference to his church, or the new creation, whereof he shows here, (as elsewhere: See Poole on "Eph 1:22,23", with Eph 4:15, and Eph 5:23), that he is the Head and Governor, his chosen and called being the proper subjects of his special kingdom, the choice body, unto which he doth more peculiarly relate, Col 1:24, for the guiding and governing of it, he being that to it which the head is to the natural body, and more especially in the two former respects:
+
+1. Of their union to God, which was chiefly designed and expressed in those words, who is the beginning, i.e. the first foundation or principle of their union to God, whereupon the first corner-stone of the church’s happiness is laid, he being the beginning of the second creation, as of the first, Rev 3:14. And:
+
+2. Of their restoration from sin and death, being brought into that first-designed happiness, which is the great intention of that union, as appears from the following expression, the firstborn from the dead, in a special distinction from the dead, here too of the creature, Col 1:15.
+
+The apostle doth not tautologize, but what he spoke of Christ there with respect to the creature, he doth here speak of him with respect to his church, as 1Co 15:20,23; Re 1:5. By the particle from is implied not only that he was before the dead, but that he was numbered amongst the dead in respect of that nature wherein he was once dead; from which he was demonstrated to be first-born; his resurrection with a glorious body {Phi 3:21} being a kind of new birth, whereby upon the reunion of his holy soul and body he was born from the womb of the grave, the Head in regard of the members: resurrection is called a regeneration, Mat 19:28; and as there is a gracious resurrection of the soul upon effectual calling in conversion, so there is a glorious regeneration of the body in the resurrection, Luk 20:36, in contradistinction to Luk 20:34. Christ is the first-born of these, in reference to God, Act 26:23; 1Co 15:20,23; as the first-fruits, or first ear of this blessed harvest, that was carried up into the sanctuary, and offered in due season to the eternal Father, until the rest do become ripe: and in reference to the dead, i.e. in the Lord, 1Co 15:18; 1Th 4:14; Rev 14:13; from whom he first rose in regard of time fully and perfectly; and of whom, in regard of dignity and dominion, Psa 89:27; Gal 4:1, he is chief, and Lord, (hath the pre-eminence, as it follows), and is first in regard of causality of those dead in him, standing in relation to him their Head, Rom 11:15, with 1Co 15:20, who shall be perfectly raised by virtue of his resurrection. And however it be said, both in the Old and New Testament, some were before raised; yet he was the cause of his own resurrection, as none others were, or can be. He properly rose, and that by his own power, Psa 110:7; Joh 10:17,18; others were and will be raised by his. In regard of the sort and kind of resurrection, he it was first which was not imperfect, as others, or Lazarus, who was raised but to return to his former state of mortality; but perfect, Christ rose to die no more, Rom 6:9; Heb 9:28. He was the first that rose as a public person, Head of his Church, the Second Adam, representing all his members, 1Co 15:21,22, who are raised together with him spiritually, virtually, and representatively, Eph 2:6 1Pe 3:21; those actually raised before in another sort were like singular ears of corn, by occasion more timely gathered for a special instance of Divine power, but Christ was the first that ever rose in the nature and quality of the first-fruits duly gathered, to sanctify and consecrate the whole harvest of the dead in him, who shall one day be raised to a conformity unto him, Phi 3:21. The Socinians, from this metaphorical expression of Christ’s being the first-born from the dead, and fetching in that passage where it is said: Thou art my Son, this day have I begotten thee, Act 13:33, do oppose Christ’s natural and eternal Sonship, but very inconsequently and absurdly; for:
+
+1. Christ was properly the Son of God before his resurrection from the dead, he did not then receive that relation by it, as other texts clearly prove, Psa 2:7; Pro 30:4; Mic 5:2; Joh 1:1; 17:5.
+
+2. If his resurrection had been a begetting of him, then would he have begotten himself, so been Father and Son to himself, because he raised himself.
+
+As to that other text they allege, things are sometimes said to be done then, when only manifested and doclared to be done: then was Christ the first of all the dead that was born, and raised again in incorruption, declared to be the Son of God with power, Rom 1:4, according to the prophecy: q.d. This day I have manifested thee by raising of thyself to be my natural Son, whom I begat from everlasting. Be sure he hath the primacy and pre-eminence, as it follows. That in all things he might have the pre-eminence; which some expound as the end and intention of Christ the agent, that he might obtain the primacy, Rom 14:9; 2Co 5:15, or hold the first place in all things; whether more generally, according with the common scope of the apostle in the precedent verses, compared with Col 2:10; Joh 5:25,29; Eph 1:22; or more specially, amongst his brethren and all the members of his mystical body, Rom 8:29, with 2Co 5:17,18; but this is not material, because all things are brought under his empire. Others, because the primacy doth belong to him by undoubted right, and that he, being Head of his church, did ultimalely design to save it, and so to glorify his Father, do expound it rather as the event, consequent, and conclusion from the antecedent, which is the end of the work, so as that, or in such a sort as, he actually is declared to be the first, or he holds the primacy in the old and new creation. According to the agreement with his Father, he is such a one as not only hath all manner of privileges, that any in this or the other world do, or may be supposed to, excel in; but also with a pre-eminence, a primacy in all, above what any one hath in any thing he may glory of.
+
+## 1:18 :: barnes
+And he is the head of the body, the church - Notes Eph 1:22; Eph 5:23, note.
+
+Who is the beginning - In all things - alike in the work of creation and in the church. He is the fountain of authority and power, and commences everything that is designed to uphold the order of the universe, and to save the world.
+
+The first-born from the dead - At the head of those who rise from their graves. This does not mean literally that he was the first who rose from the dead for he himself raised up Lazarus and others, and the bodies of saints arose at his crucifixion; but it means that he had the pre-eminence among them all; he was the most illustrious of those who will be raised from the dead, and is the head over them all. Especially, he had this pre-eminence in the resurrection in this respect, that he was the first who rose from death to immortality. Others who were raised undoubtedly died again. Christ rose to die no more; see the notes at 1Co 15:20.
+
+That in all things - Margin, “among all.” The Greek will bear either construction, and either will accord with the scope of the apostle’s remarks. If the former, it means that he is at the head of all things - the universe; if the latter, that he is chief among those who rose from the dead. Each of these is true, but the scope of the passage seems rather to require us to understand this of everything, and to mean that all the arrangements respecting him were such as to give him supremacy over the universe.
+
+He might have the pre-eminence - Greek, “might be first” - πρωτεύων prōteuōn. That is, might be first in rank, dignity, honor, power. He has the pre-eminence:
+
+(1)As over the universe which he has formed - as its Creator and Proprietor;
+
+(2)As chief among those who shall rise from the dead - since he first rose to die no more, and their resurrection depends on him;
+
+(3)As head of the church - all synods, councils, and governments being subject to him, and he alone having a right to give law to his people; and,
+
+(4)In the affections of his friends - being in their affections and confidence superior to all others.
+
+## 1:18 :: clarke
+Verse 18. He is the head of the body] What the apostle has said in the two preceding verses refers to the Divine nature of Jesus Christ; he now proceeds to speak of his human nature, and to show how highly that is exalted beyond all created things, and how, in that, he is head of the Church-the author and dispenser of light, life, and salvation, to the Christian world; or, in other words, that from him, as the man in whom the fulness of the Godhead bodily dwelt, all the mercy and salvation of the Gospel system is to be received.
+
+The beginning, the first-born from the dead] In 1Co 15:20, Christ is called the first-fruits of them that slept; and here, the chief and first-born from the dead; he being the first that ever resumed the natural life, with the employment of all its functions, never more to enter the empire of death, after having died a natural death, and in such circumstances as precluded the possibility of deception. The αρχη, chief, head, or first, answers in this verse to the απαρχη, or first-fruits, 1Co 15:20. Jesus Christ is not only the first who rose from the dead to die no more, but he is the first-fruits of human beings; for as surely as the first-fruits were an indication and pledge of the harvest, so surely was the resurrection of Christ the proof that all mankind should have a resurrection from the dead.
+
+That in all - he might have the pre-eminence] That he might be considered, in consequence of his mediatorial office, as possessing the first place in and being chief over all the creation of God; for is it to be wondered at that the human nature, with which the great Creator condescended to unite himself, should be set over all the works of his hands?
+
+## 1:18 :: trapp
+18 And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence.
+
+Ver. 18. And he is the head] See the note on Ephesians 1:22. Angels are under Christ as a head of government, of influence, of confirmation, not of redemption, as we. (Elton.)
+
+The firstborn from the dead] sc. of those that rise to eternal life. Others rose, but to die again, and by virtue of his resurrection; as the firstborn among the Jews communicated his good things to his brethren.
+
+## 1:18 :: wesley
+And - From the whole he now descends to the most eminent part, the church. He is the head of the church - Universal; the supreme and only head both of influence and of government to the whole body of believers. Who is - The repetition of the expression {Col 1:15} points out the entrance on a new paragraph. The beginning - Absolutely, the Eternal. The first begotten from the dead - From whose resurrection flows all the life, spiritual and eternal, of all his brethren. That in all things - Whether of nature or grace. He might have the pre - eminence - Who can sound this depth?
 
 ## 1:19 :: calvin
 19. Because it hath pleased the Father that in him. With the view of confirming what he has declared respecting Christ, he now adds, that it was so arranged in the providence of God. And, unquestionably, in order that we may with reverence adore this mystery, it is necessary that we should be led back to that fountain. “This,” says he, “has been in accordance with the counsel of God, that all fullness may dwell in him.” Now, he means a fullness of righteousness, wisdom, power, and every blessing. For whatever God has he has conferred upon his Son, that he may be glorified in him, as is said in John 5:20. He shews us, however, at the same time, that we must draw from the fullness of Christ everything good that we desire for our salvation, because such is the determination of God — not to communicate himself, or his gifts to men, otherwise than by his Son. “Christ is all things to us: apart from him we have nothing.” Hence it follows, that all that detract from Christ, or that impair his excellence, or rob him of his offices, or, in fine, take away a drop from his fullness, overturn, so far as is in their power, God’s eternal counsel.
@@ -520,6 +1275,37 @@ all fulness--rather as Greek, "all the fulness," namely, of God, whatever divine
 
 should . . . dwell--as in a temple (Joh 2:21). This indwelling of the Godhead in Christ is the foundation of the reconciliation by Him [BENGEL]. Hence the "and" (Col 1:20) connects as cause and effect the two things, the Godhead in Christ, and the reconciliation by Christ.
 
+## 1:19 :: poole
+A learned man reads it: For all fulness pleased to dwell in him. Others: He liked, or approved, that all fulness should dwell in him, bringing instances for that construction of the word
+
+it pleased.
+
+For it pleased the Father; it is true the word Father is not in the Greek text, nor in the oriental versions, but is well understood and supplied from the context, Col 1:12, where the apostle gives thanks to the Father, and then describes his dear Son in the following verses, and here in this adds a cogent reason why he should be the Head of his church, since the Son of his love, (in whom he is well pleased, Mat 3:17), is he alone in whom he likes to dwell with all fulness or all fulness, doth will to abide.
+
+That in him should all fulness; here is another all, and a fulness added to that all; an all for parts, a fulness for degrees; a transcendency in all, above all. It is of the Father’s good pleasure that Christ, not here considered simply, as the Son of God, but respectively, as Head of his church, and Mediator, should be the subject of this all fulness, which is not directly that of his body mystical, Eph 1:23. But:
+
+1. Originally, the fulness of the Godhead, whereby he hath an all-sufficiency of perfections for his mediatory office upon the mystical union, which none other hath or can have, Col 2:9; Joh 1:14; of which more distinctly in the next chapter.
+
+2. Derivatively, a fulness of the Spirit and habitual grace, Luk 1:80, with Joh 1:16,33; 3:34; holiness, wisdom, power, perfectly to finish his work, Joh 17:4; 19:30, and other excellencies for the reconciling (as it follows) and actual influencing of his body, Psa 130:7,8; Mt 28:18; Joh 5:20; Rom 1:4; 1Co 5:4; with 2Co 12:9; Eph 1:20-22; Heb 7:25,26; Re 5:6,12.
+
+Dwell; and this all fulness doth not only lodge in him for a time, but resideth and abideth in him; it is not in him as the Divine glory was awhile in the tabernacle of Moses, and the temple of Solomon, but dwells constantly in him, not as a private person, but a universal principle; as Head of the body, (as well as reconciler), to fill up the emptiness of man with the abundant grace that perpetually resideth in him.
+
+## 1:19 :: barnes
+For it pleased the Father - The words “the Father” are not in the original, but they are not improperly supplied. Some word must be understood, and as the apostle in Col 1:12 referred to “the Father” as having a claim to the thanks of his people for what he had done, and as the great favor for which they ought to be thankful is that which he immediately specifies - the exaltation of Christ, it is not improper to suppose that this is the word to be understood here. The meaning is, that he chose to confer on his Son such a rank, that in all things he might have the pre-eminence, and that there might be in him “all fulness.” Hence, by his appointment, he was the agent in creation, and hence he is placed over all things as the head of the church.
+
+That in him should all fulness dwell - That in him there should be such dignity, authority, power, and moral excellence as to be fitted to the work of creating the world, redeeming his people, and supplying everything needful for their salvation. On the word “fullness,” see Joh 1:14, note, 16, note; compare Rom 11:12, Rom 11:25; Gal 4:4; Eph 1:23; Eph 3:19; Col 2:9. This is to us a most precious truth. We have a Saviour who is in no respect deficient in wisdom, power, and grace to redeem and save us. There is nothing necessary to be done in our salvation which he is not qualified to do; there is nothing which we need to enable us to perform our duties, to meet temptation, and to bear trial, which he is not able to impart. In no situation of trouble and danger will the church find that there is a deficiency in him; in no enterprise to which she can put her hands will there be a lack of power in her great Head to enable her to accomplish what he calls her to. We may go to him in all our troubles, weaknesses temptations, and needs, and may be supplied from his fullness - just as, if we were thirsty, we might go to an ocean of pure water and drink.
+
+## 1:19 :: clarke
+Verse 19. For it pleased the Father that in him should all fulness dwell] As the words, the Father are not in the text, some have translated the verse thus: For in him it seemed right that all fulness should dwell; that is, that the majesty, power, and goodness of God should be manifested in and by Christ Jesus, and thus by him the Father reconciles all things to himself. The πληρωμα, or fulness, must refer here to the Divine nature dwelling in the man Christ Jesus.
+
+## 1:19 :: trapp
+19 For it pleased the Father that in him should all fulness dwell;
+
+Ver. 19. In him should all fulness] In a vessel or treasury an emptiness may follow a fulness: not so here. {See Trapp on "John 1:14"}
+
+## 1:19 :: wesley
+For it pleased the Father that all fulness - All the fulness of God. Should dwell in him - Constantly, as in a temple; and always ready for our approach to him.
+
 ## 1:20 :: calvin
 20. And by him to reconcile all things to himself. This, also, is a magnificent commendation of Christ, that we cannot be joined to God otherwise than through him. In the first place, let us consider that our happiness consists in our cleaving to God, and that, on the other hand, there is nothing more miserable than to be alienated from him. He declares, accordingly, that we are blessed through Christ alone, inasmuch as he is the bond of our connection with God, and, on the other hand, that, apart from him, we are most miserable, because we are shut out from God. Let us, however, bear in mind, that what he ascribes to Christ belongs peculiarly to him, that no portion of this praise may be transferred to any other. Hence we must consider the contrasts to these things to be understood — that if this is Christ’s prerogative, it does not belong to others. For of set purpose he disputes against those who imagined that the angels were pacificators, through whom access to God might be opened up. Making peace through the blood of his cross. He speaks of the Father, — that he has been made propitious to his creatures by the blood of Christ. Now he calls it the blood of the cross, inasmuch as it was the pledge and price of the making up of our peace with God, because it was poured out upon the cross. For it was necessary that the Son of God should be an expiatory victim, and endure the punishment of sin, that we might be the righteousness of God in him. (2 Corinthians 5:21.) The blood of the cross, therefore, means the blood of the sacrifice which was offered upon the cross for appeasing the anger of God. In adding by him, he did not mean to express anything new, but to express more distinctly what he had previously stated, and to impress it still more deeply on their minds — that Christ alone is the author of reconciliation, as to exclude all other means. For there is no other that has been crucified for us. Hence it is he alone, by whom and for whose sake we have God propitious to us. Both upon earth and in heaven. If you are inclined to understand this as referring merely to rational creatures, it will mean, men and angels. There were, it is true, no absurdity in extending it to all without exception; but that I may not be under the necessity of philosophizing with too much subtlety, I prefer to understand it as referring to angels and men; and as to the latter, there is no difficulty as to their having need of a peace maker in the sight of God. As to angels, however, there is a question not easy of solution. For what occasion is there for reconciliation, where there is no discord or hatred? Many, influenced by this consideration, have explained the passage before us in this manner — that angels have been brought into agreement with men, and that by this means heavenly creatures have been restored to favor with earthly creatures. Another meaning, however, is conveyed by Paul’s words, that God hath reconciled to himself. That explanation, therefore, is forced. It remains, that we see what is the reconciliation of angels and men. I say that men have been reconciled to God, because they were previously alienated from him by sin, and because they would have had him as a Judge to their ruin, had not the grace of the Mediator interposed for appeasing his anger. Hence the nature of the peace making between God and men was this, that enmities have been abolished through Christ, and thus God becomes a Father instead of a Judge.
 
@@ -538,6 +1324,57 @@ The Greek order is, "And through Him (Christ) to reconcile again completely (see
 by him--"through Him" (the instrumental agent in the new creation, as in the original creation): emphatically repeated, to bring the person of Christ, as the Head of both creations alike, into prominence.
 
 things in earth . . . in heaven--Good angels, in one sense, do not need reconciliation to God; fallen angels are excluded from it (Jde 1:6). But probably redemption has effects on the world of spirits unknown to us. Of course, His reconciling us, and His reconciling them, must be by a different process, as He took not on Him the nature of angels, so as to offer a propitiation for them. But the effect of redemption on them, as He is their Head as well as ours, is that they are thereby brought nearer God, and so gain an increase of blessedness [ALFORD], and larger views of the love and wisdom of God (Eph 3:10). All creation subsists in Christ, all creation is therefore affected by His propitiation: sinful creation is strictly "reconciled" from its enmity; sinless creation, comparatively distant from His unapproachable purity (Job 4:18; Job 15:15; Job 25:5), is lifted into nearer participation of Him, and in this wider sense is reconciled. Doubtless, too, man's fall, following on Satan's fall, is a segment of a larger circle of evil, so that the remedy of the former affects the standing of angels, from among whom Satan and his host fell. Angels thereby having seen the magnitude of sin, and the infinite cost of redemption, and the exclusion of the fallen angels from it, and the inability of any creature to stand morally in his own strength, are now put beyond the reach of falling. Thus BACON'S definition of Christ's Headship holds good: "The Head of redemption to man; the Head of preservation to angels." Some conjecture that Satan, when unfallen, ruled this earth and the pre-Adamic animal kingdom: hence his malice against man who succeeded to the lordship of this earth and its animals, and hence, too, his assumption of the form of a serpent, the subtlest of the animal tribes. Luk 19:38 states expressly "peace in heaven" as the result of finished redemption, as "peace on earth" was the result of its beginning at Jesus' birth (Luk 2:14). BENGEL explains the reconciliation to be that of not only God, but also angels, estranged from men because of man's enmity against God. Eph 1:10 accords with this: This is true, but only part of the truth: so ALFORD'S view also is but part of the truth. An actual reconciliation or restoration of peace in heaven, as well as on earth, is expressed by Paul. As long as that blood of reconciliation was not actually shed, which is opposed (Zac 3:8-9) to the accusations of Satan, but was only in promise, Satan could plead his right against men before God day and night (Job 1:6; Rev 12:10); hence he was in heaven till the ban on man was broken (compare Luk 10:18). So here; the world of earth and heaven owe to Christ alone the restoration of harmony after the conflict and the subjugation of all things under one Head (compare Heb 11:23). Sin introduced discord not only on earth, but also in heaven, by the fall of demons; it brought into the abodes of holy angels, though not positive, yet privative loss, a retardation of their highest and most perfect development, harmonious gradation, and perfect consummation. Angels were no more able than men by themselves to overcome the peace disturbers, and cast out the devils; it is only "by," or "through HIM," and "the blood of HIS cross," that peace was restored even in heaven; it is only after Christ has obtained the victory fully and legally, that Michael (Rev 12:7-10) and his angels can cast out of heaven Satan and his demons (compare Col 2:15). Thus the point of Paul's argument against angel-worship is, that angels themselves, like men, wholly depend on Christ, the sole and true object of worship [AUBERLEN].
+
+## 1:20 :: poole
+Some, from the Greek, would (not have that clause we read in a parenthesis to come next the copulative and, but) have it: And by himself he should reconcile unto himself (in or to himself) all things, (having made or obtained peace through the blood of his cross), I say, &c. But the reading of that sentence in the parenthesis after, or before the reconciliation of all things, as we do, because of the next following distribution, is not very material as to the sense of the thing, redemption, Col 1:14, or rather, the manner or means of reconciliation unto God by Christ, in whom the fulness of all Divine and human perfections was sealed for the bringing of heaven and earth together.
+
+Having made peace through the blood of his cross: God the Father, for bringing enemies nigh unto himself in the kingdom of his dear Son, Col 1:13,19,21, was in him, 2Co 5:18,19, who having took on him the seed of Abraham, Heb 2:16, and because without shedding of blood there could be no remission, or being brought nigh, Eph 2:13; Heb 9:12,22,23, according to his Father’s ordination and agreement with him for the expiation of sin, became obedient unto death, that cursed death of the cross, Isa 53:5; Gal 3:13; Phi 2:8; and by that bloody sacrifice of himself, there once perfected, Heb 9:14; 10:10,14, obtained peace: that by a figure being put to express his most perfect merit, as being the finishing of his obedience and passion, Col 2:14; Rom 3:25; 5:10; Eph 2:16; Heb 9:12.
+
+By him; which alone could satisfy his offended Father’s demands: angels could not shed blood which was necessary to make peace and reconcile enemies; and though some false apostles might seduce to the worshipping of them, their obedience could not be meritorious.
+
+To reconcile all things unto himself; God designing an atonement to himself. i.e. God the Father, (and, by consequence, to the whole Trinity), did it by Christ, in whom all fulness dwelling there was a proper fitness upon his Father’s call, Isa 42:1,4,6, with Heb 9:1-28, for so perfect a work as to take away the enmity of those alienated from God, and to bring them into favour again. The great inquiry is about the extent of this reconciliation, because the apostle mentions all things (rather than all persons); and then, having emphatically repeated by him, viz. Christ as God-man, and none other, Act 4:12, he adds a distribution of all things, whether they be things in earth, or things in heaven. To answer which, all things may be understood, either:
+
+1. Restrictively to the subject, the universal church of which Christ is the Head; so he doth not mean all things whatsoever, unlimitedly, but with respect to the subject matter, as, Col 1:21, all things which being alienated from God are reconciled to him; i.e. whatsoever things are reconciled are by him reconciled, all relating to the subject matter of reconciliation, (as all made to creation, Col 1:16), all the real subjects of his kingdom, whether gathered and gone to heaven before in hope of the Messiah to come, or now and hereafter shall be gathered, Act 15:11; Rom 3:25; Eph 3:15; Heb 11:39,40; 12:23; yet this doth not altogether satisfy some, by reason of the sublimity of the apostle’s word in the distribution; and ordinarily in Scripture, by things in heaven are meant the angels, whose natural seat it is, spirits of just men made perfect being advanced thither only by God’s gracious vouchsafement. Or:
+
+2. Largely, as comprehending the good angels, especially if upon the foundation of reconciliation considered strictly, we take reconciliation here more generally, (as the apostle doth in his Epistle to the Ephesians, expatiating more upon this matter there than he doth here, writing more concisely and contractedly), for recapitulation, (or analogical reconciliation), bringing all under one head, the recomposing or reuniting of creatures terrestrial or celestial, upon the atonement for sinners by Christ; so that all his subjects, those that divide the state of his kingdom, are at an agreement amongst themselves and with each other; God did so by Christ conjoin miserable men with himself, that now also the holy angels are conjoined, they come under the same Head, Christ, Col 2:10; Eph 1:22, whom they worship as at his first, so second coming, Luk 2:13,14; Heb 1:6.
+
+As men cleave to him by faith, so the angels by vision {1Ti 3:16} look upon him their Head; yet is he not their Redeemer, Col 1:14; Eph 1:3; not partaking of their nature, they are not his members as believers are (as God is the Head of Christ, yet is not he a member of God, 1Co 11:3); Christ beareth a more special relation to them, than he doth unto these principalities and powers, Eph 5:23,30,31; however, they, being under a hypothetical possibility of falling, should seem to have need of a preventive kind of reconciliation, upon that account, if their standing is otherwise secured to them, they abiding in their purity could not be friends to impure creatures, Gen 3:24; but upon the satisfaction of their Lord, their distaste and dissatisfaction is removed, they being reduced into a corporation, under Christ, with those whom he hath reconciled, Eph 1:10. As they, to the glory of the supreme Majesty, rejoiced when Christ came to seek these lost ones, so they are ministers to them that he hath made willing, Heb 1:14; they delight in the ministry of reconciliation, Eph 3:10; 1Pe 1:12, attend the service with their brethren, (in doing their office), Rev 19:10; 22:9, further the work, Act 8:26, rejoice when it takes effect, Luk 15:10, and carry those that are perfected to the place of their own residence, Luk 16:22, to their own innumerable assembly in the heavenly Jerusalem, Heb 12:22; waiting on Christ, (according to the typical representatives, Exo 25:19; 26:1; 1Ki 6:23,29), with those that are with him, and made like to him at his throne, Mat 22:30; Mar 12:25, where he sits as the Son of man, and the holy angels (as he saith) are continually ascending and descending upon him, Joh 1:51; he fills them, as the rest of his subjects,
+
+all in all, Eph 1:21,23; they have grace by way of participation, having it from him their Head, who hath it of himself, Joh 5:26. So that upon the matter, this reconciliation of things in heaven, seems most to accord with Eph 1:9,10, and is not much unlike that in Eph 2:13,16; that which is separately said there by his blood, Col 1:13, and by the cross, Col 1:16, is here conjoined by
+
+the blood of his cross. There is making peace in one simple word; here, (in the Greek), in a compounded one. There, that he might reconcile both unto God; here, that he might
+
+reconcile all things unto himself, i.e. God. There he speaks only of men on earth being reconciled amongst themselves, because they had also been reconciled to God; if we take in angles also under those all, we have an allowance from that forecited Eph 1:10; yea, and in favour of the larger acceptation of reconciliation here, it may be considered that the whole creation which was put into disorder and subjected unto vanity, is in earnest expectation of the fruits of this gracious reconciliation, in being brought to a perfect harmony, to the glory of him who is all in all, Rom 8:19-23, with 1Co 15:58.
+
+## 1:20 :: barnes
+And having made peace - Margin, “making.” The Greek will bear either. The meaning is, that by his atonement he produces reconciliation between those who were alienated from each other; see the notes at Eph 2:14. It does not mean here that he had actually effected peace by his death, but that he had laid the foundation for it; he had done that which would secure it.
+
+By the blood of his cross - By his blood shed on the cross. That blood, making atonement for sin, was the means of making reconciliation between God and man. On the meaning of the word “blood,” as used in this connection, see the notes at Rom 3:25.
+
+By him to reconcile all things to himself - On the meaning of the word reconcile, see the Mat 5:24, note; Rom 5:10, note, and 2Co 5:18, note. When it is said that “it pleased the Father by Christ to reconcile all things to himself,” the declaration must be understood with some limitation.
+
+(1) It relates only to those things which are in heaven and earth - for those only are specified. Nothing is said of the inhabitants of hell, whether fallen angels, or the spirits of wicked men who are there.
+
+(2) It cannot mean that all things are actually reconciled - for that never has been true. Multitudes on earth have remained alienated from God, and have lived and died his enemies.
+
+(3) It can mean then, only, that he had executed a plan that was adapted to this; that if fairly and properly applied, the blood of the cross was fitted to secure entire reconciliation between heaven and earth. There was no enemy which it was not fitted to reconcile to God; there was no guilt, now producing alienation, which it could not wash away.
+
+Whether they be things in earth, or things in heaven - That is, to produce harmony between the things in heaven and in earth; so that all things shall be reconciled to him, or so that there shalt be harmony between heaven and earth. The meaning is not, that “the things in heaven” were alienated from God, but that there was alienation in the universe which affected heaven, and the object was to produce again universal concord and love. Substantially the same sentiment is found in Eph 1:10; see the notes at that verse. Much has been written on the meaning of this expression, and a great variety of opinions have been entertained of it. It is best, always, unless necessity require a different interpretation, to take words in their usual signification. If that rule be adopted here,” things in heaven” will refer to God and the angels, and perhaps may include the principles of the divine government, “Things on earth,” will embrace men, and the various things on earth which are now at variance with God and with heaven. Between these, it is designed to produce harmony by the blood of the cross, or by the atonement. As in heaven nothing is wrong; as it is not desirable that anything should he changed there, all the change that is to take place in order to produce reconciliation, is to be on the part of men and the things of this world. The only effect of the blood of the atonement on the “things” of heaven in effecting the reconciliation is, to render it consistent for God to be at peace with sinners. The effect on earth is, to dispose the sinner to a willingness to be reconciled; to lead him to lay aside his enmity; to change his heart, and to effect a change in the views and principles prevailing on earth which are now at variance with God and his government. When this shall be done there will be harmony between heaven and earth, and an alienated world will be brought into conformity with the laws and government of the Creator.
+
+## 1:20 :: clarke
+Verse 20. And, having made peace through the blood of his cross] Peace between God and man; for man being in a sinful state, and there being no peace to the wicked, it required a reconciliation to be made to restore peace between heaven and earth; but peace could not be made without an atonement for sin, and the consequence shows that the blood of Christ shed on the cross was necessary to make this atonement.
+
+To reconcile all things unto himself] The enmity was on the part of the creature; though God is angry with the wicked every day, yet he is never unwilling to be reconciled. But man, whose carnal mind is enmity to God, is naturally averse from this reconciliation; it requires, therefore, the blood of the cross to atone for the sin, and the influence of the Spirit to reconcile the transgressor to him against whom he has offended! 2Co 5:19, c.
+
+Things in earth, or things in heaven.] Much has been said on this very obscure clause but, as it is my object not to write dissertations but notes, I shall not introduce the opinions of learned men, which have as much ingenuity as variety to recommend them. If the phrase be not a kind of collective phrase to signify all the world, or all mankind, as Dr. Hammond supposed the things in heaven may refer, according to some, to those persons who died under the Old Testament dispensation, and who could not have a title to glory but through the sacrificial death of Christ: and the apostle may have intended these merely to show that without this sacrifice no human beings could be saved, not only those who were then on the earth, and to whom in their successive generations the Gospel should be preached, but even those who had died before the incarnation; and, as those of them that were faithful were now in a state of blessedness, they could not have arrived there but through the blood of the cross, for the blood of calves and goats could not take away sin. After all, the apostle probably means the Jews and the Gentiles; the state of the former being always considered a sort of Divine or celestial state, while that of the latter was reputed to be merely earthly, without any mixture of spiritual or heavenly good. It is certain that a grand part of our Lord's design, in his incarnation and death, was to reconcile the Jews and the Gentiles, and make them one fold under himself, the great Shepherd and Bishop of souls. That the enmity of the Jews was great against the Gentiles is well known, and that the Gentiles held them in supreme contempt is not less so. It was therefore an object worthy of the mercy of God to form a scheme that might reconcile these two grand divisions of mankind; and, as it was his purpose to reconcile and make them one, we learn from this circumstance, as well as from many others, that his design was to save the whole human race.
+
+## 1:20 :: trapp
+20 And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven.
+
+Ver. 20. To reconcile all things] That is, all the saints, who are worth all, better than all, more worth than a world of wicked men, Hebrews 11:38. The Jews have a saying, that those seventy souls that went with Jacob into Egypt, were as much as all the seventy nations in the world. What account God maketh of them in comparison to others, see Isaiah 43:3-4.
+
+## 1:20 :: wesley
+Through the blood of the cross - The blood shed thereon. Whether things on earth - Here the enmity began: therefore this is mentioned first. Or things in heaven - Those who are now in paradise; the saints who died before Christ came.
 
 ## 1:21 :: calvin
 21. And whereas ye were formerly. The general doctrine which he had set forth he now applies particularly to them, that they may feel that they are guilty of very great ingratitude, if they allow themselves to be drawn away from Christ to new inventions. And this arrangement must be carefully observed, because the particular application of a doctrine, so to speak, affects the mind more powerfully. Farther, he leads their views to experience, that they may recognize in themselves the benefit of that redemption of which he had made mention. “You are yourselves a sample of that grace which I declare to have been offered to mankind through Christ. For ye were alienated, that is, from God. Ye were enemies; now ye are received into favor: whence comes this? It is because God, being appeased by the death of Christ, has become reconciled to you.” At the same time, there is in this statement a change of person, for what he has previously declared as to the Father, he now affirms respecting Christ; for we must necessarily explain it thus, in the body of HIS flesh The term διανοίας (thought) I explain, as employed by way of amplification, as though he had said, that they were altogether, and in the whole of their mental system, alienated from God, that no one may imagine, after the manner of philosophers, that the alienation is merely in a particular part, as Popish theologians restrict it to the lower appetites. “Nay,” says Paul, “what made you odious to God, had taken possession of your whole mind.” In fine, he meant to intimate, that man, whatever he may be, is wholly at variance with God, and is an enemy to him. The old interpreter renders it (sensum) sense. Erasmus renders it mentem, (mind.) I have made use of the term cogitationis, to denote what the French call intention. For such is the force of the Greek word, and Paul’s meaning requires that it should be rendered so. Farther, while the term enemies has a passive as well as active signification, it is well suited to us in both respects, so long as we are apart from Christ. For we are born children of wrath, and every thought of the flesh is enmity against God. (Romans 8:7.) In wicked works. He shews from its effects the inward hatred which lies hid in the heart. For as mankind endeavor to free themselves from all blame, until they have been openly convicted, God shews them their impiety by outward works, as is more amply treated of in Romans 1:19. Farther, what is told us here as to the Colossians, is applicable to us also, for we differ nothing in respect of nature. There is only this difference, that some are called from their mother’s womb, whose malice God anticipates, so as to prevent them from breaking forth into open fruits, while others, after having wandered during a great part of their life, are brought back to the fold. We all, however, stand in need of Christ as our peace maker, because we are the slaves of sin, and where sin is, there is enmity between God and men.
@@ -563,6 +1400,37 @@ in your mind--Greek, "in your understanding" or "thought" (Eph 2:3; Eph 4:18).
 by wicked works--rather as Greek, "in your wicked works" (wicked works were the element in which your enmity subsisted).
 
 yet now--Notwithstanding the former alienation, now that Christ has come, God hath completely reconciled, or restored to His friendship again (so the Greek, compare Note, see on Col 1:20).
+
+## 1:21 :: poole
+And you, that were sometime alienated: the particle and, by a Hebraism, is put for therefore, or wherefore, leading the Colossians from the doctrines he had proposed, to consider their own estrangement from God and the things that please him, before they were effectually called by the gospel, being then in such a miserable condition as others were in a state of corrupted nature. See Psa 5:9; Rom 6:19; 1Co 6:11; Eph 2:1,3,11,12.
+
+And enemies; not only in their outward deportment had they no communion with the true God, but inwardly they hated God as an enemy, and they were hated of him as his enemies; by their willing and nilling that which was contrary to him and his pleasure, in opposing his revealed will, Joh 15:18,21; Ro 1:29,30; 5:10; 8:7; Jam 4:4.
+
+In your mind by wicked works; this enmity was predominant in their mind, or cogitation, or carnal reasoning, not receiving or comprehending the things of the Spirit of God, 1Co 2:14; that leading power of their souls being darkened, Eph 4:18, there was an enmity against God, so that they neither could be subject to God’s law, Rom 8:7, under the prevaleney of that corrupt reasoning which was so intent upon their corrupt courses, Gen 6:5, that then they thought not of peace with God.
+
+Yet now hath he reconciled; yet such was the unconstrained compassion of God, that now while sinners, (in a divided sense), Rom 5:10, they were actually reconciled; now, not before, not from eternity in his decree, nor meritoriously when upon the cross, 2Co 5:19; he doth not mean simply the action, of such virtue, necessary and efficacious to make reconciliation, and the appeasing of God’s displeasure; but compriseth the efect of it also when it is wrought in time, 2Co 5:20, and the enmity in the subject is actually removed.
+
+## 1:21 :: barnes
+And you, that were sometime alienated - In this work of reconciling heaven and earth, you at Colossae, who were once enemies of God, have been reached. The benefit of that great plan has been extended to you, and it has accomplished in you what it is designed to effect everywhere - to reconcile enemies to God. The word “sometime” here - ποτε pote - means “formerly.” In common with all other men they were, by nature, in a state of enmity against God; compare the notes at Eph 2:1-3.
+
+In your mind - It was not merely by wicked works, or by an evil life; it was alienation seated in the mind, and leading to wicked works. It was deliberate and purposed enmity. It was not the result of passion and excitement; it had a deeper seat, and took hold of the intellectual powers The understanding was perverse and alienated from God, and all the powers of the soul were enlisted against him. It is this fact which renders reconciliation with God so difficult. Sin has corrupted and perverted alike the moral and the intellectual powers, and thus the whole man is arrayed against his Creator; compare the notes at Eph 4:18.
+
+By wicked works - The alienation of the mind showed itself by wicked works, and those works were the public evidence of the alienation; compare Eph 2:1-2.
+
+Yet now hath he reconciled - Harmony has been secured between you and God, and you are brought to friendship and love. Such a change has been produced in you as to bring your minds into friendship with that of God. All the change in producing this is on the part of man, for God cannot change, and there is no reason why he should, if he could. In the work of reconciliation man lays aside his hostility to his Maker, and thus becomes his friend; see the notes at 2Co 5:18.
+
+## 1:21 :: clarke
+Verse 21. And you, that were sometime alienated] All men are alienated from God, and all are enemies in their minds to him, and show it by their wicked works; but this is spoken particularly of the Gentiles. The word απαλλοτριοω, which we render to alienate, to give to another, to estrange, expresses the state of the Gentiles: while the Jews were, at least by profession, dedicated to God, the Gentiles were alienated, that is, given up to others; they worshipped not the true God, but had gods many and lords many, to whom they dedicated themselves, their religious service, and their property. The verb αλλοτριοω, to alienate, being compounded here with the preposition απο, from, signifies to abalienate, to estrange utterly, to be wholly the property of another. Thus the Gentiles had alienated themselves from God, and were alienated or rejected by him, because of their wickedness and idolatry.
+
+Enemies in your mind] They had the carnal mind, which is enmity against God; and this was expressed in their outward conduct by wicked works. See Clarke on Ro 5:10. The mind is taken here for all the soul, heart, affections, passions, &c.
+
+## 1:21 :: trapp
+21 And you, that were sometime alienated and enemies in your mind by wicked works, yet now hath he reconciled
+
+Ver. 21. Enemies in your mind] Haters of God, Romans 1:30, and so, God slayers, 1 John 3:15. Omne peccatum est Deicidium. All sin is a killer of God.
+
+## 1:21 :: wesley
+And you that were alienated, and enemies - Actual alienation of affection makes habitual enmity. In your mind - Both your understanding and your affections. By wicked works - Which continually feed and increase inward alienation from, and enmity to, God. He hath now reconciled - From the moment ye believed.
 
 ## 1:22 :: calvin
 22. In the body of his flesh. The expression is in appearance absurd, but the body of his flesh means that human body, which the Son of God had in common with us. He meant, therefore, to intimate, that the Son of God had put on the same nature with us, that he took upon him this vile earthly body, subject to many infirmities, that he might be our Mediator. When he adds, by death, he again calls us back to sacrifice. For it was necessary that the Son of God should become man, and be a partaker of our flesh, that he might be our brother: it was necessary that he should by dying become a sacrifice, that he might make his Father propitious to us. That he might present us holy. Here we have the second and principal part of our salvation — newness of life. For the entire blessing of redemption consists mainly in these two things, remission of sins, and spiritual regeneration. (Jeremiah 31:33.) What he has already spoken of was a great matter, that righteousness has been procured for us through the death of Christ, so that, our sins being remitted, we are acceptable to God. Now, however, he teaches us, that there is in addition to this another benefit equally distinguished — the gift of the Holy Spirit, by which we are renewed in the image of God. This, also, is a passage worthy of observation, as shewing that a gratuitous righteousness is not conferred upon us in Christ, without our being at the same time regenerated by the Spirit to the obedience of righteousness, as he teaches us elsewhere, that Christ is made to us righteousness and sanctification. (1 Corinthians. 1:30.) The former we obtain by a gratuitous acceptance; and the latter by the gift of the Holy Spirit, when we are made new creatures. There is however an inseparable connection between these two blessings of grace. Let us, however, take notice, that this holiness is nothing more than begun in us, and is indeed every day making progress, but will not be perfected until Christ shall appear for the restoration of all things. For the Cœlestinians and the Pelagians in ancient times mistakingly perverted this passage, so as to shut out the gracious benefit of the remission of sins. For they conceived of a perfection in this world which could satisfy the judgment of God, so that mercy was not needed. Paul, however, does not by any means shew us here what is accomplished in this world, but what is the end of our calling, and what blessings are brought to us by Christ.
@@ -597,6 +1465,43 @@ unblamable . . . unreprovable--negatively. "Without blemish" (as the former Gree
 
 in his sight--in God's sight, at Christ's appearing.
 
+## 1:22 :: poole
+In the body of his flesh through death; the means whereby their reconciliation to God was purchased, (which they had particularly applied by faith, Col 1:4), was the sacrifice of that fleshy (not fantastical) body which Christ had assumed, subject to the condition of an animal life, being capable of suffering and mortal, (not refined and immortal, as after his resurrection, Rom 5:10; 1Co 15:44, 53), 2Co 5:14; Phi 2:16, with Heb 10:5,10; 1Pe 2:24; 1Pe 3:18. Christ’s death was not only for our good, but in our stead thereby offering himself to God, he satisfied Divine justice, and his sacrifice, giving himself for us, was a sacrifice of a sweet smell to God, Eph 5:2. To present you holy and unblamable and unreprovable in his sight; before whom believers cannot make themselves to stand holy, but Christ doth upon the account of his sacrifice for them; so that through the veil of his flesh, Heb 10:19,20, God doth look upon such as having neither spot nor wrinkle, without blame or blemish: see Eph 1:4 5:27. Unto whom Christ is made righteousness, he is also made sanctification, 1Co 1:30. Those who are washed are sanctified, 1Co 6:11. The end of reconciliation is restoration or sanctification, Luk 1:74,75; 2Co 5:15; Tit 2:14; 1Pe 2:24; inchoatively here, with a perfection of parts, Heb 13:21, and consummatively hereafter, with a perfection of degrees, 1Co 13:10; Eph 4:13; Phi 3:11,12.
+
+## 1:22 :: barnes
+In the body of his flesh through death - The death of his body, or his death in making an atonement, has been the means of producing this reconciliation. It:
+
+(1) Removed the obstacles to reconciliation on the part of God - vindicating his truth and justice, and maintaining the principles of his government as much as if the sinner had himself suffered the penalty of the law - thus rendering it consistent for God to indulge the benevolence of his nature in pardoning sinners; and,
+
+(2) It was the means of bringing the sinner himself to a willingness to be reconciled - furnishing the strongest possible appeal to him; leading him to reflect on the love of his Creator, and showing him his own guilt and danger. No means ever used to produce reconciliation between two alienated parties has had so much tenderness and power as those which God has adopted in the plan of salvation; and if the dying love of the Son of God fails to lead the sinner back to God, everything else will fail. The phrase “the body of his flesh” means, the body of flesh which he assumed in order to suffer in making an atonement. The reconciliation could not have been effected but by his assuming such a body, for his divine nature could not so suffer as to make atonement for sins.
+
+To present you - That is, before God. The object of the atonement was to enable him to present the redeemed to God freed from sin, and made holy in his sight. The whole work had reference to the glories of that day when the Redeemer and the redeemed will stand before God, and he shall present them to his Father as completely recovered from the ruins of the fall.
+
+Holy - Made holy, or made free from sin; compare Luk 20:36.
+
+And unblameable - Not that in themselves they will not be deserving of blame, or will not be unworthy, but that they will be purified from their sins. The word used here - ἄμωμος amōmos - means, properly “spotless, without blemish;” see Eph 1:4, note; Eph 5:27, note; Heb 9:4, note. It is applied to a lamb, 1Pe 1:19; to the Savior, Heb 9:14, and to the church, Eph 1:4; Eph 5:27; Jud 1:24; Rev 14:5. It does not elsewhere occur. When the redeemed enter heaven, all their sins will have been taken away; not a spot of the deep dye of inquiry will remain on their souls; Rev 1:5; Rev 7:14.
+
+And unreproveable in his sight - There will be none to accuse them before God; or they will be free from all accusation. The law will not accuse them - for the death of their Redeemer has done as much to honor it as their own punishment would have done; God will not accuse them - for he has freely forgiven them; their consciences will not accuse them - for their sins will all have been taken away, and they will enjoy the favor of God as if they had not sinned; holy angels will not accuse them - for they will welcome them to their society; and even Satan will not accuse them, for he will have seen that their piety is sincere, and that they are truly what they profess to be; compare the notes at Rom 8:33-34.
+
+## 1:22 :: clarke
+Verse 22. In the body of his flesh] By Christ's assumption of a human body, and dying for man, he has made an atonement for sin, through which men become reconciled to God and to each other.
+
+To present you holy] Having saved you from your sins.
+
+Unblamable] Having filled you with his Spirit, and written his law in your hearts, so that his love, shed abroad in your hearts, becomes the principle and motive to every action. The tree therefore being good, the fruit is also good.
+
+And unreprovable] For, being filled with love, joy, peace, meekness, gentleness, and goodness, against these there is no law; and as they were called to love God with all their heart, soul, mind, and strength, and their neighbour as themselves, the whole spirit and design of the law was fulfilled in them, for love is the fulfilling of the law.
+
+In his sight] At the day of judgment. None can enjoy heaven who have not been reconciled to God here, and shown forth the fruits of that reconciliation in being made holy and unblamable, that, when they come to be judged, they may be found unreprovable.
+
+## 1:22 :: trapp
+22 In the body of his flesh through death, to present you holy and unblameable and unreproveable in his sight:
+
+Ver. 22. To present you holy and unblameable] By his righteousness imputed and imparted; though most interpreters expound this text of sanctification, and not of justification or future perfection.
+
+## 1:22 :: wesley
+By the body of his flesh - So distinguished from his body, the church. The body here denotes his entire manhood. Through death - Whereby he purchased the reconciliation which we receive by faith. To present you - The very end of that reconciliation. Holy - Toward God. Spotless - In yourselves. Unreprovable - As to your neighbour.
+
 ## 1:23 :: calvin
 23. If ye continue. Here we have an exhortation to perseverance, by which he admonishes them that all the grace that had been conferred upon them hitherto would be vain, unless they persevered in the purity of the gospel. And thus he intimates, that they are still only making progress, and have not yet reached the goal. For the stability of their faith was at that time exposed to danger through the stratagems of the false apostles. Now he paints in lively colors assurance of faith when he bids the Colossians be grounded and settled in it. For faith is not like mere opinion, which is shaken by various movements, but has a firm steadfastness, which can withstand all the machinations of hell. Hence the whole system of Popish theology will never afford even the slightest taste of true faith, which holds it as a settled point, that we must always be in doubt respecting the present state of grace, as well as respecting final perseverance. He afterwards takes notice also of a relationship which subsists between faith and the gospel, when he says that the Colossians will be settled in the faith only in the event of their not falling back from the hope of the gospel; that is, the hope which shines forth upon us through means of the gospel, for where the gospel is, there is the hope of everlasting salvation. Let us, however, bear in mind, that the sum of all is contained in Christ. Hence he enjoins it upon them here to shun all doctrines which lead away from Christ, so that the minds of men are otherwise occupied. Which ye have heard. As the false apostles themselves, who tear and rend Christ in pieces, are accustomed proudly to glory in the name of the gospel, and as it is a common artifice of Satan to trouble men’s consciences under a false pretext of the gospel, that the truth of the gospel may be brought into confusion, Paul, on this account, expressly declares, that that was the genuine, that the undoubted gospel, which the Colossians had heard, namely, from Epaphras, that they might not lend an ear to doctrines at variance with it. He adds, besides, a confirmation of it, that it is the very same as was preached over the whole world. It is, I say, no ordinary confirmation when they hear that they have the whole Church agreeing with them, and that they follow no other doctrine than what the Apostles had alike taught and was everywhere received. It is, however, a ridiculous boasting of Papists, in respect of their impugning our doctrine by this argument, that it is not preached everywhere with approbation and applause, inasmuch as we have few that assent to it. For though they should burst, they will never deprive us of this — that we at this day teach nothing but what was preached of old by Prophets and Apostles, and is obediently received by the whole band of saints. For Paul did not mean that the gospel should be approved of by the consent of all ages in such a way that, if it were rejected, its authority would be shaken. He had, on the contrary, an eye to that commandment of Christ, Go, preach the gospel to every creature; (Mark 16:15;) which commandment depends on so many predictions of the Prophets, foretelling that the kingdom of Christ would be spread over the whole world. What else then does Paul mean by these words than that the Colossians had also been watered by those living streams, which, springing forth from Jerusalem, were to flow out through the whole world?
 
@@ -630,6 +1535,55 @@ which ye have heard . . . which was preached to every creature . . . whereof I .
 
 whereof I Paul am--rather as Greek, "was made a minister." Respect for me, the minister of this world-wide Gospel, should lead you not to be moved from it. Moreover (he implies), the Gospel which ye heard from Epaphras, your "minister" (Col 1:7), is the same of which "I was made a minister" (Col 1:25; Eph 3:7): if you be moved from it, ye will desert the teaching of the recognized ministers of the Gospel for unauthorized false teachers.
 
+## 1:23 :: poole
+If ye continue in the faith grounded and settled: this if doth not import the believers’ continuance in faith to depend merely upon their own free-will, or a carnal doubting of being kept to salvation, 1Pe 1:5, but infers that they are then reconciled to God when they do indeed persevere in the faith; implying that by reason of the seducers amongst them all and every one might not really have that sound faith they would be thought to have. Wherefore the apostle engageth them to prove their faith, whereby only they can have peace with God, Rom 5:1, to be real, by taking care it be well founded and firm, Mat 13:23, as a house built on a sure foundation, a tree well rooted, Eph 3:17,18; Heb 13:9.
+
+And be not moved away from the hope of the gospel; and be not as temporary believers which have no root, Luk 8:13, or as those who want anchorhold are tossed to and fro, Eph 4:14, and put off from that hope of eternal life, set before us in the gospel, which is sure and certain, Heb 6:18,19, built upon the foundation of the prophets and apostles, Eph 2:20, the sweet promises of eternal life.
+
+Which ye have heard; not the works of vain philosophy which leave the minds of men unsettled, but the plain and solid doctrines of Christ, wherein the believers at Colosse had been instructed, Col 1:7.
+
+And which was preached to every creature which is under heaven; and which the faithful apostles, according to the commission of Christ, had promulgated to every creature beneath the heavens, i.e. every rational creature here below, i.e. to all men, collectively, or nations in the world, as Col 1:6; Mat 28:19; Mar 16:15. Creature with the Hebrews doth eminently signify man, by an antonomasia, or a synecdeche, putting the general for a particular. In the original it is, in all the creature; and so it may be, in all the world, (creature being sometimes used for the system of the world, Rom 8:19-21), in opposition to Judea, i.e. in those other parts of the earth which the Greeks and Romans knew to be then inhabited: under heaven, which is a pleonasm, but of the greatest emphasis, as Act 4:12.
+
+Whereof I Paul am made a minister; and the more to confirm them in what he had said, he adds of this gospel of reconciliation so spread, he was immediately called, Gal 1:1, and constituted to be a minister for the promulgation of it amongst the Gentiles, it being, with others, most notably committed to him, 2Co 5:19; 1Ti 1:11.
+
+## 1:23 :: barnes
+If ye continue in the faith - In the belief of the gospel, and in holy living. If this were done, they would be presented unblameable be fore God; if not, they would not be. The meaning is, that it will be impossible to be saved unless we continue to lead lives becoming the gospel.
+
+Grounded - On a firm foundation; see the notes at Eph 3:17, where the same word occurs.
+
+And settled - Greek, “firm;” as a building is that is founded on a rock; compare Mat 7:25.
+
+And be not moved away from the hope of the gospel - By the arts of philosophy, and the allurements of sin.
+
+Which was preached to every creature which is under heaven - It cannot be supposed that it was literally true that every creature under heaven had actually heard the gospel. But this may mean:
+
+(1) That it was designed to be preached to every creature, or that the commission to make it known embraced everyone, and that, so far as the provisions of the gospel are concerned, it may be said that it was a system proclaimed to all mankind; see Mar 16:15. If a vast army, or the inhabitants of a distant province, were in rebellion against a government, and a proclamation of pardon were issued, it would not be improper to say that it was made to every one of them, though, as a matter of fact, it might not be true that everyone in the remote parts of the army or province had actually heard of it.
+
+(2) The gospel in the time of Paul seems to have been so extensively preached, that it might be said that it was proclaimed to everybody. All known countries appear to have been visited; and so zealous and laborious had been the heralds of salvation, that it might be said that the message had been proclaimed to all the world; see Col 1:6; compare the notes at Mat 24:14.
+
+Whereof I Paul am made a minister - See the notes at Eph 3:1-7. Paul here pursues the same train of thought which he does in the Epistle to the Ephesians, where, having shown the exalted nature of the Redeemer, and the design of the gospel, he adverts to his own labors and sufferings in making it known. The object seems to be to show that he regarded it as the highest honor to be thus intrusted with the message of mercy to mankind, and considered it as a privilege to suffer in that cause.
+
+## 1:23 :: clarke
+Verse 23. If ye continue in the faith] This will be the case if you, who have already believed in Christ Jesus, continue in that faith, grounded in the knowledge and love of God, and settled-made firm and perseveringly steadfast, in that state of salvation.
+
+And be not moved away] Not permitting yourselves to be seduced by false teachers.
+
+The hope of the Gospel] The resurrection of the body, and the glorification of it and the soul together, in the realms of blessedness. This is properly the Gospel HOPE.
+
+To every creature which is under heaven] A Hebraism for the whole human race, and particularly referring to the two grand divisions of mankind, the Jews and Gentiles; to both of these the Gospel had been preached, and to each, salvation by Christ had been equally offered. And as none had been excluded from the offers of mercy, and Jesus Christ had tasted death for every man, and the Jews and Gentiles, in their great corporate capacity, had all been invited to believe the Gospel; therefore, the apostle concludes that the Gospel was preached to every creature under heaven, as being offered without restrictions or limitations to these two grand divisions of mankind, including the whole human race.
+
+## 1:23 :: trapp
+23 If ye continue in the faith grounded and settled, and be not moved away from the hope of the gospel, which ye have heard, and which was preached to every creature which is under heaven; whereof I Paul am made a minister;
+
+Ver. 23. If ye continue in the faith] All the promises are made to perseverance in grace. He that continueth to the end shall be saved. Be faithful to the death, and thou shalt have a crown of life. Matthew 24:13; Revelation 2:10. But fugitivo nulla corona; by fleeing this is no crown, if any withdraw he falleth into hell’s mouth, Hebrews 10:39.
+
+Grounded and settled] When faith bears fruit upward, it will take root downward, and make a man as a tree by the river’s side, and not as the chaff in the fan, Psalms 1:3-4, or as the boat without ballast.
+
+Preached to every creature] That is, to every reasonable creature, Mark 16:15. Though to many we preach to no more purpose than Bede did when he preached to a heap of stones: these are unreasonable creatures, 2 Thessalonians 3:2.
+
+## 1:23 :: wesley
+If ye continue in the faith - Otherwise, ye will lose all the blessings which ye have already begun to enjoy. And be not removed from the hope of the gospel - The glorious hope of perfect love. Which is preached - Is already begun to be preached to every creature under heaven.
+
 ## 1:24 :: calvin
 24. I now rejoice. He has previously claimed for himself authority on the ground of his calling. Now, however, he provides against the honor of his apostleship being detracted from by the bonds and persecutions, which he endured for the sake of the gospel. For Satan, also, perversely turns these things into occasions of rendering the servants of God the more contemptible. Farther, he encourages them by his example not to be intimidated by persecutions, and he sets forth to their view his zeal, that he may have greater weight. Nay more, he gives proof of his affection towards them by no common pledge, when he declares that he willingly bears for their sake the afflictions which he endures. “But whence,” some one will ask, “arises this joy?” From his seeing the fruit that springs from it. “The affliction that I endure on your account is pleasant to me, because I do not suffer it in vain.” In the same manner, in his First Epistle to the Thessalonians, he says, that he rejoiced in all necessities and afflictions, on the ground of what he had heard as to their faith. (1 Thessalonians 3:6, 7.) And fill up what is wanting. The particle and I understand as meaning for, for he assigns a reason why he is joyful in his sufferings, because he is in this thing a partner with Christ, and nothing happier can be desired than this partnership. He also brings forward a consolation common to all the pious, that in all tribulations, especially in so far as they suffer anything for the sake of the gospel, they are partakers of the cross of Christ, that they may enjoy fellowship with him in a blessed resurrection. Nay more, he declares that there is thus filled up what is wanting in the affliction of Christ. For as he speaks in Romans 8:29, Whom God elected, he also hath predestinated to be conformed to the image of Christ, that he may be the first-born among the brethren. Farther, we know that there is so great a unity between Christ and his members, that the name of Christ sometimes includes the whole body, as in 1 Corinthians. 12:12, for while discoursing there respecting the Church, he comes at length to the conclusion, that in Christ the same thing holds as in the human body. As, therefore, Christ has suffered once in his own person, so he suffers daily in his members, and in this way there are filled up those sufferings which the Father hath appointed for his body by his decree. Here we have a second consideration, which ought to bear up our minds and comfort them in afflictions, that it is thus fixed and determined by the providence of God, that we must be conformed to Christ in the endurance of the cross, and that the fellowship that we have with him extends to this also. He adds, also, a third reason — that his sufferings are advantageous, and that not merely to a few, but to the whole Church. He had previously stated that he suffered in behalf of the Colossians, and he now declares still farther, that the advantage extends to the whole Church. This advantage has been spoken of in Philippians 1:12. What could be clearer, less forced, or more simple, than this exposition, that Paul is joyful in persecution, because he considers, in accordance with what he writes elsewhere, that we must carry about with us in our body the mortification of Christ, that his life may be manifested in us? (2 Corinthians 4 10.) He says also in Timothy, If we suffer with him, we shall also reign with him: if we die with him, we shall also live with him, (2 Timothy 2:11-12) and thus the issue will be blessed and glorious.
 
@@ -662,6 +1616,67 @@ for you--"on your behalf," that ye may be confirmed in resting solely on Christ 
 
 fill up that which is behind--literally, "the deficiencies"--all that are lacking of the afflictions of Christ (compare Note, see on Co2 1:5). Christ is "afflicted in all His people's afflictions" (Isa 63:9). "The Church is His body in which He is, dwells, lives, and therefore also suffers" [VITRINGA]. Christ was destined to endure certain afflictions in this figurative body, as well as in His literal; these were "that which is behind of the afflictions of Christ," which Paul "filled up." His own meritorious sufferings in expiation for sin were once for all completely filled up on the Cross. But His Church (His second Self) has her whole measure of afflictions fixed. The more Paul, a member, endured, the less remain for the rest of the Church to endure; the communion of saints thus giving them an interest in his sufferings. It is in reference to the Church's afflictions, which are "Christ's afflictions, that Paul here saith, "I fill up the deficiencies," or "what remain behind of the afflictions of Christ." She is afflicted to promote her growth in holiness, and her completeness in Christ. Not one suffering is lost (Psa 56:8). All her members have thus a mutual interest in one another's sufferings (Co1 12:26). But Rome's inference hence, is utterly false that the Church has a stock treasury of the merits and satisfactions of Christ and His apostles, out of which she may dispense indulgences; the context has no reference to sufferings in expiation of sin and productive of merit. Believers should regard their sufferings less in relation to themselves as individuals, and more as parts of a grand whole, carrying out God's perfect plan.
 
+## 1:24 :: poole
+Who now rejoice in my sufferings for you; he confirms his call to the ministry of the gospel from his cheerfulness in his present sufferings, so that they should not be discenraged, being it highly contented him to witness and seal his doctrine by bearing his cross for them, Rev 5:2,3; 2Co 7:4; see Phi 1:14,20; 2:17. The Jews hated him and persecuted him because of his communion with the Greeks and other Gentiles, which occasioned his imprisonment at Rome, Col 2:1; 4:3,18; Ac 21:28,29; 26:17,18; Eph 3:1; yet this did not deter him from his office, but he took pleasure in doing his duty. Act 5:41; 2Ti 2:10, gladly spending himself and being spent for their souls, 2Co 12:15, for their edification and consolation, 2Co 1:6,7; Php 1:13,14.
+
+And fill up; and, the copulative, is used as causal; fill up, not simply, but in one’s turn, implying a contradistinction between what Christ suffered for the apostle, and what the apostle suffered for Christ. Christ in his rank suffered what was necessary for my redemption; now I, in my turn, (by his gift, Phi 1:29), undergo what afflictions are useful for his glory. He purchased salvation by his cross, I advance his kingdom and cause by my combats.
+
+That which is behind of the afflictions of Christ in my flesh: one learned man renders this clause, what remains concerning the afflictions for Christ in my flesh; however, if we conceive of things distinctly, we may retain our own translation, considering Paul’s filling up is either:
+
+1. With respect to Christ; so he doth not mean what Christ suffered in his own proper person during his tabernacling here; for neither Paul nor any other penman of the New Testament doth use the term affliction, to express the sufferings of Christ whereby he appeased God’s wrath and satisfied his justice: that he finished in his own person when he gave up the ghost, Joh 19:30, he perfected all completely, Col 1:14,22; nothing will be required from any believer upon that account, Rom 6:9,10; Heb 10:14; there be no remains upon that account, all was filled up by Christ himself. All can be imagined that Paul should mean in this respect, would be only from Christ’s leaving an example, 1Pe 2:21; q.d. As Christ hath suffered for my salvation, so in like manner, following him, I bear his cross, suffering for his gospel and glory. Or:
+
+2. With respect to Paul himself: the sense is, q.d. As I have borne a great part of afflictions for the name of Christ, and in his glorious communion, 2Co 1:5; Gal 6:17; 2Ti 1:8,10; so in like manner I fill up the remains of them assigned to me a member of the mystical body, in conformity to the image of him who is the Head, Rom 8:18; 1Pe 4:13. I do by little and little accomplish in my present sufferings (which make a part of it) the portion allotted to me in the same afflictions, which are accomplished and accomplishing in our brethren that are in the world, 1Pe 5:9, in time and degree according to God’s counsel, (whereby the Head was preordained to suffer, Act 4:28; 1Pe 1:20), which apportioned to every member what share it is to bear, till it be perfectly confirmed to Christ, Phi 3:10,12,21. These sufferings as Christians, 1Pe 4:13,14,16, (which the members undergo in their causes), may be said to be the afflictions of Christ:
+
+(1.) Being for his cause and glory, the troubles they receive upon his account may be called his, the badges of his family and followers, Gal 6:17; Heb 11:26.
+
+(2.) Because of the union between Head and members, 1Co 12:12; they being give, to the whole body, the wounds of his members are his, Act 9:4,16, he doth sympathize with them; but as he finished his work of proper sufferings while in the flesh, so the apostle’s expression intimates here, their sufferings shall not last longer than they are in the body, they need not fear any purgatory afterwards.
+
+For his body’s sake, which is the church: and while Paul suffered here, he adds another reason for the supporting and cheering of him, viz. the usefulness of his sufferings for the whole church, the mystical body of Christ, as Col 1:18; which consideration might sweeten his bitterest afflictions, not only because it was in their service, to further their faith, that he was so persecuted, but for their edification and consolation; this was the scope of his patience, Phi 1:12-14, to encourage those who knew his testimony to embrace the truth, 2Ti 2:10. What the Rhemists and other papists infer hence, that the apostle satisfied for the sins of other believers by his sufferings, contributing to the church’s treasury of satisfactions for temporary punishments, is altogether groundless. It is brutish to conclude, because he sustained afflictions for the edification of the church, that therefore he satisfied for the sins of the church; because he was spent for the Corinthians, that he answered for their faults, 2Co 12:15; he was not crucified for any, 1Co 1:13. To take Paul’s sufferings satisfactory is to derogate from Christ’s merit; none is without sin as Christ was, and as it is necessary for him that satisfieth, Pro 20:9. Christ’s sacrifice became expiatory, being offered by the eternal Spirit, Heb 9:14; he having borne the sins of believers in his own natural body upon the cross, and that by himself, there needs no supplements (could any be found) from others, Joh 1:29; Heb 1:3,8; 1Pe 2:24; 1Jo 2:2. To conceit there is any need of human satisfactions as supplies to Christ’s sufferings, is to cross the apostle’s main drift here, Col 1:12-14,20-22; he was far from satisfying for himself, Phi 3:9,12, and shows that every man shall bear his own burden. Gal 6:5, however he should endeavour to honour Christ, and edify his church, 2Co 12:10.
+
+## 1:24 :: barnes
+Who now rejoice in my sufferings for you - For you as a part of the Gentile world. It was not for the Colossians alone, but he regarded himself as suffering on account of his labors in preaching to the pagan at large. His trials at Rome had come upon him because he had maintained that the wall of partition between Jews and Gentiles was broken down, and that the gospel was to be preached indiscriminately to all mankind; see this illustrated in the introduction, Section 5.
+
+And fill up that which is behind of the afflictions of Christ - That which I lack of coming up to the sufferings which Christ endured in the cause of the church. The apostle seems to mean:
+
+(1)That be suffered in the same cause as that for which Christ suffered;
+
+(2)That he endured the same kind of sufferings, to some extent, in reproaches, persecutions, and opposition from the world;
+
+(3)That he had not yet suffered as much as Christ did in this cause, and, though be had suffered greatly, yet there was much that was lacking to make him equal in this respect to the Saviour; and,
+
+(4)That he felt that it was an object to be earnestly desired to be made in all respects just like Christ, and that in his present circumstances he was fast filling up that which was lacking, so that he would have a more complete resemblance to him.
+
+What he says here is based on the leading desire of his soul - the great principle of his life - to be just like Christ; alike in moral character, in suffering, and in destiny; see the notes at Phi 3:10. Having this strong wish, he had been led to pursue a course of life which conducted him through trials strongly resembling those which Christ himself endured; and, as fast as possible, he was filling up that in which he now fell short. He does not mean that there was anything lacking or deficient in the sufferings which Christ endured in making an atonement which was to be supplied by his followers, so that their merits might be added to his in order to secure the salvation of men, as the Romanists seem to suppose; but that there was still much lacking on his part before he should be entirely conformed to the Saviour in his sufferings, and that his present condition was such as rapidly to fill that up. This seems to me to be the fair meaning of this expressions though not the one commonly given. The usual interpretation is, “that which remains to me of affliction to be endured in the cause of Christ.” But this seems to me to be cold and tame, and not to suit the genius of Paul.
+
+In my flesh - In bodily sufferings.
+
+For his body’s sake, which is the church - See the notes at Eph 1:23.
+
+## 1:24 :: clarke
+Verse 24. Rejoice in my sufferings for you] St. Paul always considers his persecutions, as far as the Jews were concerned in them, as arising from this simple circumstance - his asserting that God had chosen the Gentiles, and called them to enjoy the very same privileges with the Jews, and to constitute one Church with them.
+
+It was on this account that the Jews attempted his life at Jerusalem, when, in order to save it, he was obliged to appeal to Caesar; the consequences of which persecution he was now suffering in his imprisonment in Rome. See Clarke on Col 4:2.
+
+That which is behind of the afflictions of Christ] I have still some afflictions to pass through before my race of glory be finished; afflictions which fall on me on account of the Gospel; such as Christ bore from the same persecuting people.
+
+It is worthy of remark that the apostle does not say παθηματα, the passion of Christ, but simply θλιψεις, the afflictions; such as are common to all good men who bear a testimony against the ways and fashions of a wicked world. In these the apostle had his share, in the passion of Christ he could have none. He trod the wine press alone, of the people there were none with him.
+
+His body's sake] Believers, both of Jews and Gentiles, who form that one body, of which Christ is the head.
+
+## 1:24 :: trapp
+24 Who now rejoice in my sufferings for you, and fill up that which is behind of the afflictions of Christ in my flesh for his body’s sake, which is the church:
+
+Ver. 24. And fill up that which is behind] Christ suffered much for Paul; it is but meet therefore that Paul should suffer somewhat for Christ. All our troubles are but the slivers and chips, as it were, of his cross. {a} When the Jews offered our Saviour gall and vinegar, he tasted it, but would not drink. He left the rest for his Church, and they must pledge him, not to expiate sin, but for their trial and exercise.
+
+Of the afflictions of Christ] That is (say some) of the Church; the afflictions whereof are said to be the afflictions of Christ, by reason of the sympathy between the head and the members, Acts 9:4; 2 Corinthians 1:5; Hebrews 11:26.
+
+For his body’s sake] For the confirmation of men’s minds in the truth of the gospel.
+
+{a} υστερηματα, non προτεπηματα. ανταναπλησω. Vicissim rursum impleo.
+
+## 1:24 :: wesley
+Now I rejoice in my sufferings for you, and fill up - That is, whereby I fill up. That which is behind of the sufferings of Christ - That which remains to be suffered by his members. These are termed the sufferings of Christ, Because the suffering of any member is the suffering of the whole; and of the head especially, which supplies strength, spirits, sense, and motion to all. Because they are for his sake, for the testimony of his truth. And these also are necessary for the church; not to reconcile it to God, or satisfy for sin, (for that Christ did perfectly,) but for example to others, perfecting of the saints, and increasing their reward.
+
 ## 1:25 :: calvin
 25. Of which I am made a minister. Mark under what character he suffers for the Church — as being a minister, not to give the price of redemption, (as Augustine dexterously and piously expresses himself,) but to proclaim it. He calls himself, however, in this instance, a minister of the Church on a different ground from that on which he called himself elsewhere, (1 Corinthians 4:1,) a minister of God, and a little ago, (Colossians 1:23,) a minister of the gospel. For the Apostles serve God and Christ for the advancement of the glory of both: they serve the Church, and administer the gospel itself, with a view to promote salvation. There is, therefore, a different reason for the ministry in these expressions, but the one cannot subsist without the other. He says, however, towards you, that they may know that his office has a connection also with them. To fulfill the word. He states the end of his ministry — that the word of God may be effectual, as it is, when it is obediently received. For this is the excellence of the gospel, that it is the power of God unto salvation to every one that believeth. (Romans 1:16.) God, therefore, gives efficacy and influence to his word through means of the Apostles. For although preaching itself, whatever may be its issue, is the fulfilling of the word, yet it is the fruit that shews at length that the seed has not been sown in vain.
 
@@ -691,6 +1706,33 @@ for you--with a view to you, Gentiles (Col 1:27; Rom 15:16).
 
 to fulfil--to bring it fully to all: the end of his stewardship: "fully preached" (Rom 15:19). "The fulness of Christ (Col 1:19), and of the times (Eph 1:10) required him so to do" [BENGEL].
 
+## 1:25 :: poole
+Whereof I am made a minister; see under what title he suffers for the church, because a minister, ( in the more general acceptation of the word), as Col 1:23, not (as one of the ancients saith) to give the price of redemption, but to preach. He looked not on his apostleship as a domination, but ministration, 2Co 5:18; and though in regard of his call he was an extraordinary apostle, yet he, (remembering his Master’s injunction, Mat 20:26), no more than Peter did affect dominion or a lordship over Christ’s heritage 2Co 1:24; 1Pe 5:1-3, according to his singular and eminent call to be a minister and a witness, Act 26:16. As he doth elsewhere make mention of the minister of God, 2Co 6:4; 1Th 3:2; of the New Testament, gospel, word, reconciliation, Act 6:4; 2Co 3:6; 5:18,19; Eph 3:7; of Jesus Christ and of the Lord, Rom 15:8; 1Co 4:1; Eph 6:20; 1Ti 4:6; so he doth here, by reason of the union between the Head and the body, own himself to be constituted a minister of the church, which some, of a lower rank, like not now to be called.
+
+According to the dispensation of God; and that by Divine vouchsafement and commandment, being called from persecution of the church to this ministry, Act 9:15,16; 1Co 4:1; 2Co 5:19; Eph 1:1. Yea, and also for them at Colosse, who, being of the Gentiles, were in his commission, according to the gift of the grace of God given to him, Eph 3:7.
+
+Which is given to me for you, to fulfil the word of God; fully to preach the word of God amongst them, as well as to the Romans and others, Rom 15:19, and so to fulfil the prophecy, Zec 2:11, for the calling of the Gentiles by the promulgation of the gospel amongst them, Act 22:21; Rom 1:5; 11:13; 1Ti 2:7; and so fulfilling God’s word, by fully expounding the whole doctrine of salvation amongst them, and promoting of it to the end of his life.
+
+## 1:25 :: barnes
+According to the dispensation of God - The arrangement which God has made. That is, he designed that the gospel should be preached to the Gentiles, and, in accordance with that arrangement, he has called me to be a minister. Notes, Eph 3:2.
+
+To fulfil the word of God - Margin, “fully to preach.” The Greek is, “to fill up the word of God;” the meaning is, “fully to teach and promulgate the gospel;” compare the notes at Rom 15:19.
+
+## 1:25 :: clarke
+Verse 25. Whereof I am made a minister] Having received especial commission from God to preach salvation to the Gentiles.
+
+According to the dispensation] κατα την οικονομιαν. According to the Gospel economy or institution; the scheme or plan of salvation by Christ crucified.
+
+To fulfil the word of God] The Greek πληρωσαι τον λογον του Θεου may be translated, fully to preach the doctrine of God. See Ro 15:19, and the note there. Were we to take the word in its common meaning, it might signify to accomplish the purpose of God, as predicted by the prophets.
+
+## 1:25 :: trapp
+25 Whereof I am made a minister, according to the dispensation of God which is given to me for you, to fulfil the word of God;
+
+Ver. 25. According to the dispensation] What a horrid blasphemy therefore is that of the Jesuits, who stick not to tell the people in their pulpits that St Paul was not secure in his preaching, but by conference with St Peter, nor that he dared publish his Epistles till St Peter had allowed them! (Spec. Europ.)
+
+## 1:25 :: wesley
+According to the dispensation of God which is given me - Or, the stewardship with which I am intrusted.
+
 ## 1:26 :: calvin
 26. Hidden mystery. Here we have a commendation of the gospel — that it is a wonderful secret of God. It is not without good reason that Paul so frequently extols the gospel by bestowing upon it the highest commendations in his power; for he saw that it was a stumblingblock to the Jews, and foolishness to the Greeks. (1 Corinthians 1:23.) We see also at this day, in what hatred it is held by hypocrites, and how haughtily it is contemned by the world. Paul, accordingly, with the view of setting aside judgments so unfair and perverse, extols in magnificent terms the dignity of the gospel as often as an opportunity presents itself, and for that purpose he makes use of various arguments, according to the connection of the passage. Here he calls it a sublime secret, which was hid from ages and generations, that is, from the beginning of the world, through so many revolutions of ages. Now, that it is of the gospel that he speaks, is evident from Romans 16:25, Ephesians 3:9, and other similar passages. The reason, however, why it is so called, is demanded. Some, in consequence of Paul’s making express mention of the calling of the Gentiles, are of opinion, that the sole reason why it is so called is, that the Lord had, in a manner, contrary to all expectation, poured out his grace upon the Gentiles, whom he had appeared to have shut out for ever from participation in eternal life. Any one, however, that will examine the whole passage more narrowly, will perceive that this is the third reason, not the only one, in so far, I mean, as relates to the passage before us, and that other in the Romans, to which I have referred. For the first is — that whereas God had, previously to the advent of Christ, governed his Church under dark coverings, both of words and of ceremonies, he has suddenly shone forth in full brightness by means of the doctrine of the gospel. The second is — that whereas nothing was previously seen but external figures, Christ has been exhibited, bringing with him the full truth, which had lain concealed. The third is, what I have mentioned — that the whole world, which had up to this time been estranged from God, is called to the hope of salvation, and the same inheritance of eternal life is offered to all. An attentive consideration of these things constrains us to reverence and adore this mystery which Paul proclaims, however it may be held in contempt by the world, or even in derision. Which is now revealed. Lest any one should turn aside to another meaning the term mystery, as though he were speaking of a thing that was still secret and unknown, he adds, that it has now at length been published, that it might be known by mankind. What, therefore, was in its own nature secret, has been made manifest by the will of God. Hence, there is no reason why its obscurity should alarm us, after the revelation that God has made of it. He adds, however, to the saints, for God’s arm has not been revealed to all, (Isaiah 53:1,) that they might understand his counsel.
 
@@ -709,6 +1751,29 @@ from ages--"from," according to ALFORD, refers to time, not "hidden from": from 
 
 made manifest to his saints--to His apostles and prophets primarily (Eph 3:5), and through them to all His saints.
 
+## 1:26 :: poole
+Even the mystery which hath been hid from ages and from generations; viz. that holy secret of godliness, Col 2:2,3; 4:3; Mat 13:11; Rom 16:25,26; 1Co 2:7; Eph 3:3,4,6,8,9,10; see 1Ti 3:16; Rev 14:6; which doth not consist in beggarly elements, Gal 4:9, or vain speculations, which these Colossians are cautioned to avoid, Col 2:8, however varnished; but is to them who are saved, the power of God, Rom 1:16; 1Co 1:18,19, and the wisdom of God, 1Co 1:24, which lay hid in God before the world, 1Co 2:7; 2Ti 1:9; Tit 1:2; 1Pe 1:20; yea, and after God had to our first parents, and so to his people the Jews, given some glimpse of this mystery, which yet the Gentiles of several ages were ignorant of, and many of the Jews, yea, the most knowing of them did not, for many generations, know that the Gentiles without circumcision, &c. were to be admitted into the church, Act 10:28; the prophets were very inquisitive to know the meaning of it, but yet they also were much in the dark, 1Co 2:9; 1Pe 1:10,11; yea, the angels did not know this hidden mystery, till revealed by the church, Eph 1:10.
+
+But now is made manifest to his saints; but now God that revealeth secrets, Dan 2:28, hath opened his bosom counsel about this affair most clearly, so that his glory, by those that really fear him, may be seen with open face as in a glass through Christ, Mat 13:11; Mar 4:11; Joh 8:47; 15:15; Act 16:14; 1Co 2:10,16; 2Co 3:18; all necessary to salvation being made conspicuous and clear to them, 1Pe 2:9.
+
+## 1:26 :: barnes
+Even the mystery - To make that mystery fully known. See this explained in the notes at Eph 3:2-9. The great doctrine that salvation was to be proclaimed to all mankind, Paul says, had been concealed for many generations. Hence, it was called a mystery, or a hidden truth.
+
+But now is made manifest to his saints - It was communicated especially to the apostles who were appointed to proclaim it, and through them to all the saints. Paul says that he regarded himself as specially called to make this truth known, as far as possible, to mankind.
+
+## 1:26 :: clarke
+Verse 26. The mystery which hath been hid] The mystery is this: that God had designed to grant the Gentiles the same privileges with the Jews, and make them his people who were not his people. That this is what St. Paul means by the mystery, see Eph 3:3, c.
+
+Made manifest to his saints] It is fully known to all who have embraced the doctrine of Christ crucified to all Christians.
+
+## 1:26 :: trapp
+26 Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints:
+
+Ver. 26. But now is made manifest] God hath now opened his whole heart to his saints, Revelation 11:3. {See Trapp on "Romans 7:25"} {See Trapp on "Matthew 4:16"}
+
+## 1:26 :: wesley
+The mystery - Namely, Christ both justifying and sanctifying gentiles, as well as Jews. Which hath been comparatively hid from former ages and past generations of men.
+
 ## 1:27 :: calvin
 27. To whom God was pleased to make known. Here he puts a bridle upon the presumption of men, that they may not allow themselves to be wise, or to inquire beyond what they ought, but may learn to rest satisfied with this one thing that it has so pleased God. For the good pleasure of God ought to be perfectly sufficient for us as a reason. This, however, is said principally for the purpose of commending the grace of God; for Paul intimates, that mankind did by no means furnish occasion for God’s making them participants of this secret, when he teaches that he was led to this of his own accord, and because he was pleased to do so. For it is customary for Paul to place the good pleasure of God in opposition to all human merits and external causes. What are the riches. We must always take notice, in what magnificent terms he speaks in extolling the dignity of the gospel. For he was well aware that the ingratitude of men is so great, that notwithstanding that this treasure is inestimable, and the grace of God in it is so distinguished, they, nevertheless, carelessly despise it, or at least think lightly of it. Hence, not resting satisfied with the term mystery, he adds glory, and that, too, not trivial or common. For riches, according to Paul, denote, as is well known, amplitude. He states particularly, that those riches have been manifested among the Gentiles; for what is more wonderful than that the Gentiles, who had during so many ages been sunk in death, so as to appear to be utterly ruined, are all on a sudden reckoned among the sons of God, and receive the inheritance of salvation? Which is Christ in you. What he had said as to the Gentiles generally he applies to the Colossians themselves, that they may more effectually recognize in themselves the grace of God, and may embrace it with greater reverence. He says, therefore, which is Christ, meaning by this, that all that secret is contained in Christ, and that all the riches of heavenly wisdom are obtained by them when they have Christ, as we shall find him stating more openly a little afterwards. He adds, in you, because they now possess Christ, from whom they were lately so much estranged, that nothing could exceed it. Lastly, he calls Christ the hope of glory, that they may know that nothing is wanting to them for complete blessedness when they have obtained Christ. This, however, is a wonderful work of God, that in earthen and frail vessels (2 Corinthians 4:7) the hope of heavenly glory resides.
 
@@ -726,6 +1791,57 @@ would--rather as Greek, "willed," or "was pleased to make known." He resolves al
 what--How full and inexhaustible!
 
 the riches of the glory of this mystery--He accumulates phrase on phrase to enhance the greatness of the blessing in Christ bestowed by God on the Gentiles. Compare Col 2:3, "all the treasures" of wisdom; Eph 3:8, "the unsearchable riches of Christ"; Eph 1:7, "riches of His grace." "The glory of this mystery" must be the glory which this once hidden, and now revealed, truth makes you Gentiles partakers of, partly now, but mainly when Christ shall come (Col 3:4; Rom 5:2; Rom 8:17-18; Eph 1:18). This sense is proved by the following: "Christ in you the hope of the (so Greek) glory." The lower was the degradation of you Gentiles, the higher is the richness of the glory to which the mystery revealed now raises you. You were "without Christ, and having no hope" (Eph 2:12). Now you have "Christ in you the hope of the glory" just mentioned. ALFORD translates, "Christ among you," to answer to "this mystery among the Gentiles." But the whole clause, "Christ IN you (Eph 3:17) the hope of glory," answers to "this mystery," and not to the whole sentence, "this mystery among the Gentiles." What is made known "among you Gentiles" is, "Christ in you (now by faith as your hidden life, Col 3:3; Gal 2:20) the hope of glory" (your manifested life). The contrast (antithesis) between "CHRIST IN YOU" now as your hidden life, and "the hope of glory" hereafter to be manifested, requires this translation.
+
+## 1:27 :: poole
+To whom God would make known; he refers the manifestation purely to God’s good will and pleasure, as Christ himself doth, Mat 11:26,27; Lu 10:21; so in the like case, Rev 9:18; that having mentioned saints, none might conceit it was for foreseen faith, but the Colossians might value their privilege, reverently receive that grace which was not given to all: in short, to restrain curiosity why God would not do it otherwise or sooner, he cuts the knots of all questions, only by signifying his sovereign pleasure, he would make it known to them; elsewhere, this mystery of his will, according to his good pleasure, Eph 1:9, which was not to be touched till he thought meet to make it known.
+
+What is the riches of the glory of this mystery among the Gentiles: some refer the glory to mystery, as glorious mystery, because it lets forth Divine glory, and promiseth it to believers, Luk 2:14; others, and the most, rather to riches, and that either as its epithet, {Col 1:11} the glorious riches of this mystery, or noting the subject, for salvation of the church amongst the Gentiles, Eph 1:18; 3:7,8. It is usual with the apostle to use the word riches to set forth abundance, Rom 2:4; 11:33; Eph 1:7; here, for the praise of the gospel, he would signify a very great and most abundant glory, far surpassing any former ministration, 2Co 3:8,18. In the law those riches {Eph 2:7} were not only imperfectly and obscurely discovered, but scatteredly with broken beams, as the sun in water when the water is disturbed; one attribute shining out in one work, another in another; but now the harmony of the Divine attributes in man’s redemption shines out most fully, clearly, and gloriously, contracted in Christ, who is the object and revealer of the mystery by his Spirit, the glory whereof breaks forth with much more splendour amongst the Gentiles, Rom 15:7-9; 1Co 2:10; 2Co 3:9,18; all glory before was but a shadow to this. Col 2:17; 2Co 3:18; Gal 3:1; Heb 10:1.
+
+Which is Christ in you; which is Christ, amongst, for, or in them, i.e. who not only was preached amongst them, but whom they possessed, and who dwelt in them by faith, Eph 3:17; the revelation being accompanied with the power of the Spirit in the translating them by his glorious power from the kingdom of darkness into his kingdom, Col 1:13; Luk 17:21; Gal 2:20; 4:19; Eph 3:5,7.
+
+The hope of glory; so is not only the object, 1Ti 1:1, but the ground of their expectation of glory, he in whom the mystery begins and ends, 1Ti 3:16; out of whom all are hopeless of being happy, Eph 2:12, and in whom all have strong consolation, Heb 6:18.
+
+## 1:27 :: barnes
+To whom - To the saints.
+
+God would make known - “Willed (Greek) to make known;” that is, he was pleased to make this known. It was concealed in his bosom until he chose to reveal it to his apostles. It was a doctrine which the Jewish people did not understand; Eph 3:5-6.
+
+What is the riches of the glory of this mystery - The rich glory of this great, long-concealed truth. On the use of the word “riches,” see the notes at Rom 2:4. It is a favorite word with the apostle Paul to denote that which is valuable, or that which abounds. The meaning here is, that the truth that the gospel was to be preached to all mankind, was a truth abounding in glory.
+
+Among the Gentiles - That is, the glory of this truth is manifested by the effects which it has produced among the Gentiles.
+
+Which is Christ in you, the hope of glory - Or, Christ among you. Margin. The meaning is, that the whole of that truth, so full of glory, and so rich and elevated in its effect, is summed up in this - that Christ is revealed among you as the source of the hope of glory in a better world. This was the great truth which so animated the heart and fired the zeal of the apostle Paul. The wonderful announcement had burst on his mind like a flood of day, that the offer of salvation was not to be confined, as he had once supposed, to the Jewish people, but that all men were now placed on a level; that they had a common Saviour; that the same heaven was now opened for all, and that there were none so degraded and vile that they might not have the offer of life as well as others. This great truth Paul burned to communicate to the whole world; and for holding it, and in making it known, he had involved himself in all the difficulties which he had with his own countrymen; had suffered from want, and peril, and toil; and had finally been made a captive, and was expecting to be put to death. It was just such a truth as was fitted to fire such a mind as that of Paul, and to make it; known as worth all the sacrifices and toils which he endured. Life is well sacrificed in making known such a doctrine to the world.
+
+## 1:27 :: clarke
+Verse 27. The riches of the glory] God manifests to these how abundantly glorious this Gospel is among the Gentiles; and how effectual is this doctrine of Christ crucified to the salvation of multitudes.
+
+Which is Christ in you, the hope of glory] In this and the following verse there are several remarkable particulars:-
+
+I. We find here the sum and substance of the apostle's preaching.
+
+1. He preached Christ, as the only Saviour of sinners.
+
+2. He proclaimed this Christ as being in them; for the design of the Gospel is to put men in possession of the Spirit and power of Christ, to make them partakers of the Divine nature, and thus prepare them for an eternal union with himself. Should it be said that the preposition εν should be translated among, it amounts to the same; for Christ was among them, to enlighten, quicken, purify, and refine them, and this he could not do without dwelling in them.
+
+3. He preached this present and indwelling Christ as the hope of glory; for no man could rationally hope for glory who had not the pardon of his sins, and whose nature was not sanctified; and none could have pardon but through the blood of his cross; and none could have glorification but through the indwelling, sanctifying Spirit of Christ.
+
+II. We see the manner in which the apostles preached.
+
+1. They warned every one-they showed every man his danger; they proved that both Jews and Gentiles were under sin; and that the wrath of God was revealed against all ungodliness and unrighteousness of men; that time and life were uncertain; and that now was the day of salvation.
+
+2. They taught every man in all wisdom-they considered the world in a state of ignorance and darkness, every man being through sin ignorant of himself and God; and the apostles taught them to know themselves, viz., that they were sinners, wretched, helpless, and perishing; and they taught them to know God, in his purity, justice, and truth, and in his mercy through Christ Jesus. Thus they instructed men in all wisdom; for the knowledge of a man's self and his God constitutes all that is essentially necessary to be known for present and eternal happiness.
+
+III. The end which the apostles had in view in thus preaching Christ: to present every man perfect in Christ Jesus. The words τελειον εν χριστω, perfect in or through Christ, signify two things: 1. That they should be thoroughly instructed in the doctrines of Christianity, so that they should know the truth as it is in Jesus. 2. That they should be made partakers of the grace of the Gospel, so that they might be saved from all their sins, and be filled with His fulness. The succeeding chapter amply proves that nothing less than this entered into the apostle's design. Men may dispute as they please about Christian perfection, but without it no soul shall ever see God. He who is not saved from all sin here, cannot, to his joy, see God hereafter. This perfection of which the apostle speaks, and to which he laboured to bring all men, was something to be attained in and through Christ. The apostles preached Christ in the people; and they preached him as crucified for mankind. He who died for them was to live in them, and fill their whole souls with his own purity. No indwelling sin can be tolerated by an indwelling Christ; for he came into the world to save his people from their sins.
+
+IV. We see who were the objects of the apostle's ministry: the Jews and Gentiles; παντα ανθρωπον, every man, the whole human race. Every man had sinned; and for every sinner Christ had died; and he died for them that they might be saved from all their sins. The apostles never restrained the offers of salvation; they made them frankly to all, believing that it was the will of God that all should believe and be saved: hence they warned and taught every man that they might, at the day of judgment, present every man perfect in Christ Jesus; for, although their own personal ministry could not reach all the inhabitants of the earth, yet it is by the doctrines which they preached, and by the writings which they have left on record, that the earth is to be filled with the knowledge and glory of God, and the souls of men brought to the enjoyment of the fulness of the blessing of the Gospel of peace.
+
+## 1:27 :: trapp
+27 To whom God would make known what is the riches of the glory of this mystery among the Gentiles; which is Christ in you, the hope of glory:
+
+Ver. 27. The hope of glory] All the saints are said to worship in the altar, because they place all their hope of life in Christ’s death alone.
+
+## 1:27 :: wesley
+Christ dwelling and reigning in you, The hope of glory - The ground of your hope.
 
 ## 1:28 :: calvin
 28. Whom we preach. Here he applies to his own preaching everything that he has previously declared as to the wonderful and adorable secret of God; and thus he explains what he had already touched upon as to the dispensation which had been committed to him; for he has it in view to adorn his apostleship, and to claim authority for his doctrine: for after having extolled the gospel in the highest terms, he now adds, that it is that divine secret which he preaches. It was not, however, without good reason that he had taken notice a little before, that Christ is the sum of that secret, that they might know that nothing can be taught that has more of perfection than Christ. The expressions that follow have also great weight. He represents himself as the teacher of all men; meaning by this, that no one is so eminent in respect of wisdom as to be entitled to exempt himself from tuition. “God has placed me in a lofty position, as a public herald of his secret, that the whole world, without exception, may learn from me.” In all wisdom. This expression is equivalent to his affirming that his doctrine is such as to conduct a man to a wisdom that is perfect, and has nothing wanting; and this is what he immediately adds, that all that shew themselves to be true disciples will become perfect. See the second chapter of First Corinthians. (1 Corinthians 2:6.) Now, what better thing can be desired than what confers upon us the highest perfection? He again repeats, in Christ, that they may not desire to know anything but Christ alone. From this passage, also, we may gather a definition of true wisdom — that by which we are presented perfect in the sight of God, and that in Christ, and nowhere else.
@@ -773,6 +1889,30 @@ every man--Paul is zealous lest the false teachers should seduce one single soul
 
 perfect in Christ--who is the element in living union with whom alone each believer can find perfection: perfectly instructed (Eph 4:13) in doctrine, and full grown or matured in faith and practice. "Jesus" is omitted in all the oldest manuscripts.
 
+## 1:28 :: poole
+Whom we preach: here he shows that the subject of his and other ministers’ preaching was Christ, (as he had before described him), in whom alone hope of glory was to be had, Act 4:12; 1Co 2:2; Gal 5:4; 1Jo 1:3.
+
+Warning every man, and teaching every man in all wisdom; the manner of it was by admonishing and instructing all, in all the Christian wisdom that Christ required, that they might avoid sin and do their duty. He means all collectively, not distributively; of the generals of each, not each one of those generals; excluding none from the communion of so great a benefit, having no acceptation of nations or persons, making no exception of any condition, but inviting all men to Christ, holding forth this light of the gospel to whosoever would receive it, while God did vouchsafe life and strength to them, in the most taking way, Act 20:21,27,31; Ro 1:14-16; 1Ti 3:2; 2Ti 2:24; 2Ti 3:16; 4:2; Tit 1:9.
+
+That we may present every man perfect in Christ Jesus; and the end and aim he and others of his mind had in preaching of this matter in such a manner was the same with Christ’s, Col 1:22, to put them into such an estate by their labours that they might, through Christ, appear at a throne of grace without confusion, 2Co 11:2; Phi 3:12,15; Heb 5:14.
+
+## 1:28 :: barnes
+Whom we preach, warning every man - This does not mean warning of danger, but “admonishing all of the claims of the gospel to attention.” Our word warn is commonly used in the sense of cautioning against danger. The Greek word here means to put in mind; to admonish; to exhort. The idea of the apostle is, that he made it his great business to bring the offers of the gospel fairly before the mind of every man. As it had the same claims on all; as it might be freely offered to all, and as it furnished the only hope of glory, he made it the object of his life to apprize every man of it, as far as he could.
+
+And teaching every man - Paul made it his business to instruct men, as well as to exhort them. Exhortation and warning are of little use where there is not sound instruction and a careful inculcation of the truth. It is one of the duties of the ministry to instruct men in those truths of which they were before ignorant; see Mat 28:19; 2Ti 2:25.
+
+In all wisdom - Compare the Mat 10:16 note; Col 1:9 note. The meaning is, that he and his fellow-laborers endeavored to manifest true wisdom in the method in which they instructed others.
+
+That we may present every man - When we come to appear before God; Notes, 2Co 11:2. Paul was anxious that no one to whom this gospel was preached should be lost. He believed it to be adapted to save every man; and as he expected to meet all his hearers at the bar of God, his aim was to present them made perfect by means of that gospel which he preached.
+
+## 1:28 :: trapp
+28 Whom we preach, warning every man, and teaching every man in all wisdom; that we may present every man perfect in Christ Jesus:
+
+Ver. 28. Whom we preach] Ministers do not only preach of Christ, but preach Christ, that is, they give what they speak of. As the manna came down in the dew, so doth the Spirit in the ministry of the gospel.
+
+## 1:28 :: wesley
+We teach the ignorant, and admonish them that are already taught.
+
 ## 1:29 :: calvin
 29. For which thing. He enhances, by two circumstances, the glory of his apostleship and of his doctrine. In the first place, he makes mention of his aim, which is a token of the difficulty that he felt; for those things are for the most part the most excellent that are the most difficult. The second has more strength, inasmuch as he mentions that the power of God shines forth in his ministry. He does not speak, however, merely of the success of his preaching, (though in that too the blessing of God appears,) but also of the efficacy of the Spirit, in which God manifestly shewed himself; for on good grounds he ascribes his endeavors, inasmuch as they exceeded human limits, to the power of God, which, he declares, is seen working powerfully in this matter. CHAPTER 2 Colossians 2:1-5 1. For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh; 1. Volo autem vos scire, quantum certamen habeam pro vobis et iis qui sunt Laodiceae, et quicunque non viderunt faciem meam in carne; 2. That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ; 2. Ut consolationem accipiant corda ipsorum, ubi compacti fuerint in caritate, et in omnes divitias certitudinis intelligentiae, in agnitionem mysterii Dei, et Patris, et Christi; 3. In whom are hid all the treasures of wisdom and knowledge. 3. In quo sunt omnes thesauri sapientiae et intelligentiae absconditi. 4. And this I say, lest any man should beguile you with enticing words. 4. Hoc autem dico, ne quis vos decipiat persuasorio sermone. 5. For though I be absent in the flesh, yet am I with you in the spirit, joying and beholding your order, and the stedfastness of your faith in Christ. 5. Nam et si corpore sum absens, spiritu tamen sum vobiscum, gaudens et videns ordinem vestrum, et stabilitatem vestrae in Christum fidei.
 
@@ -793,6 +1933,54 @@ according to his working--Paul avows that he has power to "strive" in spirit for
 mightily--literally, "in power."
 
 Next: Colossians Chapter 2
+
+## 1:29 :: poole
+To perform which, saith he, I earnestly endeavour and take pains to weariness, as a husbandman, 2Ti 2:6, contending as one in an agony, 1Th 5:12, by his grace which was with me {1Co 15:10} in power; not by my own strength or wisdom to do or suffer, but by his effectual aids, enabling me for his service which might, Col 1:11; Rom 15:15-21; 1Co 9:25-27; Eph 1:19,20; 3:7; Phi 4:13.
+
+## 1:29 :: barnes
+Whereunto I also labour - See the notes at 1Co 15:10.
+
+Striving - Greek agonizing. He taxed all his energies to accomplish this, as the wrestlers strove for the mastery in the Grecian games.
+
+According to his working - Not by my own strength, but by the power which God alone can give; see the notes at 1Co 15:10.
+
+Remarks On Colossians 1
+
+Among the truths of practical importance taught by this chapter are the following:
+
+1. We should rejoice in the piety of others; Col 1:2-8. It should be to us a subject of unfeigned gratitude to God; when others are faithful to their high calling, and when they so live as to adorn the blessed gospel. In all their faith, and love, and joy, we should find occasion for thankfulness to God. We should not envy it, or be disposed to charge it to wrong motives, or suspect it of insincerity or hypocrisy; but should welcome every account of the zeal and faithfulness of those who bear the Christian name - no matter who the persons are, or with what denomination of Christians they may be connected. Especially is this true in relation to our friends, or to those for whose salvation we have labored. The source of high, est gratitude to a Christian, in relation to his friends, should be, that they act as becomes the friends of God; the purest joy that can swell the bosom of a minister of Christ, is produced by the evidence that they to whom he has ministered are advancing in knowledge and love.
+
+2. We should earnestly pray that they who have been much favored should be prospered more and more; Col 1:9-11.
+
+3. It is a good time to pray for Christians when they are already prosperous, and are distinguished for zeal and love; Col 1:9-11. We have then encouragement to do it. We feel that our prayers will not be in vain. For a man that is doing well, we feel encouraged to pray that he may do still better. For a Christian who has true spiritual joy, we are encouraged to pray that he may have more joy. For one who is aiming to make advances in the knowledge of God, we are encouraged to pray that he may make still higher advances; and if, therefore; we wish others to pray for us, we should, show them by our efforts that there is some encouragement for them to do it.
+
+4. Let us cherish with suitable gratitude the remembrance of the goodness of God, who has translated us from the kingdom of darkness into the kingdom of his dear Son; Col 1:12-13. By nature we, like others, were under the power of darkness. In that kingdom of sin, and error, and misery, we were born and reared, until God, in great compassion, brought us out from it, and made us heirs of light. Now, if we are true Christians, we belong to a kingdom of holiness, and knowledge, and happiness. No words can express appropriately the goodness of God in thus making us heirs of light; and not an hour of our lives should pass without a thoughtful remembrance of his mercy.
+
+5. In the affections of our hearts let the Saviour in all things have the pre-eminence; Col 1:15-18. He is the image of God; and when we think of him, we see what God is - how holy, pure, benevolent. He is the first-born of all things; the Son of God; exalted to the highest seat in the universe. When we look on the sun, moon, and stars, let us remember that he created them all. When we think of the angels, let us remember that they are the workmanship of his hands. When we look on the earth - the floods, the rivers, the hills, let us remember that all these were made by his power. The vast universe is still sustained by him. Its beautiful order and harmony are preserved by him; and all its movements are under his control. So the church is under him. It is subject to his command; receives its laws from his lips, and is bound to do his will. Over all councils and synods; over all rule and authority in the church, Christ is the Head; and whatever may be ordained by man, his will is to be obeyed. So, when we think of the resurrection, Christ is chief. He first rose to return to death no more; he rose as the pledge that his people should also rise. As Christ is thus head over all things, so let him be first in the affections of our hearts; as it is designed that in every thing he shall have the pre-eminence, so let him have the pre-eminence in the affections of our souls. None should be loved by us as Christ is loved; and no friend, however dear, should be allowed to displace him from the supremacy in our affections.
+
+6. In all our wants let us go to Christ; Col 1:19, “It pleased the Father that in him should all fulness dwell.” We do not have a need which he cannot supply; there is not a sorrow of our lives in which he cannot comfort us; not a temptation from which he cannot deliver us; not a pain which he cannot relieve, or enable us to hear. Every necessity of body or mind he can supply; and we never can go to him, in any circumstance of life in which we can possibly be placed, where we shall fail of consolation and support because Christ is not able to help us. True piety learns day by day to live more by simple dependence on the Saviour. As we advance in holiness, we become more and more sensible of our weakness and insufficiency, and more and more disposed to live by the faith of the Son of God.”
+
+7. By religion we become united with the angels; Col 1:20. Harmony is produced between heaven and earth. Alienated worlds are reconciled again, and from jarring elements there is rearing one great and harmonious empire. The work of the atonement is designed to remove what separated earth from heaven; men from angels; man from God. The redeemed have substantially the same feelings now, which they have who are around the throne of God; and though we are far inferior to them in rank, yet we shall be united with them in affection and purpose, for ever and ever. What a glorious work is that of the gospel! It reconciles and harmonizes distant worlds, and produces concord and love in millions of hearts which but for that would have been alienated forever.
+
+8. By religion we become fitted for heaven; Col 1:12, Col 1:22. We are made “meet” to enter there; we shall be presented there unblamable and unreprovable. No one will accuse us before the throne of God. Nor Satan, nor our own consciences nor our fellowmen will then urge that we ought not to be admitted to heaven. Redeemed and pardoned, renewed and sanctified, the universe will be satisfied that we ought to be saved, and will rejoice. Satan will no longer charge the friends of Jesus with insincerity and hypocrisy; our own minds will be no longer troubled with doubts and fears; and holy angels will welcome us to their presence. Not a voice will be lifted up in reproach or condemnation, and the Universal Father will stretch out his arms and press to his bosom the returning prodigals. Clothed in the white robes of salvation, we shall be welcome even in heaven, and the universe will rejoice that we are there.
+
+9. It is a privilege to suffer for the welfare of the church; Col 1:24. Paul regarded it as such and rejoiced in the trials which came upon him in the cause of religion. The Saviour so, regarded it, and shrank not from the great sorrows involved in the work of saving his people. We may suffer much in promoting the same object. We may be exposed to persecution and death. We may be called to part with all we have - to leave country and friends and home, to go and preach the gospel to benighted people. On a foreign shore, far from all that we hold dear on earth, we may lie down and die, and our grave, unmarked by sculptured marble, may be soon forgotten. But to do good; to defend truth; to promote virtue; to save the souls of the perishing, is worth all which it costs, and he who accomplishes these things by exchanging for them earthly comforts, and even life, has made a wise exchange. The universe gains by it in happiness; and the benevolent heart should rejoice that there is such a gain, though attended with our individual and personal suffering.
+
+10. Ministers ave a noble office Col 1:24-29. It is their privilege to make known to men the most glorious truths that can come before the human mind; truths which were hidden from ages and generations, but which are now revealed by the gospel. These great truths are intrusted to the ministry to explain and defend, and are by them to be carried around the world. The ministers of religion strive not for gold and honor and worldly pleasures; they strive in the noble effort to show to every man that he has a Saviour; that there is a heaven to which he may come; and to present everyone perfect before God. With all its sacrifices and self-denials, therefore, it is an inestimable privilege to he a minister of the gospel - for there is no man who diffuses through a community so much solid happiness; there is no one, the result of whose labors reaches so far into future ages. To a benevolent heart there is no higher privilege than to be permitted to go to every man - to the poor, the tempted, the oppressed, the slave, the penitent, and the dying sinner, and to say to him that he has a Saviour, that Christ died for him, and that, if he will have it so, he may have a home in heaven.
+
+No matter whom he meets; no matter how debased and degraded he may be to whom he ministers, no matter though it be the poor slave, or the lonely wanderer on pathless sands, or the orphan, or the outcast, the herald of salvation may tell him that there is a heaven for him - a Saviour who died for him - a God who is ready to pardon and save his soul. In such a work it is a privilege to exhaust our strength; in the performance of the duties of such an office, it is an honor to be permitted to wear out life itself. Doing this, a man when he comes to die will feel that he has not lived in vain; and whatever self-denial he may practice in it; however much comfort, or however many friends he may forsake, all these things will give him no pang of regret when from a bed of death he looks out on the eternal world.
+
+## 1:29 :: clarke
+Verse 29. Whereunto I also labour] In order to accomplish this end, I labour with the utmost zeal and earnestness; and with all that strength with which God has most powerfully furnished me. Whoever considers the original words, αγωνιζομενος κατα την ενεργειαν αυτου την ενεργουμενην - εν δυναμει, will find that no verbal translation can convey their sense. God worked energetically in St. Paul, and he wrought energetically with God; and all this was in reference to the salvation of mankind.
+
+1. THE preceding chapter contains the highest truths in the Christian religion, conveyed in language peculiar to this apostle; a language never taught by man, clothing ideas as vast as the human mind can grasp, and both coming immediately from that inspiration of the Almighty which giveth understanding.
+
+2. What the apostle says on the Godhead of Christ has already been distinctly noted; and from this we must conclude that, unless there be some secret way of understanding the 16th and 17th verses, Col 1:16; Col 1:17 which God has nowhere revealed, taken in their sober and rational sense and meaning they must for ever settle this very important point. Let any man of common sense and reason hear these words, whose mind had not been previously warped by any sentiment on the subject, and who only knew, in religious matters, this one great truth, that there is a God, and that he made and governs all things; and then let him be asked, Of whom doth the apostle speak this? Would he not immediately answer, He speaketh of God? As to the difficulties on this subject, we must consider them difficulties rather to our limited intellect, than as belonging to the subject. We can know but little of an infinite and eternal Being; nothing, properly speaking, but what himself is pleased to reveal. Let us receive, this with gratitude and reverence. See my discourse on the sum and substance of apostolic preaching.
+
+## 1:29 :: trapp
+29 Whereunto I also labour, striving according to his working, which worketh in me mightily.
+
+Ver. 29. I also labour, striving] Labour to lassitude, strive even to an agony. Good ministers are great painstakers; and God that helped the Levites to bear the ark, 1 Chronicles 15:26, will help his servants by his Spirit, working in them with power.
 
 ## 2:1 :: calvin
 1. I would have you know. He declares his affection towards them, that he may have more credit and authority; for we readily believe those whom we know to be desirous of our welfare. It is also an evidence of no ordinary affection, that he was concerned about them in the midst of death, that is, when he was in danger of his life; and that he may express the more emphatically the intensity of his affection and concern, he calls it a conflict. I do not find fault with the rendering of Erasmus — anxiety; but, at the same time, the force of the Greek word is to be noticed, for ἀγών is made use of to denote contention. By the same proof he confirms his statement, that his ministry is directed to them; for whence springs so anxious a concern as to their welfare, but from this, that the Apostle of the Gentiles was under obligation to embrace in his affection and concern even those who were unknown to him? As, however, there is commonly no love between those who are unknown to each other, he speaks slightingly of the acquaintance that is contracted from sight, when he says, as many as have not seen my face in the flesh; for there is among the servants of God a sight different from that of the flesh, which excites love. As it is almost universally agreed that the First Epistle to Timothy was written from Laodicea, some, on this account, assign to Galatia that Laodicea of which Paul makes mention here, while the other was the metropolis of Phrygia Pacatiana. It seems to me, however, to be more probable that that inscription is incorrect, as will be noticed in its proper place.
@@ -825,6 +2013,87 @@ unfaltering faith would give firmness to their less tenacious grasp of the truth
 So this revelation of the Apostle’s heart is relevant to the great purposes of the whole letter—the warning against error, and the exhortation to stedfastness. In the verses which we are now considering, we have the conflict which Paul was waging set forth in three aspects: first, in itself; second, in regard to the persons for whom it was waged; and, finally and principally, in regard to the object or purpose in view therein. The first and second of these points may be dealt with briefly. The third will require further consideration.
 
 I. There is first the conflict, which he earnestly desired that the Colossian Christians might know to be “great.” The word rendered in the Authorised Version “conflict,” belongs to the same root as that which occurs in the last verse of the previous chapter, and is there rendered “striving.” The Revised Version rightly indicates this connection by its translation, but fails to give the construction as accurately as the older translation does. “What great strife I have” would be nearer the Greek, and more forcible than the somewhat feeble “how greatly I strive,” which the Revisers have adopted. The conflict referred to is, of course, that of the arena, as so often in Paul’s writings.
+
+## 2:1 :: poole
+For; this causal particle refers to what he had said just before in the former chapter.
+
+I would that ye knew what great conflict I have for you; the certainty of which truth, for the evidence of his unfeigned affection to them, he heartily wishes they might be certified what a combat he sustained for them, by reason of that opposition he met with in his ministerial labours. This filled him with inward fears and cares, and encompassed him with outward troubles, as 2Co 11:23-30; 2Ti 2:10, wherein he addressed himself to God for them by earnest prayers, as Col 4:12; 2Th 1:11, desiring the assistance of their prayers, Rom 15:30; Heb 13:18; these, with his travels, writings, &c., might well be called a conflict, Phi 1:30.
+
+And for them at Laodicea; which he had not only for the saints at Colosse, but for their neighhours, liable also to the impression of the same or the like seducers, at Laodicea, definitely, to whom he designed this Epistle might be imparted, Col 4:16.
+
+And for as many as have not seen my face in the flesh; and indefinitely, for as many Christians, especially in Phrygia, as had not seen him bodily present amongst them, or heard him preach with a lively voice; whether, because it is said he twice passed through all Phrygia, where Colosse and Laodicea were situate, Act 16:6; 18:23, he had been personally at these cities, is not determinable from the copulative here, (which possibly may be used as a particle to separate these from those who had not conversed with him), neither is it of much importance. It should seem Paul was acquainted with Philemon, (a Colossian or Laodicean), his wife and family, Phm 1:1,2.
+
+## 2:1 :: barnes
+For I would that ye knew - I wish you knew or fully understood. He supposes that this would deeply affect them if they understood the solicitude which he had had on their account.
+
+What great conflict - Margin, fear, or care. The Greek word is “agony” - ἀγῶνα agōna. It is not, however, the word rendered “agony” in Luk 22:44 - ἀγωνία agōnia - though that is derived from this. The word is rendered conflict in Phi 1:30; contention, 1Th 2:2; fight, 1Ti 6:12; 2Ti 4:7; and race, Heb 12:1. It properly refers to the combats, contests, struggles, efforts at the public games; the toil and conflict to obtain a victory. It refers here to the anxious care, the mental conflict, the earnest solicitude which he had in their behalf, in view of the dangers to which they were exposed from Judaizing Christians and Pagan philosophy. This mental struggle resembled that which the combatants had at the public games; compare the 1Co 9:25, note, 27, note. And for them at Laodicea For Christians there, who were exposed to similar danger. Laodicea was the capital of Phrygia, in Asia Minor, and a little south of Colossae. See Introduction, Section 1. 6. Notes, Col 4:16. There was a church early planted there - the “lukewarm” church mentioned in Rev 3:14. Being in the vicinity of Colossae, the church there would be exposed to the same perils, and the rebuke in Rev 3:14, showed that the fears of Paul were well founded, and that the arts of the false teachers were too successful.
+
+And for as many as have not seen my face in the flesh - That is, evidently in that region. He had, doubtless, a general solicitude for all Christians, but his remark here has reference to those in the neighborhood of the church at Colossae, or in that church. On the question which has been raised, whether this proves that the apostle Paul had never been at Colossae or Laodicea, see Introduction, Section 2, 4. This passage does not seem to me to prove that he had not been there. It may mean that he had great solicitude for those Christians there whom he knew, and for all others there, or in the vicinity, even though he was not personally acquainted with them. He may refer:
+
+(1) To some churches in the neighborhood formed since he was there; or.
+
+(2) To strangers who had come in there since he was with them; or.
+
+(3) To those who had been converted since he was there, and with whom he had no personal acquaintance. For all these he would feel the same solicitude, for they were all exposed to the same danger. To “see one’s face in the flesh,” is a Hebraism, meaning to become personally acquainted with him.
+
+## 2:1 :: clarke
+CHAPTER II.
+
+The apostle shows his great concern for the Church at Colosse
+
+and at Laodicea; and exhorts them to steadfastness in the
+
+faith, and to beware of being seduced by specious and enticing
+
+words, 1-5.
+
+And to walk in Christ, as they had been taught, and to abound in
+
+faith and holiness, 6, 7.
+
+To beware of false teachers, who strove to pervert the Gospel,
+
+and to lead their minds from him in whom the fulness of the
+
+Godhead dwells; with whom they were filled; by whom they had
+
+received spiritual circumcision; and into whom they were
+
+baptized and were quickened, and raised from a death of sin to
+
+a life of righteousness, 8-12.
+
+He points out their former state, and the great things which
+
+Christ had done for them, 13-15.
+
+Warns them against particular tenets of the Judaizing teachers
+
+relative to meats, drinks, holydays, festivals, and the
+
+specious pretences of deceivers, 16-19.
+
+And shows that all the things taught by these, though they had
+
+a show of wisdom, yet perished in the using, and were the
+
+commandments and doctrines of men, 20-23.
+
+NOTES ON CHAP II.
+
+Verse 1. What great conflict] The word αγων, which we here render conflict, is to be understood as implying earnest care and solicitude, accompanied, undoubtedly, with the most fervent application to the throne of grace in their behalf. The αγωνιζομενος of the preceding verse gave the apostle occasion to use the word αγων here. He agonized with God, and his agony was for them.
+
+Laodicea] A city of Asia Minor, on the borders of Caria, Phrygia, and Lydia. It was originally called Diospolis, or the city of Jupiter, and afterwards Rhoas; but obtained the name of Laodicea from Laodice, the wife of Antiochus. It is now called Ladik. It was formerly celebrated for its commerce, and the fine black wool of its sheep. Colosse, or the city of the Colossians, lay between it and Hierapolis. This Hierapolis was also a town of Phrygia, famous for its hot baths: it is now called Bambukholasi.
+
+As many as have not seen my face in the flesh] From this it has been conjectured that St. Paul had never been at either Colosse or Laodicea, and this, from the letter of the text, appears probable; and yet, his having passed more than once through this country, preaching and strengthening the Churches, renders it very improbable. It is, therefore, most likely that we should understand the apostle as speaking collectively; that he had the most earnest concern, not only for the welfare of those Churches with which he was acquainted, such as Colosse and Laodicea, but also for those to whom he was not personally known.
+
+## 2:1 :: trapp
+1 For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh;
+
+Ver. 1. For I would that ye knew] Little do most men know what incessant care and pains their faithful ministers take for their souls’ health. But we would they should know it, and know those that labour among them, and are over them in the Lord, and to "esteem them very highly in love for their work’s sake," 1 Thessalonians 5:12-13.
+
+## 2:1 :: wesley
+How great a conflict - Of care, desire, prayer. As many as have not seen my face - Therefore, in writing to the Colossians, he refrains from those familiar appellations, "Brethren," "Beloved."
 
 ## 2:2 :: calvin
 2. That their hearts may receive consolation. He now intimates what he desires for them, and shews that his affection is truly apostolic; for he declares that nothing else is desired by him than that they may be united together in faith and love. He shews, accordingly, that it was by no unreasonable affection (as happens in the case of some) that he had been led to take upon himself so great a concern for the Colossians and others, but because the duty of his office required it. The term consolation is taken here to denote that true quietness in which they may repose. This he declares they will at length come to enjoy in the event of their being united in love and faith. From this it appears where the chief good is, and in what things it consists — when mutually agreed in one faith, we are also joined together in mutual love. This, I say, is the solid joy of a pious mind — this is the blessed life. As, however, love is here commended from its effect, because it fills the mind of the pious with true joy; so, on the other hand, the cause of it is pointed out by him, when he says, in all fullness of understanding. The bond also of holy unity is the truth of God, when we embrace it with one consent; for peace and agreement with men flow forth from that fountain. Riches of the assurance of understanding. As many, contenting themselves with a slight taste, have nothing but a confused and evanescent knowledge, he makes mention expressly of the riches of understanding. By this phrase he means full and clear perception; and at the same time admonishes them, that according to the measure of understanding they must make progress also in love. In the term assurance, he distinguishes between faith and mere opinion; for that man truly knows the Lord who does not vacillate or waver in doubt, but stands fast in a firm and constant persuasion. This constancy and stability Paul frequently calls (πληροφορίαν) full assurance, (which term he makes use of here also,) and always connects it with faith, as undoubtedly it can no more be separated from it than heat or light can be from the sun. The doctrine, therefore, of the schoolmen is devilish, inasmuch as it takes away assurance, and substitutes in its place moral conjecture, as they term it. Is an acknowledgment of the mystery. This clause must be read as added by way of apposition, for he explains what that knowledge is, of which he has made mention — that it is nothing else than the knowledge of the gospel. For the false apostles themselves endeavor to set off their impostures under the title of wisdom, but Paul retains the sons of God within the limits of the gospel exclusively, that they may desire to know nothing else. (1 Corinthians 2:2.) Why he uses the term mystery to denote the gospel, has been already explained. Let us, however, learn from this, that the gospel can be understood by faith alone — not by reason, nor by the perspicacity of the human understanding, because otherwise it is a thing that is hid from us. The mystery of God I understand in a passive signification, as meaning — that in which God is revealed, for he immediately adds — and of the Father, and of Christ — by which expression he means that God cannot be known otherwise than in Christ, as, on the other hand, the Father must necessarily be known where Christ is known. For John affirms both: He that hath the Son, hath the Father also: he that hath not the Son, hath also not the Father. (1 John 2:23.) Hence all that think that they know anything of God apart from Christ, contrive to themselves an idol in the place of God;
@@ -859,6 +2128,63 @@ acknowledgment--The Greek implies, "full and accurate knowledge." It is a distin
 
 of God, and of the Father and of Christ--The oldest manuscripts omit "and of the Father, and of"; then translate, "Of God (namely), Christ." Two very old manuscripts and Vulgate read, "Of God the Father of Christ."
 
+## 2:2 :: poole
+That their hearts might be comforted: whereas false teachers did endeavour to adulterate the Christian institution, the striving of the apostle’s holy soul here was, as in the former chapter, Col 1:28, to this end, that they might be complete and established Christians to the last.
+
+Being knit together in love; and as a proper means conductible to this good purpose, he would have them be joined or compacted together, be all of a piece, in the affection and exercise of love.
+
+And unto all riches of the full assurance of understanding; and to attain to a well-grounded, powerful, evangelical faith, which he sets forth livelily by an elegant increase of words, both in regard of the acts and the object of it, which is called a mystery to be believed, 1Ti 3:9, upon its being revealed. The sense of that which he heartily desires is that they might have:
+
+1. All abundance of understanding with full satisfaction in these main principles of the gospel they are called to assent to. Signifying faith is no blind, but a certain intelligent persuasion; to distinguish it from uncertain opinion, Joh 6:69; Rom 4:21; 1Th 1:5; Heb 6:11; 10:22.
+
+To the acknowledgment:
+
+2. An inward consent, and vital owning, a cordial embracing of the fundamental truths of the gospel, Eph 4:13,14; Heb 6:1, in opposition to those vain speculations and traditions which deluded many. He calls this the mystery of God, or a Divine mystery, (no human invention), as before, Col 1:26,27; and so vindicates the dignity of faith and the excellency of the gospel, asserting it to be a mystery of God, not only as the object, but revealer of it; for the Father reveals Christ, Col 1:27; Mat 16:17; Eph 3:3, as Christ doth the Father, Mat 11:27; Joh 1:18.
+
+Whereas it is said, and of the Father, and of Christ; this first and here needs not be rendered as a copulative, but as exegetical, or as expletive, and may be read, even, or to wit, or both, its (a learned man observes) the Greeks and Latins usually do when the copulative is to be repeated, the name of God referring commonly to the Father and the Son; as elsewhere, God, even the Father, Col 1:3; 1Co 15:24; 2Co 11:31; Eph 1:3; Phi 4:20. So the former and here may be read; q.d. The mystery not of God, abstractedly considered; but, I would have you be united and all one, in the acknowledgment of the whole mystery of God, i.e. both of the Father and of Christ.
+
+## 2:2 :: barnes
+That their hearts might be comforted - Like all other Christians in the times of the apostles, they were doubtless exposed to trials and persecutions.
+
+Being knit together in love - The same word which is used here (συμβιβάζω sumbibazō) occurs in Eph 4:16, and is rendered compacted; see the notes at that place. In Act 9:22, it is rendered proving; Act 16:10, assuredly gathering; 1Co 2:16, instruct; and here, and in Col 2:19, knit together. It means, properly, to make to come together, and hence, refers to a firm union, as where the heart of Christians are one. Here it means that the way of comforting each other was by solid Christian friendship, and that the means of cementing that was love. It was not by a mere outward profession, or by mere speculative faith; it was by a union of affection.
+
+And unto all riches - On the meaning of the word “riches,” as used by the apostle Paul, see the notes at Rom 2:4. There is a great energy of expression here. The meaning is, that the thing referred to - “the full understanding” of the “mystery” of religion - was an invaluable possession, like abundant wealth. This passage also shows the object for which they should be united. It should be in order that they might obtain this inestimable wealth. If they were divided in affections, and split up into factions, they could not hope to secure it.
+
+Of the full assurance of understanding - This word (πληροφορία plērophoria) means firm persuasion, settled conviction. It occurs only here and in 1Th 1:5; Heb 6:11; Heb 10:22, and is rendered by assurance, or full assurance, in every instance. See the verb, however, in Luk 1:1; Rom 4:21; Rom 14:5; 2Ti 4:5, 2Ti 4:17. It was the desire of the apostle that they might have entire conviction of the truth of the Christian doctrines.
+
+To the acknowledgment - So as fully and openly to acknowledge or confess this mystery.
+
+The mystery - On the meaning of this word, see the Rom 11:25, note; Eph 1:9, note. The meaning is, the doctrine respecting God, which had before been concealed or hidden, but which was now revealed in the gospel. It does not mean that there was any thing unintelligible or incomprehensible respecting this doctrine when it; was made known. That might be as clear as any other truth.
+
+Of God - Of God as he actually subsists. This does not mean that the mere fact of the existence of God was a “mystery,” or a truth which had been concealed, for that was not true. But the sense plainly is, that there were truths now made known in the gospel to mankind, about the mode of the divine existence, which had not before been disclosed; and this “mystery” he wished them to retain, or fully acknowledge. The “mystery,” or the hitherto unrevealed truth, related to the fact that God subsisted in more persons than one, as “Father,” and as “Christ.”
+
+And of the Father - Or, rather, “even of the Father;” for so the word καὶ kai (and) is often used. The apostle does not mean that he wished them to acknowledge the hitherto unrevealed truth respecting “God’ and another being called “the Father;” but respecting “God” as the “Father,” or of God as” Father’ and as “Christ.”
+
+And of Christ - As a person of the Godhead. What the apostle wished them to acknowledge was, the full revelation now made known respecting the essential nature of God, as the “Father,” and as “Christ.” In relation to this, they were in special danger of being corrupted by the prevalent philosophy, as it is in relation to this that error of Christian doctrine usually commences. It should be said, however, that there is great variety of reading in the mss. on this whole clause, and that many critics (see Rosenmuller) regard it as spurious. I do not see evidence that it is not genuine; and the strain of exhortation of the apostle seems to me to demand it.
+
+## 2:2 :: clarke
+Verse 2. That their hearts might be comforted] That they might have continual happiness in God, having constant affiance in him.
+
+Being knit together in love] The word συμβιβασθεντων, or συμβιβασθεντες, which is the true reading, but both of equal import here, signifies being united, as the beams or the timbers of a building, by mortices and pins. The visible Church of Christ cannot be in union with God unless it have unity in itself, and without love this unity is impossible.
+
+Unto all riches of the full assurance of understanding] That is, that they might have the most indubitable certainty of the truth of Christianity, of their own salvation, and of the general design of God to admit the Gentiles into his Church. This is the grand mystery of God, which was now laid open by the preaching of the Gospel.
+
+And of the Father, and of Christ] These words are variously written in different MSS., versions, and fathers: The mystery of God-of God in Christ-of God who is in Christ-of God concerning Christ-of God who is Christ-of the God Christ-of God and Christ-of God the Father of Christ-of God the Father, and our Lord Christ-of God and the Father of Christ-of God the Father, in Christ-of the God Christ Jesus, Father and Lord, &c., &c., &c.
+
+This great variety of versions leaves the strongest presumption that the words in question are glosses which have crept into the text, and are of no authority. Griesbach has left them out of the text.
+
+## 2:2 :: trapp
+2 That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ;
+
+Ver. 2. That their hearts may be comforted] Ministers are "sons of consolation," while by them God maketh the heart to hear of joy and gladness, Psalms 51:8, and createth the fruit of their lips peace, peace, &c., Isaiah 57:19.
+
+Being knit together] No such comfort upon the earth, as in the communion of saints; it differeth from the happiness of heaven but in degrees only.
+
+Of the full assurance of understanding] Such as was that of St Luke, Colossians 1:3. {See Trapp on "Colossians 1:3"}
+
+## 2:2 :: wesley
+Unto all riches of the full assurance of understanding, unto the acknowledgment of the mystery of God - That is, unto the fullest and clearest understanding and knowledge of the gospel.
+
 ## 2:3 :: calvin
 3. In whom are all the treasures. The expression in quo (in whom, or in which) may either have a reference collectively to everything he has said as to the acknowledgment of the mystery, or it may relate simply to what came immediately before, namely, Christ. While there is not much difference between the one or the other, I rather prefer the latter view, and it is the one that is more generally received. The meaning, therefore, is, that all the treasures of wisdom and knowledge are hid in Christ — by which he means, that we are perfect in wisdom if we truly know Christ, so that it is madness to wish to know anything besides Him. For since the Father has manifested himself wholly in Him, that man wishes to be wise apart from God, who is not contented with Christ alone. Should any one choose to interpret it as referring to the mystery, the meaning will be, that all the wisdom of the pious is included in the gospel, by means of which God is revealed to us in his Son. He says, however, that the treasures are hidden, because they are not seen glittering with great splendor, but do rather, as it were, lie hid under the contemptible abasement and simplicity of the cross. For the preaching of the cross is always foolishness to the world, as we found stated in Corinthians. (1 Corinthians 1:18.) I do not reckon that there is any great difference between wisdom and understanding in this passage, for the employment of two different terms serves only to give additional strength, as though he had said, that no knowledge, erudition, learning, wisdom, can be found elsewhere.
 
@@ -879,6 +2205,42 @@ Translate in the Greek order, "In whom (not as ALFORD, 'in which') mystery; Chri
 wisdom--general, and as to experimental and practical truth; whence comes "understanding" (Col 2:2).
 
 knowledge--special and intellectual, in regard to doctrinal truth; whence comes "the full knowledge" (Col 2:2).
+
+## 2:3 :: poole
+In whom: this may relate eitter to the Divine mystery, wherein are in abundance all necessary doctrines to consolation and salvation stored up, respecting the foregoing verse; compare 1Co 2:7; Eph 3:3,4; in opposition to the vain show of wisdom seducers did boast of; or, (as the most ancient and modern take it), to Christ, the immediate antecedent: in whom, ( as we render it), i.e. in Christ, considered either:
+
+1. As the object, which being rightly known, we may have all wisdom and perfect knowledge to salvation: he speaks not here of all that Christ knoweth, he reveals not all that in the gospel to us, but what we must know of him that we may be saved. Or:
+
+2. As the subject, because all the treasures of wisdom in order to salvation, are not only known and found out in Christ, but also are hid, do dwell and abide in him as the fountain, what he can give to us for our consolation and perfection.
+
+It had been little pertinent for Paul to have said that all these deep things of God {1Co 2:10} were known to our Lord; but that they are found in him, do dwell in him, are all stored up, displayed, and set forth in him, to be seen through the veil, that is to say his flesh, Heb 10:20, or the infirmity of his cross. The series of the apostle’s discourse, comparing Col 2:8,9, shows it to be thus understood of Christ as the subject and fountain of all saving wisdom, in opposition to the comments of human wisdom which the false doctors did boast of. Continuing the metaphor, he shows from what fund the treasures of saving knowledge may be drawn: by treasures intimating the excellency and abundance thereof; there was some store in the tabernacle of Moses, but very small compared to the abundance certainly to be found in Christ, all else of no worth to the excellency of the knowledge of Christ for consolation, Col 2:2; Phi 3:8; things to be believed and practised are, by way of eminency, Christian wisdom and knowledge. The treasures of which, how and when hid, is to be well considered, because in our translation, and in almost all others, the Greek word we render hid is by trajection put next to the relative whom, whereas it is indeed in the original the last word in the verse, and seems to be expressive rather of what was hid before Christ than what is hid in him. For, as a learned man saith, hidden treasures, as such, seem to be like hidden music, of no regard; or like the hidden talent, Luk 19:20. It not being so easy to think that the apostle in this Epistle teaches, that the secrets which had lain hid from the wise men of the world in the ages past, now were made bare, brought into light, and made known even to babes by Christ, Col 1:26,27, with Luk 10:21; and having just before, Col 2:2, spoken of the understanding and acknowledgment of the mystery of the Father and the Son, what should the riches of glory to the knowledge of the mystery be, but the treasures of wisdom now revealed, heretofore hid, of which continuedly a little after he says that all the fulness of the Godhead dwells in him bodily, i.e. personally, not in a shadow, as it were hid in a cloud, but in flesh that may be really seen and touched? So that it shonld seem best to retain hid as it is placed in the Greek, to this sense; q.d. In Christ are, and dwell in the greatest fulness, all the treasures of wisdom, hid under the law, which are therefore called a mystery, secret, or hidden thing from ages and generations, Col 1:26,27, now made manifest to his saints, they are now not hid in Christ, but made known amongst the Gentiles as God willed. Not then hidden riches, i.e. treasures of wisdom and knowledge of this mystery as of hid treasure, but out of Christ, and before Christ amongst the Jews: for Christ himself is that mystery Col 4:3, not hid after his appearance, but manifested, and manifesting the Father, Joh 1:18. However, if any will rather choose to read, as if in Christ were at present hid all treasures, it is to be understood, stored up, not exposed to the view of every eye, being as in a rich cabinet, not to keep them from being known to men, but rather to make them more precious and desirable. For Christ came when sent of his Father to spread this heavenly wealth. He is the Sun of righteousness, Joh 1:9; the unbelieving must thank themselves if, where he is truly preached, he be hid to them, and his arm be revealed but to a few, Isa 53:1; 2Co 4:3,4; it is their own blinding that they do not savingly discern what is displayed in Christ. Wherefore both may be true in divers respects:
+
+1. Consider the thing in itself, objectively; so treasures of wisdom are evidently laid up in Jesus Christ, and manifested upon his appearance, 1Ti 3:16; Tit 2:11. But:
+
+2. With respect to the eyes and perceptions of men, subjectively, as naturally obscured and corrupted by sin; so natural men, or mere animal men, perceive not in Christ the riches of wisdom and knowledge which are in him as our Mediator, when they look upon him as having no beauty or comeliness for which they should desire him, Isa 53:2; he, as crucified, being to the Jews a stumbling-block and to the Gentiles foolishness, when he is to those of them who are called, the power of God, and the wisdom of God, 1Co 1:23,24. The Lutherans’ inference hence, that omnisciency agrees to Christ’s human nature, is altogether inconsequent; both (as before) because the apostle’s business here is not to acquaint us what Christ himself knoweth, but what is to be known by us, which may be found treasured up in him.
+
+Treasures here in him not being considered absolutely, but comparatively to all the knowledge of men and angels. Yet, from a supposal of an infinite knowledge in Christ, who is God-man in one person, it followeth not that the soul of his human nature knoweth all things.
+
+## 2:3 :: barnes
+In whom - Margin, “wherein.” The more correct translation is “in whom.” The reference is doubtless to Christ, as his name is the immediate antecedent, and as what is affirmed here properly appertains to him.
+
+Are hid - Like treasures that are concealed or garnered up. It does not mean that none of those “treasures” had been developed; but that, so to speak, Christ, as Mediator, was the great treasure-house where were to be found all the wisdom and knowledge needful for people.
+
+All the treasures - It is common to compare any thing valuable with “treasures” of silver or gold. The idea here is, that in reference to the wisdom and knowledge needful for us, Christ is what abundant treasures are in reference to the supply of our wants.
+
+Wisdom - The wisdom needful for our salvation. Notes, 1Co 1:24.
+
+And knowledge - The knowledge which is requisite to guide us in the way to life. Christ is able to instruct us in all that it is desirable for us to know, so that it is not necessary for us to apply to philosophy, or to the teachings of human beings.
+
+## 2:3 :: clarke
+Verse 3. In whom are hid] Or rather in which; referring to the mystery mentioned above. In this glorious scheme of Christianity all the treasures-the abundance and excellency, of wisdom and knowledge are contained. No scheme of salvation, or Divine knowledge, ever equalled in its depth and excellency the Gospel plan. A scheme which the wisdom of God alone could devise, and which his power and infinite mercy alone could accomplish.
+
+## 2:3 :: trapp
+3 In whom are hid all the treasures of wisdom and knowledge.
+
+Ver. 3. In whom are hid] What so great a matter is it then if we be obscured, and our good parts not so noticed? Usque adeone scire tuum nihil est? (Pers.) Christ was content his treasures should be hidden. In maxima sui mole se minimum ostendunt stellae.
+
+All the treasures of wisdom] Out of Christ then there is no true wisdom or solid comfort to be found. "The depth saith, It is not in me, and the sea saith, It is not with me," Job 28:14. The world’s wizards cannot help us to it, Jeremiah 8:9. Nescio quomodo imbecillior est medicina quam morbus, saith Cicero concerning all philosophical comforts: The medicine is too weak for the disease. And as for wisdom, that of the flesh serves the worldling (as the ostrich’s wings) to make him outrun others upon earth and in earthly things, but helps him never a whit toward heaven. Since the fall, every man hath principium laesum, his brain pin cracked (as to heavenly things), neither can he recover but by getting into Christ.
 
 ## 2:4 :: calvin
 4. This I say, that no man may deceive you. As the contrivances of men have (as we shall afterwards see) an appearance of wisdom, the minds of the pious ought to be preoccupied with this persuasion — that the knowledge of Christ is of itself amply sufficient. And, unquestionably, this is the key that can close the door against all base errors. For what is the reason why mankind have involved themselves in so many wicked opinions, in so many idolatries, in so many foolish speculations, but this — that, despising the simplicity of the gospel, they have ventured to aspire higher? All the errors, accordingly, that are in Popery, must be reckoned as proceeding from this ingratitude — that, not resting satisfied with Christ alone, they have given themselves up to strange doctrines. With propriety, therefore, does the Apostle act in writing to the Hebrews, inasmuch as, when wishing to exhort believers not to allow themselves to be led astray by strange or new doctrines, he first of all makes use of this foundation — Christ yesterday, and to-day, and for ever. (Hebrews 13:8.) By this he means, that those are out of danger who remain in Christ, but that those who are not satisfied with Christ are exposed to all fallacies and deceptions. So Paul here would have every one, that would not be deceived, be fortified by means of this principle — that it is not lawful for a Christian man to know anything except Christ. Everything that will be brought forward after this, let it have ever so imposing an appearance, will, nevertheless, be of no value. In fine, there will be no persuasiveness of speech that can turn aside so much as the breadth of a finger the minds of those that have devoted their understanding to Christ. It is a passage, certainly, that ought to be singularly esteemed. For as he who has taught men to know nothing except Christ, has provided against all wicked doctrines, so there is the same reason why we should at this day destroy the whole of Popery, which, it is manifest, is built on ignorance of Christ.
@@ -915,6 +2277,28 @@ And--"Now." Compare with "lest any man," &c. Col 2:8, Col 2:16, Col 2:18. He ref
 
 enticing words--plausible as wearing the guise of wisdom and humility (Col 2:18, Col 2:23).
 
+## 2:4 :: poole
+And this I say; here he suggests the ground of his insisting upon the excellent treasures of the saving knowledge of Christ, and the ample description of him.
+
+Lest any man should beguile you; to this end, that he might fortify them against delusion by paralogisms, or sophistical and false reasonings, fallacious arguing, (as the word notes, Jam 1:22), under a colourable pretence and show of wisdom, Col 2:8,18,23. With enticing words; set off with rhetorical suasions and embellishments, intimating the prevalency of such blandishments, with fair words and good speeches to seduce the simple, if the heart were not established with grace, Rom 16:18; Eph 4:14; 5:6; Heb 13:9; and therefore, esteeming the excellent knowledge of Christ, and being found in him, Phi 3:8,9, they should beware of whatever, under a show of religion, is introduced to seduce them from the simplicity that is in Christ, 2Co 11:3.
+
+## 2:4 :: barnes
+And this I say - Respecting the character and sufficiency of the truth revealed in Christ.
+
+Lest any man should beguile you - Deceive you, lead you away from the truth.
+
+With enticing words - Artful words, smooth and plausible arguments; such as were employed by the Greek sophists and rhetoricians.
+
+## 2:4 :: clarke
+Verse 4. Lest any man should beguile you] The word παραλογιζηται means to deceive by sophistry or subtle reasoning, in which all the conclusions appear to be fairly drawn from the premises, but the premises are either assumed without evidence, or false in themselves; but this not being easily discovered, the unthinking or unwary are carried away by the conclusions which are drawn from these premises. And this result is clearly intimated by the term πιθανολογια, enticing words, plausible conclusions or deductions from this mode of reasoning. The apostle seems to allude to the Gentile philosophers, who were notorious for this kind of argumentation. Plato and Socrates are not free from it.
+
+## 2:4 :: trapp
+4 And this I say, lest any man should beguile you with enticing words.
+
+Ver. 4. With enticing words] With probable and persuasible speeches, πιθανολογια. It is not safe for simple men to hear heretics; for though they may think themselves able enough to answer them, yet they have a notable faculty of persuading the credulous and less cautelous. {a} The Valentinian heretics had an art to persuade before they taught. (Tertull.) The locusts have faces like women. In the year 497, Pope Anastasius II, seeking to reduce the heretic Acacius, was seduced by him.
+
+{a} Cautious, wary, heedful, circumspect. ŒD
+
 ## 2:5 :: calvin
 5. For though I am absent in body. Lest any one should object that the admonition was unseasonable, as coming from a place so remote, he says, that his affection towards them made him be present with them in spirit, and judge of what is expedient for them, as though he were present. By praising, also, their present condition, he admonishes them not to fall back from it, or turn aside. Rejoicing, says he, And seeing, that is — “Because I see.” For and means for, as is customary among the Latins and Greeks. “Go on as you have begun, for I know that hitherto you have pursued the right course, inasmuch as distance of place does not prevent me from beholding you with the eyes of the mind.” Order and steadfastness. He mentions two things, in which the perfection of the Church consists — order among themselves, and faith in Christ. By the term order, he means — agreement, no less than duly regulated morals, and entire discipline. He commends their faith, in respect of its constancy and steadfastness, meaning that it is an empty shadow of faith, when the mind wavers and vacillates between different opinions. Colossians 2:6-7 6. As ye have therefore received Christ Jesus the Lord, so walk ye in him: 6. Quemadmodum igitur suscepistis Christum Iesum Dominum, in ipso ambulate: 7. Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving. 7. Radicati in ipso, et aedificati, et confirmati in fide, quemadmodum edocti estis, abundantes in ea cum gratiarum actione.
 
@@ -935,6 +2319,38 @@ order--your good order; answering to "knit together" (Col 2:2) as a well-organiz
 
 steadfastness--Greek, "the firm (or 'solid') foundation." As "order" expresses the outward aspect of the Church; so "steadfastness" expresses the inner basis on which their Church rested. The Greek literally implies not an abstract quality, but the thing in the concrete; thus their "faith" here is the solid thing which constituted the basis of their Church.
 
+## 2:5 :: poole
+For though I be absent in in the flesh, yet am I with you in the spirit: to prevent any surmise that his distance at Rome might take him off from minding of them at Colosse, he shows that the great affection he bare to them did oblige him to interest himself in all their concerns, (the care of all the churches being incumbent on him, 2Co 11:28), and therefore that his bodily confinement at Rome did not hinder his presence with them in spirit. Not that we can conclude, that by some extraordinary operation of the Holy Ghost God gave him now and then a clear prospect of what they did, as he did to Elisha of Gehazi’s behavior, 2Ki 5:26; and to Ezekiel in Babylon of the secret actions of the Jews in Jerusalem; but that he was with them as with the Corinthians, 1Co 5:3, when distant in body his thoughts and affections were exercised about them.
+
+Joying and beholding your order; as it follows there is moving of fears lest they shonld be insnared, so of joy understanding their
+
+order, i.e. their good estate, constitution, and consent in orderly walking and discipline, 1Co 14:10; 1Th 4:1; 5:14.
+
+And the stedfastness of your faith in Christ; and the firmament of their faith in Christ, it being (if genuine) as firm as the firmament itself; stable as the heavens and heavenly bodies, keeping their constant stations and regular courses, and admitting nothing heterogeneous into them: all heavenly truths are as fixed stars in this orb. Seeing all grace, because Divine, hath an establishing proverty; so faith coming from the eternal mountains, all graces being connected in faith, which is a kind of firmament to them all, it comes to pass that faith, in actuating any true grace, gives a strength and further growth to every other grace.
+
+## 2:5 :: barnes
+For though I be absent in the flesh, yet am I with you in the spirit - That is, I seem to see you; I feel as if I were there, and were looking upon you; and I have the same solicitude as if I were there, and saw all the danger which exists that your beautiful order and harmony should be disturbed by the influence of false philosophy; see the notes at 1Co 5:3. The word “spirit,” here, does not refer to the Holy Spirit, or to any inspiration by which the apostle was enabled to see them; but it is equivalent to what we mean when we say, “My heart is with you.” He seemed to be beholding them.
+
+Joying and beholding your order - That is, I rejoice as if I saw your order. He had such confidence that everything would be done among them as became Christians, that he could rejoice as if he actually saw it.
+
+## 2:5 :: clarke
+Verse 5. For though I be absent in the flesh] It is hardly possible that such words as these in this verse could have been used to perfect strangers; they argue a considerable knowledge of the people, and a knowledge founded on personal acquaintance. The original is exceedingly soft and musical:-
+
+Ει γαρ και τη σαρκι απειμι,
+
+Αλλα τῳ πνευματι συν ὑμιν ειμι,
+
+Χαιρων και βλεπων ὑμων την ταξιν, κ.τ.λ.
+
+The whole verse shows that this Church was sound in doctrine, and strict in discipline. They had steadfast faith in Christ, and regular order or discipline among themselves.
+
+## 2:5 :: trapp
+5 For though I be absent in the flesh, yet am I with you in the spirit, joying and beholding your order, and the stedfastness of your faith in Christ.
+
+Ver. 5. Your order, and the stedfastness] Faith and order, that is, doctrine and discipline, saith one. These two make the Church "fair as the moon, clear as the sun, and terrible as an army with banners," Song of Solomon 6:10.
+
+The stedfastness of your faith] Gr. στερεωμα. The firmament of your faith. As in the first creation, so in the new creature, there is first the light of knowledge; secondly, the firmament of faith; thirdly, repentant tears and worthy fruits, as seas and trees, &c.
+
 ## 2:6 :: calvin
 6. As ye have received. To commendation he adds exhortation, in which he teaches them that their having once received Christ will be of no advantage to them, unless they remain in him. Farther, as the false apostles held forth Christ’s name with a view to deceive, he obviates this danger twice, by exhorting them to go on as they had been taught, and as they had received Christ. For in these words he admonishes them, that they must adhere to the doctrine which they had embraced, as delivered to them by Epaphras, with so much constancy, as to be on their guard against every other doctrine and faith, in accordance with what Isaiah said, This is the way, walk ye in it. (Isaiah 30 21.) And, unquestionbly, we must act in such a manner, that the truth of the gospel, after it has been manifested to us, may be to us as a brazen wall for keeping back all impostures. Now he intimates by three metaphors what steadfastness of faith he requires from them. The first is in the word walk. For he compares the pure doctrine of the gospel, as they had learned it, to a way that is sure, so that if any one will but keep it he will be beyond all danger of mistake. He exhorts them, accordingly, if they would not go astray, not to turn aside from the course on which they have entered. The second is taken from trees. For as a tree that has struck its roots deep has a sufficiency of support for withstanding all the assaults of winds and storms, so, if any one is deeply and thoroughly fixed in Christ, as in a firm root, it will not be possible for him to be thrown down from his proper position by any machinations of Satan. On the other hand, if any one has not fixed his roots in Christ, he will easily be carried about with every wind of doctrine, (Ephesians 4:14,) just as a tree that is not supported by any root. The third metaphor is that of a foundation, for a house that is not supported by a foundation quickly falls to ruins. The case is the same with those who lean on any other foundation than Christ, or at least are not securely founded on him, but have the building of their faith suspended, as it were, in the air, in consequence of their weakness and levity. These two things are to be observed in the Apostle’s words — that the stability of those who rely upon Christ is immovable, and their course is not at all wavering, or liable to error, (and this is an admirable commendation of faith from its effect;) and, secondly, that we must make progress in Christ aye and until we have taken deep root in him. From this we may readily gather, that those who do not know Christ only wander into bypaths, and are tossed about in disquietude.
 
@@ -951,6 +2367,29 @@ so walk ye in him; not only in imitation of him as he walked, in the exercise of
 
 ## 2:6 :: jfb
 "As therefore ye received (once for all; the aorist tense; from Epaphras) Jesus the Christ as your Lord (compare Co1 12:3; Co2 4:5; Phi 3:8), so walk in Him." He says not merely, "Ye received" the doctrine of Christ, but "Jesus" Himself; this is the essence of faith (Joh 14:21, Joh 14:23; Gal 1:16). Ye have received once for all the Spirit of life in Christ; carry into practice that life in your walk (Gal 5:25). This is the main scope of the Epistle.
+
+## 2:6 :: poole
+Having cautioned them against sophistical seducers, and commended them for that order and sound faith he understood to be amongst them, he here infers an exhortation to continuance in both, especially in the latter, with respect to the person of Christ, according as he had before described him: for he doth not say: As ye have received the doctrine of Christ, or concerning Christ, but:
+
+As ye have received Christ himself, as Joh 1:11,12; 1Jo 5:11,12, in whom is all treasured up for salvation. He adds not only Jesus, ( who came to save his people from their sins), but the Lord, intimating they should not therefore suffer any rules of faith or life to be imposed upon them by any other whatsoever, but should be persuaded to abide
+
+in him, whom they had embraced, and order their conversation according to his mind, 1Th 4:1, knowing that he is the way, the truth, and the life, Joh 14:6; being led by his Spirit, and deriving virtue to go on in this orderly walk and persevere in the faith.
+
+## 2:6 :: barnes
+As ye have therefore received Christ Jesus the Lord - Have received him by faith as your Saviour, or as you were instructed respecting his rank, character, and work. The object here is to induce them not to swerve from the views which they had of Christ when he was made known to them. They had at first probably received their ideas of the Saviour from the apostle himself (see the Introduction); and, at any rate, the apostle designs to assure them that the views which they had when they “received him,” were founded in truth.
+
+So walk in him - Continue in those views of Christ; live in the maintenance of them; let them regulate your whole conduct. The word walk, in the Scriptures, is used to denote the manner of life; and the sense here is, that they should live and act wholly under the influence of the conceptions which they had of the Saviour when they first embraced him. The particle “so” is supplied by our translators, and rather weakens the sense. No stress should be laid on it, as is often done. The meaning is, simply, “Since you have received Christ as your Lord, as he was preached to you, hold fast the doctrine which you have received, and do not permit yourselves to be turned aside by any Jewish teachers, or teachers of philosophy.”
+
+## 2:6 :: clarke
+Verse 6. As ye have therefore received Christ Jesus] Many persons lay a certain stress on the words as and so, and make various fine heads of discourses from them; viz. As ye received Christ in a spirit of humility, so walk in him; as ye received him in a spirit of faith, so walk in him, c., &c. This may be all proper in itself but nothing of the kind was intended by the apostle. His meaning is simply this: Seeing ye have embraced the doctrine of Christ, continue to hold it fast, and not permit yourselves to be turned aside by sophistical or Judaizing teachers.
+
+## 2:6 :: trapp
+6 As ye have therefore received Christ Jesus the Lord, so walk ye in him:
+
+Ver. 6. So walk ye in him] Continue well affected, as ye were at your first conversion; fall not from your own stedfastness, 2 Peter 3:17. Happy is he that can say in a spiritual sense (as it was said of Moses), that after long profession of religion his sight is not waxed dim nor his natural strength abated.
+
+## 2:6 :: wesley
+So walk in him - In the same faith, love, holiness.
 
 ## 2:7 :: calvin
 7. And confirmed in the faith. He now repeats without a figure the same thing that he had expressed by metaphors, — that the prosecution of the way, the support of the root, and of the foundation, is firmness and steadfastness of faith. And observe, that this argument is set before them in consequence of their having been well instructed, in order that they may safely and confidently secure their footing in the faith with which they had been made acquainted. Abounding. He would not have them simply remain immovable, but would have them grow every day more and more. When he adds, with thanksgiving, he would have them always keep in mind from what source faith itself proceeds, that they may not be puffed up with presumption, but may rather with fear repose themselves in the gift of God. And, unquestionably, ingratitude is very frequently the reason why we are deprived of the light of the gospel, as well as of other divine favors. Colossians 2:8-12 8. Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ. 8. Videte ne quis vos praedetur per philosophiam et inanem deceptionem, secundum traditionem hominum secundum elementa mundi, et non secundum Christum: 9. For in him dwelleth all the fulness of the Godhead bodily. 9. Quoniam in ipso habitat omnis plenitudo Deitatis corporaliter. 10. And ye are complete in him, which is the head of all principality and power: 10. Et estis in ipso completi, qui est caput omnis principatus et potestatis, 11. In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ: 11. In quo etiam estis circumcisi circumcisione non manufacta, exuendo corpus peccatorum carnis, circumcisione, inquam, Christi. 12. Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead. 12. Consepulti cum ipso per baptismum, in quo et consurrexistis per fidem efficaciae Dei, qui suscitavit illum ex mortuis.
@@ -974,6 +2413,35 @@ stablished--confirmed.
 as--"even as."
 
 abounding therein with thanksgiving--advancing to fuller maturity (compare Col 2:2) in the faith, "with thanksgiving" to God as the gracious Author of this whole blessing.
+
+## 2:7 :: poole
+Rooted and built up in him; showing how they should abide and persevere in the faith, by continuing in him as branches do in the root, Joh 15:4, and resting upon him as a building upon the foundation, Isa 28:16; 1Co 3:11; Eph 2:22.
+
+And stablished in the faith; and being firm and settled in the faith, as 1Pe 5:10; he adds this, not only to clear the metaphorical expressions before, but to show that they should be growing stronger as to the internal habit, Psa 92:13,14. He repeats as it were in a parenthesis,
+
+as ye have been taught; upon the matter, the same with as ye have received Christ in the former verse; for greater caution to them, who might be apt to have itching ears, that they should not be listening to any novel doctrines, but abide in the faith of Christ.
+
+Abounding therein with thanksgiving; setting down with themselves, according to the superabounding grace they had, Rom 5:20, with 1Co 4:8, to abound and increase therein, 1Co 15:58; 2Pe 1:8; having herein all the saving knowledge desirable, without need of the addition of aught any other way; being thankful to God that he had revealed such a Christ, his Christ, to them, for they could not have a better or another.
+
+## 2:7 :: barnes
+Rooted ...in him - As a tree strikes its roots deep in the earth, so our faith should strike deep into the doctrine respecting the Saviour. See the phrase used here explained in the parallel place in Eph 3:17.
+
+And established in the faith, as ye have been taught - To wit, by the founders of the church, and by those faithful ministers who had succeeded them; Notes, Col 1:7.
+
+Abounding therein with thanksgiving - Expressing overflowing thanks to God that you have been made acquainted with truths so precious and glorious. If there is any thing for which we ought to be thankful, it is for the knowledge of the great truths respecting our Lord and Saviour.
+
+## 2:7 :: clarke
+Verse 7. Rooted and built up in him] It is not usual with the apostle to employ this double metaphor, taken partly from the growth of a tree and the increase of a building. They are to be rooted; as the good seed had been already sown, it is to take root, and the roots are to spread far, wide, and deep. They are to be grounded; as the foundation has already been laid, they are to build thereon. In the one case, they are to bear much fruit; in the other, they are to grow up to be a habitation of God through the Spirit. See the notes on Eph 2:21; Eph 2:22; Eph 3:17.
+
+Abounding therein with thanksgiving.] No limitation is ever set to the operations of God on the soul, or to the growth of the soul in the knowledge, love, and image of God. Those who are brought into such a state of salvation should abound in gratitude and loving obedience, as they grow in grace.
+
+## 2:7 :: trapp
+7 Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving.
+
+Ver. 7. Abounding therein with thanksgiving] Thankfulness for smaller measures of grace gets more. Efficacissimum genus est rogandi, gratias agere. (Plin. Panegyr.)
+
+## 2:7 :: wesley
+Rooted in him - As the vine. Built - On the sure foundation.
 
 ## 2:8 :: calvin
 8. Beware lest any one plunder you. He again instructs them as to the poison, which the antidote presented by him should be made use of to counteract. For although this, as we have stated, is a common remedy against all the impostures of the devil, it had, nevertheless, at that time a peculiar advantage among the Colossians, to which it required to be applied. Beware, says he, lest any one plunder you. He makes use of a very appropriate term, for he alludes to plunderers, who, when they cannot carry off the flock by violence, drive away some of the cattle fraudulently. Thus he makes Christ’s Church a sheep-fold, and the pure doctrine of the gospel the enclosures of the fold. He intimates, accordingly, that we who are the sheep of Christ repose in safety when we hold the unity of the faith, while, on the other hand, he likens the false apostles to plunderers that carry us away from the folds. Would you then be reckoned as belonging to Christ’s flock? Would you remain in his folds? Do not deviate a nail’s breadth from purity of doctrine. For unquestionably Christ will act the part of the good Shepherd by protecting us if we but hear his voice, and reject those of strangers. In short, the tenth chapter of John is the exposition of the passage before us. [John 10] Through philosophy. As many have mistakingly imagined that philosophy is here condemned by Paul, we must point out what he means by this term. Now, in my opinion, he means everything that men contrive of themselves when wishing to be wise through means of their own understanding, and that not without a specious pretext of reason, so as to have a plausible appearance. For there is no difficulty in rejecting those contrivances of men which have nothing to set them off, but in rejecting those that captivate men’s minds by a false conceit of wisdom. Or should any one prefer to have it expressed in one word, philosophy is nothing else than a persuasive speech, which insinuates itself into the minds of men by elegant and plausible arguments. Of such a nature, I acknowledge, will all the subtleties of philosophers be, if they are inclined to add anything of their own to the pure word of God. Hence philosophy will be nothing else than a corruption of spiritual doctrine, if it is mixed up with Christ. Let us, however, bear in mind, that under the term philosophy Paul has merely condemned all spurious doctrines which come forth from man’s head, whatever appearance of reason they may have. What immediately follows, as to vain deceit, I explain thus; “Beware of philosophy, which is nothing else than vain deceit,” so that this is added by way of apposition. According to the tradition of men. He points out more precisely what kind of philosophy he reproves, and at the same time convicts it of vanity on a twofold account — because it is not according to Christ, but according to the inclinations of men; and because it consists in the elements of the world. Observe, however, that he places Christ in opposition to the elements of the world, equally as to the tradition of men, by which he intimates, that whatever is hatched in man’s brain is not in accordance with Christ, who has been appointed us by the Father as our sole Teacher, that he might retain us in the simplicity of his gospel. Now, that is corrupted by even a small portion of the leaven of human traditions.
@@ -1013,6 +2481,51 @@ rudiments of the world--(See on Gal 4:3). "The rudiments" or elementary lessons 
 
 not after Christ--"Their" boasted higher "philosophy" is but human tradition, and a cleaving to the carnal and worldly, and not to Christ. Though acknowledging Christ nominally, in spirit they by their doctrine deny Him.
 
+## 2:8 :: poole
+Beware: the apostle, after his exhortation, considering their danger from seducing spirits lying in wait to deceive by their sleight and craftiness, 1Ti 4:1,2, doth here reinforce and enlarge his caution he had before suggested, Col 2:4, to engage to a heedful avoidance of all seduction from Christ.
+
+Lest any man spoil you; lest their souls should be made a prey, and they be carried for a spoil by those worst of robbers that beset Christ’s fold, 2Co 11:20; Gal 6:13.
+
+Through philosophy; either through the abuse of true philosophy in bringing the mystery of Christ under the tribunal of shallow reason, or rather through erroneous, though curious, speculations of some philosophers, as Plato, Pythagoras, Hesiod, &c. then in vogue, which the Gnostics afterwards (who, thinking themselves enriched with the notions of other heretics, would be thought the only knowing persons) dressed up Christ with, not like himself. Their philosophy being a falsely so called science or knowledge, 1Ti 6:20, whatever show of wisdom it might seem to carry along with it, Col 2:23, it was not really profitable; but a
+
+vain deceit, or seduction, as several take the next clause appositively, and the conjunction expositively; yet, if we consider what follows, we may understand another general imposture, viz. superstition, seeing vain deceit, after the tradition of men, is so like that superstition our Saviour doth rebuke in the Pharisees, Mat 15:9, several branches of which the apostle doth afterward in this chapter dispute against, Col 2:16-23; superstition might well be called deceit, from the cheat it puts upon men and the notation of the Greek word, which imports a withdrawing men from the way. Christ, and from his way of worship prescribed in his word; and vain it is as well as a deceit, since it is empty and unprofitable, not accompanied with God’s blessing, nor conducing to the pleasing of him, but the provoking of him, Psa 106:29,43. Being led by no other rule than the tradition of men, which is the same with the precepts of men, Mar 7:8, which God likes not, Isa 8:20; 28:13; Joh 20:31; Act 26:22; 2Ti 3:15,16; he would not give place to human traditions in his house, nor to
+
+the rudiments of the world, ( in allusion to grammar, wherein the letters are the elements or rudiments of all literature), i.e. the ceremonies of the Mosaical law, containing a kind of elementary instruction, for that seems to be the apostle’s meaning, comparing this verse with Col 2:20 and Col 2:21, and other places, Gal 3:24, these being but corporeal, carnal, and sensible ordinances, suitable to a worldly sanctuary. Heb 9:1,10, not to be imposed in that spiritual one which Christ hath set up, Joh 4:23,24; Ga 5:2. Whatsoever philosophical colours or Pharisaical paint they might appear in, they are not after Christ: we say a false picture of a man is not after the man, being not taken from or resembling his person, but clean another; such descriptions of him, as were not taken from the life and truth that was in him. And therefore he who is Head of his church, and likes not to be misshaped or misrepresented, will not accept of homage from those of his own house, in a livery that he hath not given order for, Lev 10:1; Jer 7:31; 2Co 5:9, how specious soever it may be in the wisdom of this world and the princes thereof, 1Co 2:6,7.
+
+## 2:8 :: barnes
+Beware lest any man spoil you - The word “spoil” now commonly means, to corrupt, to cause to decay and perish, as fruit is spoiled by keeping too long, or paper by wetting, or hay by a long rain, or crops by mildew. But the Greek word used here means to spoil in the sense of plunder, rob, as when plunder is taken in war. The meaning is, “Take heed lest anyone plunder or rob you of your faith and hope by philosophy.” These false teachers would strip them of their faith and hope, as an invading army would rob a country of all that was valuable.
+
+Through philosophy - The Greek philosophy prevailed much in the regions around Colossae, and perhaps also the oriental or Gnostic philosophy. See the Introduction They were exposed to the influences of these plausible systems. They consisted much of speculations respecting the nature of the divine existence; and the danger of the Colossians was, that they would rely rather on the deductions of that specious reasoning, than on what they had been taught by their Christian teachers.
+
+And vain deceit - Mere fallacy. The idea is, that the doctrines which were advanced in those systems were maintained by plausible, not by solid arguments; by considerations not fitted to lead to the truth, but to lead astray.
+
+After the tradition of men - There appear to have been two sources of danger to which the Christians at Colesso were exposed, and to which the apostle in these cautions alludes, though he is not careful to distinguish them. The one was that arising from the Grecian philosophy; the other, from Jewish opinions. The latter is that to which he refers here. The Jews depended much on tradition (see the notes at Mat 15:2); and many of those traditions would have tended much to corrupt the gospel of Christ.
+
+After the rudiments of the world - Margin, elements. See this explained in the Notes at Gal 4:3.
+
+And not after Christ - Not such as Christ taught.
+
+## 2:8 :: clarke
+Verse 8. Beware lest any man spoil you] The word συλαγωγων, from συλη, prey, and αγειν, to lead or carry away, signifies to rob, or spoil of their goods, as if by violence or rapine. Their goods were the salvation they had received from Christ; and both the Gentile and Jewish teachers endeavoured to deprive them of these, by perverting their minds, and leading them off from the truths of Christianity.
+
+Philosophy and vain deceit] Or, the vain or empty deceit of philosophy; such philosophizing as the Jewish and Gentile teachers used. As the term philosophy stood in high repute among the Gentiles, the Jews of this time affected it; and both Philo and Josephus use the word to express the whole of the Mosaic institutions. So the former: Ὁι κατα Μωσην φιλοσοφουντες· "Those who embraced the philosophy of Moses;" PHIL., De Nomin. Mutand. And the latter; Τρια παρα Ιουδαιοις ειδη φιλοσοφειται· "There are three systems of philosophy among the Jews," (Bell. Jud., lib. ii. cap 8, sec. 2,) meaning the Pharisees, Sadducees, and Essenes, as immediately follows. The Jewish philosophy, such as is found in the Cabala, Midrashim, and other works, deserves the character of vain deceit, in the fullest sense and meaning of the words. The inspired writers excepted, the Jews have ever been the most puerile, absurd, and ridiculous reasoners in the world. Even Rabbi Maymon, or Maimonides, the most intelligent of them all, is often in his master piece (the Moreh Nevochim, the Teacher of the Perplexed) most deplorably empty and vain.
+
+After the rudiments of the world] According to the doctrine of the Jewish teachers; or, according to the Mosaic institutions, as explained and glossed by the scribes, Pharisees, and rabbins in general. We have often seen that העולם הזה haolam hazzeh, this world, of which του κοσμου τουτου is a literal translation, is frequently used to express the Jewish system of rites, ceremonies, and institutions in general; what the apostle calls the tradition of men, namely, what men, unauthorized by God, have taught as doctrines received from him. Our Lord frequently refers to and condemns these traditions.
+
+Not after Christ.] Not according to the simple doctrine of Christ, viz.: HE died for our offences; believe on the Lord Jesus, and thou shalt be saved.
+
+## 2:8 :: trapp
+8 Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
+
+Ver. 8. Lest any man spoil you] A metaphor either from sheep stealers or plunderers, συλαγωγων. Seducers plunder men of their precious souls. They take them prisoners, 2 Timothy 3:6. They make merchandise of them, 2 Peter 2:3; or bring them into bondage, smiting them on the face, 2 Corinthians 11:20. Constantius the emperor suspecting Julian’s proneness to paganism, sent him to be carefully grounded in Christianity to Nicomedia; but he frequented by stealth the company of Libanus and Jamblichus the philosophers, who warped him fully to their bent; which brake out afterwards.
+
+Through philosophy] In the year of Christ 220, the Artemonites, a certain kind of heretics, corrupted Scripture out of Aristotle and Theophrastus, turning all into questions, as afterwards the schoolmen also did, that evil generation of dunghill divines, as one calleth them. Tertullian not unfitly saith, that the philosophers were the patriarchs of the heretics. Not but that there is an excellent and necessary use of philosophy, truly so called; but the apostle meaneth it of their idle speculations and vain deceits, those airy nothings, as the apostle expounds himself. {See Trapp on "Romans 1:21"} {See Trapp on "Romans 1:22"}
+
+And not after Christ] The Gentiles then could not be saved by their philosophy without Christ. And yet not only the divines of Cullen set forth a book concerning the salvation of Aristotle, whom they called Christ’s forerunner in naturals, as John Baptist was in supernaturals; but also some of the school doctors, grave men (saith Acosta), do promise men salvation without the knowledge of Christ. (Agrippa, Balaeus.)
+
+## 2:8 :: wesley
+Through philosophy and empty deceit - That is, through the empty deceit of philosophy blended with Christianity. This the apostle condemns, Because it was empty and deceitful, promising happiness, but giving none. Because it was grounded, not on solid reason, but the traditions of men, Zeno, Epicurus, and the rest. And, Because it was so shallow and superficial, not advancing beyond the knowledge of sensible things; no, not beyond the first rudiments of them.
+
 ## 2:9 :: calvin
 9. For in him dwelleth. Here we have the reason why those elements of the world, which are taught by men, do not accord with Christ — because they are additions for supplying a deficiency, as they speak. Now in Christ there is a perfection, to which nothing can be added. Hence everything that mankind of themselves mix up, is at variance with Christ’s nature, because it charges him with imperfection. This argument of itself will suffice for setting aside all the contrivances of Papists. For to what purpose do they tend, but to perfect what was commenced by Christ? Now this outrage upon Christ is not by any means to be endured. They allege, it is true, that they add nothing to Christ, inasmuch as the things that they have appended to the gospel are, as it were, a part of Christianity, but they do not effect an escape by a cavil of this kind. For Paul does not speak of an imaginary Christ, but of a Christ preached, who has revealed himself by express doctrine. Further, when he says that the fullness of the Godhead dwells in Christ, he means simply, that God is wholly found in him, so that he who is not contented with Christ alone, desires something better and more excellent than God. The sum is this, that God has manifested himself to us fully and perfectly in Christ. Interpreters explain in different ways the adverb bodily. For my part, I have no doubt that it is employed — not in a strict sense — as meaning substantially. For he places this manifestation of God, which we have in Christ, to all others that have ever been made. For God has often manifested himself to men, but it has been only in part. In Christ, on the other hand, he communicates himself to us wholly. He has also manifested himself to us otherwise, but it is in figures, or by power and grace. In Christ, on the other hand, he has appeared to us essentially. Thus the statement of John holds good: He that hath the Son, hath the Father also. (1 John 2 23.) For those who possess Christ have God truly present, and enjoy Him wholly.
 
@@ -1036,6 +2549,43 @@ of the Godhead--The Greek (theotes) means the ESSENCE and NATURE of the Godhead,
 
 bodily--not merely as before His incarnation, but now "bodily in Him" as the incarnate word (Joh 1:14, Joh 1:18). Believers, by union with Him, partake of His fulness of the divine nature (Joh 1:16; Pe2 1:4; see on Eph 3:19).
 
+## 2:9 :: poole
+For; the causal particle induceth this as an argument to enforce the caution immediately foregoing, against those who did seek to draw from Christ by philosophy, as well as urging the ceremonial law; else the apostle’s reasoning were not cogent unless against both.
+
+In him; it is evident that the Lord Jesus Christ himself, whom he had described and but just now named, is the subject, the person of whom he speaks, and in whom is seated, and unto whom he attributes, what followeth, Col 1:19; Joh 1:4; 1Ti 4:16. He doth not say, in his doctrine, whatever Socinians cavil, as if they would render the apostle absurd, and not to agree with himself in what he asserts of Christ’s person before (as hath been showed) and after in the context. It is plain this relative him, respects not only Col 2:8, but Col 2:11, &c. in whom the believing Colossians are said to be complete as their Head, both in the former chapter, and soon after in this. Would it not be absurd to say, Christ’s doctrine is the head of angels? We are crucified in the doctrine of Christ? Buried and quickened together with his doctrine? The hand-writing of ordinances was nailed to the cross of doctrine? Is a doctrine the head of principalities and powers? Can a doctrine be buried in baptism? &c. To silence all the earth, that they should not restrain it to Christ’s doctrine only, what he asserts of his person, Paul, after Christ had been several years in heaven, put it in the present tense,
+
+dwelleth, not dwelt, {as 2Ti 1:5} in regard of the person eternally the same, Heb 13:8; for his argument had not been cogent, to contain Christians in the faith of Christ, and their duty to him, to have alleged, in the doctrine of Christ now in heaven hath dwelt all the fulness of the Godhead bodily (could propriety of speech have allowed it); but from the other respect, because in their very flesh (the body of Christ, now an inhabitant of the heavens) the very Godhead, in the whole fulness thereof, personally, from the moment of his incarnation, doth yet dwell. What will not the faithful perform and work out with their utmost faith, that they may never suffer themselves to be rent from spiritual and mystical union with him, in whom they understand that even they themselves shall be also divinely filled, Col 2:10, i.e. in their measure be made partakers of the Divine nature, 2Pe 1:4.
+
+Dwelleth imports more than a transient stay for a few minutes, or a little while, even abiding in him constantly and for ever, as dwelling most usually notes, 2Co 6:16. That which doth thus perpetually abide in his person, as denominated after the human nature, is all the fulness of the Godhead, viz. that rich and incomprehensible abundance of perfections, whereof the supreme and adorable nature is full; so that indeed there is not at all any perfection or excellency in the Divine nature but is found abiding in him. And after no common or ordinary way, but by a hypostatical or personal union of the Godhead with the manhood in Christ; which is not by way of mixture, confusion, conversion, or any other mutation; but
+
+bodily, to exclude that inhabitation which is only by extrinsical denomination. It being an adverb, doth denote the manner as well as the subject; wherefore when he speaks of the temple of his body, Joh 2:21, that doth not fully reach the apostle’s meaning here: but it must be expounded personally, since in the Greek that which signifies with us a body, and so our English word body, is put for a person, Rom 12:1; 2Co 5:10; Rev 18:13; somebody or nobody, i.e. some person or no person. There is a presence of the Godhead general, by essence and power; particular, in the prophets and apostles working miracles: gracious, in all sanctified ones; glorious, in heaven, in light which no man can approach unto, 1Ti 6:16; relative, in the church visible and ordinances, typically under the law, and symbolically in the sacraments: but all these dwellings, or being present in the creature, fall short of that in the text, viz. bodily, connoting the personal habitation of the Deity in, and union of it with, the humanity of Christ, so close, and strait, and intimate, that the Godhead inhabiting and the manhood inhabited make but one and the same person, even as the reasonable soul and body in man make but one man. The way of the presence of the Deity with the humanity of Christ is above all those manners of the presence of God with angels and men. The Godhead dwells in him personally, in them in regard of assistance and energy: Godhead notes the truth of it; Christ was not only partaker of the Divine nature, 2Pe 1:4, but the very Godhead dwells in him: it is not only the Divinity (as the Socinians, following the Vulgar Latin in this, would have it) but the Deity, the very nature and essence of God. Now it is observable, though in God himself Divinity and Deity be indeed the same, Rom 1:20, and may differ only from the manner of our conception and contemplation; yet here, when the enemies to Christ’s Deity might by their cavilling make more use of the word Divinity, (as when the soul of man is said to be a divine thing), to insinuate as if it here noted only the Divine will exclusive to the other attributes, (which exclusion the term all doth significantly prevent), the apostle puts in Deity or Godhead. Then lest Christ might (as by the Arians) be deemed a secondary God, or (as some since) a made god, inferior to the Father, he saith the fulness of the Godhead, which speaks him perfect God, coequal with the Father: further, connoting a numerical sameness of essence between the Godhead of the Father and the Son, all the fulness of the Godhead dwelleth in him. There is not one fulness of the Father and another of the Son, but one and the same singular Godhead in both, Joh 10:30. The fulness of the manhood in Adam and Eve were not numerically the same, but the Godhead of the Father and the Son is: yet is not the manhood of Christ co-extended and commensurate with the Godhead (as some Lutherans conceit); but where the manhood is, or Christ as man is, or hath his existence, there the fulness of the Godhead dwells bodily: so that this fulness is extended as the manhood only in which it is, and not as far as the Deity in which this derivative fulness is not as in its seat, though it be all originally from it, but inherently or subjectively in Christ.
+
+## 2:9 :: barnes
+For in him dwelleth - That is, this was the great and central doctrine that was to be maintained about Christ, that all the fulness of the Godhead dwelt in him. Every system which denied this was a denial of the doctrine which they had been taught; and against every thing that would go to undermine this; they were especially to be on their guard. Almost all heresy has been begun by some form of the denial of the great central truth of the incarnation of the Son of God.
+
+All the fulness - Notes, Col 1:19.
+
+Of the Godhead - Of the Divinity, the divine nature - θεότης theotēs. The word is one that properly denotes the divine nature and perfections. Robinson, Lexicon. It occurs nowhere else in the New Testament.
+
+Bodily - σωματικῶς sōmatikōs. This word also is found nowhere else in the New Testament, though the adjective bodily - σωματικὸς sōmatikos - occurs twice; Luk 3:22, “in a bodily shape;” and 1Ti 4:8, “for bodily exercise profiteth little.” The word means, “having a bodily appearance, instead of existing or appearing in a spiritual form;” and the fair sense of the phrase is, that the fullness of the divine nature became incarnate, and was indwelling in the body of the Redeemer. It does not meet the case to say, as Crellius does, that the “whole divine will was in him,” for the word θεότη theotē - “godhead” - does not mean the will of God; and it is as certainly true that the inspired prophets were under the control of the divine will, as that the Saviour was. Nor can it mean, as Socinus supposes, that the fulness of divine knowledge dwelt in him, for this is not the proper meaning of the word (θεότης theotēs) “godhead;” nor can it mean, for the same reason, that a fullness of divine gifts was intrusted to him. The language is such as would be obviously employed on the supposition that God became incarnate, and appeared in human form; and there is no other idea which it so naturally expresses, nor is there any other which it can be made to express without a forced construction. The meaning is, that it was not anyone attribute of the Deity that became incarnate in the Saviour; that he was not merely endowed with the knowledge, or the power, or the wisdom of God; but that the whole Deity thus became incarnate, and appeared in human form; compare Joh 14:9; Joh 1:18. No language could, therefore, more clearly demonstrate the divinity of Christ. Of what mere man - of what angel, could it be used?
+
+## 2:9 :: clarke
+Verse 9. For in him dwelleth all the fulness] This is opposed to the vain or empty doctrine of the Gentile and Jewish philosophers: there is a fulness in Christ suited to the empty, destitute state of the human soul, but in the philosophy of the Jews and Gentiles nothing like this was found; nor indeed in the more refined and correct philosophy of the present day. No substitute has ever been found for the grace of the Lord Jesus, and those who have sought for one have disquieted themselves in vain.
+
+By the Godhead or Deity, Θεοτης, we are to understand the state or being of the Divine nature; and by the fulness of that Deity, the infinite attributes essential to such a nature.
+
+Bodily.] Συματικως signifies truly, really; in opposition to typically, figuratively. There was a symbol of the Divine presence in the Hebrew tabernacle, and in the Jewish temple; but in the body of CHRIST the Deity, with all its plenitude of attributes, dwelt really and substantially: for so the word σωματικως means; and so it was understood by the ancient Greek fathers, as is fully shown by SUICER, in his Thesaurus, under the word.
+
+"The fulness of the Godhead dwelt in Christ 'bodily,' as opposed to the Jewish tabernacle, or temple; truly and really, in opposition to types and figures; not only effectively, as God dwells in good men, but substantially or personally, by the strictest union, as the soul dwells in the body; so that God and man are one Christ." See Parkhurst.
+
+## 2:9 :: trapp
+9 For in him dwelleth all the fulness of the Godhead bodily.
+
+Ver. 9. All the fulness of the Godhead bodily] That is, essentially, not in clouds and ceremonies, as once between the cherubims, which the Jews called Shechinah; whereunto the apostle here alludeth.
+
+## 2:9 :: wesley
+For in him dwelleth - Inhabiteth, continually abideth, all the fulness of the Godhead. Believers are "filled with all the fulness of God," Eph 3:19. But in Christ dwelleth all the fulness of the Godhead; the most full Godhead; not only divine powers, but divine nature, Col 1:19. Bodily - Personally, really, substantially. The very substance of God, if one might so speak, dwells in Christ in the most full sense.
+
 ## 2:10 :: calvin
 10. And ye are complete in him. He adds, that this perfect essence of Deity, which is in Christ, is profitable to us in this respect, that we are also perfect in him. “As to God’s dwelling wholly in Christ, it is in order that we, having obtained him, may posses in him an entire perfection.” Those, therefore, who do not rest satisfied with Christ alone, do injury to God in two ways, for besides detracting from the glory of God, by desiring something above his perfection, they are also ungrateful, inasmuch as they seek elsewhere what they already have in Christ. Paul, however, does not mean that the perfection of Christ is transfused into us, but that there are in him resources from which we may be filled, that nothing may be wanting to us. Who is the head. He has introduced this clause again on account of the angels, meaning that the angels, also, will be ours, if we have Christ. But of this afterwards. In the mean time, we must observe this, that we are hemmed in, above and below, with railings, that our faith may not deviate even to the slightest extent from Christ.
 
@@ -1044,6 +2594,45 @@ And ye are complete in him,.... Or "filled up", or "filled full" in him; that is
 
 ## 2:10 :: jfb
 And--And therefore; and so. Translate in the Greek order, "Ye are in Him (by virtue of union with Him) filled full" of all that you need (Joh 1:16). Believers receive of the divine unction which flows down from their Divine Head and High Priest (Psa 133:2). He is full of the "fulness" itself; we, filled from Him. Paul implies, Therefore ye Colossians need no supplementary sources of grace, such as the false teachers dream of. Christ is "the Head of all rule and authority" (so the Greek), Eph 1:10; He, therefore, alone, not these subject "authorities" also, is to be adored (Col 2:18).
+
+## 2:10 :: poole
+And ye; ye saints and holy brethren, Col 1:2, who have received Christ, Col 2:6,7, and so are mystically united to him, in whom dwelleth all fulness (as you have heard); being in him, having one Spirit with him, as members with the head, Rom 8:1,9; Eph 1:23,
+
+are complete; are implete, or filled, and so mediately and causally complete from the all-fulness that is in your Head, yet not immediately and properly complete with it (as some have been apt to think). But
+
+in him ye have that completeness and perfection which is reckoned and made over to you and accepted for you to justification, so that of his fulness ye receive, and grace for grace, Joh 1:16; 1Co 1:30; 2Co 5:21; Eph 1:6; Phi 3:9; derive in and from him all spiritual blessings, Eph 1:3; so that every one hath grace sufficient, 2Co 12:9, to do all things incrumbent on him, through Christ strengthening him, Phi 4:13. It is true there is here in this state no being complete or perfect actually, as to glorification, yet, virtually and seminally, that may in a sort be said of true believers not only in regard of their Head, but in regard of their certain hope of being saved in Christ, yea, and indeed as to the earnest, the seed and root of it, having already that life which shall never have an end, Joh 3:36; 4:14; Rom 5:2; Eph 4:30; 2Th 2:13; Heb 9:15; 10:14; 1Pe 1:3,4; 1Jo 5:12.
+
+Which is the head of all principality and power: the apostle, for consolation of the saints, and in opposition to those who did endeavour a withdrawing from Christ to the worshipping of angels. Col 2:18, doth further infer, from the personal union, the dignity of the human nature of Christ, in regard of the good angels, which are here meant by
+
+principality and power, by reason of their excellency by nature and grace, and their authority delegated to them by God over other creatures, Mat 24:36; 2Co 11:14; 1Ti 5:21. Christ having the fulness of the Godhead dwelling in him bodily, is Head unto the good angels in regard of his excellency and eminency above them, who are far below him in perfection, Eph 1:21; Heb 1:4; the best of them are ministering spirits and subject to him, and so under his authority and at his command, Mat 13:41; 16:27; 24:31; Eph 3:10; Heb 1:14; 1Pe 3:22; Rev 1:1; 22:16.
+
+## 2:10 :: barnes
+And ye are complete in him - Having no need, for the purposes of salvation, of any aid to be derived from the philosophy of the Greeks, or the traditions of the Jews. All that is necessary to secure your salvation is to be found in the Lord Jesus. There is a completion, or a filling up, in him, so as to leave nothing wanting. This is true in respect:
+
+(1)To the wisdom which is needful to guide us;
+
+(2)The atonement to be made for sin;
+
+(3)The merit by which a sinner can be justified; and,
+
+(4)The grace which is needful to sustain us in the trials, and to aid us in the duties, of life; compare the notes at 1Co 1:30.
+
+There is no necessity, therefore, that we should look to the aid of philosophy, as if there was a defect in the teachings of the Saviour; or to human strength, as if he were unable to save us; or to the merits of the saints, as if those of the Redeemer were not sufficient to meet all our wants. The sentiment advanced in this verse would overthrow the whole papal doctrine of the merits of the saints, and, of course, the whole doctrine of papal “indulgences.”
+
+Which is the head - See the notes at Eph 1:21-22.
+
+## 2:10 :: clarke
+Verse 10. And ye are complete in him] και εστε εν αυτω πεπληρωμενοι. And, ye are filled with him. Our word complete quite destroys the connection subsisting in the apostle's ideas. The philosophy of the world was empty, κενη, but there was a πληρωμα, or fulness, in Christ; the Colossians were empty-spoiled and deprived of every good, while following the empty philosophy and groundless traditions of Jewish and Gentile teachers; but since they had received Christ Jesus they were πεπληρωμενοι, filled with him. This is the true meaning of the word, and by this the connection and assemblage of ideas in the apostle's mind are preserved. No fanciful completeness in Christ, of a believer, while incomplete in himself, is either expressed or intended by St. Paul. It is too bad a doctrine to exist in the oracles of God.
+
+The head of all principality] See the notes on Col 1:16; Col 1:17.
+
+## 2:10 :: trapp
+10 And ye are complete in him, which is the head of all principality and power:
+
+Ver. 10. And ye are complete] Ye have that true happiness of a man, which philosophers hunted after in the thicket of earthly vanities, and lost themselves in the chase. Varro makes report of 288 different opinions that they had about this subject, and were out in all, while they caught at the shadow of fruits in a hedge of thorns, but could not come at the Tree of Life, Christ Jesus, in whom we are complete.
+
+## 2:10 :: wesley
+And ye - Who believe. Are filled with him - John 1:16. Christ is filled with God, and ye are filled with Christ. And ye are filled by him. The fulness of Christ overflows his church, Psa 133:3. He is originally full. We are filled by him with wisdom and holiness. Who is the head of all principality and power - Of angels as well as men Not from angels therefore, but from their head, are we to ask whatever we stand in need of.
 
 ## 2:11 :: calvin
 11. In whom ye also are circumcised. From this it appears, that he has a controversy with the false apostles, who mixed the law with the gospel, and by that means made Christ have, as it were, two faces. He specifies, however, one instance by way of example. He proves that the circumcision of Moses is not merely unnecessary, but is opposed to Christ, because it destroys the spiritual circumcision of Christ. For circumcision was given to the Fathers that it might be the figure of a thing that was absent: those, therefore, who retain that figure after Christ’s advent, deny the accomplishment of what it prefigures. Let us, therefore, bear in mind that outward circumcision is here compared with spiritual, just as a figure with the reality. The figure is of a thing that is absent: hence it puts away the presence of the reality. What Paul contends for is this — that, inasmuch as what was shadowed forth by a circumcision made with hands, has been completed in Christ, there is now no fruit or advantage from it. Hence he says, that the circumcision which is made in the heart is the circumcision of Christ, and that, on this account, that which is outward is not now required, because, where the reality exists, that shadowy emblem vanishes, inasmuch as it has no place except in the absence of the reality. By the putting off of the body. He employs the term body, by an elegant metaphor, to denote a mass, made up of all vices. For as we are encompassed by our bodies, so we are surrounded on all sides by an accumulation of vices. And as the body is composed of various members, each of which has its own actings and offices, so from that accumulation of corruption all sins take their rise as members of the entire body. There is a similar manner of expression in Romans 6:13. He takes the term flesh, as he is wont, to denote corrupt nature. The body of the sins of the flesh, therefore, is the old man with his deeds; only, there is a difference in the manner of expression, for here he expresses more properly the mass of vices which proceed from corrupt nature. He says that we obtain this through Christ, so that unquestionably an entire regeneration is his benefit. It is he that circumcises the foreskin of our heart, or, in other words, mortifies all the lusts of the flesh, not with the hand, but by his Spirit. Hence there is in him the reality of the figure.
@@ -1087,6 +2676,35 @@ the body of the sins of the flesh--The oldest manuscripts read, "the body of the
 
 by--Greek, "in." This spiritual circumcision is realized in, or by, union with Christ, whose "circumcision," whereby He became responsible for us to keep the whole law, is imputed to believers for justification; and union with whom, in all His vicarious obedience, including HIS CIRCUMCISION, is the source of our sanctification. ALFORD makes it explanatory of the previous, "a circumcision made without hands," namely, "the circumcision brought about by your union with Christ." The former view seems to me better to accord with Col 2:12; Col 3:1, Col 3:3-4, which similarly makes the believer, by spiritual union with Christ, to have personal fellowship in the several states of Christ, namely, His death, resurrection, and appearing in glory. Nothing was done or suffered by our Mediator as such, but may be acted in our souls and represented in our spirits. PEARSON'S view, however, is that of ALFORD. JOSHUA, the type (not Moses in the wilderness), circumcised the Israelites in Canaan (Jos 5:2-9) the second time: the people that came out of Egypt having been circumcised, and afterwards having died in the wilderness; but those born after the Exodus not having been so. Jesus, the Antitype, is the author of the true circumcision, which is therefore called "the circumcision of Christ" (Rom 2:29). As Joshua was "Moses' minister," so Jesus, "minister of the circumcision for the truth of God" unto the Gentiles (Rom 15:8).
 
+## 2:11 :: poole
+In whom also ye are circumcised with the circumcision made without hands: he removes what they who are addicted to superstition might suggest, as if there were somewhat defective to a completeness in Christ, by showing there was no need of any addition to what he required in the gospel; for that they might most plausibly urge of circumcision, as being the seal of the old covenant, and an obligation to the whole law, Gal 5:3, which some pressed as necessary to salvation, Act 15:1,24, he here shows was altogether needless now, that they were sanctified and had the thing signified by it, the circumcision of the heart, Rom 2:28,29; Php 3:3, and were complete in Christ without it; yea, that the urging of that and other ceremonies now, was a pernicious error, tending to annihilate the cross of Christ, and overthrow the whole mystery of his grace. It is true it was appointed to the Jews, a figure of a thing absent; they therefore who retain that figure after the coming of Christ, deny that to be complete which it doth figure, and so abolish the presence of the truth; by stickling for the shadow, they let go the substance, viz. the circumcision not made by the operation of man, but of God; not with the knife of Moses, but the word of Christ, sharper than any two-edged sword, Heb 4:12; and if we compare this with the verse following, and Phi 3:3, the apostle intimates that baptism is the same to us Christians which circumcision was to the Jews; and that is often ascribed to the external administration, that is only the internal operation of the Spirit, as Rom 6:3,4; Ga 3:27,28; Tit 3:5; 1Pe 3:21. Now though there was during the shadow of it, Heb 10:1, under the Old Testament, the circumcision of the heart, as well as under the New, Deu 10:16; 30:6; Jer 4:4; yet under the New Testament Christ the substance (who was only before in the promise) being now exhibited, having abolished the old symbol and instituted baptism in the room of it; that with the hands in the flesh, Eph 2:11, which they who received not the promise, i.e. the Messiah promised, used, Heb 11:39, was to be no more urged, now the benefit by the merit of his obedience unto the death of the cross, whereby he circumciseth from sin, might be enjoyed, as was signified by baptism, appointed to this end, Mat 28:19; Act 2:38; Rom 6:3,4; Ga 3:27; 1Pe 3:21.
+
+In putting off the body of the sins of the flesh: hence he doth illustrate this spiritual circumcision by describing the parts of it, beginning with the mortification of the old man, corrupted nature, containing not only the body and senses, but the soul tainted with the defilements of sin, Col 3:5; Rom 6:6; Gal 5:19-21,24; Eph 4:22. The body of sins which do mostly exert themselves in the flesh, every member and power while unregenerate being active in the committing of sin, till the new man be put on, Eph 4:24, and the dominion of it be subdued; not by any natural part which a man hath of himself for that purpose, but by the circumcision of Christ, not properly that whereby he himself was circumcised in the flesh the eighth day, but that which he hath indispensably required to have admission into his kingdom, Joh 3:3, and which he himself is the worker of, doth procure by his merit, and effect by his Spirit, which all the suasion of the sublimest philosophers, and devotion of superstitious ones, cannot do.
+
+## 2:11 :: barnes
+In whom - In connection with whom, or in virtue of whose religion.
+
+Ye are circumcised - You have received that which was designed to be represented by circumcision - the putting away of sin; Notes, Phi 3:3.
+
+With the circumcision made without hands - That made in the heart by the renunciation of all sin. The Jewish teachers insisted on the necessity of the literal circumcision in order to salvation (compare Eph 2:11); and hence, this subject is so often introduced into the writings of Paul, and he is at so much pains to show that, by believing in Christ, all was obtained which was required in order to salvation. Circumcision was an ordinance by which it was denoted that all sin was to be cut off or renounced, and that he who was circumcised was to be devoted to God and to a holy life. All this, the apostle says, was obtained by the gospel; and, consequently they had all that was denoted by the ancient rite of circumcision. What Christians had obtained, moreover, related to the heart; it was not a mere ordinance pertaining to the flesh.
+
+In putting off the body of the sins of the flesh - That is, in renouncing the deeds of the flesh, or becoming holy. The word “body,” here, seems to be used with reference to circumcision. In that ordinance, the body of the FLesH was subjected to the rite; with Christians, it is the body of Sin that is cut off.
+
+By the circumcision of Christ - Not by the fact that Christ was circumcised, but that we have that kind of circumcision which Christ established, to wit, the renouncing of sin. The idea of the apostle here seems to be, that since we have thus been enabled by Christ to renounce sin, and to devote ourselves to God, we should not, be induced by any plausible arguments to return to an ordinance pertaining to the flesh, as if that were needful for salvation.
+
+## 2:11 :: clarke
+Verse 11. In whom also ye are circumcised] All that was designed by circumcision, literally performed, is accomplished in them that believe through the Spirit and power of Christ. It is not a cutting off of a part of the flesh, but a putting off the body of the sins of the flesh, through the circumcision of Christ; he having undergone and performed this, and all other rites necessary to qualify him to be a mediator between God and man; for, being made under the law, he was subject to all its ordinances, and every act of his contributed to the salvation of men. But by the circumcision of Christ, the operation of his grace and Spirit may be intended; the law required the circumcision of the flesh, the Gospel of Christ required the circumcision of the heart. The words των αμαρτιων, of the sins, are omitted by ABCD*EFG, several others, by the Coptic, AEthiopic, Armenian, Vulgate, and Itala; and by Clement, Athanasius, Basil, Cyril, and several others. Griesbach has omitted them.
+
+## 2:11 :: trapp
+11 In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ:
+
+Ver. 11. Made without hands] Oh, how honourable (saith an interpreter) is the work of mortification, even as to make those huge heavens, &c.
+
+By the circumcision of Christ] Which circumciseth our hearts, pulling off that wretched foreskin.
+
+## 2:11 :: wesley
+By whom also ye have been circumcised - Ye have received the spiritual blessings typified of old by circumcision. With a circumcision not performed with hands - By an inward, spiritual operation. In putting off, not a little skin, but the whole body of the sins of the flesh - All the sins of your evil nature. By the circumcision of Christ - By that spiritual circumcision which Christ works in your heart.
+
 ## 2:12 :: calvin
 12. Buried with him, in baptism. He explains still more clearly the manner of spiritual circumcision — because, being buried with Christ, we are partakers of his death. He expressly declares that we obtain this by means of baptism, that it may be the more clearly apparent that there is no advantage from circumcision under the reign of Christ. For some one might otherwise object: “Why do you abolish circumcision on this pretext — that its accomplishment is in Christ? Was not Abraham, also, circumcised spiritually, and yet this did not hinder the adding of the sign to the reality? Outward circumcision, therefore, is not superfluous, although that which is inward is conferred by Christ.” Paul anticipates an objection of this kind, by making mention of baptism. Christ, says he, accomplishes in us spiritual circumcision, not through means of that ancient sign, which was in force under Moses, but by baptism. Baptism, therefore, is a sign of the thing that is presented to us, which while absent was prefigured by circumcision. The argument is taken from the economy which God has appointed; for those who retain circumcision contrive a mode of dispensation different from that which God has appointed. When he says that we are buried with Christ, this means more than that we are crucified with him; for burial expresses a continued process of mortification. When he says, that this is done through means of baptism, as he says also in Romans 6:4, he speaks in his usual manner, ascribing efficacy to the sacrament, that it may not fruitlessly signify what does not exist. By baptism, therefore, we are buried with Christ, because Christ does at the same time accomplish efficaciously that mortification, which he there represents, that the reality may be conjoined with the sign. In which also ye are risen. He magnifies the grace which we obtain in Christ, as being greatly superior to circumcision. “We are not only,” says he, “ingrafted into Christ’s death, but we also rise to newness of life:” hence the more injury is done to Christ by those who endeavor to bring us back to circumcision. He adds, by faith, for unquestionably it is by it that we receive what is presented to us in baptism. But what faith? That of his efficacy or operation, by which he means, that faith is founded upon the power of God. As, however, faith does not wander in a confused and undefined contemplation, as they speak, of divine power, he intimates what efficacy it ought to have in view — that by which God raised Christ from the dead. He takes this, however, for granted, that, inasmuch as it is impossible that believers should be severed from their head, the same power of God, which shewed itself in Christ, is diffused among them all in common. Colossians 2:13-15 13. And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; 13. Et vos, quum mortui essetis delictis et in praeputio carnis vestrae, simul vivificavit cum ipso, condonando vobis omnia peccata: 14. Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to his cross; 14. Et deleto, quod contra nos erat, chirographo in decretis, quod erat nobis contrarium, et illud sustulit e medio affixum cruci, 15 And having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it. 15. Exspolians principatus et potestates, traduxit palam triumphans de his in illa, (vel, in se ipso.)
 
@@ -1111,6 +2729,39 @@ Translate, "Having been buried with Him in your baptism." The past participle is
 are risen--rather as Greek, "were raised with Him."
 
 through the faith, &c.--by means of your faith in the operation of God; so "faith of," for "faith in" (Eph 3:12; Phi 3:9). Faith in God's mighty operation in raising again Jesus, is saving faith (Rom 4:24; Rom 10:9); and it is wrought in the soul by His same "mighty working" whereby He "raised Jesus from the dead" (Eph 1:19-20). BENGEL seems to me (not as ALFORD understands him) to express the latter sense, namely, "Through the faith which is a work of the operation of God who," &c. Eph 1:19-20 accords with this; the same mighty power of God is exercised in raising one spiritually dead to the life of faith, as was "wrought in Christ when God raised Him literally from the dead." However, "faith of" usually is "faith in" (Rom 3:22); but there is no grammatical impropriety in understanding it "the faith which is the effect of the operation of God" (Eph 2:8; Th1 2:13). As His literal resurrection is the ground of the power put forth in our spiritual resurrection now, so it is a pledge of our literal resurrection hereafter (Rom 8:11).
+
+## 2:12 :: poole
+Buried with him in baptism: he shows that in Christ they who are found have not only the thing signified, but right to the outward sign and seal, viz. baptism, in the room of circumcision abolished; the death and burial of Christ is not only the exemplar, but the cause of the death of the old man, signed and sealed in baptism: or, by baptism into death, Rom 6:3,4, analogically, or symbolically, or sacramentally, when the Lord, together with the external sign, conferreth his grace signified by that sign; for even then the sins of such a one are buried with Christ so as they shall appear no more, either to his eternal condemnation, or in their former dominion, Rom 6:6,9,14.
+
+Wherein also ye are risen with him; in or by which baptism becoming effectual, having mortified the body of sin, like as Christ was raised from the dead, ye are quickened and raised to newness of life, Rom 6:4; Gal 3:27-29; Eph 4:23,24; 5:14,26,27; Col 3:10,11. By virtue of Christ’s resurrection, a spiritual and mystical one is produced in you, which hath a resemblance and analogy to his.
+
+Through the faith of the operation of God; not of yourselves, but through faith, Eph 2:8, and that wrought in you by the energy or efficacy of God, Joh 6:29; Phi 1:29; 2:13; Heb 12:2.
+
+Who hath raised him from the dead; who did exert his power in raising up Christ from the dead: compare Rom 4:24, with Eph 1:19,20. This faith is not only wrought by God, as the circumcision without hands, but it doth respect that wonderful power of God put forth in the raising of Christ, as the subject, which he mentions by way of congruity, speaking of our resurrection, and of Christ’s. And he specifieth faith rather than love or other graces which are wrought also by God, because in this grace, which is the constitutive part of the new creature, God comes in with a greater irradiation upon the soul, being it hath not one fragment or point of nature to stand upon; carnal reason and mere moral righteousness being opposite to it, whereas other graces are but as the rectifying of the passions, and setting them upon right objects.
+
+## 2:12 :: barnes
+Buried with him in baptism - See the notes at Rom 6:4.
+
+Wherein also - In which ordinance, or by virtue of that which is signified by the ordinance.
+
+Ye are risen with him - From the death of sin to the life of religion; Notes, Rom 6:4-5; compare the notes at Eph 2:5-6.
+
+Through the faith of the operation of God - By a firm belief on the agency of God in raising him up; that is, a belief of the fact that God has raised him from the dead. The resurrection of Christ is often represented as the foundation of all our hopes; and, as he was raised from the grave to die no more, so, in virtue of that we are raised from the death of sin to eternal spiritual life. The belief of this is shown by our baptism, whatever be the mode in which that ordinance is performed, and as well shown in one mode as another.
+
+## 2:12 :: clarke
+Verse 12. Buried with him in baptism] Alluding to the immersions practised in the case of adults, wherein the person appeared to be buried under the Water, as Christ was buried in the heart of the earth. His rising again the third any, and their emerging from the water, was an emblem of the resurrection of the body; and, in them, of a total change of life.
+
+The faith of the operation of God] They were quickened, changed, and saved, by means of faith in Christ Jesus; which faith was produced by the operation or energy of God. Believing is the act of the soul; but the grace or power to believe comes from God himself.
+
+## 2:12 :: trapp
+12 Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead.
+
+Ver. 12. Buried with him in baptism] Which succeedeth in the place of circumcision, and is also to us a seal of the righteousness of faith, Romans 4:11. There were (saith one) many ceremonies in baptism used in the primitive Church, viz. putting off old clothes, drenching in water, so as to seem to be buried in it, putting on new clothes at their coming out; to which Paul alludeth in these two verses.
+
+Of the operation of God] In the work of faith God putteth forth the same almighty power that he did in raising Christ from the dead, Ephesians 1:19-20. {See Trapp on "Ephesians 1:19"} {See Trapp on "Ephesians 1:20"}
+
+## 2:12 :: wesley
+Which he wrought in you, when ye were as it were buried with him in baptism - The ancient manner of baptizing by immersion is as manifestly alluded to here, as the other manner of baptizing by sprinkling or pouring of water is, Heb 10:22. But no stress is laid on the age of the baptized, or the manner of performing it, in one or the other; but only on our being risen with Christ, through the powerful operation of God in the soul; which we cannot but know assuredly, if it really is so: and if we do not experience this, our baptism has not answered the end of its institution. By which ye are also risen with him - From the death of sin to the life of holiness. It does not appear, that in all this St. Paul speaks of justification at all, but of sanctification altogether.
 
 ## 2:13 :: calvin
 13. And you, when ye were dead. He admonishes the Colossians to recognize, what he had treated of in a general way, as applicable to themselves, which is by far the most effectual way of teaching. Farther, as they were Gentiles when they were converted to Christ, he takes occasion from this to shew them how absurd it is to pass over from Christ to the ceremonies of Moses. Ye were, says he, dead in Uncircumcision. This term, however, may be understood either in its proper signification, or figuratively. If you understand it in its proper sense, the meaning will be, “Uncircumcision is the badge of alienation from God; for where the covenant of grace is not, there is pollution, and, consequently, curse and ruin. But God has called you to himself from uncircumcision, and, therefore, from death.” In this way he would not represent uncircumcision as the cause of death, but as a token that they were estranged from God. We know, however, that men cannot live otherwise than by cleaving to their God, who alone is their life. Hence it follows, that all wicked persons, however they may seem to themselves to be in the highest degree lively and flourishing, are, nevertheless, spiritually dead. In this manner this passage will correspond with Ephesians 2:11, where it is said, Remember that, in time past, when ye were Gentiles, and called uncircumcision, by that circumcision which is made with hands in the flesh, ye were at that time without Christ, alienated from the commonwealth of Israel, and strangers to the promises. Taking it metaphorically, there would, indeed, be an allusion to natural uncircumcision, but at the same time Paul would here be speaking of the obstinacy of the human heart, in opposition to God, and of a nature that is defiled by corrupt affections. I rather prefer the former exposition, because it corresponds better with the context; for Paul declares that uncircumcision was no hinderance in the way of their becoming partakers of Christ’s life. Hence it follows, that circumcision derogated from the grace of God, which they had already obtained. As to his ascribing death to uncircumcision, this is not as though it were the cause of it, but as being the badge of it, as also in that other passage in the Epistle to the Ephesians, which we have quoted. It is also customary in Scripture to denote deprivation of the reality by deprivation of the sign, as in Genesis 3:22, — Lest peradventure Adam eat of the fruit of life, and live. For the tree did not confer life, but its being taken away was a sign of death. Paul has in this place briefly expressed both. He says that these were dead in sins: this is the cause, for our sins alienate us from God. He adds, in the uncircumcision of your flesh. This was outward pollution, an evidence of spiritual death. By forgiving you. God does not quicken us by the mere remission of sins, but he makes mention here of this particularly, because that free reconciliation with God, which overthrows the righteousness of works, is especially connected with the point in hand, where he treats of abrogated ceremonies, as he discourses of more at large in the Epistle to the Galatians. For the false apostles, by establishing ceremonies, bound them with a halter, from which Christ has set them free.
@@ -1141,6 +2792,39 @@ he quickened--GOD "quickened together with Him (CHRIST)." Just as Christ's resur
 forgiven you--So Vulgate and HILARY. But the oldest manuscripts read, "us," passing from the particular persons, the Colossians, to the general Church (Col 1:14; Eph 1:7).
 
 all trespasses--Greek, "all our trespasses."
+
+## 2:13 :: poole
+And you, being dead in your sins: he further shows they had no need of circumcision in the flesh, Eph 2:11, having all in Christ for justification as well as sanctification, though they (as well as the Ephesians, see Eph 2:1,5) were by nature spiritually dead in sins, deprived of the life of grace, and separated from the life of glory.
+
+And the uncircumcision of your flesh; and having the foreskin of their flesh in paganism; which was true literally, but, considering the internal circumcision, Col 2:11, the apostle’s expression here is to be expounded of the internal corruption of our nature, the uncircumcised heart, original corruption derived unto all by carnal propagation, which is predominant in the unregenerate. These being dead as to the life of grace, Mat 8:22; Joh 5:25; Rom 8:7; 1Co 2:14; 1Ti 5:6.
+
+Hath he quickened together with him; you who were strangers from the life of God, Eph 4:18, hath he now quickened or revived to a spiritual life with him here, and hereafter to eternal life, 1Co 15:22.
+
+Having forgiven you all trespasses; having freely pardoned to you (the word noting a free affection to give and forgive, 2Co 2:10; Eph 4:32) all your sins, after as well as before baptism, which is the sign and seal of it, Psa 103:3; so that the Spirit of Christ doth not only infuse a principle of grace, and implant a living and abiding seed to work out vicious habits, but God, upon the account of Christ’s plenary satisfaction, doth freely remove all the guilt that binds over to eternal death, and doth not impute to believers any of their sins in whole or in part, but treateth them as if they had committed none at all, Mat 26:28; Act 10:43; Eph 1:7; Heb 9:15, and will remember them no more, so that when they are sought for they shall not be found, Jer 31:34; 50:20; Heb 10:17. What the papists say of the fault being remitted, when the punishment may be exacted either in whole or in part, that they may have a pretence for human satisfactions, (the groundlessness of which was hinted, Col 1:24), is a mere figment of the schools, against Scripture and reason.
+
+## 2:13 :: barnes
+And you, being dead in your sins - Notes, Eph 2:1.
+
+And the uncircumcision of your flesh - That is, Gentiles, and giving unrestrained indulgence to the desires of the flesh. They lived as those who had not by any religious rite or covenant brought themselves under obligations to lead holy lives.
+
+Hath he quickened - Notes, Eph 2:1.
+
+Together with him - In virtue of his being restored to life. That is, the resurrection of the Lord Jesus was the means of imparting to us spiritual life.
+
+## 2:13 :: clarke
+Verse 13. And you, being dead in your sins] See Clarke on Eph 2:1:, &c.
+
+The uncircumcision of your flesh] This must refer to that part of the Colossian Church which was made up of converted heathens, for the heathens alone were uncircumcised.
+
+## 2:13 :: trapp
+13 And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses;
+
+Ver. 13. And you being dead] {See Trapp on "Ephesians 2:1"}
+
+Hath he quickened] The first springing in the womb of grace is precious before God.
+
+## 2:13 :: wesley
+And you who were dead - Doubly dead to God, not only wallowing in trespasses, outward sins, but also in the uncircumcision of your flesh - A beautiful expression for original sin, the inbred corruption of your nature, your uncircumcised heart and affections. Hath he - God the Father. Quickened together with him - Making you partakers of the power of his resurrection. It is evident the apostle thus far speaks, not of justification, but of sanctification only.
 
 ## 2:14 :: calvin
 14. Having blotted out the hand-writing which was against us. He now contends with the false apostles in close combat. For this was the main point in question, — whether the observance of ceremonies was necessary under the reign of Christ? Now Paul contends that ceremonies have been abolished, and to prove this he compares them to a hand-writing, by which God holds us as it were bound, that we may not be able to deny our guilt. He now says, that we have been freed from condemnation, in such a manner, that even the hand-writing is blotted out, that no remembrance of it might remain. For we know that as to debts the obligation is still in force, so long as the hand-writing remains; and that, on the other hand, by the erasing, or tearing of the handwriting, the debtor is set free. Hence it follows, that all those who still urge the observance of ceremonies, detract from the grace of Christ, as though absolution were not procured for us through him; for they restore to the hand-writing its freshness, so as to hold us still under obligation. This, therefore, is a truly theological reason for proving the abrogation of ceremonies, because, if Christ has fully redeemed us from condemnation, he must have also effaced the remembrance of the obligation, that consciences may be pacified and tranquil in the sight of God, for these two things are conjoined. While interpreters explain this passage in various ways, there is not one of them that satisfies me. Some think that Paul speaks simply of the moral law, but there is no ground for this. For Paul is accustomed to give the name of ordinances to that department which consists in ceremonies, as he does in the Epistle to the Ephesians, (Ephesians 2:15,) and as we shall find he does shortly afterwards. More especially, the passage in Ephesians shews clearly, that Paul is here speaking of ceremonies. Others, therefore, do better, in restricting it to ceremonies, but they, too, err in this respect, that they do not add the reason why it is called hand-writing, or rather they assign a reason different from the true one, and they do not in a proper manner apply this similitude to the context. Now, the reason is, that all the ceremonies of Moses had in them some acknowledgment of guilt, which bound those that observed them with a firmer tie, as it were, in the view of God’s judgment. For example, what else were washings than an evidence of pollution? Whenever any victim was sacrificed, did not the people that stood by behold in it a representation of his death? For when persons substituted in their place an innocent animal, they confessed that they were themselves deserving of that death. In fine, in proportion as there were ceremonies belonging to it, just so many exhibitions were there of human guilt, and hand-writings of obligation. Should any one object that they were sacraments of the grace of God, as Baptism and the Eucharist are to us at this day, the answer is easy. For there are two things to be considered in the ancient ceremonies — that they were suited to the time, and that they led men forward to the kingdom of Christ. Whatever was done at that time shewed in itself nothing but obligation. Grace was in a manner suspended until the advent of Christ — not that the Fathers were excluded from it, but they had not a present manifestation of it in their ceremonies. For they saw nothing in the sacrifices but the blood of beasts, and in their washings nothing but water. Hence, as to present view, condemnation remained; nay more, the ceremonies themselves sealed the condemnation.
@@ -1179,6 +2863,43 @@ that was against us . . . contrary to us--Greek "adversary to us"; so it is tran
 
 and took it--Greek, and hath taken it out of the way" (so as to be no longer a hindrance to us), by "nailing it to the cross." Christ, by bearing the curse of the broken law, has redeemed us from its curse (Gal 3:13). In His person nailed to the cross, the law itself was nailed to it. One ancient mode of cancelling bonds was by striking a nail through the writing: this seems at that time to have existed in Asia [GROTIUS]. The bond cancelled in the present case was the obligation lying against the Jews as representatives of the world, and attested by their amen, to keep the whole law under penalty of the curse (Deu 27:26; Neh 10:29).
 
+## 2:14 :: poole
+Blotting out the handwriting of ordinances that was against us: having just before manifested God’s grace in the free forgiveness of all their trespasses, he doth here adjoin the foundation and means of this remission, viz. "Wiping out the bill of decrees," as one reads; or effacing and cancelling "the handwriting that was against us, which was contrary to us in traditions," as another, pointing after chirograph or handwriting: upon the matter in the explanation there will be no difference from our reading of it. Sin, in Scripture, is frequently accounted a debt, and the acquitting, the pardoning of it, Mat 6:12; Luk 11:4; 13:4; as the debtor is obliged to payment, so the sinner to punishment; only it is to be remembered, that though a private creditor may forgive his debt, yet unless the conservator of public justice do exempt an offender against the law, he is not acquitted, but is still under an obligation, bond or handwriting, having, as they under the Mosaic law, professed allegiance, Exo 24:7, which upon default was an evidence of this guilt to avenging justice. The law prescribed by the ministration of Moses was appendaged with many ceremonial ordinances, to the observation of all which circumcision did oblige: this obligation interpretatively was as a handwriting which did publicly testify a man’s native pollution, and was a public confession of his sin and misery, as washings did testify the filth of his sins, and sacrifices, capital guilt to them who lived under it, and did not perform it; that they were accursed, Gal 3:10,19, under a ministration of death, 2Co 3:7,9; while by laying their hands on the sacrifices, they did as it were sign a bill or bond against themselves, whereby conscience of guilt was retained, Heb 10:2,3, and a conscience of sin renewed, so that the heart could not be stablished in any firm peace, Heb 9:9; 10:1; but they did confess sin to remain, and that they did want a removal of the curse by a better sacrifice. Upon the offering up of this, the law of commandments was blotted out, cancelled or abolished, even that contained in ordinances, saith the apostle elsewhere; see Eph 2:15, compared with, Col 2:16,20,21; and therefore there is no condemnation to them that are circumcised with the circumcision of Christ, being found in him, Col 2:11, with Rom 8:1; 7:4.
+
+Which was contrary to us; so that however the law, which was in itself holy, just, and good, through sin became in some sort contrary, or subcontrary, to us, in that it did serve to convict, and terrify with the curse for our default, Rom 7:5,9, aggravating all by its ceremonies, and shutting the gate of God’s house against the Gentiles, of whose number the Colossians were, strangers from the covenants of promise, Eph 2:12; yet this obligation was abrogated and annulled by the death of Christ, as the apostle expresseth it with great elegancy, having not only said that the debt was wiped out, defaced by the blood of Christ being drawn over it, as they used to blot out debts or draw red lines across them; but he adds,
+
+and took it out of the way; taken out of the way, as the debtor’s bond or obligation is, being cancelled and torn to pieces, so that there is no memorial or evidence of the debt doth remain, all matter of controversy being altogether removed. Yet, if it may be, to speak more fully and satisfactorily, he annexeth,
+
+nailing it to his cross; what could be more significant? Implying that Christ, by once offering himself a sacrifice on the cross, had disarmed the law, and taken away its condemning power, Rom 7:4; Gal 3:13. It being customary (as learned men say) of old, especially in Asia, to pierce cancelled obligations and antiquated writings with nails; Christ by his plenary satisfaction did not only discharge from the condemnation of the law, Rom 8:1,34, but he did effectually, with the nails with which he himself was crucified, by interpretation, fasten the handwriting of ordinances to his cross, and abolished the ceremonial law in every regard, since the substance of it was come, and that which it tended to was accomplished, in giving himself a ransom for all, 1Ti 2:6, to the putting away of sin, Heb 9:26, and obtaining eternal redemption, Heb 9:12.
+
+## 2:14 :: barnes
+Blotting out the handwriting - The word rendered handwriting means something written by the hand, a manuscript; and here, probably, the writings of the Mosaic law, or the law appointing many ordinances or observances in religion. The allusion is probably to a written contract, in which we bind ourselves to do any work, or to make a payment, and which remains in force against us until the bond is cancelled. That might be done, either by blotting out the names, or by drawing lines through it, or, as appears to have been practiced in the East, by driving a nail through it. The Jewish ceremonial law is here represented as such a contract, binding those under it to its observance, until it was nailed to the cross. The meaning here is, that the burdensome requirements of the Mosaic law are abolished, and that its necessity is superseded by the death of Christ. His death had the same effect, in reference to those ordinances, as if they had been blotted from the statute-book. This it did by fulfilling them, by introducing a more perfect system, and by rendering their observance no longer necessary, since all that they were designed to typify had been now accomplished in a better way; compare the notes at Eph 2:15.
+
+Of ordinances - Prescribing the numerous rites and ceremonies of the Jewish religion.
+
+That was against us - That is, against our peace, happiness, comfort; or in other words, which was oppressive and burdensome; compare the notes at Act 15:10. Those ordinances bound and lettered the soul, restrained the expansive spirit of true piety which seeks the salvation of all alike, and thus operated as a hindrance to the enlarged spirit of true religion. Thus, they really operated against the truly pious Jew, whose religion would lead him to seek the salvation of the world; and to the Gentile, since he was not in a situation to avail himself of them, and since they would be burdensome if he could. It is in this sense, probably, that the apostle uses the word “us,” as referring to all, and as cramping and restraining the true nature of religion.
+
+Which was contrary to us - Operated as a hindrance, or obstruction, in the matter of religion. The ordinances of the Mosaic law were necessary, in order to introduce the gospel; but they were always burdensome. They were to be confined to one people; and, if they were continued, they would operate to prevent the spread of the true religion around the world; compare 2Co 3:7, note, 9, note. Hence, the exulting language of the apostle in view of the fact that they were now taken away, and that the benefits of religion might be diffused all over the world. The gospel contains nothing which is “against,” or “contrary to,” the true interest and happiness of any nation or any class of people.
+
+And took it out of the way - Greek, “Out of the midst;” that is, he wholly removed it. He has removed the obstruction, so that it no longer prevents union and harmony between the Jews and the Gentiles.
+
+Nailing it to his cross - As if he had nailed it to his cross, so that it would be entirely removed out of our way. The death of Jesus had the same effect, in regard to the rites and institutions of the Mosaic religion, as if they had been affixed to his cross. It is said that there is an allusion here to the ancient method by which a bond or obligation was cancelled, by driving a nail through it, and affixing it to a post. This was practiced, says Grotius, in Asia. In a somewhat similar manner, in our banks now, a sharp instrument like the blade of a knife is driven through a check, making a hole through it, and furnishing to the teller of the bank a sign or evidence that it has been paid. If this be the meaning, then the expression here denotes that the obligation of the Jewish institutions ceased on the death of Jesus, as if he had taken them and nailed them to his own cross, in the manner in which a bond was cancelled.
+
+## 2:14 :: clarke
+Verse 14. Blotting out the hand-writing of ordinances] By the hand-writing of ordinances the apostle most evidently means the ceremonial law: this was against them, for they were bound to fulfil it; and it was contrary to them, as condemning them for their neglect and transgression of it. This law God himself has blotted out.
+
+Blotting out the hand-writing is probably an allusion to Nu 5:23, where the curses written in the book, in the case of the woman suspected of adultery, are directed to be blotted out with the bitter waters. And there can be little doubt of a farther allusion, viz., to the custom of discharging the writing from parchment by the application of such a fluid as the muriatic acid, which immediately dissolves those ferruginous calces which constitute the blackening principle of most inks. But the East India inks, being formed only of simple black, such as burnt ivory, or cork, and gum water, may be wiped clean off from the surface of the paper or parchment by the application of a wet sponge, so as to leave not one legible vestige remaining: this I have often proved.
+
+Nailing it to his cross] When Christ was nailed to the cross, our obligation to fulfil these ordinances was done away. There may be another reference here to some ancient mode of annulling legal obligations, by nailing them to a post; but I do not recollect at present an instance or example. Antiquated laws are said to have been thus abrogated.
+
+## 2:14 :: trapp
+14 Blotting out the handwriting of ordinances that was against us, which was contrary to us, and took it out of the way, nailing it to his cross;
+
+Ver. 14. Blotting out the handwriting] Crossing out the black lines of our sins with the red lines of his Son’s blood.
+
+## 2:14 :: wesley
+Having blotted out - in consequence of his gracious decrees, that Christ should come into the world to save sinners, and that whosoever believeth on him should have everlasting life. The handwriting against us - Where a debt is contracted, it is usually testified by some handwriting; and when the debt is forgiven, the handwriting is destroyed, either by blotting it out, by taking it away, or by tearing it. The apostle expresses in all these three ways, God's destroying the handwriting which was contrary to us, or at enmity with us. This was not properly our sins themselves, (they were the debt,) but their guilt and cry before God.
+
 ## 2:15 :: calvin
 15. Spoiling principalities. There is no doubt that he means devils, whom Scripture represents as acting the part of accusing us before God. Paul, however, says that they are disarmed, so that they cannot bring forward anything against us, the attestation of our guilt being itself destroyed. Now, he expressly adds this with the view of shewing, that the victory of Christ, which he has procured for himself and us over Satan, is disfigured by the false apostles, and that we are deprived of the fruit of it when they restore the ancient ceremonies. For if our liberty is the spoil which Christ has rescued from the devil, what do others, who would bring us back into bondage, but restore to Satan the spoils of which he had been stript bare? Triumphing over them in it. The expression in the Greek allows, it is true, of our reading — in himself; nay more, the greater part of the manuscripts have ἐν αὑτῳ with an aspirate. The connection of the passage, however, imperatively requires that we read it otherwise; for what would be meagre as applied to Christ, suits admirably as applied to the cross. For as he had previously compared the cross to a signal trophy or show of triumph, in which Christ led about his enemies, so he now also compares it to a triumphal car, in which he shewed himself conspicuously to view. For although in the cross there is nothing but curse, it was, nevertheless, swallowed up by the power of God in such a way, that it has put on, as it were, a new nature. For there is no tribunal so magnificent, no throne so stately, no show of triumph so distinguished, no chariot so elevated, as is the gibbet on which Christ has subdued death and the devil, the prince of death; nay more, has utterly trodden them under his feet. Colossians 2:16-19 16. Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath-days: 16. Itaque ne quis vos iudicet vel in cibo, vel in potu, vel in parte diei festi, vel neomeniae, vel sabbatorum: 17. Which are a shadow of things to come; but the body is of Christ. 17. Quae sunt umbra futurorum, corpus autem Christi. 18. Let no man beguile you of your reward in a voluntary humility and worshipping of angels, intruding into those things which he hath not seen, vainly puffed up by his fleshly mind, 18. Ne quis palmam eripiat, volens in humilitate et cultu Angelorum, (id facere,) in ea quae non vidit se ingerens, frustra inflatus a mente carnis suae, 19. And not holding the Head, from which all the body by joints and bands having nourishment ministered, and knit together, increaseth with the increase of God. 19. Et non tenens caput, ex quo totum corpus per iuncturas et connexiones subministratum et compactum crescit increments Dei.
 
@@ -1198,6 +2919,47 @@ made a show of them--at His ascension (see on Eph 4:8; confirming English Versio
 openly--Joh 7:4; Joh 11:54, support English Version against ALFORD'S translation, "in openness of speech."
 
 in it--namely, His cross, or crucifixion: so the Greek fathers translate. Many of the Latins, "In Himself" or "in Him." Eph 2:16 favors English Version, "reconcile . . . by the cross, having slain the enmity thereby." If "in Him," that is, Christ, be read, still the Cross will be the place and means of God's triumph in Christ over the principalities (Eph 1:20; Eph 2:5). Demons, like other angels, were in heaven up to Christ's ascension, and influenced earth from their heavenly abodes. As heaven was not yet opened to man before Christ (Joh 3:13), so it was not yet shut against demons (Job 1:6; Job 2:1). But at the ascension Satan and his demons were "judged" and "cast out" by Christ's obedience unto death (Joh 12:31; Joh 16:11; Heb 2:14; Rev 12:5-10), and the Son of man was raised to the throne of God; thus His resurrection and ascension are a public solemn triumph over the principalities and powers of death. It is striking that the heathen oracles were silenced soon after Christ's ascension.
+
+## 2:15 :: poole
+And having spoiled; some render it, seeing he hath stripped or made naked, as runners and racers used to put off their clothes.
+
+Principalities and powers; hence some of the ancients read putting off his flesh (possibly by the carelessness of some scribes, writing that which signifies flesh instead of that which signifies principalities, in all the authentic copies); but besides that Christ hath not put off the human nature, only the infirmities of the flesh, 2Co 5:16; Heb 5:7, it doth not agree with what follows. One conceits that by principalities and powers are meant the ceremonies of the law, because of the Divine authority they originally had; and that Christ unclothed or unveiled them, and showed them to be misty figures that were accomplished in his own person. But I see no reason thus to allegorize, for it is easy to discern the word is borrowed from conquering warriors having put to flight and disarmed their enemies, (as the word may well signify disarming, in opposition to arming, Rom 13:12; Eph 6:11,14), and signifies here, that Christ disarmed and despoiled the devil and his angels, with all the powers of darkness. We have seen that by principalities and powers are meant angels, Col 1:16, with Rom 8:37; Eph 1:21; and here he means evil ones, in regard of that power they exercise in this world under its present state of subjection to sin and vanity, Luk 4:6; Joh 12:31; 2Co 4:4; Eph 2:2; 6:12; 2Ti 2:26; whom Christ came to destroy, and effectually did on his cross defeat, Luk 11:22; Joh 16:11; 1Co 15:55; Heb 2:14; 1Jo 3:8; delivering his subjects from the power of darkness, Col 1:13, according to the first promise, Gen 3:15.
+
+He made a show of them openly; yea, and Christ did, as an absolute conqueror, riding as it were in his triumphal chariot, publicly show that he had vanquished Satan and all the powers of darkness, in the view of heaven and earth, Luk 10:17,18.
+
+Triumphing over them; even then and there where Satan thought he should alone have had the day by the death of the innocent Jesus, was he and his adherents triumphed over by the Lord of life, to their everlasting shame and torment. What the papists would gather hence, that Christ did, in this triumphant show upon the cross, carry the souls of the patriarchs out of their Limbus, i.e. their appointment to hell, is a mere unscriptural fiction; for those that he made show of in his victorious chariot are the very same that he spoiled to their eternal ignominy and confusion.
+
+In it: some render this, (as in the margin), in himself, or by himself, i.e. by his own power and virtue and not by the help of any other; the prophet saith he trod the winepress alone, and had not any of the people with him, Isa 63:3; yet it seems here better to adhere to our own translation, in it, considering what went before of his cross, that he triumphed over Satan on it or by it, because the death that he there suffered was the true and only cause of his triumphs; there he trod Satan under his feet, there he set his seed at liberty, and they who go about to bereave them of it, and bring them into bondage, do no other than restore to Satan his spoils.
+
+## 2:15 :: barnes
+And having spoiled - Plundered as a victorious army does a conquered country. Notes, Col 2:8. The terms used in this verse are all military, and the idea is, that Christ has completely subdued our enemies by his death. A complete victory was achieved by his death, so that every thing is now in subjection to him, and we have nothing to fear.
+
+Principalities and powers - Notes, Eph 1:21; Eph 6:12, note. The “principalities and powers” here referred to, are the formidable enemies that had held man in subjection, and prevented his serving God. There can be no doubt, I think, that the apostle refers to the ranks of fallen, evil spirits which had usurped a dominion over the world, Joh 12:31, note; Eph 2:2, note. The Saviour, by his death, wrested the dominion from them, and seized upon what they had captured as a conqueror seizes upon his prey. Satan and his legions had invaded the earth and drawn its inhabitants into captivity, and subjected them to their evil reign. Christ, by his death. subdues the invaders and recaptures those whom they had subdued.
+
+He made a show of them openly - As a conqueror, returning from a victory, displays in a triumphal procession the kings and princes whom he has taken, and the spoils of victory. This was commonly done when a “triumph” was decreed for a conqueror. On such occasions it sometimes happened that a considerable number of prisoners were led along amidst the scenes of triumph see the notes at 2Co 2:14. Paul says that this was now done “openly” - that is, it was in the face of the whole universe - a grand victory; a glorious triumph over all the powers of hell It does not refer to any public procession or display on the earth; but to the grand victory as achieved in view of the universe, by which Christ, as a conqueror, dragged Satan and his legions at his triumphal car; compare Rom 16:20.
+
+Triumphing over them in it - Margin, or, “himself.” Either “by the cross,” or “by himself.” Or, it may mean, as Rosenmuller suggests, that “God Col 2:12 triumphed over these foes in him; i. e., in Christ. The sense is substantially the same, that this triumph was effected by the atonement made for sin by the Redeemer. See the word “triumph” explained in the Notes on 2Co 2:14. The meaning of all this is, that since Christ has achieved for us such a victory, and has subdued all the foes of man, we should not be led captive, but should regard ourselves as freemen. We should not be made again the slaves of custom, or habit, or ritual observances, or superstitious rites, or anything whatever that has its origin in the kingdom of darkness. We are bound to assert and to use our freedom, and should not allow any hostile power in the form of philosophy or false teaching of any kind, to plunder or “spoil” us; Col 2:8. The Christian is a freeman. His great Captain has subdued all his enemies, and we should not allow them again to set up their dark empire over our souls. The argument of the apostle in these verses Col 2:13-15 is derived from what Christ has done for us. He mentions four things:
+
+(1) He has given us spiritual life.
+
+(2) He has forgiven all our trespasses.
+
+(3) He has blotted out or abolished the “ordinances” that were against us.
+
+(4) He has triumphed over all our foes. From all this he infers (Col 2:16 ff) that we should not be made captive or subdued by any of the rites of superstition, or any of the influences of the kingdom of darkness.
+
+## 2:15 :: clarke
+Verse 15. And having spoiled principalities and powers] Here is an allusion to the treatment of enemies when conquered: they are spoiled of their armour, so much the word απεκδυειν implies; and they are exhibited with contumely and reproach to the populace, especially when the victor has the honour of a triumph; to the former of which there is an allusion in the words εδειγματισεν εν παρρησια, making a public exhibition of them; and to the latter in the words θριαμβευσας αυτους, triumphing over them. And the principalities and powers refer to the emperors, kings, and generals taken in battle, and reserved to grace the victor's triumph. It is very likely that by the αρχας και εξουσιας, principalities and powers, over whom Christ triumphed, the apostle means the נשיאות nesioth and רשות roshoth, who were the rulers and chiefs in the Sanhedrin and synagogues, and who had great authority among the people, both in making constitutions and explaining traditions. The propagation of Christianity in Judea quite destroyed their spiritual power and domination; just as the propagation of Protestantism, which was Christianity revived, destroyed, wherever it appeared, the false doctrine and domination of the pope of Rome.
+
+In it.] The words εναυτω refer rather to Christ, than to the cross, if indeed they be genuine; of which there is much reason to doubt, as the versions and fathers differ so greatly in quoting them. Griesbach has left them out of the text.
+
+## 2:15 :: trapp
+15 And having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it.
+
+Ver. 15. He made a show of them] A plain allusion to the Roman triumphs. {See Trapp on "Ephesians 4:8"} Christ made the devils a public spectacle of scorn and derision, as Tamerlane did Bajazet the Great Turk, whom he shut up in an iron cage made like a grate, in such sort, as that he might on every side be seen; and so carried him up and down, as he passed through Asia, to be of his own people scorned and derided.
+
+## 2:15 :: wesley
+And having spoiled the principalities and powers - The evil angels, of their usurped dominion. He - God the Father. Exposed them openly - Before all the hosts of hell and heaven. Triumphing over them in or by him - By Christ. Thus the paragraph begins with Christ, goes on with him, and ends with him.
 
 ## 2:16 :: calvin
 16. Let no one therefore judge you. What he had previously said of circumcision he now extends to the difference of meats and days. For circumcision was the first introduction to the observance of the law, other things followed afterwards. To judge means here, to hold one to be guilty of a crime, or to impose a scruple of conscience, so that we are no longer free. He says, therefore, that it is not in the power of men to make us subject to the observance of rites which Christ has by his death abolished, and exempts us from their yoke, that we may not allow ourselves to be fettered by the laws which they have imposed. He tacitly, however, places Christ in contrast with all mankind, lest any one should extol himself so daringly as to attempt to take away what he has given him. In respect of a festival-day. Some understand τὸ μέρος to mean participation. Chrysostom, accordingly, thinks that he used the term part, because they did not observe all festival days, nor did they even keep holidays strictly, in accordance with the appointment of the law. This, however, is but a poor interpretation. Consider whether it may not be taken to mean separation, for those that make a distinction of days, separate, as it were, one from another. Such a mode of partition was suitable for the Jews, that they might celebrate religiously the days that were appointed, by separating them from others. Among Christians, however, such a division has ceased. But some one will say, “We still keep up some observance of days.” I answer, that we do not by any means observe days, as though there were any sacredness in holidays, or as though it were not lawful to labor upon them, but that respect is paid to government and order — not to days. And this is what he immediately adds.
@@ -1242,6 +3004,35 @@ new moon--monthly.
 
 the sabbath--Omit "THE," which is not in the Greek (compare Note, see on Gal 4:10). "SABBATHS" (not "the sabbaths") of the day of atonement and feast of tabernacles have come to an end with the Jewish services to which they belonged (Lev 23:32, Lev 23:37-39). The weekly sabbath rests on a more permanent foundation, having been instituted in Paradise to commemorate the completion of creation in six days. Lev 23:38 expressly distinguished "the sabbath of the Lord" from the other sabbaths. A positive precept is right because it is commanded, and ceases to be obligatory when abrogated; a moral precept is commanded eternally, because it is eternally right. If we could keep a perpetual sabbath, as we shall hereafter, the positive precept of the sabbath, one in each week, would not be needed. Heb 4:9, "rests," Greek, "keeping of sabbath" (Isa 66:23). But we cannot, since even Adam, in innocence, needed one amidst his earthly employments; therefore the sabbath is still needed and is therefore still linked with the other nine commandments, as obligatory in the spirit, though the letter of the law has been superseded by that higher spirit of love which is the essence of law and Gospel alike (Rom 13:8-10).
 
+## 2:16 :: poole
+Let no man therefore judge you; he infers none should be condemned: none condemns another for exercising Christian liberty; none hath power to judge and censure herein: q.d. Suffer not any one (he excepts none) to impose upon you that, as necessary in the use and practice of it, which is not after Christ, Col 2:8, not warranted by his law of liberty, Rom 14:3,4; Ga 5:1; Jam 1:25. Paul himself would not be imposed on, 1Co 6:12; 7:23; Gal 2:5,11,14, &c.; he would not (as one of the words doth note) be domineered over by any, or suffer any to exercise authority over him, who held the Head, and owned Christ to be Lord of the conscience, and sole dictator of what way he will be served in.
+
+In meat, or in drink; he therefore would not have the practice of ceremonials obtruded, instancing in some, as the difference of meats and drinks, in the use or not use of which (now after Christ had nailed those decrees to his cross) superstitious ones would, from the antiquated rites of the Jews and Pythagorean philosophers, place holiness in, and add them to the Christian institution.
+
+Or in respect of an holy-day, or of the new moon, or of the sabbath days; or the difference of festivals and sabbaths, whether annual, or monthly, or weekly, from the Levitical institutions.
+
+## 2:16 :: barnes
+Let no man, therefore, judge you - compare Rom 14:10, note, 13, note. The word judge here is used in the sense of pronouncing a sentence. The meaning is, “since you have thus been delivered by Christ from the evils which surrounded you: since you have been freed from the observances of the law, let no one sit in judgment on you, or claim the right to decide for you in those matters. You are not responsible to man for your conduct, but to Christ; and no man has a right to impose that on you as a burden from which he has made you free.”
+
+In meat - Margin, or eating and drinking. The meaning is, “in respect to the various articles of food and drink.” There is reference here, undoubtedly, to the distinctions which the Jews made on this subject, implying that an effort had been made by Jewish teachers to show them that the Mosaic laws were binding on all.
+
+Or in respect of a holy day - Margin, part. The meaning is, “in the part, or the particular of a holy day; that is, in respect to it” The word rendered “holy-day” - ἑορτὴ heortē - means properly a “feast” or “festival;” and the allusion here is to the festivals of the Jews. The sense is, that no one had a right to impose their observance on Christians, or to condemn them if they did not keep them. They had been delivered from that obligation by the death of Christ; Col 2:14.
+
+Or of the new moon - On the appearance of the new moon, among the Hebrews, in addition to the daily sacrifices, two bullocks, a ram, and seven sheep, with a meat offering, were required to be presented to God; Num 10:10; Num 28:11-14. The new moon in the beginning of the month Tisri (October) was the beginning of their civil year, and was commanded to be observed as a festival; Lev 23:24, Lev 23:25.
+
+Or of the Sabbath days - Greek, “of the Sabbaths.” The word Sabbath in the Old Testament is applied not only to the seventh day, but to all the days of holy rest that were observed by the Hebrews, and particularly to the beginning and close of their great festivals. There is, doubtless, reference to those days in this place, since the word is used in the plural number, and the apostle does not refer particularly to the Sabbath properly so called. There is no evidence from this passage that he would teach that there was no obligation to observe any holy time, for there is not the slightest reason to believe that he meant to teach that one of the ten commandments had ceased to be binding on mankind. If he had used the word in the singular number - “the Sabbath,” it would then, of course, have been clear that he meant to teach that that commandment had ceased to be binding, and that a Sabbath was no longer to be observed. But the use of the term in the plural number, and the connection, show that he had his eye on the great number of days which were observed by the Hebrews as festivals, as a part of their ceremonial and typical law, and not to the moral law, or the Ten Commandments. No part of the moral law - no one of the ten commandments could be spoken of as “a shadow of good things to come.” These commandments are, from the nature of moral law, of perpetual and universal obligation.
+
+## 2:16 :: clarke
+Verse 16. Let no man - judge you in meat, or in drink] The apostle speaks here in reference to some particulars of the hand-writing of ordinances, which had been taken away, viz., the distinction of meats and drinks, what was clean and what unclean, according to the law; and the necessity of observing certain holydays or festivals, such as the new moons and particular sabbaths, or those which should be observed with more than ordinary solemnity; all these had been taken out of the way and nailed to the cross, and were no longer of moral obligation. There is no intimation here that the Sabbath was done away, or that its moral use was superseded, by the introduction of Christianity. I have shown elsewhere that, Remember the Sabbath day, to keep it holy, is a command of perpetual obligation, and can never be superseded but by the final termination of time. As it is a type of that rest which remains for the people of God, of an eternity of bliss, it must continue in full force till that eternity arrives; for no type ever ceases till the antitype be come. Besides, it is not clear that the apostle refers at all to the Sabbath in this place, whether Jewish or Christian; his σαββατων, of sabbaths or weeks, most probably refers to their feasts of weeks, of which much has been said in the notes on the Pentateuch.
+
+## 2:16 :: trapp
+16 Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
+
+Ver. 16. Let no man therefore judge you] That is, set not up any such for a judge over your consciences; or, if any usurp such an authority, slight him, according to that, Galatians 5:1. Periculosum est in divinis rebus ut quis cedat iure suo, saith Cyprian. In things of God we should be tender of our liberty.
+
+## 2:16 :: wesley
+Therefore - Seeing these things are so. Let none judge you - That is, regard none who judge you. In meat or drink - For not observing the ceremonial law in these or any other particulars. Or in respect of a yearly feast, the new moon, or the weekly Jewish sabbaths.
+
 ## 2:17 :: calvin
 17. Which are a shadow of things to come. The reason why he frees Christians from the observance of them is, that they were shadows at a time when Christ was still, in a manner, absent. For he contrasts shadows with revelation, and absence with manifestation. Those, therefore, who still adhere to those shadows, act like one who should judge of a man’s appearance from his shadow, while in the mean time he had himself personally before his eyes. For Christ is now manifested to us, and hence we enjoy him as being present. The body, says he, is of Christ, that is, IN Christ. For the substance of those things which the ceremonies anciently prefigured is now presented before our eyes in Christ, inasmuch as he contains in himself everything that they marked out as future. Hence, the man that calls back the ceremonies into use, either buries the manifestation of Christ, or robs Christ of his excellence, and makes him in a manner void. Accordingly, should any one of mortals assume to himself in this matter the office of judge, let us not submit to him, inasmuch as Christ, the only competent Judge, sets us free. For when he says, Let no man judge you, he does not address the false apostles, but prohibits the Colossians from yielding their neck to unreasonable requirements. To abstain, it is true, from swine’s flesh, is in itself harmless, but the binding to do it is pernicious, because it makes void the grace of Christ. Should any one ask, “What view, then, is to be taken of our sacraments? Do they not also represent Christ to us as absent?” I answer, that they differ widely from the ancient ceremonies. For as painters do not in the first draught bring out a likeness in vivid colors, and (εἰκονικῶς) expressively, but in the first instance draw rude and obscure lines with charcoal, so the representation of Christ under the law was unpolished, and was, as it were, a first sketch, but in our sacraments it is seen drawn out to the life. Paul, however, had something farther in view, for he contrasts the bare aspect of the shadow with the solidity of the body, and admonishes them, that it is the part of a madman to take hold of empty shadows, when it is in his power to handle the solid substance. Farther, while our sacraments represent Christ as absent as to view and distance of place, it is in such a manner as to testify that he has been once manifested, and they now also present him to us to be enjoyed. They are not, therefore, bare shadows, but on the contrary symbols of Christ’s presence, for they contain that Yea and Amen of all the promises of God, (2 Corinthians 1:20,) which has been once manifested to us in Christ.
 
@@ -1255,6 +3046,35 @@ Which are a shadow of things to come,.... By Christ, and under the Gospel dispen
 things to come--the blessings of the Christian covenant, the substance of which Jewish ordinances were but the type. Compare "ages to come," that is, the Gospel dispensation (Eph 2:7). Heb 2:5, "the world to come."
 
 the body is of Christ--The real substance (of the blessings typified by the law) belongs to Christ (Heb 8:5; Heb 10:1).
+
+## 2:17 :: poole
+Which are a shadow of things to come; which, as they were but obscurer representations or shadowy resemblances of future benefits procured by Christ, Heb 8:5; 9:11; 10:1, whatever temporary glory they had from the former institution, till the time of reformation, Heb 9:10, yet that was done away, and they now had none, in respect of the glory that excelleth and remaineth, 2Co 3:10,11. So that this doth no way gainsay the sacraments now of Christ’s own institution, which may be called figures and shadows, not of things future, of Christ not yet come, but as already exhibited, whom they manifest to the mind and faith to be present, to those who rightly partake of them: we cannot say he condemns all distinctions of meats and drinks, viz. bread and wine in the Lord’s supper; or of days; only the decrees and ordinances of Moses, or any other which the false teachers cried up, that were not after Christ.
+
+But the body is of Christ; who is really the substance and antitype of all the Old Testament shadows, which have completion or accomplishment in him, Joh 1:17; Rom 10:4; Gal 4:10-12; as all the promises were in him yea and Amen, Dan 9:24; 2Co 1:20; all was consummated in him, Joh 19:30, who came in the place of all the shadows. He is Lord of the sabbath, Mat 12:8, and therefore, having broken the devil’s head-plot by his propitiatory sacrifice, and entered into his rest, ceasing from his own works of redemption by price, as God did from his of creation, Heb 4:10, he did away {2Co 3:7,11} all that was typical and ceremonial of the old sabbath, (as other types of himself); keeping only that which was substantial, for a holy rest of one day in seven, and appointing that in commemoration of the Father’s work and his to be, from his resurrection, observed on the first day of the week, for the edification of his church; which he honoured by his appearance amongst his apostles on that day, and that day seven-night after, which proceeded originally from his instituting of that day (to prevent dissension) for public worship in Christian assemblies. Some have observed that the Jewish doctors did foresay: That the Divine Majesty would be to Israel in a jubilee, freedom, redemption, and finisher of sabbaths: and that four sabbaths did meet together and succeed each other at the death and the resurrection of Christ, viz.
+
+1. The sabbatical year of jubilee, Luk 4:19.
+
+2. The high sabbath, Joh 19:31.
+
+3. The seventh-day sabbath, when his body rested in the grave.
+
+4. The first day of the week, when he rose a victorious conqueror of the devil, and had all put in subjection to him, unto whom all the rest did refer, and therefore they were to disappear, upon his estating his people in a rest which the law could not; whereupon his people are obliged in public adoration and praise to commemorate him on the first day of the week, or the Lord’s day, to the end of the world, 1Co 16:1; 2Ki 1:10.
+
+## 2:17 :: barnes
+Which are a shadow of things to come - See the notes at Heb 8:5; Heb 10:1, note. They were only a dim outline of future things, not the reality.
+
+But the body is of Christ - The reality, the substance. All that they signified is of or in Christ. Between those things themselves which are in Christ, and those which only represented or prefigured them, there is as much difference as there is between a body and a shadow; a solid substance and a mere outline. Having now, therefore, the thing itself the shadow can be to us of no value; and that having come which was prefigured, that which was designed merely to represent it, is no longer binding.
+
+## 2:17 :: clarke
+Verse 17. Which are a shadow] All these things were types, and must continue in force till the Christ, whom they represented, came; the apostle therefore says that the body - the substance or design of them was of Christ - pointed him out, and the excellent blessings which he has procured. The word σκια, shadow, is often used to express any thing imperfect or unsubstantial; while the term σωμα, body, was used in the opposite sense, and expressed any thing substantial, solid, and firm. The law was but the shadow or representation of good things to come; none should rest in it; all that it pointed out is to be sought and obtained in Christ.
+
+## 2:17 :: trapp
+17 Which are a shadow of things to come; but the body is of Christ.
+
+Ver. 17. Which are a shadow] And so a sign of Christ, obscurely and imperfectly representing him to the old Church, and now abolished by his coming in the flesh. In the twelfth year of our Saviour’s age (the same year wherein he taught in the Temple, Luke 2:42) the sanctuary was polluted by the casting about the bones of dead men through every part and porch thereof, at the very feast of the Passover, in the night time. This Josephus saith was done by the Samaritans, out of hatred to the Jewish services. But God had surely a special hand in it, to show that people that those shadows were to vanish, now that Christ the body was come and showed himself.
+
+## 2:17 :: wesley
+Which are but a lifeless shadow; but the body, the substance, is of Christ.
 
 ## 2:18 :: calvin
 18. Let no one take from you the palm. He alludes to runners, or wrestlers, to whom the palm was assigned, on condition of their not giving way in the middle of the course, or after the contest had been commenced. He admonishes them, therefore, that the false apostles aimed at nothing else than to snatch away from them the palm, inasmuch as they draw them aside from the rectitude of their course. Hence it follows that they must be shunned as the most injurious pests. The passage is also carefully to be marked as intimating, that all those who draw us aside from the simplicity of Christ cheat us out of the prize of our high calling. (Philippians 3:14.) Desirous in humility. Something must be understood; hence I have, inserted in the text id facere, (to do it.) For he points out the kind of danger which they required to guard against. All are desirous to defraud you of the palm, who, under the pretext of humility, recommend to you the worship of angels. For their object is, that you may wander out of the way, leaving the one object of aim. I read humility and worship of angels conjointly, for the one follows the other, just as at this day the Papists make use of the same pretext when philosophizing as to the worship of saints. For they reason on the ground of man’s abasement, that we must, therefore, seek for mediators to help us. But for this very reason has Christ humbled himself — that we might directly betake ourselves to him, however miserable sinners we may be. I am aware that the worship of angels is by many interpreted otherwise, as meaning such as has been delivered to men by angels; for the Devil has always endeavored to set off his impostures under this title. The Pope at this day boasts, that all the trifles with which he has adulterated the pure worship of God are revelations. In like manner the Theurgians of old alleged that all the superstitions that they contrived were delivered over to them by angels, as if from hand to hand. They, accordingly, think that Paul here condemns all fanciful kinds of worship that are falsely set forth under the authority of angels. But, in my opinion, he rather condemns the contrivance as to the worshipping of angels. It is on this account that he has so carefully applied himself to this in the very commencement of the Epistle, to bring angels under subjection, lest they should obscure the splendor of Christ. In fine, as he had in the first chapter prepared the way for abolishing the ceremonies, so he had also for the removal of all other hinderances which draw us away from Christ alone. In this class is the worship of angels Superstitious persons have from the beginning worshipped angels, that through means of them there might be free access to God. The Platonists infected the Christian Church also with this error. For although Augustine sharply inveighs against them in his tenth book “On the City of God,” and condemns at great length all their disputations as to the worship of angels, we see nevertheless what has happened. Should any one compare the writings of Plato with Popish theology, he will find that they have drawn wholly from Plato their prattling as to the worship of angels. The sum is this, that we must honor angels, whom Plato calls demons, χάριν τὢς εὐφήμου διαπορείας (for the sake of their auspicious intercession.) He brings forward this sentiment in Epinomis, and he confirms it in Cratylus, and many other passages. In what respect do the Papists differ at all from this?
@@ -1280,6 +3100,47 @@ intruding into . . . things which he hath not seen--So very old manuscripts and 
 puffed up--implying that the previous so called "humility" (Greek, "lowliness of mind") was really a "puffing up."
 
 fleshly mind--Greek, "By the mind of his own flesh." The flesh, or sensuous principle, is the fountain head whence his mind draws its craving after religious objects of sight, instead of, in true humility as a member, "holding fast the (unseen) Head."
+
+## 2:18 :: poole
+Let no man beguile you of your reward: the original compound word, peculiar in the New Testament to Paul, and that in this Epistle only, (and not very frequent in other authors), hath occasioned interpreters here to render it variously, some joining the next following word with it, and some (as we read it) to that which follows after. The simple word is, Col 3:15, read rule, or judge, and it may be rendered intercede. Yet Paul doth not elsewhere use this word simply or in composition where he speaks of judging and condemning, Rom 2:1; however, it is borrowed from those who were judges or umpires in their games, the apostle most likely alluding to those, who through favour or hatred determined unjustly, to the defrauding those victors of their prize or reward to whom it was due. Hence some would have the import to be agreeable to our translation; Be careful these unjust arbiters do not defraud you of gaining Christ, and deceive you, ,{ as Mat 24:4; Eph 5:6; 2Th 2:3} by prescribing false lists and giving you wrong measures, and so judging against you. One renders it: Let no man deceive you with subtle argument, who pleaseth or delights himself in humility; another: Let no man take your prize; others: Let no man master it or bear rule over you at pleasure; let none take upon himself, or usurp to himself, the parts or office of a governor or umpire over you. The apostle labours to fortify the true followers of Christ against such superstitious subtle ones, who by their artifice did assume a magisterial authority (without any sure warrant from God) to impose their traditionary and invented services upon them, and determine of their state, accordingly as the papists do at this day. One learned man thinks the apostle had not used this word here, but for some notable advantage, viz. because the simple word may signify to intercede as well as to judge; it made wonderfully to his purpose in this composition, (as he uses concision, Phi 3:2), to disparage those seducers who did, from some notions of the Platonists, labour to gain credit to that opinion that the angels were intercessors between God and man.
+
+In a voluntary humility, and worshipping of angels; covering their imperious spirit by being volunteers in humility, or by a pretence of voluntary, uncommanded humility, alleging it would be presumption in them to address themselves immediately to God, and therefore they would pay a religious homage to angels, as of a middle nature between God and them, presuming they would mediate for them: an instance to express all that invented worship, which, how specious soever it may seem to be, hath no warrant from Christ, who alone can procure acceptance of our persons and services. He expects that his disciples should assert his rights, and the liberty with which he hath made them free, against the traditions of self-willed men, and no more to solemnize for worship, than teach for doctrines, the traditions of men, Mat 15:2,6,9. We must not, under any pretext of humility, presume to know what belongs to our duty and God’s service better than Christ doth, showing us that he alone is the true and living way, and we may come boldly by him, Mat 11:28; Joh 14:1,6; Eph 3:12; Heb 4:16; Heb 10:19,20. And therefore the adoring and invocating of angels as heavenly courtiers, whatever the papists out of a show of humility do argue, is not after Christ, but against him.
+
+Intruding into those things which he hath not seen: yea, and for any one to assert it, and the like, is to be a bold intruder upon another’s possession, a thrusting a man’s self into the knowledge and determination of that which is above his reach, Psa 131:1, and he hath no ground at all for, but doth pry or wade into a secret which a man cannot know. The apostle useth a Platonic word against those who did indulge themselves out of curiosity in the opinions of the Platonists about angels, the worshippers of which, amongst those who were professed Christians in Phrygia, were so tenacious of their error that they were not rooted out after the third century, when a canon was made against them under the name of Angelici, in the council of Laodicea near Colosse.
+
+Vainly puffed up by his fleshly mind; the first rise of such foolish presumption, was a being rashly puffed up with the sense of their flesh, a deluded mind moved by some carnal principle, setting out things with swelling words of vanity, wherewith in truth they have no acquaintance, and whereof they have no experience, 1Ti 1:7.
+
+## 2:18 :: barnes
+Let no man beguile you of your reward - Margin, judge against you. The word used here - καταβραβεύω katabrabeuō - occurs nowhere else in the New Testament. It is a word which was employed with reference to the distribution of prizes at the Grecian games, and means, to give the prize against anyone, to deprive of the palm. Hence, it means to deprive of a due reward: and the sense here is, that they were to be on their guard lest the “reward” - the crown of victory to which they looked forward - should be wrested from them by the arts of others. That would be done if they should be persuaded to turn back, or to falter in the race. The only way to secure the prize was to hold on in the race which they then were running; but if they yielded to the philosophy of the Greeks, and the teachings of the Jews, they would be defrauded of this reward as certainly as a racer at the games would if the crown of victory should be unjustly awarded to another. In this case, too, as real injustice would be done, though the apostle does not say it would be in the same manner. Here it would be by art; in the case of the racer it would be by a wrong decision - but in either case the crown was lost. This exhortation has the more force from this consideration. Against an unjust judge we could have no power; but we may take care that the reward be not wrested from us by fraud.
+
+In a voluntary humility - Margin,” being a voluntary in humility.” Tyndale renders this,” Let no man make you shoot at a wrong mark, which, after his own imagination, walketh in the humbleness of angels.” The word used here (ταπεινοφροσύνη tapeinophrosunē) means “lowliness of mind, modesty, humbleness of deportment;” and the apostle refers, doubtless, to the spirit assumed by those against whom he would guard the Colossians - the spirit of modesty or of humble inquirers. The meaning is, that they would not announce their opinions with dogmatic certainty, but they would put on the appearance of great modesty. In this way, they would become really more dangerous - for no false teachers are so dangerous as those who assume the aspect of great humility, and who manifest great reverence for divine things. The word rendered “voluntary” here - θέλων thelōn - does not, properly, belong to the word rendered “humility.” It rather appertains to the subsequent part of the sentence, and means that the persons referred to were willing, or had pleasure in attempting, to search into the hidden and abstruse things of religion. They were desirous of appearing to do this with an humble spirit - even with the modesty of an angel - but still they had pleasure in that profound and dangerous kind of inquiry.
+
+And worshipping of angels - θρησκείᾳ τῶν ἀγγέλων thrēskeia tōn angelōn. This does not mean, as it seems to me, that they would themselves worship angels or that they would teach others to do it for there is no reason to believe this. Certainly the Jewish teachers, whom the apostle seems to have had particularly in his eye, would not do it; nor is there any evidence that any class of false teachers would deliberately teach that angels were to be worshipped The reference is rather to the profound reverence; the spirit of lowly piety which the angels evinced, and to the fact that the teachers referred to would assume the same spirit, and were, therefore, the more dangerous. They would come professing profound regard for the great mysteries of religion, and for the incomprehensible perfections of the divinity, and would approach the subject professedly with the awful veneration which the angels have when they “look into these things;” 1Pe 1:12. There was no bold, irreverent, or confident declamation, but the danger in the case arose from the fact that they assumed so much the aspect of modest piety; so much the appearance of the lowly devotion of angelic beings. The word rendered here “worship” - θρησκεία thrēskeia - occurs in the New Testament only here, in Act 26:5; and Jam 1:26-27, in each of which places it is rendered “religion.” It means here the religion, or the spirit of humble reverence and devotion which is evinced by the angels; and this accords well with the meaning in Jam 1:26-27.
+
+Intruding into those things which he hath not seen - Or inquiring into them. The word used here (ἐμβατεύων embateuōn) means to go in, or enter; then to investigate, to inquire. It has not, properly, the meaning of intruding, or of impertinent inquiry (see Passow), and I do not see that the apostle meant to characterize the inquiry here as such. He says that it was the object of their investigations to look, with great professed modesty and reverence, into those things which are not visible to the eye of mortals. The “things” which seem here to be particularly referred to, are the abstruse questions respecting the mode of the divine subsistence; the ranks, orders, and employments of angelic beings; and the obscure doctrines relating to the divine government and plans. These questions comprised most of the subjects of inquiry in the Oriental and Grecian philosophy, and inquiries on these the apostle apprehended would tend to draw away the mind from the “simplicity that is in Christ.” Of these subjects what can be known more than is revealed?
+
+Vainly puffed up by his fleshly mind - Notwithstanding the avowed “humility,” the modesty, the angelic reverence, yet the mind was full of vain conceit, and self-confident, carnal wisdom. The two things are by no means incompatible - the men apparently most meek and modest being sometimes the most bold in their speculations, and the most reckless in regard to the great landmarks of truth. It is not so with true modesty, and real “angelic veneration,” but all this is sometimes assumed for the purpose of deceiving; and sometimes there is a native appearance of modesty which is by no means an index of the true feelings of the soul. The most meek and modest men in appearance are sometimes the most proud and reckless in their investigations of the doctrines of religion.
+
+## 2:18 :: clarke
+Verse 18. Let no man beguile you] μηδειςυμαςκαταβραβευετω. Let no man take the prize from you which the βραβευς, brabeus, or judge in the contests, has assigned you, in consequence of your having obtained the victory. This any reader will see, is an allusion to the Olympic and Isthmian games, and to the prizes assigned to these who had obtained the victory in one or more of the contests which there took place. The Colossians had fought and conquered under the direction of Christ, and he, as the sole judge in this contest, had assigned to them the prize; the false teachers, affecting great modesty, humility, and sanctity, endeavoured to turn them aside from the Gospel, and to induce them to end in the flesh who had begun in the Spirit. Against these the apostle warns them.
+
+In a voluntary humility and worshiping of angels] This is a difficult passage, and in order to explain it, I shall examine the meaning of some of the principal terms of the original. The word θελειν, to will, signifies also to delight; and ταπειμοφροσυνη signifies not only lowliness or humility of mind, but also affliction of mind; and ταπεινουν την ψυχην, Le 16:20; Le 16:31, and in many other places, signifies to afflict the soul by fasting, and self-abnegation; and θρησκεια signifies reverence and modesty. Hence the whole passage has been paraphrased thus: Let no man spoil you of the prize adjudged to you, who delights in mortifying his body, and walking with the apparent modesty of an angel, affecting superior sanctity in order to gain disciples; intruding into things which he has not seen; and, notwithstanding his apparent humility, his mind is carnal, and he is puffed up with a sense of his superior knowledge and piety. It is very likely that the apostle here alludes to the Essenes, who were remarkably strict and devout, spent a principal part of their time in the contemplation of the Divine Being, abstained from all sensual gratifications, and affected to live the life of angels upon earth. With their pretensions all the apostle says here perfectly agrees, and on this one supposition the whole of the passage is plain and easy. Many have understood the passage as referring to the adoration of angels, which seems to have been practised among the Jews, who appear (from Tobit, xii. 15; Philo, in lib. de Somn.; Josephus, War. lib. ii. cap. 8, sec. 7) to have considered them as a sort of mediators between God and man; presenting the prayers of men before the throne; and being, as Philo says, μεγαλου βασιλεως οφθαλμοι και ωτα, the eyes and ears of the great King. But this interpretation is not so likely as the foregoing.
+
+## 2:18 :: trapp
+18 Let no man beguile you of your reward in a voluntary humility and worshipping of angels, intruding into those things which he hath not seen, vainly puffed up by his fleshly mind,
+
+Ver. 18. Let no man beguile you] Gr. βραβευετω, brave it over you. Confer Exodus 8:9; "Glory over me," Gloriam assume supra me, as thou hast done over thy sorcerers; I give thee this liberty. See also Judges 7:2; Isaiah 10:15.
+
+In a voluntary humility] A proud humility. They would not dare to worship God, but angels, &c., yet were vainly puffed up by their fleshly minds. And something like this was that of the Baptist in refusing to wash Christ, and of Peter in refusing to be washed by him, John 13:8.
+
+And worshipping of angels] Setting them up, as Papists do, for mediators of intercession. Let not us acknowledge any other master of requests in heaven but Christ alone, 1 John 2:1. But what a piece of knavery is that in Surius and Caranza, who rendering that passage of the Laodicean Council, chap. xxxv., ου δει χριστιανους αγγελους ονομαζειν, Christians may not pray to angels; they make the words to be, Non oportet Christianos ad angulos congregationes facere, Christians may not be corner creepers; and the title they make, De iis qui angulos colunt, of those that worship (not angels, but) corners; against all sense. What! will they put out the eyes of God’s people? as he said, Numbers 16:14. Or do they not rather, Festucam quaerere unde oculos sibi eruant, as Bernard hath it, seek straws to put out their own eyes also?
+
+Intruding into those things] εμβατευων, or invading those things, blind and bold, busy about such matters, as whereof there is neither proof nor profit. Of this sort of seducers was that daring Dionysius, that writeth so confidently of the heavenly hierarchy; the schoolmen also with their curious speculations and new niceties, as Scotellus and others.
+
+Vainly puffed up by his fleshly mind] Corruption is the mother of pride, as the devil the father. "He is the king of all the children of pride," Job 41:34.
+
+## 2:18 :: wesley
+Out of pretended humility, they worshipped angels, as not daring to apply immediately to God. Yet this really sprung from their being puffed up: (the constant forerunner of a fall, Prov 16:18) so far was it from being an instance of true humility.
 
 ## 2:19 :: calvin
 19. Not holding the Head. He condemns in the use of one word whatever does not bear a relation to Christ. He also confirms his statement on the ground that all things flow from him, and depend upon him. Hence, should any one call us anywhere else than to Christ, though in other respects he were big with heaven and earth, he is empty and full of wind: let us, therefore, without concern, bid him farewell. Observe, however, of whom he is speaking, namely, of those who did not openly reject or deny Christ, but, not accurately understanding his office and power, by seeking out other helps and means of salvation, (as they commonly speak,) were not firmly rooted in him. From whom the whole body by joints. He simply means this, that the Church does not stand otherwise than in the event of all things being furnished to her by Christ, the Head, and, accordingly, that her entire safety consists in him. The body, it is true, has its nerves, its joints, and ligaments, but all these things derive their vigor solely from the Head, so that the whole binding of them together is from that source. What, then, must be done? The constitution of the body will be in a right state, if simply the Head, which furnishes the several members with everything that they have, is allowed, without any hinderance, to have the pre-eminence. This Paul speaks of as the increase of God, by which he means that it is not every increase that is approved by God, but only that which has a relation to the Head. For we see that the kingdom of the Pope is not merely tall and large, but swells out into a monstrous size. As, however, we do not there see what Paul here requires in the Church, what shall we say, but that it is a humpbacked body, and a confused mass that will fall to pieces of itself. Colossians 2:20-23 20. Wherefore if ye be dead with Christ from the rudiments of the world, why, as though living in the world, are ye subject to ordinances, 20. Si igitur mortui estis cum Christo ab elementis huius mundi, quid tanquam viventibus in mundo decreta vobis perscribuntur? 21. (Touch not; taste not; handle not; 21. Ne esitaveris, ne gustaveris, ne attigeris: 22. Which all are to perish with the using;) after the commandments and doctrines of men? 22. Quae sunt omnia in corruptionem ipso abusu, secundum praecepta et doctrines hominum, 23. Which things have indeed a shew of wisdom in will worship, and humility, and neglecting of the body; not in any honour to the satisfying of the flesh. 23. Quae speciem quidem habent sapientiae in superstitione, et humilitate animi, et neglectu corporis: non in honore aliquo ad expletionem carnis.
@@ -1308,6 +3169,35 @@ having nourishment ministered--that is, supplied to it continually. "Receiving m
 knit together--The Greek is translated, "compacted," Eph 4:16 : implying firm consolidation.
 
 with the increase of God-- (Eph 4:16); that is, wrought by God, the Author and Sustainer of the believer's spiritual life, in union with Christ, the Head (Co1 3:6); and tending to the honor of God, being worthy of Him, its Author.
+
+## 2:19 :: poole
+And not holding the Head: here the apostle suggests, that those things he had before taxed did proceed from hence, that they let go the Lord Christ himself, Col 2:8,9, from whom all truths are to be derived, and consequently he is all truth itself, Joh 14:6; not to adhere to him is the spring of all apostacies, lie being the Head: see Eph 4:15,16.
+
+From which all the body; whence is communicated and distributed such influence to the body, the church, as is necessary to all the sensations and motions thereof.
+
+By joints and bands having nourishment ministered; being in all its members fitly framed together by the Spirit, Eph 2:21,22, and united by faith, Eph 3:17, hath a continual subsidy of life and vigour.
+
+And knit together; and fastened together in a spiritual union, which joineth all believers to their Head, and each of them to the other in him, 1Co 10:17; 12:12,20,25,27.
+
+Increaseth with the increase of God; whereupon, to mutual edification in love, it groweth with a Divine growth and spiritual increase, arising from the efficacy of God, and tending to his glory; being filled with the influences of his grace, 1Co 3:6, it is established and strengthened by little and little, in light and purity, and all graces, till it attain to the measure of its perfect stature in Christ Jesus our Lord; whereas an increase in the traditions of men, and the inventions of flesh, do only blow it up with wens and imposthumes, to the disfiguring, deforming, and destroying of it.
+
+## 2:19 :: barnes
+And not holding the Head - Not holding the true doctrine respecting the Great Head of the church, the Lord Jesus Christ; Notes, Eph 1:22. This is regarded here as essential to the maintenance of all the other doctrines of religion. He who has just views of the Redeemer will not be in much danger of erring respecting the other points of religious belief.
+
+From which all the body ... - This passage is almost word for word the same as in Eph 4:15-16. See it explained in the notes there.
+
+## 2:19 :: clarke
+Verse 19. And not holding the Head] Not acknowledging Jesus Christ as the only Saviour of mankind, and the only Head or chief of the Christian Church, on whom every member of it depends, and from whom each derives both light and life. For a farther explanation of these words See Clarke on Eph 4:16, where the figures and phraseology are the same.
+
+## 2:19 :: trapp
+19 And not holding the Head, from which all the body by joints and bands having nourishment ministered, and knit together, increaseth with the increase of God.
+
+Ver. 19. And not holding the head] This is worse than all the former, that they despoiled Christ of his dignity; as if he alone were not sufficient to cherish and increase his Church.
+
+With the increase of God] That proceeds from God, that is, from the Spirit of Christ the head; to which growth is opposed that vain puffing up, Colossians 2:18, whereby men do not increase, but swell; grow bigger indeed, but weaker, as a gouty hand.
+
+## 2:19 :: wesley
+And not holding the head - He does not hold Christ, who does not trust in him alone. All the members are nourished by faith, and knit together by love and mutual sympathy.
 
 ## 2:20 :: calvin
 20. If ye are dead. He had previously said, that the ordinances were fastened to the cross of Christ. (Colossians 2:14.) He now employs another figure of speech — that we are dead to them, as he teaches us elsewhere, that we are dead to the law, and the law, on the other hand, to us. (Galatians 2:19.) The term death means abrogation, but it is more expressive and more emphatic, (καὶ ἐμφατικώτερον.) He says, therefore, that the Colossians, have nothing to do with ordinances. Why? Because they have died with Christ to ordinances; that is, after they died with Christ by regeneration, they were, through his kindness, set free from ordinances, that they may not belong to them any more. Hence he concludes that they are by no means bound by the ordinances, which the false apostles endeavored to impose upon them.
@@ -1353,6 +3243,37 @@ as though living--as though you were not dead to the world like your crucified L
 
 are ye subject to ordinances--By do ye submit to be made subject to ordinances? Referring to Col 2:14 : you are again being made subject to "ordinances," the "handwriting" of which had been "blotted out" (Col 2:14).
 
+## 2:20 :: poole
+Wherefore if ye be dead with Christ from the rudiments of the world: here the apostle doth further argue against all impositions of superstitious observances, obtruded as parts of Divine worship, whether in reviving those abrogated, or setting up new ones, upon supposition of their union with Christ their Head, and their being dead in him as to all beggarly elements from which he had freed them by his death, Rom 6:3,5; 7:4,6; Ga 4:9,10,11, with Col 2:19; no uncommanded worship or way of worship being after Christ, Col 2:8, in whom they were complete, Col 2:10, being buried with him in baptism, Col 2:12, having nailed those ritual ordinances to his cross, as antiquated or out-dated, Col 2:14.
+
+Why, as though living in the world, are ye are subject to ordinances? Why should they, who held the Head, Col 2:19, as if they lived in the old world with those children in bondage, Gal 4:3, before Christ came, be subject to ceremonial observances? q.d. It is most injurious that they should impose this yoke upon you, {Act 15:10} ye are most foolish if ye submit your necks; for God would not have a ceremonial worship which he himself instituted to be abrogated, that a new one should be invented by men. If the Head of the church like not the reviving that worship he hath laid aside, be sure he will not approve of any new one which he never appointed. The apostle is not here speaking of the magistrates’ ordinances about things indifferent in their use, for the real good of the civil government, but of the way of worshipping God by religious abstinences, &c.
+
+## 2:20 :: barnes
+Wherefore - In view of all that has been said. If it be true that you are really dead to the world, why do you act as if you still lived under the principles of the world?
+
+If ye be dead with Christ - If you are dead to the world in virtue of his death. The apostle here, as elsewhere, speaks of a very close union with Christ. We died with him; that is, such was the efficacy of his death, and such is our union with him, that we became dead also to the world; Notes, Rom 6:2, note, 4, note, 8, note, 11, note.
+
+From the rudiments of the world - Margin, “elements.” The elements or principles which are of a worldly nature, and which reign among worldly men; see the notes at Gal 4:3.
+
+Why, as though living in the world - Why do you allow them to influence you, as though you were living and acting under those worldly principles? They ought no more to do it, than the things of this world influence those who are in their graves.
+
+Are ye subject to ordinances - The rites and ceremonies of the Jewish religion; see the notes at Gal 5:1-4.
+
+## 2:20 :: clarke
+Verse 20. If ye be dead with Christ] See the notes on Ro 6:3; Ro 6:5.
+
+From the rudiments of the world] Ye have renounced all hope of salvation from the observance of Jewish rites and ceremonies, which were only rudiments, first elements, or the alphabet, out of which the whole science of Christianity was composed. We have often seen that the world and this world signify the Jewish dispensation, or the rites, ceremonies, and services performed under it.
+
+Why, as though living in the world] Why, as if ye were still under the same dispensation from which you have been already freed, are ye subject to its ordinances, performing them as if expecting salvation from this performance?
+
+## 2:20 :: trapp
+20 Wherefore if ye be dead with Christ from the rudiments of the world, why, as though living in the world, are ye subject to ordinances,
+
+Ver. 20. Are ye subject to ordinances] Why do ye dogmatize; or be burdened with rites or traditions, as they now are in the Papacy? John Aunt, a Roman Catholic, in his humble appeal to King James, in the sixth chapter of that pamphlet, thus blasphemeth God, -The God of the Protestants (whom he knows to be the Father, Son, and Holy Ghost) is the most uncivil and evil mannered God of all those who have borne the names of God upon earth; yea, worse than Pan, god of the clowns, which can endure no ceremonies nor good manners at all.
+
+## 2:20 :: wesley
+Therefore - The inference begun, Col 2:16; is continued. A new inference follows, Col 3:1. If ye are dead with Christ from the rudiments of the world - That is, If ye are dead with Christ, and so freed from them, why receive ye ordinances - Which Christ hath not enjoined, from which he hath made you free.
+
 ## 2:21 :: calvin
 21. Eat not, taste not. Hitherto this has been rendered — Handle not, but as another word immediately follows, which signifies the same thing, every one sees how cold and absurd were such a repetition. Farther, the verb ἅπτεσθαι is employed by the Greeks, among its other significations, in the sense of eating, in accordance with the rendering that I have given. Plutarch makes use of it in the life of Caesar, when he relates that his soldiers, in destitution of all things, ate animals which they had not been accustomed previously to use as food. And this arrangement is both in other respects natural and is also most in accordance with the connection of the passage; for Paul points out, (μιμητικῶς,) by way of imitation, to what length the waywardness of those who bind consciences by their laws is wont to proceed. From the very commencement they are unduly rigorous: hence he sets out with their prohibition — not simply against eating, but even against slightly partaking. After they have obtained what they wish they go beyond that command, so that they afterwards declare it to be unlawful to taste of what they do not wish should be eaten. At length they make it criminal even to touch. In short, when persons have once taken upon them to tyrannize over men’s souls, there is no end of new laws being daily added to old ones, and new enactments starting up from time to time. How bright a mirror there is as to this in Popery! Hence Paul acts admirably well in admonishing us that human traditions are a labyrinth, in which consciences are more and more entangled; nay more, are snares, which from the beginning bind in such a way that in course of time they strangle in the end.
 
@@ -1366,6 +3287,31 @@ Touch not, taste not, handle not. This the apostle says, not of himself, but in 
 
 ## 2:21 :: jfb
 Compare Col 2:16, "meat . . . drink." He gives instances of the "ordinances" (Col 2:20) in the words of their imposers. There is an ascending climax of superstitious prohibitions. The first Greek word (hapse) is distinguished from the third (thiges), in that the former means close contact and retention: the latter, momentary contact (compare Co1 7:1; Joh 20:17, Greek, "Hold me not"; cling not to me"). Translate, "Handle not, neither taste, nor even touch." The three refer to meats. "Handle not" (a stronger term than "nor even touch"), "nor taste" with the tongue, "nor even touch," however slight the contact.
+
+## 2:21 :: poole
+Which he doth here by way of imitation, upbraiding of them, elegantly recite in the words, phrases, or sense of those imposing dogmatists, whose superstition and lust of domineering over the consciences of Christians is taxed, in the gradation which the well skilled in the Greek judge to be in the original. For though the first, and which we render
+
+touch not, be sometimes so rendered, yet, considering here the coincidency or tautology will, so rendered, make with the last, the sense of it, as the most judicious and learned have evidenced, seems to be, eat not, as noting they did forbid the eating, i.e. using certain meats at their ordinary meals; (against the reviving of which imposition above, Col 2:16, as will bring in a new one of like import, the apostle elsewhere expresseth himself, Rom 14:17; 1Co 8:8; 1Ti 4:3); obtaining which, they proceeded to forbid the not tasting, and then the not handling, or touching of them with the hand, as if that would defile. It being more not to taste than not to eat, and likewise more not to touch with the finger than not to taste. Expressing the ingenuity of such superstitious imposers, that they heap up one thing upon another to the burdening of consciences, not knowing where to make an end in their new invented external devotions and observances, which, as snares, do first bind fast, and in tract of time strangle. He speaks of these as distinct from those, Col 2:16, they being for antiquated rites which had been of God’s appointment, these for innovations of man’s invention, as is apparent from the last verse.
+
+## 2:21 :: barnes
+Tough not; taste not; handle not - These words seem intended as a specimen of the kind of ordinances which the apostle refers to, or an imitation of the language of the Jewish teachers in regard to various kinds of food and drink. “Why are ye subject to ordinances of various kinds, such as this - Touch not, taste not, handle not?” That is, such as prohibit you from even touching certain kinds of food, or tasting certain kinds of drink, or handling certain prohibited things. The rapid succession of the words here, without any connecting particle, is supposed to denote the eagerness of the persons who imposed this injunction, and their earnestness in warning others from contaminating themselves with the prohibited things. Many injunctions of this kind are found in the writings of the Jewish rabbis; and the ancient Jewish sect of the Essenes (Notes, Mat 3:7) abounded in precepts of this kind.
+
+See Schoetgen, and Pict. Bib. in loc. “They allowed themselves no food that was pleasant to the taste, but ate dry, coarse bread, and drank only water. Many of them ate nothing until sunset, and, if anyone touched them who did not belong to their sect, they washed themselves as if they had been most deeply defiled. Perhaps there was at Colossae a society of this kind, as there were in many other places out of Judea; and, if there was, it is not improbable that many Christians imitated them in the uniqueness of their rules and observances;” compare Jenning’s Jew. Ant. i. 471, and Ros. Alt. u. neu. Morgenland, in loc. If this be the correct interpretation, then these are not the words of the apostle, forbidding Christians to have anything to do with these ordinances, but are introduced as a specimen of the manner in which they who enjoined the observance of those ordinances pressed the subject on others.
+
+There were certain things which they prohibited, in conformity with what they understood to be the law of Moses; and they were constantly saying, in regard to them, “do not touch them, taste them, handle them.” These words are often used as a kind of motto in reference to the use of intoxicating drinks. They express very well what is held by the friends of total abstinence; but it is obvious that they had no such reference as used by the apostle, nor should they be alleged as an authority, or as an argument, in the question about the propriety or impropriety of the use of spirituous liquors. They may as well be employed in reference to anything else as that, and would have no authority in either case. Intoxicating drinks should be abstained from; but the obligation to do it should be made to rest on solid arguments, and not on passages of Scripture like this. This passage could with more plausibility be pressed into the service of the enemies of the total abstinence societies, than into their support; but it really has nothing to do with the subject, one way or the other.
+
+## 2:21 :: clarke
+Verse 21. Touch not; taste not; handle not] These are forms of expression very frequent among the Jews. In Maccoth, fol. xxi. 1: "If they say to a Nazarite, Don't drink, don't drink; and he, notwithstanding, drinks; he is guilty. If they say, Don't shave, don't shave; and he shaves, notwithstanding; he is guilty. If they say, Don't put on these clothes, don't put on these clothes; and he, notwithstanding, puts on heterogeneous garments; he is guilty." See more in Schoettgen.
+
+## 2:21 :: trapp
+21 (Touch not; taste not; handle not;
+
+Ver. 21. Touch not, taste not, &c.] The words of those impostors, which are here mimetically, or by way of imitation, related. See the like Ecclesiastes 10:14, where the wise man graphically describeth the fool’s tautologies, "A man cannot tell what shall be, and what shall be, who can tell?" As for the sense, an excellent textman gives it thus: "Touch not;" viz. a woman, 1 Corinthians 7:1; "Taste not;" viz. meat. "Handle not;" viz. money, meddle not with secular contracts. (Dr Sclater.) This was that holy hypocrisy practised by these ancient seducers, and still commended by the Popish padres to their novices, and that with much eagerness, "touch not, taste not, handle not," without a copulative. The Capuchin friars in this day may not take or touch silver. This metal is as very anathema to these, as the wedge of gold to Achan, at the offer whereof they start back, as Moses from the serpent; yet they have ever a boy with them, that takes and carries it, and never complains of either metal or measure. In the year of grace 1453, John Capistranus, a Minorite, was sent by Pope Nicolas into Germany, and other countries, to preach and persuade obedience to the see of Rome; and that he might win authority to his doctrine, he strictly forbade feasting and sporting, and other civil exercises, lawful to be used; by which holy hypocrisy (as they call it) he gained the reputation of a very pious man, when he was nothing less. (Funccius.) But these things have a show of wisdom in neglecting the body, &c., and silly souls are much taken with such shows, as children are with gaudies and gewgaws. {a}
+
+{a} A gaudy trifle, plaything, or ornament, a pretty thing of little value, a toy or bauble. ŒD
+
+## 2:21 :: wesley
+Touch not - An unclean thing. Taste not - Any forbidden meat. Handle not - Any consecrated vessel.
 
 ## 2:22 :: calvin
 22. All which things tend to corruption. He sets aside, by a twofold argument, the enactments of which he has made mention — because they make religion consist in things outward and frail, which have no connection with the spiritual kingdom of God; and secondly, because they are from men, not from God. He combats the first argument, also, in Romans 14:17, when he says, The kingdom of God is not in meat and drink; likewise in 1 Corinthians. 6 13, Meat for the belly, and the belly for meats: God will destroy both. Christ also himself says, Whatever entereth into the mouth defileth not the man, because it goes down into the belly, and is cast forth. (Matthew 15:11.) The sum is this — that the worship of God, true piety, and the holiness of Christians, do not consist in drink, and food, and clothing, which are things that are transient and liable to corruption, and perish by abuse. For abuse is properly applicable to those things which are corrupted by the use of them. Hence enactments are of no value in reference to those things which tend to excite scruples of conscience. But in Popery you would scarcely find any other holiness, than what consists in little observances of corruptible things. A second refutation is added — that they originated with men, and have not God as their Author; and by this thunderbolt he prostrates and swallows up all traditions of men. For why? This is Paul’s reasoning: “Those who bring consciences into bondage do injury to Christ, and make void his death. For whatever is of human invention does not bind conscience.”
@@ -1386,6 +3332,27 @@ are to perish--literally, "are constituted (by their very nature) for perishing 
 after--according to. Referring to Col 2:20-21. All these "ordinances" are according to human, not divine, injunction.
 
 doctrines--Greek, teachings." ALFORD translates, "(doctrinal) systems."
+
+## 2:22 :: poole
+Which all are to perish with the using: he adds his reasons why, under the Christian institution, acceptable worshipping of God doth not consist in such observances, both because meats, drinks, garments, &c. are designed unto the benefit of man, for the preserving of his temporal life, and are consumed in their use. They cannot, in or by themselves, either make a man holy or render him unclean, Mat 15:11; Mar 7:19; Rom 14:17; 1Co 6:13; 1Ti 4:3; they all come to corruption, or are consumed in doing us service, they cannot otherwise be of use; which may evince that all the benefit we receive from them doth only respect this mortal life, it not being imaginable that what perisheth in our use should be of any force to the life of our soul, which is immortal and incorruptible. And therefore to urge the reviving of antiquated ordinances, or bringing in such like new ones, is to corrupt or consume the creatures without any spiritual advantage, whereupon such impositions must needs be destructive; and because of the apostle’s stronger argument, they are not after Christ, but after the precepts and decrees of men, compare Col 2:8, which is our Lord aud Master’s argument against the inovations of the Pharisees, Mat 15:9, agreeing with the prophet, Isa 29:13. To bring in additionals of uncommanded worship, or rites and ways of it, is forbidden of God, Deu 12:32; Joh 14:26; 16:13; Rev 22:18; who (according to the purport of the second commandment) must be worshipped in a manner peculiar to him and appointed by him; and theretbre worship not appointed, i.e. not commanded, is forbidden by, him, who will accept of no homage from Christians in the business of religion, unless it be taught by him, and not by men only.
+
+## 2:22 :: barnes
+Which all are to perish with the using - This is commonly marked as a part of the parenthesis, or the quotation; and there is considerable difficulty in ascertaining its true meaning. It seems most probable that these are the words of the apostle himself, thrown in in the rapidity of composition, and that they are not to be connected with the phrase “touch not,” etc. If so, the idea is, that it cannot be of so much consequence as the Jewish teachers supposed, to mark distinctly the difference between meats and drinks. They were all to perish with the use of them. Nothing was permanent about them. It could really then be of no great importance what was eaten, or what was drunk, provided it was not in itself injurious. These ordinances had a value among the Hebrews when it was designed to keep them as a distinct people; but they had no value in themselves, so as to make them binding on all mankind. To suppose this, was the common error of the Jews; and hence, the apostle so frequently labored to show that the Jewish rites had no permanent value; see the Rom 14:1-6 notes; 1Co 8:1-13, note; compare the notes at Mat 15:17-18. According to this interpretation, Col 2:21 should be regarded as expressing the common maxim of the Jewish teachers, and the clause before us as the words of the apostle, and should be marked as a parenthesis. So it is marked in Hahn’s Ed. of the New Testament.
+
+After the commandments and doctrines of men - Many of the ordinances on which the Jews insisted were those which were handed down by tradition. They depended on human authority only, and of course, should not bind the conscience. Others take the words here to mean, “All which things tend to the corruption of religion (Doddridge), or are cause of destruction or condemnation (Robinson, Lexicon), by the use of these things, according to the commandments and doctrines of these men.”
+
+## 2:22 :: clarke
+Verse 22. Which all are to perish with the using] These are not matters of eternal moment; the different kinds of meats were made for the body, and go with it into corruption: in like manner, all the rites and ceremonies of the Jewish religion now perish, having accomplished the end of their institution; namely, to lead us to Christ, that we might be justified by faith.
+
+After the commandments and doctrines of men?] These words should follow the 20th verse, Col 2:20 of which they form a part; and it appears from them that the apostle is here speaking of the traditions of the elders, and the load of cumbrous ceremonies which they added to the significant rites prescribed by Moses.
+
+## 2:22 :: trapp
+22 Which all are to perish with the using;) after the commandments and doctrines of men?
+
+Ver. 22. Which all are to perish] The very daily perishing of food and raiment are types of thy perishing also, saith a divine.
+
+## 2:22 :: wesley
+Perish in the using - Have no farther use, no influence on the mind.
 
 ## 2:23 :: calvin
 23. Which have indeed a show. Here we have the anticipation of an objection, in which, while he concedes to his adversaries what they allege, he at the same time reckons it wholly worthless. For it is as though he had said, that he does not regard their having a show of wisdom. But show is placed in contrast with reality, for it is an appearance, as they commonly speak, which deceives by resemblance. Observe, however, of what colors this show consists, according to Paul. He makes mention of three — self-invented worship, humility, and neglect of the body. Superstition among the Greeks receives the name of ἐθελοβρησκεία — the term which Paul here makes use of. He has, however, an eye to the etymology of the term, for ἐθελοβρησκεία literally denotes a voluntary service, which men choose for themselves at their own option, without authority from God. Human traditions, therefore, are agreeable to us on this account, that they are in accordance with our understanding, for any one will find in his own brain the first outlines of them. This is the first pretext. The second is humility, inasmuch as obedience both to God and men is pretended, so that men do not refuse even unreasonable burdens. And for the most part traditions of this kind are of such a nature as to appear to be admirable exercises of humility. They allure, also, by means of a third pretext, inasmuch as they seem to be of the greatest avail for the mortification of the flesh, while there is no sparing of the body. Paul, however, bids farewell to those disguises, for what is in high esteem among men is often an abomination in the sight of God. (Luke 16:15.) Farther, that is a treacherous obedience, and a perverse and sacrilegious humility, which transfers to men the authority of God; and neglect of the body is not of so great importance, as to be worthy to be set forth to admiration as the service of God. Some one, however, will feel astonished, that Paul does not take more pains in pulling off those masks. I answer, that he on good grounds rests contented with the simple term show. For the principles which he had taken as opposed to this are incontrovertible — that the body is in Christ, and that, consequently, those do nothing but impose upon miserable men, who set before them shadows. Secondly, the spiritual kingdom of Christ is by no means taken up with frail and corruptible elements. Thirdly, by the death of Christ such observances were put an end to, that we might have no connection with them; and, fourthly, God is our only Lawgiver. (Isaiah 33:22.) Whatever may be brought forward on the other side, let it have ever so much splendor, is fleeting show. Secondly, he reckoned it enough to admonish the Colossians, not to be deceived by the putting forth of empty things. There was no necessity for dwelling at greater length in reproving them. For it should be a settled point among all the pious, that the worship of God ought not to be measured according to our views; and that, consequently, any kind of service is not lawful, simply on the ground that it is agreeable to us. This, also, ought to be a commonly received point — that we owe to God such humility as to yield obedience simply to his commands, so as not to lean to our own understanding, etc., (Proverbs 3:5,) — and that the limit of humility towards men is this — that each one submit himself to others in love.
@@ -1420,6 +3387,119 @@ not in any honour--of the body. As "neglecting of the body" describes asceticism
 to the satisfying of the flesh--This expresses the real tendency of their human ordinances of bodily asceticism, voluntary humility, and will-worship of angels. While seeming to deny self and the body, they really are pampering the flesh. Thus "satisfying of the flesh" answers to "puffed up by his fleshly mind" (Col 2:18), so that "flesh" is used in its ethical sense, "the carnal nature" as opposed to the "spiritual"; not in the sense, "body." The Greek for "satisfying" implies satiating to repletion, or to excess. "A surfeit of the carnal sense is human tradition" [HILARY THE DEACON, in BENGEL]. Tradition puffs up; it clogs the heavenly perceptions. They put away true "honor" that they may "satiate to the full THE FLESH." Self-imposed ordinances gratify the flesh (namely, self-righteousness), though seeming to mortify it.
 
 Next: Colossians Chapter 3
+
+## 2:23 :: poole
+Which things have indeed a show of wisdom: by way of concession the apostle here grants that the precepts and doctrines of men about religious abstinences had a
+
+show of wisdom; and it was but a mere show, a bare pretext, a specious appearance, a fair colour of wisdom, which is of no worth, not the reality and truth of Christian wisdom, however it might beguile those that were taken more with shadows than substance, Col 2:3,4,8,17.
+
+In will-worship;
+
+1. In arbitrary superstition, or human invention, or selfwilled religion, rather than Divine institutions; as all the ancients, and almost all the moderns, do interpret that word, it having no good, but an ill character; accounting the compound word here which we render will-worship, of no better import, as to the ordainers of worship, than the two simple words of which it is compounded, expressing human arbitrariness and worship, Col 2:18, (even as the apostle doth, by a compound word which signifies peace making, Col 1:20, understand the very same thing which he expressed by the two simple words of which it is compounded in another Epistle, Eph 2:15), it being rational to conceive, considering the apostle’s drift in the context, that by will-worship he doth connote the same here, that by willing in worship he doth asunder there. For though a performing those acts of worship willingly, which God himself hath commanded, be necessary, and commendable in his willing people, Psa 110:3, and they cannot be acceptable otherwise; yet when the will of man, in contradistinction to the will of God, is considered as constitutive of that worship which is offered to God of a man’s own brain and devising, without God’s warrant, then that will-worship is hateful to God, and the more voluntary the more abominable. It being most just, that not in what way we will and choose, but only in that way which he willeth and chooseth, we should worship him with acceptance; which should be our greatest care, 2Co 5:9. We know, amongst men, those persons of honour that give liveries to their servants, would discard such of them as should come to attend them in new ones of their own devising, though those servants might be so foolish as to conceit those of their own devising were more expressive of their humble respects. Much more is worship of man’s devising distasteful to the all-wise God, who sees through all colours, and though he loves a willing worshipper, yet he hates will-worship.
+
+And humility; however it be palliated:
+
+2. With a pretended demission of mind, or an affectation of humility, as if more self-abasement were designed in such an arbitrary way of worship; like those hypocrites in their fasts, who put on mortified looks and a neglected garb, with disguised contenances, Mat 6:16, showing themselves most submissive to the orders of their superiors in that way of man’s devising.
+
+And neglecting of the body; wherein the more superstitiously devout do labour to outdo others:
+
+3. In punishing, not sparing, neglecting, or afflicting the body; as some monks at this day in the papacy, in denying it that with which nature should be supplied.
+
+Not in any honour, which a learned man thinks the apostle would have read as included in a parenthesis, as conceiving the series of his discourse requires these to be joined, viz. neglecting of the body as to what pertains to the satisfying of the flesh. So by not in any honour, is not here meant a sparing of the body in order to real sanctification, temperance and continence, in opposition to the dishonouring of the body by luxury, as Rom 1:26, with 1Co 6:18-20; 1Th 4:4; Heb 13:4. That honour of the body the apostle doth elsewhere require, he doth here oppose to the seducers’ pretended mortifications. For their religious abstinence was not from that which occasioned luxury, only from some certain sorts of meat, the use of which no way defiles the body, nor violates in any manner the holiness and honour it ought to be kept in. Others read, neglecting the body, which is in no esteem.
+
+To the satisfying of the flesh; for pampering the flesh. Not in any esteem, i.e. with God, or not in any humour to God, but in a tendency only to make provision for the flesh, as Rom 13:14. Others take honour for regard; q.d. In no regard to the supplying of nature with that which is due to it. Others take hononr for having a care of, 1Ti 5:3; q.d. Neglecting the body in taking no care of it, or not at all valuing the things that are requisite to the due nourishment of it: this is somewhat generally received; having no care that the body may have that which will satisfy nature. And if the last phrase, which we translate to the satisfying of the flesh, seem not so well to express moderate satiety, we should consider it is said in a good sense, God filled the hungry with good things, Luk 1:53, and Christ filled the multitude, Joh 6:12; yea, the use of the word in authentic Greek authors may be found to note a moderate as well as immoderate filling, i.e. in a good sense, for a satiety (or enough) that is not vicious.
+
+## 2:23 :: barnes
+Which things - Which scrupulous observance of the numerous precepts enjoining rites and ceremonies, the observance of days, and the distinctions between meats and drinks.
+
+Have indeed a show of wisdom - Have a great appearance of piety and of regard for the will of God They have a show of “wisdom,” too, or of a deep acquaintance with divine things. They who insist on them appear to be learned in what constitutes religion, and to have a deep insight into its mysteries. Doubtless they who urged the obligation of these things laid claim to uncommon acquaintance with the nature of religion, and urged the observance of these things on the ground of their tendency to promote piety, just as they always do who insist much on the observance of religious rites and ceremonies.
+
+In will-worship - Voluntary worship; i. e., worship beyond what God strictly requires-supererogatory service. Probably many of these things they did not urge as being strictly required, but as conducing greatly to piety. The plea doubtless was, that piety might be promot ed by service rendered beyond what was absolutely enjoined, and that thus there would be evinced a spirit of uncommon piety - a readiness not only to obey all that God required, but even to go beyond this, and to render him voluntary service. There is much plausibility in this; and this has been the foundation of the appointment of the fasts and festivals of the church; of penances and self-inflicted tortures; of painful vigils and pilgrimages; of works of supererogation, and of the merits of the “saints.” A large part of the corruptions of religion have arisen from this plausible but deceitful argument. God knew best what things it was most conducive to piety for his people to observe; and we are most safe when we adhere most closely to what he has appointed, and observe no more days and ordinances than he has directed. There is much apparent piety about these things; but there is much wickedness of heart at the bottom, and there is nothing that more tends to corrupt pure religion.
+
+And humility - Notes, Col 2:18. There is a great show of reverence for divine things in the manner in which they pursue their investigations, and in their humble and meek compliance with painful rites and ceremonies; in fastings, abstinence, and penances. Under all this there lurks often the worst kind of pride; because:
+
+“Pride may be pampered while the flesh grows lean.”
+
+And neglecting the body - Putting on sackcloth and ashes; subjecting it to painful fastings and penances; appearing in a form of squalid poverty, as if the body were not worth regarding, and as if the attention were so much engrossed by the nobler care of the soul, as to be entirely regardless of the body. Yet, we may observe,
+
+(1) God made the body as well as the soul, and has shown his care of it by its” being fearfully and wonderfully made,” and by all the provision which he has made for all its needs.
+
+(2) Religion pertains to the body as well as the soul, and should teach a man properly to regard it. Man is bound so to take care of the body, as to have the most health and the longest life possible in the service of his Creator, and so as to be able to employ it in the best manner. There is no religion in ragged or squalid clothing, in a dirty face, in offensive personal habits, in filth and defilement, and in setting at defiance the decencies of life.
+
+(3) Much affected sanctity may exist where there is a most proud and corrupt heart. A long face, a demure countenance, a studied disregard of the decencies of dress and the courtesies of life, as if they were unworthy of notice, may be the exponent of the most hateful pride, and of the basest purposes of the soul. A man should be on his guard always against one who, under pretence of extraordinary sanctity, professes to despise the ordinary dress and usages of society.
+
+Not in any honour - That is, there is no real honor in these things; there is nothing to ennoble and elevate the soul; nothing that is to be commended.
+
+To the satisfying of the flesh - The only effect is, to satisfy or please the flesh; that is, the carnal and corrupt nature, for so the word “flesh” is often used in the Scriptures. The effect of these observances, on which so much stress is laid as if they would promote piety, is merely to gratify pride, self-righteousness, the love of distinction, and the other carnal propensities of our nature. There seems to be a great deal of humility and piety in them; there is really little else than pride, selfishness, and ambition.
+
+Remarks On Colossians 2
+
+1. We should feel a deep interest for the welfare of other Christians, even those whom we have never seen; Col 2:1-2. All belong to the same family, have the same enemies to contend with, are engaged in the same warfare, are traveling to the same heaven. By our prayers and sympathy, we may often do much good to those whom we shall never see until we meet them in heaven.
+
+2. We should be on our guard against the seductive arts of false teachers. They are often plausible; they can urge arguments which we may not be able to answer; they may have much more learning than we have; and they may put on the appearance of great humility and of real piety; Col 2:3-4.3. It is, in general, a safe rule for a Christian to abide by the views which he had on the great subjects of religion when he became converted; Col 2:6. Then the heart was tender and soft - like wax - and received the impression which the Spirit made on it. There are some things in which the heart judges better than the head; and in which we are quite as likely to go right if we follow the former as we are the latter. In relation to the performance of many of the duties of life - the duties of kindness and charity - the heart is often a more safe guide than the head; and so in many things pertaining more immediately to religion, a man is more likely to judge right if he follows the promptings of his feelings in the happiest moments of piety, than he is to wait for the more cool and cautious course of argument. The same thing may be true even of many of the doctrines of religion. When a poor sinner trembles on the verge of hell, he feels that none but an Almighty Saviour can deliver him, and he goes and commits himself to Jesus as God - and he is not in much danger of erring in that. He will be more likely to be drawn aside from the truth by the artful reasonings of the advocates of error, than he will by his feelings at that moment.
+
+4. Our views of the “mystery of God” - of the divine nature, and especially of the rank and character of Christ, will determine all our views of theology; Col 2:2. This has been so in all ages; and however it may be accounted for, the fact is undoubted, that if at any time we can ascertain what are the prevalent views of Christ we can easily see what is the prevailing character of the theology of that age. The influence of this will be felt on the views which are held of the native character of man: of regeneration, the divine purposes, the nature of holiness, and the retributions beyond the grave. Hence, the reason why the apostle Paul insisted so much on this, and urged so earnestly the importance of adhering to just views of the Saviour.
+
+5. Christ has laid us under the highest obligations to love and serve him; Col 2:11-15. He has enabled us to put off our sins; he has raised us from spiritual death to spiritual life; he has removed the old ordinances that were against us, and has made religion easy and pleasant; he has subdued our enemies, and triumphed over them. He achieved a glorious victory over “principalities and powers,” and has led our great enemy captive. He met the enemy of man when on earth, and overcame his power of temptation; expelled him from the bodies of men; laid the foundation for a permanent victory over him on the cross, and triumphed over him when he rose and ascended to heaven. Satan is now an humbled foe. His power is broken and limited, and the Lord Jesus will yet completely triumph over him. He will return from heaven; raise all the dead; and reascend, in the face of the universe, to his native skies, with all his ransomed hosts - the “spoils” of victory. We should not then fear what Satan can do to us; nor should we fear that the great enemy of the church will ever be triumphant:
+
+Stand up, my soul, shake off thy fears,
+
+And gird the gospel armor on;
+
+March to the gates of endless joy,
+
+Where thy great Captain Saviour’s gone.
+
+Hell and thy sins resist thy course,
+
+But hell and sin are vanquish’d foes;
+
+Thy Jesus nail’d them to the cross,
+
+And sung the triumph when he rose.
+
+Then let my soul march boldly on,
+
+Press forward to the heavenly gate;
+
+There peace and joy eternal reign,
+
+And glittering robes for conquerors wait.
+
+Then shall I wear a starry crown,
+
+And triumph in Almighty grace;
+
+While all the armies of the skies.
+
+Join in my glorious Leader’s praise.
+
+6. No individual has a right to appoint ceremonies and ordinances in the church to be binding on the consciences of others; nor is this authority intrusted to any body of men; Col 2:16. What God has enjoined is to be obeyed. What man enjoins beyond that, is of no binding force on the conscience: and it is the solemn and sacred duty of all Christians to resist all such attempts to make ceremonial observances binding on the conscience. Christ has appointed a few ordinances of religion - and they are enough. They are simple, easily observed, and all adapted to promote piety. He appointed baptism and the Lord’s supper; but he appointed no stated festivals or fasts; no days in commemoration of the saints, or of his own birth or death; he enjoined no rites of religion but those which are most simple and which are easily observed. He well knew how those observances would be abused to the purposes of superstition, and obscure the great doctrine of justification by faith. He knew how ready men would be to rely on them rather than on the merits of the great Sacrifice, and hence he appointed no ordinance where that danger could exist.
+
+7. Pride is often united with apparent humility; Col 2:18. It is easy to assume the appearance of humility in the outer deportment, but no such assumed appearance reaches the heart. That remains the same, whatever external appearance is assumed, until it is renewed by the grace of God.
+
+8. A meek, modest, and candid demeanor is consistent with great boldness and daring in speculation; Col 2:18. The most daring speculators in religion; they who make the most reckless attacks on the truth, are often, to appearance, eminently candid, and even put on the aspect of angelic devotion. Yet they are bold “where angels fear to tread;” and they declaim with confidence on subjects which must be forever beyond the grasp of the human mind.
+
+9. We should not infer, because a man is modest and humble, and because he appears to be endued with uncommon meekness and piety, that, therefore, he is a good man or a safe guide; Col 2:18. The teachers in Colossae, against whom Paul warned the Christians there, appear to have been men just of this stamp; and this is commonly assumed by those who would lead their fellow men into error. “Satan is often transformed into an angel of light.”
+
+10. We should not attempt to penetrate into those things which lie beyond the grasp of the human mind; Col 2:18. We should not “intrude into those things which are unseen.” There is an outer limit to our investigations on all subjects, and we soon reach it. In life we are to act chiefly on facts; not on the reason why those facts exist. When we have ascertained or established a fact, our feet stand on a solid rock; and there we shall stand securely. We act safely and wisely if we act in view of that fact; we do not act safely or wisely if we disregard that, and act on theory or imagination.
+
+11. Many real Christians are in danger of being “beguiled of the reward” which they might obtain; Col 2:18. They are allured by the world; they are drawn into error by the arts of philosophy; they obscure the lustre of their piety by conformity to the world, and thus they lose the high recompense which they might have obtained in heaven. For the rewards of heaven will be strictly in proportion to the measure of our religion here - the zeal, and faith, and love which we evince in the cause of our Master.
+
+12. Many persons are in danger of losing the “reward” altogether - for the “reward” of a life of piety is set before all; Col 2:18. Heaven is offered freely to all, and there is no one who might not obtain it. But, alas! how many there are who are drawn aside by the allurements of error and of sin; who are led to defer to a future time the great subject of preparation for death; who spend their lives in disregard of the commands of God and the invitations of mercy, until it is too late to seek salvation, and they sink down to final ruin. Every impenitent sinner is in imminent danger of losing his soul. The great deceiver is endeavoring to blind him and decoy him down to death, and a thousand snares on every side are spread for his feet, into which he is in constant danger of falling. In a world of allurements, where the work of death from the beginning has been carried on chiefly by deception, with what solicitude should man guard himself lest he be “beguiled of heaven” and sink to a world where heaven will be offered no more!
+
+## 2:23 :: clarke
+Verse 23. Which things have indeed a show of wisdom] All these prescriptions and rites have indeed the appearance of wisdom, and are recommended by plausible reasons; but they form a worship which God has not commanded, and enjoin macerations of the body, accompanied with a humiliation of spirit, that are neither profitable to the soul, nor of any advantage to the body; so that the whole of their religion is nothing worth.
+
+WHAT is here termed will-worship, εθελοθρησκεια, signifies simply a mode of worship which a man chooses for himself, independently of the revelation which God has given. The whole system of Deism is an εθελοθρησκεια, a worship founded in the will or caprices of man, and not in the wisdom or will of God; and it is just as profitable to body and soul as that of which the apostle speaks. God will be served in his own way; it is right that he should prescribe to man the truths which he is to believe, and the ordinances which he is to use. To refuse to receive his teaching in order to prefer our own fancies, is to light a farthing candle as a substitute for the noonday sun. From the beginning of the world God has prescribed the worship which was best pleasing to himself, and never left a matter of such moment to man. The nations which have either not had a revelation, or refused to receive that which God has given, show, by their diversity of worship, superstition, absurdity, and in many cases cruelty, what the state of the whole would have been, had not God, in his infinite mercy, blessed it with a revelation of his will. God has given directions concerning his worship; and he has appointed the seventh day for the peculiar exercises of spiritual duties: other times he has left to man's convenience; and they abuse the text who say that the appointment of particular times and places for religious service is will-worship. God prescribes the thing, and leaves it to man, except in the case of the Sabbath, to appoint the time and the place; nor is it possible to be too frequent in God's worship, any more than to be too fervent.
+
+## 2:23 :: trapp
+23 Which things have indeed a shew of wisdom in will worship, and humility, and neglecting of the body; not in any honour to the satisfying of the flesh.
+
+Ver. 23. And neglecting of the body] Gr. αφειδεια. Not sparing of it, as the old and new Baalites, these Flagellantes; and those also among us (good otherwise), that pinch their bodies too much with penury or excessive fasting, are blameworthy. The body is the soul’s servant, and that it may be Par negotio, neither supra nor infra negotium, it must have due honour and nourishment.
+
+## 2:23 :: wesley
+Not sparing the body - Denying it many gratifications, and putting it to many inconveniences. Yet they are not of any real value before God, nor do they, upon the whole, mortify, but satisfy, the flesh. They indulge our corrupt nature, our self - will, pride, and desire of being distinguished from others.
 
 ## 3:1 :: calvin
 To those fruitless exercises which the false apostles urged, as though perfection consisted in them, he opposes those true exercises in which it becomes Christians to employ themselves; and this has no slight bearing upon the point in hand; for when we see what God would have us do, we afterwards easily despise the inventions of men. When we perceive, too, that what God recommends to us is much more lofty and excellent than what men inculcate, our alacrity of mind increases for following God, so as to disregard men. Paul here exhorts the Colossians to meditation upon the heavenly life. And what as to his opponents? They were desirous to retain their childish rudiments. This doctrine, therefore, makes the ceremonies be the more lightly esteemed. Hence it is manifest that Paul, in this passage, exhorts in such a manner as to confirm the foregoing doctrine; for, in describing solid piety and holiness of life, his aim is, that those vain shows of human traditions may vanish. At the same time, he anticipates an objection with which the false apostles might assail him. What then? “Wouldst thou rather have men be idle than addict themselves to such exercises, of whatever sort they may be?” When, therefore, he bids Christians apply themselves to exercises of a greatly superior kind, he cuts off the handle for this calumny; nay more, he loads them with no small odium, on the ground that they impede the right course of the pious by worthless amusements. 1. If ye are risen with Christ. Ascension follows resurrection: hence, if we are the members of Christ we must ascend into heaven, because he, on being raised up from the dead, was received up into heaven, (Mark 16:19,) that he might draw us up with him. Now, we seek those things which are above, when in our minds we are truly sojourners in this world, and are not bound to it. The word rendered think upon expresses rather assiduity and intensity of aim: “Let your whole meditation be as to this: to this apply your intellect — to this your mind.” But if we ought to think of nothing but of what is heavenly, because Christ is in heaven, how much less becoming were it to seek Christ upon the earth. Let us therefore bear in mind that that is a true and holy thinking as to Christ, which forthwith bears us up into heaven, that we may there adore him, and that our minds may dwell with him. As to the right hand of God, it is not confined to heaven, but fills the whole world. Paul has made mention of it here to intimate that Christ encompasses us by his power, that we may not think that distance of place is a cause of separation between us and him, and that at the same time his majesty may excite us wholly to reverence him.
@@ -1458,6 +3538,75 @@ Two aspects of this life are set forth in verses 1 and 3—“raised with Christ
 
 We have seen in former parts of this Epistle that Paul believed that, when a man puts His faith in Jesus Christ, he is joined to Him in such a way
 
+## 3:1 :: poole
+If ye then be risen with Christ: having refuted superstitious observances placed in things earthly and perishing, and called them off from shadows to mind the substance; he doth, upon supposition of what he had asserted before, Col 2:12,13, here infer that, since they were risen again with Christ, it did behove them to set about the duties required of those in that state: not of the proper resurrection of the body, which, while here below, can only be in our Head by virtue of the mystical union, as in regard of right the members of Christ are said to sit with him in heavenly places, Eph 2:6, signified and sealed by baptism: but the metaphorical and spiritual resurrection from spiritual death, which is regeneration, Rom 6:4; Tit 3:5, wrought by the same Spirit which raised Christ, and whereby renewed Christians live in certain hope of that proper resurrection of their bodies, which Christ hath procured.
+
+Seek those things which are above: hereupon he urgeth them, (in the same sense our Saviour doth command to seek his kingdom, Mat 6:33), with diligence to pursue heaven and happiness as the end, and holiness as the means to the attaining of it; to have their conversation in heaven, Phi 3:20.
+
+Where Christ sitteth at the right hand of God: while the apostle speaks of God after the manner of men, we must take heed of the gross error of the Anthropomorphites, who did imagine God to sit in heaven in the shape of a man. Some indeed, who abhor such a gross imagination, yet conceive that because more generally the heaven is God’s throne, and shall be so for ever, Jer 17:12; Lam 5:19; Mat 5:34, that he hath a particular throne in heaven, whereon he doth show himself specially present, as in his temple, 1Ki 22:19; Psa 11:4; and so, though Christ is set properly on the right hand of this throne, Heb 1:3; 8:1; 12:2; Rev 3:21; but because the conception of such a particular material throne, with extension of parts and proper dimensions, may (besides other inconveniences) misguide our apprehensions, and occasion adoration to the creature, which should be terminated on God alone, who is a pure Spirit; and whereas sitting is not taken properly, since Stephen saw Christ standing, Act 7:55, and is opposed to the ministration of angels, which have no bodies or bodily parts, Heb 1:13; by most it is taken metaphorically, importing that Christ hath all real power and dominion put into his hands, connoting his authority and security from his enemies, who are put under his feet, Mat 28:18; 1Co 15:25, is crowned with majesty, glory, and honour, Heb 1:3; 2:9, enjoying all blessedness in a most transcendent way, Psa 16:11; 110:1; Act 2:33,36; having the human nature filled with abilities to execute all when he entered into glory, Isa 16:5; Luk 22:29,30; 24:26 1Co 15:43; Rev 19:6; where he resides possessed of all in safety, Act 3:21; Rev 3:21. It was above whither Christ ascended by a local motion from a certain where here below into a certain where above; so that whatever the Lutherans argue from Christ’s glorious ascension and session, to prove Christ’s body a ubiquitary, or every where present, is inconsequent, since it is in heaven where he wills that believers should be to behold the glory that his Father hath given him, Joh 17:24; wherefore,
+
+## 3:1 :: barnes
+If ye then be risen with Christ - The apostle in this place evidently founds the argument on what he had said in Col 2:12; see the notes at that passage. The argument is, that there was such an union between Christ and his people, that in virtue of his death they become dead to sin; that in virtue of his resurrection they rise to spiritual life, and that, therefore, as Christ now lives in heaven, they should live for heaven, and fix their affections there.
+
+Seek those things which are above - That is, seek them as the objects of pursuit and affection; strive to secure them.
+
+Where Christ sitteth on the right hand of God - Notes, Mar 16:19. The argument here is, that since Christ is there, and since he is the object of our supreme attachment, we should fix our affections on heavenly things, and seek to be prepared to dwell with him.
+
+## 3:1 :: clarke
+CHAPTER III.
+
+The apostle exhorts the Colossians to heavenly-mindedness after
+
+the example of Christ, that they may be prepared to appear with
+
+him in glory, 1-4.
+
+Exhorts them also to mortify their members, and calls to their
+
+remembrance their former state, 5-7.
+
+Shows how completely they were changed from that state, and
+
+gives them various directions relative to truth, compassion,
+
+meekness, long-suffering, forgiveness, charity, 8-14.
+
+Shows that they are called to unity and holiness; and commands
+
+them to have the doctrine of Christ dwelling richly in them;
+
+and how they should teach and admonish each other, and do every
+
+thing, in the name of the Lord Jesus, 15-17.
+
+The relative duties of wives, 18.
+
+Of husbands, 19.
+
+Of children, 20.
+
+Of fathers, 21.
+
+Of servants, 22.
+
+He concludes by showing that he that does wrong shall be treated
+
+accordingly, for God is no respecter of persons, 23-25.
+
+NOTES ON CHAP. III.
+
+Verse 1. If ye then] ει ουν. Seeing then that ye are risen with Christ; this refers to what he had said, Col 2:12: Buried with him in baptism, wherein also ye are risen with him. As, therefore, ye have most cordially received the doctrine of Christ; and profess to be partakers of a spiritual religion, that promises spiritual and eternal things; seek those things, and look to be prepared for the enjoyment of them.
+
+## 3:1 :: trapp
+1 If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God.
+
+Ver. 1. If ye then be risen with Christ] As ye profess to be, Colossians 2:12.
+
+Seek those things, &c.] As Christ risen spake and did only the things pertaining to the kingdom of God, Acts 1:3, and waited alway for his exaltation into heaven; there should be continual ascensions in our hearts. The Church is compared to pillars of smoke, elationibus fumi, Song of Solomon 3:6, as having her affections, thoughts, desires upward, heavenward. (Tremel.)
+
+## 3:1 :: wesley
+If ye are risen, seek the things above - As Christ being risen, immediately went to heaven.
+
 ## 3:2 :: calvin
 2. Not the things that are on earth. He does not mean, as he does a little afterwards, depraved appetites, which reign in earthly men, nor even riches, or fields, or houses, nor any other things of the present life, which we must use, as though we did not use them, (1 Corinthians 7:30, 31) but is still following out his discussion as to ceremonies, which he represents as resembling entanglements which constrain us to creep upon the ground. “Christ,” says he, “calls us upwards to himself, while these draw us downwards.” For this is the winding-up and exposition of what he had lately touched upon as to the abolition of ceremonies through the death of Christ. “The ceremonies are dead to you through the death of Christ, and you to them, in order that, being raised up to heaven with Christ, you may think only of those things that are above. Leave off therefore earthly things.” I shall not contend against others who are of a different mind; but certainly the Apostle appears to me to go on step by step, so that, in the first instance, he places traditions as to trivial matters in contrast with meditation on the heavenly life, and afterwards, as we shall see, goes a step farther.
 
@@ -1471,6 +3620,28 @@ not on things on the earth; not mind earth and earthly things, temporal enjoymen
 
 ## 3:2 :: jfb
 Translate, "Set your mind on the things above, not on the things," &c. (Col 2:20). Contrast "who mind earthly things" (Phi 3:19). Whatever we make an idol of, will either be a cross to us if we be believers, or a curse to us if unbelievers.
+
+## 3:2 :: poole
+Set your affection on things above: that the hearts of believers here might be where their treasure is, the apostle here repeats his exhortation, using another word, importing they should intensely mind things above, Rom 8:5, viz. the inheritance reserved in heaven for us, 1Pe 1:4, with heart and affections, together with all that Gcd hath appointed to be a furtherance to the enjoyment of it; not curiously to search the deep things of God, which cannot be found out, but to mind things above with sobriety, Rom 12:3.
+
+Not on things on the earth; taking off the mind and heart from all that is opposite to heavenly things, viz. not only those human, carnal ordinances and ceremonies, Col 2:22, with Phi 3:18,19, but also from the eager pursuit of the pleasures, profits, and honours of this world, which the men of it do inordinately desire, Col 3:5, with Mat 6:33; Gal 5:24, and are carried away with, Tit 2:12; Jam 4:4; 2Pe 1:4; 1Jo 2:17. Christians should not be, to the neglect of things spiritual; however, they are obliged, in a due subordination, to take care of themselves and families for these things below, so far as to put them into a capacity of raising them more heavenward.
+
+## 3:2 :: barnes
+Set your affection - Margin, “or mind.” Greek” think of” - φρονεῖτε phroneite. The thoughts should be occupied about the things where Christ now dwells, where our final home is to be, where our great interests are. Since we are raised from the death of sin, and are made to live anew, the great object of our contemplation should be the heavenly world.
+
+Not on things on the earth - Wealth, honor, pleasure. Our affections should not be fixed on houses and lands; on scenes of fashion and gaiety; on low and debasing enjoyments.
+
+## 3:2 :: clarke
+Verse 2. Set your affection on things above] τα αςω φρονειτε. Love heavenly things; study them; let your hearts be entirely engrossed by them. Now, that ye are converted to God, act in reference to heavenly things as ye did formerly in reference to those of earth; and vice versa. This is a very good general rule: "Be as much in earnest for heavenly and eternal things, as ye formerly were for those that are earthly and perishing."
+
+## 3:2 :: trapp
+2 Set your affection on things above, not on things on the earth.
+
+Ver. 2. Set your affections on things] Things above outlast the days of heaven, and run parallel with the life of God and line of eternity. Things on earth are mutable and momentary, subject to vanity and violence; when we grasp them most greedily we embrace nothing but smoke, which wrings tears from our eyes, and vanisheth into nothing. Here then the wise man’s question takes place, "Wilt thou set thine eyes upon that which is not?" Proverbs 23:5. Wilt thou rejoice in a thing of nought? Amos 6:13. Most people are nailed to the earth, as Sisera was by Jael: they go bowed downward, as that woman in the Gospel that had a spirit of infirmity, and was bound by Satan; they strive (with the toad) who shall die with most earth in their mouths. Surely the saying of that Roman general to the soldier that kept the tents, when he should have been fighting in the field, Non amo nimium diligentes, I like not those that are thus overly busy, will be used of God, if when he calls us to seek after and set our affections upon the things above, we are wholly taken up about things of an inferior alloy. Cor camera omnipotentis regis, the heart of man is an inverted Pyramis, narrow below, almost sharpened to a point, that it might touch the earth no more than needs must; and broad above, to receive the influence of heaven. But surely, as we used to say of a top, the keen point of it is toward the earth, but it is flat and dull enough toward heaven; so are most men’s affections. "My brethren, these things ought not so to be," as St James speaketh in another case. Our souls should be like a ship, which is made little and narrow downward, but more wide and broad upward.
+
+And not on things on earth] Set not thy heart upon the asses, said Samuel to Saul, since the desire of all Israel is to thee; so, set not your affections on outward things, since better things abide you. It is not for you to be fishing for gudgeons, {a} but for towns, forts, and castles, said Cleopatra to Mark Antony. So neither is it for such as hope for heaven to be taken up about trifles; as Domitian spent his time in catching flies, and Artaxerxes in making hafts for knives. There is a generation of Terrigenae fratres, whose names are written in the earth, Jeremiah 17:13, called the inhabitants of the earth, Revelation 12:12, in opposition to the saints and heirs of heaven. These may with the Athenians give for their badge the grasshopper, which is bred, liveth, and dieth in the same ground, and though she hath wings, yet flieth not; sometimes she hoppeth upwards a little, but falleth to the ground again. So here. Or at best, they are but like the eagle, which soars aloft not for any love of heaven; her eye is all the while upon the prey, which by this means she spies sooner and seizeth upon better.
+
+{a} A small European fresh-water fish (Gobio fluviatilis), much used for bait. ŒD
 
 ## 3:3 :: calvin
 3. For ye are dead. No one can rise again with Christ, if he has not first died with him. Hence he draws an argument from rising again to dying, as from a consequent to an antecedent, meaning that we must be dead to the world that we may live to Christ. Why has he taught, that we must seek those things that are above? It is because the life of the pious is above. Why does he now teach, that the things which are on earth are to be left off? Because they are dead to the world. “Death goes before that resurrection, of which I have spoken. Hence both of them must be seen in you.” It is worthy of observation, that our life is said to be hid, that we may not murmur or complain if our life, being buried under the ignominy of the cross, and under various distresses, differs nothing from death, but may patiently wait for the day of revelation. And in order that our waiting may not be painful, let us observe those expressions, in God, and with Christ, which intimate that our life is out of danger, although it does not appear. For, in the first place, God is faithful, and therefore will not deny what has been committed to him, (2 Timothy 1:12,) nor deceive in the guardianship which he has undertaken; and, secondly, the fellowship of Christ brings still greater security. For what is to be more desired by us than this — that our life remain with the very fountain of life. Hence there is no reason why we should be alarmed if, on looking around on every side, we nowhere see life. For we are saved by hope. But those things which are already seen with our eyes are not hoped for. (Romans 8:24.) Nor does he teach that our life is hid merely in the opinion of the world, but even as to our own view, because this is the true and necessary trial of our hope, that being encompassed, as it were, with death, we may seek life somewhere else than in the world.
@@ -1490,6 +3661,37 @@ The Greek aorist tense implies, "For ye have died once for all" (Col 2:12; Rom 6
 and your life . . . hid-- (Psa 83:3); like a seed buried in the earth; compare "planted," Rom 6:5. Compare Mat 13:31, Mat 13:33, "like . . . leaven . . . hid." As the glory of Christ now is hid from the world, so also the glory of believers' inner life, proceeding from communion with Him, is still hidden with Christ in God; but (Col 3:4) when Christ, the Source of this life, shall manifest Himself in glory, then shall their hidden glory be manifest, and correspond in appearance to its original [NEANDER]. The Christian's secret communion with God will now at times make itself seen without his intending it (Mat 5:14, Mat 5:16); but his full manifestation is at Christ's manifestation (Mat 13:43; Rom 8:19-23). "It doth not yet appear (Greek, 'is not yet manifested') what we shall be" (Jo1 3:2; Pe1 1:7). As yet Christians do not always recognize the "life" of one another, so hidden is it, and even at times doubt as to their own life, so weak is it, and so harassed with temptations (Psa. 51:1-19; Rom. 7:1-25).
 
 in God--to whom Christ has ascended. Our "life" is "laid up for" us in God (Col 1:5), and is secured by the decree of Him who is invisible to the world (Ti2 4:8).
+
+## 3:3 :: poole
+For ye are dead; the apostle adds another reason why the believing Colossians should not be earthly-minded, because they were dead, not absolutely, but in a certain respect, viz. of sin, and the world.
+
+1. In regard of that carnal, corrupted, sin-infected life, received from our first parents by carnal generation, the life of the old man, altogether depraved, the real members of Christ are dead: see Col 2:11,12,20; Ro 6:2,4,6-8,11; 7:9; 2Co 5:14,17; Ga 5:24.
+
+2. In regard of the world, by communion with Christ their Head, Psa 22:15; Isa 26:19; Gal 6:14; 2Ti 2:11; 1Pe 4:1,2.
+
+And your life is hid with Christ in God; and their spiritual life, (opposed to the life of sin), which is received by their receiving of Christ, the life they now live by faith, quickened together with Christ, Col 2:13; Joh 11:25,26; 14:6; Gal 2:20; Heb 10:38; 1Jo 5:11,12; this is hid with Christ by virtue of their union with him, as Christ is in God by union with the Father; Christ in God, and our life in Christ, Joh 17:21, because in him the the springs of our spiritual life, which in and by our regeneration, renovation, and sanctification is communicated to us; and its progress in fruitfulness till it arrive to perfection, Phi 3:10,14.
+
+## 3:3 :: barnes
+For ye are dead - Dead to the world; dead to sin; dead to earthly pleasures. On the meaning of the word “dead,” see the Rom 6:2 note; Eph 2:1 note. The idea of the apostle is, that as Christ became literally dead in the tomb, so we, in virtue of our connection with him, have become dead to sin, to worldly influences, pleasures, and ambition. Or, in other words, we are to be to them as if we were dead, and they had no more influence over us than the things of earth had over him in the grave; Notes, Rom 6:2.
+
+And your life - There is still life. Though dead to one class of objects, you are alive to others. See the sentiment here expressed, explained at large in the notes at Gal 2:20.
+
+Is hid with Christ in God - The language here is taken probably from treasure which is “hid” or concealed in a place of security; and the idea is, that eternal life is an invaluable jewel or treasure, which is laid up with Christ in heaven where God is. There it is safely deposited. It has this security, that it is with the Redeemer, and that he is in the presence of God; and thus nothing can reach it or take it away. It is not left with us, or intrusted to our keeping - for then it might be lost as we might lose an invaluable jewel; or it might be wrested from us; or we might be defrauded of it; but it is now laid up far out of our sight, and far from the reach of all our enemies, and with one who can “keep that which we have committed to him against that day;” 2Ti 1:12. Our eternal life, therefore, is as secure as it could possibly be made. The true condition of the Christian is, that he is “dead” to this world, but that he has immortal life in prospect, and that is secure, being in the holy keeping of his Redeemer, now in the presence of God. From this it follows that he should regard himself as living for heaven.
+
+## 3:3 :: clarke
+Verse 3. For ye are dead] To all hopes of happiness from the present world; and, according to your profession, should feel no more appetite for the things of this life, than he does whose soul is departed into the invisible state.
+
+Your life is hid with Christ in God.] Christ is your treasure; and where your treasure is, there is your heart. Christ lives in the bosom of the Father; as your heart is in him, ye also sit in heavenly places with Christ Jesus. Christ is the life of your souls; and as he is hidden in the bosom of the Father, so are ye, who live through and in him.
+
+## 3:3 :: trapp
+3 For ye are dead, and your life is hid with Christ in God.
+
+Ver. 3. For ye are dead] Crucified to the world, as Paul, Galatians 6:14, weaned as a child from the breasts, or rather botches of the world, as David, Psalms 131:2. Dead also in regard of daily miseries, Isaiah 26:19; 1 Corinthians 15:31.
+
+And your life is hid] As the pearl is hid, till the shell be broken; or as the life of flowers in winter is hidden in the root; or as God hid Christ under the carpenter’s son.
+
+## 3:3 :: wesley
+For ye are dead - To the things on earth. And your real, spiritual life is hid from the world, and laid up in God, with Christ - Who hath merited, promised, prepared it for us, and gives us the earnest and foretaste of it in our hearts.
 
 ## 3:4 :: calvin
 4. But when Christ, our life, shall appear. Here we have a choice consolation — that the coming of Christ will be the manifestation of our life. And, at the same time, he admonishes us how unreasonable were the disposition of the man, who should refuse to bear up until that day. For if our life is shut up in Christ, it must be hid, until he shall appear Colossians 3:5-8 5. Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry: 5. Mortificate igitur membra vestra, quae sunt super terram, scortationem, immunditiem, mollitiem, concupiscentiam malam, et avaritiam, quae est idololatria. 6. For which things’ sake the wrath of God cometh on the children of disobedience: 6. Propter quae venit ira Dei in filios inobedientiae; 7. In the which ye also walked some time, when ye lived in them. 7. In quibus vos quoque ambulabatis aliquando, quum viveretis in illis. 8. But now ye also put off all these; anger, wrath, malice, blasphemy, filthy communication out of your mouth. 8. Nunc autem deponite et vos omnia, iram, indignationem, malitiam, maledicentiam, turpiloquentiam ex ore vestro.
@@ -1512,6 +3714,29 @@ then shall ye also appear with him in glory: the dead bodies of the saints will 
 Translate, "When Christ shall be manifested who is our life (Joh 11:25; Joh 14:6, Joh 14:19), then shall ye also with Him be manifested in glory" (Pe1 4:13). The spiritual life our souls have now in Him shall be extended to our bodies (Rom 8:11).
 
 then--and not till then. Those err who think to find a perfect Church before then. The true Church is now militant. Rome errs in trying to set up a Church now regnant and triumphant. The true Church shall be visible as a perfect and reigning Church, when Christ shall be visibly manifested as her reigning Head. Rome having ceased to look for Him in patient faith, has set up a visible mockhead, a false anticipation of the millennial kingdom. The Papacy took to itself by robbery that glory which is an object of hope, and can only be reached by bearing the cross now. When the Church became a harlot, she ceased to be a bride who goes to meet her Bridegroom. Hence the millennial kingdom ceased to be looked for [AUBERLEN].
+
+## 3:4 :: poole
+When Christ, who is our life, shall appear; which will be, according to the purpose and promise of God, with whom it is laid up, Col 1:5, when Christ by whom they live shall so appear that they shall be like him, 1Jo 3:2, and be taken to be with him in the heavenly inheritance, 1Pe 1:4; then their conformity to him, began here, partly in holiness and partly in sufferings, Rom 8:18, shall be completed at last in glory and felicity, Phi 3:21; Heb 11:26,35.
+
+Then shall ye also appear with him in glory; and then shall these adopted children be brought into glory with him, Heb 2:10, out of whose hands none shall be able to pull them, Joh 10:28; but however the world look upon them as despicable, Joh 16:2, and sometimes they are so in their own eyes, wherein ofttimes there be tears, so that they can see but as through a glass, darkly, Psa 31:22; 1Co 13:12; but then they shall see Christ face to face, all tears shall be wiped away from their eyes, Rev 7:17, and at the last day they shall shine as the sun in glory, Mat 13:43; 1Co 15:43,53; 2Th 1:7,10,12.
+
+## 3:4 :: barnes
+When Christ, who is our life - Notes, Joh 1:4; Joh 11:25, note.
+
+Shall appear - In the day when he shall come to judge the world.
+
+Then shall ye also appear with him in glory - 1Th 4:16-17. Christians shall then be raised from the dead, and ascend with the Redeemer to heaven.
+
+## 3:4 :: clarke
+Verse 4. When Christ, who is our life] When Christ comes to judge the world, ye shall appear with him in his glory, and in an eternal state of blessedness.
+
+## 3:4 :: trapp
+4 When Christ, who is our life, shall appear, then shall ye also appear with him in glory.
+
+Ver. 4. Then shall we appear] What then do we loading onrselves with thick clay, or moiling ourselves here as muckworms?
+
+## 3:4 :: wesley
+When Christ - The abruptness of the sentence surrounds us with sudden light. Our life - The fountain of holiness and glory. Shall appear - In the clouds of heaven.
 
 ## 3:5 :: calvin
 5. Mortify therefore. Hitherto he has been speaking of contempt of the world. He now proceeds further, and enters upon a higher philosophy, as to the mortification of the flesh. That this may be the better understood, let us take notice that there is a twofold mortification. The former relates to those things that are around us. Of this he has hitherto treated. The other is inward — that of the understanding and will, and of the whole of our corrupt nature. He makes mention of certain vices which he calls, not with strict accuracy, but at the same time elegantly, members. For he conceives of our nature as being, as it were, a mass made up of different vices. They are, therefore, our members, inasmuch as they in a manner stick close to us. He calls them also earthly, alluding to what he had said — not the things that are on earth, (Colossians 3:2,) but in a different sense. “I have admonished you, that earthly things are to be disregarded: you must, however, make it your aim to mortify those vices which detain you on the earth.” He intimates, however, that we are earthly, so long as the vices of our flesh are vigorous in us, and that we are made heavenly by the renewing of the Spirit. After fornication he adds uncleanness, by which term he expresses all kinds of wantonness, by which lascivious persons pollute themselves. To these is added, πάθος that is, lust, which includes all the allurements of unhallowed desire. This term, it is true, denotes mental perturbations of other kinds, and disorderly motions contrary to reason; but lust is not an unsuitable rendering of this passage. As to the reason why covetousness is here spoken of as a worshipping of images, consult the Epistle to the Ephesians, that I may not say the same thing twice.
@@ -1564,6 +3789,59 @@ covetousness--marked off by the Greek article as forming a whole genus by itself
 
 which is--that is, inasmuch as it is "idolatry." Compare Note, see on Eph 4:19, on its connection with sins of impurity. Self and mammon are deified in the heart instead of God (Mat 6:24; see on Eph 5:5).
 
+## 3:5 :: poole
+That they might not think he, who had given check to superstitious abstinences, was for the indulging of any carnal affections, he infers here, how the exercise of truly Christian mortification was incumbent on those who were dead to sin and had their life hid in Christ. Neither is it any incongruity, that they who are in a sort already dead should be exhorted to mortification, if we do but distinctly consider of mortification, and what they are to mortify, or endeavour to make dead.
+
+1. As to mortification; which may be considered either as to its inchoation, when, upon effectually calling, a mortal wound is by the Spirit of God given to the old man, or to the habit of sin, which will in the end or consummation be a total privation of its life, though as yet it be but partial. It is not in regard of this inchoative mortification, which was begun upon their effectual calling, that the apostle exhorts the saints at Colosse in this verse to mortify. But mortification may be considered as to its continuation, and the carrying on the life of grace, in the making dead all that is contrary to it; even the renewed person should be continually solicitous to have the old man killed outright without any reprieve. This is it that the apostle put the believing Colossians upon, not to spare any remaining ill dispositions or depraved habits of the old man; but by the assistance of the Spirit, (for it is not a natural, but spiritual work), Rom 8:13; Gal 5:24, continually to resist to the killing of it, or putting it to death: never to desist in this war.
+
+2. As to the earthly members of it. The apostle expresseth the object of mortification, or what they are to mortify, by their members upon the earth; not as if he designed to put them upon a dismembering of their bodies, or a deadening of those bodily natural parts whereby the sex is distinguished, Rom 6:13, (though, agreeably to his own practice, he would have the body kept under and brought into subjection, 1Co 9:27), but upon subduing inordinate motions and carnal concupiscences, as is evident from the particular vices following, which, taken as collected and heaped up together, may well pass under the notion of a body. He had before in this Epistle mentioned the body of the sins of the flesh, Col 2:11; this he might say not only metonymically, by reason such lusts do reside in the natural body and members of it, Rom 6:6,12,19; but (and that chiefly) metaphorically, the mass of corrupt nature dwelling in us is compared to a person, the old man, or old Adam, or body of sin, Col 3:9; Rom 6:6; 7:24; Eph 4:22; and, continuing the metaphor, the parts of this corrupt body are called members, and our members, the whole body of the old man being made up of them, which are said to be upon the earth, as being inclined to earthly things and employed about them, taking occasion from sensual objects here below to get strength, unless we be continually upon our watch to abolish all that contributes to the life of the old man in the particular members; viz. fornication: see the parallel place, Eph 5:3, with 1Co 6:9, where he begins with this, as most turbulent, understanding by it not only the outward act, but the inward affection, which the heathens were apt to reckon no fault, though the Spirit of God in the Scripture do greatly condemn it, Mat 5:28; Rom 1:29; 1Co 5:1; 6:18; 7:2; 10:8; 1Th 4:3.
+
+Uncleanness: see Eph 5:3; impurity which is more unnatural, whereby they dishonour their own bodies, Rom 1:24,27; Ga 5:19; 1Th 4:7; Rev 17:4.
+
+Inordinate affection; that passion which some render softness, or easiness to receive any impression to lust, i.e. the filthy disposition of a voluptuous, effeminate heart, delighted with lascivious objects, Psa 32:9; Rom 1:26,27; 1Co 6:9, with 1Th 4:3,5.
+
+Evil concupiscence; that concupiscence which in nature and measure is excessive, being an irregular appetite, and an undue motion against reason, especially against the Spirit, Gal 5:17.
+
+And covetousness; and an immoderate desire after and cleaving to the things of this world, either in progging for them, or possessing of them to the feeding of other lusts, and so estranging the heart from God, Ecc 5:10; Luk 12:18; trusting in riches rather than in the living God, Job 31:24; Mat 6:24; 1Ti 6:17.
+
+Which is idolatry; upon which account it may pass under the title of idolatry, as the covetous person is an idolater; see Eph 5:5; and further he might reckon covetousness to be idolatry, because nothing was more execrable in the judgment of the Jews than idolatry was, it being ordinary with the Hebrews to note sins by the names of those most detested; as rebellion against God by witchcraft, 1Sa 15:23, not that it is so formally, but that the Spirit of God may show how odious an incorrigible obstinacy of mind against God is unto him. Hence, considering the odiousness of these vices, the apostle would have us not to content ourselves to cut off some branches of them, but to grub them up by the roots.
+
+## 3:5 :: barnes
+Mortify therefore your members - Since you are dead to sin and the world, and are to appear with Christ in the glories of his kingdom, subdue every carnal and evil propensity of your nature. The word mortify means to put to death (Rom 8:13, note; Gal 5:24, note), and the meaning here is that they were entirely to subdue their evil propensities, so that they would have no remains of life; that is, they were not at all to indulge them. The word “members” here, refers to the different members of the body - as the seat of evil desires and passions; compare the notes at Rom 6:13. They were wholly to extirpate those evil passions which he specifies as having their seat in the various members of the earthly body.
+
+Fornication - Notes, Rom 1:2.
+
+Uncleanness - Notes, Rom 1:24.
+
+Inordinate affection - πάθος pathos. Rendered in Rom 1:26, “vile affections;” see the notes at that verse. In 1Th 4:5, the word is rendered “lust” - which is its meaning here.
+
+Evil concupiscence - Evil desires; licentious passions; Rom 1:24. Greek.
+
+And covetousness, which is idolatry - It is remarkable that the apostle always ranks covetousness with these base and detestable passions. The meaning here is:
+
+(1) That it is a low and debasing passion, like those which he had specified; and,
+
+(2) That it secures the affections which properly belong to God, and is, therefore, idolatry. Of all base passions, this is the one that most dethrones God from the soul. See this whole passage more fully explained in the notes at Eph 5:3-5.
+
+## 3:5 :: clarke
+Verse 5. Mortify, therefore, you members] νεκρωσατε. Put them to death: the verb is used metaphorically to signify, to deprive a thing of its power, to destroy its strength. Use no member of your body to sin against God; keep all under dominion; and never permit the beast to run away with the man. To gratify any sensual appetite is to give it the very food and nourishment by which it lives, thrives, and is active. However the body may suffer by excessive sensual indulgences, the appetite increases with the indulgence. Deny yourselves, and let reason rule; and the animal will not get the ascendency over the rational man. See Clarke on Ro 6:11, c.
+
+Inordinate affection] παθος. Unnatural and degrading passion bestial lusts. See Ro 1:26; Ro 1:27; and the notes there.
+
+Evil concupiscence] επιθυμιαν κακην. As επιθυμια signifies strong and vehement desire of any kind, it is here joined with κακη, evil, to show the sense more particularly in which the apostle uses it.
+
+Covetousness, which is idolatry] For the covetous man makes his money his god. Now, it is the prerogative of God to confer happiness; every godly man seeks his happiness in God; the covetous man seeks that in his money which God alone can give; therefore his covetousness is properly idolatry. It is true his idol is of gold and silver, but his idolatry is not the less criminal on that account.
+
+## 3:5 :: trapp
+5 Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
+
+Ver. 5. Mortify therefore] Sin hath a strong heart, and will not be done to death but with much ado. Peccata saepe raduntur, sed non eradicantur. Sins often are itchy but are not rooted out. Something is done about sins, little against them; as artificial magicians seem to wound themselves, but do not; or as players seem to thrust themselves through their bodies, but the sword passeth only through their clothes. Some part with sin, as Jacob did with Benjamin, because otherwise he should starve; or as Phaltiel did with Michal, lest he should lose his head; but to cast it away because it is offensivum Dei, et aversivum a Deo, an offence against God, and a breach of his law, this is mortification; this is more than to have seraphical knowledge and cherubinical affections in any duty. This (saith a Father) is the hardest text in all the Bible, and the hardest task in all Christianity that we can go about; but hard or not hard, it must be done, or we are undone, and check must be given to our corruptions, though full mate we cannot give.
+
+Covetousness, which is idolatry] For it robs God of his flower, his trust, and draws a man away from all the commandments, Psalms 119:36. {See Trapp on "Ephesians 5:5"}
+
+## 3:5 :: wesley
+Mortify therefore - Put to death, slay with a continued stroke. Your members - Which together make up the body of sin. Which are upon the earth - Where they find their nourishment. Uncleanness - In act, word, or thought. Inordinate affection - Every passion which does not flow from and lead to the love of God. Evil desire - The desire of the flesh, the desire of the eye, and the pride of life. Covetousness - According to the derivation of the word, means the desire of having more, or of any thing independent on God. Which is idolatry - Properly and directly; for it is giving the heart to a creature.
+
 ## 3:6 :: calvin
 6. On account of which things the wrath of God cometh. I do not find fault with the rendering of Erasmus — solet venire — (is wont to come,) but as the present tense is often taken in Scripture instead of the future, according to the idiom of the Hebrew language, I have preferred to leave the rendering undecided, so that it might be accommodated to either meaning. He warns the Colossians, then, either of the ordinary judgments of God, which are seen daily, or of the vengeance which he has once denounced upon the wicked, and which impends over them, but will not be manifested until the last day. I willingly, however, admit the former meaning — that God, who is the perpetual Judge of the world, is accustomed to punish the crimes in question. He says, however, expressly, that the wrath of God will come, or is wont to come, upon the unbelieving or disobedient, instead of threatening them with anything of this nature. For God would rather that we should see his wrath upon the reprobate, than feel it in ourselves. It is true, that when the promises of grace are set before us, every one of the pious ought to embrace them equally as though they were designed for himself particularly; but, on the other hand, let us dread the threatenings of wrath and destruction in such a manner, that those things which are suitable for the reprobate, may serve as a lesson to us. God, it is true, is often said to be angry even with his children, and sometimes chastens their sins with severity. Paul speaks here, however, of eternal destruction, of which a mirror is to be seen only in the reprobate. In short, whenever God threatens, he shews, as it were, indirectly the punishment, that, beholding it in the reprobate, we may be deterred from sinning.
 
@@ -1583,6 +3861,23 @@ cometh upon the children of disobedience: who are disobedient both to the law of
 ## 3:6 :: jfb
 (See on Eph 5:6.)
 
+## 3:6 :: poole
+Especially remembering how the indulging or sparing any of them will be of dreadful consequence; see Eph 5:6; for however they may by carnal men be looked upon as little faults, which God will overlook of course, yet they do certainly incur Divine displeasure, and will bring most inevitable judgments upon those unpersuadable, rebellious, and contumacious ones, who would be thought God’s children and yet remain incorrigible, Mat 24:38,39; 1Co 6:9; Gal 5:21.
+
+## 3:6 :: barnes
+For which things’ sake ... - See the notes at Eph 5:6, where the same expression occurs.
+
+## 3:6 :: clarke
+Verse 6. The wrath of God cometh] God is angry with such persons, and he inflicts on them the punishment which they deserve.
+
+## 3:6 :: trapp
+6 For which things’ sake the wrath of God cometh on the children of disobedience:
+
+Ver. 6. On the children of disobedience] Unpersuadable, uncounsellable persons, that regard not good courses or discourses.
+
+## 3:6 :: wesley
+For which - Though the heathens lightly regarded them.
+
 ## 3:7 :: calvin
 7. In which ye walked. Erasmus mistakingly refers this to men, rendering it, “inter quos,” (“among whom,”) for there can be no doubt that Paul had in view the vices, in which he, says that the Colossians had walked, during the time that they lived in them. For living and walking differ from each other, as power does from action. Living holds the first place: walking comes afterwards, as in Galatians 5:25, If ye live in the SPIRIT, WALK also in the Spirit. By these words he intimates, that it were an unseemly thing that they should addict themselves any more to the vices, to which they had died through Christ. See the sixth chapter of the Epistle to the Romans. It is an argument from a withdrawment of the cause to a withdrawment of the effect.
 
@@ -1595,6 +3890,27 @@ when ye lived in them; in sins, and were dead in them; for to be dead in sin, an
 sometime--"once."
 
 walked . . . when ye lived in them--These sins were the very element in which ye "lived" (before ye became once for all dead with Christ to them); no wonder, then, that ye "walked" in them. Compare on the opposite side, "living in the Spirit," having as its legitimate consequence, "walking in the Spirit" (Gal 5:25). The "living" comes first in both cases, the walking follows.
+
+## 3:7 :: poole
+In the which; some render it, amongst whom; but, alas! They lived amongst such disobedient ones still; therefore we do better render it in which, i.e. sins or vices.
+
+Ye, the now believing Colossians, also walked some time; had heretofore practised and exercised; and had not only been infected with the venom of them, in descending from polluted parents, but lived in them, were servants to them, Rom 6:17,19, while in a sensual course of life they were carried away with them, 1Co 12:2, before their conversion, when they did live and reign in their mortal bodies, Col 1:21; 1Co 6:11; Eph 2:3,11,12; 5:8.
+
+## 3:7 :: barnes
+In the which - In all which evil passions.
+
+Ye also walked sometime - You formerly lived. These were the common vices of the pagan; Eph 5:8, note; 1Co 6:10-11, notes; compare Rom 1:24-32, notes.
+
+## 3:7 :: clarke
+Verse 7. In the which ye also walked sometime] When ye were in your unconverted state, ye served divers lusts and pleasures. See Clarke on Ro 7:5, and "Eph 2:2".
+
+## 3:7 :: trapp
+7 In the which ye also walked some time, when ye lived in them.
+
+Ver. 7. When ye lived in them] Man’s life is a walk, and each action a step either to heaven or hell.
+
+## 3:7 :: wesley
+Living denotes the inward principle; walking, the outward acts.
 
 ## 3:8 :: calvin
 8. But now — that is, after having ceased to live in the flesh. For the power and nature of mortification are such, that all corrupt affections are extinguished in us, lest sin should afterwards produce in us its wonted fruits. What I have rendered indignationem, (indignation,) is in the Greek θυμός — a term, which denotes a more impetuous passionateness than ὀργὴ, (anger.) Here, however, he enumerates, as may easily be perceived, forms of vice that were different from those previously mentioned. Colossians 3:9-13 9. Lie not one to another, seeing that ye have put off the old man with his deeds; 9. Ne mentiamini alii diversus alios, postquam exuistis veterem hominem cum actionibus suis: 10. And have put on the new man, which is renewed in knowledge after the image of him that created him: 10. Et induistis novum, qui renovatur in agnitionem, secundum imaginem eius, qui creavit eum: 11. Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free: but Christ is all, and in all. 11. Ubi non est Graecus nec Judaeus, circumcisio nec praeputium, barbarus, Scytha, servus, liber: sed omnia et in omnibus Christus. 12. Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering; 12. Induite igitur, tanquam electi Dei sancti et dilecti, viscera miserationum, comitatem, humilitatem, mansuetudinem, tolerantiam, 13. Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye. 13. Sufferentes vos mutuo, et condonantes si quis adversus alium litem habeat: quemadmodum Christus condonavit vobis, ita et vos.
@@ -1630,6 +3946,43 @@ blasphemy--rather, "reviling," "evil-speaking," as it is translated in Eph 4:31.
 
 filthy communication--The context favors the translation, "abusive language," rather than impure conversation. "Foul language" best retains the ambiguity of the original.
 
+## 3:8 :: poole
+But now ye also put off all these: having minded them of their former condition under paganism in a state of sin, while they served various sensual lusts, he doth here in their present circumstances under Christianity in a state of grace, show them that, now they professed to walk as children of light, Rom 13:12; Eph 5:8, with 1Th 5:5,8, they were more strongly obliged to lay aside those inordinate affections which were more spiritual Eph 4:22; some of which he doth instance in, viz. anger; whereby he doth not mean the passion itself, Eph 4:26, with Eph 4:31, but the inordinacy of it, being a vindictive appetite to hurt another unjustly for some affront conceived to be given or occasioned by him.
+
+Wrath; indignation, Rom 2:8, a sudden, hasty, and vehement commotion of the offended mind apprehending an injury, when it shows itself in the countenance in a manner and measure unbecoming a Christian, as in them who with rage thrust Christ out of the city, Luk 4:28,29, with Eph 4:31.
+
+Malice; connoting both the evil habit and the vicious act: now though this word be taken oftentimes more generally, for that mischievous vitiosity and venom which runs through all the passions of the soul, reaching to all sins, 1Co 5:8; 14:20; yet here it seems to be taken more specially, for a secret malignity of rooted anger and continued wrath, remembering injuries, meditating revenge, and watching for an occasion to vent it, being much the same with that which the apostle in a parallel Epistle calls bitterness, Eph 4:31, compared with other places, Gen 4:5; Rom 1:29; Tit 3:3; 1Pe 2:1. After he had urged the laying aside of heart evils as the cause, he moves to the laying aside those of the tongue, viz.
+
+blasphemy, which in a like place we render evil speaking, Eph 4:31; the original word, according to the notation of it, doth signify the hurt of any one’s good name, which when it respects God we do more strictly call blasphemy. When it respects our neighbour, though more largely it be so, defamation, Rom 3:8; 1Co 4:13; Tit 3:2; yet more strictly, if it be done secretly, it is detraction or backbiting; more openly, reviling or slandering, Mat 15:19; Mar 7:22; 1Ti 6:4.
+
+Filthy communication out of your mouth: obscene discourse, dishonest talk, should not come into the Christian’s mouth, Col 4:6; see on Eph 4:29; 5:4; wanton, lewd, and unclean speeches should not proceed from a Christian’s tongue, 1Co 15:33.
+
+## 3:8 :: barnes
+But now ye also put off all these - All these which follow, as being also inconsistent with the Christian calling.
+
+Anger, wrath - Notes, Eph 4:26.
+
+Malice - Notes, Eph 4:31.
+
+Blasphemy - Notes, Mat 9:3. The word here seems to mean all injurious and calumnious speaking - whether against God or man.
+
+Filthy communication out of your mouth - Lewd, indecent, and immodest discourse; Notes, Eph 4:29. The conversation of the pagan everywhere abounds with this. A pure method of conversation among men is the fruit of Christianity.
+
+## 3:8 :: clarke
+Verse 8. But now ye also put on all these] See Clarke on Eph 4:22. Being now converted, sin had no more dominion over them.
+
+Anger, wrath, c.] They had not only lived in the evils mentioned Col 3:5, but also in those enumerated here and they had not only laid aside the former, but they had laid aside the latter also. They retained no bosom, no easily besetting, sin. They were risen with Christ, and they sought the things which were above.
+
+Blasphemy] The word seems here to mean injurious and calumnious speaking.
+
+## 3:8 :: trapp
+8 But now ye also put off all these; anger, wrath, malice, blasphemy, filthy communication out of your mouth.
+
+Ver. 8. Filthy communication] The devil’s drivel. {See Trapp on "Ephesians 5:4"}
+
+## 3:8 :: wesley
+Wrath - Is lasting anger. Filthy discourse - And was there need to warn even these saints of God against so gross and palpable a sin as this? O what is man, till perfect love casts out both fear and sin.
+
 ## 3:9 :: calvin
 9. Lie not. When he forbids lying, he condemns every sort of cunning, and all base artifices of deception. For I do not understand the term as referring merely to calumnies, but I view it as contrasted in a general way with sincerity. Hence it might be allowable to render it more briefly, and I am not sure but that it might also be a better rendering, thus: Lie not one to another. He follows out, however, his argument as to the fellowship, which believers have in the death and resurrection of Christ, but employs other forms of expression. The old man denotes — whatever we bring from our mother’s womb, and whatever we are by nature. It is put off by all that are renewed by Christ. The new man, on the other hand, is that which is renewed by the Spirit of Christ to the obedience of righteousness, or it is nature restored to its true integrity by the same Spirit. The old man, however, comes first in order, because we are first born from Adam, and afterwards are born again through Christ. And as what we have from Adam becomes old, and tends towards ruin, so what we obtain through Christ remains for ever, and is not frail; but, on the contrary, tends towards immortality. This passage is worthy of notice, inasmuch as a definition of regeneration may be gathered from it. For it contains two parts — the putting off of the old man, and the putting on of the new, and of these Paul here makes mention. It is also to be noticed, that the old man is distinguished by his works, as a tree is by its fruits. Hence it follows, that the depravity that is innate in us is denoted by the term old man
 
@@ -1661,6 +4014,32 @@ the old man--the unregenerate nature which ye had before conversion.
 
 his deeds--habits of acting.
 
+## 3:9 :: poole
+Lie not one to another: here he puts them upon laying aside that vice which violates the ninth commandment, being opposite to truth in word and work: see Eph 4:25, where he doth more fully urge the putting away lying, from the same argument that follows here: a lie being no other than that voluntary expression by word or deed, which accords not with the conception of the mind and heart, on purpose to deceive those with whom we do converse; contrary to the principles of a new creature, because God, after whose image he is renewed, hates it more than any vice, since it is contrary to truth, and proceeds from the father of lies, Psa 5:6; 15:2; Pro 12:22; Joh 8:44; Rev 21:8,27. They who in conversation do most stomach to be told of it, are most ordinarily guilty of it. But the apostle requires Christians indeed to put away all fraud and fallacy in commerce with men and one another, (as well as converse with God), that there may be in all due circumstances a just representation of that without which is conceived within, Eph 4:15; Jam 3:14.
+
+Seeing that ye have put off the old man with his deeds: the apostle subjoins his reason from the parts of regeneration or sanctification, viz.
+
+1. Mortification, which he reassumes under an elegant metaphor, (intimating his solicitude to have the foregoing and the like vices to be wholly laid aside, as much as was possible in this life), borrowed from the putting off old and worn garments, which did as it were crawl with vermin; intimating that if the old man, as the cause, were put off with loathing, then those inordinate affections and actions which did proceed from it would also be removed; see on Rom 6:6,11, with Eph 4:22; if that which is born of the flesh and contrary to the Spirit, Joh 3:6, with Gal 5:17, then inordinate affections and lusts, Gal 5:24.
+
+(To see number 2: See Poole on "Col 3:10").
+
+## 3:9 :: barnes
+Lie not one to another - Notes, Eph 4:25.
+
+Seeing that ye have put off the old man with his deeds - Your former corrupt and evil nature; Notes, Eph 4:22. The reason for putting away lying, stated in Eph 4:25, is, that we “are members one of another” - or are brethren. The reason assigned here is, that we have put off the old man with his deeds. The sense is, that lying is one of the fruits of sin. It is that which the corrupt nature of man naturally produces; and when that is put off, then all that that nature produces should be also put off with it. The vice of lying is a universal fruit of sin, and seems to exist everywhere where the gospel does not prevail; compare the notes at Tit 1:12. There is, perhaps, no single form of sin that reigns so universally in the pagan world.
+
+## 3:9 :: clarke
+Verse 9. Lie not one to another] Do not deceive each other; speak the truth in all your dealings; do not say, "My goods are so and so," when you know them to be otherwise; do not undervalue the goods of your neighbour, when your conscience tells you that you are not speaking the truth. It is naught, it is naught, saith the buyer; but afterwards he boasteth; i.e. he underrates his neighbour's property till he gets him persuaded to part with it for less than its worth; and when he has thus got it, he boasts what a good bargain he has made. Such a knave speaks not truth with his neighbour.
+
+Ye have put off the old man] See Clarke on Ro 6:6; and particularly on Ro 13:11-14. Ye have received a religion widely different from that ye had before; act according to its principles.
+
+## 3:9 :: trapp
+9 Lie not one to another, seeing that ye have put off the old man with his deeds;
+
+Ver. 9. Lie not one to another] No, not in jest, lest ye go to hell in earnest. {See Trapp on "Ephesians 4:25"}
+
+Ye have put off the old man] As the serpent doth his slough, the eagle his bill, the lizard his skin in spring and autumn. (Arist. Hist. Animal. viii.)
+
 ## 3:10 :: calvin
 10. Which is renewed in knowledge. He shews in the first place, that newness of life consists in knowledge — not as though a simple and bare knowledge were sufficient, but he speaks of the illumination of the Holy Spirit, which is lively and effectual, so as not merely to enlighten the mind by kindling it up with the light of truth, but transforming the whole man. And this is what he immediately adds, that we are renewed after the image of God. Now, the image of God resides in the whole of the soul, inasmuch as it is not the reason merely that is rectified, but also the will. Hence, too, we learn, on the one hand, what is the end of our regeneration, that is, that we may be made like God, and that his glory may shine forth in us; and, on the other hand, what is the image of God, of which mention is made by Moses in Genesis 9:6, the rectitude and integrity of the whole soul, so that man reflects, like a mirror, the wisdom, righteousness, and goodness of God. He speaks somewhat differently in the Epistle to the Ephesians, but the meaning is the same. See the passage — Ephesians 4:24. Paul, at the same time, teaches, that there is nothing more excellent at which the Colossians can aspire, inasmuch as this is our highest perfection and blessedness to bear the image of God.
 
@@ -1682,6 +4061,37 @@ which is renewed--Greek, "which is being renewed" (anakainottmenou); namely, its
 in knowledge--rather as the Greek, "unto perfect knowledge" (see on Col 1:6; Col 1:9-10). Perfect knowledge of God excludes all sin (Joh 17:3).
 
 after the image of him that created him--namely, of God that created the new man (Eph 2:10; Eph 4:24). The new creation is analogous to the first creation (Co2 4:6). As man was then made in the image of God naturally, so now spiritually. But the image of God formed in us by the Spirit of God, is as much more glorious than that borne by Adam, as the Second Man, the Lord from heaven, is more glorious than the first man. Gen 1:26, "Let us make man in our image, after our likeness." The "image" is claimed for man, Co1 11:7; the "likeness," Jam 3:9. ORIGEN [On First Principles, 3:6] taught, the image was something in which all were created, and which continued to man after the fall (Gen 9:6). The likeness was something towards which man was created, that he might strive after it and attain it. TRENCH thinks God in the double statement (Gen 1:26), contemplates both man's first creation and his being "renewed in knowledge after the image of Him that created Him."
+
+## 3:10 :: poole
+And have put on the new man: (To see number 1: See Poole on "Col 3:9").
+
+2. Vivification, or renovation; this he connecteth with the former, continuing the metaphor. As in natural generation the expulsion of the old form is attended with the introduction of the new, so in spiritual regeneration, having put off the old Adam they had put on the new, i.e. Christ, not only sacramentally, Col 2:12,13; Ga 3:27, but really, being new creatures in Christ Jesus, 2Co 5:17; Eph 2:10, renewed in the inward man, Rom 7:22; 2Co 4:16; See Poole on "Eph 3:16", See Poole on "Eph 4:24"; and endowed with a new frame of heart and a new spirit, Eze 11:19; Joh 3:5,6, new qualities and affections.
+
+Which is renewed in knowledge; the understanding being savingly enlightened, and the will powerfully inclined by the victorious working of the Spirit, Eph 1:18-20; See Poole on "Eph 4:23", with Phi 2:13; 2Th 2:13,14; and brought to more than a speculative, even to a lively and effectual knowledge, 1Jo 2:3.
+
+After the image of him that created him; agreeable to the impress of him that had new framed or created them in Christ Jesus, 1Co 15:49; 1Pe 1:15,16, by the renewing of the Holy Ghost, Tit 3:5; for as the natural image of God consisted in knowledge and righteousness; so it was requsite that the spiritual image restored by grace should consist in the rectifying of the faculties of the soul, the understanding with spiritual knowledge, and the will with a spiritual inclination to embrace the things that please God; in communion with whom sanctified souls do take in hand a new course of life, and move therein, in a spiritually natural way.
+
+## 3:10 :: barnes
+Which is renewed in knowledge - In Eph 4:24, it is said that the new man is “created after God in righteousness and true holiness.” In this place it is added that to the renewed soul knowledge is imparted, and it is made in that respect as man was when he was first created. This passage, in connection with Eph 4:24, proves that before man fell he was endowed with “righteousness, true holiness, and knowledge.” The knowledge here referred to, is not the knowledge of everything, but the knowledge of God. Man was acquainted with his Creator. He resembled him in his capacity for knowledge. He was an intelligent being, and he had an acquaintance with the divine existence and perfections; compare the notes at Rom 5:12. But especially had he that knowledge which is the fear of the Lord; that knowledge of God which is the result of love. Piety, in the Scriptures, is often represented as the “knowledge” of God; see the notes at Joh 17:3; compare the notes at Eph 3:19.
+
+After the image of him that created him - So as to resemble God. In knowledge he was made in the likeness of his Maker.%%
+
+## 3:10 :: clarke
+Verse 10. And have put on the new man] See on Ro 12:1-2 (note).
+
+Is renewed in knowledge] IGNORANCE was the grand characteristic of the heathen state; KNOWLEDGE, of the Christian. The utmost to which heathenism could pretend was a certain knowledge of nature. How far this went, and how much it fell short of the truth, may be seen in the writings of Aristotle and Pliny. Christianity reveals God himself, the author of nature; or, rather, God has revealed himself, in the Christian system with which he has blessed mankind. Christianity teaches a man the true knowledge both of himself and of God; but it is impossible to know one's self but in the light of God; the famous γνωθισεαυτον, know thyself, was practicable only under the Christian religion.
+
+After the image of him that created him] We have already seen that God made man in his own image; and we have seen in what that image consisted. See Clarke on Ge 1:26, and on Eph 4:23; Eph 4:24. Does not the apostle refer here to the case of an artist, who wishes to make a perfect resemblance of some exquisite form or person? God in this case is the artist, man is the copy, and God himself the original from which this copy is to be taken. Thus, then, man is made by his Creator, not according to the image or likeness of any other being, but according to his own; the image τουκτισαντος, of the Creator. And as the Divine nature cannot exist in forms or fashions, moral qualities alone are those which must be produced. Hence the apostle, interpreting the words of Moses, says that the image in which man was made, and in which he must be remade, ανακαινουμενον, made anew, consists in knowledge, righteousness, and true holiness.
+
+## 3:10 :: trapp
+10 And have put on the new man, which is renewed in knowledge after the image of him that created him:
+
+Ver. 10. After the image] If moral virtue could be beheld with mortal eyes, saith the philosopher, it would stir up wonderful loves of itself. How much more would the image of God in the hearts of his people! {See Trapp on "Ephesians 4:24"}
+
+Of him that created him] Adam and Eve were not then created simple and stupid, and without the use of reason; else they would not have been so deceived; as the Rabbis, and, after them, the Socinians have dreamed.
+
+## 3:10 :: wesley
+In knowledge - The knowledge of God, his will, his word.
 
 ## 3:11 :: calvin
 11. Where there is neither Jew. He has added this intentionally, that he may again draw away the Colossians from ceremonies. For the meaning of the statement is this, that Christian perfection does not stand in need of those outward observances, nay, that they are things that are altogether at variance with it. For under the distinction of circumcision and uncircumcision, of Jew and Greek, he includes, by synecdoche, all outward things. The terms that follow, barbarian, Scythian, bond, free, are added by way of amplification. Christ is all, and in all, that is, Christ alone holds, as they say, the prow and the stern — the beginning and the end. Farther, by Christ, he means the spiritual righteousness of Christ, which puts an end to ceremonies, as we have formerly seen. They are, therefore, superfluous in a state of true perfection, nay more, they ought to have no place, inasmuch as injustice would otherwise be done to Christ, as though it were necessary to call in those helps for making up his deficiencies.
@@ -1717,6 +4127,53 @@ Scythian--heretofore regarded as more barbarian than the barbarians. Though the 
 Christ is all--Christ absorbs in Himself all distinctions, being to all alike, everything that they need for justification, sanctification, and glorification (Co1 1:30; Co1 3:21-23; Gal 2:20).
 
 in all--who believe and are renewed, without distinction of person; the sole distinction now is, how much each draws from Christ. The unity of the divine life shared in by all believers, counterbalances all differences, even as great as that between the polished "Greek" and the rude "Scythian." Christianity imparts to the most uncivilized the only spring of sound, social and moral culture.
+
+## 3:11 :: poole
+He prevents the reasoning of those, who did not neglect regeneration, and place religion in more externals, showing that in the new man, or true sanctification, and real Christianity, there was sufficient to save us, in communion with Christ, without those external observances false teachers did stickle for as necessary.
+
+If there there is neither Greek nor Jew; God, in effectually calling persons into a state of regeneration, had no regard to those known distinctions then in the world, of those who were born of the Gentiles or the seed of Abraham, Mat 3:9; Joh 8:39 Rom 2:11; 10:12; Rom 11:7,11,12; See Poole on "Gal 3:28".
+
+Circumcision nor uncircumcision; he works upon those who are not circumcised, as well as on those who are circumcised, now Christ is come, Gal 5:6; 6:15, since which the posterity of Japheth, constituting the greater part of the Gentile church, do dwell in the tents of Shem, according to Noah’s prophecy, Gen 9:27, compared with Balaam’s, Num 24:24. Shem and Ham are not excluded, yet (a learned man observes) the faith of Christ from the ages of the apostles hath flourished most hitherto in Europe, and the parts of Asia where Japheth’s lot lay; and as of old some of the latter might, so we know of the former many of late have passed into America. Upon the apostle’s adding
+
+Barbarian, Scythian, without conjunction either compulative or disjunctive, some have inquired whether these two should be balanced in the like opposition with the former? And it may be said, there is no more necessity for such exactness here, than elsewhere in the like form of speech, Rom 8:39; 1Co 3:22; and the most think here is an increase of the oration, understanding by
+
+Scythian (which is now more strictly the Tartarian) the most barbarous of the Barbarians. Yet, because the Grecians sometime accounted the world, besides themselves, (who were polished with human learning and philosophy), Barbarians, if any think there ought to be an opposition between the Barbarian and Scythian, then by Barbarian (i.e. in the philosophers’ reckoning) may be understood the Jews; by Scythian, the Gentiles. So Jew, circumcision, Barbarian, as in a parallel, are opposed to Gentile, uncircumcision, Scythian. For Scythians being numerous, thereby some used to express the nations, ( as Symmachus translates Gen 14:9, Tidal king of the Scythians), and so reckon the whole world might be divided into the Jews and Scythians, no otherwise than into circumcised and uncircumcised.
+
+Bond nor free; as to acceptance with God in Christ, the distinctions of people were abolished with their observances and polities, because, some where they were more free, having milder laws; some where they were more servile, having more severe laws, which was an indifferent thing now as to their being in Christ, concerned to submit to certain honest laws, ordinances of magistrates, 1Pe 2:13, though not Judaic or judicial ones. In every condition, high or low, whether of service or freedom, Act 10:34,35; 1Co 7:20-22, whosoever hath put on the new man in Christ is accepted. Neither the eloquence of the philosopher nor the rudeness of him who is uncultivated, neither the liberty of the freeman nor the bondage of the slave, doth further or obstruct the work of the new creation.
+
+But Christ is all, and in all; but they that are truly interested in Christ, have really put him on, they are certainly privileged with that which answers all, they are indeed the blessed with faithful Abraham, whether they be of his seed according to the flesh, yea or no, Psa 32:2; Gal 3:7-9; having put on Christ, Rom 13:14, they are all complete in him, Col 2:10. He is all things to and in all those who are renewed, both meritoriously and efficaciously, 1Co 1:30; 15:10; Gal 2:20; being by fiath one with him who hath all, they have all, Eph 3:17, either for their present support or their eternal happiness, Act 4:12.
+
+## 3:11 :: barnes
+Where there is neither Greek nor Jew - See this fully explained in the notes at Gal 3:28. The meaning here is, that all are on a level; that there is no distinction of nation in the church; that all are to be regarded and treated as brethren, and that therefore no one should be false to another, or lie to another.
+
+Circumcision nor uncircumcision - No one is admitted into that blessed society because he is circumcised; no one is excluded because he is uncircumcised. That distinction is unknown, and all are on a level.
+
+Barbarian - No one is excluded because he is a barbarian, or because he lives among those who are uncivilized, and is unpolished in his manners; see the word “barbarian” explained in the notes at Rom 1:14.
+
+Scythian - This word does not occur elsewhere in the New Testament. The name Scythian is applied in ancient geography to the people who lived on the north and northeast of the Black and Caspian seas, a region stretchings indefinitely into the unknown countries of Asia. They occupied the lands now peopled by the Monguls and Tartars. The name was almost synonymous with barbarian, for they were regarded as a wild and savage race. The meaning here is, that even such a ferocious and uncivilized people were not excluded from the gospel, but they were as welcome as any other, and were entitled to the same privileges as others. No one was excluded because he belonged to the most rude and uncivilized portion of mankind.
+
+Bond nor free - See the notes at Gal 3:28.
+
+But Christ is all, and in all - The great thing that constitutes the uniqueness of the church is, that Christ is its Saviour, and that all are his friends and followers. Its members lay aside all other distinctions, and are known only as his friends. They are not known as Jews and Gentiles; as of this nation or that; as slaves or freemen, but they are known as Christians; distinguished from all the rest of mankind as the united friends of the Redeemer; compare the notes at Gal 3:28.
+
+## 3:11 :: clarke
+Verse 11. Where there is neither Greek nor Jew] In which new creation no inquiry is made what nation the persons belonged to, or from what ancestry they had sprung, whether in Judea or Greece.
+
+Circumcision nor uncircumcision] Nor is their peculiar form of religion of any consideration, whether circumcised like the Jews, or uncircumcised like the heathens.
+
+Barbarian, Scythtian] Nor whether of the more or less tractable of the nations of the world; for although knowledge, and the most refined and sublime knowledge, is the object to be attained, yet, under the teaching and influence of the blessed Spirit, the most dull and least informed are perfectly capable of comprehending this Divine science, and becoming wise unto salvation.
+
+Bond nor free] Nor does the particular state or circumstances in which a man may be found, either help him to or exclude him from the benefit of this religion; the slave having as good a title to salvation by grace as the freeman.
+
+But Christ is all, and in all.] All mankind are his creatures, all conditions are disposed and regulated by his providence, and all human beings are equally purchased by his blood. He alone is the source whence all have proceeded, and to him alone all must return. He is the Maker, Preserver, Saviour, and Judge of all men.
+
+## 3:11 :: trapp
+11 Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free: but Christ is all, and in all.
+
+Ver. 11. Christ is all, and in all] Not only in the hearts of men, but in all things else, εν πασι, in the neuter gender. This second Adam hath filled all things again; neither is there anything else required to justification and salvation.
+
+## 3:11 :: wesley
+Where - In which case, it matters not what a man is externally, whether Jew or gentile, circumcised, or uncircumcised, barbarian, void of all the advantages of education, yea, Scythian, of all barbarians most barbarous. But Christ is in all that are thus renewed, and is all things in them and to them.
 
 ## 3:12 :: calvin
 13. Put on therefore. As he has enumerated some parts of the old man, so he now also enumerates some parts of the new. “Then,” says he, “will it appear that ye are renewed by Christ, when ye are merciful and kind. For these are the effects and evidences of renovation.” Hence the exhortation depends on the second clause, and, accordingly, he keeps up the metaphor in the word rendered put on He mentions, first, bowels of mercy, by which expression he means an earnest affection, with yearnings, as it were, of the bowels: Secondly, he makes mention of kindness, (for in this manner I have chosen to render χρηστότητα,) by which we make ourselves amiable. To this he adds humility, because no one will be kind and gentle but the man who, laying aside haughtiness, and high mindedness, brings himself down to the exercise of modesty, claiming nothing for himself. Gentleness — the term which follows — has a wider acceptation than kindness, for that is chiefly in look and speech, while this is also in inward disposition. As, however, it frequently happens, that we come in contact with wicked and ungrateful men, there is need of patience, that it may cherish mildness in us. He at length explains what he meant by long-suffering — that we embrace each other indulgently, and forgive also where any offense has been given. As, however, it is a thing that is hard and difficult, he confirms this doctrine by the example of Christ, and teaches, that the same thing is required from us, that as we, who have so frequently and so grievously offended, have nevertheless been received into favor, we should manifest the same kindness towards our neighbors, by forgiving whatever offenses they have committed against us. Hence he says, if any one have a quarrel against another. By this he means, that even just occasions of quarrel, according to the views of men, ought not to be followed out. As the chosen of God. Elect I take here to mean, set apart. “God has chosen you to himself, has sanctified you, and received you into his love on this condition, that ye be merciful, etc. To no purpose does the man that has not these excellences boast that he is holy, and beloved of God; to no purpose does he reckon himself among the number of believers.” Colossians 3:14-17 14. And above all these things put on charity, which is the bond of perfectness. 14. Propter omnia haec caritatem, quae est vinculum perfectionis: 15. And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful. 15. Et pax Dei palmam obtineat in cordibus vestris, ad quam etiam estis vocati in uno corpore, et grati sitis. 16. Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord. 16. Sermo Christi inhabiter in vobis opulente in omni sapientia, docendo et commonefaciendo vos psalmis, hymnis, et canticis spiritualibus cum gratia, canentes in cordibus vestris Domino. 17. And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him. 17. Et quiquid feceritis sermone vel opere, omnia in nomine Domini Iesu, gratiae agentes Deo et Patri, per ipsum.
@@ -1758,6 +4215,47 @@ bowels of mercies--Some of the oldest manuscripts read singular, "mercy." Bowels
 
 humbleness of mind--True "lowliness of mind"; not the mock "humility" of the false teachers (Col 2:23; Eph 4:2, Eph 4:32).
 
+## 3:12 :: poole
+Put on therefore: as he had mentioned some particular vices of the old man they were to put off, Col 3:8, he doth here infer, that they might be complete in Christ, there be particular virtues and graces of the new man they are to put on, or, being new creatures, continually to exercise themselves in.
+
+As the elect of God, holy and beloved; chosen of God before all time, and effectually called in time from the rest of mankind; see Joh 15:16; Rom 8:29,30; Eph 1:4,5; 2Th 2:13; saints not only by obsignation, but renewed by the sanctifying Spirit, Col 1:2; 1Pe 1:2; beloved with a gratuitous and special love of complacency, Joh 14:21; Rom 1:7; 1Th 1:4.
+
+Bowels of mercies; he would have us put on, i.e. exercise, (being sanctified by the Spirit), mercy, not simply, but according to the Hebrew phrase, bowels of mercies, i.e. tendernesses of compassions, resenting the miseries of our brethren, as sharing with them in their sufferings, from our very heart: see Luk 6:36; Rom 12:15; Gal 6:2; Eph 4:32; 1Pe 3:8.
+
+Kindness; courtesy and goodness, Gal 5:22; endeavouring to succour one another in all offices of benignity, 2Co 6:6; 1Pe 5:14.
+
+Humbleness of mind; a sincere (not an affected) lowliness of spirit: See Poole on "Eph 4:2", See Poole on "Phi 2:3".
+
+Meekness; gentleness and mildness, receiving one another with an open heart and pleasant countenance: see Gal 5:13,23; 6:1; 1Th 2:7.
+
+Long-suffering; patience, bearing affronts and outrages, with other vexatious afflictions, without exasperation, abiding sedate after many wrongs offered, Col 1:11; Act 5:41; 2Ti 2:10; 4:2; 1Pe 4:16.
+
+## 3:12 :: barnes
+Put on, therefore, as the elect of God - The fact that you thus belong to one and the same church; that you have been redeemed by the sameblood, and chosen by the same grace, and that you are all brethren, should lead you to manifest a spirit of kindness, gentleness, and love.
+
+Bowels of mercies - Notes, Phi 2:1.
+
+Kindness ... - See the notes at Eph 4:32. The language here is a little different from what it is there, but the sentiment is the same.
+
+## 3:12 :: clarke
+Verse 12. Put on - as the elect of God] As the principal design of the apostle was to show that God had chosen the Gentiles, and called them to the same privileges as the Jews, and intended to make them as truly his people as the Jews ever were, he calls them the elect or chosen of God; and as the Jews, who were formerly the elect, were still beloved, and called to be holy, so he calls the Colossians beloved, and shows them that they are called with the same holy calling.
+
+Bowels of mercies, c.] Be merciful, not in act merely, but in spirit and affection. In all cases of this kind let your heart dictate to your hand be clothed with bowels of mercy-let your tenderest feelings come in contact with the miseries of the distressed as soon as ever they present themselves. Though I know that to put on, and to be clothed with, are figurative expressions, and mean to assume such and such characters and qualities; yet there may be a higher meaning here. The apostle would have them to feel the slightest touch of another's misery; and, as their clothes are put over their body, so their tenderest feeling should be always within the reach of the miserable. Let your feelings be at hand, and feel and commiserate as soon as touched. See Clarke on Eph 4:2. Instead of οικτιρμον mercies, in the plural, almost every MS. of importance, with many of the fathers, read οικτιρμου, bowels of mercy, in the singular. This various reading makes scarcely any alteration in the sense.
+
+## 3:12 :: trapp
+12 Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;
+
+Ver. 12. As the elect of God, holy and beloved] Therefore holy, because elect, and therefore beloved, because holy; as God’s name is holy, and therefore reverend, Psalms 111:9. God chose his for his love, and now loves them for his choice.
+
+Bowels of mercies] Draw out thy soul as well as thy sheaf to the hungry, Isaiah 58:10. Steep thy thoughts in the mercies of God, saith one, and they will dye thine, as the dye vat doth the cloth.
+
+Humbleness of mind] Even to be content to "be trampled upon," as the word signifieth; {a} or to be laid low as earth, as Paul, Philippians 4:12; to have a low mind in a high conversation, as Athanasius (υφηλου βιας ταπεινον φρονημα). Humility is the veil of a Christian, that maketh the bride look most lovely.
+
+{a} ταπεινος, quasi πατεινος, vel εδαφεινος.
+
+## 3:12 :: wesley
+All who are thus renewed are elected of God, holy, and therefore the more beloved of him. Holiness is the consequence of their election, and God's superior love, of their holiness.
+
 ## 3:13 :: gill
 Forbearing one another,.... Not only bearing one another's burdens, and with one another's weaknesses, but forbearing to render evil for evil, or railing for railing, or to seek revenge for affronts given, in whatsoever way, whether by words or deeds:
 
@@ -1775,6 +4273,53 @@ forgiving--as to past offenses.
 quarrel--rather as Greek, "cause of blame," "cause of complaint."
 
 Christ--who had so infinitely greater cause of complaint against us. The oldest manuscripts and Vulgate read "the Lord." English Version is supported by one very old manuscript and old versions. It seems to have crept in from Eph 4:32.
+
+## 3:13 :: poole
+Forbearing one another; clemency towards each other, not only in undergoing affronts, but a suspending to take advantage from the infirmities of others, so as not to irritate them to passion, or to take them tripping, so as to aggravate their failings, Pro 16:32; 1Co 4:12; Gal 6:2; Eph 4:2; 2Th 1:4.
+
+And forgiving one another, if any man have a quarrel against any; yea, and if one hath any just complaint against another, mutually passing it by amongst ourselves: we render forgiving one another, that which in the Greek is forgiving ourselves; and indeed he that doth see the need he hath of pardon himself, will pass by the fault of his brother, (so ourselves here is put for one another), Mar 10:26; Luk 23:12.
+
+Even as Christ forgave you, so also do ye; considering the exemplar cause here added as a motive to mutual forgiveness, viz. our Head the Lord Jesus Christ forgiving of us, who are bound to conform to him in forgiving others; See Poole on "Mat 6:14". See Poole on "Mat 18:32", See Poole on "Mat 18:33". See Poole on "Mar 11:25", See Poole on "Joh 13:14". See Poole on "Eph 4:32", See Poole on "1Pe 2:21", yea, the strong to indulge and gratify their weak brethren in smaller matters for their good, Rom 15:1-3.
+
+## 3:13 :: barnes
+Forbearing one another - Notes, Eph 4:2.
+
+And forgiving one another - Notes, Mat 6:12, Mat 6:14.
+
+If any man have a quarrel against any - Margin, “or complaint.” The word used here - μομφή momphē - occurs nowhere else in the New Testament. It means, “fault found, blame, censure;” and here denotes occasion of complaint. The idea is, that if another one has given us just occasion of complaint, we are to forgive him; that is, we are:
+
+(1)To harbor no malice against him;
+
+(2)We are to be ready to do him good as if he had not given us occasion of complaint;
+
+(3)We are to be willing to declare that we forgive him when be asks it; and,
+
+(4)We are always afterward to treat him as kindly as if he had not injured us - as God treats us when he forgives us; see the notes at Mat 18:21.
+
+Even as Christ forgave you, so also do ye - Learn here that Christ has power to forgive sin; compare the Mat 9:6 note; Act 5:31 note. Christ forgave us:
+
+(1)Freely - he did not hesitate or delay when we asked him;
+
+(2)Entirely - he pardoned all our offences;
+
+(3)Forever - he did it so as to remember our sins no more, and to treat us ever onward as if we had not sinned.
+
+So we should forgive an offending brother.
+
+## 3:13 :: clarke
+Verse 13. Forbearing one another] Avoid all occasions of irritating or provoking each other.
+
+Forgiving one another] If ye receive offence, be instantly ready to forgive on the first acknowledgment of the fault.
+
+Even as Christ forgave you] Who required no satisfaction, and sought for nothing in you but the broken, contrite heart, and freely forgave you as soon as you returned to Him. No man should for a moment harbour ill will in his heart to any; but the offended party is not called actually to forgive, till the offender, with sorrow, acknowledges his fault. He should be ready to forgive, and while he is so, he can neither feel hatred nor malice towards the offender; but, as Christ does not forgive us till with penitent hearts we return unto him, acknowledging our offences, so those who have trespassed against their neighbour are not to expect any act of forgiveness from the person they have injured, till they acknowledge the offence. Forgive, says the apostle, καθως και ο χριστος even as Christ forgave you-show the same disposition and the same readiness to forgive your offending brethren, as Christ showed towards you.
+
+## 3:13 :: trapp
+13 Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.
+
+Ver. 13. If a man have a quarrel] Occasions will be given, and offences will happen. Now it is the glory of a man to pass over a transgression, Proverbs 19:11; see 1 Samuel 10:27; and to forgive where there is just cause of complaint. If no quarrel, no thank.
+
+## 3:13 :: wesley
+Forbearing one another - If anything is now wrong. And forgiving one another - What is past.
 
 ## 3:14 :: calvin
 14. On account of all these things. The rendering that has been given by others, “super omnia haec,” (above all these things,) instead of insuper, (over and above,) is, in my opinion, meagre. It would be more suitable to render it, Before all these things. I have chosen, however, the more ordinary signification of the word ἐπί. For as all the things that he has hitherto enumerated flow from love, he now on good grounds exhorts the Colossians to cherish love among themselves, for the sake of these things — that they may be merciful, gentle, ready to forgive, as though he had said, that they would be such only in the event of their having love. For where love is wanting, all these things are sought for in vain. That he may commend it the more, he calls it the bond of perfection, meaning by this, that the troop of all the virtues is comprehended under it. For this truly is the rule of our whole life, and of all our actions, so that everything that is not regulated according to it is faulty, whatever attractiveness it may otherwise possess. This is the reason why it is called here the bond of perfection; because there is nothing in our life that is well regulated if it be not directed towards it, but everything that we attempt is mere waste. The Papists, however, act a ridiculous part in abusing this declaration, with the view of maintaining justification by works. “Love,” say they, “is the bond of perfection: now perfection is righteousness; therefore we are justified by love.” The answer is twofold; for Paul here is not reasoning as to the manner in which men are made perfect in the sight of God, but as to the manner in which they may live perfectly among themselves. For the genuine exposition of the passage is this — that other things will be in a desirable state as to our life, if love be exercised among us. When, however, we grant that love is righteousness, they groundlessly and childishly take occasion from this to maintain, that we are justified by love, for where will perfect love be found? We, however, do not say that men are justified by faith alone, on the ground that the observance of the law is not righteousness, but rather on this ground, that as we are all transgressors of the law, we are, in consequence of our being destitute of any righteousness of our own, constrained to borrow righteousness from Christ. There remains nothing, therefore, but the righteousness of faith, because perfect love is nowhere to be found.
@@ -1798,6 +4343,43 @@ above--rather "over," as in Eph 6:16. Charity, which is the crowning grace, cove
 which is--that is, "for it is"; literally, "which thing is."
 
 bond of perfectness--an upper garment which completes and keeps together the rest, which, without it, would be loose and disconnected. Seeming graces, where love is wanting, are mere hypocrisy. Justification by faith is assumed as already having taken place in those whom Paul addresses, Col 3:12, "elect of God, holy . . . beloved," and Col 2:12; so that there is no plea here for Rome's view of justification by works. Love and its works "perfect," that is, manifest the full maturity of faith developed (Mat 5:44, Mat 5:48). Love . . . be ye perfect, &c. (Jam 2:21-22; Jo1 2:5). "If we love one another, God's love is perfected in us" (Rom 13:8; Co1 13:1-13; Ti1 1:5; Jo1 4:12). As to "bond," compare Col 2:2, "knit together in love" (Eph 4:3), "keep the unity of the Spirit in the bond of peace."
+
+## 3:14 :: poole
+And above all these things put on charity: that which we render above, as surpassing all, some read upon, or over, and some, for all these things, viz. the graces he exhorted them to be clothed with. Both agree, that mutual Christian love or charity is the chiefest garment the new man can put on, being the livery of Christ’s disciples, Joh 13:35. But in prosecuting the allegory under the former notion, there is some danger of being over fine; and therefore it may be very pertinent to understand the putting on or exercising of charity, for the performance of the other graces and exercises, this being that which sets them on work with reference to their several objects, engaging to sincerity in their actings, without which the motions of the new man are no way acceptable; this links them together, and so is in a sort, as the apostle says elsewhere, a fulfilling of the whole law, Rom 13:8,9; Ga 5:14, with Mat 22:39,40; being the subjects of this hearty and regular affection of love to God and our neighbour, are inclined by it to do good continually, and to avoid the injuring of another in any respect. Not that there is any fulfilling of the law perfectly in this state, as the papists argue impertinently from what follows of charity, that it is
+
+the bond of perfectness, or, by an hypallage or Hebraism, the most perfect bond, therefore we are justified by it, and so by the works of the law before God. For:
+
+1. Love, or charity, itself is not perfect, and so the very best of the new creatures who have put it on, however they may be perfect with a perfection of integrity or parts, yet not with a perfection of maturity or degrees, absolutely, while in this life; See Poole on "Ecc 7:20". See Poole on "Rom 7:18", See Poole on "Rom 7:19". See Poole on "Gal 5:17". See Poole on "Phi 3:12", See Poole on "Phi 3:15". See Poole on "Jam 3:2", &c.
+
+2. Upon supposition that charity in a new creature doth in some sort perfectly fulfil the law, from the time he is endowed with it of God’s grace, and a man hath put it on; he could not by it be justified from the breach of God’s law before, he being a transgressor of it in time past, 1Jo 1:8,10.
+
+3. That perfection of which charity here is said to be the bond, doth most likely respect the integrity and unity of the members of the church, holding the Head, being knit together in one body;
+
+See Poole on "Col 2:2", See Poole on "Col 2:19". See Poole on "Eph 4:16": the Greek word we translate bond here, noting such a collection and colligation of parts whereof a body is composed; and in one Greek copy it is found written, the bond of unity. As a prevailing love to God, and to those who bear his image, for his sake, doth bind up the other graces in every regenerate soul, so it doth the true members of the body of Christ one to another, being the best means for the perfecting of them under Christ their Head, who hath upon that account expressly required mutual love amongst his followers, Joh 15:12; 1Jo 3:23; 4:21; and the cogent reason hereof is, (as above in Joh 4:10,11), God’s loving of us; and then indeed, when we entirely love God and his children, we show our love to be the bond of perfectness in returning love to him and his; when by this reciprocal affection both ends of the band of love do meet and are knit together, we become one with God, and in him, through Christ, as one soul amongst ourselves, walking in love according to his commandment, Act 4:32; Eph 5:2; 1Th 4:9.
+
+## 3:14 :: barnes
+And above all these things - Over, or upon all these things; compare the notes at Eph 6:16.
+
+Charity - Love. Notes, 1Co 13:1.
+
+Which is the bond of perfectness - The bond of all perfection; the thing which will unite all other things, and make them complete; compare the parallel place in Eph 4:3. The idea seems to be that love will bind all the other graces fast together, and render the whole system complete. Without love, though there might be other graces and virtues, there would be a want of harmony and compactness in our Christian graces, and this was necessary to unite and complete the whole. There is great beauty in the expression, and it contains most important truth. If it were possible to conceive that the other graces could exist among a Christian people, yet there would be a sad incompleteness, a painful want of harmony and union, if love were not the reigning principle. Nor faith, nor zeal, nor prophecy, nor the power of speaking with the tongue of angels, would answer the purpose. See this sentiment expressed in 1Co 13:1-13, and the effect of love more fully explained in the notes at that chapter.
+
+## 3:14 :: clarke
+Verse 14. And above all these things] επι πασι δε τουτοις. Upon all, over all; as the outer garment envelopes all the clothing, so let charity or love invest and encompass all the rest. Even bowels of mercy are to be set in motion by love; from love they derive all their feeling, and all their power and promptitude to action. Let this, therefore, be as the upper garment; the surtout that invests the whole man.
+
+Which is the bond of perfectness.] Love to God and man is not only to cover all, but also to unite and consolidate the whole. It is therefore represented here under the notion of a girdle, by which all the rest of the clothing is bound close about the body. To love God with all the heart, soul, mind, and strength, and one's neighbour as one's self, is the perfection which the new covenant requires, and which the grace and Spirit of Christ work in every sincerely obedient, humble believer; and that very love, which is the fulfilling of the law and the perfection itself which the Gospel requires, is also the bond of that perfection. It is by love to God and man that love is to be preserved. Love begets love; and the more a man loves God and his neighbour, the more he is enabled to do so. Love, while properly exercised, is ever increasing and reproducing itself.
+
+Instead of τελειοτητος, perfection, several reputable MSS., with the Itala, read ενοτητος, unity; but the former is doubtless the genuine reading.
+
+## 3:14 :: trapp
+14 And above all these things put on charity, which is the bond of perfectness.
+
+Ver. 14. Above all these] "Put on love," as the upper garment, the "parti-coloured coat," whereby all God’s children are known (as Joseph, and Tamar, David’s daughter, were), the cognizance of every true Christian, John 13:35. {See Trapp on "John 13:35"}
+
+The bond of perfectness] Or the couple, the juncture, the tie, συνδεσμος. As the curtains of the tabernacle were joined by loops, so are all true Christians by love.
+
+## 3:14 :: wesley
+The love of God contains the whole of Christian perfection, and connects all the parts of it together.
 
 ## 3:15 :: calvin
 15. And the peace of God. He gives the name of the peace of God to that which God has established among us, as will appear from what follows. He would have it reign in our hearts. He employs, however, a very appropriate metaphor; for as among wrestlers, he who has vanquished all the others carries off the palm, so he would have the peace of God be superior to all carnal affections, which often hurry us on to contentions, disagreements, quarrels, secret grudges. He accordingly prohibits us from giving loose reins to corrupt affections of this kind. As, however it is difficult to restrain them, he points out also the remedy, that the peace of God may carry the victory, because it must be a bridle, by which carnal affections may be restrained. Hence he says, in our hearts; because we constantly feel there great conflicts, while the flesh lusteth against the Spirit. (Galatians 5:17.) The clause, to which ye are called, intimates what manner of peace this is — that unity which Christ has consecrated among us under his own direction. For God has reconciled us to himself in Christ, (2 Corinthians 5:18,) with this view, that we may live in entire harmony among ourselves. He adds, in one body, meaning by this, that we cannot be in a state of agreement with God otherwise than by being united among ourselves as members of one body. When he bids us be thankful, I do not take this as referring so much to the remembrance of favors, as to sweetness of manners. Hence, with the view of removing ambiguity, I prefer to render it, “Be amiable.” At the same time I acknowledge that, if gratitude takes possession of our minds, we shall without fail be inclined to cherish mutual affection among ourselves.
@@ -1839,6 +4421,43 @@ in one body-- (Eph 4:4). The unity of the body is a strong argument for "peace" 
 
 be ye thankful--for your "calling." Not to have "peace ruling in your hearts" would be inconsistent with the "calling in one body," and would be practical unthankfulness to God who called us (Eph 5:4, Eph 5:19-20).
 
+## 3:15 :: poole
+And let the peace of God; he doth not say the peace of the world, but the peace of God, or, as some copies, the peace of Christ; be sure, without the mediation of Christ we can have no peace with God; he alone hath made peace, Col 1:20, with Col 2:14; he is our peace, making it with God and amongst ourselves, to whom he hath preached it, Act 10:36; Eph 2:14-17, and whom he hath brought into the bond of it, Eph 4:3; the Lord of peace himself, who always gives it where it is enjoyed, Joh 14:27; 2Th 3:16. It is then the peace of God through Christ; see Phi 4:7,9; by faith in whom we have peace in our own hearts with God, Isa 32:17; Rom 5:1, and Rom 14:17, and with one another, Joh 17:21; Rom 15:6,7,13. That the members of Christ may live in this peace, 2Co 13:11, the apostle here enjoins, as we render the word, let it rule in your hearts: the Greek word (both simple here, and compound, Col 2:18) is no where else to be found in the New Testament but in this Epistle, and it may signify either to arbitrate, or to mediate: our translation and the generality of interpreters take it in the former notion, for to arbitrate, or to rule, govern, sway, or moderate by way of arbitration, as he who sat judge, or umpire, to adjudge the reward in the agonistics. So the import of the apostle’s injunction is, let it regulate, govern, superintend, or give law to the rest of the affections of the new man; let it be mistress and governess of all your motions, to keep them in due respect, and withhold them from attempting any thing disorderly, and to oversway disinclinations to the Divine pleasure or the good order of Christian community. The Arabic version is, let it be as the centre. Yet one learned man, conceiving the apostle doth here, as before, Col 2:18, glance upon the false apostles, (who would insinuate the mediation or intercession of angels), thinks because the word signifies also to mediate, intercede, or interpose, the apostle’s meaning may be, let the peace of God be to you instead of all conceited angelical mediators or intercessors, which would derogate from him that made peace, Col 1:20, nailing what hindered to his cross, Col 2:14; let that preponderate with you in your hearts to overbalance any thing that can be suggested to the contrary.
+
+To the which also ye are called in one body; considering the Divine vocation, or the call of God, Rom 12:18; 1Co 7:15, and the condition or unity of the body into which ye are called under Christ your Head, 1Co 10:16; 12:12,13,25,26; Eph 4:4. He adds,
+
+and be ye thankful; be ye gracious, or amiable, of an obliging temper (as some render the word, passively); or rather, as we take it, actively, be ye thankful, i.e. to God and Christ, and Christians; be mindful of the benefits ye have received, giving thanks to God always for all things, Eph 5:20, and behaving yourselves as becomes the gospel.
+
+## 3:15 :: barnes
+And let the peace of God - The peace which God gives; Notes, Phi 4:7.
+
+Rule in your hearts - Preside in your hearts; sit as umpire there (Doddridge); govern and control you. The word rendered here “rule” - βραβεύετω brabeuetō - is commonly used in reference to the Olympic and other games. It means, to be a director, or arbiter of the public games; to preside over them and preserve order, and to distribute the prizes to the victors. The meaning here is, that the peace which God gives to the soul is to be to us what the brabeutes, or governor at the games was to those who contended there. It is to preside over and govern the mind; to preserve every thing in its place; and to save it from tumult, disorder, and irregularity. The thought is a very beautiful one. The soul is liable to the agitations of passion and excitement - like an assembled multitude of men. It needs something to preside over it, and keep its various faculties in place and order; and nothing is so well fitted to do this as the calm peace which religion gives, a deep sense of the presence of God, the desire and the evidence of his friendship, the hope of his favor, and the belief that he has forgiven all our sins. The “peace of God” will thus calm down every agitated element of the soul; subdue the tumult of passion, and preserve the mind in healthful action and order - as a ruler sways and controls the passions of assembled multitudes of people.
+
+To the which ye are also called - To which peace.
+
+In one body - To be one body; or to be united as one; notes, Eph 4:4-6.
+
+And be ye thankful - For all mercies, and especially for your privileges and hopes as Christians. A spirit of thankfulness, also, would tend much to promote harmony and peace. An ungrateful people is commonly a tumultuous, agitated, restless, and dissatisfied people. Nothing better tends to promote peace and order than gratitude to God for his mercies.
+
+## 3:15 :: clarke
+Verse 15. And let the peace of God] Instead of θεου, God, ξριστου, Christ, is the reading of ABC*D*FG, several others, both the Syriac, the Arabic of Erpen, Coptic, AEthopic, Armenian, Vulgate, and Itala, with several of the fathers; on this evidence Griesbach has inserted it in the text.
+
+Rule in your hearts] βραβευετω. Let the peace of Christ judge, decide, and govern in your hearts, as the brabeus, or judge, does in the Olympic contests. No heart is right with God where the peace of Christ does not rule; and the continual prevalence of the peace of Christ is the decisive proof that the heart is right with God. When a man loses his peace, it is an awful proof that he has lost something else; that he has given way to evil, and grieved the Spirit of God. While peace rules, all is safe.
+
+In one body] Ye cannot have peace with God, in yourselves, nor among each other, unless ye continue in unity; and, as one body, continue in connection and dependence on him who is your only head: to this ye are called; it is a glorious state of salvation, and ye should be for ever thankful that ye are thus privileged.
+
+## 3:15 :: trapp
+15 And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.
+
+Ver. 15. And let the peace of God rule] βραβευετω, it certaminis moderator: let it rule after the manner of a moderator or an umpire. Let it oversee and overrule in all your personal discords. Or (as others sense it) let it carry away the prize, or distribute the garlands.
+
+And be ye thankful] sc. To those that are courteous and beneficial to you. 2 Ingratum dixeris, omnia dixeris. Lycurgus would make no law against unthankfulness, because he could not think there could be any such evil committed. If there be any sin in the world against the Holy Ghost, said Queen Elizabeth in a letter to Henry IV of France, it is ingratitude. This saith one, is a monster in nature, a solecism in good manners, a paradox in divinity, a parching wind to dam up the fountain of divine and human favours. (Camden.) Ventus urens et exsiccans.
+
+{a} Arbor honoretur cuius nos umbra tuetur.
+
+## 3:15 :: wesley
+And then the peace of God shall rule in your hearts - Shall sway every temper, affection, thought, as the reward (so the Greek word implies) of your preceding love and obedience.
+
 ## 3:16 :: calvin
 16. Let the word of Christ dwell. He would have the doctrine of the gospel be familiarly known by them. Hence we may infer by what spirit those are actuated in the present day, who cruelly interdict the Christian people from making use of it, and furiously vociferate, that no pestilence is more to be dreaded, than that the reading of the Scriptures should be thrown open to the common people. For, unquestionably, Paul here addresses men and women of all ranks; nor would he simply have them take a slight taste merely of the word of Christ, but exhorts that it should dwell in them; that is, that it should have a settled abode, and that largely, that they may make it their aim to advance and increase more and more every day. As, however, the desire of learning is extravagant on the part of many, while they pervert the word of the Lord for their own ambition, or for vain curiosity, or in some way corrupt it, he on this account adds, in all wisdom — that, being instructed by it, we may be wise as we ought to be. Farther, he gives a short definition of this wisdom — that the Colossians teach one another Teaching is taken here to mean profitable instruction, which tends to edification, as in Romans 12:7 — He that teacheth, on teaching; also in Timothy — “All Scripture is profitable for teaching.” (2 Timothy 3:16.) This is the true use of Christ’s word. As, however, doctrine is sometimes in itself cold, and, as one says, when it is simply shewn what is right, virtue is praised and left to starve, he adds at the same time admonition, which is, as it were, a confirmation of doctrine and incitement to it. Nor does he mean that the word of Christ ought to be of benefit merely to individuals, that they may teach themselves, but he requires mutual teaching and admonition. Psalms, hymns. He does not restrict the word of Christ to these particular departments, but rather intimates that all our communications should be adapted to edification, that even those which tend to hilarity may have no empty savor. “Leave to unbelievers that foolish delight which they take from ludicrous and frivolous jests and witticisms; and let your communications, not merely those that are grave, but those also that are joyful and exhilarating, contain something profitable. In place of their obscene, or at least barely modest and decent, songs, it becomes you to make use of hymns and songs that sound forth God’s praise.” Farther, under these three terms he includes all kinds of songs. They are commonly distinguished in this way — that a psalm is that, in the singing of which some musical instrument besides the tongue is made use of: a hymn is properly a song of praise, whether it be sung simply with the voice or otherwise; while an ode contains not merely praises, but exhortations and other matters. He would have the songs of Christians, however, to be spiritual, not made up of frivolities and worthless trifles. For this has a connection with his argument. The clause, in grace, Chrysostom explains in different ways. I, however, take it simply, as also afterwards, in Colossians 4:6, where he says, “Let your speech be seasoned with salt, in grace,” that is, by way of a dexterity that may be agreeable, and may please the hearers by its profitableness, so that it may be opposed to buffoonery and similar trifles. Singing in your hearts. This relates to disposition; for as we ought to stir up others, so we ought also to sing from the heart, that there may not be merely an external sound with the mouth.
 
@@ -1870,6 +4489,43 @@ with grace--Greek, "IN grace," the element in which your singing is to be: "the 
 
 to the Lord--The oldest manuscripts read, "to God."
 
+## 3:16 :: poole
+Let the word of Christ dwell in you richly in all wisdom: one learned man conceives Paul to have written this first clause of the verse as in a parenthesis, joining in the sense what next follows to be ye thankful in the foregoing verse; another would have the parenthesis to begin from Col 3:14. The thing here exhorted to, is the plentiful inhabitation of the doctrine of the Bible, more especially of the gospel, that it may take up its residence and abode in our souls, which comes from the spiritual incorporation or mixing of it with faith, Heb 4:2; without which it may enter in as a stranger, but will not abide; it may cast a ray, or shine, but is not comprehended and doth not enlighten, Joh 1:5; 2Co 4:4; it may afford some present delight, Mar 6:20, but not lasting. The apostle would have the word to be diligently searched, heartily received, and carefully observed; a child may have it in his memory, that hath it not in his heart: this indwelling of the word imports a regarding, as well as a remembering of it, Psa 1:2; Joh 5:39; 20:31; Act 17:11; 2Ti 3:15-17. If all the saints at Colosse were concerned in this exhortation, the papists oppose the Spirit of God in excluding (those they call) the laity from familiarity with the Scriptures in their mother tongue, being that all Christians are; here indispensably obliged to instruct and warn themselves, (according to the original word), as well as each other mutually, see Eph 5:19. Then the use of the word, and the manner of expressing their thankfulness to God amongst themselves, is in singing to his praise
+
+psalms, and hymns and spiritual songs. He doth not say, teaching and admonishing from these, (as elsewhere, Act 8:35; 28:23), but in them; implying it is a peculiar ordinance of Christ for Christians to be exercised in holy singing, as Jam 5:13, with an audible voice musically, Psa 95:1,2; 100:1,2; Ac 16:25, as foretold, Isa 52:8, with Rom 10:14. Some would distinguish the three words the apostle here useth from the manner of singing, as well as the matter sung; others, from the Hebrew usage of words expressed by the seventy, in the book of Psalms; yet, whoever consults the titles of the Psalms and other places of the Old Testament, they shall find the words used sometimes promiscuously; compare Jdg 5:3; 1Ch 16:8,9; 2Ch 7:6; 23:13; 2Ch 29:30; Psa 39:3; 45:1; 47:1; 48:1; 65:1; 105:1,2; Isa 12:2,4; 42:10; or conjunctly to the same matter, Psa 30:1-12; 48:1-14; 65:1-13; 66:1-20; Psa 75:1-10; 83:1-18; 87:1-7, titles. Hereupon others stand not open any critical distinction of the three words, yet are inclined here to take psalms by way of eminency, Luk 24:44; or more generally, as the genus, noting any holy metre, whether composed by the prophets of old, or others since, assisted by the Spirit extraordinarily or ordinarily, Luk 24:44; Act 16:25; 1Co 14:15,26; Jas 5:13. Here for clearness’ sake two modes of the psalms, viz. hymns, whereby we celebrate the excellencies of God and his benefits to man, Psa 113:1-9; Mat 26:30; and odes or songs, which word, though ordinarily in its nature and use it be more general, yet here synecdochically, in regard of the circumstances of the conjoined words, it may contain the rest of spiritual songs, of a more ample, artificial, and elaborate composure, besides hymns, Rev 14:2,3; 15:2,3; which may be called spiritual or holy songs from the efficient matter, or end, viz. that they proceed from the Holy Spirit, or in argument may agree and serve thereto; being convenient they be so called from the argument, as opposed to carnal, sensual, and worldly ditties.
+
+Singing with grace in your hearts; and then that this holy singing be not only harmonious and tunable to the ear, but acceptable to God, it is requisite it do proceed from a gracious spirit, or grace wrought in the heart by the Holy Spirit, and the inhabitation of the word, Isa 29:13; Mat 15:8.
+
+To the Lord; to the honour of God through Christ our Lord, Luk 1:46,47; Joh 5:23; 1Pe 4:11.
+
+## 3:16 :: barnes
+Let the word of Christ - The doctrine of Christ.
+
+Dwell in you richly in all wisdom - Abundantly, producing the spirit of true wisdom. That doctrine is adapted to make you wise. The meaning is, that they were to lay up the doctrines of the gospel in their hearts, to meditate upon them; to allow them to be their guide, and to endearor wisely to improve them to the best purpose.
+
+Teaching and admonishing ... - See this explained in the notes at Eph 5:19-20. The only additional thought here is, that their psalms and hymns were to be regarded as a method of “teaching” and “admonishing;” that is, they were to be imbued with truth, and to be such as to elevate the mind, and withdraw it from error and sin. Dr. Johnson once said, that if he were allowed to make the ballads of a nation, he cared not who made the laws. It is true in a more important sense that he who is permitted to make the hymns of a church, need care little who preaches, or who makes the creed. He will more effectually mould the sentiments of a church than they who preach or make creeds and confessions. Hence, it is indispensable, in order to the preservation of the truth, that the sacred songs of a church should be imbued with sound evangelical sentiment.
+
+## 3:16 :: clarke
+Verse 16. Let the word of Christ dwell in you richly] I believe the apostle means that the Colossians should be well instructed in the doctrine of Christ; that it should be their constant study; that it should be frequently preached, explained, and enforced among them; and that all the wisdom comprised in it should be well understood. Thus the doctrine of God would dwell richly, that is, abundantly, among them. But there appears to be here an allusion to the Shechinah, or symbol of the Divine presence, which dwelt in the tabernacle and first temple; and to an opinion common among the Jews, which is thus expressed in Melchita, fol. 38, 4: כל מקום שהתורה שם שבינה שם עמה; In whatever place the LAW is, there the SHECHINAH is present with it. Nor is this a vain supposition; wherever God's word is seriously read, heard, or preached, there is God himself; and in that Church or religious society where the truth of God is proclaimed and conscientiously believed, there is the constant dwelling of God. Through bad pointing this verse is not very intelligible; the several members of it should be distinguished thus: Let the doctrine of Christ dwell richly among you; teaching and admonishing each other in all wisdom; singing with grace in your hearts unto the Lord, in psalms, hymns, and spiritual songs. This arrangement the original will not only bear, but it absolutely requires it, and is not sense without it. See Clarke on Eph 5:19.
+
+The singing which is here recommended is widely different from what is commonly used in most Christian congregations; a congeries of unmeaning sounds, associated to bundles of nonsensical, and often ridiculous, repetitions, which at once both deprave and disgrace the Church of Christ. Melody, which is allowed to be the most proper for devotional music, is now sacrificed to an exuberant harmony, which requires, not only many different kinds of voices, but different musical instruments to support it. And by these preposterous means the simplicity of the Christian worship is destroyed, and all edification totally prevented. And this kind of singing is amply proved to be very injurious to the personal piety of those employed in it; even of those who enter with a considerable share of humility and Christian meekness, how few continue to sing with GRACE in their hearts unto the Lord?
+
+## 3:16 :: trapp
+16 Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord.
+
+Ver. 16. Dwell in you richly] ενοικειτω πλουσιως, indwell in you, as an ingrafted word, incorporated into your souls; so concocted and digested by you, as that you turn it in succum et sanguinem, into a part of yourselves. This is your riches; and thus David reckons of his wealth Psalms 119:32.
+
+Teaching and admonishing one another] It is rightly observed by a late reverend writer, {a} that although we know that which we ask of others as well as they do, yet good speeches will draw us to know it better, by giving occasion to speak more of it, wherewith the Spirit works more effectually, and imprints it deeper, so that it shall be a more rooted knowledge than before. For that doth good that is graciously known; and that is graciously known that the Spirit, seals upon our souls.
+
+In psalms and hymns] Papists forbid people to sing psalms, and permit only choristers to sing, lest the music should be marred. (Binnius.) But the apostle biddeth every saint to sing. And Nicephorus writeth that the Christians of his time, even as they travelled and journeyed, were wont to sing psalms. Tatianus also saith, That every age and order among the Christians were Christian philosophers, yea, that the very virgins and maids, as they sat at their work in wool, were wont to speak of God’s word. {Hist. Eccl. iii. 37}
+
+With grace in your heart] This is the best tune to any Psalm.
+
+{a} Dr Sibbs on Cant. v.
+
+## 3:16 :: wesley
+Let the word of Christ - So the apostle calls the whole scripture, and thereby asserts the divinity of his Master. Dwell - Not make a short stay, or an occasional visit, but take up its stated residence. Richly - In the largest measure, and with the greatest efficacy; so as to fill and govern the whole soul.
+
 ## 3:17 :: calvin
 17. And whatsoever ye do. We have already explained these things, and what goes before, in the Epistle to the Ephesians, where the same things are said almost word for word. As he had already begun to discourse in reference to different parts of the Christian life, and had simply touched upon a few precepts, it would have been too tedious a thing to follow out the rest one by one, he therefore concludes in a summary way, that life must be regulated in such a manner, that whatever we say or do may be wholly governed by the authority of Christ, and may have an eye to his glory as the mark. For we shall fitly comprehend under this term the two following things — that all our aims may set out with invocation of Christ, and may be subservient to his glory. From invocation follows the act of blessing God, which supplies us with matter of thanksgiving. It is also to be observed, that he teaches that we must give thanks to the Father through Christ, as we obtain through him every good thing that God confers upon us. Colossians 3:18-25 18. Wives, submit yourselves unto your own husbands, as it is fit in the Lord. 18. Mulieres, subditae estote propriis maritis, quemadmodum decet in Domino. 19. Husbands, love your wives, and be not bitter against them. 19. Viri, diligite uxores, et ne amari sitis adversus illas. 20. Children, obey your parents in all things: for this is well pleasing unto the Lord. 20. Filii, obedite parentibus vestris per omnia: hoc enim placet Domino. 21. Fathers, provoke not your children to anger, lest they be discouraged. 21. Patres, ne provocetis liberos vestros, ne deiiciantur animis. 22. Servants, obey in all things your masters according to the flesh; not with eyeservice, as menpleasers; but in singleness of heart, fearing God: 22. Servi, obedite per omnia iis, qui secundum carnem sunt domini: non exhibitis ad oculum obsequiis, tanquam hominibus placere studentes, sed in simplicitate cordis, ut qui timeatis Deum. 23. And whatsoever ye do, do it heartily, as to the Lord, and not unto men; 23. Et quicquid feceritis, ex animo facite, tanquam Domino, et non hominibus: 24. Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ. 24. Scientes quod a Domino recipietis mercedem hereditatis, nam Domino Christo servitis. 25. But he that doeth wrong shall receive for the wrong which he hath done: and there is no respect of persons. 25. Qui autem iniuste egerit, mercedem reportabit suae iniquitatis: et non est personarum acceptio. (Deuteronomy 10:17.)
 
@@ -1894,6 +4550,45 @@ in the name of the Lord Jesus--as disciples called by His name as His, seeking H
 God and the Father--The oldest manuscripts omit "and," which seems to have crept in from Eph 5:20.
 
 by him--Greek, "through Him" as the channel of His grace to us, and of our thanksgiving to Him (Joh 14:6, end).
+
+## 3:17 :: poole
+And whatsoever ye do: here the apostle give a universal direction how in every capacity, both personal and relative, in every motion, a Christian may do all so as to find acceptance with God.
+
+In word or deed; and that is in his expressions and actings, viz. comprehending his internal as well as external operations; his reasonings and resolutions within, as well as his motions without; the thoughts of his heart, as well as the words of his tongue and the works of his hand; to take (care as much as possible that all be
+
+in the name of the Lord Jesus: elsewhere writing the same thing, the apostle adds Christ, Eph 5:20. Plato could say: Not only every word, but every thought, should take its beginning from God; but he understood nothing of the Mediator, of the love of him and the Father: but Christians know, as there is salvation in no other name, Act 4:12, so there is no acceptance of their persons and performances in any other name than in his in whom they believe, Phi 2:10; Heb 10:19,20; 1Jo 5:13; and therefore in all their desires they are to respect him, Joh 14:13,14; 15:3,16; 16:23,26; looking for his authority and warrant, Mat 18:18-20; Mar 11:9; 1Jo 5:14; following his example, Mat 11:29; 16:24; Joh 13:15; 1Pe 2:21-24; 1Jo 2:6; in all they set about, desiring strength from him, Psa 71:17; Act 4:7,10; 1Co 15:10; Phi 4:13; 2Ti 2:1; living by faith upon him, Gal 2:20; Heb 10:38; 2Pe 1:2,3; waiting upon him, worshipping and serving of him, according to his prescription, Mic 4:5; Mat 28:19,20; Ac 2:42,43; 2Ti 2:19; for his sake, Mat 19:29; 24:9; Act 9:16; Rev 2:3,13; 3:8; to his honour and glory, Psa 31:3; 1Co 10:31; Rev 4:9,11; 5:12,13; 11:13. Endeavouring to render hearty thanks unto God and the Father, i.e. to God the Father: the Syriac and Arabic do omit the conjunction copulative; however, it is to be understood expositively of God the Father of Christ, and our Father, who doth embrace us as his children.
+
+By him; by or through Christ, Eph 5:20; Heb 13:15, the only Mediator.
+
+## 3:17 :: barnes
+And whatsoever ye do in word or deed - Whatever ye say or do - whether relating to temporal affairs or to religion. The command here extends to all that we do.
+
+Do all in the name of the Lord Jesus - Do it all because he requires and commands it, and with a desire to honor him. His authority should be the warrant; his glory the aim of all our actions and words. See the general sentiment here expressed, fully illustrated in the notes at 1Co 10:31.
+
+Giving thanks to God and the Father by him - Through him; or in his name. All our actions are to be accompanied with thanksgiving; Notes, Phi 4:6. We are to engage in every duty, not only in the name of Christ, but with thankfulness for strength and reason; for the privilege of acting so that we may honor him; and with a grateful remembrance of the mercy of God that gave us such a Saviour to be an example and guide. He is most likely to do his duty well who goes to it with a heart overflowing with gratitude to God for his mercies, and he who is likely to perform his duties with the most cheerful fidelity, is he who has the deepest sense of the divine goodness in providing a Saviour for his lost and ruined soul; see the notes at 2Co 5:14-15.
+
+## 3:17 :: clarke
+Verse 17. Whatsoever ye do in word or deed] Let your words be right, and your actions upright.
+
+Do all in the name of the Lord Jesus] Begin with him, and end with him; invoke his name, and pray for his direction and support, in all that ye do; and thus every work will be crowned with all requisite success. Doing every thing in the name of God, and referring every thing to his glory, is as rational as it is pious. Could it be ever supposed that any person would begin a bad work in God's name? However, it is so. No people in the universe more strictly adhere to the letter of this advice than the Mohammedans; for they never undertake a work, eat meat, nor write a book, without prefacing all with:-
+
+[Arabic]
+
+Bismillahi, Arrahmani, Arraheemi;
+
+"In the name of the most merciful and compassionate God."
+
+Not only books of devotion, but books on all arts and sciences, books of tales and romances, books of poetry, and those on the elements of reading, c., begin thus nay, it is prefixed to the [Arabic] Lizit un Nissa, one of the most abominable productions that ever came from the pen of man, and is precisely the same among the Mohammedans, as the infamous work of Nicholas Chorier, called Elegantiae Latini Sermonis, falsely attributed to John Meursius, has been among some called Christians. Of both, with a trifling hyberbole, it may be said: "Surely these books were written in hell, and the author of them must certainly be the devil."
+
+Giving thanks to God] Even praises, as well as prayers, must ascend to God through this Mediator. We have no authority to say that God will accept even our thanksgiving, unless it ascend to him through Christ Jesus.
+
+## 3:17 :: trapp
+17 And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.
+
+Ver. 17. Do all in the name] By the warrant of his word, and with an aim to his glory. For his sake and service; and to God’s acceptance, through Christ’s assistance.
+
+## 3:17 :: wesley
+In the name - In the power and Spirit of the Lord Jesus. Giving thanks unto God - The Holy Ghost. And the Father through him - Christ.
 
 ## 3:18 :: calvin
 18 Wives, be subject. Now follow particular duties, as they are called, which depend on the calling of individuals. In handling these it were superfluous to take up many words, inasmuch as I have already stated in the Epistle to the Ephesians almost everything that was necessary. Here I shall only add briefly such things as are more particularly suited to an exposition of the passage before us. He commands wives to be subject. This is clear, but what follows is of doubtful signification — as it is fit in the Lord. For some connect it thus — “Be subject in the Lord, as it is fit.” I, however, view it rather differently, — As it is fit in the Lord, that is, according to the appointment of the Lord, so that he confirms the subjection of wives by the authority of God. He requires love on the part of husbands, and that they be not bitter, because there is a danger lest they should abuse their authority in the way of tyranny.
@@ -1939,6 +4634,33 @@ unto your own husbands--The oldest manuscripts omit "own," which crept in from E
 
 as it is fit in the Lord--Greek, "was fit," implying that there was at Colosse some degree of failure in fulfilling this duty, "as it was your duty to have done as disciples of the Lord."
 
+## 3:18 :: poole
+The apostle, entering upon an exhortation to relative duties, begins first with that which wives owe to their husbands to whom they are married, by reason this relation is the first in nature, and the fountain whence the rest do flow, Gen 2:22; Psa 127:3; 128:3; Pro 5:15,16. That which he requires is self-submission in every thing, see Eph 5:22, expressing a subjection with reverence, Eph 5:24,33; 1Pe 3:1. The God of order made the woman inferior, Gen 2:18,22; 3:16; 1Co 11:7-9; 1Ti 2:13; Tit 2:5; yet her submission is not to be servile, as that of a handmaid, but conjugal, as of a meet companion.
+
+As it is fit in the Lord; suitable to God’s institution, in a becoming manner, agreeable to the mind of Christ, Act 5:29; 1Pe 3:7.
+
+## 3:18 :: barnes
+Wives, submit yourselves ... - Notes on the parallel passage in Eph 5:21-24.
+
+## 3:18 :: clarke
+Verse 18. Wives, submit yourselves] Having done with general directions, the apostle comes to particular duties, which are commonly called relative; because they only belong to persons in certain situations; and are not incumbent on all. No woman has the duty of a wife to perform but she who is one, and no man has the duty of a husband to perform but he who is married.
+
+The directions here to wives, husbands, children, parents, servants, and masters, are so exactly the same in substance with those in Eph 5:22-33(note); Eph 6:1-9 (note), that there is no need to repeat what has been said on those passages; and to the notes there the reader is requested to refer.
+
+As it is fit in the Lord.] God commands it; and it is both proper and decent.
+
+## 3:18 :: trapp
+18 Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
+
+Ver. 18. Wives, submit yourselves] Inferiors are ordered before superiors to teach them to do duty before they expect it. Love descendeth, duty ascendeth. Submit is a short word, but of large extent. It comprehendeth, 1. Reverence; "Let the wife see that she reverence her husband," Ephesians 5:33, as Sarah did, and is chronicled for it, 1 Peter 3:6. But God hath a barren womb for mocking Michal. 2. Obedience to all his lawful commands and restraints, as the Shunammite, 2 Kings 4:22, and the Shulamite, who lives by Christ’s laws, and yields to his will, direction, and discretion.
+
+As it is fit] Ut decet, as it is comely; and women love comeliness, delight to be neat. Hereby shall appear comely, first, to God, 1 Peter 3:4. Next, to men in the gate, Proverbs 31:23; Proverbs 31:31. Thirdly, to their husbands and children, Proverbs 31:28. Fourthly, to all, even opposites, as being an ornament to sincerity and holiness, Titus 2:3.
+
+In the Lord] Though the husband’s will be crooked (so it be not wicked), the wife’s will is not straight in God’s sight, if not pliable to his. Sed liberum arbitrium, pro quo tantopere contenditur, viri amiserunt, uxores arripuerunt, saith an author.
+
+## 3:18 :: wesley
+Wives, submit - Or be subject to. It is properly a military term, alluding to that entire submission that soldiers pay to their general. Eph 5:22, &c.
+
 ## 3:19 :: geneva
 (11) He requires of husbands that they love their wives, and treat them gently.
 
@@ -1954,6 +4676,31 @@ and be not bitter against them; turning love into hatred of their persons; rulin
 (Eph 5:22-33.)
 
 be not bitter--ill-tempered and provoking. Many who are polite abroad, are rude and bitter at home because they are not afraid to be so there.
+
+## 3:19 :: poole
+The husband’s duty is love, which the apostle doth ever inculcate from the most obliging considerations when he speaks of this relation; see Mat 19:6; 1Co 7:3, with Eph 5:25,33; to sweeten on the one hand the subjection of the wife, and to temper on the other hand the authority of the husband.
+
+And be not bitter against them; who, that upon his authority he may not grow insolent, the apostle forbids him frowardness with his wife, thereby requiring a conversation with her full of sweetness and amity: wrath and bitterness is to be laid aside towards all others, Col 3:8, with Eph 4:31, much more towards his own wife, in whom he is to joy and delight, Pro 5:15,18,19; 1Pe 3:7.
+
+## 3:19 :: barnes
+Husbands, love your wives ... - Notes, Eph 4:25-29.
+
+## 3:19 :: clarke
+Verse 19. Be not bitter against them.] Wherever bitterness is, there love is wanting. And where love is wanting in the married life, there is hell upon earth.
+
+## 3:19 :: trapp
+19 Husbands, love your wives, and be not bitter against them.
+
+Ver. 19. Husbands, love your wives] He saith not, Rule over them, subdue them if they will not submit, but love them, and so win them to your will; make their yoke as easy as may be, for they stand on even ground with you, as yokefellows, though they draw on the left side. "Yet is she thy companion, and the wife of thy covenant," Malachi 2:14. He therefore that is free may frame his choice to his mind; but he that hath chosen must frame his heart to his choice.
+
+" Uxorem vir amato, marito pareat uxor:
+
+Coniugis illa sui cor, caput ille suae."
+
+And be not bitter against them] Nothing akin to Nabal, to those Chaldeans, a bitter and furious nation, or to that star, Revelation 8:11, called wormwood, that embittereth the third part of the waters. The heathen, when they sacrificed at their marriage feasts, used to cast the gall of the beasts sacrificed outside; to signify that married couples should be as doves without gall. (Plut. praec, coniug.) Vipera virus ob venerationem nuptiarum evomit, saith Basil. The viper, going to copulate, vomiteth up her venom; and wilt not thou, for the honour of marriage, lay aside thy bitterness and boisterous behaviour?
+
+## 3:19 :: wesley
+Be not bitter - (Which may be without any appearance of anger) either in word or spirit.
 
 ## 3:20 :: calvin
 20 Children, obey your parents. He enjoins it upon children to obey their parents, without any exception. But what if parents should feel disposed to constrain them to anything that is unlawful; will they in that case, too, obey without any reservation? Now it were worse than unreasonable, that the, authority of men should prevail at the expense of neglecting God. I answer, that here, too, we must understand as implied what he expresses elsewhere, (Ephesians 6:1) — in the Lord. But for what purpose does he employ a term of universality? I answer again, that it is to shew, that obedience must be rendered not merely to just commands, but also to such as are unreasonable. For many make themselves compliant with the wishes of their parents only where the command is not grievous or inconvenient. But, on the other hand, this one thing ought to be considered by children — that whoever may be their parents, they have been allotted to them by the providence of God, who by his appointment makes children subject to their parents. In all things, therefore, that they may not refuse anything, however difficult or disagreeable — in all things, that in things indifferent they may give deference to the station which their parents occupy — in all things, that they may not put themselves on a footing of equality with their parents, in the way of questioning and debating, or disputing, it being always understood that conscience is not to be infringed upon. He prohibits parents from exercising an immoderate harshness, lest their children should be so disheartened as to be incapable of receiving any honorable training; for we see, from daily experience, the advantage of a liberal education.
@@ -1976,6 +4723,28 @@ For this is well pleasing unto the Lord; and is a reason sufficient to engage to
 
 unto the Lord--The oldest manuscripts read, "IN the Lord," that is, this is acceptable to God when it is done in the Lord, namely, from the principle of faith,and as disciples in union with the Lord.
 
+## 3:20 :: poole
+By children he understands both males and females.
+
+Obey your parents; he requires them to yield humble subjection to those that brought them forth, or have just authority over them; see Exo 20:12; Eph 6:1; paying reverence to them, Lev 19:3; Heb 12:9; observing their holy and prudent prescriptions, Luk 2:51; showing piety and kindness to them in all grateful offices, 1Ti 5:4, and submitting to their parental discipline, Jer 35:6; Heb 12:9.
+
+In all things; in whatsoever is agreeable to the mind of the supreme Governor, who is absolute Sovereign, Act 4:19; 5:29.
+
+For this is well pleasing unto the Lord; and this upon the most cogent reason imaginable, because it is not barely pleasing, but
+
+well pleasing, or very acceptable, to the Lord, who arms parents with authority over their children, Eph 6:1-3.
+
+## 3:20 :: barnes
+Children, obey your parents ... - Notes, Eph 6:1-4.
+
+## 3:20 :: clarke
+Verse 20. Children, obey - in all things] That is, in the Lord-in every thing that your parents command you, which is not contrary to the will or word of God.
+
+## 3:20 :: trapp
+20 Children, obey your parents in all things: for this is well pleasing unto the Lord.
+
+Ver. 20. In all things] Vultu saepe laeditur pietas. {See Trapp on "Ephesians 6:1"}
+
 ## 3:21 :: geneva
 (13) Of parents, that they are gentle towards their children.
 
@@ -1989,6 +4758,29 @@ lest they be discouraged; or disheartened and dispirited; their spirits be broke
 
 ## 3:21 :: jfb
 (Eph 6:4.) It is a different Greek verb, therefore translate here, "irritate not." By perpetual fault-finding "children" are "discouraged" or "disheartened." A broken-down spirit is fatal to youth [BENGEL].
+
+## 3:21 :: poole
+Fathers, provoke not your children to anger: and to moderate the parental authority, that they may exercise it Christianly, he allows not parents to do that which is in a direct tendency to irritate or move the passions of their children merely for their own pleasure, without a principal regard to God’s glory, and their children’s profit, Heb 12:10. Indeed, he seems here more strictly to guard fathers against mal-administration of their power in this extreme than he doth elsewhere, when writing upon the same subject, Eph 6:4, considering the original word he here puts the negative upon, to engage them to lay aside rigour in their government, (as well as unwarrantable indulgence), and that upon a very weighty reason, drawn from the end, viz.
+
+lest they be discouraged; lest some children, who might with a moderate hand be reduced to obedience, should be (as it were) dispirited, by the roughness of their father’s discipline, and even pine away with grief, or grow desperate.
+
+## 3:21 :: barnes
+Fathers, provoke not ... - Notes, Eph 6:4.
+
+Lest they be discouraged - Lest, by your continually finding fault with them, they should lose all courage, and despair of ever pleasing you. There is much sound sense and practical wisdom in this observation of the apostle. Children should not be flattered, but they should be encouraged. They should not be so praised as to make them vain and proud, but they should be commended when they do well. The desire of praise should not be the principle from which they should be taught to act, but they should feel that the approbation of parents is a desirable thing, and when they act so as to deserve that approbation, no injury is done them by their understanding it. He who always finds fault with a child; who is never satisfied with what he does; who scolds and frets and complains, let him do as he will, breaks his spirit, and soon destroys in the delicate texture of his soul all desire of doing well. The child in despair soon gives over every effort to please. He becomes sullen, morose, stupid, and indifferent to all the motives that can be presented to him, and becomes to a great extent indifferent as to what he does - since all that he does meets with the same reception from the parent.
+
+## 3:21 :: clarke
+Verse 21. Fathers, provoke not] See Clarke on Eph 6:4.
+
+## 3:21 :: trapp
+21 Fathers, provoke not your children to anger, lest they be discouraged.
+
+Ver. 21. Provoke not your children] {See Trapp on "Ephesians 6:4"}
+
+Lest they be discouraged] αθυμωσιν, dispirited, and through despondency grow desperate in their resolutions.
+
+## 3:21 :: wesley
+Lest they be discouraged - Which may occasion their turning either desperate or stupid.
 
 ## 3:22 :: calvin
 22 Servants, be obedient. Anything that is stated here respecting servants requires no exposition, as it has been already expounded in commenting on Ephesians 6:1, with the exception of these two expressions, — For we serve the Lord Christ; and, He that will act unjustly will receive the reward of his iniquity. By the former statement he means, that service is done to men in such a way that Christ at the same time holds supremacy of dominion, and is the supreme master. Here, truly, is choice consolation for all that are under subjection, inasmuch as they are informed that, while they willingly serve their masters, their services are acceptable to Christ, as though they had been rendered to him. From this, also, Paul gathers, that they will receive from him a reward, but it is the reward of inheritance, by which he means that the very thing that is bestowed in reward of works is freely given to us by God, for inheritance comes from adoption. In the second clause he again comforts servants, by saying that, if they are oppressed by the unjust cruelty of their masters, God himself will take vengeance, and will not, on the ground that they are servants, overlook the injuries inflicted upon them, inasmuch as there is no respect of persons with him. For this consideration might diminish their courage, if they imagined that God had no regard for them, or no great regard, and that their miseries gave him no concern. Besides, it often happens that servants themselves endeavor to avenge injurious and cruel treatment. He obviates, accordingly, this evil, by admonishing them to wait patiently the judgment of God. CHAPTER 4 Colossians 4:1-4 1. Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven. 1. Domini, quod iustum est, servis exhibete, mutuamque aequabilitatem, scientes quod vos quoque Dominum habeatis in coelis. 2. Continue in prayer, and watch in the same with thanksgiving; 2. Orationi instate, vigilantes in ea, cum gratiarum actione. 3. Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds: 3. Orate simul et pro nobis, ut Deus aperiat nobis ianuam sermonis ad loquendum mysterium Christi, cuius etiam causa vinctus sum. 4. That I may make it manifest, as I ought to speak. 4. Ut manifestem illud, quemadmodum oportet me loqui.
@@ -2013,6 +4805,33 @@ singleness--"simplicity of heart."
 
 fearing God--The oldest manuscripts read, "the Lord."
 
+## 3:22 :: poole
+Servants: the apostle knowing how hard the condition of servitude was, both under the Jews and Gentiles, lest any believers in that mean condition should disgust so strict a subjection, especially to unbelieving masters, and cast off the yoke by breaking their covenants, to the disturbance of human society, and the disparagement of the Christian institution, he takes a special care to sweeten the harshness of it to all those indefinitely whose lot it was, by recommending the duties of it to them from the consideration of the acceptableness of them to God, who of his unconstrained grace would vouchsafe to them the noblest reward.
+
+Obey in all things your masters according to the flesh: wherefore Christianity requires that servants of all sorts should readily receive and cheerfully execute all the commands, {see Col 3:20} in things lawful and honest, of those of both sexes, whom God in his wise providence hath given a just authority over them according to the flesh; ( see also Eph 6:5); which expression is not only for distinction from the Father and Master of spirits, Heb 12:9, but for mitigation of their servitude, in that their earthly master’s power reacheth only things corporeal and temporal, not the conscience and things that are eternal, which might be some comfort, that the servitude would not last long, and in the mean time they were God’s free-men, 1Co 7:22, whom they might serve with the spirit in the gospel of his Son, Rom 1:9.
+
+Not with eye-service; yet their masters after the flesh, in those civil things wherein they had power to command, were not lightly to be respected or served to the eye, or only to be observed while their eye was upon them, Eph 6:6.
+
+As men-pleasers; as if regard were to be had to the pleasing of men, and not to the pleasing of God, who searcheth the heart, and by his gospel (which they should adorn) expects they should remember his eye is ever upon them, Tit 2:9; 1Pe 2:18.
+
+But in singleness of heart, fearing God; and expects that, in a holy awe of him, they should do all that is incumbent on them, in the sincerity of their souls, {see Eph 6:5,6} with more regard to God than man.
+
+## 3:22 :: barnes
+Servants, obey in all things ... - ; see the notes at Eph 6:5-8.
+
+## 3:22 :: clarke
+Verse 22. Servants, obey] See on Eph 6:5-8.
+
+## 3:22 :: trapp
+22 Servants, obey in all things your masters according to the flesh; not with eyeservice, as menpleasers; but in singleness of heart, fearing God:
+
+Ver. 22. Not with eye service] {See Trapp on "Ephesians 6:5"} {See Trapp on "Ephesians 6:6"} It is in the original, "Not with eye services," in the plural, μη εν οφθαλμοδουλειαις; to show that do they never so much service, yet if not in sincerity, all is lost.
+
+Fearing God] That hath power to cast body and soul to hell. Fear him more than you do your masters, that have power over the flesh only.
+
+## 3:22 :: wesley
+Eyeservice - Being more diligent under their eye than at other times. Singleness of heart - A simple intention of doing right, without looking any farther. Fearing God - That is, acting from this principle.
+
 ## 3:23 :: gill
 And whatsoever ye do,.... Some have thought that these words, and the two following verses, regard the Colossians in general, and the performance of any, and all good works by them; but by their connection with the preceding verse, and with the beginning of the next chapter, they appear to concern servants only, and what they do under that character, and under the discharge of their duty:
 
@@ -2027,6 +4846,17 @@ do, do it--two distinct Greek verbs, "Whatsoever ye do, work at it" (or "labor a
 
 heartily--not from servile constraint, but with hearty good will.
 
+## 3:23 :: poole
+Yea, courageously and cheerfully, from the very soul, not constrainedly and murmuringly, though they be froward and their commands harsh; making account it is Jesus Christ, (who hath power over soul and body, Mat 10:28), not mortal men only, or in and for themselves, whom you serve, {see Eph 6:7} have an eye unto this Sovereign Lord, in the servile office your masters on earth do employ you.
+
+## 3:23 :: trapp
+23 And whatsoever ye do, do it heartily, as to the Lord, and not unto men;
+
+Ver. 23. Do it heartily, as to the Lord] This is to make a virtue of necessity, while in serving men we serve the Lord Christ, going about our earthly businesses with heavenly minds, with not only a habitual, but an actual intention, as much as may be, of glorifying God in all.
+
+## 3:23 :: wesley
+Heartily - Cheerfully, diligently. Menpleasers are soon dejected and made angry: the single - hearted are never displeased or disappointed; because they have another aim, which the good or evil treatment of those they serve cannot disappoint.
+
 ## 3:24 :: geneva
 (p) Because you will have duly obeyed your masters, the time will come, that you will be changed from servants to sons, and you will know this for certain, which will be when you are made partakers of the heavenly inheritance.
 
@@ -2037,6 +4867,21 @@ Knowing that of the Lord ye shall receive the reward of the inheritance,.... Thi
 the reward of the inheritance--"Knowing that it is from the Lord (the ultimate source of reward), ye shall receive the compensation (or recompense, which will make ample amends for your having no earthly possession as slaves now) consisting of the inheritance" (a term excluding the notion of meriting it by works: it is all of grace, Rom 4:14; Gal 3:18).
 
 for ye serve--The oldest manuscripts omit "for," then translate as Vulgate, "Serve ye the Lord Christ;" compare Col 3:23, "To the Lord and not unto men" (Co1 7:22-23).
+
+## 3:24 :: poole
+Knowing, being fully persuaded of this undoubted truth,
+
+that of the Lord, who superintends all your services, (not for any merit of yours), Eph 6:8, the recompence which your Master in heaven hath purchased, Eph 1:14,18, shall be freely settled upon you whom he hath adopted into his family, Rom 8:17; Gal 4:7; Eph 1:5; for in those duties you Christianly perform to masters of the same mould with yourselves, he really looks upon you as his own servants, {see Eph 6:6} yea, and free-men, 1Co 7:22; so that, as Onesimus, Phm 1:10, ye may more cheerfully submit to your masters’ yoke, according to the command and for the sake of Christ, who reckons what you do upon that account as done to himself, Mat 25:40, and will instate you in that eternal inheritance, to which neither you nor any mortal man had naturally any right at all.
+
+## 3:24 :: clarke
+Verse 24. The reward of the inheritance] Here, ye have neither lands nor property; ye are servants or slaves; be not discouraged, ye have an inheritance in store; be faithful unto God and to your employers, and Christ will give you a heavenly inheritance.
+
+## 3:24 :: trapp
+24 Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ.
+
+Ver. 24. The reward of inheritance] And so be made of servants sons, whose it is to inherit.
+
+For ye serve the Lord Christ] While godliness runneth through your whole lives as the woof doth through the web, and you seek to approve yourselves to Christ in all your actions and employments.
 
 ## 3:25 :: geneva
 (15) He requires of masters, that being mindful how they themselves also will render an account before that heavenly Lord and Master, who will avenge wrongful deeds without any respect of masters or servants, they show themselves just and upright with fairness to their servants.
@@ -2056,6 +4901,25 @@ But--The oldest manuscripts read, "for," which accords with "serve ye," &c. (Col
 
 Next: Colossians Chapter 4
 
+## 3:25 :: poole
+But he that doeth wrong; but if the reward will not engage to a right discharge of these relative duties, the injurious person,
+
+whether he be bond or free, Eph 6:8, an inferior servant or a domineering master, who doth violate the rules of right, agreeing with the law natural and eternal,
+
+shall receive for the wrong which he hath done; shall have the just recompence of that injury, whereby he wrongs his correlate; the penalty apportioned to his fault, Rom 2:6; 2Co 5:10; 2Pe 2:13.
+
+And there is no respect of persons; from the impartiality of Divine justice, there is no respect of persons with God, Rom 2:11, or with Christ, in the place parallel to this, Eph 6:9, who is so righteous a Judge that he is not swayed by the outward circumstances and qualifications of men, whether potent or poor, Lev 19:15; Job 34:19; he seeth not as man seeth, he looketh not on the outward appearance, but on the heart, 1Sa 16:7; in the distribution of justice, he will put no difference between the mightiest monarch and the most enslaved peasant; the purloining servant, and oppressing master shall certainly receive answerable to their doings from his impartial hand: the mean one who is at present abused without relief, and the great one who doth tyrannize without control, shall one day have right, and be reckoned with by the righteous Judge, 2Ti 4:8, who will show to all the world that he will honour those that honour him, and lightly esteem those that despise him, 1Sa 2:30, and that he is the avenger of all those that are wronged, 1Th 4:6; 2Th 1:6.
+
+## 3:25 :: clarke
+Verse 25. But he that doeth wrong] It is possible for an unfaithful servant to wrong and defraud his master in a great variety of ways without being detected; but let all such remember what is here said: He that doeth wrong shall receive for the wrong which he has done; God sees him, and will punish him for his breach of honesty and trust. Wasting, or not taking proper care of the goods of your master, is such a wrong as God will resent. He that is unfaithful in that which is little, will be unfaithful in much, if he have opportunity; and God alone is the defence against an unfaithful servant.
+
+There is no respect] God neither esteems nor despises any man because of his outward condition and circumstances; for there is no respect of persons with him. Every man is, in the eye of God, what he is in his soul: if holy, loved; if wicked, despised and rejected.
+
+## 3:25 :: trapp
+25 But he that doeth wrong shall receive for the wrong which he hath done: and there is no respect of persons.
+
+Ver. 25. But he that doth wrong] Be it but by not doing right to poor servants, which in those days were bondslaves. Note here, saith an interpreter, the apostle’s candour; he was not of the humour of lawyers, that seldom speak much but for great men, or when they may have great gifts.
+
 ## 4:1 :: calvin
 1. Masters, what is just. He mentions first, what is just, by which term he expresses that kindness, as to which he has given injunction in the Epistle to the Ephesians. (Ephesians 6:8.) But as masters, looking down as it were from aloft, despise the condition of servants, so that they think that they are bound by no law, Paul brings them under control, because both are equally under subjection to the authority of God. Hence that equity of which he makes mention. And mutual equity. Some understand it otherwise, but I have no doubt that Paul here employed ἰσότητα to mean analogical or distributive right, as in Ephesians, τὰ αὐτὰ, (the same things.) For masters have not their servants bound to them in such a manner as not to owe something to them in their turn, as analogical right to be in force among all ranks.
 
@@ -2074,6 +4938,87 @@ Masters, give unto your servants,.... This verse properly belongs to the precedi
 that which is just and equal: proper food and raiment, which is sufficient and fitting for them; the wages due unto them by law or contract; using them with gentleness and humanity, taking care of them when under affliction, and in sickness; encouraging the diligent and laborious by an addition to their salaries; correcting the disobedient within just bounds, not with too much rigour and severity; and carrying it with an even hand to all, not preferring or indulging one before another, without any reason:
 
 knowing that ye also have a master in heaven: See Gill on Ephesians 6:9.
+
+## 4:1 :: poole
+That this verse doth refer to the foregoing chapter, and that it was unadvisedly divided from it, is generally agreed.
+
+Masters: having put servants upon their duty, he doth here engage all those who have a just right over servants to mind their own duty toward those under their command.
+
+Give unto your servants that which is just; though your extract or estate hath advanced you above them in human society, yet yoa have the same nature and infirmities that they have, and (as in the foregoing verse) must appear with them before the same Judge and rewarder at the same tribunal. And the apostle doth elsewhere, Eph 6:9, require of masters in their superior relation, what he doth of servants in their inferior one, to do the same things, i.e. not the particular offices of their servants, but, according to general rules of right reason, that which, by the law of God, nature, and nations, is common to and incumbent on all relatives, Rom 13:7,8; Ga 5:13; Eph 6:9. As he doth here require masters to do their servants right, give to them that which is their due for soul and body, Gen 18:19; Exo 12:44; with respect to work, that it be neither too much nor too little, Pro 12:10; 29:21; to food, that it be convenient for nourishment, not luxury, Pro 27:27; 31:15; Luk 12:42; 15:17; wages, Exo 2:21; Jam 5:4; and recompence, Deu 15:13.
+
+And equal; ye are likewise to give them that which is equal, or equitable, as well as just, which implies you should not be cruel to them, or discourage them; as you expect they should serve you with good will, so you should govern them wisely, and be good and gentle to them, Psa 101:2; 1Pe 2:18, who are faithful, allowing them seasonable rest and refreshment, Deu 15:14, not despising their prudent answers, Job 31:13,14, but showing them favour in sickness as well as in health, 2Ki 5:5,6; Pr 14:35; Mat 8:6.
+
+Knowing that ye also have a Master in heaven; and that upon this weighty reason, intimated before, that he above, whom you serve, will treat you as you do them; this you may be assured of, Eph 6:8,9. If you expect favour at his hands, when he comes to distribute rewards and punishments, show it now to your inferiors, who will then appear as your fellow servants, when you must give an account of your stewardship, Mat 24:49-51, with Luk 16:2.
+
+## 4:1 :: barnes
+Masters, give unto your servants ... - See the notes at Eph 6:9.
+
+That which is just and equal - What they ought to have; what is fairly their due. The apostle here, probably, refers to bondmen or slaves, and the propriety of this rule is apparent. Such persons were subject to their masters’ control; their time and services were at their disposal, and they could not enforce their just and equal claims by an appeal to the laws. They were, therefore, dependent on the equity and kindness of their masters. There can be no doubt that not a few who were converted to the Christian faith were held to involuntary servitude (see 1 Cor. 7); and it is as clear that the apostles did not design to make a violent disruption of these bonds, or to lead the slaves to rise and murder their masters; see the notes at 1Ti 6:1-4. But it is equally clear that they meant to represent slavery as a hard and undesirable condition; that they intended to instruct the slaves to embrace the earliest opportunity to be free which was presented 1Co 7:21; and that they meant to suggest such considerations, and to lay down such principles as would lead masters to emancipate their slaves, and thus ultimately to abolish it. Among these principles are such as these:
+
+(1) That all men were of one and the same blood; Act 17:26.
+
+(2) That they were all redeemed by the same Saviour, and were brethren; 1Ti 6:2; Phm 1:16. If redeemed; if they were “brethren;” if they were heirs of glory, they were not “chattels,” or “things;” and how could a Christian conscientiously hold or regard them as property?
+
+(3) That they were to “render them that which was just and equal.” What would follow from this if fairly applied? What would be just and equal to a man in those circumstances? Would it not be.
+
+(a) to compensate him fairly for his labor; to furnish him an adequate remuneration for what he had earned? But this would strike a blow at the root of slavery - for one of the elementary principles of it is, that there must be “unrequited labor;” that is, the slave must earn as much more than he receives as will do his part in maintaining the master in idleness, for it is of the very essence of the system that he is to be maintained in indolence by the slaves which he owns - or just so far as he owns a slave. If he were disposed to earn his own living, he would not need the labor of slaves. No one ever yet became the permanent owner of a slave from benevolence to him, or because he desired to pay him fully for his work, or because he meant himself to work in order to maintain his slave in indolence.
+
+(b) If a man should in fact render to his slaves “that which is just and equal,” would he not restore them to freedom? Have they not been deprived of their liberty by injustice, and would not “justice” restore it? What has the slave done to forfeit his liberty? If he should make him “equal” in rights to himself, or to what he is by nature, would he not emancipate him? Has he not been reduced to his present condition by withholding that which is “equal?” Has he “equal” rights, and “equal” privileges with other men? Has he not been cut off from them by denying him the equality to which he is entitled in the arrangements of God’s government? Can he be held at all without violating all the just notions of equality? Though, therefore, it may be true that this passage only enjoins the rendering of that which was” just” and “equal” in their condition as slaves, yet it contains a principle which would” lay the axe at the root” of slavery, and would lead a conscientious Christian to the feeling that his slaves ought to be free. These principles actually effected the freedom of slaves in the Roman empire in a few centuries after Christianity was introduced, and they are destined to effect it yet all over the world.
+
+Knowing that ye also have a Master in heaven - Notes, Eph 6:9.
+
+## 4:1 :: clarke
+CHAPTER IV.
+
+The duty of masters to their servants, 1.
+
+Continuance in prayer recommended, to which watchfulness and
+
+thanksgiving should be joined, 2.
+
+And to pray particularly for the success of the Gospel, 3, 4.
+
+Directions concerning walking wisely, redeeming of time, and
+
+godly conversation, 5, 6.
+
+He refers them to Tychius and Onesimus, whom he sends to them
+
+for particulars relative to his present circumstances, 7-9.
+
+Mentions the salutations of several then at Rome, of whom he
+
+gives some interesting particulars, 10-14.
+
+Sends his own salutations to the brethren in Laodicea, and to
+
+Nymphas and the Church at his house, 15.
+
+Directs this epistle to be read in the Church of the Laodiceans,
+
+and that to them to be read at Colosse, 16.
+
+Directions to Archippus relative to his ministry, 17.
+
+Concludes with salutations to the people at Colosse, to whom he
+
+sends his apostolical benediction, 18.
+
+NOTES ON CHAP. IV.
+
+Verse 1. Masters, give unto your servants] This verse should have been added to the preceding, to which it properly belongs; and this chapter should have begun with Col 4:2.
+
+That which is just and equal] As they are bondmen or slaves of whom the apostle speaks, we may at once see with what propriety this exhortation is given. The condition of slaves among the Greeks and Romans was wretched in the extreme; they could appeal to no law; and they could neither expect justice nor equity. The apostle, therefore, informs the proprietors of these slaves that they should act towards them both according to justice and equity; for God, their Master, required this of them, and would at last call them to account for their conduct in this respect. Justice and equity required that they should have proper food, proper raiment, due rest, and no more than moderate work. This is a lesson that all masters throughout the universe should carefully learn. Do not treat your servants as if God had made them of an inferior blood to yours.
+
+## 4:1 :: trapp
+1 Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven.
+
+Ver. 1. That which is just and equal] See they must both to the well choosing and the well using of their servants.
+
+Ye also have a master] Ecclesiastes 5:8; "There be higher than they;" and wherein they deal proudly, God is above them, Exodus 18:11.
+
+## 4:1 :: wesley
+Just - According to your contract. Equitable - Even beyond the letter of your contract.
 
 ## 4:2 :: calvin
 2. Continue in prayer. He returns to general exhortations, in which we must not expect an exact order, for in that case he would have begun with prayer, but Paul had not an eye to that. Farther, as to prayer, he commends here two things; first, assiduity; secondly, alacrity, or earnest intentness. For, when he says, continue, he exhorts to perseverance, while he makes mention of watching in opposition to coldness, and listlessness. He adds, thanksgiving, because God must be solicited for present necessity in such a way that, in the mean time, we do not forget favors already received. Farther, we ought not to be so importunate as to murmur, and feel offended if God does not immediately gratify our wishes, but must receive contentedly whatever he gives. Thus a twofold giving of thanks is necessary. As to this point something has also been said in the Epistle to the Philippians. (Philippians 4:6.)
@@ -2108,6 +5053,36 @@ Continue--Greek, "Continue perseveringly," "persevere" (Eph 6:18), "watching the
 
 with thanksgiving--for everything, whether joyful, or sorrowful, mercies temporal and spiritual, national, family, and individual (Co1 14:17; Phi 4:6; Th1 5:18).
 
+## 4:2 :: poole
+Continue in prayer; persevere or hold on strongly in prayer with fervency: we are apt to grow sluggish and indisposed, and therefore have need of quickening to this duty, Luk 18:1; Eph 6:18.
+
+And watch in the same; endeavouring to keep the heart in all fit seasons unto this, as a help to the precedent and subsequent duties, Psa 5:3; Mar 13:33, &c.; Act 12:12; Rom 12:12; 1Th 5:17; Jam 5:16; Rev 3:2.
+
+With thanksgiving; with acknowledgment of thanks for what we have already received, Psa 116:12,13; 1Th 5:18.
+
+## 4:2 :: barnes
+Continue in prayer - That is, do not neglect it; observe it at all stated times; maintain the spirit of prayer, and embrace all proper occasions to engage in it; compare the Luk 18:1 note; Eph 6:18 note; 1Th 4:17 note.
+
+And watch in the same with thanksgiving - Watch for favorable opportunities; watch that your mind may be in a right frame when you pray: and watch, that when your mind is in a right frame you may not neglect to pray; see the Eph 6:18 note; Phi 4:6.
+
+## 4:2 :: clarke
+Verse 2. Continue in prayer] This was the apostle's general advice to all; without this, neither wives, husbands, children, parents, servants, nor masters, could fulfil the duties which God, in their respective stations, required of them.
+
+All might, power, and life come from God; his creatures are continually dependent upon him for all these: to earnest, persevering prayer, he has promised every supply; but he who prays not has no promise. How few wives feel it their duty to pray to God to give them grace to behave as wives! How few husbands pray for the grace suited to their situation, that they may be able to fulfill its duties! The like may be said of children, parents, servants, and masters. As every situation in life has its peculiar duties, trials, c. so to every situation there is peculiar grace appointed. No man can fulfil the duties of any station without the grace suited to that station. The grace suited to him, as a member of society in general, will not be sufficient for him as a husband, father, or master. Many proper marriages become unhappy in the end, because the parties have not earnestly besought God for the grace necessary for them as husbands and wives. This is the origin of family broils in general; and a proper attention to the apostle's advice would prevent them all.
+
+Watch in the same] Be always on your guard; and when you have got the requisite grace by praying, take care of it, and bring it into its proper action by watchfulness; by which you will know when, and where, and how to apply it.
+
+With thanksgiving] Being always grateful to God, who has called you into such a state of salvation, and affords you such abundant means and opportunities to glorify him.
+
+## 4:2 :: trapp
+2 Continue in prayer, and watch in the same with thanksgiving;
+
+Ver. 2. Continue in prayer] Constant and instant in it, wait upon it, lay all aside for it (as the word προσκταρερειτε signifieth, Acts 6:2); while prayar stands still, the trade of godliness stands still.
+
+And watch in the same] Against dulness of spirit, drowsiness of body, Satanic suggestions, secular distractions, &c.
+
+With thanksgiving] Have your thanks ready, for you are sure to speed.
+
 ## 4:3 :: calvin
 3. Pray also for us. He does not say this by way of pretense, but because, being conscious to himself of his own necessity, he was earnestly desirous to be aided by their prayers, and was fully persuaded that they would be of advantage to them. Who then, in the present day, would dare to despise the intercessions of brethren, which Paul openly declares himself to stand in need of? And, unquestionably, it is not in vain that the Lord has appointed this exercise of love between us — that we pray for each other. Not only, therefore, ought each of us to pray for his brethren, but we ought also, on our part, diligently to seek help from the prayers of others, as often as occasion requires. It is, however, a childish argument on the part of Papists, who infer from this, that the dead must be implored to pray for us. For what is there here that bears any resemblance to this? Paul commends himself to the prayers of the brethren, with whom he knows that he has mutual fellowship according to the commandment of God: who will deny that this reason does not hold in the case of the dead? Leaving, therefore, such trifles, let us return to Paul. As we have a signal example of modesty, in the circumstance that Paul calls others to his assistance, so we are also admonished, that it is a thing that is replete with the greatest difficulty, to persevere steadfastly in the defense of the gospel, and especially when danger presses. For it is not without cause that he desires that the Churches may assist him in this matter. Consider, too, at the same time, his amazing ardor of zeal. He is not solicitous as to his own safety; he does not ask that prayers may be poured forth by the Churches on his behalf, that he may be delivered from danger of death. He is contented with this one thing, that he may, unconquered and undaunted, persevere in a confession of the gospel; nay more, he fearlessly makes his own life a secondary matter, as compared with the glory of Christ and the spread of the gospel. By a door of utterance, however, he simply means what, in Ephesians 6:19, he terms the opening of the mouth, and what Christ calls a mouth and wisdom. (Luke 21:15.) For the expression differs nothing from the other in meaning, but merely in form, for he here intimates, by all elegant metaphor, that it is in no degree easier for us to speak confidently respecting the gospel, than to break through a door that is barred and bolted. For this is truly a divine work, as Christ himself said, It is not ye that speak, but the Spirit of your Father that speaketh in you. (Matthew 10:20.) Having, therefore, set forward the difficulty, he stirs up the Colossians the more to prayer, by declaring that he cannot speak right, except in so far as his tongue is directed by the Lord. Secondly, he argues from the dignity of the matter, when he calls the gospel the mystery of Christ. For we must labor in a more perfunctory manner in a matter of such importance. Thirdly, he makes mention also of his danger.
 
@@ -2139,6 +5114,49 @@ the mystery of Christ-- (Col 1:27).
 
 for which . . . also--on account of which I am (not only "an ambassador," Eph 6:20, but) ALSO in bonds.
 
+## 4:3 :: poole
+Withal praying also for us; not only putting up petitions for themselves, but also interceding for Paul, and others with him, especially Timothy, mentioned in the salutation, Col 1:1,7; Ro 15:30; 2Co 1:11; Phi 1:19; 2Th 3:1; Phm 1:22.
+
+That God would open unto us a door of utterance; that God would vouchsafe to us freedom of speech: See Poole on "Eph 6:19".
+
+To speak the mystery of Christ; effectually to preach the mystery of Christ: see Col 1:26,27; 2:2; Mat 13:11; 1Co 16:9; Eph 1:9.
+
+For which I am also in bonds: for which I am an ambassador in bonds, or, in a chain, Eph 6:20; i.e. with the soldier that kept him in his own hired dwelling, Act 28:16,20,30,31.
+
+## 4:3 :: barnes
+Withal - With all the supplications which you offer for other persons and things; or at the same time that you pray for them.
+
+Praying also for us - Notes, Eph 6:19-20; compare 2Co 1:11; Phi 1:19; Heb 13:18-19.
+
+That God would open to us a door of utterance - To preach the gospel. He earnestly desired to have liberty to preach the gospel, and asked them to pray that this might be restored to him; see the notes at Eph 6:19.
+
+To speak the mystery of Christ - Called in Eph 6:19, the “mystery of the gospel;” see the notes there.
+
+For which I also am in bonds - A prisoner at Rome; Notes, Eph 6:20.
+
+## 4:3 :: clarke
+Verse 3. Praying also for us] Let the success and spread of the Gospel be ever dear to you; and neglect not to pray fervently to God that it may have free course, run, and be glorified.
+
+A door of utterance] θυραν του λογου. The word θυρα, which commonly signifies a door, or such like entrance into a house or passage through a wall, is often used metaphorically for an entrance to any business, occasion or opportunity to commence or perform any particular work. So in Ac 14:27: The DOOR of faith is opened to the Gentiles; i.e. there is now an opportunity of preaching the Gospel to the nations of the earth. 1Co 16:9: A great and effectual DOOR is opened unto me; i.e. I have now a glorious opportunity of preaching the truth to the people of Ephesus. 2Co 2:12: When I came to Troas-a DOOR was opened unto me; I had a fine opportunity of preaching Christ crucified at that place. So, here, the θυρατου λογου, which we translate door of utterance, signifies an occasion, opportunity, or entrance, for the doctrine of the Gospel. The same metaphor is used by the best Latin writers. Cicero, xiii. Ep. 10: Amiciliae fores aperiuntur; the DOORS of friendship are opened-there is now an opportunity of reconciliation. And Ovid, Amor. Iib. iii., Eleg. xii. ver. 12:-
+
+JANUA per nostras est adaperta manus.
+
+"The gate is opened by our hands."
+
+Of this use of the word among the Greek writers Schleusner gives several examples. See also Re 3:8, where the word is used in the same sense. To multiply examples would be needless; the apostle excites them to pray, not that a door of utterance, i.e. a readiness and fluency of speech, may be given to him and his fellow labourers, but that they may have an opportunity of preaching the doctrine of Christ; and so the term λογος is to be understood here, as well as in many other places of the New Testament, in most of which we have either lost or obscured its meaning by translating it word instead of doctrine.
+
+The mystery of Christ] The Gospel, which had been hidden from all former times, and which revealed that purpose long hidden in the Divine councils, that the Gentiles should be called to enjoy the same privileges with the Jews.
+
+For which I am also in bonds] He was suffering under Jewish malice, and for preaching this very mystery; for they could not bear to hear announced, as from heaven, that the Gentiles, whom they considered eternally shut out from any participation of the Divine favour, should be made fellow heirs with them of the grace of life; much less could they bear to hear that they were about to be reprobated, and the Gentiles elected in their place. It was for asserting these things that they persecuted Paul at Jerusalem, so that to save his life he was obliged to appeal to Caesar; and being taken to Rome, he was detained a prisoner till his case was fully heard; and he was a prisoner at Rome on this very account when he wrote this Epistle to the Colossians. See Clarke on Col 1:24.
+
+## 4:3 :: trapp
+3 Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds:
+
+Ver. 3. Withal, praying also for us] {See Trapp on "Ephesians 6:19"} By the word a door is opened into heaven.
+
+## 4:3 :: wesley
+That God would open to us a door of utterance - That is, give us utterance, that we "may open our mouth boldly," Eph 6:19, and give us an opportunity of speaking, so that none may be able to hinder.
+
 ## 4:4 :: calvin
 4. As I ought. This clause sets forth more strongly the difficulty, for he intimates that it is no ordinary matter. In the Epistle to the Ephesians, (Ephesians 6:20,) he adds, ἵνα παῤῥησιάσωμαι, (that I may speak boldly,) from which it appears that he desired for himself an undaunted confidence, such as befits the majesty of the gospel. Farther, as Paul here does nothing else than desire that grace may be given him for the discharge of his office, let us bear in mind that a rule is in like manner prescribed to us, not to give way to the fury of our adversaries, but to strive even to death in the publication of the gospel. As this, however, is beyond our power, it is necessary that we should continue in prayer, that the Lord may not leave us destitute of the spirit of confidence. Colossians 4:5-9 5. Walk in wisdom toward them that are without, redeeming the time. 5. Sapienter ambulate erga extraneos, tempus redimentes. 6. Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man. 6. Sermo vester semper in gratia sit sale conditus: ut sciatis quomodo oporteat vos unicuique respondere. 7. All my state shall Tychicus declare unto you, who is a beloved brother, and a faithful minister and fellowservant in the Lord: 7. Res meas omnes patefaciet vobis Tychicus dilectus frater et fidelis minister ac conservus in Domino. 8. Whom I have sent unto you for the same purpose, that he might know your estate, and comfort your hearts; 8. Quem misi ad vos hac de causa, ut sciretis statum meum, et consolaretur corda vestra: 9. With Onesimus, a faithful and beloved brother, who is one of you. They shall make known unto you all things which are done here. 9. Cum Onesimo fideli et dilecto fratre, qui est ex vobis. Omnia patefacient vobis quae hic sunt.
 
@@ -2151,6 +5169,20 @@ I ought to speak. The Arabic version adds, "concerning it", the Gospel, the myst
 
 ## 4:4 :: jfb
 ALFORD thinks that Paul asks their prayers for his release as if it were the "only" way by which he could "make it (the Gospel) manifest" as he ought. But while this is included in their subject of prayer, Phi 1:12-13, written somewhat later in his imprisonment, clearly shows that "a door for the word" could be opened, and was opened, for its manifestation, even while he remained imprisoned (compare Ti2 2:9).
+
+## 4:4 :: poole
+That I may manifest, or open and clear, it in due circumstances, as becomes an able minister of Christ, Rom 1:15; 1Co 2:4; 1Co 9:16 with 2Ti 2:15; 4:2.
+
+## 4:4 :: barnes
+That I may make it manifest ... - Notes, Eph 6:20.
+
+## 4:4 :: clarke
+Verse 4. That I may make it manifest] It was a mystery, and he wished to make it manifest-to lay it open, and make all men see it.
+
+## 4:4 :: trapp
+4 That I may make it manifest, as I ought to speak.
+
+Ver. 4. As I ought to speak] As every sound is not music, so neither is every pulpit discourse a sermon.
 
 ## 4:5 :: calvin
 5. Walk wisely. He makes mention of those that are without, in contrast with those that are of the household of faith. (Galatians 6:10.) For the Church is like a city of which all believers are the inhabitants, connected with each other by a mutual relationship, while unbelievers are strangers. But why would he have regard to be had to them, rather than to believers? There are three reasons: first, lest any stumblingblock be put in, the way of the blind, (Leviticus 19:14,) for nothing is more ready to occur, than that unbelievers are driven from bad to worse through our imprudence, and their minds are wounded, so that they hold religion more and more in abhorrence. Secondly, it is lest any occasion may be given for detracting from the honor of the gospel, and thus the name of Christ be exposed to derision, persons be rendered more hostile, and disturbances and persecutions be stirred up. Lastly, it is, lest, while we are mingled together, in partaking of food, and on other occasions, we be defiled by their pollutions, and by little and little become profane. To the same effect, also, is what follows, redeeming the time, that is, because intercourse with them is dangerous. For in Ephesians 5:16, he assigns the reason, because the days are evil. “Amidst so great a corruption as prevails in the world we must seize opportunities of doing good, and we must struggle against impediments.” The more, therefore, that our path is blocked up with occasions of offense, so much the more carefully must we take heed lest our feet should stumble, or we should stop short through indolence.
@@ -2176,6 +5208,46 @@ them . . . without--Those not in the Christian brotherhood (Co1 5:12; Th1 4:12).
 
 redeeming the time--The Greek expresses, buying up for yourselves, and buying off from worldly vanities the opportunity, whenever it is afforded you, of good to yourselves and others. "Forestall the opportunity, that is, to buy up an article out of the market, so as to make the largest profit from it" [CONYBEARE and HOWSON].
 
+## 4:5 :: poole
+Walk in wisdom; let your course of life be managed with all Christian prudence, that you may not any way disparage the Christian institution, 2Sa 12:14; Rom 2:23,24, with 1Ti 6:4; with your innocency be wise as serpents, Mat 10:16; see Eph 5:15; yet, while you become all things to all to gain some, 1Co 9:20-23, you must take heed of such a compliance, whereby you may wound your consciences, Exo 34:15; Eph 5:11; and, on the other side, of such a contempt of them without just cause as may provoke them to persecute you. Paul was wary in his reasoning with those who were not Christians, and would have others to be so, Act 17:24,25, &c., with 1Co 5:12,13; not denying any of them what is due to them by Divine and human rights, Mat 22:21; Rom 13:7; 1Pe 2:13.
+
+Toward them that are without; considering they are not of the household of faith, Gal 6:10, as you profess to be, you should be more circumspect, that you do not give occasion of offence to them, 1Ti 5:14, as well as take care you be not infected with their practices, 1Co 5:6, but endeavour to adorn the doctrine of God our Saviour in all things, Tit 2:10.
+
+Redeeming the time; showing your prudence, say some learned men, in gaining time by honest craft, to secure you from spiritual dangers to your souls, or divert those who have power from persecutions: taking the expression proverbially. And for that purpose cite a passage in the prophet from the Septuagint, Dan 2:8. Others, and the most, import of the original words, take time for opportunity, or the fitness it hath for some good; and the participle we render redeeming, to import either morally, (not physically, which is impossible), a recalling or recovery of time past that is lost, by a double diligence in employing what remains; or a buying up the present time, i.e. parting with any thing for the improvement of it to our spiritual advantage; or a buying it out, i.e. a rescuing it, as it were, out of the hands of Satan and the world, which by distracting cares and tempting pleasures do occasion often the misspending of it: see Eph 6:16.
+
+## 4:5 :: barnes
+Walk in wisdom - That is, conduct uprightly and honestly. Deal with them on the strictest principles of integrity, so that they may not have occasion to reproach the religion which you profess.
+
+Toward them that are without - Without the pale of the church, or who are not professing Christians; see the notes at 1Co 5:12. They were surrounded by pagans, as Christians now are by men of the world. The injunction is one that requires us to act with prudence and propriety (ἐν σοφίᾳ en sophia toward them; and there is perhaps not a more important direction in the New Testament than this. Among the reasons for this are the following:
+
+(1) People of the world judge of religion, not from the profession, but from the life of its friends.
+
+(2) They judge of religion, not from preaching, or from books, or from the conduct of its Founder and his apostles, but from what they see in the daily walk and conversation of the members of the church.
+
+(3) They understand the nature of religion so well as to know when its friends are or are not consistent with their profession.
+
+(4) They set a much higher value on honesty and integrity than they do on the doctrines and duties of religion; and if the professed friends of religion are destitute of the principles of truth and honesty, they think they have nothing of any value. They may be very devout on the Sabbath; very regular at prayer-meetings; very strict in the observance of rites and ceremonies - but all these are of little worth in the estimation of the world, unless attended with an upright life.
+
+(5) No professing Christian can possibly do good to others who does not live an upright life. If you have cheated a man out of never so small a sum, it is vain that you talk to him about the salvation of his soul; if you have failed to pay him a debt when it was due, or to finish a piece of work when you promised it, or to tell him the exact truth in conversation, it is vain for you to endeavor to induce him to be a Christian. He will feel, if he does not say - and he might very properly say - that he wants no religion which will not make a man honest.
+
+(6) No person will attempt to do much good to others whose own life is not upright. He will be sensible of the inconsistency, and will feel that he cannot do it with any sense of propriety; and the honor of religion, therefore, and the salvation of our fellow-men, demand that in all our intercourse with others, we should lead lives of the strictest integrity.
+
+Redeeming the time - Notes, Eph 5:6.
+
+## 4:5 :: clarke
+Verse 5. Walk in wisdom] Act wisely and prudently in reference to them who are without-who yet continue unbelieving Gentiles or persecuting Jews.
+
+The Church of Christ was considered an enclosure; a field, or vineyard, well hedged or walled. Those who were not members of it, were considered without; i.e. not under that especial protection and defence which the true followers of Christ had. This has been since called "The pale of the Church," from palus, a stake; or, as Dr. Johnson defines it, "A narrow piece of wood, joined above and below to a rail, to enclose grounds." As to be a Christian was essential to the salvation of the soul, so to be in the Church of Christ was essential to the being a Christian; therefore it was concluded that "there was no salvation out of the pale of the Church." Now this is true in all places where the doctrines of Christianity are preached; but when one description of people professing Christianity, with their own peculiar mode of worship and creed, arrogate to themselves, exclusive of all others, the title of THE Church; and then, on the ground of a maxim which is true in itself, but falsely understood and applied by them, assert that, as they are THE Church, and there is no Church besides, then you must be one of them, believe as they believe, and worship as they worship, or you will be infallibly damned; I say, when this is asserted, every man who feels he has an immortal spirit is called on to examine the pretensions of such spiritual monopolists. Now, as the Church of Christ is formed on the foundation of the prophets and apostles, Jesus Christ being the chief corner stone, the doctrines of this Christian Church must be sought for in the sacred Scriptures. As to fathers, councils, and human authorities of all kinds, they are, in this question, lighter than vanity; the book of God alone must decide. The Church, which has been so hasty to condemn all others, and, by its own soi disant or self-constituted authority, to make itself the determiner of the fates of men, dealing out the mansions of glory to its partisans, and the abodes of endless misery to all those who are out of its antichristian and inhuman pale; this Church, I say, has been brought to this standard, and proved by the Scriptures to be fallen from the faith of God's elect, and to be most awfully and dangerously corrupt; and to be within its pale, of all others professing Christianity, would be the most likely means of endangering the final salvation of the soul. Yet even in it many sincere and upright persons may be found, who, in spirit and practice, belong to the true Church of Christ. Such persons are to be found of all religious persuasions, and in all sorts of Christian societies.
+
+Redeeming the time.] See Clarke on Eph 5:16.
+
+## 4:5 :: trapp
+5 Walk in wisdom toward them that are without, redeeming the time.
+
+Ver. 5. Walk in wisdom] Neither giving offence carelessly, nor taking offence causelessly.
+
+Redeeming the time] Opportunities are headlong, and must be timously laid hold on, or all is lost. {See Trapp on "Ephesians 5:16"} It is said of Hooper the martyr, that he was spare of diet, sparer of words, and sparest of time. Latimer rose usually at two of the clock in a morning to his study. Bradford slept not commonly more than four hours in the night, and in his bed, till sleep came, his book went not out of his hand. He counted that hour not well spent wherein he did not some good, either with his pen, tongue, or study. These worthies well weighed what a modern writer hath well observed, that they that lose time are the greatest losers and wastefullest prodigals. For of all other possessions two may be had together, but two moments of time (much less two opportunities of time) cannot be possessed together.
+
 ## 4:6 :: calvin
 6. Your speech. He requires suavity of speech, such as may allure the hearers by its profitableness, for he does not merely condemn communications that are openly wicked or impious, but also such as are worthless and idle. Hence he would have them seasoned with salt. Profane men have their seasonings of discourse, but he does not speak of them; nay more, as witticisms are insinuating, and for the most part procure favor, he indirectly prohibits believers from the practice and familiar use of them. For he reckons as tasteless everything that does not edify. The term grace is employed in the same sense, so as to be opposed to talkativeness, taunts, and all sorts of trifles which are either injurious or vain. That ye may know how. The man who has accustomed himself to caution in his communications will not fall into many absurdities, into which talkative and prating persons fall into from time to time, but, by constant practice, will acquire for himself expertness in making proper and suitable replies; as, on the other hand, it must necessarily happen, that silly talkers expose themselves to derision whenever they are interrogated as to anything; and in this they pay the just punishment of their silly talkativeness. Nor does he merely say what, but also how, and not to all indiscriminately, but to every one. For this is not the least important part of prudence — to have due regard to individuals.
 
@@ -2196,6 +5268,35 @@ with grace--Greek, "IN grace" as its element (Col 3:16; Eph 4:29). Contrast the 
 seasoned with salt--that is, the savor of fresh and lively spiritual wisdom and earnestness, excluding all "corrupt communication," and also tasteless insipidity (Mat 5:13; Mar 9:50; Eph 4:29). Compare all the sacrifices seasoned with salt (Lev 2:13). Not far from Colosse, in Phrygia, there was a salt lake, which gives to the image here the more appropriateness.
 
 how ye ought to answer every man-- (Pe1 3:15).
+
+## 4:6 :: poole
+Let your speech be alway with grace: because discourse is the tenderest part of our converse with men, especially those without, and ought to be managed with the greatest circumspection, upon occasions in every fit season, in imitation of Christ, who entertained those that did converse with him with gracious words, Luk 4:22, you should endeavour so to speak when called, that the hearers may conceive your discourse doth proceed from a gracious spirit, or grace in the heart, Col 3:16, teaching your mouth, Pro 15:23,24, with meekness of wisdom, Jam 3:13, using knowledge aright, Pro 15:2, being in its tendency gracious, Ecc 10:12; not ungrateful, (as tinctured with gall or venom), but ministering grace to the hearers, Eph 4:29.
+
+Seasoned with salt; even as meat duly powdered with salt {Mat 5:13} becomes acceptable to the discerning palate, so to the ear that trieth speech, fitly spoken words {Pro 25:11} are of a grateful savour, cleansed from corruption, Job 33:3; Mar 9:50.
+
+That ye may know how ye ought to answer every man; to this purpose chiefly in the main points of Christianity, that in a gospel becoming manner, you may be able to give a reason of the hope that is in you (to those that ask you) with meekness and fear, Mat 7:6; 1Pe 3:15, courteousness and sincerity, Eph 4:25, free from those evils of speech he had before enjoined them in this Epistle to put away, Col 3:8.
+
+## 4:6 :: barnes
+Let your speech - Your conversation. In the previous verse the apostle had given a general direction that our conduct toward those who are not professing Christians should be wise and prudent; he here gives a particular direction in regard to our conversation.
+
+Be alway with grace - Imbued with the spirit of religion. It should be such as religion is fitted to produce; such as to show that the grace of God is in our hearts. Bloomfield supposes that this means “courteous and agreeable, not morose and melancholy.” But though this may be included, and though the rule here laid down would lead to that, it cannot be all that is intended. It rather means that our conversation should be such as to show that we are governed by the principles of religion, and that there is unfeigned piety in the heart. This will indeed make us mild, courteous, agreeable, and urbane in our conversation; but it will do more than this. It will imbue our discourse with the spirit of religion, so as to show that the soul is under the influence of love to the Redeemer.
+
+Seasoned with salt - Salt, among the Greeks, was the emblem of wit. Here the meaning seems to be, that our conversation should be seasoned with piety or grace in a way similar to that in which we employ salt in our food. It makes it wholesome and palatable. So with our conversation. If it be not imbued with the spirit of piety, it is flat, insipid, unprofitable, injurious. The spirit of piety will make it what it should be - useful, agreeable, beneficial to mankind. This does not mean that our conversation is to be always, strictly speaking, religious - wherever we may be - any more than our food should be mere salt; but it means that, whatever be the topic, the spirit of piety should be diffused through it - as the salt in our food should properly season it all - whatever the article of food may be.
+
+That ye may know how ye ought to answer every man - Be imbued with the spirit of piety, that you may not utter any thing that would be rash and foolish, but be prepared to answer anyone who may question you about your religion in a way that will show that you understand its nature, and that will tend to edification. This remark may be extended further. It may be understood as meaning also, “be imbued with the spirit of religion, and you will be able to answer any man appropriately on any subject. If he asks you about the evidence or the nature of religion, you will be able to reply to him. If he converses with you on the common topics of the day, you will be able to answer him in a mild, kind, affable spirit. If he asks you of things of which you are ignorant; if he introduces some topic of science with which you are not acquainted, you will not be ashamed to confess your ignorance, and to seek instruction. If he addresses you in a haughty, insolent, and overbearing manner, you will be able to repress the risings of your temper, and to answer him with gentleness and kindness; compare Luk 2:46.
+
+## 4:6 :: clarke
+Verse 6. Let your speech be alway with grace, seasoned with salt] Let it be such as has a tendency to oppose and preserve from the corruption of sin. The rabbins say: "He who, in prayer, omits any word, should begin again at the beginning; for he who does not is like boiled pottage, in which there is no salt." Berachoth, fol. 34, 1. Let all your conversation be such as may tend to exemplify and recommend Christianity; let it not only be holy, but wise, gracious, and intelligent. A harsh method of proposing or defending the doctrines of Christianity only serves to repel men from those doctrines, and from the way of salvation. Salt, from its use in preserving food from corruption, and rendering it both savoury and wholesome, has always been made the emblem of wisdom. The word has been also used to express in composition or conversation what is terse, comprehensive, useful, elegant, and impressive. The term Attic salt has been used to express some of the principal beauties of the Greek tongue; of such beauties the Gospel of Christ has an endless store. See Clarke on Mt 5:13, and "Mr 9:50".
+
+How ye ought to answer every man.] That your discourse may be so judiciously managed, that ye may discern how to treat the prejudices and meet the objections both of Jews and Gentiles.
+
+## 4:6 :: trapp
+6 Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.
+
+Ver. 6. Seasoned with salt] Of mortification and discretion: even our common communication must be so seasoned; as we powder most those meats that be most apt to putrefy, and as upon our uncomely parts we put the more comeliness.
+
+## 4:6 :: wesley
+Let your speech be always with grace - Seasoned with the grace of God, as flesh is with salt.
 
 ## 4:7 :: calvin
 7 My things. That the Colossians may know what concern he has for them, he confirms them, by giving them, in a manner, a pledge. For although he was in prison, and was in danger of his life, making care for himself a secondary matter, he consults for their interests by sending Tychicus to them. In this the singular zeal, no less than prudence of the holy Apostle, shines forth; for it is no small matter that, while he is held prisoner, and is in the most imminent danger on account of the gospel, he, nevertheless, does not cease to employ himself in advancing the gospel, and takes care of all the Churches. Thus, the body, indeed, is under confinement, but the mind, anxious to employ itself in everything good, roams far and wide. His prudence shews itself in his sending a fit and prudent person to confirm them, as far as was necessary, and withstand the craftiness of the false apostles; and, farther, in his retaining Epaphras beside himself, until they should come to learn what and how great an agreement there was in doctrine among all true teachers, and might hear from Tychicus the same thing that they had previously learned from Epaphras. Let us carefully meditate on these examples, that they may stir us up to all imitation of the like pursuit.
@@ -2233,6 +5334,28 @@ Tychicus--(See on Eph 6:2).
 
 who is a beloved brother--rather, "the beloved brother"; the article "the" marks him as well known to them.
 
+## 4:7 :: poole
+All my state shall Tychicus declare unto you: the apostle drawing to a conclusion, that he at so great distance might certify them of his love to them, and care for them, doth here acquaint them that with this Epistle he was sending two persons of integrity, for their satisfaction and his, viz. Tychicus, an Asiatic, their countryman and his fellow traveller, Act 20:4, whom he sometimes sent to others, 2Ti 4:12; Tit 3:12, who would give them to understand what circumstances he was in, and all his affairs: see Eph 6:21,22.
+
+Who is a beloved brother; whom he recommends to them as being a good man, a brother, as Timothy, Col 1:1, and Epaphroditus, Phi 2:25, beloved of the people.
+
+And a faithful minister; and whom he had experimentally found to be a faithful deacon, in the larger acceptation, or minister, i.e. of Jesus Christ, and his messenger.
+
+And fellow servant in the Lord; and owned as his colleague, or
+
+fellow servant in the Lord, that they might more kindly receive him.
+
+## 4:7 :: barnes
+All my state shall Tychicus declare unto you - See these verses explained in the notes at Eph 6:21-22.
+
+## 4:7 :: clarke
+Verse 7. All my state shall Tychicus] See the note on Eph 6:21. Tychicus well knew the apostle's zeal and perseverance in preaching the Gospel, his sufferings on that account, his success in converting both Jews and Gentiles, and the converts which were made in Caesar's household; he could give these to the Colossians in ample detail, and some of them it would not have been prudent to commit to writing.
+
+## 4:7 :: trapp
+7 All my state shall Tychicus declare unto you, who is a beloved brother, and a faithful minister and fellowservant in the Lord:
+
+Ver. 7. All my state shall Tychicus] {See Trapp on "Ephesians 6:21"}
+
 ## 4:8 :: gill
 Whom I have sent unto you for the same purpose,.... That is, to relate to them his affairs both temporal and spiritual; and also,
 
@@ -2246,6 +5369,21 @@ for the same purpose--Greek, "for this very purpose."
 that he might know your estate--Translate, "that he may know your state": answering to Col 4:7. So one very old manuscript and Vulgate read. But the oldest manuscripts and the old Latin versions, "that YE may know OUR state." However, the latter reading seems likely to have crept in from Eph 6:22. Paul was the more anxious to know the state of the Colossians, on account of the seductions to which they were exposed from false teachers; owing to which he had "great conflict for" them (Col 2:1).
 
 comfort your hearts--distressed as ye are by my imprisonment, as well as by your own trials.
+
+## 4:8 :: poole
+Whom I have sent unto you for the same purpose; who was Paul’s messenger to them, as to let them know how it was with Paul, so to this end:
+
+1. That he might know your estate; that he might clearly understand, how their matters stood, {as Eph 6:22} especially with respect to spirituals, Col 2:1,5.
+
+2. And comfort your hearts; and cheer up their spirits, {as Eph 6:22} that under the temptations of Satan, and tyranny of persecutors abroad or at home, they might not be discouraged, 2Co 4:17.
+
+## 4:8 :: clarke
+Verse 8. That he might know your estate] Instead of ινα γνω τα περι υμων, that HE may know YOUR affairs, ABD*FG, many others, with the AEthiopic, Itala, Theodoret, and Damascenus, read ινα γνωτε τα περι ημων, that YE may know OUR affairs; which is probably the true reading. Tychicus was sent to them, not to know their affairs, but with Onesimus, to carry this epistle and make the apostle's state known to them, and comfort their hearts by the good news which he brought. The next verse confirms this meaning.
+
+## 4:8 :: trapp
+8 Whom I have sent unto you for the same purpose, that he might know your estate, and comfort your hearts;
+
+Ver. 8. And comfort your hearts] {See Trapp on "Ephesians 6:22"}
 
 ## 4:9 :: calvin
 He adds, Onesimus, that the embassy may have the more weight. It is, however, uncertain who this Onesimus was. For it can scarcely be believed that this is the slave of Philemon, inasmuch as the name of a thief and a fugitive would have been liable to reproach. He distinguishes both of them by honorable titles, that they may do the more good, and especially Tychicus, who was to exercise the office of an instructor. Colossians 4:10-13 10. Aristarchus my fellowprisoner saluteth you, and Marcus, sister’s son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;) 10. Salutat vos Aristarchus, concaptivus meus, et Marcus, cognatus Barnabae, de quo accepistis mandata si venerit ad vos, ut suscipiatis ipsum. 11. And Jesus, which is called Justus, who are of the circumcision. These only are my fellowworkers unto the kingdom of God, which have been a comfort unto me. 11. Et Iesus qui dicitur Iustus, qui sunt ex circumcisione, hi soli cooperarii in regnum Dei, qui mihi fuerunt solatio. 12. Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God. 12. Salutat vos Epaphras, qui est ex vobis servus Christi, semper decertans pro vobis in precationibus, ut stetis perfecti et completi in omni voluntate Dei. 13. For I bear him record, that he hath a great zeal for you, and them that are in Laodicea, and them in Hierapolis. 13. Testimonium enim illi reddo, quod multum studium vestri habeat, et eorum qui sunt Laodiceae et Hierapoli.
@@ -2267,6 +5405,30 @@ a faithful . . . brother--rather, "the faithful brother," he being known to the 
 one of you--belonging to your city.
 
 They shall make known unto you all things--Greek, "all the things here." This substantial repetition of "all my state shall Tychicus declare unto you," strongly favors the reading of English Version in Col 4:8, "that he might (may) know your state," as it is unlikely the same thing should be stated thrice.
+
+## 4:9 :: poole
+With Onesimus, whom he adjoins to Tychicus. Some, because of his following commendation, think him to be another person different from the fugitive servant of Philemon; but the most, comparing the description here with the circumstances in the Epistle to Philemon, Col 4:10,16, &c., conclude him to be the very same, taking Philemon for a Colossian.
+
+A faithful and beloved brother, who is one of you; there, as here, being expressly called a beloved brother, yea, and, which may answer to faithful, Paul’s spiritual son, who (whatever he had been) would be profitable and a benefit to Philemon, whom Paul would have to receive him as his own bowels. And that which might commend him to the Colossians was, that he was one of that city, or the same birth with themselves.
+
+They shall make known unto you all things which are done here; these two persons of credit (upon the apostle’s testimony) in their different circumstances, might, as joint witnesses, give them a full and certain account how things went with the church, and particularly with Paul, now a prisoner at Rome.
+
+## 4:9 :: barnes
+With Onesimus - Who had been formerly a servant of Philemon, an inhabitant of Colossae; see the notes at Phm 1:10. Onesimus had probably been recently converted; and Paul felt toward him the warm attachment of a brother; Phm 1:16. In what way he became acquainted with him is unknown. A more full account of him will be found in the notes at the Epistle to Philemon.
+
+Who is one of you - That is, either who is from your city, or one of your own people and nation. It is clear from this, that Onesimus was from Phrygia, and probably from the city of Colossae itself. It would seem also that he was of a higher rank than is designated by the word “slave” now. He was, indeed, a “servant” δοῦλος doulos - of Philemon, but would the apostle have addressed the Colossians, and said that he was “one of them,” if he had occupied precisely the condition which is now denoted by the word “slave”? Would a minister of the gospel now in the Northern States, who should send a letter by a run-away slave to a community of masters at the South, say of him that he was “one of them?” Would it be kindly received, or produce a good impression, if he did? There is reason, therefore, to think that Onesimus was not a slave in the proper sense, but that he might have been a respectable youth, who had bound himself to service for a term of years; compare Phm 1:18.
+
+They shall make known to you all things which are done here - Relating to Paul himself and the state of the church in Rome. As the Epistle which Paul sent was designed not only for them, but to be a part of the volume of revealed truth, he wrote only those things which would be of permanent interest. Other matters he left for those who carried the Epistle to communicate. It would also serve to give Tychicus and Onesimus more respectability in view of the church at Colossae, if he referred the church to them for information on important points.
+
+## 4:9 :: clarke
+Verse 9. With Onesimus - who is one of you.] Onesimus was a native of some part of Phrygia, if not of Colosse itself; and being lately converted to the Christian faith by the instrumentality of the apostle, he would be able, on this account, to give them satisfactory information concerning the apostle's state, which would be doubly acceptable to them as he was their countryman. See the Epistle to Philemon.
+
+All things which are done here.] FG, the Vulgate, Itala, Jerome, and Bede, add here πραττομενα, what is done, which we have supplied in Italics in our translation. These brethren could give an account of the transactions at Rome, relative to the apostle and Christianity, which it might not be prudent for him to commit to writing. See Clarke on Col 4:7. The reign of Nero was not only cruel, but suspicious, jealous, and dangerous.
+
+## 4:9 :: trapp
+9 With Onesimus, a faithful and beloved brother, who is one of you. They shall make known unto you all things which are done here.
+
+Ver. 9. With Onesimus a faithful] Once unprofitable, but now profitable, faithful, and beloved. Plato went thrice to Sicily to convert Dionysius, and lost his labour. Polemo of a drunkard, by hearing Xenocrates, became a philosopher. But Ambrose saith well of him, si resipuit a vino, fuit semper tamen temulentus sacrilegio, if he repented of his drunkenness, yet he continued drunk with superstition. Philosophia non abscindit vitia, sed abscondit. Paul’s convert proved better, a faithful preacher and a beloved brother.
 
 ## 4:10 :: calvin
 10. Fellow-prisoner. From this it appears that there were others that were associated with Paul, after he was brought to Rome. It is also probable that his enemies exerted themselves, in the outset, to deter all pious persons from giving him help, by threatening them with the like danger, and that this for a time had the desired effect; but that afterwards some, gathering up courage, despised everything that was held out to them in the way of terror. That ye receive him. Some manuscripts have receive in the imperative mood; but it is a mistake, for he expresses the nature of the charge which the Colossians had received — that it was a commendation of either Barnabas, or of Marcus. The latter is the more probable. In the Greek it is the infinitive mood, but it may be rendered in the way I have done. Let us, however, observe, that they were careful in furnishing attestations, that they might distinguish good men from false brethren — from pretenders, from impostors, and multitudes of vagrants. The same care is more than simply necessary at the present day, both because good teachers are coldly received, and because credulous and foolish men lay themselves too open to be deceived by impostors.
@@ -2309,6 +5471,41 @@ touching whom--namely, Mark.
 
 ye received commandments--possibly before the writing of this Epistle; or the "commandments" were verbal by Tychicus, and accompanying this letter, since the past tense was used by the ancients (where we use the present) in relation to the time which it would be when the letter was read by the Colossians. Thus (Plm 1:19), "I have written," for "I write." The substance of them was, "If he come unto you, receive him." Paul's rejection of him on his second missionary journey, because he had turned back at Perga on the first journey (Act 13:13; Act 15:37-39), had caused an alienation between himself and Barnabas. Christian love soon healed the breach; for here he implies his restored confidence in Mark, makes honorable allusion to Barnabas, and desires that those at Colosse who had regarded Mark in consequence of that past error with suspicion, should now "receive" him with kindness. Colosse is only about one hundred ten miles from Perga, and less than twenty from the confines of Pisidia, through which province Paul and Barnabas preached on their return during the same journey. Hence, though Paul had not personally visited the Colossian Church, they knew of the past unfaithfulness of Mark; and needed this recommendation of him, after the temporary cloud on him, so as to receive him, now that he was about to visit them as an evangelist. Again, in Paul's last imprisonment, he, for the last time, speaks of Mark (Ti2 4:11).
 
+## 4:10 :: poole
+Aristarchus my fellow prisoner saluteth you: here he doth wish prosperity to them, Luk 10:5, in the name of others, beginning with those of the circumcision, viz.
+
+Aristarchus, a Macedonian of Thessalonica, who had been his fellow traveller, Act 19:29; 20:4; 27:2; yea, and now his fellow prisoner, and fellow labourer, Phm 1:24.
+
+And Marcus, sister’s son to Barnabas; and John Mark, who was nephew to Barnabas, Act 12:12; 13:13; and having sometime displeased Paul by his departure and accompanying his uncle Barnabas, Act 15:37,39, yet afterwards repented, and was reconciled to Paul, 2Ti 4:11; Phm 1:24; being profitable to him for the ministry as an evangelist.
+
+Touching whom ye received commandments: if he come unto you, receive him: concerning this same Mark, Paul had given orders to them, as well as to other churches, (who otherwise, likely, might be prejudiced against him for leaving Paul and his company in Pamphylia, Act 13:13), that if he came amongst them, they should entertain him kindly, who as Peter’s spiritual son, 1Pe 5:13, did elsewhere also salute those who were scattered. Some conceive from the commandments here they had received, that Barnabas had written to the Colossians in commendation of his cousin Mark.
+
+## 4:10 :: barnes
+Aristarchus my fellow-prisoner - Aristarchus was of Thessalonica, and is mentioned in Act 19:29; Act 20:4, as Paul’s companion in his travels. In Act 27:2, it is said that he accompanied him in his voyage to Rome, and from the passage before us it appears that he was there imprisoned with him. As he held the same sentiments as Paul, and was united with him in his travels and labors, it was natural that he should be treated in the same manner. He, together with Gaius, had been seized in the tumult at Ephesus and treated with violence, but he adhered to the apostle in all his troubles, and attended him all his perils. Nothing further is certainly known of him, though “the Greeks say that he was bishop of Assamea in Syria, and was beheaded with Paul at Rome, under Nero” - Calmet.
+
+And Marcus, sister’s son to Barnabas - John Mark, in relation to whom Paul and Barnabas had formerly disagreed so much as to cause a separation between Barnabas and Paul. The ground of the disagreement was, that Barnabas wished to take him, probably on account of relationship, with them in their travels; Paul was unwilling to take him, because he had, on one occasion, departed from them; Notes, Act 15:37-39. They afterward became reconciled, and Paul mentions Mark here with affection. He sent for him when he sent Tychicus to Ephesus, and it seems that he had come to him in obedience to his request; 2Ti 4:11. Mark had probably become more decided, and Paul did not harbor unkind and unforgiving feelings toward anyone.
+
+Touching whom ye received commandments - What these directions were, and how they were communicated, whether verbally or by writing, is now unknown. It was, not improbably, on some occasion when Paul was with them. He refers to it here in order that they might know distinctly whom he meant.
+
+If he come to you, receive him - In Phm 1:24, Mark is mentioned as a” fellow-laborer” of Paul. It would seem probable, therefore, that he was not a prisoner. Paul here intimates that he was about to leave Rome, and he enjoins it on the Colossians to receive him kindly. This injunction may have been necessary, as the Colossians may have been aware of the breach between him and Paul, and may have been disposed to regard him with suspicion. Paul retained no malice, and now commended, in the warmest manner, one from whom he was formerly constrained to separate.
+
+## 4:10 :: clarke
+Verse 10. Aristarchus my fellow prisoner] Concerning Aristarchus, see Ac 19:29; Ac 20:4; Ac 27:2; and see the note on this latter place (Ac 27:2). Aristarchus and Epaphras are mentioned as saluters in this epistle, and in that to Philemon written at the same time; but here he is said to be a prisoner, and Epaphras not. In that to Philemon, Epaphras is called a prisoner, and Aristarchus not. One of them is wrong, though it is uncertain which; unless both were prisoners. See Wall's Crit. Notes. As Aristarchus had been a zealous and affectionate adherent to St. Paul, and followed him in all his journeys, ministering to him in prison, and assisting him in preaching the Gospel in Rome, he might have been imprisoned on this account. We need not suppose that both he and Epaphras were imprisoned at the same time; about the same time they might be imprisoned, but it might be so ordered by the providence of God that when Aristarchus was imprisoned Epaphras was at liberty, and while Epaphras was in prison Aristarchus was at liberty. This is a very possible and easily to be conceived case.
+
+Marcus] See the account of this person, Ac 15:39. Though there had been some difference between the apostle and this Mark, yet from this, and 2Ti 4:11, we find that they were fully reconciled, and that Mark was very useful to St. Paul in the work of the ministry.
+
+Touching whom ye received commandments] What these were we cannot tell; it was some private communication which had been previously sent to the Colossian Church.
+
+## 4:10 :: trapp
+10 Aristarchus my fellowprisoner saluteth you, and Marcus, sister’s son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;)
+
+Ver. 10. Marcus, sister’s son to Barnabas] Hence Barnabas stood so stiff for him against Paul his faithful fellow traveller, Acts 15:37. {See Trapp on "Acts 15:37"} Natural affection sways overly much with some good men, as it did with Eli, and perhaps with Samuel, 1 Samuel 8:1; 1 Samuel 8:3.
+
+If he come unto you, receive him] St Paul had now a better opinion of him than once, when he broke with Barnabas about him. He was not of the Novatian opinion, never to think well again of those that had fallen through infirmity, albeit they repented. They are not to be liked, that say, I never liked him since, &c.
+
+## 4:10 :: wesley
+Aristarchus my fellowprisoner - Such was Epaphras likewise for a time, Phm 1:23. Ye have received directions - Namely, by Tychicus, bringing this letter. The ancients adapted their language to the time of reading the letter; not, as we do, to the time when it was written. It is not improbable, they might have scrupled to receive him, without this fresh direction, after he had left St. Paul, and "departed from the work."
+
 ## 4:11 :: calvin
 11. These only are fellow-workers, — that is, of the circumcision; for he afterwards names others, but they were of the uncircumcision. He means, therefore, that there were few Jews at Rome who shewed themselves to be helpers to the gospel, nay more, that the whole nation was opposed to Christ. At the same time, by workers he means those only who were endowed with gifts that were necessary for promoting the gospel. But where was Peter at that time? Unquestionably, he has either been shamefully passed over here, and not without injustice, or else those speak falsely who maintain that he was then at Rome. Farther, he calls the gospel the kingdom of God, for it is the scepter by which God reigns over us, and by means of it we are singled out to life eternal. But of this form of expression we shall treat more fully elsewhere.
 
@@ -2334,6 +5531,35 @@ These only, &c.--namely, of the Jews. For the Jewish teachers were generally opp
 unto--that is, in promoting the Gospel kingdom.
 
 which have been--Greek, "which have been made," or "have become," that is, inasmuch as they have become a comfort to me. The Greek implies comfort in forensic dangers; a different Greek word expresses comfort in domestic affliction [BENGEL].
+
+## 4:11 :: poole
+And Jesus, which is called Justus, who are of the circumcision; a third person of those who had been Jews mentioned in this salutation, is Jesus, surnamed Justus, (probably from his just conversation), whether the same with him mentioned in Luke’s history of the Acts, Act 28:7, is not evident. The Greeks use Jesus for the Hebrew Joshua, Heb 4:8, it being common with them to more than one. However, the Christians, since the resurrection of Christ, out of reverence to their Lord and Master, (who is God as well as man), have forborne to call their children by the name of Jesus.
+
+These only are my fellow workers unto the kingdom of God; these three alone, i.e. of the Jews, (as for Timothy, his father was a Greek or Gentile, Act 16:1,3, and others were Gentiles, Act 28:28), were assistant to hint at Rome (where it seems Peter was not) in expounding and preaching the gospel, enlarging the kingdom of grace in converting of souls, Mat 4:23; Mar 4:11.
+
+Which have been a comfort unto me; the carrying on of which work did administer matter of great consolation to him in his bonds.
+
+## 4:11 :: barnes
+And Jesus, who is called Justus - The name Jesus was probably that which he bore among the Jews. Justus is a Roman name, and was probably that by which he was known among the Romans. It was not uncommon thus to assume another name when one went among a foreign people; compare the notes at Act 13:9.
+
+Who are of the circumcision - Jews, or Jewish Christians. Nothing more is known of Justus.
+
+These only are my fellow-workers unto the kingdom of God - The word “only” here, probably refers to the fact that they only of all the Jews who were at Rome assisted Paul in his work. Epaphras and Luke were also with him at Rome, and doubtless aided him.
+
+Which have been a comfort unto me - The more so because they were Jews. The other Jews in Rome stood aloof, and doubtless endeavored to augment the trials of the apostle; compare Act 28:23-29.
+
+## 4:11 :: clarke
+Verse 11. Jesus, which is called Justus] Jesus, Joshua, or Jehoshua, was his name among his countrymen the Jews; Justus was the name which he bore among the Greeks and Romans.
+
+These only] That is, only Aristarchuss Marcus, and Jesus Justus, who were formerly Jews or proselytes; for οι οντες εκ περιτομης, they were of the circumcision, and assisted the apostle in preaching the Gospel. There were others who did preach Christianity, but they did it from envy and strife, in order to add affliction to the apostle's bonds. It is evident, therefore, that St. Peter was not now at Rome, else he certainly would have been mentioned in this list; for we cannot suppose that he was in the list of those who preached Christ in an exceptionable way, and from impure and unholy motives: indeed, there is no evidence that St. Peter ever saw Rome. And as it cannot be proved that he ever was bishop or pope of that city, the keystone of the triumphal arch of the pope of Rome is pulled out; this building, therefore, of his supremacy, cannot stand.
+
+## 4:11 :: trapp
+11 And Jesus, which is called Justus, who are of the circumcision. These only are my fellowworkers unto the kingdom of God, which have been a comfort unto me.
+
+Ver. 11. These only are my fellowworkers] St Paul complains of fickle and false friends, that forsook him in his distress, as Demas, 2 Timothy 4:10; 2 Timothy 4:16, that like Job’s friends proved miserable comforters, and as the brooks of Tema, which in a moisture swell, in a drought fail; or as the river Novanus in Lombardy, that at every midsummer solstice swelleth and runneth over the banks, but in mid-winter is clean dry. Howbeit Marcus, Aristarchus, Onesimus, Onesiphorus, and some few others, stuck to him. A great mercy: Optimum solatium, sodalitium, the greatest comfort and fraternity.
+
+## 4:11 :: wesley
+These - Three, Aristarchus, Marcus, and Justus. Of all the circumcision - That is, of all my Jewish fellowlabourers. Are the only fellowworkers unto the kingdom of God - That is, in preaching the gospel. Who have been a comfort to me - What, then, can we expect? that all our fellowworkers should be a comfort to us?
 
 ## 4:12 :: calvin
 12 Always striving. Here we have an example of a good pastor, whom distance of place cannot induce to forget the Church, so as to prevent him from taking the care of it with him beyond the sea. We must notice, also, the strength of entreaty that is expressed in the word striving. For although the Apostle had it in view here to express intensity of affection, he at the same time admonishes the Colossians not to look upon the prayers of their pastor as useless, but, on the contrary, to reckon that they would afford them no small assistance. Lastly, let us infer from Paul’s words, that the perfection of Christians is, when they stand complete in the will of God, that they may not suspend their scheme of life upon anything else. Colossians 4:14-18 14. Luke, the beloved physician, and Demas, greet you. 14. Salutat vos Lucas medicus dilectus, et Demas. 15. Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house. 15. Salutate fratres qui sunt Laodiceae, et Nympham, et Ecclesiam quae est domi ipsius; 16. And when this epistle is read among you, cause that it be read also in the church of the Laodiceans; and that ye likewise read the epistle from Laodicea. 16. Et quum lecta fuerit apud vos epistola, facite ut etiam in Laodicensium Ecclesia legatur: et eam quae ex Laodicea est ut vos legatis. 17. And say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it. 17. Et dicite Archippo: Vide ministerium quod accepisti in Domino, ut illud impleas. 18. The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen. 18. Salutatio, mea manu Pauli. Memores estote vinculorum meorum. Gratia vobiscum. Amen. Written from Rome to the Colossians by Tychicus and Onesimus. Missa e Roma per Tychicum et Onesimum.
@@ -2363,6 +5589,47 @@ in prayers--Translate as Greek, "in his prayers."
 
 complete--The oldest manuscripts read, "fully assured." It is translated, "fully persuaded," Rom 4:21; Rom 14:5. In the expression "perfect," he refers to what he has already said, Col 1:28; Col 2:2; Col 3:14. "Perfect" implies the attainment of the full maturity of a Christian. BENGEL joins "in all the will of God" with "stand."
 
+## 4:12 :: poole
+Epaphras, who is one of you, a servant of Christ, saluteth you: after he had given them the good wishes of some of the Jews, he doth here give the like from some of the Gentiles, beginning with Epaphras, whom he had before commended, Col 1:7,8, and doth here recommend him as born and bred amongst them, devoted to their service, in being the servant of Christ, as Paul, separated to the preaching of the gospel, Rom 1:1, yea, a fellow prisoner with the apostle upon that account, Phm 1:23.
+
+Always labouring fervently for you in prayers; and, as it became such a one, faithful in his office, not diverted by distance of place or length of time, was night and day contending zealously with prayers to God for their spiritual, temporal, and eternal welfare, as Rom 15:30.
+
+That ye may stand perfect and complete in all the will of God; that they might attain a sufficient perfection in all that which God would have them reach to: See Poole on "Col 1:28,29". See Poole on "Phi 3:15". The distance between Colosse and Philippi, &c. render it improbable, whatever a learned man conceits, that Epaphras should be the same with Epaphroditus.
+
+## 4:12 :: barnes
+Epaphras - Notes, Col 1:7.
+
+Always laboring fervently for you in prayers - Margin, “or striving.” Greek: “agonizing.” The word denotes the intense desire which he had for their salvation; his fervent, earnest pleading for their welfare.
+
+That ye may stand perfect and complete - Margin, as in Greek, filled. The desire was, that they might maintain their Christian principles unadulterated by the mixture of philosophy and error, and completely perform the will of God in every respect. This is the expression of a pious wish in regard to them, without any affirmation that any had been absolutely perfect, or that they would be perfect in this world. It is, however, a command of God that we should be perfect (see Mat 5:48), and it is the highest wish of benevolence in reference to anyone that he may be complete in moral character, and may do all the will of God; compare the notes at 1Co 13:9.
+
+## 4:12 :: clarke
+Verse 12. Epaphras, who is one of you] A native of some part of Phrygia, and probably of Colosse itself.
+
+A servant of Christ] A minister of the Gospel.
+
+Labouring fervently for you] αγωνιζομενος. Agonizing; very properly expressed by our translators, labouring fervently.
+
+That ye may stand perfect and complete] ινα στητε τελειοι και πεπληρμενοι. That ye may stand firm, perfectly instructed, and fully persuaded of the truth of those doctrines which have been taught you as the revealed will of God: this I believe to be the meaning of the apostle.
+
+Instead of πεπληρωμενοι, complete or filled up, almost all the MSS. of the Alexandrian rescension, which are considered the most authentic and correct, have πεπληροφορημενοι, that ye may be fully persuaded. The word πληροφορια signifies such a complete persuasion of the certainty of a thing, as leaves the mind which has it neither room nor inclination to doubt; and πληροφορεω, the verb, has the same meaning, viz., to be thus persuaded, or to persuade thus, by demonstrative argumentation and exhibition of unquestionable facts.
+
+This is such a persuasion as the Spirit of God, by means of the Gospel, gives to every sincere and faithful man; and from which arises the solid happiness of the genuine Christian. They who argue against it, prove, at least, that they have not got it.
+
+## 4:12 :: trapp
+12 Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God.
+
+Ver. 12. Epaphras, who is one of you] See Colossians 1:7. {See Trapp on "Colossians 1:7"} This Epaphras is thought to be the same with Epaphroditus; as Sylvanus is called Silas, and Jehoshuah is called Joshua, by an abbreviature.
+
+Always labouring fervently] Constant and instant in prayer, according to that Colossians 4:2.
+
+Complete in all the will of God] Gr. πεπληρωμενοι, carried on end by it, with full career; as a ship is by a full gale.
+
+That ye may stand perfect] In his absence especially, for then the devil is most busy, as he was with the people when Moses was but a while in the mount, Exodus 32:1-6.
+
+## 4:12 :: wesley
+Perfect - Endued with every Christian grace. Filled - As no longer being babes, but grown up to the measure of the stature of Christ; being full of his light, grace, wisdom, holiness.
+
 ## 4:13 :: gill
 For I bear him record,.... The apostle was an eye and ear witness of his fervent prayers, his labour of love, and zealous affection for these saints and others; and therefore, as he judged he ought, he bears a testimony for him,
 
@@ -2376,6 +5643,30 @@ a great zeal--The oldest manuscripts and Vulgate have "much labor."
 for you--lest you should be seduced (Col 2:4); a motive why you should be anxious for yourselves.
 
 them that are in Laodicea . . . Hierapolis--churches probably founded by Epaphras, as the Church in Colosse was. Laodicea, called from Laodice, queen of Antiochus II, on the river Lycus, was, according to the subscription to First Timothy, "the chiefest city of Phrygia Pacatiana" (Ti1 6:21). All the three cities were destroyed by an earthquake in A.D. 62 [TACITUS, Annals, 14.27]. Hierapolis was six Roman miles north of Laodicea.
+
+## 4:13 :: poole
+For I bear him record, that he hath a great zeal for you; for, saith the apostle, though I am not privy to his secret prayers, yet I can bear him witness, and do give him mine own testimony, that he hath a most ardent and special affection for you Christians at Colosse.
+
+And them that are in Laodicea, and them in Hierapolis; yea, and for those also in your neighbour cities; see the argumeut, and Col 2:1; viz. Laodicea, the last of the seven churches, to whom excellent epistles were written, recorded by John the divine, Rev 1:11; 3:14; and Hierapolis, or the holy city, about six miles distant from the former, say geographers.
+
+## 4:13 :: barnes
+For I bear him record - Paul had had abundant opportunity to know what were his feelings in regard to these churches.
+
+A great zeal for you - A great desire to promote your welfare.
+
+And them that are in Laodicea - Laodicea was the capital of Phrygia, and not far from Colossae, There was a church there. See the Introduction, and the notes at Col 4:16.
+
+And them in Hierapolis - This was also a city in Phrygia, and not far from Laodicea and Colossae. It was situated under a hill to the north, and had on the south a large plain about five miles over. On the south of that plain, and opposite to Hierapolis, was Laodicea, with the river Lycus running between them, nearer to Laodicea than to Hierapolls. This place is now called by the Turks Pambuck-Kulasi, or the Cotton-Tower, on account of the white cliffs which lie round about it. It is now utterly forsaken and desolate, but the ruins are so magnificent as to show that it was once one of the most splendid cities in the East. It was celebrated for the hot springs in its vicinity; and on account of the numerous temples erected there, it received the name of Hierapolis, or the holy city. The principal deity worshipped there was Apollo. See Travels by T. Smith. B. D. 1678. Compare the notes at Col 4:16. From the allusion to it here, it would seem that there were Christians there in the time of Paul, though there is no mention of a church there. It is nowhere else mentioned in the New Testament.
+
+## 4:13 :: clarke
+Verse 13. He hath a great zeal for you] Instead of ζηλον πολυν, much zeal, ABCD**, several others, with versions and fathers, read πολυν πονον, much labour; they are here nearly of the same meaning, though the latter appears to be the better and genuine reading.
+
+Laodicea, and-Hierapolis] These were both cities of Phrygia, between which Colosse, or the city of Colassa, was situated. See Col 2:1. The latter was called Hierapolis, or the holy city, from the multitude of its temples. Apollo, Diana, AEsculapius, and Hygeia, were all worshipped here, as appears by the coins of this city still extant.
+
+## 4:13 :: trapp
+13 For I bear him record, that he hath a great zeal for you, and them that are in Laodicea, and them in Hierapolis.
+
+Ver. 13. And them that are in Laodicea] A minister must be like the sun, that shineth not only within its own orb, but illighteneth all round about it and within the reach of it.
 
 ## 4:14 :: calvin
 14. Luke saluteth you. I do not agree with those who understand this to be Luke the Evangelist; for I am of opinion that he was too well known to stand in need of such a designation, and he would have been signalized by a more magnificent eulogium. He would, undoubtedly, have called him his fellow-helper, or at least his companion and participant in his conflicts. I rather conjecture that he was absent at that time, and that it is another of the same name that is called a physician, to distinguish him from the other. Demas, of whom he makes mention, is undoubtedly the person of whom he complains — that he afterwards deserted him. (2 Timothy 4:10.)
@@ -2398,6 +5689,27 @@ and Demas greet you; the same who, through the love of the present world, forsoo
 It is conjectured that Luke "the beloved physician" (the same as the Evangelist), may have first become connected with Paul in professionally attending on him in the sickness under which he labored in Phrygia and Galatia (in which latter place he was detained by sickness), in the early part of that journey wherein Luke first is found in his company (Act 16:10; compare Note, see on Gal 4:13). Thus the allusion to his medical profession is appropriate in writing to men of Phrygia. Luke ministered to Paul in his last imprisonment (Ti2 4:11).
 
 Demas--included among his "fellow laborers" (Plm 1:24), but afterwards a deserter from him through love of this world (Ti2 4:10). He alone has here no honorable or descriptive epithet attached to his name. Perhaps, already, his real character was betraying itself.
+
+## 4:14 :: poole
+Luke, the beloved physician; whether this Luke was the same with him that penned the Gospel and the Acts, because the apostle here gives him no higher a commendation, some doubt. But others, and the most, conclude that as Matthew from a publican became an apostle, and others from fishers of fishes, fishers of men, so Luke from a physician of the body became a physician of souls, and that this was the very person who was Paul’s perpetual and individual companion in his travels, 2Ti 4:11; Phm 1:24; considering from his style he was an excellent Grecian, (very fit for a physician), and made use of proper medical terms, Act 15:39; 17:16; and here the apostle calls him beloved, as he had done Tychicus, Col 4:7, and elsewhere his fellow labourer, who only of those that were not prisoners stuck to him, 2Ti 4:11. Some think it to be Luke whose praises are celebrated in the gospel, or evangelical churches, 2Co 8:18; others would have that to be Barnabas, or some other: his practising of physic was no more inconsistent with being an evangelist than Paul’s tent-making with being an apostle, 2Th 3:8.
+
+And Demas, greet you; he adds a third in this salutation from others, and that is Demas, who hitherto did persevere, and that as one of his fellow labourers, Phm 1:24; though it should seem, afterwards, when the persecution grew hotter, he did for some worldly respect leave Paul, and depart unto Thessalonica, 2Ti 4:10.
+
+## 4:14 :: barnes
+Luke, the beloved physician - This was undoubtedly the author of the Gospel which bears his name, and of the Acts of the Apostles. He is mentioned as the traveling companion of Paul in Act 17:10, and appears to have accompanied him afterward until his imprisonment at Rome see 2Ti 4:11. From Col 4:11, it is evident that he was not by birth a Jew, but was probably a proselyte. He is supposed to have been a native of Cyrene, and to have died in Achaia, soon after the martyrdom of Paul, at the advanced age of 84. See Rob. Cal. Art. Luke. He is here mentioned as a physician, and in his Gospel, and in the Acts , there are incidental evidences that he was acquainted with the science of medicine, and that he observed the events which he has recorded with the eye of one who practiced the healing art. It is easy to imagine that the presence of a physician might have been of important service to the apostle Paul in his travels; and that his acquaintance with the art of healing may have aided not a little in the furtherance of the gospel. The miraculous power of healing, possessed by the Saviour and his apostles, contributed much to the success of their preaching; for the power of alleviating pain of body - of restoring to health by miracles, would not only be an evidence of the divine origin of their mission - a credential that they were sent from God, but would dispose those who had received such important benefits to listen attentively to the message of salvation. One of the best qualifications in missionaries in modern times, in order to gain access to the pagan, is an acquaintance with the healing art.
+
+And Demas - Demas is mentioned in two other places, Phm 1:24, and 2Ti 4:10. He is here spoken of with commendation as one in whom the apostle had confidence. Afterwards, when troubles thickened, he was not found proof to the trials which threatened him in Rome, and forsook the apostle and went to Thessalonica. He did this under the influence of the “love of this present world,” or of life, evidently unwilling to lay down his life in the cause for which Paul suffered; see the notes at 2Ti 4:10. His departure, and that of the others on whom Paul relied in Rome, was one of the severest trials which he was called there to endure; see the notes at 2Ti 4:16.
+
+## 4:14 :: clarke
+Verse 14. Luke, the beloved physician] This is generally supposed to be the same with Luke the evangelist. See the preface to the notes on this gospel. Some, however, suppose them to be different persons; because, where it is evident that Luke the evangelist is meant, he never has more than his simple name Luke; and because the apostle is supposed to intend a different person here, he adds, ο ιατρος ο αγαπητος, the beloved physician. The word ιατρος signifies a healer, and must not be restricted to physician, in the sense in which we use that word; he was surgeon, physician, and dispenser of medicines, &c., for all these were frequently combined in the same person.
+
+## 4:14 :: trapp
+14 Luke, the beloved physician, and Demas, greet you.
+
+Ver. 14. And Demas] He will needs be one, and is, but without any title of honour, as the rest. He began to be suspected; and he afterwards proved an utter apostate, and (as Dorotheus saith) an idol priest at Thessalonica.
+
+## 4:14 :: wesley
+Luke, the physician - Such he had been, at least, if he was not then.
 
 ## 4:15 :: calvin
 When he speaks of the Church which was in the house of Nymphas, let us bear in mind, that, in the instance of one household, a rule is laid down as to what it becomes all Christian households to be — that they be so many little Churches. Let every one, therefore, know that this charge is laid upon him — that he is to train up his house in the fear of the Lord, to keep it under a holy discipline, and, in fine, to form in it the likeness of a Church.
@@ -2428,6 +5740,33 @@ Nymphas--of Laodicea.
 
 church . . . in his house--So old manuscripts and Vulgate read. The oldest read, "THEIR house"; and one manuscript, "HER house," which makes Nymphas a woman.
 
+## 4:15 :: poole
+Salute the brethren which are in Laodicea; having saluted the Colossians, in the names of others, circumcised and uncircumcised, he desires them in his own name to salute the Christians in the church at Laodicea.
+
+And Nymphas; and some pious man called Nymphas, probably living either in the country near the city of Laodicea, or some eminent Christian of chief note in the city. The masculine article adjoined shows this person to be a male, and not a female, as some have inconsiderately reckoned.
+
+And the church which is in his house; and the company of believers, either of his own family or neighbourhood, who did, under his protection or inspection, meet to worship God according to his appointment, Rom 16:1,5; 1Co 16:15,19.
+
+## 4:15 :: barnes
+Salute the brethren which are in Laodicea - Notes, Col 2:1.
+
+And Nymphas - This person is nowhere else mentioned, and nothing more is known of him.
+
+And the church which is in his house - Notes, Rom 16:5.
+
+## 4:15 :: clarke
+Verse 15. Salute - Nymphas, and the Church - in his house.] This person, and his whole family, which probably was very numerous, appear to have received the Gospel; and it seems that, for their benefit and that of his neighbours, he had opened his house for the worship of God. In those primitive times there were no consecrated places, for it was supposed that the simple setting apart of any place for the worship of God was a sufficient consecration. See of those domestic churches, Ro 16:5 (note); 1Co 16:19 (note).
+
+## 4:15 :: trapp
+15 Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house.
+
+Ver. 15. Salute the brethren] Christianity is no enemy to courtesy. It removes not, but rectifies it.
+
+The brethren which are in Laodicea] There God had his remnant, there Christ was Amen, the faithful and true witness, and there there were such as by a new creation of God were begotten again, even among so careless a multitude, Revelation 3:14. There remain in Constantinople at this day above 20 churches of Christians; and in Thessalonica above 30, besides very many churches abroad in the province, &c. The whole country of Asia the Less, wherein stood Colosse, Laodicea, and Hierapolis, is now under the power and superstition of the Turk; yet no doubt God hath his remnant there. (Chytrae de statu Ecclesiar.)
+
+## 4:15 :: wesley
+Nymphas - Probably an eminent Christian at Laodicea.
+
 ## 4:16 :: calvin
 16. Let it be read in the Church of the Laodiceans. Hence, though it was addressed to the Colossians, it was, nevertheless, necessary that it should be profitable to others. The same view must also be taken of all the Epistles. They were indeed, in the first instance, addressed to particular Churches, but, as they contain doctrine that is always in force, and is common to all ages, it is of no importance what title they bear, for the subject matter belongs to us. It has been groundlessly supposed that the other Epistle of which he makes mention was written by Paul, and those labor under a double mistake who think that it was written by Paul to the Laodiceans. I have no doubt that it was an Epistle that had been sent to Paul, the perusal of which might be profitable to the Colossians, as neighboring towns have usually many things in common. There was, however, an exceedingly gross imposture in the circumstance that some worthless person, I know not who, had the audacity to forge, under this pretext, an Epistle, that is so insipid, that nothing can be conceived to be more foreign to Paul’s spirit.
 
@@ -2446,6 +5785,35 @@ and that ye likewise read the epistle from Laodicea; which was not an epistle of
 ## 4:16 :: jfb
 the epistle from Laodicea--namely, the Epistle which I wrote to the Laodiceans, and which you will get from them on applying to them. Not the Epistle to the Ephesians. See Introduction to Ephesians and Introduction to Colossians. The Epistles from the apostles were publicly read in the church assemblies. IGNATIUS [Epistle to the Ephesians, 12], POLYCARP [Epistle to the Philippians, 3.11,12], CLEMENT [Epistle to the Corinthians, 1. 47], Th1 5:27; Rev 1:3, "Blessed is he that readeth, and they that hear." Thus, they and the Gospels were put on a level with the Old Testament, which was similarly read (Deu 31:11). The Holy Spirit inspired Paul to write, besides those extant, other Epistles which He saw necessary for that day, and for particular churches; and which were not so for the Church of all ages and places. It is possible that as the Epistle to the Colossians was to be read for the edification of other churches besides that of Colosse; so the Epistle to the Ephesians was to be read in various churches besides Ephesus, and that Laodicea was the last of such churches before Colosse, whence he might designate the Epistle to the Ephesians here as "the Epistle from Laodicea." But it is equally possible that the Epistle meant was one to the Laodiceans themselves.
 
+## 4:16 :: poole
+And when this epistle is read among you: the apostle takes it for granted, that, when this Epistle came to their hands, it would be publicly read in a solemn assembly of the church, or brethren, convened to that purpose, as elsewhere usual. For indeed he doth strictly enjoin and adjure the Thessalonians, under the penalty of the Lord’s displeasure, that the Epistle or letter which he wrote unto them should be read unto all the brethren, 1Th 5:27; it being an indispensable duty of Christ’s disciples, to search the Scriptures, Joh 5:39, and there solemnly to read them in the assembly for the edification of all ministers and people, old and young, Deu 17:19; Psa 1:2; 119:9; Mar 13:37; Act 13:15; 17:11,12; 18:26-28; Rom 15:4; 1Ti 4:13,15.
+
+Cause that it be read also in the church of the Laodiceans: hence (as it follows) the apostle (who it is likely had not an opportunity at Rome to have a copy of it transcribed) chargeth them at Colosse, to see or take care after the reading of this same Epistle amongst themselves, that, a copy of it being prepared for that purpose, it might, as from him, be also solemnly read or rehearsed in a public assembly of the Christians at Laodicea.
+
+And that ye likewise read the epistle from Laodicea; and he further chargeth those to whom he wrote at Colosse, that they should take care that the Epistle (as we rightly with the generality of ancients and moderns render it) from Laodicea, be read amongst them. The Ethiopic version (as we have it thence in the Latin) reads, send it to Laodicea, that the Laodiceans also may read it, in the house or congregation of Christians there. The Vulgar Latin, that ye likewise may read the Laodicean Epistle, or the Epistle of the Laodiceans. Whence some of old and of late would have it thought, that St. Paul wrote a distinct Epistle to the Laodiceans. In favour of this opinion, some bad man, out of this Epistle to the Colossians, and that to the Ephesians, patched up and forged a short, but gross and trifling, Epistle, and fathered it on the apostle, though very dissonant from his character and style; whereupon it hath been rejected as spurious and apocryphal by the learned fathers, and the second council of Nice; and since by the learned on all hands, except some few of the papists, and except quakers, who printed a translation of it, and plead for it. Some papists urge this, to argue that the church gives the Scripture authority amongst Christians. But though she is bound to preserve the books of Divine authority, it doth not belong to her to authenticate them, or prescribe them as the rule of faith; that were no less than to outrage the majesty of the Author. Others allege it, as being lost, and thereupon would infer the canon of Holy Scriptures to be defective. But supposing, yet not granting, that Paul had written an Epistle to the Laodiceans, which had not come down to us, it were altogether inconsequent that the canon of Scriptures we have doth not contain all things necessary to salvation. Some, still harping on the Vulgar translation of the Laodicean Epistle, (though that in common speech might argue they wrote it rather than received it), would fancy that it was the Epistle Paul wrote to the Ephesians; but Tertullian did brand the impostor Marctan for changing the title of Paul’s Epistle to the Ephesians. Others conceit it may be understood of Paul’s Epistle to Philemon, whom Paul calls his fellow labourer, likely exercising his ministry in the neighbour city of Laodicea, which was sent by Onesimus, and for the sake of Onesimus, who was a Colossian, was to be read at Colosse. Others, because Luke is mentioned, Col 4:14, that it was an Epistle of his to the Laodiceans; but of that there is no evidence. Neither is it probable that Paul would in this Epistle to the Colossians have saluted the Laodiceans, had he written a distinct Epistle to them. Wherefore it is most rational to understand it, not of an Epistle of Paul written to the Laodiceans, but as our Bibles, according to an authentic copy, have, with the Greek fathers, faithfully translated and represented it, written from Laodicea. Some conjecture it to be the First Epistle of John, which they conceive was written from the city of Laodicea. Others think it was the First Epistle to Timothy, from the inscription or subscription of a long time put at the end of it, as if written from Laodicea. But against that it may be excepted, there is no mention of Pacatiana, in the writers of the first age, but only in after-times, dividing the Roman empire into provinces; and some say this was first mentioned in the ecclesiastical records in the fifth synod at Constantinople. Further, there be several passages in the Epistle itself do intimate that it was written from some place in Macedonia, if we consult Col 1:3, with Col 3:14; 4:13, not from Laodicea. Some think it to be meant of the Epistle from Laodicea, wherein they would answer the Colossians; how probably I determine not. Wherefore it is most probable, that the Epistle was written from Laodicea, to Paul at Rome; either by the church there, or some of her officers, which (likely he in straits of time enclosed, and) he would have read, as helpful to the edification of the Colossians, for the better clearing of some passages in this Epistle to them, wherein he had obviated such errors as he might hear seducers were attempting to disseminate amongst them.
+
+## 4:16 :: barnes
+And when this Epistle is read among you, cause that it be read also in the church of the Laodiceans - Laodicea was near to Colossae, and the church there was evidently exposed to the same dangers from philosophy and false teachers as the at Colossae. The counsels in this Epistle, therefore, would be equally applicable to both. In 1Th 5:27, the apostle also charges those to whom that Epistle was addressed to see that it be “read unto all the holy brethren.” It is evident that the apostles designed that the letters which they addressed to the churches should be read also by others, and should become the permanent source of instruction to the friends of Christ. Laodicea, here referred to, was the seat of one of the “Seven churches” of Asia Rev 3:14; was a city of Phrygia, and was its capital. It was situated on the river Lycus (hence, called Λαοδίκεία ἐπὶ Λύκῳ Laodikeia epi Lukō - Laodicea on the Lycus) and stood at the southwestern angle of Phrygia. Its early name appears to have been Dios polis, changed subsequently to Rhoas. The name Laodicea was given to it by Antiochus Theos, in honor of his wife Laodice. Under the Romans it became a very flourishing commercial city.
+
+It was often damaged by earthquakes, but was restored by the Roman emperors. It is supposed to have been destroyed during the inroad of Timur Leng in 1402. The ruins are called by the Turks Eski Hissar. These ruins, and the ruins of Hierapolis, were visited by Mr. Riggs, an American Missionary, in 1842, who thus speaks of them: “These spots, so interesting to the Christian, are now utterly desolate. The threatening expressed in Rev 3:10, has been fulfilled, and Laodicea is but a name. In the midst of one of the finest plains of Asia Minor, it is entirely without inhabitant. Sardis, in like manner, whose church had a name to live, but was dead, is now an utter desolation. Its soil is turned up by the plow, or overgrown by rank weeds: while in Philadelphia, since the day when our Saviour commended those who had there “kept the word of his patience,” there has never ceased to be a nominally Christian church. The ruins of Laodicea and Hierapolis are very extensive. The stadium of the former city, and the gymnasia and theaters of both, are the most complete which I have anywhere seen. Hierapolis is remarkable also for the so-called frozen cascades, a natural curiosity, in its kind probably not surpassed for beauty and extent in the world. It consists of a deposit of carbonate of lime, white as the driven snow, assuming, when closely examined, various forms, and covering nearly the whole southern and western declivities of the elevation on which the city was built. It is visible for many miles, and has procured for the place the name by which alone Hierapolis is known among the Turks, of the Cotton Castle.”
+
+And that ye likewise read the epistle from Laodicea - In regard to this Epistle, see Introduction, Section 6.
+
+## 4:16 :: clarke
+Verse 16. Cause that it be read also in the Church of the Laodiceans] That is: Let a copy be taken, and sent to them, that it may be read there also. This appears to have been a regular custom in the apostolic Church.
+
+That ye likewise read the epistle from Laodicea] Some suppose that this was an epistle sent from Laodicea to the apostle, which he now sent by Aristarchus to the Colossians, that they might peruse it; that thereby they might see the propriety of sending a copy of his epistle to them, to the Laodicean Church. Many eminent critics are of this opinion, which appears to me to be both forced and far fetched. Others think that the Epistle to the Ephesians is the epistle in question, and that it was originally directed to them, and not to the Ephesians. See Clarke on Eph 1:1, c. But others, equally learned, think that there was an epistle, different from that to the Ephesians, sent by St. Paul to the Laodiceans, which is now lost. There was an epistle under this direction in the times of Theodoret and Jerome, for both of them mention it but the latter mentions it as apocryphal, Legunt quidam et ad Laodicenses Epistolam, sed ab omnibus exploditur; "Some read an Epistle to the Laodiceans, but it is exploded by all." The seventh OEcumenic council, held in 787, states that the ancients allowed that there was an epistle with this direction, but that all the orthodox rejected it as supposititious.
+
+An epistle ad Laodicenses is still extant in the Latin language, a very ancient copy of which is in the library Sancti Albani Andegavensis, St. Alban's of Anjou. Hutter has translated it into Greek, but his translation is of no authority. Calmet has published this epistle, with various readings from the above MS. I shall subjoin it at the end of this epistle, and give my opinion relative to its use and authenticity. A copy of this epistle stands in this place as a portion of Divine revelation in one of my own MSS. of the Vulgate.
+
+## 4:16 :: trapp
+16 And when this epistle is read among you, cause that it be read also in the church of the Laodiceans; and that ye likewise read the epistle from Laodicea.
+
+Ver. 16. Read the Epistle from Laodicea] Other good books then must be read as well as the Scriptures; yet not idle pamphlets and love toys. These should be burnt, as those curious books were, Acts 19:18-20
+
+## 4:16 :: wesley
+The epistle from Laodicea - Not to Laodicea. Perhaps some letter had been written to St. Paul from thence.
+
 ## 4:17 :: calvin
 17 Say to Archippus. So far as I can conjecture, this Archippus was, in the mean time, discharging the office of pastor, during the absence of Epaphras; but perhaps he was not of such a disposition as to be sufficiently diligent of himself without being stirred up. Paul, accordingly, would have him be more fully encouraged by the exhortation of the whole Church. He might have admonished him in his own name individually; but he gives this charge to the Colossians that they may know that they must themselves employ incitements, if they see their pastor cold, and the pastor himself does not refuse to be admonished by the Church. For the ministers of the word are endowed with signal authority, but such at the same time as is not exempt from laws. Hence, it is necessary that they should shew themselves teachable if they would duly teach others. As to Paul’s calling attention again to his bonds, he intimates by this that he was in no slight degree afflicted. For he was mindful of human infirmity, and without doubt he felt some twinges of it in himself, inasmuch as he was so very urgent that all pious persons, should be mindful of his distresses. It is, however, no evidence of distrust, that he calls in from all quarters the helps that were appointed him by the Lord. The subscription, with his own hand, means, as we have seen elsewhere, that there were even then spurious epistles in circulation, so that it was necessary to provide against imposition. END OF THE COMMENTARY ON THE EPISTLE TO THE COLOSSIANS. THE AUTHOR’S DEDICATORY EPISTLE. TO MATURINUS CORDERIUS, A MAN OF EMINENT PIETY AND LEARNING, PRINCIPAL OF THE COLLEGE OF LAUSANNE. It is befitting that you should come in for a share in my labors, inasmuch as, under your auspices, having entered on a course of study, I made proficiency at least so far as to be prepared to profit in some degree the Church of God. When my father sent me, while yet a boy, to Paris, after I had simply tasted the first elements of the Latin tongue; Providence so ordered it that I had, for a short time, the privilege of having you as my instructor, that I might be taught by you the true method of learning, in such a way that I might be prepared afterwards to make somewhat better proficiency. For, after presiding over the first class with the highest renown, on observing that pupils who had been ambitiously trained up by the other masters, produced nothing but mere show, nothing of solidity, so that they required to be formed by you anew, tired of this annoyance, you that year descended to the fourth class. This, indeed, was what you had in view, but to me it was a singular kindness on the part of God that I happened to have an auspicious commencement of such a course of training. And although I was permitted to have the use of it only for a short time, from the circumstance that we were soon afterwards advanced higher by an injudicious man, who regulated our studies according to his own pleasure, or rather his caprice, yet I derived so much assistance afterwards from your training, that it is with good reason that I acknowledge myself indebted to you for such progress as has since been made. And this I was desirous to testify to posterity, that, if any advantage shall accrue to them from my writings, they shall know that it has in some degree originated with you. Geneva, 17th February 1550. ARGUMENT ON THE FIRST EPISTLE TO THE THESSALONIANS. The greater part of this Epistle consists of exhortations. Paul had instructed the Thessalonians in the right faith.
 
@@ -2463,6 +5831,31 @@ that thou fulfil it. The "ministry" he had, was not that of the office of a deac
 say to Archippus--The Colossians (not merely the clergy, but the laymen) are directed, "Speak ye to Archippus." This proves that Scripture belongs to the laity as well as the clergy; and that laymen may profitably admonish the clergy in particular cases when they do so in meekness. BENGEL suggests that Archippus was perhaps prevented from going to the Church assembly by weak health or age. The word, "fulfil," accords with his ministry being near its close (Col 1:25; compare Plm 1:2). However, "fulfil" may mean, as in Ti2 4:5, "make full proof of thy ministry." "Give all diligence to follow it out fully"; a monition perhaps needed by Archippus.
 
 in the Lord--The element in which every work of the Christian, and especially the Christian minister, is to be done (Col 4:7; Co1 7:39; Phi 4:2).
+
+## 4:17 :: poole
+He also enjoins them to advise or advertise Archippus, whom he doth elsewhere call his fellow soldier, i.e. minister in the gospel, Phm 1:2, on his and Timothy’s behalf, to see to, or be mindful of, the nature of that excellent ministry he had undertaken, Rom 11:13; Eph 3:7; 1Ti 4:6; yea, and to be more heedful, Act 20:28,29; 1Pe 5:1,2, considering the authority of the Lord Jesus, in whose name he had been called to it, and intrusted with it, Mat 9:38; Phi 1:17; 1Ti 5:1,21; having been colleague to Epaphras, or in his absence newly received into this sacred charge, to encourage him to a faithful discharge of his duty therein, to fill up all the parts of his office, and leave none of them unperformed: see Col 1:25; 1Co 9:16,17; 1Ti 4:16, with 2Ti 4:5.
+
+## 4:17 :: barnes
+And say to Archippus - Archippus is mentioned also in Phm 1:2. He is not elsewhere referred to in the New Testament, and nothing further is known of him.
+
+Take heed to the ministry ... - The Greek here is, τὴν διακονίαν tēn diakonian - meaning the office of ministering in divine things; but it is not certain precisely what office he held there. It seems probable from the language which the apostle applies to him - “the ministry” - (compare Act 1:17, Act 1:25; Act 6:4; Act 20:24; Act 21:19; Rom 11:13; 1Co 12:5; 2Co 3:7-9; 2Co 4:1; 2Co 5:18; 2Co 6:3; Eph 4:12), that he was not a deacon, properly so called, but that he was a preacher of the word. In Phm 1:2, he is mentioned by Paul as his “fellow-soldier,” and it is evident that the apostle meant to speak of him with honor. There is no evidence, as has been supposed by some, that he intended to imply, by what he said, that he had been remiss in the performance of his duties, but the apostle doubtless meant to encourage him and to excite him to increased ardor and zeal in the work of the Lord; compare the notes at Act 20:28. It is always proper to caution even the most faithful and self-denying servants of the Lord to “take heed,” or see to it, that they perform their duties with fidelity. The office of the ministry is such, and the temptations to unfaithfulness are so great, that we need constant watchfulness.
+
+That thou fulfil it - That there be nothing wanting, or lacking, in any of the departments of labor which you are called to perform.
+
+## 4:17 :: clarke
+Verse 17. Say to Archippus] Who this person was we cannot tell; there have been various conjectures concerning him; some think he was bishop, or overseer of the Church at Colosse, in the absence of Epaphras. Whatever he was, it has been supposed that he had been remiss in discharging the duties of his office; and hence this direction of the apostle, which appears here in the light of a reprehension. But if the same person be meant as in the Epistle to Philemon, Phm 1:2, whom St. Paul calls his fellow labourer and fellow soldier, it cannot be supposed that any reproof is here intended; for, as the Epistle to the Colossians, and that to Philemon, were evidently written about the end of the year 62, Archippus could not be a fellow labourer and fellow soldier of the apostle at Rome, and yet a delinquent at Colosse at the same time. It is more likely, therefore, that the words of the apostle convey no censure, but are rather intended to stir him up to farther diligence, and to encourage him in the work, seeing he had so much false doctrine and so many false teachers to contend with.
+
+## 4:17 :: trapp
+17 And say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it.
+
+Ver. 17. And say to Archippus] Arehippus was a pastor of the Laodicean Church; so that before St John’s time in Patmos they began to cool.
+
+Take heed to the ministry] Gr. see to it, that is, to thyself, and to all the flock, Acts 20:28; cf. Ezekiel 34:31, to strengthen the weak, to heal the infected: to splint the sprained, to reduce the wandering, to seek the lost, to cherish the strong: work enough. Age ergo quod tui muneris est, as Valentinian said to Ambrose. Clericus in oppido, piscis in arido, A preacher in the town, fish in the desert, saith another. "What is that to thee?" John 21:22. The Church is thy proper element, the pulpit thy right ubi where, the sanctuary should be the centre of all thy circumference. It is a good hearing that the Levite makes haste home, Judges 19:10. An honest man’s heart is the place where his calling is. And this charge, by how much the more sacred it is, so much the more attendance it expects. Even a day breaks square with those with a good conscience.
+
+That thou fulfil it] By preaching the word in season, out of season, &c., and so doing the work of an evangelist, fulfilling his ministry, 2 Timothy 4:2-5. This to do the people were to excite their pastor; yet with all due respect and reverence to his office, 1 Timothy 5:1, μη επιπληξης. An elder must not be lashed or jerked with the scourge of the tongue as a puny, but entreated as a father.
+
+## 4:17 :: wesley
+And say to Archippus - One of the pastors of that church. Take heed - It is the duty of the flock to try them that say they are apostles to reject the false, and to warn, as well as to receive, the real. The ministry - Not a lordship, but a service; a laborious and painful work; an obligation to do and suffer all things; to be the least, and the servant, of all. In the Lord - Christ by whom, and for whose sake, we receive the various gifts of the Holy Spirit.
 
 ## 4:18 :: burkitt
 Here our apostle closes his epistle with a general salutation under his own hand, intimating thereby, that he had wrote the whole with his own hands. He begs them to remember his bonds; that is, 1. To sympathize with him in his bonds. 2. To pray for him in his bonds. 3. To receive the word of God, which he had written to them in his bonds. 4. To prepare for sufferings themselves, his bonds being but the fore-runners of their bonds. Thus it is the people's duty to remember the pious ministers in their bonds. He adds, Grace be with you, wishing them an abiding interest in the special favour of God, with a multiplied increase of all spiritual blessings flowing from thence; increase of all grace to enable them to glorify God on earth, and to prepare them for glory with God in heaven. Amen.
@@ -2484,3 +5877,83 @@ Remember my bonds--Already in this chapter he had mentioned his "bonds" (Col 4:3
 Grace be with you--Greek, "THE grace" which every Christian enjoys in some degree, and which flows from God in Christ by the Holy Ghost (Tit 3:15; Heb 13:25)
 
 Next: 1 Thessalonians Introduction
+
+## 4:18 :: poole
+The salutation by the hand of me Paul: the apostle having them on his heart, and here (as elsewhere) likely having used an amanuensis to pen the body of his Epistle, to prevent fraud and forgery he doth subscribe his salutation and apostolical benediction with his own hand, which was well known, Rom 16:22; 1Co 16:21; Gal 6:11; 2Th 2:2; 3:17; Phm 1:19.
+
+Remember my bonds; importuning them to be very mindful of his imprisonment in their prayers, Col 4:3; Heb 13:3, imitating his constancy and patience if called to suffer; see Phi 1:14; his sufferings being an excellent seal to the truth of his gospel, and his ardent affection to them and other Gentiles, for whose sake he was in bonds.
+
+Grace be with you; then earnestly praying that the special grace and favour of God the Father in the Lord Jesus Christ might be ever present with them: see Rom 16:24; 1Co 16:23,24; Php 4:23. In testimony of the reality of his desire, and assurance to be heard, he concludes (as elsewhere) with
+
+Amen.
+
+(Written from Rome to the Colossians by Tychicus and Onesimus.)
+
+## 4:18 :: barnes
+The salutation by the hand of me Paul - Probably the rest of the Epistle was written by an amanuensis. As was his custom, Paul affixed his own hand to it in the form of a salutation; compare the 1Co 16:21 note; 2Th 3:17 note.
+
+Remember my bonds - Also evidently written by his own hand, to make the injunction more impressive; compare the notes at Heb 13:3. The meaning is, that they should not forget him in his confinement. They should remember that he was suffering on their account (Notes, Col 1:24), and that he was entitled to every expression of sympathy and love.
+
+Grace be with you - Notes, Rom 16:20.
+
+The subscription to this Epistle is undoubtedly correct. See the Introduction.
+
+## 4:18 :: clarke
+Verse 18. The salutation by the hand of me Paul.] The preceding part of the epistle was written by a scribe, from the mouth of the apostle: this, and what follows, was written by the hand of St. Paul himself. A similar distinction we find, 1Co 16:21, and in 2Th 3:17; and this, it seems, was the means by which the apostle authenticated every epistle which he sent to the different Churches. The salutation of Paul with mine own hand, which is the token in every epistle, so I write.
+
+Remember my bonds] See what proof ye have of the truth of the Gospel; I am in bonds on this account; I suffer patiently, yea, exult in the Lord Jesus, so perfectly am I upheld by the grace of the Gospel. Remember my bonds, and take courage. How eloquent were these concluding words! That such a man should be in bonds for the Gospel, was the fullest proof of the truth of the Gospel. A cunningly devised fable could not have imposed on Saul of Tarsus; he was fully satisfied of the truth of the doctrines of Christianity; he proclaimed them as truths from heaven; and for their sake cheerfully suffered the loss of all things. The bonds of such a man are a plenary proof of the truth of the doctrines for which he was bound.
+
+Grace be with you.] May you still possess the favour and blessing of our Lord Jesus Christ: the apostle ends, as he began, this epistle. Without the grace of Christ they could not have become a Church; without this grace they could not continue to be one.
+
+Amen] This is omitted by the most ancient and correct MSS.
+
+The subscriptions, as usual, are various and uncertain: -
+
+The common GREEK text has, To the Colossians, written from Rome by Tychicus and Onesimus.
+
+The Epistle to the Colossians; written at Rome, and sent by the hand of Tychicus. SYRIAC.
+
+To the Colossians. AETHIOPIC.
+
+In the Vulgate there is no subscription.
+
+The end of the epistle; and it was written from Rome, and sent by the hand of Tychicus and Onesimus. Praise be to God for ever and ever; and may his mercy be upon us. Amen. ARABIC.
+
+Written from Athens by Tychicus, and Onesimus, and Mark, his disciples. COPTIC.
+
+The MSS. are not less various than the versions:
+
+To the Colossians. - That to the Colossians is completed; that to the Philippians begins. - That to the Colossians is finished; the First Epistle to the Thessalonians begins. - To the Colossians, from Rome. - Written to the Colossians from Rome. - Written from Rome by Tychicus, and Timotheus, and Onesimus. - Written by Paul and Timothy, and sent by Tychicus, and Onesimus.
+
+That the epistle was written from Rome there is little cause to doubt: that Timothy might be the scribe is very probable, because it appears he was at Rome with the apostle in the same year in which this epistle was written. See Php 2:19. And that it was sent by Tychicus and Onesimus, seems evident from the 8th and 9th verses of this chapter. Col 4:8; Col 4:9
+
+The common subscription has the consent of the greater number of the most recent and comparatively recent MSS., but this is not, in general, a proof of authenticity.
+
+-----------------
+
+In the note on "Col 4:16", I promised to subjoin what is called the Epistle to the Laodiceans: I give it here from the best copies, and add a literal translation, that the curious, whether learned or unlearned, may have what some have believed to be authentic, and what has doubtless existed, in one form or other, from a very remote antiquity.
+
+EPISTOLA PAULI APOSTOLI AD LAODICENSES,
+
+1. Paulus, Apostolus, non ab hominibus, neque per hominem, sed per Jesum Christum. Fratribus qui estis (sunt) Laodiceae. 2. Gratia vobis et pax a Deo Patre nostro, et Domino Jesu Christo. 3. Gratias ago Christo per omnem orationem meam, quod permanentes estis, et perseverantes in operibus bonis, promissionem expectantes in die judicii. 4. Neque disturbent (deficiunt) vos quorumdam vaniloquia insimulantium veritatem (insanientium) ut vos avertant a veritate evangelii, quod a me praedicatur. 5. Et nunc faciet Deus, ut qui sunt ex me ad perfectionem veritatis evangelii sint deservientes, et benignitatem operum facientes quae sunt salutis vitae aeternae. 6. Et nunc palam sunt vincula mea, quae patior in Christo; in quibus laetor et gaudeo. 7. Et hoc mihi est ad salutem perpetuam, quod (ipsum) factum est in orationibus vestris, et administrante Spiritu Sancto, sive per vitam, sive per mortem. 8. Est enim mihi vivere vita in Christo, et mori gaudium (et lucrum.) 9. Et ipse Dominus noster in vobis faciet misericordiam suam, ut eandem dilectionem habeatis; et sitis unanimes. 10.  Ergo, dilectissimi, ut audistis praesentiam Domini, ita sentite (retinete) et facite in timore; (Domini;) et erit vobis vita in aeternum: 11. Est enim Dominus qui operatur in vobis: 12. Et facite sine peccato quaecunque faeitis, (sine reatu,) et quod est optimum. 13. Dilectissimi, gaudete in Domino Jesu Christo, et cavete omnes sordes (sordidos) in omni lucro. 14. Omnes petitiones vestrae sint palam apud Deum. 15. Estote firmi in sensu Christi et quae integra, et vera, et pudica, et casta, et justa, et amabilia sunt, facite. l6. Et quae audistis, et accepistis, in corde retinete; et erit vobis pax. 17. Salutant vos omnes sancti. 18. Salutate omnes fratres in osculo sancto. l9. Gratia Domini nostri Jesu Christi cum spiritu vestro. Amen. 20. Et hanc facite legi Colossensibus; et eam quae est Colossensium vobis.
+
+Ad Laodisenses scripta fuit e Roma, per Tychieum et Onesimum.
+
+THE EPISTLE OF PAUL THE APOSTLE TO THE LAODICEANS.
+
+1. Paul, an apostle, not from men, nor by man, but by Jesus Christ, to the brethren which are in Laodicea. 2. Grace be to you, and peace from God our Father, and from the Lord Jesus Christ. 3. I give thanks to Christ in all my prayers, that ye continue and persevere in good works; waiting for the promise in the day of judgment. 4. Be not troubled with the vain speeches of certain who pretend to the truth, that they may draw away your hearts from the truth of the Gospel which was preached by me. 5. And may God grant that those who are of me, may be led forward to the perfection of the truth of the Gospel, and perform the benignity of works which become the salvation of eternal life. 6. And now my bonds are manifest, which I suffer in Christ, and in them I rejoice and am glad. 7. And this shall turn to my perpetual salvation, by means of your prayers and the assistance of the Holy Spirit, whether they be for life or for death. 8. For my life is to live in Christ; and to die will be joyous. 9. And may our Lord himself grant you his mercy, that ye may have the same love, and be of one mind. 10. Wherefore, my beloved, as ye have heard of the coming of the Lord, so think and act in the fear of the Lord, and it shall be to you eternal life. 11. For it is the Lord that worketh in you. 12. Whatsoever you do, do it without sin, and do what is best. 13. Beloved, rejoice in the Lord Jesus Christ, and beware of filthy lucre. 14. Let all your prayers be manifest before God. 15. And be firm in the sentiments you have of Christ. And whatsoever is perfect, and true, and modest, and chaste, and just, and amiable, that do. 16. And whatsoever ye have heard and received retain in your hearts, and it shall tend to your peace. 17. All the saints salute you. 18. Salute all the brethren with a holy kiss. 19. The grace of our Lord Jesus Christ be with your spirit. Amen. 20. And cause this epistle to be read to the Colossians; and that to the Colossians to be read to you.
+
+To the Laodiceans, written from Rome, by Tychicus and Onesimus.
+
+Such is the composition which pretends to be the Epistle of Paul the Apostle to the Laodiceans, and of which I have endeavoured to give a literal version; though even with the assistance of the various readings of the Anjou MS., which I have included in brackets, I found this difficult, so as to preserve any sense. Elias Hutter has published it after the Epistle to the Colossians, as if it were the genuine production of the apostle to whom it was attributed; and has taken the pains to exhibit it in twelve languages, viz.: Syriac, Hebrew, Greek, Latin, German, Bohemian, Italian, Spanish, French, English, Danish, and Polish. All, the Latin excepted, appear to be of his own composing. To criticise them would be lost labour; the Greek is too bald to be the production of any remote age, and as to the English, no Englishman can understand it. The editor deserves the strongest reprehension, because he has associated it with the genuine epistles of St. Paul, without a single note of its spuriousness.
+
+As to its being a work of St. Paul, little or nothing need be said; its barrenness of meaning, poverty of style, incoherency of manner, and total want of design and object, are a sufficient refutation of its pretensions. It is said to be the work of some heretics of ancient times: this is very unlikely, as there is no heresy, ever broached in the Christian Church, that could derive any support from any thing found in this epistle. It is a congeries of scraps, very injudiciously culled, here and there, from St. Paul's epistles; without arrangement, without connection, and, as they stand here, almost without sense. It is a poor, wretched tale, in no danger of ever being denominated even a cunningly devised fable. It should keep no company but that of the pretended Epistles of Paul to Seneca, to which I have in other cases referred, and of which I have given my opinion.
+
+Should it be asked: "Why I have introduced it here?" I answer: To satisfy the curious reader, and to show how little ground there is for the opinion of some, that this epistle is of any importance; and to prove how miserably forgery itself succeeds when it endeavours to add to or corrupt the word of God. The sacred writings are of such a peculiar character that it is utterly impossible to imitate them with any kind of success. They bear, deeply impressed, the seal of infinite wisdom - a seal which no human art can counterfeit. This is the criterion by which the spurious gospels and apocryphal writings in general have been judged and detected; and this heavenly stamp, under the care of Divine Providence, will continue to be their chief preservative, as long as the sun and moon shall endure.
+
+Finished correcting for a new edition, Dec. 16th, 1831. - A. C.
+
+## 4:18 :: trapp
+18 The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen. Written from Rome to Colossians by Tychicus and Onesimus.
+
+Ver. 18. Remember my bonds] To pray for me, and minister to me, &c. This he here inserteth as his last charge, that they may the better remember and practise it. Something we should leave with those we love that may stick by them, and stand them instead when we are gone or have done with them.

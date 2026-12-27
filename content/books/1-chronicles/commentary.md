@@ -12,23 +12,152 @@ Adam, Seth,.... These first four verses exactly agree with the account of the an
 
 ch1 1:5 ch1 1:5 ch1 1:5The sons of Japheth, Gomer,.... Here begins the genealogy of the sons of Noah after the flood; of the sons of Japheth the elder, in this and the two following verses; next of the sons of Ham, the younger brother, Ch1 1:8, then of Shem, whose posterity are mentioned last, because from him, in the line of Heber, sprang Abraham, the ancestor of the Jewish nation, of whom the Messiah was to come, for whose sake this genealogy is given, Ch1 1:17. The whole is the same with the account in
 
+## 1:1 :: poole
+i.e. Adam begat Sheth; and so in the following particulars. For brevity sake he only mentions their names; but the rest is easily understood out of the former books, and from the nature of the thing; and from some following passages where the sense is completed.
+
+## 1:1 :: barnes
+Compare the margin references and notes.
+
+## 1:1 :: clarke
+THE FIRST BOOK OF THE CHRONICLES
+
+Chronological Notes relative to this Book
+
+-Year of the World, 1.
+
+-Year before Christ, according to Archbishop Usher, 4004.
+
+-Year before the Flood, according to the common Hebrew Bible, 1656.
+
+-Year of the Julian period, 710.
+
+CHAPTER I
+
+The genealogy of Adam to Noah, 1-3.
+
+Of Noah to Abraham, 4-27.
+
+The sons of Abraham, Ishmael, and Isaac, 28.
+
+The sons of Ishmael, 29-31.
+
+The sons of Keturah, 32, 33.
+
+The sons of Esau, 34-42.
+
+A list of the kings of Edom, 43-50.
+
+A list of the dukes of Edom, 51-54.
+
+NOTES ON CHAP. I
+
+Verse 1. Adam, Sheth, Enosh] That is, Adam was the father of Sheth or Seth. Seth was the father of Enosh, Enosh the father of Kenan, and so on. No notice is taken of Cain and Abel, or of any of the other sons of Adam. One line of patriarchs, from Adam to Noah, is what the historian intended to give; and to have mentioned the posterity of Cain or Abel would have been useless, as Noah was not the immediate descendant of either. Besides, all their posterity had perished in the deluge, none remaining of the Adamic family but Noah and his children; and from these all the nations of the earth sprang.
+
+How learned must those men be who can take for a text "The first verse of the first chapter of the first book of CHRONICLES." and find a mystery in each name; which, in the aggregate, amounts to a full view of the original perfection, subsequent fall, consequent misery, and final restoration, of MAN! O ye profound illustrators of the names of men and cities! why do ye not give us the key of your wisdom, write comments, and enlighten the world?
+
+## 1:1 :: trapp
+1 Chronicles 1:1 Adam, Sheth, Enosh,
+
+"CHRONICLES" we call these two books, - anciently but one, - which is the same in effect with that of the Hebrews’ Dibr ehaiamim, Words, or Deeds, of Days. Paralipomena, or Remains, the Greeks call them, because they take up many things not recorded in the Books of Kings. Yet are they not those "Books of Chronicles of Israel and Judah" we so often read of in the Books of Kings, for they long since perished, but a divine authentic epitome of them. Yea, Jerome {a} doubteth not to call these two Books of Chronicles Instrumenti Veteris Epitomen, et totius divinae historiae Chronicum. Munster calleth them, A sacred diary, The Church’s annals. They begin as high as Adam the Protoplast, - of whom nothing is read in human histories, as neither indeed of anything else that is truly ancient till the Theban and Trojan wars, as Diodorus Siculus confesseth, - and show how by him the world was populated, according to that first promise, {Genesis 1:28} and the descant of some ancients upon the name of Adam. A, that is, Aνατολη, or the east; D, that is, Dυσμος, the west; A, that is, Aρτος, the north; and M, that is, Mεσημβρια, the south: for all these four quarters of the world were and are populated by Adam’s posterity, some of whom, as the antediluvian patriarchs, Abraham, Isaac, Jacob and his sons - all except Dan and Zebulon - are registered in these first eight chapters. In the first four verses of this chapter we have the line of Adam to Noah, no other of the posterity of Adam being mentioned, because, saith one, they were all destroyed in the flood: whereunto may be added, that the genealogy of the second Adam is here mainly intended, and his progenitors principally mentioned.
+
+Ver. 1. Adam, Sheth, Enosh.] Thus this prompt scribe and perfect genealogist, Ezra, as is generally thought, beginneth his holy history.
+
+“ Primaque aborigine mundi,
+
+Ad sua perpetuum deducit secla volumen. ”
+
+{a} In prolo. Galeat.
+
+## 1:1 :: wesley
+Sheth - Adam begat Sheth: and so in the following particulars. For brevity sake he only mentions their names; but the rest is easily understood out of the former books. This appears as the peculiar glory of the Jewish nation, that they alone were able to trace their pedigree from the first man that God created, which no other nation pretended to, but abused themselves and their posterity with fabulous accounts of their originals: the people of Thessaly fancying that they sprang from stones, the Athenians, that they grew out of the earth.
+
 ## 1:4 :: geneva
 (b) It would have been sufficient to have named Shem of whom came Abraham and David, but because the world was restored by these three, mention is also made of Ham and Japheth.
 
 ## 1:4 :: jfb
 Noah, Shem, Ham, and Japheth--The three sons of this patriarch are enumerated, partly because they were the founders of the new world, and partly because the fulfilment of Noah's prophecy (Gen 9:25-27) could not otherwise appear to have been verified.
 
+## 1:4 :: poole
+Formerly he mentions only one son, but here he names and treats of Noah’s three sons, partly because they were all the founders of the new world, and partly because the accomplishment of Noah’s famous prophecy, Gen 9:25-27, could not otherwise appear, but by the account of their several posterities.
+
+## 1:4 :: trapp
+1 Chronicles 1:4 Noah, Shem, Ham, and Japheth.
+
+Ver. 4. Shem, Ham, Japheth.] Of these three, Shem is supposed to have peopled the east, Ham the south, Japheth the north.
+
 ## 1:5 :: gill
 The sons of Japheth, Gomer,.... Here begins the genealogy of the sons of Noah after the flood; of the sons of Japheth the elder, in this and the two following verses; next of the sons of Ham, the younger brother, 1 Chronicles 1:8, then of Shem, whose posterity are mentioned last, because from him, in the line of Heber, sprang Abraham, the ancestor of the Jewish nation, of whom the Messiah was to come, for whose sake this genealogy is given, 1 Chronicles 1:17. The whole is the same with the account in
+
+## 1:5 :: clarke
+Verse 5. After Tiras, the Targum adds, "And the names of their countries were Africa, and Germany, and Media, and Macedonia, Bithynia, and Maesia, and Thrace." And in another copy, "Germany, Getia, and Media, and Ephesus, Bithynia, and Maesia, and Thrace."
+
+## 1:5 :: trapp
+1 Chronicles 1:5 The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.
+
+Ver. 5. Gomer.] Of whom came the Cymbrians and Danes.
+
+Magog.] From whom are the Scythians, Sarmatians, Tartars.
+
+Madai.] The father of the Medes, as Javan is conceived to be of the Grecians, Tubal of the Spaniards, Meshech of the Muscovites, Tiras of the Thracians, Ashchenaz of the Germans (Tuiscones Dutchmen), Riphath of the Paphlagones, Togarmah of the Turks, Elishah of the Eolians, Tarshish of the Cilicians, Kittim the Cyprians, Dodanim or Rodahim the Rhodians, &c.
+
+## 1:5 :: wesley
+The sons of Japheh - The historian repeating the account of the replenishing the earth by the sons of Noah, begins with those that were strangers to the church, the sons of Japheth, who peopled Europe, of whom he says little, as the Jews had hitherto little or no dealings with them. He proceeds to those that had many of them been enemies to the church, and thence hastens to the line of Abraham, breaking off abruptly from all the other families of the sons of Noah, but that of Arphaxad, from whom Christ was to come. The great promise of the Messiah was transmitted from Adam to Seth, from him to Shem, from him to Eber, and so to the Jewish nation, who were intrusted above all nations with that sacred treasure, 'till the promise was performed, and the Messiah was come: and then that nation was made not a people.
+
+## 1:6 :: poole
+Riphath, or Diphath; for those two Hebrew letters which answer to our D and R, being very like, are oft confounded and exchanged, as 1Ch 1:7,41,46,50.
+
+## 1:6 :: clarke
+Verse 6. To this verse the Targum adds, "And the names of their countries were Asia, and Persia, and Barbary."
+
+## 1:7 :: barnes
+Dodanim - See the Gen 10:4 note.
+
+## 1:7 :: clarke
+Verse 7. The sons of Javan] "But the sons of Macedon, Alsu, and Tarsus, Ilation, and Dardania, or, according to others, Elisha, Alam, Titsas, Achzavia, and Dardania, Ridom, and Chamen, and Antioch." So says this Targum, which I shall henceforth designate by the letter T.
+
+## 1:8 :: clarke
+Verse 8. The sons of Ham; Cush, and Mizraim] "Arabia and Egypt." - T.
+
+## 1:9 :: clarke
+Verse 9. Seba, and Havilah] "Sindi and Hindi, and Semadaei, and Libyes and the Zingitae; but the sons of the Mauritanians, Demargad and Mesag." - T.
 
 ## 1:10 :: geneva
 (c) Who first lifted himself above others.
 
+## 1:10 :: clarke
+Verse 10. He began to be mighty upon the earth.] "He began to be bold in sin, a murderer of the innocent, and a rebel before the Lord." - T.
+
+## 1:10 :: trapp
+1 Chronicles 1:10 And Cush begat Nimrod: he began to be mighty upon the earth.
+
+Ver. 10. He began to be mighty.] See on Genesis 10:8. Nimrod is thought to be the same with Belus, founder of the Babylonian monarchy.
+
+## 1:11 :: clarke
+Verse 11. Ludim, &c.] "The Nivitaei, the Mariotaei, the Libakaei, and the Pentaskenaei." - T.
+
 ## 1:12 :: jfb
 Casluhim (of whom came the Philistines), and Caphtorim--a better rendering is, "and Casluhim, of whom came the Philistim and Caphtorim." They were brethren, the sons of Casluhim, and at first dwelt together, whence their names are used interchangeably. The Caphtorim are described as inhabiting Azzah, or Gaza, the seat of the Philistines.
 
+## 1:12 :: poole
+Of whom came the Philistines; of which See Poole "Gen 10:14".
+
+## 1:12 :: clarke
+Verse 12. Caphthorim.] "The Cappadocians." - T.
+
+## 1:13 :: clarke
+Verse 13. Canaan begat Zidon] "Canaan begat Bothniam, his first-born, who built Sidon." - T.
+
 ## 1:14 :: jfb
 the Jebusite, &c.--At Ch1 1:14-17 the names are not those of individuals, but of people who all sprang from Canaan; and as several of them became extinct or were amalgamated with their brethren, their national appellations are given instead of the personal names of their ancestors.
+
+## 1:14 :: poole
+The Jebusite; the people so called. So the names which follow until 1Ch 1:17, are not the names of particular persons, but of people or nations. And all these descended from Canaan, though some of them were afterwards extinct or confounded with others of their brethren by cohabitation or mutual marriages, whereby they lost their names; which is the reason why they are no more mentioned, at least under these names.
+
+## 1:14 :: wesley
+The Jebusite - The names which follow until ver.17, are not the names of particular persons, but of people or nations. And all these descended from Canaan, though some of them were afterwards extinct or confounded with others of their brethren by cohabitation or mutual marriages, whereby they lost their names: which is the reason why they are no more mentioned, at least under these names.
+
+## 1:16 :: barnes
+The Zemarite - See Gen 10:18 note. The inscriptions of the Assyrian monarch, Sargon, (720 B.C.) mention Zimira, which is joined with Arpad (Arvad); and there can be little doubt that it is the city indicated by the term “Zemarite.”
 
 ## 1:17 :: geneva
 (d) Of whom came the Syrians, and therefore they are called Amramites throughout all scripture.
@@ -36,17 +165,64 @@ the Jebusite, &c.--At Ch1 1:14-17 the names are not those of individuals, but of
 ## 1:17 :: jfb
 Uz, and Hul, and Gether, and Meshech--or, "Mash"; these were the children of Aram, and grandsons of Shem (Gen 10:23).
 
+## 1:17 :: poole
+The sons of Shem; either the name of sons is so taken here as to include grandsons, who are called sons, Gen 29:5; 2Sa 19:21; or, these words, the children of Aram, are understood and inserted before
+
+Uz, out of Gen 10:23, where they are expressed.
+
+## 1:17 :: barnes
+The sons of Shem - i. e., descendants. Uz, Hul, Gether, and Meshech (or Mash), are stated to have been “sons of Aram” Gen 10:23. Meshech is the reading of all the MSS., and is supported by the Septuagint here and in Gen 10:23. It seems preferable to “Mash,” which admits of no very probable explanation. Just as Hamites and Semites were intermingled in Arabia (Gen 10:7, note; Gen 10:29, note), so Semites and Japhethites may have been intermingled in Cappadocia - the country of the Meshech or Moschi (Gen 10:2 note); and this Aramaean ad-mixture may have been the origin of the notion, so prevalent among the Greeks, that the Cappadocians were Syrians.
+
+## 1:17 :: wesley
+The sons - Either the name of sons is so taken here as to include grandsons, or, these words, the children of Aram, are understood before Uz, out of Gen 10:23, where they are expressed.
+
 ## 1:18 :: geneva
 (e) Of him came the Hebrews who were later called Israelites of Israel, who was Jacob and Jews of Judah because of the excellency of that tribe.
 
 ## 1:18 :: jfb
 Arphaxad begat Shelah--Cainan, the father's name, is omitted here. (See Luk 3:36).
 
+## 1:18 :: poole
+Arphaxad begat Shelah; either immediately, or mediately by his son Cainan, who is expressed, Luk 3:35, of which, God assisting, I shall speak in its proper place.
+
+## 1:18 :: trapp
+1 Chronicles 1:18 And Arphaxad begat Shelah, and Shelah begat Eber.
+
+Ver. 18. Beget Eber.] From whom came the Hebrews.
+
+## 1:18 :: wesley
+Begat - Either immediately, or mediately by his son Cainan, who is expressed, Luke 3:35.
+
 ## 1:19 :: jfb
 Peleg--(See on Gen 10:25).
 
+## 1:19 :: poole
+The earth was divided in their languages and habitation; of which see Gen 11:7.
+
+## 1:19 :: clarke
+Verse 19. The name of the one was Peleg] "Because in his days the inhabitants of the earth were divided according to their languages. And the name of his brother was Joktan, because in his days the years of men began to be shortened, on account of their iniquities." - T.
+
+## 1:19 :: wesley
+Divided - In their languages and habitations.
+
+## 1:20 :: clarke
+Verse 20. Joktan begat Almodad] "He divided and measured the earth by lines. Sheleph; he assigned rivers to be boundaries. Hazarmaveth; he prepared a place of snares to kill by the highways. Jerah; he built inns, and when any person came to eat and drink, he gave him deadly poison, and so took his property." - T.
+
+According to these traditions, the two first were geographers; the third, a public robber; and the fourth, an unprincipled innkeeper, who gave poison to his rich guests, that he might get their property. Such things have been done even in modern times.
+
+## 1:20 :: trapp
+1 Chronicles 1:20 And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,
+
+Ver. 20. And Joktan begat Almodad and Sheleph, &c.] These thirteen sons of Joktan were captains of those colonies that went out of the land of Shinar, upon the dispersion of the nations into various parts of the world, according to their different languages. {Genesis 11:1-9} Whether they fell from the true religion professed by their grandfather Heber is uncertain; but from them is supposed to descend the people of East India, and of America also.
+
 ## 1:22 :: jfb
 Ebal--or, "Obal" (Gen 10:28).
+
+## 1:22 :: poole
+Ebal, or Obal, as it is Gen 10:28; such proper names being oft differently written, according to the difference of times, and people, and writers.
+
+## 1:23 :: clarke
+Verse 23. And Ophir] "Whence gold is brought." And Havilah; "whence pearls are brought." - T.
 
 ## 1:24 :: geneva
 (f) He repeats Shem again because he would come to the stock of Abraham. (g) Who came from Shem, and of him Shelah.
@@ -55,6 +231,15 @@ Ebal--or, "Obal" (Gen 10:28).
 SHEM'S LINE TO ABRAHAM. (Ch1 1:24-28)
 
 Shem, &c.--This comprises a list of ten, inclusive of Abraham.
+
+## 1:24 :: poole
+Arphaxad: having given a brief and general account of the original of the world, and the people in it, he now returns to a more large and particular account of the genealogy of Shem, from whom the Jews were descended.
+
+## 1:24 :: clarke
+Verse 24. Shem] "The great priest." - T.
+
+## 1:24 :: wesley
+Arphaxad - Having given a brief and general account of the original of the world and the people in it, he now returns to a more large and particular account of the genealogy of Shem, from whom the Jews were descended.
 
 ## 1:28 :: henry
 All nations but the seed of Abraham are already shaken off from this genealogy: they have no part nor lot in this matter. The Lord's portion is his people. Of them he keeps an account, knows them by name; but those who are strangers to him he beholds afar off. Not that we are to conclude that therefore no particular persons of any other nation but the seed of Abraham found favour with God. It was a truth, before Peter perceived it, that in every nation he that feared God and wrought righteousness was accepted of him. Multitudes will be brought to heaven out of all nations (Rev 7:9), and we are willing to hope there were many, very many, good people in the world, that lay out of the pale of God's covenant of peculiarity with Abraham, whose names were in the book of life, though not descended from any of the following families written in this book. The Lord knows those that are his. But Israel was a chosen nation, elect in type; and no other nation, in its national capacity, was so dignified and privileged as the Jewish nation was. That is the holy nation which is the subject of the sacred story; and therefore we are next to shake off all the seed of Abraham but the posterity of Jacob only, which were all incorporated into one nation and joined to the Lord, while the other descendants from Abraham, for aught that appears, were estranged both from God and from one another. I. We shall have little to say of the Ishmaelites. They were the sons of the bondwoman, that were to be cast out and not to be heirs with the child of the promise; and their case was to represent that of the unbelieving Jews, who were rejected (Gal 4:22, etc.), and therefore there is little notice taken of that nation. Ishmael's twelve sons are just named here (Ch1 1:29-31), to show the performance of the promise God made to Abraham, in answer to his prayer for him, that, for Abraham's sake, he should become a great nation, and particularly that he should beget twelve princes, Gen 17:20. II. We shall have little to say of the Midianites, who descended from Abraham's children by Keturah. They were children of the east (probably Job was one of them), and were separated from Isaac, the heir of the promise (Gen 25:6), and therefore they are only named here, Ch1 1:32. The sons of Jokshan, the son of Keturah, are named also, and the sons of Midian (Ch1 1:32, Ch1 1:33), who became most eminent, and perhaps gave denomination to all these families, as Judah to the Jews. III. We shall not have much to say of the Edomites. They had an inveterate enmity to God's Israel; yet because they descended from Esau, the son of Isaac, we have here an account of their families, and the names of some of their famous men, Ch1 1:35 to the end. Some slight differences there are between some of the names here, and as we had them in Gen. 36, whence this whole account is taken. Three of four names that were written with a Vau there are written with a Jod here, probably the pronunciation being altered, as is usual in other languages. we now write many words very differently from what they were written but 200 years ago. Let us take occasion, from the reading of these genealogies, to think, 1. Of the multitudes that have gone through this world, have acted their part in it, and then quitted it. Job, even in his early day, saw not only every man drawing after him, but innumerable before him, Job 21:33. All these, and all theirs, had their day; many of them made a mighty noise and figure in the world; but their day came to fall, and their place knew them no more. The paths of death are trodden paths, but vestigia nulla retrorsum - none can retrace their steps. 2. Of the providence of God, which keeps up the generations of men, and so preserves that degenerate race, though guilty and obnoxious, in being upon earth. How easily could he cut it off without either a deluge or a conflagration! Write but all the children of men childless, as some are, and in a few years the earth will be eased of the burden under which it groans; but the divine patience lets the trees that cumber the ground not only grow, but propagate. As one generation, even of sinful men, passes away, another comes (Ecc 1:4; Num 32:14), and will do so while the earth remains. Destroy it not, for a blessing is in it.
@@ -67,6 +252,12 @@ The sons of Abraham,.... The famous and well known ancestor of the Jews; of Ishm
 
 ch1 1:35 ch1 1:35 ch1 1:35The sons of Esau,.... The firstborn of Isaac; his posterity are named in this and the two following verses, as in Gen 36:1 only it should be observed, that Timna, Ch1 1:36 is not the name of a man, but was the concubine of Eliphaz, the eldest son of Esau, and the mother of Amalek, Gen 36:12, and so in the Arabic version it is read,"and Timna, which was the concubine of Eliphaz, the son of Esau, bare him Amalek;''and so the Alexandrian copy of the Septuagint.
 
+## 1:28 :: barnes
+Isaac and Ishmael - Isaac, though younger than Ishmael, is placed first, as the legitimate heir, since Sarah alone was Abraham’s true wife (compare the 1Ch 1:36 note).
+
+## 1:28 :: wesley
+The sons of Abraham - All nations but the seed of Abraham are already shaken off from this genealogy. Not that we conclude, no particular persons of any other nation but this found favour with God. Multitudes will be brought to heaven out of every nation, and we may hope there were many, very many people in the world, whose names were in the book of life, tho' they did not spring from the loins of Abraham.
+
 ## 1:29 :: jfb
 SONS OF ISHMAEL. (Ch1 1:29-31)
 
@@ -78,8 +269,14 @@ Kedar--the Arab tribe, El Khedeyre, on the coast of Hedgar.
 
 Abdeel--Abdilla, the name of a tribe in Yemen.
 
+## 1:29 :: barnes
+These are their generations - As Shem was reserved until after Japheth and Ham 1Ch 1:5-16, because in him the genealogy was to be continued (Gen 10:2 note), so Isaac is now reserved until the other lines of descent from Abraham have been completed. The same principle gives the descendants of Esau a prior place to those of Jacob 1 Chr. 1:35-51; 1Ch 2:1.
+
 ## 1:30 :: jfb
 Dumah--Dumah and Tema, the great Arab tribes of Beni Teman. Thus this writer [Historical Geography of Arabia] traces the names of all the heads of the twelve tribes of Ishmael as perpetuated in the clans or tribes of the Arabs in the present day.
+
+## 1:30 :: barnes
+Hadad here and in 1Ch 1:50 is the well-known Syrian name, of which Hadar (margin) is an accidental corruption, consequent on the close resemblance between “d” (daleth) and “r” (resh) in Hebrew, the final letters of the two names.
 
 ## 1:32 :: geneva
 (h) Read Ge 25:4.
@@ -90,6 +287,12 @@ SONS OF KETURAH. (Ch1 1:32-33)
 sons of Keturah--These became founders of nomadic tribes in the north of Arabia and Syria, as Midian of the Midianites (Gen 36:35; Jdg 6:2).
 
 and Shuah--from whom Bildad sprang (Job 2:11).
+
+## 1:32 :: barnes
+Keturah, Abraham’s concubine - This passage, and Gen 25:6, sufficiently prove that the position of Keturah was not that of the full wife, but of the “secondary” or “concubine wife” Jdg 19:1 so common among Orientals.
+
+## 1:32 :: clarke
+Verse 32. Keturah, Abraham's concubine] Abraham's pilegesh, or wife of the second rank; she was neither whore, harlot, nor concubine, in our sense of these words.
 
 ## 1:35 :: geneva
 (i) These were born from three different mothers, read Ge 36:4.
@@ -117,6 +320,22 @@ Kenaz--the tribe Aenezes, a tribe whose settlement lies in the neighborhood of S
 
 Amalek--the Beni Malak of Zohran, and the Beni Maledj of the Shat el Arab.
 
+## 1:36 :: poole
+Timna: there is another Timna, the concubine of Eliphaz, Gen 36:12, but this was one of his sons, though called by the same name; there being some names common both to men and women in the Hebrew and in other languages.
+
+## 1:36 :: barnes
+Timna - In Gen 36:11, Eliphaz has no son Timna; but he has a concubine of the name, who is the mother of Amalek, and conjectured to be Lotan’s sister 1Ch 1:39. The best explanation is, that the writer has in his mind rather the tribes descended from Eliphaz than his actual children, and as there was a place, Timna, inhabited by his “dukes” (1Ch 1:51; compare Gen. 35:40), he puts the race which lived there among his “sons.”
+
+## 1:36 :: trapp
+1 Chronicles 1:36 The sons of Eliphaz; Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek.
+
+Ver. 36. And Timna.] This was the son of Eliphaz, but of the same name with his concubine Timna, who haply might thereby seek the propagating of her name, like as our Queen Mary did, when, being godmother to many of her servants’ sons, she gave her own name, Anthony-Maria, Edward-Maria, &c., as an addition to their names received at baptism. {a}
+
+{a} Fuller’s Church Hist.
+
+## 1:36 :: wesley
+Timna - There is another Timna, the concubine of Eliphaz, Gen 36:12, but this was one of his sons, though called by the same name; there being some names common both to men and women in the Hebrew and in other languages.
+
 ## 1:37 :: jfb
 Reuel--a powerful branch of the great Aeneze tribe, the Rowalla Arabs.
 
@@ -133,14 +352,81 @@ And the sons of Seir,.... This man and his posterity were not of the race of Esa
 ## 1:38 :: keil_delitzsch
 And the sons of Seir,.... This man and his posterity were not of the race of Esau, but are mentioned because they were a family into which Esau, and a son of his, married, and whose possessions he and his obtained. The account from hence, to the end of Ch1 1:42 is the same with Gen 36:20, with some little variation of names. 1 Chronicles 1:43
 
+## 1:38 :: poole
+The sons of Seir; one of another nation, prince of the Horims; whose genealogy is here described, because of that affinity which was contracted between his and Esau’s posterity; and those who were not united and incorporated with them were destroyed by them. See Deu 2:12.
+
+## 1:38 :: wesley
+Seir - One of another nation, prince of the Horims; whose genealogy is here described, because of that affinity which was contracted between his and Esau's posterity; and those who were not united and incorporated with them, were destroyed by them. See Deut 2:12.
+
+## 1:41 :: barnes
+Amram (rather Hamran), and Hemdan (margin), differ in the original by the same letter only which marks the difference in 1Ch 1:30.
+
 ## 1:43 :: geneva
 (m) He makes mention of the kings that came from Esau according to God's promise made to Abraham concerning him, that kings would come from him. These eight kings reigned one after another in Idumea to the time of David who conquered their country.
 
 ## 1:43 :: gill
 Now these are the kings that reigned in the land of Edom,.... Which had its name from Esau, who was so called, Genesis 25:30. From hence, to the end of the chapter, an account is given of the kings and dukes of Edom, in the same order as in Genesis 30:31.
 
+## 1:43 :: poole
+Of this and the following verses, See Poole "Gen 36:31", &c., whence this whole relation is taken.
+
+## 1:43 :: barnes
+The slight differences favor the view, that the writer of Chronicles has here, as elsewhere, abridged from Genesis (see the marginal references).
+
+## 1:43 :: clarke
+Verse 43. Before any king reigned over - Israel] See Ge 36:31, c., where the same verses occur, as I have supposed borrowed from this place and see the notes there.
+
+Bela the son of Beor] "Balaam the impious son of Beor, the same as Laban the Syrian, who formed a confederacy with the sons of Esau, to destroy Jacob and his children; and he studied to destroy them utterly. Afterwards he reigned in Sodom; and the name of his royal city was Dinhabah, because it was undeservedly given to him." - T.
+
+## 1:43 :: trapp
+1 Chronicles 1:43 Now these [are] the kings that reigned in the land of Edom before [any] king reigned over the children of Israel; Bela the son of Beor: and the name of his city [was] Dinhabah.
+
+Ver. 43. Now these are the kings.] {See Trapp on "Genesis 36:31"} Kings were crowned, dukes were not. Israel had first judges, who were as dukes; after that, kings; and then dukes again, or governors, viz., after the captivity. So had Edom. See 1 Chronicles 1:51-52.
+
 ## 1:44 :: geneva
 (n) Which was the principal city of the Edomites.
+
+## 1:44 :: clarke
+Verse 44. Bela was dead] "Being killed by Phineas, in the wilderness." - T.
+
+Jobab the son of Zerah] Supposed by some to be the same as Job, whose book forms a part of the canon of Scripture. But in their names there is no similarity; Job being written איוב aiyob; Jobab, יובב yobab. See the notes on Job, and the parallel place in Genesis.
+
+## 1:44 :: trapp
+1 Chronicles 1:44 And when Bela was dead, Jobab the son of Zerah of Bozrah reigned in his stead.
+
+Ver. 44. Jobab the son of Zerah reigned.] This Jobab was Job the patient, say some, who, while he was prosperous, was called Jobab; but when in distress, contracted into Job. See the like change, Genesis 17:5 Ruth 1:20.
+
+## 1:46 :: clarke
+Verse 46. Smote Midian] Nothing is known of this war.
+
+## 1:48 :: clarke
+Verse 48. By the river] "Shaul of Plathiutha, a great city, built on the banks of the Euphrates." - T.
+
+## 1:50 :: clarke
+Verse 50. Daughter of Mezahab.] This word מי זהב mey zahab, is literally the golden waters; or What is gold? The Targumist paraphrases thus: "Mehetabel, the daughter of Matred, was so earnest and diligent in business that she became immensely rich; but when she was converted, she said, What is this silver, and What is this gold? That is, They are of no real worth."
+
+## 1:50 :: trapp
+1 Chronicles 1:50 And when Baalhanan was dead, Hadad reigned in his stead: and the name of his city [was] Pai; and his wife’s name [was] Mehetabel, the daughter of Matred, the daughter of Mezahab.
+
+Ver. 50. Baalhanan.] Or Hannibal.
+
+## 1:51 :: clarke
+Verse 51. Hadad died] "And his kingdom ended; for his land was subdued by the children of Esau, and the dukes of Edom ruled in the land of Gebala." - T.
+
+For various particulars in this chapter, see Gen. 10 and 36, and the parallel places.
+
+## 1:51 :: trapp
+1 Chronicles 1:51 Hadad died also. And the dukes of Edom were; duke Timnah, duke Aliah, duke Jetheth,
+
+Ver. 51. Hadad died also.] And with him the kingly government, as it did at Rome with Tarquin the tyrant.
+
+## 1:52 :: trapp
+1 Chronicles 1:52 Duke Aholibamah, duke Elah, duke Pinon,
+
+Ver. 52. See on Genesis 36:43.
+
+## 1:54 :: wesley
+These are the dukes of Edom - Let us, in reading these genealogies, think of the multitudes that have gone thro' the world, have successively acted their parts in it, and retired into darkness. All these and all theirs had their day; many of them made a mighty noise in the world; until their day came to fall, and their place knew them no more. The paths of death are trodden paths. How soon are we to tread them?
 
 ## 2:1 :: henry
 Here is, I. The family of Jacob. His twelve sons are here named, that illustrious number so often celebrated almost throughout the whole Bible, from the first to the last book of it. At every turn we meet with the twelve tribes that descended from these twelve patriarchs. The personal character of several of them was none of the best (the first four were much blemished), and yet the covenant was entailed on their seed; for it was of grace, free grace, that it was said, Jacob have I loved - not of works, lest any man should boast. II. The family of Judah. That tribe was most praised, most increased, and most dignified, of any of the tribes, and therefore the genealogy of it is the first and largest of them all. In the account here given of the first branches of that illustrious tree, of which Christ was to be the top branch, we meet, 1. With some that were very bad. Here is Er, Judah's eldest son, that was evil in the sight of the Lord, and was cut off, in the beginning of his days, by a stroke of divine vengeance: The Lord slew him, Ch1 2:3. His next brother, Onan, was no better, and fared no better. Here is Tamar, with whom Judah, her father-in-law, committed incest, Ch1 2:4. And here is Achan, called Achar - a troubler, that troubled Israel by taking of the accursed thing, Ch1 2:7. Note, The best and most honourable families may have those belonging to them that are blemishes. 2. With some that were very wise and good, as Heman and Ethan, Calcol and Dara, who were not perhaps the immediate sons of Zerah, but descendants from him, and are named because they were the glory of their father's house; for, when the Holy Ghost would magnify the wisdom of Solomon, he declares him wiser than these four men, who, though the sons of Mahol, are called Ezrahites, from Zerah, Kg1 4:31. That four brothers should be eminent for wisdom and grace was a rare thing. 3. With some that were very great, as Nahshon, who was prince of the tribe of Judah when the camp of Israel was formed in the wilderness, and so led the van in that glorious march, and Salman, or Salmon, who was in that post of honour when they entered into Canaan, Ch1 2:10, Ch1 2:11. III. The family of Jesse, of which a particularly account is kept for the sake of David, and the Son of David, who is a rod out of the stem of Jesse, Isa 11:1. Hence it appears that David was a seventh son, and that his three great commanders, Joab, Abishai, and Asahel, were the sons of one of his sisters, and Amasa of another. Three of the four went down slain to the pit, though they were the terror of the mighty.
@@ -158,6 +444,32 @@ Er, and Onan, and Shelah, which three were born unto him of the daughter of Shua
 and Er, the firstborn of Judah, was evil in the sight of the Lord; because he did that which was evil:
 
 and he slew him; he died by the immediate hand of God, and so his brother Onan, being wicked also, Gen 38:7.
+
+## 2:1 :: barnes
+The sons of Israel - The order of the names here approximates to an order determined by legitimacy of birth. A single change - the removal of Dan to the place after Benjamin - would give the following result:
+
+(1) The six sons of the first wife, Leah.
+
+(2) the two sons of the second wife, Rachel.
+
+(3) the two sons of the first concubine, Bilhah.
+
+(4) the two sons of the second concubine, Zilpah.
+
+Dan’s undue prominency may, perhaps, be accounted for by his occupying the seventh place in the “blessing of Jacob” Gen 49:16.
+
+## 2:1 :: clarke
+CHAPTER II
+
+The twelve sons of Jacob, 1, 2.
+
+The posterity of Judah down to David, 3-15.
+
+The posterity of the children of Jesse and Caleb, 16-55.
+
+NOTES ON CHAP. II
+
+Verse 1. These are the sons of Israel] this genealogy see the parallel places pointed out in the margin (Ge 29:32; Ge 30:5; Ge 35:18, Ge 35:22; Ge 46:8, c.).
 
 ## 2:3 :: geneva
 (a) Though Judah was not Jacob's eldest son, yet he first begins with him, because he would come to the genealogy of David, of whom came Christ.
@@ -178,6 +490,21 @@ ch1 2:5 ch1 2:5 ch1 2:5The sons of Pharez,.... One of the above twins, born to J
 
 Hezron and Hamul; see Gen 46:12.
 
+## 2:3 :: poole
+He puts
+
+Judah first, because the best part of the right of the first-born, to wit, the dominion, was conferred upon him, Gen 49:8, and because the Messiah was to come out of his loins.
+
+## 2:3 :: trapp
+1 Chronicles 2:3 The sons of Judah; Er, and Onan, and Shelah: [which] three were born unto him of the daughter of Shua the Canaanitess. And Er, the firstborn of Judah, was evil in the sight of the LORD; and he slew him.
+
+Ver. 3. The sons of Judah.] These are first set down, (1.) For the royal dignity; (2.) For the descent of the Messiah.
+
+Was evil in the sight of the Lord.] Quem nihil latet , Who seeth and punisheth secret sins.
+
+## 2:3 :: wesley
+Judah - Whom he puts first, because the best part of the right of the firstborn, namely, the dominion, was conferred upon him, Gen 49:8, and because the Messiah was to come out of his loins.
+
 ## 2:4 :: gill
 And Tamar his daughter in law bare him Pharez and Zerah,.... Through incest; they were twins, Genesis 38:27 all the sons of Judah were five; who are before mentioned by name.
 
@@ -187,6 +514,11 @@ And the sons of Zerah,.... The other twin of Judah:
 Zimri, and Ethan, and Heman, and Calcol, and Dara: five of them in all; the Targum calls them governors, and adds, on whom the spirit of prophecy dwelt; and in the Jewish chronology (n) they are said to prophesy in Egypt; and the four last are supposed to be the same with those in Kg1 4:31. See Gill on Kg1 4:31.
 
 (n) Seder Olam Rabba, c. 20. p. 52.
+
+## 2:4 :: trapp
+1 Chronicles 2:4 And Tamar his daughter in law bare him Pharez and Zerah. All the sons of Judah [were] five.
+
+Ver. 4. And Tamar.] {See Trapp on "Matthew 1:3"}
 
 ## 2:5 :: gill
 The sons of Pharez,.... One of the above twins, born to Judah:
@@ -220,6 +552,23 @@ ch1 2:9 ch1 2:9 ch1 2:9The sons also of Hezron, that were born unto him,.... The
 
 Jerahmeel, and Ram, and Chelubai; afterwards called Caleb.
 
+## 2:6 :: poole
+If these be the same who are mentioned as the sons of Mahol, 1Ki 4:31, either the same man had two names, Zerah and Mahol, as was usual among the Hebrews; or one of these was their immediate father, and the other their grandfather.
+
+## 2:6 :: barnes
+The sons of Zerah - Here, for the first time, the writer of Chronicles draws from sources not otherwise known to us, recording facts not mentioned in the earlier Scriptures. Ethan, Heman, Calcol, and Dara, sons of Zerah, are only known to us from this passage, since there are no sufficient grounds for identifying them with the “sons of Mahol” (marginal reference).
+
+## 2:6 :: clarke
+Verse 6. Five of them in all.] "These were all chief men; and on them the spirit of prophecy rested." - T.
+
+## 2:6 :: trapp
+1 Chronicles 2:6 And the sons of Zerah; Zimri, and Ethan, and Heman, and Calcol, and Dara: five of them in all.
+
+Ver. 6. And Ethan, and Heman, &c.] Of these, see on 1 Kings 4:31.
+
+## 2:6 :: wesley
+Dara - If these be the same who are mentioned as the sons of Machol, 1Kings 4:31, either the same man had two names, Zerah and Machol, as was usual among the Hebrews: or, one of these was their immediate father, and the other their grand - father. These are named, because they were the glory of their father's house. When the Holy Ghost would magnify the wisdom of Solomon, he saith, he was wiser than these four men. That four brothers should be so eminent, was a rare thing.
+
 ## 2:7 :: gill
 And the sons of Carmi,.... The Targum adds, this is Zimri; but in Joshua 7:1 Carmi is said to be the son of Zabdi, who seems to be the same with Zimri; and some supply the word here, and read (o) the sons of Zimri, Carmi, Achar, who was the grandson of Zimri; his proper name was Achan, Joshua 7:1, but called Achar here by way of reproach, as Jarchi and others observe; being, as it follows:
 
@@ -237,6 +586,22 @@ And Ram begat Amminadab,.... Ram is the same with Aram, Mat 1:3 the genealogy is
 
 the prince of the children of Judah; which Kimchi and Jarchi say is written for the honour of David, who descended from him; and Salmon his son is here called Salma.
 
+## 2:7 :: poole
+Carmi is here mentioned, because he was the son of Zimri, who is also called Zabdi, Jos 7:1.
+
+Achar; called Achan, Jos 7:1, and here Achar, with a little variation for greater significancy; for Achar signifies a troubler.
+
+## 2:7 :: barnes
+“Achan” Jos 7:1 seems to have become “Achar,” in order to assimilate the word more closely to the Hebrew term for “troubler,” which was from the time of Achan’s sin regarded as the true meaning of his name Jos 7:25-26.
+
+## 2:7 :: trapp
+1 Chronicles 2:7 And the sons of Carmi; Achar, the troubler of Israel, who transgressed in the thing accursed.
+
+Ver. 7. Achar.] Alias Achan, {Joshua 6:1-27; Joshua 7:1-26} per paranomasiam.
+
+## 2:7 :: wesley
+Carmi - Who is here mentioned, because he was the son of Zimri, who is also called Zabdi, Jos 7:1. Achar - Called Achan, Jos 7:1, and here Achar, with a little variation for greater significancy: for Achar signifies a troubler.
+
 ## 2:8 :: gill
 And the sons of Ethan; Azariah. Including his posterity, see Genesis 46:23, the posterity of the other three sons of Zerah are not mentioned, either because the writer could not find the genealogy of them, as Kimchi; or rather, as he thinks, he cuts short the genealogy of Zerah, because the kingdom did not proceed from him, and returns to the genealogy of Hezron, from whence it did, or perhaps they had no children.
 
@@ -246,6 +611,11 @@ And Jesse begat his firstborn Eliab, and Abinadab the second, and Shimma the thi
 ch1 2:16 ch1 2:16 ch1 2:16Whose sisters were Zeruiah and Abigail..... That is, sisters of David:
 
 and the sons of Zeruiah; Abishai, and Joab, and Asahel, three; all valiant men and captains in David's army; their father's name is nowhere mentioned.
+
+## 2:8 :: trapp
+1 Chronicles 2:8 And the sons of Ethan; Azariah.
+
+Ver. 8. And the sons of Ethan.] Sons, that is, son: synecdoche.
 
 ## 2:9 :: geneva
 (c) Whom Matthew calls Aram, Mt 1:3.
@@ -277,6 +647,15 @@ her sons are these; Jesher, and Shobab, and Ardon of whom we read nowhere else; 
 
 (p) Onomastic. Sacr. p. 568.
 
+## 2:10 :: trapp
+1 Chronicles 2:10 And Ram begat Amminadab; and Amminadab begat Nahshon, prince of the children of Judah;
+
+1 Chronicles 2:11 And Nahshon begat Salma, and Salma begat Boaz,
+
+1 Chronicles 2:12 And Boaz begat Obed, and Obed begat Jesse,
+
+Ver. 10-12. {See Trapp on "Matthew 1:3"} {See Trapp on "Matthew 1:4"} {See Trapp on "Matthew 1:5"}
+
 ## 2:13 :: gill
 And Jesse begat his firstborn Eliab, and Abinadab the second, and Shimma the third, Nathanael the fourth, Raddai the fifth, Ozem the sixth, David the seventh. But Jesse had eight sons, 1 Samuel 16:10, one of them therefore is not reckoned, either because he was by another woman, and the writer only mentions those that were of the same mother with David; this is the opinion of Aben Ezra and Kimchi; some say he was dead before David came to the kingdom; Kimchi mentions a Midrash, or exposition of theirs, according to which his name was Elihu, and was younger than David, who is mentioned in 1 Chronicles 27:18, and Jarchi observes, that the writer, having found the pearl (David), reckons not the eighth son Elihu, though the Syriac and Arabic versions have inserted him in this order, "Elihu the seventh, David the eighth"; some take the eighth to be a grandson of Jesse, Jonathan the son of Shimea, 2 Samuel 21:21 the third son of Jesse, here called Shimma, as he is Shammah, 1 Samuel 16:9.
 
@@ -287,10 +666,30 @@ which bare him Hur; See Gill on Exo 17:10.
 
 (q) Antiqu. l. 3. c. 2.
 
+## 2:13 :: poole
+Eliab, called also Elihu. 1Ch 27:18 unless that was another person, and the word brother to be taken largely for a kinsman, as is frequently used.
+
+## 2:13 :: wesley
+Eliab - Called also Elihu, chap.27:18, unless that was another person, and the word brother be taken more largely for a kinsman, as it is frequently.
+
 ## 2:15 :: jfb
 CHILDREN OF JESSE. (Ch1 2:13-17)
 
 David the seventh--As it appears (Sa1 16:10; Sa1 17:12) that Jesse had eight sons, the presumption is from David being mentioned here as the seventh son of his father, that one of them had died at an early age, without leaving issue.
+
+## 2:15 :: poole
+For though he had eight sons, 1Sa 16:10, one of them either died presently after that time, or is neglected for some reason now unknown, as others are. See Poole "Mat 1:8", See Poole "Mat 1:9".
+
+## 2:15 :: barnes
+David the seventh - Jesse had eight sons, of whom David was the youngest 1Sa 16:10-11; 1Sa 17:12. Probably one of the sons shown to Samuel at Bethlehem did not grow up.
+
+## 2:15 :: trapp
+1 Chronicles 2:15 Ozem the sixth, David the seventh:
+
+Ver. 15. David the seventh.] Jesse is said to have eight sons, {1 Samuel 17:12} but one might be his son by adoption.
+
+## 2:15 :: wesley
+Seventh - He had eight sons, 1Sam 16:10, but probably one of them died presently after that time.
 
 ## 2:16 :: gill
 Whose sisters were Zeruiah and Abigail..... That is, sisters of David:
@@ -305,6 +704,16 @@ ch1 2:21 ch1 2:21 ch1 2:21And afterward Hezron went in to the daughter of Machir
 whom he married when he was sixty years old; the Targum is sixty six; this seems to be his last wife:
 
 and she bare him Segub; the same name with the youngest son of Hiel, who rebuilt Jericho, Kg1 16:34.
+
+## 2:16 :: barnes
+Sisters - i. e. half-sisters. Abigail and Zeruiah were daughters not of Jesse, but of a certain Nahash, whose widow Jesse took to wife 2Sa 17:25.
+
+From the present passage, and from the fact that Abishai joined David as a comrade in arms before Joab 1Sa 26:6, it would seem that, although Joab was pre-eminent among the three 2Sa 2:13, 2Sa 2:16, Abishai was the eldest.
+
+## 2:16 :: trapp
+1 Chronicles 2:16 Whose sisters [were] Zeruiah, and Abigail. And the sons of Zeruiah; Abishai, and Joab, and Asahel, three.
+
+Ver. 16. Abishai.] Elder brother to Joab, who yet got the start of him.
 
 ## 2:17 :: gill
 And Abigail bare Amasa,.... Who was Absalom's general, afterwards reconciled to David, and designed to be made general of his army, but was slain by Joab, see 2 Samuel 17:25,
@@ -322,6 +731,23 @@ ch1 2:23 ch1 2:23 ch1 2:23And he took Geshur, and Aram, with the towns of Jair, 
 with Kenath, and the towns thereof; which Jair took by Nobah his general, and called it after his name, Num 32:42, even sixty cities; see Deu 3:4.
 
 all these belonged to the sons of Machir the father of Gilead: being given him by Moses, Num 32:40.
+
+## 2:17 :: poole
+The Ishmeelite, by birth or habitation, but by profession an Israelite, 2Sa 17:25, See Poole "2Sa 17:25".
+
+## 2:17 :: barnes
+Jether the Ishmeelite - See the marginal note and reference.
+
+## 2:17 :: clarke
+Verse 17. Jether the Ishmeelite.] "They called him Jether, because he girded himself with his sword, that he might assist David with the Arabians, when Abner was endeavouring to destroy David and the whole race of Jesse, as being unfit to enter into the congregation of the Lord, on account of Ruth the Moabitess." - T.
+
+## 2:17 :: trapp
+1 Chronicles 2:17 And Abigail bare Amasa: and the father of Amasa [was] Jether the Ishmeelite.
+
+Ver. 17. Jether the Ishmeelite.] See on 2 Samuel 17:25.
+
+## 2:17 :: wesley
+Ishmaelite - By birth or habitation, but by profession an Israelite, 2Sam 17:25.
 
 ## 2:18 :: geneva
 (e) Who was called Chelubai the son of Hezron, 1Ch 2:9.
@@ -350,6 +776,26 @@ And after that Hezron was dead in Calebephratah,.... Supposed to be the same wit
 
 then Abiah, Hezron's wife, bare him Ashur the father of Tekoa; being left with child by him at his death; the whole verse is paraphrased thus in the Targum,"and after Hezron died in the house of Caleb his son in Ephrath, the wife of Hezron the daughter of Machir was left with child, and she bare to him after his death Ashur the prince of the Tekoites;''whose son gave name very probably to the city of Tekoa, Sa2 14:2.
 
+## 2:18 :: poole
+Not that Caleb, Num 13:6, for he was the son of Jephunneh, of whom he speaks, 1Ch 4:15; but another Caleb.
+
+Her sons, i.e. the sons, either,
+
+1. Of Jerioth, she being last mentioned; or rather,
+
+2. Of Azubah, who is by way of distinction called his wife, when Jerioth probably was only his concubine, and, as it may seem, barren; and therefore upon Azubah’s death he married another wife, 1Ch 2:19. And those other sons of this Caleb, mentioned below, 1Ch 2:42, are his sons by some other wife distinct from all these.
+
+## 2:18 :: barnes
+In the remainder of this chapter the writer obtains scarcely any assistance from the earlier Scriptures, and must have drawn almost entirely from genealogical sources, accessible to him, which have since perished.
+
+Azubah was Caleb’s wife; Jerioth his concubine. He had children by both; but those of Azubah are alone recorded.
+
+## 2:18 :: clarke
+Verse 18. Azubah] "And why was she called Azubah? Because she was barren and despised. But her injury was manifested before the Lord; and she was comforted, and adorned with wisdom; and she span, skilfully, goats' hair for the court of the tabernacle." - T.
+
+## 2:18 :: wesley
+Her sons - The sons of Azubah, who is by way of distinction called his wife, when Jerioth probably was only his concubine, and, it may seem, barren: therefore upon Azubah's death he married another wife. And those other sons of this Caleb mentioned, ver.42, are his sons by some other wife distinct from all these.
+
 ## 2:19 :: gill
 And when Azubah was dead, Caleb took unto him Ephrath,.... The Targum is, "Miriam, who was called Ephrath"; but, according to Josephus (q), it was his son Hur that was the husband of Miriam the sister of Moses:
 
@@ -372,6 +818,9 @@ Jerahmeel had also another wife, whose name was Atarah,.... Distinct from his wi
 
 she was the mother of Onam; and perhaps was the only son she bore to Jerahmeel, of whose sons see Ch1 2:28.
 
+## 2:20 :: clarke
+Verse 20. Uri begat Bezaleel] This was probably the famous artist mentioned Ex 31:2, &c., where see the notes.
+
 ## 2:21 :: geneva
 (f) Who was prince of mount Gilead, Nu 32:40.
 
@@ -390,6 +839,18 @@ And the sons of Ram the firstborn of Jerahmeel,.... By his first wife:
 
 were Maaz, and Jamin, and Eker; of whom no other notice is taken; perhaps they left no children.
 
+## 2:21 :: poole
+Went in, i.e. lay with her, as that phrase is commonly used, as Gen 4:1; 6:4.
+
+The father of Gilead; of a man so called. Or if Gilead be the name of that known country, father is put for head or governor, as it is used 1Sa 24:11; 2Ki 5:13; 16:7; Isa 22:21; or for protector or curator, as father is used Job 29:16; Jer 2:27; Lam 5:3; this man being a man of noted valour, and the great champion in those parts.
+
+Whom, he married, Heb. and he took her, to wit, to wife. Or, after he had taken her; for so the particle vau is used, as hath been formerly noted.
+
+When he was threescore years old, Heb. and he was, to wit, when he went in unto her, or when he married her.
+
+## 2:21 :: wesley
+Gilead - Of a man so called: a man of noted valour, and the great champion in those parts.
+
 ## 2:22 :: gill
 And Segub begat Jair, who had twenty three cities in the land of Gilead. Which, according to Kimchi, he inherited in right of his wife, which, he says, he took out of the land of Gilead; but they seem to be rather what he took by force of arms from the former inhabitants; see Numbers 32:41.
 
@@ -400,6 +861,12 @@ Jair, who had three and twenty cities in the land of Gilead--As the son of Segub
 And the sons of Onam,.... The son of Jerahmeel by his other wife:
 
 were Shammai and Jada. And the sons of Shammai; Nadab, and Abishur; whose posterity are mentioned in the two following verses.
+
+## 2:22 :: poole
+Which he had, though he was of the tribe of Judah, as here we see, because he married a daughter of Manasseh, Num 26:29, whence he is called a son of Manasseh, Num 32:41; Deu 3:14; and because, being a man of great courage, he joined himself with that half tribe in subduing Gilead, wherein he acted so valiantly and successfully, that he had twenty-three cities or great towns given to him to possess or dispose of; or rather, to rule over them, and have some advantage from them; as a king is said to have his kingdom, although he hath not the propriety of all the lands and houses in it.
+
+## 2:22 :: barnes
+Jair, who had three and twenty cities - The places called “Havoth-Jair” in the earlier Scriptures (see Num 32:41 note), which appear to have been a number of “small towns,” or villages, in the Ledjah, the Classical “Trachonitis.”
 
 ## 2:23 :: geneva
 (g) That is, the Geshurites and Syrians took the towns from Jair's children.
@@ -423,6 +890,27 @@ And the name of the wife of Abishur was Abihail,.... Of the same name was a wife
 
 and she bare him Ahban, and Molid; which are no more mentioned, they perhaps leaving no posterity.
 
+## 2:23 :: poole
+And he took, or, for he had taken. So this is the reason why he had so great a territory and jurisdiction given to him.
+
+Geshur and Aram; two cities or great towns so called.
+
+With the towns of Jair, i.e. with those twenty-three cities which he is said to have, 1Ch 2:22.
+
+From them, i.e. from the former inhabitants, which is easily understood.
+
+With Kenath; which was taken by Nobah, one of Jair’s commanders, sent by him to take it, as may be gathered from Num 32:41,42.
+
+To the sons of Machir; partly to his own sons, and partly to his son-in-law Jair, who by reason of that dear affection which was betwixt them and his forsaking his own tribe and kindred to fight for them, and to dwell with them, is here reckoned as his own son.
+
+## 2:23 :: barnes
+Rather, “And Geshur and Aram (i. e. the Geshurites Deu 3:14 and Syrians) took the villages of Jair from them:” recovered, that is, from the new settlers the places which Jair had conquered.
+
+All these belonged to the sons of Machir - Rather, “All these were sons of Machir,” i. e. Segub and Jair, with their descendants, were reckoned sons of Machir, rather than sons of Hezron, although only descended from Machir on the mother’s side. The reason of this seems to have been that they cast in their lot with the Manassites, and remained in their portion of the trans-Jordanic region.
+
+## 2:23 :: wesley
+Sons of Machir - Partly to his own sons, and partly to his son - in - law Jair, who by reason of that dear affection which was betwixt them, and his forsaking his own tribe and kindred to fight for them and to dwell with them, is here reckoned as his own son.
+
 ## 2:24 :: geneva
 (h) Which was a town named for the husband and wife, also called Bethlehem Ephratah. (i) Meaning, the chief and prince.
 
@@ -441,6 +929,23 @@ And the sons of Nadab,.... The eldest son of Shammai, Ch1 2:28,
 
 Seled and Appaim; but Seled died without children; and therefore we hear no more of him.
 
+## 2:24 :: poole
+Caleb-ephratah; a place then so called by a conjunction of the names of the man and his wife; afterwards supposed to be called Beth-lehem Ephratah. Others translate the words thus, When Caleb took Ephratah. So it is an ellipsis of the verb, which is here to be understood out of 1Ch 2:19, where it is expressed.
+
+Abiah bare him Ashur, after the father’s death.
+
+The father of Tekoa; a known place, 2Sa 14:2,4; Jer 6:1; Amo 1:1; whose father he is called, because he was either the progenitor of the people inhabiting there, or their prince and ruler, or the builder of the city.
+
+## 2:24 :: trapp
+1 Chronicles 2:24 And after that Hezron was dead in Calebephratah, then Abiah Hezron’s wife bare him Ashur the father of Tekoa.
+
+Ver. 24. The father of Tekoa,] i.e., The prince of Tekoa. Augustus would not be called lord, but father of his country, taking great delight in that title given him by the people, and calling the commonwealth his daughter, as Macrobius {a} writeth.
+
+{a} Lib. ii. cap. 5.
+
+## 2:24 :: wesley
+Tekoa - A known place whose father he is called, because he was either the progenitor of the people inhabiting there: or, their prince and ruler: or, the builder of the city.
+
 ## 2:25 :: gill
 And the sons of Jerahmeel, the firstborn of Hezron, were Ram the firstborn,.... So called by his father after the name of his brother, see 1 Chronicles 2:9.
 
@@ -453,6 +958,14 @@ And the sons of Appaim; Ishi. And the sons of Ishi: Sheshan,.... Though they had
 
 and the children of Sheshan; Ahlai; who, from Ch1 2:34 appears to be a daughter.
 
+## 2:25 :: poole
+Or, of (the prefix, mere being oft understood)
+
+Ahijah; his wife so called, as may seem probable from the next verse, where he mentions another wife.
+
+## 2:25 :: barnes
+And Ahijah - There is no “and” in the original. Hence, some would read: “the sons” were born “of” or “from Ahijah,” the first wife of Jerahmeel (see the next verse).
+
 ## 2:26 :: gill
 Jerahmeel had also another wife, whose name was Atarah,.... Distinct from his wife before named; or "another woman", which is a phrase for an harlot or concubine, Judges 11:2 which she might be, as Kimchi observes; though the former seems best:
 
@@ -462,6 +975,13 @@ she was the mother of Onam; and perhaps was the only son she bore to Jerahmeel, 
 And the sons of Jada the brother of Shammai,.... Ch1 2:28,
 
 Jether and Jonathan: and Jether died without children; the posterity of Jonathan are given the next verse.
+
+## 2:26 :: trapp
+1 Chronicles 2:26 Jerahmeel had also another wife, whose name [was] Atarah; she [was] the mother of Onam.
+
+Ver. 26. Jerahmeel had also another wife.] Besides Abijah {a} his wife. {1 Chronicles 2:25}
+
+{a} [Sic.(?) Besides his wife who was the mother of Ahijah.] {1 Chronicles 2:25}
 
 ## 2:27 :: gill
 And the sons of Ram the firstborn of Jerahmeel,.... By his first wife:
@@ -522,6 +1042,12 @@ and Rekem begat Shammai; there is a descendant of Jerahmeel, the brother of Cale
 
 (s) Onomast. Sacr. p. 329.
 
+## 2:31 :: poole
+The sons of Appaim; an expression oft used, both afterwards in this verse, and elsewhere, and in profane authors too, where there is but one son. It is an enallage of the number, which is frequent in the Hebrew.
+
+## 2:31 :: wesley
+The sons - An expression often used in prophane authors too, where there is but one son.
+
 ## 2:32 :: gill
 And the sons of Jada the brother of Shammai,.... 1 Chronicles 2:28,
 
@@ -557,6 +1083,12 @@ Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph; one of these, P
 
 (t) Onomast. Sacr. p. 841.
 
+## 2:34 :: poole
+Sheshan had no sons, to wit, living when he died, his son Ahlai, 1Ch 2:31, dying before him; unless Ahlai was the name of a daughter.
+
+## 2:34 :: clarke
+Verse 34. Whose name was Jarha.] "And he gave him his liberty, and gave him Sheshan his daughter to wife." - T.
+
 ## 2:35 :: gill
 And Sheshan gave his daughter to Jarha his servant to wife,.... Having first given him his freedom, as the Targum premises; this daughter seems to be Ahlai, 1 Chronicles 2:31 which receives confirmation from Zabad, one of the descendants of this man, 1 Chronicles 2:36, being said to be the son of Ahlai, 1 Chronicles 11:41, that is, great-grandson:
 
@@ -569,6 +1101,9 @@ Sheshan gave his daughter to Jarha his servant to wife--The adoption and marriag
 Maachah, Caleb's concubine,.... Another concubine of his:
 
 bare Sheber, and Tirhanah; or of whom Caleb begot those two; for the verb is masculine; so Kimchi.
+
+## 2:35 :: wesley
+Jarha - Probably he was not only a proselyte, but an eminent man: else an Israelite would not have given him his only daughter.
 
 ## 2:42 :: geneva
 (l) That is, the chief governor or prince of the Ziphims, because the prince should have a fatherly care and affection for his people.
@@ -589,6 +1124,32 @@ She bare also Shaaph the father of Madmannah,.... Prince of a place so called, i
 Sheva the father of Machbenah, and the father of Gibeah; prince of two cities of those names in the same tribe; of the latter see Jos 15:57,
 
 and the daughter of Caleb was Achsah; Caleb, the son of Jephunneh, had a daughter of this name, but neither he nor she are here meant, Jos 15:16 but by whom Caleb, the son of Hezron, had this daughter, is not said; perhaps by Maachah his concubine last mentioned.
+
+## 2:42 :: poole
+The sons of Caleb, to wit, of that Caleb mentioned 1Ch 2:18, as appears by comparing that verse with 1Ch 2:21. And these are his sons by another and his third wife. See Poole "1Ch 2:18".
+
+Ziph; the name either of a man, or of a place, of which see Jos 15:24,55; and then father is to be understood here, as 1Ch 2:23,24.
+
+The father of Hebron; not the place so called, but a man, as is evident, because his sons here follow.
+
+## 2:42 :: barnes
+A third line of descent from Caleb, the son of Hezron, the issue probably of a different mother, perhaps Jerioth 1Ch 2:18. The supposed omissions in this verse have been supplied as follows:
+
+(1) “Mesha, the father of Ziph; and the sons of Ziph, Mareshah, the father of Hebron;” or
+
+(2) “Mareshah, the father of Ziph; and the sons of Mareshah, the father of Ziph, Hebron.”
+
+Ziph, like Jorkoam 1Ch 2:44 and Beth-zur 1Ch 2:45, is the name of a place where the respective chiefs (“fathers”) settled. Similarly Madmannah, Machbenah, and Gibea 1Ch 2:49, Kirjath-jearim (Jos 9:17 note), Bethlehem and Beth-gader (Jedur, 1Ch 2:51) are unmistakeable names of places in the list, names which it is not probable were ever borne by persons.
+
+## 2:42 :: clarke
+Verse 42. Now the sons of Caleb] This was not Caleb the son of Jephunneh, but Caleb the son of Hezron, 1Ch 2:18; 1Ch 2:50. But some think that Caleb the son of Hezron was the grandson of Caleb, son of Jephunneh; but this is probably fanciful.
+
+The father of Ziph] "The prince of the Ziphites." - T.
+
+## 2:42 :: trapp
+1 Chronicles 2:42 Now the sons of Caleb the brother of Jerahmeel [were], Mesha his firstborn, which was the father of Ziph; and the sons of Mareshah the father of Hebron.
+
+Ver. 42. He was the father of Hebron.] See on 1 Chronicles 2:24.
 
 ## 2:43 :: gill
 And the sons of Hebron: Korah, and Tappuah, and Rekem, and Shema. One of these, Tappuah, is the name of a city in the tribe of Judah, Joshua 15:34 and there is also Bethtappuah in the same tribe, 1 Chronicles 2:53 which one, or both, might have their name from this man; and Shema also, 1 Chronicles 2:26.
@@ -622,6 +1183,12 @@ Haroeh, who is called Reaiah, Ch1 4:2 a word of the same signification:
 
 and half of the Manahethites; which Kimchi takes to be the proper name of a man called Chatzihamanaheth, another son of Shobal's; but Jarchi interprets it of the name of a place or province called Manahath, Ch1 8:6 over half of which Haroeh was governor.
 
+## 2:45 :: poole
+A place in Judah, Jos 15:58, See Poole on "1Ch 2:23".
+
+## 2:45 :: wesley
+Beth - zur - A place in Judah.
+
 ## 2:46 :: geneva
 (m) The difference between the wife and the concubine was that the wife was taken with a ceremony of marriage and her children inherited, while the concubine had no marriage ceremony, neither did her children inherit, but had a portion of goods or money given to them.
 
@@ -653,6 +1220,9 @@ and half of the Manahethites; the other half of the inhabitants of Manahath, see
 
 the Zorites; part also of them, called Zareathites, Ch1 2:53.
 
+## 2:47 :: poole
+The sons of Jahdai, the son of Gazez last mentioned; which is implied, because he follows next after him in the genealogy. Or, the sons of Moza; whose name might be changed into Jahdai for some reason now unknown.
+
 ## 2:48 :: gill
 Maachah, Caleb's concubine,.... Another concubine of his:
 
@@ -676,15 +1246,34 @@ Sheva the father of Machbenah, and the father of Gibeah; prince of two cities of
 
 and the daughter of Caleb was Achsah; Caleb, the son of Jephunneh, had a daughter of this name, but neither he nor she are here meant, Joshua 15:16 but by whom Caleb, the son of Hezron, had this daughter, is not said; perhaps by Maachah his concubine last mentioned.
 
+## 2:49 :: poole
+Madmannah: this and divers other following names are the names of places in Judah, and
+
+father is meant as 1Ch 2:23,24.
+
+## 2:49 :: wesley
+Madmannah - This, and divers other following names are the names of places in Judah.
+
 ## 2:50 :: gill
 These were the sons of Caleb the son of Hur, the firstborn of Ephratah,.... This is another Caleb, the grandson of Caleb the son of Hezron, called after his name; he was the son of Hur, the firstborn of his wife Ephratah, 1 Chronicles 2:19.
 
 Shobal the father of Kirjathjearim: of the inhabitants of that place; they sprung from him; or, as the Targum, he was prince of Kirjathjearim, a city in the tribe of Judah, Joshua 15:60.
 
+## 2:50 :: barnes
+Caleb the son of Hur - Hur was the son, not the father, of Caleb 1Ch 2:19. The text should perhaps be read: “These (the list in 1Ch 2:42-49) were the sons of Caleb. The sons of Hur, the first-born of Ephratah, were Shobal, etc.”
+
 ## 2:51 :: gill
 Salma the father of Bethlehem,.... Or prince of Bethlehem, as the Targum; not the same as in 1 Chronicles 2:11 he was the son of Nahshon, this of the younger Caleb:
 
 Hareph, the father of Bethgader; prince of a place of that name called Gedor, 1 Chronicles 4:4, and where this man's name is Penuel; Gedor was in the tribe of Judah, Joshua 15:58.
+
+## 2:51 :: poole
+Salma the father of Beth-lehem, to wit, in part; for Boaz descended from another Salmon, who was the son of Nahshon, 1Ch 2:11.
+
+Hareph the father of Beth-gader, called also Penuel the father of Gedor, 1Ch 4:4.
+
+## 2:51 :: wesley
+Bethlehem - That is, the inhabitants of Bethlehem.
 
 ## 2:52 :: gill
 And Shobal, the father of Kirjathjearim had sons,.... Which shows that Kirjathjearim is not the name of a man, or of any of Shobal's sons, who are next mentioned, but of a place of which he was prince: the first is
@@ -693,12 +1282,28 @@ Haroeh, who is called Reaiah, 1 Chronicles 4:2 a word of the same signification:
 
 and half of the Manahethites; which Kimchi takes to be the proper name of a man called Chatzihamanaheth, another son of Shobal's; but Jarchi interprets it of the name of a place or province called Manahath, 1 Chronicles 8:6 over half of which Haroeh was governor.
 
+## 2:52 :: poole
+Haroeh; which may signify an overseer, a prophet, or teacher, or ruler; but here is a proper name, as appears from 1Ch 4:2, where he is called Reaiah, with no great variation in the Hebrew.
+
+## 2:52 :: clarke
+Verse 52. Shobal - had sons] "Disciples and priests, to whom belonged the half of the oblations." - T.
+
 ## 2:53 :: gill
 And the families of Kirjathjearim,.... That dwelt there, of which Shobal was prince, and who sprung from him, are as follow:
 
 the Ithrite, and the Puhites, and the Shumathites, and the Mishraites; who had their names from Jether, Putha, Shumath, and Mishra, descendants of Shobal:
 
 of them came the Zareathites, and the Eshtaulites; that is, from the Mishraites sprung the inhabitants of Zeroth and Eshtaol, places in the tribe of Judah, Joshua 15:33.
+
+## 2:53 :: poole
+The families of Kirjath-jearim; or, in Kirjath-jearim; all which descended from Shobal, 1Ch 2:50.
+
+Of them, i.e. of the family of the Mishraites, last mentioned.
+
+The Eshtaulites; the inhabitants of two places called Zoreah and Eshtaol, Jos 15:33.
+
+## 2:53 :: clarke
+Verse 53. The families of Kirjath-jearim] "These were the children of Moses, which Zipporah bare to him, viz., the Jethrites, the Shumathites, and the Mishraites; of these came the disciples of the prophets Zarah and Eshtaol." - T.
 
 ## 2:54 :: geneva
 (n) The chief and principle of the house of Joab.
@@ -711,6 +1316,32 @@ Ataroth, the house of Joab; Ataroth seems to be the name of a place in the tribe
 and half of the Manahethites; the other half of the inhabitants of Manahath, see 1 Chronicles 2:52,
 
 the Zorites; part also of them, called Zareathites, 1 Chronicles 2:53.
+
+## 2:54 :: poole
+The sons of Salma; of that Salma mentioned 1Ch 2:51.
+
+Beth-lehem, i.e. the inhabitants of Beth-lehem.
+
+Ataroth; the name of a person or people.
+
+The house of Joab; the progenitors of Joab’s family.
+
+Half of the Manahethites; the other half being mentioned 1Ch 2:52.
+
+Zorites, for, to wit, the Zorites.
+
+## 2:54 :: barnes
+Ataroth, the house of Joab - Rather, “Ataroth-beth-Joab,” probably so called, to distinguish it from Ataroth-Adar, a city of Benjamin Jos 18:13. It is uncertain from what Joab it derived its distinctive appellation.
+
+## 2:54 :: clarke
+Verse 54. The sons of Salma] "The righteous Bethlehemites, who had a good name, as the Netophathites, who removed the guards which Jeroboam had placed in the way lest the people should carry the first-fruits to Jerusalem: for the sons of Salma carried baskets full of first-fruits privately to Jerusalem; and having cloven wood, they made ladders, and brought them to Jerusalem to be laid up in Beth-mokad for oblations. These came from the lineage of Joab the son of Zeruiah; and some of them were priests; and they divided the residue of the sacrifices with the sons of the prophets who were in Zorah." - T.
+
+## 2:54 :: trapp
+1 Chronicles 2:54 The sons of Salma; Bethlehem, and the Netophathites, Ataroth, the house of Joab, and half of the Manahethites, the Zorites.
+
+Ver. 54. The sons of Salma; Bethlehem,] i.e., The Bethlehemites.
+
+Ataroth, the house of Joab.] Or, Crowns of the house of Joab. Those Netophathites, for their prowess and achievements, were Joab’s glory, his crown of rejoicing.
 
 ## 2:55 :: geneva
 (o) Who were men learned and expert in the law. (p) Read Nu 10:29, Jud 1:16.
@@ -733,6 +1364,31 @@ Kenites that came of Hemath--who settled in Judah, and were thus distinguished f
 
 Next: 1 Chronicles Chapter 3
 
+## 2:55 :: poole
+The scribes; either civil, who were public notaries, who wrote and signed legal instruments; or ecclesiastical. And these were either Levites, or Simeonites, or rather Kenites, and are here mentioned not as if they were of the tribe of Judah, but because they dwelt among them, and probably were allied to them by marriages, and so in a manner incorporated with them.
+
+Which dwelt, or rather, dwelt; Heb. were dwellers. For the other translation, which dwelt, may seem to insinuate that these were descendants of Judah, which they were not; but this translation only signifies their cohabitation with them, for which cause they are here named with them.
+
+At Jabez; a place in Judah, so named probably from that famous Jabez of that tribe, 1Ch 4:9.
+
+The Kenites that came of Hemath; who dwelt in Judah, Jdg 1:16. Thus they are distinguished from the other branch of the Kenites, who dwelt in the tribe of Manasseh, Jdg 4:11.
+
+## 2:55 :: barnes
+Kenites - It is remarkable that Kenites - people of a race quite distinct from the Israelites Gen 15:19 - should be attached to, and, as it were, included in the descendants of Judah. It seems, however, that the friendly feeling between the two tribes - based on the conduct of the Kenites at the time of the Exodus Exo 18:10-19; Num 10:29-32; 1Sa 15:6 - led to their intermixture and almost amalgamation with the Israelites, Kenite families not only dwelling among them but being actually regarded as of one blood with them.
+
+## 2:55 :: clarke
+Verse 55. The families] "The families of the Rechabites, the sons of Eliezer the son of Misco, the disciple of Jabez; he was Othniel, the son of Kenaz. And he was called Jabez, because in his council he instituted a school of disciples; they were called Tirathim, because in their hymns their voice was like trumpets; and Shimathim, because in hearing they lifted up their faces, i.e., in prayer; and Suchathim, because they were overshadowed by the Spirit of prophecy. These Salmaei were the children of Zipporah, who were numbered among the Levites who came from the stock of Moses, the master of Israel, whose righteousness profited them more than chariots and horses." - T. See on 1Ch 4:9-10.
+
+Is the above explanation of Tirathites, Shimeathites, and Suchathites, the Targumist refers to the import of the Hebrew roots, whence these names are derived. See 1Ch 4:10. In this chapter many names of cities are given as the names of men.
+
+## 2:55 :: trapp
+1 Chronicles 2:55 And the families of the scribes which dwelt at Jabez; the Tirathites, the Shimeathites, [and] Suchathites. These [are] the Kenites that came of Hemath, the father of the house of Rechab.
+
+Ver. 55. And the families of the scribes.] These were public notaries: or, as some think, Text men, who took the literal interpretation, as distinct from Wise, that is, teachers of traditions, and from Disputers, that is, teachers of allegories and mysteries. See 1 Corinthians 1:20 Jeremiah 8:9 Ezra 7:6. The first were the best of the three, and of these were the Rechabites, who being Shuchathites, that is, dwellers in tents, might dwell where they pleased: and now dwelt at Jabez, a place which seemeth to have taken its name from that good Jabez of Judah, who prayed so hard, {1 Chronicles 4:10} having, haply, the help of these holy Kenites, the posterity of Jethro. See Judges 1:16.
+
+## 2:55 :: wesley
+Scribes - Either civil, who were public notaries, that wrote and signed legal instruments: or ecclesiastical. And these were either Levites, or Simeonites, or rather Kenites, and are here mentioned not as if they were of the tribe of Judah, but because they dwelt among them, and probably were allied to them by marriages, and so in a manner incorporated with them.
+
 ## 3:1 :: geneva
 (a) He returns to the genealogy of David, to show that Christ came from his stock. (b) Who in 2Sa 3:3 is called Chileab, born of her that was Nabal's wife the Carmelite.
 
@@ -747,8 +1403,146 @@ Now these were the sons of David,.... The six following born in Hebron, who are 
 
 ch1 3:5 ch1 3:5 ch1 3:5And these were born unto him in Jerusalem,.... Whose names follow, in all nine; there are but seven mentioned in Sa2 5:14 the reason of which see in the notes there; See Gill on Sa2 5:14. See Gill on Sa2 5:15. See Gill on Sa2 5:16. it may be observed that Bathsheba is here called Bathshua, and her father Ammiel, whose name is Eliam in Sa2 11:3, names of much the same signification.
 
+## 3:1 :: poole
+The Jezreelitess; of that Jezreel in Judah, Jos 15:56, not of that in Manasseh, Jos 17:16. The Carmelitess; so called, because she was the wife of Nabal, who dwelt in Carmel, 1Sa 25:2, which was in Judah, Jos 15:55.
+
+## 3:1 :: barnes
+The sons of David - The writer returns to the point at which he had left the posterity of Ram 1Ch 2:9, 1Ch 2:15, and traces out the family of David - the royal house of the tribe of Judah.
+
+Daniel - See the marginal note and reference.
+
+There are three lists of the sons of David, born in Jerusalem.
+
+2Sa 5:14-16
+
+1Ch 3:5-8
+
+1Ch 14:4-7
+
+1. Shammuah
+
+Shimeah*
+
+Shammuah
+
+2. Shobab
+
+Shobab
+
+Shobab
+
+3. Nathan
+
+Nathan
+
+Nathan
+
+4. Solomon
+
+Solomon
+
+Solomon
+
+5. Ibhar
+
+Ibhar
+
+Ibhar
+
+6. Elishua
+
+Elishama*
+
+Elishua
+
+7. a
+
+Eliphelet*
+
+Elpalet*
+
+8. a
+
+Nogah
+
+Nogah
+
+9. Nepheg
+
+Nepheg
+
+Nepheg
+
+10. Japhia
+
+Japhia
+
+Japhia
+
+11. Elishama
+
+Elishama
+
+Elishama
+
+12. Eliada
+
+Eliada
+
+Beeliada*
+
+13. Eliphelet
+
+Eliphelet
+
+Eliphelet
+
+(Differences are marked with an asterick).
+
+A comparison of the three lists serves to show:
+
+(1) that “Shimeah” and the first “Elishama” in the list of this chapter are corruptions;
+
+(2) that David had really 13 sons born in Jerusalem, of whom two - the first Eliphelet and Nogah - probably died in their childhood; and
+
+(3) that Eliada, the twelfth son, was also called Beeliada, the term Baal, “lord,” not having (previous to the introduction of the Baal worship) a bad sense, but being regarded as an equivalent with El, “God.”
+
+## 3:1 :: clarke
+CHAPTER III
+
+The children of David which were born to him in Hebron, 1-4.
+
+Those born to him in Jerusalem, 5-9.
+
+The regal line from Solomon, 10-24.
+
+NOTES ON CHAP. III
+
+Verse 1. The second, Daniel] In 2Sa 3:3, this person is called Chileab; he probably had two names. The Targum says, "The second, Daniel, who was also called Chileab, because he was in every respect like to his father." The Targumist refers here to the import of the word כלאב ke-le-ab, like to the father. Jarchi says the two names were given to this person because David, having taken Abigail immediately after the death of Nabal, it could not be ascertained whether this child were the son of David or of Nabal, therefore David called him דניאל Daniel, God is my Judge, and כלאב Chileab, he who is like to the father; probably from the striking resemblance he bore to David, his reputed father. "God is my Judge, I have not fathered another man's child; this is entirely like unto myself."
+
+## 3:1 :: trapp
+1 Chronicles 3:1 Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess:
+
+Ver. 1. Which were born unto him in Hebron.] During the time of his exile, we read not of any child he had: and so he had the less to care for.
+
+The second, Daniel.] Alias Chileab. See 2 Samuel 3:3.
+
 ## 3:3 :: jfb
 Eglah his wife--supposed to be another name of Michal, who, though she had no son after her mockery of David for dancing before the ark [Sa2 6:16, Sa2 6:20], might have had one previous to that time. She has the title of wife appended to her name because she was his proper wife; and the mention of her name last probably arose from the circumstance that, having been withdrawn from David and married to another husband but afterwards restored, she had in reality become the last of his wives.
+
+## 3:3 :: poole
+Which title belongs either to all the foregoing women; or rather, as the singular number showeth, to Eglah only, last mentioned; who possibly may be so called, because she was his first, and therefore most proper, wife, though her son was born after all the rest before mentioned, and therefore both she and her son are put in the sixth place; the wives being here named only for the sons’ sakes. See more on 2Sa 3:5.
+
+## 3:3 :: clarke
+Verse 3. By Eglah his wide.] The Targum, Jarchi, and others, maintain that this was Michal, the daughter of Saul; but this does not well agree with 2Sa 6:23: Michal had no child to the day of her death. Yet she might have had a child before the time that is mentioned above.
+
+## 3:3 :: trapp
+1 Chronicles 3:3 The fifth, Shephatiah of Abital: the sixth, Ithream by Eglah his wife.
+
+Ver. 3. By Eglah his wife.] Alias Michal, Saul’s daughter, as some hold, his first and chief wife. See 2 Samuel 3:5.
+
+## 3:3 :: wesley
+His wife - Possibly so called because she was his first, and therefore most proper wife, though her son was born after all the rest before mentioned, and therefore she and her son are put in the sixth place, the wive being here named only for the sons sake.
 
 ## 3:5 :: geneva
 (c) Called also Bathsheba the daughter of Eliam: for they gave them various names.
@@ -766,14 +1560,67 @@ beside the sons of the concubines; who are not reckoned, and how many they were 
 
 And Tamar their sister; not the sister of the sons of the concubines, but of his other sons, and only of Absalom by the mother's side, of whom see Sa2 13:1.
 
+## 3:5 :: poole
+Four; all David’s children by her, as the text positively affirms; and therefore Solomon is called her
+
+only son, Pro 4:3, because she loved him as if he had been so.
+
+Ammiel, called also
+
+Eliam, 2Sa 11:3. See Poole "2Sa 11:3".
+
+## 3:5 :: barnes
+Bathshua, the daughter of Ammiel - Both names are here given in an unusual form, but it may be doubted whether in either case there has been any corruption. In “Bathshua,” for “Bathsheba,” a ו (v) replaces the ב (b) of the earlier writer, “w” and “b” having nearly the same sound. In “Ammiel,” for “Eliam,” the two elements which form the name are inverted, as in Jehoiachin =Jechoniah, and the like.
+
+## 3:5 :: clarke
+Verse 5. Shimea, and Shobab] Solomon is mentioned last, though he was the eldest of these four sons, because the genealogy was to be continued from him. Bath-shua בת שוע is the same as Bath-sheba, בת שבע the ו vau being put by mistake in the former for ב beth in the latter.
+
+## 3:5 :: trapp
+1 Chronicles 3:5 And these were born unto him in Jerusalem; Shimea, and Shobab, and Nathan, and Solomon, four, of Bathshua the daughter of Ammiel:
+
+Ver. 5. And Solomon, four.] Not fourth: for he was the eldest of the four, and therefore the only beloved in the sight of his mother. {Proverbs 4:3}
+
+## 3:5 :: wesley
+Four - All David's children by her, as the text positively affirms: and therefore Solomon is called her, only son, Prov 4:3, because she loved him as if he had been so. Ammiel - Called also Eliam, 2Sam 11:3.
+
 ## 3:6 :: geneva
 (d) Elishama, or Elishua, 2Sa 5:15 and Eliphelet died, and David named those sons who were born next by the same names; in the book of kings his living children are mentioned and here both they that were alive and dead.
 
 ## 3:6 :: jfb
 Elishama and Eliphelet--Two sons of the same name are twice mentioned (Ch1 3:8). They were the children of different mothers, and had probably some title or epithet appended by which the one was distinguished from the other. Or, it might be, that the former two were dead, and their names had been given to sons afterwards born to preserve their memories.
 
+## 3:6 :: poole
+And he had two other sons called by the same names, 1Ch 3:8, but they were by differing wives; and probably they were then distinguished by some additional clause or title, which is here omitted, because it was now needless for us to know it; or the two first were dead before the two second were born, and therefore the names of the deceased were given to these to preserve their memory.
+
+## 3:6 :: clarke
+Verse 6. Elishama, and Eliphelet] this and the eighth verse these two names occur twice; some think this is a mistake, but others suppose that two persons of these names died young, and that the next born received the name of the deceased. - See Jarchi.
+
+## 3:6 :: trapp
+1 Chronicles 3:6 Ibhar also, and Elishama, and Eliphelet,
+
+Ver. 6. And Elishama, and Eliphelet.] David had two Elishama’s and two Eliphelet’s: either because by different wives, or because these two were dead before the other were born.
+
+## 3:6 :: wesley
+Eliphelet - And he had two other sons called by the same names, ver.8, probably they were by different wives: and probably they were then distinguished by some additional clause or title, which is here omitted, because the two first were dead before the two second were born, and therefore the names of the deceased were given to these to preserve their memory.
+
 ## 3:8 :: jfb
 nine--The number of David's sons born after his removal to Jerusalem, was eleven (Sa2 5:14), but only nine are mentioned here: two of them being omitted, either in consequence of their early deaths or because they left no issue.
+
+## 3:8 :: poole
+Object. There are but seven mentioned 2Sa 5:14, &c.
+
+Answ. Two of them are omitted there, because they died very early, or were inglorious, or died without issue; and here we have all the sons of David, as it here follows, 1Ch 3:9, which clause is not added, 2Sa 5.
+
+## 3:8 :: clarke
+Verse 8. Nine.] There are thirteen if we count the four sons of Bath-sheba, and nine without them; and in the second book of Samuel there are eleven, reckoning the above four, and without them only seven. In the book of Samuel probably only those who were alive were reckoned, while the author of the Chronicles comprises those also who were dead in this enumeration. Jarchi supposes that the duplicate Elishama and Eliphelet are those which increase the regular number seven to nine; and that the dead without posterity, as well as the living, are mentioned to increase the number of David's descendants; for, says he, the whole book is written for the honour of David and his seed.
+
+## 3:8 :: trapp
+1 Chronicles 3:8 And Elishama, and Eliada, and Eliphelet, nine.
+
+Ver. 8. And Elishama.] See 1 Chronicles 3:6.
+
+## 3:8 :: wesley
+Nine - There are but seven mentioned, 2Sam 5:14. Two of them are omitted there, because they died very early, and here we have all the sons of David, which clause is not added 2Sam 5:13 - 16.
 
 ## 3:9 :: gill
 These were all the sons of David,.... By his wives:
@@ -786,6 +1633,14 @@ And Tamar their sister; not the sister of the sons of the concubines, but of his
 And Solomon's son was Rehoboam,.... From hence to the end of the fourteenth verse, David's successors are reckoned, according to the order of their reign, unto Josiah and his sons:
 
 Solomon, Rehoboam, Abia, Asa, Jehoshaphat, Joram, Ahaziah, Joash, Amaziah, Azariah, Jotham, Ahaz, Hezekiah, Manasseh, Amon, Josiah, in all sixteen.
+
+## 3:9 :: clarke
+Verse 9. And Tamar their sister.] This is the only daughter of David whose name is on record; and yet he is said to have had both SONS and DAUGHTERS, 2Sa 5:13.
+
+## 3:9 :: trapp
+1 Chronicles 3:9 [These were] all the sons of David, beside the sons of the concubines, and Tamar their sister.
+
+Ver. 9. And Tamar their sister.] She was David’s only daughter, as Dinah also was Jacob’s; whose grief therefore was the greater for the violation of them.
 
 ## 3:10 :: henry
 David having nineteen sons, we may suppose them to have raised many noble families in Israel whom we never hear of in the history. But the scripture gives us an account only of the descendants of Solomon here, and of Nathan, Lu. 3. The rest had the honour to be the sons of David; but these only had the honour to be related to the Messiah. The sons of Nathan were his fathers as man, the sons of Solomon his predecessors as king. We have here, 1. The great and celebrated names by which the line of David is drawn down to the captivity, the kings of Judah in a lineal succession, the history of whom we have had at large in the two books of Kings and shall meet with again in the second book of Chronicles. Seldom has a crown gone in a direct line from father to son for seventeen descents together, as here. This was the recompence of David's piety. About the time of the captivity the lineal descent was interrupted, and the crown went from one brother to another and from a nephew to an uncle, which was a presage of the eclipsing of the glory of that house. 2. The less famous, and most of them very obscure, names, in which the house of David subsisted after the captivity. The only famous man of that house that we meet with at their return from captivity was Zerubbabel, elsewhere called the son of Salathiel, but appearing here to be his grandson (Ch1 3:17-19), which is usual in scripture. Belshazzar is called Nebuchadnezzar's son, but was his grandson. Salathiel is said to be the son of Jeconiah because adopted by him, and because, as some think, he succeeded him in the dignity to which he was restored by Evil-merodach. Otherwise Jeconiah was written childless: he was the signet God plucked from his right hand (Jer 22:24), and in his room Zerubbabel was placed, and therefore God saith to him (Hag 2:23), I will make thee as a signet. The posterity of Zerubbabel here bear not the same names that they do in the genealogies (Mt. 1, or Lu. 3), but those no doubt were taken from the then herald's office, the public registers which the priests kept of all the families of Judah, especially that of David. The last person named in this chapter is Anani, of whom bishop Patrick says that the Targum adds these words, He is the king Messiah, who is to be revealed, and some of the Jewish writers give this reason, because it is said (Dan 7:13), the son of man came gnim gnanani - with the clouds of heaven. The reason indeed is very foreign and far-fetched; but that learned man thinks it may be made use of as an evidence that their minds were always full of the thoughts of the Messiah and that they expected it would not be very long after the days of Zerubbabel before the set time of his approach would come.
@@ -808,6 +1663,20 @@ the second Jehoiakim: whose name was Eliakim, changed for the former by the king
 the third Zedekiah; whose name was Mattaniah, but changed by the king of Babylon, when he placed him on the throne in the room of his brother's son, Kg2 24:17,
 
 the fourth Shallum: the same with Jehoahaz, who was first made king in the room of his father; but reigning so short a time, and making so mean a figure, is mentioned last, see Jer 22:11.
+
+## 3:10 :: barnes
+Abia - Rather, “Abijah,” as in 2 Chr. 11–14, where the Hebrew word is exactly the same.
+
+## 3:10 :: trapp
+1 Chronicles 3:10 And Solomon’s son [was] Rehoboam, Abia his son, Asa his son, Jehoshaphat his son,
+
+Ver. 10. Abia his son, Asa his son.] These Books of Chronicles pursue the genealogy and history of the kings of Judah only: and yet are more sparing in relating the sins of David and Solomon. Those things which are here set down in this chapter were chiefly written in reference to the genealogy of Christ.
+
+## 3:11 :: barnes
+Ahaziah - Called “Jehoahaz” by a transposition of the elements composing the name, and “Azariah,” probably by a transcriber’s error (see marginal notes and references).
+
+## 3:12 :: barnes
+Azariah - Elsewhere in Chronicles called uniformly “Uzziah” (2Ch 26:1, 2Ch 26:3,2Ch 26:9, 2Ch 26:11, etc.), but called indifferently “Azariah” and “Uzziah” in Kings (“Azariah” in 2Ki 14:21; 2Ki 15:1, 2Ki 15:6,2Ki 15:17, 2Ki 15:23, 2Ki 15:27, etc.; “Uzziah” in 2Ki 15:13, 2Ki 15:32, 2Ki 15:34).
 
 ## 3:15 :: geneva
 (e) So called because he was preferred for the royal dignity before his brother Jehoiakim who was the elder.
@@ -837,6 +1706,34 @@ the sons of Jeconiah the captive: which agrees best with the Hebrew accents:
 
 Salathiel his son; the same that is called Shealtiel, Hag 1:1 who was both the proper son of Jeconiah, and who succeeded him, as some think, in the honour and dignity the king of Babylon raised him to.
 
+## 3:15 :: poole
+Of whom, at least under that name, there is no mention in thee history of the reign of Josiah’s sons, 2Ki 23; 2Ki 24. But in Jer 22:11, there is mention of Shallum the son of Josiah king of Judah, which reigned instead of Josiah his father; which most conceive to be the same who is otherwise called Jehoahaz, 2Ki 23. And this seems most probable,
+
+1. From that phrase, he reigned instead of Josiah; which implies that he immediately succeeded his father; otherwise he would have been said to have reigned instead of his brother, as Zedekiah is said to reign instead of Jehoiachin, 2Ki 24:17, because he was his next successor.
+
+2. From the order of that sermon or discourse of Jeremiah, which was directed to Zedekiah, and his servants, and people, as appears by Jer 21:1,2,11; 22:1,2, whom he admonisheth by the examples of the kings his predecessors, and of the sentence of God concerning each of them, and that in order as they reigned:
+
+1. Of Shallum, 1Ch 3:11, &c.
+
+2. Of Jehoiakim, 1Ch 3:18, &c.
+
+3. Of Jeconiah, 1Ch 3:24, &c. Therefore Shallum is the same with Jehoahaz, who was the first king after Josiah, 2Ki 23:30.
+
+4. From the nature of that prophecy, Jer 22:11,12, which best agrees to Jehoahaz, who was carried captive not so far as Babylon, but only to Egypt, a very near country whence the people hoped that he would speedily and easily return, or be re-established in his throne by the king of Egypt, in opposition to the king of Babylon.
+
+5. Because Jehoahaz was one of Josiah’s younger sons, as appears by comparing 2Ki 23:31,36. And this Shallum is here called his fourth son.
+
+## 3:15 :: barnes
+Of the sons of Josiah, Johanan, “the first-born,” who is mentioned in this place only, must, it would seem, have died before his father, or with him at Megiddo; and Shallum (also called Jehoahaz, marginal note and reference) was considerably older than Zedekiah, and was consequently the third, and not the fourth, son. He is perhaps assigned the fourth place here by way of intentional degradation. Compare Jer 22:10-12; Eze 19:3-4.
+
+## 3:15 :: trapp
+1 Chronicles 3:15 And the sons of Josiah [were], the firstborn Johanan, the second Jehoiakim, the third Zedekiah, the fourth Shallum.
+
+Ver. 15. Johanan.] Alias Jehoahaz, {2 Kings 23:30} alias Shallum. {Jeremiah 22:11} See on 2 Kings 23:31. Some think that Johanan was a distinct son from Jehoahaz: and conjecture that he was slain in battle together with his father Josiah.
+
+## 3:15 :: wesley
+Shallum - Which most conceive to be the same who is called Jehoahaz, 2Kings 23:30.
+
 ## 3:16 :: gill
 And the sons of Jehoiakim; Jeconiah his son, Zedekiah his son. This is not the Zedekiah mentioned in the preceding verse; for he was not the son but the uncle of Jeconiah, unless he should be called his son because he succeeded him in the kingdom; but he seems to be another of that name, nowhere else mentioned, and not the son of Jeconiah in any sense; he is not reckoned among them in the following verses, but of Jehoiakim.
 
@@ -844,6 +1741,22 @@ And the sons of Jehoiakim; Jeconiah his son, Zedekiah his son. This is not the Z
 Malchiram also,.... That is, was a son of Jeconiah as well as Salathiel, and so the rest that follow:
 
 and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah; Kimchi says these were the sons of Salathiel; but I rather think they were the sons of Jeconiah, and brethren of Salathiel, because of what follows.
+
+## 3:16 :: poole
+Not his natural son, for he was his uncle, 2Ki 24:17; but his legal son, or his successor, upon whom the son’s right was devolved by virtue of that law, Num 27:8-10, and therefore it is not strange if he have the name of
+
+son with it. See Poole "Luk 3:1". Or this was another Zedekiah; because it is improbable, and without example, that one and the same man should be twice mentioned in the same genealogy as the son of two several parents.
+
+## 3:16 :: clarke
+Verse 16. Zedekiah his son.] If this be the same who was the last king of Judah, before the captivity, the word son must be taken here to signify successor; for it is certain that Zedekiah was the successor of Jeconiah, and that Zedekiah was the son of Josiah, and not of Jehoiakim.
+
+## 3:16 :: trapp
+1 Chronicles 3:16 And the sons of Jehoiakim: Jeconiah his son, Zedekiah his son.
+
+Ver. 16. Zedekiah his son.] Not his natural son, as being his uncle, but his legal son, that is, his successor.
+
+## 3:16 :: wesley
+Zedekiak - This was another Zedekiah. How seldom has a crown gone in a direct line, from father to son, as it did here, for seventeen generations! This was the recompense of David's piety. About the captivity the lineal descent was interrupted, and the crown went from a nephew to an uncle, a presage of the glory's departing from that house.
 
 ## 3:17 :: gill
 And the sons of Jeconiah,.... For though he was pronounced childless, Jeremiah 22:30, that respects not his having no children in any sense, but none to succeed him in the kingdom:
@@ -870,6 +1783,33 @@ Zerubbabel, Hananiah, Jesaiah, Rephaiah, Arnan, Obadiah, Shecaniah, Shemaiah, Ne
 
 Next: 1 Chronicles Chapter 4
 
+## 3:17 :: poole
+Of Jeconiah; Assir, or, of Jeconiah the captive, or prisoner; which is added to show that he begat his son when he was captive in Babylon, as it is noted, Mat 1:12, whither he was carried captive, 2Ki 24:15.
+
+Object. It is said of this Jeconiah, Jer 22:30. Write this man childless.
+
+Answ. So he is called, because he was an unhappy prince, and had no son that succeeded him in the throne, as the next words explain it. See more on that place.
+
+Salathiel his son; either his legal or his natural son; of which See Poole "Jer 22:30"; See Poole "Mat 1:12"; See Poole "Luk 3:27".
+
+## 3:17 :: barnes
+Assir - Perhaps born in the captivity, and therefore so named, who either (died young, or was made a eunuch (Isa 39:7; compare Jer 22:30). After Assir’s decease, or mutilation, the line of Solomon became extinct, and according to the principles of the Jewish law Num 27:8-11 the inheritance passed to the next of kin, who were Salathiel and his brethren, descendants from David by the line of Nathan. Luke in calling Salathiel “the son of Neri” Luk 3:27, gives his real, or natural, descent; since no genealogy would assign to the true son and heir of a king any inferior and private parentage. Hence, “Malchiram,” etc., i. e. not Salathiel only, but his brothers also were reckoned “sons” of Jeconiah.
+
+## 3:17 :: clarke
+Verse 17. The sons of Jeconiah] Jeremiah has said (Jer 22:30) that Jeconiah, or, as he calls him, Coniah, should be childless; but this must refer to his posterity being deprived of the throne, and indeed thus the prophet interprets it himself: For no man of his seed shall prosper, sitting upon the throne of David, and ruling any more in Judah.
+
+Assir] Salathiel was not the son of Assir, but of Jeconiah, Mt 1:12. Who then was Assir? Possibly nobody; for as the Hebrew אסר assir signifies a prisoner, it may be considered as an epithet of Jeconiah, who we know was a very long time prisoner in Babylon. See 2Kg 24:15 and Calmet.
+
+## 3:17 :: trapp
+1 Chronicles 3:17 And the sons of Jeconiah; Assir, Salathiel his son,
+
+Ver. 17. And the sons of Jeconiah.] Natural sons Jeconiah had, {Jeremiah 22:28} but because none of them succeeded him in the kingdom, therefore he is said to be written childless. {Jeremiah 22:30}
+
+Assir, Salathiel his son.] Salathiel might be called Assir, that is, one in bonds; because Jeconiah begat him in his bonds. See the like, Exodus 2:22.
+
+## 3:17 :: wesley
+Assir - Or, of Jechoniah the captive, which is added to shew that he begat his son when he was captive in Babylon.
+
 ## 3:18 :: gill
 Malchiram also,.... That is, was a son of Jeconiah as well as Salathiel, and so the rest that follow:
 
@@ -879,6 +1819,20 @@ and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah; Kimchi says these we
 Malchiram also--As far as Jeconiah, everything is plain; but there is reason to suspect that the text in the subsequent verses has been dislocated and disarranged. The object of the sacred historian is to trace the royal line through Zerubbabel; yet, according to the present reading, the genealogical stem cannot be drawn from Jeconiah downwards. The following arrangement of the text is given as removing all difficulties [DAVIDSON, Hermeneutics]:-- Ch1 3:17. And the sons of Jeconiah the the captive, Salathiel (Shealtiel, Ezr 3:2; Neh 12:1; Hag 1:12, Hag 1:14; Hag 2:2) his son. Ch1 3:18. And the sons of Salathiel; Zerubbabel and Shimei; and the sons of Zerubbabel; Meshullam, Hananiah, and Shelomith their sister. Ch1 3:19. And Hashubah, and Ohel, and Berechiah, and Hasadiah, Jushab-hezed. Ch1 3:20. And Malchiram, and Rephaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah. Ch1 3:21. The sons of Hananiah; Pelatiah and Jesaiah; the sons of Rephaiah; his son Arnan, his son Obadiah, his son Shecaniah.
 
 Next: 1 Chronicles Chapter 4
+
+## 3:18 :: poole
+Malchiram also, and Pedaiah: the sentence seems to be short and imperfect, as is frequent in the Hebrew language, and something is here understood, as, the sons also of Salathiel were Malchiram and Pedaiah, &c., as they gather from hence, that the same Zerubbabel is called the son of Pedaiah, 1Ch 3:19, and the son (i.e. the grandson) of Salathiel, Mat 1:12. Or Malchiram and the rest here named were the sons of Jeconiah; and they are differing Zerubbabels, which are mentioned here, 1Ch 3:19; Mat 1:12; Luk 3:27; of which see the notes on those places.
+
+## 3:18 :: clarke
+Verse 18. Malchiram also] Calmet supposes we should read here, And the sons of Salathiel were Malchiram and Pedaiah, &c.
+
+## 3:18 :: trapp
+1 Chronicles 3:18 Malchiram also, and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah.
+
+Ver. 18. Malchiram also.] It is doubtful whether these were the sons of Jeconiah, or of Salathiel.
+
+## 3:18 :: wesley
+Pedaiah - The sentence seems to be short and imperfect, as is frequent in the Hebrew language, and something is here understood, as, the sons also of Salathiel were Malchiram and Pedaiah, &c. as they gather from hence that the same Zerubbabel is called the son of Pedaiah, ver.19, and the son (that is, the grandson) of Salathiel, Matt 1:12.
 
 ## 3:19 :: geneva
 (f) Matthew says that Zerubbabel was the son of Shealtiel, meaning that he was his nephew according to the Hebrew speech: for he was Pedaiah's son.
@@ -892,8 +1846,61 @@ Zerubbabel, Hananiah, Jesaiah, Rephaiah, Arnan, Obadiah, Shecaniah, Shemaiah, Ne
 
 (u) In Luc. 3.
 
+## 3:19 :: poole
+i.e. Sister to the two last named sons of Zerubbabel, to wit, by both parents; and therefore named before the other five, 1Ch 3:20, who were her brethren by the father, but not by the mother.
+
+## 3:19 :: barnes
+Zerubbabel, elsewhere always called “the son of Salathiel,” was only Salathiel’s heir and legal son, being naturally his nephew, the son of his brother, Pedaiah.
+
+## 3:19 :: clarke
+Verse 19. The sons of Pedaiah] Houbigant thinks these words should be omitted. Pedaiah is wanting in the Arabic and Syriac. If this be omitted, Zerubbabel will appear to be the son of Salathiel, according to Mt 1:12, and not the son of Pedaiah, as here stated.
+
+## 3:19 :: wesley
+Their sister - Sister to the two last named sons of Zerubbabel, namely, by both parents; and therefore named before the other five, ver.20, who were her brethren by the father, but not by the mother.
+
+## 3:20 :: poole
+Either of Zerubbabel; or of Meshullam, as is gathered from hence, that the sons of Hananiah (brother to Meshullam, 1Ch 3:19) are named 1Ch 3:21, and therefore those 1Ch 3:20 are presumed to be the sons of Meshullam. But that is no necessary inference, for Meshullam possibly had no sons, and therefore he passeth from him to Hananiah, 1Ch 3:21.
+
+## 3:21 :: poole
+All these men, both parents and their sons here blended together, are mentioned as the sons of Hananiah, and branches of the royal stock.
+
+## 3:21 :: trapp
+1 Chronicles 3:21 And the sons of Hananiah; Pelatiah, and Jesaiah: the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shechaniah.
+
+Ver. 21. And the sons of Hananiah.] It is thought that these were the families of the blood royal, after the captivity. And some do here hence gather, that these Books of Chronicles were last written of all the Old Testament: by the Hebrews they are placed last.
+
+## 3:21 :: wesley
+Shechaniah - All these both parents and their sons blended together, are mentioned as the sons of Hananiah, and branches of the royal stock.
+
 ## 3:22 :: geneva
 (g) So that Shemaiah was Shechaniah's natural son, and the other five his nephews and in all there were six.
+
+## 3:22 :: poole
+To wit, including the father. But the Hebrew word shisha, which is rendered six, may be the proper name of one of the sons of Shemaiah, who may be so called, because he was the sixth son.
+
+## 3:22 :: barnes
+Six - There are only five names in the Hebrew text. The Syriac anti Arabic versions supply “Azariah” between Neariah and Shaphat.
+
+The question of the proper arrangement of the genealogy of the descendants of Zerubbabel 1Ch 3:19-24 is important in its bearing on the interesting point of the time at which the canon of the Old Testament was closed. Assuming the average of a generation to be 20 years in the East, the genealogy of the present chapter, drawn out according to the Hebrew text, does not descend below about 410 B.C., and thus falls within the probable lifetime of Nehemiah.
+
+If, further, we regard it as most probable that Ezra died before 431 B.C., and that this passage in question was not wholly written by him, this does not disprove the theory (see the introduction to Chronicles), that Ezra was the author of Chronicles. Deuteronomy is by Moses, though the last chapter cannot be from his hand. The “dukes of Edom” might he an insertion into the text of Genesis Gen 36:40-43 without the authorship of the remainder of the work being affected by it. So here; Nehemiah, or Malachi, may have carried on the descent of the “sons of David” as far as it had reached in their time, adding to the account given by Ezra one, or at the most two verses.
+
+## 3:22 :: clarke
+Verse 22. The sons of Shemaiah - six.] FIVE only are found in the text, and the versions give us no assistance; neither do the MSS. correct the place. If the father be not here included with his sons, some name must be lost out of the text.
+
+## 3:22 :: trapp
+1 Chronicles 3:22 And the sons of Shechaniah; Shemaiah: and the sons of Shemaiah; Hattush, and Igeal, and Bariah, and Neariah, and Shaphat, six.
+
+Ver. 22. Neariah, and Shaphat, six,] sc., Reckoned together with their father Shemalah.
+
+## 3:22 :: wesley
+Six - Including the father. But the Hebrew word, Shisha, which is rendered six, may be the proper name of one of the sons of Shemaiah.
+
+## 3:23 :: poole
+The sons of Neariah; who alone is here mentioned, because his elder brethren probably died without issue.
+
+## 3:24 :: clarke
+Verse 24. And Anani] "This is the King Messiah who is to be revealed." - T. Jarchi says the same, and refers to Da 7:13: Behold, one like the Son of man came with the clouds (ענני ananey) of heaven. For this application of the word he gives a fanciful reason, not worthy to be repeated. The Syriac and Arabic omit several names in this table, and make only twenty-three verses in the chapter: but such differences are frequent in the books of Chronicles.
 
 ## 4:1 :: geneva
 (a) Meaning, they came from Judah, as nephews and kinsmen: for only Pharez was his natural son.
@@ -911,6 +1918,38 @@ The sons of Judah: Pharez,.... The posterity of Judah in the line of Pharez, for
 
 Hezron, and Carmi, and Hur, and Shobal. Hezron was the son of Pharez, and Carmi is supposed to be Chelubai, or Caleb, the son of Hezron; and Hur the son of Caleb; and Shobal was the son of the second Caleb the son of Hur; see Ch1 2:5.
 
+## 4:1 :: poole
+The sons of Judah, i.e. the posterity; for only Pharez was his immediate son. But they are all mentioned here only to show Shobal’s descent from Judah, of whom he intended to speak more particularly.
+
+## 4:1 :: clarke
+CHAPTER IV
+
+A second genealogy of Judah, 1-23.
+
+The account of Jabez, 9, 10.
+
+The genealogy of Simeon, 24-27.
+
+Their cities, 28-31.
+
+Their villages, and where situated, 32, 33.
+
+The heads of families, 34-38.
+
+Where they settled; and what was their occupation, 39-43.
+
+NOTES ON CHAP. IV
+
+Verse 1. The sons of Judah] A genealogy of this tribe has already been given in the second chapter. It is here introduced again, with some variations. Probably there were different copies in the public registers; and the writer of this book, finding that this second one contained some remarkable particulars, thought proper to insert it in this place: and no reader will regret the insertion, when he carefully considers the matter.
+
+## 4:1 :: trapp
+1 Chronicles 4:1 The sons of Judah; Pharez, Hezron, and Carmi, and Hur, and Shobal.
+
+Ver. 1. Carmi.] Alias Chelubai, or Caleb. {1 Chronicles 2:9; 1 Chronicles 2:18}
+
+## 4:1 :: wesley
+The sons - The posterity: for only Pharez was his immediate son. But they are all mentioned here only to shew Shobal's descent from Judah.
+
 ## 4:2 :: gill
 And Reaiah the son of Shobal begat Jahath,.... Reaiah is the same with Haroeh, 1 Chronicles 2:52 the names are of the same signification:
 
@@ -920,6 +1959,11 @@ and Jahath begat Ahumai, and Lahad. These are the families of the Zorathites; wh
 And Reaiah the son of Shobal begat Jahath,.... Reaiah is the same with Haroeh, Ch1 2:52 the names are of the same signification:
 
 and Jahath begat Ahumai, and Lahad. These are the families of the Zorathites; who inhabited Zoreah, as the Targum, at least part of it; see Ch1 2:53.
+
+## 4:2 :: poole
+Reaiah; called Haroeh, 1Ch 2:52; of whom see there.
+
+The families of the Zorathites; of whom see on 1Ch 2:53.
 
 ## 4:3 :: gill
 And these were of the father of Etam,.... Or of the prince of Etam: or, as the Targum, these are princes that dwelt in Etam, a place not far from Zorah, Judges 15:8 and is mentioned with Bethlehem and Tekoa in the tribe of Judah, 2 Chronicles 11:6, namely, which follow:
@@ -938,6 +1982,15 @@ Jezreel, and Ishma, and Idbash; these were the sons of the governor of Etam:
 and the name of their sister was Hazelelponi; who, perhaps, was a person of great note in those days, though now unknown; indeed, a Jewish chronologer (w) tells us, that the mother of Samson was Hazalelponith, of the tribe of Judah.
 
 (w) Juchasin, fol. 10. 2.
+
+## 4:3 :: poole
+Etam is the name either of a man, or of a place; of which see below, 1Ch 4:32; 2Ch 11:6; whose inhabitants descended from him. The name of his father is not here expressed.
+
+## 4:3 :: barnes
+Read, “These are the sons of the father (i. e. chief) of Etam” 2Ch 11:6, a city of Judah, not far from Bethlehem.
+
+## 4:3 :: clarke
+Verse 3. These were of the father of Etam] "And these are the rabbins (doctors) living at Etam, Jezreel, Ishma, and Idbash." - T.
 
 ## 4:4 :: geneva
 (b) The first born of his mother, and not the eldest of his father.
@@ -964,6 +2017,11 @@ who was the father of Bethlehem; of the inhabitants of that city, at least part 
 
 (x) Shemot Rabba, sect. 1. fol. 90. 4. Yalkut in 1 Chron. ii. 19. (y) Antiqu. l. 3. c. 2.
 
+## 4:4 :: poole
+Either they are other sons besides those mentioned 1Ch 2, or there is some variation in their names, which is most frequent among the Hebrews, as hath been oft proved.
+
+The father of Beth-lehem: this title is here given to the father, and 1Ch 2:51, to Salma, his son, who had it either with or after his father. See Poole "1Ch 2:51", See Poole "1Ch 2:52".
+
 ## 4:5 :: gill
 And Ashur the father of Tekoa,.... A son of Hezron by Abiah, 1 Chronicles 2:24.
 
@@ -973,6 +2031,11 @@ had two wives, Helah and Naarah; as Lamech had, polygamy not being reckoned unla
 And Ashur the father of Tekoa,.... A son of Hezron by Abiah, Ch1 2:24.
 
 had two wives, Helah and Naarah; as Lamech had, polygamy not being reckoned unlawful in those times.
+
+## 4:5 :: trapp
+1 Chronicles 4:5 And Ashur the father of Tekoa had two wives, Helah and Naarah.
+
+Ver. 5. And Ashur.] Who was the posthumous son of Hezron. {1 Chronicles 2:24}
 
 ## 4:6 :: gill
 And Naarah bare him Ahuzam, and Hepher, and Temeni, and Haahashtari,.... Of whom we have no account elsewhere:
@@ -994,6 +2057,14 @@ And the sons of Helah,.... The other wife:
 
 were Zereth, and Zoar, and Ethnan: nowhere else mentioned.
 
+## 4:7 :: poole
+Understand here,
+
+and Coz, out of the beginning of the following verse. The like ellipses we have in the end of 2Ch 4:13, and of 2Ch 7:18.
+
+## 4:7 :: clarke
+Verse 7. And Ethnan.] After this word we should, with the Targum, read Coz, whose posterity is mentioned in the next verse. Coz was probably the same as Kenaz.
+
 ## 4:8 :: gill
 And Coz,.... Another son of Helah, and brother of the before mentioned:
 
@@ -1011,6 +2082,14 @@ begat Anub, and Zobebah; of whom we nowhere else read:
 and the families of Aharhel, the son of Harum; these were of the posterity of Coz; the Targum is,
 
 "and the family of Aharhel, this is Hur, the firstborn of Miriam;''which is not at all probable.
+
+## 4:8 :: clarke
+Verse 8. The son of Harum.] Jabez should be mentioned at the end of this verse, else he is as a consequent without an antecedent.
+
+## 4:8 :: trapp
+1 Chronicles 4:8 And Coz begat Anub, and Zobebah, and the families of Aharhel the son of Harum.
+
+Ver. 8. And Coz begat Anub.] Who this Coz was, we read not anywhere: Videntur lacunae quaedam esse in hoc capite. Some think he was one of the sons of Ashur by his wife Helah: though he be not reckoned with the rest. {1 Chronicles 4:7}
 
 ## 4:9 :: geneva
 (c) Otherwise called Othniel, Jud 1:13.
@@ -1033,6 +2112,45 @@ And Jabez was more honourable than his brethren,.... The Targum adds,"and wiser 
 and his mother called his name Jabez, saying, because I bare him with sorrow; either with sorrow for her husband, being dead, or by reason of very sharp pains she endured at the birth of him; he was another Benoni.
 
 (z) T. Bab. Temurah, fol. 16. 1.
+
+## 4:9 :: poole
+Jabez; one of the fathers of the families of Aharhel last mentioned.
+
+More honourable than his brethren, for courage, and especially for true and fervent piety, expressed in the following petition.
+
+## 4:9 :: barnes
+It is remarkable that Jabez should be introduced without description, or patronymic, as if a well-known personage. We can only suppose that he was known to those for whom Chronicles was written, either by tradition, or by writings which have perished. In 1Ch 4:10 Jabez alludes to his name, “sorrowful” (margin): “Grant that the grief implied in my name may not come upon me!”
+
+## 4:9 :: clarke
+Verse 9. And Jabez was more honourable] This whole account is variously understood by some of the principal versions. I shall subjoin a translation of each.
+
+SEPTUAGINT. - "And Igabes was more glorious than his brethren; and his mother called his name Igabes, saying, I have brought thee forth as Gabes. And Igabes invoked the God of Israel, saying, If in blessing thou wilt bless me, and enlarge my borders, and thy hand be with me, and wilt give me understanding not to depress me: and God brought about all that he requested."
+
+SYRIAC. - "And one of these was dear to his father and to his mother; and he called his name [Syriac] ainai, MY EYE. And he said to him, In blessing may the Lord bless thee, and enlarge thy boundary; and may his hand be with thee; and may he preserve thee from evil, that it may not rule over thee; and may he give to thee whatsoever thou shalt request of him!"
+
+ARABIC. - "And this one (Hastahar or Harum) was beloved of his father and his mother: and they called his name [Arabic] aina, MY EYE; and they said unto him, May the Lord bless thee, and multiply thy people, and may his hand be present with thee, because thou wast born in Beth-lehem!"
+
+These two latter versions seem to have copied each other, and the Vulgate is nearly, like ours, a literal rendering of the Hebrew; but the Chaldee is widely different from all the rest:-
+
+CHALDEE. - "And Jabets also, he is Othniel, honourable and skilled in the law beyond his brethren, whose mother called his name Jabets, because she had borne him with sorrow. And Jabets prayed to the God of Israel, saying, O that in blessing thou wouldest bless me with children, and enlarge my borders with disciples; and that thy hand may be with me in business, that thou mayest make me like to my companions, that evil concupiscence may the less grieve me! And the Lord granted that which he prayed for."
+
+Of this honourable person we know nothing but what is here mentioned, nor does the name occur in any other part of Scripture except in 1Ch 2:55, where it appears to be the name of a place, but is understood by the Chaldee to be the name of a person, as here. Though I have noticed this particularly in the note on that place, yet I think it right to add the Chaldee here, that all that concerns this worthy person may be seen at one view:-
+
+1Ch 2:55: "The families of the Rechabites, the son of Eliezer, the son of Moses, the disciples of Jabets; he was Othniel, the son of Kenaz. And he was called Jabets, יעבץ Yabets, because in his counsel [בעיצתיה beytsatih, from יעץ yaats, he counselled, advised, c.] he instituted a school for disciples. They were called Tirathim, תרעתים, because in their hymns their voices were like trumpets, [from רע ra, to sound like a trumpet see Nu 10:9; 2Ch 13:12,] and Shimathim, שמעתים, because in hearing, they lifted up their faces, i.e. in prayer, [from שמע shama, he heard, hearkened,] and Suchathim, שוכתים, because they were overshadowed with the spirit of prophecy, [from שך sach, a tabernacle, or extended covering.]" For farther particulars, see at the end of this chapter. 1Ch 4:43.
+
+## 4:9 :: trapp
+1 Chronicles 4:9 And Jabez was more honourable than his brethren: and his mother called his name Jabez, saying, Because I bare him with sorrow.
+
+Ver. 9. And Jabez was more honourable than his brethren.] Propter opes, saith Piscator, for his wealth; for his holiness rather, {see Isaiah 43:4} or for his valour and learning, tam Marte quam Mercurio, if he were that renowned Othniel, {Judges 1:13} as some make him to be: others, Othniel’s brother. {1 Chronicles 4:13} In his city, called by his name Jabez, dwelt scribes, {1 Chronicles 2:55} hence Vatablus concludeth that he was doctor insignis. {a}
+
+And his mother called him Jabez,] {b} i.e., Dolorificum; a dear, but doleful child to her, a son of her sorrows, because she had a hard bargain, as they call it, when she brought him forth; and haply died of him, as Rachel did of her Benoni. His father might change his name to Othniel.
+
+{a} Clarissimus fuit propter foritudinem; deinde doctor fuit. - Lavat.
+
+{b} Jangbets, for Jangtseb; of gnetseb, pain, grief.
+
+## 4:9 :: wesley
+Honourably - For courage, and for fervent piety. She records this, that it might be a memorandum to herself, to be thankful to God as long as she lived, for bringing her through that sorrow: and a memorandum to him, that she bore him into a vale of tears, in which he might expect few days and full of trouble. And the sorrow in his name might serve to put a seriousness upon his spirit.
 
 ## 4:10 :: geneva
 (d) It is to be understood that then he would accomplish his vow which he made.
@@ -1070,6 +2188,39 @@ and that thou wouldest keep me from evil; from the evil of affliction, and espec
 
 and God granted him that which he requested; as he does whatever is asked in faith, according to his will, and will make for his glory, and the good of his people; see Jo1 5:14.
 
+## 4:10 :: poole
+Jabez called on the God of Israel, when he was undertaking some great and dangerous service.
+
+Oh that thou wouldst bless me indeed. I trust not to my own or people’s valour, but only to thy blessing and help.
+
+Enlarge my coast; drive out these wicked and cursed Canaanites, whom thou hast commanded us to root out, and therefore I justly beg and expect thy blessing in the execution of thy command.
+
+That thine hand might be with me, to protect and strengthen me against my adversaries.
+
+That thou wouldst keep me from evil, or work with (for so the Hebrew prefix mem is sometimes used, as Son 1:2; 3:9; Isa 5:7,8), i.e. so-restrain and govern it.
+
+That it may not grieve me; that it may not oppress and overcome me, which will be very grievous to me. The consequent put for the antecedent; and more is understood than is expressed. He useth this expression in allusion to his name, which signifies grief: q.d. Lord, let me not have that grief which my name implies, and which my sin deserves.
+
+## 4:10 :: trapp
+1 Chronicles 4:10 And Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast, and that thine hand might be with me, and that thou wouldest keep [me] from evil, that it may not grieve me! And God granted him that which he requested.
+
+Ver. 10. And Jabez called on the God of Israel.] Upon the point of some warlike exploit: or in some great exigency. And hence he was "more honourable"; {1 Chronicles 4:9} he prayed earnestly, and sped accordingly.
+
+Oh that thou wouldest bless me indeed.] Heb., If blessing thou wilt bless me: q.d., then shalt thou have mine utmost service, and I will wholly devote myself to thy fear. This was to "pray in the Holy Ghost"; this was to do, as afterwards Christ did, who "being in an agony prayed more earnestly." {Luke 22:44}
+
+And enlarge my coast.] Pray we with like fervency, And enlarge my heart.
+
+And that thine hand might be with me.] He labours in prayer lustily, and followeth his suit close.
+
+“ Una est in trepida mihi re medicina, Iehovae
+
+Cot patrium, os verax, omnipotensque manus. ”
+
+And that thou wouldest keep me from evil.] Or, Cause that evil grieve me not. He seemeth in this request to allude to his own name, q.d., I have my name from sorrow; but I would not be crushed with sorrow. This might be his prayer to God, even while he was fighting against his enemies.
+
+## 4:10 :: wesley
+Called - When he was undertaking some great and dangerous service. Enlarge - Drive out these Canaanites, whom thou hast commanded us to root out. Grieve - That it may not oppress and overcome me: more is understood than is expressed. He useth this expression in allusion to his name, which signifies grief. And God granted, &c. - Prospered him remarkably in his undertakings, in his studies, in his worldly business, and in his conflicts with the Canaanites.
+
 ## 4:11 :: henry
 We may observe in these verses, 1. That here is a whole family of craftsmen, handicraft tradesmen, that applied themselves to all sorts of manufactures, in which they were ingenious and industrious above their neighbours, Ch1 4:14. There was a valley where they lived which was, from them, called the valley of craftsmen. Those that are craftsmen are not therefore to be looked upon as mean men. These craftsmen, though two of a trade often disagree, yet chose to live together, for the improving of arts by comparing notes, and that they might support one another's reputation. 2. That one of these married the daughter of Pharaoh (Ch1 4:18), which was the common name of the kings of Egypt. If an Israelite in Egypt before the bondage began, while Joseph's merits were yet fresh in mind, was preferred to be the king's son-in-law, it is not to be thought strange: few Israelites could, like Moses, refuse an alliance with the court. 3. That another is said to be the father of the house of those that wrought fine linen, Ch1 4:21. It is inserted in their genealogy as their honour that they were the best weavers in the kingdom, and they brought up their children, from one generation to another, to the same business, not aiming to make them gentlemen. This Laadah is said to be the father of those that wrought fine linen, as before the flood Jubal is said to be the father of musicians and Jabal of shepherds, etc. His posterity inhabited the city of Mareshah, the manufacture or staple commodity of which place was linen-cloth, with which their kings and priests were clothed. 4. That another family had had dominion in Moab, but were now in servitude in Babylon, Ch1 4:22, Ch1 4:23. (1.) It was found among the ancient things that they had the dominion in Moab. Probably in David's time, when that country was conquered, they transplanted themselves thither, and were put in places of power there, which they held for several generations; but this was a great while ago, time out of mind. (2.) Their posterity were now potters and gardeners, as is supposed in Babylon, where they dwelt with the king for his work, got a good livelihood by their industry, and therefore cared not for returning with their brethren to their own land, after the years of captivity had expired. Those that now have dominion know not what their posterity may be reduced to, nor what mean employments they may be glad to take up with. But those were unworthy the name of Israelites that would dwell among plants and hedges rather than be at the pains to return to Canaan.
 
@@ -1082,6 +2233,14 @@ which was the father of Eshton; not the prince of a place called Eshton, as Vata
 And Chelub the brother of Shuah begat Mehir,.... If Shuah is the same with Hushah, Ch1 4:4, then Chelub was the son of Ezer:
 
 which was the father of Eshton; not the prince of a place called Eshton, as Vatablus; for it is the name of a man, the son of Mehir, and who in the next verse is said to beget sons.
+
+## 4:11 :: barnes
+It has been conjectured from the strangeness of all the names in this list, that we have here a fragment of Canaanite record, connected with the family of the “Shua,” whose daughter Judah took to wife 1Ch 2:3; Gen 38:2, and whose family thus became related to the tribe of Judah.
+
+## 4:11 :: trapp
+1 Chronicles 4:11 And Chelub the brother of Shuah begat Mehir, which [was] the father of Eshton.
+
+Ver. 11. Brother of Shuah.] Called Hushah. {1 Chronicles 4:4}
 
 ## 4:12 :: gill
 And Eshton begat Bethrapha,.... Or the family of Rapha:
@@ -1096,6 +2255,20 @@ And Eshton begat Bethrapha,.... Or the family of Rapha:
 and Paseah, and Tehinnah the father of Irnahash; or the city of Nahash; Tehinnah seems to have been the prince or governor of a city, so called:
 
 these are the men of Rechah; these sons of Eshton dwelt in a place called Rechah; the Targum, without any reason, says, these are the men of the great sanhedrim.
+
+## 4:12 :: poole
+From these are sprung the present inhabitants of Rechah, a town not elsewhere mentioned.
+
+## 4:12 :: clarke
+Verse 12. These are the men of Rechah.] "These are the men of the great Sanhedrin." - T.
+
+## 4:12 :: trapp
+1 Chronicles 4:12 And Eshton begat Bethrapha, and Paseah, and Tehinnah the father of Irnahash. These [are] the men of Rechah.
+
+Ver. 12. These are the men of Rechah.] This, Lyra taketh to be the name of a place: others render it teneros vel nobiles, these were gentlemen or nobles.
+
+## 4:12 :: wesley
+Rechab - From these are sprung the present inhabitants of Rechab, a town not elsewhere mentioned.
 
 ## 4:13 :: gill
 And the sons of Kenaz,.... Who was either the son of Chelub, or of Eshton:
@@ -1113,6 +2286,16 @@ And the sons of Kenaz,.... Who was either the son of Chelub, or of Eshton:
 Othniel, and Seraiah; the first of these is he who is mentioned, Jos 15:17 and was the first judge in Israel:
 
 and the son of Othniel, Hathath; and the next mentioned.
+
+## 4:13 :: poole
+Kenaz; the son either of Chelub, 1Ch 4:11, or of his son Eshton, 1Ch 4:12, and the father of Jephunneh, and consequently Caleb’s grandfather, 1Ch 4:15; whence Caleb is called a Kenezite, Num 32:12.
+
+Hathath; understand, and Meonothai, out of 1Ch 4:14. See Poole "1Ch 4:7".
+
+## 4:13 :: trapp
+1 Chronicles 4:13 And the sons of Kenaz; Othniel, and Seraiah: and the sons of Othniel; Hathath.
+
+Ver. 13. Othniel.] See on 1 Chronicles 4:9-10.
 
 ## 4:14 :: geneva
 (e) The Lord of the valley where the artificers worked.
@@ -1138,6 +2321,20 @@ the father of the valley of Charashim: of the inhabitants of the valley, or the 
 
 for they were craftsmen; that dwelt in it, carpenters and smiths, both which the word signifies, men that wrought in stone, wood, and iron.
 
+## 4:14 :: poole
+The father of the valley, i.e. of the inhabitants of the valley.
+
+## 4:14 :: barnes
+The words “and Meonothai” should he added to the end of 1Ch 4:13; but they should be retained also at the commencement of 1Ch 4:14. Or, see the marginal note.
+
+## 4:14 :: trapp
+1 Chronicles 4:14 And Meonothai begat Ophrah: and Seraiah begat Joab, the father of the valley of Charashim; for they were craftsmen.
+
+Ver. 14. For they were craftsmen.] Opifices Deo curae sunt. God takes notice of, and care for poor handicraftsmen, who live by their hard labour, who get it and eat it. Yea, the apostle Peter showeth that a poor servant, when he suffereth hard words and ill usage from his master, doth herein find acceptance with God. {1 Peter 2:19-20}
+
+## 4:14 :: wesley
+Father - Of the inhabitants of the valley.
+
 ## 4:15 :: geneva
 (f) Called also Esrom.
 
@@ -1155,6 +2352,17 @@ his sons were Iru, Elah, and Naam; of whom we nowhere else read:
 
 and the sons of Elah, even Kenaz; another Kenaz, or rather it should be read Uknaz; so Jarchi and Kimchi.
 
+## 4:15 :: poole
+Another Kenaz, differing from that Kenaz 1Ch 4:13. Or his name might be Uknaz.
+
+## 4:15 :: clarke
+Verse 15. Caleb the son of Jephunneh] We have already met with this eminent person in Nu 13:6; Nu 13:30; Nu 14:24, and elsewhere; and seen his courageous piety and inflexible integrity. The Targum says here, "They called him Caleb, the son of Jephunneh, because he had purged his soul from the counsel of the spies."
+
+## 4:15 :: trapp
+1 Chronicles 4:15 And the sons of Caleb the son of Jephunneh; Iru, Elah, and Naam: and the sons of Elah, even Kenaz.
+
+Ver. 15. Caleb the son of Jephunneh.] And grandson of Kenez: whence Caleb is called the Kenezite, {Numbers 32:12} saith Diodate.
+
 ## 4:16 :: gill
 And the sons of Jehaleleel,.... Who probably was the son of Uknaz:
 
@@ -1164,6 +2372,9 @@ Ziph, and Ziphah, Tiria, and Asareel; there were two cities in the tribe of Juda
 And the sons of Jehaleleel,.... Who probably was the son of Uknaz:
 
 Ziph, and Ziphah, Tiria, and Asareel; there were two cities in the tribe of Judah of the name of Ziph, Jos 15:24, which might be called from these men, or from Ziph in Ch1 2:42.
+
+## 4:16 :: poole
+Jehaleleel; the son of Kenaz, or Uknaz, last mentioned.
 
 ## 4:17 :: gill
 And the sons of Ezra,.... Who was perhaps the son of Asareel, last mentioned:
@@ -1186,6 +2397,23 @@ and she bare Miriam; which is not the name of a woman, but of a man, as Kimchi o
 
 and Shammai, and Ishbah the father of Eshtemoa; a prince of a city in the tribe of Judah, so called, Jos 15:50.
 
+## 4:17 :: poole
+Ezra; the son of Ashriel last named.
+
+She bare; she, i.e. Bithiah, bare unto Mered, as may seem by comparing this with 1Ch 4:18.
+
+## 4:17 :: barnes
+She bare Miriam - Rather, “she conceived.” The mother is not mentioned, and it seems impossible to restore the original text with any certainty.
+
+## 4:17 :: trapp
+1 Chronicles 4:17 And the sons of Ezra [were], Jether, and Mered, and Epher, and Jalon: and she bare Miriam, and Shammai, and Ishbah the father of Eshtemoa.
+
+Ver. 17. And the sons of Ezra.] Not that learned scribe, {Ezra 7:1} - there is a difference in the last letter of their names - but the son, as it seems, of Asareel.
+
+And she bare,] i.e., Bithiah {1 Chronicles 4:18} bare.
+
+Miriam.] The name of a man in this place.
+
 ## 4:18 :: gill
 And his wife Jehudijah,.... Another wife of Ezra; or, according to Kimchi, of Mered; a Jewess, as the word is by some rendered, to distinguish her from another wife, an Egyptian, in the latter part of the verse:
 
@@ -1206,6 +2434,23 @@ bare Jered the father of Gedor, and Heber the father of Socho, and Jekuthiel the
 and these are the sons of Bithiah, the daughter of Pharaoh, which Mered took; that is, to wife; this Mered was one of the sons of Ezra, Ch1 4:17 the Targum, and other Jewish writers (b), say this was Caleb, called Mered, because he rebelled against the counsel of the spies; but this contradicts their other notion of Jehudijah, or Bithiah, Pharaoh's daughter, whom he married, the one who brought up Moses, since Moses was elder than Caleb; but Bithiah, whom Mered married, was not a daughter of Pharaoh king of Egypt, but of an Israelite of this name; her sons are supposed to be those in the latter part of Ch1 4:17.
 
 (a) T. Bab. Megillah, fol. 13. 1. Vajikra Rabba, sect. 1. fol. 146. 3. (b) T. Bab. Sanhedrin, fol. 19. 2. & Megillah, fol. 13. 1.
+
+## 4:18 :: poole
+His wife; either Ezra’s wife, or rather, another wife of Mered. Jehudijah; or, the Jewess; so called to distinguish her from his Egyptian wife here following.
+
+These are the sons, to wit, Miriam, and the rest following, 1Ch 4:17.
+
+The daughter of Pharaoh; either
+
+1. Of Pharaoh king of Egypt for Mered might be a person of great estate and quality; or this might be only Pharaoh’s illegitimate daughter. Or,
+
+2. Of some other Egyptian or Israelite called by that name; which might easily happen upon divers occasions.
+
+## 4:18 :: barnes
+His wife - i. e. Mered’s. Mered, it would seem, had two wives, Bithiah, an Egyptian woman, and a Jewish wife (see the margin), whose name is not given. If Mered was a chief of rank, Bithlah may have been married to him with the consent of her father, for the Egyptian kings often gave their daughters in marriage to foreigners. Or she may have elected to forsake her countrymen and cleave to a Jewish husband, becoming a convert to his religion. Her name, Bithiah, “daughter of Yahweh,” is like that of a convert.
+
+## 4:18 :: clarke
+Verse 18. And his wife Jehudijah] The Targum considers the names in this verse as epithets of Moses: "And his wife Jehuditha educated Moses after she had drawn him out of the water: and she called his name Jered, because he caused the manna to descend upon Israel; and Prince Gedor, because he restored the desolations of Israel; Heber also, because he joined Israel to their heavenly Father; and Prince Socho, because he overshadowed Israel with his righteousness, and Jekuthiel, because the Israelites waited on the God of heaven in his time, forty years in the desert; and prince Zanoah, because God, on his account, had passed by the sins of Israel. These names Bithiah, the daughter of Pharaoh, called him by the spirit of prophecy, for she became a proselyte; and Mered took her to himself to wife: he is Caleb, and was so called because he opposed the counsel of the spies." - T. A similar explanation is given by Jarchi.
 
 ## 4:19 :: gill
 And the sons of his wife Hodiah,.... Another wife of Mered. Hillerus (c) takes her to be the same with Jehudijah, 1 Chronicles 4:18, though some (d) take Hodiah to be the name of a man, and read the words, "and the sons of the wife of Hodiah"; which wife of Hodiah was
@@ -1229,6 +2474,12 @@ and Eshtemoa the Maachathite; the father or prince of the inhabitants of Eshtemo
 
 (c) Onomastic. Sacr. p. 836. (d) Michaelis in loc. (e) Beckii Not. in Targ. 1 Chron. iv. 19.
 
+## 4:19 :: poole
+Hodiah, his third wife.
+
+## 4:19 :: barnes
+His wife Hodiah - Not as in the margin, but rather, “the sons of the wife of Hodiah.” Hodiah is elsewhere always a man’s name Neh 8:7; Neh 9:5; Neh 10:10, Neh 10:13, Neh 10:18.
+
 ## 4:20 :: gill
 And the sons of Shimon,.... Perhaps another son of Mered by his last wife, or the same with Shammai, 1 Chronicles 4:17 were
 
@@ -1246,6 +2497,11 @@ Amnon, and Rinnah, Benhanan, and Tilon; nowhere else mentioned:
 and the sons of Ishi: who it may be was the brother of Shimon or Tilon: were
 
 Zoheth, and Benzoheth; of whom we know no more than their names.
+
+## 4:20 :: poole
+Shimon; another son of the father of Keilah, mentioned 1Ch 4:19.
+
+Ishi; son of Tilon last mentioned.
 
 ## 4:21 :: gill
 The sons of Shelah, the son of Judah, were,.... The genealogy of the posterity of Judah, in the lines of Pharez and Zerah, being given, and very largely in that of the former, because of the honour of David, and his kingdom, which sprang from thence, as Jarchi observes, and also the King Messiah, the writer returns to give an account of his posterity by Shelah, a son he had by the daughter of Shuah, Genesis 38:2 and the only one that had children: which were as follow:
@@ -1273,6 +2529,22 @@ and Laadah the father of Mareshah; prince of a city of this name in the same tri
 and the families of the house of them that wrought fine linen, of the house of Ashbea; which last clause explains what house these families were of, which sprang from Shelah, and were employed in making fine linen; the Targum adds, for the garments of kings and priests, or for the curtains of the tabernacle, as Jarchi; for not with the Egyptians and Greeks only fine linen was made, but among the Hebrews, as Pausanias (f) testifies.
 
 (f) Eliac. 1. sive, l. 5. p. 294.
+
+## 4:21 :: poole
+Having treated of the posterity of Judah by Pharez, and by Zerah, he now comes to his progeny by
+
+Shelah, of whom see Ge 38.
+
+## 4:21 :: clarke
+Verse 21. That wrought fine linen] "Of the family of those who worked in fine flax to make garments for kings and priests." - T.
+
+## 4:21 :: trapp
+1 Chronicles 4:21 The sons of Shelah the son of Judah [were], Er the father of Lecah, and Laadah the father of Mareshah, and the families of the house of them that wrought fine linen, of the house of Ashbea,
+
+Ver. 21. Of them that wrought fine linen.] Gentis opificii byssini, silk-weavers. See on 1 Chronicles 4:14.
+
+## 4:21 :: wesley
+Shelah - Having treated of the posterity of Judah by Pharez, and by Zara, he now comes to his progeny by Shelah.
 
 ## 4:22 :: gill
 And Jokim,.... The Vulgate Latin version is:
@@ -1311,6 +2583,29 @@ and these are ancient things; an account of persons that lived in ancient times,
 
 (g) T. Bab. Bava Bathra, fol. 91. 2. (h) So Heb. in Hieron. Trad. Heb. in Paralip. fol. 81. M. (i) Ut supra. (T. Bab. Bava Bathra, fol. 91. 2.)
 
+## 4:22 :: poole
+Who had the dominion in Moab; which they ruled in the name and for the use and service of the kings of Judah, to whom Moab was subject from David’s time. Or, who had possessions in Moab; or, who married wives in Moab. These are ancient things: the sense is either,
+
+1. These persons and things were in ancient times, and therefore it is not strange if now they be so little known. But that might have been with equal truth said of divers other parts of this account. Or rather,
+
+2. But those blessed times and things are long since past and gone. Our ancestors then had the dominion over the heathen, but their degenerate posterity are now slaves to them in Chaldea, Persia, &c., where they are employed as potters or gardeners, or in other servile works.
+
+## 4:22 :: barnes
+Who had the dominion in Moab - Moab was conquered by David 2Sa 8:2, and again by Omri, after which it remained subject until the death of Ahab 2Ki 3:5. But a more ancient rule, in times of which we have no further record, is probably intended.
+
+## 4:22 :: clarke
+Verse 22. And Joash, and Saraph] "And the prophets and scribes which sprang from the seed of Joshua, and the Gibeonites, whose office it was to serve in the house of the sanctuary, because they had lied to the princes of Israel; also Joash, who is the same as Mahlon; and Saraph, who is the same as Chilion, who took wives of the daughters of Moab and Boaz, the chief of the wise men of the college of Bethlehem, and of those who existed in former days." - T.
+
+## 4:22 :: trapp
+1 Chronicles 4:22 And Jokim, and the men of Chozeba, and Joash, and Saraph, who had the dominion in Moab, and Jashubilehem. And [these are] ancient things.
+
+Ver. 22. Who had the dominion in Moab.] Ruled as viceroys under the kings of Judah, who had subdued Moab.
+
+And these are ancient things.] Old and obsolete, Vatablus rendereth it. Ista nomina sunt virorum veterum, these are the names of such as lived long since. Haec sunt nomina prisca priscorum heroum: A Lapide. Thus writeth Ezra; who yet lived before that Socrates taught in Athens, and before any chronicles of the world now extant in the world. Such is the antiquity of holy writ.
+
+## 4:22 :: wesley
+Had dominion - Which they ruled in the name and for the use of the kings of Judah, to whom Moab was subject from David's time. Ancient things - The sense is those blessed times are long since past. Our ancestors had the dominion over the Heathen, but their degenerate posterity are slaves in Chaldea, were they are employed as potters or gardeners, or in other servile works.
+
 ## 4:23 :: geneva
 (g) They were David's gardeners and served him in his works.
 
@@ -1337,6 +2632,33 @@ dwelt among plants and hedges; or were employed in planting gardens and orchards
 
 there they dwelt with the king for his work; to make pots, plant gardens, and set hedges for him; either for the king of Judah, or it may be for the king of Babylon, where they were carried captive, and now chose to remain, doing those servile works for the king, without the city, in the fields.
 
+## 4:23 :: poole
+These were the potters; or rather, these are; for he seems to oppose their present servitude to their former glory and to show their low and mean spirits, that had rather tarry among the heathen to do their drudgery, than return to Jerusalem to serve God and enjoy their freedom.
+
+There they dwelt, or tarried or now dwell, when their brethren are returned.
+
+With the king of Babylon or Persia; esteeming it a greater honour and happiness to serve that earthly monarch in the meanest employments, than to serve the King of kings in his temple, and in his most noble and heavenly work.
+
+## 4:23 :: barnes
+Among plants and hedges - Rather, “in Netaim and Gederah” Jos 15:36.
+
+With the king - Or, probably, “on the king’s property.” Both David and several of the later kings had large territorial possessions in various parts of Judaea 1Ch 27:25, 1Ch 27:31; 2Ch 26:10; 2Ch 27:4; 2Ch 32:28-29.
+
+## 4:23 :: clarke
+Verse 23. These were the potters] "These are the disciples of the law, for whose sake the world was created; who preside in judgment, and establish the world; and they build and perfect the fallen down house of Israel: they dwelt there with the Shechinah of the King of the world, in the study of the law and the intercalation or months, and determining the commencement of years and festivals: and they computed the times from heaven in the days of Ruth, the mother of kingdoms, to the days of Solomon the king." - T. I am afraid this paraphrase gives us as little light as the text itself, which speaks of potters, and those who dwelt among plants and hedges. They were probably brickmakers; perhaps potters also, who had their dwelling in low grounds, and fabricated the clay into pots and bricks that was digged up in forming fences in the king's domains.
+
+## 4:23 :: trapp
+1 Chronicles 4:23 These [were] the potters, and those that dwelt among plants and hedges: there they dwelt with the king for his work.
+
+Ver. 23. Those that dwelt among plants and hedges.] Hedge rogues, Mr Dyke {a} calleth them: the base brood of their degenerated forefathers, saith another; poor-spirited men; not like that late learned martyr, who in his banishment or flight for conscience, served the mason; nor like Musculus, forced to dig in the town ditch one while for a poor livelihood; but such as choose rather to abide under the hedges of Babylon, and there to plant gardens, make fences and flower pots for the king of Babylon, than to return to their own country, though Cyrus had proclaimed liberty for them so to do.
+
+There they dwelt.] Or, Remained, namely, in Babylon, in the service of the king of that place, being miserable by their own election. These are res obsoletae, things worn out and forgotten; and indeed they deserve to be forgotten. For such the Church prayeth, {Psalms 126:4} "Turn again our captivity, O Lord, as the streams in the south." Piscator gathereth from this text, that Ezra wrote this book after the return from Babylon.
+
+{a} Serm. on John v.
+
+## 4:23 :: wesley
+There are - He seems to oppose their present servitude to their former glory, and to shew their mean spirits that had rather tarry among the Heathen to do their drudgery, than return to Jerusalem to serve God and enjoy their freedom. The king - Of Babylon: esteeming it a greater honour to serve that earthly monarch in the meanest employments, than to serve the king of kings in his temple.
+
 ## 4:24 :: geneva
 (h) His son Obed is omitted here.
 
@@ -1358,6 +2680,17 @@ The sons of Simeon,.... The account of whom, next to the tribe of Judah, is give
 
 and Jamin, Jarib, Zerah, and Shaul; who, in the place referred to, is said to be the son of a Canaanitish woman; and Jarib and Zerah are the same with Jachin and Zohar there: and Obed is here omitted, it may be because he died without issue; see Num 26:12.
 
+## 4:24 :: poole
+The sons of Simeon: these are here joined with Judah, because their possession was taken out of Judah’s portion, Jos 19:1. This account seems to differ from that Ge 46, both in the number and names of the persons, which is not strange, considering how customary it was amongst the Hebrews for one person to have two or three names given to him upon several occasions. And for Ohad, Gen 46:10, he may be omitted here, because he left no posterity or family after him, as the rest did.
+
+## 4:24 :: clarke
+Verse 24. The sons of Simeon] This genealogy is very different from that given in Ge 46:10, and Nu 26:12. This may be occasioned by the same person having several names, one list taking one name, another list some other, and so on: to reconcile is impossible; to attempt it, useless.
+
+## 4:24 :: trapp
+1 Chronicles 4:24 The sons of Simeon [were], Nemuel, and Jamin, Jarib, Zerah, [and] Shaul:
+
+Ver. 24. And the sons of Simeon.] His genealogy is set down next to that of Judah, because his lot fell out to be in the tribe of Judah, for most part, {Joshua 19:1} though his posterity took part with the other nine tribes in the revolt from Judah and Benjamin, who clave still to the house of David. Of this tribe was that shameless fornicator, Zimri, {Numbers 25:14} as also Judas Iscariot, as Jerome affirmeth.
+
 ## 4:25 :: gill
 Shallum his son,.... The son of Shaul, and Mibsam was the son of Shallum, and Mishma the son of Mibsam.
 
@@ -1365,6 +2698,9 @@ Shallum his son,.... The son of Shaul, and Mibsam was the son of Shallum, and Mi
 Shallum his son,.... The son of Shaul, and Mibsam was the son of Shallum, and Mishma the son of Mibsam. Shallum his son,.... The son of Shaul, and Mibsam was the son of Shallum, and Mishma the son of Mibsam. 1 Chronicles 4:26
 
 ch1 4:26 ch1 4:26 ch1 4:26And the sons of Mishma,.... These were Hamuel, Zacchur, and Shimei.
+
+## 4:25 :: poole
+Shallum his son, i.e. son of Saul last mentioned.
 
 ## 4:26 :: gill
 And the sons of Mishma,.... These were Hamuel, Zacchur, and Shimei.
@@ -1391,6 +2727,20 @@ And they dwelt at Beersheba,.... posterity of Simeon; and this and the other pla
 
 these were their cities unto the reign of David; when, according to Kimchi, and other Jewish writers, he expelled them from thence, and restored them to the tribe of Judah.
 
+## 4:27 :: poole
+The tribe of Simeon did not increase proportionably to the tribe of Judah, in which they dwelt; as appears by those two catalogues, Num 1:22; 26:14; which is to be ascribed to God’s curse upon them delivered by the mouth of holy Jacob, Ge 49, and signified by Moses’s neglect of them, when he blessed all the other tribes.
+
+## 4:27 :: clarke
+Verse 27. Neither did all their family multiply] In Nu 1:23 the number of all the families of Simeon was fifty-nine thousand three hundred; and that of Judah was, Nu 1:27, not less than seventy-four thousand six hundred. When the next census was made, Num. 26, the tribe of Judah amounted to seventy-six thousand five hundred, an increase of one thousand nine hundred; while the tribe of Simeon amounted only to twenty-two thousand two hundred, a decrease of thirty-seven thousand one hundred. It was at that time the smallest tribe in Israel.
+
+## 4:27 :: trapp
+1 Chronicles 4:27 And Shimei had sixteen sons and six daughters; but his brethren had not many children, neither did all their family multiply, like to the children of Judah.
+
+Ver. 27. And Shimei had sixteen sons.] None mentioned in these genealogies had so many.
+
+## 4:27 :: wesley
+Of Judah - The tribe of Simeon did not increase proportionably to the tribe of Judah in which they dwelt; as appears by those two catalogues, Numb 1:22 26:14, which is to be ascribed to God's curse upon them, delivered by the mouth of holy Jacob, Gen 49:5 - 7, and signified by Moses's neglect of them when he blessed all the other tribes.
+
 ## 4:28 :: geneva
 (i) These cities belonged to Judah, Jos 19:2, and were given to the tribe of Simeon.
 
@@ -1406,11 +2756,42 @@ ch1 4:33 ch1 4:33 ch1 4:33And all their villages that were round about the same 
 
 these were their habitations, and their genealogy; as before described, until the times of David.
 
+## 4:28 :: poole
+These and the following cities are mentioned Jos 19:2, &c., with no great alterations.
+
+## 4:28 :: trapp
+1 Chronicles 4:28 And they dwelt at Beersheba, and Moladah, and Hazarshual,
+
+Ver. 28. And Hazarshual,] i.e., In vico vulpis, Vat.
+
 ## 4:31 :: geneva
 (k) Then David restored them to the tribe of Judah.
 
 ## 4:31 :: jfb
 These were their cities unto the reign of David--In consequence of the sloth or cowardice of the Simeonites, some of the cities within their allotted territory were only nominally theirs. They were never taken from the Philistines until David's time, when, the Simeonites having forfeited all claim to them, he assigned them to his own tribe of Judah (Sa1 27:6).
+
+## 4:31 :: poole
+Either,
+
+1. Of David’s posterity, i.e. as long as the kingdom of Judah lasted, or until the captivity of Babylon. But this seems not to be true, for Simeon was gone into captivity with the rest of the ten tribes long before that time. Or rather,
+
+2. Of David himself. And this may seem to be added, because some of these cities, though given to Simeon by Joshua, yet through the sloth or cowardice of that tribe were not taken from the Philistines until David’s time, who took some of them, and, the Simeonites having justly forfeited their right to them by their neglect, gave them to his own tribe. For it is evident concerning Ziklag, one of them, that it was in the Philistines’ hands in David’s time, and by them given to him, and by him annexed to the tribe of Judah, 1Sa 27:6.
+
+## 4:31 :: barnes
+Unto the reign of David - It is not quite clear why this clause is added. Perhaps the writer is quoting from a document belonging to David’s reign. Or, he may mean that some of the cities, as Ziklag 1Sa 27:6, were lost to Simeon about David’s time.
+
+## 4:31 :: clarke
+Verse 31. These were their cities unto the reign of David.] It appears that David took some of the cities of the Simeonites, and added them to Judah; Ziklag for instance, 1Sa 27:6.
+
+As the tribe of Simeon had withdrawn their allegiance from the house of David, the kings of Judah extended their domination as far as possible into the territories of that tribe, so that they were obliged to seek pasture for their flocks at Gedor, and in the mountains of Seir, as we find 1Ch 4:39-42.
+
+## 4:31 :: trapp
+1 Chronicles 4:31 And at Bethmarcaboth, and Hazarsusim, and at Bethbirei, and at Shaaraim. These [were] their cities unto the reign of David.
+
+Ver. 31. Unto the reign of David.] Who restored Ziklag and some others of them to the tribe of Judah, saith Lyra.
+
+## 4:31 :: wesley
+Their cities - Several of these cities though given to Simeon by Joshua, yet through the sloth or cowardice of that tribe, were not taken from the Philistines, until David's time, who took some of them; and, the Simeonites having justly forfeited their right to them by their neglect, gave them to his own tribe. For it is evident concerning Ziklag, one of them, that it was in the Philistines hands in David's time, and by them given to him, and by him annexed to the tribe of Judah, 1Sam 27:6.
 
 ## 4:32 :: gill
 And their villages were Etam, and Ain, Rimmon, and Tochen, and Ashan, five cities. There are but four mentioned in Joshua 19:7 one might be added since, or new built, namely, Tochen; these, according to Kimchi, were all that remained for them to dwell in, in the times of David; and therefore they were obliged to seek out for new settlements for themselves and flocks, as in 1 Chronicles 4:39, &c.
@@ -1419,6 +2800,11 @@ And their villages were Etam, and Ain, Rimmon, and Tochen, and Ashan, five citie
 And Meshobab, and Jamlech,.... These, with those that follow to the end of Ch1 4:37 were famous men in the tribe of Simeon, of rank and dignity, and eminent for courage and valour, as the latter part of the chapter testifies, though they are nowhere else taken notice of. Jamlech, as Fabritius (k) observes, is not very different from Jamblichus, the name of a famous Platonic philosopher.
 
 (k) Bibliothec. Gr. l. 4. c. 28. p. 294.
+
+## 4:32 :: trapp
+1 Chronicles 4:32 And their villages [were], Etam, and Ain, Rimmon, and Tochen, and Ashan, five cities:
+
+Ver. 32. Five cities.] Called before villages, because unwalled, haply. The Hague in Holland hath two thousand households in it: the inhabitants will not wall it, they say, as desiring to have it counted rather the principal village of Europe, than a lesser city.
 
 ## 4:33 :: gill
 And all their villages that were round about the same cities, unto Baal,.... The same with Baalathbeer, Joshua 19:8.
@@ -1429,6 +2815,9 @@ these were their habitations, and their genealogy; as before described, until th
 These mentioned by their names were princes in their families,.... The principal men of them, heads of their fathers' houses:
 
 and the house of their fathers increased greatly; by them, so that they were obliged to seek out for new habitations, as follows.
+
+## 4:33 :: barnes
+And their genealogy - Rather, “and their register was according thereto” - they were registered, i. e. according to the places where they dwelt.
 
 ## 4:34 :: gill
 And Meshobab, and Jamlech,.... These, with those that follow to the end of 1 Chronicles 4:37 were famous men in the tribe of Simeon, of rank and dignity, and eminent for courage and valour, as the latter part of the chapter testifies, though they are nowhere else taken notice of. Jamlech, as Fabritius (k) observes, is not very different from Jamblichus, the name of a famous Platonic philosopher.
@@ -1443,6 +2832,9 @@ even unto the east side of the valley; which was near to Gedor, and a suitable p
 to seek pasture for their flocks; their sheep and goats.
 
 (l) Geograph. l. 16. p. 522.
+
+## 4:34 :: poole
+These and the rest here following are particularly mentioned for their valiant and successful achievements, related 1Ch 4:39, &c.
 
 ## 4:38 :: gill
 These mentioned by their names were princes in their families,.... The principal men of them, heads of their fathers' houses:
@@ -1460,6 +2852,14 @@ And they found fat pasture and good,.... In or near the valley of Gedor:
 and the land was wide, and quiet, and peaceable; there was room enough for them and their flocks, and they had no enemies on either side to disturb them:
 
 for they of Ham had dwelt there of old; either the Canaanites who descended from Canaan the son of Ham, and had never been expelled from thence; or the Philistines, who were a colony of the Egyptians, the posterity of Ham; and these inhabitants being of this cursed race, the Simeonites scrupled not to dispossess them.
+
+## 4:38 :: poole
+These named 1Ch 4:34-37.
+
+The house of their fathers increased greatly which forced them to seek for new and larger habitations.
+
+## 4:38 :: barnes
+These mentioned by their names were princes - The registered chiefs of the cities in the first list 1Ch 4:28-31, in the time of Hezekiah 1Ch 4:41.
 
 ## 4:39 :: geneva
 (l) For the tribe of Simeon was so great in number, that in the time of Hezekiah they sought new dwellings to Gedor, which is in the tribe of Dan.
@@ -1488,6 +2888,14 @@ and dwelt in their room, because there was pasture there for their flocks; which
 
 (m) Works, vol. 1. p. 111.
 
+## 4:39 :: poole
+To the entrance of Gedor, to that country that belongs to Gedor, or borders upon it; either that Gedor, Jos 15:58, or that called Gederah, Jos 15:36.
+
+Unto the east side of the valley; of which See Poole "1Sa 17:2,52".
+
+## 4:39 :: barnes
+Gedor - Rather read, “Gerar” (Septuagint) a fertile district Gen 26:6-12; 2Ch 14:14-15 in Philistine country.
+
 ## 4:40 :: gill
 And they found fat pasture and good,.... In or near the valley of Gedor:
 
@@ -1499,6 +2907,36 @@ for they of Ham had dwelt there of old; either the Canaanites who descended from
 And some of them, even of the sons of Simeon, five hundred men went to Mount Seir,.... In the land of Edom:
 
 having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi; these four captains are said, by the ancient Rabbins, to be of the tribe of Manasseh, as Kimchi observes; see Ch1 5:24 but as the five hundred they were at the head of were of the sons of Simeon, the captains, no doubt, were of the same race.
+
+## 4:40 :: poole
+They of Ham, i.e. the posterity of that cursed Ham; either the Arabians; or the Canaanites or Philistines, who descended from Ham, Gen 10:6. And accordingly these words contain a reason, either,
+
+1. To prove that the land was good; because the Arabians, who, being wholly given to pasturage, used to find out the choicest grounds, had formerly pitched their tents there. Or,
+
+2. Why they went and possessed this place, because it was not in the hands of their brethren of Judah, but in the possession of that people which they had authority and command to expel.
+
+Had dwelt there of old, i.e. had possessed it of old and hitherto. Or, dwelt there before, i.e. before they came and cast them out of their possessions.
+
+## 4:40 :: clarke
+Verse 40. They of Ham had dwelt there of old.] These were probably either Philistines or Egyptians, who dwelt at Gedor, which was situated in the environs of Joppa and Samnia.
+
+Those whom the five hundred Simeonites expelled from Seir were Amalekites, 1Ch 4:43.
+
+## 4:40 :: trapp
+1 Chronicles 4:40 And they found fat pasture and good, and the land [was] wide, and quiet, and peaceable; for [they] of Ham had dwelt there of old.
+
+Ver. 40. And they found fat pasture and good.] This tempted the Simeonites to set upon them, as the wealth of Cyprus did the old Romans; {a} and as the pearls usually cast out with the flood and gathered at the ebb, drew Caesar’s affection for the conquest of Britain. {b}
+
+For quiet, and peaceable.] See on Judges 18:27-28.
+
+And they of Ham had dwelt there.] The cursed Canaanites.
+
+{a} Sext. Rufus
+
+{b} {Suetonius, Julius Caesar, l. 1. c. 47. 1:95}
+
+## 4:40 :: wesley
+Fat pasture, &c. - Those who thus dwelt (as we do) in a fruitful country, and whose land is wide and quiet and peaceable, have reason to own themselves indebted to that God, who appoints the bounds of our habitation. Of Ham - The Canaanites, who descended from Ham. And accordingly these words contain a reason, why they went and possessed this place, because it was not in the hands of their brethren of Judah, but in the possession of that people which they had authority to expel.
 
 ## 4:41 :: gill
 And these written by name,.... Before in 1 Chronicles 4:34,
@@ -1524,10 +2962,33 @@ and dwelt there unto this day; in the cities of the Amalekites, even of the post
 
 Next: 1 Chronicles Chapter 5
 
+## 4:41 :: poole
+In the days of Hezekiah king of Judah; but a little before their captivity, which was in the sixth year of Hezekiah, 2Ki 17. So their joy in their new, and pleasant, and fruitful possessions lasted but for a very little while.
+
+Smote their tents, i.e. the people dwelling in tents; for so it seems these still did for the conveniency of pasturage.
+
+Destroyed them utterly unto this day, i.e. so as they could never after recover themselves.
+
+## 4:41 :: barnes
+The habitations - Rather, “the Mehunim” (compare 2Ch 36:7), called also “Maonites” (see Jdg 10:12 note).
+
+## 4:41 :: trapp
+1 Chronicles 4:41 And these written by name came in the days of Hezekiah king of Judah, and smote their tents, and the habitations that were found there, and destroyed them utterly unto this day, and dwelt in their rooms: because [there was] pasture there for their flocks.
+
+Ver. 41. Came in the days of Hezekiah.] In the beginning of his reign; for in the sixth year of his reign the ten tribes were carried captive by Shalmaneser. {2 Kings 18:10-11} So that it seems these Simeonites did not long enjoy their new conquests God often punisheth the wicked by others as wicked.
+
 ## 4:42 :: gill
 And some of them, even of the sons of Simeon, five hundred men went to Mount Seir,.... In the land of Edom:
 
 having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi; these four captains are said, by the ancient Rabbins, to be of the tribe of Manasseh, as Kimchi observes; see 1 Chronicles 5:24 but as the five hundred they were at the head of were of the sons of Simeon, the captains, no doubt, were of the same race.
+
+## 4:42 :: poole
+Some went to Mount Seir; probably about the same time.
+
+## 4:42 :: trapp
+1 Chronicles 4:42 And [some] of them, [even] of the sons of Simeon, five hundred men, went to mount Seir, having for their captains Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi.
+
+Ver. 42. And some of them, even of the sons of Simeon.] As Simeon himself was a rough-spirited venturous man; so were his posterity.
 
 ## 4:43 :: geneva
 (m) And were not slain by Saul and David.
@@ -1538,6 +2999,56 @@ And they smote the rest of the Amalekites that were escaped,.... That escaped th
 and dwelt there unto this day; in the cities of the Amalekites, even of the posterity of the above; who were some of the remnant of Israel, that were not carried away by the king of Assyria, and who dwelt here after the return of the Jews from the Babylonish captivity, even in the times of Ezra, the writer of this book; see 2 Chronicles 34:9.
 
 (n) Midrash Esther, fol. 93. 4.
+
+## 4:43 :: poole
+The rest of the Amalekites; not destroyed by Saul, or David, or his successors.
+
+Unto this day; either,
+
+1. Until the captivity of the ten tribes. But that happening so speedily after this time, this expression may seem to be very improper and insignificant here. Or rather,
+
+2. Until the Babylonish captivity, or the time next after it, when these books were written. For although the main body of that tribe dwelling in Canaan were carried into captivity, yet this small remnant of them having removed their dwellings, and being planted in Mount Seir, which lay southward from Judah, might possibly be continued and preserved in those parts, when their brethren were gone into captivity.
+
+## 4:43 :: barnes
+Unto this day - These words are probably taken from the record which the writer of Chronicles had before him, and do not imply that the Simeonites remained undisturbed in their conquests until after the return from the captivity. So 1Ch 4:41.
+
+## 4:43 :: clarke
+Verse 43. They smote the rest of the Amalekites] Those who had escaped in the war which Saul made against them, (see 1Sa 14:48,) and from David, who had attacked them afterwards, 2Sa 8:12.
+
+THE expedition of the Simeonites mentioned here, against Gedor and Seir, was in the days of Hezekiah; and, as Calmet conjectures, near about the time of the captivity of the ten tribes, when the remnant of Simeon would feel themselves obliged to retire more southward, into Arabia Petraea, for fear of the Jews. These may be probable conjectures. - See Calmet.
+
+There are several things in the account of Jabez that are very instructive: -
+
+1. He appears to have been a child brought into the world with great difficulty, at the risk of his own life and that of his mother. So much seems to be implied in, she bare him with sorrow, i.e., with peculiar sorrow and danger.
+
+2. To perpetuate the merciful interposition of God in her own and her son's behalf, she gave him a name that must have recalled to her and his remembrance the danger to which both their lives were exposed, and from which they could not have been extricated but by the especial help of God. She called his name Jabez, c.
+
+3. He was brought up in the fear of God he was no idolater; he worshipped the God of Israel, and he showed the sincerity of his faith by frequent and earnest prayer.
+
+4. His prayer was at once both enlightened and pious. He had piety towards God, and therefore he trusted in him: he knew that he was the fountain of all good, and therefore he sought all necessaries both for body and soul from him. He prayed to the God of Israel.
+
+5. Both the matter and manner of his prayer were excellent. His heart was deeply impressed with its wants, and therefore he was earnest and fervent; O that thou wouldest bless me indeed; אם ברך תברכני im barech tebarecheni; "O that in blessing thou wouldest bless me!" Let me live under thy benediction! Do thou diligently and frequently bless me!
+
+6. He prays for the things necessary for the body as well as for the soul: And enlarge my coasts - grant me as much territory as may support my family. Let the means of living be adequate to the demands of life; let me have the necessaries, conveniences, and, as far as they may be safely intrusted with me, the comforts of life! O that thou wouldest enlarge my coasts!
+
+7. He is conscious that without the continual support of God he must fail; and therefore he prays to be upheld by his power: That thy hand might be with me! May I ever walk with thee, and ever feel the hand of thy power to support and cover me in all the trials, dangers, and difficulties of life; and the hand of thy providence to supply all my wants in reference to both worlds!
+
+8. He dreads both sin and suffering, and therefore prays against both: O that thou wouldest keep me from evil, that it may not grieve me! Sin and misery are in every step of the journey of life; keep me from sin, that I grieve thee not; and keep me from sin, that I render not myself miserable! We can never offend God without injuring ourselves; he that sins must suffer. Thorns and scorpions are everywhere in the way to perdition; and he that walks in it must be torn and stung. He alone is happy who walks in the ways of God. Keep me from evil, that it may not grieve me.
+
+9. Prayers that have a right aim will have a right answer; Jabez did not pray in vain, for God granted him that which he requested. He was continually blessed; his family was increased; the hand of God was upon him for good. He was saved from sin, and saved from the pangs and sufferings of a guilty conscience.
+
+10. If we take up the character and conduct of Jabez in the view given by the Chaldee, we shall not only see him as a pious and careful man, deeply interested in behalf of himself and his family, but we shall see him as a benevolent man, labouring for the welfare of others, and especially for the religious instruction of youth. He founded schools, in which the young and rising generation were taught useful knowledge, and especially the knowledge of God. He had disciples, which were divided into three classes, who distinguished themselves by their fervour in the worship of God, by their docility in obediently hearing and treasuring up the advices and instructions of their teachers, and by their deep piety to God in bringing forth the fruits of the Spirit. The spirit of prophecy, that is, of prayer and supplication, rested upon them.
+
+11. He did not do these things merely as a duty he owed to God and his fellows, but from the abundance of a generous and loving heart: In his counsel he erected a school of disciples. God had blessed him with temporal things, and he secures their continuance by devoting them to his service; he honours God with his substance, and God honours him with his especial blessing and approbation.
+
+12. On these accounts he was more honourable than his brethren. He was of the same stock and the same lineage; he had neither nobility of birth, nor was distinguished by earthly titles; in all these respects he was on a level with his brethren: but God tells us that he was more honourable than them all; and why? because he prayed, because he served his Maker, and because he lived to do good among men; therefore he received the honour that cometh from God. Reader, imitate the conduct of this worthy Israelite, that thou mayest be a partaker of his blessings.
+
+The things added by the Targumist might have been derived from authentic tradition.
+
+## 4:43 :: trapp
+1 Chronicles 4:43 And they smote the rest of the Amalekites that were escaped, and dwelt there unto this day.
+
+Ver. 43. And they smote the rest of the Amalekites.] Whose preservation from the sword of Joshua, {Exodus 17:13} of Saul, {1 Samuel 15:7} and of David, {2 Samuel 8:12} was but a reservation to this utter destruction, which God had solemnly sworn, with hand laid upon his own throne. {Exodus 17:16}
 
 ## 5:1 :: geneva
 (a) Because they were made two tribes, they had a double portion.
@@ -1571,6 +3082,53 @@ and the genealogy is not to be reckoned after the birthright; or, "but the genea
 
 (o) "Nee tamen", Tigurine version.
 
+## 5:1 :: poole
+For he was the first-born: these and the following words 1Ch 5:3, which are enclosed within a parenthesis, seem to be inserted here as an answer to a secret objection, or as a reason why Reuben’s genealogy was not set down first, but Judah’s was put before it, which is double; the first follows immediately, the other is in the last clause of this verse. His birthright, i.e. the right of the first-born, which, although it contain in it something of dominion, Gen 27:1,32, which Joseph had in his own person, Ge 49; yet principally consisted in having a double portion, as appears from Deu 21:17, which Joseph enjoyed both in his person and in his posterity, which had two parts of twelve in Canaan. And it is Joseph’s posterity which is here considered.
+
+Unto the sons of Joseph; Ephraim and Manasseh, each having a distinct portion.
+
+The sons of Israel: this is added emphatically, because they were reputed and treated as if they had been the immediate sons of Jacob; of which see Gen 48:5.
+
+The genealogy is not to be reckoned after the birthright: this is the second reason, which showeth both why Reuben’s genealogy was not first mentioned; and if another tribe was to be ranked before it, why that was Judah, and not Joseph, as it might seem most fit for the former reason; because, saith he, the order of their genealogy was not to be ruled by the birthright but by a higher privilege, which was given to Judah, and which here follows.
+
+## 5:1 :: barnes
+His birthright was given ... - In particular, the right of the first-born to a double inheritance Deu 21:17 was conferred on Joseph, both by the expressed will of Jacob Gen 48:22 and in the actual partition of Canaan Josh. 16–17. But though the birthright, as respecting its material privileges, passed to Joseph, its other rights, those of dignity and pre-eminence, fell to Judah; of whom came the chief ruler, an allusion especially to David, though it may reach further, and include a glance at the Messiah, the true “Ruler” of Israel Mic 5:2.
+
+## 5:1 :: clarke
+CHAPTER V
+
+The genealogies of Reuben, 1-10.
+
+Of Gad, 11-17.
+
+The exploits of Reuben, Gad, and the half tribe of Manasseh,
+
+18-22.
+
+The genealogy of the half tribe of Manasseh, 23, 24.
+
+The idolatry of these tribes and their captivity by the
+
+Assyrians, 25, 26.
+
+NOTES ON CHAP. V
+
+Verse 1. The sons of Reuben the first-born] As Reuben was the eldest son of Jacob, why was not his genealogy reviewed first? This verse answers the question; he lost the birth-right because of the transgression mentioned Ge 35:22; Ge 49:4, and the precedency was given to Judah; from him therefore came the chief ruler. This appears to be the meaning of the place.
+
+## 5:1 :: trapp
+1 Chronicles 5:1 Now the sons of Reuben the firstborn of Israel, (for he [was] the firstborn; but, forasmuch as he defiled his father’s bed, his birthright was given unto the sons of Joseph the son of Israel: and the genealogy is not to be reckoned after the birthright.
+
+Ver. 1. But, forasmuch as he defiled his father’s bed.] {See Trapp on "Genesis 35:22"}
+
+But, forasmuch as he defiled his father’s bed.] He might well say as Lysimachus did, when for a draught of water he had parted with his kingdom, Ah, for how short a (sinful) pleasure, how great privileges and blessings have I forfeited!
+
+His birthright.] That is, His double portion of inheritance: as for the dignity due to him, it was given to Judah.
+
+Joseph the son of Israel,] i.e., His best beloved son.
+
+## 5:1 :: wesley
+Sons of Israel - This is added emphatically, because they were treated as if they had been the immediate sons of Jacob. Not reckoned - This is the second reason, which sheweth both why Reuben's genealogy was not first mentioned; and if another tribe was to be ranked before it, why that was Judah, and not Joseph, because the order of their genealogy was not to be ruled by the birthright, but by an higher privilege, which was given to Judah.
+
 ## 5:2 :: geneva
 (b) That is, he was the chiefest of all the tribes according to Jacob's prophecy, Ge 49:8, and because Christ would come from him.
 
@@ -1592,6 +3150,34 @@ but the birthright was Joseph's or "though" (p) it was; yet Judah having the dom
 
 (p) Licet, ibid. (Tigurine version)
 
+## 5:2 :: poole
+Judah; not the person, (for so Joseph prevailed,) but the tribe of Judah.
+
+Prevailed above his brethren; excelled the other tribes in number and power, and especially in the following privilege.
+
+And of him, or for of him, as the Hebrew vau is oft used; this being a reason of the foregoing assertion, or a declaration wherein he did prevail.
+
+Came the chief ruler; the government was by God’s promise and appointment to be seated chiefly and most durably in that tribe, first in David and his successors, and then in the Messiah, who sprang out of Judah, Heb 7:14, which was a far greater privilege than the birthright. Or, as to the ruler, (i.e. as to the point of dominion,) he was more than he, or preferred before him, i.e. before Joseph, who is named in the very next clause, the pronoun being referred unto the following noun, which is frequent among the Hebrews, as Psa 87:1; 105:19.
+
+But the birthright; or,
+
+although, as vau is oft used; so this prevents or removes an objection against Judah’s precedency taken from his birthright.
+
+## 5:2 :: clarke
+Verse 2. And of him came the chief ruler] This is, by both the Syriac and Arabic, understood of Christ: "From Judah the King Messiah shall proceed." The Chaldee paraphrases the verse thus: "Seeing Judah prevailed over his brethren, so the kingdom was taken from Reuben and given to Judah; and because he was strong, so was his kingdom. Levi also was godly, and did not transgress in the matter of the golden calf; therefore the high priesthood was taken away from the children of Reuben, and on their account from all the first-born, and given to Aaron and his sons. The custody of the sanctuary belonged to the Levites, but the birthright to Joseph." - T.
+
+## 5:2 :: trapp
+1 Chronicles 5:2 For Judah prevailed above his brethren, and of him [came] the chief ruler; but the birthright [was] Joseph’s:)
+
+Ver. 2. For Judah prevailed above his brethren.] As was foretold. {Genesis 49:8-10} {See Trapp on "Genesis 49:8"} {See Trapp on "Genesis 49:9"} {See Trapp on "Genesis 49:10"}
+
+And of him came the chief ruler.] Jesus Christ especially. {Hebrews 7:14}
+
+But the birthright was Joseph’s.] Quod ad fructum attinet.
+
+## 5:2 :: wesley
+Judah - Not the person, but the tribe of Judah. Prevailed - Excelled the other tribes, especially in the following privilege.
+
 ## 5:3 :: gill
 The sons, I say, of Reuben the firstborn of Israel, were, Hanoch, and Pallu, Hezron, and Carmi. As in Genesis 46:9.
 
@@ -1612,6 +3198,17 @@ he was prince of the Reubenites; at that time; that is, Beerah was.
 
 (q) Aben Ezra in Hos. i. 1. Pesikta apud Abarbinel. in ib.
 
+## 5:4 :: poole
+Joel was the son either of Carmi last mentioned; or rather of Hanoch, Reuben’s first-born, because he and his were successively princes of this tribe, as may be gathered from 1Ch 5:6.
+
+## 5:4 :: barnes
+The sons of Joel - The line of succession here given must be broken by one great gap or several smaller ones, since nine generations before Tiglath-pileser would carry us back no further than the reign of Rehoboam.
+
+## 5:4 :: trapp
+1 Chronicles 5:4 The sons of Joel; Shemaiah his son, Gog his son, Shimei his son,
+
+Ver. 4. The sons of Joel.] Who was Hanoch’s son, likely.
+
 ## 5:6 :: geneva
 (c) That is, in the time of Uzziah king of Israel, 2Ki 15:23.
 
@@ -1631,6 +3228,16 @@ And his brethren by their families,.... Either the brethren of Beerah, or the re
 
 were the chief, Jehiel, and Zechariah; these were the principals or heads of their families.
 
+## 5:6 :: clarke
+Verse 6. Beerah his son] After their separation from the house of David the ten tribes continued to have princes of the tribes; and this continued till the time that Tiglath-pileser carried them captives into Assyria. At that time Beerah was their prince or chief; and with him this species of dominion or precedency terminated. According to the Targum, Beerah was the same as Baruch the prophet.
+
+## 5:6 :: trapp
+1 Chronicles 5:6 Beerah his son, whom Tilgathpilneser king of Assyria carried away [captive]: he [was] prince of the Reubenites.
+
+Ver. 6. He was prince of the Reubenites.] But not the father of the prophet Hosea, as some have held. {a}
+
+{a} Lyra.
+
 ## 5:7 :: gill
 And his brethren by their families,.... Either the brethren of Beerah, or the rest of the posterity of Reuben:
 
@@ -1644,6 +3251,11 @@ And Bela the son of Azaz, the son of Shema, the son of Joel,.... The pedigree of
 who dwelt in Aroer; which belonged to the tribe of Gad, and was rebuilt by them, Num 32:34 wherefore Kimchi observes, it may be interpreted, either from Aroer, or on the border of it, Bela dwelt:
 
 even unto Nebo, and Baalmeon; of which See Gill on Num 32:38.
+
+## 5:7 :: poole
+His brethren, i.e. the other sons of Reuben, and their posterity.
+
+The chief, Heb. the head; each was the head of his family.
 
 ## 5:8 :: geneva
 (d) These places were beyond Jordan toward the east in the land given to the Reubenites.
@@ -1665,6 +3277,12 @@ from the river Euphrates; a learned man (r) thinks that this river Phrat was dif
 because their cattle were multiplied in the land of Gilead; therefore their habitation was extended further, even to the river Euphrates, as in the days of David and Solomon, Sa2 8:3.
 
 (r) Texelii Phoenix, l. 3. c. 7. p. 272.
+
+## 5:8 :: poole
+Who dwelt, to wit, the Reubenites, all these here before mentioned, as appears both by the following verses, which relate to the whole tribe; and by the agreement of this description of their inheritance with that, Jos 13:15,16.
+
+## 5:8 :: clarke
+Verse 8. Who dwelt in Aroer] This town was situated on the river Arnon; and Nebo was both a city and a mountain in the same country. They both lay on the other side of Jordan.
 
 ## 5:9 :: gill
 And eastward he inhabited,.... Either Bela, or the tribe of Reuben:
@@ -1691,6 +3309,21 @@ throughout all the east land of Gilead; or rather throughout all the land of the
 
 (s) So David de Pomis, Lexic. fol. 45. 4. (t) Nat. Hist. l. 6. c. 28. (u) Geograph. l. 5. c. 19.
 
+## 5:9 :: poole
+He inhabited, i.e. the tribe of Reuben.
+
+From the river Euphrates; from Jordan and the wilderness beyond it unto Euphrates. Or,
+
+of the wilderness, which lies towards or reacheth to the river Euphrates, namely, the great wilderness of Kedemoth, Deu 2:26, which was extended far and wide towards Euphrates; for that was the eastern border of Reuben’s possession, and not Euphrates, to which their habitation never reached.
+
+Their cattle were multiplied; which forced them to enlarge their habitation as far as they could eastward towards Euphrates.
+
+## 5:9 :: barnes
+He inhabited - i. e. Reuben. Eastward the Reubenites inhabited as far as the commencement of the great Syrian Desert, which extended all the way from the river Euphrates to their borders.
+
+## 5:9 :: wesley
+Euphrates - From Jordan and the wilderness beyond it unto Euphrates. Or, of the wilderness, which lies towards or reacheth to the river Euphrates, namely, the great wilderness of Kedemoth, Deut 2:26, which was extended far and wide towards Euphrates: for that was the eastern border of Reuben's possession, and not Euphrates, to which their habitation never reached. Multiplied - Which forced them to enlarge their habitation as far as they could towards Euphrates.
+
 ## 5:10 :: geneva
 (e) The Ishmaelites who came from Hagar Abraham's concubine.
 
@@ -1711,6 +3344,33 @@ And the children of Gad dwelt over against them,.... Or by them, the Reubenites;
 in the land of Bashan, unto Salcah; for though all Bashan is said to be given to the half tribe of Manasseh, Deu 3:13 yet that is to be understood of the greater part of it; all of that which belonged to Og, but what did not, the Gadites, either from the first, or in later times, inhabited even as far as Salcah, which was one of the cities of Og, Deu 3:10 and which Benjamin of Tudela (w) makes mention of, being called by the same name in his days.
 
 (w) Itinerar. p. 57.
+
+## 5:10 :: poole
+They made war; the Gadites and Manassites joining with them in the war, 1Ch 5:18,19.
+
+With the Hagarites; the Ishmeelites, who dwelt in Arabia the Desert.
+
+They dwelt in their tents; the Israelites took possession of their lands, and tents or houses.
+
+Throughout all the east land of Gilead; which lay eastward from the land of Gilead.
+
+## 5:10 :: barnes
+The “Hagarites” or “Hagarenes” are generally regarded as descendants of Hagar, and a distinct branch of the Ishmaelites 1Ch 27:30-31; Psa 83:6. They appear to have been one of the most wealthy 1Ch 5:21 and widely-spread tribes of the Syrian Desert, being found on the side of the Euphrates in contact with the Assyrians, and also in the Hauran, in the neighborhood of Palestine, in contact with the Moabites and Israelites. If identical with the Agraei of the Classical writers, their name may be considered as still surviving in that of the district called Hejer or Hejera in northeastern Arabia, on the borders of the Persian Gulf. A full account of the war is given in 1Ch 5:18-22.
+
+## 5:10 :: clarke
+Verse 10. And they dwelt in their tents] The Hagarites were tribes of Nomade, or Scenite, Arabs; people who lived in tents, without any fixed dwellings, and whose property consisted in cattle. The descendants of Reuben extirpated these Hagarites, seized on their property and their tents, and dwelt in their place.
+
+## 5:10 :: trapp
+1 Chronicles 5:10 And in the days of Saul they made war with the Hagarites, who fell by their hand: and they dwelt in their tents throughout all the east [land] of Gilead.
+
+Ver. 10. They made war with the Hagarites,] i.e., Ishmaelites inhabiting Arabia deserta. These, ashamed of their mother Hagar the handmaid, would afterwards need for honour’s sake be called Saracens, by the name of Sarah the mistress, as saith Sozomen. {a} This so pleased the rest of the Arabians, that they would all be called Saracens. Mohammed their general grew famous in the days of Heraclius the emperor, and subdued many countries. Now they are called Turks, &c.
+
+And they dwelt in their tents.] Few countries but have changed their inhabitants: such is the vanity of all here below. The Athenians vaunted, but vainly, that they were αυτοχθονες, bred out of the land they lived upon, as so many mushrooms or grasshoppers.
+
+{a} Lib. vii. cap. 38. Am. Marc.
+
+## 5:10 :: wesley
+They made war - Thus God did for his people, as he promised them. He cast out the enemy from before them by little and little, and gave them their land as they had occasion for it.
 
 ## 5:11 :: gill
 And the children of Gad dwelt over against them,.... Or by them, the Reubenites; and one part of Gilead was given them between them, and the other to the half tribe of Manasseh:
@@ -1735,6 +3395,14 @@ and Shaphat in Bashan; not Shaphat the father of Elisha, according to a traditio
 
 (x) Palestin. Illustrat. par. 2. p. 602.
 
+## 5:11 :: barnes
+From this passage and from the subsequent account of the Manassites 1Ch 5:23-24, the Gadites extended themselves to the north at the expense of their brethren, gradually occupying a considerable portion of the tract originally allotted to the “half tribe.”
+
+## 5:11 :: trapp
+1 Chronicles 5:11 And the children of Gad dwelt over against them, in the land of Bashan unto Salchah:
+
+Ver. 11. In the land of Bashan.] Bashan was the name both of the whole country and the chief city; like as Muscovia is at this day.
+
 ## 5:12 :: gill
 Joel the chief,.... In this and the following verse are reckoned up the principal men in the tribe of Gad, and the chief of all was Joel, another from him in the tribe of Reuben, 1 Chronicles 5:4.
 
@@ -1751,6 +3419,21 @@ And their brethren of the house of their fathers,.... Who were also men of emine
 
 were, Michael, and Meshullam, and Shebai, and Jorai, and Jachan, and Zia, and Heber, seven; so they are as here mentioned by name.
 
+## 5:12 :: poole
+The chief; the prince of the tribe, or at least of his family, when they were numbered, to wit, in the days of Jotham, 1Ch 5:17.
+
+Shaphat in Bashan, i.e. who dwelt in the city of Bashan. Others thus, Who abode in Bashan to defend the city and country, when their brethren went out to war against the Hagarites, 1Ch 5:18,19.
+
+## 5:12 :: clarke
+Verse 12. Joel the chief] "Joel, prince of the Sanhedrin; and Shapham, master of the college; and Jaanai and Shaphat, judges in Mathnan." - T.
+
+## 5:12 :: trapp
+1 Chronicles 5:12 Joel the chief, and Shapham the next, and Jaanai, and Shaphat in Bashan.
+
+Ver. 12. And Jaanai and Shaphat in Bashan.] Or, Abode in Bashan to defend their country, while their brethren were warring abroad. {a}
+
+{a} Jun.
+
 ## 5:13 :: gill
 And their brethren of the house of their fathers,.... Who were also men of eminence and note in them:
 
@@ -1760,6 +3443,9 @@ were, Michael, and Meshullam, and Shebai, and Jorai, and Jachan, and Zia, and He
 These are the children of Abihail the son of Huri,.... That is, the seven before mentioned; they were the posterity of Abihail, whose pedigree is traced from his father Huri to Buz, the intermediate progenitors being Jaroah, Gilead, Michael, Jeshishai, Jahdo. These are the children of Abihail the son of Huri,.... That is, the seven before mentioned; they were the posterity of Abihail, whose pedigree is traced from his father Huri to Buz, the intermediate progenitors being Jaroah, Gilead, Michael, Jeshishai, Jahdo. 1 Chronicles 5:15
 
 ch1 5:15 ch1 5:15 ch1 5:15Ahi the son of Abdiel, the son of Guni, chief of the house of their fathers. Which Ahi was a principal man in the families the seven above men belonged to; besides them, or those three, were everyone of them heads of families.
+
+## 5:13 :: clarke
+Verse 13. And their brethren] This verse is wanting both in the Syriac and in the Arabic.
 
 ## 5:14 :: gill
 These are the children of Abihail the son of Huri,.... That is, the seven before mentioned; they were the posterity of Abihail, whose pedigree is traced from his father Huri to Buz, the intermediate progenitors being Jaroah, Gilead, Michael, Jeshishai, Jahdo.
@@ -1771,6 +3457,12 @@ in Bashan, and in her towns; See Gill on Ch1 5:11,
 
 and in all the suburbs of Sharon, upon their borders; there were two Sharons, one to the west of the land of Israel near the Mediterranean sea, which is mentioned in Act 9:35 as near Lydda and Joppa; and the other to the east or northeast, beyond Jordan, which is here meant.
 
+## 5:14 :: poole
+These are the children; these seven last named.
+
+## 5:14 :: wesley
+These - These seven last named.
+
 ## 5:15 :: gill
 Ahi the son of Abdiel, the son of Guni, chief of the house of their fathers. Which Ahi was a principal man in the families the seven above men belonged to; besides them, or those three, were everyone of them heads of families.
 
@@ -1780,6 +3472,13 @@ All these were reckoned by genealogies,.... All before mentioned:
 in the days of Jotham king of Judah, and in the days of Jeroboam king of Israel; not that those two kings reigned at the same time, and one and the same reckoning is meant; but, as Dr. Lightfoot (y) observes, there were two reckonings; his words are,"in the days of Jotham there was an account taken of the families of Reuben, Gad, and half Manasseh, Ch1 5:17 and so had there been in the days of Jeroboam the second; then at their restoring by Jeroboam out of the hands of Hamath and Syria, and now at their arming against the Assyrian, under whom they fell in the time of Pekah, and are never again restored to Israel.''
 
 (y) Works, vol. 1. p. 100.
+
+## 5:15 :: poole
+This Ahi was the head or chief of the houses or families, either,
+
+1. Of those seven named 1Ch 5:13; or,
+
+2. Of Abdiel and Guni last named, and of their fifties.
 
 ## 5:16 :: geneva
 (f) Both the whole country and one particular city were called Bashan.
@@ -1803,6 +3502,35 @@ of valiant men, men able to bear buckler and sword, and to shoot with bow, and s
 
 were four and forty thousand seven hundred and threescore, that went out to the war: that used to go out when there was occasion, and did at this time.
 
+## 5:16 :: poole
+They dwelt, i.e. the children or tribe of Gad.
+
+In Gilead, i.e. in part of Gilead; for the Reubenites and Manassites dwelt in other parts of it, Deu 3:12,13,16.
+
+In Bashan; in the land of Bashan, as it is said, 1Ch 5:11.
+
+Quest. How come the Gadites to dwell in Bashan, when all Bashan is expressly said to be given to the half tribe of Manasseh, Deu 3:13; Jos 13:29,30?
+
+Answ. All Bashan is put for the greatest part of it by a synecdoche, very frequent in Scripture and all authors; and so the Gadites might possess a part of it. And thus both Bashan and Gilead are used for parts of them, Jos 17:1, where it is said of Machir a Manassite, that he had Gilead and Bashan. And as it is unquestionably true that Gilead is taken sometimes more largely for all the land of the Israelites beyond Jordan, sometimes more strictly for that part of it which borders upon Mount Gilead; of which See Poole "Jos 17:1"; the like may be presumed concerning Bashan; and so in its strictest sense it might be all given to the Manassites, and yet in its largest sense might comprehend a part of the land belonging to the Gadites.
+
+In her towns, i.e. in some of her cities and towns.
+
+In all the suburbs, i.e. in its fields and pasture grounds, 1Ch 27:29. Of Sharon; not that within Jordan, Isa 35:2, but another without Jordan.
+
+Upon their borders, to wit, of Gilead and Bashan; for Gilead properly so called, or the greatest part of it, belonged to the Reubenites; and Bashan, or the greatest part of it, to the Manassites; and so the Gadites (whose habitation was between the Reubenites and Manassites) had those parts of both their countries which were towards their borders. Or,
+
+unto their borders, i.e. as far as the suburbs or fields of Sharon, which were last mentioned, were extended.
+
+## 5:16 :: clarke
+Verse 16. The suburbs of Sharon] There were three places of this name: that mentioned here was a district in the country of Bashan beyond Jordan, (see Jos 12:18;) there was another that lay between Caesarea of Palestine and Joppa; and there was a third between Mount Tabor and the Sea of Tiberias. See Calmet.
+
+## 5:16 :: trapp
+1 Chronicles 5:16 And they dwelt in Gilead in Bashan, and in her towns, and in all the suburbs of Sharon, upon their borders.
+
+Ver. 16. Suburbs of Sharon.] Which was ager pascuosissimus, a place of fat feeding, {1 Chronicles 27:29} situate under the hill of Lebanon; coupled with Carmel for "excellency"; {Isaiah 35:2} not more a field than "a fold for flocks." {Isaiah 65:10}
+
+Upon their borders.] Heb., Their outgoings.
+
 ## 5:17 :: gill
 All these were reckoned by genealogies,.... All before mentioned:
 
@@ -1821,6 +3549,19 @@ And they made war with the Hagarites,.... Before mentioned, Ch1 5:19.
 with Jetur, and Nephish: with the posterity of these men, who were sons of Ishmael, Gen 25:15 and so was Nodab; perhaps the same with Kedemah, mentioned along with the other two there; so Hillerus (z) thinks.
 
 (z) Onomastic. Sacr. p. 554.
+
+## 5:17 :: poole
+In the days of Jotham king of Judah; who reigning long, partly in his father’s days, and partly by himself, 2Ki 15, and being at leisure as to wars or troubles, thought this a fit season to examine the state of his people.
+
+In the days of Jeroboam; either the second of that name, of whom see 2Ki 13:13. Or rather the first Jeroboam; partly because he is called simply Jeroboam, without any addition; which shows that he speaks of the most famous of the two; and partly because this work of taking an account of the people doth far better agree to the times of Jeroboam the First, when the kingdom of Israel was first erected and established, and broken off from that of Judah, when it was necessary for Jeroboam to know his own strength, and the numbers of his people, than to the times of Jeroboam the Second, when the kingdom of Israel was broken, and near to its ruin.
+
+## 5:17 :: barnes
+The writer refers here to two registrations, one made under the authority of Jeroboam II when he was king and Israel flourishing, the other made under the authority of Jotham, king of Judah, during the troublous time which followed on the great invasion of Tiglath-pileser. There is nothing surprising in a king of Judah having exercised a species of lordship over the trans-Jordanic territory at this period.
+
+## 5:17 :: trapp
+1 Chronicles 5:17 All these were reckoned by genealogies in the days of Jotham king of Judah, and in the days of Jeroboam king of Israel.
+
+Ver. 17. In the days of Jeroboam,] i.e., Jeroboam the second, who ruled over them.
 
 ## 5:18 :: henry
 The heads of the half-tribe of Manasseh, that were seated on the other side Jordan, are named here, Ch1 5:23, Ch1 5:24. Their lot, at first, was Bashan only; but afterwards they increased so much in wealth and power that they spread far north, even unto Hermon. Two things only are here recorded concerning these tribes on the other side Jordan, in which they were all concerned. They all shared, I. In a glorious victory over the Hagarites, so the Ishmaelites were now called, to remind them that they were the sons of the bond-woman, that was cast out. We are not told when this victory was obtained: whether it be the same with that of the Reubenites (which is said Ch1 5:10 to be in the days of Saul), or whether that success of one of these tribes animated and excited the other two to join with them in another expedition, is not certain. It seems, though in Saul's time the common interests of the kingdom were weak and low, some of the tribes that acted separately did well for themselves. We are here told, 1. What a brave army these frontier-tribes brought into the field against the Hagarites, 44,000 men and upwards, all strong, and brave, and skilful in war, so many effective men, that knew how to manage their weapons, Ch1 5:18. How much more considerable might Israel have been than they were in the time of the judges if all the tribes had acted in conjunction! 2. What course they took to engage God for them: They cried to God, and put their trust in him, Ch1 5:20. Now they acted as Israelites indeed. (1.) As the seed of believing Abraham, they put their trust in God. Though they had a powerful army, they relied not on that, but on the divine power. They depended on the commission they had from God to wage war with their neighbours for the enlarging of their coasts, if there was occasion, even with those that were very far off, besides the devoted nations. See Deu 20:15. They depended on God's providence to give them success. (2.) As the seed of praying Jacob, they cried unto God, especially in the battle, when perhaps, at first, they were in danger of being overpowered. See the like done, Ch2 13:14. In distress, God expects we should cry to him; he distrains upon us for this tribute, this rent. In our spiritual conflicts, we must look up to heaven for strength; and it is the believing prayer that will be the prevailing prayer. 3. We are told what success they had: God was entreated of them, though need drove them to him; so ready is he to hear and answer prayer. They were helped against their enemies; for God never yet failed any that trusted in him. And then they routed the enemy's army, though far superior in number to theirs, slew many (Ch1 5:22), took 100,000 prisoners, enriched themselves greatly with the spoil, and settled themselves in their country (Ch1 5:21, Ch1 5:22), and all this because the war was of God, undertaken in his fear and carried on in a dependence upon him. If the battle be the Lord's, there is reason to hope it will be successful. Then we may expect to prosper in any enterprise, and then only, when we take God along with us. II. They shared, at length, in an inglorious captivity. Had they kept close to God and their duty, they would have continued to enjoy both their ancient lot and their new conquests; but they transgressed against the God of their fathers, Ch1 5:25. They lay upon the borders, and conversed most with the neighbouring nations, by which means they learned their idolatrous usages and transmitted the infection to the other tribes; for this God had a controversy with them. He was a husband to them, and no marvel that his jealousy burnt like fire when they went a whoring after other gods. Justly is a bill of divorce given to the adulteress. God stirred up the spirit of the kings of Assyria, first one and then another, against them, served his own purposes by the designs of those ambitious monarchs, employed them to chastise these revolters first, and, when that humbled them not, then wholly to root them out, Ch1 5:26. These tribes were first placed, and they were first displaced. They would have the best land, not considering that it lay most exposed. But those who are governed more by sense than by reason or faith in their choices may expect to fare accordingly.
@@ -1848,6 +3589,11 @@ and he was entreated of them; he received their prayer, as the same paraphrase; 
 
 because they put their trust in him; in his power and providence, and not in their own strength, courage, and military skill; the Targum is,"because they trusted in his word.''
 
+## 5:18 :: trapp
+1 Chronicles 5:18 The sons of Reuben, and the Gadites, and half the tribe of Manasseh, of valiant men, men able to bear buckler and sword, and to shoot with bow, and skilful in war, [were] four and forty thousand seven hundred and threescore, that went out to the war.
+
+Ver. 18. Men able to bear buckler and sword, and to shoot with bow.] These weapons were much in use till guns were invented; to the destruction, not of the inventor only - who was therefore hanged they say - but of many other brave marshals.
+
 ## 5:19 :: geneva
 (g) These twelve were the sons of Ishmael, Ge 25:15.
 
@@ -1870,6 +3616,20 @@ and of asses two thousand; used to ride on, and carry loads, and also to plough 
 and of men one hundred thousand; so that they took captive above as many more as their army consisted of.
 
 (a) Bibliothec. l. 2. p. 137. & l. 3. p. 178. Vid. Plin. l. 8. c. l8. (b) Tacit. Annal. l. 15. c. 12. Herodian. l. 4. c. 28, 30. (c) Pausan. Boeotica, sive, l. 9. p. 561.
+
+## 5:19 :: poole
+i.e. With the posterity of Jetur, &c., who were Ishmeelites, as appears from Gen 25:15.
+
+## 5:19 :: barnes
+Jetur no doubt gave his name to the important tribe of the Ituraeans who inhabited the region southwest of the Damascene plain, between Gaulonitis (Jaulan) and the Ledjah. This tribe was noted for its thievish habits, and was regarded as savage and warlike.
+
+## 5:19 :: clarke
+Verse 19. They made war with the Hagarites] This is probably the same war that is mentioned 1Ch 5:10. Those called Hagarites in the text are everywhere denominated by the Targum הונגראיי Hongaraai, Hongarites.
+
+## 5:19 :: trapp
+1 Chronicles 5:19 And they made war with the Hagarites, with Jetur, and Nephish, and Nodab.
+
+Ver. 19. And they made war with the Hagarites.] See 1 Chronicles 5:10.
 
 ## 5:20 :: geneva
 (h) That is, by the Lord who gave them the victory.
@@ -1894,6 +3654,24 @@ and they dwelt in their stead until the captivity; the Targum adds, of Sennacher
 
 (d) See the notes on Gen. xvi. 12. and Dan. xi. 41. and a dissertation upon the independency of the Arabs, at the end of the Universal History, vol. 20. See Gill on Gen 16:12. See Gill on Dan 11:41.
 
+## 5:20 :: poole
+They were helped against them, to wit, by God, 1Ch 5:22, who gave them extraordinary courage and success.
+
+All that were with them; their friends and allies in this war.
+
+## 5:20 :: clarke
+Verse 20. They put their trust in him.] Or, as the Targum says, "Because they trusted במימריה bemeymriah, in his WORD."
+
+## 5:20 :: trapp
+1 Chronicles 5:20 And they were helped against them, and the Hagarites were delivered into their hand, and all that [were] with them: for they cried to God in the battle, and he was intreated of them; because they put their trust in him.
+
+Ver. 20. And they were helped against them.] Helped from heaven, by means of some manifest miracle.
+
+For they cried to God in the battle.] So did Jabez; {1 Chronicles 4:10} Jehoshaphat; {2 Chronicles 20:3} the thundering legion; the late king of Sweden, whose prayer before the great battle of Lutzen - where he fell, - was, "Jesus, vouchsafe this day to be my strong helper; and give me courage to fight for the honour of thy name." Prayer alone he held the surest piece of his whole armour.
+
+## 5:20 :: wesley
+Helped - By God, ver.22, who gave them extraordinary courage and success.
+
 ## 5:21 :: gill
 And they took away their cattle,.... Which they brought with them, and they found in their camp when they fled, or in their fields:
 
@@ -1914,6 +3692,25 @@ they increased from Bashan; where they first settled, and extended their possess
 
 unto Baalhermon and Senir, and unto Mount Hermon; mountains which lay to the north of the land of Canaan, and are what geographers call Antilibanus.
 
+## 5:21 :: poole
+Of their camels fifty thousand; for camels were very numerous in Arabia, being used in war, and for burdens, &c., and being very patient of thirst, and therefore most fit for those hot and dry countries.
+
+Of men an hundred thousand; whom they took prisoners, and either used as slaves, or sold them for such.
+
+## 5:21 :: clarke
+Verse 21. They took away their cattle] This was a war of extermination as to the political state of the people, which nothing could justify but an especial direction of God; and this he could never give against any, unless the cup of their iniquity had been full. The Hagarites were full of idolatry: see 1Ch 5:25.
+
+## 5:21 :: trapp
+1 Chronicles 5:21 And they took away their cattle; of their camels fifty thousand, and of sheep two hundred and fifty thousand, and of asses two thousand, and of men an hundred thousand.
+
+Ver. 21. Of their camels, fifty thousand.] These creatures were much set by in those eastern parts; as for their usefulness to bear great burdens, so for their unthirstiness, for they will travel three or four days together and not care to drink. Implentur cameli, cum bibendi est occasio, et in praeteritum, et in futurum, saith Pliny {a} They drink when they do, both for the time past and for the time to come.
+
+And of sheep.] Good et ad esum, et ad usum.
+
+And of asses two thousand.] Little set by, and therefore a less number.
+
+{a} Lib. viii. cap. 18.
+
 ## 5:22 :: geneva
 (i) Meaning, the captivity of the ten tribes under Tiglath Pileser.
 
@@ -1933,6 +3730,26 @@ even Epher, and Ishi, and Eliel, and Azriel, and Jeremiah, and Hodaviah, and Jah
 
 mighty men of valour, famous men, and heads of the house of their fathers; men that obtained a name for their strength, courage, and valour, and military exploits, and were the chiefs of the families in this half tribe, and by whom they were denominated; so from Hepher were the family of the Hepherites, and from Azriel the family of the Azrielites, as in the place before quoted.
 
+## 5:22 :: poole
+The war was of God; God put them upon it, and mightily assisted them in it.
+
+They dwelt, i.e. that party of these tribes which went out to this war, being 44,760 men; or part of them by the consent of the rest.
+
+Until the captivity; of which 2Ki 15:29; 17:6.
+
+## 5:22 :: clarke
+Verse 22. For there fell down many slain] The hundred thousand men mentioned above were probably made slaves, and were not slain. The Targum says, one hundred thousand souls of men.
+
+The war was of God.] The Targum says, the war was מן מימרא דיי min meymera dayai, "from the WORD of the Lord."
+
+## 5:22 :: trapp
+1 Chronicles 5:22 For there fell down many slain, because the war [was] of God. And they dwelt in their steads until the captivity.
+
+Ver. 22. Because the war was of God,] i.e., It was just and necessary; God also fought therein, as it were personally, against those idolatrous wretches.
+
+## 5:22 :: wesley
+Was of God - Undertaken in his fear, and carried on in a dependence on him. Then we may expect to prosper in any enterprize, and then only, when we take God along with us.
+
 ## 5:23 :: geneva
 (k) Otherwise called Baal-gad.
 
@@ -1947,6 +3764,14 @@ unto Baalhermon and Senir, and unto Mount Hermon; mountains which lay to the nor
 And they transgressed against the God their fathers,.... Against his law, will, word, and ordinances, not only the half tribe of Manasseh, hut the Reubenites and Gadites also:
 
 and went a whoring after the gods of the people of the land, whom God destroyed before them; that is, committed idolatry, which is spiritual fornication or whoredom; worshipped the idols either of the Amorites, who were destroyed by the Lord to make way for their first settlement; or of the Ishmaelites, whom they conquered, and whose land they dwelt in to the captivity.
+
+## 5:23 :: poole
+Having discoursed of the Reubenites, 1Ch 5:3, &c., and next of the Gadites, 1Ch 5:11, &c., he now comes to the Manassites.
+
+In the land, i.e. in their land, to wit, in the northern part of the land beyond Jordan.
+
+## 5:23 :: barnes
+“Baal-Hermon,” “Senir” Deu 3:9, and “Mount Hermon,” are here not so much three names of the one great snow-clad eminence in which the Anti-Lebanon terminates toward the south, as three parts of the mountain - perhaps the “three summits” in which it terminates.
 
 ## 5:24 :: gill
 And these were the heads of the house of their fathers,.... Some of the principal men of this half tribe:
@@ -1977,6 +3802,16 @@ And they transgressed against the God their fathers,.... Against his law, will, 
 
 and went a whoring after the gods of the people of the land, whom God destroyed before them; that is, committed idolatry, which is spiritual fornication or whoredom; worshipped the idols either of the Amorites, who were destroyed by the Lord to make way for their first settlement; or of the Ishmaelites, whom they conquered, and whose land they dwelt in to the captivity.
 
+## 5:25 :: clarke
+Verse 25. The gods of the people of the land] We see the reason why God delivered the Hagarites into the hands of these tribes; they were abominable idolaters, and therefore God destroyed them.
+
+## 5:25 :: trapp
+1 Chronicles 5:25 And they transgressed against the God of their fathers, and went a whoring after the gods of the people of the land, whom God destroyed before them.
+
+Ver. 25. And they transgressed against the God of their fathers.] Who had so renowned and prospered them. See their sin largely set forth, 2 Kings 17:7-8, &c.
+
+And went a-whoring after the gods.] Idolaters are adulterers and adulteresses in sundry respects. They "forsake" God, "the guide of their youths," lavish gold out of the bag, take great pains and long journeys, plead for their sin, are impatient of reproof, careless of their credit, endless in plodding of their paramours, &c.
+
 ## 5:26 :: geneva
 (l) Thus God stirred up the wicked and used them as instruments to execute his just judgment against sinners, although they were led by malice and ambition.
 
@@ -2002,6 +3837,26 @@ and the spirit of Tilgath-pilneser--the son of the former. By them the trans-jor
 
 Next: 1 Chronicles Chapter 6
 
+## 5:26 :: poole
+Stirred up the spirit; he so governed his counsels and affections, that he should bring his forces against this people rather than others. Of Halah, Habor, &c., see 2Ki 17:6; 18:11.
+
+## 5:26 :: barnes
+“Habor” here seems to be a city or a district, and not a river, as in marginal reference There is some reason to believe that districts among the Assyrians were occasionally named from streams.
+
+Hara is probably the same as “Haran” Gen 11:31; 2Ki 19:12; Eze 27:23, being a softening down of the rugged original “Kharan.”
+
+## 5:26 :: clarke
+Verse 26. Tilgath-pilneser] Many MSS. have תגלת Tiglath instead of תלגת Tilgath. The Syriac, the Septuagint, and the Chaldee, have the same reading as in 2Kg 15:29, &c.
+
+Brought them unto Halah] See the notes on the parallel places marked in the margin [2Kg 17:6 (note), and 2Kg 18:11 (note)], for many particulars of these wars, and consequent captivity. It is a pity that some method were not found out to harmonize the books of Kings with the books of Chronicles, that the variations might be seen at one view.
+
+## 5:26 :: trapp
+1 Chronicles 5:26 And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgathpilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day.
+
+Ver. 26. And the God of Israel stirred up the spirit of Pul.] "Howbeit he meant not so, neither was it in his heart to think so," - viz., that God set him on, - "but it was in his heart to destroy and cut off nations not a few." {Isaiah 10:7}
+
+King of Assyria.] Though the Assyrians took their names from Ashur, son of Shem, {Genesis 10:22 1 Chronicles 1:17} yet the kingdom seemeth, saith one, to be raised amongst them by the prosperity of Cush, the son of Ham. {Genesis 10:6-11}
+
 ## 6:1 :: geneva
 (l) Thus God stirred up the wicked and used them as instruments to execute his just judgment against sinners, although they were led by malice and ambition.
 
@@ -2018,6 +3873,22 @@ The sons of Levi,.... After an account of the chief of the tribes of Judah and S
 
 Gershon, Kohath, and Merari; as in Gen 46:11, from these sprung the three families of the Levites.
 
+## 6:1 :: barnes
+The genealogy of the high priestly stem to the captivity.
+
+## 6:1 :: clarke
+CHAPTER VI
+
+The genealogy of Levi and Aaron, 1-30.
+
+The offices of the priests and Levites, 31-53.
+
+The cities assigned them, 54-81.
+
+NOTES ON CHAP. VI
+
+Verse 1. The sons of Levi] It has been well remarked that the genealogy of Levi is given here more ample and correct than that of any of the others. And this is perhaps an additional proof that the author was a priest, felt much for the priesthood, and took care to give the genealogy of the Levitical and sacerdotal families, from the most correct tables; for with such tables we may presume he was intimately acquainted.
+
 ## 6:2 :: gill
 And the sons of Kohath; Amram, Izhar, and Hebron, and Uzziel,.... Given in the same order as in Exodus 6:18; see Gill on Exodus 6:18.
 
@@ -2029,6 +3900,9 @@ ch1 6:3 ch1 6:3 ch1 6:3And the children of Amram, Aaron, and Moses, and Miriam,.
 the sons also of Aaron, Nadab and Abihu, Eleazar and Ithamar; the two first were destroyed by fire from heaven for offering strange fire, Lev 10:1 and the third succeeded his father in the high priesthood; the line of which is drawn from Aaron through him unto the Babylonish captivity, from hence to the end of the fifteenth verse, where it ends: Jehozadak is the same with Josedech, Hag 1:1 who went young into Babylon, and whose son Joshua, born in the captivity, came out of it on the proclamation of Cyrus, Ezr 2:2. According to Josephus (e), and other Jewish writers (f), in the times of Uzzi, Ch1 6:6 the priesthood was translated into the family of Ithamar, of which Eli was the first high priest; where it continued to the times of Solomon, when it was restored to Zadok, of the line of Eleazar. It is particularly observed of Azariah, Ch1 6:10 that he it was that executed the priest's office in the temple built by Solomon; not that he was the first that officiated in it, that was Zadok; but this seems to be Azariah, who was the high priest in the times of Uzziah, who opposed him when he would have offered incense in the temple, Ch2 26:17, which may be the reason why he is so particularly taken notice of here; though some think this is to be understood of Johanan, the father of Azariah, supposed to the same with Jehoiada, who, in the times of Athaliah, was the instrument of preserving both church and state, Kg2 11:4, the temple in which he ministered is described as built by Solomon, because at the time of the writing of this there was another temple built, or building, by Zerubbabel.
 
 (e) Antiqu. l. 5. c. 11. sect. 5. (f) Juchasin, fol. 136. 1.
+
+## 6:2 :: poole
+Izhar, called also 1Ch 6:22; compare Exo 6:21.
 
 ## 6:3 :: gill
 And the children of Amram, Aaron, and Moses, and Miriam,.... Very memorable persons: Aaron was the high priest, Moses the prophet and lawgiver, and Miriam a prophetess, see Micah 6:4,
@@ -2042,8 +3916,35 @@ The sons of Levi, Gershon, Kohath, and Merari. Which is repeated from Ch1 6:1 fo
 
 ch1 6:20 ch1 6:20 ch1 6:20Of Gershon, Libni his son,.... Whose genealogy runs thus, Jahath, called Jehiel, Ch1 23:8. Zimmah, between whom was Shimei, Ch1 6:42. Joah, the same with Ethan, Ch1 6:42. Iddo, called Adaiah, Ch1 6:41. Zerah, Jeaterai, whose name was also Ethni, Ch1 6:41, the posterity of Shimei, the brother of Libni, are omitted.
 
+## 6:3 :: trapp
+1 Chronicles 6:3 And the children of Amram; Aaron, and Moses, and Miriam. The sons also of Aaron; Nadab, and Abihu, Eleazar, and Ithamar.
+
+Ver. 3. And Miriam] See Micah 6:4. {See Trapp on "Micah 6:4"}
+
+## 6:4 :: clarke
+Verse 4. Eleazar begat Phinehas] As the high priesthood continued in this family for a long time, the sacred historian confines himself to this chiefly, omitting Nadab and Abihu, and even the family of Ithamar.
+
+## 6:4 :: trapp
+1 Chronicles 6:4 Eleazar begat Phinehas, Phinehas begat Abishua,
+
+Ver. 4. And Eleazar begat Phineas.] Famous for his zeal, and God’s promise thereupon, that he and his should be priests before him for ever. {Numbers 25:13} How Eli, of the lineage of Ithamar, came to be high priest, is nowhere expressed; but in this catalogue is no mention of him or his sons, but only of such as sprang from Eleazar.
+
+## 6:5 :: poole
+In the days of Uzzi it is supposed that the high priesthood was translated from Eleazar’s family to Ithamar’s, for some cause now unknown, in whose line it continued for some successions.
+
+## 6:5 :: trapp
+1 Chronicles 6:5 And Abishua begat Bukki, and Bukki begat Uzzi,
+
+Ver. 5. And Bukki begat Uzzi.] In this man’s time it is supposed that Eli (and so his posterity after him) got the high priest’s office - sed quo iure quave iniuria, parum constat - till after four generations it was resettled by Solomon upon Zadok, the son of Ahitub, {1 Kings 2:27; 1 Kings 2:35} who [with his descendants] were high priests till after the captivity.
+
 ## 6:8 :: geneva
 (a) Who was high priest after Abiathar was deposed, according to the prophecy of Eli the priest, 1Sa 2:31,35.
+
+## 6:8 :: clarke
+Verse 8. Ahitub begat Zadok] Through this person the high priesthood came again into the family of Eleazar.
+
+## 6:9 :: barnes
+Ahimaaz begat Azariah - It must, apparently, be this Azariah, and not the son of Johanan 1Ch 6:10, who was high priest at the dedication of Solomon’s Temple. For Zadok, who lived into the reign of Solomon 1Ki 4:4 cannot have been succeeded by a great-great-grandson. The notice in 1Ch 6:10, which is attached to the second Azariah, must, beyond a doubt, belong properly to the first.
 
 ## 6:10 :: geneva
 (b) And valiantly resisted king Uzziah, who would have usurped the priest's office 2Ch 26:17,18.
@@ -2053,11 +3954,53 @@ he it is that executed the priest's office in the temple that Solomon built in J
 
 in the temple that Solomon built in Jerusalem--described in this particular manner to distinguish it from the second temple, which was in existence at the time when this history was written.
 
+## 6:10 :: poole
+He it is that executed the priest’s office: so did all the rest, but it is implied that lie did it worthily, he filled his place and valiantly discharged his office in Uzziah’s time; of which see 2Ch 26:17, &c. Or this he may relate to Johanan, otherwise called Jehoiada, who is so highly commended for the good service which he did to the house of God and of the king; of whom see 2Ki 11.
+
+In the temple that Solomon built; in Solomon’s temple; so called to distinguish it from the second temple, which was built or in building when these books were written.
+
+## 6:10 :: clarke
+Verse 10. Johanan] Supposed to be the same as Jehoiada.
+
+Executed the priest's office] Probably this refers to the dignified manner in which Azariah opposed King Uzziah, who wished to invade the priest's office, and offer incense in the temple. See 2Ch 26:17-18.
+
+## 6:10 :: trapp
+1 Chronicles 6:10 And Johanan begat Azariah, (he [it is] that executed the priest’s office in the temple that Solomon built in Jerusalem:)
+
+Ver. 10. And Johanan.] Alias Jehoiadah. {2 Chronicles 23:1}
+
+He it is that executed the priest’s office.] Whether we understand it of the father or the son, we do not amiss: Nam uterque se strenue gessit in sacerdotio, they were gallant men both.
+
+## 6:10 :: wesley
+The priest's office - So did all the rest, but it is implied that he did it worthily, he filled his place, and valiantly discharged his office in Uzziah's time. Solomon built - In Solomon's temple; so called to distinguish it from the second temple which was built or in building when these books were written.
+
+## 6:11 :: barnes
+Ahitub - Between Amariah and Hilkiah 1Ch 6:13 this genealogy is most certainly defective, as it gives three generations only for a period for which nine generations are furnished by the list of the kings of Judah, and which cannot be estimated as much short of 200 years. Further, no one of the names in this part of the list occurs among the High priests of the period, several of whom are mentioned both in the Second Book of Chronicles and in Kings; the explanation of which seems to be that the present is not a list of high priests, but the genealogy of Jozadak or Jehozadak, whose line of descent partly coincided with the list of High priests, partly differed from it. Where it coincided, all the names are given; where it differed, some are omitted, in order (probably) to render the entire list from Phinehas a multiple of seven. See the note at 1Ch 6:20.
+
 ## 6:14 :: jfb
 Azariah begat Seraiah--He filled the supreme pontifical office at the destruction of Jerusalem, and, along with his deputy and others, he was executed by Nebuchadnezzar's orders at Riblah (Kg2 25:18, Kg2 25:21). The line of high priests, under the first temple, which from Zadok amounted to twelve, terminated with him.
 
+## 6:14 :: poole
+Seraiah, who was slain by Nebuchadnezzar at Riblah, 2Ki 25:18,21.
+
+## 6:14 :: clarke
+Verse 14. Seraiah] He was put to death by Nebuchadnezzar, 2Kg 25:18; 2Kg 25:21.
+
+## 6:14 :: trapp
+1 Chronicles 6:14 And Azariah begat Seraiah, and Seraiah begat Jehozadak,
+
+Ver. 14. And Azariah begat Seraiah.] Who was the father, or grandfather, of Ezra the scribe. {Ezra 7:1}
+
 ## 6:15 :: geneva
 (c) That is, he was led into captivity with his father Seraiah the high priest, 2Ki 25:18.
+
+## 6:15 :: barnes
+Jehozadak - The meaning of the name is “Jehovah is righteous.” It has been noted as remarkable that the heads of both the priestly and the royal stock carried to Babylon should have had names (Zedekiah and Jehozadak) composed of the same elements, and assertive of the “justice of God,” which their sufferings showed forth so signally.
+
+## 6:15 :: trapp
+1 Chronicles 6:15 And Jehozadak went [into captivity], when the LORD carried away Judah and Jerusalem by the hand of Nebuchadnezzar.
+
+Ver. 15. And Jehozadak went into captivity.] Where he begat Joshua, the high priest, who helped Zerubbabel in rebuilding the city and temple. {Haggai 1:1}
 
 ## 6:16 :: gill
 The sons of Levi, Gershon, Kohath, and Merari. Which is repeated from 1 Chronicles 6:1 for the sake of their posterity, whose names are given in the three following verses, in the same manner as in Exodus 6:17.
@@ -2069,6 +4012,15 @@ The sons of Levi; Gershom, &c.--This repetition (see Ch1 6:1) is made, as the hi
 The sons of Kohath, Amminadab,.... The same with Izhar, Ch1 6:2 the posterity of his brethren, Amram, Hebron, and Uzziel, are omitted; and his genealogy is carried to a considerable length, for the sake of Samuel the prophet, who sprang from him: it stands thus, Korah, Assir, Elkanah, Ebiasaph, Assir, Tahath, Uriel, called Zephaniah, Ch1 6:36 Uzziah, the same with Azariah, Ch1 6:36. Shaul, whose name is Joel, Ch1 6:36 then through the sons of Elkanah, before mentioned, Amasai, Ahimoth, called Mahath, Ch1 6:35 another Elkanah, Zophai, or Zuph, Ch1 6:35. Nahath, the same with Toah, Ch1 6:34 and Tohu, Sa1 1:1, Eliab, called Eliel, Ch1 6:34, and Elihu, Sa1 1:1, Jeroham, another Elkanah, the father of Samuel the prophet, whose firstborn was Vashni, and whose name also was Joel, Ch1 6:33 and so here it is read in the Syriac and Arabic versions:
 
 and his second son Abiah.
+
+## 6:16 :: poole
+This he repeats, as the foundation of the following genealogy of those Levites who were not priests.
+
+## 6:16 :: barnes
+A general account of the several branches of the tribe of Levi.
+
+## 6:19 :: poole
+Who are distinguished and named from their fathers. And the following catalogue is thought to contain the successive heads or chiefs of their several families until thee times of David, by whom they were distributed into several ranks or courses.
 
 ## 6:20 :: gill
 Of Gershon, Libni his son,.... Whose genealogy runs thus, Jahath, called Jehiel, 1 Chronicles 23:8. Zimmah, between whom was Shimei, 1 Chronicles 6:42. Joah, the same with Ethan, 1 Chronicles 6:42. Iddo, called Adaiah, 1 Chronicles 6:41. Zerah, Jeaterai, whose name was also Ethni, 1 Chronicles 6:41, the posterity of Shimei, the brother of Libni, are omitted.
@@ -2087,6 +4039,12 @@ after the ark had rest; which was when it was brought from the house of Obededom
 
 (g) Vid. Marsham. Canon. Chron. Setul. 14. p. 365.
 
+## 6:20 :: poole
+i.e. His grandson, by his son Shimei, as appears from 1Ch 6:42,43, the names of father and son being oft used in scripture of more remote progenitors or successors.
+
+## 6:20 :: barnes
+Of Gershom - The names in this list are curiously different from those in 1Ch 6:41-43, which yet appear to represent the same line reversed. Probably both lists are more or less corrupted, and, as in many genealogies, omission is made, to reduce the number of the names to seven. Compare e. g. 1Ch 6:22-28 with 1Ch 6:33-38. Compare the other genealogy ties of this chapter; and see also Matt. 1:1-17.
+
 ## 6:21 :: gill
 The sons of Kohath, Amminadab,.... The same with Izhar, 1 Chronicles 6:2 the posterity of his brethren, Amram, Hebron, and Uzziel, are omitted; and his genealogy is carried to a considerable length, for the sake of Samuel the prophet, who sprang from him: it stands thus, Korah, Assir, Elkanah, Ebiasaph, Assir, Tahath, Uriel, called Zephaniah, 1 Chronicles 6:36 Uzziah, the same with Azariah, 1 Chronicles 6:36. Shaul, whose name is Joel, 1 Chronicles 6:36 then through the sons of Elkanah, before mentioned, Amasai, Ahimoth, called Mahath, 1 Chronicles 6:35 another Elkanah, Zophai, or Zuph, 1 Chronicles 6:35. Nahath, the same with Toah, 1 Chronicles 6:34 and Tohu, 1 Samuel 1:1, Eliab, called Eliel, 1 Chronicles 6:34, and Elihu, 1 Samuel 1:1, Jeroham, another Elkanah, the father of Samuel the prophet, whose firstborn was Vashni, and whose name also was Joel, 1 Chronicles 6:33 and so here it is read in the Syriac and Arabic versions:
 
@@ -2102,17 +4060,54 @@ and then they waited on their office according to their order; performed it in t
 ## 6:22 :: geneva
 (d) Who seems to be called Izhar, Ex 6:21.
 
+## 6:22 :: clarke
+Verse 22. Korah] See the history of this man, and his rebellion, Nu 16:1-33.
+
+## 6:22 :: trapp
+1 Chronicles 6:22 The sons of Kohath; Amminadab his son, Korah his son, Assir his son,
+
+Ver. 22. Korah his son.] This was that sinner against his own soul, {Numbers 16:1} whom the earth swallowed up quick. Howbeit his children came to good, many of them, as Elkanah, Samuel, the sons of Korah, in David’s days. Dathan and Abiram, his fellow sinners, are stigmatised for their stubbornness, {Numbers 26:9} as before them was Cain, {Genesis 4:15} and after them Ahaz. {2 Chronicles 28:22}
+
 ## 6:24 :: jfb
 Uriel--or Zephaniah (Ch1 6:36).
 
+## 6:24 :: poole
+Uriel, called also Zephaniah, 1Ch 6:36, where also
+
+Uzziah here following is called Azariah.
+
+## 6:25 :: poole
+Elkanah, the son of that Korah mentioned above, 1Ch 6:22, as is manifest by 1Ch 6:35-37 and by Exo 6:23,24
+
+## 6:26 :: poole
+Elkanah; this was another Elkanah, son or grandson of the former Elkanah and either the son or brother of Ahimoth last mentioned, or of Amasai.
+
+Nahath, called also Toah, 1Ch 6:31, and Tohu, 1Sa 1:1.
+
 ## 6:27 :: jfb
 Elkanah--the father of the prophet Samuel (Sa1 1:1).
+
+## 6:27 :: poole
+Elkanah; the father of the prophet Samuel, 1Sa 1:1, who therefore follows here.
 
 ## 6:28 :: geneva
 (e) Who is also called Joel, 1Sa 8:2, 1Ch 6:33.
 
 ## 6:28 :: jfb
 the sons of Samuel--The sons of Samuel are here named Vashni and Abiah. The first-born is called Joel (Sa1 8:2); and this name is given to him in Ch1 6:33. It is now generally thought by the best critics that, through an error of the copyists, an omission has been made of the oldest son's name, and that Vashni, which is not the name of a person, merely signifies "and the second." This critical emendation of the text makes all clear, as well as consistent with other passages relating to the family of Samuel.
+
+## 6:28 :: barnes
+Vashni - The true name of Samuel’s first-born, which was “Joel” (see the margin and references), has here dropped out; and the word properly meaning “and his second (son)” has been taken as the name of the first.
+
+## 6:28 :: clarke
+Verse 28. The first-born Vashni, and Abiah.] There is a great mistake in this verse: in 1Sa 8:2 we read, Now the name of his (Samuel's) first-born was Joel; and the name of his second Abiah. The word יואל Joel is lost out of the text in this place, and ושני vesheni, which signifies the second, and which refers to Abiah, is made here into a proper name. The Septuagint, Vulgate, and Chaldee, copy this blunder; but the Syriac and Arabic read as in 1Sa 8:2. The MSS. have all copied the corrupted Hebrew in this place. Jarchi labours to restore the true reading, and yet preserve the integrity of the text, by paraphrasing thus: "And the second, (ושני vesheni,) in respect of the first, he was Abiah; and the second, in respect of Abiah, he was Joel."
+
+These, Joel and Abiah, were the two sons of Samuel, who administered justice so badly that the people, being oppressed, began to murmur, and demanded a king. See 1Sa 8:1, &c.
+
+## 6:28 :: trapp
+1 Chronicles 6:28 And the sons of Samuel; the firstborn Vashni, and Abiah.
+
+Ver. 28. The firstborn Vashni.] Alias Joel. {1 Samuel 8:2} The Septuagint render the text thus: And the sons of Samuel were, the firstborn, Joel; and the second (Vashni signifieth, And the second), Abiah.
 
 ## 6:29 :: gill
 The sons of Merari; Mahli,.... The posterity of his brother Mushi are omitted; his genealogy is drawn thus, Libni, Shimei, Uzza, Shimea, Haggiah, Asaiah.
@@ -2146,6 +4141,37 @@ who stood on his right hand; he was next to Heman; Heman stood in the middle, wh
 
 (h) "Alecto stetit in mediis----", Claudian in Rufin. l. 1. ver. 41. Vid. Barthii Animadv. in ib.
 
+## 6:31 :: poole
+These are they, whose names here follow.
+
+The service, Heb. the hands. Hand put for ministry or service, which is commonly performed by the hand. Thus God is frequently said to speak or command things by the hand (i.e. the ministry) of Moses. Compare 2Ch 29:27.
+
+After that the ark had rest; which was in David’s time, 2Sa 6:17.
+
+## 6:31 :: barnes
+The genealogies of David’s three chief singers, Heman, Asaph, and Ethan or Jeduthun.
+
+1Ch 6:32
+
+They waited on their office - On the establishment and continuance of the choral service in the temple, see 2Ch 5:12, 2Ch 29:27-30; 2Ch 35:15.
+
+1Ch 6:33
+
+Heman - In general Asaph takes precedence of Heman and Jeduthun, but here Heman is placed first, because his family, that of the Kohathites, had the highest priestly rank, being the family which furnished the high priests (see 1Ch 6:2-15).
+
+Shemuel - i. e. “Samuel.” Our translators have here given the Hebrew, while elsewhere they give uniformlv the Greek, form of the name. We learn by this genealogy that Heman was Samuel’s grandson.
+
+1Ch 6:39
+
+His brother Asaph - Not “brother” in the ordinary sense of the term, since Asaph was the son of Berachiah, and a Gershonite, not a Kohathite. “Brother” here may mean “fellow-craftsman” (compare 1Ch 25:7).
+
+1Ch 6:44
+
+Ethan - Or Jeduthun (see the margin). Corruption will scarcely account for the two forms of the name, since Ethan is used persistently up to a certain point 1Ch 15:19, after which we have uniformly “Jeduthun.” The case seems to be rather one in which a new name was taken after a while, which thenceforth superseded the old. Compare Abraham, Sarah, Joshua, Jehoiakim, Zedekiah, etc.
+
+## 6:31 :: clarke
+Verse 31. After that the ark had rest.] The Targum says, "These are they whom David set over the service of the singing, in the house of the sanctuary, or tabernacle of the Lord, at the time in which the ark was brought into it;" that is, when it was brought from the house of Obed-edom.
+
 ## 6:32 :: gill
 And they ministered before the dwelling place of the tabernacles of the congregation with singing,.... Psalms, hymns, and spiritual songs; this service they performed before the ark, which was in a tent or tabernacle David pitched for it; and which the Targum here calls the tabernacle of time, or a temporary tabernacle:
 
@@ -2172,6 +4198,14 @@ And their brethren, the sons of Merari,.... Who were the brethren of the Kohathi
 
 on the left hand; that is, of Heman, see Ch1 6:39, the chief of whom was Ethan, sometimes called Jeduthun, Ch1 16:41 and often in the book of Psalms; his genealogy is traced up to Levi thus; Kishi, called Kushaiah, Ch1 15:17 Abdi, Malluch, Hashabiah, Amaziah, Hilkiah, Amzi, Bani, Shamer, Mahli, Mushi, Merari, Levi.
 
+## 6:32 :: poole
+The dwelling-place of the tabernacle, or, the tabernacle of the tent, as the same Hebrew words are translated, Exo 39:32; 40:2,6.
+
+According to their order; which David had appointed by the Spirit, as it follows in this book.
+
+## 6:32 :: clarke
+Verse 32. According to their order.] This order is specified below.
+
 ## 6:33 :: gill
 And these are they that waited with their children,.... They and their posterity, who officiated in the service of singing psalms in the sanctuary: the three heads of them were of the three families of the Levites, as follow:
 
@@ -2186,6 +4220,18 @@ Shemuel--that is, Samuel. This is the exact representation of the Hebrew name.
 Their brethren also the Levites,.... Who were not skilled in singing, and employed in that service, even the rest of the Kohathites, Gershonites, and Merarites:
 
 were appointed unto all manner of service of the tabernacle of the house of God; some were porters at the gates; others had the care of the vessels; others slew the beasts for sacrifices, flayed them, and cut them up, and brought the pieces to the altar of burnt offerings, for the priests to offer.
+
+## 6:33 :: poole
+These, to wit,
+
+Heman here mentioned; and Asaph, 1Ch 6:39; and Ethan, 1Ch 6:44.
+
+Shemuel, or, Samuel the prophet.
+
+## 6:33 :: trapp
+1 Chronicles 6:33 And these [are] they that waited with their children. Of the sons of the Kohathites: Heman a singer, the son of Joel, the son of Shemuel,
+
+Ver. 33. Heman.] He was Samuel’s grandchild, by Joel. The posterity (haply, not immediate) of the righteous shall be blessed.
 
 ## 6:39 :: geneva
 (h) Meaning, the son of Heman, 1Ch 6:33.
@@ -2211,6 +4257,14 @@ for all the work of the place most holy; such as were high priests of the line o
 
 to make atonement for all Israel, according to all that Moses the servant of God commanded; in Lev 16:1 which see; and on mention of this, a list of the high priests from Aaron, in the line of Eleazar, is given, to the times of Solomon, in the four following verses, just in the same order as in Ch1 6:4.
 
+## 6:39 :: poole
+Asaph is here called Heman’s brother, both by birth, being of the same tribe and father, Levi; and by his office and employment, which was thee same with his.
+
+## 6:39 :: clarke
+Verse 39. Asaph] This person, with Heman, the sons of Kora, Ethan, Jeduthun, c., are celebrated in these books, and in the Psalms, for their skill in singing, and the part they performed in the public worship of God.
+
+It is very likely that their singing was only a kind of recitative or chanting, such as we still find in the synagogues. It does not appear that God had especially appointed these singers, much less any musical instruments, (the silver trumpets excepted,) to be employed in his service. Musical instruments in the house of God are, at least under the Gospel, repugnant to the spirit of Christianity, and tend not a little to corrupt the worship of God. Those who are fond of music in the theatre are fond of it in the house of God when they go thither and some, professing Christianity, set up such a spurious worship in order to draw people to hear the Gospel! This is doing evil that good may come of it; and by this means, light and trifling people are introduced into the Church of Christ, and when in, are generally very troublesome, hard to be pleased, and difficult to be saved.
+
 ## 6:42 :: jfb
 Ethan--or Jeduthun (Ch1 9:16; Ch2 35:15).
 
@@ -2226,6 +4280,12 @@ Now these are their dwelling places,.... The dwelling places of the priests and 
 
 Next: 1 Chronicles Chapter 7
 
+## 6:44 :: poole
+Ethan, called also Jeduthun, 1Ch 9:16, 2Ch 35:15, and in the titles of divers psalms.
+
+## 6:44 :: wesley
+Ethan - Called also Jeduthun, chap.9:16 2Chron 35:15, and in the titles of divers psalms.
+
 ## 6:48 :: geneva
 (i) The Levites are called the singers brothers because they came from the same stock. (k) Read Nu 4:4.
 
@@ -2236,6 +4296,9 @@ were appointed unto all manner of service of the tabernacle of the house of God;
 
 ## 6:48 :: jfb
 Their brethren also the Levites were appointed unto all manner of service--Those of them who were endowed with musical tastes and talents were employed in various other departments of the temple service.
+
+## 6:48 :: poole
+The Levites; such of them as had no skill in singing were otherwise employed.
 
 ## 6:49 :: gill
 But Aaron and his sons,.... Those that descended from him, though of the same tribe of Levi were all priests:
@@ -2253,6 +4316,15 @@ OFFICE OF AARON AND HIS SONS. (1Ch. 6:49-81)
 
 But Aaron and his sons offered, &c.--The office and duties of the high priests having been already described, the names of those who successively filled that important office are recorded.
 
+## 6:49 :: poole
+Having mentioned the work and employment of the high priests, he briefly rehearseth the names of the persons who successively performed it.
+
+## 6:50 :: barnes
+The sons of Aaron - This list, a mere repetition of that in 1Ch 6:3-8, came, probably, from a different source - a source belonging to the time of David, with whom Ahimaaz (the last name on the list) was contemporary. The other list 1Ch 6:4-15 came, no doubt, from a document belonging to the time of the captivity (see 1Ch 6:15).
+
+## 6:50 :: clarke
+Verse 50. These are the sons of Aaron] We have already had a list of these, (see 1Ch 6:3-16;) this is a second, but less extensive, and is a proof that the writer of this book had several lists before him, from which he borrowed as he judged proper.
+
 ## 6:54 :: geneva
 (l) Or, cities which were given to the Levites. (m) They were first appointed, and prepared for.
 
@@ -2264,11 +4336,51 @@ Now these are their dwelling places,.... The dwelling places of the priests and 
 
 (h) T. Bab. Sotah, fol. 48. 2.((i) Tacit. Annal. l. 3. c. 62.
 
+## 6:54 :: poole
+Or, this lot or portion which here follows. Or, the first lot, as appears by the sequel.
+
+## 6:54 :: barnes
+Their’s was the lot - i. e. “the first lot.” The Kohathites had the first lot among the Levitical families, as being the family whereto the high priesthood was attached (compare Jos 21:10).
+
+## 6:54 :: clarke
+Verse 54. Theirs was the lot.] All the tribes and families obtained their respective inheritances by lot, but to the sons of Aaron was the first lot; and so the Syriac and Arabic have understood this place. The first lot, says Jarchi, fell to Judah, that they might give to the priests and the Levites the cities marked below. See an account of the possessions of the priests and Levites, Josh. 20, 21.
+
+## 6:54 :: trapp
+1 Chronicles 6:54 Now these [are] their dwelling places throughout their castles in their coasts, of the sons of Aaron, of the families of the Kohathites: for theirs was the lot.
+
+Ver. 54. Throughout their castles.] Or, Palaces. The priests dwelt not in poor cottages, but in fair and fitting houses.
+
+## 6:54 :: wesley
+Castles - So called, not only because, walled and well guarded by the country; but because they and their possessions were in a particular manner the care of divine providence. As God was their portion, so God was their protector. And a cottage will be a castle to those that abide under the shadow of the Almighty. The lot - Or, the first lot.
+
 ## 6:55 :: geneva
 (n) Which was also called Kirjatharba, Ge 23:2, Jos 21:11.
 
+## 6:55 :: trapp
+1 Chronicles 6:55 And they gave them Hebron in the land of Judah, and the suburbs thereof round about it.
+
+Ver. 55. Hebron, the city of refuge.] The six cities of refuge were cities of the Levites, where guilty persons might be instructed and comforted, King James was wont to say, that if God did allow him to kill a man by any means, he should think God did not love him.
+
+## 6:56 :: barnes
+The writer evidently had before him Josh. 21, which he followed, as to its matter, closely. In some cases he perhaps modernised the ancient names (1Ch 6:58, 1Ch 6:60, 1Ch 6:72, etc.); in a few he substituted for the old an entirely new name, the modern apellation, probably, of the ancient site 1Ch 6:70, 1Ch 6:77. At one time, it would seem, his intention was to give the cities of the priests only, and to content himself with stating the mere number of the rest. His account of the matter was then brought to a conclusion, and summed up, in 1Ch 6:64. But, afterward, either he or a later writer thought it best to add to the list of the priestly cities the information contained in Judges as to those which were not priestly, but merely Levitical. The passage 1 Chr. 6:65-81 was then added.
+
+The entire account has suffered much from corruption. In the first list two names, those of Juttah and Gideon, have dropped out. It is necessary to restore them in order to complete the number of thirteen cities 1Ch 6:60. In the second list 1Ch 6:67-70 there is likewise an omission of two cities, Eltekeh and Gibbethon, which are wanted to make up the number ten 1Ch 6:61. The third list is complete, though some of the names are very different from these of Joshua. In the fourth, two names are again wanting, those of Jokneam and Kartah.
+
+1Ch 6:61
+
+Unto the sons of Kohath which were left - i. e. to such of them as were not priests.
+
+Out of the half tribe ... ten cities - The half tribe furnished two cities only (1Ch 6:70, and compare Jos 21:25). It is evident therefore that something has fallen out. We may supply from Joshua the words “out of Ephraim and out of Dan, and” before “out of the half tribe.”
+
+1Ch 6:77
+
+Unto the rest of the children of Merari - Rather, “Unto the rest the children of Merari” - that is to say, “unto the remainder of the Levites, who were descendants of Merari”: - the two other branches, the Kohathites and the Gershomites, having been treated of previously.
+
 ## 6:57 :: geneva
 (o) That he that had killed a man might flee to it for help till his case was tried, De 19:2.
+
+## 6:57 :: poole
+They gave the cities, or, out of the cities; the Hebrew eth being put for meeth, as hath been oft noted.
 
 ## 6:58 :: geneva
 (p) Which Joshua called Holon, Jos 15:51,21:15.
@@ -2279,6 +4391,12 @@ Now these are their dwelling places,.... The dwelling places of the priests and 
 ## 6:60 :: jfb
 thirteen cities--No more than eleven are named here; but two additional ones are mentioned (Jos 21:16-17), which makes up the thirteen.
 
+## 6:60 :: poole
+Whereof eleven are here numbered, and two more added to them, Jos 21:13.
+
+## 6:60 :: clarke
+Verse 60. All their cities - were thirteen] But there are only eleven reckoned here, Gibeon and Juttah being omitted, and the names of some of the others changed. None of the versions give the full number of names, although they all give the whole sum thirteen.
+
 ## 6:61 :: geneva
 (r) That is, they gave a portion to the Kohathites, who were the remnant of the tribe of Levi, out of the half tribe of Manasseh and out of Ephraim, 1Ch 6:66.
 
@@ -2287,16 +4405,78 @@ unto the sons of Kohath, which were left--that is, in addition to the priests be
 
 by lot, ten cities-- (Jos 21:26). The sacred historian gives an explanation (Ch1 6:66). Eight of these are mentioned, but only two of them are taken out of the half tribe of Manasseh (Ch1 6:70). The names of the other two are given (Jos 21:21), where full and detailed notices of these arrangements may be found.
 
+## 6:61 :: poole
+Which were left, over and above the priests who were of the same family of Kohath and tribe of Levi.
+
+By lot, ten cities, or, by lot (with a full point, for there the sense ends).
+
+All their cities were ten cities, as it is expressly said, Jos 21:6. These words, all their cities were, are to be understood out of the former verse; which is not unusual in the Holy Scripture. And so this sacred writer explains himself, 1Ch 6:66, &c., where eight of these cities are named, whereof only two are taken out of this half tribe of Manasseh, 1Ch 6:70, the other two being named, Jos 21:21, &c., where these things are more plainly and fully declared.
+
 ## 6:62 :: jfb
 to the sons of Gershom--Supply "the children of Israel gave."
+
+## 6:62 :: poole
+To the sons of Gershom; understand here, cities were given, which is also understood 1Ch 6:61, and expressed 1Ch 6:64.
+
+## 6:64 :: poole
+To the Levites, i.e. to the tribe of Levi, consisting of priests and other Levites.
+
+These cities, which are numbered or named in this chapter.
+
+## 6:65 :: poole
+They gave, to wit, to those Levites of the family of Kohath who were priests, as appears both by 1Ch 6:57, &c., where the cities given to the Aaronites are said to be taken out of the tribes here named, even out of Judah (under which Simeon is comprehended, because his lot lay within that of Judah) and Benjamin; and by the next verse, where the other Kohathites who were not priests are called the residue of the families of the sons of Kohath, by way of distinction from those of them to whom this 1Ch 6:65 relates.
+
+Which are called by their names; which are expressed by their names above, 1Ch 6:57, &c.
+
+## 6:65 :: clarke
+Verse 65. Which are called by their names.] Probably each family gave its own name to the city that fell to its lot.
+
+## 6:66 :: poole
+Of their coasts, or, of their borders, i.e. of their country contained within its borders, as that word is oft used, as hath been noted before.
+
+## 6:66 :: wesley
+Coasts - Or, of their borders, of their country contained within its borders.
 
 ## 6:67 :: jfb
 they gave unto them of the cities of refuge--The names of the cities given here are considerably different from those applied to them (Jos 21:13-19). In the lapse of centuries, and from the revolutions of society, changes might have been expected to take place in the form or dialectic pronunciation of the names of those cities; and this will sufficiently account for the variations that are found in the lists as enumerated here and in an earlier book. As to these cities themselves that were assigned to the Levites, they were widely remote and separated--partly in fulfilment of Jacob's prophecy (Gen 49:7), and partly that the various districts of the country might obtain a competent supply of teachers who might instruct the people in the knowledge, and animate them to the observance, of a law which had so important a bearing on the promotion both of their private happiness and their national prosperity.
 
 Next: 1 Chronicles Chapter 7
 
+## 6:67 :: poole
+They gave; either the Ephraimites; or rather, the children of Israel, as it is expressed, 1Ch 6:64, who gave part out of Ephraim, and part out of the half tribe of Manasseh, as it here follows. But the Ephraimites could not give away any cities belonging to the Manassites.
+
+Unto them, i.e. to the residue of the Kohathites last mentioned.
+
+Of the cities of refuge, or, the cities (i.e. the city, the plural number used of one; of which frequent examples have been given before: see 1Ch 7:3,12,14) of refuge. Or, cities, (the construct form being put for the absolute, of which there want not examples in the Hebrew language,) the city of refuge. As to the names of these cities, divers of them are differing from those names which were given to them, Jos 21:13. Nor is it at all strange that the names of places should be changed in so many hundreds of years as were between Joshua and this time. And to the cities themselves, this is further to be observed, that they are dispersed among all the tribes, partly that Jacob’s prophecy might be fulfilled concerning the scattering of Levi. Gen 49:7; and partly that every tribe might have teachers among them, by whom they might be directed in and quickened to the observation of God’s laws, upon which their safety and happiness wholly depended.
+
+## 6:69 :: clarke
+Verse 69. Aijalon with her suburbs] There are the two cities wanting here, Eltekeh and Gibethon. See Jos 21:23.
+
 ## 6:71 :: geneva
 (s) Who in the first verse is also called Gershon.
+
+## 6:71 :: clarke
+Verse 71. - 77. We shall see from Jos 21:28, c., that several of these cities have different names.
+
+How barren to us is this register, both of incident and interest! and yet, as barren rocks and sandy deserts make integral and necessary parts of the globe so do these genealogical tables make necessary parts of the history of providence and grace in the maintenance of truth, and the establishment of the Church of Christ. Therefore no one that fears God will either despise or lightly esteem them.
+
+## 6:72 :: clarke
+Verse 72. 1Ch 6:71.
+
+## 6:73 :: clarke
+Verse 73. 1Ch 6:71.
+
+## 6:74 :: clarke
+Verse 74. 1Ch 6:71.
+
+## 6:75 :: clarke
+Verse 75. 1Ch 6:71.
+
+## 6:76 :: clarke
+Verse 76. 1Ch 6:71.
+
+## 6:77 :: clarke
+Verse 77. 1Ch 6:71.
 
 ## 7:1 :: geneva
 (a) Who also is called Job, Ge 46:13.
@@ -2319,6 +4499,31 @@ they were valiant men of might in their generations, famous for their courage an
 whose number was, in the days of David, two and twenty thousand and six hundred; besides those of the posterity of Uzzi, after mentioned. This was at the time Joab took the number of Israel, by the order of David, Ch1 21:5.
 
 (k) Hierozoic. par. 2. l. 4. c. 21. col. 630.
+
+## 7:1 :: poole
+Jashub, called, by way of contraction, Job, Gen 46:13.
+
+## 7:1 :: clarke
+CHAPTER VII
+
+The genealogy of Issachar,1-5.
+
+Of Benjamin, 6-12.
+
+Of Naphtali, 13.
+
+Of Manasseh, 14-19.
+
+Of Ephraim, 20-29.
+
+And of Asher, 30-40.
+
+NOTES ON CHAP. VII
+
+## 7:1 :: trapp
+1 Chronicles 7:1 Now the sons of Issachar [were], Tola, and Puah, Jashub, and Shimron, four.
+
+Ver. 1. Jashub.] Alias Job; {Genesis 46:13} but not Job the patient, as some would have it.
 
 ## 7:2 :: geneva
 (b) That is, their number was found to be this big when David counted the people, 2Sa 24:1.
@@ -2344,6 +4549,22 @@ and the sons of Izrahiah; Michael, and Obadiah, and Joel, Ishiah, five; together
 
 all of them chief men; in their father's house, heads of families.
 
+## 7:2 :: poole
+In the days of David, when he numbered the people, 2Sa 24:1, &c.
+
+## 7:2 :: barnes
+Whose number was in the days of David ... - The writer would seem by this passage to have had access to the statistics of the tribes collected by David, when he sinfully “numbered the people” (marginal reference). The numbers given in 1Ch 7:4-5 probably came from the same source.
+
+## 7:2 :: clarke
+Verse 2. Whose number was in the days of David] Whether this was the number returned by Joab and his assistants, when they made that census of the people with which God was so much displeased, we know not. It is worthy of remark that we read here the sum of three tribes, Benjamin, Issachar, and Asher, under the reign of David, which is mentioned nowhere else; and yet we have no account here of the other tribes, probably because the author found no public registers in which such enumeration was recorded.
+
+## 7:2 :: trapp
+1 Chronicles 7:2 And the sons of Tola; Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel, heads of their father’s house, [to wit], of Tola: [they were] valiant men of might in their generations; whose number [was] in the days of David two and twenty thousand and six hundred.
+
+Ver. 2. They were valiant men of might.] And yet this tribe, for the generality, were asinus osseus {Genesis 49:14} dull, and desirous of peace.
+
+In the days of David.] See 1 Chronicles 12:32; 1 Chronicles 27:18.
+
 ## 7:3 :: geneva
 (c) Meaning, the four sons and the father.
 
@@ -2364,6 +4585,21 @@ six and thirty thousand men; besides the 22,600 Tolaites, Ch1 7:2,
 
 for they had many wives and sons; having many wives, they had many sons; polygamy was the cause of their large numbers; and that they gave into for the sake of the multiplication of Abraham's seed, according to the divine promise.
 
+## 7:3 :: poole
+The sons, for the son; for he names but one son.
+
+Michael, and Obadiah, and Joel, Ishiah, five, including their father
+
+Izrahiah.
+
+## 7:3 :: clarke
+Verse 3. The sons of lzrahiah - five] There are, however, only four names in the text. Instead of five, the Syriac and Arabic read four. If five be the true reading, then Izrahiah must be reckoned with his four sons.
+
+## 7:3 :: trapp
+1 Chronicles 7:3 And the sons of Uzzi; Izrahiah: and the sons of Izrahiah; Michael, and Obadiah, and Joel, Ishiah, five: all of them chief men.
+
+Ver. 3. And the sons of Uzzi,] i.e., The son; for it is likely that Uzzi had more sons, but nothing so famous as was Izrahiah.
+
 ## 7:4 :: gill
 And with them, by their generations, after the house of their fathers, were bands of soldiers for war,.... Companies of men of military courage and skill, who could and did go out to war upon occasion:
 
@@ -2377,6 +4613,16 @@ And their brethren among all the families of Issachar,.... As those of Puah, Jas
 were men of might; valiant and courageous:
 
 reckoned in all, by their genealogies, fourscore and seven thousand; that is, including with these those of Tola and Uzzi before given.
+
+## 7:4 :: poole
+Six and thirty thousand men, to wit, of the posterity of Uzzi, as the other twenty-two thousand six hundred, 1Ch 7:2, were the posterity of Tola.
+
+## 7:4 :: trapp
+1 Chronicles 7:4 And with them, by their generations, after the house of their fathers, [were] bands of soldiers for war, six and thirty thousand [men]: for they had many wives and sons.
+
+Ver. 4. Were bands of soldiers for war.] Though they affected peace, as 1 Chronicles 7:2, yet they were apti et parati ad bellum, ready pressed for war.
+
+For they had many wives and sons.] Polygamy passed for current in the Church, because Abraham used it; though directly against the institution, and that plain law, {Leviticus 18:18} neither was it cast out of the Church till the captivity of Babylon.
 
 ## 7:5 :: gill
 And their brethren among all the families of Issachar,.... As those of Puah, Jashub, and Shimron, 1 Chronicles 7:1.
@@ -2396,6 +4642,11 @@ ch1 7:7 ch1 7:7 ch1 7:7And the sons of Bela; Ezbon, and Uzzi, and Uzziel, and Je
 heads of the house of their fathers, mighty men of valour; principal men in their tribe and families, and of great courage:
 
 and were reckoned by their genealogies twenty and two thousand and thirty and four; who sprung from these men.
+
+## 7:5 :: trapp
+1 Chronicles 7:5 And their brethren among all the families of Issachar [were] valiant men of might, reckoned in all by their genealogies fourscore and seven thousand.
+
+Ver. 5. Reckoned in all.] Omnes Iscariotae, saith Vatablus.
 
 ## 7:6 :: geneva
 (d) Also called Ashbel, Ge 46:21, Nu 26:38. (e) Who were the chief: or else there were seven in all as it appears in Ge 46:21.
@@ -2417,6 +4668,27 @@ Zemira, and Joash, and Eliezer and Elioenai, and Omri, and Jerimoth, and Abiah, 
 
 all these are the sons of Becher; before named.
 
+## 7:6 :: poole
+There were ten, Gen 46:21, and five of them are named, 1Ch 8:1, but here only three are mentioned, either because these were most eminent for courage or fruitfulness, or because the other families were now extinct.
+
+## 7:6 :: barnes
+Three - In Genesis, ten “sons” of Benjamin are mentioned; in Numbers, five (marginal references). Neither list, however, contains Jediael who was perhaps a later chieftain. If so, “son” as applied to him means only “descendant.”
+
+It is conjectured that Becher has disappeared from the lists in 1 Chr. 8 and in Numbers, because he, or his heir, married an Ephraimite heiress, and that his house thus passed over in a certain sense into the tribe of Ephraim, in which the “Bachrites” are placed in Numbers Num 26:35. He retains, however, his place here, because, by right of blood, he really belonged to Benjamin.
+
+## 7:6 :: clarke
+Verse 6. The sons of Benjamin; Bela, and Becher and Jediael] In Ge 46:21, ten sons of Benjamin are reckoned; viz., Bela, Becher, Ashbel, Gera, Naaman, Eri, Rosh, Muppim, Huppim, and Ard. In Nu 26:38, c., five sons only of Benjamin are mentioned, Bela, Ashbel, Ahiram, Shupham, and Hupham: and Ard and Naaman are there said to be the sons of Bela consequently grandsons of Benjamin. In the beginning of the following chapter, five sons of Benjamin are mentioned, viz., Bela, Ashbel, Aharah, Nohah, and Rapha; where also Addar, Gera, Abihud, Abishua, Naaman, Ahoah, a second Gera, Shephuphan, and Huram, are all represented as grandsons, not sons, of Benjamin: hence we see that in many cases grandsons are called sons, and both are often confounded in the genealogical tables. To attempt to reconcile such discrepancies would be a task as endless as it would be useless. The rabbins say that Ezra, who wrote this book, did not know whether some of these were sons or grandsons; and they intimate also that the tables from which he copied were often defective, and here we must leave all such matters.
+
+## 7:6 :: trapp
+1 Chronicles 7:6 [The sons] of Benjamin; Bela, and Becher, and Jediael, three.
+
+Ver. 6. The sons of Benjamin.] The genealogies of Dan and Zebulon are left out, for causes unknown; haply, because at their return out of Babylon their genealogies were not found. Dan is also - for their apostasy, likely, and idolatry - not reckoned among the rest that were sealed. {Revelation 7:5-8} That Antichrist should be one of this tribe, is a fiction rightly exploded. We read of Hushim, {1 Chronicles 7:12} the sons of Aher, which signifieth Another - and so some render it - by Another, understanding Dan, {compare Genesis 46:23} whom the penman of this book held not worth the naming. The Hebrews, when they would show their detestation of any person or thing, they call it acher; a sow they call dabshar acher, that is, another thing; so leaven at the passover, &c. {a}
+
+{a} Elias Thisbit.
+
+## 7:6 :: wesley
+Three - They were ten, Gen 46:25, and five of them are named, chap.1Ch 8:1, but here only three are mentioned, either because these were most eminent; or because the other families are now extinct.
+
 ## 7:7 :: gill
 And the sons of Bela; Ezbon, and Uzzi, and Uzziel, and Jerimoth, and Iri, five,.... These are thought by some to be the grandsons of Bela, because of the different names in 1 Chronicles 8:3,
 
@@ -2433,6 +4705,15 @@ And the number of them,.... Of the posterity of the sons of Becher:
 after their genealogy by their generations, heads of the house of their fathers, mighty men of valour; as they increased in succeeding ages, and at the time of David:
 
 was twenty thousand and two hundred.
+
+## 7:7 :: poole
+Heads of the house of their fathers; each of them head, or chief, or commander of that house or family from which he was descended, or to which he belonged. For it may seem, by comparing this with 1Ch 8:3, &c. that these were not the immediate sons of Bela, but his grandchildren descended each from a several father; and their fathers are here omitted, peradventure because they were obscure persons, as their sons are mentioned for their eminency.
+
+## 7:7 :: barnes
+The lists here are remarkably different from those in marginal references Probably the persons here mentioned were not literally “sons,” but were among the later descendants of the founders, being the chief men of the family at the time of David’s census.
+
+## 7:7 :: wesley
+Heads - Each of them head of that family to which he belonged. For it may seem by comparing this with chap.8:3, &c. that these were not the immediate sons of Belah, but his Grand - children descended each from a several father.
 
 ## 7:8 :: gill
 And the sons of Becher,.... Another son of Benjamin, 1 Chronicles 7:6,
@@ -2510,6 +4791,26 @@ and the name of the second was Zelophehad; the second son of Manasseh, or of his
 
 and Zelophehad had daughters; but no sons, the names of his daughters are given, Num 26:33.
 
+## 7:12 :: poole
+Shuppim also, and Huppim, called Muppim and Huppim, Gen 46:21, also Hupham and Shupham, Num 26:39.
+
+The sons of Aher; but divers take the Hebrew word aher for a common, not proper name, and render the words thus, another son, or the son of another family or tribe, to wit, of Dan, as may be gathered,
+
+1. From Gen 46:23, where Hushim is mentioned as the only son of Dan, where also the word sons is used of that one man, as it is here.
+
+2. From the clause of the next verse, the sons of Bilhah, who was mother both to Dan and Naphtali.
+
+3. Because otherwise the genealogy of Dan is quite left out.
+
+4. From the word another, which is used in the Hebrew writers to design an abominable thing which the writer disdained to mention; whence they call a swine, which to them was a very unclean and loathsome creature, another thing. And it must be remembered that the tribe of Dan had made themselves and their memory infamous and detestable by that gross idolatry, which began first and continued longest in that tribe, Jdg 18; for which reason many interpreters conceive this tribe is omitted in the numbering of the scaled persons, Re 7.
+
+## 7:12 :: trapp
+1 Chronicles 7:12 Shuppim also, and Huppim, the children of Ir, [and] Hushim, the sons of Aher.
+
+Ver. 12. Shuppim also, and Huppim.] Alias Shupham and Hupham {Numbers 26:39}
+
+The sons of Aher.] See on 1 Chronicles 7:6.
+
 ## 7:13 :: geneva
 (g) These came from Dan and Naphtali, who were the sons of Bilhah, Ge 46:23,24,25.
 
@@ -2530,6 +4831,14 @@ And Maachah the wife of Machir bare a son, and she called his name Peresh; and t
 
 and his sons were Ulam and Rakem, that is, either the sons of Peresh or Sheresh, the nearest, as Kimchi observes.
 
+## 7:13 :: poole
+The sons of Bilhah, i.e. the grandchildren; for Bilhah was Jacob’s concubine, and mother both to Naphtali, the father of these last named persons, and to Dan. See Poole "1Ch 7:12".
+
+## 7:13 :: trapp
+1 Chronicles 7:13 The sons of Naphtali; Jahziel, and Guni, and Jezer, and Shallum, the sons of Bilhah.
+
+Ver. 13. The sons of Bilhah,] i.e., Her grandsons.
+
 ## 7:14 :: gill
 The sons of Manasseh; Ashriel, whom she bare,.... The wife of Manasseh, as distinguished from his concubine in the next clause; though the Targum reads, in connection with that,"whom his Aramitess (or Syrian) concubine bare;''
 
@@ -2547,6 +4856,23 @@ And the sons of Ulam: Bedan,.... See Sa1 12:11.
 
 these were the sons of Gilead, the son of Machir, the son of Manasseh; that is, were of his posterity, or belonged to his family; for Ulam and Rakem were sons of a brother of Gilead, Ch1 7:16.
 
+## 7:14 :: poole
+The sons of Manasseh, i.e. grandchildren, as 1Ch 7:13. For both Ashriel and Zelophehad were the grandchildren of Machir son of Manasseh, Num 26:29 &c.; Num 27:1.
+
+Whom she bare, to wit, his wife, as may be thought, because his concubine is here opposed to her. Or, whom he got; for the Hebrew word yalad is sometimes used of men’s begetting, as Gen 5:18, &c. Compare Psa 2:7. But these and the following words may be otherwise rendered according to the Hebrew text,
+
+whom his concubine the Aramitess bare, who bare him (which ellipses are very frequent in the Hebrew) for meeth, of, or by Machir: so this was a differing Ashriel from him named Num 26:31; for that was Gilead’s son, and this his brother.
+
+The father of Gilead; a person so called, as is manifest from 1Ch 7:17; Num 26:29.
+
+## 7:14 :: trapp
+1 Chronicles 7:14 The sons of Manasseh; Ashriel, whom she bare: ([but] his concubine the Aramitess bare Machir the father of Gilead:
+
+Ver. 14. Whom she bare,] i.e., The wife of Gilead bare.
+
+## 7:14 :: wesley
+She - His wife; his concubine is here opposed to her.
+
 ## 7:15 :: gill
 And Machir took to wife the sister of Huppim and Shuppim, whose sister's name was Maachah,.... He married into the tribe of Benjamin, a sister of the persons mentioned, 1 Chronicles 7:12 whose name was Maachah:
 
@@ -2560,6 +4886,19 @@ And his sister Hammoleketh,.... The sister of Gilead so named; though the Targum
 ch1 7:19 ch1 7:19 ch1 7:19And the sons of Shemida,.... Another son of Gilead's sister, unless the same with Ishod; from him sprung the family of the Shemidaites, Num 26:30.
 
 were, Ahian, and Shechem, and Likhi, and Aniam; from Shechem came the family of the Shethemites, as from Likhi, if he is the same with Helek, as probably he may be, was the family of the Helekites, Num 26:30.
+
+## 7:15 :: poole
+The sister; which word is here fitly understood out of the following clause, where it is expressed, and she is called Maachah, who also is called the wife of Machir, 1Ch 7:16. The name of the second; of the second son or grandson of Machir; for so Zelophehad was, Num 26:29, &c. Or Zelophehad is here called the second, because he was the younger brother of Ashriel, who was the eldest son of Hepher, the son of Gilead, the son of Machir.
+
+Had daughters, i.e. only daughters, and no sons.
+
+## 7:15 :: trapp
+1 Chronicles 7:15 And Machir took to wife [the sister] of Huppim and Shuppim, whose sister’s name [was] Maachah;) and the name of the second [was] Zelophehad: and Zelophehad had daughters.
+
+Ver. 15. And Zelophehad had daughters,] i.e., Daughters only, whose case, brought before the Lord, occasioned those two judicial laws in Numbers 27:1-11; Numbers 36:2-12.
+
+## 7:15 :: wesley
+Second - Of the second son or grandson of Machir; for so Zelophehad was. Had daughters - Only daughters, and no sons.
 
 ## 7:16 :: gill
 And Maachah the wife of Machir bare a son, and she called his name Peresh; and the name of his brother was Sheresh,.... He had both these sons by her:
@@ -2593,6 +4932,20 @@ And Ephraim their father mourned many days,.... For the loss of his son and gran
 
 and his brethren came to comfort him; some of the heads of the other tribes of Israel, particularly Manasseh, with some of his family.
 
+## 7:17 :: poole
+These, to wit, Ashriel and Zelophehad, named 1Ch 7:14,15; the relative being here referred to the remoter antecedent, as is frequent in the Hebrew.
+
+## 7:17 :: barnes
+These were the sons of Gilead - i. e. these descendants of Machir were reckoned to the family of Gilead. The name “Gilead” prevailed above all others in the line of Manasseh, the term “Gileadite” almost taking the place of “Manassite.”
+
+## 7:17 :: trapp
+1 Chronicles 7:17 And the sons of Ulam; Bedan. These [were] the sons of Gilead, the son of Machir, the son of Manasseh.
+
+Ver. 17. Bedan.] Whom some suppose to be the same with Judge Jair, the Gileadite. {Judges 10:3 1 Samuel 12:11}
+
+## 7:17 :: wesley
+These - Ashriel and Zelophehad, named ver.14,15, the relative being here referred to the remoter antecedent; as is frequent in the Hebrew.
+
 ## 7:18 :: geneva
 (h) Meaning, the sister of Gilead.
 
@@ -2610,6 +4963,22 @@ because it went evil with his house; or evil was in his house, as Noldius (m), i
 
 (m) Ebr. Concord. Part. No. 750. p. 165.
 
+## 7:18 :: poole
+His sister, i.e. Gilead’s sister.
+
+Ishod, and Abiezer, and Mahalah; understand, and Shemidah, out of the next verse.
+
+## 7:18 :: barnes
+Abiezer - His descendants formed one of the most important branches of the Manassites. They furnished to Israel the greatest of the Judges, Gideon Jdg 6:11, Jdg 6:24, Jdg 6:34, and were regarded as the leading family among the so-called “sons of Gilead.
+
+## 7:18 :: trapp
+1 Chronicles 7:18 And his sister Hammoleketh bare Ishod, and Abiezer, and Mahalah.
+
+Ver. 18. And his sister,] i.e., Gilead’s sister.
+
+## 7:18 :: wesley
+His - Gilead's sister. Mahalah - Understand, and Shemida, out of the next verse.
+
 ## 7:19 :: gill
 And the sons of Shemida,.... Another son of Gilead's sister, unless the same with Ishod; from him sprung the family of the Shemidaites, Numbers 26:30.
 
@@ -2621,6 +4990,11 @@ And his daughter was Sherah,.... That is, the daughter of Beriah; not an immedia
 who built Bethhoron the nether, and the upper; which were cities on the border of the tribe of Ephraim; which the Israelites having taken from the Canaanites, and destroyed, she rebuilt, see Jos 16:3.
 
 and Uzzensherah; which was called after her own name, and to distinguish it from another place called Uzzen; though of neither of them do we read elsewhere.
+
+## 7:19 :: trapp
+1 Chronicles 7:19 And the sons of Shemida were, Ahian, and Shechem, and Likhi, and Aniam.
+
+Ver. 19. Likhi.] Alias Helek, {Numbers 26:30} by transposition of letters.
 
 ## 7:20 :: henry
 We have here an account, I. Of the tribe of Ephraim. Great things we read of that tribe when it came to maturity. Here we have an account of the disasters of its infancy, while it was in Egypt as it should seem; for Ephraim himself was alive when those things were done, which yet is hard to imagine if it were, as is here computed, seven generations off. Therefore I am apt to think that either it was another Ephraim or that those who were slain were the immediate sons of that Ephraim that was the son of Joseph. In this passage, which is related here only, we have, 1. The great breach that was made upon the family of Ephraim. The men of Gath, Philistines, giants, slew many of the sons of that family, because they came down to take away their cattle, Ch1 7:21. It is uncertain who were the aggressors here. Some make the men of Gath the aggressors, men born in the land of Egypt, but now resident in Gath, supposing that they came down into the land of Goshen, to drive away the Ephraimites' cattle, and slew the owners, because they stood up in the defence of them. Many a man's life has been exposed and betrayed by his wealth; so far is it from being a strong city. Others think that the Ephraimites made a descent upon the men of Gath to plunder them, presuming that the time had come when they should be put in possession of Canaan; but they paid dearly for their rashness and precipitation. Those that will not wait God's time cannot expect God's blessing. I rather think that the men of Gath came down upon the Ephraimites, because the Israelites in Egypt were shepherds, not soldiers, abounded in cattle of their own, and therefore were not likely to venture their lives for their neighbours' cattle: and the words may be read, The men of Gath slew them, for they came down to take away their cattle. Zabad the son of Ephraim, and Shuthelah, and Ezer, and Elead (his grandchildren), were, as Dr. Lightfoot thinks, the men that were slain. Jacob had foretold that the seed of Ephraim should become a multitude of nations (Gen 48:19), and yet that plant is thus nipped in the bud. God's providences often seem to contradict his promises; but, when they do so, they really magnify the promise, and make the performance of it, notwithstanding, so much more illustrious. The Ephraimites were the posterity of Joseph, and yet his power could not protect them, though some think he was yet living. The sword devours one as well as another. 2. The great grief which oppressed the father of the family hereupon: Ephraim mourned many days. Nothing brings the aged to the grave with more sorrow than their following the young that descend from them to the grave first, especially if in blood. It is often the burden of those that live to be old that they see those go before them of whom they said, These same shall comfort us. It was a brotherly friendly office which his brethren did, when they came to comfort him under this great affliction, to express their sympathy with him and concern for him, and to suggest that to him which would support and quiet him under this sad providence. Probably they reminded him of the promise of increase which Jacob had blessed him when he laid his right hand upon his head. Although his house was not so with God as he hoped, but a house of mourning, a shattered family, yet that promise was sure, Sa2 23:5. 3. The repair of this breach, in some measure, by addition of another son to his family in his old age (Ch1 7:23), like Seth, another seed instead of that of Abel whom Cain slew, Gen 4:25. When God thus restores comfort to his mourners, makes glad according to the days wherein he afflicted, setting the mercies over against the crosses, we ought therein to take notice of the kindness and tenderness of divine Providence; it is as if it repented God concerning his servants, Psa 90:13, Psa 90:15. Yet joy that a man was born into his family could not make him forget his grief; for he gives a melancholy name to his son, Beriah - in trouble, for he was born when the family was in mourning, when it went evil with his house. It is good to have in remembrance the affliction and the misery, the wormwood and the gall, that our souls may be humbled within us, Lam 3:19, Lam 3:20. What name more proper for man that is born of a woman than Beriah, because born into a troublesome world? It is added, as a further honour to the house of Ephraim, (1.) That a daughter of that tribe, Sherah by name, at the time of Israel's setting in Canaan, built some cities, either at her own charge or by her own care; one of them bore her name, Uzzen-sherah, Ch1 7:24. A virtuous woman may be as great an honour and blessing to a family as a mighty man. (2.) That a son of that tribe was employed in the conquest of Canaan, Joshua the son of Nun, Ch1 7:27. In this also the breach made on Ephraim's family was further repaired; and perhaps the resentment of this injury formerly done by the Canaanites to the Ephraimites might make him more vigorous in the war. II. Of the tribe of Asher. Some men of note of that tribe are here named. Their militia was not numerous in comparison with some other tribes, only 26,000 men in all; but their princes were choice and mighty men of valour, chief of the princes (Ch1 7:40), and perhaps it was their wisdom that they coveted not to make their trained bands numerous, but rather to have a few, and those apt to the war and serviceable men.
@@ -2642,6 +5016,29 @@ and westward Gezer, with the towns thereof; of which see Jos 16:3,
 and Shechem also, and the towns thereof; which was a city of refuge in Mount Ephraim, Jos 20:7
 
 unto Gaza, and the towns thereof; not Gaza, a city of the Philistines, for the tribe of Ephraim did not reach so far; the Targum calls it Aiah; it may be read Adaza, as in the margin of our Bibles.
+
+## 7:20 :: poole
+Bered his son; either,
+
+1. The son of
+
+Shuthelah; and so Tahath the son of Bered; and so the rest, which make up seven succeeding generations. Or,
+
+2. The son of Ephraim; and so Tahath is the son not of Bered, but of Ephraim, and so forward. And thus all these were brethren, and sons or grandchildren of Ephraim, living together at one time with their father.
+
+Object. This cannot be, because then Ephraim had two sons called Shuthelah, and two called Tahath.
+
+Answ. That might easily happen, either because the first Shuthelah and Tahath were dead before the other two of those names were born; or because two of them were Ephraim’s sons, and two of them his grandchildren, called after their uncle’s names. For this is certain, the name of sons is promiscuously used concerning immediate children, and grandchildren, and great-grandchildren.
+
+## 7:20 :: barnes
+The sons of Ephraim - The genealogy is difficult. It is perhaps best to consider Ezer and Elead 1Ch 7:21 as not sons of Zabad and brothers of the second Shuthelah, but natural sons of Ephraim. The passage would then run thusly:
+
+“And the sons of Ephraim, Shuthelah (and Bered was his son, and Tahath his son and Eladah his son, and Tahath his son, and Zabad his son, and Shuthelah his son) and Ezer and Elead, whom the men of Gath slew” (i. e. the settled inhabitants, as contrasted with the nomadic Hebrews, Amalekites, etc.).
+
+## 7:20 :: trapp
+1 Chronicles 7:20 And the sons of Ephraim; Shuthelah, and Bered his son, and Tahath his son, and Eladah his son, and Tahath his son,
+
+Ver. 20. And the sons of Ephraim,] The Ephraimites were famous for their wealth, power, and prowess; but withal they are noted for insolent, proud, and quarrelsome. See Judges 8:1; Judges 12:1.
 
 ## 7:21 :: geneva
 (i) Which was one of the five principal cities of the Philistines and who slew the Ephraimites.
@@ -2673,6 +5070,24 @@ Bethshean and her towns, Taanach and her towns, Megiddo and her towns, Dor and h
 
 in these dwelt the children of Joseph the son of Israel; the Ephraimites, in those mentioned in Ch1 7:28, and the Manassites, in those that are here mentioned; who were both the children or posterity of Joseph, the beloved son of Israel.
 
+## 7:21 :: poole
+This history is not recorded elsewhere in Scripture, but it is in the ancient Hebrew writers, though mixed with many fables. The Philistines (one of whose cities this Gath was) and the Egyptians were next neighbours; and in those ancient times it was usual for such to make inroads one into another’s country, and to carry thence what prey they could take, as we find both in Scripture and in profane writers. And as the Philistines had probably made such inroads formerly into Egypt, and particularly into the land of Goshen, which was the utmost part of Egypt bordering upon the Philistines’ land; so the Israelites might requite them in the like kind: and particularly the children of Ephraim, either presuming upon their numbers and strength, or having possibly received the greatest injury from the Philistines in their last invasion, might make an attempt upon the Philistines to their own great loss, as is here related. And this seems to have happened a little before the Egyptian persecution, and before the reign of that new king mentioned Exo 1:8. The Philistines are here called
+
+the men of Gath, either because they were subject to the king of Gath, as afterwards that people were, or because they lived about Gath. And this clause,
+
+that were born in that land, may be added emphatically, as the motive which made them more resolute and furious in their fight with the Ephraimites, because they fought in and for their own land, wherein all their wealth and concerns lay, and against those that unjustly endeavoured to turn them out of their native country.
+
+## 7:21 :: clarke
+Verse 21. Whom the men of Gath - slew] We know nothing of this circumstance but what is related here. The Targum paraphrases the whole thus: "These were the leaders of the house of Ephraim; and they computed their period [or boundary, כיצא kitsa] from the time in which the Word of the Lord of the universe spake with Abraham between the divisions, [i.e., the separated parts of the covenant sacrifice; see Ge 15:9-21,] but they erred, for they should have counted from the time in which Isaac was born; they went out of Egypt therefore thirty years before the period: for, thirty years before the birth of Isaac the Word of the Lord of the universe spake with Abraham between the divisions. And when they went out of Egypt, there were with them two hundred thousand warriors of the tribe of Ephraim, whom the men of Gath, the natives of the land of the Philistines, slew, because they came down that they might carry away their cattle. 22. - And Ephraim their father mourned for them many days, and all his brethren came to comfort him. 23. - And he went in to his wife, and she conceived and bare a son, and called his name Beriah, (בריעה in evil,) because he was born in the time in which this evil happened to his house."
+
+## 7:21 :: trapp
+1 Chronicles 7:21 And Zabad his son, and Shuthelah his son, and Ezer, and Elead, whom the men of Gath [that were] born in [that] land slew, because they came down to take away their cattle.
+
+Ver. 21. Whom the men of Gath … slew.] And no marvel; because, belike, being weary of the Egyptian servitude, and remembering that Palestina was promised to their forefathers for an inheritance, they would needs take possession thereof before the time, which rash adventure of these sons of Ephraim cost them their lives, and perhaps occasioned that cruel decree of Pharaoh, king of Egypt, against the Israelites. {Exodus 1:9-11} See to this purpose, Psalms 78:9. This happened about the birth of Aaron. It is not safe to break God’s prison.
+
+## 7:21 :: wesley
+Slew - This history is not recorded else where in scripture, but it is in the ancient Hebrew writers. The Philistines (one of whose cities Gath was) and the Egyptians were next neighbours; and in those ancient times it was usual for such to make inroads one into another's country, and to carry thence what prey they could take. And as the Philistines had probably made such inroads formerly into Egypt, and particularly into the land of Goshen, which was the utmost part of Egypt bordering upon the Philistines land; so the Israelites might requite them in the like kind: and particularly the children of Ephraim, to their own loss. And this seems to have happened a little before the Egyptian persecution, and before the reign of that new king mentioned Exod 1:8. And this clause, that were born in that land, may be added emphatically, as the motive which made them more resolute in their fight with the Ephraimites, because they fought in, and for their own land, wherein all their wealth and concerns lay.
+
 ## 7:22 :: gill
 And Ephraim their father mourned many days,.... For the loss of his son and grandchildren for the above fact was done while the Israelites were in Egypt, and Ephraim the patriarch yet alive; nor is there any need to suppose another Ephraim, different from him:
 
@@ -2682,6 +5097,24 @@ and his brethren came to comfort him; some of the heads of the other tribes of I
 The son of Asher,.... Which, and his two grandsons born before Jacob went down to Egypt, are here reckoned as in Gen 46:17 only it is here added Malchiel his second grandson:
 
 who is the father of Birzavith; which Jarchi interprets, prince of a city of this name, which signifies pure oil; which it might have from the abundance of olives about it, Asher being a tribe which abounded with them, see Deu 33:24 though some of the Rabbins take it to be the name of a man, whose daughters, they say, as Jarchi observes, were very beautiful, having much oil to anoint with, and were married to kings and priests anointed with oil.
+
+## 7:22 :: poole
+Ephraim their father; either,
+
+1. That Ephraim of whom he speaks, 1Ch 7:20, whose sons are here named. But that to many seems hard, especially if these several sons, named 1Ch 7:20,21, be understood successively, so as each man be the son of him who is named next and immediately before him, which seems most probable; for so here are seven successive generations of Ephraim, which it is not likely that Ephraim lived to see; for then he must have been near two hundred years old. Although it is not necessary that the persons here said to be slain should be that generation which was last mentioned; but the particle whom may belong to the other sons of Ephraim of the fourth, or fifth, or sixth generation. Nor is the word whom in the Hebrew text, which runs thus, and the men of Gath slew them, i.e. the sons of Ephraim in the general, as they are expressed in the beginning of 1Ch 7:20, without respect to this or that particular generation. And the relative particle them may be referred not unto the persons last named, but unto some of the other and more remote persons; this being a common observation of Hebricians, that the relative oft belongs to the remoter antecedent. Or,
+
+2. Zabad the father of the three persons and families last named, who might possibly have two names, and be called both Zabad and Ephraim. Or rather, the name of Ephraim may be put patronymically (as the learned speak) for the son and successor of Ephraim; who being now in Ephraim’s stead the head of the tribe, as old Ephraim was in his time, might well be called by the same name. Thus Isaac is put for his son Jacob or Israel, Amo 7:9, and Moses for the sons of Moses, Psa 90:1, and David for his son Rehoboam, 1Ki 12:16, and for Christ, Jer 30:9; Eze 34:23, and (as many think) Abraham for Jacob, Abraham’s grandchild, Act 7:16. And these words,
+
+their father, seem to be added by way of distinction, to show that he meant not this of the old Ephraim, but of another, who was father to the three persons said to be slain, 1Ch 7:21. For if he had understood this of the first Ephraim, having called these the sons of Ephraim, it might seem superfluous and tautological to tell us that Ephraim was their father. His brethren, i.e. his kinsmen, as that word is frequently used.
+
+## 7:22 :: trapp
+1 Chronicles 7:22 And Ephraim their father mourned many days, and his brethren came to comfort him.
+
+Ver. 22. And Ephraim their father.] Who must needs be now a very old man.
+
+Mourned many days.] His grief was the greater, if they went against the Gittites without his consent, as many young men are headlong and headstrong, &c.
+
+And his brethren came to comfort him.] The Benjamites also set upon the men of Gath, and took their city from them. {1 Chronicles 8:13} Atque sic ulti sunt fratres suos Ephraemitas.
 
 ## 7:23 :: gill
 And when he went in to his wife,.... After his grief and sorrow in part at least had subsided:
@@ -2699,6 +5132,22 @@ And Heber,.... The other grandson of Asher; and son of Beriah:
 
 begat Japhlet, and Shomer, and Hotham, and Shuah their sister; a place on the borders of Ephraim is called the coast of Japhleti; but whether from this Japhlet is uncertain.
 
+## 7:23 :: trapp
+1 Chronicles 7:23 And when he went in to his wife, she conceived, and bare a son, and he called his name Beriah, because it went evil with his house.
+
+Ver. 23. And when he went in to his wife.] A modest expression of the marriage duty. The apostle forbiddeth filthy speaking; {Ephesians 4:25; Ephesians 4:29; Ephesians 5:4} so doth Cicero, in his "Offices," inveighing against the Cynics for their obscene language.
+
+She conceived, and bare a son.] Of whom came a large offspring. This was a great mercy to the good old man.
+
+And he called his name Beriah.] {a} That is, In affliction. Hereby he would immind himself and his posterity of the evil which had befallen his house, that they might hear, and fear, and do no more so. {b}
+
+{a} A malo et ululatu. - Lavat.
+
+{b} Optimum est aliena frui insania.
+
+## 7:23 :: wesley
+Bare a son - Thus the breach was in some measure repaired, by the addition of another son in his old age. When God thus restores comfort to his mourners, he makes glad according to the days wherein he afflicted, setting the mercies over against the crosses, we ought to observe the kindness of his providence. Yet the joy that a man was born into his family could not make him forget his grief. For he gives a melancholy name to his son, Beriah, that is, in trouble: for he was born when the family was in mourning. It is good to have in remembrance the affliction and the misery which are past, that our souls may be humbled within us.
+
 ## 7:24 :: gill
 And his daughter was Sherah,.... That is, the daughter of Beriah; not an immediate daughter, but a descendant of his, otherwise she could not have reached the times of Joshua, as she did by what follows:
 
@@ -2713,6 +5162,22 @@ ch1 7:34 ch1 7:34 ch1 7:34And the sons of Shamer,.... Or Shomer, the brother of 
 
 Ahi, and Rohgah, Jehubbah, and Aram; of whom nothing is known but their names.
 
+## 7:24 :: poole
+His daughter, i.e. his grandchild, or great-grandchild, for such are oft called sons or daughters in Scripture.
+
+Who built Beth-horon, i.e. rebuilt or repaired, which possibly she did in Joshua’s time. And this work may be ascribed to her, because these works were done either by her design or contrivance, or by her instigation and influence upon her husband and brethren who did it.
+
+## 7:24 :: barnes
+Sherah could scarcely herself have built the Palestinian cities here mentioned, which must belong to a time not earlier than Joshua. By “she built” we must understand “her descendants built.”
+
+## 7:24 :: clarke
+Verse 24. His daughter was Sherah] That is, remnant; "called so," says the Targum, "because she was the remnant that escaped from the slaughter mentioned above."
+
+## 7:24 :: trapp
+1 Chronicles 7:24 (And his daughter [was] Sherah, who built Bethhoron the nether, and the upper, and Uzzensherah.)
+
+Ver. 24. And his daughter was Sherah.] A gallant woman, famous in her generation for beautifying and fortifying of sundry cities. Thus also God made up Ephraim’s loss.
+
 ## 7:25 :: geneva
 (k) That is, of Ephraim.
 
@@ -2725,6 +5190,9 @@ And the sons of his brother Helem,.... Or Helem his brother, that is, the brothe
 Zophah, and Imna, and Shelesh, and Aram; nowhere else mentioned.
 
 (n) Onomastic. Sacr. p. 551.
+
+## 7:26 :: poole
+Elishama; the head of the tribe of Ephraim in the wilderness, Num 1:10.
 
 ## 7:28 :: gill
 And their possessions and habitations,.... That is, of the sons of Ephraim, when come into the land of Canaan:
@@ -2744,6 +5212,13 @@ And the sons of Zophah,.... The eldest of the sons of Helem:
 
 Suah, and Harnepher, and Shual, and Beri, and Imrah, Bezer; and Hod, and Shamma, and Shilshah, and Ithran, and Beera; in all eleven.
 
+## 7:28 :: poole
+Their possessions, i.e. the portion allotted to the tribe of Ephraim.
+
+Beth-el; which stood in the border of Benjamin, but belonged to Ephraim.
+
+Unto Gaza, not that of the Philistines, which belonged to another tribe, and was remote from Ephraim; but another of the same name. Or rather Adasa, as it is in the margin of our Bible; the particle ad, here rendered unto, being a part of the name; for why should unto be put to this town, which is not put to any of the other?
+
 ## 7:29 :: gill
 And by the borders of the children of Manasseh,.... Of the half tribe of Manasseh on this side Jordan: near to them the Ephraimites dwelt, even near to
 
@@ -2756,6 +5231,9 @@ And the sons of Jether,.... The same with Ithran, the last of Zophah's sons but 
 
 Jephunneh, and Pispah, and Ara; not Jephunneh the father of Caleb; he was not of the tribe of Asher, but of Judah.
 
+## 7:29 :: poole
+The children of Joseph, i.e. of Ephraim, Joseph’s eldest son, who is sometimes called Joseph, as hath been noted before.
+
 ## 7:30 :: gill
 The son of Asher,.... Which, and his two grandsons born before Jacob went down to Egypt, are here reckoned as in Genesis 46:17 only it is here added Malchiel his second grandson:
 
@@ -2765,6 +5243,11 @@ who is the father of Birzavith; which Jarchi interprets, prince of a city of thi
 And the sons of Ulla,.... Who either was the son of Ara, last mentioned, or another son of Jether:
 
 Arah, and Haniel, and Rezia; here ends the genealogy of Asher; the last of the tribes; Dan and Zebulun not being reckoned at all.
+
+## 7:30 :: trapp
+1 Chronicles 7:30 The sons of Asher; Imnah, and Isuah, and Ishuai, and Beriah, and Serah their sister.
+
+Ver. 30. And Serah their sister.] The Vulgate calleth her Sarah; as likewise that other eminent woman. {1 Chronicles 7:23}
 
 ## 7:32 :: gill
 And Heber,.... The other grandson of Asher; and son of Beriah:
@@ -2782,6 +5265,9 @@ and the number throughout the genealogy that were apt to war, and to battle, was
 
 Next: 1 Chronicles Chapter 8
 
+## 7:32 :: clarke
+Verse 32. And Shua their sister.] It is very rarely that women are found in the Jewish genealogies, and they are never inserted but for especial reasons.
+
 ## 7:33 :: gill
 And the sons of Japhlet; Pasach, and Bimhal, and Ashvath; these are the children of Japhlet. Of whom we read not elsewhere,
 
@@ -2790,12 +5276,23 @@ And the sons of Shamer,.... Or Shomer, the brother of Japhlet, 1 Chronicles 7:32
 
 Ahi, and Rohgah, Jehubbah, and Aram; of whom nothing is known but their names.
 
+## 7:34 :: barnes
+Shamer; Ahi, and Rohgah - Translate as: “The sons of Shamer 1Ch 7:32, his brother, Rohgah, etc.”
+
 ## 7:35 :: gill
 And the sons of his brother Helem,.... Or Helem his brother, that is, the brother of Shomer, who, according to Hillerus (n), is Hotham, 1 Chronicles 7:32.
 
 Zophah, and Imna, and Shelesh, and Aram; nowhere else mentioned.
 
 (n) Onomastic. Sacr. p. 551.
+
+## 7:35 :: poole
+His brother; brother either of Shamer the eldest, namely, Hotham; or of Aram last mentioned.
+
+## 7:35 :: trapp
+1 Chronicles 7:35 And the sons of his brother Helem; Zophah, and Imna, and Shelesh, and Amal.
+
+Ver. 35. Helem.] Thought to be the same with Hotham. {1 Chronicles 7:32}
 
 ## 7:36 :: gill
 And the sons of Zophah,.... The eldest of the sons of Helem:
@@ -2807,10 +5304,18 @@ And the sons of Jether,.... The same with Ithran, the last of Zophah's sons but 
 
 Jephunneh, and Pispah, and Ara; not Jephunneh the father of Caleb; he was not of the tribe of Asher, but of Judah.
 
+## 7:38 :: trapp
+1 Chronicles 7:38 And the sons of Jether; Jephunneh, and Pispah, and Ara.
+
+Ver. 38. Jether.] Called Ithran. {1 Chronicles 7:37}
+
 ## 7:39 :: gill
 And the sons of Ulla,.... Who either was the son of Ara, last mentioned, or another son of Jether:
 
 Arah, and Haniel, and Rezia; here ends the genealogy of Asher; the last of the tribes; Dan and Zebulun not being reckoned at all.
+
+## 7:39 :: poole
+Ulla; another son of Jether, as may be gathered by the course of the genealogy, though he be not expressed with his brethren, 1Ch 7:38. See the like defect 1Ch 7:18,34.
 
 ## 7:40 :: gill
 All these were the children of Asher, heads of their father's house,.... Principal men in their tribe, and respective families:
@@ -2820,6 +5325,16 @@ choice and mighty men of valour; these were some selected from others, being emi
 chief of the princes; or chief princes; the Vulgate Latin version is, dukes of dukes, they were heads of their fathers' families:
 
 and the number throughout the genealogy that were apt to war, and to battle, was twenty and six thousand men; that is, in the days of David, 1 Chronicles 7:4, this was the number, not of their chief men, nor of all the people in the tribe, but of their militia.
+
+## 7:40 :: clarke
+Verse 40. The children of Asher] The rabbins say that the daughters of Asher were very beautiful, and were all matched with kings or priests. Several things relative to the subjects in this chapter may be found explained in the parallel places marked in the margin.
+
+## 7:40 :: trapp
+1 Chronicles 7:40 All these [were] the children of Asher, heads of [their] father’s house, choice [and] mighty men of valour, chief of the princes. And the number throughout the genealogy of them that were apt to the war [and] to battle [was] twenty and six thousand men.
+
+Ver. 40. Chief of the princes.] Duces ducum, to whom the princes were to give an account. See Daniel 6:1-2.
+
+Was twenty and six thousand.] So happy was Asher, according to Moses’s blessing left with him. {Deuteronomy 33:24-25}
 
 ## 8:1 :: geneva
 (a) He continues in the description of the tribe of Benjamin, because his purpose is to set forth the genealogy of Saul.
@@ -2841,6 +5356,30 @@ Ashbel the second; supposed to be the same with Jediael, Ch1 7:6, see Gen 46:21.
 
 and Aharah the third; the same with Aher, Ch1 7:13, and with Ahiram, Num 26:38.
 
+## 8:1 :: poole
+He had spoken something of the tribe of Benjamin before, 1Ch 7:6, but now he treats of it again, and that more, fully and exactly; partly for Saul’s sake, who was of this tribe; and partly because this tribe adhered to David and the kingdom of Judah, and went with Judah into Babylon; and now were returned from thence in greater numbers than the other tribes, except Judah.
+
+Bela; so called by Moses: but the names of the rest vary from those in Moses; either because the same person had two several names, as hath been often noted; or because these were not the immediate sons of Benjamin, but his grandchildren, here mentioned in their parents’ stead, possibly because they were more eminent than their parents.
+
+## 8:1 :: barnes
+The reason of this return to the genealogy of the Benjamites seems to be the desire to connect the genealogical introduction with the historical body of the work. As the history is to begin with Saul, the genealogical portion is made to end with an account of the family of this Benjamite monarch.
+
+## 8:1 :: clarke
+CHAPTER VIII
+
+The genealogy of Benjamin down to Saul, 1-32.
+
+The children and descendants of Saul, 33-40.
+
+NOTES ON CHAP. VIII
+
+Verse 1. Now Benjamin begat, c.] See what has been said on the preceding chapter, see 1Ch 7:6.
+
+## 8:1 :: trapp
+1 Chronicles 8:1 Now Benjamin begat Bela his firstborn, Ashbel the second, and Aharah the third,
+
+Ver. 1. Aharah.] Alias Ahiram, {Numbers 26:38} and Ehi. {Genesis 46:21}
+
 ## 8:2 :: gill
 Nohah the fourth, and Rapha the fifth. Nohah is supposed by some to be the same with Becher, 1 Chronicles 7:6 and by others with Naaman, Genesis 46:21, as Rapha, the same with Rosh there.
 
@@ -2848,6 +5387,11 @@ Nohah the fourth, and Rapha the fifth. Nohah is supposed by some to be the same 
 Nohah the fourth, and Rapha the fifth. Nohah is supposed by some to be the same with Becher, Ch1 7:6 and by others with Naaman, Gen 46:21, as Rapha, the same with Rosh there. , as Rapha, the same with Rosh there. 1 Chronicles 8:3
 
 ch1 8:3 ch1 8:3 ch1 8:3The sons of Bela were Addar, and Gera, and Abihud. The first of these is thought to be the same with Ard, mentioned among the sons of Benjamin, Gen 46:21 but was one of his grandsons, see Num 26:40 as Gera also was.
+
+## 8:2 :: trapp
+1 Chronicles 8:2 Nohah the fourth, and Rapha the fifth.
+
+Ver. 2. Rapha.] Alias Rosh. {Genesis 46:21}
 
 ## 8:3 :: gill
 The sons of Bela were Addar, and Gera, and Abihud. The first of these is thought to be the same with Ard, mentioned among the sons of Benjamin, Genesis 46:21 but was one of his grandsons, see Numbers 26:40 as Gera also was.
@@ -2873,6 +5417,11 @@ he removed them; to the above place, that is, either Gera, or rather Ehud, he ad
 
 and he begat Uzza and Ahihud; after he had removed his other sons.
 
+## 8:5 :: trapp
+1 Chronicles 8:5 And Gera, and Shephuphan, and Huram.
+
+Ver. 5. And Gera.] Who haply was the son of the former Gera; or the former might die soon, and this be called after his name.
+
 ## 8:6 :: geneva
 (b) Meaning, the inhabitants of the city of Geba.
 
@@ -2893,6 +5442,26 @@ begat children in the country of Moab; whither he might go on account of the fam
 
 after he had sent them away; even Hushim and Baara his wives; after he had divorced them, for some reasons he had, he begat children of another wife, later mentioned.
 
+## 8:6 :: poole
+These are the sons; either those three last mentioned; or rather these following, 1Ch 8:7, because he here speaks of them who were removed, and they are said to be removed, 1Ch 8:7
+
+He describes the sons of Benjamin by the places of their habitation, without an exact account of their parents, because their genealogies were broken by that almost total extirpation of this tribe, Jdg 20.
+
+They removed them; either their fathers, or their heads and superiors, removed them; or they removed themselves; either because they were too numerous for that place, or because they desired to change their habitation, and hoped it would be for the better, and judged Manahath a more convenient place.
+
+## 8:6 :: barnes
+And they removed them to Manahath - “They” has no antecedent; and it is difficult to supply one. Almost all commentators suppose that there has been some corruption here, from which, however, we may gather that the “sons of Ehud” (or, perhaps, of Ahoah, 1Ch 8:4) were originally settled at Geba (Jos 18:24 note), but afterward removed to a place called Manahath, probably a town in the vicinity. Gera 1Ch 8:7 directed the movement.
+
+## 8:6 :: trapp
+1 Chronicles 8:6 And these [are] the sons of Ehud: these are the heads of the fathers of the inhabitants of Geba, and they removed them to Manahath:
+
+Ver. 6. And these are the sons of Ehud.] Haply of that famous Ehud. {Judges 3:15}
+
+And they removed them.] The governors did; but when, how, or wherefore, we find not.
+
+## 8:6 :: wesley
+These - These following, ver.7, because he here speaks of them who were removed. He describes the sons of Benjamin by the places of their habitation, without an exact account of their parents; because their genealogies were broken by that almost total extirpation of this tribe, Judg 20:29 - 48.
+
 ## 8:7 :: geneva
 (c) That is, Ehud.
 
@@ -2911,6 +5480,20 @@ And he begat of Hodesh his wife,.... That is, he, I say, begat, namely, Shaharai
 Jobab, Zibia, Mesha, Malcham, Jeuz, Shachia, and Mirma. These were his sons; the sons of Shaharaim by his wife Hodesh:
 
 heads of the fathers; of the houses or families of their father.
+
+## 8:7 :: poole
+He removed them; either,
+
+1. Their father; or,
+
+2. Gera last mentioned, who, it seems, was the chief counsellor or promoter of this work.
+
+Begat Uzza and Ahihud, when he was seated in Manahath.
+
+## 8:7 :: trapp
+1 Chronicles 8:7 And Naaman, and Ahiah, and Gera, he removed them, and begat Uzza, and Ahihud.
+
+Ver. 7. He removed them.] Ut de haereditate singulis ante obitum prospiceret, saith Junius: that he might provide inheritances for them before his death. Abraham did the like. {Genesis 25:5-6}
 
 ## 8:8 :: geneva
 (d) After he had put away his two wives.
@@ -2934,6 +5517,23 @@ who built Ono, and Lod, with the towns thereof; not Shamed, but Elpaal his fathe
 
 (o) T. Hieros. Megillah, fol. 70. 1. & T. Bab Megillah, fol. 4. 1. So the Targum. (p) Juchasin, fol. 39. 2.
 
+## 8:8 :: poole
+In the country of Moab; whither he had removed himself, either at the same time when Elimelech did, Rth 1:1, &c., or upon the same or like occasion.
+
+After he had sent them away; Ehud or Gera last mentioned.
+
+Hushim and Baara were his wives: others join these words with the former, and render the place thus, after he had sent them (to wit, his sons) away, with Hushim and Baara his wives, i.e. as he also sent his wives away from him; which may be here mentioned as a brand upon him, to show that he was without natural affection to his wives and children. And it seems the more probable that he divorced them, because we find him married to another wife, 1Ch 8:9.
+
+## 8:8 :: barnes
+After he had sent them away - Translate it: “after he had divorced his wives, Hushim and Baara.”
+
+## 8:8 :: trapp
+1 Chronicles 8:8 And Shaharaim begat [children] in the country of Moab, after he had sent them away; Hushim and Baara [were] his wives.
+
+Ver. 8. And begat children in the country of Moab.] Where he sojourned, haply - as did Elimelech {Ruth 1:1} - because of the famine.
+
+After he had sent them away.] Or, After he had sent away Hushim and Basra, his wives, quas repudiavit propter causas quae tacentur, saith Vatablus.
+
 ## 8:9 :: gill
 And he begat of Hodesh his wife,.... That is, he, I say, begat, namely, Shaharaim; the Targum makes this Hodesh to be the same with Baara, called so because she was newly espoused; but wrongly: the sons begotten of her were the seven following;
 
@@ -2947,6 +5547,9 @@ Beriah also, and Shema,.... These were sons of Elpaal:
 who were heads of the fathers of the inhabitants of Aijalon; which, though in the tribe of Dan, Jos 19:42 might afterwards come into the possession of Benjamin; or this may be another place of the same name in Benjamin; or, however, might be inhabited by Benjaminites, upon the return from captivity, who descended from those men:
 
 who drove away the inhabitants of Gath; dispossessed them of their city, in revenge for what they had done to the Ephraimites, Ch1 7:21.
+
+## 8:9 :: clarke
+Verse 9. He begat of Hodesh his wife] In the preceding verse it is said that Hushim and Baara were his wives; and here it is said he begat of Hodesh his wife, c. And then his children by Hushim are mentioned, but not a word of Baara! It is likely therefore that Hodesh was another name for Baara, and this is asserted by the Targum: And he begot of Baara, that is Chodesh, his wife so called because he espoused her anew. It is supposed that he had put her away before, and now remarried her.
 
 ## 8:10 :: gill
 And of Hushim he begat Abitub, and Elpaal. Before he sent her away, or divorced her, 1 Chronicles 8:8.
@@ -2970,6 +5573,12 @@ And Zebadiah, and Meshullam,.... These, with those that follow:
 
 Hezeki, Heber, Ishmerai, Jezliah, and Jobab, were the sons of Elpaal
 
+## 8:12 :: poole
+Of which see Ezr 2:33; Neh 7:37; 11:35.
+
+## 8:12 :: clarke
+Verse 12. Who built Ono, and Lod] The Targum adds, "Which the children of Israel ravaged and burnt with fire, when they made war on the tribe of Benjamin in Gibeah."
+
 ## 8:13 :: gill
 Beriah also, and Shema,.... These were sons of Elpaal:
 
@@ -2982,6 +5591,22 @@ And Jakim,.... With all the rest in these verses, namely:
 
 Zichri, Zabdi, Elienai, Zilthai, Eliel, Adaiah, Beraiah, and Shimrath, were the sons of Shimhi, the same with Shema brother of Beriah, and son of Elpaal, Ch1 8:13.
 
+## 8:13 :: poole
+Aijalon; a place formerly belonging to the tribe of Dan, Jos 19:42; but after the return from Babylon possessed by the Benjamites, because both Dan and the rest of the ten tribes were yet for the generality of them in captivity, and but few of them returned.
+
+Who drove away the inhabitants of Gath; either,
+
+1. At that time when they made such a slaughter among Ephraim’s children, 1Ch 7:21, and were possibly pursuing their victory till they were driven back by these Benjamites, who came to the succour of their brethren. Or,
+
+2. Now when they were returned from the captivity, and found the men of Gath possessed of Aijalon. Or,
+
+3. At some other time not mentioned in Scripture.
+
+## 8:13 :: trapp
+1 Chronicles 8:13 Beriah also, and Shema, who [were] heads of the fathers of the inhabitants of Aijalon, who drove away the inhabitants of Gath:
+
+Ver. 13. Who drove away the inhabitants of Gath.] See 1 Chronicles 7:21.
+
 ## 8:14 :: gill
 And Ahio, Shashak, and Jerimoth. These were also sons of Elpaal.
 
@@ -2989,6 +5614,11 @@ And Ahio, Shashak, and Jerimoth. These were also sons of Elpaal.
 And Ishpan, and Heber,.... And all that follow to the end of these verses:
 
 Eliel, Abdon, Zichri, Hanan, Hananiah, Elam, Antothijah, Iphedeiah, and Penuel, were the sons of Shashak, another son of Elpaal, Ch1 8:14.
+
+## 8:14 :: trapp
+1 Chronicles 8:14 And Ahio, Shashak, and Jeremoth,
+
+Ver. 14. Here we have a list of the chieftains of the Benjamites who dwelt at Jerusalem after the captivity.
 
 ## 8:15 :: gill
 And Zebadiah,.... And all that follow in this and the next verse were the sons of Beriah the son of Elpaal; namely:
@@ -3064,6 +5694,18 @@ and Saul begat Jonathan, and Malchishua, and Abinadab, and Eshbaal, see Sa1 31:2
 
 (r) Vajikra Rabba, sect. 9. fol. 152. 4.
 
+## 8:28 :: poole
+All these named from 1Ch 8:14, to this place.
+
+## 8:28 :: barnes
+These dwelt in Jerusalem - Jerusalem was partly within the limits of the tribe of Benjamin Jos 18:28; but we do not hear of Benjamites inhabiting it until after the return from the captivity 1Ch 9:3; Neh 11:4.
+
+## 8:28 :: clarke
+Verse 28. These were heads of the fathers] On the following verses Dr. Kennicott has laboured hard to restore the true reading. See his detailed comparison of these and their parallel passages in his Hebrew Bible, vol. ii., p. 667.
+
+## 8:28 :: wesley
+Heads of the fathers, &c. - Particular notice is taken of these, that others, at their return from captivity, might be induced to settle there too, which it seems few were willing to do, because it was the post of danger. Many great and mighty nations were then upon earth, and many illustrious men in them, whose names are buried in perpetual oblivion, while the names of multitudes of the Israel of God, are here carefully preserved in everlasting remembrance: a figure of God's writing the names of his spiritual Israel, in the Lamb's book of life.
+
 ## 8:29 :: gill
 And at Gibeon dwelt the father of Gibeon,.... The builder of the city, and prince of the inhabitants of it, which was in the tribe of Benjamin, Joshua 18:25 whose name was Jehiel, 1 Chronicles 9:35,
 
@@ -3073,6 +5715,23 @@ And at Gibeon dwelt the father of Gibeon,.... The builder of the city, and princ
 And the son of Jonathan was Meribbaal,.... The same with Mephibosheth, Sa2 4:4 so Jerubbaal is called Jerubbesheth, Jdg 6:32.
 
 and Meribbaal begat Micah; called his young son in David's time, Sa2 9:12.
+
+## 8:29 :: poole
+The father of Gibeon, i.e. the chief or ruler of the Benjamites dwelling there.
+
+## 8:29 :: clarke
+Verse 29. And at Gibeon] This passage to the end of the 38th verse is found with a little variety in the names, 1Ch 9:35-44.
+
+The rabbins say that Ezra, having found two books that had these passages with a variety in the names, as they agreed in general, he thought best to insert them both, not being able to discern which was the best.
+
+His general plan was to collate all the copies he had, and to follow the greater number when he found them to agree; those which disagreed from the majority were thrown aside as spurious; and yet, in many cases, probably the rejected copies contained the true text.
+
+If Ezra proceeded as R. Sol. Jarchi says, he had a very imperfect notion of the rules of true criticism; and it is no wonder that he has left so many faults in his text.
+
+## 8:29 :: trapp
+1 Chronicles 8:29 And at Gibeon dwelt the father of Gibeon; whose wife’s name [was] Maachah:
+
+Ver. 29. Whose wife’s name was Maachah.] Who was surely an honour to her husband, with whom she is therefore once and again memorised. See 1 Chronicles 7:15-16.
 
 ## 8:30 :: gill
 And his firstborn son Abdon,.... That is, Jehiel's, the father or prince of Gibeon; other sons follow:
@@ -3097,6 +5756,11 @@ And Moza begat Binea; Rapha was his son,.... Called Rephaiah, Ch1 9:43.
 Elasah his son; whose name is Eleasah, Ch1 9:43.
 
 Azel his son.
+
+## 8:32 :: poole
+With their brethren, i.e. with those other Benjamites spoken of 1Ch 8:28.
+
+Over against them; in some street or part of Jerusalem, which was over against that where their brethren dwelt.
 
 ## 8:33 :: geneva
 (f) Who in 1Sa 9:2 is called Abiel. (g) He is likewise called Mephibosheth, 2Sa 9:6.
@@ -3127,6 +5791,42 @@ And Azel had six sons, whose names are these, Azrikam, Bochim, Ishmael, Sheariah
 
 all these were the sons of Azel; his family was large.
 
+## 8:33 :: barnes
+This verse combined with 1Ch 9:35-39, seems to show that the genealogy of Saul was:
+
+Abiel (= Jehiel?)
+
+Ner
+
+Kish
+
+Abner
+
+Saul
+
+Rather than that to be inferred from 1Sa 9:1; 1Sa 14:50-51.
+
+In 1Sa 14:49 note, it is concluded that Saul’s second son bore the two names of “Ishui” and “Abinadab.” But the order of the names here:
+
+(1) Jonathan;
+
+(2) Malchi-shua; and
+
+(3) Abinadab - suggests another explanation, namely, that Ishui, the second son, died young, and that Abinadab was really the fourth son.
+
+Esh-baal - Previous to the introduction of the Phoenician Baal-worship into Israel by Ahab, the word “Baal” בעל ba‛al had no bad sense in Hebrew, but was simply an equivalent of the more ordinary אל 'êl, “God” (1Ch 3:1 note). Hence, there is nothing strange in the use at this time of the names, “Esh-baal” (“man of God”), “Baal,” “Beel-iada,” “Merib-baal,” etc. Later on such names became offensive to pious ears, and were changed for the better, or for the worse, “Beel-iada” becoming “El-iada” (“let God aid”) - “Esh-baal,” “Ish-bo-sheth” (“man of shame”) - “Merib-baal,” “Mephi-bosheth;” and the like.
+
+## 8:33 :: trapp
+1 Chronicles 8:33 And Ner begat Kish, and Kish begat Saul, and Saul begat Jonathan, and Malchishua, and Abinadab, and Eshbaal.
+
+Ver. 33. And Ner begat Kish.] This Ner is also called Abiel. {1 Samuel 9:1} The Hebrews tell us that his proper name was Abiel; and that he was called Ner - that is, a lamp or torch - because he outshone others in holiness. He had another son besides Kish, the father of Saul, viz., Ner, the father of Abner. {1 Samuel 14:50-51}
+
+And Saul begat Jonathan.] Who was - as the Romans once said of Pompey - a most amiable son of an odious father. {a}
+
+And Eshbaal.] Alias Ishbosheth; so 1 Chronicles 8:34. Meribbaal, alias Mephibosheth. Baal is by Hosea called "That shame."
+
+{a} εχθρου πατρος φιλτατον τεκνον.
+
 ## 8:34 :: geneva
 (h) He is also called Mephibosheth, 2Sa 9:6.
 
@@ -3142,6 +5842,16 @@ Merib-baal--that is, Mephibosheth.
 And the sons of Eshek his brother,.... The brother of Azel; who he was is not known, unless he is the same with Elasah, as is conjectured:
 
 were Ulam his firstborn, Jehush the second, and Eliphelet the third.
+
+## 8:34 :: clarke
+Verse 34. Merib-baal] The same as Mephibosheth, for, as the Israelites detested Baal, which signifies lord, they changed it into bosheth, which signifies shame or reproach.
+
+## 8:34 :: trapp
+1 Chronicles 8:34 And the son of Jonathan [was] Meribbaal; and Meribbaal begat Micah.
+
+Ver. 34. And Meribbaal begat Micah.] From hence to the end of this chapter is a catalogue of Jonathan’s progeny. Of the rest of Saul’s children we read not that they had any posterity. That old verse is well known and daily verified,
+
+“Eυσεβεων παιδεαυι τα λωια, δυαυεβεων δ ου.”
 
 ## 8:35 :: gill
 And the sons of Micah were, Pithon, and Melech, and Tarea, and Ahaz. The last but one is called Tahrea, 1 Chronicles 9:41, where Ahaz is left out, though supplied in our version.
@@ -3200,6 +5910,20 @@ mighty men of valour, archers--(see on Jdg 20:16). Great strength as well as ski
 
 Next: 1 Chronicles Chapter 9
 
+## 8:40 :: poole
+Archers, Heb. that tread the bow; for the bows of steel, which these used, required great strength to bend them; which therefore they did by treading the bow with their feet, and pulling the string with both their hands.
+
+## 8:40 :: barnes
+Sons, and sons’ sons - This genealogy of the house of Saul appears by the number of the generations to belong probably to the time of Hezekiah (compare 1Ch 4:41). Ulam’s “sons’ sons” are in the 13th generation from Jonathan, as Hezekiah is in the 13th generation from David.
+
+## 8:40 :: clarke
+Verse 40. The sons of Ulam were mighty men of valour] The Targum speaks honourably of them: "The sons of Ulam were mighty and strong men, subduing by wisdom their evil concupiscence, as men bend a bow; therefore they had many sons and grandsons."
+
+Of the six sons of Azel, mentioned 1Ch 8:38, R. S. Jarchi says that their allegorical expositions were sufficient to load thirteen thousand camels! No doubt these were reputed to be deeply learned men. There was a time when the allegorizers and metaphor-men ranked very high among theologians, even in our own enlightened and critical country. At present they are almost totally out of fashion. May they never recover their footing! But what a shameful hyperbole is that of Jarchi! The writings of six men a load for thirteen thousand camels!
+
+## 8:40 :: wesley
+Archers - Heb. that tread the bow; for the bows of steel, which these used, required great strength to bend them; which therefore they did by treading the bow with their feet, and pulling the string with both their hands.
+
 ## 9:1 :: geneva
 (a) Until now he has described their genealogies before they went into captivity, and now he describes their history after their return.
 
@@ -3224,6 +5948,45 @@ but Judah; for so the word should be stopped, and read according to the Hebrew a
 
 who were carried away to Babylon for their transgression; their idolatry, and were now returned again; of them the writer proposes to give a further account.
 
+## 9:1 :: poole
+In the book of the kings of Israel and Judah; not in that sacred and canonical book so called, but (as hath been oft observed before) in the public records, wherein there was an account of that kingdom, and of the several families in it, according to their genealogies. Who were carried away, i.e. which tribe or people of Judah last mentioned.
+
+## 9:1 :: barnes
+Rather, “So all Israel were reckoned ... the kings of Israel. And Judah was carried away captive to Babylon for their transgressions.”
+
+## 9:1 :: clarke
+CHAPTER IX
+
+All Israel reckoned by genealogies, 1.
+
+The first inhabitants of Jerusalem, after their return from
+
+their captivity, who were chiefs of the fathers, 2-9.
+
+Of the priests, 10-13;
+
+Levites, 14-16;
+
+porters, their work, lodgings, c., 17-29
+
+other officers, 30-32;
+
+the singers, 33, 34.
+
+A repetition of the genealogy of Saul and his sons, 35-44.
+
+NOTES ON CHAP. IX
+
+Verse 1. Were reckoned by genealogies] Jarchi considers these as the words of Ezra, the compiler of the book; as if he had said: I have given the genealogies of the Israelites as I have found them in a book which was carried into Babylon, when the people were carried thither for their transgressions; and this book which I found is that which I have transcribed in the preceding chapters.
+
+## 9:1 :: trapp
+1 Chronicles 9:1 So all Israel were reckoned by genealogies; and, behold, they [were] written in the book of the kings of Israel and Judah, [who] were carried away to Babylon for their transgression.
+
+Ver. 1. In the book of the kings.] Not now extant. This chapter, and 1 Chronicles 3:19; 1 Chronicles 3:24, are noted for some parcels of the last passages, for history, of the Old Testament.
+
+## 9:1 :: wesley
+The book - In the publick records, wherein there was an account of that kingdom, and of the several families in it.
+
 ## 9:2 :: geneva
 (b) Meaning, the Gibeonites, who served in the temple, read Jos 9:23.
 
@@ -3240,6 +6003,55 @@ Now the first inhabitants that dwelt in their possessions in their cities,.... W
 
 were, the Israelites, the priests, Levites, and the Nethinims; the whole body that returned were divided into four classes, as they had been before the captivity; the Israelites were the common people in general, the body politic; the priests, the ecclesiastics, who officiated in sacred things; the Levites, who ministered to them; and the Nethinims were such persons as were "given", as the word signifies, to do servile work for the sanctuary, as, to be hewers of wood and drawers of water; such were the Gibeonites, Jos 9:27, and such as were appointed by David for such work, see Ezr 8:20.
 
+## 9:2 :: poole
+The first inhabitants; the first after the return from Babylon.
+
+That dwelt in their possessions in their cities, i.e. that took possession of their own lands and cities, which had been formerly allotted to them; but of late years had been taken from them for their sins, and possessed by other people.
+
+The Israelites, i.e. the common people of Judah and Israel, called here by the general name of Israelites, which was given to them before that unhappy division of the two kingdoms, and now is restored to them when the Israelites are united with the Jews in one and the same commonwealth, that so all the names and signs of their former division might be blotted out. And although the generality of the ten tribes were yet in captivity, yet divers of them were now returned; either such as had long before the captivity fled to Jerusalem to worship God, and joined themselves with Judah, as those 2Ch 11:16, and others; or such as, upon Cyrus’s general proclamation, associated themselves, and returned with those of Judah and Benjamin.
+
+The priests, Levites; these took possession of the cities or places belonging to them, as they had need and opportunity. The
+
+Nethinims; a certain order of men, either Gibeonites, or others joined with them, devoted to the service of God, and of his house, and of the priests and Levites; who, that they might attend upon their work without distraction, had certain places and possessions given to them; which they are now said to repossess.
+
+## 9:2 :: barnes
+The first inhabitants - i. e. the first inhabitants of the holy land after the return from the captivity. They are enumerated under four heads:
+
+(1) Israelites, i. e. the mass of the laity, whether belonging to the ten tribes or the two;
+
+(2) priests;
+
+(3) Levites; and
+
+(4) the lowest order of the ministry, the Nethinims.
+
+These last, whose name is derived from a root “to give,” were a sort of sacred slaves - persons “given” to the Levites to perform the more laborious duties of the sanctuary. Some had been “given” as early as the time of Moses Num 31:47; and the number afterward increased Jos 9:23; Ezr 8:20. At the time of the return from the captivity, owing to the small number of Levites who came back Ezr 2:40-42, the services of the Nethinims became very important. They are mentioned under the name of Nethinims only in Chronicles, Ezra, and Nehemiah.
+
+## 9:2 :: clarke
+Verse 2. Now the first inhabitants] This is spoken of those who returned from the Babylonish captivity, and of the time in which they returned; for it is insinuated here that other persons afterwards settled at Jerusalem, though these mentioned here were the first on the return from the captivity. Properly speaking, the divisions mentioned in this verse constituted the whole of the Israelitish people, who were, ever since the days of Joshua, divided into the four following classes:
+
+1. The priests.
+
+2. The Levites.
+
+3. The common people, or simple Israelites.
+
+4. The Nethinim, or slaves of the temple, the remains of the Gibeonites, who, having deceived Joshua, were condemned to this service Jos 9:21, &c. In David's time it is probable that other conquered people were added, as the successors of the Gibeonites were not sufficient to perform all the drudgery of the temple service.
+
+## 9:2 :: trapp
+1 Chronicles 9:2 Now the first inhabitants that [dwelt] in their possessions in their cities [were], the Israelites, the priests, Levites, and the Nethinims.
+
+Ver. 2. Now the first inhabitants,] sc., After the return from captivity. {Ezra 1:1-11; Ezra 2:1-60}
+
+That dwelt in their possessions.] The same they had before the captivity. A wonderful providence of God it was, that as the land kept her Sabbaths for those seventy years, so the country should be all that while kept empty, till the return of the natives: for we read not that any colonies were sent thither, nor any displaced to make room for these at their return.
+
+And the Nethinims.] Dedititii; these were the posterity of those old Gibeonites. {Joshua 9:3-17} {See Trapp on "Ezra 2:58"} Vocati ad vilia officia Deum respiciant, &c. {a}
+
+{a} Lavat.
+
+## 9:2 :: wesley
+The first - After the return from Babylon. Dwelt - That took possession of their own lands and cities, which had been formerly allotted them; but of late years had been taken from them for their sins, and possessed by other people. Israelites - The common people of Judah and Israel, called here by the general name of Israelites, which was given them before that unhappy division of the kingdoms, and now is restored to them when the Israelites are united with the Jews in one and the same commonwealth, that so all the names and signs of their former division might be blotted out. And though the generality of the ten tribes were yet in captivity, yet divers of them upon Cyrus's general proclamation, associated themselves, and returned with those of Judah and Benjamin. Levites - These took possession of the cities belonging to them, as they had need and opportunity. Nethinims - A certain order of men, either Gibeonites or others joined with them, devoted to the service of God, and of his house, and of the priests and Levites; who, that they might attend upon their work without distraction, had certain places and possessions given to them; which they are now said to repossess.
+
 ## 9:3 :: gill
 And in Jerusalem dwelt of the children of Judah, and of the children of Benjamin,.... Of which tribes were the largest number that went into, and returned out of, captivity:
 
@@ -3249,6 +6061,20 @@ and of the children of Ephraim and Manasseh; such of those tribes who had joined
 And in Jerusalem dwelt of the children of Judah, and of the children of Benjamin,.... Of which tribes were the largest number that went into, and returned out of, captivity:
 
 and of the children of Ephraim and Manasseh; such of those tribes who had joined the others when Jeroboam introduced his idolatry, or had fled to them when Samaria was besieged and taken by Shalmaneser, and so went into captivity with Judah, and now returned; and as many of them as took the advantage of the proclamation of Cyrus, who were carried captive with the ten tribes.
+
+## 9:3 :: poole
+i.e. Some of each of these tribes; either such as offered themselves, or such as were chosen by lot: See Neh 11:1,2
+
+## 9:3 :: barnes
+The correspondence and the diversity between the account here and in Nehemiah Neh. 11:4-19 are explained by the probability that both writers drew from a common and fuller document. They selected, in some instances, different names, or names which are now different through corruption; and they frequently expressed the genealogies of the same persons differently, both going on the principle of compression by means of omissions, but omitting from their lists different links of the chain.
+
+## 9:3 :: clarke
+Verse 3. And in Jerusalem dwelt] Several of the tribes of Judah, Benjamin, Ephraim, and Manasseh, took advantage of the proclamation of Cyrus to return to Jerusalem, and so mingled with the Israelites, and those to whom Jerusalem had previously appertained; and this was necessary in order to provide a sufficient population for so large a city.
+
+## 9:3 :: trapp
+1 Chronicles 9:3 And in Jerusalem dwelt of the children of Judah, and of the children of Benjamin, and of the children of Ephraim, and Manasseh;
+
+Ver. 3. And in Jerusalem dwelt.] See Nehemiah 11:1-2.
 
 ## 9:4 :: gill
 Uthai, the son of Ammihud,.... Called Athaiah, Nehemiah 11:4 though his ancestors there are differently reckoned here; his genealogy here is traced from his father Ammihud, through Omri, Imri, Bani, Pharez, to Judah.
@@ -3260,6 +6086,24 @@ ch1 9:5 ch1 9:5 ch1 9:5And of the Shilonites,.... Not called so from the city of
 
 Asaiah the firstborn, and his sons; the same with Maaseiah, Neh 11:5.
 
+## 9:4 :: poole
+That there is so great a diversity of names between this catalogue and that Ne 11, may be ascribed to two causes:
+
+1. To the custom of the Hebrews, who used very frequently to give two or three several names to one person; and,
+
+2. To the change of times; for here they are named who came up at the first return; but many of those in Nehemiah might be such as returned afterward, and came and dwelt either instead of the persons here named, who might be then dead, or gone from Jerusalem, or with them.
+
+## 9:4 :: clarke
+Verse 4. Uthai the son of Ammihud] The list here is nearly the same with those found in Ezra and Nehemiah, and contains those who returned to Jerusalem with Zerubbabel; but the list in Nehemiah is more ample, probably because it contains those who came afterwards. The object of the sacred writer here was to give the list of those who came first. Now the first inhabitants, &c.
+
+## 9:4 :: trapp
+1 Chronicles 9:4 Uthai the son of Ammihud, the son of Omri, the son of Imri, the son of Bani, of the children of Pharez the son of Judah.
+
+Ver. 4. Uthai, &c.] See the same catalogue in Nehemiah 11:4-36, though with some alteration of names, as before often.
+
+## 9:4 :: wesley
+Ammihud - That there is so great a diversity of names between this catalogue and that of Nehem 11:4 - 36, may be ascribed to two causes: to the custom of the Hebrews, who used frequently to give several names to one person: and, to the change of times; for here they are named who came up at the first return but many of those in Nehemiah might be such as returned afterward, and came and dwelt either instead of the persons here named, or with them.
+
 ## 9:5 :: gill
 And of the Shilonites,.... Not called so from the city of Shiloh, which was in Ephraim; whereas these here intended were of the tribe of Judah, and were either the descendants of a man whose name was Shiloni, Nehemiah 11:5 or rather these are the same with the Shelanites, Numbers 26:20 so called from Shelah the son of Judah; and so the Targum here is,"and of the tribe of Shelah:"
 
@@ -3269,6 +6113,18 @@ Asaiah the firstborn, and his sons; the same with Maaseiah, Nehemiah 11:5.
 And of the sons of Zerah,.... Another son of Judah:
 
 Jeuel, and their brethren; six hundred and ninety; or their kinsmen; for this number includes all of the posterity of Pharez, Shelah and Zerah mentioned.
+
+## 9:5 :: poole
+Or, Shelanites, as they are called from Shelah, Num 26:20.
+
+Asaiah, called also Masseiah, Neh 11:5.
+
+## 9:5 :: trapp
+1 Chronicles 9:5 And of the Shilonites; Asaiah the firstborn, and his sons.
+
+Ver. 5. And the Shilonites.] The posterity of Shelah, son of Judah. {a} {Genesis 38:5}
+
+{a} A Lapide.
 
 ## 9:6 :: gill
 And of the sons of Zerah,.... Another son of Judah:
@@ -3296,6 +6152,14 @@ ch1 9:9 ch1 9:9 ch1 9:9And their brethren, according to their generations, nine 
 
 all these men were chief of the fathers, in the house of their fathers; principal men in the families of the tribes of Judah and Benjamin, even all the seven before mentioned.
 
+## 9:7 :: poole
+Salu the son of Meshullam, who is mentioned, but described by other parents, Neh 11:7, or at least by persons under other names. Possibly these were his more immediate, and those his more remote parents; or he might be born of one, and adopted by another. For this is certain, men are sometimes in Scripture called the sons of those who adopted them, or whose right of inheritance fell to them.
+
+## 9:7 :: trapp
+1 Chronicles 9:7 And of the sons of Benjamin; Sallu the son of Meshullam, the son of Hodaviah, the son of Hasenuah,
+
+Ver. 7. Hodaviah.] Alias Joed. {Nehemiah 11:7} Names are oft abbreviated.
+
 ## 9:8 :: gill
 And Ibneiah the son of Jeroham,.... Who with two more, Elah and Meshullam, whose ancestors are given, of whom we have no mention elsewhere, were all of the tribe of Benjamin, said to settle at Jerusalem.
 
@@ -3314,6 +6178,15 @@ And Azariah the son of Hilkiah,.... That is, the son of Azariah, whose name was 
 
 the ruler of the house of God; high priest in it; which is to be understood of Ahitub, and not of Azariah or Seraiah in the time of Ezra; for Joshua was then high priest.
 
+## 9:9 :: poole
+Nine hundred and fifty and six: they are reckoned but nine hundred and twenty-eight in Neh 11:8, either because there he mentions only those that were by lot determined to dwell at Jerusalem, to whom he here adds those who freely offered themselves to it; see Neh 11:1,2; or because some of the persons and families first placed there were dead or extinguished, or else removed from Jerusalem upon some emergent occasion.
+
+## 9:9 :: barnes
+The discrepancy between the numbers here and in Nehemiah Neh 11:8 may arise from corruption. So in 1Ch 9:13, 1Ch 9:22.
+
+## 9:9 :: wesley
+And fifty - six - They are reckoned but nine hundred and twenty - eight in Neh 11:8, either because there he mentions only those that were by lot determined to dwell at Jerusalem, to whom he here adds those who freely offered themselves to it; or because some of the persons first placed there were dead, or removed from Jerusalem upon some emergent occasion.
+
 ## 9:10 :: gill
 And of the priests,.... Who returned and dwelt at Jerusalem:
 
@@ -3323,6 +6196,14 @@ Jedaiah, and Jehoiarib, and Jachin; Jedaiah was the son of Jehoiarib, and Jachin
 And Adaiah the son of Jeroham, the son of Pashur,.... In this genealogy, between Jeroham and Pashur, were three more here omitted, Pelaliah, Amzi, Zechariah, Neh 11:12, and then Pashur the son of Malchijah, as here:
 
 and Maasiai the son of Adiel; whose pedigree is traced up from hence, through Jahzerah, Meshullam, Meshillemith, to Immer; one of the five heads of the courses settled by David, Ch1 24:14. The names of this man, and of his ancestors, are given, with some variation, in Neh 11:13.
+
+## 9:10 :: barnes
+“Jedaiah,” “Jehoiarib,” and “Jachin,” are not here names of individuals but of priestly families. From 1Ch 24:7-17, it appears that Jehoiarib was the original head of the first “course,” Jedaiah of the second shift, and Jachin of the twenty-first shift.
+
+## 9:10 :: trapp
+1 Chronicles 9:10 And of the priests; Jedaiah, and Jehoiarib, and Jachin,
+
+Ver. 10. And of the priests.] He had reckoned four distinct orders or ranks of people among the Jews, {1 Chronicles 9:2} and here he instanceth the second order or classis; viz., Sacerdotalis: Priestly.
 
 ## 9:11 :: geneva
 (c) That is, he was the high priest.
@@ -3337,6 +6218,26 @@ And their brethren, heads of the house of their fathers, one thousand and seven 
 
 very able men for the work of the service of the house of God: men that had not only strength of body, which some part of the work of the priests required; but had courage and fortitude of mind to set about the service of God with cheerfulness, and to preserve it from corruption.
 
+## 9:11 :: poole
+Azariah; the same called Seraiah, Neh 11:11.
+
+Hilkiah; either of him in Josiah’s time, 2Ki 22:8, or rather another of the same name.
+
+The ruler of the house of God; or, a ruler in the house of God; not the high priest, who was Ezra, Ezr 3:8, but a chief ruler under him; either the second priest, as such are called, Num 3:32; or the head of one of the twenty-four families or courses of the priests.
+
+## 9:11 :: clarke
+Verse 11. The ruler of the house of God.] The high priest at this time was Jeshua the son of Jozadak, (Ezr 3:8,) and Seraiah, (Ne 11:11,) called here Azariah, was the ruler of the house; the person next in authority to the high priest, and who probably had the guard of the temple and command of the priests, Levites, c. It is likely that the person here was the same as is called the second priest, 1Chr 9:2 1Chr 25:18, who was the sagan or high priest's deputy. 2Kg 25:18.
+
+## 9:11 :: trapp
+1 Chronicles 9:11 And Azariah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, the ruler of the house of God;
+
+Ver. 11. The son of Hilkiah.] Who found the book of the law, which was presented to Josiah. {2 Kings 22:8-10}
+
+The ruler of the house of God.] Next to the high priest.
+
+## 9:11 :: wesley
+The ruler - Or, a ruler in the house of God: not the high - priest, who was Ezra, Ezr 3:8, but a chief ruler under him.
+
 ## 9:12 :: gill
 And Adaiah the son of Jeroham, the son of Pashur,.... In this genealogy, between Jeroham and Pashur, were three more here omitted, Pelaliah, Amzi, Zechariah, Nehemiah 11:12, and then Pashur the son of Malchijah, as here:
 
@@ -3346,6 +6247,9 @@ and Maasiai the son of Adiel; whose pedigree is traced up from hence, through Ja
 And of the Levites,.... Having given an account of the two first classes of the people, the Israelites and priests, the author of the book now proceeds to the Levites, the third class; and the first mentioned is Shemaiah, whose ancestors, Hashub, Azrikam, and Hashabiah:
 
 were of the sons of Merari; the third son of Levi.
+
+## 9:12 :: poole
+The son of Pashur, i.e. his great-grandson, as appears from Neh 11:12,13.
 
 ## 9:13 :: geneva
 (d) To serve in the temple, every one according to his office.
@@ -3359,6 +6263,20 @@ very able men for the work of the service of the house of God: men that had not 
 And Bakbakkar, Heresh, and Galal, and Mattaniah,.... Four more of the chief of the Levites, the pedigree of the last of which is traced up by Micah and Zichri to Asaph, the singer in the times of David, a descendant of Gershon, the first son of Levi; the first of these is thought by Hillerus (t) to be the same with Bakbukiah, Neh 11:17.
 
 (t) Onamastic. Sacr. p. 401, 548.
+
+## 9:13 :: poole
+Very able men, Heb. mighty men of valour; which is here noted as an excellent qualification for their place; because the priests might meet with great opposition and difficulty in the faithful discharge of their office, in the execution of the censures upon all impure persons without exception, and in preserving sacred things from violation by the touch of forbidden hands; of which see an eminent instance in Azariah, 2Ch 26:17, &c.
+
+## 9:13 :: clarke
+Verse 13. And their brethren] What a prodigious number of ecclesiastics to perform the Divine service of one temple! no less than one thousand seven hundred and eighty able-bodied men! and this number is reckoned independently of the two hundred and twelve porters who served at the gates of the house of the Lord, 1Ch 9:22.
+
+## 9:13 :: trapp
+1 Chronicles 9:13 And their brethren, heads of the house of their fathers, a thousand and seven hundred and threescore; very able men for the work of the service of the house of God.
+
+Ver. 13. For the work of the service.] Or, Men of work for the service, &c., that is, able and apt for the work.
+
+## 9:13 :: wesley
+Able men - Heb. mighty men of valour: which is here noted as an excellent qualification for their place; because the priests might meet with great opposition in the discharge of their office, in the execution of the censures upon all impure persons without exception, and in preserving sacred things from violation by the touch of forbidden hands.
 
 ## 9:14 :: henry
 We have here a further account of the good posture which the affairs of religion were put into immediately upon the return of the people out of Babylon. They had smarted for their former neglect of ordinances and under the late want of ordinances. Both these considerations made them very zealous and forward in setting up the worship of God among them; so they began their worship of God at the right end. Instances hereof we have here. I. Before the house of the Lord was built they had the house of the tabernacle, a plain and movable tent, which they made use of in the mean time. Those that cannot yet reach to have a temple must not be without a tabernacle, but be thankful for that and make the best of it. Never let God's work be left undone for want of a place to do it in. II. In allotting to the priests and Levites their respective employments, they had an eye to the model that was drawn up by David, and Samuel the seer, Ch1 9:22. Samuel, in his time, had drawn the scheme of it, and laid the foundation, though the ark was then in obscurity, and David afterwards finished it, and both acted by immediate direction from God. Or David, as soon as he was anointed had this matter in his mind and consulted Samuel about it, though he was then in his troubles, and the plan was formed in concert between them. This perhaps had been little regarded for many ages; but now, after a long interruption, it was revived. In dividing the work, they observed these ancient land-marks. III. The most of them dwelt at Jerusalem (Ch1 9:34), yet there were some that dwelt in the villages (Ch1 9:16, Ch1 9:22), because, it may be, there was not yet room for them in Jerusalem. However they were employed in the service of the tabernacle (Ch1 9:25): They were to come after seven days from time to time. They had their week's attendance in their turns. IV. Many of the Levites were employed as porters at the gates of the house of God, four chief porters (Ch1 9:26), and, under them, others, to the number of 212, Ch1 9:22. They had the oversight of the gates (Ch1 9:23), were keepers of the thresholds, as in the margin (Ch1 9:19), and keepers of the entry. This seemed a mean office; and yet David would rather have it than dwell in the tents of wickedness, Psa 84:10. Their office was, 1. To open the doors of God's house every morning (Ch1 9:27) and shut them at night. 2. To keep off the unclean, and hinder those from thrusting in that were forbidden by the law. 3. To direct and introduce into the courts of the Lord those that came thither to worship, and to show them where to go and what to do, that they might not incur punishment. This required care, and diligence, and constant attendance. Ministers have work to do of this kind. V. Here is one Phinehas, a son of Eleazar, that is said to be a ruler over them in time past (Ch1 9:20), not the famous high priest of that name, but (as is supposed) an eminent Levite, of whom it is here said that the Lord was with him, or (as the Chaldee reads it) the Word of the Lord was his helper - the eternal Word, who is Jehovah, the mighty one on whom help is laid. VI. It is said of some of them that, because the charge was upon them, they lodged round about the house of God, Ch1 9:27. It is good for ministers to be near their work, that they may give themselves wholly to it. The Levites pitched about the tabernacle when they marched through the wilderness. Then they were porters in one sense, bearing the burdens of the sanctuary, now porters in another sense, attending the gates and the doors - in both instances keeping the charge of the sanctuary. VII. Every one knew his charge. Some were entrusted with the plate, the ministering vessels, to bring them in and out by tale, Ch1 9:28. Others were appointed to prepare the fine flour, wine, oil, etc., Ch1 9:29. Others, that were priests, made up the holy anointing oil, Ch1 9:30. Others took care of the meat-offerings, Ch1 9:31. Others of the show-bread, Ch1 9:32. As in other great houses, so in God's house, the work is likely to be done well when every one knows the duty of his place and makes a business of it. God is the God of order: but that which is every body's work will be nobody's work. VIII. The singers were employed in that work day and night, Ch1 9:33. They were the chief fathers of the Levites that made a business of it, not mean singing-men, that made a trade of it. They remained in the chambers of the temple, that they might closely and constantly attend it, and were therefore excused from all other services. It should seem, some companies were continually singing, at least at stated hours, both day and night. Thus was God continually praised, as it is fit he should be who is continually doing good. Thus devout people might, at any hour, have assistance in their devotion. Thus was the temple a figure of the heavenly one, where they rest not day nor night from praising God, Rev 4:8. Blessed are those that dwell in thy house; they will be still praising thee.
@@ -3377,6 +6295,11 @@ and Berechiah the son of Asa, the son of Elkanah, that dwelt in the villages of 
 
 who had dwelt there; for now he dwelt at Jerusalem.
 
+## 9:14 :: trapp
+1 Chronicles 9:14 And of the Levites; Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, of the sons of Merari;
+
+Ver. 14. And of the Levites.] See 1 Chronicles 9:2; 1 Chronicles 9:10.
+
 ## 9:15 :: gill
 And Bakbakkar, Heresh, and Galal, and Mattaniah,.... Four more of the chief of the Levites, the pedigree of the last of which is traced up by Micah and Zichri to Asaph, the singer in the times of David, a descendant of Gershon, the first son of Levi; the first of these is thought by Hillerus (t) to be the same with Bakbukiah, Nehemiah 11:17.
 
@@ -3386,6 +6309,11 @@ And Bakbakkar, Heresh, and Galal, and Mattaniah,.... Four more of the chief of t
 And the porters,.... Or keepers of the gates of the tabernacle:
 
 were Shallum, and Akkub, and Talmon, and Ahiman, and their brethren; Shallum was the chief; of these four porters, and their brethren.
+
+## 9:15 :: trapp
+1 Chronicles 9:15 And Bakbakkar, Heresh, and Galal, and Mattaniah the son of Micah, the son of Zichri, the son of Asaph;
+
+Ver. 15. The son of Asaph.] Which Asaph is said to be the principal to begin the thanksgiving in prayer. {Nehemiah 11:17} {See Trapp on "Nehemiah 11:17"}
 
 ## 9:16 :: gill
 And Obadiah the son of Shemaiah,.... Called Abda the son of Shammua, Nehemiah 11:17.
@@ -3400,6 +6328,9 @@ who had dwelt there; for now he dwelt at Jerusalem.
 Who hitherto waited in the king's gate eastward,.... At the gate through which the king went into the temple, and was at the east of it; and here these porters were placed in the same order after the captivity, and their return from it, as before:
 
 they were porters in the companies of the children of Levi; or in the camp of Levi, which was placed around the tabernacle, as in the wilderness: the Septuagint version is, "these are the gates of the camp of the children of Levi"; at which these porters were placed.
+
+## 9:16 :: poole
+The Netophathites were in Judah, 1Ch 2:54. There they now dwelt, either because their proper cities were not yet built, or because they were not yet numerous enough to replenish them.
 
 ## 9:17 :: gill
 And the porters,.... Or keepers of the gates of the tabernacle:
@@ -3416,6 +6347,17 @@ were over the work of the service, keepers of the gates of the tabernacle; until
 and their fathers being over the host of the Lord; the Levites, who were the Lord's army, and whose service is represented as a warfare, Num 4:5.
 
 were keepers of the entry; into the tabernacle, that none might enter that were impure; or into the court of the priests, excepting priests; or into the holiest of all, as Kimchi suggests.
+
+## 9:17 :: poole
+Porters; whose office it was to keep all the gates of the temple, that no unclean person or thing might enter into it.
+
+## 9:17 :: trapp
+1 Chronicles 9:17 And the porters [were], Shallum, and Akkub, and Talmon, and Ahiman, and their brethren: Shallum [was] the chief;
+
+Ver. 17. Shallum was the chief.] He was overseer of the overseers of the porters.
+
+## 9:17 :: wesley
+Porters - Whose office it was to keep all the gates of the temple, that no unclean person or thing might enter into it.
 
 ## 9:18 :: geneva
 (e) So called because the king came into the temple by it, and not the common people.
@@ -3437,6 +6379,25 @@ and the Lord was with him; inspiring him with zeal for his honour and glory, ass
 
 this may be said for the encouragement of him that was in the same office now.
 
+## 9:18 :: poole
+In the king’s gate eastward; in the east gate of the temple, which was so called, either because it was the chief and most magnificent of all the gates, or because the kings of Judah used to go to the temple through that gate, 2Ki 16:18 compare Eze 44:1,2. Under this gate he comprehends all the rest, which also were guarded by these porters.
+
+In the companies, or, according to the companies, or orders, or courses, i.e. they kept the gates successively, according to that method into which themselves and the rest of their brethren the Levites were distributed, for the more convenient management of their several offices; among which this of the porters was one.
+
+## 9:18 :: barnes
+Who hitherto waited - Translate, “Who to this day waits. These were the porters in the stations of the sons of Levi.” The words of the first clause refer to Shallum, and imply that, whereas Shallum (or his house) had originally the general superintendence of the temple gates, a change had been made when the author wrote, and Shallum’s charge had become the east gate only. The second clause means; “these were the porters in those fixed stations at the outer gates of the Temple, which corresponded to the camp stations of the Levites who guarded the tabernacle in the early times.”
+
+## 9:18 :: clarke
+Verse 18. The king's gate] That by which the kings of Judah went to the temple; see on 2Kg 16:18.
+
+## 9:18 :: trapp
+1 Chronicles 9:18 Who hitherto [waited] in the king’s gate eastward: they [were] porters in the companies of the children of Levi.
+
+Ver. 18. Who hitherto.] Even till the time that this book was gathered out of the ancient chronicles. {1 Chronicles 9:1}
+
+## 9:18 :: wesley
+King's gate - In the east - gate of the temple, which was so called, because the kings of Judah used to go to the temple through that gate. Under this gate he comprehends all the rest, which also were guarded by these porters. Companies - Or, according to the courses. They kept the gates successively, according to that method into which the Levites were distributed, for the more convenient management of their several offices; among which this of the porters was one.
+
 ## 9:19 :: geneva
 (f) Their charge was that no one should enter those places, which were only appointed for the priests to minister in.
 
@@ -3456,6 +6417,25 @@ And Zechariah the son of Meshelemiah,.... Some think this refers to one that was
 
 was porter of the door of the tabernacle of the congregation: who was the chief porter, and kept the door; either that led into the outer court, and kept out all unclean persons from entering there; or that which led into the court of the priests, that none but priests might enter there.
 
+## 9:19 :: poole
+Keepers of the gates of the tabernacle; or, who were, to wit, in time past, which is expressed in a like case, 1Ch 9:20, when the tabernacle was standing, before the temple was built. Their fathers; the Kohathites, of whom see on Num 4:4. Over the host of the Lord, or, with (as this Hebrew particle is oft used) the host, &c., i.e. when the Israelites were in the wilderness, encamped in a military manner round about the tabernacle, with or among whom these were then placed.
+
+Keepers of the entry, i.e. of the veil by which they entered into the tabernacle; which he calls the entry distinctively, because then there were no gates. The meaning is, that all things were now restored to their primitive order and institution; and the several persons took those places and offices upon them, which their ancestors had before them.
+
+## 9:19 :: barnes
+Shallum the son of Kore - A different person from the Shallum of 1Ch 9:17, and with a different office, namely, the guarding the inner doors of the temple. The original Shallum, Shelemaiah, or Meshelemaiah, was a Levite of the time of David 1Ch 26:14. His descendants were still called by his name, but had now a more important charge assigned to them.
+
+## 9:19 :: clarke
+Verse 19. Keepers of the entry.] Whose business it was to suffer no person to come to the tabernacle but the priests, during the performance of the sacred service; see Jarchi.
+
+## 9:19 :: trapp
+1 Chronicles 9:19 And Shallum the son of Kore, the son of Ebiasaph, the son of Korah, and his brethren, of the house of his father, the Korahites, [were] over the work of the service, keepers of the gates of the tabernacle: and their fathers, [being] over the host of the LORD, [were] keepers of the entry.
+
+Ver. 19. Being over the host of the Lord,] viz, When they of old encamped round about the tabernacle, in the wilderness.
+
+## 9:19 :: wesley
+Tabernacle - Namely, in time past, when the tabernacle was standing, before the temple was built. Fathers - The Kohathites. Host - When the Israelites were in the wilderness, encamped in a military manner round about the tabernacle, with whom these were then placed. Entry - Of the veil by which they entered into the tabernacle; which he calls the entry because then there were no gates. The meaning is, that all things were now restored to their primitive order; and the several persons took those offices upon them, which their ancestors had before them.
+
 ## 9:20 :: gill
 And Phinehas the son of Eleazar was the ruler over them in time past,.... Over the host, over the Levites, and the chief of them; which is to be understood of Phinehas the son of Eleazar, in the time of Moses, who succeeded his father in that post, see Numbers 3:32 though some think, as Kimchi observes, that this was not Phinehas the priest, but a certain Levite of this name in this post; but since he is said to be in time past, it may very well be understood of him: and it also is observed:
 
@@ -3470,6 +6450,19 @@ these were reckoned by their genealogies in their villages; where they dwelt:
 
 whom David and Samuel the seer did ordain in their set office; the scheme was first drawn by Samuel the prophet, and communicated to David, who put it into execution, to be constantly and perpetually observed.
 
+## 9:20 :: poole
+Over them, i.e. over all the porters, and other Levites and priests before mentioned.
+
+The Lord was with him, to direct, and assist, and bless him in the discharge of his place; which seems here related to encourage his successor, and consequently all the priests and Levites of this time, to go on courageously and resolutely in their work, not doubting but God will stand by them as he had done by their fathers.
+
+## 9:20 :: clarke
+Verse 20. And Phinehas] The Targum says, "And Phinehas, the son of Eleazar, was ruler over them from ancient times, from the day in which the tabernacle was set up in the wilderness; and the WORD of the Lord was his assistant."
+
+## 9:20 :: trapp
+1 Chronicles 9:20 And Phinehas the son of Eleazar was the ruler over them in time past, [and] the LORD [was] with him.
+
+Ver. 20. And the Lord was with him.] To assist and accept him in his generous actions.
+
 ## 9:21 :: gill
 And Zechariah the son of Meshelemiah,.... Some think this refers to one that was in the times of David; but it seems rather to respect one that was after the Babylonish captivity, see 1 Chronicles 26:1 though he and his brethren were in an office established in the times of David, and the order of which was now, as then, observed:
 
@@ -3479,6 +6472,16 @@ was porter of the door of the tabernacle of the congregation: who was the chief 
 So they and their children had the oversight of the gates of the house of the Lord,.... They that were appointed in David's time to watch the gates of the temple, their posterity succeeded them in that office; for it was hereditary:
 
 namely, the house of the tabernacle, by wards; that which was at Gibeon in David's time, and now one was erected until the temple was built.
+
+## 9:21 :: poole
+To wit, in the, time of David, as the following verse showeth. See 1Ch 26:1,2; 27:2.
+
+Porter, i.e. chief porter.
+
+Of the door of the tabernacle, i.e. of the door which led out of the priests’ court into the tabernacle, in which the ark was placed, 2Sa 6:17.
+
+## 9:21 :: wesley
+Was - In the time of David, as the following verse sheweth. Porter - Chief porter. The door - Of the door which led out of the priests court into the tabernacle, in which the ark was placed. Before the temple was built, they had a mean and moveable tent, which they made use of in the mean time. They that cannot yet have a temple, let them be thankful for a tabernacle, and make the best use of it. Never let God's work be left undone, for want of a place to do it in.
 
 ## 9:22 :: gill
 All those that were chosen to be porters in the gates were two hundred and twelve,.... As fixed in the days of David, and might not be fewer:
@@ -3492,6 +6495,28 @@ In four quarters were the porters,.... For, according to the Targum on Ch1 9:22 
 
 towards the east, west, north, and south; and, as the same paraphrase has it, six wards to the east, six to the west, six to the north, and six to the south.
 
+## 9:22 :: poole
+In their villages; where their usual residence was, and whence they came to Jerusalem in their courses.
+
+Did ordain: in the times of the judges there was much disorder and confusion, both in the Jewish state and church, and the Levites came to the tabernacle promiscuously, and as their inclinations or occasions brought them. But Samuel, the best of judges, having some prospect and good hopes of deliverance from their enemies, and of a happy settlement of the Israelitish church and nation, and observing that the Levites were greatly increased he began to think of establishing some order among the Levites in their ministration about the tabernacle. And these intentions of his probably were communicated by him to David, who after Samuel’s death, and his own peaceable settlement in his throne, revived and perfected Samuel’s design, and took care to put it in execution.
+
+In their set office, Heb. in their faith, or faithfulness, i.e. either,
+
+1. In their office, which is called faithfulness, because this is required in that office. Or,
+
+2. In the faithful discharge of their duty, and in obedience to the will of God, signified to them by revelation, or by the Spirit, as it is said of David, 1Ch 28:12, which they received by faith, and accordingly designed, and David executed it. And so this is added to show that this was no human invention, as some might conceive, but a Divine appointment, to which all ought to submit.
+
+## 9:22 :: barnes
+The porters, like the singers Neh 12:29, dwelt for the most part in the villages round Jerusalem. They were the descendants of those originally selected for the work by David. David’s arrangements are here regarded as having had the sanction of Samuel - which would imply that he planned them in the lifetime of Saul, while he was still a fugitive and an outlaw.
+
+## 9:22 :: trapp
+1 Chronicles 9:22 All these [which were] chosen to be porters in the gates [were] two hundred and twelve. These were reckoned by their genealogy in their villages, whom David and Samuel the seer did ordain in their set office.
+
+Ver. 22. In their set office.] Or, For their fidelity. Or, In their trust, committed unto them by God and the commonwealth.
+
+## 9:22 :: wesley
+Villages - Where their usual residence was, and whence they came to Jerusalem in their courses. Ordain - In the times of the judges there was much disorder both in the Jewish state and church, and the Levites came to the tabernacle promiscuously, and as their inclinations or occasions brought them. But Samuel observing they were greatly increased, began to think of establishing order in their ministration. And these intentions of his probably were communicated to David, who after his own peaceable settlement in his throne, revived and perfected Samuel's design, and took care to put it in execution.
+
 ## 9:23 :: gill
 So they and their children had the oversight of the gates of the house of the Lord,.... They that were appointed in David's time to watch the gates of the temple, their posterity succeeded them in that office; for it was hereditary:
 
@@ -3502,6 +6527,21 @@ And their brethren, which were in their villages,.... Assigned them to dwell in:
 
 were to come after seven days from time to time with them; there was a new course of them every week; the old ones went off of duty, and another course succeeded, which came out of the villages where they dwelt, and the old course retired to theirs.
 
+## 9:23 :: poole
+To wit, in David’s time.
+
+The house of the tabernacle: this is added to explain what he means by the house of the Lord; not that tabernacle which David had set up for the ark, but that more solemn tabernacle, which Moses had made by God’s express command and most particular direction; which in David’s time was at Gibeon; in which God was and would be worshipped until the temple was built. See 1Ki 3:2; 2Ch 1:3,5, &c.
+
+By wards, i.e. by turns or courses, each of them at his gate, and in his appointed time.
+
+## 9:23 :: trapp
+1 Chronicles 9:23 So they and their children [had] the oversight of the gates of the house of the LORD, [namely], the house of the tabernacle, by wards.
+
+Ver. 23. By wards,] i.e., By three distinct courses. {1 Chronicles 9:25}
+
+## 9:23 :: wesley
+The oversight - Namely, in David's time. Tabernacle - This is added to explain what he means by the house of the Lord, not that tabernacle which David had set up for the ark; but that more solemn tabernacle, which Moses had made by God's express command; which in David's time was at Gibeon; in which God was worshipped until the temple was built. Wards - By turns or courses.
+
 ## 9:24 :: gill
 In four quarters were the porters,.... For, according to the Targum on 1 Chronicles 9:22 there were twenty four wards:
 
@@ -3511,6 +6551,14 @@ towards the east, west, north, and south; and, as the same paraphrase has it, si
 For these Levites, the four chief porters, were in their set office,.... The four chief porters who were over all the two hundred and twelve, and had one over them, Ch1 9:17, these were never changed, nor went into the country villages; but were always upon the spot, and in their office, superintending the rest:
 
 and were over the chambers and treasuries of the house of God; see Ch1 26:20.
+
+## 9:24 :: poole
+The porters, i.e. the chief porters, as this is explained, 1Ch 9:26.
+
+## 9:24 :: trapp
+1 Chronicles 9:24 In four quarters were the porters, toward the east, west, north, and south.
+
+Ver. 24. Towards the east.] The four parts of the temple answered to the four parts of the world. on Matthew 8:11.
 
 ## 9:25 :: geneva
 (g) They served weekly, as in Ex 29:30.
@@ -3529,6 +6577,19 @@ and the opening thereof every morning pertained to them; that is, the opening of
 
 (u) Temple-Service, c. 7. sect. 1. (w) Misn. Shekalim, c. 5. sect. 1.
 
+## 9:25 :: poole
+From their several villages to the place of worship.
+
+After seven days: every sabbath or seventh day the courses were changed, and the new comers were to tarry till the next sabbath day. See 2Ki 11:5,7,9.
+
+With them, i.e. to be with them, i.e. with the chief porters, who always abode in the place of God’s worship, and to minister to them.
+
+## 9:25 :: barnes
+See the marginal references. If the number of warders was, as stated in Nehemiah (Neh 11:19) 172 (i. e. 168 besides the four chief warders), and the number employed at any one time was, as under David 1Ch 26:17-18, twenty-four, then the turn of the courses to keep ward came every seven weeks.
+
+## 9:25 :: wesley
+To come - From their several villages to the place of worship. Seven days - Every seventh day the courses were changed, and the new comers were to tarry 'till the next sabbath day. With them - To be with them, with the chief porters, who alway's abode in the place of God's worship.
+
 ## 9:26 :: gill
 For these Levites, the four chief porters, were in their set office,.... The four chief porters who were over all the two hundred and twelve, and had one over them, 1 Chronicles 9:17, these were never changed, nor went into the country villages; but were always upon the spot, and in their office, superintending the rest:
 
@@ -3542,6 +6603,19 @@ ch1 9:29 ch1 9:29 ch1 9:29Some of them also were appointed to oversee the vessel
 and the fine flour, and the wine, and the oil, and the frankincense, and the spices; which were used in meat offerings, drink offerings, &c. see Ch1 26:20 under the second temple, Ahiah was over the libations or drink offerings (x).
 
 (x) Ibid. (Misn. Shekalim, c. 5. sect. 1.)
+
+## 9:26 :: poole
+Were in their set office, i. e. these were constantly upon the place, and in the execution of their office, that so they might oversee and direct the inferior porters in their work. Or, as others render the words, agreeably to the Hebrew text, For these (i.e. their brethren, 1Ch 9:25) were under the charge, or committed to the trust of the
+
+four chief porters, who also were Levites, as their brethren were; whereas the chief of all of them was a priest. Either way these words contain a reason of what was said, 1Ch 9:25, why the rest were to come to these, and to be with them.
+
+Treasuries; in which the sacred utensils, and other treasures belonging to the temple, were kept.
+
+## 9:26 :: barnes
+Rather, “For the four chief porters, who were themselves Levites, were in trust, who also had the charge of the chambers, etc.” A contrast seems intended between the four chief porters, whose charge was constant, and the remainder, who kept watch by turns.
+
+## 9:26 :: wesley
+Set office - These were constantly upon the place, in the execution of their office, that they might oversee the inferior porters in their work. Treasuries - In which the sacred utensils and other treasures belonging to the temple, were kept.
 
 ## 9:27 :: gill
 And they lodged round about the house of God,.... In chambers on the outward wall about it, that they might be near to do their office:
@@ -3561,6 +6635,9 @@ had the set office over the things that were made in the pans; the meat offering
 
 (y) Menachot, c. 11. sect. 3. & Tamid, c. 1. sect. 3. (z) Vid. Sheringham. in Misn. Yoma, c. 2. sect. 3. p. 16.
 
+## 9:27 :: poole
+They lodged round about the house of God; therefore they were obliged to constant residence in the place; and were not permitted to dwell in the villages, as their brethren were.
+
 ## 9:28 :: gill
 And certain of them had the charge of the ministering vessels, that they should bring them in and out by tale. Which the priests used in sacrificing, and which the Levites brought to them, and returned again to their proper places.
 
@@ -3568,6 +6645,9 @@ And certain of them had the charge of the ministering vessels, that they should 
 And other of their brethren, of the sons of the Kohathites, were over the shewbread, to prepare it every sabbath,.... Twelve loaves of which were set every week before the ark upon the shewbread table, and the old ones taken away: now the work of these Levites was to make this shewbread, and get it ready every week to be set upon the table, and which was done not by them, but by priests; under the second temple, the family of Garmu was set over this work (a).
 
 (a) Misn. Shekalim, ut supra. (c. 5. sect. 1.)
+
+## 9:28 :: barnes
+By tale - literally, “by number.” The vessels for service taken out of the treasury were counted, that the same number should be returned to the treasury after the service was over,
 
 ## 9:29 :: geneva
 (h) Of which the meat offering was made, Le 2:8.
@@ -3594,6 +6674,15 @@ These chief fathers of the Levites were chief throughout their generations,.... 
 
 these dwelt at Jerusalem; always resided there, and did not in turns go into the country villages, as the inferior Levites did; their office requiring them to be constantly there, being chief of the porters, singers, &c. who had the superintendency and direction of the rest.
 
+## 9:30 :: poole
+This is added to prevent a mistake, and to show that although the Levites were intrusted with the keeping of this ointment, yet none but the priests could make it. See Exo 30:22, etc.
+
+## 9:30 :: clarke
+Verse 30. The sons of the priests made the ointment] Only the priests were permitted to make this ointment; all others were forbidden to do it on pain of death; see Ex 30:34-38, and the notes there.
+
+## 9:30 :: wesley
+The ointment - This is added to shew, that though the Levites were intrusted with the keeping of this ointment, yet none but the priests could make it.
+
 ## 9:31 :: gill
 And Mattithiah, one of the Levites, who was the firstborn of Shallum the Korahite,.... Of whom see 1 Chronicles 9:19,
 
@@ -3608,10 +6697,22 @@ whose wife's name was Maachah; as there, but here called his sister, as a wife s
 
 Next: 1 Chronicles Chapter 10
 
+## 9:31 :: poole
+i.e. Was to take care that fine flour might be provided and kept safely and well, that when occasion required they might make cakes in pans to be offered to the Lord; of which See Poole "Lev 2:5".
+
+## 9:31 :: barnes
+Mattithiah ... the first-born of Shallum the Korahite - This Shallum would seem to be the person mentioned in 1Ch 9:19, whose actual first-born was Zechariah 1Ch 26:2. Mattithiah may have been his eldest lineal descendant at the time here spoken of.
+
+## 9:31 :: wesley
+The pans - Was to take care that fine flour might be provided, that when occasion required they might make cakes in pans.
+
 ## 9:32 :: gill
 And other of their brethren, of the sons of the Kohathites, were over the shewbread, to prepare it every sabbath,.... Twelve loaves of which were set every week before the ark upon the shewbread table, and the old ones taken away: now the work of these Levites was to make this shewbread, and get it ready every week to be set upon the table, and which was done not by them, but by priests; under the second temple, the family of Garmu was set over this work (a).
 
 (a) Misn. Shekalim, ut supra. (c. 5. sect. 1.)
+
+## 9:32 :: poole
+Of which see Exo 35:13.
 
 ## 9:33 :: geneva
 (i) But were continually occupied in singing praises to God.
@@ -3623,10 +6724,45 @@ in the chambers were free; from all other work and service; and there they abode
 
 for they were employed in that work day and night; some or other of them, either in composing or singing psalms and hymns, or teaching others how to sing them.
 
+## 9:33 :: poole
+These, i.e. others of the Levites; of whose several offices he had spoken before.
+
+Are the singers; or rather, were, which is understood, and all along in the foregoing and following verses, and again in this very verse.
+
+In the chambers; where they waited, that they might be ready to come whensoever they were called to the service of God in the tabernacle.
+
+Were free from all trouble and employment, that they might wholly attend upon the proper work.
+
+Employed in that work; either composing or ordering sacred songs; or actually singing; or teaching others to sing them.
+
+Day and night, i.e. continually, and particularly in the morning and evening, the two times appointed for solemn service and offerings.
+
+## 9:33 :: barnes
+The singers - No names follow, and it is thought that they have fallen out.
+
+Were free - “Free,” i. e. from any special duties besides those of supervision, which was so arranged among the overseers that someone exercised it during every part of both day and night.
+
+## 9:33 :: trapp
+1 Chronicles 9:33 And these [are] the singers, chief of the fathers of the Levites, [who remaining] in the chambers [were] free: for they were employed in [that] work day and night.
+
+Ver. 33. Were free,] i.e., Freed from all other employments.
+
+## 9:33 :: wesley
+These - Others of the Levites; of whose several offices he had spoken before. Are - Or rather, were; which is understood, all along in the foregoing and following verses. Chambers - That they might be ready to come whensoever they were called to the service of God in the tabernacle. Free - From all trouble and employment, that they might wholly attend upon the proper work. That work - Either composing or ordering sacred songs; or actually singing; or teaching others to sing them. Day and night - Continually, and particularly in the morning and evening, the two times appointed for solemn service. Thus was God continually praised, as it is fit he should be, who is continually doing us good.
+
 ## 9:34 :: gill
 These chief fathers of the Levites were chief throughout their generations,.... Even all before made mention of in this chapter:
 
 these dwelt at Jerusalem; always resided there, and did not in turns go into the country villages, as the inferior Levites did; their office requiring them to be constantly there, being chief of the porters, singers, &c. who had the superintendency and direction of the rest.
+
+## 9:34 :: poole
+Upon their return from Babylon they were not suffered to choose their habitations in the country, as others were, but were obliged to settle themselves at Jerusalem, that they might constantly attend upon God’s service there, and be ready to instruct the younger Levites in their office, as they needed or desired it.
+
+## 9:34 :: barnes
+Chief throughout their generations - The superintendents, that is, were the genealogical head of the different Levitical divisions, and bore special rule, each over those of his own blood and race. The hereditary principle prevailed, not only in the high priesthood, but also in the priestly offices of the second rank.
+
+## 9:34 :: wesley
+Jerusalem - Upon their return from Babylon they were not suffered to chuse their habitations in the country, as others were, but were obliged to settle themselves at Jerusalem, that they might constantly attend upon God's service there.
 
 ## 9:35 :: henry
 These verses are the very same with Ch1 8:29-38, giving an account of the ancestors of Saul and the posterity of Jonathan. There it is the conclusion of the genealogy of Benjamin; here it is an introduction to the story of Saul. We take the repetition as we find it; but if we admit that there are in the originals, especially in these books, some errors of the transcribers, I should be tempted to think this repetition arose from a blunder. Some one, in copying out these genealogies, having written those words, Ch1 9:34 (These dwelt in Jerusalem), cast his eye on the same words, Ch1 8:28 (These dwelt in Jerusalem), and so went on with what followed there, instead of going on with what followed here; and, when he perceived his mistake, was loth to make a blot in his book, and so let it stand. We have a rule in our law, Redundans non nocet - Redundancies do no harm.
@@ -3636,8 +6772,35 @@ And in Gibeon dwelt the father of Gibeon,.... Whose name is here mentioned, whic
 
 whose wife's name was Maachah; as there, but here called his sister, as a wife sometimes is, Genesis 20:2. From hence to the end of the chapter is a repetition of the ancestors and posterity of Saul king of Israel; which is made to lead on to and connect the following history of the kings of Judah, begun in this book, and carried on in the next unto the Babylonish captivity, see 1 Chronicles 8:29, and the notes there.
 
+## 9:35 :: poole
+In this and the following verses to the end of this chapter he repeats what he said before, 1Ch 8:29, &c., concerning Saul’s genealogy, that he might make way for the following history; which is a figure called epanalepsis, which is frequent both in sacred and profane writers.
+
+## 9:35 :: barnes
+An almost exact repetition of 1Ch 8:29-38; and probably intentionally made by the author. In order to connect the genealogical section of his work with the historical, he re-introduces the genealogy of the person with whose death his historical section opens.
+
+## 9:35 :: clarke
+Verse 35. Whose wife's name was Maachah] Here our translators have departed from the original, for the word is אחתו achotho, his SISTER; but the Vulgate, Septuagint, Syriac, Arabic, and Chaldee, have WIFE; to which may be added 1Ch 8:29, the parallel place. Almost all the early editions, as well as the MS. editions, have the same reading. Of all the Polyglots the Complutensian alone has אשתו ishto, his WIFE. His wife is the reading also of Vatablus's Polyglot, but in the margin he observes that other copies have his sister. There is most certainly a fault somewhere, for Maachah could not be both the sister and wife of Jehiel. Whether, therefore, 1Ch 8:29 has been altered from this, or this altered from that, who can tell? A single letter makes the whole difference: if the word be written with cheth, it is SISTER; if with shin, it is WIFE. The latter is most probably the true reading. It is so in three very ancient MSS. in my own possession.
+
+## 9:35 :: trapp
+1 Chronicles 9:35 And in Gibeon dwelt the father of Gibeon, Jehiel, whose wife’s name [was] Maachah:
+
+Ver. 35. Saul’s race is here reiterated for some unknown cause, saith Diodate; for a preparation to the ensuing history, say others.
+
+## 9:35 :: wesley
+Maachah - In this and the following verses, he repeats Saul's genealogy, that he might make way for the following history.
+
+## 9:41 :: clarke
+Verse 41. And Ahaz.] This is added by our translators from 1Ch 8:35, but such liberties should only be taken in a note; for although the words are now sufficiently distinguished from the text by being printed in Italics, yet it is too much to expect that every editor of a Bible will attend to such distinctions, and in process of time the words will be found incorporated with the text.
+
+Ver. 35, and the following verses, are a repetition of what we find in 1Ch 8:29-38. where see the notes.
+
 ## 9:42 :: geneva
 (k) Who was also called Jehoiada, 1Ch 8:36.
+
+## 9:44 :: trapp
+1 Chronicles 9:44 And Azel had six sons, whose names [are] these, Azrikam, Bocheru, and Ishmael, and Sheariah, and Obadiah, and Hanan: these [were] the sons of Azel.
+
+Ver. 44. These were the sons of Azel.] And here end the genealogies; the history followeth, and chiefly of David, in praise of whom this First Book of Chronicles, was especially written, as Vatablus observeth.
 
 ## 10:1 :: henry
 This account of Saul's death is the same with that which we had, Sa1 31:1, etc. We need not repeat the exposition of it. Only let us observe, 1. Princes sin and the people suffer for it. It was a bad time with Israel when they fled before the Philistines and fell down slain (Ch1 10:1), when they quitted their cities, and the Philistines came and dwelt in them, Ch1 10:7. We do not find that they were at this time guilty of idolatry, as they had been before, in the days of the judges, and were afterwards, in the days of the kings. Samuel had reformed them, and they were reformed: and yet they are thus given to the spoil and to the robbers. No doubt there was enough in them to deserve this judgment; but that which divine Justice had chiefly an eye to was the sin of Saul. Note, Princes and great men should in a special manner take heed of provoking God's wrath; for, if they kindle that fire, they know not how many may be consumed by it for their sakes. 2. Parents sin and the children suffer for it. When the measure of Saul's iniquity was full, and his day came to fall (which David foresaw, Sa1 26:10), he not only descended into battle and perished himself, but his sons (all but Ishbosheth) perished with him, and Jonathan among the rest, that gracious, generous man; for all things come alike to all. Thus was the iniquity of the fathers visited upon the children, and they fell as parts of the condemned father. Note, Those that love their seed must leave their sins, lest they perish not alone in their iniquity, but bring ruin on their families with themselves, or entail a curse upon them when they are gone. 3. Sinners sin and at length suffer for it themselves, though they be long reprieved; for, although sentence be not executed speedily, it will be executed. It was so upon Saul; and the manner of his fall was such as, in various particulars, answered to his sin. (1.) He had thrown a javelin more than once at David, and missed him; but the archers hit him, and he was wounded of the archers. (2.) He had commanded Doeg to slay the priests of the Lord; and now, in despair, he commands his armour-bearer to draw his sword and thrust him through. (3.) He had disobeyed the command of God in not destroying the Amalekites, and his armour-bearer disobeys him in not destroying him. (4.) He that was the murderer of the priests is justly left to himself to be his own murderer; and his family is cut off who cut off the city of the priests. See, and say, The Lord is righteous.
@@ -3654,17 +6817,143 @@ one was, which he committed against the Lord, even against the word of the Lord,
 
 and also for asking counsel of one that had a familiar spirit, to inquire of it; what he should do with respect to engaging in battle with the Philistines, Sa1 28:8 which to do was contrary to an express command of God, Lev 19:31.
 
+## 10:1 :: poole
+Of this and the following verses till 1Ch 10:13, see my notes on 1Sa 31, where we have the same thing expressed almost in thee same words.
+
+## 10:1 :: barnes
+The present chapter contains two facts not found in 1Sa 31:1-13 - the fastening of Saul’s head in the temple of Dagon 1Ch 10:10, and the burial of his bones, and those of his sons, under an oak 1Ch 10:12. Otherwise the narrative differs from 1Sa 31:1-13 only by being abbreviated (see especially 1Ch 10:6-7, 1Ch 10:11-12), and by having some moral reflections attached to it 1Ch 10:13-14.
+
+## 10:1 :: clarke
+CHAPTER X
+
+A fatal battle between the Israelites and Philistines in
+
+Gilboa, in which Saul is mortally wounded, and has three sons
+
+slain, 1-6.
+
+The Israelites being totally routed, the Philistines, coming to
+
+strip the dead, find Saul and has three sons among the slain;
+
+they cut off Saul's head, and send it and his armour about the
+
+country to the idol temples; and then fix them up in the house
+
+of Dagon, 7-10.
+
+The men of Jabesh-gilead come by night, and take away the
+
+bodies of Saul and has three sons, and bury them in Jabesh,
+
+11, 12.
+
+The reason of Saul's tragical death; the kingdom is transferred
+
+to David, 13, 14.
+
+NOTES ON CHAP. X
+
+Verse 1. Now the Philistines fought against Israel] The reader will find the same history in almost the same words, in 1Sa 31:1-13, to the notes on which he is referred for every thing important in this.
+
+## 10:1 :: trapp
+1 Chronicles 10:1 Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa.
+
+Ver. 1. Now the Philistines.] See on 1 Samuel 31:1-2, &c.
+
+## 10:1 :: wesley
+The men of Israel fled, &c. - Thus princes sin and the people suffer for it. No doubt there was enough in them to deserve it. But that which divine justice had chiefly an eye to, was the sin of Saul. Great men should in an especial manner, take heed of provoking God's wrath. For if they kindle that fire, they know not how many may be consumed by it for their sakes.
+
+## 10:2 :: trapp
+1 Chronicles 10:2 And the Philistines followed hard after Saul, and after his sons; and the Philistines slew Jonathan, and Abinadab, and Malchishua, the sons of Saul.
+
+Ver. 2. And the Philistines slew Jonathan.] Though a pious and valiant prince.
+
+“ Non te tua plurima, Pentheu,
+
+Labentem texit pietas. ” - Ovid.
+
+“ Cadit et Ripheus iustissimus unus,
+
+Qui fuit in Teucris, et servantissimus aequi. ” - Virg.
+
 ## 10:3 :: jfb
 the battle went sore against Saul; and the archers hit him, and he was wounded--The Hebrew words may be thus rendered: "The archers found (attacked) him, and he feared the archers." He was not wounded, at least not dangerously, when he resolved on committing suicide. The deed was the effect of sudden terror and overwhelming depression of spirits [CALMET].
+
+## 10:3 :: trapp
+1 Chronicles 10:3 And the battle went sore against Saul, and the archers hit him, and he was wounded of the archers.
+
+Ver. 3. And the battle went sore against Saul.] The weight of the war was turned against him. See the like policy used, 1 Kings 22:31. This is the right bird, said that officer of the cuirassiers, {a} who shot the king of Sweden through the body at the battle of Lutzen.
+
+And he was wounded of the archers.] Heb., He was grieved, or frighted: he, who by his tyranny had been terrible and grievous to others, &c., his sin hath found him out, being worse than any archer’s.
+
+{a} A horse soldier wearing a cuirass.
 
 ## 10:4 :: jfb
 his armour-bearer would not; for he was sore afraid--He was, of course, placed in the same perilous condition as Saul. But it is probable that the feelings that restrained him from complying with Saul's wish were a profound respect for royalty, mingled with apprehension of the shock which such a catastrophe would give to the national feelings and interests.
 
+## 10:4 :: trapp
+1 Chronicles 10:4 Then said Saul to his armourbearer, Draw thy sword, and thrust me through therewith; lest these uncircumcised come and abuse me. But his armourbearer would not; for he was sore afraid. So Saul took a sword, and fell upon it.
+
+Ver. 4. Lest these uncircumcised come and abuse me.] Heb., Mock me. He was more solicitous about his own glory than the glory of God and salvation of his poor soul.
+
+But his armourbearer would not.] The like unhappiness befell Nero, who hearing that the senate had proclaimed him a public enemy to mankind, and condemned him to be whipped to death, entreated that some one of those that were with him would kill him; which when they refused to do, he cried out, Itaque nec amicum habeo nec inimicure: What I have I neither friend nor foe to do me this last good office? and so struck himself through with his own sword, and was a horrible spectacle to all beholders. {a}
+
+So Saul took a sword.] A just hand of God upon him for his cruelty at Nob and other places. Per quod quis peccat, per idem punitur.
+
+{a} Aurel. Victor. Sueton.
+
+## 10:5 :: trapp
+1 Chronicles 10:5 And when his armourbearer saw that Saul was dead, he fell likewise on the sword, and died.
+
+Ver. 5. He fell likewise on his sword, and died.] He had done better if he had died by the hand of the enemy, in his master’s defence.
+
 ## 10:6 :: jfb
 Saul died, and his three sons, and all his house--his sons and courtiers who were there engaged in the battle. But it appears that Ish-bosheth and Mephibosheth were kept at Gibeah on account of their youth.
 
+## 10:6 :: poole
+All his house, i.e. all his children, to wit, then present with him, namely,
+
+his three sons, as it is expressed, 1Sa 31:6. For it is evident that Ish-bosheth and Mephibosheth were not slain. But nothing is more common in Scripture and all authors, than to understand all of a great and most considerable part.
+
+## 10:6 :: barnes
+All his house died together - Not the whole of his family, nor even “all his sons” (see 2Sa 2:8-15; 2Sa 3:6-15; 2Sa 4:1-12). The phrase is perhaps an abbreviation of the expression in the parallel passage of Samuel 1Sa 31:6.
+
+## 10:6 :: clarke
+Verse 6. So Saul died - and all his house] Every branch of his family that had followed him to the war was cut off; his three sons are mentioned as being the chief. No doubt all his officers were slain.
+
+## 10:6 :: trapp
+1 Chronicles 10:6 So Saul died, and his three sons, and all his house died together.
+
+Ver. 6. And all his house died together.] His courtiers and evil counsellors, who had sinned with him, perished with him.
+
+## 10:6 :: wesley
+His house - All his children, then present with him, namely, his three sons, for Ishbosheth and Mephiboshieth were not slain.
+
+## 10:7 :: poole
+In the valley; which was beneath Mount Gilboa, where the fight was, 1Ch 10:1.
+
+## 10:7 :: trapp
+1 Chronicles 10:7 And when all the men of Israel that [were] in the valley saw that they fled, and that Saul and his sons were dead, then they forsook their cities, and fled: and the Philistines came and dwelt in them.
+
+Ver. 7. And the Philistines came and dwelt in them.] But before they were well warm in these their new nests, David unroosted and dislodged them "The triumphing of the wicked is but short." {Job 20:5}
+
 ## 10:8 :: henry
 Here, I. From the triumph of the Philistines over the body of Saul we may learn, 1. That the greater dignity men are advanced to the greater disgrace they are in danger of falling into. Saul's dead body, because he was king, was abused more than any other of the slain. Advancement makes men a mark for malice. 2. That, if we give not to God the glory of our successes, even the Philistines will rise up in judgment against us and condemn us; for, when they had obtained a victory over Saul, they sent tidings to their idols - poor idols, that knew not what was done a few miles off till the tidings were brought to them, nor then either! They also put Saul's armour in the house of their gods, Ch1 10:10. Shall Dagon have so honourable a share in their triumphs and the true and living God be forgotten in ours? II. From the triumph of the men of Jabesh-Gilead in the rescue of the bodies of Saul and his sons we learn that there is a respect due to the remains of the deceased, especially of deceased princes. We are not to enquire concerning the eternal state; that must be left to God: but we must treat the dead body as those who remember it has been united to an immortal soul and must be so again. III. From the triumphs of divine Justice in the ruin of Saul we may learn, 1. That the sin of sinners will certainly find them out, sooner or later: Saul died for his transgression. 2. That no man's greatness can exempt him from the judgments of God. 3. Disobedience is a killing thing. Saul died for not keeping the word of the Lord, by which he was ordered to destroy the Amalekites. 4. Consulting with witches is a sin that fills the measure of iniquity as soon as any thing. Saul enquired of one that had a familiar spirit, and enquired not of the Lord, therefore he slew him, Ch1 10:13, Ch1 10:14. Saul slew himself, and yet it is said, God slew him. What is done by wicked hands is yet done by the determinate counsel and foreknowledge of God. Those that abandon themselves to the devil shall be abandoned to him; so shall their doom be. It is said (Sa1 28:6) that Saul did enquire of the Lord and he answered him not: but here it is said, Saul did not enquire of God; for he did not till he was brought to the last extremity, and then it was too late.
+
+## 10:8 :: trapp
+1 Chronicles 10:8 And it came to pass on the morrow, when the Philistines came to strip the slain, that they found Saul and his sons fallen in mount Gilboa.
+
+Ver. 8. And it came to pass on the morrow.] They flew not on the spoil, till they had secured the victory: for
+
+“ Victorem a victo superari saepe videmus. ”
+
+## 10:9 :: trapp
+1 Chronicles 10:9 And when they had stripped him, they took his head, and his armour, and sent into the land of the Philistines round about, to carry tidings unto their idols, and to the people.
+
+Ver. 9. They took his head.] Heb., His brainpan; the seat of his understanding; wherein he had hammered so many evil devices against good David and others.
+
+To carry tidings.] Ad evangelizandum.
 
 ## 10:10 :: geneva
 (a) Which was the idol of the Philistines, and from the belly downward had the form of a fish, and upward of a man.
@@ -3675,6 +6964,40 @@ THE PHILISTINES TRIUMPH OVER HIM. (Ch1 10:8-14)
 put his armour in the house of their gods--It was common among the heathen to vow to a national or favorite deity, that, in the event of a victory, the armor of the enemy's king, or of some eminent leader, should be dedicated to him as an offering of gratitude. Such trophies were usually suspended on the pillars of the temple.
 
 fastened his head in the temple of Dagon--while the trunk or headless corpse was affixed to the wall of Beth-shan (Sa1 31:10).
+
+## 10:10 :: poole
+And his body severed from his head to the wall of Beth-shan, 1Sa 31:10.
+
+## 10:10 :: trapp
+1 Chronicles 10:10 And they put his armour in the house of their gods, and fastened his head in the temple of Dagon.
+
+Ver. 10. And fastened his head.] In way of abuse and mockage; so, that which Saul feared came upon him. {1 Chronicles 10:4}
+
+## 10:10 :: wesley
+Temple of Dagon - If we give not God the glory of our successes, even Philistines will rise up in judgment with us and condemn us. Shall Dagon have so great a place in their triumphs, and the true God be forgotten in ours?
+
+## 10:11 :: clarke
+Verse 11. When all Jabesh-gilead heard] For a general account of the principles of heroism and gratitude from which this action of the men of Jabesh-gilead proceeded, see the note on 1Sa 31:11-12.
+
+By the kindness of a literary friend, I am enabled to lay a farther illustration of this noble act before the reader, which he will find at the conclusion of the chapter. 1Ch 10:14.
+
+## 10:11 :: trapp
+1 Chronicles 10:11 And when all Jabeshgilead heard all that the Philistines had done to Saul,
+
+Ver. 11. And when all Jabeshgilead.] See 1 Samuel 31:11. Jabeshgilead had not many inhabitants; but being all of a mind, they did great matters.
+
+## 10:12 :: poole
+To wit, every day till evening, after the manner of the Jewish fasts.
+
+## 10:12 :: trapp
+1 Chronicles 10:12 They arose, all the valiant men, and took away the body of Saul, and the bodies of his sons, and brought them to Jabesh, and buried their bones under the oak in Jabesh, and fasted seven days.
+
+Ver. 12. And took away the body of Saul, and the bodies of his sons.] Which the Philistines, in disgrace of them, had fastened to the wall of Bethshan, afterwards called Scythopolis.
+
+And fasted seven days.] A tanto, but not a toto, as Daniel 10:2. In public calamities lugendum, scilicet non indulgendum genio, men must be deeply affected with the divine displeasure.
+
+## 10:12 :: wesley
+Seven days - Every day 'till evening, after the manner of the Jewish fasts.
 
 ## 10:13 :: gill
 So Saul died for his transgression,.... See Gill on 1 Samuel 31:13 A violent and dishonourable death, which was suffered on account of the sins he was guilty of:
@@ -3695,6 +7018,31 @@ and turned the kingdom unto David the son of Jesse; translated the kingdom of Is
 
 Next: 1 Chronicles Chapter 11
 
+## 10:13 :: poole
+Saul died for his transgression: the sense is, Wonder not that Saul fell by the hands of the Philistines, who were armed against him by his own sin and by God’s vengeance for it.
+
+Against the word of the Lord; against God’s express, and plain, and positive command; which is a great aggravation of any sin.
+
+For asking counsel of one that had a familiar spirit; which also was contrary to a manifest command, Lev 19:31, and moreover, contrary to his own conscience, which was so fully convinced hereof, that he had endeavoured the utter extirpation of all such persons, in pursuance of God’s law. See 1Sa 28:9.
+
+To inquire of it, concerning the event of the approaching battle.
+
+## 10:13 :: barnes
+For his transgression - Compare 1Ch 9:1. The “transgression” intended is probably the disobedience with respect to Amalek, recorded in 1Sa 15:1-9 (compare 1Sa 28:17-18).
+
+## 10:13 :: clarke
+Verse 13. Saul died for his transgression] See the concluding observations on the first book of Samuel. 1Sa 31:13.
+
+## 10:13 :: trapp
+1 Chronicles 10:13 So Saul died for his transgression which he committed against the LORD, [even] against the word of the LORD, which he kept not, and also for asking [counsel] of [one that had] a familiar spirit, to enquire [of it];
+
+Ver. 13. So Saul died, &c.] This and the subsequent verse we have here about the causes of Saul’s death, more than that we read in 1 Samuel 31:3-6.; like as we meet with many remarkable passages in St Mark, that are not in Matthew or Luke.
+
+For his transgression which he committed.] "Adding rebellion to sin," {Job 34:37} for he was not so very bad at first, as neither is any wicked person. He first neglected the word of God, and then despised it, and then harboured in his heart hypocrisy, hatred, envy, cruelty, &c. Here he is taxed for three vices especially: (1.) For flat disobedience, which "is as the sin of witchcraft"; {1 Samuel 15:23} (2.) For consulting with a witch; (3.) For not inquiring of the Lord. He did not "draw nigh to God with a true heart, in full assurance of faith, having his heart sprinkled from an evil conscience, and his body washed with pure water." {Hebrews 10:22}
+
+## 10:13 :: wesley
+The word - Against God's express command: which is a great aggravation of any sin. Familiar spirit - Which also was contrary to a manifest command, Levit 19:31.
+
 ## 10:14 :: gill
 And inquired not of the Lord,.... For though he did inquire in some sense in an external, careless, and hypocritical manner, yet not done seriously, sincerely, and heartily, nor with constancy; it was accounted as if he inquired not at all, 1 Samuel 28:6 the Targum adds another reason of his death, because he killed the priests of Nob; but that is not in the text:
 
@@ -3707,19 +7055,155 @@ And inquired not of the Lord--He had done so in form (Sa1 28:6), but not in the 
 
 Next: 1 Chronicles Chapter 11
 
+## 10:14 :: poole
+Inquired not of the Lord.
+
+Object. Saul inquired of the Lord, 1Sa 28:6.
+
+Answ. He did so, but not in a right manner, not humbly and penitently, not diligently and importunately, not patiently and perseveringly; but when God would not answer him speedily, he gives it over, and goes from God to the devil. Compare 1Sa 14:18,19. Such an inconsiderable and trifling inquiry as Saul made, is justly accounted to be no inquiry at all; as they are said not to eat the Lord’s supper, 1Co 11:20, who did eat it in a sinful and irregular manner.
+
+## 10:14 :: clarke
+Verse 14. Inquired not of the Lord] On these two last verses the Targum speaks thus: "And Saul died for the transgression by which he transgressed against the WORD of the Lord, and because he did not keep the commandment of the Lord when he warred against the house of Amalek; and because he consulted Pythons, and sought oracular answers from them. Neither did he ask counsel from before the Lord by Urim and Thummim, for he had slain the priests that were in Nob; therefore the Lord slew him, and transferred the kingdom to David the son of Jesse."
+
+A LITERARY friend furnishes the following remarks:-
+
+"The sacred writer, in the first book of Samuel, 1Sa 31:11-13, and 1Ch 10:11-12, after relating the defeat and death of Saul, and the ignominious treatment of his remains, thus concludes:-
+
+"'And when the inhabitants of Jabesh-gilead heard of that which the Philistines had done to Saul, all the valiant men arose, and went all night, and took the body of Saul, and the bodies of his sons, from the wall of Beth-shan, and came to Jabesh, and burnt them there; and they took the bones, and buried them under a tree at Jabesh, and fasted seven days.'
+
+"Often has this account been read with admiration of the bravery and devotedness of the men of Jabesh-gilead, but without considering that these men had any greater cause than others for honouring the remains of their sovereign; but, on reflection, it will be perceived that the strong impulse of gratitude prompted them to this honourable exertion. They remembered their preservation from destruction, and, which to brave men is more galling, from bearing marks of having been defeated, and being deprived of the honourable hope of wiping off disgrace, or defending their country at future seasons.
+
+"Reading these verses in conjunction with the attack of Nahash, we perceive the natural feelings of humanity, of honourable respect, prompting the men of Jabesh to act as they did in rescuing the bones of Saul and his family.
+
+"The father of Grecian poetry relates in how great a degree the warriors of ancient days honoured the remains of their leaders; how severe were the contests for the body of the fallen chief, more determined oftentimes than the struggle for victory: this point of military honour was possibly excited or heightened by the religious idea so prevalent in his age, and after times, respecting the fate of the spirits of those who were unburied.
+
+"Homer wrote of events passing at no distant period from those recorded in the first volume of Samuel; and these accounts mutually corroborate each other, being in unison, not only with the feelings of humanity, but with the customs of ancient nations. These may be farther illustrated by comparing the conduct of the Philistines with regard to Saul and his sons, with that of the hero of the Iliad towards Hector, the most finished character of the poem. Saul had been a severe scourge to the Philistines throughout a long series of years; the illustrious chief of Troy had long warded off the ruin of his country, and destroyed the flower of her foes, independently of his last victory over Patroclus, which drew on his remains that dishonour which, however, fell only on his destroyer.
+
+"Should the siege of Troy be considered a fable, it may then be concluded that Homer introduced into his poems the customs and manners known to those for whose perusal he wrote, if these customs were not prevalent among his readers; but anxiety for the body of the illustrious dead, or regret for his death, has often caused success when all exertions prior to this powerful stimulus have not availed; and this even in our days.
+
+"The Philistines had long been confined to the southwest angle of the promised land, and in the earlier part of Saul's reign had suffered many and severe losses; yet it appears by this chapter that, alone or in conjunction with allies, they had been able to penetrate nearly to the banks of the Jordan, to fight the battle on Mount Gilboa. This could only have been effected by a march through great part of the kingdom of Israel.
+
+"Doubtless the attention of Saul in its defence might have been greatly distracted by his pursuit and fear of David, which appeared to have absorbed his whole mind; and it may account for the defenceless or weakened state of his forces.
+
+"These circumstances appear to corroborate the authenticity of these books, independently of the many private transactions therein recorded; particularly the interesting and singular friendship of Jonathan and David, a transaction not likely to occur to a forger of a narrative. J.W."
+
+## 10:14 :: trapp
+1 Chronicles 10:14 And enquired not of the LORD: therefore he slew him, and turned the kingdom unto David the son of Jesse.
+
+Ver. 14. And inquired not of the Lord.] He did, and yet he did not. {See Trapp on "1 Samuel 28:6"}
+
+Therefore he slew him.] He killed him with death, as Revelation 2:23.
+
+And turned the kingdom unto David.] Though it were long first, and after many trials and tribulations. Sic petitur caelum; heaven is not to be had, but after much pains and patience.
+
+“ Durate, et vosmet rebus servate secundis ”
+
+## 10:14 :: wesley
+Enquired not - He did in some sort, but not in a right manner, not humbly and penitently, not diligently and importunately, not patiently and perseveringly. Nor 'till he was brought to the last extremity. And then it was too late.
+
 ## 11:1 :: geneva
 (a) This was after the death of Ishbosheth Saul's son, when David had reigned over Judah seven years and six months in Hebron, 2Sa 5:5.
 
 ## 11:1 :: henry
 David is here brought to the possession. I. Of the throne of Israel, after he had reigned seven years in Hebron, over Judah only. In consideration of his relation to them (Ch1 11:1), his former good services, and especially the divine designation (Ch1 11:2), they anointed him their king: he covenanted to protect them, and they to bear faith and true allegiance to him, Ch1 11:3. Observe, 1. God's counsels will be fulfilled at last, whatever difficulties lie in the way. If God had said, David shall rule, it is in vain to oppose it. 2. Men that have long stood in their own light, when they have long wearied themselves with their lying vanities, it is to be hoped, will understand the things that belong to their peace and return to their own mercies. 3. Between prince and people there is an original contract, which both ought religiously to observe. If ever any prince might have claimed an absolute despotic power, David might, and might as safely as any have been entrusted with it; and yet he made a covenant with the people, took the coronation-oath, to rule by law. II. Of the strong-hold of Zion, which was held by the Jebusites till David's time. Whether David had a particular eye upon it as a place fit to make a royal city, or whether he had a promise of it from God, it seems that one of his first exploits was to make himself master of that fort; and, when he had it, he called it the city of David, Ch1 11:7. To this reference is had, Psa 2:6. I have set my king upon my holy hill of Zion. See here what quickens and engages resolution in great undertakings. 1. Opposition. When the Jebusites set David at defiance, and said, Thou shalt not come hither. he resolved to force it, whatever it cost him. 2. Prospect of preferment. When David proposed to give the general's place to him that would lead the attack upon the castle of Zion, Joab was fired with the proposal, and he went up first, and was chief. It has been said, "Take away honour out of the soldier's eye and you cut off the spurs from his heels."
 
+## 11:1 :: poole
+All Israel, i.e. all the tribes of Israel, as it is expressed, 2Sa 5:1, i.e. their elders, as it is there said, 2Sa 5:3, and officers, and a great multitude of the soldiers and people.
+
+## 11:1 :: barnes
+This chapter runs parallel with 2 Sam. 5 as far as 1Ch 11:9, after which it is to be compared with 2 Sam. 23:8-39 as far as 1Ch 11:40, the remainder 1Ch 11:41-47 being an addition, to which Samuel has nothing corresponding. Compare throughout the notes in Samuel.
+
+## 11:1 :: clarke
+CHAPTER XI
+
+David is anointed king in Hebron, 1-3.
+
+He wars against the Jebusites, and takes their city, 4-9.
+
+An account of David's three mightiest heroes; and particularly
+
+of their hazardous exploit in bringing water from the well of
+
+Beth-lehem, 10-19.
+
+A list of the rest, and an account of their acts, 20-47.
+
+NOTES ON CHAP. XI
+
+Verse 1. Then all Israel gathered themselves to David] See 2Sa 5:1-10, for the history contained in the first nine verses of this chapter, and the notes there.
+
+## 11:1 :: trapp
+1 Chronicles 11:1 Then all Israel gathered themselves to David unto Hebron, saying, Behold, we [are] thy bone and thy flesh.
+
+Ver. 1. Then all Israel.] See on 2 Samuel 5:1-5.
+
+We are thy bone and thy flesh.] And may not we safely say as much to Jesus Christ, {Ephesians 5:30} and bespeak him as Ruth did Boaz, Thou art my kinsman; oh, stretch the skirt of thy garment over me? {Ruth 3:9}
+
+## 11:2 :: poole
+God said unto thee, or, concerning thee; for it is apparent that they knew of it; and therefore many of them opposed David hitherto against their own consciences.
+
+## 11:2 :: trapp
+1 Chronicles 11:2 And moreover in time past, even when Saul was king, thou [wast] he that leddest out and broughtest in Israel: and the LORD thy God said unto thee, Thou shalt feed my people Israel, and thou shalt be ruler over my people Israel.
+
+Ver. 2. Thou shalt feed,] sc., By procuring for them the wholesome food of the word; by going before them in good example; by driving away the wolf; by tending them, and tendering their good every way.
+
+## 11:3 :: trapp
+1 Chronicles 11:3 Therefore came all the elders of Israel to the king to Hebron; and David made a covenant with them in Hebron before the LORD; and they anointed David king over Israel, according to the word of the LORD by Samuel.
+
+Ver. 3. Therefore came, &c.] See on 2 Samuel 5:3.
+
 ## 11:4 :: jfb
 HE WINS THE CASTLE OF ZION FROM THE JEBUSITES BY JOAB'S VALOR. (Ch1 11:4-9)
 
 David and all Israel went to . . . Jebus--(See on Sa2 5:6).
 
+## 11:4 :: poole
+Of this and the three following verses See Poole "2Sa 5:6", &c.
+
+## 11:4 :: trapp
+1 Chronicles 11:4 And David and all Israel went to Jerusalem, which [is] Jebus; where the Jebusites [were], the inhabitants of the land.
+
+Ver. 4. And David and all Israel went to Jerusalem.] He laid hold on so good an opportunity, having now all his forces about him, to set upon the Jebusites, and expelled them. We should watch and catch at opportunities of grace, and not procrastinate.
+
+## 11:5 :: trapp
+1 Chronicles 11:5 And the inhabitants of Jebus said to David, Thou shalt not come hither. Nevertheless David took the castle of Zion, which [is] the city of David.
+
+1 Chronicles 11:6 And David said, Whosoever smiteth the Jebusites first shall be chief and captain. So Joab the son of Zeruiah went first up, and was chief.
+
+Ver. 5,6. See 2 Samuel 5:6-8.
+
+## 11:6 :: poole
+Before this he was one of David’s chief captains, 2Sa 3:22,23, and general of the forces of Judah; but now he is made captain-general of all the forces of Israel and Judah.
+
+## 11:6 :: barnes
+The narrative here given fills out a manifest defect in 2Sa 5:8 where something has evidently dropped out of the text.
+
+The prowess of Joab on this occasion, and the part which he took in the building of the city of David 1Ch 11:8, are known to us only from this passage of Chronicles.
+
+## 11:6 :: wesley
+Chief - Before this he was one of David's chief captains: but now he is made captain - general of all the forces of Israel and Judah.
+
+## 11:7 :: trapp
+1 Chronicles 11:7 And David dwelt in the castle; therefore they called it the city of David.
+
+Ver. 7. And David dwelt in the castle.] Herein he became a type of Christ, who subdueth all our enemies, and openeth unto us the heavenly Jerusalem.
+
 ## 11:8 :: jfb
 Joab repaired the rest of the city--David built a new town to the north of the old one on Mount Zion; but Joab was charged with a commission to restore the part that had been occupied by the ancient Jebus, to repair the breaches made during the siege, to rebuild the houses which had been demolished or burned in the sacking of the town, and to preserve all that had escaped the violence of the soldiery. This work of reconstruction is not noticed elsewhere [CALMET].
+
+## 11:8 :: trapp
+1 Chronicles 11:8 And he built the city round about, even from Millo round about: and Joab repaired the rest of the city.
+
+Ver. 8. From Millo.] This was a fair street, saith Vatablus; wherein were public meetings, and speeches made.
+
+And Joab repaired.] Heb., Revived, vivificavit vel sanavit, as 2 Chronicles 24:13.
+
+The rest of the city.] To re-ingratiate with David, who was justly offended at him for the death of Abner.
+
+## 11:9 :: trapp
+1 Chronicles 11:9 So David waxed greater and greater: for the LORD of hosts [was] with him.
+
+Ver. 9. See on 2 Samuel 5:10.
 
 ## 11:10 :: henry
 We have here an account of David's worthies, the great men of his time that served him and were preferred by him. The first edition of this catalogue we had, Sa2 23:8, etc. This is much the same, only that those named here from Ch1 11:41 to the end are added. Observe, I. The connexion of this catalogue with that which is said concerning David, Ch1 11:9. 1. David waxed greater and greater, and these were his mighty men. Much of the strength and honour of great men is borrowed from their servants and depends upon them, which cannot but somewhat diminish pomp and power in the opinion of those that are wise. David is great because he has great men about him; take these away, and he is where he was. 2. The Lord of hosts was with him, and these were the mighty men which he had. God was with him and wrought for him, but by men and means and the use of second causes. By this it appeared that God was with him, that he inclined the hearts of those to come over to him that were able to serve his interest. As, if God be for us none can be against us, so, if God be for us, all shall be for us that we have occasion for. Yet David ascribed his success and increase, not to the hosts he had, but to the Lord of hosts, not to the mighty men that were with him, but to the mighty God whose presence with us is all in all. II. The title of this catalogue (Ch1 11:10): These are the men who strengthened themselves with him. In strengthening him they strengthened themselves and their own interest; for his advancement was theirs. What we do in our places for the support of the kingdom of the Son of David we shall be gainers by. In strengthening it we strengthen ourselves. It may be read, They held strongly with him and with all Israel. Note, When God has work to do he will not want fit instruments to do it with. If it be work that requires mighty men, mighty men shall either be found or made to effect it, according to the word of the Lord. III. That which made all these men honourable was the good service that they did to their king and country; they helped to make David king (Ch1 11:10) - a good work. They slew the Philistines, and other public enemies, and were instrumental to save Israel. Note, The way to be great is to do good. Nor did they gain this honour without labour and the hazard of their lives. The honours of Christ's kingdom are prepared for those that fight the good fight of faith, that labour and suffer, and are willing to venture all, even life itself, for Christ and a good conscience. It is by a patient continuance in well-doing that we must seek for glory, and honour, and immortality; and those that are faithful to the Son of David shall find their names registered and enrolled much more to their honour than these are in the records of fame. IV. Among all the great exploits of David's mighty men, here is nothing great mentioned concerning David himself but his pouring out water before the Lord which he had longed for, Ch1 11:18, Ch1 11:19. Four very honourable dispositions of David appeared in that action, which, for aught I know, made it as great as any of the achievements of those worthies. 1. Repentance for his own weakness. It is really an honour to a man, when he is made sensible that he has said or done any thing unadvisedly, to unsay it and undo it again by repentance, as it is a shame to a man when he has said or done amiss to stand to it. 2. Denial of his own appetite. He longed for the water of the well of Bethlehem; but, when he had it, he would not drink it, because he would not so far humour himself and gratify a foolish fancy. He that has such a rule as this over his own spirit is better than the mighty. It is an honour to a man to have the command of himself; but he that will command himself must sometimes cross himself. 3. Devotion towards God. That water which he thought too good, too precious, for his own drinking, he poured out to the Lord for a drink offering. If we have any thing better than another, let God be honoured with it, who is the best, and should have the best. 4. Tenderness of his servants. It put him into the greatest confusion imaginable to think that three brave men should hazard their lives to fetch water for him. In his account it turns the water into blood. It is the honour of great men not to be prodigal of the blood of those they employ, but, in all the commands they give them, to put their own souls into their souls' stead. V. In the wonderful achievements of these heroes the power of God must be acknowledged. How could one slay 300 and another the same number (Ch1 11:11, Ch1 11:20), another two lion-like men (Ch1 11:22), and another an Egyptian giant (Ch1 11:23), if they had not had the extraordinary presence of God with them, according to that promise, Jos 23:10, One man of you shall chase a thousand, for the Lord your God fighteth for you? VI. One of these worthies is said to be an Ammonite (Ch1 11:39), another a Moabite (Ch1 11:46), and yet the law was that an Ammonite and a Moabite should not enter into the congregation of the Lord, Deu 23:3. These, it is likely, had approved themselves so hearty for the interest of Israel that in their case it was thought fit to dispense with that law, and the rather because it was an indication that the Son of David would have worthies among the Gentiles: with him there is neither Greek nor Jew.
@@ -3729,6 +7213,24 @@ A CATALOGUE OF HIS WORTHIES. (1Ch. 11:10-47)
 
 These . . . are the chief of the mighty men--(See on Sa2 23:8). They are here described as those who held strongly with him (Margin) to make him king, &c. In these words the sacred historian assigns a reason for introducing the list of their names, immediately after his account of the election of David as king, and the conquest of Jerusalem; namely, that they assisted in making David king. In the original form of the list, and the connection in which it occurs in Samuel, there is no reference to the choice of a king; and even in this passage it is only in the clause introduced into the superscription that such a reference occurs [KEIL].
 
+## 11:10 :: poole
+Who strengthened themselves with him in his kingdom; who helped him with all their might to settle him in his kingdom.
+
+With all Israel; in conjunction with all those loyal Israelites who joined with David; of whom see the next chapter.
+
+## 11:10 :: barnes
+Strengthened themselves - Or “exerted themselves” - “strenuously assisted with all Israel in making David king.” This list of David’s principal heroes belongs, therefore, to his reign at Hebron. In Samuel the list is not given until nearly the end of David’s reign 2 Sam. 23:8-39.
+
+## 11:10 :: trapp
+1 Chronicles 11:10 These also [are] the chief of the mighty men whom David had, who strengthened themselves with him in his kingdom, [and] with all Israel, to make him king, according to the word of the LORD concerning Israel.
+
+Ver. 10. These also are the chief of the mighties.] The same catalogue of David’s worthies we have in 2 Samuel 23:1-39, but here with a more ample inscription. Christ hath his heroes also, who in their several generations have done "worthily in Ephrata," and been "famous in Bethlehem." And if their names be not all registered on earth, yet they are "written in heaven," and shall one day be renowned in that great amphitheatre. {Hebrews 12:22-23}
+
+Who strengthened themselves with him.] Where God intendeth to raise or preserve kingdoms and states, he giveth and gifteth men for the purpose; as he did for Alexander the Great, for the Romans, and for our Queen Elizabeth.
+
+## 11:10 :: wesley
+Mighty men - Yet David ascribed his success, not to the hosts he had, but to the Lord of hosts: not to the mighty men that were with him, but to the mighty God, whole presence with us is all in all.
+
 ## 11:11 :: geneva
 (b) Meaning, the most excellent and best esteemed for his valiantry: some read, the chief of the princes.
 
@@ -3737,16 +7239,128 @@ Jashobeam, an Hachmonite--or, "son of Hachmoni." He is called also son of Zabdie
 
 lifted up his spear against three hundred slain by him at one time--The feat is said (Sa2 23:8) to have been a slaughter of eight hundred in one day. Some endeavor to reconcile the statements in that passage and in this by supposing that he slew eight hundred on one occasion and three hundred on another; while others conjecture that he attacked a body of eight hundred, and, having slain three hundred of them, the rest fled [LIGHTFOOT].
 
+## 11:11 :: poole
+An Hachmonite; called the Tachmonite, and Adino the Eznite, 2Sa 23:8.
+
+Slain by him, to wit, by his own hand, five hundred more being slain by others then joining with him, who pursued the victory that he alone got, and in the pursuit slew five hundred, both which sums make up the eight hundred numbered 2Sa 23:8, the slaughter of all which is justly ascribed to him, because it was the effect of his valour. But concerning that and other differences about these persons or things, see my notes on 2Sa 23.
+
+## 11:11 :: barnes
+Chief of the captains - Or, “of the thirty,” according to another and better reading (see 1Ch 11:15, 1Ch 11:25; compare 2Sa 23:8 note). Jashobeam was the commander of the first monthly course of 24,090 soldiers 1Ch 27:2. He is probably the warrior of the name who joined David at Ziklag 1Ch 12:6.
+
+## 11:11 :: clarke
+Verse 11. The number of the mighty men] See 2Sa 23:8, c., and the notes there. The Targum has a remarkable addition here.
+
+"These are the numbers of the strong men who were with David he was the potent chief of the army; he sat upon the throne of judgment, anointed with the holy oil, all the prophets and wise men standing about him. When he went to battle, he was assisted from on high; and when he sat down to teach the law, the true meaning arose up in his mind. He was elect and pleasant, of a beautiful mien and lovely countenance, exercised in wisdom, prudent in counsel, and strong in virtue; the prince of the assembly, of a melodious voice, master in hymns, and chief among the mighty. He was instructed in the use of martial weapons; he carried a spear, to which was appended the ensign of the host of Judah; he went forth according to the voice of the Holy Spirit, was victorious in battle, and overthrew with his spear three hundred men at one time." - T.
+
+On this and some of the following verses there is a judicious note of Dr. Kennicott, which I shall take the liberty to introduce, referring to his first Dissertation on the Hebrew text for farther illustration and proof, p. 128-144.
+
+"Among the parallel places, a comparison of which may be of very considerable service, scarce any passages will appear more effectually to correct each other than the catalogue of David's mighty men of valour, as it now stands in 2Sa 23:8-39, and in this chapter. About thirty-four Hebrew words have been lost out of this part of the passage in Chronicles, which are happily preserved in Samuel.
+
+"The chief point of proof is this, that the catalogue divides these thirty-seven warriors into the captain-general, a first three, a second three, and the remaining thirty; and yet that the third captain of the first ternary is now here omitted. The following juxtaposition will show the whole deficiency, and properly supply it. But let it be observed that Jashobeam, the first captain of the first ternary, had been already mentioned, and that the history is here speaking of the second captain, namely, Eleazar.
+
+2Sa 23:9: And after him was Eleazar the son
+
+1Ch 11:12: And after him was Eleazar the son
+
+S. of Dodo, the Ahohite, one of the three mighty
+
+C. of Dodo, the Ahohite, who was one of the three mighties.
+
+S. men with David when they defied
+
+C. 13. He was with David at Pas-dammim, and there
+
+S. the Philistines that were there gathered together to
+
+C. the Philistines were gathered together to
+
+S. battle, and the men of Israel were gone away.
+
+C. battle, * * * * * *
+
+S. 10. He arose and smote the Philistines until his
+
+C. * * * * * * *
+
+S. hand was weary and his hand clave unto the
+
+C. * * * * * * *
+
+S. sword; and the Lord wrought a great victory
+
+C. * * * * * * *
+
+S. that day: and the people returned after him only
+
+C. * * * * * * *
+
+S. to spoil. 11. And after him was SHAMMAH. the
+
+C. * * * * * * *
+
+S. son of Agee, the Hararite: and the Philistines
+
+C. * * * * * * *
+
+S. were gathered together into a troop, where was
+
+C. * * * * * where was
+
+S. a piece of ground full of lentiles: and the people
+
+C. a parcel of ground full of barley, and the people
+
+S. fled from the Philistines. 12. But he
+
+C. fled from before the Philistines. 14. And they set
+
+S. stood in the midst of the ground and defended
+
+C. themselves, in the midst of that parcel, and delivered
+
+S. it, and slew the Philistines: and the Lord
+
+C. it, and slew the Philistines: and the Lord
+
+S. wrought a great victory.
+
+C. saved than by a great deliverance.
+
+## 11:11 :: trapp
+1 Chronicles 11:11 And this [is] the number of the mighty men whom David had; Jashobeam, an Hachmonite, the chief of the captains: he lifted up his spear against three hundred slain [by him] at one time.
+
+Ver. 11. Jashobeam, a Hachmonite.] See on 2 Samuel 23:8, where he is called Adino the Eznite; for he had two names.
+
+Against three hundred.] At one time, and eight hundred at another. {2 Samuel 23:8}
+
+## 11:11 :: wesley
+Slain - By his own hand, five hundred more being slain by others then joining with him, who pursued the victory, both which sums make up the eight hundred, numbered 2Sam 23:8. The slaughter of all is justly ascribed to him, because it was the effect of his valour.
+
 ## 11:12 :: jfb
 the three mighties--Only two are mentioned; namely, Jashobeam and Eleazar--the third, Shammah (Sa2 23:11), is not named in this passage.
+
+## 11:12 :: trapp
+1 Chronicles 11:12 And after him [was] Eleazar the son of Dodo, the Ahohite, who [was one] of the three mighties.
+
+Ver. 12. And after him was Eleazar the son of Dodo.] As after him was Shammah, {2 Samuel 23:11} though not here mentioned. Of their exploits done. {See Trapp on "2 Samuel 23:11"}
 
 ## 11:13 :: jfb
 He was with David at Pas-dammim--It was at the time when he was a fugitive in the wilderness, and, parched with thirst under the burning heat of noonday, he wistfully thought of the cool fountain of his native village [Sa2 23:15; Ch1 11:17]. This is a notice of the achievement, to which Eleazar owed his fame, but the details are found only in Sa2 23:9-11, where it is further said that he was aided by the valor of Shammah, a fact corroborated in the passage before us (Ch1 11:14), where it is recorded of the heroes, that "they set themselves in the midst of that parcel." As the singular number is used in speaking of Shammah (Sa2 23:12), the true view seems to be that when Eleazar had given up from exhaustion, Shammah succeeded, and by his fresh and extraordinary prowess preserved the field.
 
 barley--or lentils (Sa2 23:11). Ephes-dammim was situated between Shocoh and Azekah, in the west of the Judahite territory. These feats were performed when David acted as Saul's general against the Philistines.
 
+## 11:13 :: barnes
+Compare this passage with 2Sa 23:9-10.
+
+Barley - In 2Sa 23:11, “lentiles.” The words for barley and lentils are so similar in the Hebrew that we may fairly explain the diversity by an accidental corruption.
+
 ## 11:14 :: geneva
 (c) This act refers to Shammah, 2Sa 23:11, who it seems was the chiefest of these.
+
+## 11:14 :: trapp
+1 Chronicles 11:14 And they set themselves in the midst of [that] parcel, and delivered it, and slew the Philistines; and the LORD saved [them] by a great deliverance.
+
+Ver. 14. And they set themselves.] The Romans boast of their Cochles, who himself alone defended a bridge against an army of enemies; the Greeks of their Achilles; the Dutch of their Albertus Brandenburgicus - though better they might of their magnanimous Martin Luther, who, like another Athanasius, totius orbis impetum solus sustinuit, stood out against a world of adversaries in defence of the truth.
 
 ## 11:15 :: geneva
 (d) That is, Eleazar and his two companions.
@@ -3754,11 +7368,58 @@ barley--or lentils (Sa2 23:11). Ephes-dammim was situated between Shocoh and Aze
 ## 11:15 :: jfb
 David longed, and said, Oh that one would give me drink . . . of the well of Beth-lehem--(See on Sa2 23:15). This chivalrous act evinces the enthusiastic devotion of David's men, that they were ready to gratify his smallest wish at the risk of their lives. It is probable that, when uttering the wish, David had no recollection of the military posted at Beth-lehem. It is generally taken for granted that those who fought a way to the well of Beth-lehem were the three champions just mentioned [see on Ch1 11:13]. But this is far from being clear. On the contrary, it would seem that three different heroes are referred to, for Abishai (Ch1 11:20) was one of them. The camp of the Philistines was in the valley of Rephaim (Ch1 11:15), which lay on the west of Jerusalem, but an outpost was stationed at Beth-lehem (Ch1 11:16), and through this garrison they had to force a passage.
 
+## 11:15 :: trapp
+1 Chronicles 11:15 Now three of the thirty captains went down to the rock to David, into the cave of Adullam; and the host of the Philistines encamped in the valley of Rephaim.
+
+Ver. 15. Now three of the thirty captains.] Or, Three captains over the thirty. These first famous three jointly did the following exploit. See 1 Chronicles 11:19.
+
+## 11:16 :: trapp
+1 Chronicles 11:16 And David [was] then in the hold, and the Philistines’ garrison [was] then at Bethlehem.
+
+1 Chronicles 11:17 And David longed, and said, Oh that one would give me drink of the water of the well of Bethlehem, that [is] at the gate!
+
+Ver. 16-17. See on 2 Samuel 23:14-17.
+
+## 11:17 :: clarke
+Verse 17. David longed] See the notes on 2Sa 23:15-17.
+
+## 11:18 :: trapp
+1 Chronicles 11:18 And the three brake through the host of the Philistines, and drew water out of the well of Bethlehem, that [was] by the gate, and took [it], and brought [it] to David: but David would not drink [of] it, but poured it out to the LORD,
+
+Ver. 18. But David would not drink of it.] No more would Alexander the Great drink of the water that in a great drought was brought him in the country of the Gedrosi, but poured it out on the ground before his commanders and soldiers, though upon another account than David here did, viz., to stir them up, by his example, to suffer hardship. {a}
+
+But poured it out to the lord.] As a drink offerng, in thankfulness that his captains came off so safe and well.
+
+{a} Arrian, lib. vi.
+
+## 11:18 :: wesley
+Would not drink of it - That water which he thought too precious for his own drinking, he poured out to the Lord for a drink - offering. If we have any thing better than other, let God be honoured with it, who is the best and should have the best.
+
 ## 11:19 :: geneva
 (e) That is, this water, for which they risked their lives.
 
+## 11:19 :: poole
+Heb. these three mighties, to wit, last mentioned, whereof one was Abishai, 1Ch 11:20; for the acts of two of the first three are here passed over, being recorded 2Sa 23.
+
+## 11:19 :: trapp
+1 Chronicles 11:19 And said, My God forbid it me, that I should do this thing: shall I drink the blood of these men that have put their lives in jeopardy? for with [the jeopardy of] their lives they brought it. Therefore he would not drink it. These things did these three mightiest.
+
+Ver. 19. These things did these three mightiest.] See on 1 Chronicles 11:15.
+
+## 11:19 :: wesley
+Shall I drink the blood, &c. - It put him into the utmost confusion, to think three brave men should hazard their lives, to fetch water for him. In his account, it turns the water into blood. It is to the honour of great men, not to be prodigal of the blood of those they employ.
+
+## 11:20 :: poole
+He slew them; he vanquished them all, and slew a great number of them; though it be not said that he slew them all at one time, as it is said of Jashobeam, above, 1Ch 11:11.
+
 ## 11:21 :: jfb
 howbeit he attained not to the first three--(See on Sa2 23:19).
+
+## 11:21 :: poole
+He did not equal them in valiant exploits.
+
+## 11:21 :: wesley
+Attained not - He did not equal them.
 
 ## 11:22 :: jfb
 Benaiah . . . of Kabzeel--a town in the south of Judah (Jos 15:21; Neh 11:25). It is said that "he had done many acts," though three only are mentioned as specimens of his daring energy and fearless courage.
@@ -3767,10 +7428,34 @@ slew two lionlike men of Moab--literally, "lions of God," that is, great lions o
 
 also he went down and slew a lion in a pit in a snowy day--probably a cave into which Benaiah had taken refuge from the snowstorm, and in which he encountered a savage lion which had its lair there. In a spacious cave the achievement would be far greater than if the monster had been previously snared or cabined in a pit.
 
+## 11:22 :: clarke
+Verse 22. Benaiah - slew two lion - like men of Moab] The Targum says, "Benaiah was a valiant man, fearing sin, and of a righteous conduct in Kabzeel; he slew two of the nobles of Moab, who were like two strong lions. He was a great and righteous man as any in the second sanctuary. On a certain day, having struck his foot against a dead tortoise, he went down to Shiloh, and having broken pieces of ice, he washed himself with them, and afterward went up, and read the book of the law of the priests, in which much is contained, in a short winter's day, viz., the tenth of the month Tebeth."
+
+## 11:22 :: trapp
+1 Chronicles 11:22 Benaiah the son of Jehoiada, the son of a valiant man of Kabzeel, who had done many acts; he slew two lionlike men of Moab: also he went down and slew a lion in a pit in a snowy day.
+
+Ver. 22. Who had done many acts.] Egregiorum facinorum fuit patrator. Gallice, Homme d’execution: Anglice, A man of his hands; Heb., A master of acts.
+
+Also he went down, &c.] See 2 Samuel 23:20.
+
 ## 11:23 :: jfb
 he went down--the ordinary phraseology for expressing an engagement in battle. The encounter of Benaiah with this gigantic Egyptian reminds us, in some respects, of David's combat with Goliath. At least, the height of this giant, which was about eight feet, and his armor, resembled his of Gath.
 
 with a staff--that is, having no other weapon in his hand than his walking stick.
+
+## 11:23 :: barnes
+Five cubits high - About 7 ft. 6 in. high. The height is not so great as that recorded of other giants.
+
+## 11:23 :: clarke
+Verse 23. Plucked the spear out of the Egyptian's hand, and slew him with his own spear.] 2Sa 23:21.
+
+## 11:23 :: trapp
+1 Chronicles 11:23 And he slew an Egyptian, a man of [great] stature, five cubits high; and in the Egyptian’s hand [was] a spear like a weaver’s beam; and he went down to him with a staff, and plucked the spear out of the Egyptian’s hand, and slew him with his own spear.
+
+Ver. 23. And he slew an Egyptian.] See 2 Samuel 23:21.
+
+## 11:24 :: poole
+Had a name, i.e. was greatly reputed; for though he did not equal Abishai, one of these three, as appears by 1Ch 11:20,21, yet he did excel the third of them, and all the thirty here following.
 
 ## 11:25 :: geneva
 (f) Meaning, those three who brought the water to David.
@@ -3778,8 +7463,41 @@ with a staff--that is, having no other weapon in his hand than his walking stick
 ## 11:25 :: jfb
 David set him over his guard--the Cherethites and Pelethites that composed the small bodyguard in immediate attendance on the king.
 
+## 11:25 :: poole
+Heb. his hearing, or obedience, i.e. those that were always ready to hear and obey or execute his commands, to wit, the guards of his body.
+
+## 11:25 :: clarke
+Verse 25. David set him over his guard] "Made him chief ruler over his disciples." - T.
+
+FOR other particulars, see the notes on the parallel places, where the subject is farther considered.
+
+## 11:25 :: trapp
+1 Chronicles 11:25 Behold, he was honourable among the thirty, but attained not to the [first] three: and David set him over his guard.
+
+Ver. 25. Behold, he was honourable among the thirty.] Yea, and above them too.
+
+And David set him over his guard.] Heb., Over his hearing; that is, over those praetorian soldiers that were ever within his hearing and at his hand, viz., the Cherethites and the Pelethites, who stuck to him in all his troubles, and were now his bodyguard. 1 Chronicles 11:26
+
 ## 11:26 :: jfb
 Also the valiant men of the armies--This was the third degree of military rank, and Asahel was their chief; the names of few of those mentioned are historically known.
+
+## 11:26 :: barnes
+etc. The list of names here given corresponds generally with that in 2 Sam. 23:24-39, but presents several remarkable differences.
+
+(1) the number in Chronicles is 47; the number in Samuel is 31.
+
+(2) Four names in the list of Chronicles are not in Samuel.
+
+(3) five names in Samuel are not in Chronicles.
+
+(4) many of the other names, both personal and local, vary in the two lists.
+
+It is quite possible that the two lists varied to some extent originally. The writer of Chronicles distinctly states that he gives the list as it stood at the time of David’s becoming king over all Israel 1Ch 11:10. The writer of Samuel does not assign his list to any definite period of David’s reign, but probably delivers it to us as it was constituted at a later date. It is quite possible therefore that the names which occur only in Chronicles are those of persons who had died or quitted the army before the other list was made out, and that the new names in Samuel are the names of those who had taken their places. See the 2Sa 23:39 note.
+
+## 11:26 :: trapp
+1 Chronicles 11:26 Also the valiant men of the armies [were], Asahel the brother of Joab, Elhanan the son of Dodo of Bethlehem,
+
+Ver. 26. Asahel the brother of Joab.] Joab himself is not mentioned, nor Amasa. This had lost himself for his conspiracy with Absalom, and the other for his hypocrisy and cruelty: hence some think that they were left out of this list as vile persons. See Daniel 11:21.
 
 ## 11:27 :: geneva
 (g) Called also Shammah, 2Sa 23:25.
@@ -3793,13 +7511,66 @@ Shammoth--Between this name and Hebez, that of Elikah has evidently fallen out, 
 ## 11:30 :: jfb
 Maharai--chief of the detachment of the guards who attended on the king in the tenth month, January (Ch1 27:13; Sa2 23:28).
 
+## 11:32 :: poole
+Of the brooks, or of the valleys, i.e. of one of them; the plural number for the singular; so called because he was born or bred there.
+
+## 11:34 :: poole
+Hashem, or Jashem, to wit,
+
+Jonathan here following, and Shammah here omitted, but expressed 2Sa 23:32,33.
+
+## 11:34 :: barnes
+The sons of Hashem - It is impossible that this can be the true reading, since an individual warrior must be spoken of. Comparing 2Sa 23:32, perhaps the most probable conjecture is that the “Beni-Hashem” of Chronicles and the “Beni Jashen” of Samuel alike conceal some single name of a man which cannot now be recovered.
+
+## 11:38 :: poole
+Joel the brother of Nathan; either,
+
+1. The same who is called Jaal the son of Nathan of Zobah, being possibly his brother by birth and nature, and called his son by adoption, or right of succession to his estate, or called his brother at large for his near kinsman, and his son for his nephew. Or,
+
+2. Another, who, upon the death of the former, was put in his stead.
+
 ## 11:39 :: jfb
 Naharai--armorbearer to Joab (Sa2 23:37). The non-occurrence of Joab's name in any of the three catalogues is most probably to be accounted for by the circumstance that his office as commander-in-chief raised him to a position superior to all these orders of military knighthood.
+
+## 11:39 :: trapp
+1 Chronicles 11:39 Zelek the Ammonite, Naharai the Berothite, the armourbearer of Joab the son of Zeruiah,
+
+Ver. 39. The armourbearer of Joab.] See on 1 Chronicles 11:26.
 
 ## 11:41 :: jfb
 Uriah the Hittite--The enrolment of this name in such a list, attesting, as it does, his distinguished merits as a brave and devoted officer, aggravates the criminality of David's outrage on his life and honor. The number of the names at 1Ch. 11:26-41 (exclusive of Asahel and Uriah, who were dead) is thirty, and at Ch1 11:41-47 is sixteen--making together forty-eight (see on 1Ch. 27:1-34). Of those mentioned (1Ch. 11:26-41), the greater part belonged to the tribes of Judah and Benjamin; the sixteen names (Ch1 11:41-47) are all associated with places unknown, or with cities and districts on the east of the Jordan. The northern tribes do not appear to have furnished any leaders [BERTHEAU].
 
 Next: 1 Chronicles Chapter 12
+
+## 11:41 :: poole
+Uriah the Hittite; the last of that catalogue in 2Sa 23:39. But here some others are added to the number, because though they were not of the thirty, yet they were men of great valour and renown amongst David’s commanders.
+
+## 11:41 :: trapp
+1 Chronicles 11:41 Uriah the Hittite, Zabad the son of Ahlai,
+
+Ver. 41. Uriah the Hittite.] The worthier this man was, the greater was David’s sin against him.
+
+Zabad the son of Ahlai.] These following worthies are added to those in 1 Samuel 23:1-29, and this was done by David after he came to the crown, likely.
+
+## 11:41 :: wesley
+Uriah - The last of that catalogue in 2Sam 23:39. But here some others are added to the number, because though they were not of the thirty, yet they were men of great valour and renown amongst David's commanders.
+
+## 11:42 :: poole
+Thirty captains, who were under him at their colonel
+
+## 11:42 :: trapp
+1 Chronicles 11:42 Adina the son of Shiza the Reubenite, a captain of the Reubenites, and thirty with him,
+
+Ver. 42. And thirty with him.] Or, But the thirty were over him.
+
+## 11:42 :: wesley
+Thirty - Thirty captains who were under him as their colonel.
+
+## 11:44 :: poole
+The Aroerite; so called possibly because his station and quarters were upon the river Aroer beyond Jordan, being placed there for the defence of those parts.
+
+## 11:46 :: poole
+So called, either because he was by birth a Moabite, though now proselyted to the true religion, or from some eminent service done by him against the Moabites, as among the Romans Scipio was called Asiatic and African, because of his great achievements and victories over those parts and people.
 
 ## 12:1 :: geneva
 (a) To take his part against Saul: who persecuted him.
@@ -3813,6 +7584,52 @@ Now these are they that came to David to Ziklag,.... Given him by Achish to live
 while he yet kept himself close, because of Saul the son of Kish; when he was an exile from his own country, and obliged to live retired in a foreign one, because of Saul's persecution of him, and seeking to take away his life:
 
 and they were among the mighty men, helpers of the war; not against Saul, with whom David had none, but with the Amalekites, and others, 1 Samuel 27:8.
+
+## 12:1 :: poole
+While he yet kept himself close, or, was shut up, or shut out, from his own land and people; for he speaks not of that time when he was shut up and hid himself in caves in the land of Judah, but when he was at Ziklag.
+
+## 12:1 :: barnes
+This chapter is composed wholly of matter that is new to us, no corresponding accounts occurring in Samuel. It comprises four lists:
+
+(1) One of men, chiefly Benjamites, who joined David at Ziklag 1Ch 12:1-7;
+
+(2) A second of Gadites who united themselves to him when he was in a stronghold near the desert 1Ch 12:8-15;
+
+(3) A third of Manassites who came to him when he was dismissed by the Philistines upon suspicion 1Ch 12:19-22; and
+
+(4) A fourth of the numbers from the different tribes who attended and made him king at Hebron 1 Chr. 12:23-40.
+
+## 12:1 :: clarke
+CHAPTER XII
+
+The different persons, captains, c., who joined themselves
+
+to David at Ziklag, 1-22.
+
+Those who joined him at Hebron, out of the different tribes
+
+Judah, Simeon, Levi, the house of Aaron, Benjamin, Ephraim,
+
+Manasseh, Issachar, Zebulun, Naphtali, Dan, Asher, Reuben,
+
+&c., to the amount of a hundred and twenty thousand, 23-37.
+
+Their unanimity, and the provisions they brought for his
+
+support, 38-40.
+
+NOTES ON CHAP. XII
+
+Verse 1. Came to David to Ziklag] Achish, king of Gath, had given Ziklag to David, as a safe retreat from the wrath of Saul.
+
+## 12:1 :: trapp
+1 Chronicles 12:1 Now these [are] they that came to David to Ziklag, while he yet kept himself close because of Saul the son of Kish: and they [were] among the mighty men, helpers of the war.
+
+Ver. 1. Now these are they that came to David to Ziklag.] God left not David in his low estate, but provided him a place of repose, and some to comfort him and stand by him in his straits. Saul "saw this, and was grieved: he gnashed with his teeth," &c. {Psalms 112:10}
+
+While he yet kept himself close.] Heb., Being yet shut up, viz., in Ziklag, which was in the wilderness of Judah.
+
+Helpers of the war.] Saul had lost their hearts by his impiety and cruelty, and now David was their darling, and for this they are here crowned and chronicled.
 
 ## 12:2 :: geneva
 (b) That is, of the tribe of Benjamin, of which Saul was, and in which were excellent throwers with slings, Jud 20:16.
@@ -3833,6 +7650,24 @@ They were armed with bows,.... Much used in war in those times:
 and could use both the right hand and the left, in hurling stones, and shooting arrows out of a bow; they were ambidextrous; who could sling stones, or shoot arrows, with either, which was no small advantage to them:
 
 even of Saul's brethren of Benjamin; they were of the tribe of Benjamin, of which Saul was, and so his brethren; and they might be, at least some of them, his relations and kinsmen; who observing the unreasonableness of Saul's enmity to David, and detesting his cruelty, and sensible of the innocence of David, and of the service he had done his country; and perhaps not being ignorant of his divine right and title to the kingdom, went over to him, to comfort, strengthen, and assist him.
+
+## 12:2 :: poole
+Could use both the right hand and the left, with like nimbleness and certainty. Compare Jdg 3:15; 20:16.
+
+Of Saul’s brethren of Benjamin, i.e. of Saul’s own tribe; who were moved hereunto by God’s Spirit, and by the conscience of their duty to David, to whom God had given the crown in reversion; and by their observation of God’s departure from Saul, and of his special presence with David, and his gracious providence for him.
+
+## 12:2 :: barnes
+The skill of the Benjamites as archers is noted in 1Ch 8:40, and 2Ch 14:8. Their proficiency in using the left hand appears in the narrative of Judges (Jdg 3:15, and marginal reference) where their special excellency as slingers is also noticed.
+
+Even of Saul’s brethren - Compare 1Ch 12:29. Even of Saul’s own tribe there were some who separated themselves from his cause, and threw in their lot with David.
+
+## 12:2 :: trapp
+1 Chronicles 12:2 [They were] armed with bows, and could use both the right hand and the left in [hurling] stones and [shooting] arrows out of a bow, [even] of Saul’s brethren of Benjamin.
+
+Ver. 2. Even of Saul’s brethren of Benjamin.] Mirum hoc fuit et quasi miraculum. It is God who worketh men’s hearts, and fashioneth their opinions. Paul had friends in Nero’s court, and Luther in the Pope’s.
+
+## 12:2 :: wesley
+Even - Of Saul's own tribe: who were moved hereto by God's spirit, by the conscience of their duty to David; and by their observation of God's departure from Saul, and of his special presence with David.
 
 ## 12:3 :: gill
 The chief was Ahiezer, then Joash, the sons of Shemaah the Gibeathite,.... Who was of Gibeah, in the tribe of Benjamin, sometimes called Gibeah of Benjamin, and of Saul, it being his birthplace, see 1 Samuel 11:4 and so these might be some of his kindred:
@@ -3860,6 +7695,12 @@ Ismaiah the Gibeonite--It appears that not only the Canaanites who were admitted
 And Ishmaiah the Gibeonite, a mighty man among the thirty, and over the thirty,.... That came with him, and he had the command of; this man was of Gibeon, another city in the tribe of Benjamin, Jos 18:25.
 
 and Jeremiah, and Jahaziel, and Johanan, and Josabad, the Gederathite; one of Gederah, a city in the tribe of Judah, perhaps on the borders of that and Benjamin; Joram speaks of it as belonging to the country of the city Aelia or Jerusalem.
+
+## 12:4 :: poole
+Over the thirty, i.e. who came attended with thirty valiant Benjamites, and was their leader and commander.
+
+## 12:4 :: wesley
+Thirty - Who came attended with thirty valiant Benjamites, and was their commander.
 
 ## 12:5 :: gill
 Eluzai, and Jerimoth, and Bealiah, and Shemariah, and Shephatiah the Haruphite. A native of Haruph or Hariph, see Nehemiah 7:24.
@@ -3919,6 +7760,28 @@ when it had overflown all its banks; as it did at this time of the year, see Jos
 
 and they put to flight all them of the valleys, both towards the east, and towards the west; who dwelt in the valleys, or plains of Jordan east and west; who seeing a number of men come over, took them for enemies, and fled, so Kimchi; or, as others think, these were the Philistines, who, on the defeat of Saul, took possession of the cities of Israel, in the valleys forsaken by them, Sa1 31:7 or rather these were the Moabites or Arabs, who made incursions into the land of Israel for prey, the Gadites met with, when they came over Jordan.
 
+## 12:8 :: poole
+Separated themselves from Saul, to whom they had hitherto adhered; and from their brethren of their own tribe, who yet maintained Saul’s cause; and from their families, and the places where they lived, from whom they went to David.
+
+Into the hold to the wilderness, or, into the hold of the wilderness, i.e. either to the cave of Adullam or Engedi; or rather to Ziklag, as appears from 1Ch 12:1, which was in the wilderness of Judah, which is here called the hold, or the fortress, which name is also given to the city of David, 1Ch 11:7, the Hebrew word being the same both here and there.
+
+Whose faces were like the faces of lions; who were full of courage, and by the majesty and fierceness of their countenances terrified their adversaries.
+
+As swift as the roes upon the mountains: as their very looks daunted their enemies, and put them to flight, so they could easily pursue and overtake and destroy them in their flight.
+
+## 12:8 :: barnes
+Into the hold to the wilderness - Rather, “into the hold toward the wilderness.” Some understand by this Ziklag, some En-gedi 1Sa 24:1-2; but it seems most probable that here and in 1Ch 12:16 the stronghold of Adullam is intended 1Ch 11:15-16.
+
+## 12:8 :: clarke
+Verse 8. And were as swift as the roes] That swiftness was considered to be a grand accomplishment in a warrior, appears from all ancient writings which treat of military affairs.
+
+## 12:8 :: trapp
+1 Chronicles 12:8 And of the Gadites there separated themselves unto David into the hold to the wilderness men of might, [and] men of war [fit] for the battle, that could handle shield and buckler, whose faces [were like] the faces of lions, and [were] as swift as the roes upon the mountains;
+
+Ver. 8. There separated themselves unto David,] sc., From Saul. So did the noble army of martyrs unto Christ from Antichrist, and are therefore worthily renowned and registered.
+
+Whose faces were like the faces of lions.] Undaunted, fierce, and terrible to their enemies. They durst look death itself in the face upon great adventures in the field.
+
 ## 12:9 :: gill
 Ezer the first,.... This, and those that follow, are the names of the Gadites given, according to their age, or merit, or order in coming to David: Obadiah, Eliab, Mishmannah, Jeremiah, Attai, Eliel, Johanan, Elzabad, Jeremiah, Machbanai; in all eleven.
 
@@ -3947,6 +7810,23 @@ but if ye be come to betray me to mine enemies; into the hands of Saul, and his 
 seeing there is no wrong in mine hands; no injury done by him to Saul, or to them, or to any other:
 
 the God of our fathers look thereon, and rebuke it; he that sees all things, let him revenge it; and it is not only a wish that he would, but a prayer of faith that so it would be.
+
+## 12:14 :: poole
+Not that they brought now so many men with them; but either,
+
+1. They had hitherto been captains or colonels under Saul, or in the established militia or bands of their tribe. Or,
+
+2. They were so afterwards under David, who for their valour and fidelity thus advanced them.
+
+## 12:14 :: barnes
+The marginal rendering is preferable. (Compare Lev 26:8).
+
+## 12:14 :: trapp
+1 Chronicles 12:14 These [were] of the sons of Gad, captains of the host: one of the least [was] over an hundred, and the greatest over a thousand.
+
+Ver. 14. One of the least was over a hundred.] Or, One that was least could resist a hundred, and the greatest a thousand. Such a one was
+
+“παντων ανταξιος αλλων.”
 
 ## 12:15 :: geneva
 (d) Which the Hebrews called Nisan, or Abib, containing half March and half April, when Jordan was wont to overflow its banks, read Jos 3:15.
@@ -3980,6 +7860,34 @@ and made them the captains of the band; they brought with them; or in later time
 
 (f) "induit", Pagninus, Montanus, &c.
 
+## 12:15 :: poole
+They that went over Jordan, to wit, in Saul’s time, when, it seems, the enemies of the Israelites had made an inroad, and done some mischiefs to the Israelites beyond Jordan, to whose help these then came.
+
+When it had overflown all his banks; as it commonly did about that time. See Jos 3:15; 4:18; Jer 49:19. This is noted either as a description of the time when this was done, it being usual with historians to note the circumstances of great actions; or as an aggravation of the fact. And possibly these, being men of great nimbleness and dexterity, did swim over Jordan, through their ardent desire to help their brethren, and to fight with their enemies.
+
+All them of the valleys, i.e. the people that lived in the valleys or deserts beyond Jordan, who, as it seems, when Saul was engaged against the Philistines, took that advantage to fall upon the Israelites beyond Jordan.
+
+Toward the east, and toward the west; either,
+
+1. The people that lived more eastward, and remote from Jordan, and those who lived more westward, or nearer to it. Or,
+
+2. Them made they fly several ways, some eastward, some westward, as they saw the way open for them. See Deu 28:7,25.
+
+## 12:15 :: barnes
+On the danger of the exploit, see the marginal reference note.
+
+This passage 1Ch 12:8-15 seems to be taken verbatim from an ancient source, the poetical expressions in 1Ch 12:8, 1Ch 12:14, being especially unlike the usual style of our author.
+
+## 12:15 :: clarke
+Verse 15. In the first month] Perhaps this was the month Nisan, which answers to a part of our March and April. This was probably before the snows on the mountains were melted, just as Jordan began to overflow its banks; or if we allow that it had already overflowed its banks, it made their attempt more hazardous, and afforded additional proof of their heroism.
+
+## 12:15 :: trapp
+1 Chronicles 12:15 These [are] they that went over Jordan in the first month, when it had overflown all his banks; and they put to flight all [them] of the valleys, [both] toward the east, and toward the west.
+
+Ver. 15. These are they that went over Jordan.] To help David. Much water could not quench their love.
+
+And they put to flight all them of the valleys.] The Philistines, who, having slain Saul, and driven the Israelites out of their habitations, dwelt now in their room; but were soon beaten out by these valiant Gadites. An autem navigio vel natando transierint, non liquet.
+
 ## 12:16 :: gill
 And there came of the men of Benjamin, and of Judah,.... Besides those before mentioned, 1 Chronicles 12:2,
 
@@ -3999,6 +7907,14 @@ for the lords of the Philistines, upon advisement; counsel taken among themselve
 
 saying, he will fall to his master Saul, to the jeopardy of our heads; meaning, that he would go off with his troops to Saul, and betray them into his hands, and with their heads make his peace with him, see Sa1 29:4.
 
+## 12:16 :: poole
+To the same hold mentioned 1Ch 12:8, See Poole "1Ch 12:8"
+
+## 12:16 :: trapp
+1 Chronicles 12:16 And there came of the children of Benjamin and Judah to the hold unto David.
+
+Ver. 16. Then came the children of Benjamin and Judah.] The Benjamites might have been suspected to have come for a mischief to David, had they not brought the men of Judah with them, to attest their integrity.
+
 ## 12:17 :: gill
 And David went out to meet them,.... Out of the hold where he was; either out of respect and deference to them, some of them being persons of eminence; or it may be out of suspicion, fearing they were not his friends, being, it may be, chiefly of the tribe of Benjamin, and therefore was desirous of sounding them before he admitted them:
 
@@ -4016,6 +7932,29 @@ the God of our fathers look thereon, and rebuke it; he that sees all things, let
 As he went to Ziklag, there fell to him of Manasseh,.... Others besides the former, who joined him when he went with the Philistines; these joined him when he was dismissed from them, and was returning to Ziklag: namely:
 
 Adnah, and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zilthai, captains of the thousands that were of Manasseh; that tribe being, as the rest were, divided into hundreds and thousands; these were captains over the thousands of the militia of the tribe.
+
+## 12:17 :: poole
+And answered, i. e. spake, as that word is oft used in Scripture, even of him that speaketh first.
+
+Mine heart shall be knit unto you; I shall ever esteem and love you, and show this by my actions to you hereafter.
+
+If ye be come to betray me to mine enemies; which your number, and quality, and near relation to Saul gives me some cause to suspect.
+
+There is no wrong in mine hands; I have done no injury to Saul, nor to you; but have spared him and you when it was in my power to have destroyed you.
+
+The God of our fathers look thereon, and rebuke it, to wit, by his hand and power manifested for me and against you for your perfidiousness.
+
+## 12:17 :: trapp
+1 Chronicles 12:17 And David went out to meet them, and answered and said unto them, If ye be come peaceably unto me to help me, mine heart shall be knit unto you: but if [ye be come] to betray me to mine enemies, seeing [there is] no wrong in mine hands, the God of our fathers look [thereon], and rebuke [it].
+
+Ver. 17. If you be come peaceably.] It is not safe to be light of belief, or too forward to make friendship. Gedaliah perished by his credulity, and Queen Elizabeth oft complained that "in trust she had found treason." Mohammed, the great Turk, sent a couple of traitors to kill Scanderbeg, under pretence of great love to him and to the Christian religion, &c,
+
+“ Tuta frequensque via est per amici fallere nomen. ”
+
+The God of our fathers.] David could not do his enemies, whether covert or overt, a greater displeasure than to put them over into God’s hands to punish.
+
+## 12:17 :: wesley
+The God of our fathers - He calls God, the God of our fathers, both his fathers and theirs; thus he minds them, not to deal ill with him; for they were both descendents from the same patriarchs, and servants of the same God. And thus he encourages himself to believe, that God would right him, if he was abused. For he was the God of his fathers; therefore a blessing was entailed upon him: and a God to all Israel in particular, as well as a Judge to all the earth.
 
 ## 12:18 :: geneva
 (e) The spirit of boldness and courage moved him to speak thus.
@@ -4042,6 +7981,31 @@ And they helped David against the band of the rovers,.... The Amalekites, who, w
 
 for they were all mighty men of valour, and were captains in the host; or army of David.
 
+## 12:18 :: poole
+The Spirit came upon Amasai; not only saving graces, but other heroical and generous motions, are ascribed to God’s Spirit, which here stirred up in him a more than ordinary greatness and presentness of mind and resolution.
+
+Thy God helpeth thee; we have observed God’s singular and gracious care of thee, and kindness to thee, and if we should oppose thee, we should be fighters against God and his word and providence.
+
+Captains of the band, i. e. of those forces which they brought with them. Or, he put them among the heads or officers of his band, i.e. he gave them commands, either now in his small army, each according to his quality; or afterwards, when he was advanced to the kingdom; for it is not here expressed when he did this.
+
+## 12:18 :: barnes
+Amasai - The marginal reference identifies him with Amasa, David’s nephew, but it seems unlikely that David would have misdoubted a band led by his own nephew.
+
+The passionate earnestness of Amasai’s speech is strongly marked in the original, and will be better seen by omitting the words which our Version adds in italics. Here, as in 1Ch 12:8-15, we have manifestly the actual words of a very ancient record.
+
+## 12:18 :: clarke
+Verse 18. The spirit came upon Amasai] "The spirit of fortitude clothed Amasai, the chief of the mighty men; and he answered, For thy sake, O David, are we come, that we may be with thee, thou son of Jesse. Prosperity be to thee by night and by day; and prosperity be to thy helpers; for the Word of the Lord is thy assistant." - T.
+
+## 12:18 :: trapp
+1 Chronicles 12:18 Then the spirit came upon Amasai, [who was] chief of the captains, [and he said], Thine [are we], David, and on thy side, thou son of Jesse: peace, peace [be] unto thee, and peace [be] to thine helpers; for thy God helpeth thee. Then David received them, and made them captains of the band.
+
+Ver. 18. Then the spirit came upon Amasai.] Heb., Clothed Amasai or Abishai, as some read it, together with whose words there went forth power, such as wrought in David’s heart a firm belief of their fidelity: he was not thenceforth jealous of them at all. Pray for such a spirit upon our rulers and teachers.
+
+Peace, peace be unto thee,] i.e., Pax omnimoda, Perfect peace, as Isaiah 26:3. This he spake by the motion of the spirit, met by a motion of the same spirit wrought in David’s heart, causing him to rest in what Amasai said as undoubtedly true. After the same manner is saving faith wrought in God’s elect. {Ephesians 1:13} Let us be faithful in weakness, though but weak in faith.
+
+## 12:18 :: wesley
+The Spirit - Not only saving graces, but other heroical and generous motions are ascribed to God's spirit, which here stirred up in him a more that ordinary greatness of mind and resolution.
+
 ## 12:19 :: geneva
 (f) They came only to help David, and not to help the Philistines, who were enemies of their country.
 
@@ -4066,6 +8030,14 @@ For at that time, day by day, there came to David to help him,.... Particularly 
 
 until it was a great host, like the host of God; the heavenly host, the angels; so the Targum.
 
+## 12:19 :: poole
+They helped them not, i.e. the Manassites here named, and the rest of David’s forces, to whom they had now joined themselves, did not help the Philistines in battle, as David had pretended to do.
+
+## 12:19 :: trapp
+1 Chronicles 12:19 And there fell [some] of Manasseh to David, when he came with the Philistines against Saul to battle: but they helped them not: for the lords of the Philistines upon advisement sent him away, saying, He will fall to his master Saul to [the jeopardy of] our heads.
+
+Ver. 19. When he came with the Philistines, &c.] See on 1 Samuel 29:1-11.
+
 ## 12:20 :: gill
 As he went to Ziklag, there fell to him of Manasseh,.... Others besides the former, who joined him when he went with the Philistines; these joined him when he was dismissed from them, and was returning to Ziklag: namely:
 
@@ -4085,6 +8057,12 @@ to turn the kingdom of Saul to him; to transfer it to him and his family:
 
 according to the word of the Lord; by Samuel, which they were acquainted with; and the number of those of the children of Judah, who made him their king already, and so there was the less need of a numerous appearance of them, were 6800 armed men, Ch1 12:24, of the tribe of Simeon, valiant men, 7100, Ch1 12:25, of the children of Levi 4600, Ch1 12:26, of the Aaronites or priests, with Jehoiada the son of Benaiah, according to Jarchi and Kimchi, at the head of them, 3700, Ch1 12:27, besides Zadok, a young man of the line of Eleazar, who was made high priest in the time of Solomon, who brought with him twenty two captains, Ch1 12:28 the heads of the courses of the priests, which were afterwards twenty four, Ch1 24:4 of the tribe of Benjamin, the kindred of Saul, the greatest part of whom had been sticklers for the continuance of the kingdom in the family of Saul, 3000, Ch1 12:29, of the tribe of Ephraim, valiant men, 20,800, Ch1 12:30, of the half tribe of Manasseh on this side Jordan, whose names were pricked down, being given, to make David king, 18,000, Ch1 12:31, and of the tribe of Issachar, two hundred of the heads of them; men of knowledge and understanding, either in chronology or astrology, or in the proper seasons for husbandry, or for the fixing the beginning of years and months, and the intercalation of them, for keeping the several festivals; or rather were men of prudence and wisdom, and knew that this was the proper time for making David king, Ishbosheth and Abner his general being dead; and as they were men in high esteem for their parts and abilities, their brethren were at their beck and command, Ch1 12:30, and of the tribe of Zebulun, warlike men, skilful in war, and well armed, 50,000 men; and their numerous appearance showed that they were hearty and sincere, being the greatest number of all the tribes, Ch1 12:33, and of the tribe of Naphtali, 1000 captains, and with them armed men, 37,000, Ch1 12:34 and of the tribe of Dan, men skilled in war, 28,600, Ch1 12:35 and of the tribe of Asher, warlike men, 40,000, Ch1 12:36 and of the Reubenites, Gadites, and half tribe of Manasseh, on the other side Jordan, military men, well armed, 120,000, Ch1 12:37, which in all made 348,800 men, and upwards.
 
+## 12:20 :: poole
+As he went to Ziklag; as he returned from the camp of the Philistines to Ziklag, 1Sa 29:11.
+
+## 12:20 :: wesley
+As - As he returned from the camp of the Philistines to Ziklag.
+
 ## 12:21 :: geneva
 (g) That is, of the Amalekites who had burned the city of Ziklag, 1Sa 30:1,9.
 
@@ -4103,6 +8081,19 @@ came with a perfect heart to Hebron to make David king over Israel; they were al
 
 and all the rest also of Israel were of one heart also to make David king; those who came not were of the same mind; it was the unanimous voice of the people that he should be their king.
 
+## 12:21 :: poole
+Against the band of the rovers, i.e. against the Amalekites who had taken and burned Ziklag, whom David and his six hundred men were now pursuing, whom these accompanied in that expedition. Or, with a band or troop of soldiers, which they brought along with them to David’s assistance.
+
+They were all mighty men of valour; therefore they readily came to David’s help.
+
+Were captains in the host; therefore they brought others along with them.
+
+## 12:21 :: barnes
+The band of the rovers - See the marginal reference.
+
+## 12:21 :: wesley
+Against - Against the Amalekites who had taken and burnt Ziklag, whom David and his six hundred men were now pursuing.
+
 ## 12:22 :: geneva
 (h) Meaning, mighty or strong, for the Hebrews say a thing is of God when it is excellent.
 
@@ -4118,6 +8109,22 @@ the host of God--that is, a great and powerful army.
 And there they were with David three days, eating and drinking,.... Keeping a festival, to testify their joy on this occasion:
 
 for their brethren had prepared for them; not the inhabitants of Hebron only, but all the country round about, brought in provisions on this joyful occasion; otherwise the men of Hebron would not have been able to have provided what was sufficient for such a vast number, as appears by what follows.
+
+## 12:22 :: poole
+At that time, i.e. while he was at Ziklag, and in his march to Hebron, and principally at Hebron, as the next verse explains it.
+
+Like the host of God, i.e. innumerable, like the stars or angels, both which are called God’s hosts. Otherwise, the host of God, i.e. a very great host, great things being so called, as cedars, mountains, &c. of God. But the particle of likeness here added excludes this sense, for it had been very improper to say, a great host like a great host, i.e. like itself.
+
+## 12:22 :: clarke
+Verse 22. Like the host of God.] "That is, a very numerous army; like the army of the angel of God." - T.
+
+## 12:22 :: trapp
+1 Chronicles 12:22 For at [that] time day by day there came to David to help him, until [it was] a great host, like the host of God.
+
+Ver. 22. Like the host of God,] i.e., A numerous and a notable host, such as God’s is, of angels and all creatures. Dei nimirum Maximi, maxima sunt omnia.
+
+## 12:22 :: wesley
+That time - While he was at Ziklag, and in his march to Hebron, and principally at Hebron. Like - Innumerable, like the stars or angels, both which are called God's hosts.
 
 ## 12:23 :: henry
 We have here an account of those who were active in perfecting the settlement of David upon the throne, after the death of Ishbosheth. We read (Ch1 11:1, and before Sa2 5:1) that all the tribes of Israel came, either themselves or by their representatives, to Hebron, to make David king; now here we have an account of the quota which every tribe brought in ready armed to the war, in case there should be any opposition, Ch1 12:23. We may observe here, I. That those tribes that lived nearest brought the fewest - Judah but 6800 (Ch1 12:24), Simeon but 7100 (Ch1 12:25); whereas Zebulun, that lay remote, brought 50,000, Asher 40,000, and the two tribes and a half on the other side Jordan 120,000. Not as if the next adjacent tribes were cold in the cause; but they showed as much of their prudence in bringing few, since all the rest lay so near within call, as the others did of their zeal in bringing so many. The men of Judah had enough to do to entertain those that came from afar. II. The Levites themselves, and the priests (called here the Aaronites), appeared very hearty in this cause, and were ready, if there were occasion, to fight for David, as well as pray for him, because they knew he was called of God to the government, Ch1 12:26-28. III. Even some of the kindred of Saul came over to David (Ch1 12:29), not so many as of the other tribes, because a foolish affection for their own tribe, and a jealousy for the honour of it, kept many of them long in the sinking interest of Saul's family. Kindred should never over-rule conscience. Call no man Father to this extent, but God only. IV. It is said of most of these that they were mighty men of valour (Ch1 12:25, Ch1 12:28, Ch1 12:30), of others that they were expert in war (Ch1 12:35, Ch1 12:36), and of them all that they could keep rank, Ch1 12:38. They had a great deal of martial fire, and yet were governable and subject to the rules of order - warm hearts but cool heads. V. Some were so considerate as to bring with them arms, and all instruments for war (Ch1 12:24, Ch1 12:33, Ch1 12:37), for how could they think that David should be able to furnish them? VI. The men of Issachar were the fewest af all, only 200, and yet as serviceable to David's interest as those that brought in the greatest numbers, these few being in effect the whole tribe. For, 1. They were men of great skill above any of their neighbours, men that had understanding of the times, to know what Israel ought to do. They understood the natural times, could discern the face of the sky, were weather-wise, could advise their neighbours in the proper times for ploughing, sowing reaping, etc. Or the ceremonial times, the times appointed for the solemn feasts; therefore they are said to call the people to the mountain (Deu 33:19), for almanacs were not then so common as now. Or, rather, the political times; they understood public affairs, the temper of the nation, and the tendencies of the present events. It is the periphrasis of statesmen that they know the times, Esth. 1. 13. Those of that tribe were greatly intent on public affairs, had good intelligence from abroad and made a good use of it. They knew what Israel ought to do: from their observation and experience they learned both their own and others' duty and interest. In this critical juncture they knew Israel ought to make David king. It was not only expedient, but necessary; the present posture of affairs called for it. The men of Issachar dealt mostly in country business, and did not much intermeddle in public affairs, which gave them an opportunity of observing others and conversing with themselves. A stander-by sees sometimes more than a gamester. 2. They were men of great interests; for all their brethren were at their commandment. The commonality of that tribe having bowed their shoulder to bear (Gen 49:15), the great men had them at their beck. Hence we read of the princes of Issachar, Jdg 5:15. They knew how to rule, and the rest knew how to obey. It is happy indeed when those that should lead are intelligent and judicious, and those who are to follow are modest and obsequious. VII. It is said of them all that they engaged in this enterprise with a perfect heart (Ch1 12:38), and particularly of the men of Zebulun that they were not of double heart, Ch1 12:33. They were, in this matter, Israelites indeed, in whom was no guile. And this was their perfection, that they were of one heart, Ch1 12:38. None had any separate interests, but all for the public good. VIII. The men of Judah, and others of the adjacent tribes, prepared for the victualling of their respective camps when they came to Hebron, Ch1 12:39, Ch1 12:40. Those that were at the least pains in travelling to this convention, or congress of states, thought themselves obliged to be at so much the more charge in entertaining the rest, that there might be something of an equality. A noble feast was made (was made for laughter, Ecc 10:19) upon this occasion, for there was joy in Israel, Ch1 12:40. And good reason; for when the righteous bear rule the city rejoices. Thus, when the throne of Christ is set up in a soul, there is, or ought to be, great joy in that soul: and provision is made for the feasting of it, not as here for two or three days, but for the whole life, nay, for eternity.
@@ -4155,11 +8162,68 @@ for there was joy in Israel; that their civil wars were ended; that they were un
 
 Next: 1 Chronicles Chapter 13
 
+## 12:23 :: poole
+Whereby he had settled the crown upon David after Saul’s death.
+
+## 12:23 :: barnes
+Rather, “These are the numbers of the men, ready equipped for the host, that came to David, etc.”
+
+In the list which follows such points as
+
+(1) The large mumber sent by the trans-Jordanic tribes;
+
+(2) The large numbers from Zebulon, Asher, Naphtali, and Dan, all tribes somewhat remote, and generally speaking undistinguished;
+
+(3) The small size of the contingent from Judah, which is generally represented as numerically superior to every other tribe, and which might have been expected to be especially zealous on behalf of its own prince and tribesman; throw some doubt upon the numbers, which may be suspected of having in some instances undergone corruption.
+
+## 12:23 :: clarke
+Verse 23. And came to David to Hebron] That is, after the death of Ish-bosheth, Saul's son. See 2Sa 4:5.
+
+## 12:23 :: trapp
+1 Chronicles 12:23 And these [are] the numbers of the bands [that were] ready armed to the war, [and] came to David to Hebron, to turn the kingdom of Saul to him, according to the word of the LORD.
+
+Ver. 23. And came to David to Hebron.] Seven years after Saul’s death. They should have come sooner; but better late than never. Nunquam sero, si serio.
+
+## 12:24 :: poole
+Who came hither in the name of all their brethren; for that whole tribe stuck to David at his very first coming to Hebron.
+
+## 12:24 :: trapp
+1 Chronicles 12:24 The children of Judah that bare shield and spear [were] six thousand and eight hundred, ready armed to the war.
+
+Ver. 24. That bare shield and year,] i.e., Weapons defensive and offensive; so must the Christian soldier. {Ephesians 6:12-17}
+
+## 12:24 :: wesley
+Six thousand, &c. - Who came hither in the name of their brethren; for that whole tribe stuck to David.
+
+## 12:26 :: trapp
+1 Chronicles 12:26 Of the children of Levi four thousand and six hundred.
+
+Ver. 26. Of the children of Levi.] Who took up arms also in some cases, as here to settle David on the throne.
+
 ## 12:27 :: geneva
 (i) Of the Levites who came by the descent of Aaron.
 
 ## 12:27 :: jfb
 Jehoiada, the leader of the Aaronites--not the high priest, for that was Abiathar (Sa1 23:9), but the leader of the Aaronite warriors, supposed to be the father of Benaiah (Ch1 11:22).
+
+## 12:27 :: poole
+The leader of the Aaronites; not the high priest, for that was Abiathar, 1Sa 23:6; but one of eminent place under him, and who had a great power and interest among his brethren.
+
+## 12:27 :: clarke
+Verse 27. Jehoiada was the leader of the Aaronites] Abiathar was then high priest, and Jehoiada captain over the warriors of the house of Aaron.
+
+## 12:27 :: wesley
+Jehoida - Not the high - priest, for that was Abiathar, 1Sam 23:6, but one of eminent place under him.
+
+## 12:28 :: poole
+Zadok; thought to be the same who was made high priest in Solomon’s time, 1Ki 2:35; which if true, he was very young at this time.
+
+Twenty and two captains, whom he brought along with him.
+
+## 12:28 :: trapp
+1 Chronicles 12:28 And Zadok, a young man mighty of valour, and of his father’s house twenty and two captains.
+
+Ver. 28. And Zadok, a young man.] Some think that Saul, when he had slain Abimelech, made this Zadok high priest in his stead. He was of the right line, and restored thirty-three or four years after this by king Solomon.
 
 ## 12:29 :: geneva
 (k) That is, the greatest number took Saul's side.
@@ -4167,11 +8231,80 @@ Jehoiada, the leader of the Aaronites--not the high priest, for that was Abiatha
 ## 12:29 :: jfb
 Benjamin . . . three thousand--This small number shows the unpopularity of the movement in this tribe; and, indeed, it is expressly stated that the mass of the population had, even after Ish-bosheth's death, anxiously endeavored to secure the crown in the family of Saul.
 
+## 12:29 :: poole
+i.e. Endeavoured to keep the crown in their own tribe, and in Saul’s family.
+
+## 12:29 :: barnes
+For hitherto ... - Rather, “For still the greatest part of them maintained their allegiance to the house of Saul.” This is given as the reason for so few coming to Hebron. It shows us that, even after the death of Ishbosheth, the Benjamites had hopes of furnishing a third king to the nation.
+
+## 12:29 :: trapp
+1 Chronicles 12:29 And of the children of Benjamin, the kindred of Saul, three thousand: for hitherto the greatest part of them had kept the ward of the house of Saul.
+
+Ver. 29. Had kept the ward of the house of Saul.] Had done their utmost for Saul’s family, and to keep the royal dignity in their tribe, obeying before the commands of king Ishbosheth.
+
+## 12:29 :: wesley
+Kept the ward - Endeavoured to keep the crown in Saul's family.
+
+## 12:30 :: trapp
+1 Chronicles 12:30 And of the children of Ephraim twenty thousand and eight hundred, mighty men of valour, famous throughout the house of their fathers.
+
+Ver. 30. Twenty thousand and eight hundred.] This was no great number for so numerous a tribe.
+
+## 12:31 :: poole
+Of the half tribe of Manasseh, which was within Jordan; for of the other half beyond Jordan he speaks 1Ch 12:37.
+
+Which were expressed by name; which were not ashamed nor afraid publicly to own David, first by putting their names to some paper presented to them for that purpose, and then by marching to him to Hebron.
+
+## 12:31 :: trapp
+1 Chronicles 12:31 And of the half tribe of Manasseh eighteen thousand, which were expressed by name, to come and make David king.
+
+Ver. 31. Which were expressed by name.] Heb., Pierced or bored through; haply in tables laid over with wax, which was the Roman way of writing their last wills.
+
+## 12:31 :: wesley
+Manasseh - Which was within Jordan: for of the other half beyond Jordan he speaks, ver.37. By name - Who were not ashamed publickly to own David by putting their names to some paper presented to them for that purpose.
+
 ## 12:32 :: geneva
 (l) Men of good experience, who knew at all times what was to be done.
 
 ## 12:32 :: jfb
 children of Issachar, . . . that had understanding of the times, &c.--Jewish writers say that the people of this tribe were eminent for their acquirements in astronomical and physical science; and the object of the remark was probably to show that the intelligent and learned classes were united with the military, and had declared for David.
+
+## 12:32 :: poole
+Understanding of the times; either,
+
+1. Skill in the stars, and several seasons and changes of the air; which might be of good use in husbandry, to which this tribe was addicted Gen 49:14; Deu 33:18. Or rather,
+
+2. Political prudence to discern and embrace the fit seasons for all actions; as appears,
+
+1. From the following words,
+
+to know what, not only their own tribe, but
+
+all Israel ought to do.
+
+2. By the great authority and command which they had over all their brethren upon this account, as it here follows.
+
+3. Because this is so considerable a circumstance in all human, and especially in public, affairs, that the success or disappointment of them depends very much upon the right or wrong timing of them, and therefore this is a very fit expression to signify their great prudence. And particularly they showed this point of their wisdom at this time; for as they had adhered to Saul whilst he lived, as knowing the time was not yet come for David to take possession of the kingdom; and as they could not join themselves to David whilst Abner lived, and was potent, and had the command of the other tribes, wherewith they were encompassed; so as soon as he was dead, and they had opportunity to declare themselves, they owned David for their king.
+
+4. By the like use of this phrase, Est 1:13.
+
+## 12:32 :: barnes
+Men that had understanding of the times - This is best interpreted politically. Compare the marginal reference
+
+## 12:32 :: clarke
+Verse 32. Children of Issachar] According to the Targum they were all astronomers and astrologers: "and the sons of Issachar, who had understanding to know the times, and were skilled in fixing the beginnings of years, the commencement of months, and the intercalation of months and years; skilful in the changes of the moon, and in fixing the lunar solemnities to their proper times; skilful also in the doctrine of the solar periods; astrologers in signs and stars, that they might show Israel what to do; and their teachers were two hundred chiefs of the Sanhedrin: and all their brethren excelled in the words of the law, and were endued with wisdom, and were obedient to their command." - T. It appears that in their wisdom, experience, and skill, their brethren had the fullest confidence; and nothing was done but by their direction and advice.
+
+## 12:32 :: trapp
+1 Chronicles 12:32 And of the children of Issachar, [which were men] that had understanding of the times, to know what Israel ought to do; the heads of them [were] two hundred; and all their brethren [were] at their commandment.
+
+Ver. 32. That had understanding of the times.] Noscentes scite tempora, {a} such as well knew what was to be done, and when to do it, by a singular sagacity, gotten by long experience, rather than by skill in astrology. See Esther 1:13. David set a high price upon these; so doth God on such as regard and use the season of well-doing.
+
+Were at their commandment.] They were looked upon as oracular men; and obeyed accordingly.
+
+{a} Gnari occasionum. - Vat.
+
+## 12:32 :: wesley
+The times - They understood public affairs, the temper of the nation, and the tendencies of the present events. And they shewed their wisdom at this time; for as they had adhered to Saul while he lived, as knowing the time was not yet come for David to take possession of the kingdom: and as they could not join David, while Abner lived, and had the command of the other tribes wherewith they were encompassed, so as soon as he was dead, and they had opportunity to declare themselves, they owned David for their king.
 
 ## 12:33 :: maclaren
 **DRILL AND ENTHUSIASM**
@@ -4191,6 +8324,28 @@ Zebulun . . . could keep rank--that is, were more disciplined soldiers than the 
 
 not of double heart--Though their numbers were large, all were in a high degree well affected to David.
 
+## 12:33 :: poole
+Of Zebulun fifty thousand; for this tribe being next to that of Issachar, which was generally well affected to David, were probably very much swayed by their opinion and advice.
+
+Which could keep rank, or, which were disposed, or prepared, or ordered for battle, or to fight for David, if occasion so required.
+
+Not of double heart, Heb. without a heart and a heart; which may relate either,
+
+1. To the whole body of them; they were all of one heart and one mind towards David, not some for him, and others secretly against him, but all with one soul and one consent adhered to him. Or,
+
+2. To the same particular persons; they were each of them sincerely loyal to David, and did not dissemble with David, pretending to be for him, whilst in their hearts they favoured Saul’s family; which possibly some of those who came to Hebron did. Or this is particularly noted of this tribe, because they lay under some suspicion in this matter, as also some of the other tribes did; and therefore the like testimony is given to all of them, 1Ch 12:38.
+
+## 12:33 :: barnes
+Expert in war ... - Rather “arrayed for battle with all harness of battle, who set the battle in array with no double heart,” excelling, that is, in the matter of their arms and accoutrements. The writer notes in each tribe the point in which it was most admirable.
+
+## 12:33 :: trapp
+1 Chronicles 12:33 Of Zebulun, such as went forth to battle, expert in war, with all instruments of war, fifty thousand, which could keep rank: [they were] not of double heart.
+
+Ver. 33. They were not of a double heart.] Heb., Without a heart and a heart; plain-hearted; non aliud in ore promptum, aliud in pectore conclusum habentes; honest dealers.
+
+## 12:33 :: wesley
+Double heart - They were sincerely loyal, and did not dissemble with David, pretending to be for him, while in their hearts they favoured Saul's family. And none had any separate interests, but all were for the public good.
+
 ## 12:38 :: geneva
 (m) So that his whole host were 322,222.
 
@@ -4204,6 +8359,14 @@ and all the rest also of Israel were of one heart also to make David king; those
 ## 12:38 :: jfb
 all the rest also of Israel were of one heart to make David king--that is, entertained a unanimous desire for his elevation.
 
+## 12:38 :: poole
+To wit, after the death of Abner and Ish-bosheth.
+
+## 12:38 :: trapp
+1 Chronicles 12:38 All these men of war, that could keep rank, came with a perfect heart to Hebron, to make David king over all Israel: and all the rest also of Israel [were] of one heart to make David king.
+
+Ver. 38. Were of one heart to make David king.] So were those primitive Christians, and are now the reformed churches, to set up the Lord Christ.
+
 ## 12:39 :: geneva
 (n) The rest of the Israelites.
 
@@ -4216,6 +8379,9 @@ for their brethren had prepared for them; not the inhabitants of Hebron only, bu
 there they were with David three days, eating and drinking--According to the statements made in the preceding verses, the number of armed warriors assembled in Hebron on this occasion amounted to three hundred thousand. Supplies of provisions were abundantly furnished, not only by the people of the neighborhood, but from distant parts of the country, for all wished the festivities to be on a scale of liberality and magnificence suitable to the auspicious occasion.
 
 Next: 1 Chronicles Chapter 13
+
+## 12:39 :: clarke
+Verse 39. They were with David three days] These were the deputies of the different people mentioned here: it is not possible that all the thousands mentioned above could have feasted with David for three days; and yet it appears there was even of these a great number, for the men of Issachar, Zebulun, and Naphtali, who were nearest to this place of rendezvous, had brought all the necessaries for such a feast. From the whole it appears most evident that the great majority of the tribes of Israel wished to see the kingdom confirmed in the hands of David; nor was there ever in any country a man more worthy of the public choice. As a statesman, warrior, hero, poet, and divine, he stands unrivalled in the annals of the world: by him alone were the Israelites raised to a pitch of the highest splendour; and their name became a terror to their enemies, and a praise in the earth. But, alas, how are the mighty now fallen!
 
 ## 12:40 :: gill
 Moreover, they that were nigh,.... To Hebron, or bordered on the tribe of Judah:
@@ -4232,6 +8398,22 @@ for there was joy in Israel; that their civil wars were ended; that they were un
 
 (g) De Natura Deorum, l. 2. prope finem.
 
+## 12:40 :: poole
+They that were nigh them; that lived not far from Hebron, the place where they now were.
+
+Unto Issachar and Zebulun and Naphtali: this is added by way of amplification and explication, to show that he did not understand this of those Israelites only who lived in the neighbourhood of Hebron, but of those that lived at some distance, yet were nearer to Hebron than some of the other tribes here named.
+
+On oxen; which though not commonly used in this manner, nor fit for such purposes, now they so used, because the quantity of provisions which they brought was very great, as the numbers of the people at Hebron were, and horses they had few in Israel, and most of their asses, and camels, and mules here mentioned probably were used to carry divers men, or women and children, to this great, and public, and happy solemnity.
+
+There was joy in Israel; partly because their civil wars were wholly ended, and they were all united under one king; and partly because they had now a king of eminent valour, and piety, and felicity, and therefore expected to be saved from all their enemies and calamities, as they were.
+
+## 12:40 :: trapp
+1 Chronicles 12:40 Moreover they that were nigh them, [even] unto Issachar and Zebulun and Naphtali, brought bread on asses, and on camels, and on mules, and on oxen, [and] meat, meal, cakes of figs, and bunches of raisins, and wine, and oil, and oxen, and sheep abundantly: for [there was] joy in Israel.
+
+Ver. 40. Moreover, their brethren.] By grace and place.
+
+For there was joy in Israel.] As great cause they had.
+
 ## 13:1 :: henry
 Here is, I. David's pious proposal to bring up the ark of God to Jerusalem, that the royal city might be the holy city, Ch1 13:1-3. This part of the story we had not in Samuel. We may observe in this proposal, 1. That as soon as David was well seated on his throne he had thoughts concerning the ark of God: Let us bring the ark to us, Ch1 13:3. Two things he aimed at herein: - (1.) To do honour to God, by showing respect to his ark, the token of his presence. As soon as he had power in his hand he would use it for the advancement and encouragement of religion. Note, It ought to be the first and great care of those that are enriched and preferred to honour God with their honours, and to serve him, and the interests of his kingdom among men, with their wealth and power. David said not, "What pompous thing shall I do now?" or, "What pleasant thing?" but, "What pious thing?" (2.) To have the comfort and benefit of that sacred oracle. "Let us bring it to us, not only that we may be a credit to it, but that it may be a blessing to us." Those that honour God profit themselves. Note, It is the wisdom of those who are setting out in the world to take God's ark with them, to make his oracles their counsellors and his laws their rule. Those are likely to proceed in the favour of God who thus begin in the fear of God. 2. That he consulted with the leaders of the people about it, Ch1 13:1. Though it was without doubt a very good work, and being king, he had the authority to command the doing of it, yet he chose rather to do it by consultation, (1.) That he might show respect to the great men of the kingdom and put honour upon them. Though they made him king, yet he would not rule with a high hand. He did not say, "We will and command, and it is our royal pleasure, that you do so and so; and we will be obeyed," but, "If it seem good to you, and you think that the motion comes from the Lord our God, let us send out orders for this purpose." No prince that is wise will covet to be absolute. The people's allegiance is best secured by taking their concurrence in their representatives. Happy then art thou, O Britain! (2.). That he might be advised by them in the manner of doing it, whether just now, whether publicly. David was a very intelligent man himself, and yet consulted with his captains; for in the multitude of counsellors there is safety. It is wisdom to make use of the wisdom of others. (3.) That, they joining in it, it might pass the better for a national act and so might procure a national blessing. 3. That he would have all the people summoned to attend on this occasion, both for the honour of the ark and for the people's satisfaction and edification, Ch1 13:2. Observe, (1.) He calls the common people brethren, which bespeaks his humility and condescension (notwithstanding his advancement), and the tender concern he had for them. Thus our Lord Jesus is not ashamed to call his people brethren, Heb 2:11. (2.) He speaks of the people as a remnant that had escaped: Our brethren that are left in all the land of Israel. They had been under scattering providences. Their wars with the Philistines, and with the house of Saul, had wasted the country and cut off many. We now hope to see an end of these troubles. Let those that are left be quickened by late judgments, and present mercies, to seek unto God. (3.) He takes care that the priests and Levites especially should be summoned to attend the ark; for it was their province in a particular manner. Thus Christian magistrates should stir up ministers to do their duty when they see them remiss. 4. That all this is upon supposition that it is of the Lord their God. "Though it should seem good to you and me, yet if it be not of the Lord our God, we will not do it." What ever we undertake, this must be our enquiry, "Is it of the Lord? Is it agreeable to his mind? Can we approve ourselves to him in it? May we expect that he will own us?" 5. That thus it was requisite they should amend what has been amiss in the last reign, and, as it were, atone for their neglect: "For we enquired not at it in the days of Saul, and this was the reason why things went so ill with us: let that original error be amended, and then we may hope to see our affairs in a better posture." Observe, David makes no peevish reflections upon Saul. He does not say, "Saul never cared for the ark, at least in the latter end of this reign;" but, in general, We enquired not at it, making himself with others guilty of this neglect. It better becomes us to judge ourselves than others. Humble good men lament their own share in national guilt, and take shame to themselves, Dan 9:5, etc. II. The people's ready agreement to this proposal (Ch1 13:4): The thing was right in the eyes of all the people. Nobody could say to the contrary, but that it was a very good work and very seasonable; so that it was resolved, nemine contradicente - unanimously, that they would do so. Those that prudently proposed a good work, and lead in it, will perhaps find a more ready concurrence in it than they expected. Great men know not what a great deal of good they are capable of doing by their influence on others. III. The solemnity of bringing up the ark, Ch1 13:5, etc., which we read before, Sa2 6:1, etc. Here therefore we shall only observe, 1. That it is worth while to travel far to attend the ark of God. They came out of all parts of the country, from the river of Egypt, the utmost part south, to the entering of Hemath, which lay furthest north, (Ch1 13:5), to grace this solemnity. 2. That we have reason greatly to rejoice in the revival of neglected ordinances and the return of the tokens of God's presence. When the light of religion shines out of obscurity, when it is openly and freely professed, is brought into reputation, and countenanced by princes and great ones, it is such a happy omen to a people as is worthy to be welcomed with all possible expressions of joy. 3. When, after long disuse, ordinances come to be revived, it is too common for even wise and good men to make some mistakes. Who would have thought that David would commit such an error as this, to carry the ark upon a cart? Ch1 13:7. because the Philistines so carried it, and a special providence drove the cart (Sa1 6:12), he thought they might do so too. But we must walk by rule, not by example when it varies from the rule, no, not even by those examples which Providence has owned.
 
@@ -4244,6 +8426,42 @@ And David consulted with the captains of thousands, and hundreds, and with every
 And David consulted with the captains of thousands, and hundreds, and with every leader. With the chiliarchs and centurions, and every officer in that large body of armed men in every tribe, who met to make and crown him king: for at that time was this consultation had, and therefore is connected with it; though the affair advised about was not yet done, as Dr. Lightfoot (h) observes, and was not done until some considerable time afterwards. Advice being taken, the several officers went with their men to their respective countries, to meet again at a certain time and place to put the thing projected into execution; and between this and that time were Hiram's message to David on his accession to the throne, the taking of Jerusalem, and the two battles with the Philistines, as the same writer notes; most of which are recorded before this in the book of Samuel, and follow here.
 
 (h) Works, vol. 1. p. 61, 62.
+
+## 13:1 :: poole
+Or, governor or elder of the people.
+
+## 13:1 :: barnes
+The captains ... - Such an organisation had probably been established generally through the tribes prior to the time of David: but David seems to have been the first to recognize in these officers of the host representatives of the people, to consult them on public affairs, and to give them a certain political position.
+
+## 13:1 :: clarke
+CHAPTER XIII
+
+David consults with his officers, and resolves to bring back
+
+the ark from the house of Abinadab, 1-4.
+
+They place it on a new cart, and Uzza and Ahio drive the cart;
+
+the oxen stumbling, Uzza puts forth his hand to save the ark
+
+from falling, and he is smitten by the Lord, 5-10.
+
+David is displeased, and orders the ark to be carried to the
+
+house of Obed-edom the Gittite, 11-13.
+
+The ark abides there three months, and the Lord blesses
+
+Obed-edom, 14.
+
+NOTES ON CHAP. XIII
+
+Verse 1. David consulted] Having taken the strong hold of Zion from the Jebusites, organized his army, got assurances of the friendly disposition of the Israelites towards him, he judged it right to do what he could for the establishment of religion in the land; and as a first step, consulted on the propriety of bringing the ark from an obscure village, where it had remained during the reign of Saul, to the royal city or seat of government.
+
+## 13:1 :: trapp
+1 Chronicles 13:1 And David consulted with the captains of thousands and hundreds, [and] with every leader.
+
+Ver. 1. And David consulted.] He was not of that king of Scotland’s mind, who seldom asked counsel, and never followed any. But though himself were full of wisdom, yet he advised with his subjects about the weighty work he had in hand. See Proverbs 11:22; Proverbs 20:18; Proverbs 24:6. His first care was to establish religion; as the first thing Abraham did in any place he moved to, was to set up an altar. "Seek first the kingdom of God," &c.
 
 ## 13:2 :: gill
 And David said unto all the congregation of Israel,.... To the above persons, as representatives of it:
@@ -4274,6 +8492,27 @@ and with them also to the priests and Levites which are in their cities and subu
 
 that they may gather themselves unto us; at a certain time and place appointed.
 
+## 13:2 :: poole
+Unto all the congregation of Israel, i.e. unto all the people then assembled with him at Hebron. This story is mentioned in another place, in 2Sa 5; 2Sa 6, even after the taking of Jerusalem and the two first fights with the Philistines, whereas here it is placed before the latter, and there is no mention here of the former. The matter may be thus conceived. There being now a great and general concourse of all Israel, and David being now established in his throne with universal consent and applause, he begins with God, and his first thoughts and cares are about religion and the ark, then the great instrument and ornament of it, and takes the opportunity of this assembly to desire their advice and concurrence with him in it, that the ark might be brought either to Hebron, which then was the royal city; or to Jerusalem, which, as probably he told them, he was resolved to besiege, and doubted not, by God’s help, to take. After this was proposed by the king, and accepted by the people, this great assembly was dismissed, only some of them David reserved to go with him against Jerusalem, which accordingly he did, and succeeded in his enterprise, as is related, 1Sa 5. But before this resolution could be executed, the Philistines came and fought twice with David, as is related, 2Sa 5:17, &c., and here, 1Ch 14:8, &c. And after they were repulsed with great loss and shame, David sets upon the execution of that which before he had resolved, and, in order to it, calls another general assembly of the people. And that it be of the Lord our God, i.e. if this translation of the ark be pleasing to God, which I purpose to inquire by the Urim, after the manner, and to act accordingly.
+
+Let us send abroad, Heb. let us break out and send, i.e. let us send messengers speedily and universally to the several tribes. We are now in some sort pent up in a corner of the land in Hebron, but let us break up the assembly, and disperse ourselves, and send far and near about this work. It is a metaphor from the sea or rivers, which, when the banks are broken, do suddenly overflow the whole adjoining country.
+
+That are left; by which word he minds them of the great desolations and destructions which God for their sins had hitherto made among them; and therefore adviseth that remnant whom God had so graciously saved in and from those dreadful ruins, that they would more seriously set themselves to seek God than they had formerly done.
+
+## 13:2 :: trapp
+1 Chronicles 13:2 And David said unto all the congregation of Israel, If [it seem] good unto you, and [that it be] of the LORD our God, let us send abroad unto our brethren every where, [that are] left in all the land of Israel, and with them [also] to the priests and Levites [which are] in their cities [and] suburbs, that they may gather themselves unto us:
+
+Ver. 2. If it seem good unto you.] Thus he both getteth their good wills and underfeeleth how they stood affected to God’s sincere service.
+
+And that it be of the Lord.] If he hinder it not by any oracle, or cross accident; but assist and succeed our enterprise.
+
+Let us send abroad.] Erumpamus, dimittamus. Let us break forth and send; that is, let us send speedily and effectually. See his zeal for the Lord of hosts.
+
+Unto our brethren.] So he calleth all his subjects. The great Turk counteth and calleth them all his slaves.
+
+## 13:2 :: wesley
+David said - After this was proposed by the king and accepted by the people, this great assembly was dismissed, only some of them David reserved to go with him against Jerusalem, which accordingly he did, and succeeded in his enterprize. But before this resolution could be executed, the Philistines came and fought twice with David, as is related 2Sam 5:17,22, &c. and here chap.1Ch 14:8, &c. And after they were repulsed with great loss and shame, David sets upon the execution of what he had resolved, and in order to it calls another general assembly of the people. Of the Lord - If this translation of the ark be pleasing to God. Are left - After the great desolations and destructions which God for their sins had made among them.
+
 ## 13:3 :: geneva
 (a) His first concern was to restore religion, which had in Saul's day been corrupted and neglected.
 
@@ -4287,6 +8526,19 @@ And let us bring again the ark of our God to us,.... The symbol of the divine Pr
 
 for we inquired not at it in the days of Saul; he being indifferent to religion, and careless about it, and the enjoyment of the presence of God, and having direction from him; and the people also content with worship at the tabernacle at Gibeah, though the token of the divine Presence was absent.
 
+## 13:3 :: poole
+The ark was then neglected; and the generality of the people either lived in the gross neglect of the solemn worship of God, or contented themselves with going to Gibeon, and offering sacrifices there, not caring, though the ark, the soul of the tabernacle, was in another place.
+
+In the days of Saul: so it was in the days of Samuel; but it is rather charged upon Saul than him; partly, because Samuel was exercised with continual wars, or expectation of wars, with the Philistines all the time of his regency, and therefore wanted the opportunity to bring back the ark, which Saul had and neglected; partly, because Samuel took care to stir up and maintain religion among them by other means, and in an extraordinary manner; whereas this was but one branch of Saul’s impiety, and was joined with a contempt of all religion, as the history of his life shews; and partly, because it was more proper to accuse himself and the present generation, who were guilty of this neglect, than to rake into the ashes of their deceased progenitors, and lay his charge against those who were dead and gone some good while since.
+
+## 13:3 :: trapp
+1 Chronicles 13:3 And let us bring again the ark of our God to us: for we enquired not at it in the days of Saul.
+
+Ver. 3. For we inquired not at it in the days of Saul.] He was so vexed with his enemies without and a spirit of envy and ambition within, that he minded not the ark. Mark here how David faults himself among others as negligent. So Ezra 9:7-15 Daniel 9:5-15.
+
+## 13:3 :: wesley
+For, &c. - The ark was then neglected; and the generality of the people contented themselves with going to Gibeon and offering sacrifices there, not caring, though the ark, the soul of the tabernacle, was in another place. As soon as David had power in his hand, he would use it for the advancement of religion. It ought to be the first care of those that are enriched or preferred, to honour God with their honours, and to serve him and the interests of his kingdom among men, with their wealth and power.
+
 ## 13:4 :: gill
 And all the congregation said that they would do so,.... They unanimously agreed to the motion:
 
@@ -4296,6 +8548,14 @@ for the thing was right in the eyes of all the people; they saw the propriety, n
 And all the congregation said that they would do so,.... They unanimously agreed to the motion:
 
 for the thing was right in the eyes of all the people; they saw the propriety, necessity, and usefulness of it.
+
+## 13:4 :: poole
+Their consciences smiting them for their former negligence and being fully convinced of the piety and reasonableness of this proposition.
+
+## 13:4 :: trapp
+1 Chronicles 13:4 And all the congregation said that they would do so: for the thing was right in the eyes of all the people.
+
+Ver. 4. And all the congregation said that they would do so.] Jovianus the Emperor was wont to wish that he might govern wise men, and that wise men might govern him. David had this happiness.
 
 ## 13:5 :: geneva
 (b) That is, from Gibea, where the inhabitants of Kirjathjearim had placed it in the house of Abinadab, 2Sa 6:3.
@@ -4325,6 +8585,24 @@ to bring the ark of God from Kirjathjearim; where it then was, and had been a lo
 
 Next: 1 Chronicles Chapter 14
 
+## 13:5 :: poole
+All Israel, i.e. all the chosen men of Israel, as it is phrased, 2Sa 6:1, their elders and representatives.
+
+Shihor of Egypt; of which see Num 34:5; Jos 13:3; Jer 2:18.
+
+## 13:5 :: barnes
+Shihor - See the marginal reference and the 1Ki 8:65 note.
+
+## 13:5 :: clarke
+Verse 5. From Shihor of Egypt even unto the entering of Hemath] "Therefore David gathered all Israel, from the Nile, נילוס Nilos, of Egypt, even to the entrance of Antioch." - T.
+
+## 13:5 :: trapp
+1 Chronicles 13:5 So David gathered all Israel together, from Shihor of Egypt even unto the entering of Hemath, to bring the ark of God from Kirjathjearim.
+
+Ver. 5. From Shihor of Egypt.] Called elsewhere the torrent of Egypt, {Numbers 34:5} which some take for a river running near to Rhinocolura; but others for Nile, that ancient river whose seven streams of old are now become four, as travellers tell us. The name Sichor hath a notion of blackness in it, from the blackness of the water, or rather of the mud and slime that it brings down with it; or the black colour of the grounds and soils it passeth through. {a}
+
+{a} The Ethiopians called it Sius; the Greeks, Mελας; the Latins, Melo. - Richard.
+
 ## 13:6 :: jfb
 David went up, and all Israel, to Baalah--(See on Sa2 6:1-11).
 
@@ -4332,11 +8610,50 @@ whose name is called on it--rather, "who is worshipped there" (Sa2 6:2).
 
 Next: 1 Chronicles Chapter 14
 
+## 13:6 :: poole
+That is, to Kirjath-jearim; which explication is justified by Jos 15:9,60, where the same city is called by both names.
+
+Object. They are said to go from this Baale, 2Sa 6:2.
+
+Answ. 1. Some learned men render that place also to Basle, the particle mem being sometimes used for to amongst the Hebrews, and especially amongst the Arabians.
+
+2. Both were true; they first went to Baale for the ark, as is here said, and then went from Baale to bring, or to carry, (for the word signifies either,) or carrying, from thence the ark of God, as is there related. But of this and other difficulties or differences between these two relations, See Poole "2Sa 6:1" and following.
+
+## 13:6 :: clarke
+Verse 6. Whose name is called on it.] "Where his name is invoked." - T.
+
+And so the Hebrew, אשר נקרא שם asher nikra shem, should be understood, his name was not called on it, but invoked at it.
+
+## 13:6 :: trapp
+1 Chronicles 13:6 And David went up, and all Israel, to Baalah, [that is], to Kirjathjearim, which [belonged] to Judah, to bring up thence the ark of God the LORD, that dwelleth [between] the cherubims, whose name is called [on it].
+
+Ver. 6. That is, to Kirjathjearim.] Called also Kirjathbaal. {Joshua 15:60} For more notes on this and the following verses, see on 2 Samuel 6:2-10. {See Trapp on "2 Samuel 6:2"} &c
+
+## 13:6 :: wesley
+That is - The same city was called by both names.
+
 ## 13:7 :: geneva
 (c) The sons of Abinadab.
 
+## 13:7 :: clarke
+Verse 7. In a new cart] Lest it should be profaned by being placed on any carriage that had been employed about common uses.
+
+Uzza and Ahio] All the versions understand אחיו achyo as signifying brother or brothers; so does Jarchi, who observes, from 2Sa 6:3, that these were the sons of Abinadab.
+
+## 13:7 :: trapp
+1 Chronicles 13:7 And they carried the ark of God in a new cart out of the house of Abinadab: and Uzza and Ahio drave the cart.
+
+Ver. 7. In a new cart.] This was ill done by such a holy convention. Councils may err.
+
 ## 13:8 :: geneva
 (d) That is, before the Ark, where God showed himself: so that the sign is taken for the thing signified, which is common to all sacraments both in the old and new testaments.
+
+## 13:8 :: trapp
+1 Chronicles 13:8 And David and all Israel played before God with all [their] might, and with singing, and with harps, and with psalteries, and with timbrels, and with cymbals, and with trumpets.
+
+Ver. 8. David and all Israel played.] How should we rejoice in the gospel now restored! O nos ingratos!
+
+And with singing.] Psallunt et saliunt. All this is no warrant for those Popish pompous processions and superstitous will-worships.
 
 ## 13:9 :: geneva
 (e) Called also Nachon, 2Sa 6:6.
@@ -4344,11 +8661,60 @@ Next: 1 Chronicles Chapter 14
 ## 13:9 :: henry
 This breach upon Uzza, which caused all the joy to cease, we had an account of, Sa2 6:6, etc. 1. Let the sin of Uzza warn us all to take heed of presumption, rashness, and irreverence, in dealing about holy things (Ch1 13:9), and not to think that a good intention will justify a bad action. In our communion with God we must carefully watch over our own hearts, lest familiarity breed contempt, and we think God is in any way beholden to us. 2. Let the punishment of Uzza convince us that the God with whom we have to do is a jealous God. His death, like that of Nadab and Abihu, proclaims aloud that God will be sanctified in those that come nigh unto him (Lev 10:3), and that the nearer any are to him the more displeased he is with their presumptions. Let us not dare to trifle with God in our approaches to him; and yet let us, through Christ, come boldly to the throne of grace; for we are under the dispensation of liberty and grace, not of bondage and terror. 3. Let the damp this gave to the joy of Israel be a memorandum to us always to rejoice with trembling, and to serve the Lord with fear, even when we serve him with gladness. 4. Let David's displeasure upon this occasion caution us to take heed to our spirits when we are under divine rebukes, lest, instead of submitting to God, we quarrel with him. If God be angry with us, shall we dare to be angry with him? 5. Let the stop thus put to the solemnity caution us not to be driven off from our duty by those providences which are only intended to drive us from our sins. David should have gone on with the work notwithstanding the breach made upon Uzza; so might the breach have been made up. 6. Let the blessing which the ark brought with it to the house of Obed-edom encourage us to welcome God's ordinances into our houses, as those that believe the ark is a guest that nobody shall lose by; not let it be less precious to us for its being to some a stone of stumbling and a rock of offence. If the gospel be to some a savour of death unto death, as the ark was to Uzza, yet let us receive it in the love of it and it will be to us a saviour of life unto life.
 
+## 13:9 :: clarke
+Verse 9. Uzza put forth his hand] See this transaction explained 2Sa 6:6, &c.
+
+## 13:9 :: trapp
+1 Chronicles 13:9 And when they came unto the threshingfloor of Chidon, Uzza put forth his hand to hold the ark; for the oxen stumbled.
+
+Ver. 9. Uzza put forth his hand.] God must be duly worshipped, lest instead of a blessing we meet with a blow; lest instead of making up the breach we become makers of breaches, as here.
+
 ## 13:10 :: geneva
 (f) Before the Ark for usurping that which did not belong to his calling: for this charge was given to the priests, Nu 4:15, so that here all good intentions are condemned, unless they are commanded by the word of God.
 
+## 13:10 :: wesley
+Put his hand, &c. - Let the case of Uzza warn us, to take heed of presumption or rashness with regard to holy things; and not to think, that a right intention will justify a wrong action.
+
+## 13:11 :: trapp
+1 Chronicles 13:11 And David was displeased, because the LORD had made a breach upon Uzza: wherefore that place is called Perezuzza to this day.
+
+Ver. 11. And David was displeased.] At himself, I think; at his own and the people’s error in carting the ark: else he was much mistaken. See on 2 Samuel 6:8.
+
+Wherefore that place was called Perezuzza.] To perpetuate the memory of that signal judgment. So Numbers 9:3; Numbers 22:3 Joshua 7:26. For this end also, the brazen censors of those presumptuous sinners against their own souls, were nailed as broad plates upon the altar, {Numbers 16:39-40} for a warning to others.
+
+## 13:11 :: wesley
+Perez - uzza - That is, the breach of Uzza. Let David's displeasure on this occasion caution us, to watch over our spirit, lest when God reproves us, instead of submitting to God, we quarrel with him. If God be angry with us, shall we dare to be angry with him?
+
+## 13:12 :: trapp
+1 Chronicles 13:12 And David was afraid of God that day, saying, How shall I bring the ark of God [home] to me?
+
+Ver. 12. And David was afraid of God.] See on 2 Samuel 6:9.
+
+How shall I bring the ark?] Why, well enough, if you will take but better heed to the manner; which is either the making or marring of any action. But David was frightened, and for present, unresolved. So suddenly can God change the scene; dash all our comforts, -
+
+“ Nulla est sincera voluptas.
+
+Sollicitumque aliquid laetis intervenit. ”
+
 ## 13:13 :: geneva
 (g) Who was a Levite, and called Gittite, because he dwelt at Gath.
+
+## 13:13 :: trapp
+1 Chronicles 13:13 So David brought not the ark [home] to himself to the city of David, but carried it aside into the house of Obededom the Gittite.
+
+1 Chronicles 13:14 And the ark of God remained with the family of Obededom in his house three months. And the LORD blessed the house of Obededom, and all that he had.
+
+Ver. 13,14. {See Trapp on "1 Chronicles 13:12"}
+
+## 13:14 :: clarke
+Verse 14. The Lord blessed the house of Obed-edom] That this man was only a sojourner at Gath, whence he was termed Gittite, and that he was originally a Levite, is evident from 1Ch 15:17-18.
+
+The Targum ends this chapter thus: "And the Word of the Lord blessed Obed-edom, and his children, and his grand-children; and his wife conceived, and his eight daughters-in-law: and each brought forth eight at one birth, insomuch that in one day there were found, of fathers and children, fourscore and one; and He blessed and increased greatly all that belonged to him." This exposition will not be generally received; but all rabbins must be allowed to deal in the marvellous.
+
+For other remarks see on 2Sa 6:1, &c.
+
+## 13:14 :: wesley
+And the Lord blessed, &c - Let this encourage us to welcome God's ordinance into our houses, believing the ark is a guest no body shall lose by. Nor let it be the less precious to us, for its being to others a rock of offence.
 
 ## 14:1 :: henry
 We may observe here, 1. There is no man that has such a sufficiency in himself but he has need of his neighbours and has reason to be thankful for their help: David had a very large kingdom, Hiram a very little one; yet David could not build himself a house to his mind unless Hiram furnished him with both workmen and materials, Ch1 14:1. This is a reason why we should despise none, but, as we have opportunity, be obliging to all. 2. It is a great satisfaction to a wise man to be settled, and to a good man to see the special providences of God in his settlement. The people had made David king; but he could not be easy, nor think himself happy, till he perceived that the Lord had confirmed him king over Israel, Ch1 14:2. "Who shall unfix me if God hath fixed me?" 3. We must look upon all our advancements as designed for our usefulness. David's kingdom was lifted up on high, not for his own sake, that he might look great, but because of his people Israel, that he might be a guide and protector to them. We are blessed in order that we may be blessings. See Gen 12:2. We are not born, nor do we live, for ourselves. 4. It is difficult to thrive without growing secure and indulgent to the flesh. It was David's infirmity that when he settled in his kingdom he took more wives (Ch1 14:3), yet the numerous issue he had added to his honour and strength. Lo, children are a heritage of the Lord. We had an account of David's children, not only in Samuel, but in this book (Ch1 3:1, etc.) and now here again; for it was their honour to have such a father.
@@ -4361,16 +8727,61 @@ See Chapter Introduction
 
 Next: 1 Chronicles Chapter 15
 
+## 14:1 :: barnes
+Compare 2Sa 5:11-25, the only important variations from which are in 1Ch 14:4-7, the list of the sons of David (see 1Ch 3:1 note), and in 1Ch 14:12, where the fact is added that the idols taken from the Philistines were burned.
+
+## 14:1 :: clarke
+CHAPTER XIV
+
+Hiram sends artificers and materials to David, to build him a
+
+house, 1, 2.
+
+David's wives and children, 3-7.
+
+He defeats the Philistines in two battles: one in the valley of
+
+Rephaim, 8-12;
+
+and the other at Gibeon and Gazer, 13-16.
+
+His fame goes out into all the surrounding nations, 17.
+
+NOTES ON CHAP. XIV
+
+Verse 1. Now Hiram king of Tyre] See the transactions of this chapter related 2Sa 5:11-25.
+
+## 14:1 :: trapp
+1 Chronicles 14:1 Now Hiram king of Tyre sent messengers to David, and timber of cedars, with masons and carpenters, to build him an house.
+
+Ver. 1. Now Hiram king of Tyre.] {See Trapp on "2 Samuel 5:11"} {See Trapp on "2 Samuel 5:12"}
+
 ## 14:2 :: geneva
 (a) Because of God's promise made to the people of Israel.
 
 ## 14:2 :: jfb
 his kingdom was lifted up on high, because of his people Israel--This is an important truth, that sovereigns are invested with royal honor and authority, not for their own sakes so much as for that of their people. But while it is true of all kings, it was especially applicable to the monarchs of Israel, and even David was made to know that all his glory and greatness were given only to fit him, as the minister of God, to execute the divine purposes towards the chosen people.
 
+## 14:2 :: poole
+David perceived, by the remembrance of God’s promise, and his providence complying with it, &c. But of this and the following verses, See Poole "2Sa 5:12", &c., where the same history is related.
+
+## 14:2 :: trapp
+1 Chronicles 14:2 And David perceived that the LORD had confirmed him king over Israel, for his kingdom was lifted up on high, because of his people Israel.
+
+Ver. 2. Because of his people.] For their behoof and benefit.
+
 ## 14:3 :: jfb
 HIS WIVES. (Ch1 14:3-7)
 
 David took more wives at Jerusalem--(See on Sa2 3:5). His concubines are mentioned (Ch1 3:9), where also is given a list of his children (Ch1 14:5-8), and those born in Jerusalem (Sa2 5:14-16). In that, however, the names of Eliphalet and Nogah do not occur, and Beeliada appears to be the same as Eliada.
+
+## 14:3 :: trapp
+1 Chronicles 14:3 And David took more wives at Jerusalem: and David begat more sons and daughters.
+
+Ver. 3. And David begat more sons.] Man’s badness breaketh not off the course of God’s goodness.
+
+## 14:4 :: clarke
+Verse 4. These are the names of his children] In 2Sa 5:14-16, eleven persons only are mentioned in the Hebrew text, but the Septuagint has twenty-four, here there are thirteen, and all the versions have the same number, with certain varieties in the names. - See the notes there.
 
 ## 14:5 :: geneva
 (b) Elpalet and Nogah are not mentioned in 2Sa 5:14, so there are only eleven and here thirteen.
@@ -4383,30 +8794,86 @@ HIS VICTORIES OVER THE PHILISTINES. (Ch1 14:8-17)
 
 all the Philistines went up to seek David--in the hope of accomplishing his ruin (for so the phrase is used, Sa1 23:15; Sa1 24:2-3) before his throne was consolidated. Their hostility arose, both from a belief that his patriotism would lead him, ere long, to wipe out the national dishonor at Gilboa, and by fear, that in any invasion of their country, his thorough knowledge of their weak points would give him superior advantages. They resolved, therefore, to surprise and crush him before he was fairly seated on his throne.
 
+## 14:8 :: clarke
+Verse 8. The Philistines went up to seek David] See on 2Sa 5:17.
+
+## 14:8 :: trapp
+1 Chronicles 14:8 And when the Philistines heard that David was anointed king over all Israel, all the Philistines went up to seek David. And David heard [of it], and went out against them.
+
+Ver. 8. Went up to seek David.] But had soon enough of him; but God had a holy hand in all, to bring them to condign punishment for their late misusage of dead Saul and his sons; ascribing their successes to their gods, &c.
+
+## 14:10 :: clarke
+Verse 10. David inquired of God] "David consulted the WORD of the Lord." - T.
+
 ## 14:11 :: geneva
 (c) That is, the valley of divisions, because the enemies were dispersed there like waters.
 
 ## 14:11 :: jfb
 they came up to Baal-perazim; and David smote them there--In an engagement fought at Mount Perazim (Isa 28:21), in the valley of Rephaim, a few miles west of Jerusalem, the Philistines were defeated and put to flight.
 
+## 14:11 :: clarke
+Verse 11. Like the breaking forth of waters] "And David said, The Lord hath broken the enemies of David like to the breaking of a potter's vessel full of water." - T.
+
+## 14:11 :: trapp
+1 Chronicles 14:11 So they came up to Baalperazim; and David smote them there. Then David said, God hath broken in upon mine enemies by mine hand like the breaking forth of waters: therefore they called the name of that place Baalperazim.
+
+Ver. 11. Like the breaking forth of waters.] That is, saith the Chaldee Paraphrast, As water runneth out of a broken earthen vessel.
+
 ## 14:12 :: jfb
 when they had left their gods--(See on Sa2 5:21).
 
+## 14:12 :: barnes
+When they had left their gods there - The practice of carrying images of the gods to battle was common among the nations of antiquity, and arose from the belief that there was virtue in the images themselves, and that military success would be obtained by means of them.
+
+## 14:12 :: trapp
+1 Chronicles 14:12 And when they had left their gods there, David gave a commandment, and they were burned with fire.
+
+Ver. 12. And when they had left their gods there.] Their terricula bogey gods. They were now in a great fright.
+
 ## 14:13 :: jfb
 the Philistines yet again spread themselves--They renewed the campaign the next season, taking the same route. David, according to divine directions, did not confront them.
+
+## 14:13 :: trapp
+1 Chronicles 14:13 And the Philistines yet again spread themselves abroad in the valley.
+
+Ver. 13. And the Philistine yet again.] Ne accepta quidem clade resipiscunt: they were obdurate and obstinate.
 
 ## 14:14 :: jfb
 Go not up after them--The text in Sa2 5:23, more correctly has, "Go not up."
 
 turn away from them--that is, by stealing round a baca-grove, come upon their rear.
 
+## 14:14 :: trapp
+1 Chronicles 14:14 Therefore David enquired again of God; and God said unto him, Go not up after them; turn away from them, and come upon them over against the mulberry trees.
+
+Ver. 14. Against the mulberry trees.] Where the Philistines had placed their gods, say the Hebrews.
+
 ## 14:15 :: jfb
 for God is gone forth before thee--"a sound of going in the tops of the mulberry trees," that is, the rustling of the leaves by a strong breeze suddenly rising, was the sign by which David was divinely apprised of the precise moment for the attack. The impetuosity of his onset was like the gush of a pent-up torrent, which sweeps away all in its course; and in allusion to this incident the place got its name.
+
+## 14:15 :: clarke
+Verse 15. A sound of going] "When thou shalt hear the sound of the angels coming to thy assistance, then go out to battle; for an angel is sent from the presence of God, that he may render thy way prosperous." - T.
+
+## 14:15 :: trapp
+1 Chronicles 14:15 And it shall be, when thou shalt hear a sound of going in the tops of the mulberry trees, [that] then thou shalt go out to battle: for God is gone forth before thee to smite the host of the Philistines.
+
+Ver. 15. For God.] That is, The angel of God, saith the Chaldee.
 
 ## 14:16 :: jfb
 from Gibeon . . . to Gazer--Geba or Gibea (Sa2 5:25), now Yefa, in the province of Judah. The line from this to Gazer was intersected by the roads which led from Judah to the cities of the Philistines. To recover possession of it, therefore, as was effected by this decisive battle, was equivalent to setting free the whole mountain region of Judah as far as their most westerly slope [BERTHEAU].
 
 Next: 1 Chronicles Chapter 15
+
+## 14:17 :: poole
+Into all lands, i.e. into all the neighbouring countries.
+
+## 14:17 :: clarke
+Verse 17. Into all lands] That is, all the surrounding or neighbouring lands and nations, for no others can possibly be intended.
+
+## 14:17 :: trapp
+1 Chronicles 14:17 And the fame of David went out into all lands; and the LORD brought the fear of him upon all nations.
+
+Ver. 17. And the Lord brought the fear of him.] He grew terrible to his enemies. So did Hunniades, Scanderbeg, Charles V, &c., ita et parentes liberis plorantibus silentium non aliter imperarent quam horum praesentiam minitando: so that mothers stilled their children by these men’s names.
 
 ## 15:1 :: geneva
 (a) That was in Zion 2Sa 5:7,9.
@@ -4423,6 +8890,45 @@ and prepared a place for the ark of God, and pitched for it a tent; see 2 Samuel
 And David made him houses in the city of David,.... With the help of the masons and carpenters Hiram sent him, Ch1 14:1, the royal palace is meant, with all the apartments in it, which were many and large, as so great a family he had required, and with all the out houses to it necessary for his servants, and their offices:
 
 and prepared a place for the ark of God, and pitched for it a tent; see Sa2 6:17.
+
+## 15:1 :: poole
+Houses; a palace consisting of many houses or apartments for his several wives and children. Pitched for it a tent.
+
+Quest. Why did he not first fetch the tabernacle of Moses from Gibeon, where it now was that so he might put the ark into its proper place?
+
+Answ. Partly because he had no motion or direction from God concerning the tabernacle, as he had concerning the ark; and partly because he thought the tabernacle was not so necessary for that end as formerly, seeing he intended forthwith to set upon the building of the temple, as appears from 1Ch 12.
+
+## 15:1 :: barnes
+And pitched for it a tent - The old “tent” or “tabernacle” was still in existence at Gibeon 1Ch 16:39; 2Ch 1:3; but the ark had long been separated from it, and David probably thought that something newer and more magnificent was requisite. He therefore allowed the former tabernacle to keep its place, and had another made and erected.
+
+## 15:1 :: clarke
+CHAPTER XV
+
+David prepares to bring home the ark, and musters the Levites,
+
+1-11.
+
+They sanctify themselves, and bear the ark upon their
+
+shoulders, 12-15.
+
+The solemnities observed on the occasion, 16-26.
+
+David dances before the ark, and is despised by his wife
+
+Michal, 27-29.
+
+NOTES ON CHAP. XV
+
+Verse 1. Made him houses] One for himself, and one for the ark; in the latter was a tent, under which the ark was placed.
+
+## 15:1 :: trapp
+1 Chronicles 15:1 And [David] made him houses in the city of David, and prepared a place for the ark of God, and pitched for it a tent.
+
+Ver. 1. And prepared a place for the ark.] This he had done before he fetched it to Obededom’s house. {1 Chronicles 13:6} See 2 Samuel 6:17.
+
+## 15:1 :: wesley
+Houses - A palace consisting of many houses or apartments for his several wives and children. A tent - He did not fetch the tabernacle of Moses from Gibeon, because he intended forthwith to build the temple.
 
 ## 15:2 :: gill
 Then David said,.... Either within himself, or to his ministers and courtiers about him:
@@ -4441,6 +8947,24 @@ none ought to carry the ark of God but the Levites; he saw his former mistake in
 
 for them hath the Lord chosen to carry the ark of God, and to minister unto him for ever; as long as the Levitical dispensation lasted, as appears from Num 1:50.
 
+## 15:2 :: poole
+But the Levites, and that upon their shoulders; of which see Num 4:15; 7:9; and not in a cart, as it was before, to our great grief and loss.
+
+For ever, i.e. so long as the ark is to be removed, and as that worship continues.
+
+## 15:2 :: barnes
+None ought to carry the ark of God but the Levites - Compare marginal references. We can easily understand that David, after the “breach upon Uzza” 1Ch 13:11, had carefully considered all the legal requirements with respect to moving the ark, and was anxious that they should be strictly observed (compare 1Ch 15:13).
+
+## 15:2 :: clarke
+Verse 2. None ought to carry the ark - but the Levites] It was their business; and he should have thought of this sooner, and then the unfortunate breach on Uzza would have been prevented; see 1Ch 15:13.
+
+## 15:2 :: trapp
+1 Chronicles 15:2 Then David said, None ought to carry the ark of God but the Levites: for them hath the LORD chosen to carry the ark of God, and to minister unto him for ever.
+
+Ver. 2. None ought to carry the ark of God but the Levites.] This should have been better considered before. The law was clear. {Numbers 4:5-15} Wit is best, they say, when bought.
+
+For ever.] Let our lay preachers look to it. Ill accidents attend them, as did Uzzah and Uzziah.
+
 ## 15:3 :: geneva
 (b) From the house of Obed Edom, 2Sa 6:10,12.
 
@@ -4457,6 +8981,14 @@ And David gathered all Israel together to Jerusalem,.... The chief and heads of 
 
 to bring up the ark of the Lord; from the house of Obededom, where it had been three months, and for the sake of which his house was blessed, and which David heard of; and this encouraged him to take this step to fetch it from thence: unto his place, which he had prepared for it; Ch1 15:1.
 
+## 15:3 :: barnes
+All Israel - Chosen men probably, like the 30,000 of 2Sa 6:1. See 1Ch 15:25.
+
+## 15:3 :: trapp
+1 Chronicles 15:3 And David gathered all Israel together to Jerusalem, to bring up the ark of the LORD unto his place, which he had prepared for it.
+
+Ver. 3. To bring up the ark.] For by this time he saw that the fault was not in the ark, but in their miscarriages.
+
 ## 15:4 :: gill
 And David assembled the children of Aaron, and the Levites. Whose business it was to bear the ark when there was any occasion for it: and from hence to the end of 1 Chronicles 15:10 an account is given of the Levites, and their number employed in this affair:
 
@@ -4469,6 +9001,23 @@ David assembled the children of Aaron, and the Levites--The children of Aaron we
 And David assembled the children of Aaron, and the Levites. Whose business it was to bear the ark when there was any occasion for it: and from hence to the end of Ch1 15:10 an account is given of the Levites, and their number employed in this affair:
 
 of the sons of Kohath; a son of Levi, that is, of his posterity; for his immediate sons, and so those of the rest after mentioned, had been dead ages ago; the principal of those, at this present time, was Uriel, and his kindred, or those of the same family with him, were one hundred and twenty: of those of Merari, another son of Levi, the chief was Asaiah, with two hundred and twenty of his relations: of those of Gershon, another son of Levi, was Joel, and his brethren were one hundred and thirty: of the posterity of Elizaphan, a grandson of Kohath, Exo 5:18, the most noted was Shemaiah, who had two hundred of his family with him: and of those of Hebron, the son of Kohath, Exo 6:18, Eliel was the most famous, and he had eighty of his kindred with him: and of those of Uzziel, another son of Kohath in a different line from Elizaphan, who also was a son of Uzziel, was Amminadab the chief, who had one hundred and twelve of his kindred with him: the number of Levites, in all, gathered together, were eight hundred and sixty two, besides their chiefs.
+
+## 15:4 :: barnes
+The children of Aaron - i. e., the priests.
+
+## 15:4 :: trapp
+1 Chronicles 15:4 And David assembled the children of Aaron, and the Levites:
+
+Ver. 4. And David assembled.] That "all things" might now "be done decently and in order," by their advice and assistance.
+
+## 15:5 :: poole
+Of the sons of Kohath, to wit, of Amram or Izhar, Kohath’s sons, Num 3:27. Otherwise Elizaphan, 1Ch 15:8, and Hebron, 1Ch 15:9, and Uzziel, 1Ch 15:10, were Kohath’s children; of which see Exo 6:17,18,22.
+
+## 15:5 :: barnes
+The sons of Kohath - The order of the sons of Levi according to primogeniture is, Gershom, Kohath, Merari Gen 46:11; Exo 6:16. But the Kohathites, of whom came the priestly family of the Aaronites, had precedence in all respects. To them especially was committed the attendance upon the ark and the bearing of it. Of the six Levitical families mentioned 1Ch 15:5-10 one only was descended from Gershom, one from Merari, and four (Uriel, Elizaphan, Hebron, and Uzziel) from Kohath.
+
+## 15:5 :: wesley
+The sons - Of Amram or Izhar, Kohath's sons, Numb 3:27, otherwise Elizaphan, ver.8, and Hebron, ver.9, and Uzziel, ver.10, were Kohath's children.
 
 ## 15:8 :: geneva
 (c) Who was the son of Uzziel, the fourth son of Kohath, Ex 6:18,22, Nu 3:30.
@@ -4485,6 +9034,17 @@ and for the Levites, for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and Ammin
 And David called for Zadok and Abiathar the priests,.... See Sa2 8:17.
 
 and for the Levites, for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and Amminadab; the six chiefs before mentioned.
+
+## 15:11 :: poole
+Zadok and Abiathar the priests, i.e. the chief priests, Abiathar the high priest, and Zadok the second priest: see Num 3:32.
+
+## 15:11 :: trapp
+1 Chronicles 15:11 And David called for Zadok and Abiathar the priests, and for the Levites, for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and Amminadab,
+
+Ver. 11. And David called for Zadok and Abiathar.] These, and those chief captains that follow, were tanquam Ephori et directores totius deductionis, directors and principal doers.
+
+## 15:11 :: wesley
+The Priests - Abiathar the high - priest, and Zadok the second priest.
 
 ## 15:12 :: geneva
 (e) Prepare yourselves and be pure, abstain from all things by which you might be polluted, and so not able to come to the tabernacle.
@@ -4506,6 +9066,14 @@ sanctify yourselves, both ye and your brethren; respectively under each, whose n
 
 that you may bring up the ark of the Lord God of Israel unto the place that I have prepared for it; Sa2 6:17.
 
+## 15:12 :: poole
+Sanctify yourselves, by solemn purification and preparation of yourselves, both in soul and body. See Poole "Exo 19:10,15".
+
+## 15:12 :: trapp
+1 Chronicles 15:12 And said unto them, Ye [are] the chief of the fathers of the Levites: sanctify yourselves, [both] ye and your brethren, that ye may bring up the ark of the LORD God of Israel unto [the place that] I have prepared for it.
+
+Ver. 12. Sanctify yourselves.] Outwardly and inwardly. Holy things are to be handled sancte magis quam scite.
+
 ## 15:13 :: geneva
 (f) According as he has appointed in the law.
 
@@ -4523,6 +9091,23 @@ the Lord our God made a breach upon us; by smiting Uzzah with death, who was no 
 
 for that we sought him not after the due order; but, instead of employing the Levites to carry the ark on their shoulders, it was put upon a cart.
 
+## 15:13 :: poole
+Because ye did it not at the first; because you did not sanctify and prepare yourselves by solemn prayer, and seeking counsel from God, and by a serious consideration of God’s will as to the manner of carrying it; which it was your duty more than others to observe and see it executed.
+
+We sought him not: he takes a part of the guilt to himself, because it was his duty, as well as theirs, diligently to read the law and word of God, and to see it executed, and their oversight did not excuse his. After the due order; according to the rules which he appointed.
+
+## 15:13 :: barnes
+The “due order” was that the ark should be borne on the shoulders of Kohathite Levites - not that it should be placed upon a cart, drawn by oxen, and rudely shaken.
+
+## 15:13 :: trapp
+1 Chronicles 15:13 For because ye [did it] not at the first, the LORD our God made a breach upon us, for that we sought him not after the due order.
+
+Ver. 13. God made a breach upon us.] See on 1 Chronicles 13:9.
+
+For that we sought him not.] David faulteth himself also.
+
+After the due order.] See on 1 Chronicles 13:12.
+
 ## 15:14 :: gill
 So the priests and the Levites sanctified themselves,.... As they were ordered, and in the manner they should:
 
@@ -4533,6 +9118,11 @@ So the priests and the Levites sanctified themselves,.... As they were ordered, 
 
 to bring up the ark of the Lord God of Israel; for though it was chiefly the work of the Levites, yet the priests might do it, and sometimes did, see Jos 3:13.
 
+## 15:14 :: trapp
+1 Chronicles 15:14 So the priests and the Levites sanctified themselves to bring up the ark of the LORD God of Israel.
+
+Ver. 14. So the priests and Levites sanctified themselves.] They replied not, We sufficiently understand our duties, and need not your instruction: but did as they were commanded.
+
 ## 15:15 :: gill
 And the children of the Levites bare the ark of God upon their shoulders, with the staves thereon, as Moses commanded, according to the word of the Lord. Not only bare it on their shoulders, but with the staves in it, which rested on their shoulders, see Numbers 7:9, the reason of this command, that the ark should be carried on men's shoulders, and not in any carriage, according to Maimonides (h), was both for the honour of it, and lest its form and structure should be any ways damaged.
 
@@ -4542,6 +9132,14 @@ And the children of the Levites bare the ark of God upon their shoulders, with t
 And the children of the Levites bare the ark of God upon their shoulders, with the staves thereon, as Moses commanded, according to the word of the Lord. Not only bare it on their shoulders, but with the staves in it, which rested on their shoulders, see Num 7:9, the reason of this command, that the ark should be carried on men's shoulders, and not in any carriage, according to Maimonides (h), was both for the honour of it, and lest its form and structure should be any ways damaged.
 
 (h) Moreh Nevochim, par. 3. c. 45. p. 479.
+
+## 15:15 :: poole
+The children of the Levites, to wit, the Kohathites, Num 4:4.
+
+## 15:15 :: clarke
+Verse 15. Upon their shoulders] That is the staves which went through the rings rested on their shoulders, but the ark itself rested on the staves like a sedan on its poles.
+
+As Moses commanded] See Nu 4:5; Nu 4:15.
 
 ## 15:16 :: geneva
 (g) These instruments and other ceremonies which they observed, were instructions of their infancy, which continued to the coming of Christ.
@@ -4567,6 +9165,14 @@ with instruments of music, psalteries, and harps, and cymbals; which were used i
 
 sounding by lifting up the voice with joy; the instrumental music was to be attended with vocal music, and that very sonorous and loud, and performed with all tokens of inward joy and gladness, as the occasion required.
 
+## 15:16 :: barnes
+The singers - Singing had long been recognized as appropriate to religious ceremonies Exo 15:21; Jdg 5:1; 1Ch 13:8; but this is the first occasion on which we find the duty of conducting musical services expressly laid on the Levites. Henceforth, the services of the tabernacle and the temple were regularly choral, and a considerable section of the Levites was trained in musical knowledge, and set apart to conduct this portion of the national worship.
+
+## 15:16 :: trapp
+1 Chronicles 15:16 And David spake to the chief of the Levites to appoint their brethren [to be] the singers with instruments of musick, psalteries and harps and cymbals, sounding, by lifting up the voice with joy.
+
+Ver. 16. And David spake to the chief of the Levites] From hence it appeareth, saith one, that this sacred music, vocal and instrumental, was in use even before David’s time; though there be no mention made of it in the law: but David did afterwards illustrate it. {1 Chronicles 25:1-7}
+
 ## 15:17 :: gill
 So the Levites appointed Heman the son of Joel,.... The grandson of Samuel the prophet, 1 Chronicles 6:33.
 
@@ -4581,6 +9187,9 @@ and of his brethren, Asaph the son of Berechiah; a famous singer, often mentione
 
 and of the sons of Merari their brethren, Ethan the son of Kushaiah; the same with the son of Kishi, Ch1 6:44, these were the chief of the singers.
 
+## 15:17 :: clarke
+Verse 17. - Heman - Asaph - Ethan] These were the three chief musicians in the time of David; see 1Ch 6:31.
+
 ## 15:18 :: geneva
 (h) Which were inferior in dignity.
 
@@ -4593,6 +9202,14 @@ the fourteen following, Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel
 And with them their brethren of the second degree,.... Who were next unto them, both in office and skill in singing:
 
 the fourteen following, Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel, and Unni, Eliab, and Benaiah, and Maaseiah, and Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, the porters; who, when they were not employed in singing, were doorkeepers of the sanctuary; either they had been porters at the tabernacle in Gibeon, or were so after the ark was placed in the tabernacle David prepared for it.
+
+## 15:18 :: poole
+Their brethren of the second degree; the first rank or degree of sacred musicians being those three famous persons named 1Ch 15:17, next unto whom were these here named.
+
+The porters; who were to keep the doors of the tabernacle and courts but withal were instructed in music and singing, that when they were free from attendance upon their proper office, they might not be idle nor unprofitable persons in God’s house.
+
+## 15:18 :: wesley
+Second degree - The first rank of sacred musicians being those three famous persons named ver.17, next to whom were these here named. Porters - who were to keep the doors of the tabernacle and courts, but with all were instructed in musick, that when these were free from attendance upon their proper office, they might not be idle nor unprofitable in God's house.
 
 ## 15:19 :: gill
 So the singers, Heman, Asaph, and Ethan,.... The three principal of them: these were appointed
@@ -4617,6 +9234,27 @@ And Zechariah, and Aziel, and Shemiramoth, and Jehiel, and Unni, and Eliab, and 
 
 with psalteries on Alamoth; psalteries were another kind of instruments of music; and Alamoth was either the beginning of a song, to the tune of which those instruments played, or the tune itself, and the note of it; either the treble or counter tenor, a shrill sound, like that of organs, which this word sometimes signifies, see Psa 46:1.
 
+## 15:20 :: poole
+In this catalogue Ben is omitted, who was mentioned 1Ch 15:18. Yet others think him to be the same who is called Azaziah, 1Ch 15:21. But Ben might be some other person, who was indeed appointed for this work, as is related, 1Ch 15:17,18; and yet he might be taken off by death or sickness, or some sudden and extraordinary accident which hindered his execution of the place and work allotted for him, which might force the chief of the Levites to appoint some other in his stead, when they came to put their institution in practice, as here they did.
+
+On Alamoth, or, with (as that particle is elsewhere used) Alamoth, which is thought to be the name of an instrument of music; or of a certain tune, or note, or part in music. The certain signification of it is not now known, nor is it necessary for us to know it. And the like may be said of Sheminith, 1Ch 15:21.
+
+## 15:20 :: barnes
+Psalteries on Alamoth - Probably, psalteries whose tone resembled the voices of girls (עלמות ‛ălâmôth). Compare the “female flutes” of the Lydians.
+
+## 15:20 :: clarke
+Verse 20. With psalteries on Alamoth] Some suppose that the word signifies virgins, or women singers, the persons mentioned here being appointed to accompany them with psalteries, and preside over them.
+
+The Vulgate says arcana cantabant, they sang secret things or mysteries; probably prophetic hymns.
+
+## 15:20 :: trapp
+1 Chronicles 15:20 And Zechariah, and Aziel, and Shemiramoth, and Jehiel, and Unni, and Eliab, and Maaseiah, and Benaiah, with psalteries on Alamoth;
+
+Ver. 20. On Alamoth.] {See Trapp on "Psalms 46:1" Title}
+
+## 15:20 :: wesley
+Alamoth - Or, with Alamoth which is thought to be the name of an instrument of musick; or of a certain tune, or note, or part in musick. The certain signification of it is not now known; and the like may be said of Sheminith, ver.21.
+
 ## 15:21 :: geneva
 (k) Which was the eighth tune, over which he that was most excellent had charge.
 
@@ -4629,6 +9267,27 @@ with harps on the Sheminith to excel; which Sheminith some take to be an harp wi
 And Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, and Azaziah,.... These six were appointed to sound:
 
 with harps on the Sheminith to excel; which Sheminith some take to be an harp with eight strings, or the beginning of a song, or a musical tone, the bass; see the title of Psa 6:1.
+
+## 15:21 :: poole
+See Poole "1Ch 15:20".
+
+To excel: the word may be here added to note the excellency of that instrument, or note, or part of music; or that there was a greater extension or elevation of the voice than in the former.
+
+## 15:21 :: barnes
+Harps on the Sheminith - “Sheminith” properly means “the eighth,” and has been compared with the modern musical term “octave.” Further, “Sheminith” and “Alamoth” are regarded as contrasted, and the harps of Mattithiah and his companions are supposed to have been pitched an octave below the psalteries of Zechariah and his brethren.
+
+The word translated “to excel,” is taken as meaning “to lead,” and Mattithiah, etc., as leaders of the singers.
+
+## 15:21 :: clarke
+Verse 21. On the Sheminith] According to the Targum, this signifies an instrument that sounded an octave, or, according to others, an instrument with eight strings. The Syriac and Arabic have it, instruments to sing with daily, at the third, sixth, and ninth hour; the Vulgate, an octave, for a song of victory: some think the eighth band of the musicians is intended, who had the strongest and most sonorous voices; and that it is in this sense that shelomith and lenatstseach should be understood.
+
+## 15:21 :: trapp
+1 Chronicles 15:21 And Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, and Azaziah, with harps on the Sheminith to excel.
+
+Ver. 21. Upon Sheminith.] {See Trapp on "Psalms 6:1" Title}
+
+## 15:21 :: wesley
+To excel - Which word may be added to note the excellency of that instrument, or part of musick; or that there was a greater extension or elevation of the voice than in the former. This way of praising God by musical instruments, had not hitherto been in use. But David instituted it by divine direction, and added it to the other ordinances of that dispensation.
 
 ## 15:22 :: geneva
 (l) That is, to appoint Psalms and songs to them that sang.
@@ -4656,6 +9315,27 @@ he instructed about the song; or about the taking up and bearing the burden, the
 
 because he was skilful; a wise and prudent man in all things, and so proper to direct in this business.
 
+## 15:22 :: poole
+Was for song, Heb. was for lifting up; either,
+
+1. Of the ark; he was for carriage of the ark, being appointed to instruct or direct the time and manner of carrying the ark, and when they should make a stand or a change in the bearers. Or rather,
+
+2. Of the voice; he was the moderator of the music, instructing them when and how to lift up their voices, or change their notes, or make their stops, which best agrees with the following reason, because he was skillful; for this required far more skill than the carriage of the ark, which any man of common discretion could easily govern; and with 1Ch 15:27, where this same Chenaniah is joined with the singers.
+
+## 15:22 :: barnes
+For song - See the margin. Hebraists are still at variance as to the meaning of this passage, some supposing elevation or, delivery of the voice, others elevation of the ark, to be intended.
+
+## 15:22 :: clarke
+Verse 22. Chenaniah - he instructed about the song] This appears to have been the master singer; he gave the key and the time, for he presided במשא bemassa, in the elevation, probably meaning what is called pitching the tune, for he was skilful in music, and powerful in his voice, and well qualified to lead the band: be might have been precentor,
+
+## 15:22 :: trapp
+1 Chronicles 15:22 And Chenaniah, chief of the Levites, [was] for song: he instructed about the song, because he [was] skilful.
+
+Ver. 22. Because he was skilful.] In music: and haply in other arts also.
+
+## 15:22 :: wesley
+For song - He was the moderator of the musick, instructing them when and how to lift up their voices, or change their notes, or make their stops.
+
 ## 15:23 :: gill
 And Berechiah, and Elkanah, were doorkeepers for the ark,.... Either while it was at Kirjathjearim, and at Obededom's house; or rather after it was put in the tabernacle David had prepared for it; though it may be best of all to understand it, that those, as it was carrying, went before it, to keep the people from pressing to it, and gazing on it.
 
@@ -4668,6 +9348,17 @@ And Berechiah, and Elkanah, were doorkeepers for the ark,.... Either while it wa
 ch1 15:24 ch1 15:24 ch1 15:24And Shebaniah, and Jehoshaphat, and Nethaneel, and Amasai, and Zechariah, and Benaiah, and Eliezer, the priests, did blow with the trumpets before the ark of God,.... With the silver trumpets; one use of which was to blow with when the camps and ark of the Lord moved, Num 10:5.
 
 and Obededom and Jehiah were doorkeepers for the ark; they went behind it, as the others before it, for the same purpose, as it was bringing up.
+
+## 15:23 :: poole
+They were appointed to keep the door of the tent, in which the ark was to be put and kept, that no unallowed person might press in and touch it; and in like manner they were to attend upon the ark in the way, and to guard it from the press and touch of profane hands; for which end these two went before the ark, as their other two brethren, mentioned in the close of 1Ch 15:24, came after it, that so it might be guarded on all sides; which, how necessary it was to be done, sufficiently appears from the danger of coming too near the ark, or to look into it, which was exemplified in the Bethshemites, 1Sa 6:19.
+
+## 15:23 :: trapp
+1 Chronicles 15:23 And Berechiah and Elkanah [were] doorkeepers for the ark.
+
+Ver. 23. Were doorkeepers.] To keep off any such as would rush rudely upon the ark. Procul, o procul este profani; Stand off.
+
+## 15:23 :: wesley
+Door - keepers - They were appointed to keep the door of the tent in which the ark was to be kept, that no unallowed person might press in and touch it; and in like manner they were to attend upon the ark in the way, and to guard it from the press and touch of prophane hands; for which end these two went before the ark, is their other two brethren mentioned in the close of ver.24, came after it.
 
 ## 15:24 :: geneva
 (m) With Berechiah and Elkanah, 1Ch 15:23.
@@ -4698,6 +9389,11 @@ And it came to pass, when God helped the Levites that bare the ark of the covena
 
 that they offered seven bullocks and seven rams; by way of thanksgiving, besides what David offered; and this was done by the way, see Sa2 6:13.
 
+## 15:25 :: trapp
+1 Chronicles 15:25 So David, and the elders of Israel, and the captains over thousands, went to bring up the ark of the covenant of the LORD out of the house of Obededom with joy.
+
+Ver. 25. With joy.] All God’s services must be performed with joy, or else they lose their lustre.
+
 ## 15:26 :: geneva
 (n) That is, gave them strength to execute their office. (o) Besides the bullock and the fat beast which David offered at every sixth pace, 2Sa 6:13.
 
@@ -4720,6 +9416,29 @@ with the singers; all were clothed in robes of fine linen:
 
 David also had upon him an ephod of linen; which he had besides his linen robe, and was over it; and being a shorter and tighter garment, it bound the other closer to him; though some think this is explanative of the former, and designs the same, and is what others, besides priests, were, on occasion, allowed to wear, see Sa1 2:18.
 
+## 15:26 :: poole
+When God helped the Levites; either,
+
+1. By giving them strength to carry their burden; or rather,
+
+2. By encouraging them in their work with some comfortable sign of his presence with them, and approbation of their work and manner of carrying the ark: when they saw that he did not cut off any of the persons employed, as he had done before, but spared and favoured them; which they perceived when they had gone six paces, as appears by 2Sa 6:13.
+
+## 15:26 :: barnes
+When God helped the Levites - The death of Uzza had deeply impressed both David and the Levites, and it was doubted whether God would allow the ark to be moved anymore. Sacrificial animals were held ready; and when it appeared - by the movement of the ark six paces 2Sa 6:13, without any manifestation of the divine displeasure - that God was not opposing but rather helping the Levites in their task, the victims were at once offered.
+
+## 15:26 :: clarke
+Verse 26. God helped the Levites] When they saw that God had made no breach among them, as he had in the case of Uzza, in gratitude for their preservation, and his acceptance of their labour, they sacrificed seven bullocks and seven rams.
+
+## 15:26 :: trapp
+1 Chronicles 15:26 And it came to pass, when God helped the Levites that bare the ark of the covenant of the LORD, that they offered seven bullocks and seven rams.
+
+Ver. 26. When God helped the Levites that bare the ark.] So helped them, say the Rabbis, that they felt not any weight thereof upon their shoulders. Rather God helped there, that is, he not only spared them - Uzzah met not with such a mercy - but enabled them and relieved them. Will he not do as much for his faithful ministers
+
+That they offered seven bullocks,] viz., At every sixth pace, {2 Samuel 6:13} because Uzzah perished when he had gone but six paces, say some. Every man that seeth another stricken, and himseff spared, is to offer sacrifice, yea, to keep a passover for himself.
+
+## 15:26 :: wesley
+Helped - Encouraging them in their work with some comfortable sign of his presence with them. In all our religious exercises, we must derive help from heaven. God's ministers that bare the vessels of the Lord, have special need of divine help in their ministrations, that God may be glorified thereby, and the people edified.
+
 ## 15:27 :: geneva
 (p) Read 2Sa 6:14.
 
@@ -4740,6 +9459,23 @@ an ephod--a shoulder-garment, a cincture or cape over his dress. It was worn by 
 ## 15:27 :: keil_delitzsch
 Thus all Israel brought up the ark of the covenant of the Lord with shouting,.... See Sa2 6:15. 1 Chronicles 15:29
 
+## 15:27 :: poole
+With a robe of fine linen, i.e. with a linen ephod, as it is explained in the close of this verse, where this circumstance is repeated, because it was a notable and unusual thing for David, who was no Levite, to wear a Levitical garment. Of this and the following verses, See Poole "2Sa 6:14", See Poole "2Sa 6:15", See Poole "2Sa 6:16".
+
+## 15:27 :: barnes
+“Fine linen” (byssus) is here first spoken of as used for dress. It seems to have been reserved for nobles of the highest rank Est 8:15, for kings, and for priests 2Ch 5:12. David’s robe was probably worn, like that of the high priest, immediately under the ephod, and may, like that, have reached the feet.
+
+## 15:27 :: clarke
+Verse 27. A robe of flue linen] A robe made of בוץ buts, probably the tuft or beard of the Pinna Magna, a species of muscle found every where on the shores of the Mediterranean, growing sometimes, as I have seen, to a foot and a half in length. I have seen a pair of gloves made of this very rich stuff; the colour is a deep dark yellow, something inclining to what is called the lilac. The buts or byssus was not heard of in Israel before the time of David: after that it is frequently mentioned.
+
+## 15:27 :: trapp
+1 Chronicles 15:27 And David [was] clothed with a robe of fine linen, and all the Levites that bare the ark, and the singers, and Chenaniah the master of the song with the singers: David also [had] upon him an ephod of linen.
+
+Ver. 27-29.] See on 2 Samuel 6:14-15, &c.
+
+## 15:27 :: wesley
+Linen - With a linen ephod. This circumstance is repeated, because it was an unusual thing for one, who was no Levite, to wear a Levitical garment.
+
 ## 15:28 :: gill
 Thus all Israel brought up the ark of the covenant of the Lord with shouting,.... See 2 Samuel 6:15.
 
@@ -4753,6 +9489,9 @@ And it came to pass, as the ark of the covenant of the Lord came to the city of 
 Michal . . . saw . . . David dancing and playing--His movements would be slow and solemn, suitable to the grave and solemn character of the music. Though his royal robes were laid aside, he was attired like the other officials, showing a becoming humility in the immediate presence of God. The feelings manifested by Michal were only an ebullition of spleen from a proud and passionate woman.
 
 Next: 1 Chronicles Chapter 16
+
+## 15:29 :: clarke
+Verse 29. Michal - saw - David dancing - and she despised him] See this whole business explained 2Sa 6:20, &c., where David's conduct is vindicated, and the nature of Michal's disgrace and punishment hinted at, but all left to the reader's determination.
 
 ## 16:1 :: geneva
 (q) It was so called because it reminded the Israelites of the Lord's covenant made with them.
@@ -4772,11 +9511,59 @@ and to record; or bring to remembrance; to commemorate in a song the great and g
 
 and to thank and praise the Lord God of Israel; for all his benefits, and the blessings of his goodness bestowed on them.
 
+## 16:1 :: poole
+Of these three first verses, See Poole "2Sa 6:17", &c.
+
+## 16:1 :: barnes
+The first three verses form part of the narrative commenced at 1Ch 15:25. Compare 2Sa 6:17-19, where the passage is not torn from its proper context.
+
+## 16:1 :: clarke
+CHAPTER XVI
+
+David brings the ark into its tent; and offers sacrifices,
+
+peace-offerings, and burnt-offerings, 1, 2;
+
+and gives portions to the people of Israel, 3.
+
+He appoints proper ministers and officers for the ark, 4-6.
+
+He delivers a solemn thanksgiving on the occasion, 7-36.
+
+How the different officers served at the ark, 37-42.
+
+The people return home, 43.
+
+NOTES ON CHAP. XVI
+
+## 16:1 :: trapp
+1 Chronicles 16:1 So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God.
+
+Ver. l. And they offered burnt sacrifices and peace offerings] Those pointed them to Christ, freeing them from their sins, both from the crime and from the curse: these taught them thankfulness for Christ, and all benefits in and by him.
+
 ## 16:2 :: geneva
 (a) He called upon the Name of God, desiring him to prosper the people, and give good success to their beginnings.
 
+## 16:2 :: clarke
+Verse 2. He blessed the people] "He blessed the people in the name of the WORD of the Lord." - T.
+
+## 16:2 :: trapp
+1 Chronicles 16:2 And when David had made an end of offering the burnt offerings and the peace offerings, he blessed the people in the name of the LORD.
+
+Ver. 2. In the name of the Lord,] i.e., From Jehovah, the fountain and bestower of all good. Or, By the name of the Lord; i.e., by naming the Lord, the proper object of prayers and praises.
+
 ## 16:3 :: jfb
 flagon of wine--The two latter words are a supplement by our translators, and the former is, in other versions, rendered not a "flagon," but a "cake," a confection, as the Septuagint renders it, made of flour and honey.
+
+## 16:3 :: clarke
+Verse 3. To every one a loaf of bread] A whole cake. A good piece of flesh; "the sixth part of an ox, and the sixth part of a hin of wine." - T. See 2Sa 6:18-20; see Jarchi also.
+
+## 16:3 :: trapp
+1 Chronicles 16:3 And he dealt to every one of Israel, both man and woman, to every one a loaf of bread, and a good piece of flesh, and a flagon [of wine].
+
+Ver. 3. And he dealt to every one of Israel.] Clemency and liberality are kingly virtues. See 2 Samuel 6:19.
+
+A good piece of flesh.] Of roast beef, as some gather from the notation of the word here used.
 
 ## 16:4 :: geneva
 (b) That is, God's benefits to his people.
@@ -4798,6 +9585,41 @@ and next to him Zechariah, Jeiel, Shemiramoth, and Jehiel, and Mattithiah, and E
 
 but Asaph made a sound with cymbals; he struck and played upon them, see Ch1 15:19.
 
+## 16:4 :: barnes
+This passage is interposed by the writer of Chronicles between two sentences of the parallel passage in Samuel. It contains a detailed account of the service which David instituted at this time, a service out of which grew the more elaborate service of the temple. The language of much of the passage is remarkably archaic, and there can be no reasonable doubt that it is in the main an extract from a record of the time of David.
+
+1Ch 16:5
+
+The occurrence of the name “Jeiel” twice in this list is considered suspicious. Hence, the first “Jeiel” is thought to be a corrupt reading for “Aziel” 1Ch 15:20, or “Jaaziel” 1Ch 15:18.
+
+1Ch 16:8
+
+The Psalm here put before us by the Chronicler, as sung liturgically by Asaph and his brethren on the day of the ark’s entrance into Jerusalem, accords closely with the passages in the present Book of Psalms noted in the marg reff.
+
+It is, apparently, a thanksgiving service composed for the occasion out of Psalms previously existing.
+
+1Ch 16:39
+
+This is the first mention that we have of Gibeon as the place at which the tabernacle of the congregation now rested. Previously it had been at Nob 1Sa 21:1-6, from where it was removed probably at the time of the slaughter of the priests by Doeg 1Sa 22:18-19. It is uncertain whether Gibeon was regarded as a “high place” before the transfer to it of the tabernacle: hut thenceforth, until the completion of Solomon’s Temple, it was the “great high place” 1Ki 3:4 - a second center of the national worship which for above 50 years was divided between Gibeon and Jerusalem.
+
+1Ch 16:40
+
+Upon the altar of the burnt offering - The original altar of burnt-offering Exo 27:1-8 continued at Gibeon with the tabernacle 2Ch 1:3, 2Ch 1:5. David must have erected a new altar for sacrifice at Jerusalem 1Ch 16:1. The sacrifices commanded by the Law were, it appears, offered at the former place; at the latter were offered voluntary additional sacrifices.
+
+1Ch 16:41
+
+The rest ... - Rather, “the rest of the chosen ones, who were mentioned by name.” The “chosen ones” were “mentioned by name” in 1Ch 15:17-24. A portion of them, namely, those named in 1Ch 16:5-6, conducted the service in Jerusalem; the remainder were employed in the worship at Gibeon.
+
+## 16:4 :: trapp
+1 Chronicles 16:4 And he appointed [certain] of the Levites to minister before the ark of the LORD, and to record, and to thank and praise the LORD God of Israel:
+
+Ver. 4. And to record.] Or, To declare and publish.
+
+And to thank and praise.] God is good, and so is the object of praise. He also doeth good, and so is the object of thanks.
+
+## 16:4 :: wesley
+To thank, and praise - All our rejoicings should express themselves in thanksgivings to him, from whom all our comforts are received.
+
 ## 16:5 :: gill
 Asaph the chief,.... Of those that were now appointed: otherwise, of the three principal singers, Heman was the chief, and Asaph next, 1 Chronicles 6:33.
 
@@ -4813,6 +9635,14 @@ Benaiah also and Jahaziel the priests,.... These were appointed to blow
 
 with trumpets continually before the ark of the covenant of the Lord; morning and evening.
 
+## 16:5 :: clarke
+Verse 5. Asaph] See the preceding chapter, 1Ch 15:17, &c.
+
+## 16:5 :: trapp
+1 Chronicles 16:5 Asaph the chief, and next to him Zechariah, Jeiel, and Shemiramoth, and Jehiel, and Mattithiah, and Eliab, and Benaiah, and Obededom: and Jeiel with psalteries and with harps; but Asaph made a sound with cymbals;
+
+Ver. 5. Asaph the chief.] Yet in other places Heman is set before him. {1 Chronicles 6:33; 1 Chronicles 6:39; 1 Chronicles 15:16-17}
+
 ## 16:6 :: gill
 Benaiah also and Jahaziel the priests,.... These were appointed to blow
 
@@ -4825,6 +9655,11 @@ Benaiah also and Jahaziel--The name of the former is mentioned among the priests
 Then on that day,.... The ark was brought to Zion, and the above persons appointed to minister before it:
 
 David delivered first this psalm to thank the Lord into the hand of Asaph and his brethren to be sung by them now, and on every proper occasion; and this seems to be the first that was delivered to them; afterwards there were many more, as the titles of the psalms show; the following is composed of part of two others, as they now stand in the book of Psalms. From hence, to the end of Ch1 16:22 is the same with Psa 105:1, with a little variation, see the notes there; and from thence to the end of Ch1 16:33 is Psa 96:1 which see; and Ch1 16:34 is the same with Psa 106:1, see the notes there. See Gill on Psa 106:1, Psa 107:1, Psa 105:1, Psa 105:2, Psa 105:3, Psa 105:4, Psa 105:5, Psa 105:6, Psa 105:7, Psa 105:8, Psa 105:9, Psa 105:10, Psa 105:11,on Psa 105:12, Psa 105:13, Psa 105:14,on Psa 105:15
+
+## 16:6 :: trapp
+1 Chronicles 16:6 Benaiah also and Jahaziel the priests with trumpets continually before the ark of the covenant of God.
+
+Ver. 6. Continually.] That is, Constantly at set hours.
 
 ## 16:7 :: geneva
 (c) David gave them this Psalm to praise the Lord, signifying that in all our enterprises the Name of God should be praised and called upon.
@@ -4851,14 +9686,44 @@ to minister before the ark continually; in singing the praises of God:
 
 as every day's work required; at the time of the morning and evening sacrifice, as Jarchi and Kimchi interpret it.
 
+## 16:7 :: poole
+David delivered first this psalm; whereby it is implied, that after this he delivered many other psalms successively into their hands, to be sung by them to the praise of God in his public service. See 2Sa 23:1; 2Ch 29:30. As for the matter of this psalm, I shall defer the explication of it till I come to the Book of Psalms, where we shall find it in the same words, in Psa 96; Psa 105.
+
+## 16:7 :: clarke
+Verse 7. David delivered first this psalm] I believe the meaning of this place to be this: David made the psalm on the occasion above specified; and delivered it to Asaph, who was the musician, and to his brethren, to be sung by them in honour of what God had done in behalf of his people.
+
+## 16:7 :: trapp
+1 Chronicles 16:7 Then on that day David delivered first [this psalm] to thank the LORD into the hand of Asaph and his brethren.
+
+Ver. 7. David delivered.] David, "the sweet psalmist of Israel." {2 Samuel 23:1}
+
+## 16:7 :: wesley
+First - Hereby it is implied, that after this he delivered many other psalms into their hands, to be sung by them to the praise of God in his public service. We shall find it in the same words, in Psa 105:1 - 15 and Psa 96:1 - 11, all but the three last verses.
+
 ## 16:8 :: geneva
 (d) Of which this is the chiefest, that he has chosen himself a Church to call upon his name.
+
+## 16:8 :: trapp
+1 Chronicles 16:8 Give thanks unto the LORD, call upon his name, make known his deeds among the people.
+
+Ver. 8. Call upon his name.] This psalm was sung in times of any great joy, as may be gathered from Isaiah 12:4.
 
 ## 16:9 :: geneva
 (e) Who of his wonderful providence has chosen a few of the stock of Abraham to be his children.
 
+## 16:9 :: trapp
+1 Chronicles 16:9 Sing unto him, sing psalms unto him, talk ye of all his wondrous works.
+
+Ver. 9-11], {See Trapp on "Psalms 105:1"} {See Trapp on "Psalms 105:2"} {See Trapp on "Psalms 105:3"} &c.
+
+## 16:10 :: clarke
+Verse 10. That seek the Lord.] "That seek the WORD of the Lord." - T.
+
 ## 16:12 :: geneva
 (f) In overcoming Pharaoh, which judgments were declared by God's mouth to Moses.
+
+## 16:12 :: clarke
+Verse 12. Remember his marvellous works] The whole of the psalm refers to God's wondrous actions among the nations in behalf of Israel.
 
 ## 16:13 :: geneva
 (g) Meaning by this that the promise of adoption only belongs to the Church.
@@ -4872,6 +9737,14 @@ as every day's work required; at the time of the morning and evening sacrifice, 
 ## 16:22 :: geneva
 (k) My elect and those whom I have sanctified. (l) To whom God declared his word and they declared it to their posterity.
 
+## 16:22 :: clarke
+Verse 22. Touch not mine anointed] By this title the patriarchs are generally understood: they had a regal and sacerdotal power in the order of God. In the behalf of the patriarchs God had often especially interfered: in behalf of Abraham, Ge 12:17; Ge 20:3; and of Jacob, Ge 31:24; Ge 34:26; Ge 35:5. But the title may be applied to all the Jewish people, who were the anointed, as they were the elect and peculiar people of God. See on Heb 11:26.
+
+## 16:23 :: trapp
+1 Chronicles 16:23 Sing unto the LORD, all the earth; shew forth from day to day his salvation.
+
+Ver. 23. Sing unto the Lord.] See Psalms 96:1, &c {See Trapp on "Psalms 96:1"} &c
+
 ## 16:26 :: geneva
 (m) His strong faith appears in this, though all the world would follow idols, yet he would cleave to the living God.
 
@@ -4881,8 +9754,16 @@ as every day's work required; at the time of the morning and evening sacrifice, 
 ## 16:31 :: geneva
 (o) He exhorts the dumb creatures to rejoice with him in considering the greatness of the grace of God.
 
+## 16:31 :: clarke
+Verse 31. Let the heavens be glad] "Let the supreme angels be glad, and the inhabitants of the earth rejoice." - T. In this place the Targumist uses the Greek word αγγελοι, angels, in Hebrew letters thus, אנגלי angeley.
+
 ## 16:33 :: geneva
 (p) To restore all things to their estate.
+
+## 16:34 :: trapp
+1 Chronicles 16:34 O give thanks unto the LORD; for [he is] good; for his mercy [endureth] for ever.
+
+Ver. 34. O give thanks to the Lord.] See on Psalms 107:1.
 
 ## 16:35 :: geneva
 (q) He esteems this to be the chiefest happiness of man.
@@ -4896,6 +9777,22 @@ The Levites, the brethren of Asaph and Obededom, these were left before the ark 
 Obededom also the son of Jeduthun; or Ethan, which some take to be another Obededom; but the "vau" may be explanative, "even Obededom":
 
 and Hosah to be porters; these he left to be doorkeepers of the ark.
+
+## 16:35 :: poole
+Deliver us from the heathen: this might seem an improper and unseasonable prayer for David’s time, when the Israelites were not yet scattered amongst the heathen, but indeed it was not so; partly because they had already been sadly divided by a civil war among themselves; and though they were now externally and visibly united under David, yet he might justly think that there were some who yet retained in their hearts their old leaven, their hatred of him, and their affection to Saul, which might hereafter break forth when occasion was offered, as it did, 2Sa 16:8; and therefore he justly prays that they may be gathered and united together in hearty love, as well as in outward show: and partly because this psalm or prayer was made by David for the use of the church, not only in that present time, but in future ages, in which David foresaw by the Spirit of prophecy, or by consideration of those ancient and sacred predictions, Deu 31, Deu 32, that the Israelites would one time or other forsake God, and for their apostacy be dispersed among the heathens, when they should have great and particular need of this prayer.
+
+## 16:35 :: clarke
+Verse 35. Save us, O God of our salvation] As he is the saving God, so we may pray to him to save us. To pray to God under the attribute the influence of which we need, serves to inspire much confidence. I am weak; Almighty God, help me! I am ignorant; O thou Father of lights, teach me! I am lost; O merciful God, save me; &c. See the notes on Psa. 96 and 105.
+
+## 16:35 :: trapp
+1 Chronicles 16:35 And say ye, Save us, O God of our salvation, and gather us together, and deliver us from the heathen, that we may give thanks to thy holy name, [and] glory in thy praise.
+
+Ver. 35. Save us, O God of our salvation.] Pitch upon fit attributes in prayer: this will both strengthen faith and excite affection.
+
+That we may give thanks.] Which we both pray that we may, and promise that we will do.
+
+## 16:35 :: wesley
+From the Heathen - This psalm or prayer was made by David for the use of the church, not only in that present time, but in future ages, in which David foresaw by the spirit of prophecy, the Israelites would forsake God, and for their apostacy be dispersed among the Heathens. In the midst of our praises, we must not forget to pray for those servants of God that are in distress. When we are rejoicing in God's favours, we should remember our afflicted brethren, and pray for their deliverance as our own. We are members one of another.
 
 ## 16:36 :: geneva
 (r) He wills all the people both in heart and mouth to consent to those praises.
@@ -4921,6 +9818,17 @@ And Zadok the priest, and his brethren the priests,.... These he left, having ap
 
 to be before the tabernacle of the Lord, in the high place that was at Gibeon; namely, the tabernacle of Moses, which was removed from Nob thither in the days of Saul, and continued there to the times of Solomon, Ch1 21:28.
 
+## 16:37 :: poole
+i.e. He appointed them their work and station there.
+
+## 16:37 :: trapp
+1 Chronicles 16:37 So he left there before the ark of the covenant of the LORD Asaph and his brethren, to minister before the ark continually, as every day’s work required:
+
+Ver. 37. As every day’s work required.] Or, To do every day what he did on one day: for we must continue thankful.
+
+## 16:37 :: wesley
+He left - He appointed them their work and station there. Indeed no incense was burnt there, nor sacrifices offered, because the altars were not there. But David's prayers were directed as incense, and the lifting up of his hands as an evening sacrifice. So early did spiritual worship take place of ceremonial.
+
 ## 16:38 :: gill
 The Levites, the brethren of Asaph and Obededom, these were left before the ark to minister there:
 
@@ -4940,6 +9848,14 @@ upon the altar of burnt offering continually morning and evening; the lambs of t
 
 and to do according to all that is written in the law of the Lord, which he commanded Israel; with regard to them, and all other sacrifices, see Exo 29:38.
 
+## 16:38 :: poole
+Or, door-keepers, as the same Hebrew word is rendered, 1Ch 15:23,24; of which see the note on 1Ch 15:23.
+
+## 16:38 :: trapp
+1 Chronicles 16:38 And Obededom with their brethren, threescore and eight; Obededom also the son of Jeduthun and Hosah [to be] porters:
+
+Ver. 38. And Obededom.] That is, Obededom and Hosan.
+
 ## 16:39 :: gill
 And Zadok the priest, and his brethren the priests,.... These he left, having appointed them
 
@@ -4956,6 +9872,20 @@ he left Heman and Jeduthun: or Ethan, two principal singers:
 and the rest that were chosen, who were expressed by name; see Ch1 16:18.
 
 to give thanks to the Lord, because his mercy endureth for ever; to praise him for his benefits, flowing from his grace and mercy continually.
+
+## 16:39 :: poole
+Zadok the priest; not the high priest, but the second and the chief priest at Gibeon, where the famous tabernacle and altar made by Moses still were, 1Ch 21:29; 2Ch 1:3; where also the ordinary sacrifices were offered, and the stated and public worship of God was performed, as it here follows, for which the priests were placed there; as the extraordinary worship was before the ark upon great occasions, as when God was consulted, which was to be done before the ark and by the high priest, Exo 28:12,20,21,22, who now was Abiathar; who therefore abode here with the ark, when Zadok was left at Gibeon.
+
+## 16:39 :: clarke
+Verse 39. Zadok the priest] Both Zadok and Abiathar were high priests at this time: the former David established at Gibeah, or Gibeon, where the ark had been all the days of Saul; and the latter he established at Jerusalem, where the ark now was: so there were two high priests, and two distinct services; but there was only one ark. How long the service at Gibeon was continued we cannot tell; the principal functions were no doubt performed at Jerusalem.
+
+## 16:39 :: trapp
+1 Chronicles 16:39 And Zadok the priest, and his brethren the priests, before the tabernacle of the LORD in the high place that [was] at Gibeon,
+
+Ver. 39. That was at Gibeon.] For hither was the tabernacle brought, after that brutish slaughter of the priests by Saul at Nob. {1 Samuel 22:11-19}
+
+## 16:39 :: wesley
+Zadok - The chief - priest at Gibeon, where the tabernacle and altar made by Moses still were, where also the ordinary sacrifices were offered, and the stated worship of God was performed, as the extraordinary worship was before the ark upon great occasions, as when God was consulted, which was to be done before the ark and by the high - priest, who was Abiathar.
 
 ## 16:40 :: gill
 To offer burnt offerings unto the Lord,.... Which was the work of the priests only to do:
@@ -4980,6 +9910,9 @@ and with musical instruments of God; sacred ones, such as were devoted to his se
 
 and the sons of Jeduthun were porters; at the tabernacle in Gibeon.
 
+## 16:40 :: wesley
+Which he commanded Israel - These must be kept up; because however in their own nature they were inferior to prayer and praise, yet as they were types of the mediation of Christ, the observance of them was of mighty importance.
+
 ## 16:41 :: geneva
 (s) With Zadok and the rest of the priests.
 
@@ -4999,6 +9932,9 @@ and David returned to bless his house; his family; the Targum is,"to bless the p
 
 Next: 1 Chronicles Chapter 17
 
+## 16:41 :: poole
+Who were expressed by name; so exceeding careful was this good king of God’s worship, that he would have no person employed in it but such as he appointed to it, and were meant for it.
+
 ## 16:42 :: gill
 And with them Heman and Jeduthun, with trumpets and cymbals,.... Or with them were the trumpets and cymbals, as Kimchi; or, as Piscator supplies it, with them he "left" the trumpets and cymbals:
 
@@ -5008,6 +9944,15 @@ and with musical instruments of God; sacred ones, such as were devoted to his se
 
 and the sons of Jeduthun were porters; at the tabernacle in Gibeon.
 
+## 16:42 :: poole
+Musical instruments of God, i.e. appointed and appropriated to the worship and honour of God.
+
+## 16:42 :: clarke
+Verse 42. Musical instruments of God.] Ad canendum Deo, "to sing to God." - Vulgate. Των ωδων του Θεου, "of the sons of God." - Septuagint. The Syriac is remarkable: "These were upright men who did not sing unto God with instruments of music, nor with drums, nor with listra, nor with straight nor crooked pipes, nor with cymbals; but they sang before the Lord Almighty with a joyous mouth, and with a pure and holy prayer, and with innocence and integrity." The Arabic is nearly the same. None of the versions understand the words כלי שיר האלהים keley shir haelohim as implying instruments of music of God, but instruments employed in the song of God, or to praise God; as also the Targum. Query, Did God ever ordain instruments of music to be used in his worship? Can they be used in Christian assemblies according to the spirit of Christianity? Has Jesus Christ, or his apostles, ever commanded or sanctioned the use of them? Were they ever used any where in the apostolic Church? Does the use of them at present, in Christian congregations, ever increase the spirit of devotion? Does it ever appear that bands of musicians, either in their collective or individual capacity, are more spiritual, or as spiritual, as the other parts of the Church of Christ? Is there less pride, self-will, stubbornness, insubordination, lightness, and frivolity, among such persons, than among the other professors of Christianity found in the same religious society? Is it ever remarked or known that musicians in the house of God have attained to any depth of piety, or superior soundness of understanding, in the things of God? Is it ever found that those Churches and Christian societies which have and use instruments of music in Divine worship are more holy, or as holy, as those societies which do not use them? And is it always found that the ministers which affect and recommend them to be used in the worship of Almighty God, are the most spiritual men, and the most spiritual and useful preachers? Can mere sounds, no matter how melodious, where no word nor sentiment is or can be uttered, be considered as giving praise to God? Is it possible that pipes or strings of any kind can give God praise? Can God be pleased with sounds which are emitted by no sentient being, and have in themselves no meaning? If these questions cannot be answered in the affirmative: then, query, Is not the introduction of such instruments into the worship of God antichristian, and calculated to debase and ultimately ruin the spirit and influence of the Gospel of Jesus Christ? And should not all who wish well to the spread and establishment of pure and undefiled religion, lift up their hand, their influence, and their voice against them? The argument from their use in the Jewish service is futile in the extreme when applied to Christianity.
+
+## 16:42 :: wesley
+Of God - Appropriated to the worship of God; not such as they used on other occasions. Between common mirth and holy joy, there is a vast difference: and the limits and distances between them must be carefully kept up.
+
 ## 16:43 :: geneva
 (t) Declaring that after our duty to God we are chiefly bound to our own house, for which as for all other things we should pray to God, and instruct our families to praise his Name.
 
@@ -5015,6 +9960,11 @@ and the sons of Jeduthun were porters; at the tabernacle in Gibeon.
 And all the people departed, every man to his house,.... Having accompanied the ark to its place, and having praised the Lord for it, and been refreshed with food, see 2 Samuel 6:19.
 
 and David returned to bless his house; his family; the Targum is,"to bless the people;''see 2 Samuel 6:20.
+
+## 16:43 :: trapp
+1 Chronicles 16:43 And all the people departed every man to his house: and David returned to bless his house.
+
+Ver. 43. And David returned to bless his house.] See on 2 Samuel 6:20.
 
 ## 17:1 :: geneva
 (a) Well built and fair. (b) That is, in tents covered with skin.
@@ -5030,6 +9980,37 @@ See Chapter Introduction
 
 Next: 1 Chronicles Chapter 18
 
+## 17:1 :: poole
+This whole chapter is explained, 2Sa 7, where the same things are recorded with very little variation of the words; which also hath been considered in my notes upon that chapter; to which I refer the reader, taking notice here but of some very few things.
+
+## 17:1 :: barnes
+Compare throughout 2 Sam. 7 and the notes found there.
+
+## 17:1 :: clarke
+CHAPTER XVII
+
+David consults Nathan about building a temple for God, 1, 2.
+
+God sends him an answer by Nathan, informing him that Solomon
+
+shall build the house, 3-14.
+
+David receives the Divine purpose with humility and joy, and
+
+gives God praise, 15-27.
+
+NOTES ON CHAP. XVII
+
+Verse 1. Now it came to pass] See every thing recorded in this chapter amply detailed in Clarke's notes on "2Sa 7:1", &c.
+
+## 17:1 :: trapp
+1 Chronicles 17:1 Now it came to pass, as David sat in his house, that David said to Nathan the prophet, Lo, I dwell in an house of cedars, but the ark of the covenant of the LORD [remaineth] under curtains.
+
+Ver. 1. Now it came to pass.] This is a notable chapter, full of divine doctrine: but it is the same, word for word almost, with 2 Samuel 7:1-29 {See Trapp on "2 Samuel 7:1"} &c
+
+## 17:1 :: wesley
+Now - This whole chapter is explained, 2Sam 7:1 - 29, where the same things are recorded with little variation.
+
 ## 17:2 :: geneva
 (c) As yet God had not revealed to the prophet what he purposed concerning David, therefore seeing God favoured David, he spoke what he thought.
 
@@ -5041,6 +10022,9 @@ Next: 1 Chronicles Chapter 18
 
 ## 17:5 :: jfb
 I . . . have gone from tent to tent, and from one tabernacle to another--The literal rendering is, "I was walking in a tent and in a dwelling." The evident intention (as we may see from Ch1 17:6) was to lay stress upon the fact that God was a Mithhatlek (a travelling God) and went from one place to another with His tent and His entire dwelling (the dwelling included not merely the tent, but the fore-courts with the altar of burnt offerings, &c.) [BERTHEAU].
+
+## 17:5 :: clarke
+Verse 5. But have gone from tent to tent] "I have transferred my tabernacle from Gilgal to Nob, from Nob to Shiloh, and from Shiloh to Gibeon."-Targum and Jarchi.
 
 ## 17:6 :: geneva
 (f) Meaning, wherever his ark went, which was a sign of his presence.
@@ -5064,14 +10048,31 @@ at the beginning, and since the time that I commanded judges--that is, including
 
 I tell thee that the Lord will build thee an house--This was the language of Nathan himself, who was specially directed to assure David, not only of personal blessing and prosperity, but of a continuous line of royal descendants.
 
+## 17:9 :: poole
+The children of wickedness; such as are devoted and wholly given up to wickedness; elsewhere called children of Belial.
+
+## 17:9 :: clarke
+Verse 9. Neither shall the children of wickedness] They shall no more be brought into servitude as they were in the time they sojourned in Egypt. This is what is here referred to.
+
 ## 17:10 :: geneva
 (i) Will give you great posterity.
+
+## 17:10 :: wesley
+Furthermore, &c. - Must he think, that his purpose was in vain, and that he should lose the reward of it? No: it being God's act that prevented the execution of it, he shall be as fully recompensed as if it had been done.
 
 ## 17:11 :: jfb
 I will raise up thy seed--(See on Sa2 7:12).
 
+## 17:11 :: trapp
+1 Chronicles 17:11 And it shall come to pass, when thy days be expired that thou must go [to be] with thy fathers, that I will raise up thy seed after thee, which shall be of thy sons; and I will establish his kingdom.
+
+Ver. 11-14. An excellent text and testimony both for the person of Christ and for his kingdom. Note this both against the Papists, who deny the perfection of the holy Scriptures; and the Anabaptists, who deny that the Old Testament ought to be read: for who can rightly understand why and how Christ is called the son of David, unless he read this chapter?
+
 ## 17:12 :: geneva
 (k) That is, to the coming of Christ: for then these figures would cease.
+
+## 17:12 :: clarke
+Verse 12. I will establish his throne for ever.] David was a type of Christ; and concerning him the prophecy is literally true. See Isa 9:7, where there is evidently the same reference.
 
 ## 17:13 :: geneva
 (l) Which was Saul.
@@ -5079,12 +10080,34 @@ I will raise up thy seed--(See on Sa2 7:12).
 ## 17:13 :: jfb
 I will not take my mercy away from him, as I took it from him that was before thee--My procedure in dealing with him will be different from My disposal of Saul. Should his misconduct call for personal chastisement, I shall spare his family. If I see it necessary to withdraw My favor and help for a time, it will be a corrective discipline only to reform and restore, not to destroy. (On this passage some have founded an argument for Solomon's repentance and return to God).
 
+## 17:13 :: barnes
+My son - The minatory clause which occurs after this in Samuel is here omitted, because the writer is not about to record the sins of Solomon, or the sufferings 1 Kings 11:9-40 which he thereby brought upon himself.
+
+## 17:13 :: clarke
+Verse 13. I will not take my mercy away from him] I will not cut off his family from the throne, as I did that of his predecessor Saul.
+
 ## 17:14 :: jfb
 I will settle him in my house--over My people Israel.
 
 and in my kingdom for ever--God here asserts His right of supreme sovereignty in Israel. David and Solomon, with their successors, were only the vicegerents whom He nominated, or, in His providence, permitted.
 
 his throne shall be established for evermore--The posterity of David inherited the throne in a long succession--but not always. In such a connection as this, the phrase "for evermore" is employed in a restricted sense (see on Lam 3:31). We naturally expect the prophet to revert to David before concluding, after having spoken (Ch1 17:12) of the building of Solomon's temple. The promise that his house should be blessed was intended as a compensation for the disappointment of his wish to build the temple, and hence this assurance is appropriately repeated at the conclusion of the prophet's address [BERTHEAU].
+
+## 17:14 :: poole
+In mine house; in my dwelling-place; either,
+
+1. In Jerusalem, the place where God had put his name for ever, 2Ki 21:4,7; 2Ch 6:5,6; compare 1Ki 11:36; 15:4. Or,
+
+2. In the temple, which is more properly and constantly called God’s house; and so this expression agrees but very imperfectly with Solomon, or his successors, who might be said to be settled in God’s house, because they were settled near it, and in some sort set over it, because they were to take care that the priests and others should perform their offices and God’s service in it; but strictly and properly agrees only to Christ, to whom alone that promise also of an everlasting establishment in this kingdom belongs, as was noted on 2Sa 7. And this expression seems to be most emphatically added, to signify that that person in whom all those promises should be fully and perfectly accomplished, to wit, the Messias, should be settled not only in the king’s throne, as others of David’s successors were, but also in God’s house or temple; and consequently, that he should be a Priest as well as a King; which mystery was more clearly revealed to David, Psa 110:1,2,4, and may be intimated, though obscurely, (as was fit and usual in that state of the church,) in these words.
+
+In my kingdom; either,
+
+1. In the kingdom of Israel, which God calls his kingdom, because he was in a special manner their King and Governor, having raised them up and formed them into a kingdom, and given them that protection and assistance which kings owe to their kingdoms; and because he expected and required from them what kings do from their people, that they should be wholly governed by his laws, and devoted to his service. Or,
+
+2. In God’s kingdom in a more large and general sense. And this, as well as the former phrase, may seem singularly to belong to the Messiah, who was not only to be the King of Israel, but also of all nations, as was foretold even in the Old Testament, as Psa 2:6-12; 22:27,28; 72:11; Isa 2:4; Hag 2:7; and so this may be an intimation of that great mystery which is more fully revealed in the New Testament, to wit, that Christ is the Head, or King, or Governor of all God’s church, consisting of Jews and Gentiles, and of all nations, and indeed of all creatures, the angels not excepted; all which is God’s kingdom, and by him given to his Son, our blessed Lord Christ. And for the signification of these great things, there is so great and remarkable an alteration of the phrase here from what it is in 2Sa 7, where, speaking to David, he constantly calls it his (i.e. David’s) kingdom, and his house, 2Sa 7:12,13, 2Sa 7:16,19,25,27, for which he here saith my house, and my kingdom, which also he distinguisheth from his throne, which is mentioned in the next clause of this verse, and in 1Sa 7:11,12. But these things I submit to the judicious reader.
+
+## 17:14 :: wesley
+Settle him - In the temple, this expression agrees but imperfectly with Solomon, or his successors, but strictly and properly with Christ, to whom alone that promise also of an everlasting establishment in this kingdom belongs. Kingdom - In God's kingdom in a large and general sense. And this, as well as the former phrase, singularly belongs to the Messiah, who was not only to be the king of Israel, but also of all nations. This is an intimation of that great mystery which is more fully revealed in the new testament, namely, that Christ, is the head, or king of all God's church, consisting of Jews and Gentiles, and of all nations, and indeed of all creatures, all which is God's kingdom, and by him given to his son our blessed Lord.
 
 ## 17:15 :: jfb
 According to all . . . this vision--The revelation of the divine will was made to the prophet in a dream.
@@ -5100,17 +10123,89 @@ David the king . . . sat before the Lord, and said--(See on Sa2 7:18).
 
 Next: 1 Chronicles Chapter 18
 
+## 17:16 :: poole
+Sat before the Lord; which may note either his gesture, or his continuance there till he had finished this following prayer.
+
+## 17:16 :: clarke
+Verse 16. And what is mine house, that thou hast brought me hitherto?] I am not of any regal family, and have no natural right to the throne.
+
+## 17:16 :: trapp
+1 Chronicles 17:16 And David the king came and sat before the LORD, and said, Who [am] I, O LORD God, and what [is] mine house, that thou hast brought me hitherto?
+
+Ver. 16. And sat before the Lord.] Or, Abode before the Lord, as the Jewish doctors render it: who hold also that men ought to pray standing: for so, say they, do the holy angels.
+
+## 17:16 :: wesley
+Who am I, &c. - We have here David's solemn address to God, in answer to his gracious message. How humbly does he here abase himself, and acknowledge his own unworthiness! How highly does he advance the name of God, and admire his condescending favour? With what devout affections does he magnify the God of Israel: with what assurance build upon the promise! What an example is this of believing, fervent prayer! The Lord enable us all thus to seek him!
+
 ## 17:17 :: geneva
 (o) You have promised a kingdom that will continue to me and my posterity and that Christ will proceed from me.
+
+## 17:17 :: poole
+i.e. Thou hast treated me as if I had been born the son of a great monarch, and not a poor shepherd, as indeed I was, O Lord God. Otherwise thus, Thou hast regarded or respected me as the type or figure, or according to the rank or order of that excellent man, or man of high degree, who is also the Lord God, i.e. of the Messiah, who is God-man, i.e. Thou hast given to me and my house an everlasting kingdom, which is the peculiar privilege of that great person the Messiah, Dan 2:44; 7:13,14.
+
+## 17:17 :: barnes
+Hast regarded me ... - i. e., “Thou hast elevated me above other men, by making my kingdom perpetual, regarding me as if I were a man of high degree.” Compare the 2Sa 7:19 note.
+
+## 17:18 :: barnes
+For the honor of thy servant - i. e., “for the honor which Thou hast done for Thy servant.” The Septuagint omits “Thy servant,” and renders it: “What can David say more to Thee to glorify Thee? For Thou knowest,” etc.
+
+## 17:18 :: trapp
+1 Chronicles 17:18 What can David [speak] more to thee for the honour of thy servant? for thou knowest thy servant.
+
+Ver. 18. For thou knowest thy servant,] i.e., Thou knowest the thankfulness of my mind, which indeed is inexpressible.
+
+## 17:18 :: wesley
+The honour of thy servant - The honour God puts upon his servants, by taking them into covenant and communion with himself, is so great, that they need not, they cannot desire to be more highly honoured.
 
 ## 17:19 :: geneva
 (p) Freely and according to the purpose of your will, without any deserving.
 
+## 17:19 :: poole
+For thy servant’s sake; in 2Sa 7:21, it is, for thy word’s sake, i.e. for the sake of thy word and promise made to thy servant; as that phrase, for David’s sake, is oft thus understood, for God’s covenant’s sake made with David.
+
+## 17:19 :: wesley
+Servant's sake - In 2Sam 7:21, it is, for thy words sake, for the sake of thy promise made to thy servant.
+
 ## 17:24 :: geneva
 (q) That is, he shows himself indeed to be their God, by delivering them from dangers, and preserving them.
 
+## 17:24 :: poole
+Or, The Lord of hosts, the God of Israel, is a God to Israel, i.e. he is really to his people that which he hath styled himself, their God, having taken such care of them, and showed such mercy and truth to them, as did fully answer that title.
+
+## 17:24 :: barnes
+Some prefer, “And let Thy name be established and magnified forever:” i. e., “Let not only Thy promise stand firm, but let Thy Name also stand firm (continue to be held in honor) and be magnified,” etc.
+
+## 17:24 :: wesley
+A God - He is really to his people that which he hath styled himself, their God, having taken such care of them, and shewed such mercy and truth to them, as fully answered that title.
+
 ## 17:25 :: geneva
 (r) You have declared to me by Nathan the prophet.
+
+## 17:25 :: clarke
+Verse 25. Hath found in his heart to pray] The Targum expresses a full sense: "Therefore thy servant hath found an opening of mouth, that he might pray before Thee."
+
+## 17:25 :: trapp
+1 Chronicles 17:25 For thou, O my God, hast told thy servant that thou wilt build him an house: therefore thy servant hath found [in his heart] to pray before thee.
+
+Ver. 25. Hast told thy servant.] Heb., Hast revealed or uncovered the ear of thy servant, i.e., thou hast in a most familiar manner imparted it: thou hast also accurately declared it unto me, bidding me, as it were, to put up my hat from mine ear, lest it should hinder me from hearing thy words unto me.
+
+## 17:27 :: barnes
+The marginal rendering is preferable.
+
+## 17:27 :: clarke
+Verse 27. For thou blessest, O Lord] "Thou beginnest to bless the house of thy servant, therefore it shall be blessed for ever." - T.
+
+THE reader is requested to refer to 2 Sam. 7, and the notes there for many particulars that belong to the parallel places here, and which it should answer no good purpose to repeat in this place.
+
+## 17:27 :: trapp
+1 Chronicles 17:27 Now therefore let it please thee to bless the house of thy servant, that it may be before thee for ever: for thou blessest, O LORD, and [it shall be] blessed for ever.
+
+Ver. 27. Now therefore let it please thee.] Or, It hath pleased thee. Compare 2 Samuel 7:29. Prayers are often made in faith as if they were already done.
+
+For thou blessest, O Lord.] His often mentioning of God in this holy prayer is an evidence of strong affiance in God, and of his great affection to him, as is well observed.
+
+## 17:27 :: wesley
+Blessed for ever - David's prayer concludes, as God's promise did, ver.14, with that which is for ever. God's word looks at things eternal. And so should our desires and hopes.
 
 ## 18:1 :: geneva
 (a) Which 2Sa 8:1 calls the bridle of bondage, because it was a strong town and kept the country around it in subjection.
@@ -5126,10 +10221,55 @@ See Chapter Introduction
 
 Next: 1 Chronicles Chapter 19
 
+## 18:1 :: poole
+All this chapter is explained on 2Sa 8.
+
+## 18:1 :: barnes
+Gath and her towns - In Samuel, Methegammah (see the marginal reference note).
+
+## 18:1 :: clarke
+CHAPTER XVIII
+
+David smites the Philistines, and takes Gath, 1.
+
+Reduces the Moabites, 2.
+
+Vanquishes Hadarezer, king of Zobah, 3, 4.
+
+Overcomes the Syrians of Damascus, and takes several of their
+
+cities, 5-8.
+
+Tou, king of Hamath, congratulates him on his victory, and
+
+sends him vessels of silver, gold, and brass, 9, 10.
+
+Those and the different spoils he had taken from the conquered
+
+nations, he dedicates to God, 11.
+
+Abishai defeats the Edomites, 12, 13.
+
+David reigns over all Israel, 14.
+
+His officers, 15-17.
+
+NOTES ON CHAP. XVIII
+
+Verse 1. David - took Gath and her towns] See the comparison between this chapter and 2Sa 8:1, &c., in the notes on the latter.
+
+## 18:1 :: trapp
+1 Chronicles 18:1 Now after this it came to pass, that David smote the Philistines, and subdued them, and took Gath and her towns out of the hand of the Philistines.
+
+Ver 1.] This chapter is the same with 2 Samuel 8:1-18. {See Trapp on "2 Samuel 8:1"} &c.
+
 ## 18:2 :: jfb
 he smote Moab--The terrible severities by which David's conquest of that people was marked, and the probable reason of their being subjected to such a dreadful retribution, are narrated (Sa2 8:2).
 
 the Moabites . . . brought gifts--that is, became tributary to Israel.
+
+## 18:2 :: clarke
+Verse 2. Brought gifts] Were laid under tribute.
 
 ## 18:3 :: jfb
 DAVID SMITES HADADEZER AND THE SYRIANS. (Ch1 18:3-17)
@@ -5154,11 +10294,17 @@ but reserved of them an hundred chariots--probably to grace a triumphal processi
 ## 18:8 :: jfb
 from Tibhath and from Chun--These places are called Betah and Berothai (Sa2 8:8). Perhaps the one might be the Jewish, the other the Syrian, name of these towns. Neither their situation nor the connection between them is known. The Arabic version makes them to be Emesa (now Hems) and Baal-bek, both of which agree very well with the relative position of Zobah.
 
+## 18:8 :: poole
+Tibhath and Chun; for which, 2Sa 8:8, Betah and Berothai are mentioned. Either therefore they were the same places called by several names, as is usual; or they were four neighbouring places, out of all which the brass was taken, whereof two places having been named there are omitted here, and the other two places there omitted are here remembered.
+
 ## 18:9 :: henry
 Here let us learn, 1. That it is our interest to make those our friends who have the presence of God with them. The king of Hamath, hearing of David's great success, sent to congratulate him and to court his favour with a noble present, Ch1 18:9, Ch1 18:10. It is in vain to contend with the Son of David. Kiss the Son, therefore, lest he be angry; let the kings and judges of the earth, and all inferior people too, be thus wise, thus instructed. The presents we are to bring him are not vessels of gold and silver, as here (those shall be welcomed to him who have no such presents to bring), but our hearts and sincere affections, our whole selves, we must present to him as living sacrifices. 2. That what God blesses us with we must honour him with. The presents of his friends, as well as the spoils of his enemies, David dedicated unto the Lord (Ch1 18:11), that is, he laid them up towards the building and enriching of the temple. That is most truly and most comfortably our own which we have consecrated unto the Lord, and which we use for his glory. Let our merchandise and our hire be holiness to the Lord, Isa 23:18. 3. That those who take God along with them whithersoever they go may expect to prosper, and be preserved, whithersoever they go. It was said before (Ch1 18:6) and here it is repeated (Ch1 18:13) that the Lord preserved David whithersoever he went. Those are always under the eye of God that have God always in their eye. 4. God gives men power, not that they may look great with it, but that they may do good with it. When David reigned over all Israel he executed judgment and justice among all his people, and so answered the end of his elevation. He was not so intent on his conquests abroad as to neglect the administration of justice at home. Herein he served the purposes of the kingdom of providence, and of that God who sits in the throne judging right; and he was an eminent type of the Messiah, the sceptre of whose kingdom is a right sceptre.
 
 ## 18:9 :: jfb
 Tou--or Toi--whose dominions border on those of Hadadezer. (See on Sa2 8:9-12; Kg1 11:15).
+
+## 18:9 :: clarke
+Verse 9. Tou king of Hamath] Called Toi in 2Sa 8:9.
 
 ## 18:10 :: geneva
 (d) Called also Joram 2Sa 8:10.
@@ -5169,6 +10315,19 @@ Tou--or Toi--whose dominions border on those of Hadadezer. (See on Sa2 8:9-12; K
 ## 18:12 :: geneva
 (f) Which is understood that Joab slew 12,000 as is in Ps 60:1 and Abishai the rest.
 
+## 18:12 :: clarke
+Verse 12. Abishai - slew of the Edomites] This victory is attributed to David, 2Sa 8:13. He sent Abishai against them, and he defeated them: this is with great propriety attributed to David as commander-in-chief; qui facit per alterum, facit per se.
+
+## 18:15 :: clarke
+Verse 15. Joab - was over the host] General-in-chief.
+
+Jehoshaphat - recorder.] The king's remembrancer, or historiographer royal.
+
+## 18:16 :: clarke
+Verse 16. Zadok-and Abimelech - priests] Both high priests; one at Gibeon, and the other at Jerusalem, as we have seen 1Ch 16:39.
+
+Shavsha was scribe] Called Seraiah, 2Sa 8:17.
+
 ## 18:17 :: geneva
 (g) Read 2Sa 8:18.
 
@@ -5176,6 +10335,13 @@ Tou--or Toi--whose dominions border on those of Hadadezer. (See on Sa2 8:9-12; K
 the Cherethites and the Pelethites--who formed the royal bodyguard. The Cherethites were, most probably, those brave men who all along accompanied David while among the Philistines, and from that people derived their name (Sa1 30:14; Eze 25:16; Zep 2:5) as well as their skill in archery--while the Pelethites were those who joined him at Ziklag, took their name from Pelet, the chief man in the company (Ch1 12:3), and, being Benjamites, were expert in the use of the sling.
 
 Next: 1 Chronicles Chapter 19
+
+## 18:17 :: clarke
+Verse 17. Cherethites and the Pelethites] 2Sa 8:18.
+
+The Targum says, "Benaiah was over the great Sanhedrin and the small Sanhedrin, and consulted Urim and Thummim. And at his command the archers and slingers went to battle."
+
+The sons of David] These were the highest in authority.
 
 ## 19:1 :: geneva
 (g) Read 2Sa 8:18.
@@ -5191,8 +10357,59 @@ See Chapter Introduction
 
 Next: 1 Chronicles Chapter 20
 
+## 19:1 :: poole
+Of all the contents of this chapter, see the notes on 2Sa 10, where we have the same things, and almost the very same words.
+
+## 19:1 :: barnes
+Compare the marginal references and notes. The writer here adds one or two touches, and varies in one or two of the numbers.
+
+## 19:1 :: clarke
+CHAPTER XIX
+
+David sends a congratulatory message to Hanun, king of Ammon,
+
+1, 2.
+
+He treats the messengers with great incivility, 3, 4.
+
+David is exasperated, but condoles with the degraded
+
+messengers, 5.
+
+The Ammonites prepare for war, and hire thirty-two thousand
+
+chariots, and besiege Medeba, 6, 7.
+
+David sends Joab to attack them; he defeats the Syrians and
+
+Ammonites, 8-15.
+
+The discomfited Syrians recruit their army, and invade David's
+
+territories beyond Jordan; he attacks them, kills Shophach
+
+their general, seven thousand charioteers, and forty thousand
+
+of their infantry, 16-18.
+
+The Syrians abandon the Ammonites and make a separate peace
+
+with David, 19.
+
+NOTES ON CHAP. XIX
+
+Verse 1. Now it came to pass] See the same history, 2Sa 10:1, &c., and the notes there.
+
+## 19:1 :: trapp
+1 Chronicles 19:1 Now it came to pass after this, that Nahash the king of the children of Ammon died, and his son reigned in his stead.
+
+Ver 1.] This chapter is the same also with 2 Samuel 10:1-19. {See Trapp on "2 Samuel 10:1"} &c.
+
 ## 19:2 :: geneva
 (a) Because Nahash received David and his company, when Saul persecuted him he would now show pleasure to his son for the same.
+
+## 19:2 :: barnes
+Hanun - A Philistine king of this name is mentioned in the Assyrian inscriptions as paying tribute to Tiglath-pileser and warring with Sargon.
 
 ## 19:3 :: geneva
 (b) Thus the malicious always interpret the purpose of the godly in the worst sense.
@@ -5205,6 +10422,18 @@ are not his servants come unto thee for to search?--that is, thy capital, Rabbah
 
 ## 19:4 :: jfb
 shaved them--not completely, but only the half of their face. This disrespect to the beard, and indecent exposure of their persons by their clothes being cut off from the girdle downwards, was the grossest indignity to which Jews, in common with all Orientals, could be subjected. No wonder that the men were ashamed to appear in public--that the king recommended them to remain in seclusion on the border till the mark of their disgrace had disappeared--and then they might, with propriety, return to the court.
+
+## 19:4 :: clarke
+Verse 4. And cut off their garments in the midst] Usque ad eorum, pudenda. So the Targum, Jarchi, and others; leaving exposed what nature and decency require to be concealed. See on 2Sa 10:4.
+
+## 19:4 :: trapp
+1 Chronicles 19:4 Wherefore Hanun took David’s servants, and shaved them, and cut off their garments in the midst hard by their buttocks, and sent them away.
+
+Ver. 4. And shaved them.] Sic legatos Davidis deturpans illudit, {a} Popish priests say they do therefore shave their beards, lest while they drink Christ’s blood out of the chalice, any drop thereof should hang upon their beards. Oh, shameful superstition!
+
+Hard by their buttocks.] This is check to the fashion mongers of our time, saith Piscator; who wear their clothes so close, and cloaks so short, that they cover not their buttocks.
+
+{a} Piscator.
 
 ## 19:6 :: geneva
 (e) Which were five in all.
@@ -5223,11 +10452,65 @@ chariots and horsemen out of Mesopotamia . . . Syria-maachah, and . . . Zobah--T
 
 Zobah--(see on Ch1 18:3).
 
+## 19:6 :: barnes
+A thousand talents of silver - The price is not given in Samuel. On the practice of hiring troops about this time in western Asia, see 1Ki 15:18; 2Ki 7:6; 2Ch 25:6.
+
+## 19:6 :: clarke
+Verse 6. Chariots and horsemen out of Mesopotamia] These are not mentioned in the parallel place in Samuel; probably they did not arrive till the Ammonites and their other allies were defeated by the Israelites in the first battle.
+
 ## 19:7 :: geneva
 (f) Which was a city of the tribe of Reuben beyond Jordan.
 
 ## 19:7 :: jfb
 So they hired thirty and two thousand chariots--Hebrew, "riders," or "cavalry," accustomed to fight either on horseback or in chariots, and occasionally on foot. Accepting this as the true rendering, the number of hired auxiliaries mentioned in this passage agrees exactly with the statement in Sa2 10:6 : twenty thousand (from Syria), twelve thousand (from Tob), equal to thirty-two thousand, and one thousand with the king of Maachah.
+
+## 19:7 :: poole
+Thirty and two thousand chariots, i. e. thirty-two thousand men fighting from or with chariots, as that word is elsewhere used; of which see my notes on 1Sa 13:5. And this interpretation seems the more probable by comparing this place with 2Sa 10:6, where this army is said to consist of twenty thousand footmen, and twelve thousand men of Ish-tob; which make up these thirty-two thousand men, who fought partly from chariots, and partly on foot with chariots, or attending upon the chariots, as the ancient manner of fighting was. And here, 1Ch 19:6, this army is made up of chariots and horsemen; where, except the chariots be understood of footmen, there were no footmen in the army, which is unusual and incredible.
+
+## 19:7 :: barnes
+They hired thirty and two thousand chariots - The reading is corrupt. Such a number as 32,000 chariots alone was never brought into battle on any occasion. Compare the numbers in Exo 14:7; 1Ki 10:26; 2Ch 12:3. The largest force which an Assyrian king ever speaks of encountering is 3,940. The words “and horsemen” have probably fallen out of the text after the word “chariots” (compare 1Ch 19:6). The 32,000 would be the number of the warriors serving on horseback or in chariots; and this number would agree closely with 2Sa 10:6, as the following table shows:
+
+2Sa 10:6
+
+Men
+
+Syrians of Beth-rehob and Zobah
+
+20,000
+
+Syrians of Ish-tob
+
+12,000
+
+Syrians of Maachah
+
+1,000
+
+Total
+
+33,000
+
+1Ch 19:7
+
+Men
+
+Syrians of Zobah, etc.
+
+32,000
+
+Syrians of Machah ( number not given)
+
+1,000
+
+Total
+
+33,000
+
+## 19:7 :: clarke
+Verse 7. Thirty and two thousand] The whole number mentioned in Samuel is, Syrians, of Beth-rehob, and of Zoba, twenty thousand; of King Maacah, one thousand; of Ish-tob, twelve thousand; in all thirty-three thousand. Of chariots or cavalry there is no mention. These could not have been the whole army.
+
+## 19:7 :: wesley
+Chariots - Thirty two thousand men, who fought partly from chariots, and partly on foot with chariots, or attending upon the chariots, as the ancient manner of fighting was.
 
 ## 19:8 :: jfb
 David . . . sent Joab, and all the host of the mighty men--All the forces of Israel, including the great military orders, were engaged in this war.
@@ -5239,6 +10522,9 @@ the kings that were come were by themselves in the field--The Israelitish army b
 
 ## 19:13 :: geneva
 (g) He declares that where the cause is evil, the courage cannot be valiant, and that in good causes men should be courageous, and commit the success to God.
+
+## 19:13 :: clarke
+Verse 13. Be of good courage] 2Sa 10:12.
 
 ## 19:16 :: geneva
 (h) That is, Euphrates.
@@ -5256,6 +10542,18 @@ David slew of the Syrians seven thousand men--(Compare Sa2 10:18, which has seve
 
 Next: 1 Chronicles Chapter 20
 
+## 19:18 :: clarke
+Verse 18. Forty thousand footmen] See this number accounted for in Clarke's note on "2Sa 10:18".
+
+## 19:19 :: poole
+How this agrees with 2Sa 10:18, see in the notes on that place.
+
+## 19:19 :: clarke
+Verse 19. They made peace with David, and became his servants] See on 2Sa 10:19, and the concluding note in that place; and see for omissions in Chronicles, the preface to these books.
+
+## 19:19 :: wesley
+His servants - Let those who have in vain stood it out against God, be thus wise for themselves. Let them become his servants; for they are undone, if they remain his enemies.
+
 ## 20:1 :: geneva
 (a) Which was the chief city of the Ammonites.
 
@@ -5270,6 +10568,42 @@ See Gill on Ch1 20:1, Sa2 11:1, Ch1 20:2, Sa2 12:30, Sa2 21:15, and Ch1 21:1.
 
 Next: 1 Chronicles Chapter 21
 
+## 20:1 :: poole
+Of this first verse, see my notes on 2Sa 11:1; and of 1Ch 20:2,3, on 2Sa 12:30,31; and of the rest of this chapter, on 2Sa 21:15, &c., where also an account is given of the seeming differences between this and that relation.
+
+## 20:1 :: barnes
+This chapter, containing such other warlike exploits belonging to David’s reign as the writer of Chronicles thinks it important to put on record, is to be compared with the passages of Samuel noted in the marginal references.
+
+## 20:1 :: clarke
+CHAPTER XX
+
+Joab smites the city of Rabbah; and David puts the crown of its
+
+king upon his own head, and treats the people of the city with
+
+great rigour, 1-3.
+
+First battle with the Philistines, 4.
+
+Second battle with the Philistines, 5.
+
+Third battle with the Philistines, 6, 7.
+
+In these battles three giants are slain, 8.
+
+NOTES ON CHAP. XX
+
+Verse 1. After the year was expired, at the time that kings go out to battle] About the spring of the year; 2Sa 11:1.
+
+After this verse the parallel place in Samuel relates the whole story of David and Bath-sheba, and the murder of Uriah, which the compiler of these books passes over as he designedly does almost every thing prejudicial to the character of David. All he states is, but David tarried at Jerusalem; and, while he thus tarried, and Joab conducted the war against the Ammonites, the awful transactions above referred to took place.
+
+## 20:1 :: trapp
+1 Chronicles 20:1 And it came to pass, that after the year was expired, at the time that kings go out [to battle], Joab led forth the power of the army, and wasted the country of the children of Ammon, and came and besieged Rabbah. But David tarried at Jerusalem. And Joab smote Rabbah, and destroyed it.
+
+Ver. 1. And it came to pass.] See 2 Samuel 11:1, {See Trapp on "2 Samuel 11:1"}
+
+But David tarried at Jerusalem.] And there committed adultery with Bathsheba; {2 Samuel 11:1-5} but the author of those two books speaks sparingly, as was before noted, of David’s and his son Solomon’s faults and failings.
+
 ## 20:2 :: geneva
 (b) Which mounts about the value of seven thousand and seventy crowns, which is about 60 pound weight.
 
@@ -5278,8 +10612,26 @@ David took the crown of their king . . ., and found it to weigh a talent of gold
 
 precious stones--Hebrew, a "stone," or cluster of precious stones, which was set on David's head.
 
+## 20:2 :: clarke
+Verse 2. David took the crown of their king - off his head] See 2Sa 12:30.
+
+Precious stones in it] The Targum says, "And there was set in it a precious stone, worth a talent of gold; this was that magnetic stone that supported the woven gold in the air." What does he mean?
+
+## 20:2 :: trapp
+1 Chronicles 20:2 And David took the crown of their king from off his head, and found it to weigh a talent of gold, and [there were] precious stones in it; and it was set upon David’s head: and he brought also exceeding much spoil out of the city.
+
+1 Chronicles 20:3 And he brought out the people that [were] in it, and cut [them] with saws, and with harrows of iron, and with axes. Even so dealt David with all the cities of the children of Ammon. And David and all the people returned to Jerusalem.
+
+Ver. 2,3. {See Trapp on "2 Samuel 12:31"}
+
+## 20:2 :: wesley
+To weigh a talent - Or, to be worth a talent, that is, five thousand four hundred and seventy five pounds.
+
 ## 20:3 :: jfb
 cut them with saws, &c.--The Hebrew word, "cut them," is, with the difference of the final letter, the same as that rendered "put them," in the parallel passage of Samuel [Sa2 12:31]; and many consider that putting them to saws, axes, and so forth, means nothing more than that David condemned the inhabitants of Rabbah to hard and penal servitude.
+
+## 20:3 :: clarke
+Verse 3. He brought out the people] See this transaction particularly explained in the notes on the parallel places, 2Sa 12:30-31.
 
 ## 20:4 :: henry
 The Philistines were nearly subdued (Ch1 18:1); but, as in the destruction of the Canaanites by Joshua the sons of Anak were last subdued (Jos 11:21), so here in the conquest of the Philistines the giants of Gath were last brought down. In the conflicts between grace and corruption there are some sins which, like these giants, keep their ground a great while and are not mastered without much difficulty and a long struggle: but judgment will be brought forth unto victory at last. Observe, 1. We never read of giants among the Israelites as we do of the giants among the Philistines - giants of Gath, but not giants of Jerusalem. The growth of God's plants is in usefulness, not in bulk. Those who covet to have cubits added to their stature do not consider that it will but make then more unwieldy. In the balance of the sanctuary David far outweighs Goliath. 2. The servants of David, though men of ordinary stature, were too hard for the giants of Gath in every encounter, because they had God on their side, who takes pleasure in abasing lofty looks, and mortifying the giants that are in the earth, as he did of old by the deluge, though they were men of renown. Never let the church's friends be disheartened by the power and pride of the church's enemies. We need not fear great men against us while we have the great God for us. What will a finger more on each hand do, or a toe more on each foot, in contest with Omnipotence? 3. These giants defied Israel (Ch1 20:7) and were thus made to pay for their insolence. None are more visibly marked for ruin that those who reproach God and his Israel. God will do great things rather than suffer the enemy to behave themselves proudly, Deu 32:27. The victories of the Son of David, like those of David himself, are gradual. We see not yet all things put under him; but it will be seen shortly: and death itself, the last enemy, like these giants, will be triumphed over.
@@ -5291,11 +10643,33 @@ war at Gezer--or Gob (see Sa2 21:18-22).
 
 Next: 1 Chronicles Chapter 21
 
+## 20:4 :: barnes
+See the marginal reference and notes.
+
+## 20:4 :: trapp
+1 Chronicles 20:4 And it came to pass after this, that there arose war at Gezer with the Philistines; at which time Sibbechai the Hushathite slew Sippai, [that was] of the children of the giant: and they were subdued.
+
+Ver. 4. {See Trapp on "2 Samuel 21:18"} &c.
+
 ## 20:5 :: geneva
 (c) Read 2Sa 21:19.
 
+## 20:5 :: clarke
+Verse 5. Elhanan the son of Jair] 2Sa 21:19. The Targum says, "David, the son of Jesse, a pious man, who rose at midnight to sing praises to God, slew Lachmi, the brother of Goliath, the same day on which he slew Goliath the Gittite, whose spear-staff was like a weaver's beam."
+
 ## 20:6 :: geneva
 (d) Meaning that he had six apiece on hands and feet.
+
+## 20:6 :: clarke
+Verse 6. Fingers and toes were four and twenty] 2Sa 21:20.
+
+## 20:8 :: clarke
+Verse 8. These were born unto the giant in Gath] "These were born להרפא leharapha, to that Rapha in Gath, or to Arapha." So the Vulgate, Septuagint, and Chaldee.
+
+THE compiler of these books passes by also the incest of Amnon with his sister Tamar, and the rebellion of Absalom, and the awful consequences of all these. These should have preceded the fourth verse. These facts could not be unknown to him, for they were notorious to all; but he saw that they were already amply detailed in books which were accredited among the people, and the relations were such as no friend to piety and humanity could delight to repeat. On these grounds the reader will give him credit for the omission. See on 1Ch 20:1.
+
+## 20:8 :: wesley
+They fell, &c - We need not fear great men against us, while we have the great God for us.
 
 ## 21:1 :: geneva
 (a) He tempted David, in setting before his eyes his excellency and glory, his power and victories, see 2Sa 24:1.
@@ -5315,8 +10689,70 @@ then he sacrificed there; again by the priests, and continued to do so, for he h
 
 (m) Onomastic. Sacr. p. 529, 530.
 
+## 21:1 :: poole
+Satan stood up, Heb. stood, to wit, before the Lord and his tribunal to accuse David and Israel, and to beg God’s permission to tempt David to number the people. Standing is the accuser’s posture before men’s tribunals; and consequently the Holy Scripture (which useth to speak of God, and of the things of God, after the manner of men, to bring them down to our capacities) elsewhere represents Satan in this posture, as 1Ki 22:21; Zec 3:1. And so this agrees with 2Sa 24:1, where the Lord is said to move David, i.e. to give Satan commission or permission to move him; for otherwise God tempteth no man, Jam 1:13. But of this, and of this whole chapter, and of the variations and seeming contradictions between this narrative and that in Samuel, see my notes on 2Sa 24.
+
+## 21:1 :: barnes
+As the books of Scripture are arranged in our Version, Satan is here for the first time by name introduced to us. He appears not merely as an “adversary” who seeks to injure man from without, but as a Tempter able to ruin him by suggesting sinful acts and thoughts from within. In this point of view, the revelation made of him here is the most advanced that we find in the Old Testament.
+
+The difficulty in reconciling the statement here, “Satan provoked David,” etc. with that of Samuel, “the Lord moved David,” etc. 2Sa 24:1 is not serious. All temptation is permitted by God. When evil spirits tempt us, they do so by permission (Job 1:12; Job 2:6; Luk 22:31, etc.). If Satan therefore provoked David to number the peopIe, God allowed him. And what God allows, He may be said to do. (Another view is maintained in the 2Sa 24:1 note).
+
+## 21:1 :: clarke
+CHAPTER XXI
+
+David is tempted by Satan to take the numbers of the people of
+
+Israel and Judah, 1, 2.
+
+Joab remonstrates, but the king is determined, and Joab pleads
+
+in vain, 3, 4.
+
+He returns, and delivers in the number to the king, but reckons
+
+not Levi and Benjamin, 5.
+
+The Lord is displeased, and sends Gad to offer David his choice
+
+of three great national calamities; famine, war, or pestilence,
+
+6-12.
+
+David submits himself to God, and a pestilence is sent, which
+
+destroys seventy thousand, 13, 14.
+
+At David's intercession the destroying angel is restrained at
+
+the threshing-floor of Ornan, 15-17.
+
+He buys the piece of ground, builds an altar to the Lord and
+
+offers sacrifices, and the plague is stayed, 18-30.
+
+NOTES ON CHAP. XXI
+
+Verse 1. And Satan stood up against Israel] 2Sa 24:1, &c.
+
+## 21:1 :: trapp
+1 Chronicles 21:1 And Satan stood up against Israel, and provoked David to number Israel.
+
+Ver. 1. And Satan stood up against Israel.] That is, The devil, as Job 1:6 Psalms 109:6 Zechariah 3:1-2. Satan signifieth an adversary. So the devil is to God and his people, {Revelation 12:9; Revelation 20:2} an adversary at law {a} {1 Peter 5:8} hating them with an inward, spiteful hatred, as do also his instruments. {Psalms 55:4} The Emperor Commodus - cunctis incommodus, saith Orosius; semper incommodus, saith Vopiscus, in vita Taciti - was commonly called the enemy of God and men, the very name of the devil. Howbeit God so chained him up, that, of all the emperors until Constantine, he was most favourable unto Christians, {b} by the mediation of Marcia, who favoured their doctrine, saith Dion; but especially by the overruling power and providence of God, who also had a holy hand in this that David here did: {See Trapp on "2 Samuel 24:1"}
+
+{a} Aντιδικος.
+
+{b} Mountag., Act. and Mon., cap. 7, par. 115.
+
+## 21:1 :: wesley
+Satan stood - Before the Lord and his tribunal to accuse David and Israel, and to beg God's permission to tempt David. Standing is the accusers posture before men's tribunals; and consequently the holy scripture (which useth to speak of the things of God, after the manner of men, to bring them down to our capacities) elsewhere represent Satan in this posture.
+
 ## 21:2 :: geneva
 (b) That is, from south to north.
+
+## 21:2 :: trapp
+1 Chronicles 21:2 And David said to Joab and to the rulers of the people, Go, number Israel from Beersheba even to Dan; and bring the number of them to me, that I may know [it].
+
+Ver. 2. That I may know it.] But what needs that, now that there was a general aut pax aut pactio, peace or truce with all nations? Curiosity it was, at least: yea, it was pride and creature confidence that pricked David on to this numbering of the people, and made him so peremptory. The herbalists write of a certain plant which they call the Devil’s bit: because, being of sovereign use for mankind, the devil is thought, by simple people, of malice to bite off the root of it, which is found very small, or none at all. Humility is like unto this root, and may be called devil’s bit: not because he can ever bite it off, but for that he never leaveth nibbling at it.
 
 ## 21:3 :: geneva
 (c) It was a thing indifferent and usual to number the people, but because he did it for ambitious reasons, as though his strength stood in his people, God punished him.
@@ -5324,29 +10760,103 @@ then he sacrificed there; again by the priests, and continued to do so, for he h
 ## 21:3 :: jfb
 why will he be a cause of trespass to Israel?--or bring an occasion of punishment on Israel. In Hebrew, the word "sin" is often used synonymously with the punishment of sin. In the course of Providence, the people frequently suffer for the misconduct of their rulers.
 
+## 21:3 :: poole
+Or, why will he be, or why should this be, a trespass, or a cause of trespass, or an occasion of punishment, (for Hebrew words signifying sin are oft used to note the punishment of sin,) or a desolation, or a cause of desolation or destruction, (for the verb whence this noun proceeds is oft used in that sense,) to or against Israel? Why wilt thou provoke God by this sin to punish Israel? Thus he speaks, because God commonly punisheth the people for the sins of their rulers, because they are for the most part guilty of their sins in one kind or other; or at least God takes this occasion to punish people for all their sins.
+
+## 21:3 :: trapp
+1 Chronicles 21:3 And Joab answered, The LORD make his people an hundred times so many more as they [be]: but, my lord the king, [are] they not all my lord’s servants? why then doth my lord require this thing? why will he be a cause of trespass to Israel?
+
+Ver. 3. Why then doth my lord require this thing?] Or, Delight in this thing? which showeth that David was somewhat tickled and taken with the multitude of his people. See on 2 Samuel 24:3.
+
+## 21:3 :: wesley
+Why, &c. - Or, why should this be a cause of trespass, or an occasion of punishment to Israel? God commonly punishes the people for the sins of their rulers, because they are for the most part guilty of their sins in one kind or other; or at least God takes this occasion to punish people for all their sins.
+
 ## 21:5 :: geneva
 (d) Joab partly for grief and partly through negligence gathered not the whole sum as it is here declared. (e) In Samuel 30,000 more are mentioned, which was either by joining to them some of the Benjamites who were mixed with Judah, or as the Hebrews write, here the chief and princes are left out.
 
 ## 21:5 :: jfb
 Joab gave the sum of the number of the children of Israel--It amounted to one million one hundred thousand men in Israel, capable of bearing arms, inclusive of the three hundred thousand military (Ch1 27:1-9), which, being already enlisted in the royal service, were not reckoned (Sa2 24:9), and to four hundred seventy thousand men in Judah, omitting thirty thousand which formed an army of observation stationed on the Philistine frontier (Sa2 6:1). So large a population at this early period, considering the limited extent of the country and comparing it with the earlier census (Num. 26:1-65), is a striking proof of the fulfilment of the promise (Gen 15:5).
 
+## 21:5 :: barnes
+In 2Sa 24:9 the numbers are different. The explanation there given is not so generally accepted as the supposition that the numbers have, in one passage or the other (or possibly in both), suffered corruption.
+
+## 21:5 :: clarke
+Verse 5. All they of Israel were a thousand thousand - Judah was four hundred threescore and ten thousand] In the parallel place, 2Sa 24:9, the men of Israel are reckoned eight hundred thousand, and the men of Judah five hundred thousand: see the note there.
+
+## 21:5 :: trapp
+1 Chronicles 21:5 And Joab gave the sum of the number of the people unto David. And all [they of] Israel were a thousand thousand and an hundred thousand men that drew sword: and Judah [was] four hundred threescore and ten thousand men that drew sword.
+
+Ver. 5. {See Trapp on "2 Samuel 24:9"}
+
 ## 21:6 :: jfb
 Levi and Benjamin counted he not--If this census was ordered with a view to the imposition of taxes, this alone would account for Levi, who were not warriors (Ch1 21:5), not being numbered (see on Num 1:47-54). The population of Benjamin had been taken (see on Ch1 7:6-11), and the register preserved in the archives of that tribe. This, however, was taken on another occasion, and by other agency than that of Joab. The non-numbering of these two tribes might have originated in the special and gracious providence of God, partly because Levi was devoted to His service, and Benjamin had become the least of all the tribes (Jdg. 21:1-25); and partly because God foresaw that they would remain faithful to the house of David in the division of the tribes, and therefore He would not have them diminished [POOLE]. From the course followed in this survey (see on Sa2 24:4-8), it would appear that Judah and Benjamin were the last tribes that were to be visited; and that, after the census in Judah had been finished, Joab, before entering on that of Benjamin, had to return to Jerusalem, where the king, now sensible of his great error, gave orders to stop all further proceedings in the business. Not only the remonstrance of Joab at the first, but his slow progress in the survey (Sa2 24:8) showed the strong repugnance and even horror of the old general at this unconstitutional measure.
+
+## 21:6 :: poole
+Levi and Benjamin counted he not among them; partly for the following reason, and principally by God’s special and gracious providence to these two tribes; to Levi, because they were devoted to his service; and to Benjamin, because they were the least of all the tribes, having been almost extinct, Jdg 21, and because God foresaw that they would be faithful to the house of David in the division of the tribes, and therefore he would not have them diminished. And Joab presumed to leave these two tribes unnumbered, because he had specious pretences for it; for Levi, because they were no warriors, and the king’s command reached only to those that drew sword, as appears from 1Ch 21:5; and for Benjamin, because they, being so small a tribe, and bordering upon Jerusalem their chief city, might easily be numbered afterward.
+
+## 21:6 :: barnes
+To omit the Levites would be to follow the precedent recorded in Num 1:47-49. The omission of Benjamin must he ascribed to a determination on the part of Joab to frustrate the king’s intention, whereby he might hope to avert God’s wrath from the people.
+
+## 21:6 :: clarke
+Verse 6. Levi and Benjamin counted he not] The rabbins give the following reason for this: Joab, seeing that this would bring down destruction upon the people, purposed to save two tribes. Should David ask, Why have you not numbered the Levites? Joab purposed to say, Because the Levites are not reckoned among the children of Israel. Should he ask, Why have you not numbered Benjamin? he would answer, Benjamin has been already sufficiently punished, on account of the treatment of the woman at Gibeah: if, therefore, this tribe were to be again punished, who would remain?
+
+## 21:6 :: wesley
+Counted not - Partly for the following reason; and principally by God's gracious providence to Levi, because they were devoted to his service; and to Benjamin, because they were the least of all the tribes, having been almost extinct, Judg 21:6, and because God foresaw that they would be faithful to the house of David in the division of the tribes, and therefore he would not have them diminished. And Joab also presumed to leave these two tribes unnumbered, because he had specious pretences for it; for Levi, because they were no warriors, and the king's command reached only of those that drew sword. And for Benjamin, because they, being so small a tribe, and bordering upon Jerusalem, might easily be numbered afterward.
 
 ## 21:7 :: henry
 David is here under the rod for numbering the people, that rod of correction which drives out the foolishness that is bound up in the heart, the foolishness of pride. Let us briefly observe, I. How he was corrected. If God's dearest children do amiss, they must expect to smart for it. 1. He is given to understand that God is displeased; and that it is no small uneasiness to so good a man as David, Ch1 21:7. God takes notice of, and is displeased with, the sins of his people; and no sin is more displeasing to him than pride of heart: nor is anything more humbling, and grieving, and mortifying to a gracious soul, than to see itself under God's displeasure. 2. He is put to his choice whether he will be punished by war, famine, or pestilence; for punished he must be, and by one of these. Thus, for his further humiliation, he is put into a strait, a great strait, and has the terror of all the three judgments impressed upon his mind, no doubt to his great amazement, while he is considering which he shall choose. 3. He hears of 70,000 of his subjects who in a few hours were struck dead by the pestilence, Ch1 21:14. He was proud of the multitude of his people, but divine Justice took a course to make them fewer. Justly is that taken from us, weakened, or embittered to us, which we are proud of. David must have the people numbered: Bring me the number of them, says he, that I may know it. But now God numbers them after another manner, numbers to the sword, Isa 65:12. And David had another number of them brought, more to his confusion than was to his satisfaction, namely, the number of the slain - a black bill of mortality, which is a drawback to his muster-roll. 4. He sees the destroying angel, with his sword drawn against Jerusalem, Ch1 21:16. This could not but be very terrible to him, as it was a visible indication of the anger of Heaven, and threatened the utter destruction of that beloved city. Pestilences make the greatest devastations in the most populous places. The sight of an angel, though coming peaceably and on a friendly errand, has made even mighty men to tremble; how dreadful then must this sight be of an angel with a drawn sword in his hand, a flaming sword, like that of the cherubim, which turned every way to keep the way of the tree of life! While we lie under the wrath of God the holy angels are armed against us, though we see them not as David did. II. How he bore the correction. 1. He made a very penitent confession of his sin, and prayed earnestly for the pardon of it, Ch1 21:8. Now he owned that he had sinned, had sinned greatly, had done foolishly, very foolishly; and he entreated that, however he might be corrected for it, the iniquity of it might be done away. 2. He accepted the punishment of his iniquity: "Let thy hand be on me, and on my father's house, Ch1 21:17. I submit to the rod, only let me be the sufferer, for I am the sinner; mine is the guilty head at which the sword should be pointed." 3. He cast himself upon the mercy of God (though he knew he was angry with him) and did not entertain any hard thoughts of him. However it be, Let us fall into the hands of the Lord, for his mercies are great, Ch1 21:13. Good men, even when God frowns upon them, think well of him. Though he slay me, yet will I trust in him. 4. He expressed a very tender concern for the people, and it went to his heart to see them plagued for his transgression: These sheep, what have they done?
 
+## 21:7 :: poole
+God was displeased with this thing; because this was done without any colour of necessity, and out of mere curiosity, and ostentation, and carnal confidence, as David’s own conscience told him, which therefore smote him, as it is related, 2Sa 24:10.
+
+Therefore he smote Israel; which is particularly related in the following verses.
+
+## 21:7 :: trapp
+1 Chronicles 21:7 And God was displeased with this thing; therefore he smote Israel.
+
+Ver. 7. And God was displeased.] Pride flieth in the face of God, when other sinners fly from him; and creature confidence robbeth him of his jewel: hence he so hateth them. {1 Peter 5:5}
+
+## 21:7 :: wesley
+Displeased - Because this was done without any colour of necessity, and out of mere curiosity, and ostentation.
+
+## 21:8 :: trapp
+1 Chronicles 21:8 And David said unto God, I have sinned greatly, because I have done this thing: but now, I beseech thee, do away the iniquity of thy servant; for I have done very foolishly.
+
+Ver. 8. {See Trapp on "2 Samuel 24:10"}
+
 ## 21:9 :: jfb
 the Lord spake unto Gad, David's seer--Although David was himself endowed with a prophetic gift, yet, in matters relating to himself or his kingdom, he was in the habit of consulting the Lord through the medium of the priests; and when he failed to do so, a prophet was sent on extraordinary occasions to admonish or chastise him. Gad, a private friend, was occasionally employed as the bearer of these prophetic messages.
+
+## 21:10 :: trapp
+1 Chronicles 21:10 Go and tell David, saying, Thus saith the LORD, I offer thee three [things]: choose thee one of them, that I may do [it] unto thee.
+
+Ver. 10. I offer thee.] Heb., I stretch out over thee; I put thee to thy option. This was a great mercy: David must be whipped; but he may choose his own rod. It is with sweet briar, surely, that God chasteneth his children.
 
 ## 21:11 :: jfb
 Choose thee, &c.--To the three evils these correspond in beautiful agreement: three years, three months, three days [BERTHEAU]. (See on Sa2 24:13).
 
+## 21:12 :: barnes
+And the angel of the Lord destroying ... - These words are not in Samuel, which puts the third alternative briefly. They prepare the way for the angelic appearance 1Ch 21:16, on which the author is about to lay so much stress.
+
+## 21:12 :: clarke
+Verse 12. Three days - the pestilence in the land] In 2Sa 24:13, seven years of famine are mentioned: see the note there.
+
+## 21:12 :: trapp
+1 Chronicles 21:12 Either three years’ famine; or three months to be destroyed before thy foes, while that the sword of thine enemies overtaketh [thee]; or else three days the sword of the LORD, even the pestilence, in the land, and the angel of the LORD destroying throughout all the coasts of Israel. Now therefore advise thyself what word I shall bring again to him that sent me.
+
+Ver. 12. Either three years’ famine.] It is in Samuel, seven years’ famine. Seven years, say some, was God’s first offer: but David, praying for a shorter time - as Abraham brought God down from a fifty to ten persons, {Genesis 18:24-32} and as Ezekiel obtained ox dung for man’s dung {Ezekiel 4:15} - he reduced it to three years. See a better solution to this seeming contradiction in 2 Samuel 24:13. {See Trapp on "2 Samuel 24:13"}
+
 ## 21:13 :: jfb
 let me fall now into the hand of the Lord . . . let me not fall into the hand of man--Experience had taught him that human passion and vengeance had no bounds, whereas our wise and gracious Father in heaven knows the kind, and regulates the extent, of chastisement which every one needs.
 
+## 21:13 :: clarke
+Verse 13. David said - I am in a great strait] The Targum reasons thus: "And David said to Gad, If I choose famine, the Israelites may say, The granaries of David are full of corn; neither doth he care should the people of Israel die with hunger. And if I choose war, and fly before an enemy, the Israelites may say, David is a strong and warlike man, and he cares not though the people of Israel should fall by the sword. I am brought into a great strait; I will deliver myself now into the HAND of the WORD of the LORD, ביד מימרא דיי beyad meymera dayai, for his mercies are many; but into the hands of the children of men I will not deliver myself."
+
 ## 21:14 :: jfb
 So the Lord . . . sent an angel unto Jerusalem to destroy it--The infliction only of the pestilence is here noticed, without any account of its duration or its ravages, while a minute description is given of the visible appearance and menacing attitude of the destroying angel.
+
+## 21:14 :: wesley
+There fell, &c. - He was proud of the number of his people, but God took a course to make them fewer. Justly is that we are proud of so, taken from us, or embittered to us.
 
 ## 21:15 :: geneva
 (f) Read 2Sa 24:16. (g) When God draws back his plagues, he seems to repent, read Ge 6:6.
@@ -5354,11 +10864,42 @@ So the Lord . . . sent an angel unto Jerusalem to destroy it--The infliction onl
 ## 21:15 :: jfb
 stood by the threshing-floor of Ornan the Jebusite--Ornan was probably his Hebrew or Jewish, Araunah his Jebusite or Canaanitish, name. Whether he was the old king of Jebus, as that title is given to him (Sa2 24:23), or not, he had been converted to the worship of the true God, and was possessed both of property and influence.
 
+## 21:15 :: clarke
+Verse 15. And God sent an angel] Thus the Targum: "And the WORD of the LORD sent the angel of death against Jerusalem to destroy it; and he beheld the ashes of the binding of Isaac at the foot of the altar, and he remembered his covenant with Abraham, which he made in the Mount of Worship; and the house of the upper sanctuary, where are the souls of the righteous, and the image of Jacob fixed on the throne of glory; and he turned in his WORD from the evil which he designed to do unto them; and he said to the destroying angel, Cease; take Abishai their chief from among them, and cease from smiting the rest of the people. And the angel which was sent from the presence of the Lord stood at the threshing-floor of Araunah the Jebusite."
+
+## 21:15 :: trapp
+1 Chronicles 21:15 And God sent an angel unto Jerusalem to destroy it: and as he was destroying, the LORD beheld, and he repented him of the evil, and said to the angel that destroyed, It is enough, stay now thine hand. And the angel of the LORD stood by the threshingfloor of Ornan the Jebusite.
+
+Ver. 15. Unto Jerusalem to destroy it.] There was the ark; there were David and the elders humbling themselves: thither therefore the plague came last.
+
 ## 21:16 :: jfb
 David and the elders . . . clothed in sackcloth, fell upon their faces--They appeared in the garb and assumed the attitude of humble penitents, confessing their sins, and deprecating the wrath of God.
 
+## 21:16 :: poole
+In sackcloth, i.e. in mourning garments, humbling themselves before God for their sins, and deprecating his wrath against the people.
+
+## 21:16 :: barnes
+Here a picture of awful grandeur takes the place of the bare statement of the earlier historian 2Sa 24:17. And here, as elsewhere, the author probably extracts from the ancient documents such circumstances as harmonize with his general plan. As the sanctity of the temple was among the points whereon he was most anxious to lay stress, he gives in full all the miraculous circumstances attending this first designation of what became the temple site (marginal reference “k”) as a place “holy to the Lord.”
+
+David and the elders ... clothed in sackcloth, fell upon their faces - Facts additional to the narrative of Samuel; But facts natural in themselves, and in harmony with that narrative. Similarly, the narrative in 1Ch 21:20 is additional to the account in Samuel; but its parts hang together; and there is no sufficient ground for suspecting it.
+
+## 21:16 :: trapp
+1 Chronicles 21:16 And David lifted up his eyes, and saw the angel of the LORD stand between the earth and the heaven, having a drawn sword in his hand stretched out over Jerusalem. Then David and the elders [of Israel, who were] clothed in sackcloth, fell upon their faces.
+
+Ver. 16. Having a drawn sword in his hand.] This must needs be terrible to the beholders. Commodus, the emperor, set his own statue before the senate house, in form of an archer ready to shoot, that he might strike a terror into the people. {a}
+
+{a} Herodian.
+
+## 21:16 :: wesley
+Sackcloth - In mourning garments, humbling themselves before God for their sins, and deprecating his wrath against the people.
+
 ## 21:17 :: geneva
 (h) Thus he both shows a true repentance and a fatherly care toward his people, who desire God to spare them, and to punish him and his.
+
+## 21:17 :: trapp
+1 Chronicles 21:17 And David said unto God, [Is it] not I [that] commanded the people to be numbered? even I it is that have sinned and done evil indeed; but [as for] these sheep, what have they done? let thine hand, I pray thee, O LORD my God, be on me, and on my father’s house; but not on thy people, that they should be plagued.
+
+Ver. 17. See on 2 Samuel 24:17.
 
 ## 21:18 :: henry
 We have here the controversy concluded, and, upon David's repentance, his peace made with God. Though thou wast angry with me, thy anger is turned away. 1. A stop was put to the progress of the execution, Ch1 21:15. When David repented of the sin God repented of the judgment, and ordered the destroying angel to stay his hand and sheath his sword, Ch1 21:27. 2. Direction was given to David to rear an altar in the threshing-floor of Ornan, Ch1 21:18. The angel commanded the prophet Gad to bring David this direction. The same angel that had, in God's name, carried on the war, is here forward to set on foot the treaty of peace; for angels do not desire the woeful day. The angel could have given this order to David himself; but he chose to do it by his seer, that he might put an honour upon the prophetic office. Thus the revelation of Jesus Christ was notified by the angel to John, and by him to the churches. The commanding of David to build an altar was a blessed token of reconciliation; for, if God had been pleased to kill him, he would not have appointed, because he would not have accepted, a sacrifice at his hands. 3. David immediately made a bargain with Ornan for the threshing-floor; for he would not serve God at other people's charge. Ornan generously offered it to him gratis, not only in complaisance to the king, but because he had himself seen the angel (Ch1 21:20), which so terrified him that he and his four sons hid themselves, as unable to bear the brightness of his glory and afraid of his drawn sword. Under these apprehensions he was willing to do anything towards making the atonement. Those that are duly sensible of the terrors of the Lord will do all they can, in their places, to promote religion, and encourage all the methods of reconciliation for the turning away of God's wrath. 4. God testified his acceptance of David's offerings on this altar; He answered him from heaven by fire, Ch1 21:26. To signify that God's anger was turned away from him, the fire that might justly have fastened upon the sinner fastened upon the sacrifice and consumed that; and, upon this, the destroying sword was returned into its sheath. Thus Christ was made sin and a curse for us, and it pleased the Lord to bruise him, that through him God might be to us, not a consuming fire, but a reconciled Father. 5. He continued to offer his sacrifices upon this altar. The brazen altar which Moses made was at Gibeon (Ch1 21:29), and there all the sacrifices of Israel were offered; but David was so terrified at the sight of the sword of the angel that he could not go thither, Ch1 21:30. The business required haste, when the plague was begun. Aaron must go quickly, nay, he must run, to make atonement, Num 16:46, Num 16:47. And the case here was no less urgent; so that David had not time to go to Gibeon: nor durst he leave the angel with his sword drawn over Jerusalem, lest the fatal stroke should be given before he came back. And therefore God, in tenderness to him, bade him build an altar in that place, dispensing with his own law concerning one altar because of the present distress, and accepting the sacrifices offered on this new altar, which was not set up in opposition to that, but in concurrence with it. The symbols of unity were not so much insisted on as unity itself. Nay, when the present distress was over (as it should seem), David, as long as he lived, sacrificed there, though the altar at Gibeon was still kept up; for God had owned the sacrifices that were here offered and had testified his acceptance of them, Ch1 21:28. On those administrations in which we have experienced the tokens of God's presence, and have found that he is with us of a truth, it is good to continue our attendance. "Here God had graciously met me, and therefore I will still expect to meet with him."
@@ -5368,11 +10909,40 @@ HE BUILDS AN ALTAR. (Ch1 21:18-30)
 
 the angel of the Lord commanded Gad to say--The order about the erection of an altar, as well as the indication of its site, is described (Sa2 24:18) as brought directly by Gad. Here we are informed of the quarter whence the prophet got his commission. It is only in the later stages of Israel's history that we find angels employed in communicating the divine will to the prophets.
 
+## 21:18 :: barnes
+It has been observed that it is only in books of a late period that Angels are brought forward as intermediaries between God and the prophets. This, no doubt, is true; and it is certainly unlikely that the records, from which the author of Chronicles drew, spoke of Gad as receiving his knowledge of God’s will from an angel. The touch may be regarded as coming from the writer of Chronicles himself, who expresses the fact related by his authorities in the language of his own day (see Zec 1:9, Zec 1:14, Zec 1:19; Zec 2:3; Zec 4:1; Zec 5:5; etc.); language, however, which we are not to regard as rhetorical, but as strictly in accordance with truth, since Angels were doubtless employed as media between God and the prophet as much in the time of David as in that of Zechariah.
+
+## 21:18 :: trapp
+1 Chronicles 21:18 Then the angel of the LORD commanded Gad to say to David, that David should go up, and set up an altar unto the LORD in the threshingfloor of Ornan the Jebusite.
+
+Ver. 18. Then the angel of the Lord.] Not the destroying angel, saith Diodate, but the Son of God himself, who did appear to the prophets. Eπεχω.
+
+## 21:18 :: wesley
+Set up an altar, &c. - The commanding of David to build an altar, was a blessed token of reconciliation. For if God had been pleased to kill him, he would not have commanded, because he would not have accepted a sacrifice at his hands.
+
 ## 21:20 :: geneva
 (i) If man hides himself at the sight of an angel who is a creature, how much more as a sinner able to appear before the face of God?
 
 ## 21:20 :: jfb
 Ornan was threshing wheat--If the census was entered upon in autumn, the beginning of the civil year, the nine and a half months it occupied would end at wheat harvest. The common way of threshing corn is by spreading it out on a high level area, and driving backwards and forwards upon it two oxen harnessed to a clumsy sledge with three rollers and some sharp spikes. The driver sits on his knees on the box, while another person is employed in drawing back the straw and separating it from the grain underneath. By this operation the chaff is very much chopped, and the grain threshed out.
+
+## 21:20 :: poole
+Or,
+
+And Ornan turned back, ( i.e. turned his face from the angel,) for, or when, (for the Hebrew vau is frequently used both those ways,)
+
+he saw the angel and (so did) his four sons with him hiding themselves; partly because of the glory and majesty in which the angel appeared, which men’s weak and sinful natures are not able to bear; and partly from the fear of God’s vengeance, which was at this time riding circuit in the land, and now seemed to be coming to their family.
+
+## 21:20 :: clarke
+Verse 20. Ornan turned back, and saw the angel] The Septuagint say, And Orna turned, και ειδε τον βασιλεα, and saw the KING. The Syriac and Arabic say, David saw the angel; and do not mention Ornan in this place. Houbigant translates the same reading המלך hammalech, the king, for המלעך hammalach, the angel, and vindicates his version from the parallel place, 2Sa 24:20, where it is said, he saw David: but there is no word of his seeing the angel. But the seeing David is mentioned in 1Ch 21:21; though Houbigant supposes that the 20th verse refers to his seeing the king while he was at a distance; the 21st, to his seeing him when he came into the threshing-floor. In the first instance he and his sons were afraid when they saw the king coming, and this caused them to hide themselves; but when he came into the threshing-floor, they were obliged to appear before him. One of Kennicott's MSS. has המלך the king, instead of המלאך the angel. Some learned men contend for the former reading.
+
+## 21:20 :: trapp
+1 Chronicles 21:20 And Ornan turned back, and saw the angel; and his four sons with him hid themselves. Now Ornan was threshing wheat.
+
+Ver. 20. Now Ornan was threshing wheat.] Though he had sometime been a king, as some gather from 2 Samuel 24:23. {See Trapp on "2 Samuel 24:23"}
+
+## 21:20 :: wesley
+Hid themselves - Because of the glory and majesty in which the angel appeared, which mens weak natures are not able to bear; and from the fear of God's vengeance which now seemed to be coming to their family.
 
 ## 21:22 :: geneva
 (k) This he did by the command of God, 1Ch 21:18, or else it would have been abominable, unless he had either God's word, or revelation.
@@ -5380,14 +10950,30 @@ Ornan was threshing wheat--If the census was entered upon in autumn, the beginni
 ## 21:23 :: jfb
 I give thee . . . the threshing instruments for wood--that is, to burn the sacrifice of the oxen. Very little real import--the haste and the value of the present offered--can be understood in this country. The offering was made for instant use. Ornan, hereby hoping to terminate the pestilence without a moment's delay, "gave all," oxen, the large threshing machine, and the wheat.
 
+## 21:23 :: trapp
+1 Chronicles 21:23 And Ornan said unto David, Take [it] to thee, and let my lord the king do [that which is] good in his eyes: lo, I give [thee] the oxen [also] for burnt offerings, and the threshing instruments for wood, and the wheat for the meat offering; I give it all.
+
+Ver. 23. Lo, I give thee the oxen also.] Wherewith he was treading out the corn, as Deuteronomy 25:4.
+
+I give it all.] He was the more free and forward in his offer, so to expedite the business for the staying of the plague, whereof he and his sons were afraid, and hid themselves.
+
 ## 21:24 :: geneva
 (l) That is, as much as it is worth: for having enough of his own, and yet to have taken of another man's goods to offer to the Lord would had been theft and not acceptable to God.
+
+## 21:24 :: clarke
+Verse 24. For the full price] That is, six hundred shekels full weight of pure gold.
 
 ## 21:25 :: geneva
 (m) Read 2Sa 24:24.
 
 ## 21:25 :: jfb
 David gave . . . for the place six hundred shekels of gold--At first he bought only the cattle and the threshing instruments, for which he paid fifty shekels of silver (Sa2 24:24); afterwards he purchased the whole property, Mount Moriah, on which the future temple stood. High in the center of the mountain platform rises a remarkable rock, now covered by the dome of "the Sakrah." It is irregular in its form, and measures about sixty feet in one direction and fifty feet in the other. It is the natural surface of Mount Moriah and is thought by many to be the rock of the threshing-floor of Araunah, selected by David, and continued by Solomon and Zerubbabel as "the unhewn stone" on which to build the altar [BARTLETT, Walks about Jerusalem; STANLEY].
+
+## 21:25 :: barnes
+Compare the marginal reference and note. It may also be conjectured that we should read “six” for “six hundred” here; since, according to the later Jewish system, six gold shekels were nearly equal in value to fifty silver ones.
+
+## 21:25 :: wesley
+Six hundred - We read, 2Sam 24:24, he gave fifty shekels of gold: that is, he gave in gold the value of six hundred shekels of silver.
 
 ## 21:26 :: geneva
 (n) God declared that he heard his request, in that he sent down fire from heaven for they could use no fire in sacrifice but that which was reserved still upon the altar, Le 6:13 and came down from heaven, Le 9:24 as appeared by the punishment of Nadab and Abihu, Le 10:1.
@@ -5396,6 +10982,20 @@ David gave . . . for the place six hundred shekels of gold--At first he bought o
 David built there an altar--He went in procession with his leading men from the royal palace, down Mount Zion, and through the intervening city. Although he had plenty of space on his own property, he was commanded, under peremptory direction, to go a considerable distance from his home, up Mount Moriah, to erect an altar on premises which he had to buy. It was on or close to the spot where Abraham had offered up Isaac.
 
 answered him by fire from heaven--(See Lev 9:24; Kg1 18:21-23; Kg2 1:12; Ch2 7:1).
+
+## 21:26 :: poole
+From heaven by fire, Heb. by fire sent
+
+from heaven; which was the sign of God’s acceptance. See Lev 9:24; 1Ki 18:24,38; 2Ch 7:1.
+
+## 21:26 :: barnes
+He answered him from heaven by fire - This fact is not mentioned by the author of Samuel, since his object is to give an account of the sin of David, its punishment, and the circumstances by which that punishment was brought to a close, not to connect those circumstances with anything further in the history. With the writer of Chronicles the case is different. He would probably have omitted the whole narrative, as he did the sin of David in the matter of Uriah, but for its connection with the fixing of the temple site 1 Chr. 22. It was no doubt mainly the fact that God answered him by fire from heaven on this altar, which determined David, and Solomon after him, to build the temple on the spot so consecrated.
+
+## 21:26 :: clarke
+Verse 26. He answered him - by fire] In answer to David's prayers, God, to show that he had accepted him, and was now pacified towards him and the people, sent fire from heaven and consumed the offerings.
+
+## 21:26 :: wesley
+By fire - Heb. by fire sent from heaven: which was the sign of God's acceptance. The fire that might justly have fastened on the sinner, fastened upon the sacrifice and consumed it. Thus Christ was made sin and a curse for us, and it pleased the Lord to bruise him, that through him God might be to us, not a consuming fire, but a reconciled Father.
 
 ## 21:28 :: gill
 At that time when David saw that the Lord had answered him in the threshing floor Of Ornan the Jebusite,.... The same with Araunah, 2 Samuel 24:16, with some small variation of the letters, and are of the same signification; both signifying the "ornus", as Hillerus (m) observes, the pine tree or ash; see Isaiah 44:14, in whose threshingfloor David now was, and where he had been praying and sacrificing; and God had accepted his prayer, as the Targum, and had answered him, by causing fire to come down on the sacrifice and consume it, and by ordering the angel to put up his sword in its sheath:
@@ -5416,6 +11016,17 @@ and the altar of burnt offerings, were at that season in the high place at Gibeo
 
 (n) Maimon. & Bartenora in Misn. Zebachim, c. 14. sect. 7.
 
+## 21:28 :: poole
+When he perceived that his sacrifice there offered was acceptable to God, he proceeded to offer more sacrifices in that place, and did not go to Gibeon, as otherwise he should have done.
+
+## 21:28 :: trapp
+1 Chronicles 21:28 At that time when David saw that the LORD had answered him in the threshingfloor of Ornan the Jebusite, then he sacrificed there.
+
+Ver. 28. Then he sacrificed there.] There Abraham had sacrificed long before {Genesis 22:2; Genesis 22:9}
+
+## 21:28 :: wesley
+Sacrificed - When he perceived that his sacrifice was acceptable to God, he proceeded to offer more sacrifices in that place.
+
 ## 21:29 :: gill
 For the tabernacle of the Lord, which Moses made,.... Or ordered to be made by the command of God, and according to his direction:
 
@@ -5434,6 +11045,24 @@ Next: 1 Chronicles Chapter 22
 But David could not go before it to inquire of God,.... Which yet was the proper place to seek the Lord in: the reason follows:
 
 for he was afraid, because of the sword of the angel of the Lord; which had so terrified him, that he was so weak that he could not go; and he feared that, should he attempt to go, while he was going thither, at such a distance, the angel would make a terrible slaughter in Jerusalem, and therefore he durst not go and leave it; and besides, as the Lord had commanded him to build an altar there, he might fear it would displease him, should he depart from it; and the rather, as hereby he pointed out to him the place where the temple should be built, and sacrifices offered, as appears from what he says in the beginning of the next chapter.
+
+## 21:30 :: poole
+David could not, i.e. durst not. Before it, i.e. before the tabernacle, where the altar stood.
+
+To inquire of God, Heb. to seek God, i.e. humbly to beg his favour by prayer and sacrifice.
+
+Because of the sword of the angel of the Lord, i.e. when he saw the angel stand with his drawn sword over Jerusalem, as is related above, 1Ch 21:15,16, he durst not go away thence to Gibeon, lest the angel in the mean time should destroy Jerusalem; for the prevention whereof he thought it most proper to continue to worship God in that place, which he had consecrated by his special presence and gracious acceptance.
+
+## 21:30 :: barnes
+David, knowing that by sacrifice on this altar he had caused the angel to stay his hand, was afraid to transfer his offerings elsewhere, lest the Angel should resume his task and pestilence again break out.
+
+## 21:30 :: clarke
+Verse 30. Because of the sword of the angel] This is given as a reason why David built an altar in the threshing-floor of Ornan: he was afraid to go to Gibeon, because of the sword of the destroying angel, or he was afraid of delaying the offerings so long as his going thither would require, lest the destroying angel should in the mean while exterminate the people; therefore he hastily built an altar in that place, and on it made the requisite offerings, and by the fire from heaven God showed that he had accepted his act and his devotion. Such interventions as these must necessarily maintain in the minds of the people a full persuasion of the truth and Divine origin of their religion.
+
+For a more circumstantial account of these transactions, see the notes on 2Sa 24:1, Ac., in which several difficulties of the text are removed.
+
+## 21:30 :: wesley
+Afraid - When he saw the angel stand with his drawn sword over Jerusalem, he durst not go away to Gibeon, lest the angel in the mean time should destroy Jerusalem: for the prevention whereof he thought it proper to worship God in that place, which he had consecrated by his special presence and acceptance.
 
 ## 22:1 :: geneva
 (a) That is, the place in which he will be worshipped.
@@ -5459,6 +11088,37 @@ then Solomon began to build the house of the Lord in Jerusalem, which was shown 
 
 (o) Ebr. Concord. Part. p. 352. No. 1257.
 
+## 22:1 :: poole
+Then David said; partly by his observation of this gracious and glorious appearance of God, and his command to erect an altar, and his acceptance of a sacrifice offered in this place; and partly by the instinct and direction of God’s’ Spirit, by which, as he is said to have had the pattern of the house, porch, altar, &c., 1Ch 28:11,12,19; so doubtless he was also instructed as to the place where the house should be built. This is the house of the Lord God; this is the place appointed by God for the building of his temple and altar.
+
+## 22:1 :: barnes
+This is the house of the Lord God - The double miracle - that of the angelic appearance and that of the fire from heaven - had convinced David that here he had found the destined site of that “house” which it had been told him that his son should build 1Ch 22:10. Hence, this public announcement.
+
+## 22:1 :: clarke
+CHAPTER XXII
+
+David makes great preparations for building a temple to the
+
+Lord, 1-5;
+
+gives the necessary directions to Solomon concerning it, 6-16;
+
+and exhorts the princes of Israel to assist in the undertaking,
+
+17-19.
+
+NOTES ON CHAP. XXII
+
+Verse 1. David said, This is the house of the Lord] Till a temple is built for his name, this place shall be considered the temple of God; and on this altar, and not on that at Gibeon, shall the burnt-offerings of Israel be made. David probably thought that this was the place on which God designed that his house should be built; and perhaps it was this that induced him to buy, not only the threshing-floor, but probably some adjacent ground also, as Calmet supposes, that there might be sufficient room for such a building.
+
+## 22:1 :: trapp
+1 Chronicles 22:1 Then David said, This [is] the house of the LORD God, and this [is] the altar of the burnt offering for Israel.
+
+Ver. 1. This is the house.] This is that very place foretold by Moses. {Deuteronomy 12:11}
+
+## 22:1 :: wesley
+Said - Thro' the instinct and direction of God's spirit, by which as he is said to have had the pattern of the house, porch, altar, &c. 1Chron 28:11,12,19, so doubtless he was instructed as to the place where the house should be built. This - This is the place appointed by God for the building of his temple and altar.
+
 ## 22:2 :: geneva
 (b) Meaning, cunning men of other nations who dwelt among the Jews.
 
@@ -5474,6 +11134,22 @@ David commanded to gather together the strangers--partly the descendants of the 
 And David commanded to gather together the strangers that were in the land of Israel,.... The proselytes, as the Septuagint and Vulgate Latin versions; that is, proselytes of the gate, who submitted to the seven precepts of Noah, were admitted to dwell in the Cities of Israel, see Gen 9:4 and these were ordered to be got together to be employed in building the temple, and making preparations for it; and that partly because they were better artificers than the Israelites, who were chiefly employed in husbandry and cattle, and partly that the Israelites, who were freemen, might not be put to hard service; but chiefly this was for the sake of a mystery in it, denoting that the Gentiles would be concerned in building the spiritual house and church of God, the temple was a type and figure of, see Zac 6:15.
 
 and he set masons to hew wrought stones to build the house of God; to dig them out of the quarries, and fit them for the building.
+
+## 22:2 :: poole
+The strangers that were in the land of Israel; the same persons whom Solomon afterwards employed in the same work; of which see 1Ki 5:15, compared with 1Ki 9:20,21.
+
+He set masons to hew wrought stones; wherein he could not do much, being prevented by death; but Solomon carried on and perfected what David had begun.
+
+## 22:2 :: barnes
+The strangers - i. e., the aliens the non-Israelite population of the land. Compare 2Ch 2:17.
+
+## 22:2 :: clarke
+Verse 2. The strangers that were in the land] Those who had become proselytes to the Jewish religion, at least so far as to renounce idolatry, and keep what were called the seven Noahic precepts. These were to be employed in the more servile and difficult parts of the work: see on 1Kg 9:21. For the account of building the temple, see 1 Kings 5-9, and the notes there.
+
+## 22:2 :: trapp
+1 Chronicles 22:2 And David commanded to gather together the strangers that [were] in the land of Israel; and he set masons to hew wrought stones to build the house of God.
+
+Ver. 2. To gather together the strangers.] A notable type of the calling of the Gentiles: and the like we may say of the temple’s being built on the ground of a Jebusite, and by the help of Tyrians and Zidonians, and adorned with the spoils of various nations. {1 Chronicles 18:7-11}
 
 ## 22:3 :: geneva
 (c) That is, which weighed fifty shekels of gold, 2Ch 3:9.
@@ -5492,6 +11168,20 @@ and brass in abundance without weight; for making the altar of brass, and the la
 
 (p) Saturnal. l. 5. c. 19.
 
+## 22:3 :: poole
+For the joinings; to be used, together with melted lead, for the joining of those great and square stones together.
+
+## 22:3 :: barnes
+For the joinings - i. e., the girders, or cramps - pieces of iron to be used in joining beams or stones together.
+
+## 22:3 :: clarke
+Verse 3. Irons - for the nails, &c.] Iron for bolts, bars, hinges, &c., &c.
+
+## 22:3 :: trapp
+1 Chronicles 22:3 And David prepared iron in abundance for the nails for the doors of the gates, and for the joinings; and brass in abundance without weight;
+
+Ver. 3. And David prepared iron in abundance, &c.] Many parents prepare guilt in abundance, hoards and heaps of evil gotten goods - and there with God’s curse - to spend on their lusts, &c. As for pious and charitable uses, they cry out, with Judas, Whereto is this waste?
+
 ## 22:4 :: gill
 Also cedar trees in abundance,.... To be sawed into boards and planks for the cieling, wainscotting, and flooring of the temple, and other things:
 
@@ -5501,6 +11191,9 @@ for the Zidonians, and they of Tyre, brought much cedar wood to David; from Moun
 Also cedar trees in abundance,.... To be sawed into boards and planks for the cieling, wainscotting, and flooring of the temple, and other things:
 
 for the Zidonians, and they of Tyre, brought much cedar wood to David; from Mount Lebanon, which was chiefly in their possession; and which they did either of themselves as a free gift and present to him, or at his request, for which he paid them; and this is another thing prefiguring the help of the Gentiles in building up the church of Christ in Gospel times.
+
+## 22:4 :: barnes
+See the marginal references and notes; 1Ch 14:1.
 
 ## 22:5 :: gill
 And David said, Solomon my son is young and tender,.... Jarchi supposes he was about twelve years of age, though he observes that the same word is used of Joshua when forty two years of age; it is probable Solomon might be now about twenty:
@@ -5519,6 +11212,22 @@ and the house that is to be builded for the Lord must be exceeding magnificent, 
 I will therefore now, make preparation for it; seeing his son was so young, and this building to be so magnificent, though he himself was not admitted to build it:
 
 so David prepared abundantly before his death; of which we have an after account in this chapter, and more largely in Ch1 28:1.
+
+## 22:5 :: poole
+David said within himself, or in his own thoughts.
+
+Solomon is young and tender; and therefore, through youthful vanity, and folly, and unsettledness, may not use that care, and consideration, and diligence in making such provisions as this great work requires. Of Solomon’s age, see 1Ki 3:7.
+
+## 22:5 :: barnes
+Young and tender - The exact age of Solomon at this time is uncertain; but it cannot have been more than 24 or 25. It may have been as little as 14 or 15. Compare the 1Ki 2:2 note.
+
+## 22:5 :: trapp
+1 Chronicles 22:5 And David said, Solomon my son [is] young and tender, and the house [that is] to be builded for the LORD [must be] exceeding magnifical, of fame and of glory throughout all countries: I will [therefore] now make preparation for it. So David prepared abundantly before his death.
+
+Ver. 5. Must be exceeding magniflcal.] Heb., To make great; to be above: Magnificentissimum, et excellentissimum, et nominatissimum, Vat. The second temple was nothing like it, though the glory of it was far greater, {Haggai 2:3; Haggai 2:9} by the presence and preaching of Jesus Christ in it.
+
+## 22:5 :: wesley
+Prepared, &c. - And good reason, because it was intended for the honour of the great God, and was to be a type of Christ, in whom all fulness dwells, and in whom are hid all treasures.
 
 ## 22:6 :: henry
 Though Solomon was young and tender, he was capable of receiving instructions, which his father accordingly gave him, concerning the work for which he was designed. When David came to the throne he had many things to do, for the foundations were all out of course; but Solomon had only one thing in charge, and that was to build a house for the Lord God of Israel, Ch1 22:6. Now, I. David tells him why he did not do it himself. It was in his mind to do it (Ch1 22:7), but God forbade him, because he had shed much blood, Ch1 22:8. Some think this refers to the blood of Uriah, which fastened such a reproach upon him as rendered him unworthy the honour of building the temple: but that honour was forbidden him before he had shed that blood; therefore it must be meant, as it is here explained, of the blood he shed in his wars (for he had been a man of war from his youth), which, though shed very justly and honourably in the service of God and Israel, yet made him unfit to be employed in this service, or rather less fit than another that had never been called to such bloody work. God, by assigning this as the reason of laying David aside from this work, showed how precious human life is to him, and intended a type of him who should build the gospel temple, not by destroying men's lives, but by saving them, Luk 9:56. II. He gives him the reason why he imposed this task upon him. 1. Because God had designed him for it, nominated him as the man that should do it: A son shall be born to thee, that shall be called Solomon, and he shall build a house for my name, Ch1 22:9, Ch1 22:10. Nothing is more powerful to engage us to any service for God, and encourage us in it, than to know that hereunto we are appointed. 2. Because he would have leisure and opportunity to do it. He should be a man of rest, and therefore should not have his time, or thoughts, or wealth, diverted from this business. He should have rest from his enemies abroad (none of them should invade or threaten him, or give him provocation), and he should have peace and quietness at home; and therefore let him build the house. Note, Where God gives rest he expects work. 3. Because God had promised to establish his kingdom. Let this encourage him to honour God, that God had honour in store for him; let him build up God's house, and God will build up his throne. Note, God's gracious promises should quicken and invigorate our religious service. III. He delivers him an account of the vast preparations he had made for this building (Ch1 22:14), not in a way of pride and vain glory (he speaks of it as a poor thing - I have, in my poverty, prepared, margin), but as an encouragement to Solomon to engage cheerfully in the work, for which so solid a foundation was laid. The treasure here mentioned of the 100,000 talents of gold, and 1,000,000 talents of silver, amounts to such an incredible sum that most interpreters either allow an error in the copy or think the talent here signifies no more than a plate or piece: ingots we call them. I am inclined to suppose that a certain number is here put for an uncertain, because it is said (Ch1 22:16) that of the gold and silver, as well as of the brass and iron, there was no number, and that David here includes all the dedicated things (Ch1 18:11) which he designed for the house of the Lord, that is, not only for the building of it, but for the treasure of it; and putting all together, it might come pretty near what is here spoken of. Hundreds and thousands are numbers which we often use to express that which is very much, when yet we would not be understood strictly. IV. He charges them to keep God's commandments and to take heed to his duty in every thing, Ch1 22:13. He must not think by building the temple to purchase a dispensation to sin; no, on the contrary, his doing that would not be accepted, nor accounted of, if he did not take heed to fulfil the statutes which the Lord charged Moses with, Ch1 22:13. Though he was to be king of Israel, he must always remember that he was a subject to the God of Israel. V. He encourages him to go about this great work, and to go on in it (Ch1 22:13): "Be strong, and of good courage, Though it is a vast undertaking, thou needest not fear coming under the reproach of the foolish builder, who began to build and was not able to finish it; it is God's work, and it shall come to perfection. Dread not, nor be dismayed." In our spiritual work, as well as in our spiritual warfare, we have need of courage and resolution. VI. He quickens him not to rest in the preparations he had made, but to add thereto, Ch1 22:14. Those that enter into the labours of others, and build upon their advantages, must still be improving. VII. He prays for him: The Lord give thee wisdom and understanding, and give thee charge concerning Israel, Ch1 22:12. Whatever charge we have, if we see God giving us the charge and calling us to it, we may hope he will give us wisdom for the discharge of it. Perhaps Solomon had an eye to this prayer of his father for him, in the prayer he offered for himself: Lord, give me a wise and understanding heart. He concludes (Ch1 22:16), Up, and be doing, and the Lord be with thee. Hope of God's presence must not slacken our endeavours. Though the Lord be with us, we must rise and be doing, and, if we do this, we have reason to believe he is and will be with us. Work out your salvation, and God will work in you.
@@ -5548,6 +11257,9 @@ Next: 1 Chronicles Chapter 23
 Then he called for Solomon his son,.... To be brought before him:
 
 and charged him to build an house for the Lord God of Israel; which charge was given a little before his death, after he had made great preparations for this work, as appears from Ch1 22:5.
+
+## 22:6 :: clarke
+Verse 6. Solomon - is young and tender] He is as yet without complete knowledge and due experience; and it is necessary that I should make as much preparation for the work as I possibly can; especially as the house is to be exceedingly magnificent.
 
 ## 22:7 :: gill
 And David said to Solomon,.... When brought into his presence:
@@ -5584,6 +11296,51 @@ and hast made great wars: with the Philistines, Moabites, &c.
 
 thou shall not build an house unto my name, because thou hast shed much blood upon the earth in my sight; an intimation this, that the church of God, of which this house was a type, was to be built by Christ, the Prince of peace, and to be supported and maintained not by force of arms, and by spilling of blood, as the religion of Mahomet, but by the preaching of the Gospel of peace.
 
+## 22:8 :: poole
+Because thou hast shed much blood upon the earth; not that wars either now are or then were simply unlawful, or that David sinned in shedding the blood of war; for it is manifest that David’s wars were undertaken by God’s command, or with his leave, and were attended with his blessing; but partly because David’s military employments did for a good while fill his head and hands, and gave him no leisure for temple work; and principally for mystical signification, to teach us that the church (whereof the temple was a manifest and illustrious type) should be built by Christ, the Prince of peace, Isa 9:6; and that it should be gathered and built up, not by might or power, or by force of arms, but by God’s Spirit, Zec 4:6, and by the preaching the gospel of peace. In my sight; which I have taken particular notice of. And this expression may possibly be added in reference to Uriah and the rest of the Israelites, who were slain at the siege of Rabbah by David’s contrivance; which peradventure David had in his eye, Psa 51:4, where David, confessing this sin, useth this very expression, I have done this evil in thy sight.
+
+## 22:8 :: barnes
+The word of the Lord came to me ... - Not by Nathan 1Ch 17:4-15, but on some other occasion 1Ch 28:3. On the bloody character of David’s wars, see 2Sa 8:2, 2Sa 8:5; 2Sa 10:18; 2Sa 12:31; and 1Ki 11:16.
+
+## 22:8 :: clarke
+Verse 8. Thou hast shed blood abundantly] Heathens, Jews, and Christians, have all agreed that soldiers of any kind should have nothing to do with Divine offices. Shedding of human blood but ill comports with the benevolence of God or the spirit of the Gospel.
+
+AEneas, overpowered by his enemies, while fighting for his parents, his family, and his country, finding farther resistance hopeless, endeavours to carry off his aged father, his wife, young son, and his household gods; but as he was just come from slaughter, he would not even handle these objects of superstition, but confided them to his father, whom he took on his shoulders, and carried out of the burning of Troy.
+
+Tu, genitor, cape sacra manu, patriosque penates:
+
+Me bello tanto digressum, et caede recenti,
+
+Attrectare nefas; donec me flumine vivo
+
+Abluero.
+
+AEN. ii., ver. 717.
+
+"Our country gods, our relics, and the bands,
+
+Hold you, my father, in your guiltless hands:
+
+In me 'tis impious holy things to bear,
+
+Red as I am with slaughter, new from war;
+
+Till, in some living stream, I cleanse the guilt
+
+Of dire debate, and blood in battle spilt."
+
+DRYDEN.
+
+See the note at the end of 2Sa 7:25.
+
+## 22:8 :: trapp
+1 Chronicles 22:8 But the word of the LORD came to me, saying, Thou hast shed blood abundantly, and hast made great wars: thou shalt not build an house unto my name, because thou hast shed much blood upon the earth in my sight.
+
+Ver. 8. Thou hast shed much blood upon tho earth in my sight,] i.e., Me sciente et vidente: haply God here meaneth the blood of Uriah, and of those that fell with him.
+
+## 22:8 :: wesley
+Shed blood - Not that wars are simply unlawful, but to teach us that the church (whereof the temple was an illustrious type) should be built by Christ, the prince of peace, Isa 9:6, and that it should be gathered and built up, not by might or power but by God's spirit, Zech 4:6, and by the preaching the Gospel of peace. David therefore was less fit for that service, than one who had not been called to such bloody work. Likewise by setting him aside for this reason, God shewed how precious human life is to him.
+
 ## 22:9 :: gill
 Behold, a son shall be born to thee,.... For this was said to David before the birth of Solomon, see 2 Samuel 7:12.
 
@@ -5606,6 +11363,17 @@ and I will give peace and quietness unto Israel in his days; and so a proper tim
 
 (q) Pirke Eliezer, c. 32.
 
+## 22:9 :: barnes
+For the names of Solomon, compare 2Sa 12:24 note. The former name prevailed, probably on account of this prophecy, which attached to the name the promise of a blessing.
+
+## 22:9 :: clarke
+Verse 9. His name shall be Solomon] שלמה Shelomoh, from שלם shalam, he was peaceable; and therefore, says the Lord, alluding to the name, I will give PEACE, שלום SHALOM, in his days.
+
+## 22:9 :: trapp
+1 Chronicles 22:9 Behold, a son shall be born to thee, who shall be a man of rest; and I will give him rest from all his enemies round about: for his name shall be Solomon, and I will give peace and quietness unto Israel in his days.
+
+Ver. 9. For his name shall be Solomon,] i.e., Peaceable: so Frederic, Solyman the Magnificent; but these answered not the signification of their names.
+
 ## 22:10 :: gill
 He shall build an house for my name,.... For the worship of God, and for his honour and glory:
 
@@ -5619,6 +11387,14 @@ He shall build an house for my name,.... For the worship of God, and for his hon
 and he shall be my son, and I will be his father; see Sa2 7:13 and which is applied to Christ, Heb 1:5.
 
 and I will establish the throne of his kingdom over Israel forever; that is, for a long time in his posterity; and which will have its fulfilment in Christ, his antitype, in the utmost sense of the expression, whose kingdom is an everlasting kingdom, and his throne for ever and ever, Luk 1:32.
+
+## 22:10 :: poole
+Of this See Poole "2Sa 7:13".
+
+## 22:10 :: trapp
+1 Chronicles 22:10 He shall build an house for my name; and he shall be my son, and I [will be] his father; and I will establish the throne of his kingdom over Israel for ever.
+
+Ver. 10. {See Trapp on "2 Samuel 7:13"} {See Trapp on "2 Samuel 7:14"}
 
 ## 22:11 :: geneva
 (e) He shows that there can be no prosperity, but when the Lord is with us.
@@ -5641,6 +11417,14 @@ and build the house of the Lord thy God, as he hath said of thee; foretold he sh
 
 (r) "erit", Pagninus, Montanus; "futurus est", Junius & Tremellius, Piscator.
 
+## 22:11 :: poole
+Prosper thou; go on prosperously in carrying on this work; or, the Lord give thee that rest and prosperity which is necessary for it.
+
+## 22:11 :: trapp
+1 Chronicles 22:11 Now, my son, the LORD be with thee; and prosper thou, and build the house of the LORD thy God, as he hath said of thee.
+
+Ver. 11. The Lord be with thee; and prosper thou.] This is both votura et vaticinium, a prayer and a promise.
+
 ## 22:12 :: geneva
 (f) These are only the means by which kings govern their subjects correctly, and by which the realms prosper and flourish.
 
@@ -5657,6 +11441,16 @@ Only the Lord give thee wisdom and understanding,.... To manage and conduct an a
 and give thee charge concerning Israel; or, when he gives, commits the charge of them to thee, sets thee king over them:
 
 that thou mayest keep the law of the Lord thy God; have wisdom and understanding to do that, and make that the rule of all thine actions, private and public, in thine own house, in the house of God, and in all things relative to that, and in the government of the nation.
+
+## 22:12 :: poole
+Give thee charge concerning Israel, i.e. give thee instructions or direction rightly to manage and rule his people Israel. Or, and set thee over Israel, as the Syriac renders it, whom the Arabic follows. Or, when (as the Hebrew vau is oft used) he shall set thee over Israel, i.e. when thou shalt be king; for then Solomon would need this wisdom, for which therefore he prayeth, 1Ki 3:9.
+
+## 22:12 :: trapp
+1 Chronicles 22:12 Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God.
+
+Ver. 12. Only the Lord give thee wisdom.] Solomon remembered what his father had prayed, and prayed himself accordingly. {1 Kings 3:9; 1 Kings 3:12}
+
+And give thee charge concerning Israel,] i.e., Make use of thy service for the good of his Israel.
 
 ## 22:13 :: gill
 Then shall thou prosper, if thou takest heed to fulfil the statutes,.... See 1 Kings 2:2 where the same things are said as here: which shows that this was spoken by David a little before his death.
@@ -5679,6 +11473,9 @@ timber also and stone have I prepared; see Ch1 22:2.
 and thou mayest add thereunto; which might easily be obtained, there being not a sufficiency of either of them prepared for the work.
 
 (a) "in paupertate mea", V. L. (b) Physica Sacra, vol. 4. p. 631. (c) De Antiqu. Num. Heb. l. 2. c. 13. (d) De Pond. & Pret. Vet. Num. c. 5. (e) De Pond. & Pret. Vet. Num. c. 6. (f) Vid. Suidam in voce (g) Scripture Weights and Measures, ch. 4. p. 121. (h) Miscell. Sacr. 2. Exercit. 10. sect. 17. (i) Antiqu. l. 7. c. 14. sect. 2. (k) Connection, part 1. p. 6.
+
+## 22:13 :: barnes
+Be strong ... - David adopts the words of Moses to the Israelites (compare the marginal references) and to Joshua.
 
 ## 22:14 :: geneva
 (g) For David was poor in respect to Solomon.
@@ -5706,6 +11503,41 @@ Moreover, there are workmen with thee in abundance,.... All the strangers in the
 hewers and workers of stone and timber; masons and carpenters:
 
 and all manner of cunning men for every manner of work; joiners, carvers, &c.
+
+## 22:14 :: poole
+In my trouble: this he allegeth as a reason why he could do no more, because of the many troubles and wars, both foreign and civil, whereby much of his treasures was exhausted.
+
+An hundred thousand talents of gold. A talent of gold in the first constitution was three thousand shekels, as may be gathered from Exo 38:24-26; and so this amounts to a very vast sum, yet not impossible for David to get, considering how many and great conquests he made, and what vast spoils and presents he got; and that he endeavoured by all just and honourable ways to get as much as he could, not out of covetousness, or for his own ends, but merely out of zeal for God’s house. And whereas some object that this quantity of gold and silver was sufficient, though the whole fabric of the temple had consisted of massy gold and silver; it is to be considered that all this treasure was not spent upon the materials of the temple, but a very great part of it upon the workmen, which were nigh two hundred thousand, whereof a great number were officers, which being employed for so long time together, would exhaust a considerable part of it; and what was not employed in the building of the temple, was laid up in the sacred treasures for future occasions, there being mention of the great treasures left by David, even in other authors. But some learned men make these talents far less than those in Moses’s time; and they conceive, that as there were two sorts of shekels, both of gold and silver, the common and the sacred shekel, whereof the latter is commonly thought to be double to the former, so also there were talents of divers kinds and values. For the Hebrew word kikkar, which is rendered a talent, properly signifies only a mass, or a piece, as it is used Exo 29:23; 1Sa 2:36; Zec 5:7. So it may indifferently denote either a greater or a lesser piece. And this is certain, and observed by two ancient and most learned writers, Varro and Pollux, and by others, that a talent among the Greeks and Romans sometimes notes but a small quantity; and that a talent of gold contains only six drams. And Homer in his Iliads, among other things of no great value, which are propounded as rewards to the conqueror at a solemn and public exercise, a bond-woman, a horse, and a pot, mentions two talents of gold; which plainly shows that in his time (which was after the building of this temple) talents of gold were very far inferior in quantity and price to what they had been in former ages. And Josephus a Jew, and therefore the more competent judge of these things, speaking of this very thing, for a hundred thousand talents of gold here mentioned, he puts ten thousand; and for a thousand thousand talents of silver, he puts one hundred thousand; either because the talents in Moses’s time were of ten times more bulk and price than in David’s and Solomon’s time, and therefore these talents reduced to them amounted to no greater sum; or because he read so in his copy of the Hebrew Bible. And certainly it is infinitely more tolerable and reasonable to suppose that there is a mistake here in the generality of the present copies of the Hebrew Bible, through the error of the scribe, (which being only in a numeral and historical passage, might happen without impeachment to the care of God’s providence, which hath so miraculously preserved all the most important and substantial parts of Scripture, as hath been formerly said,) than upon such pretences to deny the truth and Divine original and authority of the Holy Scriptures. Add to this, that all the gold then used was not of equal worth and purity; as appears both by the special commendation given to some sorts of gold in divers parts of Scripture, and particularly by the difference observed in this very history between the gold and gold which David gave for this use; whereof one little part being distinctively called pure gold and refined gold, 1Ch 28:17,18, it is sufficiently implied that all the rest of the gold was not refined nor pure, which might greatly diminish the worth of it; for in what degree it was impure or allayed with other things in those times and places we cannot know at this distance; and therefore we cannot make a true estimate what those talents of gold did amount to in our value.
+
+A thousand thousand talents of silver; just as much in silver as in gold; for this is known and agreed, that the proportion of gold to silver is ten to one.
+
+## 22:14 :: barnes
+In my trouble - See the margin. David refers to the manifold troubles of his reign, which had prevented him from accumulating very much treasure.
+
+An hundred thousand talents of gold ... - We do not know the value of the Hebrew talent at this period, and therefore these numbers may be sound. But in that case we must suppose an enormous difference between the pre-Babylonian and the post-Babylonian talents. According to the value of the post-Babylonian Hebrew talent, the gold here spoken of would be worth more than 1 billion of our British pounds sterling, while the silver would be worth ahove 400 million pounds. Accumulations to anything like this amount are inconceivable under the circumstances, and we must therefore either suppose the talents of David’s time to have been little more than the 100th part of the later talents, or regard the numbers of this verse as augmentcd at least a hundredfold by corruption. Of the two the latter is certainly the more probable supposition.
+
+## 22:14 :: clarke
+Verse 14. In my trouble I have prepared] Notwithstanding ail the wars in which I have been engaged, all the treacheries with which I have been surrounded, all the domestic troubles with which I have been overwhelmed, I never lost sight of this great object, the building of a house for God, that his worship might be established in the land. I have curtailed my expenses, and have lived in comparative poverty that I might save all I possibly could for this building.
+
+A hundred thousand talents of gold] A talent of gold weighed three thousand shekels, and was worth five thousand and seventy-five pounds, fifteen shillings, and seven pence half-penny. One hundred thousand such talents would therefore amount to five hundred and seven millions, five hundred and seventy-eight thousand, one hundred and twenty-five pounds sterling. These sums are variously computed by several writers.
+
+A thousand thousand talents of silver] A talent of silver weighed three thousand shekels, and was worth three hundred and fifty-three pounds, eleven shillings, and ten pence. A thousand thousand, or a million, of such talents would amount to the immense sum of three hundred and fifty-three millions, five hundred and ninety-one thousand, six hundred and sixty-six pounds, thirteen shillings, and four pence, sterling; both sums amounting to eight hundred and sixty-one millions, one hundred and sixty-nine thousand, seven hundred and ninety-one pounds, thirteen shillings, and four pence.
+
+Thou mayest add thereto.] Save as I have saved, out of the revenues of the state, and thou mayest also add something for the erection and splendour of this house. This was a gentle though pointed hint, which was not lost on Solomon.
+
+## 22:14 :: trapp
+1 Chronicles 22:14 Now, behold, in my trouble I have prepared for the house of the LORD an hundred thousand talents of gold, and a thousand thousand talents of silver; and of brass and iron without weight; for it is in abundance: timber also and stone have I prepared; and thou mayest add thereto.
+
+Ver. 14. Now, behold, in my poverty.] {a} In my modesty, he might have said. For as poor as he was, he had prepared for the building of the temple gold and silver to the worth of seven hundred and fifty millions of pounds, after the old rate; which is now much raised. Sir Walter Raleigh {b} casteth it up to be more than any king in the world is worth. He maketh it to come to three thousand three hundred and thirty-three cart-loads of silver; allowing two thousand weight of silver, or six thousand pounds sterling to every cart-load; besides threescore and seven millions of French crowns. And yet when he had done all, In my poverty, saith he, have I done this: q.d., Lord, what is all this in respect of thee, who art the glorious God, and the great proprietary? what are they, I say, but parva et pauca, mean matters, which if thou wilt but accept of, I shall be infinitely bound to thee.
+
+And thou mayest add thereto.] He might do so, indeed, if that were true which Villapandus affirmeth, viz., that the wealth and yearly revenues of David and Solomon did far exceed the wealth and tributes of the Romans, Chaldeans, and Persians, &c.
+
+{a} [Marginal reading] Hoc dicit modestiae causa. - Vat.
+
+{b} Hist. of the World, part ii. cap. 17.
+
+## 22:14 :: wesley
+Trouble - This he alleges as a reason why he could do no more, because of the many wars, whereby much of his treasures were exhausted. Talents - A talent of Gold in the first constitution was three thousand shekels, as may be gathered from Exod 38:24,25,26, and so this amounts to a vast sum, yet not impossible for David to get, considering how many and great conquests he made, and what vast spoils and presents he got; and that he endeavoured by all honourable ways to get as much as he could, out of zeal for God's house. And whereas some object, that this quantity of gold and silver was sufficient, tho' the whole fabrick of the temple had consisted of massy gold and silver, it is to be considered, that all this treasure was not spent upon the materials of the temple, but a great part of it upon the workmen, who were nigh two hundred thousand, whereof a great number were officers, and what was not employed in the building of the temple, was laid up in the sacred treasures.
 
 ## 22:15 :: gill
 Moreover, there are workmen with thee in abundance,.... All the strangers in the land being gathered by the order of David, 1 Chronicles 22:2 who were skilled in all manner of work, as follows:
@@ -5742,6 +11574,19 @@ to help Solomon his son; by their advice, and with their purses, should he need 
 
 saying; as follows.
 
+## 22:16 :: poole
+Be doing, to wit, when thou shalt come to the throne in my stead.
+
+## 22:16 :: trapp
+1 Chronicles 22:16 Of the gold, the silver, and the brass, and the iron, [there is] no number. Arise [therefore], and be doing, and the LORD be with thee.
+
+Ver. 16. There is no number.] See 1 Chronicles 22:14.
+
+Arise therefore, and be doing.] Up and at it, laying hold on the opportunity of time, which is, saith one, aliquid aggrediendi atque conficiendi facultas, the best advantage of any business.
+
+## 22:16 :: wesley
+Be doing - When thou shalt come to the throne. The sense of God's presence must not slacken our endeavours; because he is with us, we must rise and be doing. Then he will be with us even to the end. Work out your salvation, and God will work in you.
+
 ## 22:17 :: henry
 David here engages the princes of Israel to assist Solomon in the great work he had to do, and every one to lend him a hand towards the carrying of it on. Those that are in the throne cannot do the good they would, unless those about the throne set in with them. David would therefore have the princes to advise Solomon and quicken him, and make the work as easy to him as they could, by promoting it every one in his place. 1. He shows them what obligations they lay under to be zealous in this matter, in gratitude to God for the great things he had done for them. He had given them victory, and rest, and a good land for an inheritance, Ch1 22:18. The more God has done for us the more we should study to do for him. 2. He presses that upon them which should make them zealous in it (Ch1 22:19): "Set your heart and soul to seek God, place your happiness in his favour, and keep your eye upon his glory. Seek him as your chief good and highest end, and this with your heart and soul. Make religion your choice and business; and then you will grudge no pains nor cost to promote the building of his sanctuary." Let but the heart be sincerely engaged for God, and the head and hand, the estate and interest, and all will be cheerfully employed for him.
 
@@ -5760,6 +11605,11 @@ and hath he not given you rest on every side? from all enemies within and withou
 for he hath given the inhabitants of the land into my hand; meaning the rest of the Canaanites, who before were unsubdued, as even the Jebusites in Jerusalem:
 
 and the land is subdued before the Lord, and before his people; and the extent of it carried to its utmost bounds, as God had promised.
+
+## 22:17 :: trapp
+1 Chronicles 22:17 David also commanded all the princes of Israel to help Solomon his son, [saying],
+
+Ver. 17. David also commanded all the princes.] This he did out of his holy zeal, which is an extreme heat of all the affections.
 
 ## 22:18 :: geneva
 (i) The nations round about.
@@ -5783,6 +11633,25 @@ to bring the ark of the covenant of the Lord; which was now in a tent of David's
 and the holy vessels of God: which were in the tabernacle at Gibeon: into the house that is to be built to the name of the Lord: that so they might be together, and made use of; which in times past had been separated, and much neglected.
 
 Next: 1 Chronicles Chapter 23
+
+## 22:18 :: poole
+Either,
+
+1. It is brought under the command of God and of you his people, all the enemies of God and of Israel, in it or near it, being now perfectly subdued. Or,
+
+2. It is really subdued, whereof both God and your own eyes are witnesses.
+
+## 22:18 :: clarke
+Verse 18. Is not the Lord your God with you?] "Is not the WORD of the Lord your God your assistant?" - T.
+
+Hath he not given you rest on every side?] David at this time was not only king of Judea, but had also subdued most of the surrounding nations.
+
+Thus Solomon came to the Jewish throne with every possible advantage. Had he made a proper use of his state and of his talents, he would have been the greatest as well as the wisest of sovereigns. But alas! how soon did this pure gold become dim! He began with an unlawful matrimonial connection; this led him to a commerce that was positively forbidden by the law of God: he then multiplied his matrimonial connections with heathen women; they turned his heart away from God, and the once wise and holy Solomon died a fool and an idolater.
+
+## 22:18 :: trapp
+1 Chronicles 22:18 [Is] not the LORD your God with you? and hath he [not] given you rest on every side? for he hath given the inhabitants of the land into mine hand; and the land is subdued before the LORD, and before his people.
+
+Ver. 18. Is not the Lord your God with you?] This is his συμπερασμα παροξυντικον, his conclusion full of incitation; as being framed and uttered verbis vivis, animatis sententiis, et spiritus fervoribus flagrantissimis, in most lively terms and affectionate expressions.
 
 ## 22:19 :: geneva
 (k) For else he knew that God would plague them, and not prosper their labour, unless they sought with all their hearts to set forth his glory.
@@ -5812,6 +11681,44 @@ So when David was old and full of days,.... Perhaps was now in the last year of 
 
 he made Solomon his son king over Israel; declared him to be his successor; this was before the affair of Adonijah, for then he ordered him to be anointed king, and placed on the throne; and this aggravated the rebellion of Adonijah, that it was against the declared and known will of his father.
 
+## 23:1 :: poole
+Not that he did resign the kingdom to him, but that he declared his mind concerning his succession into the throne after his death. As David himself is called king, 1Sa 16:1, because he was appointed and anointed to be king after Saul’s death, though till then he was only a subject.
+
+## 23:1 :: barnes
+See the marginal references and notes. 1Ch 23:28-32 give the most complete account in Scripture of the nature of the Levitical office.
+
+## 23:1 :: clarke
+CHAPTER XXIII
+
+David makes Solomon king, 1.
+
+Numbers the Levites, and appoints them their work, 2-5.
+
+The sons of Levi, Gershom, Kohath, Merari, and their
+
+descendants, 6-12.
+
+The sons of Amram, and their descendants, 13.
+
+The sons of Moses, and their descendants, 14-24.
+
+David appoints the Levites to wait on the priests for the
+
+service of the sanctuary, 25-32.
+
+NOTES ON CHAP. XXIII
+
+Verse 1. David was old and full of days] On the phrase full of days, See Clarke on Ge 25:8.
+
+## 23:1 :: trapp
+1 Chronicles 23:1 So when David was old and full of days, he made Solomon his son king over Israel.
+
+Ver. 1. So when David was old.] Tacitis senescimus annis. Old age stealeth upon us; let us pack up our bundles, and prepare for our long home,
+
+And full of days.] Satur dierum. He had seen enough of this world, and had a satiety of life. He could better say than old Cato did, If I might become as young as ever I was, I would not accept of it.
+
+He made Solomon his son king.] This he had done before he was bedridden. {1 Chronicles 28:2; 1 Chronicles 29:12}
+
 ## 23:2 :: gill
 And he gathered together all the princes of Israel,.... Ordered them to be assembled, partly to acquaint them with his will and pleasure, that Solomon should succeed him in the kingdom; and partly to settle the order of the work and service of the temple; and therefore these were convened
 
@@ -5826,6 +11733,17 @@ he gathered together all the princes of Israel--All important measures relating 
 And he gathered together all the princes of Israel,.... Ordered them to be assembled, partly to acquaint them with his will and pleasure, that Solomon should succeed him in the kingdom; and partly to settle the order of the work and service of the temple; and therefore these were convened
 
 with the priests and Levites; to assign to them their respective places and offices.
+
+## 23:2 :: poole
+Partly to declare God’s mind and his own will, that Solomon should be his successor; and so to cut off the claims and pretences which others of his sons might make to the crown; and partly to acquaint them with those directions which he had received from God by the Spirit, as appears from 1Ch 28:11, &c., concerning the establishment of a new order and method in the ministration of the priests and Levites in the temple.
+
+## 23:2 :: trapp
+1 Chronicles 23:2 And he gathered together all the princes of Israel, with the priests and the Levites.
+
+Ver. 2. With the priests and the Levites.] These were most of all concerned in the following charge: but the princes and people were to be informed of it. And albeit this and the three following chapters may seem to be of little use unto us, yet we are to hold that "every word of God is pure"; and "all Scripture is profitable to instruct." Here we may learn that there should still be a supply of faithful ministers; and these to be ordered by the supreme authority of the land; that there are different offices of ministers; that order is to be observed in the Church; that each one is to do his own work with utmost diligence, &c.
+
+## 23:2 :: wesley
+Gathered, &c. - To declare God's mind and his own will, that Solomon should be his successor: and to acquaint them with those directions which he had received from God by the spirit.
 
 ## 23:3 :: gill
 Now the Levites were numbered from the age of thirty years, and upward,.... So they were numbered in the days of Moses, and by his order, and so they were now at first; though afterwards there was a new reckoning of them, 1 Chronicles 23:24.
@@ -5846,6 +11764,20 @@ and their number by their posts; or, according to their heads:
 
 man by man, was thirty and eight thousand; which vastly exceeds the number in the times of Moses; see Num 4:47, but then those above fifty years of age were not numbered, as they now might; since their work in the temple would be much more easy, no burdens to carry, as the ark, the vessels, &c.
 
+## 23:3 :: poole
+From the age of thirty years and upward; not only till fifty, as it was appointed, Num 4:2,3, but even till their death; for that was but a temporary law grounded upon a special reason, because the Levites were employed in carrying the tabernacle and sacred vessels from place to place; and therefore God would have them freed from those burdens when they came to feel the infirmities of age; which reason wholly ceasing upon the building of the temple, and their work being far easier than it had been, and their service being more a privilege than a burden, their time of service is justly and fitly prolonged.
+
+## 23:3 :: clarke
+Verse 3. Thirty years and upward] The enumeration of the Levites made in the desert, Nu 4:3, was from thirty years upwards to fifty years. In this place, the latter limit is not mentioned, probably because the service was not so laborious now; for the ark being fixed they had no longer any heavy burdens to carry, and therefore even an old man might continue to serve the tabernacle. David made another ordinance afterwards; see on 1Ch 23:24; 1Ch 23:27.
+
+## 23:3 :: trapp
+1 Chronicles 23:3 Now the Levites were numbered from the age of thirty years and upward: and their number by their polls, man by man, was thirty and eight thousand.
+
+Ver. 3. Now the Levites were numbered.] Not as the people had been, {1 Chronicles 21:5-6} out of curiosity and vainglory: but on piety and prudence, and by a divine instinct.
+
+## 23:3 :: wesley
+Upwards - Not only 'till fifty, as it was appointed, Numb 4:2,3, but even 'till their death: for that was but a temporary law grounded upon a special reason, because the Levites were employed in carrying the tabernacle and sacred vessels from place to place; and therefore God would have them freed from those burdens when they came to feel the infirmities of age: which reason wholly ceasing upon the building of the temple, their work being far easier than it had been, and their service being more a privilege than a burden, their time of service is justly prolonged.
+
 ## 23:4 :: gill
 Of which twenty and four thousand were to set forward the work of the house of the Lord,.... To prepare for the work of the priests by slaying the sacrifices, flaying them, cutting them in pieces, and washing them, and bringing them to the altar; 1000 of these served weekly in their turns:
 
@@ -5858,6 +11790,19 @@ twenty and four thousand were to set forward the work of the house of the Lord--
 Of which twenty and four thousand were to set forward the work of the house of the Lord,.... To prepare for the work of the priests by slaying the sacrifices, flaying them, cutting them in pieces, and washing them, and bringing them to the altar; 1000 of these served weekly in their turns:
 
 and six thousand were officers and judges: that acted as justices of the peace in the several parts of the country, heard causes and administered justice to the people, being trained up in and acquainted with the laws of God, civil as well as ecclesiastic; some were more properly judges, and others executioners of their sentence; see Deu 16:18.
+
+## 23:4 :: poole
+To set forward the work of the house of the Lord, i.e. to take care that all the work of the temple about sacrifices and other parts or means of God’s service should be punctually and diligently performed, either by themselves or others; which they were not to do all at once, but by courses, a thousand at a time, as we shall shortly see.
+
+Officers and judges; whose work it seems to have been to judge of and determine all difficult causes or differences which might arise, either among the inferior priests or Levites about their sacred administrations, or among the people, which being governed in all their concerns only by the laws of Moses, it was fit and necessary that the priests and Levites should be consulted and concerned in their matters.
+
+## 23:4 :: trapp
+1 Chronicles 23:4 Of which, twenty and four thousand [were] to set forward the work of the house of the LORD; and six thousand [were] officers and judges:
+
+Ver. 4. Of which, twenty and four thousand were, &c.] That is, They performed their different offices in their various courses, Hinc sequitur, Hence it followeth, saith an expositor, that each priest and Levite ministered in the temple not much oftener than twice a year; for there were of them twenty-four classes, each whereof served a week together, and no more. Gospel ministers have a far harder task.
+
+## 23:4 :: wesley
+Officers - To take care that all the work of the temple about sacrifices should be punctually performed, either by themselves or others: which they were not to do all at once, but by courses, a thousand at a time. Judges - Not in the affairs of the temple; there the priests presided; but in several parts of the kingdom, where they assisted the princes and elders of every tribe, in the administration of justice.
 
 ## 23:5 :: gill
 Moreover four thousand were porters,.... At the east, north, and south gates of the temple, in their turns:
@@ -5876,6 +11821,23 @@ and four thousand praised the Lord with the instruments; were singers in the tem
 
 which I made, said David, to praise therewith; which instruments he devised and ordered to be made to praise the Lord with; see Ch2 29:26.
 
+## 23:5 :: poole
+Porters; whose office was to take the charge of all the gates of the temple and its courts, that no forbidden or unclean person might enter there, and of the courts them selves, and of several chambers or buildings belonging to the temple and the service thereof: these also were to do their work by turns.
+
+Four thousand praised the Lord with instruments; whereof two hundred and eighty-eight were persons of greater skill than their brethren, and did instruct them, and had some authority over them.
+
+## 23:5 :: clarke
+Verse 5. Four thousand praised the Lord] David made this distribution according to his own judgment, and from the dictates of his piety; but it does not appear that he had any positive Divine authority for such arrangements. As to the instruments of music which he made they are condemned elsewhere; see Am 6:5, to which this verse is allowed to be the parallel.
+
+## 23:5 :: trapp
+1 Chronicles 23:5 Moreover four thousand [were] porters; and four thousand praised the LORD with the instruments which I made, [said David], to praise [therewith].
+
+Ver. 5. Moreover four thousand were porters.] Quos barbare vocant Sacristas.
+
+And four thousand praised the Lord.] Whereof some were teachers, {1 Chronicles 25:7} and some scholars.
+
+Which I made,] i.e., Invented, {Amos 6:6} and appointed to be used in the temple by God’s commandment. {1 Chronicles 29:1-30 1 Chronicles 25:1-31}
+
 ## 23:6 :: gill
 And David divided them into courses among the sons of Levi,.... Into three classes, according to the number of them, which follow: namely:
 
@@ -5888,6 +11850,14 @@ David divided them into courses among the sons of Levi--These are enumerated acc
 And David divided them into courses among the sons of Levi,.... Into three classes, according to the number of them, which follow: namely:
 
 Gershon, Kohath, and Merari; see Exo 6:16.
+
+## 23:6 :: poole
+David divided them into courses; which he did not by his own invention, but as a man of God, and by the command of God, and with the advice and concurrence of Gad and Nathan the prophets, as is manifest from 2Ch 8:14; 29:25.
+
+## 23:6 :: trapp
+1 Chronicles 23:6 And David divided them into courses among the sons of Levi, [namely], Gershon, Kohath, and Merari.
+
+Ver. 6. And David divided them into courses.] Into certain ranks and distinct functions, according to the commandment of God by Gad and Nathan. {2 Chronicles 29:25} David, at the beginning of his reign, had distinguished the priests and Levites into certain ranks and orders, {1 Chronicles 16:4} but now that their number was greatly increased, and they were to serve in the temple that was shortly after to be erected, he ordered all things better, and with greater diligence.
 
 ## 23:7 :: gill
 Of the Gershonites were Laadan and Shimei. These two were the immediate posterity of Gershon; are the same with Libni and Shimhi, and heads of families, Exodus 6:17.
@@ -5909,6 +11879,9 @@ The sons of Laadan; the chief was Jehiah, and Zetham, and Joel. Not his immediat
 The sons of Shimei,.... Not him that was the son of Gershon, but a descendant of Laadan, his son, as Kimchi observes:
 
 Shelomith, and Haziel, and Haran, these were the chief of the fathers of Laadan; of the families that sprang from him.
+
+## 23:8 :: poole
+The sons of Laadan, i.e. his posterity; and so in the following verses; for these could not be their immediate sons.
 
 ## 23:9 :: gill
 The sons of Shimei,.... Not him that was the son of Gershon, but a descendant of Laadan, his son, as Kimchi observes:
@@ -5934,6 +11907,9 @@ but Jeush and Beriah had not many sons; so as to constitute distinct families:
 
 therefore they were in one reckoning, according to their father's house; made one family with their brethren.
 
+## 23:10 :: poole
+The sons of Shimei; not that Shimei named 1Ch 23:9, but another, and possibly the son or grandson of that Shimei.
+
 ## 23:11 :: gill
 And Jahath was the chief,.... The prince and head of a family:
 
@@ -5947,6 +11923,12 @@ therefore they were in one reckoning, according to their father's house; made on
 The sons of Kohath,.... The second son of Levi:
 
 Amram, Izhar, Hebron, and Uzziel, four; see Exo 6:18.
+
+## 23:11 :: poole
+They were reckoned together as one family, and were not called by the name of their two immediate parents, but by the name of their grandfather Shimei.
+
+## 23:11 :: clarke
+Verse 11. Therefore they were in one reckoning] The family of Shimei, being small, was united with that of Laadan, that the two families might do that work which otherwise belonged to one, but which would have been too much for either of these separately.
 
 ## 23:12 :: gill
 The sons of Kohath,.... The second son of Levi:
@@ -5995,6 +11977,28 @@ Now concerning Moses the man of God,.... Raised up by him as a prophet, admitted
 
 his sons were named of the tribe of Levi; were only common Levites; Moses had no ambition to gratify; he sought no honour for his posterity; the civil government was left to Joshua, and the priesthood to Aaron.
 
+## 23:13 :: poole
+That he should sanctify the most holy things; not positively, for so he could not sanctify them, they being already sanctified by God in the highest degree; but negatively, i.e. that he might keep them from pollution; for these most holy things were polluted when they were touched by any other persons.
+
+He and his sons; not only his eldest sons, the high priests successively, but all his posterity, or all the priests; for the works here following were not peculiar to the high priest, but common to all the priests, who might all
+
+burn incense, 2Ch 29:11; Luk 1:9, and to
+
+minister in the temple, and to bless the people in God’s name, Num 6:23; Deu 10:8.
+
+## 23:13 :: clarke
+Verse 13. To bless in his name] To bless the people by invoking the name of the Lord.
+
+## 23:13 :: trapp
+1 Chronicles 23:13 The sons of Amram; Aaron and Moses: and Aaron was separated, that he should sanctify the most holy things, he and his sons for ever, to burn incense before the LORD, to minister unto him, and to bless in his name for ever.
+
+Ver. 13. And Aaron was separated.] (Exodus 28:1-43 Hebrews 5:4). So was Paul, {Romans 1:1} and so is every faithful minister "separated unto the gospel of God" (ib.). See Galatians 1:15.
+
+And to bless in his name.] See Numbers 6:23. To pronounce God’s blessing upon his people, is no small part of a minister’s duty: to blame, surely, are they that slight it.
+
+## 23:13 :: wesley
+Sanctify - That he might keep them from pollution: for these most holy things were polluted when they were touched by any other person. He and his - Not only his eldest sons the high - priests successively, but all his posterity or all the priests; for the works here following were not peculiar to the high - priest, but common to all the priests.
+
 ## 23:14 :: geneva
 (b) They were but of the order of the Levites and not of the priests as Aaron's sons.
 
@@ -6012,6 +12016,22 @@ The sons of Moses were Gershom and Eliezer. See Exo 18:3. . 1 Chronicles 23:16
 ch1 23:16 ch1 23:16 ch1 23:16Of the sons of Gershom, Shebuel was the chief. Of the posterity of Gershom in the times of David, called Shubael, Ch1 24:20, the Targum makes him to be the same with Jonathan, Jdg 18:30. (l).
 
 (l) So in Hieron. Trad. Heb. in Paralipom. fol. 84. c.
+
+## 23:14 :: poole
+i.e. They were accounted only as common Levites, and were not priests; which is mentioned partly to secure the priesthood within the bounds to which God had confined it, lest they should presume to invade it upon a confidence in the nobleness of their extraction; and partly for the honour of Moses, and the demonstration of his eminent piety and self-denial, who willingly left the government to Joshua, and the priesthood to Aaron, and was content to have his posterity reduced to a very private and mean condition.
+
+## 23:14 :: clarke
+Verse 14. Moses the man of God] "Moses the prophet of God," - T.
+
+## 23:14 :: trapp
+1 Chronicles 23:14 Now [concerning] Moses the man of God, his sons were named of the tribe of Levi.
+
+Ver. 14. Now concerning Moses the man of God.] Who was so familiar with God, and his ambassador to the people. We must think and speak honourably of the saints departed.
+
+His sons were named of the tribe of Levi.] Chief of the Levites, {1 Chronicles 26:23} but below the sons of Aaron, the priests. And here A Lapide hath this good note, Mira fuit Moysis resignatio et humilitas, &c. Wonderful was the self-denial and humility of Moses in submitting to God’s appointment herein, that the principality should be transferred to Joshua, and that his sons should be reckoned not priests, but Levites only, though himself were "king in Jeshurun."
+
+## 23:14 :: wesley
+Levi - They were accounted only as common Levites, and were not priests: which is mentioned for the honour of Moses, and the demonstration of his eminent piety and self - denial, who willingly left the government to Joshua, and the priesthood to Aaron, and was content to have his posterity reduced to a private and mean condition.
 
 ## 23:15 :: gill
 The sons of Moses were Gershom and Eliezer. See Exodus 18:3.
@@ -6035,6 +12055,9 @@ Of the sons of Izhar,.... Another son of Kohath, the son of Levi, Ch1 23:12.
 
 Shelomith the chief; the principal descendant of Izhar at this time.
 
+## 23:16 :: clarke
+Verse 16. To this verse the Targum adds, "The same Jonathan, who became a false prophet, repented in his old age; and David made him his chief treasurer."
+
 ## 23:17 :: geneva
 (c) The scripture calls him chief or first born even though he is alone and there is no one born after him, Mt 1:25.
 
@@ -6055,6 +12078,14 @@ Jeriah the first, Amariah the second, Jahaziel the third, and Jekameam the fourt
 Micah the first, Jesiah the second: the sons of Merari, Mahli and Mushi, Exo 6:19,
 
 the sons of Mahli, Eleazar and Kish: of whom see Ch1 24:28.
+
+## 23:17 :: poole
+The sons of Eliezer, for the son; the plural number for the singular, as Gen 46:23; 1Ch 2:8,31, and oft elsewhere.
+
+Rehabiah the chief, Heb. the first-born. He is so called, not because others were born after him, but because none were born before him. See Poole "Mat 1:25".
+
+## 23:17 :: clarke
+Verse 17. But the sons of Rehabiah were very many.] The Targum says, "On account of the merits of Moses, the posterity of Rehabiah were multiplied to more than sixty myriads."
 
 ## 23:18 :: gill
 Of the sons of Izhar,.... Another son of Kohath, the son of Levi, 1 Chronicles 23:12.
@@ -6106,6 +12137,9 @@ that did the work for the service of the house of the Lord; the particulars of w
 
 from the age of twenty years, and upwards; they were first numbered thirty and upwards, Ch1 23:3, but David before his death ordered they should be numbered from twenty and upwards, Ch1 23:27, because the Israelites being increased, there would be more work for the priests in the temple, which would require the assistance of more Levites. The reasons follow.
 
+## 23:22 :: clarke
+Verse 22. Their brethren the sons of Kish took them.] This was according to the law made Nu 27:1, &c., and Nu 36:5-9, in favour of the daughters of Zelophehad, that women who were heiresses should marry in the family of the tribe of their father, and that their estates should not be alienated from them.
+
 ## 23:23 :: gill
 And the sons of Mushi,.... The other son of Merari:
 
@@ -6151,6 +12185,25 @@ they shall no more carry the tabernacle: on their shoulders, from place to place
 
 nor any vessels of it for the service thereof; and so the service of it did not require men at their full strength, but such as were but twenty years of age might be employed in it.
 
+## 23:24 :: poole
+As the Levites were anciently numbered from two several times, from the twenty-fifth year of their age, and from the thirtieth, Num 4:3; 8:24; in like manner and for the same reasons they are here numbered both from their twentieth year, as here, when they were more solemnly prepared for and instructed, and by degrees exercised, in some parts of their work; and from their thirtieth year, above, 1Ch 23:3, when they were admitted to the full and complete exercise of all the parts and works of their office. And the reason why they were now sooner admitted to service than they had been formerly by the constitution of Moses, is given in the next verses, because now their work was made easy, they being wholly discharged from that burdensome work of carrying the tabernacle and its utensils, which was too heavy for young and tender shoulders. To which may be added, that the number of the Israelites was greatly increased, and consequently the services which were to be performed by the Levites on their behalf were multiplied, and the work of the temple was much greater than that of the tabernacle, and therefore more of the Levites were to be employed, and consequently they were to be sooner taken into service.
+
+## 23:24 :: barnes
+From the age of twenty years - The Levites had hitherto not entered upon their regular functions until the age of thirty 1Ch 23:3. Certain lighter duties were by the Law imposed on them at the age of twenty-five Num 8:24; but it was not until they were five years older that they became liable to the full service of the sanctuary. David appears now to have made a change. By his “last words” 1Ch 23:27 the time for the Levites to enter on the full duties of their office was advanced from thirty to twenty years. This change was based upon the lighter character of the labors imposed on them now that the ark had ceased to be carried from place to place and obtained a permanent habitation 1Ch 23:26. The limit of age continued in after times where David had fixed it (see Ezr 3:8).
+
+## 23:24 :: clarke
+Verse 24. Twenty years and upward.] It appears that this was a different ordinance from that mentioned 1Ch 23:3. At first he appointed the Levites to serve from thirty years and upward; now from twenty years. These were David's last orders; see 1Ch 23:27. They should begin at an earlier age, and continue later.
+
+This was not a very painful task; the ark being now fixed, and the Levites very numerous, there could be no drudgery.
+
+## 23:24 :: trapp
+1 Chronicles 23:24 These [were] the sons of Levi after the house of their fathers; [even] the chief of the fathers, as they were counted by number of names by their polls, that did the work for the service of the house of the LORD, from the age of twenty years and upward.
+
+Ver. 24. From the age of twenty years and upward.] The reason whereof followeth: {1 Chronicles 23:25} the people were increased and in peace; and consequently God’s service much increased in the labour of it.
+
+## 23:24 :: wesley
+Twenty years - As the Levites were anciently numbered from two several times, from the twenty fifth year of their age, and from the thirtieth, Numb 4:3 8:24. In like manner they are here numbered both from their twentieth year, when they were solemnly prepared for, and instructed, and by degrees exercised in some parts of their work; and from their thirtieth year, when they were admitted to the full exercise of their office. And the reason why they were now sooner admitted to service than they had been formerly, is given in the next verses because now their work was more easy, being wholly discharged from that burdensome work of carrying the tabernacle. Besides the people of Israel were multiplied: therefore more hands were necessary, that every Israelite who brought an offering, might find a Levite ready to assist him.
+
 ## 23:25 :: gill
 For David said,.... As a reason why he ordered a new account to be taken:
 
@@ -6177,6 +12230,9 @@ for the service of the house of the Lord; to assist them therein, and not to bea
 
 in the courts, and in the chambers, and in the purifying of all holy things, and the work of the service of the house of God; to keep the house, and all the apartments in it, courts and chambers, clean, by sweeping and washing them, and carrying out all the filth thereof made by the sacrifices, and otherwise.
 
+## 23:26 :: poole
+Also unto the Levites; or rather, as concerning the Levites, of whom he is here speaking.
+
 ## 23:27 :: gill
 For by the last words of David,.... Or therefore by the last orders he gave before his death:
 
@@ -6188,6 +12244,12 @@ Both for the shewbread,.... Also to make and get that ready every week for the p
 and for the fine flour for meat offering, and for the unleavened cakes, and for that which is baked in the pan, and for that which is fried; to deliver out the flour of which these several things were made, see Ch1 9:31, and Lev 2:1,
 
 and for all manner of measures and size; as the hin and the ephah, and the several parts of them for things both liquid and dry, which were in their keeping, and according to which they gave out the proper quantity of oil, and wine, and fine flour, upon occasion.
+
+## 23:27 :: poole
+By the last words of David; by his last order and constitution, made by God’s direction and by the Spirit, as hath been once and again noted and proved before. This is here added, to signify that this great affair was thus settled by David, not in his younger years, when it might have been thought to be the effect of youthful heat, and confidence, and presumption, and rashness; but when he was come to the greatest maturity, when he was old and near his death, and going to give up his account to his Lord and Maker of all his actions, and particularly of the alterations which he made in the service of God; which he declared was done by the Spirit of God. These were in a manner his dying words, which usually make the deepest impressions.
+
+## 23:27 :: barnes
+By the “last words of David” some understand an historical work on the latter part of his reign, drawn up probably by Gad or Nathan (compare 1Ch 27:24; 1Ch 29:29). Others suppose that he left behind him a work containing directions for the service of the sanctuary.
 
 ## 23:28 :: geneva
 (f) In washing and cleansing all the holy vessels.
@@ -6204,6 +12266,15 @@ And to stand every morning to thank and praise the Lord,.... The office of other
 
 and likewise at even; at the time of the evening sacrifice, by way of thankfulness for the mercies of the night and of the day.
 
+## 23:28 :: poole
+All holy things, i.e. holy places, and garments, and vessels, and sacrifices, which were to be washed and cleansed from any filthiness which possibly might cleave to them.
+
+## 23:28 :: clarke
+Verse 28. Purifying of all holy things] Keeping all the vessels and utensils belonging to the sacred service clean and neat.
+
+## 23:28 :: wesley
+Holy things - Holy places, and garments, and vessels, and sacrifices, which were to be washed and cleansed from any filthiness that might cleave to them.
+
 ## 23:29 :: gill
 Both for the shewbread,.... Also to make and get that ready every week for the priests to set on the shewbread table, when they took off the other that had stood a week, see 1 Chronicles 9:32.
 
@@ -6218,6 +12289,26 @@ in the sabbaths, in the new moons, and on the set feasts, by number; because, be
 
 according to the order commanded unto them continually before the Lord; see Num 28:1.
 
+## 23:29 :: poole
+This is to be understood either,
+
+1. Particularly of the measure or quantity of fine flour, and wine, and oil, which was fixed by God’s law. Or
+
+2. Generally of all measures, used either in sacred or civil things, the public standards whereof were kept in the sanctuary or temple; of which see on Exo 30:13; and therefore the care of keeping them inviolable, and producing them upon occasion, must needs belong to the priests, and under them to the Levites, who were to examine other measures and all things by them, as oft as occasion required, that so the priests might be at more leisure for their higher and greater employments.
+
+## 23:29 :: clarke
+Verse 29. Both for the shew-bread] It was the priests' office to place this bread before the Lord, and it was their privilege to feed on the old loaves when they were replaced by the new. Some of the rabbins think that the priests sowed, reaped, ground, kneaded, and baked the grain of which the shew-bread was made. This appears to be a conceit. Jerome, in his comment on Mal 1:6, mentions it in these words: "Panes propositionis quos, juxta traditiones Hebraicas, ipsi serere, ipsi demetere, ipsi molere, ipsi coquere debebatis."
+
+For all manner of measure and size] The standards of all weights and measures were kept at the sanctuary, and by those there deposited all the weights and measures of the land were to be tried. See Clarke on Ex 30:13.
+
+## 23:29 :: trapp
+1 Chronicles 23:29 Both for the shewbread, and for the fine flour for meat offering, and for the unleavened cakes, and for [that which is baked in] the pan, and for that which is fried, and for all manner of measure and size;
+
+Ver. 29. And for all manner of measure.] Sacred howsoever; whether civil or not, is uncertain. Some say the Levites kept the standards in the temple, that if the common weights and measures were by any means corrupted, they might thereby be rectified.
+
+## 23:29 :: wesley
+All measure - All measures used either in sacred or civil things, the publick standards whereof were kept in the temple; and therefore the care of keeping them inviolable and producing them upon occasion, musts needs belong to the priests, and under them to the Levites, who were to examine other measures and all things by them, as occasion required; that so the priests might be at leisure for their higher and greater employments.
+
 ## 23:30 :: gill
 And to stand every morning to thank and praise the Lord,.... The office of others of them was to sing the praises of God, both vocally and with instruments of music, at the time of the morning sacrifice:
 
@@ -6230,6 +12321,15 @@ and the charge of the holy place; of things that belonged unto it, the vessels i
 
 Next: 1 Chronicles Chapter 24
 
+## 23:30 :: poole
+The two solemn times of offering sacrifices; which work was attended with public prayer and thanksgiving.
+
+## 23:30 :: clarke
+Verse 30. To stand every morning] At the offering of the morning and evening sacrifice, they sounded their musical instruments, and sang praises to God.
+
+## 23:30 :: wesley
+Morning and even - The two solemn times of offering sacrifices: which work was attended with publick prayer and thanksgiving.
+
 ## 23:31 :: gill
 And to offer all burnt sacrifices unto the Lord,.... This was the work of the priests to offer such sacrifices, and not the Levites; but the meaning is, according to the Targum, and so Kimchi, that these not only sung the praises of God morning and evening, but at all times when burnt offerings were offered to the Lord; besides, some of them helped the priests at such times in slaying the sacrifices, and bringing them to the altar: and especially their service was requisite
 
@@ -6237,10 +12337,27 @@ in the sabbaths, in the new moons, and on the set feasts, by number; because, be
 
 according to the order commanded unto them continually before the Lord; see Numbers 28:1.
 
+## 23:31 :: poole
+Commanded unto them, i.e. unto those persons, the Levites, of whom he speaks. Or, concerning them, i.e. about those things.
+
+## 23:31 :: barnes
+Though the Levites were not allowed by themselves to offer sacrifice, yet there were many respects in which they assisted the priests when sacrifice was offered. See 2Ch 29:34; 2Ch 35:11-12.
+
+The set feasts - The Passover, Feast of Pentecost, and Feast of Tabernacles (marginal reference).
+
 ## 23:32 :: gill
 And that they should keep the charge of the tabernacle of the congregation,.... That no unclean persons entered into it, and that none of the vessels were carried out of it; this was the business of the porters:
 
 and the charge of the holy place; of things that belonged unto it, the vessels in it, and what was requisite for it, and used there: and the charge of the sons of Aaron their brethren; the priests, whatever they should command them to do: in the service of the house of the Lord; in any part and branch of it before specified.
+
+## 23:32 :: poole
+The charge of the sons of Aaron, i.e. what the priests should commit to their charge, or command them to do.
+
+## 23:32 :: clarke
+Verse 32. The charge of the sons of Aaron] It was the priests' business to kill, flay, and dress, as well as to offer, the victims, but being few, they were obliged to employ the Levites to flay those animals. The Levites were, properly speaking, servants to the priests, and were employed about the more servile part of Divine worship.
+
+## 23:32 :: wesley
+Charge - What the priests should commit to their charge, or command them to do.
 
 ## 24:1 :: henry
 The particular account of these establishments is of little use to us now; but, when Ezra published it, it was of great use to direct their church affairs after their return from captivity into the old channel again. The title of this record we have v. 1 - These are the divisions of the sons of Aaron, not by which they divided one from another, or were at variance one with another (it is a pity there should ever be any such divisions among the sons of Israel, but especially among the sons of Aaron), but the distribution of them in order to the dividing of their work among themselves; it was a division which God made, and was made for him. 1. This distribution was made for the more regular discharge of the duties of their office. God was, and still is, the God of order, and not of confusion, particularly in the things of his worship. Number without order is but a clog and an occasion of tumult; but when every one has, and knows, and keeps, his place and work, the more the better. In the mystical body, every member has its use, for the good of the whole, Rom 12:4, Rom 12:5; Co1 12:12. 2. It was made by lot, that the disposal thereof might be of the Lord, and so all quarrels and contentions might be prevented, and no man could be charged with partiality, nor could any say that they had wrong done them. As God is the God or order, so he is the God of peace. Solomon says of the lot that it causeth contention to cease. 3. The lot was cast publicly, and with great solemnity, in the presence of the king, princes, and priests, that there might be no room for any fraudulent practices or the suspicion of them. The lot is an appeal to God, and ought to be managed with corresponding reverence and sincerity. Matthias was chosen to the apostleship by lot, with prayer (Act 1:24, Act 1:26), and I know not but it might be still used in faith in parallel cases, as an instituted ordinance. We have here the name of the public notary that was employed in writing the names, and drawing the lots, (Ch1 24:6): Shemaiah, one of the Levites. 4. What those priests were chosen to was to preside in the affairs of the sanctuary (Ch1 24:5), in their several courses and turns. That which was to be determined by the lot was only the precedency, not who should serve (for they chose all the chief men), but who should serve first, and who next, that every one might know his course, and attend in it. Of the twenty-four chief men of the priests sixteen were of the house of Eleazar and eight of Ithamar; for the house of Ithamar may well be supposed to have dwindled since the sentence passed on the family of Eli, who was of that house. The method of drawing the lots is intimated (Ch1 24:6), one chief household being taken for Eleazar, and one for Ithamar. The sixteen chief names of Eleazar were put in one urn, the eight for Ithamar in another, and they drew out of them alternately, as long as those for Ithamar lasted, and then out of those only for Eleazar, or two for Eleazar, and then one for Ithamar, throughout. 5. Among these twenty-four courses the eighth is that of Abijah or Abia (Ch1 24:10), which is mentioned (Luk 1:5) as the course which Zechariah was of, the father of John the Baptist, by which it appears that these courses which David now settled, though interrupted perhaps in the bad reigns and long broken off by the captivity, yet continued in succession till the destruction of the second temple by the Romans. And each course was called by the name of him in whom it was first founded, as the high priest is here called Aaron (Ch1 24:19), because succeeding in his dignity and power, though we read not of any of them that bore that name. Whoever was high priest must be reverenced and observed by the inferior priests as their father, as Aaron their father. Christ is high priest over the house of God, to whom all believers, being made priests, are to be in subjection.
@@ -6254,6 +12371,28 @@ the sons of Aaron; Nadab and Abihu, Eleazar and Ithamar; 1 Chronicles 6:3, these
 Now these are the divisions of the sons of Aaron,.... Into the classes or courses following:
 
 the sons of Aaron; Nadab and Abihu, Eleazar and Ithamar; Ch1 6:3, these were the immediate sons of Aaron; but the division or distribution of them into classes are of their posterity in the times of David, who descended from the two latter.
+
+## 24:1 :: poole
+The divisions, i.e. the several branches into which that family was divided or distributed.
+
+## 24:1 :: clarke
+CHAPTER XXIV
+
+David divides the families of Eleazar and Ithamar, by lot,
+
+into twenty-four courses, 1-19.
+
+How the rest of the sons of Levi were disposed of, 20-31.
+
+NOTES ON CHAP. XXIV
+
+## 24:1 :: trapp
+1 Chronicles 24:1 Now [these are] the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar.
+
+Ver. 1. Now these are the divisions,] i.e., The distinct orders and courses.
+
+## 24:1 :: wesley
+Divisions - The several branches into which that family was divided.
 
 ## 24:2 :: geneva
 (a) While their father yet lived.
@@ -6273,6 +12412,22 @@ But Nadab and Abihu died before their father,.... While he was living, see Lev 1
 
 and had no children, therefore Eleazar and Ithamar executed the priests' office: otherwise, as Jarchi observes, had their brethren left children, they would have come into the office before them.
 
+## 24:2 :: poole
+i.e. Were the only persons to whom and to whose families the execution of that office was committed.
+
+## 24:2 :: clarke
+Verse 2. Nadab and Abihu died before their father] That is, during his lifetime.
+
+Eleazar and Ithamar executed the priest's office.] These two served the office during the life of their father Aaron; after his death Eleazar succeeded in the high priesthood. And under Eli the high priest, the family of Ithamar re-entered into that office.
+
+## 24:2 :: trapp
+1 Chronicles 24:2 But Nadab and Abihu died before their father, and had no children: therefore Eleazar and Ithamar executed the priest’s office.
+
+Ver. 2. But Nadab and Abihu died.] And, as it is thought, in their drunkenness, to the great grief of their father Aaron. See Leviticus 10:2-9, {See Trapp on "Leviticus 10:2"} &c
+
+## 24:2 :: wesley
+Therefore, &c. - Were the only persons to whom the execution of that office was committed.
+
 ## 24:3 :: gill
 And David distributed them,.... The posterities of Eleazar and Ithamar into certain classes or courses:
 
@@ -6289,6 +12444,23 @@ And David distributed them,.... The posterities of Eleazar and Ithamar into cert
 both Zadok of the sons of Eleazar, and Ahimelech of the sons of Ithamar; these were the two principal men of the respective families, the one was high priest, and the other "sagan" or deputy; or they both officiated as high priests alternately, until the one was removed in Solomon's time, and the other established alone. And now their brethren the priests, who were under each of these, are the persons David divided into classes:
 
 according to their offices in their service: to perform their office as priests in the service of the temple in their turns.
+
+## 24:3 :: poole
+According to their offices, or courses, or prefectures, i.e. allotting to each of them several times wherein they or theirs should by turns have the government of holy ministrations in the temple service.
+
+## 24:3 :: barnes
+Zadok and Ahimelech (rather Abiathar, see 1Ch 24:6) assisted David in drawing up the priestly courses, as the “captains of the host” assisted him in making the divisions of the singers 1Ch 25:1.
+
+## 24:3 :: clarke
+Verse 3. And Ahimelech] Ahimelech is put here for Abiathar, who was high priest in the days of David. Abiathar had also the name of Ahimelech, as well as his father. See Calmet.
+
+## 24:3 :: trapp
+1 Chronicles 24:3 And David distributed them, both Zadok of the sons of Eleazar, and Ahimelech of the sons of Ithamar, according to their offices in their service.
+
+Ver. 3. And Ahimelech of the sons of Ithamar.] Ahimelech is thought by some to be the son of Abiathar, the high priest; and that Zadok and he were great deputies to Abiathar. How the high priesthood came from Eleazar’s lineage to Ithamar’s is nowhere in Scripture expressed. The Hebrews say it was because the priests of that family carried not the matter well at that time, when that wickedness was committed upon the Levite’s concubine.
+
+## 24:3 :: wesley
+Distributed - Allotting to each of them several times, wherein they should by turns have the government of holy ministrations.
 
 ## 24:4 :: gill
 And there were more chief men found of the sons of Eleazar than of the sons of Ithamar,.... Or heads of men, heads of their fathers' houses and families:
@@ -6328,6 +12500,31 @@ and governors of the house of God: or rather "governors of God", appointed by hi
 
 were of the sons of Eleazar, and of the sons of Ithamar: there were, of both families, some employed both in sacred and civil things, and who presided in each.
 
+## 24:5 :: poole
+Thus were they divided by lot; partly to prevent that envy or emulation which otherwise might arise among them; and partly that all men’s minds and consciences might be fully satisfied in the order now established by this Divine way of decision.
+
+Governors of the house of God; but that is no other than the sanctuary; and so it may seem to make this division improper and irregular, the several members of it being altogether the same. Or rather, of the things of God, i.e. of all persons ministering in the sanctuary, and of all holy ministrations done in it, and of all other matters of the Lord, as they are called by way of distinction from the king’s matters, 2Ch 19:11.
+
+## 24:5 :: barnes
+One sort with another - i. e., “the assignment of their order in the courses was made by lot to the families belonging to Eleazar, and to the families belonging to Ithamar, equally.” Both houses had furnished functionaries of the highest class, and therefore no preference was now given to either over the other.
+
+## 24:5 :: clarke
+Verse 5. They divided by lot] This prevented jealousies: for, as all the families were equally noble, they had equal right to all ecclesiastical and civil distinctions.
+
+## 24:5 :: trapp
+1 Chronicles 24:5 Thus were they divided by lot, one sort with another; for the governors of the sanctuary, and governors [of the house] of God, were of the sons of Eleazar, and of the sons of Ithamar.
+
+Ver. 5. Thus were they divided by lot.] To take away all cause of contention or complaint.
+
+One sort with another.] Promiscuously, pell mell.
+
+And governors of the house of God.] Heb., Governors, or princes of God; antistites scilicet rerum sacrarum. {a} These were called chief priests - of such we read often in the gospel - and ruled over other priests of their own order; but were subject to the high priest.
+
+{a} Hi erant veluti Ephori et εργοδιωκται.
+
+## 24:5 :: wesley
+By lot - That the disposal thereof might be of the Lord, and so all contention be prevented, as no man could be charged with partiality, nor could any say, they had wrong done them. In like manner Matthias was chosen to the apostleship by lot with prayer. And I know not, says Mr. Henry, but it might be still used in faith, in parallel cases, as an instituted ordinance. Of God - Or rather, of the things of God, that is, of all persons ministering in the sanctuary, and of all holy ministrations done in it, and of all other matters of the Lord, as they are called by way of distinction from, the king's matters, 2Chron 19:11.
+
 ## 24:6 :: gill
 And Shemaiah the son of Nethaneel the scribe,.... The Targum is, Moses the chief scribe, so called: one
 
@@ -6351,6 +12548,31 @@ before the king, and the princes, and Zadok the priest, and Ahimelech the son of
 
 one principal household being taken for Eleazar, and one for Ithamar; the sense of Jarchi as above, and other Jewish writers, is, that one was added to each family of Eleazar, and so made sixteen, and Ithamar's were retained, and left as at first, eight: but the sense is, that first one family of Eleazar was taken, and then one of Ithamar's family, and then one of Eleazar's again, and so on until sixteen were gone through; and then the other eight were divided under so many heads of the family of Eleazar.
 
+## 24:6 :: poole
+Or, the chief (which word is easily supplied out of the context) of one house of the fathers was taken (to wit, by lot)
+
+for Eleazar, ( i.e. out of his family,) and that which was taken after it was
+
+taken for Ithamar, i.e. out of his family. The meaning is, that the first lot fell to Eleazar, and the second to Ithamar, and the third to Eleazar, and the fourth to Ithamar; and so successively, until all the families of Ithamar had received their lots; and afterwards all the lots came forth to the rest of Eleazar’s families, which were double in number to those of Ithamar, as was said, 1Ch 24:4.
+
+## 24:6 :: barnes
+Wrote them before the king - i. e., “wrote down their names as the lots were drawn forth.”
+
+Ahimelech the son of Abiathar - A wrong reading. It should be “Abiathar, the son of Ahimelech.” See the 2Sa 8:17 note.
+
+## 24:6 :: clarke
+Verse 6. And Shemaiah] "Moses the great scribe, who is called Shemaiah, the son of Nethaneel, of the tribe of Levi, wrote them down." - T.
+
+One principal household - for Eleazar] The family of Eleazar was the most illustrious of the sacerdotal families, because Eleazar was the first-born of Aaron, Ithamar's family was the second in order and dignity; therefore one of the principal families of Eleazar was first taken, and then one of Ithamar's, and thus alternately till the whole was finished.
+
+## 24:6 :: trapp
+1 Chronicles 24:6 And Shemaiah the son of Nethaneel the scribe, [one] of the Levites, wrote them before the king, and the princes, and Zadok the priest, and Ahimelech the son of Abiathar, and [before] the chief of the fathers of the priests and Levites: one principal household being taken for Eleazar, and [one] taken for Ithamar.
+
+Ver. 6. The scribe, one of the Levites, wrote them.] This was the public notary, of great note amongst them; and highly honoured in such witnesses of that which he now recorded.
+
+## 24:6 :: wesley
+One, &c. - Or, the chief of one house of the fathers was taken (by lot) for Eleazar (out of his family) and that which was taken after it was taken for Ithamar, out of his family. So the first lot fell to Eleazar, and the second to Ithamar, the third to Eleazar, and the fourth to Ithamar, so successively, 'till all the families of Ithamar had received their lots. And afterwards all the lots came forth to the rest of Eleazar's families, which were double in number to those of Ithamar.
+
 ## 24:7 :: geneva
 (b) This lot was ordained to take away all occasion of envy or grudging of one against another.
 
@@ -6368,8 +12590,19 @@ Jedaiah, Harim, Seorim, Malchijah, Mijamin, Hakkoz, Abijah, Jeshua, Shecaniah, E
 
 (p) Vita ejus, sect. 1.
 
+## 24:7 :: poole
+The first lot came forth, to wit, out of the vessel, in which all the lots were promiscuously put together, and out of which they were severally taken.
+
+## 24:7 :: wesley
+Came - Out of the vessel in which all the lots were put together, and out of which they were severally taken.
+
 ## 24:10 :: geneva
 (c) Zachariah the father of John the Baptist was of this course or lot of Abia, Lu 1:5.
+
+## 24:10 :: trapp
+1 Chronicles 24:10 The seventh to Hakkoz, the eighth to Abijah,
+
+Ver. 10. The eighth to Abijah.] John Baptist’s father was of this course, {Luke 1:5} but whether he were chief priest of this division, as also whether he were of the line of Eleazar, or of Ithamar, is uncertain. Old he was, {Luke 1:7} and yet not freed from taking his turn. Dumb he was also for a time; and yet he went on to do his office in the ministration. The evangelist’s word, εφημερια, {Luke 1:5} importeth a daily attendance upon the work while the course continueth.
 
 ## 24:19 :: geneva
 (d) By the dignity that God gave to Aaron.
@@ -6392,6 +12625,27 @@ according to their manner; law, right, custom, here prescribed for them: under A
 
 as the Lord God of Israel had commanded him; to take care they should be done.
 
+## 24:19 :: poole
+These were the orderings of them in their service; in this order and method they were to come to perform the offices of the temple. To come into the house of the Lord, according to their manner, i.e. to come into the temple every sabbath day, and to continue there all the week long until the next sabbath, when they were relieved by others, as the manner was: see 2Ki 11:5; 1Ch 9:25.
+
+Under Aaron their father, i.e. under the inspection and direction of the high priest, whom he calls Aaron, because he represented his person, and executed his office, and also came out of his loins, and
+
+their father, because of the authority which by God’s appointment he had over them, and that love, reverence, and obedience which they owed to him.
+
+## 24:19 :: barnes
+These were the orderings ... - i. e., “this was the numerical order fixed for their ministerial attendance in the house of the Lord - an attendance which was after the manner determined for them by their forefather Aaron, according to instructions which he received from God.”
+
+## 24:19 :: clarke
+Verse 19. Under Aaron their father] That is, they followed the order and plans laid down by Aaron during his lifetime.
+
+## 24:19 :: trapp
+1 Chronicles 24:19 These [were] the orderings of them in their service to come into the house of the LORD, according to their manner, under Aaron their father, as the LORD God of Israel had commanded him.
+
+Ver. 19. Under Aaron their father.] That is, Under the high priest, whoever he was.
+
+## 24:19 :: wesley
+These, &c. - In this order and method they were to come to perform the offices of the temple. To come - To come into the temple every sabbath - day, and to continue there 'till the next sabbath, when they were relieved by others. Aaron - Under the direction of the high - priests, whom he calls Aaron, because he represented his person and executed his office, and their father, because of the authority which by God's appointment he had over them.
+
 ## 24:20 :: henry
 Most of the Levites here named were mentioned before, Ch1 23:16, etc. They were of those who were to attend the priests in the service of the house of God. But they are here mentioned again as heads of the twenty-four courses of Levites (and about so many are here named), who were to attend the twenty-four courses of the priests: they are therefore said to cast lots over against their brethren (so they are called, not their lords), the sons of Aaron, who were not to lord it over God's clergy, as the original word is, Pe1 5:3. And, that the whole disposal of the affair might be of the Lord, the principal fathers cast lots over against their younger brethren; that is, those that were of the elder house came upon he level with those of the younger families, and took their place, not by seniority, but as God by the lot directed. Note, In Christ no difference is made between bond and free, elder and younger. The younger brethren, if they be faithful and sincere, shall be no less acceptable to Christ than the principal fathers.
 
@@ -6404,6 +12658,56 @@ these were the sons of the Levites, after the house of their fathers; some of th
 And the rest of the sons of Levi were these,.... Who were not priests, only Levites; and from hence, to Ch1 24:30 their names are given; of the sons of Amram, Shubael, and his son Jehdeiah; Rehabiah the son of Eleazar, and Isshiah the son of Rehabiah; of the Izharites, so called from Izhar, the brother of Amram, Shelomoth, and his son Jahath; and of the sons of Hebron, another brother of Amram, Jeriah, Amariah, Jahaziel, and Jekameam; of the sons of Uzziel, another brother of Amram, Michah, and his son Shamir; Isshiah the brother of Michah, and his son Zechariah: the sons of Merari, Mahli and Mushi, his immediate sons; from whom sprung by Jaaziah, Beno, Shoham, Zaccur and Ibri; of Mahli sprung Eleazar, who had no sons; and Kish, whose son was Jerahmeel; the sons of Mushi, another son of Merari, Mahli, Eder, and Jerimoth; most of these names are the same with those in Ch1 23:16,
 
 these were the sons of the Levites, after the house of their fathers; some of the principal of them.
+
+## 24:20 :: poole
+The rest of the sons of Levi; either such as were only Levites, and not priests; or rather, such as were not named or numbered before in this or the former chapter.
+
+Jehdeiah; who being, as it seems, an eminent person, or having a very numerous family, was not reckoned with or under his father’s family, but was accounted as a distinct head of another family.
+
+## 24:20 :: barnes
+The object of this second enumeration of the Levitical families (compare 1 Chr. 23:7-23) seems to be the designation of the heads of the families in David’s time. The omission of the Gershonites is curious, and can only be accounted for by supposing that the author did not find any account of their heads in his authorities. The addition to the Merarites 1Ch 24:26-27 is also curious. It brings the number of families up to twenty-five, which is one more than we should have expected.
+
+## 24:20 :: trapp
+1 Chronicles 24:20 And the rest of the sons of Levi [were these]: Of the sons of Amram; Shubael: of the sons of Shubael; Jehdeiah.
+
+Ver. 20. And the rest of the sons of Levi,] sc., Besides the priests afore mentioned; and besides the Gershonites set down before. {1 Chronicles 23:7}
+
+## 24:21 :: poole
+Rehabiah, the son of Eliezer, 1Ch 23:17. The first was Jeshiah, by birth or place.
+
+## 24:21 :: trapp
+1 Chronicles 24:21 Concerning Rehabiah: of the sons of Rehabiah, the first [was] Isshiah.
+
+Ver. 21. Rehabiah.] Famous for his πολυτεκνια. {1 Chronicles 23:17} He had many children; and if all good, it was a great happiness, a great wonder.
+
+## 24:22 :: poole
+Shelomoth, called also Shelomith, 1Ch 23:18
+
+## 24:23 :: poole
+The first; which word is fitly supplied both out of the rest of this verse, the second, third, and fourth having a manifest reference to the first, and out of 1Ch 23:19; 26:31, where it is expressed.
+
+## 24:23 :: barnes
+Neither “Hebron” nor “the first” is found in the present Hebrew text; but they seem to have been rightly supplied by our translators from 1Ch 23:19. The four persons named appear to have been contemporaries of David, the heads of the Hebronite houses in his time (compare 1Ch 26:31).
+
+## 24:23 :: trapp
+1 Chronicles 24:23 And the sons [of Hebron]; Jeriah [the first], Amariah the second, Jahaziel the third, Jekameam the fourth.
+
+Ver. 23. And the sons of Hebron.] Hebron is not in the original, but well supplied out of 1 Chronicles 23:19; 1 Chronicles 26:31. See the like lacuna in 1 Chronicles 2:53.
+
+## 24:26 :: poole
+Jaaziah; the son either of Mahli; or rather, of Mushi last named; for Mahli’s posterity comes 1Ch 23:28.
+
+## 24:26 :: barnes
+The sons of Jaaziah, Beno - Beno is not really a name. It is the Hebrew for “his son,” and is to be attached to Jaaziah. Translate 1Ch 24:27, “and the sons of Merari by Jaaziah his son (were) Shoham and Zaccur, and Ibri.” The meaning of the whole passage 1Ch 24:26-30 seems to be that there were three branches of the Merarites the Beni-Mahli, the Beni-Mushi, and the Beni-Jaaziah.
+
+## 24:26 :: clarke
+Verse 26. The sons of Merari] It is remarkable that not a word is here spoken of the family of Gershom.
+
+## 24:27 :: poole
+Beno; whose name is here repeated with his brethren, because he was the first-born and head of the rest, who were all reckoned with and under his family, as if they had been branches of it.
+
+## 24:29 :: poole
+Kish; another of Mahli’s sons, as appears from 1Ch 23:21.
 
 ## 24:30 :: geneva
 (e) Who was the second son of Merari.
@@ -6426,6 +12730,20 @@ in the presence of David the king, and Zadok, and Ahimelech, and the chief of th
 even the principal fathers over against their younger brethren; the sense is, either that the one stood over against the other, to be distributed by lot, the one as well as the other; or they were chosen by lot, let it fall as it would, without any regard to age or dignity, to the seniority or largeness of houses and families; but as they were chosen, be they younger or elder, richer or poorer, their families more or less numerous and ancient, so they took their places.
 
 Next: 1 Chronicles Chapter 25
+
+## 24:31 :: poole
+Over against their brethren the sons of Aaron, i.e. answerable for number and order to those of the priests, so as there should be a several course of the Levites for each course of the priests. This is expressed concerning the singers, 1Ch 25, and the like is implied concerning the porters, 1Ch 26, and is here sufficiently intimated concerning those Levites which were employed in other sacred ministrations.
+
+The principal fathers over against their younger brethren; the lots of the elder and younger brethren were promiscuously put together, and the order was settled as the lots came forth, without any regard to the age, or dignity, or number of the persons or families, the youngest family having thee first course if they had the first lot, &c.
+
+## 24:31 :: barnes
+The principal fathers over against their younger brethren - i. e., “all the Levitical houses enumerated drew lots in their courses on equal terms, the older families having no advantage over the younger ones.” As there were 24 courses of the priests, so we must suppose that there were 24 of the Levites, though the number of the families as given in the text 1 Chr. 23:7-23; 1Ch 24:20-30 is 25.
+
+## 24:31 :: clarke
+Verse 31. These likewise cast lots] The Levites were divided into twenty-four orders; and these were appointed by lot to serve under the twenty-four orders of the priests: the first order of Levities under the first order of priests, and so on. The meaning is not very clear: "both elder and younger," says Bishop Patrick, "had their places by lot, not by seniority of houses. They who were of greater dignity drew lots against those who were of less; and were to take their courses according to the lot they drew." This may have been the case; but we are very little interested in the subject.
+
+## 24:31 :: wesley
+Over against - Answerable for number and order to those of the priests, so that there should be a course of the Levites for each course of the priests.
 
 ## 25:1 :: geneva
 (a) The singers were divided into 24 courses, so that every course or order contained twelve, and in all there were 288, as in 1Ch 25:7.
@@ -6451,6 +12769,41 @@ who should prophesy with harps, with psalteries, and with cymbals; sing psalms, 
 
 and the number of the workmen, according to their service, was; as follows.
 
+## 25:1 :: poole
+The captains of the host; both of the civil and sacred host, to wit, all the princes of Israel, with the priests and the Levites, whom David gathered together, 1Ch 23:2, for this very end, that in their presence, and with their approbation and consent, all these things might be established; who are here fitly called the captains of the host; for the princes were, under David, the chief captains or commanders of the militia or trained bands of the kingdom: and as the Levites are called a host, and the Lord’s host, Num 4:3, and elsewhere, because of their number and order in holy ministrations; so these priests and Levites were the captains and governors of the rest. Separated, i.e. distributed them into their several ranks and orders; which, though chiefly done by David as a prophet, and by Divine direction, as hath been oft observed, yet is here imputed in part to the captains of the host, because it was done with their concurrence and approbation. To the service of the sons of Asaph, &c, i.e. to the service of God under the conduct and command of these persons. Who should prophesy, i.e. praise God by singing the Psalms of David, (of which See Poole "1Ch 16:7",) and other sacred songs made by themselves, who were prophets in some sort, or by other prophets or holy men of God. Or this action of theirs is called prophesying, because it had been formerly performed by the prophets; and the sons of the prophets; of which see 1Sa 10:5; 19:20; 2Ki 3:15; 1Ch 15:19. The number of the workmen; of the persons employed in this sacred work.
+
+## 25:1 :: barnes
+The captains of the host - Rather, “the princes” of 1Ch 23:2; 1Ch 24:6.
+
+## 25:1 :: clarke
+CHAPTER XXV
+
+The number and offices of the singers and players on musical
+
+instruments; and their division by lot into twenty-four
+
+courses, 1-31.
+
+NOTES ON CHAP. XXV
+
+Verse 1. David and the captains of the host] The chiefs of those who formed the several orders: not military captains.
+
+Should prophesy] Should accompany their musical instruments with prayer and singing.
+
+## 25:1 :: trapp
+1 Chronicles 25:1 Moreover David and the captains of the host separated to the service of the sons of Asaph, and of Heman, and of Jeduthun, who should prophesy with harps, with psalteries, and with cymbals: and the number of the workmen according to their service was:
+
+Ver. 1. The captains of the host.] Of the holy host, the Levites, called princes of the sanctuary, {1 Chronicles 24:6} mighty men of valour. {1 Chronicles 12:26-28} Some will have all the princes meant, both civil and ecclesiastical, by whose advice David would do all.
+
+And of Jeduthun.] Called also Ethan.
+
+Who should prophesy.] Sing holy songs with a holy zeal, fervour, and motions of the body, like to those of the prophets.
+
+And the number of the workmen.] Heb., Men of work; that is, active artisans.
+
+## 25:1 :: wesley
+And captains - All the princes of Israel, with the priests and the Levites, whom David gathered together, chap.23:2, for this very end, that with their approbation and consent, all these things might be established; who are here fitly called the captains of the host; for the princes were, under David, the chief captains of the militia of the kingdom; and as the Levites are called an host, and the Lord's host, because of their number and order in holy ministrations; so these priests and Levites were the captains and governors of the rest. Separated - Distributed them into their several ranks: which, tho' chiefly done by David as a prophet, and by Divine direction, yet is imputed in part to the captains of the host, because it was done with their concurrence and approbation. The service - To the service of God under the conduct of these persons. Prophecy - Praise God by singing the psalms of David, and other sacred songs made by themselves, who were prophets, or by other prophets or holy men of God. Workmen - Of the persons employed in this sacred work. This good work it seems Samuel revived, but did not live to bring it to perfection. Let each in his day do what he can for God, tho' he cannot carry it so far as he would. When we are gone, God can raise up others to build on our foundation, and bring forth the top - stone.
+
 ## 25:2 :: gill
 Of the sons of Asaph,.... Who were separated, and by lot appointed, to the service of singers in the temple:
 
@@ -6473,6 +12826,23 @@ Zaccur, and Joseph, and Nethaniah, and Asarelah; called Jesharelah, Ch1 25:14, t
 under the hands of Asaph; under his instruction and authority:
 
 which prophesied according to the order of the king; which Asaph composed psalms under the inspiration of the Spirit of God, and was ordered by King David to sing them, and by whose command they were inserted in the book of Psalms, where they now stand with his name to them.
+
+## 25:2 :: poole
+Under the hands of Asaph, i.e. under his oversight and direction. According to the order of the king; in such manner and order as David appointed.
+
+## 25:2 :: barnes
+Under the hands of Asaph ... - That is to say, “under the direction of Asaph” - who himself “prophesied,” or performed the sacred services, “under the direction of the king.”
+
+## 25:2 :: clarke
+Verse 2. Which prophesied] Sung hymns and prayed. But the Targum understands this of prophesying in the proper sense of the term; and therefore says, "Who prophesied by the Holy Spirit." Jarchi is of the same opinion and quotes the case of Elisha, 2Kg 3:15; While the minstrel played, the hand of the Lord [i.e., the spirit of prophecy] was upon him.
+
+## 25:2 :: trapp
+1 Chronicles 25:2 Of the sons of Asaph; Zaccur, and Joseph, and Nethaniah, and Asarelah, the sons of Asaph under the hands of Asaph, which prophesied according to the order of the king.
+
+Ver. 2. According to the order of the king.] Heb., By the hand of the king; who as he penned most of the Psalms, so he appointed the singers, the instruments, the tunes, the times, and the uses of them, as appeareth by the titles of divers of David’s Psalms. Some render it iuxta regem, nigh to the king; near his seat in the holy assembly, where these holy musicians, by their melodious noises, stirred up David to true faith and piety. Non dispuduit tantum Prophetam, saith Lavater. So great a prophet held it no shame thus to excite his devotion. There are too many now-a-days addicted to music, but of another nature, and for a worse purpose.
+
+## 25:2 :: wesley
+Of Asaph - Under his direction. Of the king - In such manner and order as David appointed.
 
 ## 25:3 :: geneva
 (b) Of which one is not here numbered. (c) Meaning, psalms and songs to praise God.
@@ -6502,6 +12872,22 @@ were under the hands of their father Jeduthun; to instruct and direct them, and 
 who prophesied with a harp; or sung a prophetic psalm or hymn on that:
 
 to give thanks, and to praise the Lord; for what he had done and promised, and foretold he would do for his people.
+
+## 25:3 :: poole
+The sons of Jeduthun, or, his sons, (the construct form being used before the absolute, of which there are examples in Scripture,) Jeduthun, called by his father’s name; otherwise they are not six, unless either Jeduthun their father be included in that number, or Shimei, mentioned 1Ch 25:17, be one of them, as many learned men think. See the like, 1Ch 24:23.
+
+## 25:3 :: clarke
+Verse 3. The sons of Jeduthun-six] That is, six with their father, otherwise, there are but five. Hence it is said, they were under the hands of their father Jeduthun, who prophesied with a harp, &c.
+
+## 25:3 :: trapp
+1 Chronicles 25:3 Of Jeduthun: the sons of Jeduthun; Gedaliah, and Zeri, and Jeshaiah, Hashabiah, and Mattithiah, six, under the hands of their father Jeduthun, who prophesied with a harp, to give thanks and to praise the LORD.
+
+Ver. 3. Six.] But then you must take in Shimei, {1 Chronicles 25:17} to make up the number. {a}
+
+{a} Hebraei, ob stultam fabulam; alii Scriptoris negligentia omissum volunt.
+
+## 25:3 :: wesley
+Six - Jeduthun their father being included in that number: or Shimei, mentioned ver.17.
 
 ## 25:4 :: gill
 Of Heman: the sons of Heman,.... The third chief singer:
@@ -6550,6 +12936,35 @@ and God gave to Heman fourteen sons; whose names are before mentioned:
 
 and three daughters; of whom we have no more account, only may observe, that both are the gifts of God, and an heritage from him, Psa 127:3.
 
+## 25:5 :: poole
+The king’s seer, or prophet, which is the same thing, 1Sa 9:9. Either he was a prophet as well as a singer; or he is thus called because he prophesied in the sense designed, 1Ch 25:1. And he is called the king’s seer, either because the king took special delight in him, or because he frequently attended upon the king in his palace, executing his sacred office there, while the rest were constantly employed in the tabernacle. In the words of God, i.e. to sing such Divine songs as were inspired by God to the prophets or holy men of God. To lift up the horn; either,
+
+1. Metaphorically, to extol and praise God for exalting
+
+the horn (i.e. the power and kingdom) of David; of which phrase see Psa 92:10; Psa 132:17. Or rather,
+
+2. Properly, to praise God with the sound of a trumpet, (as was usual, as 2Ch 5:12; 13:12) or some other musical instrument made of horn, which being a martial kind of music, might be most grateful to David’s martial spirit; though he was also skilled in other instruments of music, which he used in the house of God, as is expressed in the next verse.
+
+## 25:5 :: barnes
+To lift up the horn - Some take this literally, and consider that Heman and his sons played on the born in the musical services; but there is no other evidence that the horn was so employed. Perhaps the most probable explanation is that it has been transferred from the next clause, where (as here) it followed the word “God,” with the sense that “God, to exalt Heman’s horn (or, increase his dignity), gave him fourteen sons and three daughters.”
+
+## 25:5 :: clarke
+Verse 5. To lift up the horn] "The horn of prophecy," says Jarchi; "to sound with the trumpet in the words of prophecy before the Lord."-T.
+
+Three daughters.] These also were employed among the singers.
+
+## 25:5 :: trapp
+1 Chronicles 25:5 All these [were] the sons of Heman the king’s seer in the words of God, to lift up the horn. And God gave to Heman fourteen sons and three daughters.
+
+Ver. 5. The king’s seer.] And, as some think, a psalmographer.
+
+To lift up the horn.] Whereas Asaph and Jeduthun’s task was to sing such psalms chiefly as tended to the instruction and comfort of the people: Heman was appointed to sing such as did set forth the exaltation of David’s, but especially of Christ’s, kingdom: Ad exaltandam potentiam et dignitatem regiam. {a}
+
+{a} Vatab.
+
+## 25:5 :: wesley
+The king's seer - He is called the king's seer, either because the king took special delight in him; or because he frequently attended the king in his palace, executing his sacred office there, while the rest were employed in the tabernacle. In the words - To sing Divine songs as were inspired by God to the prophets or holy men of God. The horn - To praise God with the sound of a trumpet or some other musical instrument made of horn, which being a martial kind of music, might be most grateful to David's martial spirit: tho' he was also skilled in other instruments of music which he used in the house of God.
+
 ## 25:6 :: gill
 All these were under the hands of their father, for song in the house of the Lord,.... Instructed and directed by him in the performance of the service in the temple:
 
@@ -6566,6 +12981,16 @@ All these were under the hands of their father, for song in the house of the Lor
 with cymbals, psalteries, and harps, for the service of the house of God; which were the three principal instruments of music used in the temple service:
 
 according to the king's order, to Asaph, Jeduthun, and Heman; who ordered and directed them what to sing, what tunes to make use of, and what instruments to play upon to those tunes.
+
+## 25:6 :: poole
+Under the hands. i.e. under his direction, as 1Ch 25:2.
+
+According to the king’s order to Asaph, Jeduthun, and Heman, Heb. by the hands of the king, and of Asaph, Jeduthun, and Heman, i.e. according to the king’s appointment, and under the conduct of Asaph, Jeduthun, and Heman.
+
+## 25:6 :: trapp
+1 Chronicles 25:6 All these [were] under the hands of their father for song [in] the house of the LORD, with cymbals, psalteries, and harps, for the service of the house of God, according to the king’s order to Asaph, Jeduthun, and Heman.
+
+Ver. 6. To Asaph, Jeduthun, and Heman.] These three were over all the musicians, and the king was over them.
 
 ## 25:7 :: gill
 So the number of them, with their brethren,.... Who each of them had twelve with them, as after reckoned:
@@ -6584,6 +13009,25 @@ that were instructed in the songs of the Lord; taught how to sing them:
 even all that were cunning; expert and well skilled in the science of singing:
 
 was two hundred and eighty eight; for there being twenty four classes answerable to those of the priests, and twelve in each class, twelve times twenty four makes two hundred and eighty eight.
+
+## 25:7 :: poole
+All that were cunning; who were so skilful that they were able to teach others.
+
+Two hundred fourscore and eight; which, together with their scholars, make up the four thousand mentioned 1Ch 23:5.
+
+## 25:7 :: barnes
+With their brethren - i. e., “with others of the tribe of Levi.” Each son of Asaph, Jeduthun, and Heman, was at the head of a band of twelve skilled musicians, consisting partly of his own sons, partly of Levites belonging to other families 1 Chr. 25:9-31. The 24 band-leaders, together with their bands, formed a body of 288 persons (24 x 12 =288) Besides these, we hear of there being above 3,700 singers, who were probably divided, like the trained musicians, into 24 courses, which must have contained about 155 each 1Ch 23:5.
+
+## 25:7 :: clarke
+Verse 7. Two hundred fourscore and eight.] That it twelve classes of twenty-four Levites each; for two hundred and eighty-eight divided by twelve quotes twenty-four.
+
+## 25:7 :: trapp
+1 Chronicles 25:7 So the number of them, with their brethren that were instructed in the songs of the LORD, [even] all that were cunning, was two hundred fourscore and eight.
+
+Ver. 7. Were two hundred fourscore and eight.] That served in the temple; the rest of the four thousand {1 Chronicles 23:5} were employed, some think, in the synagogues.
+
+## 25:7 :: wesley
+Cunning - Who were so skilful that they were able to teach others; and together with their scholars, made up the four thousand mentioned chap.23:5.
 
 ## 25:8 :: geneva
 (d) Who should be in every company and course. (e) Without respect to age or cunning.
@@ -6608,6 +13052,20 @@ And they cast lots, ward against ward,.... That is, which ward or course of the 
 
 as well the small as the great, the teacher as the scholar; no regard was had to the age of a person, his being the firstborn or a younger brother, or to his office and station, whether as a teacher or a learner in the science of singing; he was made the head of a course, as the lot came up; and it may easily be observed, by comparing the lots in the following verses with the sons of the chief singers, according to the order of them in Ch1 25:2 that the younger are often preferred in the courses by lot to the elder, of which even the first lot is an instance.
 
+## 25:8 :: poole
+Ward against ward, i.e. a ward, or rank, or course of Levites answerable to one of the priests, upon whom the Levites were to wait in their holy ministrations, 1Ch 23:28. As well the small as the great, the teacher as the scholar, without any respect to their different ages or abilities.
+
+## 25:8 :: barnes
+As well the small as the great - Compare 1Ch 24:31. The lot was not applied indiscriminately to all the 24 courses, but was only used to settle which course of Asaph, which of Jeduthun, and which of Heman, should on each occasion be taken. Asaph was given the precedence over his brethren, and his four courses were assigned the first, and then each alternate place. Jeduthun took rank next, and received alternate places, first with Asaph, and then with Heman, until his courses were exhausted. After this, all the later places fell necessarily to Heman, whose courses continue without interruption from the 15th.
+
+## 25:8 :: trapp
+1 Chronicles 25:8 And they cast lots, ward against [ward], as well the small as the great, the teacher as the scholar.
+
+Ver. 8. As well the small as the great.] Heb., Sicut parvus sicut magnus; doctor cum discipulo: there was no privilege of precedency.
+
+## 25:8 :: wesley
+Ward - A course of Levites answerable to one of the priests, upon whom the Levites were to wait in their holy ministrations, chap.23:28. The scholar - Without any respect to their different ages or abilities.
+
 ## 25:9 :: geneva
 (f) So that he served in the first turn and the rest every one as his turn followed in order.
 
@@ -6622,6 +13080,36 @@ Now the first lot came forth for Asaph to Joseph,.... His second son to the pref
 the second to Gedaliah, who with his brethren and sons were twelve: and which must also be understood of Joseph, and supplied to him; for those being both in one verse, as Jarchi observes, it is but once mentioned, but must be supplied, or otherwise the number of two hundred and eighty eight could not be made up; the same is observed of all the other lots and courses to the end of the chapter as here, and therefore need no more remarks.
 
 Next: 1 Chronicles Chapter 26
+
+## 25:9 :: poole
+For Asaph to Joseph, i.e. for the family of Asaph, of which Joseph was. Here that clause, he, his sons, and his brethren, were twelve, is to be understood, as it is expressed in all the following verses, otherwise they do not make up that number of two hundred and eighty-eight mentioned 1Ch 25:7.
+
+To Gedaliah, who, Heb. he; which word being here expressed, is rightly understood and supplied in the rest.
+
+## 25:9 :: clarke
+Verse 9. For Asaph to Joseph] His first-born.
+
+The second to Gedaliah] The first-born of Jeduthun.
+
+## 25:9 :: wesley
+To Joseph - For the family of Asaph, of which Joseph was. Here that clause, he, his sons, and his brethren were twelve, is to be understood, as it is expressed in all the following verses, otherwise they do not make up that number of two hundred and eighty - eight mentioned ver.7.
+
+## 25:10 :: clarke
+Verse 10. The third to Zaccur] The first-born of Asaph.
+
+## 25:11 :: clarke
+Verse 11. The fourth to Izri] The second son of Jeduthun.
+
+## 25:12 :: clarke
+Verse 12. The fifth to Nethaniah] The third son of Asaph. Thus we find the lot did not run in any particular kind of order.
+
+## 25:14 :: clarke
+Verse 14. Jesharelah] Supposed to be the same with Uzziel, son of Heman.
+
+## 25:31 :: clarke
+Verse 31. Romamti-ezer] Both these names belong to the same person. He is mentioned also 1Ch 25:4.
+
+With this immense parade of noise and show, (David's own invention,) Christianity has nothing to do.
 
 ## 26:1 :: geneva
 (a) This Asaph was not the notable musician, but another of that name also called Ebiasaph in 1Ch 6:23,37,9:19 and also Jasaph.
@@ -6638,6 +13126,36 @@ of the Korhites was Meshelemiah the son of Kore, of the sons of Asaph; not Asaph
 Concerning the divisions of the porters,.... Or doorkeepers, whose business it was to open and shut the doors of the temple, to keep all impure and improper persons from entering into it, or any of the vessels being carried out of it, and to prevent tumults and riots about it; these, as it seems, David divided into a like number of classes, as the singers, to take their turns in waiting:
 
 of the Korhites was Meshelemiah the son of Kore, of the sons of Asaph; not Asaph the singer, who was a Gershonite, but the same with Eliasaph, Ch1 6:23 a Korhite.
+
+## 26:1 :: poole
+Not that famous Asaph the singer, but another Asaph, called also Ebiasaph, 1Ch 6:37.
+
+## 26:1 :: barnes
+The porters - See 1Ch 9:17-27; 1Ch 23:5.
+
+## 26:1 :: clarke
+CHAPTER XXVI
+
+The divisions of the porters, 1-12.
+
+The gates assigned to them, 13-19.
+
+Those who were over the treasures, 20-28.
+
+Different officers, 29-32.
+
+NOTES ON CHAP. XXVI
+
+Verse 1. The divisions of the porters] There were four classes of these, each of which belonged to one of the four gates of the temple, which opened to the four cardinal points of heaven. The eastern gate fell to Shelemiah; the northern, to Zechariah, 1Ch 26:14; the southern, to Obed-edom, 1Ch 26:15; the western, to Shuppim and Hosah, 1Ch 26:16. These several persons were captains of these porter-bands or door-keepers at the different gates. There were probably a thousand men under each of these captains; as we find, from 1Ch 23:5, that there were four thousand in all.
+
+## 26:1 :: trapp
+1 Chronicles 26:1 Concerning the divisions of the porters: Of the Korhites [was] Meshelemiah the son of Kore, of the sons of Asaph.
+
+Ver. l. Concerning the divisions.] De vicibus aut classibus.
+
+Of the porters.] Or, Door keepers, sextons, sacrists, &c., an office of good account; their ordinary employment was to see that the temple were not at any time polluted by profane persons or practices; as also that none of the sacred vessels, vestments, &c., were stolen away. Of these there were twenty-four reliefs or exchanges, as well as of priests, Levites, and singers.
+
+Of the sons of Asaph.] Alias Abiasaph. {Exodus 6:24 1 Chronicles 6:37}
 
 ## 26:2 :: gill
 And the sons of Meshelemiah were, Zechariah the firstborn,.... And six more, who are mentioned in their order:
@@ -6663,11 +13181,28 @@ Shemaiah, Jehozabad, Joah, Sacar, Nethaneel, Ammiel, Issachar, Peulthai; for God
 
 (q) Hieron. Trad. Heb. in 2. Reg. fol. 77. M.
 
+## 26:4 :: barnes
+Obed-edom and Hosah 1Ch 26:10 had been “porters,” or door - keepers, from the time of the bringing up of the ark into Jerusalem 1Ch 15:24; 1Ch 16:38.
+
 ## 26:5 :: geneva
 (b) In giving him many children.
 
 ## 26:5 :: jfb
 God blessed him--that is, Obed-edom. The occasion of the blessing was his faithful custody of the ark (Sa2 6:11-12). The nature of the blessing (Psa 127:5) consisted in the great increase of progeny by which his house was distinguished; seventy-two descendants are reckoned.
+
+## 26:5 :: poole
+To wit, with a numerous posterity and other blessings, for his respect and affection to the ark. See 2Sa 6:11.
+
+## 26:5 :: clarke
+Verse 5. For God blessed him.] "That is, Obed-edom; because of the ark of the Lord which was in his house; and to him was given the honour that he should see his children and grand-children, even fourscore and two, masters of the Levites." - T. In 1Ch 26:8, we have only sixty-two mentioned.
+
+## 26:5 :: trapp
+1 Chronicles 26:5 Ammiel the sixth, Issachar the seventh, Peulthai the eighth: for God blessed him.
+
+Ver. 5. For God blessed him.] With many children; and otherwise also. God’s retributions are very bountiful.
+
+## 26:5 :: wesley
+Blessed him - With a numerous posterity and other blessings, for his respect and affection to the ark. The increase and building up of families, is owing to the Divine blessing. And a great blessing it is to have many children, when they are like these, eminent in the service of God.
 
 ## 26:6 :: geneva
 (c) Or, like their father's house, meaning, worthy men and valiant.
@@ -6688,6 +13223,22 @@ Also unto Shemaiah his son,.... His firstborn, Ch1 26:4.
 were sons born, that ruled throughout the house of their father; were heads of families, eminent and principal men:
 
 for they were mighty men of valour; which their office sometimes required them to be, to guard the temple at night as well as day from thieves and robbers, and to hinder resolute men entering in, unfit for it, and seize on rioters, and quell tumults raised.
+
+## 26:6 :: poole
+That ruled throughout the house of their father; that had the command of their brethren and families, being, as some say, captains of hundreds or of thousands; of which see Exo 18:25; 2Ki 11:9.
+
+They were mighty men of valor: this clause is divers times mentioned, because their office returned both strength and courage; for they were to shut the doors of the temple, one whereof was so great and weighty, that in the second temple it required the help of twenty men to open and shut it, as Josephus, an eye-witness, reports. They were also to keep the guard, and to keep out all unclean or forbidden persons, who might sometimes presumptuously attempt to enter into the temple, as Uzziah did, and to prevent or suppress any tumults or disorders which might happen in the temple or in its courts, and to keep the treasures of the temple. 1Ch 26:20,22,24,26, and to be officers and judges over Israel, 1Ch 26:29, and to manage every matter pertaining to God and the affairs of the king, 1Ch 26:32.
+
+## 26:6 :: clarke
+Verse 6. They were mighty men of valour.] They were not only porters or door-keepers in the ordinary sense of the word, but they were a military guard for the gates: and perhaps in this sense alone we are to understand their office.
+
+## 26:6 :: trapp
+1 Chronicles 26:6 Also unto Shemaiah his son were sons born, that ruled throughout the house of their father: for they [were] mighty men of valour.
+
+Ver. 6. That ruled throughout the house of their father.] Or, Were like to the house of their father: i.e., they were mighty men of valour, able to execute their office, and to suppress all tumults that might arise at the gates of the temple, by reason of the great concourse of people resorting thereunto, at the three great feasts especially.
+
+## 26:6 :: wesley
+Of valour - This clause is divers times mentioned, because their office required both strength and courage: for they were to shut the doors of the temple, one whereof was so great and weighty, that in the second temple it required twenty men to open and shut it. They were also to keep the guard, to keep out all unclean or forbidden persons, to prevent or suppress any tumults or disorders which might happen in the temple or in its courts, to keep the treasures of the temple, ver.20,22,24,26, to be officers and judges over Israel, ver.29, and to manage every matter pertaining to God, and the affairs of the king, ver.32.
 
 ## 26:7 :: gill
 The sons of Shemaiah,.... The same before mentioned, the firstborn of Obededom:
@@ -6751,6 +13302,19 @@ having wards one against another, to minister in the house of the Lord; meaning 
 
 (t) Misn. Middot, c. 1. sect. 1.
 
+## 26:10 :: poole
+Taking away the birthright from the first-born, either absolutely for some gross miscarriage, as Gen 49:4; or only in this respect, because he wanted either strength or valour, or some other qualification necessary for his office.
+
+## 26:10 :: trapp
+1 Chronicles 26:10 Also Hosah, of the children of Merari, had sons; Simri the chief, (for [though] he was not the firstborn, yet his father made him the chief;)
+
+Ver. 10. Yet his father made him the chief.] Not in the right of first born, but in his office of a warder. {a}
+
+{a} Jun.
+
+## 26:10 :: wesley
+Made him the chief - Not in inheriting the estate; (this was forbidden by the law) but in this service, for which he was better qualified than his elder brother.
+
 ## 26:11 :: gill
 Hilkiah the second, Tebaliah the third, Zechariah the fourth; all the sons and brethren of Hosah were thirteen. Four sons, and nine brethren or kinsmen.
 
@@ -6781,6 +13345,18 @@ they cast lots, and his lot came out northward; where was a gate in later times,
 
 (u) Ib. (Misn. Middot, c. 1.), sect. 3. (w) Misn. Middot, ib. (c. 1. sect. 3.) & c. 2. sect. 3.
 
+## 26:12 :: poole
+Having wards one against another; Heb. having wards against or answerably to their brethren, to wit, the other Levites, who were divided into twenty-four courses, as the priests also were, and so it seems were the porters.
+
+## 26:12 :: barnes
+This verse is obscure, but its probable meaning is the following: “To these divisions of the porters, principal men, (were assigned) the watches, together with their brethren, for service in the house of the Lord;” i. e., the “chief men” 1Ch 26:1-11, amounting to no more than 93, kept the watch and ward of the house, together with a further number of their brethren (4,000, 1Ch 23:5), who assisted them from time to time.
+
+## 26:12 :: clarke
+Verse 12. The rest of this chapter, with the whole of the xxviiith, is wanting both in the Syriac and Arabic.
+
+## 26:12 :: wesley
+Wards - Heb. having wards answerably to their brethren the other Levites, who were divided into twenty - four courses, as the priests also and the porters were.
+
 ## 26:13 :: gill
 And they cast lots,.... To determine at which gate each should stand, who at this gate, and who at the other, &c.
 
@@ -6797,6 +13373,19 @@ To Obededom southward,.... Where were two gates in later times, called the gates
 and to his sons, the house of Asuppim; the word has the signification of gathering, hence some take it to be a council house, where the sanhedrim or elders gathered together, and sat; and others, rather a treasure house, where things of value were collected and laid up, since Obededom had the charge of gold and silver, and the vessels of the house, Ch2 25:24, but Dr. Lightfoot (y) is of opinion, that"Asuppim were two gates in the western wall, which stood most south, or nearest to Jerusalem; "and the house of Asuppim" was a large piece of building that ran between them, which was a treasury, or various rooms for treasuring or laying up something for the use of the temple;''though L'Empereur thinks (z) it was the chamber Korban, which is not so probable.
 
 (x) Ib. (Misn. Middot), c. 1. sect. 3. (y) Prospect of the Temple, ch. 5. sect. 3. (z) Not. in Middot, c. 1. sect. 1. No. 5.
+
+## 26:13 :: poole
+They cast lots, as well the small as the great; determining the times and places of their service not by age or dignity, but merely by lot.
+
+According to the house of their fathers; a several lot being allowed for each several house.
+
+For every gate, that it might be known to whom the care of each gate was more especially committed.
+
+## 26:13 :: clarke
+Verse 13. They cast lots - for every gate.] None of these captains or their companies were permitted to choose which gate they would guard, but each took his appointment by lot.
+
+## 26:13 :: wesley
+Cast lots - Determining the times and places of their service not by age or dignity, but merely by lot. Every gate - That it might be known to whom the care of each gate was more especially committed.
 
 ## 26:14 :: geneva
 (f) One expert and fit to keep that gate.
@@ -6819,6 +13408,16 @@ ward against ward; for as the gates answered one another, so the wards or watche
 
 (a) Antiqu. l. 15. c. 11. sect. 5. (b) Ut supra, (Prospect of the Temple), c. 5. sect. 1.
 
+## 26:14 :: poole
+A wise counsellor; which is noted as an excellent and useful accomplishment for his office, in which there was need of wisdom as well as courage, as may appear by the description of their work, 1Ch 26:20, &c. See Poole "1Ch 26:6".
+
+## 26:14 :: trapp
+1 Chronicles 26:14 And the lot eastward fell to Shelemiah. Then for Zechariah his son, a wise counsellor, they cast lots; and his lot came out northward.
+
+Ver. 14. Fell to Shelemiah.] Alias Meshelemiah. {1 Chronicles 26:1} So Jehoshuah the high priest is called Joshua. It is lawful to abbreviate names.
+
+A wise counsellor.] Heb., A giver of counsel with wisdom. This is a high commendation.
+
 ## 26:15 :: geneva
 (g) This was a house where they used to resort to consult things concerning the temple, as a convocation house.
 
@@ -6836,6 +13435,25 @@ the house of Asuppim--or, "collections," probably a storehouse, where were kept 
 Eastward were six Levites,.... The eastern gate, being the way of entrance into the temple, required more porters:
 
 northward four a day; in the daytime, or every day, where was the gate Teri or Tedi, Ch1 26:14, southward four a day: at the two gates of Huldah, Ch1 26:15 and toward Asuppim two and two; which were two gates, two at each gate, Ch1 26:15.
+
+## 26:15 :: poole
+Asuppim; a place so called; or, of gatherings; so named either from the assembly of the elders, who met there to consult about the affairs of the temple; or from the people, who were there gathered together to hear the discourses and debates of the teachers of the law; or because the gifts of the people towards the house and worship of God were kept there. See 2Ki 22:4; 2Ch 25:24.
+
+## 26:15 :: barnes
+The house of Asuppim - literally, “the house of collections” (see the margin and compare Neh 12:25 margin). A treasure-house of some kind or other is probably intended.
+
+## 26:15 :: clarke
+Verse 15. The house of Asuppim.] The house of the collections; the place where either the supplies of the porters, or the offerings made for the use of the priests and Levites, were laid up.
+
+## 26:15 :: trapp
+1 Chronicles 26:15 To Obededom southward; and to his sons the house of Asuppim.
+
+Ver. 15. The house of Asuppim.] {a} Or, Of gatherings: the congregation house, where the Sanhedrim met and sat. Some take it for the place where the collection money was kept. See 2 Chronicles 25:24. Others, for a proper name.
+
+{a} Domus comitiorum vel conciliorum. - Vat.
+
+## 26:15 :: wesley
+Asuppim - Or, of gatherings, probably so named from the assembly of the elders, who met there to consult about the affairs of the temple.
 
 ## 26:16 :: geneva
 (h) At which they used to cast out the filth of the city.
@@ -6865,6 +13483,45 @@ and two at Parbar; the gate before mentioned.
 
 (c) Ib. (Prospect of the Temple, ch. 5.) sect. 2. (d) Ut supra. (Antiqu. l. 15. c. 11. sect. 5.)
 
+## 26:16 :: poole
+Shuppim and Hosah for some reason were joined together in the custody of that gate.
+
+The gate Shallecheth; a gate of the court so called, as some think, because the ashes and filth of the temple were cast out on that side, which was the most convenient gate for that purpose, because that was a private quarter, the great ways to the temple lying on the other sides.
+
+By the causeway of the going up; by which causeway they went up towards the temple.
+
+Ward against ward; which may respect either,
+
+1. The time of their watching, that when one guard went off another came on. Or rather,
+
+2. The place of their guard; and so this may be understood, either,
+
+1. Of this western quarter, where there was a double guard, either because there were two gates there, as some think, or for some other cause now unknown. Or rather,
+
+2. Of all the quarters compared together; of all which having spoken he adds this, that as one gate was over against another, the west against the east, and the north against the south, so one ward was over against another.
+
+## 26:16 :: barnes
+All recent commentators seem to be agreed that the words “to Shuppim” ought to be cancelled, the name having arisen from an accidental repetition of the preceding word, “Asuppim.”
+
+The gate Shallecheth - literally, “the gate of projection” - the gate, i. e., through which were “thrown out” the sweepings of the temple, the ashes, the offal of the victims, and the like.
+
+The causeway of the going up - Compare the marginal reference note.
+
+Ward against ward - Or, “watch opposite to watch.” Hosah had in charge both the western gate of the temple, and also the gate Shallecheth, which was in the outer wall, opposite. Hence, he had to keep two watches, one over against the other.
+
+## 26:16 :: clarke
+Verse 16. The gate Shallecheth] The gate of the projections: probably that through which all the offal of the temple was carried out.
+
+## 26:16 :: trapp
+1 Chronicles 26:16 To Shuppim and Hosah [the lot came forth] westward, with the gate Shallecheth, by the causeway of the going up, ward against ward.
+
+Ver. 16. With the gate Shallecheth,] i.e., Of casting out; this was the dung gate of the temple.
+
+By the causeway of the going up.] Which is thought to be the same with that called Silla {2 Kings 12:20}
+
+## 26:16 :: wesley
+Shallecheth - A gate of the court so called, as some think, because the ashes and filth of the temple were cast out on that side, which was the most convenient for that purpose, because that was a private quarter, the great ways to the temple lying on the other sides. Going up - By which causeway they went up towards the temple. Ward against ward - As one gate was over against another, the west against the east, and the north against the south, so one ward was over against another.
+
 ## 26:17 :: geneva
 (i) Meaning two one day and two another.
 
@@ -6884,6 +13541,20 @@ ch1 26:20 ch1 26:20 ch1 26:20And of the Levites,.... The rest of the Levites, as
 Ahijah was over the treasures of the house of God; as the tithes, vessels, vestments, wine, and oil, and other things; such an one was Phinehas at the time of the destruction of Jerusalem by Vespasian, who being taken, showed and delivered the priests' garments, and many other precious things and sacred ornaments under his care (e): and over the treasures of the dedicated things; voluntarily devoted for sacrifices and repairs of the temple; and this Ahijah had the care of each of those at first, which afterwards were divided, and put under the care of different persons.
 
 (e) Joseph. de Bell. Jud. l. 6. c. 8. sect. 3.
+
+## 26:17 :: poole
+Eastward were six Levites; for that being the chief gate of the temple, required a better guard.
+
+Toward Asuppim, i.e., the house of Asuppim, as it is called, 1Ch 26:15, where also it is said to be on the south side; on which there seems to have been a double guard both belonging to Obed-edom, 1Ch 26:15, one at the south gate, and the other at Asuppim; here possibly the sacred treasures, mentioned 1Ch 26:20, &c., were laid up, and therefore a particular guard was necessary. See Poole "1Ch 26:15".
+
+## 26:17 :: barnes
+Toward Asuppim two and two - It is conjectured that the “store-house” in question (1Ch 26:15 note) had two doors, to each of which two porters were appointed.
+
+## 26:17 :: clarke
+Verse 17. Eastward were six Levites] It is supposed that there were more guards set at this eastern gate, because it was more frequented than the others. At each of the other gates were only four; at this, six.
+
+## 26:17 :: wesley
+Six - For that being the chief gate of the temple required a better guard.
 
 ## 26:18 :: geneva
 (k) Which was a house in which they kept the instruments of the temple.
@@ -6907,6 +13578,19 @@ the sons of the Gershonite Laadan; so called, to distinguish him from another La
 
 chief fathers, even of Laadan the Gershonite; that sprung from him: were Jehieli; and his sons next mentioned.
 
+## 26:18 :: poole
+At Parbar, or, as concerning Parbar, which was another gate, or some building on the western quarter of the temple.
+
+At the causeway, which led to Parbar. At Parbar; at the gate or house itself; by which it may seem that this was a place of some importance, either the vessels of the temple, or some part of the treasures of God’s house, being kept here.
+
+## 26:18 :: barnes
+“Parbar” must designate here the space between the western wall of the temple building and the wall of the court, which would be a sort of “precinct” or “purlieu” of the temple (2Ki 23:11 note). Here were two gates, at one of which two guards were stationed; while at the Shallecheth, which gave upon the causeway, there were four. In this whole account, the temple is spoken of as if it were existing, when it was not as yet built. We must suppose that David formed the whole plan of the temple, and fixed the stations and numbers of the porters, though it was left for Solomon to carry out his instructions.
+
+## 26:18 :: trapp
+1 Chronicles 26:18 At Parbar westward, four at the causeway, [and] two at Parbar.
+
+Ver. 18. Parbar.] Thought to be the same with Shallecheth. {1 Chronicles 26:16}
+
 ## 26:19 :: gill
 These are the divisions of the porters among the sons of Kore, and among the sons of Merari. For among those Levites which descended from Kore, a grandson of Kohath, and which sprung from Merar, a brother of Kohath, the porters only wore; see 1 Chronicles 26:1.
 
@@ -6914,6 +13598,9 @@ These are the divisions of the porters among the sons of Kore, and among the son
 The sons of Jehieli: Zetham, and Joel his brother,.... Both sons of Jehieli: which were
 
 over the treasures of the house of the Lord; that part of the trust which before was committed to Ahijah, which concerned provisions for sacred uses, before observed.
+
+## 26:19 :: barnes
+The divisions of the porters - The account of the porters here given makes them only twenty-four in number at any one time; 1Ch 23:5 states that the duty was discharged by 4,000 persons. Perhaps of the 93 chief porters here spoken of 1Ch 26:8-9, 1Ch 26:11, 1Ch 26:24 were always on guard as officers, while of the remaining 3,907, a certain proportion were each day on duty as their subordinates.
 
 ## 26:20 :: henry
 Observe, 1. There were treasures of the house of God. A great house cannot be well kept without stores of all manner of provisions. Much was expended daily upon the altar - flour, wine, oil, salt, fuel, besides the lamps; quantities of these were to be kept beforehand, besides the sacred vestments and utensils. These were the treasures of the house of God. And, because money answers all things, doubtless they had an abundance of it, which was received from the people's offerings, wherewith they bought in what they had occasion for. And perhaps much was laid up for an exigence. These treasures typified the plenty there is in our heavenly Father's house, enough and to spare. In Christ, the true temple, are hid treasures of wisdom and knowledge, and unsearchable riches. 2. There were treasures of dedicated things, dedicated mostly out of the spoils won in battle (Ch1 26:27), as a grateful acknowledgment of the divine protection. Abraham gave Melchisedec the tenth of the spoils Heb 7:4. In Moses's time the officers of the army, when they returned victorious, brought of their spoils an oblation to the Lord, Num 31:50. Of late this pious custom had been revived; and not only Samuel and David, but Saul, and Abner, and Joab, had dedicated of their spoils to the honour and support of the house of God, Ch1 26:28. Note, The more God bestows upon us the more he expects from us in works of piety and charity. Great successes call for proportionable returns. When we look over our estates we should consider, "Here are convenient things, rich things, it may be, and fine things; but where are the dedicated things?" Men of war must honour God with their spoils. 3. These treasures had treasurers, those that were over them (Ch1 26:20, Ch1 26:26), whose business it was to keep them, that neither moth nor rust might corrupt them, nor thieves break through and steal, to give out as there was occasion and to see that they were not wasted, embezzled, or alienated to the common use; and it is probable that they kept accounts of all that was brought in and how it was laid out.
@@ -6935,6 +13622,15 @@ Of the Amramites and the Izharites, the Hebronites, and the Uzzielites. Who spra
 
 ch1 26:24 ch1 26:24 ch1 26:24And Shebuel the son of Gershom, the son of Moses, was ruler of the treasures. This is the first time that any of the posterity of Moses are taken notice of, as being in any office of honour, authority, and trust; by the Targum he is said to be Jonathan, spoken of in Jdg 18:30 but very wrongly; this man, according to Jarchi and Kimchi, had all the treasures and treasurers under him.
 
+## 26:20 :: poole
+Either these are the same kind of treasures, the latter phrase only explaining the former, the particle and being used for that is; or rather, they are two different kinds of treasures, the former containing the sacred vessels and other treasures, which by God’s command were appropriated to the maintenance of the house, and worship, and ministers of God, as tithes, and first-fruits, and other things; and the latter only those things which had been freely given or dedicated to God for those ends; of which 1Ch 26:26,27.
+
+## 26:20 :: clarke
+Verse 20. The treasures of the house of God] Where the money was kept, which was to be expended in oblations for the temple.-Jarchi.
+
+## 26:20 :: wesley
+Treasures - There seem to be two different kinds of treasures, the former containing the sacred vessels and other treasures, which by God's command were appropriated to the maintenance of the house; the latter only those things which had been freely given or dedicated to God.
+
 ## 26:21 :: gill
 As concerning the sons of Laadan,.... The same with Libni, see 1 Chronicles 23:7.
 
@@ -6946,6 +13642,11 @@ chief fathers, even of Laadan the Gershonite; that sprung from him: were Jehieli
 And his brethren by Eliezer,.... His kinsmen that descended from Eliezer, the brother of Gershom, the ancestor of Shebuel, whose descent from him in succession were
 
 Rehabiah, Jeshaiah, Joram, Zichri, and Shelomith.
+
+## 26:21 :: poole
+The sons of the Gershonite Laadan, chief fathers, i.e. which sons were chief fathers, or heads of the houses of their fathers.
+
+Jehieli; understand here, and his sons, which here follow.
 
 ## 26:22 :: gill
 The sons of Jehieli: Zetham, and Joel his brother,.... Both sons of Jehieli: which were
@@ -6967,6 +13668,9 @@ the captains over thousands and hundreds; in the several tribes of the kingdom, 
 
 and the captains of the host, had dedicated; of the army, out of the spoils in victory that came to their share, see Num 31:48 as follows.
 
+## 26:22 :: poole
+As Shelomith and his brethren were over the treasures of the dedicated things, 1Ch 26:26. But both may seem to have been subject and accountable to Ahijah, who was over both these kinds of treasures, 1Ch 26:20. Or Ahijah might have a general oversight into the management of those treasures as an auditor of the accounts, although the others had more dignity and power in the disposal of them.
+
 ## 26:23 :: geneva
 (l) These also had charge over the treasures.
 
@@ -6977,6 +13681,19 @@ Of the Amramites and the Izharites, the Hebronites, and the Uzzielites. Who spra
 Out of the spoils won in battle did they dedicate to maintain the house of the Lord. When it should be built; for as yet it was not; both to repair it when necessary, and to provide sacrifices for it; or to confirm, strengthen, and animate the heart of the king to build it, so some, and put it into the power of his hands to do it; so the Romans dedicated the best of their spoil, and laid it up in the temple of Jupiter Feretrius, after the example of Romulus, their first king (f); yea, sometimes out of the spoil they erected temples, as Tarquinius Superbus (g) did; or repaired and ornamented them, as the temple at Delphos, and others (h).
 
 (f) Vid. Valtrinum de re militar. Roman. l. 7. c. 21. (g) Flori Hist. l. 1. c. 7. (h) Vid. Strabo, Geograph. l. 6. p. 190. Liv. Hist. l. 10. c. 46.
+
+## 26:23 :: poole
+Or, as concerning the Amramites, &c. The meaning is, the persons here following were of these, or the most of these, families. Only here is none of the family of the Uzzielites; either because that family was now extinct; whence it is that we read no more of them in the Scripture, but only in this place, and Num 3:27; or because there was none of them fit to be employed and trusted in these matters.
+
+## 26:23 :: trapp
+1 Chronicles 26:23 Of the Amramites, [and] the Izharites, the Hebronites, [and] the Uzzielites:
+
+Ver. 23. Amramites,] i.e., The posterity of Amram by his son Moses; who upon some occasion - to avoid superstition or usurpation of some pre-eminence forbidden by the Lord - did not leave his own name to his children, but let them pass in the common name of Levites and Amramites. {a} See 1 Chronicles 23:14.
+
+{a} Diod.
+
+## 26:23 :: wesley
+The Amramites - The persons following were of these, or the most of these families. Only here is none of the family of the Uzzielites; either because that family was now extinct, whence it is that we read no more of them in the scripture, but only in this place, and Numb 3:27, or because there was none of them fit to be employed and trusted in these matters.
 
 ## 26:24 :: gill
 And Shebuel the son of Gershom, the son of Moses, was ruler of the treasures. This is the first time that any of the posterity of Moses are taken notice of, as being in any office of honour, authority, and trust; by the Targum he is said to be Jonathan, spoken of in Judges 18:30 but very wrongly; this man, according to Jarchi and Kimchi, had all the treasures and treasurers under him.
@@ -6994,6 +13711,20 @@ had dedicated more or less towards the building of the temple, and the support o
 
 and whosoever had dedicated anything, it was under the hand of Shelomith, and of his brethren: this man had a great trust committed to him, with his brethren; some, before mentioned, are said to be over the treasures, some over one part, and some over another; but this man was over all of them, he had the superintendency of the whole.
 
+## 26:24 :: poole
+The prince or chief over all the treasures, and treasures mentioned either before or afterward, as his very title shows, which is peculiarly given to him, and to none of the rest.
+
+## 26:24 :: clarke
+Verse 24. Shebuel the son of Gershom] "Shebuel, that is, Jonathan, the son of Gershom, the son of Moses, who returned to God [שבואל shebuel.] And David, seeing him expert in money matters, constituted him chief treasurer." - T.
+
+## 26:24 :: trapp
+1 Chronicles 26:24 And Shebuel the son of Gershom, the son of Moses, [was] ruler of the treasures.
+
+Ver. 24. Rulers of the treasures,] i.e., Of those dedicated things which were in the custody of Shelomith and his brethren. {1 Chronicles 26:26}
+
+## 26:24 :: wesley
+Ruler - The chief over all the treasures, mentioned before or afterward, as his title shews, which is peculiarly given to him and to none of the rest.
+
 ## 26:25 :: gill
 And his brethren by Eliezer,.... His kinsmen that descended from Eliezer, the brother of Gershom, the ancestor of Shebuel, whose descent from him in succession were
 
@@ -7007,6 +13738,9 @@ for the outward business over Israel,.... Which was done out of the temple, and 
 for officers and judges; to administer justice and judgment, and to take care that the laws of God were observed, both with respect to things civil and religious, and delinquents punished; which is a better sense than what Jarchi and Kimchi put upon this:
 
 outward business, as if it lay in taking care to have timber cut down in the forest, and stones dug and hewed in the mountains, for the building of the temple; and that the lands were ploughed, and the vineyards, gardens, and orchards, dressed, which were devoted to sacred uses.
+
+## 26:25 :: poole
+His brethren by Eliezer; another son of Moses, Exo 18:4.
 
 ## 26:26 :: geneva
 (m) According as the Lord commanded, Nu 31:28.
@@ -7047,6 +13781,31 @@ in the fortieth year of the reign of David; which was the last year of his reign
 
 Hebronites were sought for, and there were found among them mighty men of valour, at Jazer of Gilead; a city on the other side Jordan, which belonged to the tribe of Gad, see Num 21:32.
 
+## 26:27 :: poole
+Heb. to strengthen it; either to make that building strong and substantial by these and other charges; or rather, to repair it when it should be built; for which they might the rather take particular care, because it was likely that every one would contribute to the building of the temple, and there would be no want for that use; but few would provide for the repairs of it, when by the injury of men or time it should receive any damage.
+
+## 26:27 :: clarke
+Verse 27. The spoils won in battles did they dedicate] It seems these were intended for its repairs. This custom prevailed amongst almost all the people of the earth. All who acknowledged any supreme Being, believed that victory could only come through him; and therefore thought it quite rational to give him a share of the spoils. Proofs of this exist in all ancient histories: thus Virgil: -
+
+Irruimus ferro, et divos, ipsumque vocamus
+
+In partem praedamque Jovem.
+
+AEN. iii., ver. 222.
+
+"With weapons we the welcome prey invade:
+
+Then call the gods for partners of our feast,
+
+And Jove himself, the chief invited guest."
+
+DRYDEN.
+
+On this passage Servius observes: Ipsum vocamus. Ipsum regem deorum, cui de praeda debetur aliquid: nam Romanis moris fuit, ut bella gessuri de parte praedae aliquid numinibus pollicerentur: adeo ut Romae fuerit unum templum JOVIS PRAEDATORIS: non quod praedae praeest, sed quod ei ex praeda aliquid debeatur. "Jupiter himself, the king of the gods, to whom a portion of the prey was due: for it was a custom among the Romans, when entering on a war, to promise some part of the prey to their deities. And there was a temple at Rome dedicated to JUPITER PRAEDATOR, not because he presided over the prey, but because a part of the prey was due to him."
+
+## 26:27 :: wesley
+Maintain - Or repair it.
+
 ## 26:28 :: gill
 And all that Samuel the seer,.... Or prophet, won in battle with the Philistines:
 
@@ -7068,6 +13827,12 @@ whom King David made rulers over the Reubenites, the Gadites, and the half tribe
 for every matter pertaining to God, and affairs of the king; to see that they kept close to the pure worship and service of God; and were faithful and loyal subjects of the king.
 
 Next: 1 Chronicles Chapter 27
+
+## 26:28 :: poole
+Shelomith is particularly named here, and 1Ch 26:26, because they were chiefly committed to his trust, he being, it seems, a person of eminent wisdom and faithfulness.
+
+## 26:28 :: barnes
+The foundations of a sacred treasury had therefore been laid as far back as the time of Samuel, when the Israelites began to recover from their last servitude. Such a treasury had been once before established, namely, under Joshua Jos 6:24; but it appears to have been soon exhausted, and we hear nothing of it under any of the later judges until Samuel.
 
 ## 26:29 :: geneva
 (n) Meaning of things that were out of the city.
@@ -7091,6 +13856,28 @@ officers and judges--The word rendered "officers" is the term which signifies sc
 
 Next: 1 Chronicles Chapter 27
 
+## 26:29 :: poole
+Chenaniah and his sons, who are probably thought to have been one thousand six hundred, for that sum added to the one thousand seven hundred, 1Ch 26:30, and the two thousand seven hundred, 1Ch 26:32, make up those six thousand Levites which were
+
+officers and judges, 1Ch 23:4.
+
+For the outward business; for that business of the Lord and of the king (as it is explained here, 1Ch 26:30,32) which was to be done without the temple, and without Jerusalem; for what was to be done within them was committed to other hands, as we have seen.
+
+Over Israel, synecdochically; i.e. over part of Israel, even over the midland part, and that which lay upon the sea-coast; for the other parts of the land on both sides of Jordan are here committed to others, 1Ch 26:30-32.
+
+For officers and judges; who shall be officers and judges over the people in the several cities and towns or parts of the land, to determine questions and controversies which might arise among them. And the reason why the Levites were intrusted with these matters was, because the common or municipal law of Israel, by which they had and held all their rights, was no other than the law of God, whereof the priests and Levites being the best and established interpreters, must needs therefore be the most proper judges of things depending thereupon.
+
+## 26:29 :: clarke
+Verse 29. Outward business] Work done without the city; cutting of timber, hewing stones, ploughing the fields belonging to the sanctuary. - Jarchi.
+
+## 26:29 :: trapp
+1 Chronicles 26:29 Of the Izharites, Chenaniah and his sons [were] for the outward business over Israel, for officers and judges.
+
+Ver. 29. For the outward business.] Country employment, as provision of fuel, first fruits, tithes, &c., expounding also of the law, and therehence answering cases, solving doubts; superintendents, some say they were, throughout the whole kingdom.
+
+## 26:29 :: wesley
+Judges - Judges over the people, in the several cities and towns, to determine questions and controversies which might arise among them. And the reason why the Levites were intrusted with these matters was, because the common law of Israel, by which they had and held all their rights was no other than the law of God, whereof the priests and Levites being the established interpreters, must needs be the most proper judges of things depending thereon.
+
 ## 26:30 :: geneva
 (o) That is, for the king's house.
 
@@ -7101,6 +13888,31 @@ were officers among them of Israel on this side Jordan westward: in those parts 
 
 in all business of the Lord, and in the service of the king; in things divine and civil, what appertained to the worship of God, and the support of civil government, and to take care that all the laws were observed, moral, ceremonial, and judicial, and that both the Lord was feared, and the king honoured, and both had what was due unto them.
 
+## 26:30 :: poole
+On this side Jordan westward; in those parts of the land of Canaan which border upon Jordan, or are not very remote from it.
+
+In all the business of the Lord, i.e. in all things which did or should concern the house or worship of God; partly to take care that such monies as were either imposed by a tax, or freely given by the people, towards the building or repairing of the temple, or towards the sacrifices and other holy ministrations, should be gathered and received, and faithfully sent up to Jerusalem to be employed in that work; partly to see to the execution of all the laws of God among the people, and to restrain or punish wilful offenders against it.
+
+In the service of the king; not that all the king’s businesses were managed by them; for it is apparent, both from the nature of the thing, and from Scripture, that the king’s military affairs were managed by his captains, and his political or civil affairs were managed by the princes, and judges, and officers of other tribes; but because they served the king in the execution of his decrees, made pursuantly to the laws of God, by which the several rights of king and people were established, and all things both in church and commonwealth were to be ordered. Now as the king was the principal person intrusted with the execution of God’s laws, so these Levites chiefly were his eyes by which he saw his people’s transgressions, and his hands by which he inflicted due and deserved censures upon them for their miscarriages. And the doing of this was very much for the service of the king, whose throne was established and secured by such righteous administrations. Besides, they were to take care by their counsel and authority to keep the people in obedience to their king; which the Levites were most obliged and best obliged to do.
+
+## 26:30 :: barnes
+The “business of the Lord” in the provinces would consist especially in the collection of the tithes, the redemption-money, and the free-will offerings of the people. It may perhaps have included some religious teaching. Compare 2Ch 17:7-9.
+
+## 26:30 :: clarke
+Verse 30. In all the business of the Lord] Every thing that concerned ecclesiastical matters.
+
+In the service of the king.] Every thing that concerned civil affairs: see also 1Ch 26:32.
+
+Thus courts of ecclesiastical and civil judicature were established in the land; and due care taken to preserve and insure the peace of the Church, and the safety of the state; without which the public welfare could neither be secured nor promoted. Whatever affects religion in any country, must affect the state or government of that country: true religion alone can dispose men to civil obedience. Therefore, it is the interest of every state to protect and encourage religion. It would certainly be ruinous to true religion, to make the state dependent on the Church; nor should the Church be dependent on the state. Let them mutually support each other; and let the state rule by the laws, and the Church live by the Bible.
+
+## 26:30 :: trapp
+1 Chronicles 26:30 [And] of the Hebronites, Hashabiah and his brethren, men of valour, a thousand and seven hundred, [were] officers among them of Israel on this side Jordan westward in all the business of the LORD, and in the service of the king.
+
+Ver. 30. And in the service of the king.] Putting in execution his decrees for the observing of God’s laws.
+
+## 26:30 :: wesley
+Of the Lord - In all things which concerned the house or worship of God; to take care that such monies as were given towards building the temple, or towards the sacrifices and other holy ministrations should be gathered and received, and faithfully sent up to Jerusalem; and to see to the execution of all the laws of God among the people. Service of, &c. - They served the king in the execution of his decrees, by which the several rights of the king and people were established. And as the king was the principal person intrusted with the execution of God's laws, so these Levites chiefly were his eyes by which he saw his people's transgressions, and his hands by which he inflicted due censures upon them for their miscarriages.
+
 ## 26:31 :: gill
 Among the Hebronites was Jerijah the chief, even among the Hebronites,.... The posterity of Hebron, the son of Kohath:
 
@@ -7109,6 +13921,14 @@ according to the generations of his fathers; a principal man in the families tha
 in the fortieth year of the reign of David; which was the last year of his reign, in which year all the above things were done; the distribution of the priests into their classes and courses, and so of the Levites, singers, and porters; as well as the appointment of those several judges and officers employed in divers parts of the land: and particularly in this year those
 
 Hebronites were sought for, and there were found among them mighty men of valour, at Jazer of Gilead; a city on the other side Jordan, which belonged to the tribe of Gad, see Numbers 21:32.
+
+## 26:31 :: poole
+In the fortieth year; which was his last year, in which he made all the orders and distributions of families and offices recorded in these chapters.
+
+Jazer of Gilead is here named, either because they were seated in or near that place, but for what cause it is now unknown; or because they were numbered there by some person sent by David to that purpose.
+
+## 26:31 :: wesley
+Fortieth year - His last year, in which he made all the orders of families and officers recorded in these chapters. We should be so much the more diligent in doing good, as we see the day approaching. If we live not to enjoy the fruit of our labours, let us not grudge it to them that come after us.
 
 ## 26:32 :: geneva
 (q) Both in spiritual and temporal things.
@@ -7119,6 +13939,17 @@ And his brethren, men of valour, were two thousand and seven hundred chief fathe
 whom King David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh; all which lay on the other side Jordan; and being so remote from the seat of civil government, and of the worship of God, they were in greater danger of revolting, both from their obedience to their king, and duty to their God; land therefore so large a number was appointed over them, to instruct them and keep them in their duty to both, as follows:
 
 for every matter pertaining to God, and affairs of the king; to see that they kept close to the pure worship and service of God; and were faithful and loyal subjects of the king.
+
+## 26:32 :: poole
+Two thousand and seven hundred chief fathers; which is a very great number to be employed about two tribes and a half, when all the rest of the tribes had only one thousand and seven hundred, 1Ch 26:30, besides those under Chenaniah; of whom See Poole "1Ch 26:29". But the reason hereof is plain, because the tribes without Jordan being more remote from the king’s court, and from the place of public and solemn worship, needed more than ordinary help to instruct and keep them in the practice of the true religion, and the worship of God, and in obedience to their king.
+
+## 26:32 :: barnes
+Rulers - This term is somewhat too strong. The same kind of office was assigned to Jerijah and his brethren in the trans-Jordanic region as to Hashabiah and his brethren in western Palestine 1Ch 26:30, namely, a superintendence over religious matters and over the interests of the king.
+
+## 26:32 :: trapp
+1 Chronicles 26:32 And his brethren, men of valour, [were] two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.
+
+Ver. 32. Over the Reubenites, &c.] These were more remote; and lest they should grow more remiss, they had the more Levites amongst them.
 
 ## 27:1 :: geneva
 (a) Who executed their charge and office, which is meant by coming in and going out.
@@ -7156,6 +13987,49 @@ of every course were twenty and four thousand; so that the twelve courses amount
 
 (i) Delaney's Life of King David, vol. 1. p. 319.
 
+## 27:1 :: poole
+Their officers; the standing force or militia of Israel as it was settled under their several officers, as it here follows. In any matter of the courses, i.e. in all the business wherein the king had occasion for these persons, who were to attend upon him or his commands by courses or by turns. Or, according to all the order or state of the divisions, or, about the companies or courses into which they were distributed. Came in and went out, i.e. executed their office; which is commonly signified by this phrase, as Num 27:17, and elsewhere. Month by month; who were to be armed and mustered, and to wait upon the king, either at Jerusalem, or in other places, as the king should see fit. By this order near three hundred thousand of his people were instructed and exercised in the use of their arms, and fitted for the defence of their king and kingdom when it should be needful, and in the mean time sufficient provision was made against any sudden tumults or of it irruptions of enemies. And this monthly course was contrived, that the burden might be easy and equally distributed among the people.
+
+## 27:1 :: barnes
+This verse is a general heading to the list 1Ch 27:2-15. The heading has been taken from some fuller and more elaborate description of David’s army, whereof the writer of Chronicles gives us only an abridgement. Omitting the captains of thousands, the captains of hundreds, and the officers (probably “scribes”) who served the king, he contents himself with recording the “chief fathers” or heads of the divisions 1Ch 28:1, and the number of Iraelites in each course.
+
+## 27:1 :: clarke
+CHAPTER XXVII
+
+An account of the twelve captains who were over the monthly
+
+course of twenty-four thousand men; each captain serving one
+
+month in turn, 1.
+
+The names of the twelve, and the months in which they served,
+
+2-15.
+
+The names of the rulers of the twelve tribes, 16-22.
+
+The reasons why the whole number of Israel and Judah had not
+
+been taken, 23, 24.
+
+The persons who were over the king's property, treasures,
+
+fields, flocks, c., 25-31.
+
+His officers of state, 32-34.
+
+NOTES ON CHAP. XXVII
+
+Verse 1. The chief fathers and captains of thousands] The patriarchs, chief generals, or generals of brigade. This enumeration is widely different from the preceding. In that, we have the orders and courses of the priests and the Levites in their ecclesiastical ministrations in this, we have the account of the order of the civil service, that which related simply to the political state of the king and the kingdom. Twenty-four persons, chosen out of David's worthies, each of whom had a second, were placed over twenty-four thousand men, who all served a month in turn at a time; and this was the whole of their service during the year, after which they attended to their own affairs. Thus the king had always on foot a regular force of twenty-four thousand, who served without expense to him or the state, and were not oppressed by the service, which took up only a twelfth part of their time, and by this plan he could at any time, when the exigency of the state required it, bring into the field twelve times twenty-four thousand, or two hundred and eighty-eight thousand fighting men, independently of the twelve thousand officers, which made in the whole an effective force of three hundred thousand soldiers; and all these men were prepared, disciplined, and ready at a call, without the smallest expense to the state or the king. These were, properly speaking, the militia of the Israelitish kingdom. See Calmet.
+
+## 27:1 :: trapp
+1 Chronicles 27:1 Now the children of Israel after their number, [to wit], the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course [were] twenty and four thousand.
+
+Ver. 1. Now the children of Israel, &c.] David having in the four foregoing chapters taken order for the better settling of the sincere service of God in the temple that was to be built for his name; and so sought God’s kingdom in the first place; prudently proceedeth here, before his death, to settle the militia of the kingdom. He well remembered, that himself was no sooner made king, but the Philistines came up to seek him. {2 Samuel 5:17} The like whereunto he knew might befall his son Solomon. And although he doubted not of the faithfulness of God’s promises, yet knowing that his providence must also be served, and all good means used, he appointed twelve legions to be ever in readiness to serve upon all occasions for the security of the kingdom; each legion, consisting of twenty-four thousand valiant and expert soldiers, was to wait a month, and then to be relieved and succeeded by another, the whole year about. Thus the ancient Romans had many legions ever in arms; whence that answer of a certain philosopher to Adrian the emperor, who dared him to dispute, It is hard for a man to do his best against such an adversary as commanded thirty legions. The Chinese are said to have always a hundred thousand soldiers ready pressed for any service; but David had two hundred eighty and eight thousand.
+
+## 27:1 :: wesley
+Officers - The standing militia of Israel as it was settled under their several officers. Of courses - In all the business wherein the king had occasion for these persons who were to attend him by turns. Came in, &c. - who being armed and mustered, and to wait upon the king, at Jerusalem or other places, as the king should see fit. By this order near three hundred thousand of his people were instructed and exercised in the use of their arms, and fitted for the defence of their king and kingdom when it should be needful, and in the mean time sufficient provision was made against any sudden tumults or irruptions of enemies. And this monthly course was contrived that the burden of it might be easy and equally distributed among the people.
+
 ## 27:2 :: gill
 Over the first course for the first month,.... The month Nisan, sometimes called Abib, which was March:
 
@@ -7181,14 +14055,83 @@ Dodai an Ahohite; the same with Dodo, Ch1 11:12 was over the course of the secon
 
 Benaiah the son of Jehoiada, a chief priest; or rather a prince, a principal officer, was general of the army for the third month, Sivan, or May; the same was mighty among the thirty, and even above them, for he was among the three mighty, Ch1 11:22 and Ammizabad his son succeeded him, or was his deputy, when other ways employed: though led by our version here, and following the Jewish writers, I have called Benaiah a priest; see Gill on Kg1 2:31, yet I am now rather of opinion that he was not one; for though priests might bear arms on some occasions, yet it is not likely that one should be in a constant military office, and especially general of an army; and besides, this man was of Kabzeel, a city in the tribe of Judah, which is not mentioned among the Levitical cities, see Sa2 23:20. Asahel the brother of Joab was over the course for the fourth month, Tammuz, or June, and who being slain by Abner, his son Zebadiah succeeded him: Shamhuth, the same with Shammah, Sa2 23:11 and Shammoth, Ch1 11:27 was captain for the fifth month, Ab, or July: Ira the son of Ikkesh, the Tekoite, was over the course of the sixth month, Elul, or August, see Ch1 11:28. Helez the Pelonite was captain for the seventh month, Tisri, or September, see Ch1 11:27, the captain for the eighth month, Marchesvan, sometimes called Bul, or October, was Sibbecai the Hushathite, of the Zarbites, of the posterity of Zerah, a son of Judah in the line of Hushah, Ch1 4:4, the captain of the course for the ninth month, Cisleu, or November was Abiezer, of Anethoth, in the tribe of Benjamin, see Ch1 11:28, Maharai, of Netophah, in the tribe of Judah, and of the posterity of Zerah, was over the course for the tenth month, Tebet, or December, see Ch1 11:30 and the captain for the eleventh month, Sheber, or January, was Benaiah, of Pirathon, in the tribe of Ephraim, see Ch1 11:31 and over the course for the twelfth month, Adar, or February, was Heldai the Netophathite, the same with Heled, Ch1 11:30 and who was of the posterity of Othniel, the first judge in Israel, Jdg 1:13.
 
+## 27:2 :: poole
+Jashobeam; of whom see 2Sa 23:8; 1Ch 11:11.
+
+## 27:2 :: barnes
+Jashobeam - Jashobeam is mentioned in marginal references as the chief of David’s mighty men. He is called in 1Ch 11:11 “the son of Hachmoni.” We learn from 1Ch 27:3 that he was of the tribe of Judah, being descended from Perez (or Pharez), the son of Judah, from whom David himself sprang. See 1Ch 2:3-15.
+
+## 27:2 :: clarke
+Verse 2. First course for the first month] Instead of mentioning first, second, third, c., month, the Targum names them thus: First month, Nisan second, Aiyar; third, Sivan; fourth, Tammuz; fifth, Ab; sixth, Elul; seventh, Tishri; eighth, Marchesvan; ninth, Cisleu; tenth, Tebeth; eleventh, Shebat; twelfth, Adar. No mention is made of a veadar or intercalary month.
+
+## 27:3 :: poole
+Of Perez; or, of Pharez, of the posterity of Judah, Gen 46:12. This seems to be understood of Jashobeam, and to be mentioned as a reason why he was the chief, &c.; and the verse may be rendered thus, He was (which is easily understood out of the foregoing words) of the children of Perez, (and consequently of the tribe of Judah, to which the pre-eminence belonged, and of which Perez was,) and he was (or, therefore he was)
+
+the chief (to wit, in dignity and precedency, though not in power and authority, for these captains were equal in power, and Joab was their general)
+
+of all the captains of the host, ( whose several names here follow,) and was
+
+for the first month; therefore he was first in order, and was captain for the first month.
+
 ## 27:4 :: geneva
 (b) That is, Dodais lieutenant.
 
 ## 27:4 :: jfb
 second month was Dodai--or, "Dodo." Here the text seems to require the supplement of "Eleazar the son of Dodo" (Sa2 23:9).
 
+## 27:4 :: poole
+Of his course was Mikloth the ruler; who was either,
+
+1. The captain of this course after the death of this Dodai, as Zebadiah was after Asahel, 1Ch 27:7. But the differing phrase there and here sufficiently intimates that the same thing is not meant in both places. Or,
+
+2. His lieutenant or deputy, in case of his necessary absence. But why should such a one be named here, and not in the rest of the courses? Or rather,
+
+3. One of the officers of his course, who seems here particularly to be named as a person then of great note and eminency.
+
+## 27:4 :: barnes
+Dodai The words “Eleazar, son of,” have probably fallen out before Dodai (or Dodo). According to Jewish tradition, EIeazar 1Ch 11:12 was cousin to David; his father, Dodai, being Jesse’s brother. Mikloth was probably second in command to Eleazar.
+
+## 27:5 :: poole
+A chief priest; or, the chief priest; or rather, a chief prince, as this Hebrew word is oft used, as Gen 41:45; Gen 47:22; 2Sa 8:18; 20:26; 1Ki 4:5; 2Ki 10:11, and elsewhere. Probably he was not only a captain of this course, but a great officer in the court and state. For although the priests might take up arms in some special cases; yet it is not likely that such were constant officers in the king’s army, especially seeing the rest of the captains here named were of other tribes. Besides, neither Benaiah nor Jehoiada was high priest at that time, but Zadok or Abiathar, and before them Abimelech, in whom the priesthood had been for a long time together, even in the days of Samuel, and Saul, and David, and Solomon.
+
+## 27:5 :: barnes
+A chief priest - Rather, “the chief priest” - an expression by which is meant, not the high priest, but probably the high priest’s deputy, who is sometimes called “the second priest” 2Ki 25:18.
+
+## 27:5 :: clarke
+Verse 5. Benaiah the son of Jehoiada, a chief priest] Why should not this clause be read as it is in the Hebrew? "Benaiah, the son of Jehoiada the priest, a captain; and in his course," c. Or, as the Targum has it, "The third captain of the host for the month Sivan was Benaiah, the son of Jehoiada the priest, who was constituted a chief." He is distinguished from Benaiah, the Pirathonite, who was over the eleventh month. Some think that the original word הכהן haccohen, which generally signifies priest, should be translated here a principal officer so the margin has it. But, in the Old Testament, כהן cohen signifies both prince and priest; and translating it by the former removes the difficulty from this place, for we well know that Benaiah never was a priest.
+
+## 27:6 :: poole
+Who seems to have been his father’s lieutenant, because his father was captain of the king’s guard, 2Sa 8:18, and therefore needed a deputy in the one or in the other place.
+
 ## 27:7 :: jfb
 Asahel--This officer having been slain at the very beginning of David's reign [Sa2 2:23], his name was probably given to this division in honor of his memory, and his son was invested with the command.
+
+## 27:7 :: poole
+The fourth captain was Asahel the brother of Joab; by which, it seems, the foundation of this project was laid whilst David was in Hebron, during which time Asahel was slain, and David’s forces were then divided into twenty-four courses, under twenty-four chief commanders, whereof Asahel was one; only it is probable that the number of their forces was much less than that which is here mentioned: but when David was fully settled in his whole kingdom, the design was perfected, and the numbers of their soldiers increased to this number.
+
+His son after him, i.e. after his death; of which see 2Sa 2:23.
+
+In his course; not Asahel’s, for in his time they were not so numerous, but Zebadiah his son.
+
+## 27:7 :: barnes
+Asahel died before the courses, as here described, could have been instituted. Perhaps the arrangements of David in his later years were based upon institutions belonging to the period of his reign at Hebron.
+
+## 27:7 :: clarke
+Verse 7. Asahel the brother of Joab] This verse proves that the division and arrangement mentioned above were made before David was acknowledged king in Hebron; for Asahel, the brother of Joab, who was fourth captain, was slain by Abner, while Ishbosheth reigned over Israel at Mahanaim, 2Sa 2:19-23.
+
+## 27:7 :: trapp
+1 Chronicles 27:7 The fourth [captain] for the fourth month [was] Asahel the brother of Joab, and Zebadiah his son after him: and in his course [were] twenty and four thousand.
+
+Ver. 7. And Asahel the brother of Joab.] Asahel was slain in the beginning of David’s reign. {2 Samuel 2:23} Sed hoc memoriae datum est fortissimi viri. So 1 Chronicles 11:26.
+
+## 27:8 :: poole
+Shamhuth; supposed to be the same called Shammah, 2Sa 23:11, and Shammoth, 1Ch 11:27.
+
+## 27:10 :: poole
+The Pelonite; so called also 1Ch 11:27, and the Paltite, 2Sa 23:26.
+
+## 27:11 :: poole
+Of the Zarhites; of the family of the Zarhites.
 
 ## 27:16 :: geneva
 (c) Meaning besides those twelve captains.
@@ -7211,11 +14154,37 @@ Furthermore, over the cities of Israel,.... Were the following rulers or princes
 
 these were the princes of the tribes of Israel; of all excepting Gad and Asher, who are omitted; perhaps he that was prince of the tribe of Reuben, or else of the half tribe of Manasseh beyond Jordan, was ruler of Gad and Asher; these lying between Zebulun and Naphtali, might be under the prince of one of them.
 
+## 27:16 :: poole
+Over the children of Israel, i.e. these were the princes of the tribes as they are called below, 1Ch 27:22, who were the most ancient and constant rulers of the tribes at all times, whether of war or peace; who seem to have had a superior power to these twenty-four captains, and therefore are named before them, 1Ch 28:1, being probably the king’s chief counsellors and assistants in the great affairs of his kingdom.
+
+## 27:16 :: barnes
+Gad and Asher are omitted from this list of the tribes. Similarly, Dan and Zebulon are omitted from the genealogical survey of the tribes 1 Chr. 4–8. We can only suppose that the lists, as they came down to the writer of Chronicles, were incomplete. The “rulers” or “princes” of the tribes appear to have been the oldest lineal descendants of the patriarchs according to the law of primogeniture.
+
+## 27:16 :: clarke
+Verse 16. Over the tribes of Israel] In this enumeration there is no mention of the tribes of Asher and Gad. Probably the account of these has been lost from this register. These rulers appear to have been all honorary men, without pay, like the lords lieutenants of our counties.
+
+## 27:16 :: trapp
+1 Chronicles 27:16 Furthermore over the tribes of Israel: the ruler of the Reubenites [was] Eliezer the son of Zichri: of the Simeonites, Shephatiah the son of Maachah:
+
+Ver. 16. Furthermore over the several tribes.] Here followeth a list of the rulers of the several tribes. Only Gad and Asher are left out, for reasons unknown.
+
+## 27:16 :: wesley
+The ruler - These were the princes of the tribes, the constant rulers of the tribes; who seem to have had a superior power to these twenty four captains, and therefore are named before them, being probably the king's chief counsellors and assistants in the great affairs of his kingdom.
+
 ## 27:18 :: jfb
 Elihu--probably the same as Eliab (Sa1 16:6).
 
+## 27:18 :: poole
+Elihu, called also Eliab, 1Sa 16:6.
+
 ## 27:21 :: geneva
 (d) Which is beyond Jordan in respect to Judah, also one captain was over the Reubenites and the Gadites.
+
+## 27:22 :: poole
+Of the most of the tribes, not of all; for Gad is omitted, probably because that tribe was joined with the Reubenites under one prince; and Asher, for some such reason, or for some other causes now unknown, and not worth our inquiry.
+
+## 27:22 :: wesley
+Tribes - Of the most of the tribes, not of all: for Gad is omitted, probably because that tribe was joined with the Reubenites under one prince.
 
 ## 27:23 :: gill
 But David took not the number of them from twenty years old and under,.... Only those that were twenty years and upwards; but, according to Cornelius Bertram (k), he numbered them that were under twenty, though but sixteen, seventeen, eighteen, or nineteen years of age, provided they were of robust bodies, and of a tall stature, and able to bear arms; which he takes to be the sin of David, in numbering the people, being contrary to the law of God; yet though he had ordered them to be numbered, and they were, yet he would not take them and put them into the account of his chronicles, as in the next verse, that his sin might not be known, see 2 Samuel 24:9.
@@ -7233,6 +14202,24 @@ But David took not the number of them from twenty years old and under,.... Only 
 because the Lord had said, he would increase Israel like to the stars in the heavens; which are not to be numbered, and therefore David sinned in attempting to number the people.
 
 (k) Lucubrat. Franktall, c. 2.
+
+## 27:23 :: poole
+The meaning is, David, when he desired to number the people, he designed to number only those who were from twenty years old and upward, or (which is the same thing) those that drew sword, 1Ch 21:5, and not those who were from twenty years old and under.
+
+He would increase Israel like to the stars of the heavens; and therefore to number them all both above and under twenty years old, had been both an infinite trouble, and a tempting of God, or a questioning of the truth of his promises. And possibly this circumstance might in part deceive or quiet David’s conscience, that his desire of knowing the number of his people did not proceed from distrust of God’s promise or providence, but from a prudent care to know the true state and strength of his kingdom.
+
+## 27:23 :: barnes
+David’s numbering of the people was therefore a military arrangement in order to fix the amount of his standing army. To the general Oriental prejudice against numbering possessions, etc., there was added in the case of the Jews a special objection - a feeling that it would be irreverent to attempt to count what God had promised should be countless.
+
+## 27:23 :: trapp
+1 Chronicles 27:23 But David took not the number of them from twenty years old and under: because the LORD had said he would increase Israel like to the stars of the heavens.
+
+Ver. 23. He would increase Israel.] And therefore David knew it was impossible to number them; and, besides, by going about it he might seem to doubt of the truth of God’s promise. {a}
+
+{a} Religione distinebatur. -- Jun.
+
+## 27:23 :: wesley
+Because - And therefore to number them all both above and under twenty years old, had been both an infinite trouble and a tempting of God, or a questioning the truth of his promises.
 
 ## 27:24 :: geneva
 (e) The commandment of the king was abominable to Joab, 1Ch 21:6. (f) The Hebrews make both these books of Chronicles but one, and at this verse make the middle of the book concerning the number of verses.
@@ -7260,6 +14247,30 @@ because there fell wrath for it against Israel; the plague being broke forth bef
 
 neither was the number put in the account of the chronicles of David; that which was brought in by Joab, though imperfect, was not entered into the diary, journal, or annals which David ordered to be written of all memorable events and transactions in his reign; and which were afterwards carried on by the kings of Judah, often referred to in the preceding books; and this was done, not because of the imperfection of the account, but because David did not choose this sin of his should be transmitted to posterity, though it has been, notwithstanding this precaution of his.
 
+## 27:24 :: poole
+Began to number, to wit, all from twenty years old and upward, as David commanded him.
+
+He finished not; for Levi and Benjamin he counted not, 1Ch 21:6. Because there fell wrath for it against Israel, whilst he was doing the work; which was one reason which made him to cease. Heb. And there fell, &c. Though David numbered them with caution and limitation, as was noted before, yet this did not hinder God’s wrath from falling upon Israel for this sin.
+
+Neither was the number put in the account of the chronicles of king David: the sense is either,
+
+1. That the full number was not registered, because Levi and Benjamin were not counted by Joab. Or rather,
+
+2. That David being sensible of and smarting for his sin, would not have the number brought in by Joab to him put into the public register, though God would have it recorded in Scripture for the instruction of succeeding ages. For he speaks not here of the account given in to the king, which was done, and was Joab’s act; but of the putting of the account into the public records, which was not done, and which could not be done but by David’s command or permission.
+
+## 27:24 :: barnes
+Because there fell wrath - literally, “And there fell wrath.” The falling of God’s wrath was not the cause of Joab’s ceasing. His motive is clearly stated in 1Ch 21:6. See also the marginal references.
+
+Neither was the number ... - The meaning is, that in the portion of the chronicles of King David which treated of numbers - the number of the standing army, of the Levitical and priestly courses, the singers, etc. - the return of the number of the people made by Joab was not entered. The disastrous circumstances which followed on the taking of the census perhaps produced a feeling that God might he further provoked by its being put on record in the state archives. The numbers which have come down to us must therefore have been derived from private sources.
+
+## 27:24 :: clarke
+Verse 24. Neither was the number put in the account] Joab did not return the whole number; probably the plague began before he had finished: or, he did not choose to give it in, as he had entered on this work with extreme reluctance; and he did not choose to tell the king how numerous they were.
+
+## 27:24 :: trapp
+1 Chronicles 27:24 Joab the son of Zeruiah began to number, but he finished not, because there fell wrath for it against Israel; neither was the number put in the account of the chronicles of king David.
+
+Ver. 24. Neither was the number of the account put into the chronicles of king David.] Utpote qui ipse iam factum suum abominabatur, because he detested his own act, as well he might; especially if he had commanded the people to be numbered below the age appointed by the Lord, as some hold he had.
+
 ## 27:25 :: gill
 And over the king's treasures was Azmaveth the son of Adiel,.... The historian here proceeds to relate who were employed in the economical and civil affairs of David; and the first mentioned is the lord of his treasury, who had the care of his gold and silver brought into his exchequer, either by a levy on his own people, or by the tribute of others: Jehonathan the son of Uzziah had the care of the storehouses, in which were laid up what the fields, cities, villages, and castles that belonged to the king produced, whether by fruits gathered in, or by rents collected: Ezri the son of Chelub looked after his workmen in the fields, employed in the tillage of the ground: Shimei of Ramath, in the tribe of Benjamin, had the care of the vineyards, to see that they were dressed and pruned, and kept in good order: Zabdi of Shepham, Numbers 34:10 had the charge of the wine squeezed out of the grapes, both in the presses and in the cellars: Baalhanan of Gedor, in the tribe of Judah, Joshua 15:36 was over the olive and sycamore trees, to see that they were well taken care of: and Joash was entrusted with the cellars where the oil was deposited: Shitrai the Sharonite had the herds of cattle fed in Sharon committed to his trust; whether in Sharon beyond Jordan, or that about Lydda and Joppa, near the Mediterranean sea, both affording fruitful pastures for herds; and this man, being of Sharon, was a fit man to be employed in such service: and Shaphat the son of Adlai was over those herds that were in the valleys, where were good pastures for them; such officers Pharaoh king of Egypt had, Genesis 47:6 and as early as the times of Ninus king of Assyria, one named Simma was master of the king's cattle (l), as Faustulus was to Amulius king of the Latines (m); and so Tyrrhus in Virgil (n) had the command of all the king's cattle; and Cicero mentions another in the same office (o): Obil the Ishmaelite (an Arab, as the Targum) had the care of the camels; and a very proper person he was, who must know the nature of them, and how to manage them, Arabia, or the land of the Ishmaelites, abounding with them. This man was so called, either because he was an Ishmaelite by birth, and was proselyted to the Jewish religion; or he was an Israelite that had dwelt some time in the land of Ishmael, and therefore so called. Bochart (p) thinks he had his name of Obil from his office, the word in the Arabic language signifying a keeper of camels. Jehdeiah the Meronothite was over the asses, which were employed in ploughing and carrying burdens; and Jaziz the Hagarite was over the flocks of sheep, the chief shepherd, who had the command of all the under shepherds, and a very proper person, being an Hagarite, or Arab; for such dwelt in tents for the sake of pasturage for their flocks, as Jarchi notes: these were the principal men that had the care of David's personal substance; so, in later times, the Roman Caesars (q) had such sort of servants to take care of their farms, fields, fruit, cattle, &c. the rest that follow were David's courtiers. Jonathan, or to whom David was uncle, the son of Shimea, his brother being a wise and learned man, was his counsellor, see 2 Samuel 21:21 and Jehiel the Hachmonite was preceptor, or tutor to the king's sons, that brought them up, and took care of their education; Ahithophel was his counsellor until the conspiracy and rebellion of Absalom; and Hushai the Archite was his companion, friend, and favourite, with whom he conversed at leisure hours. After the death of Ahithophel, Jehoiada the son of Benaiah, and Abiathar, were his counsellors, and Joab the general of his army.
 
@@ -7277,30 +14288,154 @@ And over the king's treasures was Azmaveth the son of Adiel,.... The historian h
 
 Next: 1 Chronicles Chapter 28
 
+## 27:25 :: poole
+Over the king’s treasures; of gold or silver, or other things of great price, which for greater security were kept in Jerusalem, and in the king’s palace; and thither the tribute money also was sent and committed to his care.
+
+Over the storehouses of the fruits of the earth, or that share of them which belonged to the king, which were laid up in the fields, or cities, or villages, or castles, as there was conveniency and occasion.
+
+## 27:25 :: barnes
+This section is important as showing that David, the younger son of a not very opulent family 1Sa 16:11, 1Sa 16:20, had now become a large landed proprietor, as well as a capitalist, possessed of much moveable wealth. We may perhaps see the sources of both these kinds of property, in the successful wars which he had waged 1Sa 27:8-9; 1Sa 30:20; 2Sa 8:4, 2Sa 8:7-8, 2Sa 8:12; in the revenue derived from subject kings 1Sa 8:2, 1Sa 8:14; 1Sa 10:19; and in the purchase and occupation of lands in different places. Further, he enjoyed, of course, the usual rights of a Jewish king over the landed property of his subjects, and was thus entitled to receive a tithe of the produce in tithes (1Sa 8:15, 1Sa 8:17) and in “benevolences.” Compare 1Sa 10:27; 1Sa 16:20, etc.
+
+1Ch 27:25
+
+The castles - Probably the watchtowers in the border districts, exposed to raids from the plundering tribes of the desert 2Ch 26:10; 2Ch 27:4.
+
+1Ch 27:28
+
+In the low plains - Rather, “in the Shephelah,” the proper name of the low tract between the hill country of Judaea and the Mediterranean.
+
+## 27:25 :: clarke
+Verse 25. - 31. Over the king's treasures] We see from these verses in what the personal property of David consisted: -
+
+1. Treasures, gold, silver, &c.
+
+2. Goods and grain in castles, cities villages, and in the fields.
+
+3. Vineyards and their produce.
+
+4. Olive-trees and their produce.
+
+5. Neat cattle, in different districts.
+
+6. Camels and asses: they had no horses.
+
+7. Flocks, sheep, goats, &c.
+
+## 27:25 :: trapp
+1 Chronicles 27:25 And over the king’s treasures [was] Azmaveth the son of Adiel: and over the storehouses in the fields, in the cities, and in the villages, and in the castles, [was] Jehonathan the son of Uzziah:
+
+Ver. 25. And over the king’s treasures.] Rich men are but God’s treasurers; and to him they must be accountable.
+
+## 27:26 :: poole
+Over the king’s husbandry.
+
+## 27:26 :: clarke
+Verse 26. 1Ch 27:25.
+
 ## 27:27 :: jfb
 the vineyards--These seem to have been in the vine growing districts of Judah, and were committed to two men of that quarter.
 
 wine-cellars--The wine is deposited in jars sunk in the court of the house.
 
+## 27:27 :: poole
+Over the vineyards, i.e. over the workmen and labourers in the vineyards; as the next officer is over the fruit of the vineyards. In like manner, one man was over the labourers in the fields, 1Ch 27:26, and another over the fruits of the fields put into stores after the manner, 1Ch 27:25.
+
+## 27:27 :: clarke
+Verse 27. 1Ch 27:25.
+
+## 27:27 :: wesley
+Vineyards - Over the workmen and labourers in the vineyards; as the next officer is over the fruit of the vineyards. In like manner, one man was over the labourers in the fields, ver.26, and another over the fruits of the fields put into stores.
+
 ## 27:28 :: jfb
 olive trees and the sycamore trees . . . in the low plains--that is, the Shephela, the rich, low-lying ground between the Mediterranean and the mountains of Judah.
+
+## 27:28 :: clarke
+Verse 28. 1Ch 27:25.
 
 ## 27:29 :: jfb
 herds that fed in Sharon--a fertile plain between CÃ&brvbrsarea and Joppa.
 
+## 27:29 :: poole
+Sharon; a place famous for its fruitfulness. See Isa 33:9; 35:2.
+
+## 27:29 :: clarke
+Verse 29. 1Ch 27:25.
+
 ## 27:30 :: jfb
 camels--These were probably in the countries east of the Jordan, and hence an Ishmaelite and Nazarite were appointed to take charge of them.
+
+## 27:30 :: poole
+The Ishmaelite; so called, either because he was born of that people, or had lived among them; or from some notable exploit which he did against them.
+
+## 27:30 :: clarke
+Verse 30. 1Ch 27:25.
 
 ## 27:31 :: jfb
 rulers of the substance that was king David's--How and when the king acquired these demesnes and this variety of property--whether it was partly by conquests, or partly by confiscation, or by his own active cultivation of waste lands--is not said. It was probably in all these ways. The management of the king's private possessions was divided into twelve parts, like his public affairs and the revenue derived from all these sources mentioned must have been very large.
 
 Next: 1 Chronicles Chapter 28
 
+## 27:31 :: clarke
+Verse 31. 1Ch 27:25.
+
+## 27:31 :: wesley
+All these - It is observable, here are no officers for state, none for sport, no master of the ceremonies, or of the bounds, but all for substance, agreeable to the simplicity and plainness of those times. David was a great soldier, a great scholar, and a great prince; and yet a great husband of his estate. Those magistrates who would have their subjects industrious, must themselves be examples of application to business.
+
 ## 27:32 :: geneva
 (g) That is, a man learned in the word of God. (h) To be their schoolmasters and teachers.
 
+## 27:32 :: poole
+A counsellor, a wise man, and a scribe; either one learned in the laws of God, which were also the laws of the land, by which all their counsels were to be ruled; or, the king’s secretary.
+
+With the king’s sons, as their tutor or governor.
+
+## 27:32 :: barnes
+A list - supplemental in character - of some chief officers of David, not mentioned before. The list cannot belong to a very late part of David’s reign, since it contains the name of Ahithophel, who killed himself during Absalom’s rebellion 2Sa 17:23.
+
+1Ch 27:33
+
+Was the king’s companion - or, “king’s friend,” as in 1Ki 4:5. Compare also 2Sa 16:17.
+
+1Ch 27:34
+
+After Ahithophel - i. e., next in counsel to Ahithophel: inferior to him, but superior to all others.
+
+## 27:32 :: trapp
+1 Chronicles 27:32 Also Jonathan David’s uncle was a counsellor, a wise man, and a scribe: and Jehiel the son of Hachmoni [was] with the king’s sons:
+
+Ver. 32. David’s uncle.] Indeed, his nephew or cousin.
+
+A wise man and a scribe.] Prudent and learned.
+
+Was with the king’s sons.] To teach them and train them up.
+
+## 27:32 :: wesley
+A scribe - Either one learned in the laws of God, which were also the laws of the land, or, the king's secretary. King's sons - As their tutor or governour.
+
+## 27:33 :: poole
+The king’s counsellor; the person whose counsel in matters of state the king most prized and followed.
+
+The king’s companion, or his friend, as he is called, 2Sa 15:37; the person whom he most trusted with all his secrets, and whose conversation was most pleasant and acceptable to him.
+
+## 27:33 :: wesley
+Counsellor - The person whose counsel in matters of state the king most prized and followed. Companion - Or his friend, 2Sam 15:37, the person whom he trusted with his secrets, and whose conversation was most pleasant and acceptable to him. Observe, A cunning man was his counsellor: but an honest man was his friend.
+
 ## 27:34 :: geneva
 (i) After Ahithophel hanged himself, 2Sa 17:23, Jehoiada was made counsellor.
+
+## 27:34 :: poole
+After Ahithophel, i.e. after his death, these were his chief counsellors.
+
+## 27:34 :: clarke
+Verse 34. And after Ahithophel] The Targum is curious: "When they went to war, they asked counsel of Ahithophel; and, after the counsel of Ahithophel, they inquired by Urim and Thummim of Jehoiada, the son of Benaiah, prince of the Sanhedrin, and chief of the priesthood; and from Abiathar, the high priest. And after they had inquired by Urim and Thummim, they went out to battle, well armed with bows and slings; and Joab, the general of the king's troops, led them on." It is worthy of remark, that Obil, an Ishmaelite or Arab, was put over the camels, which is a creature of Arabia; and that Jaziz, a Hagarene, (the Hagarenes were shepherds by profession,) was put over the flocks: nothing went by favour; each was appointed to the office for which he was best qualified; and thus men of worth were encouraged, and the public service effectually promoted.
+
+## 27:34 :: trapp
+1 Chronicles 27:34 And after Ahithophel [was] Jehoiada the son of Benaiah, and Abiathar: and the general of the king’s army [was] Joab.
+
+Ver. 34. And after Ahithophel,] i.e., After his death.
+
+## 27:34 :: wesley
+After Ahithophel - After his death, these were his chief counsellors.
 
 ## 28:1 :: geneva
 (i) After Ahithophel hanged himself, 2Sa 17:23, Jehoiada was made counsellor.
@@ -7347,6 +14482,53 @@ and with the mighty men, and with all the valiant men; both men of valour, and o
 
 assembled unto Jerusalem; the metropolis of the kingdoms and where his court and palace were.
 
+## 28:1 :: poole
+This assembly seems to be distinct from that 1Ch 23:2, and more general, as may be gathered from the persons said to be assembled here and there. Though others think them to be the same, and this to be a return to his former discourse.
+
+## 28:1 :: barnes
+Officer - literally, as in the margin. This is the only occasion in which eunuchs are mentioned in connection with David’s reign; and it is to be remarked that they occupy, during the earlier period of the Jewish kingdom, a very subordinate position.
+
+## 28:1 :: clarke
+CHAPTER XXVIII
+
+David assembles the princes of Israel, and informs them that
+
+the temple was to be built by Solomon; to whom God had given
+
+the most gracious promises, 1-7.
+
+He exhorts them and him to be obedient to God, that they might
+
+continue to prosper, 8-10.
+
+He gives Solomon a pattern of the work, 11, 12;
+
+directs him concerning the courses of the priests and Levites,
+
+13;
+
+gives also gold, by weight, for the different utensils of the
+
+temple, as God had directed him, 14-19;
+
+encourages Solomon to undertake the work, 20, 21.
+
+NOTES ON CHAP. XXVIII
+
+Verse 1. David assembled] This refers to the persons whose names and offices we have seen in the preceding chapter.
+
+## 28:1 :: trapp
+1 Chronicles 28:1 And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that ministered to the king by course, and the captains over the thousands, and captains over the hundreds, and the stewards over all the substance and possession of the king, and of his sons, with the officers, and with the mighty men, and with all the valiant men, unto Jerusalem.
+
+Ver. 1. And David assembled.] Here the holy penman returneth to the history, which he began to set forth. {1 Chronicles 23:1-2} And verily this speech of David’s should be the more set by, because it was one of his last - inter Davidis novissima - wherein he ordereth what he would have done after his death; and taketh care of posterity. Me mortuo terra igne misceatur, {a} was a wild speech of a most wicked emperor. I could not but heartily affect the man, said Theodosius concerning Ambrose, because I saw him solicitous of the Church’s welfare after his decease, no less than he was wont to be while alive.
+
+And of his sons.] Or, And his sons; these were a part of the assembly.
+
+{a} εμου θανοντος γαια μιχθετω πυρι.
+
+## 28:1 :: wesley
+And David assembled, &c. - A great deal of business David had done in his day. And the nearer he comes to his end, the more busy he is, still endeavouring to do his work with all his might. He is now recovered from the weakness mentioned 1Kings 1:1. He therefore improves his recovery, as giving him an opportunity of doing God and his country a little more service.
+
 ## 28:2 :: geneva
 (a) Where the ark would stay and no longer move to and fro.
 
@@ -7387,6 +14569,37 @@ and had made ready for the building; prepared materials for it; see Ch1 22:4.
 
 (r) Eustathius in Homer. Iliald. 1. p. 46. Vid, Iliad. 19. ver. 77, 79.
 
+## 28:2 :: poole
+David stood up; partly out of reverence to God and his word, which was the matter of the following discourse; and partly out of respect to this great and honourable assembly.
+
+My brethren; so he calls the princes and chief rulers, both because they had a share with him, though under him in the government; and in compliance with the Divine command, that the king should not be lifted up above his brethren, Deu 17:20.
+
+An house of rest for the ark; a place where it might be fixed, and no more removed from place to place, as it had been.
+
+And for the footstool; the word and is here put expositively for by the footstool, &c., he means the ark.
+
+## 28:2 :: barnes
+My brethren - David retains the modest phrase of a king not born in the purple, but raised from the ranks of the people (see 1Sa 30:23; 2Sa 19:12). No later Jewish monarch would have thus addressed his subjects.
+
+The footstool of our God - David views the ark as God’s “footstool,” because he was enthroned above it visibly in the Shechinah, or luminous cloud, present from time to time above the mercy seat and between the cherubim (compare the marginal references).
+
+## 28:2 :: clarke
+Verse 2. David - stood up upon his feet] He was now very old, and chiefly confined to his bed, (see 1Kg 1:47;) and while he was addressing his son Solomon, he continued on the bed; but when all the principal nobles of his kingdom came before him he received strength to arise and address them, standing on his feet.
+
+## 28:2 :: trapp
+1 Chronicles 28:2 Then David the king stood up upon his feet, and said, Hear me, my brethren, and my people: [As for me], I [had] in mine heart to build an house of rest for the ark of the covenant of the LORD, and for the footstool of our God, and had made ready for the building:
+
+Ver. 2. Then David the king stood up upon his feet.] To show his reverence to God, as Judges 3:20, and his good respect to the assembly, which was comitia totius regni, a parliament, wherein he was to be the speaker.
+
+Hear me, my brethren, and my people.] Praemittit exordiolum - not unlike that of Augustus to his soldiers, Audite senem iuvenes, quem iuvenem senes audierunt - wisely insinuating himself into their affections.
+
+As for me, I had in my heart.] See 1 Chronicles 17:1, &o.
+
+And for the foot stool,] i.e., For the ark, which is called God’s footstool, because under the cherubims, where God was said to sit as in a throne. See Psalms 99:5; Psalms 132:7.
+
+## 28:2 :: wesley
+Stood - Out of reverence to God and respect to this great and honourable assembly. Brethren - So he calls the princes and chief rulers, both because they had a share with him, though under him in the government; and in compliance with the Divine command, that the king should not be lifted up above his brethren; Deut 17:20. Of rest - A place where it might be fixed, and no more removed from place to place, as it had been. Foot - stool - An house for the ark is here styled an house for the foot - stool of our God. Heaven is his throne: the earth and the most magnificent temples thereon are but his foot - stool. So much difference is there between the manifestations of his glory, in the upper and in the lower world!
+
 ## 28:3 :: gill
 But God said unto me, thou shalt not build an house for my name,.... This he said by Nathan the prophet, 2 Samuel 7:5.
 
@@ -7399,6 +14612,14 @@ thou hast been a man of war, and hast shed blood--The church or spiritual state 
 But God said unto me, thou shalt not build an house for my name,.... This he said by Nathan the prophet, Sa2 7:5.
 
 because thou hast been a man of war, and hast shed blood: see Ch1 22:8.
+
+## 28:3 :: clarke
+Verse 3. Thou shalt not build a house] See 2Sa 7:6; 2Sa 7:13, and the observations at the end of that chapter.
+
+## 28:3 :: trapp
+1 Chronicles 28:3 But God said unto me, Thou shalt not build an house for my name, because thou [hast been] a man of war, and hast shed blood.
+
+Ver. 3. But God said unto me, Thou shalt not.] The best are sometimes crossed in their desires, and must submit to God; going on to do their duty, though they should not have the fruit of it till they come to heaven; howbeit "in the doing" - not only for the doing - of God’s will, "there is great reward." {Psalms 19:11} This, an ancient calleth Praemium ante praemium.
 
 ## 28:4 :: geneva
 (b) According to the prophecy of Jacob, Ge 49:8.
@@ -7424,6 +14645,14 @@ and of the house of Judah, the house of my father; out of that tribe he chose hi
 
 and among the sons of my father he liked me to make me king over all Israel; though the youngest of them, Sa1 16:11, this was his will and pleasure.
 
+## 28:4 :: clarke
+Verse 4. Over Israel for ever] The government should have no end, provided they continued to walk according to the commandments of God; see 1Ch 28:7. The government, as referring to Christ, is, and will be, without end.
+
+## 28:4 :: trapp
+1 Chronicles 28:4 Howbeit the LORD God of Israel chose me before all the house of my father to be king over Israel for ever: for he hath chosen Judah [to be] the ruler; and of the house of Judah, the house of my father; and among the sons of my father he liked me to make [me] king over all Israel:
+
+Ver. 4. To be king over Israel for ever.] That is, For a long time; and in regard of Christ, for ever. See Luke 1:32-33.
+
 ## 28:5 :: gill
 And of all my sons, for the Lord hath given me many sons,.... Whose names, and the order of their birth, may be read in 1 Chronicles 3:1.
 
@@ -7433,6 +14662,14 @@ he hath chosen Solomon my son to sit upon the throne of the kingdom of the Lord 
 And of all my sons, for the Lord hath given me many sons,.... Whose names, and the order of their birth, may be read in Ch1 3:1.
 
 he hath chosen Solomon my son to sit upon the throne of the kingdom of the Lord over Israel; to be his successor in it: this he says to observe to them, that this was not merely his own will and choice, nor the fruit and effect of a fond affection to Solomon; nor was it barely in pursuance of a promise made to Bathsheba, she had obtained of him; but it was according to the will and appointment of God, and therefore to be the more regarded.
+
+## 28:5 :: poole
+It is not my fancy or fond affection, but God’s express will, that Solomon should be preferred before his elder brethren; and therefore all of you are obliged to submit to him, and accept of him as your king by Divine appointment.
+
+## 28:5 :: trapp
+1 Chronicles 28:5 And of all my sons, (for the LORD hath given me many sons,) he hath chosen Solomon my son to sit upon the throne of the kingdom of the LORD over Israel.
+
+Ver. 5. For the Lord hath given me many sorts.] Nineteen we read of {1 Chronicles 3:1-9}
 
 ## 28:6 :: gill
 And he said unto me, Solomon that son, he shall build my house,.... See 2 Samuel 7:13.
@@ -7452,6 +14689,19 @@ for I have chosen him to be my son; predestinated him to the adoption of childre
 
 and I will be his father; see Sa2 7:14.
 
+## 28:6 :: barnes
+Besides the message sent to David through Nathan, he had a revelation, of which we have only the indirect account given here and in 1Ch 22:8-10 (see the note). He was told that one of his sons should be raised up to fill his throne after him, and should build the temple. In the second revelation it was distinctly declared to him that the son intended was Solomon.
+
+My house and my courts - i. e., the temple and the courts of the temple (see 2Ch 4:9).
+
+## 28:6 :: trapp
+1 Chronicles 28:6 And he said unto me, Solomon thy son, he shall build my house and my courts: for I have chosen him [to be] my son, and I will be his father.
+
+Ver. 6. For I have chosen him to be my son.] God saith the same in effect to all Christian princes; but then they must make it their care to build him a spiritual temple, &c.
+
+## 28:6 :: wesley
+My house, &c. - So was he a figure of him that was to come, who is both the founder and the foundation of the gospel - temple.
+
 ## 28:7 :: geneva
 (c) If he continues to keep my law as he does now and doesn't depart from it.
 
@@ -7467,6 +14717,22 @@ I will establish his kingdom for ever, if he be constant to do my commandments--
 Moreover, I will establish his kingdom for ever,.... The same is said in Sa2 7:13.
 
 if he be constant to do my commandments, and my judgments, as at this day; if he continued in the observance of them, as he had begun, and went on in until that day; this is added here, and was not spoken by Nathan, when what goes before was; for Solomon was not then born, but must be suggested to David since, and as it should seem at this time.
+
+## 28:7 :: poole
+As he hath begun and hitherto continued in some good measure to do.
+
+## 28:7 :: barnes
+If he be constant - The conditional character of the promise made to David, as to the continuance of his posterity on the Jewish throne (marginal reference; 2Sa 7:14), is now clearly declared.
+
+## 28:7 :: trapp
+1 Chronicles 28:7 Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day.
+
+Ver. 7. If he be constant.] Heb., Strong; for he shall be hard put to it. God’s promises are conditional. See on 2 Samuel 7:14.
+
+As at this day.] Solomon had been well instructed in the ways of God, both by father {Proverbs 4:4} and mother, {Proverbs 31:1} and while young he did God’s commandments and judgments, as is hinted in these words, "As at this day"; but he was not so constant.
+
+## 28:7 :: wesley
+At this day - As he hath begun. This promise is absolute with regard to the Messiah, but conditional, with regard to Solomon. If we are constant in our duty, then and not otherwise, we may expect the continuance of his favour.
 
 ## 28:8 :: geneva
 (d) That is, of Canaan. (e) He declares that nothing can separate them from the conveniences of this land, both for themselves and their posterity except for their sins and iniquity.
@@ -7495,6 +14761,24 @@ keep and seek for all the commandments of the Lord your God; seek to know them, 
 that ye may possess this good land; continue in the possession of it, for by their obedience they held it, Isa 1:19.
 
 and leave it for an inheritance for your children after you for ever; that so they might not be removed from it, and carried captive into other lands, as they were for their disobedience.
+
+## 28:8 :: poole
+In the audience of our God, i.e. I do here exhort and charge you every one, calling God who is here present, and this congregation, wherein all Israel are present by their representatives, for witness against you, if you do not follow my counsel.
+
+Keep and seek for all the commandments of the Lord; keep those commands which you know, and seek for or search into what you are yet ignorant of, that you may distinctly understand the whole will of God, and all the parts of your duty, and seriously give up yourselves to the practice thereof.
+
+## 28:8 :: clarke
+Verse 8. In the audience of our God] "Before the Word of the Lord." - T.
+
+## 28:8 :: trapp
+1 Chronicles 28:8 Now therefore in the sight of all Israel the congregation of the LORD, and in the audience of our God, keep and seek for all the commandments of the LORD your God: that ye may possess this good land, and leave [it] for an inheritance for your children after you for ever.
+
+Ver. 8. And in the audience of our God.] I exhort, or, beseech you.
+
+Keep and seek.] Keep what ye know already; and seek to be yet further instructed. By this latter word "seek," tollit ignorantiam illam crassam, saith Vatablus, he striketh at affected ignorance.
+
+## 28:8 :: wesley
+Of our God - I exhort and charge you every one, calling God who is here present, and this congregation wherein all Israel are present by their representatives, or witness against you, if you do not follow my counsel. Keep and seek - Keep those commands which you know, and seek for, or search into what you are yet ignorant of, that you may distinctly understand the whole will of God, and seriously give yourselves to the practice of it. God's commandments cannot be kept without great care.
 
 ## 28:9 :: gill
 And thou, Solomon my son,.... Who was present in this assembly, and presented to them by David as his successor, and their future king: and having addressed them, he turns himself to him, and exhorts him, saying:
@@ -7541,6 +14825,34 @@ but if thou forsake him: his word, his ways, his worship:
 
 he will cast thee off for ever; from being king, or enjoying that peace, prosperity, and happiness, which otherwise would be enjoyed.
 
+## 28:9 :: poole
+Know thou the God; know him, so as to love him and serve him, as it follows; for words of knowledge in Scripture use commonly imply affection and practice: or acknowledge him as thy God, by loving and obeying him; for otherwise Solomon did already know God, having doubtless been very well instructed in the knowledge of God’s nature and law.
+
+The Lord searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou dost only put on a profession of religion, to please me and secure thy hopes of the kingdom; or if thy obedience to God be insincere and with grudging; thou mayst indeed deceive me, but thou canst not deceive him, for he searcheth thy inward thoughts, and the motions of thy heart.
+
+If thou forsake him; if when I am dead and gone, and thou art perfectly at thy own dispose, thou shalt cast off that religion and fear of God of which thou now makest profession, and shalt continue to do so without true repentance for thine errors.
+
+He will cast thee off for ever; notwithstanding all his promises made to me and to my seed, and that great honour and favour which he hath showed to thee, with which possibly thou mayst flatter thyself.
+
+## 28:9 :: barnes
+Know thou the God of thy father - “Knowing God,” in the sense of having a religious trust in Him, is an unusual phrase in the earlier Scriptures. It scarcely occurs elsewhere in the historical books. David, however, uses the phrase in his Psalms Psa 36:10; and its occurrence here may be accepted as evidence that the entire speech is recorded in the actual words of the monarch.
+
+## 28:9 :: trapp
+1 Chronicles 28:9 And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever.
+
+Ver. 9. Know thou the God of thy father, and serve him.] Deum cognoscere et colere. Rightly to know and serve God is the whole duty of man, saith Lactantius; this, therefore, is fitly charged by dying David upon his dearest son Solomon. To any blind obedience God bindeth not his servants; as the Popish padres do their novices.
+
+With a perfect heart.] That there be no halving.
+
+And with a willing mind.] That there be no heaving, hucking, or shucking, as they say.
+
+All the imaginations of the thoughts.] Those very first motions of the mind, the principles of all practice.
+
+But if thou forsake him.] This maketh against those desperadoes who take liberty to live as they list, and then say for defence of their sinful practices, Si sum ex praedestinatis, quicquid faciam, perinde est.
+
+## 28:9 :: wesley
+Know - So as to love and serve him. Words of knowledge in scripture - use commonly imply affection and practice. Or, acknowledge him, as thy God, by loving and obeying him. Searcheth - If thou dost only put on a profession of religion to please me, or if thy obedience to God be unsincere, thou mayest indeed deceive me, but thou canst not deceive him, for he searcheth the motions of thy heart. Cast thee off - Notwithstanding all his promises to me and to my seed, and that great honour and favour which he hath shewed thee.
+
 ## 28:10 :: geneva
 (f) Meaning, for his ark. (g) Put it in execution.
 
@@ -7557,6 +14869,22 @@ Take heed now,.... Of offending God by forsaking him; or see, consider, and obse
 for the Lord hath chosen thee to build an house for the sanctuary; a temple for the ark, called the sanctuary, Num 7:9 the Targum is, the Word of the Lord hath chosen thee, &c.
 
 be strong, and do it, be of a good heart and courage, and set about it with vigour and resolution.
+
+## 28:10 :: poole
+For the sanctuary; or, for a sanctuary, i. e. which is to be a sanctuary for him, to wit, for the ark to dwell in.
+
+Be strong; take courage and resolution to break through all difficulties, troubles, discouragements, or oppositions which thou mayst possibly meet with.
+
+## 28:10 :: clarke
+Verse 10. The Lord hath chosen thee] "The Word of the Lord hath chosen thee." - T.
+
+## 28:10 :: trapp
+1 Chronicles 28:10 Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do [it].
+
+Ver. 10. To build a house for the sanctuary.] Or, For sanctification: i.e., where God may sanctify his people in holy ordinances; and be sanctified by them in holy duties. {Leviticus 10:3}
+
+## 28:10 :: wesley
+The sanctuary - For the ark to dwell in. Be strong - Take courage to break through all difficulties. Without this, we can do no work of God as we ought.
 
 ## 28:11 :: henry
 As for the general charge that David gave his son to seek God and serve him, the book of the law was, in that, his only rule, and there needed no other; but, in building the temple, David was now to give him three things: - 1. A model of the building, because it was to be such a building as neither he nor his architects ever saw. Moses had a pattern of the tabernacle shown him in the mount (Heb 8:5), so had David of the temple, by the immediate hand of God upon him, Ch1 28:19. It was given him in writing, probably by the ministry of an angel, or as clearly and exactly represented to his mind as if it had been in writing. But it is said (Ch1 28:12), He had this pattern by the Spirit. The contrivance either of David's devotion or of Solomon's wisdom must not be trusted to in an affair of this nature. The temple must be a sacred thing and a type of Christ; there must be in it not only convenience and decency, but significancy: it was a kind of sacrament, and therefore it must not be left to man's art or invention to contrive it, but must be framed by divine institution. Christ the true temple, the church the gospel temple, and heaven the everlasting temple, are all framed according to the divine councils, and the plan laid in the divine wisdom, ordained before the world for God's glory and ours. This pattern David gave to Solomon, that he might know what to provide and might go by a certain rule. When Christ left with his disciples a charge to build his gospel church he gave them an exact model of it, ordering them to observe that, and that only, which he commanded. The particular models are here mentioned, of the porch, which was higher than the rest, like a steeple, - then the houses, both the holy place and the most holy, with the rooms adjoining, which were for treasuries, chambers, and parlours, - especially the place of the mercy-seat (Ch1 28:11), - of the courts likewise, and the chambers about them, in which the dedicated things were laid up. Bishop Patrick supposes that, among other things, the tabernacle which Moses reared and all the utensils of it, which there was now no further occasion for, were laid up here, signifying that in the fulness of time all the Mosaic economy, all the rites and ceremonies of that dispensation, should be respectfully laid aside, and something better come in their room. He gave him a table of the courses of the priests, patterns of the vessels of service (Ch1 28:13), and a pattern of the chariot of the cherubim, Ch1 28:18. Besides the two cherubim over the mercy-seat, there were two much larger, whose wings reached from wall to wall (Kg1 6:23, etc.), and of these David here gave Solomon the pattern, called a chariot; for the angels are the chariots of God, Psa 68:17. 2. Materials for the most costly of the utensils of the temple. That they might not be made any less than the patterns, he weighed out the exact quantity for each vessel both of gold and silver, Ch1 28:14. In the tabernacle there was but one golden candlestick; in the temple there were ten (Kg1 7:49), besides silver ones, which, it is supposed, were hand-candlesticks, Ch1 28:15. In the tabernacle there was but one table; but in the temple, besides that on which the show-bread was set, there were ten others for other uses (Ch2 4:8), besides silver tables; for, this house being much larger than that, it would look bare if it had not furniture proportionable. The gold for the altar of incense is particularly said to be refined gold (Ch1 28:18), purer than any of the rest; for that was typical of the intercession of Christ, than which nothing is more pure and perfect. 3. Directions which way to look for help in this great undertaking. "Fear not opposition; fear not the charge, care, and trouble; fear not miscarrying in it, as in the case of Uzza; fear not the reproach of the foolish builder, that began to build and was not able to finish. Be not dismayed. (1.) God will help thee, and thou must look up to him in the first place (Ch1 28:20): The Lord God, even my God, whom I have chosen and served, who has all along been present with me and prospered me, and to whom, from my own experience of his power and goodness, I recommend thee, he will be with thee, to direct, strengthen, and prosper thee; he will not fail thee nor forsake thee." Note, We may be sure that God, who owned our fathers and carried them through the services of their day, will, in like manner, if we be faithful to him, go along with us in our day, and will never leave us, while he has any work to do in us or by us. The same that was Joshua's encouragement (Jos 1:5), and Solomon's, is given to all believers, Heb 13:5. He will never leave thee, nor forsake thee. God never leaves any unless they first leave him. (2.) "Good men will help thee, Ch1 28:21. The priests and Levites will advise thee, and thou mayest consult them. Thou hast good workmen, who are both willing and skilful;" and these are two very good properties in a workman, especially in those that work at the temple. And, lastly, "The princes and the people will be so far from opposing or retarding the work that they will be wholly at thy command, every one in his place ready to further it." Then good work is likely to go on when all parties concerned are hearty in it, and none secretly clog it, but all drive on heartily in it.
@@ -7590,6 +14918,41 @@ and of the inner parlours thereof; where the priests ate of the holy things; all
 
 and of the place of the mercy seat: the holy of holies, where that, with the cherubim over it, and the ark under it, were placed.
 
+## 28:11 :: poole
+The pattern of the porch, to wit, of the temple; which is necessarily to be understood.
+
+The houses thereof; either,
+
+1. The houses of the porch, so called because they went through the porch into them. Or rather,
+
+2. The houses of the temple, manifestly understood in the next foregoing clause of this verse, to wit, the holy place, and the holy of holies; which may well pass for two houses, because they were separated by a partition; and because they were of differing dimensions, as appears by 1Ki 6:2,20, especially seeing the holy place is called the greater house, 2Ch 3:5, comparatively to the holy of holies, which was the lesser house, and so you have two houses.
+
+The inner parlours thereof; by these he seems to understand all those rooms which were made against the wall of the house round about, as it is said, 1Ki 6:5, which are here called by divers names, according to the difference of their situation or use.
+
+The place of the mercy-seat, i.e. in what particular part of the holy of holies it was to be placed.
+
+## 28:11 :: barnes
+Compare 1Ch 28:19. As God had revealed to Moses the pattern of the tabernacle Exo. 26; 27, so He had made known by revelation to David the pattern of the temple and its furniture. This pattern, which consisted of a set of directions in writing, David now handed over to Solomon.
+
+The houses - The “holy place” and the “holy of holies “ - called respectively “the house” and the “inner house” 1Ki 6:17, 1Ki 6:27, and 2Ch 3:5, 2Ch 3:8 “the greater house” and “the most holy house.”
+
+The upper chambers - Compare 2Ch 3:9 note.
+
+The inner parlours - The small rooms of the “lean-to” (1Ki 6:5 note), entered one from another.
+
+## 28:11 :: clarke
+Verse 11. David gave to Solomon - the pattern] He gave him an ichnograph of the building, with elevations, sections, and specifications of every part; and all this he received by inspiration from God himself, (see 1Ch 28:12; 1Ch 28:19,) just as Moses had received the plan of the tabernacle.
+
+The treasuries thereof] גנזכיו ganzaccaiv. The word גנזך ganzach is not Hebrew, but is supposed to be Persian, the same word being found in Es 3:9. In this tongue we have the word [Persian] ganj, a granary, a hidden treasure, and [Persian] gunjoor, and [Persian] gunjineh, a treasure, treasury, or barn. Parkhurst supposes that it is compounded of גנז ganaz, to treasure up, and זך zach, pure; a treasury for the most precious things.
+
+## 28:11 :: trapp
+1 Chronicles 28:11 Then David gave to Solomon his son the pattern of the porch, and of the houses thereof, and of the treasuries thereof, and of the upper chambers thereof, and of the inner parlours thereof, and of the place of the mercy seat,
+
+Ver. 11. Then David gave to Solomon his son the pattern.] The platform of the temple, with the parts and partitions, the vessels, vestments, &c., all which he had foreframed in his mind, by the help of the Holy Spirit, {1 Chronicles 28:12} and set it down in a model, for Solomon’s use.
+
+## 28:11 :: wesley
+The porch - Of the temple. The houses - The houses of the temple, namely, the holy place, and the holy of holies. Parlours - Those rooms which were made against the wall of the house round about, 1Kings 6:5. The place - In what particular part of the holy of holies it was to be placed.
+
 ## 28:12 :: gill
 By the Spirit of God, who gave him the whole form of the temple, and all things relative to it; just as God showed to Moses the pattern of the tabernacle in the mount; the Targum is, by the spirit of prophecy that was with him. The Jews suppose that Samuel the prophet was first made acquainted with it, and he made it known to David:
 
@@ -7610,6 +14973,22 @@ of the courts of the house of the Lord: the outward court, the court of the prie
 and of all the chambers round about: see Kg1 6:5.
 
 of the treasuries of the house of God, and of the treasuries of the dedicated things; of the difference of which, see Ch1 26:20.
+
+## 28:12 :: poole
+And the pattern of all, for even the pattern of all; for this clause belongs both to the foregoing and the following particulars.
+
+By the spirit; by the Spirit of God, as is evident from 1Ch 27:19. For seeing all the particulars of the tabernacle built by Moses were suggested to him by God’s Spirit, by which even the workmen were inspired, Exo 25:40; 31:3, it is not credible that God would use less care and exactness in the building of this far more glorious and durable work.
+
+Of all the chambers, & c.; all which were within the courts, or adjoining to them, as the other chambers, 1Ch 27:11, were adjoined to the house.
+
+## 28:12 :: barnes
+The pattern ... - literally, “the pattern of all that was with him in the spirit;” perhaps to be paraphrased, “the form of all that floated before his mind.” It seems to be David’s spirit, not God’s Spirit, that is here spoken of.
+
+## 28:12 :: clarke
+Verse 12. All that he had by the Spirit] "By the Spirit of prophecy that was with him." - T.
+
+## 28:12 :: wesley
+By the spirit - All the particulars of the tabernacle built by Moses were suggested to him by God's spirit, and it is not credible that God would use less care and exactness in the building of this far more glorious and durable work. All this, it seems, was given him in writing, probably by the ministry of an angel. The temple was to be a sacred thing, a type of Christ, of his church, and of heaven. Therefore it was not to be contrived by man's invention, but to be framed by divine institution. So Christ, the true temple, the church, the gospel - temple, and heaven, the everlasting temple, are all framed according to the divine counsels, and the plan laid before the world began. It is supposed, the tabernacle of Moses, with all its utensils, being wanted no more, was laid up here.
 
 ## 28:13 :: gill
 And also for the courses of the priests and Levites,.... Where they should serve, of which, as fixed and ordered by David, see 1 Chronicles 24:1.
@@ -7639,6 +15018,16 @@ for all instruments of silver by weight, for all instruments of every kind of se
 
 (s) Relation of Memorable Things in the Tabernacle and Temple, ch. 4. p. 19.
 
+## 28:14 :: clarke
+Verse 14. Of gold by weight] The quantity of gold which was to be put in each article.
+
+## 28:14 :: trapp
+1 Chronicles 28:14 [He gave] of gold by weight for [things] of gold, for all instruments of all manner of service; [silver also] for all instruments of silver by weight, for all instruments of every kind of service:
+
+Ver. 14. He gave of gold by weight.] The vessels for the holy place were of gold, as those for the priests’ court were of silver. {a} Now, like as in the temple there were some vessels of gold, and some of silver, and all had their weight, and their use; so in the Church of Christ there are diversity of vessels, and of gifts. {2 Timothy 2:20-21}
+
+{a} Jun.
+
 ## 28:15 :: geneva
 (h) That is, the ten candlesticks, 1Ki 7:49.
 
@@ -7659,6 +15048,15 @@ and for the candlesticks of silver, by weight, both for the candlestick, and als
 
 (t) Ibid. (Relation of Memorial Things in the Tabernacle and the Temple, ch. 4.) p. 20.
 
+## 28:15 :: poole
+Whether they were large and fixed in one place, whereof there were ten in the holy place, 1Ki 7:49, or such as were less and loose to be carried from place to place, as need required.
+
+## 28:15 :: clarke
+Verse 15. For the candlesticks] There was but one chandelier in the tabernacle; there were ten in the temple. See 1Kg 7:49.
+
+## 28:15 :: wesley
+According, &c. - Whether they were fixed in one place, whereof there were ten in the holy place, or to be carried from place to place.
+
 ## 28:16 :: gill
 And by weight he gave gold for the tables of shewbread, for every table,.... For though there were but one table for the shewbread in the tabernacle of Moses, there were ten in the temple of Solomon, 2 Chronicles 4:8 and each of them contained one hundred pounds in weight (u):
 
@@ -7672,6 +15070,19 @@ And by weight he gave gold for the tables of shewbread, for every table,.... For
 and likewise silver for the tables of silver; these were placed in the court, as Jarchi thinks, on which they flayed the sacrifices; or, as Kimchi, on which they slew them, and laid the flesh of the burnt offerings on them, which he gathers from Eze 40:39.
 
 (u) Jacob Leon, ibid. (Relation of Memorable Things in the Tabernacle and Temple, ch. 4. p. 20.)
+
+## 28:16 :: poole
+The tables of shew-bread: by this, and 2Ch 4:19, it appears that there were divers tables to be used either successively or together about the shew-bread; but one of them seems to have been of more eminency and use than the rest, and therefore it is most commonly called
+
+the table of the shew-bread, in the singular number. But of this and the rest of the utensils here named, see the notes on Exodus.
+
+## 28:16 :: trapp
+1 Chronicles 28:16 And by weight [he gave] gold for the tables of shewbread, for every table; and [likewise] silver for the tables of silver:
+
+Ver. 16. For the tables of silver.] These, as also the silver candlesticks, were, likely, for the priests’ use in the courts and chambers.
+
+## 28:16 :: wesley
+The tables - There were divers tables to be used about the shew - bread; but one of them seems to have been of more eminency than the rest, and therefore it is commonly called the table of the shew - bread in the singular number.
 
 ## 28:17 :: gill
 Also pure gold for the flesh hooks,.... To take the pieces of flesh out of the pots, in which they were boiled:
@@ -7711,6 +15122,25 @@ that spread out their wings, and covered the ark of the covenant of the Lord; no
 
 (w) Ibid. (Relation of Memorable Things in the Tabernacle and Temple, ch. 4. p. 20.) (x) Ibid.
 
+## 28:18 :: poole
+Of the chariot of the cherubims, i.e. of the cherubims, which Solomon was to make, of which see 1Ki 6:23, (for those which were fastened to the mercy-seat were made by Moses long before,) which he fitly compares to a chariot, because within them God is oft said to sit and to dwell, as 2Ki 19:5; Psa 80:1; 99:1; and sometimes he is said to ride upon a cherub, Psa 18:10. And because a chariot is made to carry a person from place to place, this expression may be used to intimate that God was not so fixed to them by the building of his temple, but that he both could and would remove from them if they forsook him. And when they did so, God did make use of the chariot of his cherubims to convey himself away from them, as is noted, Eze 10:15, &c.
+
+Covered the ark; not above it, for that was done by Moses’s cherubims, but before it, to keep it from the eyes of the high priest when he entered into the most holy place, 1Ki 6:23.
+
+## 28:18 :: barnes
+The chariot of the cherubims - The cherubim are themselves the chariot upon which Yahweh rides Psa 18:10; Psa 99:1.
+
+## 28:18 :: clarke
+Verse 18. The chariot of the cherubims] "And the figure of the chariot, like to the figure of the propitiatory, where are the figures of the golden cherubim, extending their wings and covering the ark of the covenant of the Lord." - T.
+
+## 28:18 :: trapp
+1 Chronicles 28:18 And for the altar of incense refined gold by weight; and gold for the pattern of the chariot of the cherubims, that spread out [their wings], and covered the ark of the covenant of the LORD.
+
+Ver. 18. The chariot of the cherubims.] So called, because God sat between them, {Psalms 99:1} rode upon them; {Psalms 18:10} the angels - represented by those cherubims - are called the chariots of God; {Psalms 68:17} and the Hebrews have a saying, that such as saw God of old saw only Merehavah velo harocheb, the chariot in which God rode, but not the rider in it; some created image and glory testifying his presence they saw, but himself they saw not. It is a good note also that is given here by some expositors - viz., that by this chariot of the cherubims God gave his people to understand that his presence in the ark was not so fixed among them, but that he would leave them, and ride clean away from them, if they should thereunto provoke him by their sins. In the 9th, 10th, and llth chapters of Ezekiel, God maketh various moves: as first, From the cherubims in the oracle to the threshold; {Ezekiel 9:3} secondly, To the cherubims on the right side of the house; {Ezekiel 10:1} thirdly, To the east gate of the house and the first entrance into the temple; {Ezekiel 10:19} fourthly, To Mount Olivet, quite out of the city; - and {Ezekiel 11:23} then followed the fatal calamity of that state.
+
+## 28:18 :: wesley
+Refined gold - Purer than any of the rest. For that was typical of the intercession of Christ, than which nothing can be more pure and perfect. The cherubim - Which Solomon was to make, (for those which were fastened to the mercy - seat were made by Moses long before) which he fitly compares to a chariot, because within them God is said to sit and to dwell. And because a chariot is made to carry a person from place to place, this expression may be used to intimate that God was not so fixed to them by the building of this temple, but that he would remove from them if they forsook him. Covered - Not above it, for that was done by Moses's cherubim, but before it, to keep it from the eyes of the high - priest, when he entered into the most holy place.
+
 ## 28:19 :: geneva
 (k) For all this was left in writing in the book of the Law, Ex 25:40, which the king was bound to put in execution, De 17:19.
 
@@ -7729,6 +15159,28 @@ for the Lord God, even my God, will be with thee; to guide and direct, prosper a
 he will not fail thee, nor forsake thee; a promise made to Joshua, and is applicable to every good man in whatsoever good work he is concerned, Jos 1:5,
 
 until thou hast finished all the work for the service of the house of the Lord; built the temple, and all the apartments of it, and courts belonging to it, and made and provided all the utensils and vessels necessary for the service and worship of God.
+
+## 28:19 :: poole
+The meaning is either,
+
+1. That God revealed this to Samuel, (see 1Ch 9:22) or Gad, or Nathan, or some other man of God, who put it into writing, and by them to David. Or,
+
+2. That God did, as it were, by his own hand and finger, (wherewith he wrote the ten commandments, Exo 31:18) write these things upon the table of my mind, which now I deliver to thee.
+
+## 28:19 :: clarke
+Verse 19. Understand in writing] In some vision of ecstasy he had seen a regularly sketched out plan, which had made so deep an impression on his mind that he could readily describe it to his son.
+
+"That the architecture of the temple," says Dr. Delaney, "was of Divine origin, I, for my part, am fully satisfied from this passage, and am confirmed in this opinion by finding from Vilalpandas that the Roman, at least the Greek, architecture is derived from this, as from its fountain; and in my humble opinion even an infidel may easily believe these to be of Divine original, inasmuch as they are, at least the latter is, found perfect in the earliest models; nor hath the utmost reach of human wisdom, invention, and industry, been ever able to improve it, or alter it but to disadvantage, through the course of so many ages."
+
+## 28:19 :: trapp
+1 Chronicles 28:19 All [this, said David], the LORD made me understand in writing by [his] hand upon me, [even] all the works of this pattern.
+
+Ver. 19. To understand in writing.] Either of his own setting down, by divine direction; or else of God’s setting down, and sent him by an angel, or by some prophet.
+
+By his hand upon me.] As of old upon Moses. {Exodus 25:40}
+
+## 28:19 :: wesley
+In writing - God revealed this to some man of God, who put it into writing, and by him to David. Or, God did, as it were, by his own hand, (where - with he wrote the Ten Commandments) write these things upon the table of his mind.
 
 ## 28:20 :: gill
 And David said to Solomon his son, be strong, and of good courage, and do it,.... See Gill on 1 Chronicles 28:10.
@@ -7755,6 +15207,20 @@ also the princes and all the people will be wholly at thy commandment: to do wha
 
 Next: 1 Chronicles Chapter 29
 
+## 28:20 :: poole
+Be strong and of good courage. See Poole "1Ch 27:10".
+
+## 28:20 :: clarke
+Verse 20. The Lord God - my God, will be with thee] "The Word of the Lord my God will be thy assistant." - T.
+
+## 28:20 :: trapp
+1 Chronicles 28:20 And David said to Solomon his son, Be strong and of good courage, and do [it]: fear not, nor be dismayed: for the LORD God, [even] my God, [will be] with thee; he will not fail thee, nor forsake thee, until thou hast finished all the work for the service of the house of the LORD.
+
+Ver. 20. He will not fail thee, &c.] See on Joshua 1:5.
+
+## 28:20 :: wesley
+My God - Whom I have chosen and served, who has all along been with me and prospered me, I recommend thee to him; he will be with thee, to strengthen, direct and prosper thee. The God that owned our fathers, and carried them thro' the services of their day, will, in like manner, if we are faithful to him, go along with us in our day, and will never fail us. God never leaves any, unless they first leave him.
+
 ## 28:21 :: geneva
 (l) That is, everyone will be ready to help you with those gifts that God has given him.
 
@@ -7773,6 +15239,16 @@ behold, the courses of the priests and Levites--They were, most probably, repres
 also the princes and all the people--that is, as well the skilful, expert, and zealous artisan, as the workman who needs to be directed in all his labors.
 
 Next: 1 Chronicles Chapter 29
+
+## 28:21 :: clarke
+Verse 21. Behold, the courses of the priests] The priests and the Levites, the cunning artificers, and the princes of the people, will be at thy command. Thus David, having assigned him his work, and described the manner in which it was to be done, shows him who were to be his assistants in it, and encourages him in the great undertaking.
+
+Here we find piety, good sense, prudence, zeal for the public welfare and God's glory, the strongest attachments to the worship of Jehovah, and concern for the ordinances of religion, all united; and Solomon has his danger, his duty, and his interest placed before him in the truest and most impressive light by his pious and sensible father.
+
+## 28:21 :: trapp
+1 Chronicles 28:21 And, behold, the courses of the priests and the Levites, [even they shall be with thee] for all the service of the house of God: and [there shall be] with thee for all manner of workmanship every willing skilful man, for any manner of service: also the princes and all the people [will be] wholly at thy commandment.
+
+Ver. 21. Every willing and skilful man.] Will and skill are very requisite to the well-affecting of anything men go about.
 
 ## 29:1 :: geneva
 (a) Therefore it should be excellent in all points.
@@ -7805,6 +15281,50 @@ and the work is great; both of governing so great a people, and of building so m
 for the palace is not for man; for any mortal king, though ever so great:
 
 but for the Lord God; the Targum is,"but for the Word of the Lord God,''who is the King of kings, and Lord of lords; and therefore is to be built as with the greatest exactness, according to the pattern he himself has given, so with the greatest splendour and magnificence.
+
+## 29:1 :: poole
+Is yet young and tender, comparatively; for he was now married, as appears by comparing 2Ch 9:30; 12:13.
+
+## 29:1 :: barnes
+The palace - The original word here used is the Hebrew form of a Persian word, and generally designates the residence of the Persian monarch Est 1:2, Est 1:5; Est 2:3, Est 2:8; Neh 1:1; Dan 8:2. It is only here and in 1Ch 29:19 that it is applied to the temple.
+
+## 29:1 :: clarke
+CHAPTER XXIX
+
+David enumerates the gifts which he designed for the building
+
+of the temple; and exhorts the princes and people to make
+
+their offerings, 1-5.
+
+They offer willingly, and to a great amount, 6-9.
+
+David's thanksgiving and prayer to God on the occasion, 10-19.
+
+The princes and people praise God, offer sacrifices and feasts
+
+before him, make Solomon King, and do him homage, 20-24.
+
+The Lord magnifies Solomon, 25.
+
+Concluding account of David's reign, character, and death,
+
+26-30.
+
+NOTES ON CHAP. XXIX
+
+Verse 1. The palace is not for man] "The palace is not prepared for the name of a son of man, but for the name of the Word of the Lord God." - T.
+
+## 29:1 :: trapp
+1 Chronicles 29:1 Furthermore David the king said unto all the congregation, Solomon my son, whom alone God hath chosen, [is yet] young and tender, and the work [is] great: for the palace [is] not for man, but for the LORD God.
+
+Ver. 1. Solomon my son, whom alone God hath chosen.] And therefore ye ought to accept, since fatherly affection hath not miscarried me, as once it did Isaac toward Esau, to set him above the rest of my sons upon the throne; but God, in whose will ye ought to rest satisfied, hath done it.
+
+Is yet young and tender.] Puellus est et tenellus. Married he was, as appeareth by Rehoboam’s age, {1 Kings 12:13} but not yet come to man’s estate: and young in comparison of some other of my sons, who are older than he: young also to undertake so great a work, &c. He was much about eighteen, at which age every Jew at this day is bound to marry, else he is accounted as one that liveth in sin. {a}
+
+And the work is great.] See 1 Chronicles 22:5.
+
+{a} Leo Modena.
 
 ## 29:2 :: gill
 Now I have prepared with all my might for the house of my God,.... According to the utmost of his ability for the building and decorating of it:
@@ -7856,6 +15376,35 @@ and marble stones in abundance; for pillars, tables, and pavement, as Jarchi; th
 
 (y) Joseph. Antiqu. l. 8. c. 7. sect. 4. (z) Sueton. Vit. Domitian. c. 14. Vid. Plin. Nat. Hist. l. 36. c. 22. Isidor. Origin. l. 16. c. 4. (a) De Dea Syria. (b) "----Pario marmore purius." Horat. Carmin. l. 1. ode 19.
 
+## 29:2 :: poole
+Stones to be set; diamonds, or emeralds, or rubies, or any of those precious stones which are usually set in rings or such things.
+
+## 29:2 :: barnes
+Glistering stones - Rather, “colored stones;” or, “dark stones” - stones of a hue like that of the antimony wherewith women painted their eyes.
+
+Marble stones - or, “white stones” - perhaps “alabaster,” which is found near Damascus. On the use made of the “stones” in building the temple, see 2Ch 3:6 note.
+
+## 29:2 :: clarke
+Verse 2. And marble stones] אבני שיש abney shayish, which the Vulgate translates marmor Parium, Parian marble. Paros was one of the Cyclade islands, and produced the whitest and finest marble, that of which most of the finest works of antiquity have been made. That the word shaish means marble is probable from the Chaldee, which has אבני מרמורייה abney marmoraiyah, marble stones. Josephus says that the temple was built of large blocks of white marble, beautifully polished, so as to produce a most splendid appearance. - Jos., De Bell. Jud., lib. v., c. 5, s. 2.
+
+## 29:2 :: trapp
+1 Chronicles 29:2 Now I have prepared with all my might for the house of my God the gold for [things to be made] of gold, and the silver for [things] of silver, and the brass for [things] of brass, the iron for [things] of iron, and wood for [things] of wood; onyx stones, and [stones] to be set, glistering stones, and of divers colours, and all manner of precious stones, and marble stones in abundance.
+
+Ver. 2. Now I have prepared.] This he speaketh not of vainglory, but to God’s glory, {1 Chronicles 29:10} and for the good example of his princes and people. Of Vespasian it is said that he was imperio maximus, exemplo maior, and that he did segnes exemplo incitare saepius quam coercere, {a} prevail with his subjects most of all by his own good practice. David did so much more; he knew well that examples are the best lectures, and virtue the best example.
+
+Onyx stones.] These are white stones, like the white of a man’s nail, whence also they have their name.
+
+Glistering stones.] Heb., Stones of ornament: lapides fuci, Vatablus rendereth it: qui scilicet intuentibus fucum facerent, saith A Lapide, stones that deceive the beholders with seeming shows: such as are agates: you would think that there were in them the pictures of trees, of birds, of swimming islands, &c. Stones "of fair colours" such stones are called in Isaiah 54:11.
+
+And all manner of precious stones.] Whereof see Exodus 28:17-21 Ezekiel 28:13; Plin. Nat. Hist. passim, Rueum de Gemmis, &c.
+
+And marble stones in abundance.] The Vulgate hath it, Et marmor Parium abundantissime. Paros is an island - one of the Cyclades - that yieldeth the best marble: no question but David had provided the very best of the best for this use, to be foundation stones. {1 Kings 5:17}
+
+{a} Tacit., lib. ii., Hist.
+
+## 29:2 :: wesley
+My might - Work for God must be done with all our might, or we shall bring nothing to pass in it.
+
 ## 29:3 :: geneva
 (b) His great zeal for the furtherance of the temple made him spare no expenses, but to bestow his own peculiar treasure.
 
@@ -7879,6 +15428,23 @@ I have of my own proper good; which he had treasured up for his own use:
 of gold and silver, even that I have given to the house of my God; to build or ornament it, or make vessels for it:
 
 over and above all that I have prepared for the holy house; for the building of the temple, which is made mention of in the preceding chapter.
+
+## 29:3 :: poole
+Of mine own proper good; of that which I have reserved as a peculiar treasure to my own use, after I had separated those things which I had devoted to God.
+
+## 29:3 :: barnes
+Of mine own proper good - i. e., from his own private estate. He makes the offering publicly in order to provoke others by his example 1Ch 29:5.
+
+## 29:3 :: trapp
+1 Chronicles 29:3 Moreover, because I have set my affection to the house of my God, I have of mine own proper good, of gold and silver, [which] I have given to the house of my God, over and above all that I have prepared for the holy house,
+
+Ver. 3. The house of my God.] His interest in God, and love to his house, made him thus liberal. He could have found in his heart to have done as Tithonus and his son Memnon are said by Cassiodorus {a} to have done, in building of the city Susa in Persia: they joined the stones together with gold.
+
+I have of mine own proper good.] Ex meo peculio, Out of my cabinet cash.
+
+Which I have given.] Love is liberal: woe to Church robbers.
+
+{a} Lib. vii. var. Epist.
 
 ## 29:4 :: geneva
 (c) He shows what he had of his own store for the Lord's house.
@@ -7905,6 +15471,22 @@ to overlay the walls of the houses withal; the gold was to overlay the walls of 
 
 (c) Physica Sacra, vol. 4. p. 631. (d) De Ponder. & Pret. Vet. Num. c. 5. (e) Phaleg. l. 2. c. 27. col. 140. (f) Apud Euseb. Evangel. Praepar. l. 9. c. 30. p. 447. (g) Connection, par. 1. p. 5, 6. (h) Ut supra. (Physica Sacra, vol. 4. p. 631.) (i) Ut supra. (De Ponder. & Pret. Vet. Num. c. 5.)
 
+## 29:4 :: poole
+The gold of Ophir was accounted the best and purest gold; of which see Job 22:24; 28:16; Isa 13:12; by which it appears that those hundred thousand talents mentioned before, 1Ch 22:14, were a coarser and impurer sort of gold.
+
+To overlay the walls of the houses withal; the walls of the temple with gold, and of the rooms adjoining to it with silver beaten out into plates, and put upon the other materials here and there as it was thought fit.
+
+## 29:4 :: barnes
+The numbers here have also suffered to some extent from the carelessness of copyists (compare the 1Ch 22:14 note). The amount of silver is not indeed improbable, since its value would not exceed three millions of our money; but as the gold would probably exceed in value thirty millions, we may suspect an error in the words “three thousand.”
+
+## 29:4 :: trapp
+1 Chronicles 29:4 [Even] three thousand talents of gold, of the gold of Ophir, and seven thousand talents of refined silver, to overlay the walls of the houses [withal]:
+
+Ver. 4. To overlay the walls.] Ad in crastandos parietes. The walls of the temple were overlaid with gold, and the walls of the other buildings adjoining to the temple, with silver.
+
+## 29:4 :: wesley
+Of Ophir - The best and purest gold. The walls - The walls of the temple with God, and of the rooms adjoining to it, with silver beaten out into plates.
+
 ## 29:5 :: geneva
 (d) He was not only liberal himself but provoked others to set forth the work of God.
 
@@ -7929,6 +15511,25 @@ and who then is willing to consecrate his service this day unto the Lord; or fil
 
 (k) "impleat manum suam", V. L. "ut impleat manum suam", Vatablus, Piscator.
 
+## 29:5 :: poole
+To consecrate his service, Heb. to fill his hand, i.e. to offer an offering, as Exo 32:29; Lev 8:33, as I have done.
+
+## 29:5 :: barnes
+To consecrate his service - literally, as in the margin, “to fill his hand,” i. e., “to come with full hands to Yahweh.” The words contain an appeal to the assembly for voluntary offerings.
+
+## 29:5 :: clarke
+Verse 5. To consecrate his service] למלאות ידו lemalloth yado, to fill his hand; to bring an offering to the Lord.
+
+## 29:5 :: trapp
+1 Chronicles 29:5 The gold for [things] of gold, and the silver for [things] of silver, and for all manner of work [to be made] by the hands of artificers. And who [then] is willing to consecrate his service this day unto the LORD?
+
+Ver. 5. And who then is willing?] For Virtus nolentium nulla est. See Exodus 35:5. God careth not for that which is given with grudging. {2 Corinthians 9:7}
+
+To consecrate his service.] Heb., To fill his hand, viz., with gold and other gifts.
+
+## 29:5 :: wesley
+To consecrate - To offer an offering, as I have done. Heb. To fill his hand unto the Lord. They that engage themselves in the service of God, will have their hands full: there is work enough for the whole man in that service.
+
 ## 29:6 :: gill
 Then the chief of the fathers and princes of the tribes of Israel,.... The princes of the twelve tribes:
 
@@ -7951,6 +15552,11 @@ Then the chief of the fathers and princes of the tribes of Israel,.... The princ
 and the captains of thousands, and of hundreds, with the rulers over the king's work; who were now assembled, Ch1 28:1.
 
 offered willingly; and cheerfully; needed no more arguments to press them to it, but at once readily communicated.
+
+## 29:6 :: trapp
+1 Chronicles 29:6 Then the chief of the fathers and princes of the tribes of Israel, and the captains of thousands and of hundreds, with the rulers of the king’s work, offered willingly,
+
+Ver. 6. Offered willingly.] Liberales se exhibuerunt operas et opes sponte conferentes, Their obedience was prompt and present, their contribution large and liberal.
 
 ## 29:7 :: gill
 And gave for the service of the house of God,.... For building and adorning it, and providing proper utensils for it:
@@ -7979,6 +15585,25 @@ and of brass eighteen thousand talents, and one hundred thousand talents of iron
 
 (l) Ut supra. (Physica Sacra, vol. 4. p. 631.) (m) Ut supra. (Physica Sacra, vol. 4. p. 631.) (n) Eisenschmidius apud Scheuchzer. ib. p. 635.
 
+## 29:7 :: barnes
+The word here translated “dram” is regarded by most critics as the Hebrew equivalent of the Persian “daric,” or ordinary gold coin, worth about 22 shillings of British money (circa 1880’s). Not, however, that the Jews possessed darics in David’s time: the writer wished to express, in language that would be intelligible to his readers, the value of the gold subscribed, and therefore he translated the terms employed in his documents, whatever they were, into terms that were in use in his own day. The doric became current in Palestine soon after the return from the captivity Ezr 2:69; Ezr 8:27; Neh 7:70-72.
+
+## 29:7 :: clarke
+Verse 7. Of gold five thousand talents] These, at five thousand and seventy-five pounds, fifteen shillings, and seven pence halfpenny each, amount to twenty-five millions, three hundred and seventy-eight thousand nine hundred and six pounds, five shillings, sterling. If, with Dr. Prideaux, we estimate the golden talent at upwards of seven thousand pounds sterling, the value of these five thousand talents will be much more considerable. See Clarke on Ex 25:39; "Mt 18:24"; and the calculations at the end of Clarke's notes on "2Ch 9:29".
+
+Ten thousand drams] Probably golden darics, worth each about twenty shillings, amounting to ten thousand pounds.
+
+Of silver ten thousand talents] These, at three hundred and fifty-three pounds, eleven shillings, and ten-pence halfpenny, each, amount to three millions five hundred and thirty-five thousand, nine hundred and thirty-seven pounds, ten shillings, sterling.
+
+Brass eighteen thousand talents] Each six hundred and fifty-seven thousand grains, amount to one thousand and twenty-six tons, eleven hundred weight, and one quarter.
+
+One hundred thousand talents of iron] Each six hundred and fifty-seven thousand grains, amount to five thousand seven hundred and three tons, two hundred weight, and a half.
+
+## 29:7 :: trapp
+1 Chronicles 29:7 And gave for the service of the house of God of gold five thousand talents and ten thousand drams, and of silver ten thousand talents, and of brass eighteen thousand talents, and one hundred thousand talents of iron.
+
+Ver. 7. And ten thousand drams.] Shillings, some render it: the Rabbis say the word signifieth a piece of silver money, the value whereof is now not known; the Septuagint render it drams both here and in Ezra 8:27. The word here used, saith one, signifieth to do some great work, for it is Adarchon, which cometh of Adar, strong or mighty, and Con, to prepare; because money is the monarch of the world, and bears most mastery: but others, with more likelihood, say that Adarchon is made of the Greek Dραχμη, quales sunt nonnullae vocis Chaldaicae et Syracae.
+
 ## 29:8 :: geneva
 (e) Meaning, they who had any.
 
@@ -7999,6 +15624,16 @@ gave them to the treasure of the house of the Lord; to be laid up there:
 
 by the hand of Jehiel the Gershonite; who, and his sons, had the care of that treasury, Ch1 27:21.
 
+## 29:8 :: barnes
+Compare Exo 35:27. The same spirit prevailed now as at the setting up of the tabernacle. Each offered what he had that was most precious.
+
+## 29:8 :: trapp
+1 Chronicles 29:8 And they with whom [precious] stones were found gave [them] to the treasure of the house of the LORD, by the hand of Jehiel the Gershonite.
+
+Ver. 8. Precious stones.] Whereof see twelve distinct kinds set down in Exodus 28:17-21.
+
+By the hand of Jehiel the Gershonite.] This Jehiel, of the posterity of Moses, took a note of each man’s gift.
+
 ## 29:9 :: geneva
 (f) That is, with good courage and without hypocrisy.
 
@@ -8015,6 +15650,20 @@ Then the people rejoiced, for that they offered willingly,.... They were not onl
 because with perfect heart they offered willingly to the Lord; not grudgingly, but cheerfully; not pressed and urged to it; not by constraint, but freely, and that with a pure view to the honour and glory of God:
 
 and David the king also rejoiced with great joy; it made his heart glad exceedingly, now he was old, and just going out of the world, to see this good work in such forwardness, on which his heart had been so much set; it gave him reason to believe it would be set about in good earnest, be carried on with vigour, and brought to perfection.
+
+## 29:9 :: poole
+The people rejoiced, because this was both an effect of God’s grace in them, and an eminent token of God’s favour and goodness to be continued to them, and a good pledge that this great and long-desired work of the building of the people would receive a certain and a speedy accomplishment.
+
+## 29:9 :: barnes
+The people rejoiced for that they offered willingly - i. e., the munificence of the princes and officers 1Ch 29:6 caused general joy among the people.
+
+## 29:9 :: trapp
+1 Chronicles 29:9 Then the people rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD: and David the king also rejoiced with great joy.
+
+Ver. 9. Because with perfect heart.] Void of hypocrisy or vain glory; and such, for the most part, have a habitual cheerfulness, as shaping their course by the chart of God’s word, and approving their hearts and lives to him in "simplicity and godly sincerity," which is the mother of serenity and joy.
+
+## 29:9 :: wesley
+Rejoiced - Because this was both an effect of God's grace in them, an eminent token of God's favour to them, and a pledge that this long - desired work, would receive a certain and speedy accomplishment. Great joy - To see the work, which his heart was so much set upon, likely to go on. It is a great reviving to good men when they are leaving the world, to see those they leave behind zealous for the work of God.
 
 ## 29:10 :: geneva
 (g) Who revealed yourself to our father Jacob.
@@ -8037,6 +15686,14 @@ Wherefore David blessed the Lord before all the congregation,.... To whose goodn
 
 and David said, blessed be thou, Lord God of Israel our Father, for ever and ever; the phrase, "our father", does not belong to the God of Israel, their father by covenant and adoption, but to Israel, or Jacob, the ancestor of the Jewish nation; who is made mention of on this occasion, he being the first that spoke of building an house for God, as some Jewish writers, Jarchi and Kimchi, observe, see Gen 28:22.
 
+## 29:10 :: trapp
+1 Chronicles 29:10 Wherefore David blessed the LORD before all the congregation: and David said, Blessed [be] thou, LORD God of Israel our father, for ever and ever.
+
+Ver. 10. Wherefore David blessed the Lord before all the congregation.] Though he was neither priest nor Levite. It is no disparagement to the greatest to perform service to the Most High in the great congregation.
+
+## 29:10 :: wesley
+Blessed, &c. - David was now full of days, and near his end, and it well becomes the aged children of God, to have their hearts much enlarged in praise and thanksgiving. The nearer we come to the land of everlasting praise, the more we should speak the language, and do the work of that world.
+
 ## 29:11 :: gill
 Thine, O Lord, is the greatness, and the power, and the glory, and the victory, and the majesty,.... That is, either God is possessed of all greatness and immensity, of dignity of nature, and of all perfections; of almighty power, of excellent glory, of superiority to all beings and of honour, and majesty, and all that grandeur, might, and honour in men, and victory over others; the majestic appearance they make, and exaltation above others they have, are all of God:
 
@@ -8054,6 +15711,21 @@ for all that is in the heaven and in the earth is thine; they are both made by h
 thine is the kingdom, O Lord; of nature and Providence; he has the sole dominion over all creatures, and the sovereign disposal of all things:
 
 and thou art exalted as head above all; men on earth, and angels in heaven.
+
+## 29:11 :: poole
+Thine, O Lord, is the greatness and the power, i.e. thou art great and powerful, &c.
+
+As head above all; as the sovereign Lord and Owner of all persons and things.
+
+## 29:11 :: clarke
+Verse 11. Thine, O Lord, is the greatness] This verse is thus paraphrased by the Targum: "Thine, O Lord, is the magnificence; for thou hast created the world by thy great power, and by thy might hast led our fathers out of Egypt, and with great signs hast caused them to pass through the Red Sea. Thou hast appeared gloriously on Mount Sinai, with troops of angels, in giving law to thy people. Thou hast gained the victory over Amalek; over Sihon and Og, kings of Canaan. By the splendour of thy majesty thou hast caused the sun to stand still on Gibeon, and the moon in the valley of Ajalon, until thy people, the house of Israel, were avenged of their enemies. All things that are in heaven and earth are the work of thy hands, and thou rulest over and sustainest whatsoever is in the heavens and in the earth. Thine, O Lord, is the kingdom in the firmament; and thou art exalted above the heavenly angels, and over all who are constituted rulers upon earth."
+
+## 29:11 :: trapp
+1 Chronicles 29:11 Thine, O LORD, [is] the greatness, and the power, and the glory, and the victory, and the majesty: for all [that is] in the heaven and in the earth [is thine]; thine [is] the kingdom, O LORD, and thou art exalted as head above all.
+
+Ver. 11. Thine, O Lord, is the greatness, and the power, and the glory.] David beginneth somewhat like as the Lord’s Prayer endeth: and here we have a pattern of a larger prayer, as there of a short. All these excellencies and all others are in God originally, essentially, eminently, transcendently. Of him we are to think as of one not to be thought of.
+
+And thou art exalted as head above all.] Tu superemines omnibus veluti omnium caput.
 
 ## 29:12 :: gill
 Both riches and honour come of thee,.... Whatever of either the children of men have is not owing to their merits, nor to their diligence and industry, and wise conduct, but to the providence of God, Ecclesiastes 9:11 so the gods with the Heathens are said (o) to be givers of riches:
@@ -8081,6 +15753,16 @@ and to give strength unto all; against their enemies, and to do the will and wor
 
 (o) Hesiod. Opera, ver. 124. see ver. 316.
 
+## 29:12 :: poole
+Thou reignest over all, i.e. thou disposest of riches and honour as thou pleasest.
+
+To give strength unto all; even to the weakest, whom thou canst make strong; and to the strongest, who are weak without thy help.
+
+## 29:12 :: trapp
+1 Chronicles 29:12 Both riches and honour [come] of thee, and thou reignest over all; and in thine hand [is] power and might; and in thine hand [it is] to make great, and to give strength unto all.
+
+Ver. 12. Both riches and honour come of thee.] See Proverbs 10:22 Psalms 75:6-7. {See Trapp on "Proverbs 10:22"} {See Trapp on "Psalms 75:6"} {See Trapp on "Psalms 75:7"}
+
 ## 29:13 :: gill
 Now therefore, our God, we thank thee, and praise thy glorious name. That he that was so great, and so much above them, should take notice of them, and bestow so many great and good things on them.
 
@@ -8096,6 +15778,11 @@ that we should be able to offer so willingly after this sort? that they, who wer
 for all things come of thee; all good things, temporal and spiritual; the Lord is the fountain of goodness, and Father of mercies:
 
 and of thine own have we given thee; for there is nothing a man has but he has received from the Lord, and therefore can give nothing to him but his own, see Rom 11:35.
+
+## 29:13 :: trapp
+1 Chronicles 29:13 Now therefore, our God, we thank thee, and praise thy glorious name.
+
+Ver. 13. And praise thy glorious name.] With our hearts, lips, and offerings, even the best of our substance, professing that we could esteem thee yet more and better if it were in our power. A thankful man is worth his weight in gold; he giveth the glory of all that he enjoyeth to God alone, like as solid bodies reflect the sun’s heat.
 
 ## 29:14 :: geneva
 (h) We gave you nothing of our own, but that which we have received from you: for whether the gifts are corporal or spiritual, we receive them all from God, and therefore must give him the glory.
@@ -8122,6 +15809,30 @@ and there is none abiding; not long, much less always, being but sojourners as b
 
 (p) De Senectute, c. 23. (q) "non est expectatio sive spes", Pagninus, Montanus, Vatablus, Michaelis.
 
+## 29:14 :: poole
+That we should be able to offer so willingly, i.e. that thou shouldst give us both such riches out of which we should be able to make such an offering, and such a willing and free heart to offer them; both which are thy gifts, and the fruits of thy good grace and mercy to us.
+
+Of thine own have we given thee; we return only what we have received, and therefore we do only pay a debt to thee, and do not hereby oblige thee, or deserve any thing from thee.
+
+## 29:14 :: clarke
+Verse 14. Of thine own have we given thee.] "For from thy presence all good comes, and of the blessings of thy hands have we given thee."-Targum.
+
+## 29:14 :: trapp
+1 Chronicles 29:14 But who [am] I, and what [is] my people, that we should be able to offer so willingly after this sort? for all things [come] of thee, and of thine own have we given thee.
+
+Ver. 14. But who am I, and what is my people?] This question showeth that David had a low mind in a lofty conversation, {a} which is a high commendation.
+
+That we should be able to offer so willingly.] "It is God that worketh in us both to will and to do," {Philippians 2:13} and he can easily put into the hearts of his richer servants to relieve the poorer; yea, to hold it an honour, as here, that they may be so employed as almoners to the Most High.
+
+And of thine own have we given thee.] Tα σα εκ των σων, as that good emperor wrote about his rich communion table in the temple of Sophia in Constantinople, dedicated to Jesus Christ; that is, Thine own things, and of thine own, do we thy servants Justinian and Theodora present unto thee, O thou Son and Word of God, who wast incarnated and crucified for us, beseeching thee graciously to accept the same, &c. {b} Bernard reporteth of Pope Eugenius, that meeting with a poor but honest bishop, he secretly gave him certain rich jewels wherewith he might present him. In like sort dealeth God by his poor servants, crowning his own graces in them, and accepting them for his own "comeliness," which himself hath "put upon them." {Ezekiel 16:14}
+
+{a} υφηλου βιου ταπεινον φρονημα.
+
+{b} Cedren. Compend.
+
+## 29:14 :: wesley
+To offer - That thou shouldest give us both riches to make such an offering, and a willing heart to offer them, both which are the gifts and the fruits of thy good grace and mercy to us. Of thine - We return only what we have received, and therefore only pay a debt to thee. The more we do for God, the more we are indebted to him; for the honour of being employed in his service, and for grace enabling us in any measure to serve him.
+
 ## 29:15 :: geneva
 (i) Therefore we have this land loaned to us for a time.
 
@@ -8146,6 +15857,44 @@ to build thee an house for thine holy name; to perform holy and religious worshi
 thine hand, and is all thine own: this he repeats, that God might have all the glory of all they had and did.
 
 (r) Relation of Memorable Things in the Tabernacle and Temple, ch. 3. p. 14, 15. (s) Miscellan. tom. 2. p. 258.
+
+## 29:15 :: poole
+These words may contain a reason, either,
+
+1. Of the first clause of 1Ch 29:14, Who am I &c., i.e. what mean and contemptible creatures are we, and how unworthy of so high a favour! for, saith he here, we, I and my people, as it is 1Ch 29:14, are strangers, &c, poor pilgrims, who bring nothing into the world, and pass hastily through it, and can carry nothing with us out of it. Or rather,
+
+2. Of the last clause of that 14th verse, of thine own, &c. For the land which we possess is thine, not ours; we are not the proprietors or perpetual possessors of it, but only thy tenants: and as our fathers once were mere strangers in it, even with or before men, Psa 105:12; so we at this day are no better with or before thee, having no absolute right and title in it, but only to travel through it, and sojourn in it for that short time that we live in the world. And this the argument seems to be borrowed from Lev 25:23, where this is give as a reason why the inheritances of the land of Canaan could not be sold for ever, but only till the jubilee; for, saith God, the land is mine, as to dominion and propriety, for ye were (or for, or but you are) only strangers and sojourners with me.
+
+There is none abiding: we only give to thee what we must shortly leave, and what we cannot keep to ourselves; and therefore it is a great favour that thou wilt accept such offerings; or, and therefore we are not perpetual possessors of this land, and the fruits of it, but only pilgrims and passengers through it.
+
+## 29:15 :: clarke
+Verse 15. For we are strangers] We have here neither right nor property.
+
+And sojourners] Lodging as it were for a night, in the mansion of another.
+
+As were all our fathers] These were, as we are supported by thy bounty, and tenants at will to thee.
+
+Our days on the earth are as a shadow] They are continually declining, fading, and passing away. This is the place of our sojourning, and here we have no substantial, permanent residence.
+
+There is none abiding.] However we may wish to settle and remain in this state of things, it is impossible, because every earthly form is passing swiftly away, all is in a state of revolution and decay, and there is no abiding, מקוה mikveh, no expectation, that we shall be exempt from those changes and chances to which our fathers were subjected. "As the shadow of a bird flying in the air [ avir] of heaven, such are our days upon the earth; nor is there any hope to any son of man that he shall live for ever." - Targum.
+
+## 29:15 :: trapp
+1 Chronicles 29:15 For we [are] strangers before thee, and sojourners, as [were] all our fathers: our days on the earth [are] as a shadow, and [there is] none abiding.
+
+Ver. 15. For we are strangers before thee, and sojourners.] How, then, can we do better than deposit what we have in thy hands, and lay up treasure in heaven by laying it (lavishing, some may think it) out upon thy holy house, and so laying hold on eternal life; {1 Timothy 6:19} for here, alas, we have no abiding place, {Hebrews 13:14} and, as strangers, we are tenuis admodum fortunae, little worth.
+
+As were all our fathers.] Who freely acknowledged it, {Genesis 47:9 Hebrews 11:13} and carried themselves accordingly.
+
+Our days on the earth are as a shadow.] A shadow of smoke, {a} a dream of a shadow, {b} as the heathen could say. A shadow seemeth to be something, when indeed it is nothing; so is man’s life: and the longer this shadow seemeth to be, the nearer their sun is to setting, who put far away from them the thoughts of death.
+
+And there is none abiding.] Heb., Expectation of long life, or good days on earth.
+
+{a} καπνου σκια. - AEschl.
+
+{b} σκιας οναρ. - Pindar.
+
+## 29:15 :: wesley
+Strangers - For the land which we possess is thine, not ours; we are not the proprietors but only thy tenants: and as our fathers once were mere strangers in it, even before men, so we at this day are no better before thee, having no absolute right in it, but only to travel through it, and sojourn in it for the short time that we live in the world. None abiding - We only give thee what we must shortly leave, and what we cannot keep to ourselves: and therefore it is a great favour that thou wilt accept such offerings. David's days had as much of substance in them as most men: for he was upon the whole a good man, an useful man, and now an old man. And yet he puts himself in the front of those who must acknowledge, that their days on the earth are as a shadow: which speaks of our life as a vain life, a dark life, a transient life, and a life that will have its period, either in perfect light or perfect darkness.
 
 ## 29:16 :: gill
 O Lord our God, all this store that we have prepared,.... Of gold, silver, &c. that he and his people had provided and contributed: the gold, according to Jacob Leon (r), amounted to 59,766 tons of gold, and 46,123 gilders, each ton to be reckoned at least 1000 pounds sterling; the silver, reduced to the value of gold, made 46,337 tons, and two hundred and fifty gilders; but both, according to Witsius (s), amounted to 20,585 tons of gold; and if the talents were talents of the sanctuary, and they double the common talents, as some say they were, it was as much more, and may well be expressed by
@@ -8192,6 +15941,14 @@ as for me, in the uprightness of my heart I have willingly offered all these thi
 
 and now have I seen with joy thy people, which are present here, to offer willingly unto thee; he judged by what they did, and their manner of doing it, that it was done in the uprightness of their hearts also, as his were, which gave him sensible joy and pleasure.
 
+## 29:16 :: trapp
+1 Chronicles 29:16 O LORD our God, all this store that we have prepared to build thee an house for thine holy name [cometh] of thine hand, and [is] all thine own.
+
+Ver. 16. And is all thine own.] See on 1 Chronicles 29:14.
+
+## 29:16 :: wesley
+All thine own - In like manner we ought to acknowledge God in all spiritual things: referring every good thought, good desire, and good work to his grace.
+
 ## 29:17 :: gill
 I know also, my God, that thou triest the heart,.... Searchest it, and knowest it perfectly, whether what is done is from it:
 
@@ -8207,6 +15964,18 @@ O Lord God of Abraham, Isaac, and of Israel, our fathers, The ancestors of the J
 keep this for ever in the imagination of the thoughts of the heart of thy people; let the same disposition of mind always continue in them to serve the Lord their God:
 
 and prepare their heart unto thee; incline and dispose their minds always to fear the Lord, and obey his will.
+
+## 29:17 :: poole
+By the largeness of their offering I discern the sincerity, willingness, and generosity of their hearts towards thee; for David judged, as in reason and clarity he ought, of the tree by its fruit, and of their hearts by their actions.
+
+## 29:17 :: trapp
+1 Chronicles 29:17 I know also, my God, that thou triest the heart, and hast pleasure in uprightness. As for me, in the uprightness of mine heart I have willingly offered all these things: and now have I seen with joy thy people, which are present here, to offer willingly unto thee.
+
+Ver. 17. I know … that thou triest the heart.] see Proverbs 17:3, {See Trapp on "Proverbs 17:3"} It was David’s comfort that he had to do with a heart searching God: for though the "sinners in Zion are afraid fearfulness surprise the hypocrites," neither are they able to "dwell with devouring fire," that is, to stand before the holy God, yet "he that walketh uprightly and speaketh righteously shall dwell on high," {Isaiah 33:14-16} shall look God in the face with everlasting comfort, and dare appeal unto him, as here, for the uprightness of his heart - as touching the main - in performance of his service.
+
+And hast pleasure in uprightness.] See on Psalms 51:6.
+
+In the uprightness of my heart.] Sincero, recto et candido corde, I can boldly and safely say it.
 
 ## 29:18 :: geneva
 (k) Continue then in his good mind, that they may serve you willingly.
@@ -8225,6 +15994,25 @@ and to do all those things; he had suggested to him particularly:
 
 and to build the palace for the which I have made provision; as before declared.
 
+## 29:18 :: poole
+Keep this for ever in the imagination of the thoughts of the heart of thy people; since it is from thy grace that thy people have such willing minds to thy service, as was before acknowledged, I beg the continuance of that grace to them, that they may persist in the same generous and pious disposition towards thee and thy worship.
+
+Prepare their heart unto thee, or rather, as it is in the margin, stablish or confirm, &c. Thou who hast begun a good work, confirm and carry it on by thy grace, otherwise it will languish, and this very people will prove degenerate.
+
+## 29:18 :: barnes
+Keep this forever ... - i. e., “Preserve forever this spirit of liberal and spontaneous giving in the hearts of Thy people, and establish their hearts toward Thee.”
+
+## 29:18 :: clarke
+Verse 18. Keep this for ever] All the good dispositions which myself and my people have, came from thee; continue to support and strengthen them by the same grace by which they have been inspired!
+
+## 29:18 :: trapp
+1 Chronicles 29:18 O LORD God of Abraham, Isaac, and of Israel, our fathers, keep this for ever in the imagination of the thoughts of the heart of thy people, and prepare their heart unto thee:
+
+Ver. 18. Keep this for ever in the imagination of the thoughts of the heart of thy people.] David finding in them that float of good affections, that heat and height, he prays heartily that God would, porro fovere, keep up their hearts in that holy temper, fix their quicksilver, fire up their spirits more and more to a holy contention in godliness, and give them "with full purpose of heart to cleave" to himself, as Barnabas expresseth it. {Acts 11:23} Lo, this is David’s remarkable prayer - as one well styleth it - for his people; and this should be our continual request unto God for ourselves and others. For it is with holy affections, saith a grave divine, as with exotic noble plants; this country is not so kindly for them, being but a stepmother to them: therefore they must be much watered and cherished by prayer, and all good endeavour.
+
+## 29:18 :: wesley
+Of Abraham, &c. - A God in covenant with them, and with us for their sakes. Keep forever - Since it is from thy grace that thy people have such willing minds, continue that grace to them, that they may persist in the same generous disposition towards thee and thy worship. Prepare - Or, rather, confirm, thou who hast begun a good work, confirm and carry it on by thy grace.
+
 ## 29:19 :: gill
 And give unto Solomon my son a perfect heart to keep thy commandments, thy testimonies, and thy statutes,.... All the laws of God, moral, ceremonial, and judicial, even to observe them cordially and sincerely:
 
@@ -8240,6 +16028,19 @@ now bless the Lord your God; as he had done, for putting it into the power of th
 and all the congregation blessed the Lord God of their fathers; some one as the mouth of the rest put up a thanksgiving to God, as David directed, to which they all assented, and in which they all joined:
 
 and bowed down their heads, and worshipped the Lord and the king; the one with religious worship, the other with civil; the Syriac and Arabic versions more plainly distinguish, "they worshipped the Lord, and blessed David the king"; though some think Solomon, now made king, is meant.
+
+## 29:19 :: poole
+By purchasing the place, 1Ch 21, and providing for the expenses of the work.
+
+## 29:19 :: clarke
+Verse 19. Give unto Solomon - a perfect heart] This he did, but Solomon abused his mercies.
+
+## 29:19 :: trapp
+1 Chronicles 29:19 And give unto Solomon my son a perfect heart, to keep thy commandments, thy testimonies, and thy statutes, and to do all [these things], and to build the palace, [for] the which I have made provision.
+
+Ver. 19. To keep thy commandments.] To yield unto thee "the obedience of faith." Learn here what to pray for in the behalf of our children. A child of many such prayers cannot easily miscarry.
+
+And to do all these things.] Potius sabaudiendium alia, saith Vatablus, To do all other things given him in charge.
 
 ## 29:20 :: geneva
 (l) That is, revered the king.
@@ -8265,6 +16066,27 @@ even a thousand bullocks, a thousand rams, and a thousand lambs, with their burn
 
 and sacrifices in abundance for all Israel; whom they represented; these last were peace offerings, part of which the offerers had for themselves and friends to feast on, as these did, as follows.
 
+## 29:20 :: poole
+The Lord with religious, and the king with civil worship, as it is evident.
+
+## 29:20 :: barnes
+Worshipped the Lord, and the king - The same outward signs of reverence were accorded by the customs of the Jews (as of the Oriental nations generally) to God and to their monarchs (see 1Ki 1:31). But the application of the terms to both in the same passage, which occurs nowhere in Scripture but here, is thought to indicate a time when a long servitude under despotic lords had orientalized men’s mode of speech.
+
+## 29:20 :: clarke
+Verse 20. Worshipped the Lord, and the king.] They did reverence to God as the supreme Ruler, and to the king as his deputy.
+
+## 29:20 :: trapp
+1 Chronicles 29:20 And David said to all the congregation, Now bless the LORD your God. And all the congregation blessed the LORD God of their fathers, and bowed down their heads, and worshipped the LORD, and the king.
+
+Ver. 20. Now bless the Lord your God.] David was excellent at this, viz., stirring up others to join with him in praising God. See on Psalms 34:3; Psalms 103:20.
+
+And worshipped the Lord.] With a religious worship.
+
+And the king.] With a civil reverence.
+
+## 29:20 :: wesley
+Worshipped - The Lord with religious, and the king with civil worship.
+
 ## 29:21 :: geneva
 (m) Meaning, all kinds of liquor which they mingled with their sacrifices, as wine, oil, etc.
 
@@ -8288,6 +16110,32 @@ and they made Solomon the son of David king the second time; the first was upon 
 and anointed him unto the Lord to be the chief governor; under his father during his lifetime, and then to reign in his own right:
 
 and Zadok to be priest; high priest; which office yet he did not exercise till after the death of David, when Abiathar was thrust out by Solomon.
+
+## 29:21 :: poole
+Unto the Lord; before the ark which was there.
+
+For all Israel; either,
+
+1. On the behalf of all Israel, to praise God in their names, to procure God’s presence and blessing for them all. Or,
+
+2. So many, that the feasts which, after the manner, were made of the remainders of the sacrifices, were abundantly sufficient for all the Israelites which were then present and desired to partake of them; or for all the governors of Israel there assembled, who may well pass under the name of all Israel, because they represented them all.
+
+## 29:21 :: barnes
+With their drink offerings - i. e., with the drink-offerings appropriate to each kind of burnt-offering, and required by the Law to accompany them (see Num 15:5, Num 15:7,Num 15:10, etc.).
+
+Sacrifices - or, “thank-offerings,” as the same word is translated in 2Ch 29:31; 2Ch 33:16. Of “peace-offerings for thanksgivings” only a small part was the priest’s; the sacrificer and his friends feasted on the remainder Lev 7:15, Lev 7:29, Lev 7:34.
+
+## 29:21 :: clarke
+Verse 21. With their drink-offerings] The Targum says a thousand drink-offerings, making these libations equal in number to the other offerings.
+
+And sacrifices] These were peace-offerings, offered for the people, and on the flesh of which they feasted.
+
+## 29:21 :: trapp
+1 Chronicles 29:21 And they sacrificed sacrifices unto the LORD, and offered burnt offerings unto the LORD, on the morrow after that day, [even] a thousand bullocks, a thousand rams, [and] a thousand lambs, with their drink offerings, and sacrifices in abundance for all Israel:
+
+Ver. 21. A thousand bullocks.] This was beyond those heathenish hecatombs, {a} for which some are so renowned in histories.
+
+{a} A great public sacrifice (properly of a hundred oxen) among the ancient Greeks and Romans, and hence extended to the religious sacrifices of other nations; a large number of animals offered or set apart for a sacrifice.
 
 ## 29:22 :: gill
 And they did eat and drink before the Lord on that day with great gladness,.... Before the ark of the Lord, which was in the tabernacle David had pitched for it:
@@ -8313,6 +16161,43 @@ as king instead of David; he was viceroy to him in his life time, and succeeded 
 and prospered; his reign was happy and peaceable:
 
 and all Israel obeyed him; at once; whereas it was some time, even years, before all Israel obeyed David.
+
+## 29:22 :: poole
+Before the Lord, i.e. before the ark, in courts or places as near to it as they conveniently could. Or, as in God’s presence, in a solemn and religious manner, praising God for this great mercy, and begging his blessing upon this great affair.
+
+The second time. This is called the second time in reference to the first time, which was either,
+
+1. When he was made king during Adonijah’s conspiracy, of which see 1Ki 1:34, &c. And so this was done after David’s death, and not upon that day, when this feasting and solemnity lasted, as the words at first view seem to insinuate, this being related in the same verse, and immediately after the relation of the feast. But there are examples of things done at distant times put together in one verse, as Act 7:15, So Jacob went down into Egypt, and died, he, and our fathers, i.e. first he, and afterwards our fathers. So here, They did eat on that day with great gladness, and afterward they made Solomon king the second time. And this opinion seems to be confirmed by the following passages, in which it is related, that at this same time they anointed Zadok to be priest and that Solomon was king instead of David, and that all Israel, and all David’s sons, submitted to him; all which was not done till after David’s death, as may be gathered by comparing this with 1Ki 1; 1Ki 2. Or,
+
+2. In 1Ch 23:1, where it is said that David made Solomon his son king over Israel, i.e. he declared him his successor. And so this second time was during David’s life. And what David had more privately declared, 1Ch 23, he now more solemnly owns in this great and general assembly, in which, by David’s order, and the consent of all that assembly, Solomon was anointed king, i.e. to be king after his father’s death. And this opinion the text seems most to favour. For it is said, And they made Solomon king, &c.: they; who? That must be fetched out of the foregoing words and verses, they who did eat and drink before the Lord on that day with great gladness, as it is here said; and then immediately it follows, and that with a copulative conjunction,
+
+and they made Solomon king, & c., which without violence cannot be pulled away from the foregoing words. And therefore they must be David and
+
+all the congregation, who were then present, 1Ch 29:20, of whom it is said, they sacrificed, &c., 1Ch 29:21, and they did eat, &c., and they made Solomon, &c. The great objection against this opinion is, that they anointed Zadok to be priest at this time, which was not done till after David’s death; for till then Abiathar was not thrust out from being priest, &c., 1Ki 2:26,27. This indeed is a difficulty, but not insoluble. It must be remembered that the high priest had his vicegerent who might officiate in his stead, when he was hindered by sickness or other indispensable occasion; and that there seems to be something more than ordinary in Zadok’s case; for although Abiathar was properly the high priest, yet Zadok seems after a sort to be joined in commission with him, as we see 2Sa 15:29; 19:11; and it is expressly said, Zadok and Abiathar were priests, 2Sa 20:25; 1Ki 4:4. And it may be further considered, that this anointing of Zadok might be occasioned by some miscarriage of Abiathar not recorded in Scripture. Possibly he was unsatisfied with this design of translating the crown to Solomon, and did now secretly favour Adonijah’s person and right, which afterward he did more openly defend; which being known to David by information, might induce him and the princes who favoured Solomon to take this course; which they might the more willingly do, in consideration of that Divine threatening, 1Sa 2:31, &c., of translating the priesthood from Ithamar’s and Eli’s house, of which Abiathar was, to Eleazar’s line, to which it had been promised to perpetuity, Num 25:13, of which line Zadok was. And they might judge this a fit season, or might be directed by God at this time, to execute that threatening to the one, and promise to the other family. And yet this action of theirs in anointing Zadok did not, as I suppose, actually constitute him high priest, but only settled the reversion of it upon him and his line after Abiathar’s death. Even as David’s making Solomon king, 1Ch 23:1, and their anointing
+
+Solomon to be the chief governor here, did not put him into actual possession of the kingdom, but only gave him a right to it in reversion after the present king’s death, as Samuel’s anointing of David, 1Sa 16, had done to David before him. Hence, notwithstanding this anointing, Abiathar continued to exercise his office till Solomon thrust him out, 1Ki 2:27; and even after he was removed from the execution of his office, yet he was reputed the priest till he died, being so called 1Ki 4:4. And this I hope may in some sort resolve that difficulty. For the other arguments, they seem not considerable. For as for what follows, 1Ch 29:23-25. Then Solomon sat on the throne, &c., that indeed seems to belong to the time after David’s death, being sufficiently separated from 1Ch 29:22, and not so knit to the foregoing words as those words, and they made Solomon king, &c., are. And for the particle then, that is confessed by all to be often used at large and indefinitely for about, or after that time. To be the chief governor, i.e. to be king after David’s death. Zadok to be priest; of which the last note but one.
+
+## 29:22 :: barnes
+King the second time - Solomon’s first appointment was at the time of Adonijah’s rebellion (marginal reference). As that appointment was hurried and, comparatively speaking, private, David now thought it best formally to invest Solomon a second time with the sovereignty, in the face of all Israel. For a similar reason a second and public appointment of Zadok alone to the high priest’s office took place. Abiathar was not as yet absolutely thrust out; but it may be doubtful whether he was ever allowed to perform high priestly functions after his rebellion 1Ki 1:7; 1Ki 2:27.
+
+## 29:22 :: clarke
+Verse 22. They made Solomon - king the second time] The first time of his being anointed and proclaimed king was when his brother Adonijah affected the throne; and Zadok, Nathan, and Benaiah anointed and proclaimed him in a hurry, and without pomp. See 1Kg 1:39. Now that all is quiet, and David his father dead, (for he was probably so at the time of the second anointing,) they anointed and proclaimed him afresh, with due ceremonies, sacrifices, c.
+
+To be the chief governor] To be the vicegerent or deputy of Jehovah for God never gave up his right of king in Israel; those called kings were only his lieutenants: hence it is said, 1Ch 29:23, "that Solomon sat on the throne of the Lord as king instead of David his father."
+
+## 29:22 :: trapp
+1 Chronicles 29:22 And did eat and drink before the LORD on that day with great gladness. And they made Solomon the son of David king the second time, and anointed [him] unto the LORD [to be] the chief governor, and Zadok [to be] priest.
+
+Ver. 22. And did eat and drink before the Lord.] So should we in all our feasts and merry meetings: to feed without fear is a foul fault.
+
+With great gladness.] For they had also that continual feast of a good conscience. {Proverbs 15:15}
+
+And they made Solomon … king the second time.] For the first time {1 Kings 1:38-39} it was done hastily, suddenly, and in a manner tumultuarily, by reason of Adonijah’s sedition; but this here was done with good respite and great solemnity, but whether before or after David’s death is questionable.
+
+And Zadok to be priest.] Abiathar being deposed, and the house of Eli cashiered, as that man of God had foretold. {1 Samuel 2:27-36}
+
+## 29:22 :: wesley
+The second time - The first time, was when he was made king during Adonijah's conspiracy. And Zadok - It must be remembered that the high - priest had his viceregent who might officiate in his stead. So that this action of theirs, the anointing Zadok, did not, actually constitute him high - priest, but only settled the reversion of it upon him and his line after Abiathar's death; even as David's making Solomon king, and their anointing Solomon to be the chief governor here, did not put him into actual possession of the kingdom, but only gave him a right to it after the present king's death: hence, notwithstanding this anointing, Abiathar continued to exercise his office 'till Solomon thrust him out, 1Kings 2:27.
 
 ## 29:23 :: geneva
 (n) This declares that the kings of Judah were figures of Christ, who was the true anointed, and to whom God gave the chief government of all things.
@@ -8341,6 +16226,27 @@ they submitted to Solomon the king; or "gave the hand under" (t) him, promised o
 
 (t) "dederunt manum sub Selomoh", Pagninus, Montanus, Michaelis.
 
+## 29:23 :: poole
+On the throne of the Lord, i.e. on the throne of Israel, which is called the throne of the Lord, either more generally, as all thrones are the Lord’s, by whom kings reign, Pro 8:15, and magistrates are ordained, Rom 13:1,2; or more specially and peculiarly; either,
+
+1. Because the Lord himself was in a peculiar manner the King and Governor of Israel, not only in the time of the judges, but afterward, Psa 44:4; 89:18; 149:2; Isa 33:22. Or,
+
+2. Because it was the throne of Christ the Lord, whose vicegerents David, and Solomon, and their successors were, for whom this throne was reserved, and by whom it was to be established and enjoyed for ever, Luk 2:32,33. Or,
+
+3. The throne of the Lord is put for the throne of the people of the Lord, by a concise and short manner of speech, which is frequent in the Hebrew language; as when the key of David is put for the key of the house of David; and the mountain of the Lord, for the mountain of the Lord’s house. Or,
+
+4. Because this throne fell to Solomon not by right of inheritance, for he had elder brethren, but by the special appointment and gift of the Lord. And so this of the Lord is the genitive case of the efficient, as the learned call it, and signifies which the Lord gave him.
+
+## 29:23 :: barnes
+The throne of David is called here “the throne of the Lord,” as in 1Ch 28:5 it is called “the throne of the kingdom of the Lord,” because God had set it up and had promised to establish it.
+
+## 29:23 :: trapp
+1 Chronicles 29:23 Then Solomon sat on the throne of the LORD as king instead of David his father, and prospered; and all Israel obeyed him.
+
+Ver. 23. Then Solomon sat on the throne of the Lord.] Every royal throne is the Lord’s; for he is King of kings, and all kings are a Deo aut missi, aut permissi, God’s substitutes. But the throne of Israel was the Lord’s by a specialty. Josephus calleth that commonwealth a Theocracy, or God government; and the people were called Judge; as Prosper conceiteth - because they received ius Dei, a law given by God, who himself was sovereign Lord and law giver. Solomon also, sitting upon this throne, was a lively type of the Lord Christ and his kingdom. {Luke 1:32}
+
+And prospered.] This was the fruit of his father’s fervent prayers for him. {1 Chronicles 22:11}
+
 ## 29:24 :: gill
 And all the princes and the mighty men,.... The princes of the tribes, and the officers of the army:
 
@@ -8360,6 +16266,20 @@ and bestowed upon him such royal majesty; not only such wealth and riches, but s
 
 as had not been on any king before him in Israel; not on Saul, nor even on David.
 
+## 29:24 :: poole
+Heb. Put their hands under Solomon, i.e. they owned him for their king, and themselves for his subjects, and swore fealty to him; which possibly they now did after the ancient manner, with that ceremony of putting their hands under his thigh, which was used in swearing, Gen 24:2; 47:29; or at least the thing is signified by a phrase taken from that practice formerly used, though now neglected; it being usual in all nations and languages to signify present things by phrases taken from ancient customs.
+
+## 29:24 :: clarke
+Verse 24. Submitted themselves] נתנו יד תחת שלמה nathenu yad tachath Shelomoh. "They gave the hand under Solomon;" they swore fealty to him. We have already seen that putting the hand under the thigh (super sectionem circumcisionis) was the form of taking an oath. See Clarke on Ge 24:9.
+
+## 29:24 :: trapp
+1 Chronicles 29:24 And all the princes, and the mighty men, and all the sons likewise of king David, submitted themselves unto Solomon the king.
+
+Ver. 24. And all the sons likewise of king David.] This was much, since some of them were his elder brethren, and came of more noble mothers; but David had so clearly convinced them of God’s will that Solomon should succeed him, and God in addition so wrought their hearts, that after Adonijah’s death they all submitted themselves unto Solomon the king. Heb., Gave the hand under Solomon the king; haply they laid their hand under his thigh - that ancient ceremony, {Genesis 24:2; Genesis 47:29} - and sware to be faithful to him.
+
+## 29:24 :: wesley
+Of the Lord - On the throne of Israel, which is called the throne of the Lord, because the Lord himself was in a peculiar manner the king and governor of Israel. He had the founding, he had the filling of their throne, by immediate direction.
+
 ## 29:25 :: gill
 And the Lord magnified Solomon exceedingly before all Israel,.... By giving him such a large share of wisdom and understanding in government:
 
@@ -8371,6 +16291,18 @@ as had not been on any king before him in Israel; not on Saul, nor even on David
 Thus David the son of Jesse reigned over all Israel. As before related in this book, and in the second book of Samuel; his reign being long and glorious. Thus David the son of Jesse reigned over all Israel. As before related in this book, and in the second book of Samuel; his reign being long and glorious. 1 Chronicles 29:27
 
 ch1 29:27 ch1 29:27 ch1 29:27And the time that he reigned over Israel was forty years,.... See Kg1 2:11.
+
+## 29:25 :: poole
+Such royal majesty, i.e. such honour and reputation, together with power and riches, and all things which snake a king great and glorious.
+
+Any king; either David or Saul, or any of the former governors of Israel, the word king being oft used in a large sense for any governor.
+
+## 29:25 :: trapp
+1 Chronicles 29:25 And the LORD magnified Solomon exceedingly in the sight of all Israel, and bestowed upon him [such] royal majesty as had not been on any king before him in Israel.
+
+Ver. 25. And the Lord magnified Solomon exceedingly.] Summe; Heb., Sursum; setting him aloft.
+
+As had not been on any king before him in Israel.] God had done the like - but not in like mercy - for Nebuchadnezzar, {Daniel 2:37-38; Daniel 5:18-21} but especially for Trajan, who raised the Roman empire unto the very highest pitch of glory, and spread the power of their command into the largest circuit that ever before or since hath been possessed.
 
 ## 29:26 :: gill
 Thus David the son of Jesse reigned over all Israel. As before related in this book, and in the second book of Samuel; his reign being long and glorious.
@@ -8389,6 +16321,19 @@ full of days, riches, and honour; had as much of either of them as he could wish
 
 and Solomon his son reigned in his stead; in full power and authority.
 
+## 29:26 :: poole
+This sacred writer having mentioned the anointing of Solomon to be king, 1Ch 29:22, and upon that occasion proceeded to give a further account of Solomon’s actual settlement in his kingdom, and of his prosperous and glorious management of it, 1Ch 29:23-25, he now returns to his main and proper business, to give an account of the close of David’s reign and life. Thus, i.e. in manner hitherto expressed,
+
+David—reigned, & c.
+
+## 29:26 :: trapp
+1 Chronicles 29:26 Thus David the son of Jesse reigned over all Israel.
+
+Ver. 26. Thus David the son of Jesse reigned.] Albeit he swam to the throne through a sea of sorrows; and so must all saints to the kingdom of heaven, which is such as all the sufferings of this life present are in no comparison worthy of. {Romans 8:18}
+
+## 29:26 :: wesley
+Thus, &c. - This sacred writer having mentioned the anointing of Solomon and upon that occasion proceeded to give a farther account of Solomon's actual settlement in his kingdom, returns to his main business, to give an account of the close of David's reign and life. He here brings him to the end of his day, leaves him asleep, and draws the curtains about him.
+
 ## 29:27 :: gill
 And the time that he reigned over Israel was forty years,.... See 1 Kings 2:11.
 
@@ -8396,6 +16341,11 @@ And the time that he reigned over Israel was forty years,.... See 1 Kings 2:11.
 Now the acts of David the king, first and last,.... All that he did that was memorable, both before he was king, and when king in Hebron, and then in Jerusalem:
 
 behold, they are written in the book of Samuel the seer, and in the book of Nathan the prophet, and in the book of Gad the seer; which were journals of his life and actions, begun by Samuel, and carried on by Nathan and Gad; out of which what is recorded in canonical Scripture was taken by divine direction, and preserved, while other writings are lost; or rather the book of Samuel designs the first book of Samuel, and the books of Nathan and Gad the second book of Samuel, by whom it was written.
+
+## 29:27 :: trapp
+1 Chronicles 29:27 And the time that he reigned over Israel [was] forty years; seven years reigned he in Hebron, and thirty and three [years] reigned he in Jerusalem.
+
+Ver. 27. And the time, &c.] See on 1 Kings 2:11.
 
 ## 29:28 :: gill
 And he died in a good old age,.... Being seventy years of age:
@@ -8411,6 +16361,35 @@ and the times that went over him, and over Israel, and all the kingdoms of the c
 
 Next: 2 Chronicles Introduction
 
+## 29:28 :: poole
+Full of days; fully satisfied with the days which God had given him, having had the happiness to see his beloved Solomon settled in his throne, being now weary of this life, and desiring to be with God.
+
+## 29:28 :: barnes
+See 1Ki 1:1 note.
+
+## 29:28 :: clarke
+Verse 28. And he died] David, at his death, had every thing that his heart could wish.
+
+1. A good old age, having lived as long as living could be desirable, and having in the main enjoyed good health.
+
+2. Full of days; having lived till he saw every thing that he lived for either accomplished or in a state of forwardness.
+
+3. Full of riches; witness the immense sums left for the temple.
+
+4. Full of honorer; having gained more renown than any crowned head ever did, either before his time or since-laurels that are fresh to the present hour.
+
+## 29:28 :: trapp
+1 Chronicles 29:28 And he died in a good old age, full of days, riches, and honour: and Solomon his son reigned in his stead.
+
+Ver. 28. And he died in a good old age.] Heb., With a good gray head; εν τη ευγηρια; where met happily γηρας and γερας, old age and honour. Having lived a fruitful and gracious life, he closed up all with a happy and blessed death, having his faith at his finger ends, and an abundant entrance into heaven. {2 Peter 1:10-11}
+
+Full of days, riches, and honour.] So that, if he might have had more of these, and longer time to enjoy them, he would not. As willing he was to leave the world, as ever he was to rise from the board when he had well dined.
+
+In the book of Samuel the seer, &c.] In the two books of Samuel composed by these three prophets.
+
+## 29:28 :: wesley
+Riches and honour - That is, he had enough of this world, and of the riches of and honour of it; and he knew when he had enough. He was satisfied with it, and very willing to go to a better place.
+
 ## 29:29 :: geneva
 (o) The books of Nathan and Gad are thought to have been lost in the captivity.
 
@@ -8418,6 +16397,20 @@ Next: 2 Chronicles Introduction
 Now the acts of David the king, first and last,.... All that he did that was memorable, both before he was king, and when king in Hebron, and then in Jerusalem:
 
 behold, they are written in the book of Samuel the seer, and in the book of Nathan the prophet, and in the book of Gad the seer; which were journals of his life and actions, begun by Samuel, and carried on by Nathan and Gad; out of which what is recorded in canonical Scripture was taken by divine direction, and preserved, while other writings are lost; or rather the book of Samuel designs the first book of Samuel, and the books of Nathan and Gad the second book of Samuel, by whom it was written.
+
+## 29:29 :: poole
+Either in the two Books of Samuel, as they are now called, which were written part by Samuel, and part by Nathan and Gad; or in the annals or chronicles of that kingdom, which were written by Nathan and Gad, who were not only prophets, but historiographers or annalists; out of which they or some other prophets took, by the direction of God’s Spirit, such passages as were most important and useful to the church and to the world in succeeding ages.
+
+## 29:29 :: barnes
+On the character of the works alluded to, see Introduction to Chronicles.
+
+Gad the seer - Gad is not given here the same title as Samuel. Samuel’s title is one, apparently, of higher dignity, applied only to him and to Hanani 2Ch 16:7, 2Ch 16:10. Gad’s is a far commoner title; it is applied to his contemporaries Asaph 2Ch 29:30, Heman 1Ch 25:5, and Jeduthun 2Ch 35:15, to Iddo 2Ch 9:29; 2Ch 12:15, to Jehu, the son of Hanani 2Ch 19:2, and to the prophet Amos Amo 7:12. When “seers” are spoken of in the plural, it is the term almost universally used, only one instance Isa 30:10 occurring to the contrary.
+
+## 29:29 :: clarke
+Verse 29. The acts of David - first and last] Those which concerned him in private life, as well as those which grew out of his regal government. All these were written by three eminent men, personally acquainted with him through the principal part of his life; these were Samuel and Gad the seers, and Nathan the prophet. These writings are all lost, except the particulars interspersed in the books of Samuel, Kings, and Chronicles, none of which are the records mentioned here.
+
+## 29:29 :: wesley
+The book - In the chronicles of the kingdom, which were written by Nathan and Gad, who were not only prophets, but historiographers out of which either they or some other prophets took by the direction of God's spirit such passages, as were most important and useful for the church in succeeding ages.
 
 ## 29:30 :: geneva
 (p) Meaning the troubles and griefs.
@@ -8437,3 +16430,28 @@ This is a fragment from the chronicler’s close of his life of King David. He i
 Now I have ventured to isolate these words, because they seem to me to suggest some very solemn and stimulating thoughts about the true nature of life. They refer, originally, to the strange vicissitudes and extremes of fortune and condition which characterised, so dramatically and remarkably, the life of King David. Shepherd-boy, soldier, court favourite, outlaw, freebooter and all but brigand; rebel, king, fugitive, saint, sinner, psalmist, penitent—he lived a life full of strongly marked alternations, and ‘the times that went over him’ were singularly separate and different from each other. There are very few of us who have such chequered lives as his. But the principle which dictated the selection by the chronicler of this somewhat strange phrase is true about the life of every man.
 
 I. Note, first, ‘the times’ which make up each life.
+
+## 29:30 :: poole
+The times that went over him, i.e. the changes which befell him, both his persecutions and manifold troubles, and his great successes and achievements; the word time or times being oft put for things done or happening in them, as Psa 31:15; 87:5.
+
+Of the countries, Heb. of these countries, to wit, bordering upon the land of Canaan, or not far from it.
+
+## 29:30 :: barnes
+The times that went over him - i. e., the events that happened to him. Compare Psa 31:15.
+
+All the kingdoms of the countries - The kingdoms, i. e., of Moab, Ammon, Damascus, Zobah, etc. See the full phrase in 2Ch 17:10. Some account of these kingdoms would necessarily have been given in any history of David’s reign.
+
+## 29:30 :: clarke
+Verse 30. The times that went over him] The transactions of his reign, and the occurrences and vicissitudes in his own kingdom, as well as those which were over all the kingdoms of the countries, i.e., in the surrounding nations, in most of which David had a share during his forty years' reign. Relative to the character of David, see a few remarks in the note on 1Kg 2:10; and see more at the end of the Psalms.
+
+Dr. Delaney gives a just view of his character in a few words: "To sum up all, David was a true believer, a zealous adorer of God, teacher of his law and worship, and inspirer of his praise. A glorious example, a perpetual and inexhaustible fountain of true piety. A consummate and unequalled hero; a skilful and fortunate captain; a steady patriot; a wise ruler; a faithful, generous, and magnanimous friend; and, what is yet rarer, a no less generous and magnanimous enemy. A true penitent, a divine musician, a sublime poet, and an inspired prophet. By birth, a peasant; by merit, a prince; in youth, a hero; in manhood, a monarch; and in age, a saint." The matter of Uriah and Bath-sheba is his great but only blot! There he sinned deeply; and no man ever suffered more in his body, soul, and domestic affairs, than he did in consequence. His penitence was as deep and as extraordinary as his crime; and nothing could surpass both but that eternal mercy that took away the guilt, assuaged the sorrow, and restored this most humbled transgressor to character, holiness, and happiness. Let the God of David be exalted for ever!
+
+## 29:30 :: trapp
+1 Chronicles 29:30 With all his reign and his might, and the times that went over him, and over Israel, and over all the kingdoms of the countries.
+
+Ver. 30. And the times that went over him.] The good and evil occurrents; for the prosperity of the best, like checker work, is interwoven with crosses, and David had his part of both.
+
+Soli Deo Gloria
+
+## 29:30 :: wesley
+The times - The changes which befel him; both his troubles, and his successes, the word time or times being often put for things done or happening in them. The countries - Bordering upon the land of Canaan.

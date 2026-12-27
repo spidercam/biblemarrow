@@ -15,6 +15,151 @@ Paul, a servant of God,.... So James styles himself, James 1:1 and others of the
 
 And an apostle of Jesus Christ: constituted, qualified, and sent by him to preach his Gospel; and who had his mission, commission, and doctrine from him; and was an ambassador of his, who represented him, and preached him; and had a power of working miracles to confirm his mission and ministry; and so had all the signs and proofs of an apostle in him; See Gill on Romans 1:1.
 
+## 1:1 :: poole
+Paul, a servant of God; that is, in the work of the ministry.
+
+And an apostle of Jesus Christ; who glory in this as my greatest honour and dignity, that I was one immediately sent by Jesus Christ to preach the gospel.
+
+According to the faith of God's elect; κατα πιστιν according to what the elect, or chosen of God from the beginning of the world, have believed; so as it is no new doctrine which I bring: or else κατα here should be translated for, denoting the final cause, as some judge it signifieth, 2Ti 1:1, and in Tit 1:9 of this chapter; then the sense is, that he was sent to be an instrument to beget faith in such as God had chosen unto life. Act 26:18, for those only ordained to eternal life believe, Act 13:48, and Paul was sent to be a helper of their faith. Some think the apostle by this phrase only distinguisheth himself from the ministers of the law.
+
+And the acknowledging of the truth which is after godliness; to which faith men are brought by the knowledge of the truth, and it worketh by the owning, profession, and acknowledgment of the truth; not all propositions of truth, but that which is productive of a godly life, lying in the true worship of God, and a universal obedience to the Divine will.
+
+## 1:1 :: barnes
+Paul, a servant of God, and an apostle of Jesus Christ - See notes at Rom 1:1; compare the notes at 1Co 9:1-5.
+
+According to the faith of God’s elect - Compare the Rom 8:33 note; Eph 1:4 note; 2Ti 2:10 note. The meaning of the word rendered here, “according to” - κατὰ kata - is, probably, with reference to; that is, he was appointed to be an apostle with respect to the faith of those whom God had chosen, or, in order that they might be led to believe the gospel. God had chosen them to salvation, but he intended that it should be in connection with their believing, and, in order to that, he had appointed Paul to be an apostle that he might go and make known to them the gospel. It is the purpose of God to save His people, but he does not mean to save them as infidels, or unbelievers. He intends that they shall be believers first - and hence he sends his ministers that they may become such.
+
+And the acknowledging of the truth - In order to secure the acknowledgment or recognition of the truth. The object of the apostleship, as it is of the ministry in general, is to secure the proper acknowledgment of the truth among men.
+
+Which is after godliness - Which tends to promote piety towards God. On the word rendered godliness, see the notes at 1Ti 2:2; 1Ti 3:16. - The truth, the acknowledgment of which Paul was appointed to secure, was not scientific, historical, or political truth: it was that of religion - that which was adapted to lead men to a holy life, and to prepare them for a holy heaven.
+
+## 1:1 :: clarke
+THE EPISTLE OF PAUL THE APOSTLE TO TITUS.
+
+Chronological Notes relative to this Epistle.
+
+-Year of the Constantinopolitan era of the world, or that used by the Byzantine historians, 5573.
+
+-Year of the Alexandrian era of the world, 5567.
+
+-Year of the Antiochian era of the world, 5557.
+
+-Year of the Julian period, 4775.
+
+-Year of the world, according to Archbishop Usher, 4069.
+
+-Year of the world, according to Eusebius, in his Chronicon, 4293.
+
+-Year of the minor Jewish era of the world, or that in common use, 3825.
+
+-Year of the Greater Rabbinical era of the world, 4424.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2413.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3167.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1005.
+
+-Year of the era of Nabonassar, king of Babylon, 812.
+
+-Year of the CCXIth Olympiad, 1.
+
+-Year from the building of Rome, according to Fabius Pictor, 812.
+
+-Year from the building of Rome, according to Frontinus, 816.
+
+-Year from the building of Rome, according to the Fasti Capitolini, 817.
+
+-Year from the building of Rome, according to Varro, which was that most generally used, 818.
+
+-Year of the era of the Seleucidae, 377.
+
+-Year of the Caesarean era of Antioch, 113.
+
+-Year of the Julian era, 110.
+
+-Year of the Spanish era, 103.
+
+-Year from the birth of Jesus Christ according to Archbishop Usher, 69.
+
+-Year of the vulgar era of Christ's nativity, 65 or 66.
+
+-Year of Gessius Florus, governor of the Jews, 1.
+
+-Year of Vologesus, king of the Parthians, 16.
+
+-Year of L. C. Gallus, governor of Syria, 1.
+
+-Year of Matthias, high priest of the Jews, 3.
+
+-Year of the Dionysian period, or Easter Cycle, 66.
+
+-Year of the Grecian Cycle of nineteen years, or Common Golden Number, 9; or the first after the third embolismic.
+
+-Year of the Jewish Cycle of nineteen years, 6, or the second embolismic.
+
+-Year of the Solar Cycle, 18.
+
+-Dominical Letter, it being the first after the Bissextile, or Leap Year, F.
+
+-Day of the Jewish Passover, according to the Roman computation of time, the VIIth of the ides of April, or, in our common mode of reckoning, the seventh of April, which happened in this year on the day after the Jewish Sabbath.
+
+-Easter Sunday, the day after the ides of April, or the XVIIIth of the Calends of May, named by the Jews the 22d of Nisan or Abib; and by Europeans in general, the 14th of April.
+
+-Epact, or age of the moon on the 22d of March, (the day of the earliest Easter Sunday possible,) 28.
+
+-Epact, according to the present mode of computation, or the moon's age on New Year's day, or the Calends of January, 5.
+
+-Monthly Epacts, or age of the moon on the Calends of each month respectively, (beginning with January,) 5, 7, 6, 7, 8, 9, 10, 11, 12, 12, 14, 14.
+
+-Number of Direction, or the number of days from the twenty-first of March to the Jewish Passover, 17.
+
+-Year of the reign of Caius Tiberius Claudius Nero Caesar, the fifth Roman emperor computing from Augustus Caesar, 12.
+
+-Roman Consuls, A. Licinius Nerva Silanus, and M. Vestinius Atticus; the latter of whom was succeeded by Aninius Cerealis, on July 1st.
+
+CHAPTER I.
+
+The apostle's statement of his character, his hope, and his
+
+function, 1-3.
+
+His address to Titus, and the end for which he left him in
+
+Crete, 4,5.
+
+The qualifications requisite in those who should be appointed
+
+elders and bishops in the Church of God, 6-9.
+
+Of false teachers, 10, 11.
+
+The character of the Cretans, and how they were to be dealt
+
+with, 12-14.
+
+Of the pure, the impure, and false professors of religion,
+
+15, 16.
+
+NOTES ON CHAP. I.
+
+Verse 1. Paul, a servant of God] In several places of his other epistles St. Paul styles himself the servant of Jesus Christ, but this is the only place where he calls himself the servant of God. Some think that he did this to vindicate himself against the Jews, who supposed he had renounced God when he admitted the Gentiles into his Church. But if thus to vindicate himself was at all necessary, why was it not done in his Epistle to the Romans, the grand object of which was to prove that the Gentiles came legally into the Church on believing in Christ, with out submitting to circumcision, or being laid under obligation to observe the rites and ceremonies of the Jewish law? This reason seems too fanciful. It is very likely that in the use of the phrase the apostle had no particular design; for, according to him, he who is the servant of Christ is the servant of God, and he who is God's servant is also the servant of Christ.
+
+The faith of God's elect] The Christians, who were now chosen in the place of the Jews, who, for their obstinate rejection of the Messiah, were reprobated; i.e. cast out of the Divine favour.
+
+The acknowledging of the truth] For the propagation of that truth, or system of doctrines, which is calculated to promote godliness, or a holy and useful life.
+
+## 1:1 :: trapp
+1 Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God’s elect, and the acknowledging of the truth which is after godliness;
+
+Ver. 1. The faith of God’s elect] Not the election of God’s faithful ones, as the Arminians make it.
+
+And the knowledge of the truth] It is usual with St Paul in the beginning of his Epistles, to utter much in few, and to set down the sum of the whole gospel, as here he doth justification, sanctification, and the hope of salvation, and all by the acknowledging of the truth. This Epistle is called the abridgment of all St Paul’s Epistles; but especially of those two to Timothy, whom he more largely instructeth in point of Church government, because a younger man than Titus, and not so well exercised in ecclesiastical affairs. (Estius.)
+
+## 1:1 :: wesley
+Paul, a servant of God, and an apostle of Jesus Christ - Titles suitable to the person of Paul, and the office he was assigning to Titus. According to the faith - The propagating of which is the proper business of an apostle. A servant of God - According to the faith of the elect. An apostle of Jesus Christ - According to the knowledge of the truth. We serve God according to the measure of our faith: we fulfil our public office according to the measure of our knowledge. The truth that is after godliness - Which in every point runs parallel with and supports the vital, spiritual worship of God; and, indeed, has no other end or scope. These two verses contain the sum of Christianity, which Titus was always to have in his eye. Of the elect of God - Of all real Christians
+
 ## 1:2 :: geneva
 (c) Hope is the end of faith. (d) Freely and only from his generosity. (e) See Geneva "2Ti 1:9"
 
@@ -29,6 +174,43 @@ In hope of eternal life--connected with the whole preceding sentence. That where
 that cannot lie-- (Rom 3:4; Rom 11:29; Heb 6:18).
 
 promised before the world began--a contracted expression for "purposed before the world began (literally, 'before the ages of time'), and promised actually in time," the promise springing from the eternal purpose; as in Ti2 1:9, the gift of grace was the result of the eternal purpose "before the world began."
+
+## 1:2 :: poole
+In hope of eternal life; which faith also, producing the acknowledgment, profession, and obedience to the truth, according to godliness, produceth in the soul a hope, or certain expectation, of eternal salvation or happiness.
+
+Which God, that cannot lie, promised; nor doth this hope grow up as a rush without mire, or a flag without water, but is bottomed in God’s declaration of his will to that purpose; and it is impossible that the God of truth should lie, or speak what he never intended to effect. ’ Ephggeilato might as well here have been translated purposed, and must be so interpreted, if we interpret the next words, before the beginning of time, unless we say it was promised to the Head of the elect, Christ, on their behalf.
+
+Before the world began; before the beginning of time, or rather, many ages since, as Rom 16:25. Thus eternal life was promised, though more obscurely, Gen 15:1; 17:7; 22:18.
+
+## 1:2 :: barnes
+In hope of eternal life - Margin, for. Greek, ἐπ ̓ ἐλπίδι ep' elpidi. This does not mean that Paul cherished the hope of eternal life, but that the “faith of the elect,” which he aimed to secure, was in order that people might have the hope of eternal life. The whole system which he was appointed to preach was designed to secure to man a well-founded hope of salvation; compare the notes, 2Ti 1:10.
+
+Which God, that cannot lie - On the phrase” cannot lie,” see the notes at Heb 6:13. The fact that God cannot lie; that it is his nature always to speak the truth; and that no circumstances can ever occur in which He will depart from it, is the foundation of all our hopes of salvation.
+
+Promised - The only hope of salvation is in the promise of God. It is only as we can have evidence that He has assured us that we may be saved, that we are authorized to cherish any hope of salvation. That promise is not made to us as individuals, or by name, but it becomes ours:
+
+(1) Because He has made a general promise that they who repent and believe shall be saved; and,
+
+(2) Because, we may have evidence that we have repented, and do believe the gospel. If this is so, we fairly come under the promise of salvation, and may apply it to ourselves.
+
+Before the world began - That is, the purpose was then formed, and the promise may be considered as in fact then made; - for a purpose in the mind of God, though it is not as yet made known, is equivalent to a promise; compare the Mat 25:34 note; 2Ti 1:9 note.
+
+## 1:2 :: clarke
+Verse 2. In hope of eternal life] In expectation of a state of being and well being which should last through eternity, when time should be no more. This includes, not only the salvation of the soul and its eternal beatification, but also the resurrection of the body. This was a point but ill understood, and not very clearly revealed, under the Mosaic law; but it was fully revealed under the Gospel, and the doctrine illustrated by the resurrection and ascension of Christ.
+
+Which God, that cannot lie, promised] We have often seen that the phrase, the foundation of the world, means the Jewish economy, and, before the foundation of the world, the times antecedent to the giving of the law. This is evidently the meaning here. See 2Ti 1:9-11.
+
+Supposing the word αιωνιων in this verse to signify eternal, says Dr. Macknight, the literal translation of προ χρονων αιωνιων would be, before eternal times; but that being a contradiction in terms, our translators, contrary to the propriety of the Greek language, have rendered it before the world began, as Mr. Locke observes on Ro 16:25. The true literal translation is before the secular times, referring us to the Jewish jubilees, by which times were computed among the Hebrews, as among the Gentiles they were computed by generations of men. Hence, Col 1:26, The mystery which was kept hid απο των αιωνων και απο των γενεων, from the ages and from the generations, signifies the mystery which was kept hid from the Jews and from the Gentiles.
+
+## 1:2 :: trapp
+2 In hope of eternal life, which God, that cannot lie, promised before the world began;
+
+Ver. 2. God that cannot lie] The word of promise binds God; therefore it seems, saith one, that it is stronger than God; for he can as soon deny himself as his promise.
+
+Promised] That is, purposed, as 2 Timothy 1:9, or decreed to promise, or promised to Christ, or promised to our first parents from the beginning of ages, ante multa saecula, so some sense it.
+
+## 1:2 :: wesley
+In hope of eternal life - The grand motive and encouragement of every apostle and every servant of God. Which God promised before the world began - To Christ, our Head.
 
 ## 1:3 :: geneva
 (3) This truth is not to be sought anywhere else, but in the preaching of the apostles. (f) This word "Saviour" does not only signify a preserver of life, but also a giver of life.
@@ -53,6 +235,41 @@ according to--in pursuance of (compare Ti1 1:1).
 
 of God our Saviour--rather as Greek, "of our Saviour God." God is predicated of our Saviour (compare Jde 1:25; Luk 1:47). Also Psa 24:5; Isa 12:2; Isa 45:15, Isa 45:21, Septuagint. Applied to Jesus, Tit 1:4; Tit 2:13; Tit 3:6; Ti2 1:10.
 
+## 1:3 :: poole
+But hath in due times; in proper time, (saith the Greek), in such time as God had eternally purposed, and as seemed good to the Divine wisdom.
+
+Manifested his word through preaching; he hath by setting up the ordinance of preaching, or publishing the gospel, by men sent by him, manifested this promise of eternal life, which lay much obscured under the veil of temporal promises under the Old Testament.
+
+Which is committed unto me according to the commandment of God our Saviour; which office of preaching, or which word, was committed to me, by the will of God, or immediate command of God: as to which, see Act 26:17,18.
+
+## 1:3 :: barnes
+But hath in due times - At the proper time; the time which he had intended; the best time: see the notes at 1Ti 2:6; compare the notes at Mat 2:2.
+
+Manifested his word through preaching - See the notes at 2Ti 2:10. The meaning here is, that he has made known his eternal purpose through the preaching of the gospel; compare the notes at Rom 10:14-15.
+
+Which is committed unto me - Not exclusively, but in common with others; see the notes at 2Ti 1:11.
+
+According to the commandment of God our Saviour - Paul always claimed to be divinely commissioned, and affirmed that he was engaged in the work of preaching by the authority of God; see Gal 1:1-12; 1Co 1:1; Rom 1:1-4.
+
+## 1:3 :: clarke
+Verse 3. But hath in due times] καιροις ιδιοις. In its own times. See 2Ti 2:6; Ga 4:4; Eph 1:10; Eph 2:7. God caused the Gospel to be published in that time in which it could be published with the greatest effect. It is impossible that God should prematurely hasten, or causelessly delay, the accomplishment of any of his works. Jesus was manifested precisely at the time in which that manifestation could best promote the glory of God and the salvation of man.
+
+Manifested his word] τονλογοναυτου. His doctrine-the doctrine of eternal life, by the incarnation, passion, death, and resurrection of Jesus Christ.
+
+Which is committed unto me] That is, to preach it among the Gentiles.
+
+According to the commandment of God our Saviour] This evidently refers to the commission which he had received from Christ. See Ac 9:15: "He is a chosen vessel unto me, to bear my name before the Gentiles." For, "I have appeared unto thee for this purpose, to make thee a minister and a witness both of these things which thou hast seen, and of those things in the which I will appear unto thee; delivering thee from the people and from the Gentiles, unto whom now I send thee; to open their eyes, to turn them from darkness to light," c, Ac 26:16, c. This is the commandment and according to it he became the apostle of the Gentiles.
+
+God our Saviour.-As the commission was given by Jesus Christ alone, the person whom he terms here God our Saviour must be Jesus Christ only; and this is another proof that St. Paul believed Jesus Christ to be GOD. This eternal life God had promised in a comparatively obscure way before the foundation of the world, the Jewish dispensation; but now under the Gospel, he had made it manifest-produced it with all its brightness, illustrations, and proofs.
+
+## 1:3 :: trapp
+3 But hath in due times manifested his word through preaching, which is committed unto me according to the commandment of God our Saviour;
+
+Ver. 3. Manifested his word] As when he said plainly, "He that believeth in the Son hath eternal life."
+
+## 1:3 :: wesley
+And he hath in his own times - At sundry times; and his own times are fittest for his own work. What creature dares ask, "Why no sooner?" Manifested his word - Containing that promise, and the whole "truth which is after godliness." Through the preaching wherewith I am intrusted according to the commandment of God our Saviour - And who dares exercise this office on any less authority?
+
 ## 1:4 :: geneva
 (4) The apostle exhorts the Cretians to hear Titus, by setting forth his consent and agreement with them in the faith, and in addition shows by what special note we may distinguish true ministers from false. (5) There is but one way of salvation, common both to the pastor and the flock.
 
@@ -71,6 +288,29 @@ Grace, mercy, and peace--"mercy" is omitted in some of the oldest manuscripts. B
 the Lord Jesus Christ--The oldest manuscripts read only "Christ Jesus."
 
 our Saviour--found thus added to "Christ" only in Paul's Pastoral Epistles, and in Pe2 1:1, Pe2 1:11; Pe2 2:20; Pe2 3:18.
+
+## 1:4 :: poole
+Mine own son after the common faith; from hence we learn that Titus was converted to Christianity by Paul. Timothy was so called, 1Ti 1:2. The salutation is the same with that to Timothy, 1Ti 1:2; 2Ti 1:2, and in most of the Epistles, with small variation: See Poole on "1Ti 1:2", See Poole on "2Ti 1:2", and in the beginning of most of the Epistles.
+
+## 1:4 :: barnes
+To Titus - See the Introduction, Section 1.
+
+Mine own son - Notes, 1Ti 1:2.
+
+After the common faith - The faith of all Christians; - equivalent to saying “my son in the gospel.” That is, Paul had been the means of converting him by preaching that gospel which was received by all who were Christians.
+
+Grace, mercy, and peace ... - See the notes at Rom 1:7.
+
+## 1:4 :: clarke
+Verse 4. To Titus, mine own son] Him whom I have been the instrument of converting to the Christian faith; and in whom, in this respect, I have the same right as any man can have in his own begotten son. See the preface; and 1Ti 1:2.
+
+## 1:4 :: trapp
+4 To Titus, mine own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Saviour.
+
+Ver. 4. Common faith] Common to the communion of saints, Titus 1:1, and to them proper and peculiar; for all men have not faith, 2 Thessalonians 3:2. Or common, that is, Symbolo Apostolico comprehensum, saith one, contained in the Apostle’s Creed.
+
+## 1:4 :: wesley
+My own son - Begot in the same image of God, and repaying a paternal with a filial affection. The common faith - Common to me and all my spiritual children.
 
 ## 1:5 :: geneva
 (6) The first admonition: to ordain elders in every church.
@@ -101,6 +341,45 @@ in every city--"from city to city."
 
 as I . . . appointed thee--that is, as I directed thee; prescribing as well the act of constituting elders, as also the manner of doing so, which latter includes the qualifications required in a presbyter presently stated. Those called "elders" here are called "bishops" in Tit 1:7. Elder is the term of dignity in relation to the college of presbyters; bishop points to the duties of his office in relation to the flock. From the unsound state of the Cretan Christians described here, we see the danger of the want of Church government. The appointment of presbyters was designed to check idle talk and speculation, by setting forth the "faithful word."
 
+## 1:5 :: poole
+In Crete; in Candia, as it is now called: see the Argument to this Epistle.
+
+Set in order the things that are wanting; set to rights things which I left undone, being hastened away to other places.
+
+And ordain elders in every city, as I had appointed thee: in this island we are told there were a hundred cities, in how many of them the gospel had taken place we are not told. Paul left Titus in this place for this end, to regulate the churches, and constitute officers for the holy ministry, to execute the office of an evangelist; doing what the apostle should have done there could he have stayed.
+
+## 1:5 :: barnes
+For this cause left I thee in Crete - Compare the notes, 1Ti 1:3. On the situation of Crete, see the Introduction, Section 2.
+
+That thou shouldest set in order the things that are wanting - Margin, “left undone.” The Greek is: “the things that are left;” that is, those which were left unfinished; referring, doubtless, to arrangements which had been commenced, but which for some cause had been left incomplete. Whether this had occurred because he had been driven away by persecution, or called away by important duties demanding his attention elsewhere, cannot now be determined. The word rendered “set in order”, ἐπιδιορθώσῃ epidiorthōsē, occurs nowhere else in the New Testament. It means, properly, “to make straight upon, and then to put further to rights, to arrange further.” Robinson, Lexicon - There were things left unfinished which he was to complete. One of these things, and perhaps the principal, was to appoint elders in the various cities where the gospel had been preached.
+
+And ordain - The word “ordain” has now acquired a technical signification which it cannot be shown that it has in the New Testament. It means, in common usage, to “invest with a ministerial function or sacerdotal power; to introduce, and establish, and settle in the pastoral office with the customary forms and solemnities” (Webster); and it may be added, with the idea always connected with it, of the imposition of hands. But the word used here does not necessarily convey this meaning, or imply that Titus was to go through what would now be called an ordination service. It means to set, place, or constitute; then, to set over anything, as a steward or other officer (see Mat 24:45; Luk 12:42; Act 6:3), though without reference to any particular mode of investment with an office; see the word, “ordain,” explained in the notes at Act 1:22; Act 14:23. Titus was to appoint or set them over the churches, though with what ceremony is now unknown. There is no reason to suppose that he did this except as the result of the choice of the people; compare the notes at Act 6:3.
+
+Elders - Greek: Presbyters; see the word explained in the notes at Act 14:23. These “elders,” or “Presbyters,” were also called “bishops” (compare the notes at 1Ti 3:1), for Paul immediately, in describing their qualifications, calls them bishops: - “ordain elders in every city - if any be blameless - for a bishop must be blameless,” etc. If the elders and bishops in the times of the apostles were of different ranks, this direction would be wholly unmeaningful. It would be the same as if the following direction were given to one who was authorized to appoint officers over an army: “Appoint captains over each company, who shall be of good character, and acquainted with military tactics, for a Brigadier General must be of good character, and acquainted with the rules of war.” - That the same rank is denoted also by the terms Presbyter and Bishop here, is further apparent because the qualifications which Paul states as requisite for the “bishop” are not those which pertain to a prelate or a diocesan bishop, but to one who was a pastor of a church, or an evangelist. It is clear, from Tit 1:7, that those whom Titus was to appoint were “bishops,” and yet it is absurd to suppose that the apostle meant prelatical bishops, for no one can believe that such bishops were to be appointed in “every city” of the island. According to all modern notions of Episcopacy, one such bishop would have been enough for such an island as Crete, and indeed it has been not infrequently maintained that Titus himself was in fact the Bishop of that Diocese. But if these were not prelates who were to be ordained by Titus, then it is clear that the term “bishop” in the New Testament is given to the Presbyters or elders; that is, to all ministers of the gospel. That usage should never have been departed from.
+
+In every city - Crete was anciently celebrated for the number of its cities. In one passage Homer ascribes to the island 100 cities (Iliad ii. 649), in another, 90 cities (Odyssey xix. 174). It may be presumed that many of these cities were towns of not very considerable size, and yet it would seem probable that each one was large enough to have a church, and to maintain the gospel. Paul, doubtless, expected that Titus would travel over the whole island, and endeavor to introduce the gospel in every important place.
+
+As I had appointed thee - As I commanded thee, or gave thee direction - διεταξάμην dietaxamēn - This is a different word from the one used in the former part of the verse - and rendered “ordain” - καθίστημι kathistēmi. It does not mean that Titus was to ordain elders in the same manner as Paul had ordained him, but that he was to set them over the cities as he had directed him to do. He had, doubtless, given him oral instructions, when he left him, as to the way in which it was to be done.
+
+## 1:5 :: clarke
+Verse 5. For this cause left I thee in Crete] That St. Paul had been in Crete, though nowhere else intimated, is clear from this passage. That he could not have made such an important visit, and evangelized an island of the first consequence, without its being mentioned by his historian, Luke, had it happened during the period embraced in the Acts of the Apostles, must be evident. That the journey, therefore, must have been performed after the time in which St. Luke ends his history, that is, after St. Paul's first imprisonment at Rome, seems almost certain.
+
+Set in order the things that are wanting] It appears from this that the apostle did not spend much time in Crete, and that he was obliged to leave it before he had got the Church properly organized. The supplying of this defect, he tells Titus, he had confided to him as one whose spiritual views coincided entirely with his own.
+
+Ordain elders in every city] That thou mightest appoint, καταστησης, elders - persons well instructed in Divine things, who should be able to instruct others, and observe and enforce the discipline of the Church. It appears that those who are called elders in this place are the same as those termed bishops in Tit 1:7. We have many proofs that bishops and elders were of the same order in the apostolic Church, though afterwards they became distinct. Lord Peter King, in his view of the primitive Church, has written well on this subject.
+
+In every city. - κατα πολιν. This seems to intimate that the apostle had gone over the whole of the hecatompolis or hundred cities for which this island was celebrated. Indeed it is not likely that he would leave one in which he had not preached Christ crucified.
+
+## 1:5 :: trapp
+5 For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
+
+Ver. 5. Set in order] Gr. επιδιορθωση, conficias, set straight, or make up the things that I left unfinished. Straighten the things that grow crooked in the Church,
+
+In every city] Crete had a hundred cities, and was therefore called εκατομπολις; as Thebes had a hundred gates, and was therefore called εκατομπυλος
+
+## 1:5 :: wesley
+The things which are wanting - Which I had not time to settle myself. Ordain elders - Appoint the most faithful, zealous men to watch over the rest. Their character follows, Tit 1:6 - 9. These were the elders, or bishops, that Paul approved of; - men that had living faith, a pure conscience, a blameless life.
+
 ## 1:6 :: geneva
 (g) This word is used of horses and oxen, who will not tolerate the yoke.
 
@@ -127,6 +406,47 @@ having faithful children--that is, believing children. He who could not bring hi
 not accused--not merely not riotous, but "not (even) accused of riot" ("profligacy" [ALFORD]; "dissolute life" [WAHL]).
 
 unruly--insubordinate; opposed to "in subjection" (Ti1 3:4).
+
+## 1:6 :: poole
+If any be blameless: the apostle now directs what kind of persons should be made elders or officers in the church. It is an elliptic speech, where must be something understood to perfect the sense. Do not make every one an elder, but if any be ανεγκλητος, see the notes on 1Ti 3:10, such a one, as though possibly he may be clamoured on by ill men, yet cannot be justly charged with or accused of any notorious crime.
+
+The husband of one wife; one that doth not take the sinful liberty, taken by the Jews and heathens, (but contrary to the rule of Christ), to have at the same time more than one wife: see the notes on 1Ti 3:2.
+
+Having faithful children; having also a religious family, children that are believers, or at least honest in a moral sense (so then ministers in those days might marry).
+
+Not accused of riot; the Greek is, under an accusation of ασωτιας, we translate it by a general word, riot, and undoubtedly our English words, sots and sottishness, comes from this word. The word signifieth any kind of luxury, drunkenness, whoredom, prodigality.
+
+Unruly; sons of Belial, ungoverned, disorderly persons, like soldiers that will not keep their ranks, or rather, like cattle untamed, that will not endure any yoke.
+
+Objection. But why must none be put into the ministry that have such children? The fathers may be good men, though the children be bad.
+
+Solution.
+
+1. Because the honour and repute of the church is more to be regarded than the interest of any private person.
+
+2. Because it is an ill sign that the parents of such children have not ruled their own houses well, keeping their children in all subjection and gravity under authority, and are therefore very unfit to rule the greater society of a church.
+
+## 1:6 :: barnes
+If any be blameless, the husband of one wife - See the notes at 1Ti 3:2.
+
+Having faithful children - See the notes at 1Ti 3:4-5. That is, having a family well-governed, and well-trained in religion. The word here - πιστὰ pista - applied to the children, and rendered faithful, does not necessarily mean that they should be truly pious, but it is descriptive of those who had been well-trained, and were in due subordination. If a man’s family were not of his character - if his children were insubordinate, and opposed to religion - if they were decided infidels or scoffers, it would show that there was such a deficiency in the head of the family that he could not be safely entrusted with the government of the church; compare the notes at 1Ti 3:5. It is probably true, also, that the preachers at that time would be selected, as far as practicable, from those whose families were all Christians. There might be great impropriety in placing a man over a church, a part of whose family were Jews or heathens.
+
+Not accused of riot - That is, whose children were not accused of riot. This explains what is meant by faithful. The word rendered “riot” - ἀσωτία asōtia - is translated excess in Eph 5:18, and riot in Tit 1:6; 1Pe 4:4. It does not elsewhere occur in the New Testament, though the word riotous is found in Luk 15:13; see it explained in the notes at Eph 5:18. The meaning here is, that they should not be justly accused of this; this should not be their character. It would, doubtless, be a good reason now why a man should not be ordained to the ministry that he had a dissipated and disorderly family.
+
+Or unruly - Insubordinate; ungoverned; see the notes, 1Ti 1:9; Luk 3:4.
+
+## 1:6 :: clarke
+Verse 6. If any be blameless] 1Ti 3:2, c.
+
+Having faithful children] Whose family is converted to God. It would have been absurd to employ a man to govern the Church whose children were not in subjection to himself for it is an apostolic maxim, that he who cannot rule his own house, cannot rule the Church of God; 1Ti 3:5.
+
+## 1:6 :: trapp
+6 If any be blameless, the husband of one wife, having faithful children not accused of riot or unruly.
+
+Ver. 6. The husband of one wife] Here the apostle canonizeth, saith Scultetus, the marriage of ministers.
+
+## 1:6 :: wesley
+The husband of one wife - Surely the Holy Ghost, by repeating this so often, designed to leave the Romanists without excuse.
 
 ## 1:7 :: geneva
 (7) The second admonition: what faults pastors (whom he referred to before under the word elders) ought to be void of, and what virtues they ought to have. (h) Whom the Lord has appointed steward of his gifts. (i) Not stubborn and hard to please.
@@ -167,6 +487,49 @@ not given to wine--(See on Ti1 3:3; Ti1 3:8).
 
 not given to filthy lucre--not making the Gospel a means of gain (Ti1 3:3, Ti1 3:8). In opposition to those "teaching for filthy lucre's sake" (Tit 1:11; Ti1 6:5; Pe1 5:2).
 
+## 1:7 :: poole
+For a bishop must be blameless; one that hath an oversight of the church of God, ought to be one whom none can truly tax with any scandalous sin.
+
+As the steward of God; as a chief servant in God’s house, intrusted to dispense his mysteries, 1Co 4:1, one that should set an example to the under-servants in the house of God.
+
+Not self-willed; not αυθαδη, one that pleaseth himself, proud, stubborn, pertinacious, confident, &c., having a high opinion of his own person, parts, judgment, or humour; for all this the word signifies.
+
+Not soon angry; orgilon, not too quick and subject to passion; how then shall he in meekness instruct those that are without?
+
+Not given to wine: see the notes on 1Ti 3:3, where the same word is used.
+
+No striker, not given to filthy lucre: See Poole on "1Ti 3:3", where both these qualifications are mentioned, and opened.
+
+## 1:7 :: barnes
+For a bishop must be blameless - 1Ti 3:2.
+
+As the steward of God - See notes, 1Co 4:1-2. A man, in order to perform the duties of such an office, should be one against whom no accusation could lie.
+
+Not self-willed - Compare 2Pe 2:10. The word - αὐθάδης authadēs - does not elsewhere occur in the New Testament. It means, properly, self-complacent; and then, assuming, arrogant, imperious; Robinson, Lexicon - The gist of the offence - the very “head and front” - is that of being self-complacent; a trait of character which, of necessity, makes a man imperious, dogmatical, impatient of contradiction, and unyielding. Such a man, evidently, is not fit for the office of a minister of the gospel.
+
+Not soon angry - See notes, 1Ti 3:2, and the margin there.
+
+Not given to wine - Notes, 1Ti 3:3.
+
+No striker - Notes, 1Ti 3:3.
+
+Not given to filthy lucre - In 1 Tim. 3, “Not given of filthy lucre.” The same Greek word is used.
+
+## 1:7 :: clarke
+Verse 7. Not self-willed] μη αυθαδη. Not one who is determined to have his own way in every thing; setting up his own judgment to that of all others; expecting all to pay homage to his understanding. Such a governor in the Church of God can do little good, and may do much mischief.
+
+Not soon angry] μη οπγιλον. Not a choleric man; one who is irritable; who is apt to be inflamed on every opposition; one who has not proper command over his own temper.
+
+## 1:7 :: trapp
+7 For a bishop must be blameless, as the steward of God; not selfwilled, not soon angry, not given to wine, no striker, not given to filthy lucre;
+
+Ver. 7. A bishop must be blameless] As was Moses, Samuel, Paul, Bradford, Bucer, &c., who led convincing lives; so that their foes could not in anything stain them, nor their friends sufficiently commend them. It is better, saith one, to live so as thine enemies may be amazed at thy virtues than that thy friends should have cause to excuse thy vices.
+
+Not soon angry] οργιλος, biliosus et bellicosus, testy and tetchy, easily blown up into rage, that will not be laid down without revenge.
+
+## 1:7 :: wesley
+As the steward of God - To whom he intrusts immortal souls. Not selfwilled - Literally, pleasing himself; but all men "for their good to edification." Not passionate - But mild, yielding, tender.
+
 ## 1:8 :: geneva
 (k) Cautious, and of a sound judgment, and of a singular example of moderation.
 
@@ -196,6 +559,44 @@ holy--towards God (see on Th1 2:10).
 
 temperate--"One having his passions, tongue, hand and eyes, at command" [CHRYSOSTOM]; "continent."
 
+## 1:8 :: poole
+But a lover of hospitality; a lover of strangers: See Poole on "1Ti 3:2".
+
+A lover of good men; one that hath a kindness for good men, or who loves all good things.
+
+Sober: See Poole on "1Ti 3:2".
+
+Just; just in his dealings between man and man, giving to all their due.
+
+Holy; one that reverenceth and worshippeth God, and is heavenly and spiritual in his conversation.
+
+Temperate; one that restraineth all his evil inclinations and propensions, that hath brought his sensitive appetite under the dominion and government of his reason.
+
+## 1:8 :: barnes
+But a lover of hospitality - Notes, 1Ti 3:2.
+
+A lover of good men - Margin, “or things.” The Greek (φιλάγαθος philagathos) means, a lover of good, and may apply to any thing that is good. It may refer to good men, as included under the general term good; and there is no more essential qualification of a bishop than this. A man who sustains the office of a minister of the gospel, should love every good object, and be ever ready to promote it; and he should love every good man, no matter in what denomination or country he may be found - no matter what his complexion, and no matter what his rank in life; compare the notes at Phi 4:8.
+
+Sober - Notes, 1Ti 1:2.
+
+Just - Upright in his dealings with all. A minister can do little good who is not; compare the notes at Phi 4:8.
+
+Holy - Pious, or devout. Faithful in all his duties to God; Notes, 1Ti 2:8.
+
+Temperate - ἐγκρατῆ egkratē. Having power or control over all his passions. We apply the term now with reference to abstinence from intoxicating liquors. In the Scriptures, it includes not only that, but also much more. It implies control over all our passions and appetites. See it explained in the notes at Act 24:25; compare 1Co 7:9; 1Co 9:25; Gal 5:23.
+
+## 1:8 :: clarke
+Verse 8. A lover of hospitality] φιλοξενον. A lover of strangers. 1Ti 3:2. Instead of φιλοξενον, one MS. has φιλοπτωξον, a lover of the poor. That minister who neglects the poor, but is frequent in his visits to the rich, knows little of his Master's work, and has little of his Master's spirit.
+
+A lover of good men] φιλαγαθον. A lover of goodness or of good things in general.
+
+Sober] Prudent in all his conduct. Just in all his dealings. Holy in his heart. Temperate-self-denying and abstemious, in his food and raiment; not too nice on points of honour, nor magisterially rigid in the exercise of his ecclesiastical functions. Qualifications rarely found in spiritual governors.
+
+## 1:8 :: trapp
+8 But a lover of hospitality, a lover of good men, sober, just, holy, temperate;
+
+Ver. 8. Temperate] εγκρατης. No slave to his fleshly appetite, but one that can master himself and give laws to his lusts. See my Commonplace of Abstinence.
+
 ## 1:9 :: geneva
 (8) The third admonition: the pastor must hold fast that doctrine which the apostles delivered, and pertains to salvation, leaving behind all curious and vain matters. (9) The fourth admonition: to apply the knowledge of true doctrine to use, which consists in two things, that is, in governing those who show themselves able to learn, and confuting the obstinate.
 
@@ -218,6 +619,41 @@ word as he has been taught--literally, "the word (which is) according to the tea
 by--Translate as Greek, "to exhort in doctrine (instruction) which is sound"; sound doctrine or instruction is the element IN which his exhorting is to have place . . . On "sound" (peculiar to the Pastoral Epistles), see Ti1 1:10; Ti1 6:3.
 
 convince--rather, "reprove" [ALFORD], (Tit 1:13).
+
+## 1:9 :: poole
+Holding fast the faithful word, as he hath been taught; no airy, uncertain man, that is of that opinion which his company is of, or his age favours, but holding steady the word of faith, as he hath learned it from me, and the rest of the apostles.
+
+That he may be able by sound doctrine, both to exhort, his work is to persuade others to the faith,
+
+and to convince the gainsayers; by sound arguments to convince those that speak contrary to it; and if he himself be ignorant of, or uncertain, as to that, how can he ever discharge this employment?
+
+## 1:9 :: barnes
+Holding fast the faithful word - That is, the true doctrines of the gospel. This means that he is to hold this fast, in opposition to one who would wrest it away, and in opposition to all false teachers, and to all systems of false philosophy. He must be a man who is firm in his belief of the doctrines of the Christian faith, and a man who can be relied on to maintain and defend those doctrines in all circumstances; compare notes, 2Th 2:15.
+
+As he hath been taught - Margin, “in teaching.” Greek “According to the teaching.” The sense is, according to that doctrine as taught by the inspired teachers of religion. It does not mean as he had individually been taught; but he was to hold the faith as it was delivered by those whom the Saviour had appointed to make it known to mankind. The phrase “the doctrine,” or “the teaching,” had a sort of technical meaning, denoting the gospel as that which had been communicated to mankind, not by human reason, but by teaching.
+
+That he may be able by sound doctrine - By sound teaching, or instruction; Notes, 1Ti 1:10; 1Ti 4:16. He was not to dictate, or to denounce; but to seek to convince by the statement of the truth; see the notes at 2Ti 2:25.
+
+Both to exhort and to convince - To persuade them, or to bring them over to your views by kind exhortation, and by the instruction which shall convince. The former method is to be used where men know the truth, but need encouragement to follow it; the latter, where they are ignorant, or are opposed to it. Both exhortation and argument are to be used by the ministers of religion.
+
+The gainsayers - Opposers Literally, those who speak against; that is, against the truth; Notes, Rom 10:21.
+
+## 1:9 :: clarke
+Verse 9. Holding fast the faithful word] Conscientiously retaining, and zealously maintaining, the true Christian doctrine, κατα την διδαχην, according to the instructions, or according to the institutions, form of sound doctrine, or confession of faith, which I have delivered to thee.
+
+That he may be able by sound doctrine] If the doctrine be not sound, vain is the profession of it, and vain its influence. It is good to be zealously affected in a good thing; but zeal for what is not of God will do no good to the souls of men, how sincere soever that zeal may be.
+
+To exhort] Them to hold the faith, that they may persevere.
+
+And to convince] Refute the objections, confound the sophistry, and convert the gainsayers; and thus defend the truth.
+
+## 1:9 :: trapp
+9 Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.
+
+Ver. 9. Holding fast, &c.] αντεχομενον. As with tooth and nail, against those gainsayers that would snatch it from us.
+
+## 1:9 :: wesley
+As he hath been taught - Perhaps it might be more literally rendered, according to the teaching, or doctrine, of the apostles; alluding to Acts 2:42.
 
 ## 1:10 :: geneva
 (10) An applying of the general proposition to a particular: the Cretians above all others need sharp reprehensions: both because their minds are naturally given to lies and slothfulness, and because of certain covetous Jews, who under a pretence of godliness, partly combined certain vain traditions, and partly old ceremonies with the Gospel. (l) Of the Jews, or rather of those Jews who went about to join Christ and the Law.
@@ -243,6 +679,35 @@ vain talkers--opposed to "holding fast the faithful word" (Tit 1:9). "Vain jangl
 
 deceivers--literally, "deceivers of the minds of others" (Greek, Gal 6:3).
 
+## 1:10 :: poole
+For there are many unruly and vain takers: we have had both of these words before; the first signifieth stubborn, unruly men; the second, idle, foolish, vain talkers: the apostle saith, that in that age there were many of these.
+
+And deceivers; and such who were deceivers of other men’s souls, or had their own souls deceived.
+
+Specially they of the circumcision; especially (he saith) the Jews, who mixed the law with the gospel; pressed the necessary observance of their ceremonies, and taught that all the Jews should be saved: of these there were many in Crete, they at this time being scattered abroad over the face of the whole earth.
+
+## 1:10 :: barnes
+For there are many unruly and vain talkers and deceivers - There are many persons who are indisposed to submit to authority (see the word unruly in Tit 1:6); many who are vain talkers - who are more given to talk than to the duties of practical religion (see the character of “Talkative,” in the Pilgrim’s Progress); and many who live to deceive others under the mask of religion. They make great pretensions to piety; they are fluent in argument, and they urge their views in a plausible manner.
+
+Specially they of the circumcision - Jews, spoken of here as “of the circumcision” particularly, because they urged the necessity of circumcision in order that men might be saved; Notes, Act 15:1. This proves that there were not a few Jews in the island of Crete.
+
+## 1:10 :: clarke
+Verse 10. There are many unruly] Persons who will not receive the sound doctrine, nor come under wholesome discipline.
+
+Vain talkers] Empty boasters of knowledge, rights, and particular privileges; all noise, empty parade, and no work.
+
+Deceivers] Of the souls of men by their specious pretensions.
+
+They of the circumcision] The Judaizing teachers, who maintained the necessity of circumcision, and of observing the rites and ceremonies of the Mosaic law, in order to the perfecting of the Gospel.
+
+## 1:10 :: trapp
+10 For there are many unruly and vain talkers and deceivers, specially they of the circumcision:
+
+Ver. 10. For there are many unruly] Lawless, yokeless, masterless men, untractable, untameable, that refuse to be reformed, hate to be healed. God will hamper these Belialists, 2 Samuel 23:6.
+
+## 1:10 :: wesley
+They of the circumcision - The Jewish converts.
+
 ## 1:11 :: gill
 Whose mouths must be stopped,.... Or they be silenced, by reasons and arguments fetched out of the word of God; as were the Sadducees and Pharisees by Christ, so that they durst ask him no more questions; and as the Jews at Damascus were by Saul, who confounded them, proving in the clearest and strongest manner, that Jesus was the very Christ:
 
@@ -262,6 +727,35 @@ who--Greek, "(seeing that they are) such men as"; or "inasmuch as they" [ELLICOT
 subvert . . . houses--"overthrowing" their "faith" (Ti2 2:18). "They are the devil's levers by which he subverts the houses of God" [THEOPHYLACT].
 
 for filthy lucre-- (Ti1 3:3, Ti1 3:8; Ti1 6:5).
+
+## 1:11 :: poole
+Whose mouths must be stopped; the word is active; such ministers ought to be placed in cities as shall be able and fit to stop such persons’ mouths, by sound doctrine and arguments fit to convince them: or, thou oughtest to stop their mouths by silencing them; though I do not see how this was practicable in a pagan country, otherwise than by persuading Christians not to hear them.
+
+Who subvert whole houses; who, as to the foundation of faith and its building, overturn whole families of Christians.
+
+Teaching things which they ought not; infusing false doctrine into them.
+
+For filthy lucre’s sake; and all for filthy gain: and all gain is so, that is got by deceiving and ruining of people’s souls, as to their faith and salvation.
+
+## 1:11 :: barnes
+Whose mouths must be stopped - The word here rendered stopped - ἐπιστομιζειν epistomizein - occurs nowhere else in the New Testament. It means, properly, to check, or curb, as with a bridle; to restrain, or bridle in; and then, to put to silence. It is, of course, implied here that this was to be done in a proper way, and in accordance with the spirit of the gospel. The apostle gives Timothy no civil power to do it, nor does he direct him to call in the aid of the civil arm. All the agency which he specifies as proper for this, is that of argument and exhortation. These are the proper means of silencing the advocates of error; and the history of the church shows that the ministers of religion can be safely entrusted with no other; compare Psa 32:8-9.
+
+Who subvert whole houses - Whole families; compare Mat 23:14; 2Ti 3:6. That is, they turn them aside from the faith.
+
+Teaching things which they ought not, for filthy lucre’s sake - For gain. That is, they inculcate such doctrines as will make themselves popular, and as will give them access to the confidence of the people. They make it their first object to acquire influence as ministers of religion, and then abuse that in order to obtain money from the people. This they would doubtless do under many pretences; such as that it was needful for the support of the gospel, or for the relief of the poor, or perhaps for the assistance of distant Christians in persecution. Religion is the most powerful principle that ever governs the mind; and if a man has the control of that, it is no difficult thing to induce men to give up their worldly possessions. In all ages, there have been impostors who have taken advantage of the powerful principle of religion to obtain money from their deluded followers. No people can be too vigilant in regard to pretended religious teachers; and while it is undoubtedly their duty to contribute liberally for the support of the gospel, and the promotion of every good cause, it is no less their duty to examine with care every proposed object of benevolence, and to watch with an eagle eye those who have the disbursement of the charities of the church. It is very rare that ministers ought to have much to do with disposing of the funds given for benevolent purposes; and when they do, they should in all cases be associated with their lay brethren; see Paley’s Horae Paulinae, chap. iv., No. 1, 3, note; compare 1Co 16:3. On the phrase “filthy lucre,” see the notes at 1Ti 3:3.
+
+## 1:11 :: clarke
+Verse 11. Whose mouths must be stopped] Unmask them at once; exhibit them to the people; make manifest their ignorance and hypocrisy; and let them be confounded before the people whom they are endeavouring to seduce.
+
+Subvert whole houses] Turn whole Christian families from the faith, attributing to the broad way what belongs only to the strait gate; ministering to disorderly passions, and promising salvation to their proselytes, though not saved from their sins.
+
+## 1:11 :: trapp
+11 Whose mouths must be stopped, who subvert whole houses, teaching things which they ought not, for filthy lucre’s sake.
+
+Ver. 11. Whose mouths must be stopped] Gr. επιστομιζειν, muzzled, as bandogs are. Frogs, they say, will leave croaking if but a light be hanged over the lake wherein they are. Let but the truth come clearly in place, and heretics will be soon silenced. But if they will not, another course must be taken with them.
+
+## 1:11 :: wesley
+Stopped - The word properly means, to put a bit into the mouth of an unruly horse.
 
 ## 1:12 :: geneva
 (m) Epimenides, who was considered a prophet amongst them. See Laertius, and Cicero in his first book of divination.
@@ -285,6 +779,63 @@ evil beasts--rude, savage, cunning, greedy. Crete was a country without wild bea
 
 slow bellies--indolent through pampering their bellies. They themselves are called "bellies," for that is the member for which they live (Rom 16:18; Phi 3:19).
 
+## 1:12 :: poole
+One of themselves, even a prophet of their own; Epimenides, a Greek poet, thus spake of the people of this country, whom he calls a prophet, because he was a poet, and wrote something about such divine oracles as they had.
+
+Said, The Cretians are alway liars: the Cretians were famous for lying and falsehood, so as it became a proverb. He called them
+
+evil beasts, either for their cruelty or treachery.
+
+Slow bellies; a lazy, idle people, that had much more inclination to eat and drink than they had to work in any honest labour. From all this the apostle would infer, that Titus had the more need be watchful in his place, and faithful in the discharge of his office, being amongst such a people.
+
+## 1:12 :: barnes
+One of themselves - That is, one of the Cretans. The quotation here shows that Paul had his eye not only on the Jewish teachers there, but on the native Cretans. The meaning is, that, alike in reference to Jewish teachers and native-born Cretans, there was need of the utmost vigilance in the selection of persons for the ministry. They all had well-known traits of character, which made it proper that no one should be introduced into the ministry without extreme caution. It would seem, also, from the reasoning of Paul here, that the trait of character here referred to pertained not only to the native Cretans, but also to the character of the Jews residing there; for he evidently means that the caution should extend to all who dwelt on the island,
+
+Even a prophet of their own - Or, a poet; for the word “prophet” - προφήτης prophētēs - like the Latin word “vates,” was often applied to poets, because they were supposed to be inspired of the muses, or to write under the influence of inspiration. So Virgil, Ecl. ix. 32: Et me fecere poetam Pierides ...me quoque dicunt vatem pastores. Varro, Ling. Lat. vi. 3: Vates poetae dicti sunt. The term “prophet” was also given by the Greeks to one who was regarded as the interpreter of the gods, or who explained the obscure responses of the oracles. As such an interpreter - as one who thus saw future events, he was called a prophet; and as the poets claimed much of this kind of knowledge, the name was given to them. It was also given to one who was regarded as eminently endowed with wisdom, or who had that kind of sagacity by which the results of present conduct might be foreseen, as if he was under the influence of a kind of inspiration.
+
+The word might have been applied to the person here referred to - Epimenides - in this latter sense, because he was eminently endowed with wisdom. He was one of the seven wise men of Greece. He was a contemporary of Solon, and was born at Phaestus, in the island of Crete, b.c. 659, and is said to have reached the age of 157 years. Many marvelous tales are told of him (see Anthon, Class. Dic) which are commonly supposed to be fabulous, and which are to be traced to the invention of the Cretans. The event in his life which is best known is, that he visited Athens, at the request of the inhabitants, to prepare the way by sacrifices for the introduction of the laws of Solon. He was supposed to have contact with the gods, and it was presumed that a special sacredness would attend the religious services in which he officiated. On this account, also, as well as because he was a poet, the name prophet may have been given him. Feuds and animosities prevailed at Athens, which it was supposed such a man might allay, and thus prepare them for the reception of the laws of Solon. The Athenians wished to reward him with wealth and public honors; but he refused to accept of any remuneration, and only demanded a branch of the sacred olive tree, and a decree of perpetual friendship between Athens and his native city. After his death, divine honors were paid to him by the Cretans. He wrote a poem on the Argonautic expedition, and other poems, which are now entirely lost. The quotation here is supposed to be made from a treatise on oracles and responses, which is also lost.
+
+The Cretians are always liars - This character of the Cretans is abundantly sustained by the examples adduced by Wetstein. To be a Cretan, became synonymous with being a liar, in the same way as to be a Corinthian, became synonymous with living a licentious life; compare Introduction to 1 Corinthians, Section 1. Thus, the scholiast says, παροιμία ἐστι τὸ κρητίζειν ἐπὶ τοῦ ψεύδεσθαι paroimia esti to krētizein epi tou pseudesthai - “to act the Cretan, is a proverb for to lie.” The particular reason why they had this character abroad, rather than other people, is unknown. Bishop Warburton supposes that they acquired it by claiming to have among them the tomb of Jupiter, and by maintaining that all the gods, like Jupiter, were only mortals who had been raised to divine honors. Thus the Greeks maintained that they always proclaimed a falsehood by asserting this opinion. But their reputation for falsehood seems to have arisen from some deeper cause than this, and to have pertained to their general moral character. They were only more eminent in what was common among the ancient pagan, and what is almost universal among the pagan now; compare the notes at Eph 4:25.
+
+Evil beasts - In their character, beasts or brutes of a ferocious or malignant kind. This would imply that there was a great want of civilization, and that their want of refinement was accompanied with what commonly exists in that condition - the unrestrained indulgence of wild and ferocious passions. See examples of the same manner of speaking of barbarous and malicious men in Wetstein.
+
+Slow bellies - Mere gormandizers. Two vices seem here to be attributed to them, which indeed commonly go together - gluttony and sloth. An industrious man will not be likely to be a gormandizer, and a gormandizer will not often be an industrious man. The mind of the poet, in this, seems to have conceived of them first as an indolent, worthless people; and then immediately to have recurred to the cause - that they were a race of gluttons, a people whose only concern was the stomach; compare Phi 3:19. On the connection between gluttony and sloth, see the examples in Wetstein. Seldom have more undesirable, and, in some respects, incongruous qualities, been grouped together in describing any people. They were false to a proverb, which was, indeed, consistent enough with their being ferocious - though ferocious and wild nations are sometimes faithful to their word; but they were at the same time ferocious and lazy, fierce and gluttonous - qualities which are not often found together. In some respects, therefore, they surpassed the common depravity of human nature, and blended in themselves ignoble properties which, among the worst people, are usually found existing alone. To mingle apparently contradictory qualities of wickedness in the same individual or people, is the height of depravity; as to blend in the same mind apparently inconsistent traits of virtuous character, or those which exist commonly, in their highest perfection, only alone, is the highest virtue.
+
+## 1:12 :: clarke
+Verse 12. One of themselves, even a prophet of their own] This was Epimenides, who was born at Gnossus, in Crete, and was reckoned by many the seventh wise man of Greece, instead of Periander, to whom that honour was by them denied. Many fabulous things are related of this poet, which are not proper to be noticed here. He died about 538 years before the Christian era. When St. Paul calls him a prophet of their own, he only intimates that he was, by the Cretans, reputed a prophet. And, according to Plutarch, (in Solone,) the Cretans paid him divine honours after his death. Diogenes Laertius mentions some of his prophecies: beholding the fort of Munichia, which guarded the port of Athens, he cried out: "O ignorant men! if they but knew what slaughters this fort shall occasion, they would pull it down with their teeth!" This prophecy was fulfilled several years after, when the king, Antipater, put a garrison in this very fort, to keep the Athenians in subjection. See Diog. Laert., lib. i. p. 73.
+
+Plato, De Legibus, lib. ii., says that, on the Athenians expressing great fear of the Persians, Epimenides encouraged them by saying "that they should not come before ten years, and that they should return after having suffered great disasters." This prediction was supposed to have been fulfilled in the defeat of the Persians in the battles of Salamis and Marathon.
+
+He predicted to the Lacedemonians and Cretans the captivity to which they should one day be reduced by the Arcadians. This took place under Euricrates, king of Crete, and Archidamus, king of Lacedemon; vide Diog. Laert., lib. i. p. 74, edit. Meibom.
+
+It was in consequence of these prophecies, whether true or false, that his countrymen esteemed him a prophet; that he was termed ανηρ αθειος, a divine man, by Plato; and that Cicero, De Divin., lib. i., says he was futura praesciens, et vaticinans per furorem: "He knew future events, and prophesied under a divine influence." These things are sufficient to justify the epithet of prophet, given him here by St. Paul. It may also be remarked that vates and poeta, prophet and poet, were synonymous terms among the Romans.
+
+The Cretians are always liars] The words quoted here by the apostle are, according to St. Jerome, Socrates, Nicephorus, and others, taken from a work of Epimenides, now no longer extant, entitled περι χρησμων. Concerning Oracles. The words form a hexameter verse:-
+
+Κρητες αει ψευσται, κακα θηρια, γαστερες αργαι.
+
+The Cretans are always liars; destructive wild beasts; sluggish gluttons.
+
+That the Cretans were reputed to be egregious liars, several of the ancients declare; insomuch that κρητιζειν, to act like a Cretan, signifies to lie; and χρησθαι κρητισμω, to deceive. The other Greeks reputed them liars, because they said that among them was the sepulchre of Jupiter, who was the highest object of the Greek and Roman worship. By telling this truth, which all others would have to pass for a lie, the Cretans showed that the object of their highest admiration was only a dead man.
+
+Evil beasts] Ferocious and destructive in their manners.
+
+Slow bellies.] Addicted to voluptuousness, idleness, and gluttony; sluggish or hoggish men.
+
+## 1:12 :: trapp
+12 One of themselves, even a prophet of their own, said, The Cretians are alway liars, evil beasts, slow bellies.
+
+Ver. 12. Even a prophet of their own] Epimenides, the poet, who by his countrymen the Cretians was counted a prophet, and had divine honours done to him after his death. This uncircumcised poet Paul brings here into the temple, as before he had done Aratus, Acts 17:28, and Menander, 1 Corinthians 15:33.
+
+The Cretians are always liars] So were the Carthaginians, Tyriique bilingues. {a} The French had so often deceived the English that such as they mean to deceive they call by a common byword, Les Anglois, The English. The Cretians were loud liars, even to a proverb. Of Dolon, Homer saith, that he had an art in lying. But Eudaemon Joannes (that Cretian demoniac) wins the whetstone from all his countrymen, while he blusheth not to tell the world in print that these are the doctrines and practices of the Protestants, to worship no God, to frame our religion to the times, to pretend the public cause to our private lusts, to break our words as we see good for our purpose, to cover deadly hatred under fair flatteries, to confirm tyranny by shedding the blood of innocents. (Eudaemon Joannes contra Casaub.) Evil beasts, cruel as well as crafty. These two are seldom separated; as some write of the asp, that he never wanders alone without his companion; and as the Scripture speaks of those birds of prey and desolation, Isaiah 34:16; "None of them wanteth his mate."
+
+Slow bellies] That is, given to sloth and idleness, and luxurious gluttons.
+
+{a} Fides Punica. Virgil. Cres semper mendax, mala bellua, et helluo deses. Cretizare cum Cretensib. vide Erasm. Adag. ισκε ψευσεα πολλα λεγειν ετυμοισιν ομοια. Hom.
+
+## 1:12 :: wesley
+A prophet - So all poets were anciently called; but, besides, Diogenes Laertius says that Epimenides, the Cretan poet, foretold many things. Evil wild beasts - Fierce and savage.
+
 ## 1:13 :: geneva
 (n) Clearly and plainly, and do not go about the bush with them.
 
@@ -302,6 +853,36 @@ sharply--Gentleness would not reclaim so perverse offenders.
 
 that they--that those seduced by the false teachers may be brought back to soundness in the faith. Their malady is strifes about words and questions (Tit 3:9; Ti1 6:4).
 
+## 1:13 :: poole
+This witness is true; this testimony of Epimenides is true, what I have found by experience, and those of them that in profession have embraced the Christian faith may have some tincture of their nation’s vices.
+
+Wherefore rebuke them sharply; if thou meetest with any such, reprove or convince them αποτομως, cuttingly, that is, sharply, severely: the metaphor possibly is fetched from surgeons, who cut out dead flesh to the quick.
+
+That they may be sound in the faith; that they may be sound in the doctrine of the gospel, or in their minds, not infected with any vice.
+
+## 1:13 :: barnes
+This witness is true - That is, this testimony long before borne by one of their own number, was true when the apostle wrote to Titus. The fact that this was the general Character of the people, was a reason why he should be on his guard in introducing men into the ministry, and in the arrangement of affairs pertaining to the church. That it was true, see proofs in Wetstein.
+
+Wherefore rebuke them - Notes, 2Ti 4:2.
+
+Sharply - ἀποτόμως apotomōs - “cuttingly, severely” - from ἀποτέμνω apotemnō, “to cut off.” The word is used here in the sense of severity, meaning that the reproof should be such as would be understood, and would show them plainly the wickedness of such traits of character. He was not to be mealy-mouthed, but he was to call things by their right names, and not to spare their faults. When men know that they are doing wrong, we should tell them so in few words; if they do not know it, it is necessary to teach them, in order to convince them of their error.
+
+That they may be sound in the faith - That they may not allow the prevailing vices to corrupt their views of religion.
+
+## 1:13 :: clarke
+Verse.13. This witness is true.] What Epimenides said of them nearly 600 years before continued still to be true. Their original character had undergone no moral change.
+
+Rebuke them sharply] αποτομως. Cuttingly, severely; show no indulgence to persons guilty of such crimes.
+
+That they may be sound in the faith] That they may receive the incorrupt doctrine, and illustrate it by a holy and useful life.
+
+## 1:13 :: trapp
+13 This witness is true. Wherefore rebuke them sharply, that they may be sound in the faith;
+
+Ver. 13. Rebuke them sharply] Gr. αποτομως, cuttingly, precisely, rigidly, severely, and to the quick. A metaphor from surgeons, who must not be melch-hearted, saith Celsus, {a} but pare away the dead flesh, Ne pars sincera trahatur. Howbeit, that is a good rule given by a godly divine, that although there must be some warmth in a reproof, yet it must not be scalding hot. Words of reviling and disgrace, they scald, as it were. But words that tend to stir up the conscience to a due consideration of the error or evil reproved, they be duly warm, and tend to make the medicine work more kindly. Evangelizatum non maledictum missus es, said Oecolampadins to Farellus: laudo zelum, mode non desideretur mansuetudo. Vinum et oleum in tempore suo infundendum. Evangelistam non tyrannicum legislatorem praestes. Thou art sent to preach, not to rail. Thy zeal I commend, so it be mingled with meekness. Wine must be poured into men’s wounds one while and oil another. Thou must show thyself a peaceable preacher, not a tyrannical lawgiver. (Oecolamp. Ep. ad Gul. Farel.) Rebuke, exhort, with all longsuffering, saith Paul to Timothy, 2 Timothy 4:2. Timothy, they say, was somewhat sharp and tart in his reproofs; and is therefore exhorted to patience and meekness. Titus was gentle, and of a mild disposition; and is therefore thus spurred on to sharpness and severity. The Cretians also were (possibly) a worse people than the Ephesians, and were therefore to be more hardly handled. Let it ever be remembered that matters of moment must be wisely but yet seriously dealt with. To tell wicked men of their sins so softly as Eli did his sons, or reprove them so gently as Jehoshaphat did Ahab ("Let not the king say so"), doth usually as much harm as good; like a weak dose in physic, it stirreth the humours, but purgeth them not.
+
+{a} Chirurgos misericordes esse non oportet.
+
 ## 1:14 :: gill
 Not giving heed to Jewish fables,.... Concerning God himself, the angels, and the creation of man; concerning the giving of the law at Mount Sinai; concerning the Messiah and his earthly kingdom, and the feast that will be made for the righteous in his days, which will consist of flesh, fish, and fowl, Behemoth, Leviathan, and Zuz, and of wine kept in the grape from the foundation of the world; and concerning the rolling of the dead through the caverns of the earth at the resurrection, with a multitude of other things which were traditionally received.
 
@@ -315,6 +896,35 @@ Jewish fables--(See on Ti1 1:4; Ti1 4:7; Ti2 4:4). These formed the transition s
 commandments of men--as to ascetic abstinence (Tit 1:15; Mar 7:7-9; Col 2:16, Col 2:20-23; Ti1 4:3).
 
 that turn from the truth--whose characteristic is that they turn away from the truth (Ti2 4:4).
+
+## 1:14 :: poole
+Not giving heed to Jewish fables: by his calling them Jewish fables, ( not old wives’ fables, as in the Epistle to Timothy), he lets us know that he reflects upon those Jews that seemed to be proselyted, but yet had a tincture of their Jewish education, and spent their discourse about such fabulous traditions as the Jews had.
+
+And commandments of men; and the traditions and constitutions of the scribes and Pharisees.
+
+That turn from the truth; abhorring the gospel, and the doctrine of truth in it.
+
+## 1:14 :: barnes
+Not giving heed to Jewish fables ... - See the notes at 1Ti 1:4.
+
+And commandments of men that turn from the truth - Notes, Mat 15:3-5.
+
+## 1:14 :: clarke
+Verse 14. Not giving heed to Jewish fables] See on 1Ti 1:4; 1Ti 4:7.
+
+Commandments of men] The injunctions of the scribes and Pharisees, which they added to the law of God.
+
+That turn from the truth.] For such persons made the word of God of none effect by their traditions. Sometimes the verb αποστρεφομαι signifies to be averse from, slight, or despise. So, here, the persons in question despised the truth, and taught others to do the same.
+
+## 1:14 :: trapp
+14 Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
+
+Ver. 14. Not giving heed to Jewish fables] Wherewith their Talmud is full farced, which while they hug overly hard, as Cleopatra did the snakes that sucked her blood, they perish.
+
+Of men that turn from the truth] αποστρεφομενοι, with utter aversatian and detestation, as a man turns his body from a loathsome object. These are those that will not endure sound doctrine, 2 Timothy 4:3.
+
+## 1:14 :: wesley
+Commandments of men - The Jewish or other teachers, whoever they were that turned from the truth.
 
 ## 1:15 :: geneva
 (11) He shows in few words, that purity consists not in any external worship, and that which is according to the old Law (as indifference of meats, and washings, and other such things which are abolished) but in the mind and conscience. And whoever teaches otherwise, does not know what true religion really is, and also is not to be heeded. (o) If our minds and consciences are unclean, what cleanness is there in us before regeneration?
@@ -333,6 +943,39 @@ nothing pure--either within or without (Rom 14:23).
 mind--their mental sense and intelligence.
 
 conscience--their moral consciousness of the conformity or discrepancy between their motives and acts on the one hand, and God's law on the other. A conscience and a mind defiled are represented as the source of the errors opposed in the Pastoral Epistles (Ti1 1:19; Ti1 3:9; Ti1 6:5).
+
+## 1:15 :: poole
+Unto the pure all things are pure: by the pure here (as appeareth by the terms opposed to it) are meant all those whose hearts are purified by faith, working by love in a holy life. To these he saith all things, that is, all the creatures of God, all meats and drinks, are pure. What God hath cleansed none ought to call common or impure, Act 10:14; so as, notwithstanding any law of God to the contrary, any believers under the gospel may eat of any meats.
+
+But unto them that are defiled and unbelieving is nothing pure; but if men be unbelievers, and so defiled, having not their hearts purified by faith, Act 15:9, nothing is pure to them.
+
+But even their mind and conscience is defiled; their mind, their notion and understanding, is defiled; and their conscience, which is the practical judgment they make up about things, is defiled: if they forbear to eat, they are defiled through superstition; if they do eat, they sin by acting against the dictate of their conscience, which is the proximate rule of men’s actions.
+
+## 1:15 :: barnes
+Unto the pure all things are pure - See the notes at Rom 14:14, Rom 14:20. There is probably an allusion here to the distinctions made in respect to meats and drinks among the Jews. Some articles of food were regarded as “clean,” or allowed to be eaten, and some as “unclean,” or forbidden. Paul says that those distinctions ceased under the Christian dispensation, and that to those who had a conscience not easily troubled by nice and delicate questions about ceremonial observances, all kinds of food might be regarded as lawful and proper; compare the notes at 1Ti 4:4-5. If a man habitually maintains a good conscience in the sight of God, it will be accepted of him whether he do or do not abstain from certain kinds of food; compare the notes at Col 2:16. This passage, therefore, should not be interpreted as proving that all things are right and lawful for a Christian, or that whatever he may choose to do will be regarded as pure, but as primarily referring to distinctions in food, and meaning that there was no sanctity in eating one kind of food, and no sin in another, but that the mind was equally pure whatever was eaten.
+
+The phrase has a proverbial cast, though I know not that it was so fused. The principle of the declaration is, that a pure mind - a truly pious mind - will not regard the distinctions of food and drink; of festivals, rites, ceremonies, and days, as necessary to be observed in order to promote its purity. The conscience is not to be burdened and enslaved by these things, but is to be controlled only by the moral laws which God has ordained. But there may be a somewhat higher application of the words - that every ordinance of religion, every command of God, every event that occurs in divine Providence, tends to promote the holiness of one who is of pure heart. He can see a sanctifying tendency in everything, and can derive from all that is commanded, and all that occurs, the means of making the heart more holy. While a depraved mind will turn every such thing to a pernicious use, and make it the means of augmenting its malignity and corruption, to the pure mind it will be the means of increasing its confidence in God, and of making itself more holy. To such a mind everything may become a means of grace.
+
+But unto them that are defiled and unbelieving is nothing pure - Everything is made the means of increasing their depravity. No matter what ordinances of religion they observe; what distinctions of meats, or drinks, or days they regard, and what events of Providence occur, all are the occasion of augmented depravity. Such distinctions in food they make the means of fostering their pride and producing self-righteousness; the mercies of God they abuse to pamper their own lusts, and the afflictive events of Divine Providence they make the occasion of murmuring and rebellion. Naturally corrupt at heart, no ordinances of religion, and no events of Providence, make them any better, but all tend to deepen their depravity. A sentiment similar to this is found in the classic writers. Thus Seneca, Epis. 98. Malus animus omnia in malum vertit, etiam quae specie optimi venerunt. So again (de Beneficiis v. 12), (Quemadmodum stomachus morbo vitiatus, et colliques bilem, quoscunque acceperit cibos mutat - ita animus caecus, quicquid fill commiseris, id onus suum et perniciem facited.
+
+But even their mind and conscience is defiled - It is not a mere external defilement - a thing which they so much dread - but a much worse kind of pollution, that which extends to the soul and the conscience. Everything which they do tends to corrupt the inner man more and more, and to make them really more polluted and abominable in the sight of God. The wicked, while they remain impenitent, are constantly becoming worse and worse. They make everything the means of increasing their depravity, and even these things which seem to pertain only to outward observances are made the occasion of the deeper corruption of the heart.
+
+## 1:15 :: clarke
+Verse 15. Unto the pure all things are pure] This appears to have been spoken in reference to the Jewish distinctions of clean and unclean meats. To the genuine Christian every kind of meat proper for human nourishment is pure, is lawful, and may be used without scruple. This our Lord had long before decided. See on Lu 11:39-41.
+
+But unto them that are defiled] In their consciences, and unbelieving, απιστοις, unfaithful both to offered and received grace, nothing is pure-they have no part in Christ, and the wrath of God abides upon them. Their mind is contaminated with impure and unholy images and ideas, and their conscience is defiled with the guilt of sins already committed against God.
+
+## 1:15 :: trapp
+15 Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
+
+Ver. 15. Unto the pure all things, &c.] This Piscator {in Mark 14:3} holds a sufficient warrant for us to use, Ne forte, and other heathen expressions; like as the apostles used χρηματιζεσθαι χρηματισμος &c., abused by the Greeks to signify their wicked and devilish oracles. But Pasor is utterly against it. (Prefat. ad Lexic.)
+
+Is nothing pure] Their own table is a snare to them, yea, God’s table. The saints are kept at hard commons, but have their keeping of freecost: the wicked have larger cares, but pay sweetly.
+
+Conscience is defiled] To wit, with sins, and so can no more judge it than a man can discern colours in a foul and soiled glass.
+
+## 1:15 :: wesley
+To the pure - Those whose hearts are purified by faith this we allow. All things are pure - All kinds of meat; the Mosaic distinction between clean and unclean meats being now taken away. But to the defiled and unbelieving nothing is pure - The apostle joins defiled and unbelieving, to intimate that nothing can be clean without a true faith: for both the understanding and conscience, those leading powers of the soul, are polluted; consequently, so is the man and all he does.
 
 ## 1:16 :: burkitt
 Behold here the dismal character of many hypocritical persons in the Jewish church. They professed the knowledge of God, the true God, but in their works, in their actions, they denied him, and so became abominable both to God and man, disobedient to the law, and averse to every good work. Here learn, 1. That hypocrites are generally great professors, they profess great knowledge of God, and great zeal for him. 2. That to deny God is a very heinous sin, and an abominable wickedness; There is a twofold denial of God, first, in words expressly and openly; secondly, in practice, closely and consequentially. They profess that they know God, but in works they deny him. There may be at once a professing of God, and a denial of him: many a man's practice speaks aloud, that there is no God, when he makes a fair confession and profession of him with his mouth and tongue. Learn, 3. That no sorts of persons are so odious to God, and abominable in his sight, as those who make a profession of his holy name and truth, but walk contrary in their lives to their profession.
@@ -361,6 +1004,52 @@ reprobate--rejected as worthless when tested (see on Rom 1:28; Co1 9:27; Ti2 3:8
 
 Next: Titus Chapter 2
 
+## 1:16 :: poole
+They profess that they know God; he is speaking of the Jews, who (all of them) professed to know and to believe one living and true God.
+
+But in works they deny him; but they lived like atheists, as if there were no God in the world, Rom 2:17-24.
+
+Being abominable, and disobedient, and unto every good work reprobate; they are persons justly to be abominated of all good men, απειθεις, unbelieving in the gospel, disobedient to the rule of the law, and awkward to, and averse from, any good work.
+
+## 1:16 :: barnes
+They profess that they know God - That is, the Jewish teachers particularly, who are referred to in Tit 1:14. All those persons were professors of religion, and claimed that they had a special knowledge of God.
+
+But in works they deny him - Their conduct is such as to show that they have no real acquaintance with him.
+
+Being abominable - In their conduct. The word here used - βδελυκτοὶ bdeluktoi - occurs nowhere else in the New Testament. It means that which is detestable, or to be held in abhorrence.
+
+And disobedient, and unto every good work reprobate - Margin, “void of judgment.” On the word here used - ἀδοκίμος adokimos - see the Rom 1:28 note; 2Co 13:5 note. It means here that in reference to everything that was good, their conduct was such that it could not be approved, or deserved disapprobation. It was for this reason; from the character of the people of the island of Crete, and of those who claimed to be teachers there enforcing the obligation of the Mosaic law, that it was so important for Titus to exercise special care in introducing men into the ministry, and in completing the arrangements contemplated in the organization of the churches there. Yet is this character confined to them? Are there none now who profess that they know God, but in works deny him; whose conduct is such that it ought to be abhorred; who are disobedient to the plain commands of God, and whose character in respect to all that pertains to true piety is to be disapproved by the truly pious, and will be by God at the last day? Alas, taking the church at large, there are many such, and the fact that there are such persons is the grand hindrance to the triumphs of religion on the earth. “The way to heaven is blocked up by dead professors of religion.”
+
+## 1:16 :: clarke
+Verse 16. They profess that they know God] He still speaks concerning the unbelieving Jews, the seducing teachers, and those who had been seduced by their bad doctrine. None were so full of pretensions to the knowledge of the true God as the Jews. They would not admit that any other people could have this knowledge; nor did they believe that God ever did or ever would reveal himself to any other people; they supposed that to give the law and the prophets to the Gentiles would be a profanation of the words of God. Hence they became both proud, uncharitable, and intolerant; and in this disposition they continue till the present day.
+
+But in works they deny him] Their profession and practice were at continual variance. Full of a pretended faith, while utterly destitute of those works by which a genuine faith is accredited and proved. Dio Cassius represents Caesar as saying of his mutinous soldiers: Ονομα Ῥωμαιων εχοντας, εργα δε Κελτων δρωντας. "Having the name of Romans, while they had the manners of the Gauls." How near are those words to the saying of the apostle!
+
+Being abominable] βδελυκτοι. This word sometimes refers to unnatural lusts.
+
+And disobedient] απειθεις. Unpersuadable, unbelieving, and consequently disobedient. Characters remarkably applicable to the Jews through all their generations.
+
+Unto every good work reprobate.] αδοκιμοι. Adulterate; like bad coin, deficient both in the weight and goodness of the metal, and without the proper sterling stamp; and consequently not current. If they did a good work, they did not do it in the spirit in which it should be performed. They had the name of God's people; but they were counterfeit. The prophet said; Reprobate silver shall men call them.
+
+1. THOUGH the principal part of this chapter, and indeed of the whole epistle, may be found in nearly the same words in the First Epistle to Timothy, yet there are several circumstances here that are not so particularly noted in the other; and every minister of Christ will do well to make himself master of both; they should be carefully registered in his memory, and engraven on his heart.
+
+2. The truth, which is according to godliness, in reference to eternal life, should be carefully regarded. The substantial knowledge of the truth must have faith for its foundation, godliness for its rule, and eternal life for its object and end. He who does not begin well, is never likely to finish fair. He who does not refer every thing to eternity, is never likely to live either well or happily in time.
+
+3. There is one subject in this chapter not sufficiently attended to by those who have the authority to appoint men to ecclesiastical offices; none should be thus appointed who is not able, by sound doctrine, both to exhort and convince the gainsayers. The powers necessary for this are partly natural, partly gracious, and partly acquired. 1. If a man have not good natural abilities, nothing but a miracle from heaven can make him a proper preacher of the Gospel; and to make a man a Christian minister, who is unqualified for any function of civil life, is sacrilege before God. 2. If the grace of God do not communicate ministerial qualifications, no natural gifts, however splendid, can be of any avail. To be a successful Christian minister, a man must feel the worth of immortal souls in such a way as God only can show it, in order to spend and be spent in the work. He who has never passed through the travail of the soul in the work of regeneration in his own heart, can never make plain the way of salvation to others. 3. He who is employed in the Christian ministry should cultivate his mind in the most diligent manner; he can neither learn nor know too much. If called of God to be a preacher, (and without such a call he had better be a galley slave,) he will be able to bring all his knowledge to the assistance and success of his ministry. If he have human learning, so much the better; if he be accredited, and appointed by those who have authority in the Church, it will be to his advantage; but no human learning, no ecclesiastical appointment, no mode of ordination, whether Popish, Episcopal, Protestant, or Presbyterian, can ever supply the Divine unction, without which he never can convert and build up the souls of men. The piety of the flock must be faint and languishing when it is not animated by the heavenly zeal of the pastor; they must be blind if he be not enlightened; and their faith must be wavering when he can neither encourage nor defend it.
+
+4. In consequence of the appointment of improper persons to the Christian ministry, there has been, not only a decay of piety, but also a corruption of religion. No man is a true Christian minister who has not grace, gifts, and fruit; if he have the grace of God, it will appear in his holy life and godly conversation. If to this he add genuine abilities, he will give full proof of his ministry; and if he give full proof of his ministry, he will have fruit; the souls of sinners will be converted to God through his preaching, and believers will be built up on their most holy faith. How contemptible must that man appear in the eyes of common sense, who boasts of his clerical education, his sacerdotal order, his legitimate authority to preach, administer the Christian sacraments, c., while no soul is benefited by his ministry! Such a person may have legal authority to take tithes, but as to an appointment from God, he has none else his word would be with power, and his preaching the means of salvation to his perishing hearers.
+
+## 1:16 :: trapp
+16 They profess that they know God; but in works they deny him, being abominable, and disobedient, and unto every good work reprobate.
+
+Ver. 16. They profess that they know] Aliud in titulo, aliud in pyxide. Outside Christians who perform, as Ephraim, dough baked duties, are almost persuaded, as Agrippa, come near God’s kingdom with that young Pharisee; faint chapmen that go without the bargain, as he did that came kneeling to our Saviour, and saying, "What shall I do to inherit eternal life?" These do virtutis stragulam pudefacere, put honesty to an open shame, as Diogenes said to Antipater, who being vicious, wore a white cloak, the ensign of innocence.
+
+Being abominable] Gr. βδελυκτοι (α βδεω, pedo), such as stink above ground, and are of an offensive savour.
+
+To every good work reprobate] αδοκιμοι, or injudicious; such as cannot make a right judgment of any good works, so as to approve and relish them, to see a beauty in them, as good, &c.
+
+But in works they deny him] Which is, as if a man should confess his faith in English and deny it again in Latin. These are no better than devils wrapped up in Samuel’s mantle; hot meteors, shooting and showing like stars.
+
 ## 2:1 :: calvin
 CHAPTER 2 Titus 2:1-5 1. But speak thou the things which become sound doctrine: 1. Tu autem loquere quae decet sanam doctrinam 2. That the aged men be sober, grave, temperate, sound in faith, in charity, in patience. 2. senes ut sobrii sint pudici prudentes sani fide dilectione patientia 3. The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things; 3. anus similiter in habitu sancto non criminatrices non vino multo servientes bene docentes 4. That they may teach the young women to be sober, to love their husbands, to love their children, 4. ut prudentiam doceant adulescentulas ut viros suos ament filios diligant 5. To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed. 5. prudentes castas domus curam habentes benignas subditas suis viris ut non blasphemetur verbum Dei 1. But speak thou the things which become sound doctrine He points out the remedy for driving away fables, namely, that Titus should devote himself to edification. He gives the appellation of sound doctrine to that which may instruct men to godliness; for all trifles vanish away, when that which is solid is taught. When he enjoins him to speak those things which agree with “sound doctrine,” it is as if he had said, that Titus must be continually employed in this preaching; for to mention these things once or twice would not be enough. And Paul does not speak of the discourse of a single day; but so long as Titus shall hold the office of pastor, he wishes him to be employed in teaching this doctrine. “Sound doctrine” is so called from the effect produced by it; as, on the contrary, he says, that unskillful men dote about questions which do no good. Sound, therefore, means wholesome, that which actually feeds souls. Thus, by a single word, as by a solemn proclamation, he banishes from the Church all speculations which serve rather to promote ostentation than to aid godliness, as he did in both of the Epistles to Timothy. He makes “sound doctrine” to consist of two parts. The first is that which magnifies the grace of God in Christ, from which we may learn where we ought to seek our salvation; and the second is that by which the life is framed to the fear of God, and inoffensive conduct. Although the former, which includes faith, is far more excellent, and therefore ought to be more zealously inculcated; yet Paul, in writing to Timothy, was not careful about attending to order; for he had to deal with an intelligent man, to whom he would offer an insult, if he dictated to him word by word, as is usually done to apprentices or beginners. Under the person of Titus, indeed, he instructs the whole church of Crete; yet he attends to the rules of propriety, that he may not appear to distrust his prudence. Besides, the reason why he is longer in his exhortations is, that they who gave their whole attention to idle questions — needed especially to be exhorted to the practice of a good and holy life; for nothing is better fitted to restrain the wandering curiosity of men than to know in what duties they ought to be employed.
 
@@ -375,6 +1064,45 @@ As if our apostle had said, whatever the forementioned judaizing doctors preach,
 
 ## 2:1 :: gill
 But speak thou the things which become sound doctrine.  Concerning sound doctrine, and the form of it; see Gill on 2 Timothy 1:13. The things which become it are a good life and conversation, the various duties incumbent on professors of religion, according to their different station, age, and sex, which are observed in some following verses; these become the Gospel of Christ, and are ornamental to the doctrine of God our Saviour; and these are to be spoken of by the ministers of Christ, in their proper places, and at proper times; who ought not to be dumb, and keep silence at any time, but especially when there are many unruly and vain talkers: sound doctrine ought to be spoken out openly and publicly, fully and faithfully, with great plainness and evidence, that it may be understood and known by all; and with much certainty, without hesitation, as being, without controversy, undoubted truth; and with all boldness, not fearing men, or seeking to please them; and it should be constantly and continually spoken, in season, and out of season; and care should be taken that it be spoken consistently, and in an uniform manner, that there be no clashing and contradiction; and the duties of religion, which become sound doctrine, should be set in their true light, and proper place, as fruits of the grace of God, and to glorify him; these should be spoken out plainly, frequently insisted upon, and warmly and zealously urged, as being decent things, for the honour of God, the recommending of religion, the good of mankind, and the service of one another: as particularly,
+
+## 2:1 :: poole
+That is, preach those things which agree with that doctrine which is sound, and which tendeth to make others sound in the faith, and in a holy life. Be not thou led by the example of those triflers in preaching, but let the subjects of thy discourse be what may tend to edifying; nor is there any more effectual way to stop the mouths of those fablers. Dagon will fall down before the ark of God.
+
+## 2:1 :: barnes
+But speak thou - In thine own ministry. In the previous chapter he had given him instructions as to the kind of persons who were to be put into the sacred office. Here he gives him special instructions in regard to his own preaching. “The things which become sound doctrine.” To wit, those which he proceeds immediately to specify. On the phrase sound doctrine, see the notes at 1Ti 1:10; compare 2Ti 4:3.
+
+## 2:1 :: clarke
+CHAPTER II.
+
+Sundry directions to aged men, 1, 2.
+
+To aged women, 3.
+
+To young women, 4, 5.
+
+To young men, 6.
+
+Directions to Titus, relative to his own conduct, 7, 8.
+
+Directions to servants, 9, 10.
+
+What the Gospel of the grace of God teaches all men, 11, 12.
+
+The glorious prospect held out by it; salvation from all sin,
+
+and final glory, 13-15.
+
+NOTES ON CHAP. II.
+
+Verse 1. But speak thou the things] This is a conclusion drawn from the preceding chapter: the Judaizing teachers not only taught a false doctrine, but they led an unholy life; Titus was to act directly opposite; he must teach a sacred doctrine, and the things which become it; he must proclaim the truth, and illustrate that truth. The people must not only be well instructed, but they must be holy in their lives. Principle and practice must go hand in hand.
+
+## 2:1 :: trapp
+1 But speak thou the things which become sound doctrine:
+
+Ver. 1. But speak thou, &c.] Quasi dicat, the worse others are, the better thou must be; keeping a constant counter motion to the corrupt courses that are in the world through lust. A pearl in a puddle retains its preciousness; and fish in the salt waters retain their freshness.
+
+## 2:1 :: wesley
+Wholesome - Restoring and preserving spiritual health.
 
 ## 2:2 :: geneva
 (2) What are the principal virtues for old and young, both men and women: and how they ought to be stirred up to do them continually.
@@ -399,6 +1127,47 @@ grave--"dignified"; behaving with reverent propriety.
 temperate--"self-restrained"; "discreet" [ALFORD], (Tit 1:8; Ti1 2:9).
 
 faith . . . charity [love] . . . patience--combined in Ti1 6:11. "Faith, hope, charity" (Co1 13:13). "Patience," Greek, "enduring perseverance," is the attendant on, and is supported by, "hope" (Co1 13:7; Th1 1:3). It is the grace which especially becomes old men, being the fruit of ripened experience derived from trials overcome (Rom 5:3).
+
+## 2:2 :: poole
+That the aged men be sober: by the word πρεσβυτας seems here to be signified elders in age; he would have Timothy preach that these should be νηφαλιοι, sober, both as to body and mind: we met with the word before, 1Ti 3:2,11.
+
+Grave; of a modest, composed behaviour, not light and airy.
+
+Temperate; that is, able to govern their passions and inclinations.
+
+Sound in faith; we have met with the phrase before, Tit 1:13; see the notes; neither rotten through error, nor sick through fluctuation or scepticism.
+
+In charity, that is, love.
+
+In patience; a patient bearing of evils.
+
+## 2:2 :: barnes
+That the aged men - All aged men - for there is no reason to suppose that the apostle refers particularly to those who were in office, or who were technically elders, or Presbyters. If he had, he would have used the common word - πρεσβύτερος presbuteros - “presbyter” (see Mat 15:2; Mat 16:21; Mat 21:23; Mat 26:3, Mat 26:47, Mat 26:57, Mat 26:59; 1Ti 5:1, 1Ti 5:17, 1Ti 5:19; Tit 1:5; Jam 5:14; 1Pe 5:1), instead of the unusual word - πρεσβύτης presbutēs - an old or aged man - a word which occurs nowhere else in the New Testament except in Luk 1:18, “For I am an old man,” and Phm 1:9, “being such an one as Paul the aged.” It is in no instance applied to an office. Besides, the instructions which Titus was to give to such men was not that which especially pertained to elders as officers in the church, but to all old men. The idea is, that he was to adapt his instructions to the special character of different classes of his hearers. The aged needed special instructions, and so did the young.
+
+Be sober - Margin, “vigilant.” See the word explained in the notes at 1Ti 3:2, where it is rendered vigilant. In 1Ti 3:11, the same word is rendered sober. -
+
+Grave - Serious; see the notes at 1Ti 3:8; compare the notes at Phi 4:8, where the same word is rendered hottest.
+
+Temperate - σώφρονας sōphronas. Rather, prudent, or sober-minded. See it explained in the notes, 1Ti 3:2, where it is rendered “sober.” Also Tit 1:8.
+
+Sound in faith - 1Ti 1:10 note; Tit 1:13 note.
+
+In charity - In love; Notes, 1 Cor. 13. The meaning is, that an old man should evince love for all, especially for those who are good. He should have overcome, at his time of life, all the fiery, impetuous, envious, wrathful passions of his early years, and his mind should be subdued into sweet benevolence to all mankind.
+
+In patience - In the infirmities of old age - in the trials resulting from the loss of the friends of their early years - in their loneliness in the world, they should show that the effect of all God’s dealings with them has been to produce patience. The aged should submit to the trials of their advanced years, also, with resignation - for they will soon be over. A few more sighs, and they will sigh no more; a little longer bearing up under their infirmities, and they will renew their youth before the throne of God.
+
+## 2:2 :: clarke
+Verse 2. That the aged men be sober] It is very likely that the word aged is to be taken here in its literal sense; that it refers to advanced years, and not to any office in the Church: the whole context seems to require this sense.
+
+For an old man to be a drunkard, a light and trifling person, and a glutton, and not to be sober, grave, and temperate, is not only blamable but monstrous. Seneca has well said: Luxuriosus adolescens peccat; senew insanit. "A young man addicted to a life of luxury transgresses; an old man thus addicted runs mad."
+
+## 2:2 :: trapp
+2 That the aged men be sober, grave, temperate, sound in faith, in charity, in patience.
+
+Ver. 2. That the old men be sober, &c.] Not as it is said of the Flemings, that quo magis senescunt eo magis stultescunt, the elder the more foolish. (Erasm. in Moriae Encom.) Solomon and Asa were so. And the heathen sages wisely warn us, that old age is to be feared, as that which comes not alone, but brings with it many diseases both of body and mind. Saepe fit ut Satan, quem iuvenero capere non potuit, annosum fallat et capiat, said Bucholcerus. Many that have held out well in youth, have failed and been shamefully foiled in old age.
+
+## 2:2 :: wesley
+Vigilant - As veteran soldiers, not easily to be surprised. Patience - A virtue particularly needful for and becoming them. Serious - Not drolling or diverting on the brink of eternity.
 
 ## 2:3 :: burkitt
 Instructions are here given for the aged women, as before for the aged men, that is, for all in general: and such aged women in particular as were deaconnesses, or servants to the church, that they, being placed in the rank of church-officers, should act and walk as becometh holy persons, employed about holy things: particularly, that their deportment and behaviour be such, both in habit and gesture, as becometh holiness; that they be not false accusers; devils, the original signifies, because false-accusing is the devil's work: they that do his work shall bear his name. Not given to much wine; excess in drinking is bad in men, worse in women, worst of all in old women, who ought to be patterns of piety and prudence, of sobriety and temperance, to the younger women; for St. Paul here directs them to teach the younger; that is, by their private admonitions and prudent examples instruct them to be wise and sober, not light and airy; and to love their husbands and children in a fit and becoming manner, and to show it in their behaviour; discreet and chaste in all their actions, keeping at home, and minding the affairs of the family; to be kind and obedient to their husbands, lest the miscarriages of young women should bring reproach upon religion, and the gospel be thought by the men of the world to infuse any thing into them contrary to moral virtue. Learn hence, that the wholesome doctrine of the gospel must be preached and practically applied to women as well as to men, and they cannot, without the danger of damnation, despise or neglect the ministry of the word.
@@ -425,6 +1194,51 @@ given to much wine--the besetting sin of the Cretans (Tit 1:12). Literally, "ens
 
 teachers--in private: not in public (Co1 14:34; Ti1 2:11-12); influencing for good the younger women by precept and example.
 
+## 2:3 :: poole
+The aged women likewise; that is, do thou also teach the women that in age exceed others.
+
+That they be in behaviour as becometh holiness; en katasthmati ieroprepeiv to be in their habit becoming holiness. The word is of a very large signification, it signifies state, gesture, and habit; we have well translated it by as general a word,
+
+behaviour; it signifies clothes, converse, one’s whole carriage.
+
+Not false accusers; not devils. That name is given to the devil, because he is
+
+the accuser of the brethren, and he was a liar from the beginning; it is applied to any persons that charge others falsely.
+
+Not given to much wine: Greek, not serving much wine; for those that frequent the tap too much, are ordinarily enslaved to it.
+
+Teachers of good things; privately instructing others in what is good, both by their discourse and example.
+
+## 2:3 :: barnes
+The aged women likewise - Not only those who may have the office of deaconesses, but all aged females.
+
+That they be in behaviour as becometh holiness - Marg, “holy women.” The Greek word is not found elsewhere in the New Testament. It means appropriate to a sacred place or person, or becoming to religion. Their conduct should be such as the gospel requires.
+
+Not false accusers - - Margin, “make-bates.” Greek, διαβόλους diabolous - the word commonly applied to the devil - “as the accuser.” See it explained in the notes at 1Ti 3:11, where it is rendered slanderers.
+
+Not given to much wine - Notes, 1 Tim. 3.
+
+Teachers of good things - That is instructing the younger - whether their own children, or whether they sustain the office of deaconness, and are appointed to give instruction to younger females; compare the notes at 1Ti 5:2-6.
+
+## 2:3 :: clarke
+Verse 3. The aged women likewise] I believe elderly women are meant, and not deaconesses.
+
+That they be in behaviour] εν καταστηματι ιεροπρεπεις. That they be in their dress, gait, and general deportment, such as their holy calling requires; that they be not like the world, but like the Church, decent without, and adorned with holiness within.
+
+Not false accusers] Μη διαβολους. Not devils; we have had the same expression applied in the same way, 1Ti 3:11, where see the note.
+
+Not given to much wine] Μη οινῳ πολλῳ δεδουλωμενας·. Not enslaved by much wine, not habitual drunkards or tipplers; habit is a species of slavery. Both among the Greeks and Romans old women were generally reputed to be fond of much wine; hence the ancient scholiast on Homer, II. vi., speaking of old women, says: Χαιρει τῳ οινῳ ἡ ἡλικια αυτη·. At this age they delight in wine; which words Ovid seems to have translated literally: Vinosior aetas haec erat. It is likely, therefore, that it was customary among the elderly women, both Greeks and Romans, to drink much wine, and because it was inconsistent with that moderation, which the Gospel requires, the apostle forbids it: doubtless it was not considered criminal among them, because it was a common practice; and we know that the Greek philosophers and physicians, who denied wine to young persons, judged it to be necessary for the aged. 1Ti 5:23.
+
+## 2:3 :: trapp
+3 The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
+
+Ver. 3. In behaviour] εν καταστηματι, or, in habit, apparel, gait, gesture.
+
+Teachers of good things] As was Bathsheba, Proverbs 31:1-2; Lois, 2 Timothy 1:5; Monica, &c.
+
+## 2:3 :: wesley
+In behaviour - The particulars whereof follow. As becometh holiness - Literally, observing an holy decorum. Not slanderers - Or evil - speakers. Not given to much wine - If they use a little for their often infirmities. Teachers - Age and experience call them so to be. Let them teach good only.
+
 ## 2:4 :: gill
 That they may teach the young women to be sober,.... Or to be chaste, modest, and temperate; or to be wise and prudent in their conduct to their husbands, and in the management of family affairs, who have had a large experience of these things before them.
 
@@ -434,6 +1248,33 @@ To love their children; not with a fond, foolish, loose, and ungoverned affectio
 
 ## 2:4 :: jfb
 to be sober--Greek, "self-restrained," "discreet"; the same Greek as in Tit 2:2, "temperate." (But see on Tit 2:2; compare Note, Ti2 1:7). ALFORD therefore translates, "That they school (admonish in their duty) the young women to be lovers of their husbands," &c. (the foundation of all domestic happiness). It was judicious that Titus, a young man, should admonish the young women, not directly, but through the older women.
+
+## 2:4 :: poole
+That they may teach the young women to be sober: young women, especially conversing amongst heathens, are prone to be light and airy, and over frolicsome, following the heat of their youthful temper, and forming their converse after the manner of others; which is a behaviour, though it may suit their youth, yet if they be Christians it will not suit their profession, which calls to them for more gravity: speak to them that are aged to mind them to be sober.
+
+To love their husbands, to love their children: it being natural for young women to love their husbands and children, these precepts seem not so much to concern the things, as the manner of it, to love them as they ought to love them.
+
+## 2:4 :: barnes
+That they may teach the young women to be sober - Margin, “wise” - a word similar to that which in Tit 2:2 is rendered “temperate,” and in 1Ti 3:2, “sober.” The meaning is, that they should instruct them to have their desires and passions well regulated, or under proper control.
+
+To love their husbands - φιλάνδρους philandrous. This word occurs nowhere else in the New Testament. In Eph 5:25, Paul directs husbands to love their wives, and in Eph 5:33, the wife to reverence her husband, and here he says that it should be one of the first duties enjoined Son the wife that she should love her husband. All happiness in the marriage relation is based on mutual love. When that departs, happiness departs. No wealth or splendor in a dwelling - no gorgeousness of equipage or apparel - no magnificence of entertainment or sweetness of music - and no forms of courtesy and politeness, can be a compensation for the want of affection. Mutual love between a husband and wife will diffuse comfort through the obscurest cottage of poverty; the want of it cannot be supplied by all that can be furnished in the palaces of the great.
+
+To love their children - Nature prompts to this, and yet there are those so depraved that they have no maternal affection; Notes, Rom 1:31. Religion reproduces natural affection when sin has weakened or destroyed it, and it is the design of Christianity to recover and invigorate all the lost or weakened sensibilities of our nature.
+
+## 2:4 :: clarke
+Verse 4. That they may teach the young women to be sober] That it was natural for the young to imitate the old will be readily allowed; it was therefore necessary that the old should be an example of godly living to the young. St. Jerome, taking it for granted that drunkenness and impurity are closely connected, asks this serious question: Quomodo potest docere anus adolescentulas castitatem, cum, si ebrietatem vetulae mulieris adolescentula fuerit imitata, pudica esse non possit? "How can an elderly woman teach young women chastity, when, if the young woman should imitate the drunkenness of the matron, it would be impossible for her to be chaste?"
+
+To love their husbands] The duties recommended in this and the following verses are so plain as to need no comment; and so absolutely necessary to the character of a wife, that no one deserves the name who does not live in the practice of them.
+
+## 2:4 :: trapp
+4 That they may teach the young women to be sober, to love their husbands, to love their children,
+
+Ver. 4. To be sober] Or wise, teaching them as schoolmasters do their disciples; so the word σωφρονιζωσι signifies. He was a foolish man that said, Μισω σοφην γυναικα, I love not to have a woman wise. (Eurip.) "A prudent wife is of the Lord." Such a one was Abigail, and Aspasia, Milesia, the wife of Cyrus, who was said to be Καλη και σοφη, fair and wise also. (Aelian. xii. 1.) To love their husbands, though old and less lovely, as that famous Valadaura in Ludovicus Vives.
+
+To love their children] And to seal up their love, not by hugging them to death, as apes do their young; but by educating them in the fear and admonition of the Lord, as Bathsheba, Proverbs 31:1. Plutarch speaks of a Spartan woman, that when her neighbours were showing their apparel and jewels, she brought out her children, virtuous and well taught, and said, These are my ornaments and jewels. Mothers must learn to love their children’s souls, 1 Peter 3:4.
+
+## 2:4 :: wesley
+That they instruct the young women - These Timothy was to instruct himself; Titus, by the elder women. To love their husbands, their children - With a tender, temperate, holy, wise affection. O how hard a lesson.
 
 ## 2:5 :: geneva
 (a) Not roving about idly.
@@ -474,6 +1315,45 @@ their own--marking the duty of subjection which they owe them, as being their ow
 
 blasphemed--"evil spoken of." That no reproach may be cast on the Gospel, through the inconsistencies of its professors (Tit 2:8, Tit 2:10; Rom 2:24; Ti1 5:14; Ti1 6:1). "Unless we are virtuous, blasphemy will come through us to the faith" [THEOPHYLACT].
 
+## 2:5 :: poole
+To be discreet; swfronav the word signifies temperate, and imports an ability to govern all our affections and passions. Discretion is but one piece of the fruit.
+
+Chaste; the word signifieth pure as well as chaste, and chastity only as it is a species of purity.
+
+Keepers at home; house-wives, not spending their time in gadding abroad, but in looking to the affairs of their own families.
+
+Obedient to their own husbands: the same is required of wives, Eph 5:22, and is due from them to their husbands, as being their head.
+
+That the word of God be not blasphemed: as for the discharge of their duty towards God, so for the credit and reputation of the gospel, that for their carriage contrary to the rules of nature and morality, as well as of religion, the gospel may not be evil spoken of, as if from that they had learned their ill and indecent behaviour.
+
+## 2:5 :: barnes
+To be discreet - The same word rendered, in Tit 2:2, “temperate,” and explained in Tit 2:4.
+
+Chaste - Pure - in heart, and in life.
+
+Keepers at home - That is, characteristically attentive to their domestic concerns, or to their duties in their families. A similar injunction is found in the precepts of the Pythagoreans - τὰν γὰρ γύναικα δεῖ οἰκουρεῖν καὶ ἔνδον μένειν tan gar gunaika dei oikourein kai endon menein. See Creuzer’s Symbolik, iii. 120. This does not mean, of course, that they are never to go abroad, but they are not to neglect their domestic affairs; they are not to be better known abroad than at home; they are not to omit their own duties and become “busy-bodies” in the concerns of others. Religion is the patron of the domestic virtues, and regards the appropriate duties in a family as those most intimately connected with its own progress in the world. It looks benignly on all which makes home a place of contentment, intelligence, and peace. It does not flourish when domestic duties are neglected; - and whatever may be done abroad, or whatever self-denial and zeal in the cause of religion may be evinced there, or whatever call there may be for the labors of Christians there, or however much good may be actually done abroad, religion has gained nothing, on the whole, if, in order to secure these things, the duties of a wife and mother at home have been disregarded. Our first duty is at home, and all other duties will be well performed just in proportion as that is.
+
+Good - In all respects, and in all relations. To a wife, a mother, a sister, there can be no higher characteristic ascribed, than to say that she is good. What other trait of mind will enable her better to perform her appropriate duties of life? What other will make her more like her Saviour?
+
+Obedient to their own husbands - Eph 5:22-24 note; Col 3:18 note.
+
+That the word of God be not blasphemed - That the gospel may not be injuriously spoken of (Notes, Mat 9:3), on account of the inconsistent lives of those who profess to be influenced by it. The idea is, that religion ought to produce the virtues here spoken of, and that when it does not, it will be reproached as being of no value.
+
+## 2:5 :: clarke
+Verse 5. Keepers at home] οικουρους. A woman who spends much time in visiting, must neglect her family. The idleness, dirtiness, impudence, and profligacy of the children, will soon show how deeply criminal the mother was in rejecting the apostle's advice. Instead of οικουρους, keepers of the house, or keepers at home, ACD*EFG, and several of the Itala, have οικουργους, workers at home; not only staying in the house and keeping the house, but working in the house. A woman may keep the house very closely, and yet do little in it for the support or comfort of the family.
+
+That the word of God be not blasphemed.] The enemies of the Gospel are quick-eyed to spy out imperfections in its professors; and, if they find women professing Christianity living an irregular life, they will not fail to decry the Christian doctrine on this account: "Behold your boasted religion! it professes to reform all things, and its very professors are no better than others! Our heathenism is as good as your Christianity." These are cutting reproaches; and much they will have to answer for who give cause for these blasphemies.
+
+## 2:5 :: trapp
+5 To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed.
+
+Ver. 5. To be discreet, chaste, &c.] Coniugium humanae divina Academia vitae. Much good may be learned by wedlock.
+
+Keepers at home] Carrying her house on her back, as the snail doth. Sarah was found in the tent, so was Jael the wife of Heber. The Egyptian women ware no shoes, that they might the better keep home.
+
+## 2:5 :: wesley
+Discreet - Particularly in the love of their children. Chaste - Particularly in the love of their husbands. Keepers at home - Whenever they are not called out by works of necessity, piety, and mercy. Good - Well tempered, sweet, soft, obliging. Obedient to their husbands - Whose will, in all things lawful, is a rule to the wife. That the word of God be not blasphemed - Or evil spoken of; particularly by unbelieving husbands, who lay all the blame on the religion of their wives.
+
 ## 2:6 :: burkitt
 Note here, 1. That the ministers of God must apply themselves and their doctrine to the several sexes, ages, and conditions of their people; that every person, man and woman, young and old, superior and inferior, may know not only what is lawful, but what is expedient, most beseeming their quality, and best-becoming their age. Here our apostle directs Titus to exhort first the aged men, next the aged women, now the younger men, that they be sober-minded, settled in the truth, guided by sound judgment, not governed by passion, not led by sense and appetite, not puffed up with proud conceit: where it is observable, that St. Paul's warnings here given in this chapter to the aged men, the aged women, and the younger men, do intimate to us what vices they are that all sorts of persons are subject to, and most endangered by; and this is the wise improvement that all should make of it, to watch against the sins of their age and condition, their complexion and constitution, their calling and vocation, every sin that doth so easily beset them, and obstructs and hinders them in their Christian course.
 
@@ -484,6 +1364,33 @@ Young men likewise exhort to be sober minded. Temperate, chaste, modest, moderat
 Young--Greek, "The younger men."
 
 sober-minded--self-restrained [ALFORD]. "Nothing is so hard at this age as to overcome pleasures and follies" [CHRYSOSTOM].
+
+## 2:6 :: poole
+The word signifieth to be temperate, sober, wise, discreet, to govern their passions; an exhortation more specially necessary for young men, whose natural heat inclineth them to passion and rashness.
+
+## 2:6 :: barnes
+Young men likewise exhort to be sober-minded - Margin, “discreet.” On the meaning of the Greek word used here (σωφρονεῖν sōphronein), see the notes at Tit 2:2, Tit 2:4. The idea is, that they should be entreated to be prudent, discreet, serious in their deportment; to get the mastery over their passions and appetites; to control the propensities to which youth are subject; and that there should be such self-government, under the influence of, religion, as to avoid excess in everything. A well-governed mind, superior to the indulgence of those passions to which the young are prone, will express the meaning of the word here. They should be “steady in their behaviour, superior to sensual temptations, and constant in the exercise of every part of self-government.” Doddridge. The reasons for this are obvious:
+
+(1) The hopes of the church depend much on them.
+
+(2) A young man who cannot govern himself, gives little promise of being useful or happy.
+
+(3) Indulgence in the propensities to which young men are prone, will, sooner or later, bring ruin to the body and the soul.
+
+(4) They are just at the period of life when they are exposed to special temptations, and when they need to exercise a special guardianship over their own conduct.
+
+(5) Like others, they may soon die; and they should be habitually in such a frame of mind, as to be prepared to stand before God. A young man who feels that he may be soon in the eternal world, cannot but be sensible of the propriety of having a serious mind, and of living and acting as in the immediate presence of his Maker and Judge.
+
+## 2:6 :: clarke
+Verse 6. Young men - exhort to be sober-minded.] Reformation should begin with the old; they have the authority, and they should give the example. The young of both sexes must also give an account of themselves to God; sober-mindedness in young men is a rare qualification, and they who have it not plunge into excesses and irregularities which in general sap the foundation of their constitution, bring on premature old age, and not seldom lead to a fatal end.
+
+## 2:6 :: trapp
+6 Young men likewise exhort to be sober minded.
+
+Ver. 6. Young men likewise exhort] {See Trapp on "2 Timothy 2:22"}
+
+## 2:6 :: wesley
+To be discreet - A virtue rarely found in youth.
 
 ## 2:7 :: geneva
 (3) The sixth admonition: that both the pastor's life and doctrine must be sound. (b) Not such a gravity as may drive men from coming to the minister, but such as may cause them to come in a most reverent and honest way.
@@ -507,6 +1414,41 @@ gravity--dignified seriousness in setting forth the truth.
 
 sincerity--omitted in the oldest manuscripts.
 
+## 2:7 :: poole
+In all things showing thyself a pattern of good works: he is an ill teacher of others who teacheth them not by his own example, as well as by his doctrine; for that physician proves ordinarily little valued in his prescriptions to his patients, whom they know to be in the same danger, and sick of the same disease, and yet refuseth himself to use what he prescribeth others: the patients will surely say to him:
+
+Physician, heal thyself. The apostle therefore requires of Titus that he should be himself a pattern of holiness; and those ministers who are not so, vainly persuade others to be such. People (let ministers say what they will) will believe little danger to be in those courses in which their leader himself walks.
+
+In doctrine showing uncorruptness; preaching not rotten, but sound doctrine; and doing it with authority, and
+
+gravity, and
+
+sincerity; the word is αφθαρσιαν, incorruptibility. It is not read in many copies, nor translated by many interpreters; and is much of the same sense with αδιαφθοριαν, which is the first word, by our translation interpreted uncorruptness.
+
+## 2:7 :: barnes
+In all things showing thyself a pattern of good works - Not merely teaching others, but showing them by example how they ought to live. On the word rendered “pattern” (τύπον tupon, type), see the Heb 9:5 note; 1Co 10:6 note; Phi 3:17 note.
+
+In doctrine - In your manner of teaching; notes, 1Ti 4:16.
+
+Showing uncorruptness - The word here used does not occur elsewhere in the New Testament. It means, here, the same as purity - that which is not erroneous, and which does not tend to corrupt or vitiate the morals of others, or to endanger their salvation. Everything in his teaching was to be such as to make men purer and better.
+
+Gravity - See this word explained in the notes at 1Ti 2:2, where it is rendered “honesty;” compare the notes at 1Ti 3:4, where it is rendered “gravity.” It does not elsewhere occur; see the use of the adjective, however, in Phi 4:8; 1Ti 3:8, 1Ti 3:11; Tit 2:9. The word properly means “venerableness;” then, whatever will insure respect, in character, opinions, deportment. The sense here is, that the manner in which a preacher delivers his message, should be such as to command respect. He should evince good sense, undoubted piety, an acquaintance with his subject, simplicity, seriousness, and earnestness, in his manner.
+
+Sincerity - See this word (ἀφθαρσία aphtharsia) explained in the notes at Eph 6:24. It is rendered immortality in Rom 2:7; 2Ti 1:10; incorruption, in 1Co 15:42, 1Co 15:50, 1Co 15:53-54; and sincerity, Eph 6:24, and in the place before us. It does not elsewhere occur in the New Testament. It means incorruption, incapacity of decay; and, therefore, would be here synonymous with purity. It should be said, however, that it is wanting in many msS, and is rejected in the later editions of the New Testament by Wetstein, Tittman, and Hahn.
+
+## 2:7 :: clarke
+Verse 7. In all things showing thyself a pattern] As the apostle had given directions relative to the conduct of old men, Tit 2:2, of old women, Tit 2:3, of young women, Tit 2:4, and of young men, Tit 2:6, the words περι παντα, which we translate in all things, should be rather considered in reference to the above persons, and the behaviour required in them: showing thyself a pattern of good works to all these persons-being, in sobriety, gravity, temperance, what thou requirest others to be.
+
+In doctrine showing uncorruptness] Mixing nothing with the truth; taking nothing from it; adding nothing to it; and exhibiting it in all its connection, energy, and fulness.
+
+## 2:7 :: trapp
+7 In all things shewing thyself a pattern of good works: in doctrine shewing uncorruptness, gravity, sincerity,
+
+Ver. 7. A pattern of good] Gr. τυπος, a stamp. Digging thy sermons out of thine own breast, and living them, when thou hast done.
+
+## 2:7 :: wesley
+Showing thyself a pattern - Titus himself was then young. In the doctrine which thou teachest in public: as to matter, uncorruptness; as to the manner of delivering it, seriousness - Weightiness, solemnity.
+
 ## 2:8 :: gill
 Sound speech that cannot be condemned,.... In the public ministry, the wholesome words of our Lord Jesus should be used, and the doctrines of the Gospel be expressed, as near as can be, in the words which the Holy Ghost teacheth, and not in the enticing words of man's wisdom; such speech or language should be chosen, that is plain, easy, and acceptable, and conveys just ideas of things; and which being agreeable to the Scriptures of truth, and the analogy of faith, cannot be justly found fault with: or this may refer to private conversation, in which no rotten speech, or corrupt communication should proceed out of the mouth; nothing but what is pure, sound, graceful, and edifying; no filthiness, nor foolish talking and jesting, which are not convenient, and are rightly condemned.
 
@@ -524,6 +1466,35 @@ may be ashamed--put to confusion by the power of truth and innocence (compare Ti
 no evil thing--in our acts, or demeanor.
 
 of you--So one of the oldest manuscripts. Other very old manuscripts read, "of US," Christians.
+
+## 2:8 :: poole
+Sound speech, that cannot be condemned: Paul (as yet) seemeth to be directing Titus as a minister, and the rest of the ministers in Crete, how to behave themselves in the ministry, for the last word being plural, you, signifieth either the ministry, or else is put for thee; he would have Titus not only preach sound doctrine, not corrupt, and do it gravely, but also preach profitable doctrine, tending to make the souls of others sound and healthy; unless perhaps by λογον be here meant his style and phrase, which he would have such as none could justly condemn. What was said of Caesar’s wife, that she ought not only to be chaste, but so to behave herself as not to be suspected otherwise, is applicable to ministers; their doctrine, and phrase used in their ministry, ought not only to be sound and grave, but such as none should judge or censure for other.
+
+That he that is of the contrary part may be ashamed; that the adversaries of the truth may be ashamed of their aspersing them or it.
+
+Having no evil thing to say of you; and may have no evil thing to charge them with.
+
+## 2:8 :: barnes
+Sound speech - Notes, 1Ti 1:10. He was to use language that would be spiritually “healthful” (ὑγιῆ hugiē); that is, true, pure, uncorrupted. - This word, and its correlatives, is used in this sense, in the New Testament, only by the apostle Paul. It is commonly applied to the body, meaning that which is healthful, or whole; see Luk 5:31; Luk 6:10; Luk 7:10; Luk 15:27; Mat 12:13; Mat 15:31; Mar 3:5; Mar 5:34; Joh 5:4, Joh 5:6,Joh 5:9, Joh 5:11, Joh 5:14-15; Joh 7:23; Act 4:10; 3Jo 1:2. For Paul’s use of the word see 1Ti 1:10; 1Ti 6:3; 2Ti 1:13;2Ti 4:3; Tit 1:9, Tit 1:13; Tit 2:1-2, Tit 2:8. It does not elsewhere occur.
+
+That cannot be condemned - Such as cannot be shown to be weak, or unsound; such that no one could find fault with it, or such as an adversary could not take hold of and blame. This direction would imply purity and seriousness of language, solidity of argument, and truth in the doctrines which he maintained.
+
+That he that is of the contrary part may be ashamed ... - Ashamed that he has opposed such views.
+
+## 2:8 :: clarke
+Verse 8. Sound speech] λογον υγιη. Sound or healing doctrine. Human nature is in a state of disease; and the doctrine of the Gospel is calculated to remove the disease, and restore all to perfect health and soundness. All false doctrines leave men under the influence of this spiritual disease; the unadulterated doctrine of the Gospel alone can heal men.
+
+He that is of the contrary part] Whether this may refer to the Judaizing teachers in general, or to some one who might, by his false doctrine, have been disturbing the peace of the Churches in Crete, we cannot tell.
+
+Having no evil thing to say of you.] Against a person who is sound in his doctrine, and holy in his life, no evil can be justly alleged. He who reports evil of such a person must be confounded when brought to the test. Instead of περι υμων, of YOU, περι ημων, of US, is the reading of CDEFG, and about forty others; with both the Syriac, all the Arabic, Slavonic, Vulgate, Itala, and several of the primitive fathers. This reading makes a better sense, and is undoubtedly genuine.
+
+## 2:8 :: trapp
+8 Sound speech, that cannot be condemned; that he that is of the contrary part may be ashamed, having no evil thing to say of you.
+
+Ver. 8. May be ashamed, having, &c.] Oh, it is a brave thing to stop an open mouth, to throttle envy, to cut off all occasion of evil speaking.
+
+## 2:8 :: wesley
+Wholesome speech - In private conversation.
 
 ## 2:9 :: geneva
 (4) The seventh admonition, concerning the duty of servants to their masters. (c) Which may be done without offence to God.
@@ -543,6 +1514,35 @@ to please them well--"to give satisfaction" [ALFORD]. To be complaisant in every
 
 not answering again--in contradiction to the master: so the Greek, "not contradicting" [WAHL].
 
+## 2:9 :: poole
+Exhort servants to be obedient unto their own masters; the apostle directeth as to servants of all sorts, whether bond or free, otherwise than that by covenant they have obliged themselves to men, he willeth they should be obedient to the commands of those who were their legal masters, neither thinking themselves free from them by their Christianity, if their masters were pagans, nor that they had a greater liberty to be saucy with them, or less obedient to them, because they were Christians, and upon that account brethren, 1Ti 6:2.
+
+And to please them well in all things; that is, in civil things, wherein alone they were servants.
+
+Not answering again; not saucily replying when they were reproved, nor contradicting the commands of their masters.
+
+## 2:9 :: barnes
+Exhort servants to be obedient to their own masters - See this explained in the notes at Eph 6:5, following, and 1Ti 6:1-4.
+
+And to please them well in all things - That is, so far as they lawfully may, or in those things which are not contrary to the will of God; compare Eph 6:6. It should be an object with one who is a servant, to meet the approbation of his master, as long as this relation continues. This rule would not, however, go to the extent to require him to please his master in doing anything that is contrary to the law of God, or that is morally wrong.
+
+Not answering again - Margin, “gainsaying.” Not contradicting, or not disobeying. They were to do what the master required, if it did not interfere with the rights of conscience, without attempting to argue the matter - without disputing with the master - and without advancing their own opinions. Where this relation exists, no one can doubt that this is a proper frame of mind for a servant. It may be observed, however, that all that is here said would be equally appropriate, whether the servitude was voluntary or involuntary. A man who becomes voluntarily a servant, binds himself to obey his master cheerfully and quietly, without gainsaying, and without attempting to reason the matter with him, or propounding his own opinions, even though they may be much wiser than those of his employer. He makes a contract to obey his master, not to reason with him, or to instruct him.
+
+## 2:9 :: clarke
+Verse 9. Exhort servants to be obedient] The apostle refers to those who were slaves, and the property of their masters; even these are exhorted to be obedient ιδιοις δεσποταις, to their own despots, though they had no right over them on the ground of natural justice.
+
+Please them well in all things] They were to endeavour to do this in all things, though they could not hope to succeed in every thing.
+
+Not answering again] μη αντιλεγοντας. Not contradicting or gainsaying. This is no part of a servant's duty; a servant is hired to do his master's work, and this his master has a right to appoint.
+
+## 2:9 :: trapp
+9 Exhort servants to be obedient unto their own masters, and to please them well in all things; not answering again;
+
+Ver. 9. Not answering again] Not chatting or thwarting. Servus sit monosyllabus Domino, saith one. Apelles painted a servant with his hands full of tools, to signify his diligence; with broad shoulders to bear wrongs; with hind’s feet to run swiftly about his business; with the ears of an ass, and his mouth shut with two locks, to signify that he should be swift to hear and slow to speak.
+
+## 2:9 :: wesley
+Please them in all things - Wherein it can be done without sin. Not answering again - Though blamed unjustly. This honest servants are most apt to do. Not stealing - Not taking or giving any thing without their master's leave: this fair - spoken servants are apt to do.
+
 ## 2:10 :: gill
 Not purloining..... Or stealing, embezzling their master's substance, taking away, and making use of what is their property, keeping back part of money or goods committed to their trust: the word is used in the case of Ananias and Sapphira. Acts 5:2,
 
@@ -558,6 +1558,55 @@ showing--manifesting in acts.
 all--all possible.
 
 good--really good; not so in mere appearance (Eph 6:5-6; Col 3:22-24). "The heathen do not judge of the Christian's doctrines from the doctrine, but from his actions and life" [CHRYSOSTOM]. Men will write, fight, and even die for their religion; but how few live for it! Translate, "That they may adorn the doctrine of our Saviour God," that is, God the Father, the originating author of salvation (compare Note, see on Ti1 1:1). God deigns to have His Gospel-doctrine adorned even by slaves, who are regarded by the world as no better than beasts of burden. "Though the service be rendered to an earthly master, the honor redounds to God, as the servant's goodwill flows from the fear of God" [THEOPHYLACT]. Even slaves, low as is their status, should not think the influence of their example a matter of no consequence to religion: how much more those in a high position. His love in being "our Saviour" is the strongest ground for our adorning His doctrine by our lives. This is the force of "For" in Tit 2:11.
+
+## 2:10 :: poole
+Not purloining; nosfizomenouv the word signifieth taking something away from others to our own use, and it signifies properly the taking not the whole, but a part of a thing; it is used to signify the sin of Ananias and Sapphira, who kept back part of what they sold their estate for, Act 5:2,3.
+
+But showing all good fidelity; honesty, and truth, and diligence.
+
+That they may adorn the doctrine of God our Saviour in all things; that they may not be a scandal or reproach to the gospel to which they make a profession, but may be an ornament to it in all things, as remembering that it is the doctrine of God our great Preserver, and of Jesus Christ our blessed Saviour.
+
+## 2:10 :: barnes
+Not purloining - Not to appropriate to themselves what belongs to their masters. The word “purloin” means, literally, to take or carry away for oneself; and would be applied to an approbation to oneself of what pertained to a common stock, or what belonged to one in whose employ we are - as the embezzlement of public funds. Here it means that the servant was not to apply to his own use what belonged to his master; that is, was not to pilfer - a vice to which, as all know, servants, and especially slaves, are particularly exposed; see the word explained in the notes at Act 5:2.
+
+But showing all good fidelity - In laboring, and in taking care of the property intrusted to them.
+
+That they may adorn the doctrine of God our Saviour in all things - That they may show the fair influence of religion on them, in all respects, making them industrious, honest, kind, and obedient. They were to show that the effect of the religion which they professed was to make them better fitted to discharge the duties of their station in life, however humble; or that its influence on them was desirable in every respect. In this way, they might hope also that the minds of their masters might be reached, and that they might be brought to respect and love the gospel. Hence, learn:
+
+(1) That one in the most humble walk of life may so live as to be an ornament to religion, as well as one favored with more advantages.
+
+(2) That servants may do much good, by so living as to show to all around them that there is a reality in the gospel, and to lead others to love it.
+
+(3) If in this situation of life, it is a duty so to live as to adorn religion, it cannot be less so in more elevated situations. A master should feel the obligation not to be surpassed in religious character by his servant.
+
+## 2:10 :: clarke
+Verse 10. Not purloining] μη νοσφιζομενους. Neither giving away, privately selling, nor in any way wasting, the master's goods. The word signifies, not only stealing but embezzling another's property; keeping back a part of the price of any commodity sold on the master's account. In Ac 5:2, we translate it, to keep back part of the price; the crime of which Ananias and Sapphira were guilty. It has been remarked that among the heathens this species of fraud was very frequent; and servants were so noted for purloining and embezzling their master's property that fur, which signifies a thief, was commonly used to signify a servant; hence that verse in Virgil, Eclog. iii. 16: -
+
+Quid domini faciant, audent cum talia FURES?
+
+"What may not masters do, when servants (thieves) are so bold?"
+
+On which Servius remarks: Pro SERVO FUREM posuit, furta enim specialiter servorum sunt. Sic Plautus de servo, Homo es trium literarum, i.e. fur. "He puts fur, a thief, to signify a servant, because servants are commonly thieves. Thus Plautus, speaking of a servant, says: Thou art a man of three letters, i.e. f-u-r, a thief." And Terence denominates a number of servants, munipulus furum, "a bundle of thieves." Eun. 4, 7, 6. The place in Plautus to which Servius refers is in Aulul., act ii. scene iv. in fine: -
+
+-------------Tun', trium literarum homo,
+
+Me vituperas? F-u-r, etiam fur trifurcifer.
+
+"Dost thou blame me, thou man of three letters?
+
+Thou art a thief, and the most notorious of all knaves."
+
+It was necessary, therefore, that the apostle should be so very particular in his directions to servants, as they were in general thieves almost by profession.
+
+## 2:10 :: trapp
+10 Not purloining, but shewing all good fidelity; that they may adorn the doctrine of God our Saviour in all things.
+
+Ver. 10. Not purloining] Interverting, embezzling their master’s estates, ordinary among the Romans, which made them call servants and thieves by one name, {a} ordinary among the Hebrews; whence that saying of Rabbi Gamaliel, Marbe gnabadim, marbe gezel, He that multiplieth servants, multiplieth thieves. {Pirke-aboth, Titus 1:1-16} Ordinary also among us, whence that proverb, "He that will be rich must ask his servant’s leave."
+
+{a} Audent cum talia fures. Virgil.
+
+## 2:10 :: wesley
+Showing all good fidelity - Soft, obliging faithfulness That they may adorn the doctrine of God our Saviour - More than St. Paul says of kings. How he raises the lowness of his subject! So may they, the lowness of their condition.
 
 ## 2:11 :: luther
 [[This sermon is split into two parts found in verses 11-12 and 13-15]] Sermon for Christmas Eve; Titus 2:11-15 THE APPEARING OF THE GRACE OF GOD. 1 It is written in the book of Nehemiah (ch 4) that the Jews, in rebuilding Jerusalem, wrought with one hand and with the other held the sword, because of the enemy who sought to hinder the building. Paul in Titus 1:9 carries out the thought of the symbol in this teaching that a bishop, a pastor, or a preacher, should be mighty in the Holy Scriptures to instruct and admonish as well, as to resist the gainsayers. Accordingly, we are to make a twofold use of the Word of God: as both bread and weapon; for feeding and for resisting; in peace and in war. With one hand we must build, improve, teach and feed all Christendom; with the other, oppose the devil, the heretics, the world. For where the pasture is not defended, the devil will soon destroy it; he is bitterly opposed to God's Word. Let us then, God granting us his grace, so handle the Gospel that not only shall the souls of men be fed, but men shall learn to put on that Gospel as armor and fight their enemies. Thus shall it furnish both pasture and weapons. 2 The first consideration in this lesson is, Paul teaches what should be the one theme of Titus and of every other preacher, namely, Christ. The people are to be taught who Christ is, why he came and what blessings his coming brought us. V.11. “The grace of God hath appeared,” the apostle says, meaning God's grace is clearly manifest. How was it manifested? By the preaching of the apostles it was proclaimed world wide. Previous to Christ's resurrection, the grace of God was unrevealed. Christ dwelt only among the Jews and was not yet glorified. But after his ascension he gave to men the Holy Spirit. Concerning the Spirit, he before testified (Jn 16:14) that the Spirit of truth, whom he should send, would glorify him. The apostle's meaning is: Christ did not come to dwell on earth for his own advantage, but for our good. Therefore he did not retain his goodness and grace within himself. After his ascension he caused them to be proclaimed in public preaching throughout the world--to all men. Nor did he permit the revelation to be made as a mere proclamation of a fact, as a rumor or a report; it was appointed to bring forth fruit in us. It is a revelation and proclamation that teaches us to deny--to reject--ungodly things, all earthly lusts, all worldly desires, and thenceforward lead a sober, righteous and godly life. 3 In the first verse, the true essence of the text, V.11. “The grace of God hath appeared, bringing salvation to all men,” Paul condemns the favors of the world and of men as pernicious, worthy of condemnation, ineffectual; and would incite in us a desire for divine grace. He teaches us to despise human favor. He who would have God's grace and favor must consider the surrender of all other grace and favor. Christ says (Mt 10:22), “Ye shall be hated of all men for my name's sake.” The Psalmist says (Ps 53:5,), “God hath scattered the bones of him that campeth against thee.” And Paul declares (Gal 1:10), “If I were still pleasing men, I should not be a servant of Christ.” Where saving grace of God comes, the pernicious favor must be ignored. He who would taste the former must reject and forget the latter. 4 According to the text, this grace has appeared, is proclaimed, to all men. Christ commanded (Mk 16:15) that the Gospel be preached to all creatures throughout the whole world. And Paul in many places--for instance Colossians 1:23--says, “The Gospel, which ye heard preached in all creation under heaven.” The thought is, the Gospel was preached publicly in the hearing of all creatures, much more of all men. At first Christ preached the Gospel and only in the land of the Jews, knowledge the Holy Scriptures being confined to that nation, as Ps. 76,2 and Ps 147:19 declare. But afterward the Word was made free to all men; not confined to any particular section. Psalm 19:4 declares, “Their line is gone out through the earth, and their words to the end of the world.” This is spoken of the apostles. 5 But you may object, “Surely the words of the apostles did not, in their time, reach the end of the world; for nearly eight hundred years elapsed after the apostolic age before Germany was converted, and also recent discoveries show there are many islands and many countries where no indication of the grace of God appeared before the century.” I reply: The apostle has reference to character of the Gospel. It is a message calculated, from the nature of its inception and purpose, to go into all the world. At the time of the apostles it had already entered the greater and better part of the world. Up to that day, no message of like character was ever ordained. The Law of Moses was confined to the Jewish nation. Universal proclamation of the Gospel being for the most part accomplished at that time, and its completion being inevitable today--the Scripture phraseology makes it an accomplished fact. In the Scriptures we frequently meet with what is called “synecdoche;” that is, a figure of speech whereby a part is made to stand for the whole. For instance, it is said that Christ was three days and three nights in the grave, when the fact is he passed one entire day, two nights, and portions of two other days in that place. Mt 12:40. Again, we read (Mt 23:37) of Jerusalem stoning the prophets, yet a large proportion of the inhabitants were godly people. Thus, too, the ecclesiastics are said to be avaricious, but among them are many righteous men. This way of speaking is common to all languages; especially is it found in the Holy Scriptures. 6 So the Gospel was in the apostolic day preached to all creatures; for it is a message introduced, designed and ordained to reach all creatures. To illustrate: A prince, having despatched from his residence a message and seeing it started upon the way, might say the message had gone to the appointed place even though it had not yet reached its destination. Similarly, God has sent forth his Gospel to all creatures even though it has not so far reached all. Note, the prophet says the voice of the apostles has “gone out through all the earth.” He does not say their voice has reached the entire world, but is on the way--“is gone out.” And so Paul means the Gospel is continuously preached and made manifest to all men. It is now on the way; the act is performed though the effect is not complete. FIRST EVIL--UNGODLINESS. 7 The appearing of grace, Paul says, instructs us in two things: one is described as V.12. “denying ungodliness and worldly lusts.” We must explain these terms. The Latin word “impietas,” which the apostle renders in the Greek “asebia” and which in Hebrew is “resa,” I cannot find any one German word to express. I have made it “ungoettlich wesen,” “ungodliness.” The Latin and Greek terms do not fully convey the Hebrew meaning. “Resa,” properly, is the sin of failing to honor God; that is, of not believing, trusting, fearing him, not surrendering to him, not submitting to his providence, not allowing him to be God. In this sin, those guilty of gross outward evils are deeply implicated indeed; but much more deeply involved are the wise, sainted, learned ecclesiasts who, relying upon their works, think themselves godly and so appear in the eyes of the world. In fact, all men who do not live a life committed to the pure goodness and grace of God are “impious,” ungodly, even though they be holy enough to raise the dead, or perfect in continence and all other virtues. “Graceless” or “faithless” would seem to be the proper adjective to describe them. I shall, however, use the term “ungodly.” Paul tells us that saving grace has appeared to the graceless to make them rich in grace and rich in God; in other words, to bring them to believe, trust, fear, honor, love and praise him, and thus transform ungodliness into godliness. 8 Of what use would be the appearing of saving grace were we to attempt to become godly in life through some other means? Paul here declares grace was revealed and proclaimed to the very end that we might deny ungodliness and thereafter live righteously; not through or of ourselves, but through grace. No one more disparages divine grace, and more gainsays its appearing, than do hypocrites and ungodly saints; for, unwilling to regard their own works ineffectual, sinful and faulty, they discover in themselves much good. Measuring themselves by their good intentions, they imagine they deserve great merit independently of grace. God, however, regards no work good--nor is it--unless he by his grace effects it in us. It was for the sake of accomplishing in us all many such works, and of deterring us from our own attempts, that God manifested his saving grace to men. 9 Now, the foremost evil of men is their godlessness, their unsaved state, their lack of grace. It includes first a faithless heart, and then all resultant thoughts, words, works and conduct in general. Left to himself, the individual's inner life and outward conduct are guided only by his natural abilities and human reason. In these his beauty and brilliance sometimes outshine the real saints. But he seeks merely his own interest. He is unable to honor God in life and conduct, even though he does command greater praise and glory in the exercise of reason than do the true saints of frequent Scripture mention. So worldwide and so deeply subtle an evil is this godless, graceless conduct, it withholds from the individual the power to perceive the evil of his way, to believe he errs, even when his error is held up to him. The prophet (Ps 32:2) looks upon this blindness as not that of reason, or of the world, or of the flesh, but as a spiritual deception, leading astray not only the reason but the spirit of man. 10 In fact, that ungodliness is sinful must be believed rather than felt. Since God permitted the manifestation of his grace to all men to lead them to deny ungodliness, we ought to believe him a Being who knows our hearts better than we do ourselves. We must also confess that were it not for the ungodliness and faulty character of our deeds, God would not have ordained the proclamation of his grace for our betterment. Were one to administer remedies to an individual not ill, he would be looked upon as lacking sense. Accordingly, God must be regarded in the same light by them who, measuring themselves by their good intentions and their feelings, are unwilling to believe all their deeds ungodly and worthy of condemnation, and that God's saving grace is necessary. To them this is a terrible doctrine. Christ (Mt 21:32) charges the chief priests, doctors and ecclesiasts (elders) with disbelieving John the Baptist, who called them to repentance; they refused to know their sin. All the prophets met death for accusing the people of the sin of ungodliness. No one believed the prophets. No one of the people thought himself guilty of such sin. They judged themselves by their feelings, their intentions and works; not by God's Word, not by his counsel delivered through the prophets. 11 Paul employs a strong Greek term, “paedeusa,” meaning “to instruct”--such elementary instruction as we give children concerning a thing whereof they have no knowledge at all. The children are guided, not by their reason, but by the instructing word of their father. According to his representation they regard a certain thing as useful or as harmful. They believe in and are guided by him. With intelligent and learned individuals, however, we explain in a way comprehensible to their reason why a certain thing is profitable and a certain other thing unprofitable. God designs that we, as childish pupils, be instructed by his saving grace. Then if we cannot feel we may yet believe that our natures are godless and faulty, and so receive grace and walk therein. Well does Christ testify (Mt 18:3), “Except ye turn, and become as little children, ye shall in no wise enter into the kingdom of heaven;” and Isaiah (ch. 7:9), “If ye will not believe, surely ye shall not be established.” Divine, saving grace, then, has appeared, not only to help us, but also to teach us our need of grace. For the fact of its coming shows all our works godless, graceless, condemned. The psalmist (Ps 119:5-8) fervently entreats God to teach him his judgments, laws and commandments, that he may not be guided by his own ideas and feelings, a thing God has forbidden (Deut 12:8), saying: “Ye shall not do . . . every man whatsoever is right in his own eyes.” SECOND EVIL--WORLDLY LUSTS. 12 The other evil in man Paul terms “worldly lusts.” Therein is comprehended all disorderly conduct the individual may be guilty of, touching himself and his neighbor; while the first evil-- ungodliness--comprehends all wrongs toward God. Observe Paul's judicious choice of words-- “lusts,” “worldly lusts.” By the use of “worldly” he would include all evil lusts, whether it be for goods, luxuries, honor, favors or aught of the world wherein one may lustfully sin. He does not say, however, we must deny ourselves worldly goods, or must not make use of them. They are good creatures of God. We must avail ourselves of food, drink, clothing and other necessaries of life. No such thing is forbidden; it is only the lust after them, the undue love and craving for them, that we must deny, for it leads us into all sins against ourselves and our neighbors. 13 In this expression is also condemned the conduct of godless hypocrites, who, though they may be clad in sheep's clothing and sometimes refrain from an evil deed through cowardice or shame or through fear of hell's punishment, are nevertheless filled with evil desires for wealth, honor and power. No one loves life more dearly, fears death more terribly and desires more ardently to remain in this world than do they; yet they fail to recognize the worldly lusts wherein they are drowned, and their many works are vainly performed. It is not enough to put away worldly works and speech; worldly desires, or lusts, must be removed. We are not to place our affections upon the things of this life, but all our use of it should be with a view to the future life; as follows in the text: V.13. “Looking for the . . . appearing of the glory,” etc. 14 Observe here, the grace of God reveals the fact that all men are filled with worldly lusts, though some may conceal their lustfulness by their hypocrisy. Were men not subject to such desires, there could be no necessity for the revelation of grace, no need for its benefits, no occasion for its manifestation to all men, no need it should teach the putting off of lusts. For whosoever is not subject to lusts is not called upon to forsake them. Paul's statement here has no reference to such a one. Indeed, he cannot be a human being; hence he has no need of grace, and so far as he is concerned its manifestation is not essential. What, then, must he be? Unquestionably, a devil, and eternally condemned with all his holiness and purity. Could the hypocrites, however, wholly hide their worldly lusts, they could not conceal their ardent desire to hold to this life, and their unwillingness to die. Thus they reveal their lack of grace, and the worldliness and ungodliness of all their works. Nevertheless, they fail to perceive their graceless condition and their perilous infirmity. 15 Further, Paul speaks of “denying,” or renouncing. Therein he rejects many foolish expedients devised by men for attaining righteousness. Some run to the wilderness, some into cloisters. Others separate themselves from society, presuming by bodily flight to run away from ungodliness and worldly lusts. Yet others resort to tortures and injuries of the body, imposing upon themselves excessive hunger, thirst, wakefulness, labor, uncomfortable apparel. Now, if ungodliness and worldly lusts were but something painted upon the wall, you might escape them by running out of the house; if they were knit into a red coat, you might pull off the coat and don a gray one; did they grow in your hair, you might have it shaved off and wear a bald pate; were they baked in the bread, you might eat roots instead. But since they inhere in your heart and permeate you through and through, where can you flee that you will not carry them with you? What can you wear under which you will escape them? What will you eat and drink wherein they will not be with you? In a word, what can you do to escape yourself, since you cannot get out of yourself? Dear man, the great temptations are within you. To run away from them would necessitate, first, fleeing from yourself. James says (ch 1:14), “Each man is tempted, when he is driven away by his own lust, and enticed.” 16 The apostle means, not simply that we must flee the outward temptations to sin, but, as he says, that we must “deny” them, must mortify the lusts, or desires, within ourselves. Our lusts being mortified, no external temptation can harm. By such subjection do we truly flee. If we fail to mortify our desires, it will not avail to flee outward temptations. We must remain amidst temptations and there learn through grace to deny lusts and ungodliness. It is written (Ps 110:2), “Rule thou”--or apply thyself--“in the midst of thine enemies.” Conflict and not flight, energy and not rest, must be the order in this life if we are to win the crown. 17 We read of an ancient father who, unable to endure temptation in a cloister, left it that he might in the wilderness serve God in peace. But in the desert one day his little water-jug overturned. He set it up, but it overturned a second time. Becoming enraged, he dashed the vessel into pieces. Then, saying within himself, “Since I cannot find peace when alone, the defect must be in myself,” he returned to the cloister to suffer temptations, from that time forward teaching that we must obtain the victory, not by fleeing worldly lusts, but by denying them.
@@ -581,6 +1630,77 @@ hath appeared--Greek, "hath been made to appear," or "shine forth" (Isa 9:2; Luk
 
 to all--of whom he enumerated the different classes (Tit 2:2-9): even to servants; to us Gentiles, once aliens from God. Hence arises our obligation to all men (Tit 3:2).
 
+## 2:11 :: poole
+The gospel of our Lord Jesus, which containeth the glad tidings of salvation, is not now hidden, and obscurely delivered, as in the times of the Old Testament; but is risen up as the sun, or some bright star, directing all men their duties in their several stations, that is, all sorts of men amongst whom it cometh.
+
+## 2:11 :: barnes
+For the grace of God - The favor of God, shown to the undeserving; see the notes at Rom 1:7.
+
+That bringeth salvation - Margin, to all men, hath appeared. That is, in the margin, “the grace which brings salvation to all men has been revealed.” The marginal reading is most in accordance with the Greek, though it will bear either construction. If that which is in the text be adopted, it means that the plan of salvation has been revealed to all classes of men; that is, that it is announced or revealed to all the race that they may be saved; compare the notes at Col 1:23. If the other rendering be adopted, it means that that plan was fitted to secure the salvation of all men; that none were excluded from the offer; that provision had been made for all, and all might come and be saved. Whichever interpretation be adopted, the sense here will not be essentially varied. It is, that the gospel was adapted to man as man, and therefore might include servants as well as masters; subjects, as well as kings; the por, as well as the rich; the ignorant, as well as the learned; see 1Ti 2:1-2 notes; Act 17:26 note.
+
+## 2:11 :: clarke
+Verse 11. The grace of God that bringeth salvation hath appeared to all men] Επεφανη γαρ ἡ χαρις του Θεου ἡ σωτηριος πασιν ανθρωποις· Literally translated, the words stand thus: For the grace of God, that which saves, hath shone forth upon all men. Or, as it is expressed in the margin of our authorized version: The grace of God, that bringeth salvation to all men, hath appeared. As God's grace signifies God's favour, any benefit received from him may be termed God's grace. In this place, and in Col 1:6, the Gospel, which points out God's infinite mercy to the world, is termed the grace of God; for it is not only a favour of infinite worth in itself, but it announces that greatest gift of God to man, the incarnation and atoning sacrifice of Jesus Christ. Now it cannot be said, except in a very refined and spiritual sense, that this Gospel had then appeared to all men; but it may be well said that it bringeth salvation to all men; this is its design; and it was to taste death for every man that its author came into the world. There is a beauty and energy in the word επεφανη, hath shined out, that is rarely noted; it seems to be a metaphor taken from the sun. As by his rising in the east and shining out, he enlightens, successively, the whole world; so the Lord Jesus, who is called the Sun of righteousness, Mal 4:2, arises on the whole human race with healing in his wings. And as the light and heat of the sun are denied to no nation nor individual, so the grace of the Lord Jesus, this also shines out upon all; and God designs that all mankind shall be as equally benefited by it in reference to their souls, as they are in respect to their bodies by the sun that shines in the firmament of heaven. But as all the parts of the earth are not immediately illuminated, but come into the solar light successively, not only in consequence of the earth's diurnal revolution round its own axis, but in consequence of its annual revolution round its whole orbit; so this Sun of righteousness, who has shined out, is bringing every part of the habitable globe into his Divine light; that light is shining more and more to the perfect day; so that gradually and successively he is enlightening every nation, and every man; and, when his great year is filled up, every nation of the earth shall be brought into the light and heat of this unspotted, uneclipsed, and eternal Sun of righteousness and truth. Wherever the Gospel comes, it brings salvation - it offers deliverance from all sin to every soul that hears or reads it. As freely as the sun dispenses his genial influences to every inhabitant of the earth, so freely does Jesus Christ dispense the merits and blessings of his passion and death to every soul of man. From the influences of this spiritual Sun no soul is reprobated any more than from the influences of the natural sun. In both cases, only those who wilfully shut their eyes, and hide themselves in darkness, are deprived of the gracious benefit. It is no objection to this view of the subject, that whole nations have not yet received the Divine light. When the earth and the sun were created, every part of the globe did not come immediately into the light; to effect this purpose fully there must be a complete revolution, as has been marked above, and this could not be effected till the earth had not only revolved on its own axis, but passed successively through all the signs of the zodiac. When its year was completed, and not till then, every part had its due proportion of light and heat. God may, in his infinite wisdom, have determined the times and the seasons for the full manifestation of the Gospel to the nations of the world, as he has done in reference to the solar light; and when the Jews are brought in with the fulness of the Gentiles, then, and not till then, can we say that the grand revolution of the important YEAR of the Sun of righteousness is completed. But, in the meantime, the unenlightened parts of the earth are not left in total darkness; as there was light
+
+"----------------------ere the infant sun
+
+Was rolled together, or had tried his beams
+
+Athwart the gloom profound;"
+
+light being created, and in a certain measure dispersed, at least three whole days before the sun was formed; (for his creation was a part of the fourth day's work;) so, previously to the incarnation of Christ, there was spiritual light in the world; for he diffused his beams while his orb was yet unseen. And even now, where by the preaching of his Gospel he is not yet manifested, he is that true light which enlightens every man coming into the world; so that the moral world is no more left to absolute darkness, where the Gospel is not yet preached, than the earth was the four days which preceded the creation of the sun, or those parts of the world are where the Gospel has not yet been preached. The great year is rolling on, and all the parts of the earth are coming successively, and now rapidly, into the light. The vast revolution seems to be nearly completed, and the whole world is about to be filled with the light and glory of God. A heathen poet, apparently under the inspiration of God (for God has his witnesses every where) speaks of those glorious times in words and numbers which nothing but the Spirit of God can equal. It gratifies myself to refer to them, and it will gratify my reader to find them entered here: -
+
+Ultima Cumaei venit jam carminis aetas:
+
+Magnus ab integro saeclorum nascitur ordo. -
+
+Talia saecla suis dixerunt, currite, fusis
+
+Concordes stabili fatorum numine Parcae. -
+
+Aspice convexo nutantem pondere mundum,
+
+Terrasque, tractusque maris, coelumque profundum:
+
+Aspice, venturo laetentur ut omnia saeclo!
+
+The last great age, foretold by sacred rhymes,
+
+Renews its finish'd course; Saturnian times
+
+Roll round again; and mighty years, begun
+
+From their first orb, in radiant circles run.
+
+Majestic months, with swift but steady pace,
+
+Set out with him on their appointed race. -
+
+The Fates, when they their happy web have spun,
+
+Shall bless the clew, and bid it smoothly run. -
+
+See labouring nature calls thee to sustain
+
+The nodding frame of heaven and earth and main;
+
+See, to their base restored, earth, seas, and air,
+
+And joyful ages from behind appear
+
+In crowding ranks. DRYDEN.
+
+Hasten the time, thou God of ages! Even so. Amen. Come, Lord Jesus!
+
+## 2:11 :: trapp
+11 For the grace of God that bringeth salvation hath appeared to all men,
+
+Ver. 11. For the grace of God, &c.] This is rendered as a reason why servants should be faithful, because to them also belongeth the promise of salvation, yea, the reward of inheritance, as if they were sons, and to them the gospel is preached as well as to others.
+
+Hath appeared] επεφανη. As the sun in heaven, or as a beacon on a hill.
+
+## 2:11 :: wesley
+The saving grace of God - So it is in its nature, tendency, and design. Hath appeared to all men - High and low.
+
 ## 2:12 :: geneva
 (d) Lusts of the flesh, which belong to the present state of this life and world.
 
@@ -603,6 +1723,71 @@ denying . . . lusts-- (Luk 9:23). The Greek aorist expresses "denying once for a
 worldly lusts--The Greek article expresses, "the lusts of the world," "all worldly lusts" [ALFORD], (Gal 5:16; Eph 2:3; Jo1 2:15-17; Jo1 5:19). The world (cosmos) will not come to an end when this present age (aeon) or course of things shall end.
 
 live soberly, righteously, and godly--the positive side of the Christian character; as "denying . . . lusts" was the negative. "Soberly," that is, with self-restraint, in relation to one's self: "righteously" or justly, in relation to our neighbor; "godly" or piously, in relation to God (not merely amiably and justly, but something higher, godly, with love and reverence toward God). These three comprise our "disciplining" in faith and love, from which he passes to hope (Tit 2:13).
+
+## 2:12 :: poole
+Teaching us that, denying ungodliness; all atheism or false religion, living without regard to any Divine Being, or according to our own erroneous and superstitious conceits and opinions of him.
+
+And worldly lusts; and such inclinations, and unlawful desires, and lustings after secular things, as are commonly found in men of the world.
+
+We should live soberly; we should live, with respect to ourselves, in a just government of our affections and passions.
+
+Righteously; and with respect to others, giving to every one their due.
+
+And godly; and with respect to God, piously discharging the duties and paying the homage we owe unto him.
+
+In this present world; so long as we live in this world, where we have temptations to the contrary.
+
+## 2:12 :: barnes
+Teaching us - That is, the “grace of God” so teaches us; or that system of religion which is a manifestation of the grace of God, inculcates the great and important duties which Paul proceeds to state.
+
+That denying ungodliness and worldly lusts - “That by denying ourselves of these, or refusing to practice them, we should lead a holy life.” The word ungodliness here means all that would be included under the word impiety; that is, all failure in the performance of our proper duties towards God; see the notes at Rom 1:18. The phrase “worldly lusts” refers to all improper desires pertaining to this life - the desire of wealth, pleasure, honor, sensual indulgence. It refers to such passions as the people of this world are prone to, and would include all those things which cannot be indulged in with a proper reference to the world to come. The gross passions would be of course included, and all those more refined pleasures also which constitute the characteristic and special enjoyments of those who do not live unto God.
+
+We should live soberly - See the word “soberly” (σωφρόνως sōphronōs) explained in the notes at Tit 2:2, Tit 2:4. It means that we should exercise a due restraint on our passions and propensities.
+
+Righteously - Justly - δικαίως dikaiōs. This refers to the proper performance of our duties to our fellow-men; and it means that religion teaches us to perform those duties with fidelity, according to all our relations in life; to all our promises and contracts; to our fellow-citizens and neighbors; to the poor, and needy, and ignorant, and oppressed; and to all those who are providentially placed in our way who need our kind offices. Justice to them would lead us to act as we would wish that they would towards us.
+
+And godly - Piously; that is, in the faithful performance of our duties to God. We have here, then, an epitome of all that religion requires:
+
+(1)Our duty to ourselves - included in the word “soberly” and requiring a suitable control over our evil propensities and passions;
+
+(2)Our duty to our fellow-men in all the relations we sustain in life; and,
+
+(3)Our duty to God - evinced in what will be properly regarded as a pious life.
+
+He that does these things, meets all the responsibilites of his condition and relations; and the Christian system, requiring the faithful performance of these duties, shows how admirably it is adapted to man.
+
+In this present world - That is, as long as we shall continue in it. These are the duties which we owe in the present life.
+
+## 2:12 :: clarke
+Verse 12. Teaching us, that, denying, c.] παιδευουσα. Instructing us as children are instructed. Christ is the great teacher and men, in order to learn, must become his disciples-must put themselves under his tuition, and learn of him.
+
+Denying ungodliness] ασεβειαν. All things contrary to God; whatever would lead us to doubt his being, deny any of his essential attributes; his providence or government of the world, and his influence on the souls of men. Every thing, also, which is opposed to his true worship; theoretical and practical atheism, deism, and irreligion in general.
+
+Worldly lusts] Such desires, affections, and appetites, as men are governed by who have their portion in this life, and live without God in the world. Gluttony, drunkenness, lasciviousness, anger, malice, and revenge; together with the immoderate love of riches, power, and fame.
+
+We should live soberly] Having every temper, appetite, and desire, under the government of reason, and reason itself under the government of the Spirit of God.
+
+Righteously] Rendering to every man his due, injuring no person in his body, mind, reputation, or property; doing unto all as we would they should do to us; and filling up the duties of the particular stations in which it has pleased God to fix us, committing no sin, omitting no duty.
+
+And godly] ευσεβως. Just the reverse of what is implied in ungodliness. See above.
+
+In this present world] Not supposing that any thing will be purified in the world to come that is not cleansed in this. The three words above evidently include our duty to God, to our neighbour, and to ourselves. 1. We are to live soberly in respect to ourselves. 2. Righteously in respect to our neighbour. And 3. Godly, or piously, in respect to our Maker.
+
+## 2:12 :: trapp
+12 Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world;
+
+Ver. 12. Denying ungodliness] Every gospel truth strikes at some sin, and thereby may be discerned.
+
+Soberly, righteously, and godly] This is the Christian man’s motto, his symbol, and the sum of his whole duty.
+
+" Haec tria perpetuo meditare adverbia Pauli:
+
+Haec tria sint vitae regula sancta tuae."
+
+The Egyptians when they praised their deceased friends, were wont to commend them for these three things, their godliness, righteousness, and temperance. (Diod. Sicul.)
+
+## 2:12 :: wesley
+Instructing us - All who do not reject it. That, having renounced ungodliness - Whatever is contrary to the fear and love of God. And worldly desires - Which are opposite to sobriety and righteousness. We should live soberly - In all purity and holiness. Sobriety, in the scripture sense, is rather the whole temper of a man, than a single virtue in him. It comprehends all that is opposite to the drowsiness of sin, the folly of ignorance, the unholiness of disorderly passions. Sobriety is no less than all the powers of the soul being consistently and constantly awake, duly governed by heavenly prudence, and entirely conformable to holy affections. And righteously - Doing to all as we would they should do to us. And godly - As those who are consecrated to God both in heart and life.
 
 ## 2:13 :: luther
 [[This sermon is split into two parts found in verses 11-12 and 13-15]] THE CHRISTIAN LIFE. 18 Paul goes on to show another thing wherein we are instructed of grace--the Christian's manner of life after ungodliness and worldly lusts are denied: V.12. “We should live soberly and righteously and godly in this present world.” What an excellent general rule of life he gives us! one adapted to all conditions. He offers no occasion for sects. He introduces no differing opinions of men, as the case is with human doctrines. First, he mentions “soberness,” wherein is indicated what should be the nature of man's conduct toward himself in all respects. It calls for the subjection of the body, the keeping of it well disciplined. In every place of our text where the term “soberness” is used, Paul has the Greek word “sophron,” which signifies, not only soberness, but temperance in every recognition of the body, in every ministration to the flesh; in eating, drinking and sleeping, for instance; in apparel, speech, manner and movement. Such soberness represents what is known in German as honorable living and good breeding. The sober man knows how, in all physical relations, to conduct himself temperately, discreetly and bravely; not leading a wild, shameless, unrestrained, disorderly life, lax in regard to eating, drinking, sleeping, and to speech, manner and movement. In the earlier part of the chapter, Paul devises that aged women teach the young women to be “sober-minded” and chaste. 19 Excessive eating and drinking truly does greatly impede our efforts to lead an honorable life. On the other hand, temperance contributes much to accomplish it. The moment one indulges his appetite to excess, he loses perfect control of himself; his five senses become unmanageable. Experience teaches that when the stomach is filled with meat and drink, the mouth is filled with words, the ears with the lust of hearing, the eyes with the lust of seeing. The whole system either becomes indolent, drowsy, dull, or else it grows wild and dissolute, all the members overleaping the bounds of reason and propriety, until no discipline nor moderation remains. The word in our text, therefore, is not inaptly Latinized “sobrius,” “soberness.” In Greek, the word “sophron” is the opposite of “asotos,” just as in German “voellerei” and “maeszigkeit,” “drunkenness” and “soberness,” are contrasting terms. Examining the Latin “sobrius,” we find it does not signify total abstinence from food and drink. “Sobrius” and “ebrius” are also contrasting terms, like the German “trunkenheit oder voellerei” and “nuechterkeit,” “drunkenness or ebriety” and “soberness.” We Germans also call that individual “nuechtern,” “sober,” who, though he may have eaten and drunk, is not intoxicated, but has perfect control of himself. 20 You see now the manner of good works advocated by the apostle. He does not require us to make pilgrimages; he does not forbid certain foods; nor does he prescribe a particular garb, nor certain fast days. His teaching is not that of the class who, in obedience to human laws, separate themselves from men, basing their spirituality and goodness upon the peculiarity of their garb and diet, their manner of wearing the hair, their observance of times; who seek to become righteous by not conforming to custom in the matter of clothing, diet, occupation, seasons and movements. They are given an appropriate name in the Gospel--“pharisaei,” meaning “excluded” or “separated.” In Psalm 80:13, the prophet calls them “monios,” signifying “a solitary one.” The name primarily is applied to a wild hog of solitary habits. We shall hereafter designate this class as “solitary.” As the psalmist complains, they make terrible havoc of God's vineyard. These pharisees, or solitary ones, make great show with their traditions, their peculiar garb, their meats, days and physical attitudes. They easily draw away the multitude from the common customs of life to their ways. As Christ tells us (Mt 24:24), even the elect can scarce resist them. 21 Let us learn here from Paul that no meats, drinks, apparel, colors, times, attitudes, are forbidden and none are prescribed. In all these things, everyone is given freedom, if only they be used in soberness, or moderation. As said before, these temporalities are not forbidden. Only the abuse of them, only excess and disorder therein, is prohibited. Where there is distinction and emphasis on such matters, there you will surely find human laws; not evangelical doctrine, not Christian liberty. Without soberness, or moderation, the ultimate result must be dissimulation, and hypocrisy. Therefore, make use of all earthly things when and where you please, giving thanks to God. This is Paul's teaching. Only guard against excess, disorder, misuse and licentiousness relative to temporal things and you will be in the right way. Do not permit yourself to be misled by the fact that the holy fathers established orders and sects, made use of certain meats and certain apparel, and conducted themselves thus and so. Their object was not peculiar eminence--therein they would have been unholy-- but their conduct was of preference, and as a means for exercising moderation. Likewise do you exercise moderation as you see fit, and maintain your freedom. Confine not yourself to manners and methods, as if godly living consisted in them. Otherwise you will be solitary and deprived of the communion of saints. Diligently guard against such narrowness. We must fast, we must watch and labor, we must wear inferior clothing, and so on; but only on occasions when the body seems to need restraint and mortification. Do not set apart a specified time and place, but exercise your self-denial as necessity requires. Then you will be fasting rightly. You will fast every day in denying worldly lusts. So the Gospel teaches, and they who follow this course are of the New Testament dispensation. 22 Secondly, Paul says we should be “righteous” in our lives. No work, however, nor particular time, is here designated as the way to righteousness. In the ways of God is universal freedom. It is left to the individual to exercise his liberty; to do right when, where and to whom occasion offers. Herein Paul gives a hint of how we should conduct ourselves toward our neighbor--righteously. We owe him that righteousness which consists in doing to him as we would have him do to us; in granting to him all we would have him grant us. We are to do our neighbor no bodily harm, no injury to his wife, children, friends, possessions, honor or anything of his. Rather we are obligated, wherever we see he needs our assistance, to aid him, to stand by him, at the risk of our bodies, our property, our honor and everything that is ours. Righteousness consists in rendering to each one his due. What a little word to comprehend so much! How few walk in this way of righteousness, though otherwise living blamelessly! We do everything else but what saving grace reveals to us as our duty to do. 23 The word “neighbor” must be construed to include even an enemy. But the way of righteousness is entirely obliterated. It is much more overgrown in neglect than the way of moderation, which itself is almost wholly untrodden and effaced because of the introduction of certain meats and apparel, certain movements and display. These things have been superabundantly, more than profusely, insinuated. We ape after set forms, and make fools of ourselves with rosaries, with ecclesiastical and feudal institutions, with hearing of masses, with festivals, with self-devised works concerning which is no divine command. O Lord God, how wide hell has opened her mouth (see Isaiah 5:14); and how narrow has the gate of heaven become in consequence of the accursed doctrines and devices of these solitary and pharisaical persons! The prophets unwittingly paint the picture of present-day conditions. They represent hell by the wide-open mouth of a dragon, and heaven by a closed door. Oh, the wretchedness of the picture! 24 It is not necessary to inquire what outward works you can perform. Look to your neighbor. There you will find enough to do, a thousand kind offices to render. Do not suffer yourself to be misled into believing you will reach heaven by praying and attending church, by contributing to institutions and monuments, while you pass by your neighbor. If you pass him in this life, he will lie in your way in the life to come and cause you to go by the door of heaven as did the rich man who left Lazarus lying at his gate. Wo to us priests, monks, bishops and Pope! What do we preach? what teach? How we lead the pitiable multitude from the way! The blind leading the blind, both shall fall into the ditch. Such doctrines as Paul declares in the conclusion of this lesson--these are what we should teach. 25 In the third place, we are taught we must live “godly” lives. Here we are reminded of how to conduct ourselves toward God. Now we are fully instructed concerning our duty to ourselves, to our neighbors and to God. As before said, impiety signifies wickedness, ungodliness, lack of grace. Piety, on the other hand, means having faith, godliness, grace. Godly living consists in trusting God, in relying on his grace alone, regarding no work not wrought in us by him, through grace. If we are godly, we will recognize, honor, adore, praise and love God. Briefly in two words, to live godly is to fear and trust God. As it is written (Ps 147:11), “Jehovah taketh pleasure in them that fear him, in those that hope in his lovingkindness.” See also Ps 33:18. To fear God is to look upon our own devices as pure ungodliness in the light of his manifest grace. These being ungodly, we are to fear God and forsake them, and thereafter guard against them. To trust in God is to have perfect confidence that he will be gracious to us, filling us with grace and godliness. 26 The individual yields to God when he gives himself wholly to God, attempting nothing of himself but permitting the Lord to work in and to rule him; when his whole concern and fear, his continual prayer and desire, are for God to withhold him from following his own works and ways, which he now recognizes as ungodly and deserving of wrath, and to rule over and work in him through grace. Thus the individual will obtain a clear conscience and will love and praise God. Observe, they are pious and filled with grace, who do not walk by reason, do not trust in human nature, but rely only on the grace of God, ever fearful lest they fall from grace into dependence upon their own reason, their self-conceit, good intentions and self-devised works. The theme of the entire one- hundred-and-nineteenth psalm is trust in God. In every one of its one hundred and seventy-six verses, David breathes the same prayer. Reliance upon God is a subject of such vital importance, and so numerous are the difficulties and dangers attending human nature and reason and human doctrine, we cannot be too much on our guard. 27 The way of God does not require us to build churches and cathedrals, to make pilgrimages, to hear mass, and so on. God requires a heart moved by his grace, a life mistrustful of all ways not emanating from grace. Nothing more can one render God than such loyalty. All else is rather his gift to us. He says (Ps 50:14-15), in effect: “Think not, O Israel, I inquire after thy gifts and offerings; for everything in heaven and earth is mine. This is the service I require of thee: to offer unto me thanksgiving and pay thy vows. Call upon me in the day of trouble and I will deliver thee, and thou shalt glorify me.” In other words: Thou hast vowed that I should be thy God. Then keep this vow. Let me work; perform not thine own works. Let me help thee in thy need. For everything, look to me. Let me alone direct thy life. Then wilt thou be able to know me and my grace; to love and praise me. This is the true road to salvation. If thou doest otherwise, performing thine own works, thou wilt give thyself praise, wilt disregard me and refuse to accept me as thy God. Thou wilt prove treacherous and break thy vow. 28 Note, such obedience to God is real, divine service. For this service we need no bells nor churches, no vessels nor ornaments. Lights and candles are not necessary; neither are organs and singing, images and pictures, tables and altars. We require not bald pates nor caps, not incense nor sprinkling, not processions nor handling of the cross; neither are indulgences nor briefs essential. All these are human inventions, mere matters of taste. God does not regard them, and too often they obscure with their glitter the true service of God. Only one thing is necessary to right service--the Gospel. Let the Gospel be properly urged; through it let divine service be made known to the people. The Gospel is the true bell, the true organ, for divine service. 29 Further, Paul says we are to live as he describes “in this present world.” First: the perfect life cannot be accomplished by works; our whole life, while we remain here, must be sober, righteous and godly. Christ promises (Mt 10:22), “He that endureth to the end, the same shall be saved.” Now, there are some who, it must be admitted, occasionally accomplish good; but occasional accomplishment is not a complete life of goodness, nor does it mean endurance to the end. Second: No one can afford to leave this matter of a godly life until death, or until another world is reached. Whatever we would have in the life to come must be secured here. 30 Many depend upon purgatory, living as it pleases them to the end and expecting to profit by vigils and soulmasses after death. Truly, they will fail to receive profit therein. It were well had purgatory never been conceived of. Belief in purgatory suppresses much good, establishes many cloisters and monasteries and employs numerous priests and monks. It is a serious drawback to these three features of Christian living: soberness, righteousness and godliness. Moreover, God has not commanded, nor even mentioned, purgatory. The doctrine is wholly, or for the most part, deception; God pardon me if I am wrong. It is, to say the least, dangerous to accept, to build upon, anything not designated by God, when it is all we can do to stand in building upon the institutions of God which can never waver. The injunction of Paul to live rightly in this present world is truly a severe thrust at purgatory. He would not have us jeopardize our faith. Not that I, at this late day (when we write 1522), deny the existence of purgatory; but it is dangerous to preach it, whatever of truth there may be in the doctrine, because the Word of God, the Scriptures, make no mention of a purgatory. 31 Paul's chief reason, however, for making use of the phrase “in this present world” is to emphasize the power of God's saving grace. In the extreme wickedness of the world, the godly person is as one alone, unexampled as it were, a rose among thorns; therefore he must endure every form of misfortune, of censure, shame and wrong. The apostle's thought is: He who would live soberly, righteously and godly must expect to meet all manner of enmity and must take up the cross. He must not allow himself to be misled, even though he has to live alone, like Lot in Sodom and Abraham in Canaan, among none but the gluttonous, the drunken, the incontinent, unrighteous, false and ungodly. His environment is world and must remain world. He has to resist and overcome the enticements of earth, censuring worldly desires. To live right in this present world, mark you, is like living soberly in a saloon, chastely in a brothel, godly in a gaiety hall, uprightly in a den of murderers. The character of the world is such as to render our earthly life difficult and distressing, until we longingly cry out for death and the day of judgment, and await them with ardent desire; as the next clause in the text indicates. Life being subject to so many evils, its only hope is in being led by grace. Human nature and reason are at a loss to direct it. V.13. “Looking for the blessed hope.” 32 With these words the apostle makes the godly life clearly distinct from every other life. Here is the text that enables one to perceive how he measures up to the life of grace. Let all who presume to think they live godly, step forward and answer as to whether or no they delight in this hope, as here pictured; whether they are so prepared for the day of judgment that they await it with pleasure; whether they regard it as more than endurable, as even a blessed event to be contemplated with longing and with cheerful confidence. Is it not true that human nature ever shrinks from the judgment? Is it not true that if the advent of that day rested upon the world's pleasure in the matter, it would never come? and particularly in the case of hypocritical saints? Where, then, does human nature stand? where reason? where the free-will so much extolled as inclined to and potent for good? Why does free-will not only flee from good but shrink from that honor to the God of salvation which the apostle here refers to as a “blessed hope” and in which hope we shall be blessed? What is to prevent the conclusion here that they who shrink from the judgment lead lives impious, blamable and devoid of grace, the evils and ungodliness of which they might, but for the approach of that day, conceal? What is more ungodly than to strive against God's will? But is not that just what the individual does who would flee from the day wherein the honor of God shall be revealed, who does not await the event with a loving and joyful heart? Mark you, then, he who desires not that day and does not with delight and with love to God await it, is not living a godly life, not though he is able even to raise the dead. 33 “Then it must be,” you say, “that few lead godly lives, particularly among those solitary, spiritual ones who above all men flee death and the judgment.” That is just what I have said. These separated individuals simply lead themselves and others from the true path, obliterating the ways marked out of God. Plainly we see now how little reason and nature can accomplish; they but strive against God. And we see how necessary is saving grace. For when our own works are abandoned, God comes and alone works in us, enabling us to rise from ourselves, from our ungodly conduct, to a supernatural, grace-filled, godly life. Then we not only do not fear the day of judgment, but cheerfully, even longingly, await it, contemplating it with joy and pleasure. This point has been further treated in the Gospel lesson for the second Sunday in Advent. 34 True godliness, you note, is not taught by human nature or mortal reason, but by the manifest grace of God. By grace are we enabled to deny worldly lusts, even to feel aversion to them, to desire liberation from them, to be dissatisfied with our manner of life in general. More than that, it creates in us a disposition essential to godliness, a disposition to entreat God with perfect confidence and to await with pleasure his coming. So should we be disposed. 35 Now, let us carefully weigh the words “blessed hope.” A contrast is presented to that miserably unhappy life wherein, when we attempt to walk uprightly, we are only harassed by misfortune, danger and sin. All in this life serves but to vex, while we have every reason to be encouraged in that hope. Such is the experience of them who earnestly endeavor to live soberly, righteously and godly. The world cannot long endure this class; it soon regards them as repulsive. Paul testifies (Rom 5:3): “We also rejoice in our tribulations: knowing that tribulation worketh stedfastness; and stedfastness, approvedness; and approvedness, hope: and hope putteth not to shame.” Thus our eyes remain closed to the worldly and visible, and open to the eternal and invisible. All this transformed condition is the work of grace, through the cross, which we must endure if we attempt to lead a godly life, the life the world cannot tolerate. V.13. “And appearing of the glory.” 36 Paul's word for “advent!” here is “epiphaniam,” “appearing” or “manifestation.” Similarly, he spoke above of the “appearance” or “manifestation” of grace. The word “advent” in the Latin, therefore, does not express all. The apostle would make a distinction between the first appearing and the last. The first appearing was attended by humility and dishonor, with intent to attract little attention and occasion no manifestation but that made in faith and through the Gospel. Christ is at present not manifest in person, but on the day of judgment he will appear in effulgent splendor, in undimmed honor; a splendor and honor eternally manifest to all creatures. The last day will be an eternal day. Upon the instant of its appearing every heart and all things will stand revealed. Such is the meaning of “the appearing of glory” mentioned, the appearance of Christ's honor. Then there will be neither preaching nor faith. To all men everything will be manifest by experience, and by sight as in a clear day. Hence Paul adds, V.13. “Of the great God and our Saviour Jesus Christ.” Not that another and lesser God exists; but that God has reserved unto the last day the displaying of his greatness and majesty, his glory and effulgence. We behold him now in the Gospel and in faith--a narrow view of him. Here he is not great because but slightly comprehended. But in the last appearing he will permit us to behold him in his greatness and majesty. 37 The words of this verse afford comfort to all who live soberly, righteously and godly. For the apostle therein declares the coming glory, not of our enemy or judge, but of our Saviour, Jesus Christ, who will at that time give us perfect happiness. For the day of that glorious appearing he will make the occasion of our liberation from this world wherein we must endure so much in the effort to lead a godly life in response to his will. In view of his coming and our great and glorious redemption, we ought firmly and cheerfully to bear up under the persecution, murders, shame and misfortunes the world effects, and to be courageous in the midst of death. With these joys before us, we ought the more stedfastly to persevere in a godly life, boldly relying upon the Saviour, Jesus Christ. 38 On the other hand, the words of this verse are terrible to the worldly-minded and wicked who are unwilling to endure, for the sake of godliness, the persecutions of the world. They prefer to make their godliness go no farther than to live without friction in the world and thus avoid incurring enmity and trouble. But the dissolute, the reckless, the obdurate, utterly disregard those words. They never give a thought to the fact of having to appear on the final day. Like frenzied animals, they run blindly and heedlessly on to the day of judgment and into the abyss of hell. You may ask, “How shall I obtain the godliness fitted to enable me to confidently await that day, since human nature and reason flee from a godly life and cannot accomplish it?” observe what follows, V.14. “Who gave himself for us.” 39 The things the apostle has been so carefully presenting are laid before you to enable you to perceive and acknowledge your helplessness, to utterly despair of your own power, that you may sincerely humble yourself and recognize your vanity, and your ungodliness, impiety and unsaved state. Note, the grace appearing through the Gospel teaches humility; and being humbled, one desires grace and is disposed to seek salvation. Wherever a humble desire for grace exists, there is open to you the door of grace. The desire cannot be without provision for its fulfilment. Peter says (I Pet 5:5), “God resisteth the proud, but giveth grace to the humble.” And Christ frequently in the Gospel declares: “Whosoever shall exalt himself shall be humbled; and whosoever shall humble himself shall be exalted.” 40 So the blessed Gospel is presented to you. It permits saving grace to appear in and shine forth from you, teaching you what more is required to keep you from falling into despair. Now, the Gospel, the appearance of the light of grace, is this which the apostle here declares, namely, that Christ gave himself for us, etc. Therefore, hearken to the Gospel; open the windows of your heart and let saving grace shine forth, to enlighten and teach you. This truth, that Christ gave himself for us, is the message spoken of as proclaimed to all men. It is the explanation of what is meant by the appearing of grace. 41 Banish from your mind, then, the error into which you may have fallen, of thinking that to hear the epistles of Paul and Peter is not to hear the Gospel. Do not allow yourself to be misled by the name “epistle.” All Paul writes in his epistles is pure Gospel. He says so in Romans 1:1 and in First Corinthians 4:15. In fact, I venture to say the Gospel is more vividly presented in the epistles of Paul than in the four books of the evangelists. The latter detail the life and words of Christ, which were understood only after the advent of the Holy Spirit, who glorified Christ. Thus the Saviour himself testifies. Paul, though he records no account of the life of Christ, clearly explains the purpose of our Lord's coming, and shows what blessings his advent brings to us. What else is the Gospel but the message that Christ gave himself for us, to redeem us from sin, and that all who believe it will surely be saved? So we are to despair of our own efforts and cleave to Christ, relying upon him alone. Gracious, indeed, and comforting is this message, and readily welcomed by hearts despairing of their own efforts. “Evangelium,” or Gospel, implies a loving, kind, gracious message, fitted to gladden and cheer a sorrowing and terrified heart. 42 Take heed to believe true what the the Gospel, declares--that Christ gave himself for you for the sake of redeeming you from all unrighteousness and of purifying you for a peculiar inheritance. It follows that, in the first place, you must believe and confess all your efforts, impure, unrighteous; and that your human nature, reason, art and free-will are ineffectual apart from Christ. Unless you so believe, you make void the Gospel; for, according to the Gospel, Christ did not give himself for the righteous and the pure. Why should he? With righteousness and purity existent, he would be giving himself in vain. It would be a senseless giving. In the second place, you must believe that Christ gave himself for you, to put away your impurity and unrighteousness and make you pure and righteous in himself. If you believe this, it will be so. Faith will accomplish it. The fact that he gave himself for you can make you pure and righteous only through faith on your part. Peter (Acts 15:9) speaks of the cleansing of hearts by faith. Observe, Christ is not put into your hand, not given you in a coffer, not placed in your bosom nor in your mouth. He is presented to you through the Word, the Gospel; he is held up before your heart, through the ears he is offered to you, as the Being who gave himself for you--for your unrighteousness and impurity. Only with your heart can you receive him. And your heart receives when it responds to your opened mind, saying, “Yes, I believe.” Thus through the medium of the Gospel Christ penetrates your heart by way of your hearing, and dwells there by your faith. Then are you pure and righteous; not by your own efforts, but in consequence of the guest received into your heart through faith. How rich and precious these blessings! 43 Now, when faith dwelling within you brings Christ into your heart, you cannot think him poor and destitute. He brings his own life, his Spirit--all he is and commands. Paul says the Spirit is given, not in response to any work of man, but for the sake of the Gospel. The Gospel brings Christ, and Christ brings the Spirit--his Spirit. Then the individual is made new; he is godly. Then all his deeds are well wrought. He is not idle; for faith is never inactive. It continually, in word and act, proclaims Christ. Thus the world is roused against Christ; it will not hear, will not tolerate, him. The result is crosses for the Christian, and crosses render life loathsome and the day of judgment desirable. This, mark you, explains the Gospel and the appearing of the saving grace of God. 44 How can death and the day of judgment terrify the heart that receives Christ? Who shall injure such a one when the great God and Saviour, Jesus Christ, who orders the day of judgment, stands by with all his glory, greatness, majesty and might? He who gave himself for us, he and no other, will control that day. Assuredly he will not deny his own testimony, but will verify your faith by declaring he gave himself for your sins. And what have you to fear from sin when the judge himself owns he has taken it away by his own sacrifice? Who will accuse you? Who may judge the judge? who exercise authority over him? His power outweighs that of all the world with its sins innumerable. Had he purchased your salvation with anything but himself, there might be great error in this doctrine. But what can terrify when he has given himself for you? He would have to condemn himself before sin could condemn the souls for whom he died. 45 Here is strong, unquestionable security. But our connection with it depends upon the stedfastness of our faith. Christ certainly will not waver. He is absolutely stedfast. We should, then, urge and enforce faith by our preaching and in our working and suffering, ever making it firm and constant. Works avail nothing here. The evil spirit will assail only our faith, well knowing that upon it depends all. How unfortunate our failure to perceive our advantage! for we ignore the Gospel with its saving grace. Wo unto you, Pope, bishops, priests and monks! Of what use are you in the churches and occupying the pulpits? Now let us analyze the words, V.14. “That he might redeem us.” 46 He gave himself to redeem--not himself, but us. Evidently, we are naturally captives. Then how can we be presumptuous and ungrateful enough to attribute so much merit to our free-will and our natural reason? If we claim there is aught in us not bound in sin, we disparage the grace whereby, according to the Gospel, we are redeemed. Who can do any good thing while captive in sin, while wholly unrighteous? Our own efforts may seem to us good, but in truth they are not; otherwise, the Gospel of Christ must be false. V.14. “From all iniquity.” 47 The word Paul uses for “iniquity” is “anomias,” the specific meaning of which is, anything not conforming to the Law, whether transgression of soul or body, the former transgression being ungodliness or impiety, and the latter worldly lusts. He is careful to add the word “all,” to make plain the inclusion of the sins of the body and the unrighteousness of soul wherefrom Christ has completely redeemed us. This teaching is a blow at the self-righteous and separate, who redeem themselves, and others as well, from certain forms of unrighteousness by means of the Law, or by their own reason and free-will. In reality they do avoid the outward act of transgression, being restrained by prohibitions, or fear of pain and penalty, or expectation of reward or gain. But this is only ridding of the scum of unrighteousness; the heart remains filled with ungodly, unregenerate inclination and worldly lusts, and neither body nor soul righteous. But through faith Christ redeems us from all unrighteousness. He liberates us, enabling us to live godly and heavenly, a power we had not when in the prison of unrighteousness. V.14. “And purify unto himself.” 48 Sin is attended by two evils: First, it takes us captive. In its power we are incapable of doing good, of desiring or even recognizing good. Sin thus robs us of power, freedom and light. The second evil attendant upon sin is the natural outcome of the first: we forsake good to engage only in iniquity and impurity, tilling with hard and heavy labor the land of wicked Pharaoh in Egypt. But when, through faith, Christ comes, he liberates from the bondage of Egypt and gives power to do good. That power is our first gain. 49 Afterward, the effort of our entire lives should be to purge from body and soul unrighteous, unregenerate, and worldly conduct. Until death our lives should be nothing but purification. While it is true that faith instantly redeems from all legal guilt and sets free, yet evil desires remain in body and soul, as odor and disease cling to a dungeon. Faith occupies itself with purifying from these. Typical of this principle, Lazarus in the Gospel was raised from the dead by a single word (Jn 11:44), but afterward the shroud and napkin had to be removed. And the half-dead man whose wounds the Samaritan bound up and whom the Samaritan carried home, had to remain in the inn until he was restored. V.14. “A people for his own possession.” 50 The thought is of ownership--a peculiar inheritance or possession. The Scriptures term God's people his inheritance. As a landholder cultivates, nourishes and improves his inheritance, so, through the medium of our faith, Christ, whose inheritance we are, cultivates us, or impels us to daily grow better and more fruitful. Thus you see, faith liberates from sin, but more than that, it makes us Christ's inheritance, which he accepts and protects as his own. Who can injure us when we are the inheritance of the mighty God? V.14. “Zealous of good works.” 51 As ungodliness is opposed by inheritance, so zeal or diligence in our efforts after good opposes worldly lusts. By inward godliness we become Christ's heritage, and by sober and righteous living are good works wrought. As his heritage we serve him, and by good works we serve our neighbors and ourselves; first the heritage, then the good works. For good works are not wrought without godliness, and we are taught we must be zealous--zelotaethat is, must emulate one another in doing good, or vie with one another in the effort to work universal good, disputing who was the best and who did the most good. This is the real meaning of the word “zelotae.” Where are these now? V.15. “These things speak and exhort.” 52 Truly, O Lord God, it is a vital charge, this--not only to preach the principles taught in this lesson, but contiually to urge, admonish and arouse the people, leading them to faith and actually good works. Though we may have taught, we must follow it up with persevering exhortation, that the Word of God may have its sway. 53 O Pope, bishops, priests and monks now flooding the Church with fables and human doctrines, let these things sink into your minds. You will have more than enough to preach if you attempt only what this text contains, provided you continually admonish the people and enforce it. It beautifully portrays the life of the Christian. Its teaching, and only this, are you to preach and enforce. God grant it! Amen. 54 Note, the office of a minister calls for two things--teaching and exhortation. We must teach the uninformed, and must admonish the already informed lest they go backward, grow indolent or fall away entirely instead of persevering against all temptations. THE ARMOR FURNISHED BY THE TEXT. 55 First, the text gives us authority to maintain that without grace no good can be wrought and all human efforts are sinful. This principle is established by Paul's statement, V.11. “Grace hath appeared.” Evidently, previous to the advent mentioned, no grace existed among men. If no grace existed, plainly there was only wrath. Therefore, without grace, there is in ourselves nothing but unregeneracy and wrath, instead of good. 56 Again, Paul's reference to saving grace clearly indicates that whatever is devoid of grace is already condemned and beyond the power of procuring help and salvation. Where, then, is free will? Where are human virtues, human reason and opinions? All are without saving grace, all are condemned, sinful and shameful before God, even though precious in our sight. 57 Still more impressive is the phrase “to all men.” None are excepted. Manifestly, then, until recognition of the Gospel, naught but wrath ruled in all men. The apostle says (Eph 2:3), “We were by nature children of wrath, even as the rest.” Here he repels with safe armor, and stops the mouths of, all who boast of reason, works, opinions, free-will, light of nature, etc., as efficacious without grace. He makes them all corrupt, impious, ungodly and devoid of grace. 58 Further, Paul declares the grace of God appeared to “all men” to enable them to V.12. “deny ungodliness and worldly lusts.” Who can stand before the armor he uses? What is the inevitable conclusion but this: without the grace of God, the works of all men are ungodliness and worldly lusts? For were there godliness, or spiritual aspirations, in any individual, there would be no reason for “all men” to deny ungodliness and worldly lusts; neither would the saving appearance of grace be called for in all cases. In this way, mark you, we should use the Scriptures as armor against false teachers. Not only are they for the exercise of our faith in our daily living, but for the open defense and battle of faith against the attacks of error. 59 Before the testimony of this text, all hypocrites, all ecclesiastics, must lie prostrate in defeat, no matter how much they may have fasted, prayed, watched and toiled. These exertions will avail naught; ungodliness and worldly lusts will still survive in them. Though shame may cause them to conceal evil expression, the heart is still impure. Could our works, apparel, cloisters, fasting and prayers render us godly, the apostle might more properly have said that a prayer or a fast, a pilgrimage or an order, or something else, had appeared teaching us to be godly. But emphatically it is none of these; it is the appearing of saving grace. This, this alone, nothing else, renders us godly. 60 The danger and error of human laws, orders, sects, vows, and so on, is easily apparent. For they are not grace; they are merely works, by their false appearance leading the whole world into error, distress and misery. Under their influence, the world forgets grace and faith, and looks for godliness and happiness in these errors. 61 Again, Paul's admonition to us to look for the blessed and glorious appearing of the great God establishes the fact of another life beyond this. Plainly, it is evident that the soul is immortal; yes, that even the body must rise again. We say in the creed, “I believe in the resurrection of the body and in the life everlasting.” 62 Further, it may be logically inferred from Paul's language--V.13. “the great God and our Saviour Jesus Christ”--that Christ is true God. Clearly, then, it follows that the Being to come in glory on the judgment day is the great God and our Saviour, Jesus Christ. 63 Should one in a caviling spirit apply to the Father alone the reference here to “the great God,” his theory would not hold. For this glorious appearing is shared by the great God and our Saviour, Jesus Christ. Were Christ not true God, the glory and splendor of God would not be attributed to him. Since mention is made of the splendor, the glory, the work, of “the great God and our Saviour” the latter must be God with the former. Through the mouth of Isaiah, God has more than once said, “My glory will I not give to another,” and yet here he shares it with Christ. Hence Christ can be no other than God. The glory of God is his. Yet he is a person distinct from the Father. 64 Once more, a strong argument against human doctrine is afforded us in Paul's words, V.15. “These things speak and exhort.” Had Paul designed anything further to be taught than the things he mentions, he surely would have said so. Our bishops and popes today think they have done enough when they permit these Paul's injunctions to be written in books and on slips of paper, enforcing them by no commands of their own; but the fact is, their own voices should be heard in constant preaching and enforcing of the Gospel. Woe unto them!
@@ -631,6 +1816,55 @@ the glorious appearing--There is but one Greek article to both "hope" and "appea
 
 the great God and our Saviour Jesus--There is but one Greek article to "God" and "Saviour," which shows that both are predicated of one and the same Being. "Of Him who is at once the great God and our Saviour." Also (2) "appearing" (epiphaneia) is never by Paul predicated of God the Father (Joh 1:18; Ti1 6:16), or even of "His glory" (as ALFORD explains it): it is invariably applied to CHRIST'S coming, to which (at His first advent, compare Ti2 1:10) the kindred verb "appeared" (epephanee), Tit 2:11, refers (Ti1 6:14; Ti2 4:1, Ti2 4:8). Also (3) in the context (Tit 2:14) there is no reference to the Father, but to Christ alone; and here there is no occasion for reference to the Father in the exigencies of the context. Also (4) the expression "great God," as applied to Christ, is in accordance with the context, which refers to the glory of His appearing; just as "the true God" is predicated of Christ, Jo1 5:20. The phrase occurs nowhere else in the New Testament, but often in the Old Testament. Deu 7:21; Deu 10:17, predicated of Jehovah, who, as their manifested Lord, led the Israelites through the wilderness, doubtless the Second Person in the Trinity. Believers now look for the manifestation of His glory, inasmuch as they shall share in it. Even the Socinian explanation, making "the great God" to be the Father, "our Saviour," the Son, places God and Christ on an equal relation to "the glory" of the future appearing: a fact incompatible with the notion that Christ is not divine; indeed it would be blasphemy so to couple any mere created being with God.
 
+## 2:13 :: poole
+Looking for that blessed hope; the object or end of our hope, the salvation of our souls, Gal 5:5; Col 1:5.
+
+And the glorious appearing of the great God and our Saviour Jesus Christ; and in order thereunto, looking for the coming of the great God, and our Saviour Jesus Christ, to the last judgment. The same person is here meant by the great God and our Saviour Jesus Christ.
+
+1. It is he whom God hath appointed to be the judge of the quick and dead.
+
+2. ’επιφανεια, by us translated appearing, is attributed only to the Second Person in the Blessed Trinity, 2Th 2:8; 1Ti 6:14; 2Ti 4:1,8. From this text the Divine nature of Christ is irrefragably concluded; he is not only called God, but μεγας θεος, the great God, which cannot be understood of a made God.
+
+## 2:13 :: barnes
+Looking for - Expecting; waiting for. That is, in the faithful performance of our duties to ourselves, to our fellow-creatures, and to God, we are patiently to wait for the coming of our Lord.
+
+We are to believe that he will return; We are to be in a posture of expectation, not knowing when he will come; and, We are to be ready for him whenever he shall come; see the Mat 24:42-44 notes; 1Th 5:4 note; Phi 3:20 note. That blessed hope - The fulfillment of that hope so full of blessedness to us.
+
+The glorious appearing - Notes, 2Th 2:8; compare 1Ti 6:14; 2Ti 1:10; 2Ti 4:8.
+
+Of the great God - There can be little doubt, if any, that by “the great God” here, the apostle referred to the Lord Jesus, for it is not a doctrine of the New Testament that God himself as such, or in contradistinction from his incarnate Son, will appear at the last day. It is said, indeed, that the Saviour will come “in the glory of his Father, with his angels” Mat 16:27, but that God as such will appear is not taught in the Bible. The doctrine there is, that God will be manifest in his Son; that the divine approach to our world be through him to judge the race; and that though he will be accompanied with the appropriate symbols of the divinity, yet it will be the Son of God who will be visible. No one, accustomed to Paul’s views, can well doubt that when he used this language he had his eye throughout on the Son of God, and that he expected no other manifestation than what would be made through him.
+
+In no place in the New Testament is the phrase ἐπιφάνειαν τοῦ Θεοῦ epiphaneian tou Theou - “the manifestation or appearing of God” - applied to any other one than Christ It is true that this is spoken of here as the “appearing of the glory - τῆς δόξης tēs doxēs - of the great God,” but the idea is that of such a manifestation as became God, or would appropriately display his glory. It is known to most persons who have attended to religious controversies, that this passage has given rise to much discussion. The ancients, in general, interpreted it as meaning” The glorious appearing of our great God and Saviour Jesus Christ.” This sense has been vindicated by the labors of Beza, Whitby, Bull, Matthaei, and Middleton (on the Greek article), and is the common interpretation of those who claim to be orthodox; see Bloomfield, Rec. Syn., and Notes, in loc. He contends that the meaning is, “the glorious appearance of that great being who is our God and Saviour.” The arguments for this opinion are well summed up by Bloomfield. Without going into a critical examination of this passage, which would not be in accordance with the design of these Notes, it may be remarked in general:
+
+(1) That no plain reader of the New Testament, accustomed to the common language there, would have any doubt that the apostle referred here to the coming of the Lord Jesus.
+
+(2) That the “coming” of God, as such, is not spoken of in this manner in the New Testament.
+
+(3) That the expectation of Christians was directed to the advent of the ascended Saviour, not to the appearing of God as such.
+
+(4) That this is just such language as one would use who believed that the Lord Jesus is divine, or that the name God might properly be applied to him.
+
+(5) That it would naturally and obviously convey the idea that he was divine, to one who had no theory to defend.
+
+(6) That if the apostle did not mean this, he used such language as was fitted to lead people into error.
+
+(7) And that the fair construction of the Greek here, according to the application of the most rigid rules, abundantly sustains the interpretation which the plain reader of the New Testament would affix to it. The names above referred to are abundant proof that no violation is done to the rules of the Greek language by this interpretation, but rather that the fair construction of the original demands it. If this be so, then this furnishes an important proof of the divinity of Christ.
+
+## 2:13 :: clarke
+Verse 13. Looking for that blessed hope] Expecting the grand object of our hope, eternal life. See Tit 1:2. This is what the Gospel teaches us to expect, and what the grace of God prepares the human heart for. This is called a blessed hope; those who have it are happy in the sure prospect of that glory which shall be revealed.
+
+The glorious appearing] Και επιφανειαν της δοξης του μεγαλου Θεου και σωτηρος ἡμων Ιησου Χριστου. This clause, literally translated, is as follows: And the appearing of the glory of the great God, even our Saviour Jesus Christ. On this passage I must refer the reader to the ESSAY ON THE GREEK ARTICLE, by H. S. Boyd, Esq., appended to the notes on the Epistle to the Ephesians, where both the structure and doctrine of this passage are explained at large.
+
+Some think that the blessed hope and glorious appearing mean the same thing; but I do not think so. The blessed hope refers simply to eternal glorification in general; the glorious appearing, to the resurrection of the body; for when Christ appears he will change this vile body, and make it like unto his GLORIOUS BODY, according to the working by which he is able even to subdue all things to himself. See Phil 3:20-21.
+
+## 2:13 :: trapp
+13 Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;
+
+Ver. 13. Looking for] As with necks stretched out, or head put forth, αποκαραδοκια, Romans 8:19; as Sisera’s mother looked out of her lattice for her son’s happy return, Judges 5:28.
+
+## 2:13 :: wesley
+Looking - With eager desire. For that glorious appearing - Which we hope for. Of the great God, even our Saviour Jesus Christ - So that, if there be (according to the Arian scheme) a great God and a little God, Christ is not the little God, but the great one.
+
 ## 2:14 :: geneva
 (f) As it were a thing peculiarly laid aside for himself.
 
@@ -655,6 +1889,47 @@ peculiar--peculiarly His own, as Israel was of old.
 
 zealous--in doing and promoting "good works."
 
+## 2:14 :: poole
+Who gave himself for us; which great God and Saviour Jesus Christ was not only sent and given by the Father, Joh 3:16, but freely gave up himself to be incarnate, and to die for us, υπερημων, in our stead to die.
+
+That he might redeem us from all iniquity; that by that price he might purchase salvation for us, delivering us both from the guilt and power of sin, who were slaves and captives to our lusts.
+
+And that he might purify unto himself λαον περιουσιον, we translate it a peculiar people; some translate it, an egregious, famous, principal people; others say it signifieth something got by our own labour and industry, and laid up for our own use; others say it signifieth something we have set our hearts and affections upon, in a special, peculiar manner.
+
+Zealous of good works; studious to do, and warmly pursuing, all such works as are acceptable to God, and profitable to ourselves and others.
+
+## 2:14 :: barnes
+Who gave himself for us - See the notes at Eph 5:2.
+
+That he might redeem us from all iniquity - The word here rendered “redeem” - λυτρόω lutroō, occurs only here and in Luk 24:21; 1Pe 1:18. The noun, however - λύτρον lutron, occurs in Mat 20:28; and Mar 10:45; where it is rendered “ransom;” see it explained in the notes at Mat 20:28. It is here said that the object of his giving himself was to save his people from all iniquity; see this explained in the notes at Mat 1:21.
+
+And purify unto himself -
+
+(1) Purify them, or make them holy. This is the first and leading object; see the notes at Heb 9:14
+
+(2) “Unto himself;” that is, they are no longer to be regarded as their own, but as redeemed for his own service, and for the promotion of his glory; - Notes, 1Co 6:19-20.
+
+A peculiar people - 1Pe 2:9. The word here used (περιούσιος periousios) occurs nowhere else in the New Testament. It means, properly, having abundance; and then one’s own, what is special, or peculiar (Robinson, Lexicon), and here means that they were to be regarded as belonging to the Lord Jesus. It does not mean, as the word would seem to imply - and as is undoubtedly true - that they are to be a unique people in the sense that they are to be unlike others, or to have views and principles unique to themselves; but that they belong to the Saviour in contradistinction from belonging to themselves - “peculiar” or his own in the sense that a man’s property is his own, and does not belong to others. This passage, therefore, should not be used to prove that Christians should be unlike others in their manner of living, but that they belong to Christ as his redeemed people. From that it may indeed be inferred that they should be unlike others, but that is not the direct teaching of the passage.
+
+Zealous of good works - As the result of their redemption; that is, this is one object of their having been redeemed; Notes, Eph 2:10.
+
+## 2:14 :: clarke
+Verse 14. Who gave himself for us] Who gave his own life as a ransom price to redeem ours. This is evidently what is meant, as the words λυτρωσηται and λαον περιουσιον imply. The verb λυτροω signifies to redeem or ransom by paying a price, as I have often had occasion to observe; and περιουσιος signifies such a peculiar property as a man has in what he has purchased with his own money. Jesus gave his life for the world, and thus has purchased men unto himself; and, having purchased the slaves from their thraldom, he is represented as stripping them of their sordid vestments, cleansing and purifying them unto himself that they may become his own servants, and bringing them out of their dishonourable and oppressive servitude, in which they had no proper motive to diligence and could have no affection for the despot under whose authority they were employed. Thus redeemed, they now become his willing servants, and are zealous of good works-affectionately attached to that noble employment which is assigned to them by that Master whom it is an inexpressible honour to serve. This seems to be the allusion in the above verse.
+
+## 2:14 :: trapp
+14 Who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a peculiar people, zealous of good works.
+
+Ver. 14. That he might redeem us] God will have the price of Christ’s blood out; he will thoroughly purge us.
+
+A peculiar people] Gr. A people that comprehend all that God sets any store by, that contain all his gettings; called elsewhere the people of acquisition, περιουσιος, 1 Peter 2:9. The word here used Jerome saith he sought for among human authors, and could not find it. Therefore some think the Septuagint feigned this, and επιουσιον, used also in the Lord’s prayer. Theophylact saith it signifieth such a people as are conversant about their master’s business, procuring of wealth and riches for him.
+
+Zealous of good works] Give God thine affections, else thine actions are stillborn, and have no life in them. Now zeal is the extreme heat of all the affections, when they are seething or hissing hot, as the apostle’s word is, Romans 12:12, when we love God and his people out of a pure heart fervently, ζεοντες. Non amat qui non zelat, saith Austin, he loveth not at all in God’s account, whose love is not ardent, desires eager, delights ravishing, hopes longing, hatred deadly, anger fierce, grief deep, fear terrible, voice, eyes, hands, gestures, actions, all lively, as in holy Bucholcer, Luther, Laurentius, Athanasius, Ignatius, Paul, Baruch: Nehemiah 3:20, he earnestly fortified, seipsum accendit; he burst out into a holy heat, he wrought with a kind of anger against himself and others, because the work went on no faster. He was not of his temper that said, Deum colo, uti par est, I go as far for God as in discretion it is fit. Religiosum oportet esse, sed non religantem; such and such are more precise than wise. The reserved professor never shows himself but at halt-light; he follows Christ but afar off, as Peter, or as the people followed Saul (they tremble after him, 1 Samuel 13:7); he is afraid of every new step, saying as Caesar at Rubicon, Yet we may go back. Carnal discretion controls his fervency, cools his courage, keeps him that he cannot be zealous of good works, which he doth at the best in a loose, lazy, perfunctory strain, like the pace the Spaniard rides, like Adonikam, that was the last that set foot forward toward the return of the captives, and therefore had his lot below his brethren, Ezra 8:13. Where is now our ancient zeal, heating and whetting (saith a reverend zealot)? Oh, how cold and careless, how dissolute, and dilute are we! May it not be said of most of our hearts and houses, as Isaiah 47:14, there is not a coal to warm at? May not the old complaint be well renewed, "There is none that calleth upon thy name, that stirreth up himself to take hold of thee?" Isaiah 64:7. Let God’s love in the work of our redemption be duly pondered (as here), and it will fire us up to a holy contention in godliness.
+
+These things speak and exhort] Lest men should think we should only preach of Christ and grace, preach thou obedience and zeal, saith the apostle.
+
+## 2:14 :: wesley
+Who gave himself for us - To die in our stead. That he might redeem us - Miserable bondslaves, as well from the power and the very being, as from the guilt, of all our sins.
+
 ## 2:15 :: geneva
 (g) With all authority possible.
 
@@ -678,6 +1953,47 @@ Let no man despise thee--Speak with such vigor as to command respect (Ti1 4:12).
 
 Next: Titus Chapter 3
 
+## 2:15 :: poole
+These things speak, and exhort; whatsoever I have in this Episple said unto thee, I have therefore spoke, that thou mightest speak to the same sense to others, and persuade them to the practice of them.
+
+And rebuke with all authority; when thou hast occasion to reprove any for their errors, do not do it imperiously, but with meekness; nor yet slightly and cursorily, but showing all gravity and authority.
+
+Let no man despise thee; and do not so demean thyself, as to give any persons occasion to despise thee.
+
+## 2:15 :: barnes
+These things speak and exhort - Notes, 1Ti 6:2.
+
+And rebuke with all authority - 1Ti 5:1, note, 20, note; 2Ti 4:2 note. The word “authority” here means command - ἐπιταγὴ epitagē; 1Co 7:6, 1Co 7:25; 2Co 8:8; 1Ti 1:1; Tit 1:3. The sense here is, he was to do it decidedly, without ambiguity, without compromise, and without keeping anything back. He was to state these things not as being advice or counsel, but as the requirement of God.
+
+Let no man despise thee - That is, conduct yourself, as you may easily do, so as to command universal respect as a minister of God; see the notes at 1Ti 4:12.
+
+## 2:15 :: clarke
+Verse 15. These things speak] That is, teach; for λαλει, speak, has the same meaning here as διδασκε, teach, which, as being synonymous, is actually the reading of the Codex Alexandrinus.
+
+And exhort] παρακαλει. Repeat them again and again, and urge them on their attention and consciences.
+
+And rebuke] ελεγχε. Demonstrate the importance, utility, and necessity of them; and show them that God requires their obedience.
+
+With all authority.] μετα πασης επιταγης. With all that authority with which thy office invests thee, and which thou hast received from God.
+
+Let no man despise thee.] That is: Act so that no person shall have any cause to despise thee, either for thy work, or the manner and spirit is which thou dost perform it.
+
+1. FEW portions of the New Testament excel this chapter. It may well form the creed, system of ethics, and text book of every Christian preacher. Does any man inquire what is the duty of a Gospel minister! Send him to the second chapter of the Epistle to Titus for a complete answer. There he will find what he is to believe, what he is to practise, and what he is to preach. Even his congregation is parcelled out to him. The old and the young of both sexes, and those who are in their employment, are considered to be the objects of his ministry; and a plan of teaching, in reference to those different descriptions of society, is laid down before him. He finds here the doctrine which he is to preach to them, the duties which he is required to inculcate, the motives by which his exhortations are to be strengthened, and the end which both he and his people should have invariably in view.
+
+2. The Godhead of Jesus Christ is here laid down in a most solemn and explicit manner: He is the great God our Saviour,ὁ μεγας Θεος και Σωτηρ· human language can go no higher, and the expressions are such, and are so placed, that it is impossible either to misunderstand or to misapply them. HE who is the great God, higher than the highest, is our Saviour; he who is our Saviour is the great God; but Jesus Christ is our Saviour, and Jesus Christ is here stated to be the great God.
+
+3. The extent of human redemption is here also pointed out. The saving grace of this great God hath shone out upon every man; none has been passed by, none left uninfluenced, none without the first offer of life eternal, and a sufficiency of grace to qualify him for the state.
+
+4. The operation of Divine grace in preparing the soul for glory is next referred to. It cleanses us from all unrighteousness, it purifies us unto God, and makes us fervent and abundant in good works. This system is worthy of God, and is properly suited to the state and necessities of man. These are truths which must be preached, which are not preached enough, and which cannot be preached too often. Awake, pastors! and do not the work of the Lord carelessly. Awake, people! and believe to the saving of your souls. How shall he who is styled a minister of the Gospel, and who neither knows, feels, nor heartily inculcates these things, give an account in the great day, of himself, his calling, and his flock, to God? And when this Gospel is preached faithfully and zealously, how shall the people escape who neglect so great a salvation? Neglect, in such a case, is the highest contempt which man can offer to his Maker. Surely such conduct must expect judgment without mixture of mercy. Reader, lay this to heart.
+
+## 2:15 :: trapp
+15 These things speak, and exhort, and rebuke with all authority. Let no man despise thee.
+
+Ver. 15. Let no man despise thee] περιφρονειτα Nemo te plus sapere ausit. Or have occasion to think himself wiser than thee. He saith not, a 1 Timothy 4:12; "Let no man despise thy youth," for Titus was (likely) elder than Timothy. Mr Calvin thinketh that these words are spoken to the people; they are, for the most part, of delicate ears, and cannot abide plain words of mortification.
+
+## 2:15 :: wesley
+Let no man despise thee - That is, let none have any just cause to despise thee. Yet they surely will. Men who know not God will despise a true minister of his word.
+
 ## 3:1 :: calvin
 CHAPTER 3 Titus 3:1-3 1. Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work, 1. Admone illos principibus et potestatibus subditos esse dicto oboedire ad omne opus bonum paratos esse 2. To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men. 2. neminem blasphemare non litigiosos esse modestos omnem ostendentes mansuetudinem ad omnes homines 3. For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another. 3. eramus enim et nos aliquando insipientes increduli errantes servientes desideriis et voluptatibus variis in malitia et invidia agentes odibiles odientes invicem 1 Remind them to be subject to principalities and powers From many passages it is evident that the Apostles had great difficulty in keeping the common people subject to the authority of magistrates and princes. We are all by nature desirous of power; and the consequence is, that no one willingly is subject to another. Besides, perceiving that nearly all the principalities and powers of the world were at that time opposed to Christ they thought them unworthy of receiving any honor. The Jews especially, being an untamable race, did not cease to mutiny and rage. Thus, after having spoken of particular duties, Paul now wishes to give a general admonition to all, to observe peaceably the order of civil government, to submit to the laws, to obey magistrates. That subjection to princes, and that obedience to magistrates, which he demands, is extended to edicts, and laws, and other parts of civil government. What he immediately adds, To be ready for every good work, may be applied to the same subject, as if he had said, “All who do not refuse to lead a good and virtuous life, will cheerfully yield obedience to magistrates.” For, since they have been appointed for the preservation of mankind, he who desires to have them removed, or shakes off their yoke, is an enemy of equity and justice, and is therefore devoid of all humanity. Yet if any prefer to interpret it without any immediate relation to the context, I have no objection; and indeed there can be no doubt that, in this sentence, he recommends to them kind offices towards their neighbors throughout their whole life.
 
@@ -699,6 +2015,69 @@ Put them in mind to be subject to principalities and powers,.... Not angels, goo
 To obey magistrates; inferior ones; in all things that are according to the laws of God, and right reason, that do not contradict what God has commanded, or break in upon the rights and dictates of conscience; in all things of a civil nature, and which are for the good of society, and do not affect religion, and the worship of God: hence it follows,
 
 to be ready to every good work; which may be taken in a limited and restrained sense, and design every good work enjoined by the civil magistrate; and all right and lawful obedience that belongs to him, as giving to Caesar the things that are Caesar's, tribute, custom, fear, and honour to whom they are due; and which should be done readily and cheerfully: or it may be understood more comprehensively of good works in general, which wicked men are reprobate to, and unfit for; and which they that are sanctified are meet for, and ready to; though this may not only intend their capacity, fitness, and qualifications, for the performance of good works, but their alacrity, promptitude, and forwardness unto them.
+
+## 3:1 :: poole
+Put them in mind to be subject to principalities and powers: all the supreme secular powers at this time were pagans, and no friends to the Christians in their dominions, which might be a temptation to the Christians to rebel against them, or at least not to yield them so free, universal, and cheerful an obedience as they ought; therefore the apostle presseth this duty upon them, and that not here only, but Rom 13:1; see 1Pe 2:13.
+
+To obey magistrates: by the former term he might understand the supreme magistrates, by the latter, those inferior ranks; as the apostle Peter expresseth himself more particularly, 1Pe 2:13,14.
+
+To be ready to every good work; to be free, and prepared to every work which is acceptable to God and honourable in itself.
+
+## 3:1 :: barnes
+Put them in mind to be subject ... - See the duty here enjoined, explained in the notes at Rom 13:1, following.
+
+Principalities and powers - See these words explained in the notes at Rom 8:38. The word here rendered “powers” (ἐξουσίαις exousiais), is not, indeed, the same as that which is found there (δυνάμεις dunameis), but the same idea is conveyed; compare the notes at Eph 1:21.
+
+To obey magistrates - That is, to obey them in all that was not contrary to the word of God; Rom 13:1 note, following; Act 4:19-20 notes.
+
+To be ready to every good work - “To be prepared for” (ἑτοίμους hetoimous); prompt to perform all that is good; Notes, Phi 4:8. A Christian should be always ready to do good as far as he is able. He should not need to be urged, or coaxed, or persuaded, but should be so ready always to do good that he will count it a privilege to have the opportunity to do it.
+
+## 3:1 :: clarke
+CHAPTER III.
+
+The necessity of obedience to the civil powers, and of meek and
+
+gentle deportment towards all men, is to be diligently
+
+enforced, 1, 2.
+
+The wretched state of man, previously to the advent of Christ,
+
+3.
+
+The wonderful change which the grace of God makes, and the means
+
+which it uses to bring men to glory, 4-7.
+
+The necessity of a holy life, and of avoiding things which
+
+produce strifes and contentions, and are unprofitable and vain,
+
+8, 9.
+
+How to deal with those who are heretics, 10, 11.
+
+St. Paul directs Titus to meet him at Nicopolis, and to bring
+
+Zenas and Apollos with him, 12; 13.
+
+Concluding directions and salutations, 14, 15.
+
+NOTES ON CHAP. III.
+
+Verse 1. Put them in mind to be subject to principalities, c.] By principalities, αρχαις, we are to understand the Roman emperors, or the supreme civil powers in any place.
+
+By powers, εξουσιαις, we are to understand the deputies of the emperors, such as proconsuls, c., and all such as are in authority-under the supreme powers wherever we dwell. See the doctrine of obedience to the civil powers discussed at large in the notes on Ro 13:1-7.
+
+This doctrine of obedience to the civil powers was highly necessary for the Cretans, who were reputed a people exceedingly jealous of their civil privileges, and ready to run into a state of insurrection when they suspected any attempt on the part of their rulers to infringe their liberties. Suidas, under the word ανεσειον, they stirred up, gives the following fragment: Οἱ δε Κρητες, φοβουμενοι μη τι τιμωριας τυχωσιν, ανεσειον τα πληθη, παρακαλουντες την εξ αιωνος παραδεδομενην ελευθεριαν διαφυλαττειν. "But the Cretans, fearing lest they should be punished, stirred up the populace, exhorting them that they should carefully preserve that liberty which they had received from their ancestors." What part of the history of Crete this refers to I cannot tell the words stand thus insulated in Suidas, without introduction or connection. To be jealous of our civil rights and privileges, and most strenuously to preserve them, is highly praiseworthy but to raise a public tumult to avoid merited chastisement, under pretence that our civil privileges are in danger, is not the part of patriots but insurgents. For such advice as that given here the known character of the Cretans is a sufficient reason: "They were ever liars, ferocious wild beasts, and sluggish gluttons." Such persons would feel little disposition to submit to the wholesome restraints of law.
+
+## 3:1 :: trapp
+1 Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,
+
+Ver. 1. To be ready to every] As the bee, as soon as ever the sun breaks forth, flies abroad to gather honey and wax. A ready heart maketh riddance of religious duties.
+
+## 3:1 :: wesley
+Remind them - All the Cretan Christians. To be subject - Passively, not resisting. To principalities - Supreme. And powers - Subordinate governors. And to obey - Them actively, so far as conscience permits.
 
 ## 3:2 :: burkitt
 Calumny and evil-speaking has been a reigning vice in all ages, and a greater guilt is contracted by it than men apprehend; every man ought to be as just to his neighbour's reputation as his own: if what we report of another we know to be false, it is downright lying; if what we report of others we believe to be false, it is slander; if what evil we report of others be really true, and we know it to be so, yet it is defamation, and contrary to that charity and goodness which Christianity requires; for to divulge the faults of others, though they be really guilty of them, without necessity, is certainly a sin, and included in this apostolic prohibition: to think and speak evil of others, is not only a bad thing, but a sign of a bad man; and in many cases it is as great charity to conceal an evil we hear of our neighbour, as it is to relieve him in his distress. The next exhortation is, to be no brawlers; in the original, no fighters; that is, neither with tongue nor hand, but meek and gentle, putting up a double wrong, rather than revenge a single injury, using all meekness towards all men. Meekness pacifies wrath, and conquers animosity to a wonder, making him tame and gentle, who by opposition is furious and implacable: the hardest flint is sooner broken upon a pillow or cushion that gently yieldeth, than upon a bar of iron that furiously resisteth.
@@ -722,6 +2101,41 @@ all--all possible.
 meekness--(See on Co2 10:1); the opposite of passionate severity.
 
 unto all men--The duty of Christian conduct towards all men is the proper consequence of the universality of God's grace to all men, so often set forth in the pastoral Epistles.
+
+## 3:2 :: poole
+To speak evil of no man; Greek, to blaspheme no man. Blasphemy is a speaking evil, whether it be applied to God or man, though use hath so obtained, that we only in common discourse speak of blaspheming God.
+
+To be no brawlers; to be no fighters, (αμαχους) neither with hands nor tongues.
+
+But gentle; to be modest, fair, equitable men.
+
+Showing all meekness unto all men; forbearing wrath and passion in their converse with all.
+
+## 3:2 :: barnes
+To speak evil of no man - Greek, “to blaspheme (βλασφημεῖν blasphēmein, compare the notes at Mat 9:3) no one.” Doddridge renders it, “calumniate no one.” The idea is, that we are not to slander, revile, or defame anyone. We are not to say anything to anyone, or of anyone, which will do him injury. We are never to utter anything which we know to be false about him or to give such a coloring to his words or conduct as to do him wrong in any way. We should always so speak to him and of him in such a way that he will have no reason to complain that he is an injured man. It may be necessary, when we are called to state what we know of his character, to say things which are not at all in his favor, or things which he has said or done that were wrong; but,
+
+(1)We should never do this for the purpose of doing him injury, or so as to find a pleasure in it; and,
+
+(2)Where it is necessary to make the statement, it should be so as to do him no injustice.
+
+We should give no improper coloring. We should exaggerate no circumstances. We should never attempt to express ourselves about his motives, or charge on him bad motives - for we know not what his motives were. We should state every palliating circumstance of which we have knowledge, and do entire justice to it. We should not make the bad traits of his character prominent, and pass over all that is good. In a word, we should show that we would rather find him to be a good man than a bad man - even if the result should be that we had been mistaken in our opinions. It is better that we should have been mistaken, than that he should be a bad man.
+
+To be no brawlers - See the notes at 1Ti 3:3. The same Greek word occurs in both places. It is not elsewhere found in the New Testament.
+
+But gentle - The word here used is rendered “moderation” in Phi 4:5, “patient” in 1Ti 3:3, and elsewhere “gentle;” see the notes at 1Ti 3:3.
+
+Showing all meekness unto all men - In the reception of injuries; see the Mat 5:5 note; Eph 4:2 note.
+
+## 3:2 :: clarke
+Verse 2. To speak evil of no man] μηδενα βλασφημειν. To blaspheme no person, to reproach none, to speak nothing to any man's injury; but, on the contrary, bearing reproach and contumely with patience and meekness.
+
+## 3:2 :: trapp
+2 To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men.
+
+Ver. 2. To speak evil of no man] Unless it be in an ordinance, for the reformation of the unruly; pleasing all in that which is good to edifying.
+
+## 3:2 :: wesley
+To speak evil - Neither of them nor any man. Not to be quarrelsome - To assault none. To be gentle - When assaulted. Toward all men - Even those who are such as we were.
 
 ## 3:3 :: geneva
 (2) He confirms again the former exhortation by propounding the free benefit of our regeneration, the symbol of which is our baptism. (Ed.)
@@ -767,6 +2181,81 @@ malice--malignity.
 
 hateful . . . hating--correlatives. Provoking the hatred of others by their detestable character and conduct, and in turn hating them.
 
+## 3:3 :: poole
+For we ourselves also were sometimes foolish; without any knowledge, wisdom, or spiritual understanding.
+
+Disobedient: the word signifieth as well unbelieving as disobedient, neither persuaded to assent to the truth, nor yet to live up to the rule of the gospel.
+
+Deceived by the deceitfulness of sin.
+
+Serving divers lusts and pleasures; being slaves to our sensitive appetite.
+
+Living in malice and envy; suffering wrath to rest in our bosoms, till it boiled up to a desire of revenge, and showed itself in actions of that nature, and pining at the good and prosperity of others.
+
+Hateful; deserving to be abominated by good men.
+
+And hating one another; and hating good men, or such as were our neighbours: and having been so ourselves formerly, we ought to pity such as still are so.
+
+## 3:3 :: barnes
+For we ourselves - We who are Christians. There is no reason for supposing, as Benson does, that this is to be understood as confined to Paul himself. There are some things mentioned here which were not probably true of him before his conversion, and the connection does not require us to suppose that he referred particularly to himself. He is stating a reason why those to whom Titus was appointed to preach should be urged to lead holy lives, and especially to manifest a spirit of order, peace, kindness, and due subordination to law. In enforcing this, he says, that those who were now Christians had formerly been wicked, disorderly, and sensual, but that under the influence of the gospel, they had been induced to lead better lives. The same gospel which had been effectual in their case, might, be in others. To others it would be an encouragement to show that there were cases in which the gospel had been thus efficacious, and they who were appointed to preach it might refer to their own example as a reason why others should be persuaded to lead holy lives. In preaching to others, also, they were not to be proud or arrogant. They were to remember that they were formerly in the same condition with those whom they addressed, and whom they exhorted to reformation. They were not to forget that what they had that was superior to others they owed to the grace of God, and not to any native goodness. He will exhort the wicked to repentance most effectually who remembers that his own former life was wicked; he will evince most of the proper spirit in doing it who has the deepest sense of the errors and folly of his own past ways.
+
+Foolish - See this word explained in the notes at Luk 24:25, where it is rendered “fools;” compare Rom 1:14, where it is rendered “unwise,” and Gal 3:1, Gal 3:3; 1Ti 6:9, where it is rendered “foolish.”
+
+Disobedient - To law, to parents, to civil authority, to God. This is the natural character of the human heart; see Luk 1:17; Rom 1:30; 2Ti 3:2; Tit 1:16, where the same word occurs.
+
+Deceived - By the great enemy, by false teachers, by our own hearts, and by the flattery of others. It is a characteristic of man by nature that he sees nothing in its true light, but walks along amidst constant, though changing and very beautiful illusions; compare Mat 24:4-5, Mat 24:11; 2Ti 3:13; 1Pe 2:25; Rev 12:9; Rev 18:23, where the same word occurs; see also Rev 20:3, Rev 20:8,Rev 20:10, where the same word is applied to that great deceiver who has led the world astray. Every one who is converted feels, and is ready to confess, that before conversion he was deceived as to the comparative value of things, as to the enjoyment which he expected to find in scenes of pleasure and riot, and often in what seemed to him well-formed plans.
+
+Serving divers lusts and pleasures - Indulging in the various corrupt passions and propensities of the soul. We were so under their influence that it might be said we were their servants, or were slaves to them (δουλεύοντες douleuontes); that is, we implicitly obeyed them; see the notes at Rom 6:16-17.
+
+Living in malice - Greek, “in evil” - ἐν κακίᾳ en kakia; that is, in all kinds of evil; see the notes at Rom 1:29, where the word is rendered maliciousness.
+
+And envy - Displeasure at the happiness and prosperity of others; Notes, Rom 1:29.
+
+Hateful - στυγητοὶ stugētoi. This word does not elsewhere occur in the New Testament. It means that our conduct was such as to be worthy of the hatred of others. Of whom, before his conversion, is not this true?
+
+And hating one another - There was no brotherly love; no true affection for others. There was ill-will felt in the heart, and it was evinced in the life. This is an apt description of the state of the heathen world before the gospel shines on it, and it may be regarded as the characteristic of all men before conversion. They have no true love for one another, such as they ought to cherish, and they are liable constantly to give indulgence to feelings which evince hatred. In contentions, and strifes, and litigations, and wars, this feeling is constantly breaking out. All this is suggested here as a reason why Christians should now be gentle and mild toward those who are evil. Let us remember what we were, and we shall not be disposed to treat others harshly. When a Christian is tempted to unkind thoughts or words towards others, nothing is more appropriate for him than to reflect on his own past life.
+
+## 3:3 :: clarke
+Verse 3. For we ourselves] All of us, whether Jews or Gentiles, were, before our conversion to Christ, foolish, disobedient, and deceived. There is no doubt that the apostle felt he could include himself in the above list, previously to his conversion. The manner in which he persecuted the Christians, to whose charge he could not lay one moral evil, is a sufficient proof that, though he walked according to the letter of the law, as to its ordinances and ceremonies, blameless, yet his heart was in a state of great estrangement from God, from justice, holiness, mercy, and compassion.
+
+Foolish] ανοητοι. Without understanding - ignorant of God, his nature, his providence, and his grace.
+
+Disobedient] απειθεις. Unpersuaded, unbelieving, obstinate, and disobedient.
+
+Deceived] πλανωμενοι. Erring - wandering from the right way in consequence of our ignorance, not knowing the right way; and, in consequence of our unbelief and obstinacy, not choosing to know it. It is a true saying, "There are none so blind as those who will not see." Such persons are proof against conviction, they will not be convinced either by God or man.
+
+Serving divers lusts and pleasures] δουλευοντες. Being in a state of continual thraldom; not served or gratified by our lusts and pleasures, but living, as their slaves, a life of misery and wretchedness.
+
+Divers lusts - επιθυμιαις. Strong and irregular appetites of every kind.
+
+Pleasures - ηδοναις. Sensual pleasures. Persons intent only on the gratification of sense, living like the brutes, having no rational or spiritual object worthy the pursuit of an immortal being.
+
+Living in malice and envy] εν κακια και φθονω διαγοντες. Spending our life in wickedness and envy - not bearing to see the prosperity of others, because we feel ourselves continually wretched.
+
+Hateful] στυγητοι. Abominable; hateful as hell. The word comes from στυξ, Styx, the infernal river by which the gods were wont to swear; and he who (according to the mythology of the heathens) violated this oath, was expelled from the assembly of the gods, and was deprived of his nectar and ambrosia for a year; hence the river was hateful to them beyond all things, and the verb στυγεω, formed from this, signifies to shiver with horror.
+
+It maybe taken actively, says Leigh, as it is read, hateful; or else passively, and so may be read hated, that is, justly execrable and odious unto others, both God and man.
+
+Hating one another.] μισουντες αλληλους. This word is less expressive than the preceding: there was no brotherly love, consequently no kind offices; they hated each other, and self-interest alone could induce them to keep up civil society. This is the true state of all unregenerate men. The words which the apostle uses in this place give a finished picture of the carnal state of man; and they are not true merely of the Cretans and Jews that then were, but of all mankind in every age and country; they express the wretched state of fallen man.
+
+Some of the Greek moralists expressed a dissolute and sensual life by nearly the same expressions as those employed by the apostle. Plutarch, in Precept. Conjug., says: Σωματος εστι κηδεσθαι, μη δουλευοντα ταις ἡδοναις αυτου, και ταις επιθυμιαις· "We must take care of the body, that we may not be enslaved by its lusts and pleasures." And Josephus, speaking of Cleopatra, Antiq., lib. xv. cap. 4, says: Γυναικα πολυτελη, και δουλευουσαν ταις επιθυμιαις· "She was an expensive woman, enslaved to lusts."
+
+## 3:3 :: trapp
+3 For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.
+
+Ver. 3. For we ourselves also] I Paul, and thou Titus, were as bad as others; let us therefore show all mercy and meekness to others. Aut sumus, aut fuimus, aut possumus esse quod hic est. Either we are or will be or will be able to be who are here.
+
+Serving divers lusts] As the Persian kings were lords of the world, but slaves to their concubines. {a} The Assyrians led away the Egyptians naked and barefoot, Isaiah 20:2, so doth Satan sinners. Hence, though never so great they are called vile perrons, {b} as Antiochus, Daniel 11:21, because they have as many lords as lusts Felix, at that very time that he trembled before Paul, could not but covet and expect a bribe from him.
+
+Hateful] Gr. στυγητοι, of στυξ. Horrible, as hell itself, or justly odious to others.
+
+{a} Captivarum suarum captivi. Plutarch. Roma victrix gentium, captiva vitiorum. O rem miseram! Dominum ferre non potuimus, conservo servimus. Cic. Epist.
+
+{b} Arch. A platform, to which one ascends by steps, in front of a church, mansion, or other large building, and upon which the door or doors open; sometimes applied to a double flight of steps ascending to such a front door. ŒD
+
+## 3:3 :: wesley
+For we - And as God hath dealt with us, so ought we to deal with our neighbour. Were without understanding - Wholly ignorant of God. And disobedient - When he was declared to us.
+
 ## 3:4 :: luther
 Second Christmas Sermon; Titus 3:4-8 Early Christmas Morning Service. GOD'S GRACE RECEIVED MUST BE BESTOWED. 1 This epistle selection inculcates the same principle taught in the conclusion of the Gospel lesson pertaining to contentment, good will and love for our neighbor. The substance of the text is: Why should we be unwilling to do for others what has been done for us by God, of whose blessings we are far less worthy than anyone can be of our help? Since God has been friendly and kindly disposed toward us in bestowing upon us his loving kindness, let us conduct ourselves similarly toward our neighbors, even if they are unworthy, for we too are unworthy. 2 It is necessary to a ready understanding of this epistle that we know the occasion of these words. In the verses immediately preceding, Paul says to Titus, his disciple: V.1-3. “Put them in mind to be in subjection to rulers, to authorities, to be obedient, to be ready unto every good work, to speak evil of no man, not to be contentious, to be gentle, showing all meekness toward all men. For we also once were foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, hating one another.” Note that Paul here indicates the relation we sustain to God and man. He would have us obedient to magistrates and kind to neighbors. Though our neighbors may be blind, erring and wicked, yet we should be charitable in our judgment and cheerfully endeavor to please them, remembering God's similar attitude toward us when we were as they. 3 The word “appeared,” implying the revelation of the Gospel, or Christ's appearance to the whole world, is sufficiently defined in the preceding epistle lesson. Though in that case it refers to the birth of Christ, little depends on the circumstance so far as the meaning of the word is concerned. Paul does not employ here the little word “grace”, used there, but he described the God of grace with two other pleasing words--“kindness” and “love.” The first is, in Greek, “Chrestotes” (friendliness), implying that friendly, lovable demeanor which makes the individual attractive and gives his society a gracious influence moving everyone within its circle to love and affection. Such a one is capable of bearing with all men. He is not inclined to neglect any nor to repel with harshness. In him everyone may repose confidence. All men can approach him and deal with him. He resembles Christ, whom the Gospel portrays as always friendly to everyone, repelling none but gracious unto all. 4 God, too, shows himself to us through the Gospel as wholly lovable and kind, receiving all, rejecting none, ignoring our shortcomings and repelling no soul by severity. The Gospel proclaims naught but grace, whereby God sustains us and through which he kindly leads us, regardless of our worthiness. This is the day of grace. All men may confidently draw near to the throne of his mercy, as it is written in Hebrews 4:16. And we read in Psalm 34:5: “They looked unto him, and were radiant; and their faces shall never be confounded.” That is, God will not permit us to ask in vain, or to come unto him and go away empty and ashamed. 5 The second Word is, in Greek, “Philanthropia” (Philanthropy)--love of mankind. Avarice is the love of money. David (2 Sam 1:26) refers to “the love of women.” But naturalists term certain animals--the dog, the horse, the dolphin--philanthropic or humane, because they have a natural love and fondness for man; they adapt themselves to his service as if endowed with reason enabling them to understand him. 6 It is an attitude of love for mankind the apostle here attributes to our God. Moses has done likewise in Deuteronomy 33:2-3, where he says of God: “At his right hand was a fiery law for them. Yea, he loveth the people.” This quotation indicates that God does more than show himself, through the Gospel, with a kindly bearing, desiring to draw men unto himself, and tolerant of their shortcomings; he would give them of himself, would bestow his presence, and he extends his grace and friendship. 7 These two words descriptive of God, “kindness” and “love,” are indeed pleasant and consoling. They represent him as offering grace, following us, ready to receive most graciously all who draw near to him and desire him. What more could he do? Note now why the Gospel is termed a gracious, comforting message concerning God revealed in Christ. What can be conceived more gracious to a poor, sinful conscience than what these words convey? Oh, how wretchedly the devil, through the laws of the Pope, has perverted for us these pure words of God! 8 These two words are to be accepted with their full and broad import. No distinction of person, as prevails among men, is to be made: for divine love and kindness is not secured by human merit; it is of God's grace alone and given to all that bear the name of man, however insignificant. God loves not what is characteristic of one person, but of a all. He is partial not to one, but kind to all. Therefore a man's honor is perfectly maintained, and no one can boast of his worthiness, or need despair because of his unworthiness. All mankind may be equally comforted in the unmerited grace God kindly and humanely offers and applies. Had there ever been a meritorious individual or a work worthy of consideration, it surely would have been found among the doers of “works of righteousness.” But Paul rejects especially these, saying, V.5. “not by works of righteousness which we have done.” How much less reason have we to think the kindness and love of God has appeared in consequence of man's wisdom, power, nobility, wealth and the color of his hair! The grace which cancels all our boasted honor, ascribing glory alone to God who freely bestows it upon the unworthy, is pure as well as great. 9 This epistle instills the two further principles of believing and loving--receiving favors from God and granting favors to our neighbors. The entire Scriptures enforce these two precepts, and the practice of one requires the practice of the other. He who does not firmly believe in God's grace assuredly will not extend kindness to his neighbor, but will be tardy and indifferent in aiding him. In proportion to the strength of his faith will be his willingness and industry in helping his neighbor. Thus faith incites love, and love increases faith. 10 Now we see how utterly we fail to walk in faith when we presume to arrive at goodness and happiness by any other good works than those done to our neighbor. So numerous are the new works and doctrines daily devised, everything like a correct conception of a truly good life is wholly destroyed. But the fact is, all Christian doctrines and works, all Christian living, is briefly, clearly and completely comprehended in these two principles, faith and love. They place man as a medium between God and his neighbor, to receive from above and distribute below. Thus the Christian becomes a vessel, or rather a channel, through which the fountain of divine blessings continuously flows to other individuals. 11 Mark you, the truly godlike are they who receive from God all he offers through Christ, and in return accredit themselves by their beneficence, performing for others the part God performs for them. Psalm 82:6 is in point here: “I said, Ye are gods, and all of you sons of the Most High.” Sons of God are we, through the faith that constitutes us heirs of all divine blessings. But we are also “gods” through the love that makes us beneficent toward our neighbor. The divine nature is simply pure beneficence, or as Paul here says, kindness and love, daily pouring out blessings in abundance upon all creatures; as we everywhere witness. 12 Take heed, then, to embrace the message of these words presenting the love and kindness of God to all men. Daily exercise your faith therein, entertaining no doubt of God's love and kindness toward you, and you shall realize his blessings. Then you may with perfect confidence ask what you will, what your heart desires, and whatever is necessary for the good of yourself and your fellow-men. But if you do not so believe, it were far better you had never heard the message. For by unbelief you make false these precious, comforting, gracious words. You conduct yourself as if you regarded them untrue, which attitude is extreme dishonor to God; no more enormous sin could be committed. 13 But if you possess faith, your heart cannot do otherwise than laugh for joy in God, and grow free, confident and courageous. For how can the heart remain sorrowful and dejected when it entertains no doubt of God's kindness to it, and of his attitude as a good friend with whom it may unreservedly and freely enjoy all things? Such joy and pleasure must follow faith; if they are not ours, certainly something is wrong with our faith. This act of faith the apostle in Galatians terms “receiving the Holy Spirit” in and through the Gospel. The Gospel is a message concerning the love and mercy of God so gracious as to bring with it to preacher and hearer the presence of the Holy Spirit; just as the rays of the sun bear in themselves, and transmit, heat. 14 How could Paul have presented words conveying more love and graciousness? I venture to assert I have never read, in the entire Scriptures, words more beautifully expressive of the grace of God than these two--“Chrestotes” and “Philanthropia,” friendliness and philanthropy. They represent grace not only as procuring for us remission of sins, but as God ever present with us, embracing us in his friendship, ever ready to help us and offering to do for us according to all we desire; in short, as a good and willing friend, to whom we may look for every favor and accommodation. Picture to your imagination a sincere friend and you will have an idea of God's attitude toward you in the person of Christ, though a very imperfect representation of his superabundant grace. 15 Now, if you steadfastly believe, if you rejoice in God your Lord, if you are alive and his grace satisfies, if your wants are all supplied, how will you employ yourself in this earthly life? Inactive you cannot be. Such a disposition of love toward God cannot rest. Your zeal will be warm to do everything you know will be to the praise and glory of a kind and gracious God. At this point there is no longer distinction of works. Here all commands terminate. There is neither restraint--nor compulsion, but a joyful willingness and delight in doing good, whether the intended achievement be insignificant or difficult, small or great, requiring short service or long. 16 Your first desire will be that all men may obtain the same knowledge of divine grace. Hence your love will not be restrained from serving all to the fullest extent, preaching and proclaiming the divine truth wherever possible, and rejecting all doctrine and life not in harmony with this teaching. But take note, the devil and the world, unwilling that their devices be rejected, cannot endure the knowledge of what you do. They will oppose you with everything great, learned, wealthy and powerful, and represent you as a heretic and insane. Mark you, you will be brought to the cross for the sake of the truth, as was Christ your Lord. You will have to endure the extremity of reproach. You must endanger all your property, friends and honor, your body and life, until thrust out of this life into eternity. In the midst of these trials, however, rejoice, cheerfully enduring all. Regard your enemies with the utmost charity. Act kindly, ever remembering you yourself were once as they are in the sight of God. Faith and love certainly can do it. Note this: the truly Christian life is that which does for others as God has done for itself. 17 Such is the apostle's meaning when he tells us the kindness of God did not appear unto us, or save us, because of our righteousness. His thought is: If we, though unworthy, were received through mercy, to enjoy the favors of God in spite of our great demerits and the enormity of our sins, why should we withhold our favors from others, whose merits have claims upon us? Let us not withhold; no, let us rather be children of God, doing good even to our enemies and to evil-doers: for so God has done, and still does, to us, evil-doers and his enemies. This teaching is in harmony with Christ's (Mt 5:44-46): “Love your enemies . . . that ye may be sons of your Father who is in heaven; for he maketh his sun to rise on the evil and the good, and sendeth rain on the just and the unjust. For if ye love them that love you, what reward have ye? do not even the publicans the same?” 18 Paul not only forcibly rejects us for our evil deeds, but goes so far as to say, “Not by works of righteousness which we have done.” He means the works regarded by ourselves as good-- our righteousness in our own eyes and in the eyes of others--but which only render us more unfit to receive God's grace because they are in themselves deceitful and because we commit a twofold sin in looking upon them as good and in relying upon them; an attitude to provoke God's displeasure. 19 Similarly do our enemies, who while in the wrong yet maintain, in opposition to us, their faultlessness, for the most part provoke us to anger. Yet we are not to refuse them kindness. God, solely for his mercy's sake, refused not kindness to us in similar errors, when we foolishly imagined all we did was right. As he dealt not with us according to our imagined righteousness, so should we in return not deal with our enemies according to their merits or demerits, but assist them from pure love, looking for thanks and reward, not from them, but from God. Let this be sufficient for a summary of this epistle. 20 Now let us consider the words Paul employs to define and advocate grace. In the first place he exalts it to the rejection of all our righteousness and good works. We are not to conclude it is a trivial thing he is rejecting here. It is man's best earthly achievement-- righteousness. Were all men to concentrate their united efforts to attain wisdom and virtue by their natural reason, knowledge and free will--as we read, for instance, of the illustrious virtues and wisdom of certain pagan teachers and princes, Socrates, Trajan, and others, to whom all the world gives written and oral applause--were all men so to do, yet such wisdom and virtue are, in the sight of God, nothing but sin, and altogether reprehensible. The reason is, they are not attained in the grace of God; the achievers know not God and have not honored him in the effort, for they consider they have wrought by their own abilities. Righteousness is not taught otherwise than by grace, in the Gospel. Paul boasts that he once led a life altogether irreproachable, and superior to the lives of his intellectual equals (Gal 1:14), wherein he presumptuously thought he did right in persecuting the Christians who rejected that sort of piety. But after he had learned to know Christ, he declared he regarded his righteousness but filth and refuse that he might be found, not in his own righteousness, but in Christ and in faith, as he further shows in Phil 3:9 and Gal 1:14. 21 So he discards all boasted free will, all human virtue, righteousness and good works. He concludes they all are nothing and are wholly perverted, however brilliant and worthy they may appear, and teaches that we must be saved solely by the grace of God, which is effective for all believers who desire it from a correct conception of their own ruin and nothingness. 22 Now, it is essential that we accustom ourselves to interpret rightly the Scripture teaching of two kinds of righteousness. There is a human righteousness, to which Paul here and often elsewhere refers, and a divine righteousness--or divine grace--which justifies us through faith. Paul so expresses it in the conclusion of this epistle: V.7. “That, being justified by his grace, we might be made heirs according to the hope of eternal life.” You see, the grace of God, and righteousness, become ours; we say “righteousness of God” because he gives it, and “our righteousness” because we receive it. In Romans 1:17 Paul tells us that the Gospel declares the righteousness of God is obtained through faith; “as it is written, The righteous shall live by faith.” And it is stated of Abraham in Genesis 15:6: “And he believed in Jehovah; and he reckoned it to him for righteousness.” So the Scripture conclusion is, no one is justified before God except the believer; witness the quotation just given and that other by Paul from Habakkuk 2:4, “The righteous shall live by his faith.” So faith, grace, mercy and truth are one thing, wrought in us by God, through the Gospel of Christ; as it is written: “All the paths of Jehovah are lovingkindness and truth.” Ps 25:10. 23 We walk in “the paths of Jehovah,” and he is in us when we observe his commandments. To be God's, the way must proceed in divine mercy and truth; not in our own ability or strength, for such are, in the eyes of God, ways of wrath and falsehood. He says (Is 55:9): “For as the heavens are higher than the earth, so are my ways higher than your ways.” In other words, “Your ways are earthly and ineffectual; you must walk in my heavenly ways if you are to be saved.” V.5. “But according to his mercy he saved us.” 24 How are these words, reading as if we were already saved, to pass criticism? Are we not still on earth, in the midst of afflictions? I answer: The statement is made in just this way to emphasize the power of divine grace and the character of faith as opposed to the erring self-righteous, who essay to obtain salvation through their works, as if it were not right at hand. But salvation is not so to be attained. Christ has saved us once for all, and in a twofold manner: First, he has done all that is necessary for our salvation--conquered and destroyed sin, death and hell, leaving no more there for anyone to do. Secondly. he has conveyed all these blessings unto us in baptism. He who confidently believes Christ has accomplished these things, immediately, in the twinkling of an eye, possesses salvation. All his sins and the reality of death and hell are removed. Nothing more than such faith is necessary to salvation. 25 Take note, God pours out upon us in baptism super-abundant blessings for the purpose of excluding the works whereby men foolishly presume to merit heaven and gain happiness. Yes, dear friend, you must first possess heaven and salvation before you can do good works. Works never merit heaven; heaven is conferred purely of grace. Good works are to be performed without any thought of merit, simply for the benefit of one's neighbor and for the honor of God; until the body, too, shall be released from sin, death and hell. The true Christian's whole life after baptism is but a waiting for the manifestation of the salvation already his. He is certainly in full possession of the eternal life yet concealed in faith. When faith is removed by fulfilment, salvation is manifest in the believer. This takes place at physical death. It is written (1 Jn 3:2-3): “Beloved, now are we children of God, and it is not yet made manifest what we shall be. We know that, if he shall be manifested, we shall be like him; for we shall see him even as he is. And every one that hath this hope set on him purifieth himself, even as he is pure.” 26 Therefore, let not the work-righteous who disregard faith mislead you, placing your salvation far ahead of you and compelling you to obtain it by works. It is within you, dear friend; it is already obtained. Christ says (Lk 17:21): “The kingdom of God is within you.” Hence the life live after baptism is but a tarrying, a waiting and longing for the manifestation of what is within ourselves, an apprehension of that for which we are apprehended. Paul declares (Phil 3:12), “I follow after, if that I may apprehend that for which also I am apprehended of Christ Jesus”; that is, that he may see the blessings given in the shrine of faith. The apostle is eager to behold the treasure that baptism has granted and sealed to him in faith. In this same third chapter of Philippians Paul says: “Our citizenship is in heaven”--that is, now--“whence also we wait for a Saviour, the Lord Jesus Christ: who shall fashion anew the body of our humiliation, that it may be conformed to the body of his glory.” In Galatians 4:9, when saying, “Now that ye have come to know God,” he recalls the words and adds, “or rather to be known by God.” While both these things are in point, there is a difference in their meaning: we are known of God, already apprehended; but we do not yet know and apprehend him. Our knowledge is hidden and withholden in faith. Again, the apostle tells us (Rom 8:24-25) we are saved in hope; that is, our salvation is not yet manifest. “Hope that is seen is not hope,” he says, “for who hopeth for that which he seeth? But if we hope for that which we see not, then do we with patience wait for it.” And Christ (Lk 12:35-36) commands: “Let your loins be girded about, and your lamps burning; and be ye yourselves like unto men looking for their lord, when he shall return from the marriage feast; that, when he cometh and knocketh, they may straightway open unto him.” Paul also said in the preceding epistle lesson (Tit 2:12-13): “We should live soberly and righteously and godly in this present world; looking for the blessed hope and appearing of the glory of the great God and our Saviour Jesus Christ.” 27 These and similar passages prove we are even now saved and that a Christian should not seek works as a means of salvation. The delusive doctrine of works blinds the Christian's eyes, perverts a right understanding of faith and forces him from the way of truth and salvation. Salvation by grace is implied in the words, V.5. “According to his mercy he saved us,” and again in the latter part of the lesson where it reads, V.7. “that we might be made heirs according to the hope of eternal life.” We are heirs--though the fact is unrevealed in faith--and wait in hope for the manifestation of our inheritance. 28 The life of waiting we must live after we are baptized is designed to subdue the flesh and to display the power of grace in the conflict against the flesh, the world and the devil; and thus ultimately to enable us to serve our neighbors, by our preaching and example bringing them also into the faith. Though God might convert men through angels, he desires to accomplish it by human beings--by us, so that faith might be established and completed in a more congenial way through a kindred agency. Were angels constantly to dwell with us, faith would cease here. The instrumentality of angels would not be so congenial as that of our fellow-creatures, whom we are familiar with and understand. If we all were taken to heaven immediately after baptism, who would convert the others and bring them to God by means of the Word and a good example? 29 The fact that we expend so much by reason of purgatory and, forgetful of faith, presume to secure ourselves against purgatory or to liberate us from it by good works, unquestionably indicates we are under the influence of the devil and of Antichrist. We proceed as if our salvation were not already secured but we must gain it in some other way than by faith; and this even though plainly in contradiction of the Scriptures and of the principles of Christianity. He who does not receive salvation purely through grace, independently of all good works, certainly will never secure it. And he who makes his good works serve his own advantage, seeking to profit himself and not his neighbor thereby, performs no good work. All his doctrine is without faith and is such harmful error and deceit that I wish purgatory had never been instituted or introduced into the pulpit, for it is very destructive of Christian truth and true faith. So great has been the devil's influence, nearly all institutions, cloister ceremonials, masses and prayers have reference simply to purgatory, leading us to the pernicious inference that, through works we must improve our condition and secure salvation. So the blessings of baptism and faith must be obscured, and Christians must ultimately become pure heathen. 30 O Lord God, what abominable wickedness! When we should, like Christ and Paul, teach Christians to consider themselves, after baptism or absolution, ready for death at any hour and waiting for the manifestation of the salvation already theirs, we by relying on purgatory afford them indolence-fostering security. In such security they consider only this life, deferring and procrastinating in the matter of salvation until they come to their death-beds, there to effect sorrow and repentance and to presume, by ceremonials, soul-masses and bequests, to liberate themselves from purgatory. They will surely become conscious of their mistake. Now follows: V.5. “Through the washing of regeneration, and renewing of the Holy Spirit.” 31 How beautifully the apostle in these strong words extols the grace of God bestowed in baptism! He refers to baptism as a washing, whereby not our feet only, not our hands, but our whole bodies are cleansed. Baptism perfectly and instantaneously cleanses and saves. For the vital part of salvation and its inheritance, nothing more is necessary than this faith in the grace of God. Truly, then, are we saved by grace alone, without works or other merit. So, eternally pure love, praise and gratitude for, and honor unto, divine mercy shall possess us; we will not boast of nor delight in our own powers or achievements: as has already frequently and sufficiently been declared. 32 The righteousness of man, however, is a different sort of cleansing, simply a washing of garments and vessels, as recorded of hypocrites in Matthew 23:25. Externally they appear clean, but internally remain full indeed of filth. Paul terms baptism not a bodily cleansing, but a “washing of regeneration.” It is not a superficial washing of the skin, a physical cleansing; it converts the whole nature, destroying the first birth, that of the flesh, with all inherited sin and condemnation. This verse clearly indicates that salvation is not to be secured by works, but is an instantaneous gift. In physical birth we are given, not one member alone--hands or feet--but the entire body and the life; our life operates, not to effect birth, but because we are born. Similarly works do not render us pure and godly or save us: we are first made clean and godly and receive salvation; then we freely perform good works to the honor of God and the benefit of our neighbor. 33 This, mark you, is the true knowledge of the pure grace of God. Thus we learn to know God and ourselves, to praise him and reject ourselves, to seek consolation from him and despair of ourselves. This doctrine is an occasion of much stumbling to them who presume to compel men to seek salvation by laws, commands and works. 34 For the sake of conveying a clearer understanding of this washing and this regeneration, Paul adds the word “renewing,” because the individual is a new man, with a new nature. He is a new creature, with an altogether different disposition. He loves in a different way, and speaks, acts and lives in a manner unlike his former self. The apostle says (Gal 6:15): “For neither is circumcision anything, nor uncircumcision”--that is, no work of the Law has significance--“but a new creature.” The thought is: It will not do to patch up, or mend, the life here and there with works. An entirely new disposition is necessary; the nature must be changed. Then works will follow spontaneously. 35 Concerning this birth, Christ also declares (Jn. 3:3): “Except one be born anew, he cannot see the kingdom of God.” Here we are taught that works will not answer; the individual must himself die and obtain a different nature. This takes place in baptism when he believes, for faith is this renewing. The damned will also be born again in the last day, but theirs will be a birth without a renewing. They will remain unclean, as here in the old Adamic life. So, then, this washing, this regeneration, makes new creatures. 36 Much is said at various places in the Scriptures relative to the new birth. God refers to his Word and Gospel as the womb (“matricem” and “vulvam”) of the new birth: “Hearken unto me, O house of Jacob, and all the remnant of the house of Israel, that have been borne by me from their birth, that have been carried from the womb” (Is 46:3), or under my heart, as women speak of bearing children. Whosoever believes the Gospel, is conceived and born of God. But more on this subject at some other time. 37 We see how all these sayings overthrow works and presumptuous human mandates, and make clear the nature of faith, how the individual instantaneously and fully receives grace and is saved, works not aiding him in the matter but following as a result. Salvation by grace would be perfectly illustrated were God to produce from a dry log a live, green tree, the tree then to bring forth natural fruit. God's grace is powerful and effective. It does not, as visionary preachers presume to teach, lie dormant in the soul; nor is it an accessory to works, as the paint is an accessory to the wood. No, not so; it carries, it leads, drives, draws, changes. It effects all in man, making itself felt. Though concealed, its works are manifest. Words and works show where it is present, as the leaves and the fruit indicate the nature of the tree. 38 To make faith no more than an aid or ornament to works, as the sophists Thomas and Scotus, and the people, erroneously and perversely do, is a doctrine wherein faith falls far short of its real significance. For it not only aids in the accomplishment of works, but effects them unaided. Indeed, more than that, it changes and renews the whole being. Its object is to alter the character of the individual rather than to accomplish works by him. It claims to be a washing, a regeneration, a renewing, not only of works, but of the whole man. 39 Note, Paul here freely and fully preaches the grace of God. He does not say God has saved us by works. He loudly proclaims that God has saved us by a regeneration and a renewing. To patch up with works is unavailing; conversion of our whole nature is necessary. Therefore, believers must suffer and die before grace can manifest itself and reveal its nature. Observe, David says in this connection: “The works of Jehovah are great, sought out of all them that have pleasure therein,” Ps 111:2. Who are these, his works? We are, sought out through grace in baptism. We are great works, new works, new born. It is indeed great that man is instantly saved, forever liberated from sin, death and hell. Hence, David says, “They are sought out of all them that have pleasure therein” or desire what God designs to accomplish through them, and--God does all that man desires. But what can man desire more than to be saved, to be delivered from sin, death and hell? 40 Finally: the apostle terms this washing a “regeneration,” a “renewing of the Holy Spirit,” to fully express the power and efficacy of grace. This washing is a thing so vitally important it must be effected, not by a creature, but by the Holy Spirit. How completely, O holy Paul, thou dost reject the free will, the good works and the great merits of presumptuous saints! How high thou exaltest our salvation, at the same time bringing it so near to us! yes, even within ourselves. How plainly and purely thou dost preach grace. Let works, then, be here or there, to renew the man, to change the life, is impossible except by the washing of regeneration of the Holy Spirit. 41 That fact is plainly evident in the self-righteous. None are more intolerant, presumptuous, proud and faithless than they. In their old Adamic nature, which they clothe and adorn with good works, they remain intractable, unrenewed and obdurate, hardened and immovable; their evil nature is unchanged. They possess only outward works. Oh, they are a people of pernicious influence, and in the sight of God wholly destitute of grace, though they imagine themselves his nearest friends. 42 Paul's teaching here accords with that of Christ in John 3:5, where he says, referring to the washing of regeneration: “Except one be born of water and the Spirit, he cannot enter into the kingdom of God.” Note here, the water answers to the washing; to be born again, to regeneration and renewing; and the Spirit, to him whom Paul mentions as the Holy Spirit. 43 Note here also the apostle's apparent ignorance of the sacrament of confirmation. He teaches, as does Christ, the giving of the Holy Spirit in baptism; in baptism we are indeed born of the Holy Spirit. True, we read (Acts 8:17) how the apostles laid their hands upon those who had been baptized, that they might receive the Holy Spirit. This incident has been construed to sanction confirmation, but its real purpose was to invoke the Holy Spirit as external evidence, and the gift of divers tongues for the preaching of the Gospel. But in course of time the ceremony was abandoned. It no longer exists except in ordination or consecration to the ministerial or preaching office. Even there it is deplorably abused. But more of this at some other time. V.6. “Which he poured out upon us richly, through Jesus Christ our Saviour.” 44 Observe, the Holy Spirit is not merely given, but “poured out”; not only that, but “abundantly poured out.”The apostle seems unable to sufficiently magnify grace and its works, while we, alas, estimate it so low in comparison to our works. It would be absurd for God to pour out upon us the Holy Spirit in such measure and yet to expect from us, and in us, something whereby we might be justified and saved; as if the superabundant divine works were insufficient. 45 Were such the case, Paul here must have spoken inconsiderately and might justly be accused of falsehood. But so bountifully does he represent to us the measure of grace, clearly no one can rely too much upon the washing of regeneration; it is of unlimited importance. No one can place too much confidence in it; there is always occasion for more. For God has embraced, in the Word and in faith, blessings too great for mortal life to comprehend or to receive were they to manifest themselves. As revelation begins, the individual dies; he passes out of this life, swallowed up in the blessings he now by faith apprehends in very limited measure. Thus more than abundantly are we justified and saved without works if we only believe. Peter says: “Through Christ he hath granted unto us his precious and exceeding great promises; that through these ye may become partakers of the divine nature.” 2 Pet 1:4. He does not say “will be granted” but “hath granted.” And Christ says: “For God so loved the world, that he gave his only begotten Son, that whosoever believeth on him should not perish, but have eternal life.” Jn 3:16. Notice, all who believe have eternal life. That being true, believers certainly are just and holy without works. Works contribute nothing to justification. It is effected by pure grace richly poured out upon us. 46 “But,” you say, “how is it, then, the Scriptures so frequently speak of salvation for them who do good? For instance, Christ says (Jn 5:29): `And shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of judgment.' And Paul declares (Rom 2:7-8) that honor and glory are the reward of them who do good; indignation and wrath, of evil-doers. And he makes many similar declarations.” I answer: How are these passages to be interpreted? Not otherwise than as they read--without additions: He who does good shall be saved; he who does evil shall be damned. The difficulty lies in our error in judging according to external appearances in the matter of good works. The Scriptures teach not that way, but that no one can do good until he is himself good. He does not become good through works, but his works are good because he is good. He becomes good through the washing of regeneration and in no other way. This is the meaning of Christ's words (Mt 7,17): “Every good tree bringeth forth good fruit; but the corrupt tree bringeth forth evil fruit.” And (Mt 12:33): “Either make the tree good, and its fruit good; or make the tree corrupt, and its fruit corrupt.” 47 True, the self-righteous perform works similar to those of the regenerated; indeed, their works are frequently the more brilliant. They pray, fast, contribute money, erect institutions, make pilgrimages and conduct themselves with great ostentation. But Christ calls their works “sheep's clothing” (Mt 7:15) wherein move ravening wolves. None of the self-righteous are really humble, mild, moderate and good in their hearts. This fact is revealed when one crosses them and rejects their works. Then they bring forth their natural and identifying fruits: temerity, impatience, arbitrariness, obstinacy, slander and many other evil propensities. 48 Therefore it is true that he who does good shall be saved--his salvation shall be revealed; but he could do nothing good were he not already saved in the new birth. The Scriptures sometimes have reference to the external conduct of the good, and at others to their inner nature that prompts the outward works, teaching present salvation because of the inner nature, and a future salvation if good is done; that is, if the individual remains steadfast, his salvation shall be revealed in the future. 49 The works we performed in our old, unregenerate state, our Adamic nature, the apostle in this lesson rejects when he says “not by works done in righteousness, which we did ourselves.” These may be good works, but not before God, who looks first for personal goodness and afterward for the works. In Genesis 4:4-5, he had respect first unto Abel, and then unto his offering; and first rejected Cain, and then his offering. Cain's offering, however, was in external appearance good like that of Abel. 50 Paul significantly adds “through Jesus Christ our Saviour.” The intent is to shelter us all under Christ, as young chickens are gathered under the wings of the hen. Christ himself says (Mt 23:37): “O Jerusalem . . . how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!” 51 In the phrase above is taught the nature of true, living faith. Such is the character of faith that it is not sufficient to salvation for you to believe in God after the manner of the Jews and many others, upon whom, however, he conferred many blessings and temporal advantages; but it is through Jesus Christ you must believe in God. In the first place, you must not doubt that he is your gracious God and Father, that he has forgiven all your sins and has saved you in baptism. In the second place, you must know, too, that all this has not been effected without cause--without satisfaction having been rendered to his righteousness. There is no reason for mercy and grace to operate upon and in us, to aid us to obtain eternal blessings and salvation. Justice must first be satisfied to the fullest extent. Christ says (Mt 5:18): “One jot or one tittle shall in no wise pass away from the law till all things be accomplished.” Whatever is promised of the grace and goodness of God must be understood as only for those who perfectly fulfil his commands. He says (Mic 2:7) in reply to the Jews, when they presumed they were great in the sight of God and continually cried “Peace, peace!” and “Why should God be so angry? Why should his benign Spirit have departed from us?”--he replies, “Do not my words do good to him that walketh uprightly?” No one, therefore, can attain God's abundant grace unless he shall have rendered full satisfaction to God's commands. 52 Now, enough has been said to show our works of no value in God's sight, and ourselves unable to fulfil the least of his commands, to perform a single work. How much more impossible is it, then, for us to render full satisfaction to his justice and become worthy of his grace! Even though we were able to keep all his commandments and to make full satisfaction to his justice, yet we would not for that reason be worthy of his grace and of salvation. He would not be under any obligation to confer them upon us. He might require it all as obligatory upon his creatures, who must serve him. Whatever he grants is of pure grace and mercy. This Christ clearly taught in the parable in Luke 17:7-10: “But who is there of you, having a servant plowing or keeping sheep, that will say unto him, when he is come in from the field, come straightway and sit down to meat; and will not rather say unto him, Make ready wherewith I may sup, and gird thyself, and serve me, till I have eaten and drunken; and afterward thou shalt cat and drink? Doth he thank the servant because he did the things that were commanded? Even so ye also, when ye shall have done all the things that are commanded you, say, We are unprofitable servants; we have done that which it was our duty to do.” 53 Now, if through grace and not of necessity heaven is given to those who do all they are under obligation to do; if to such--provided, such there be--heaven is given not by merit but through divine and gracious promises like that of Matthew 19:17, “If thou wouldest enter into life, keep the commandments”: shall we then presume upon our wretched good works? Why extol them as if their nature and not the pure promise, the gracious Word of God, makes them worthy of the kingdom of heaven? 54 In the first place, God has given a Being to fully satisfy divine justice for us all. In the second place, he has, through this same Being, poured out his grace and his rich blessings. So, then, notwithstanding grace is received by us without price and without merit on our part-- indeed, in spite of great demerit and unworthiness--yet it is not bestowed without cause and deserved merit somewhere. As Paul teaches (Rom 5:18), we fell into sin not of our own act or deserving, it being born in us from Adam in our natural birth; and on the other hand, in the new birth we enter into grace and salvation through Christ, without our merit or works. 55 Hence the apostle is careful in every place where he mentions grace and faith to add “through Jesus Christ,” that no one may be able to say, “I believe in God and am satisfied with that.” No, beloved friend, your belief must include a knowledge of how and through whom you believe. You must know that God requires you to fulfil all his commandments, to satisfy his justice, before he accepts your faith unto salvation; and that though you were able to render full satisfaction you would still have to await salvation through grace alone, and not receive it on account of any duties you perform, but rather your pride and presumption must fall to the ground before God. 56 Observe the advantages you have in Christ. Through him grace and salvation are conferred upon you, he having rendered full obedience to all the commandments of God, and satisfied God's justice, in your stead and for you. Grace and salvation are conferred upon you because he is worthy. This is true Christian faith. No faith is sufficient but the Christian faith, the faith that believes in Christ and accepts solely through him the two principles--satisfaction of divine justice, and the gracious bestowal of eternal salvation. Paul, speaking of Christ (Rom 4:25), says, “Who was delivered up for our trespasses, and was raised for our justification.” Not only was he given to put away sin and to fulfil the commandments of God, but also to render us worthy, through him, of possessing righteousness and of being children of grace. Again, Paul says of Christ (Rom 3:25), “Whom God set forth to be a propitiation, through faith in his blood.” It is not just “faith” but “faith in his blood.” With his blood, and in our nature, he has rendered full satisfaction and become for us a throne of grace. We receive absolution and grace at no cost or labor on our part, but not without cost and labor on the part of Christ. 57 We must, then, shelter ourselves under his wings (Mt 23:37) and not fly afar in the security of our own faith, else we will soon be devoured by the hawk. Our salvation must exist, not in our righteousness, but, as I have often said, in Christ's righteousness, which is an outspread wing, or a tabernacle, to shelter us. 58 Our faith and all we may have received from God is insufficient to salvation, wholly inadequate, unless faith rests beneath the wings of Christ and firmly trusts that not we but he can render, and has rendered, full satisfaction to the justice of God for us; and that grace and salvation are not conferred upon us because of our faith but because of the will of Christ. The pure grace of God, promised, procured and bestowed upon us in Christ and through Christ, must be perfectly recognized. This is the teaching implied in John 14:6, “No one cometh unto the Father but by me.” Christ's sole effort in the whole Gospel is to draw us out of ourselves into himself; he spreads out his wings and calls us together beneath their shelter. To emphasize the grace of Christ is also Paul's design in the conclusion of this lesson, where he says: V.7, 8. “That, being justified by his grace, we might be made heirs according to the hope of eternal life. This is a faithful saying.” 59 He does not say “justified by our faith” but “justified by the grace of Christ.” Christ alone has favor with God. No one but he has done the will of God and merited eternal life. In view of the fact that he did it not for his own sake but for ours, all believers should be so perfectly one with Christ that all he has done for them will, through him and his grace, be regarded as if the believer himself had accomplished it. See what an inexpressibly beneficent thing Christian faith is--what inconceivably great blessings it brings to all believers! 60 Let us learn from this epistle how precious is the Gospel that proclaims these benefits, and what injury and destruction of souls they effect who silently ignore the Gospel and preach the works of the Law, yes, their own human doctrines. Guard, then, against false preachers and also against false faith. Rely not upon yourself, nor upon your faith. Flee to Christ; keep under his wings; remain under his shelter. Let his righteousness and grace, not yours, be your refuge. You are to be made an heir of eternal life, not by the grace you have yourself received, but, as Paul says here, by Christ's grace. Again, it is said in Psalm 91:4, “He will cover thee with his pinions, and under his wings shalt thou take refuge.” And in the Song of Solomon 2:14, “O my dove, that art in the clefts of the rock, in the covert of the steep place.” That is, in the wounds of Christ the soul is preserved. Observe, true Christian faith does not take refuge in itself, as the sophists dream, but flees to Christ and is preserved under him and in him. 61 It has been sufficiently stated that we are heirs of eternal life in hope, and that grace, regardless of works, instantaneously confers salvation, inheritance and all; yet, as said, “in hope.” They are not revealed until death. Then we shall see what, in faith, we have received and possess. THE ARMOR OF THIS EPISTLE. 62 This epistle lesson forcibly and in express terms contends against all humanly-devised righteousness, as well as against all human powers and free will. These are plain words, V.5. “Not by works done in righteousness, which we did ourselves, but according to his mercy he saved us.” In fact, the words of the whole lesson oppose the righteousness of man. Paul attributes all efficacy to the washing of regeneration, to the renewing of the Holy Spirit, to Jesus Christ and his grace. In the face of such thunderbolts, how can there remain in us the least trace of presumption? 63 It matters not how brilliant may be secular and ecclesiastical laws; how attractive the station of priests, monks and nuns; how dazzling the titles of gentlemen of honor and ladies of uprightness, even if the wearers of them could raise the dead: without faith in Christ all is vain. Such hypocrisy as that just mentioned blinds and misleads the whole world, and obscures for us the holy Gospel and the Christian faith. These brilliant works and attractive stations of men assist as little in procuring our salvation as do the works of beasts or the common trades of mankind. Indeed, they perniciously obstruct salvation. Therefore, you should guard against wolves in sheep's clothing, and learn to cleave to Christ in true and firm faith.
 
@@ -788,6 +2277,29 @@ love . . . toward man--teaching us to have such "love (benevolence) toward man" 
 of God our Saviour--Greek, "of our Saviour God," namely, the Father (Tit 1:3), who "saved us" (Tit 3:5) "through Jesus Christ our Saviour" (Tit 3:6).
 
 appeared--Greek, "was made to appear"; was manifested.
+
+## 3:4 :: poole
+Kindness; crhstoths the word signifies one’s easiness to do good to another; that native goodness that is in God, rendering him inclinable to love, and prone to do good unto the sons of men. This was in God from eternity, but appeared in his sending Christ, and then his Spirit, and in the application of Christ’s redemption to particular souls.
+
+## 3:4 :: barnes
+But after that - Greek, when - ὅτε hote The meaning is, that “when the love of God was manifested in the plan of salvation, he saved us from this state God appeared” after we had sinned in this way, but that when his mercy was thus displayed we were converted from our sins, and made pure in his sight.
+
+The kindness - χρηστότης chrēstotēs - “the goodness, or the benignity.” The word is rendered “goodness” and “good” in Rom 2:4; Rom 3:12; Rom 11:22, thrice; “kindness,” 2Co 6:6; Eph 2:7; Col 3:12; Tit 3:4; and “gentleness,” Gal 5:22. The act of redeeming us was one of great kindness, or goodness.
+
+And love of God - Margin, “pity.” The Greek word is φιλανθρωπία philanthrōpia - “philanthropy - the love of man.” The plan of salvation was founded on love to man, and was the highest expression of that love; the notes at Joh 3:16. The Greek of this verse is, “When the kindness and love of God our Saviour to man was manifested, he saved us” Tit 3:5, to wit, from those sins of which we had before been guilty.
+
+## 3:4 :: clarke
+Verse 4. But after that the kindness and love of God] By χρηστοτης we may understand the essential goodness of the Divine nature; that which is the spring whence all kindness, mercy, and beneficence proceed.
+
+Love toward man - φιλανθρωπια. Philanthropy. It is to be regretted that this attribute of the Divine nature, as it stands in relation to man, should have been entirely lost by a paraphrastical translation. Philanthropy is a character which God gives here to himself; while human nature exists, this must be a character of the Divine nature. God loves man; he delighted in the idea when formed in his own infinite mind, he formed man according to that idea, and rejoiced in the work of his hands; when man fell, the same love induced him to devise his redemption, and God the Saviour flows from God the Philanthropist. Where love is it will be active, and will show itself. So the philanthropy of God appeared, επεφανη, it shone out, in the incarnation of Jesus Christ, and in his giving his life for the life of the world.
+
+## 3:4 :: trapp
+4 But after that the kindness and love of God our Saviour toward man appeared,
+
+Ver. 4. Kindness and love] His native good ness, and his communicated goodness to us, not yet existing, nay, resisting.
+
+## 3:4 :: wesley
+When the love of God appeared - By the light of his Spirit to our inmost soul.
 
 ## 3:5 :: geneva
 (a) Literally, "of works which are done in righteousness": and this passage fully refutes the doctrine of meritorious works. (b) Which the power of the Holy Spirit works.
@@ -816,6 +2328,71 @@ of regeneration--designed to be the visible instrument of regeneration. "The apo
 
 and renewing--not "the laver ('washing') of renewing," but "and BY the renewing," &c., following "saved us." To make "renewing of the Holy Ghost" follow "the laver" would destroy the balance of the clauses of the sentence, and would make baptism the seal, not only of regeneration, but also of the subsequent process of progressive sanctification ("renewing of the Holy Ghost"). Regeneration is a thing once for all done; renewing is a process daily proceeding. As "the washing," or "laver," is connected with "regeneration," so the "renewing of the Holy Ghost" is connected with "shed on us abundantly" (Tit 3:6).
 
+## 3:5 :: poole
+Not by works of righteousness which we have done; not according to our works, 2Ti 1:9, whether ceremonial or moral.
+
+But according to his mercy; but from his own bowels freely yearning upon persons in misery.
+
+He saved us; he hath put us into a state of, and given us a right to, eternal salvation.
+
+By the washing of regeneration; washing us by regeneration, as in a laver, the pledge and sign of which is in baptism.
+
+And renewing of the Holy Ghost; the Holy Spirit changing and renewing our natures.
+
+## 3:5 :: barnes
+Not by works of righteousness which we have done - The plan was not based on our own good works, nor are our own good works now the cause of our salvation. If people could have been saved by their own good works, there would have been no need of salvation by the Redeemer; if our own deeds were now the basis of our title to eternal life, the work of Christ would be equally unnecessary. It is a great and fundamental principle of the gospel that the good works of men come in for no share in the justification of the soul. They are in no sense a consideration on account of which God pardons a man, and receives him to favor. The only basis of justification is the merit of the Lord Jesus Christ, and in the matter of justification before God, all the race is on a level; see the notes at Eph 2:8-9.
+
+But according to his mercy -
+
+It had its origin in mercy; It is by mere mercy or compassion, and not by justice; It is an expression of great mercy, and, It is now in fact conferred only by mercy. Whatever we have done or can do, when we come to receive salvation from the hand of God, there is no other element which enters into it but mercy. It is not because our deeds deserve it; it is not because we have by repentance and faith wrought ourselves into such a state of mind that we can claim it; but, after all our tears, and sighs, and prayers, and good deeds, it is a mere favor. Even then God might justly withhold it if he chose, and no blame would be attached to him if he should suffer us to sink down to ruin.
+
+He saved us - That is, he began that salvation in us which is to be completed in heaven. A man who is already renewed and pardoned may be spoken of as saved - for:
+
+(1)The work of salvation is begun, and,
+
+(2)When begun it will certainly be completed; see the notes at Phi 1:6.
+
+By the washing of regeneration - In order to a correct understanding of this important passage, it is necessary to ascertain whether the phrase here used refers to baptism, and whether anything different is intended by it from what is meant by the succeeding phrase - “renewing of the Holy Ghost.” - The word rendered “washing” (λουτρόυ loutrou) occurs in the New Testament only in this place and in Eph 5:26, where also it is rendered “washing” - “That he might sanctify and cleanse it (the church) with the washing of water by the word.” The word properly means “a bath;” then water for bathing; then the act of bathing, washing, ablution. Passow and Robinson. It is used by Homer to denote a warm or cold bath; then a washing away, and is thus applied to the drink-offerings in sacrifice, which were supposed to purify or wash away sin. Passow. The word here does not mean “laver,” or the vessel for washing in, which would be expressed by λουτὴρ loutēr and this word cannot be properly applied to the baptismal font.
+
+The word in itself would naturally be understood as referring to baptism (compare notes at Act 22:16), which was regarded as the emblem of washing away sins, or of cleansing from them. I say it was the emblem, not the means of purify ing the soul from sin. If this be the allusion, and it seems probable, then the phrase “washing of regeneration” would mean “that outward washing or baptism which is the emblem of regeneration,” and which is appointed as one of the ordinances connected with salvation; see the notes at Mar 16:16, “He that believeth and is baptized shall be saved.” It is not affirmed in this phrase that baptism is the means of regeneration; or that grace is necessarily conveyed by it; and still less that baptism is regeneration, for no one of these is a necessary interpretation of the passage, and should not be assumed to be the true one. The full force of the language will be met by the supposition that it means that baptism is the emblem or symbol of regeneration, and, if this is the case, no one has a right to assume that the other is certainly the meaning.
+
+And that this is the meaning is further clear, because it is nowhere taught in the New Testament that baptism is regeneration, or that it is the means of regeneration. The word rendered “regeneration” (παλιγγενεσία palingenesia) - occurs in the New Testament only here and in Mat 19:28, - “in the regeneration when the Son of man,” etc. It means, properly, a new birth, reproduction, or renewal. It would properly be applied to one who should be begotten again in this sense, that a new life was commenced in him in some way corresponding to his being made to live at first. To the proper idea of the word, it is essential that there should be connected the notion of the commencement of life in the man, so that he may be said to live anew; and as religion is in the Scriptures represented as life, it is properly applied to the beginning of that kind of life by which man may be said to live anew. This word, occurring only here and in Mat 19:28, and there indubitably not referring to baptism, should not be here understood as referring to that, or be applied to that, because:
+
+(1)That is not the proper meaning of the word;
+
+(2)There is no Scripture usage to sanction it;
+
+(3)The connection here does not demand it;
+
+(4)The correlatives of the word (see Joh 3:3, Joh 3:5-6, Joh 3:8; 1Pe 1:3,) are applied only to that great moral change which is produced by the Holy Spirit, and,
+
+(5)It is a dangerous use of the word.
+
+Its use in this sense leaves the impression that the only change needful for man is that which is produced by being regularly baptized. On almost no point has so much injury been done in the church as by the application of the word “regeneration” to baptism. It affects the beginning of religion in the soul, and if a mistake is made there, it is one which must pervade all the views of piety.
+
+And renewing of the Holy Ghost - This is an important clause, added by Paul apparently to save from the possibility of falling into error. If the former expression, “the washing of regeneration,” had been left to stand by itself, it might have been supposed possibly that all the regeneration which would be needed would be that which would accompany baptism. But he avoids the possibility of this error, by saying that the “renewing of the Holy Ghost” is an indispensable part of that by which we are saved. It is necessary that this should exist in addition to that which is the mere emblem of it - the washing of regeneration - for without this the former would be unmeaning and unavailing. It is important to observe that the apostle by no means says that this always follows from the former, nor does he affirm that it ever follows from it - whatever may be the truth on that point - but he asserts that this is that on which our salvation depends. - The word rendered “renewing” (ἀνακαίνωσις anakainōsis) occurs only here and in Rom 12:2, where it is also rendered “renewing;” compare Note on that place. The verb (ἀνακαινόω anakainoō) occurs in 2Co 4:15, and Col 3:19, in both which places it is rendered “renewed,” and the corresponding word, ἀνακαινίζω anakainizō, in Heb 6:6.
+
+The noun properly means making new again: a renewing; a renovation; compare H. Planck in Bib. Repos. i. 677. It is a word which is found only in the writings of Paul, and in ecclesiastical Greek writers. It would be properly applied to such a change as the Holy Spirit produces in the soul, making one a new man; that is, a man new, so far as religion is concerned - new in his views, feelings, desires, hopes, plans, and purposes. He is so far different from what he was before, that it may be said he enters on a new life; see the notes at Eph 4:23-24. The “renewing of the Holy Ghost” of course means that which the Holy Spirit produces, recognizing the fact, everywhere taught in the Scriptures, that the Holy Spirit is the Author of the new creation. It cannot mean, as Koppe supposes, the renewing of the mind itself, or producing a holy spirit in the soul.
+
+## 3:5 :: clarke
+Verse 5. Not by works of righteousness] Those who were foolish, disobedient, and deceived, serving divers lusts and pleasures, could not possibly have works of righteousness to plead; therefore, if saved at all, they must be saved by mercy. See Clarke on Eph 2:8; and see a discourse entitled, Salvation by Faith proved, 8vo., 1816, in which I have examined every system invented by man for his restoration to the Divine favour and image: and have demonstrated, by mere reason, their utter insufficiency to answer the end for which they have been invented; and have proved that the doctrine of salvation by faith is the only rational way of salvation.
+
+By the washing of regeneration] δια λουτρου παλιγγενεσιας. Undoubtedly the apostle here means baptism, the rite by which persons were admitted into the Church, and the visible sign of the cleansing, purifying influences of the Holy Spirit, which the apostle immediately subjoins. Baptism is only a sign, and therefore should never be separated from the thing signified; but it is a rite commanded by God himself, and therefore the thing signified should never be expected without it.
+
+By the renewing of the Holy Ghost we are to understand, not only the profession of being bound to live a new life, but the grace that renews the heart, and enables us thus to live; so the renewing influences are here intended. Baptism changes nothing; the grace signified by it cleanses and purifies. They who think baptism to be regeneration, neither know the Scriptures nor the power of God; therefore they do greatly err.
+
+## 3:5 :: trapp
+5 Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;
+
+Ver. 5. Which we have done] We that are bankrupts in Adam, would yet fain be doing, and think to be saved for a company of poor beggarly duties; as bankrupts will be trading again, thougth but for pins, &c.
+
+But according to his mercy] God is no merchant; his kingdom is not partum, but paratum He that said, Coelum gratis non accipiam, I will not have heaven on free cost, went without it. (Vega.)
+
+He saved us by the washing of regeneration] So baptism saveth us, 1 Peter 3:21. It sacramentally saveth, by sealing up salvation to the believer: hence it is called the laver of regeneration. It is a noble question in divinity (saith Mr. Burgess, Vindic. Legis.), seeing regeneration is attributed both to the word and to baptism, how one worketh it differently from the other. Or if both work it, why is not one superfluous?
+
+## 3:5 :: wesley
+Not by works - In this important passage the apostle presents us with a delightful view of our redemption. Herein we have, The cause of it; not our works or righteousness, but "the kindness and love of God our Saviour." The effects; which are, Justification; "being justified," pardoned and accepted through the alone merits of Christ, not from any desert in us, but according to his own mercy, "by his grace," his free, unmerited goodness. Sanctification, expressed by the laver of regeneration, (that is, baptism, the thing signified, as well as the outward sign,) and the renewal of the Holy Ghost; which purifies the soul, as water cleanses the body, and renews it in the whole image of God. The consummation of all; - that we might become heirs of eternal life, and live now in the joyful hope of it.
+
 ## 3:6 :: burkitt
 That is, which Holy Spirit was in its gifts and graces plentifully poured forth upon us, and dwelleth in us, not essentially, but energetically, illuminating, guiding, strengthening, and confirming of us: and the end of God herein is, That being justified by his grace, that is, by faith in his Son, we should be made heirs of eternal life, according to the hope which the promises of God have given us thereof. Learn hence, 1. That all the grace which is so plentiful poured forth upon believers, is by the means and mediation of our Lord Jesus Christ. Learn, 2. That justification being a sinner's absolution from guilt and punishment by the satisfaction of Christ the Redeemer, is yet an act of special grace and free favour in God, That being justified by his grace. Learn, 3. That it is the blessed privilege of all justified persons, that they are now heirs to, and shall ere long be possessors of, eternal life; they shall ere long have in hand, what they now possess in hope: Being justified by grace, we are heirs according to the hope of eternal life.
 
@@ -835,6 +2412,28 @@ through Jesus Christ--the channel and Mediator of the gift of the Holy Ghost.
 
 our Saviour--immediately; as the Father is mediately "our Saviour." The Father is the author of our salvation and saves us by Jesus Christ.
 
+## 3:6 :: poole
+Which Holy Spirit, as well for the renewing of us, as for the collation of more common or extraordinary gifts, God poured out upon us
+
+abundantly, through the merits and mediation of Jesus Christ our Saviour.
+
+## 3:6 :: barnes
+Which he shed on us - Greek, “Which he poured out on us” - ἐξέχην exechēn; see the notes at Act 2:17. The same Greek word is used there as here. It occurs also in the same sense in Act 2:18, Act 2:33.
+
+Abundantly - Margin, as in Greek, “richly.” The meaning is, that the Holy Spirit had been imparted in copious measure in order to convert them from their former wickedness. There is no particular allusion here to the day of Pentecost, but the sense is, that the Holy Spirit had been imparted richly to all who were converted, at any time or place, from the error of their ways. What the apostle says here is true of all who become Christians, and can be applied to all who become believers in any age or land,
+
+Through Jesus Christ our Saviour - See Notes, Act 2:33.
+
+## 3:6 :: clarke
+Verse 6. Which he shed on us abundantly] ου εξεχεεν. Which he poured out on us, as the water was poured out on them in baptism, to which there is here a manifest allusion; but as this was sometimes only sprinkled on the person, the heavenly gift was poured out, not in drops, but πλουσιως, richly, in great abundance.
+
+Through Jesus Christ] Baptism is nothing in itself; and there had been no outpouring of the Holy Spirit, had there been no saving and atoning Christ. Through him alone all good comes to the souls of men.
+
+## 3:6 :: trapp
+6 Which he shed on us abundantly through Jesus Christ our Saviour;
+
+Ver. 6. Which he shed] Gr. εξεχεεν, Poured out (as it were by pail fulls) his Spirit (the best thing) upon all flesh (the basest thing), Joel 2:28.
+
 ## 3:7 :: gill
 That being justified by his grace,.... This is another way and means, as well as regeneration, by which God saves his people; for he saves no unjustified ones; no unrighteous persons shall inherit the kingdom of heaven; such as are without the wedding garment, and robe of Christ's righteousness, shall be cast into outer darkness: whom God saves, he justifies by the righteousness of his Son; and whomsoever he justifies, them he saves. The justification here spoken of is a declarative one, which takes place in regeneration; and which that is in order to, as here expressed, "that being justified": regeneration does not justify any, but makes the justified to appear to be such; justification is an act of God's gracious will conceived in his mind from eternity, by which he wills not to impute sin to his people, but to Christ their surety; and that they should be accounted righteous through the righteousness of his Son; in which act of his will the whole essence of justification in his sight lies: this was pronounced on Christ, as their head and representative at his resurrection, when he, as such, was justified, acquitted, and discharged, and they in him; and this is declared in the conscience of a sinner, by the Spirit of God, at his regeneration, when he passes from death to life; and this declaration is here intended, and which is the same with justification by faith; and is here said to be by the grace of God, as justification in every view is, and stands opposed to works of righteousness done by men, by which no man can be justified in the sight of God; in what sense justification is by the free grace of God; see Gill on Romans 3:24.
 
@@ -848,6 +2447,30 @@ his grace--Greek, "the grace of the former," that is, God (Tit 3:4; Rom 5:15).
 heirs-- (Gal 3:29).
 
 according to the hope of eternal life-- Tit 1:2, and also the position of the Greek words, confirm English Version, that is, agreeably to the hope of eternal life; the eternal inheritance fully satisfying the hope. BENGEL and ELLICOTT explain it, "heirs of eternal life, in the way of hope," that is, not yet in actual possession. Such a blessed hope, which once was not possessed, will lead a Christian to practice holiness and meekness toward others, the lesson especially needed by the Cretans.
+
+## 3:7 :: poole
+That being justified by his grace; that, through the free love of God, having the guilt of our sins removed, and the righteousness of Christ reckoned to us for righteousness,
+
+we should be made heirs; should, through adoption, be made children, then heirs; heirs of God, and joint-heirs with Christ, Rom 8:17.
+
+According to the hope of eternal life: some think that the words should be read thus: That we, according to hope, should be made heirs of eternal life; because otherwise, the text hath no object to relate to heirs. But what should we be heirs of, but the kingdom mentioned Mat 25:34? Though it be true, we are no more than heirs according to hope, nor is any man otherwise an heir of an inheritance, as heir stands distinguished from an owner or proprietor.
+
+## 3:7 :: barnes
+That being justified by his grace - Not by our own works, but by his favor or mercy; see the notes at Rom 3:24.
+
+We should be made heirs - See the notes at Rom 8:15, Rom 8:17.
+
+According to the hope of eternal life - In reference to the hope of eternal life; that is, we have that hope in virtue of our being adopted with the family of God, and being made heirs. He has received us as his children, and permits us to hope that we shall live with him forever.
+
+## 3:7 :: clarke
+Verse 7. That, being justified by his grace] Being freed from sin; for the term justification is to be taken here as implying the whole work of the grace of Christ on the heart, in order to its preparation for eternal glory.
+
+Should be made heirs] The Gospel not only gave them the hope of an endless state of glory for their souls, but also of the resurrection and final glorification of their bodies; and they who were children of God were to be made heirs of his glory. See note on Ga 4:6-7.
+
+## 3:7 :: trapp
+7 That being justified by his grace, we should be made heirs according to the hope of eternal life.
+
+Ver. 7. Be made heirs] Not purchasers; all is of free grace. Horreo quicquid de meo est, ut sim meus. Paul was a most constant preacher of grace. (Bernard. Augustine.)
 
 ## 3:8 :: geneva
 (3) Again with great earnestness emphasises how we ought to give ourselves to true godliness and avoid all vain questions, which serve to nothing but to cause strife and debate. (c) Give themselves earnestly to good works.
@@ -868,6 +2491,59 @@ Greek, "faithful is the saying." A formula peculiar to the Pastoral Epistles. He
 these things, &c.--Greek, "concerning these things (the truths dwelt on, Tit 3:4-7; not as English Version, what follow), I will that thou affirm (insist) strongly and persistently, in order that they who have believed God (the Greek for 'believed in God' is different, Joh 14:1. 'They who have learnt to credit God' in what He saith) may be careful ('Solicitously sedulous'; diligence is necessary) to maintain (literally, 'to set before themselves so as to sustain') good works." No longer applying their care to "unprofitable" and unpractical speculations (Tit 3:9).
 
 These things--These results of doctrine ("good works") are "good and profitable unto men," whereas no such practical results flow from "foolish questions." So GROTIUS and WIESINGER. But ALFORD, to avoid the tautology, "these (good works) are good unto men," explains, "these truths" (Tit 3:4-7).
+
+## 3:8 :: poole
+This is a faithful saying: we had this phrase before, 1Ti 1:15; 3:1; 4:9; 2Ti 2:11. It may be applied to what went before, or what follows.
+
+And these things I will that thou affirm constantly; this is the doctrine I would have thee preach, maintain, and stand to.
+
+That they which have believed in God might be careful to maintain good works; that those who assent to these things as true, and have cast their souls upon God and Jesus Christ for the fulfilling of them, may (considering good works are the condition annexed to the promise of this eternal life and salvation) be careful to practise all that God hath commanded them in all their relations.
+
+These things are good and profitable unto men; all these things are true in themselves, and profitable for men to know and understand.
+
+## 3:8 :: barnes
+This is a faithful saying - See the notes at 1Ti 1:15. The reference here is to what he had been just saying, meaning that the doctrine which he had stated about the method of salvation was in the highest degree important, and entirely worthy of belief.
+
+And these things I will that thou affirm constantly - Make them the constant subject of your preaching. “That they which have believed in God might be careful to maintain good works.” This shows that Paul supposed that the doctrines of the gospel were fitted to lead people to holy living; compare Tit 3:1, and the notes at Phi 4:8. The “good works” here refer not merely to acts of benevolence and charity, but to all that is upright and good - to an honest and holy life.
+
+These things are good and profitable unto men - That is, these doctrines which he had stated were not mere matters of speculation, but they were fitted to promote human happiness, and they should be constantly taught.
+
+## 3:8 :: clarke
+Verse 8. This is a faithful saying] πιστος ο λογος. This is the true doctrine; the doctrine that cannot fail.
+
+And these things I will] Και περι τουτων βουλομαι σε διαβεβαιουσθαι· And I will, or desire, thee to maintain earnestly what concerns these points. The things to which the apostle refers are those of which he had just been writing, and may be thus summed up:-
+
+1. The ruined state of man, both in soul and body.
+
+2. The infinite goodness of God which devised his salvation.
+
+3. The manifestation of this goodness, by the incarnation of Jesus Christ.
+
+4. The justification which they who believed received through his blood.
+
+5. The mission of the Holy Spirit, and the purification of the heart by his influence.
+
+6. The hope of the resurrection of the body, and the final glorification of both it and the soul through all eternity.
+
+7. The necessity of obedience to the will of God, and of walking worthy of the vocation wherewith they had been called.
+
+8. And all these points he wills him to press continually on the attention of believers; and to keep constantly in view, that all good comes from God's infinite kindness, by and through Christ Jesus.
+
+They which have believed in God] All Christians; for who can maintain good works but those who have the principle from which good works flow, for without faith it is impossible to please God.
+
+These things are good and profitable] They are good in themselves, and calculated to promote the well-being of men.
+
+## 3:8 :: trapp
+8 This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.
+
+Ver. 8. That thou affirm constantly] Be well settled in it thyself, and avouch and aver it confidently to others; being ready to make it good, if questioned, Διαβεβαιουσθαι.
+
+Be careful] Bend their wits, and beat their brains, φροντιζωσι.
+
+To maintain good works] To exceed and excel others in their honest functions and faculties; to be their crafts masters, to bear away the bell from all that are of the same trade or profession. This was Cicero’s study, to be best at anything he ever undertook: should it not then be a believer’s? Αιεν αριστευειν και υπειροχον εμμεναι αλλων, παντων κρατιστον. (Plutarch.)
+
+## 3:8 :: wesley
+Be careful to excel in good works - Though the apostle does not lay these for the foundation, yet he brings them in at their proper place, and then mentions them, not slightly, but as affairs of great importance. He desires that all believers should be careful - Have their thoughts upon them: use their best contrivance, their utmost endeavours, not barely to practise, but to excel, to be eminent and distinguished in them: because, though they are not the ground of our reconciliation with God, yet they are amiable and honourable to the Christian profession. And profitable to men - Means of increasing the everlasting happiness both of ourselves and others.
 
 ## 3:9 :: luther
 Titus Preface To The Epistle Of Saint Paul To Titus (1546 and 1522) This is a short Epistle, but a model of Christian doctrine, in which is included, in masterly fashion, all that it is necessary for a Christian to know and live by. In chapter 1, he teaches what kind of man a bishop, or pastor, ought to be; namely, one who is pious and learned, in order to preach the Gospel and bring to naught the teachers of works and human laws, who always war against the Christians and lead consciences astray from Christian liberty, into the captivity of their human works, as though these would make them righteous before God, when there is really no profit in them. In chapter 2, he teaches men of every station — the old, the young, women, men, masters and servants — how they are to act, as those whom Christ, by His death, has won for His own possession. In chapter 3, he teaches to honor the worldly rulers and obey them, and declares again the grace that Christ has won for us, so that no one may think it enough to be obedient to rulers, since all our righteousness is nothing before God; and he commands to avoid the obdurate and heretics.
@@ -894,6 +2570,54 @@ genealogies--akin to the "fables" (see on Ti1 1:4). Not so much direct heresy as
 
 strivings about the law--about the authority of the "commandments of men," which they sought to confirm by the law (Tit 1:14; see on Ti1 1:7), and about the mystical meaning of the various parts of the law in connection with the "genealogies."
 
+## 3:9 :: poole
+But avoid foolish questions; in the discharge of thy ministry meddle not with idle questions, 2Ti 2:23, tending to no godly edifying.
+
+And genealogies; and sifting out genealogies, 1Ti 1:4.
+
+And contentions; and strifes about words, or things unprofitable;
+
+perverse disputings, and oppositions of science falsely so called, 1Ti 6:4,5,20.
+
+And strivings about the law; particularly questions about the law, the traditions and constitutions of the elders about it.
+
+For they are unprofitable and vain; these things are to no purpose or advantage.
+
+## 3:9 :: barnes
+But avoid foolish questions and genealogies - See the 1Ti 1:4 note; 2Ti 2:16, 2Ti 2:23 notes.
+
+And contentions, and strivings about the law - Such as the Jews started about various matters connected with the law - about meats and drinks, etc.; the notes at 1Ti 1:4; compare the notes at Act 18:15.
+
+For they are unprofitable and vain - - They disturb and embitter the feelings; they lead to the indulgence of a bad spirit; they are often difficult to be settled, and are of no practical importance if they could be determined. The same thing might be said of multitudes of things about which men dispute so earnestly now.
+
+## 3:9 :: clarke
+Verse 9. Avoid foolish questions, and genealogies] In these the Jews particularly delighted; they abounded in the most frivolous questions; and, as they had little piety themselves, they were solicitous to show that they had descended from godly ancestors.
+
+Of their frivolous questions, and the answers given to them by the wisest and most reputable of their rabbins, the following is a specimen:-
+
+Rabbi Hillel was asked: Why have the Babylonians round heads? To which he answered: This is a difficult question, but I will tell the reason: Their heads are round because they have but little wit.
+
+Q. Why are the eyes of the Tarmudians so soft?
+
+A. Because they inhabit a sandy country.
+
+Q. Why have the Africans broad feet?
+
+A. Because they inhabit a marshy country. See more in Schoettgen.
+
+But ridiculous and trifling as these are, they are little in comparison to those solemnly proposed and most gravely answered by those who are called the schoolmen. Here is a specimen, which I leave the reader to translate:-
+
+Utrum essent excrementa in Paradiso? Utrum sancti resurgent cum intestinis? Utrum, si deipara fuisset vir, potuisset esse naturalis parens Christi?
+
+These, with many thousands of others, of equal use to religion and common sense, may be found in their writings. See the Summa of Thomas Aquinas, passim. Might not the Spirit have these religious triflers in view, rather than the less ridiculous Jews? 1Ti 1:4; "2Ti 2:23".
+
+Contentions, and strivings about the law] Of legal contentions, and different and conflicting decisions about the meaning of particular rites and ceremonies, the Talmud is full.
+
+## 3:9 :: trapp
+9 But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.
+
+Ver. 9. But foolish questions] Such as is that of the Papists, whether an ass drinking at the font do drink the water of baptism, and so may be said to be baptized? Est questio digna asinis, saith Melancthon. Such questionists are (as Stapleton saith of Bodin) magni nugatores, great triflers.
+
 ## 3:10 :: geneva
 (4) The ministers of the word must at once cast off heretics, that is, those who stubbornly and seditiously disquiet the Church, and will pay no attention to ecclesiastical admonitions.
 
@@ -912,6 +2636,47 @@ heretic--Greek "heresy," originally meant a division resulting from individual s
 
 reject--decline, avoid; not formal excommunication, but, "have nothing more to do with him," either in admonition or intercourse.
 
+## 3:10 :: poole
+A man that is an heretic: two things make up a heretic according to the common acceptation of the term now:
+
+1. An error in some matters of faith.
+
+2. Stubbornness and contumacy in the holding and maintaining of it.
+
+Whether it so signified so early I cannot tell; it seems to refer to the former verse, supposing some that, notwithstanding all the endeavours of Titus, would be striving and contending for niceties about questions, genealogies, &c.
+
+After the first and second admonition reject: for such, saith the apostle, admonish them once and again; if they will not have done, refuse them, reject them. Whether excommunication can be certainly built upon this text, may be doubted; παραιτεομαι signifies no more than to avoid, reject, or refuse.
+
+## 3:10 :: barnes
+A man that is an heretic - The word “heretic” is now commonly applied to one who holds some fundamental error of doctrine, “a person who holds and teaches opinions repugnant to the established faith, or that which is made the standard of orthodoxy.” Webster. The Greek word here used αἱρετικὸς hairetikos occurs nowhere else in the New Testament. The corresponding noun (αἵρεσις hairesis) occurs in the following places: Act 5:17; Act 15:5; Act 24:5; Act 26:5; Act 28:22, where it is rendered “sect;” and Act 25:14; 1Co 11:19; Gal 5:20; 2Pe 2:1, where it is rendered “heresy,” and “heresies;” see the notes at Act 24:14. The true notion of the word is that of one who is a promoter of a sect or party. The man who makes divisions in a church, instead of aiming to promote unity, is the one who is intended. Such a man may form sects and parties on some points of doctrine on which be differs from others, or on some custom, religious rite, or special practice; he may make some unimportant matter a ground of distinction from his brethren, and may refuse to have fellowship with them, and endeavor to get up a new organization. Such a man, according to the Scripture usage, is a heretic, and not merely one who holds a different doctrine from that which is regarded as orthodoxy. The spirit of the doctrine here is the same as in Rom 16:17, and the same class of persons is referred to. “Mark them which cause divisions and offences contrary to the doctrine which ye have received; and avoid them.” See the notes at that passage. The word here used is defined by Robinson (Lexicon), “one who creates dissensions, introduces errors, a factious person.” It is not found in classic Greek, but often in ecclesiastical writers; see Suicer’s Thesaurus.
+
+After the first and second admonition - Compare Mat 18:15-17. That is, do not do it hastily and rashly. Give him an opportunity to explain himself, and to repent and abandon his course. No man is to be cut off without giving him a proper opportunity to vindicate his conduct, and to repent if he has done wrong. If after the first and second admonition a man who is undoubtedly doing wrong, will not repent, then he is to be cut off. The apostle does not say in what way this admonition is to be given, or whether it should be public or private. The language which he uses would justify either, and the method which is to be adopted is doubtless to be determined by circumstances. The thing which is to be reached is, that his fault is to be fairly set before his mind.
+
+Reject - παραιτοῦ paraitou. This word is rendered “excuse” in Luk 14:18-19; “refuse,” Act 25:11; 1Ti 4:7; 1Ti 5:11; Heb 12:25; “avoid,” 2Ti 2:23, and “entreated,” Heb 12:19. Its prevailing meaning, as used in connections like the one before us, is to reject in relation to an office; that is, to decline appointing one to an office. It probably had a primary reference to that here, and meant that a man who was given to making dissensions, or who was a factious person, should not be admitted to an office in the church. The general direction would also include this, - that he should not be admitted to the church. He is neither to be owned as a member, nor admitted to office; compare Mat 18:17. “Let him be unto thee as a heathen man and a publican.” In regard to this passage, then, we may observe:
+
+(1) That the utmost limit which this allows is mere exclusion. It does not allow us to follow the offender with injury.
+
+(2) It does not authorize us to oppose one on account of his mere private opinions. The essential idea is that of a factious, division-making man; a man who aims to form sects and parties, whether on account of opinions, or from any other cause.
+
+(3) It does not make it right to deliver such a man over to the “secular arm,” or to harm him in body, soul, property, or reputation. It gives no power to torture him on the rack, or with thumb-screws, or to bind him to the stake. It authorizes us not to recognize him as a Christian brother, or to admit him to an office in the church - but beyond this it gives us no right to go. He has a right to his own opinion still, as far as we are concerned, and we are not to molest him in the enjoyment of that right.
+
+(4) It demands that, when a man is undoubtedly a heretic in the sense here explained, there should be the utmost kindness towards him, in order if possible to reclaim him. We should not begin by attacking and denouncing his opinions; or by formally arraigning him; or by blazoning his name as a heretic; but he is to be dealt with in all Christian kindness and brotherly fidelity. He is to be admonished more than once by those who have the right to admonish him; and then, and then only, if he does not repent, he is to be simply avoided. That is to be an end of the matter so far as we are concerned. The power of the church there ceases. It has no power to deliver him over to anyone else for persecution or punishment, or in any way to meddle with him. He may live where he pleases; pursue his own plans; entertain his own opinions or company, provided he does not interfere with us; and though we have a right to examine the opinions which he may entertain, yet our work with him is done. If these plain principles had been observed, what scenes of bloody and cruel persecution in the church would have been avoided!
+
+## 3:10 :: clarke
+Verse 10. A man that is a heretic] Generally defined, one that is obstinately attached to an opinion contrary to the peace and comfort of society, and will neither submit to Scripture nor reason. Here it means a person who maintains Judaism in opposition to Christianity, or who insists on the necessity of circumcision, c., in order to be saved. This is obviously the meaning of the word heretic in the only place in which it occurs in the sacred writings.
+
+After the first and second admonition, reject] Labour to convince him of his error but if he will not receive instruction, if he have shut his heart against conviction, then - burn him alive? No: even if demonstrably a heretic in any one sense of that word, and a disturber of the peace of the Church, God gives no man any other authority over him but to shun him, παραιτου. Do him no harm in body, soul, character, or substance; hold no communion with him; but leave him to God. See the notes on Ac 5:17; Ac 24:14, where the word heresy is particularly explained.
+
+## 3:10 :: trapp
+10 A man that is an heretick after the first and second admonition reject;
+
+Ver. 10. A man that is a heretic] All heresies are found to flow (saith Chemnitius) either from the supercilious pride of Samosatenus, or from the sophistry of Arius, or from the ignorance of Aetius. (Loc. Com., i. 2.) These men’s wits will better serve them to devise a thousand shifts to elude the truth, than their pride will suffer them once to yield and acknowledge it. And here this rule of St Paul takes place. Nestorius was an unlearned and proud man, but very bold and well spoken; insomuch as thereby he often carried it, and so seduced the emperor Theodosius, as that Cyril, a very good bishop, was thrown out of his place. Howbeit he was afterwards restored again with honour, when the emperor had better bethought himself, and the heretic Nestorius was condemned and cast out. (Zanch. Misc. Epist. Dedicat.)
+
+After the first and second admonition reject] Or, avoid, devita, which some Popish dolts interpreted de vita tolle, kill them (as Erasmus reporteth), so to justify their bloody practice of putting Protestants to death. But what saith the same Erasmus speaking of Berquin the martyr, burnt by them for religion; Damnari, dissecari, suspendi, exuri; To be condemned, hanged, quartered, burned, beheaded, are things common to good and bad people. (Scultet. Annal.) To condemn, hang, quarter, burn, behead, is a thing common to righteous judges with pirates and tyrants. The judgments of men are various; happy is he that is absolved by God the Judge of all. And this was as much as he dared say against their proceedings, who for saying so much as he did, hardly escaped with this reproach, that for Erasmus they named him Erat-mus; because he so truly but bitterly biteth their ulcers.
+
+## 3:10 :: wesley
+An heretic (after a first and second admonition) reject - Avoid, leave to himself. This is the only place, in the whole scripture, where this word heretic occurs; and here it evidently means, a man that obstinately persists in contending about "foolish questions," and thereby occasions strife and animosities, schisms and parties in the church. This, and this alone, is an heretic in the scripture sense; and his punishment likewise is here fixed. Shun, avoid him, leave him to himself. As for the Popish sense, "A man that errs in fundamentals," although it crept, with many other things, early into the church, yet it has no shadow of foundation either in the Old or New Testament.
+
 ## 3:11 :: gill
 Knowing that he that is such is subverted,.... Or overturned and demolished; he is like an edifice, that is not only decaying, and falling, but is entirely everted, and pulled down; so that there is no hopes of a restoration or recovery; he is in a desperate condition, having opposed the person, or office, or sacrifice of Christ; having either trodden the Son of God underfoot, or counted his blood common, or done despite unto the spirit of grace; in either of which cases there is no more sacrifice for sin:
 
@@ -923,6 +2688,33 @@ being condemned of himself; not that an heretic is one that is convinced in his 
 is . . . subverted--"is become perverse."
 
 condemned of himself--He cannot say, no one told him better: continuing the same after frequent admonition, he is self-condemned. "He sinneth" wilfully against knowledge.
+
+## 3:11 :: poole
+Is subverted; ezestraptai, is turned out of the true and right way and road;
+
+and sinneth, and is a transgressor,
+
+being condemned of himself, condemned of his own conscience; for he who spends his time about questions and genealogies, and strifes of words, and little questions about the law, instead of preaching Christ, is told by his own conscience that he doth not do his duty.
+
+## 3:11 :: barnes
+Knowing that he that is such is subverted - Literally, “is turned out;” or, “is changed,” i. e., for the worse. He has gone from the right way, and therefore he should be rejected.
+
+And sinneth, being condemned of himself - His own conscience condemns him. He will approve the sentence, for he knows that he is wrong; and his self-condemnation will be punishment sufficient. His own course, in attempting a division or schism in the church, shows him that it is right that he should be separated from the communion of Christians. He that attempts to rend the church, without a good reason, should himself be separated from it.
+
+## 3:11 :: clarke
+Verse 11. Is subverted] Is turned out of the way in which he may be saved, and consequently sinneth-enters into that way that leads to destruction.
+
+Being condemned of himself.] This refers to the Judaizing teacher, who maintained his party and opinions for filthy lucre's sake. He was conscious of his own insincerity; and that he proclaimed not his system from a conscientious love of truth, but from a desire to get his livelihood. Were the Church in all countries, whether established by law or unestablished, strictly scrutinized, multitudes of heretics of this kind would be found. And perhaps this is the only bad sense in which the word should be understood.
+
+## 3:11 :: trapp
+11 Knowing that he that is such is subverted, and sinneth, being condemned of himself.
+
+Ver. 11. Is subverted] Gr. εξεστραπται, Is turned topsy turvy, as a tumbler that hath his heels in the air and his head on the earth; as a ship turns up her keel, or as a man "wipeth a dish and turneth it upside down," 2 Kings 21:13; some render it thus, He hath the fairest side outward, and make it a metaphor from foul linen, the foul side turned inward; as if he should have said, such a man, whatsoever shows he maketh, is a naughty man. (Mr Cranford on 2 Timothy 2:17)
+
+Condemned of himself] Since, as a headstrong horse, he gets the bit between his teeth, and runs away. Thus did the Pharisees, Toties puncti, et repuncti, minime tamen ad resipiscentiam compuncti, as one saith; they shut the windows lest the light should come in, and so were condemned, by their own consciences. Or, "he is condemned of himself" by excommunicating himself from the holy assemblies (as our church forsakers do), which other sinners are condemned to by the Church. The fornicator, the adulterer, the murderer, &c., are cast out of the Church by the Church officers. But heretics condemn themselves by a wilful departure from the Church; quae recessio propriae conscientiae videtur esse damnatio, and this seems to be the sense of the apostle’s self-condemned, saith Jerome upon this text.
+
+## 3:11 :: wesley
+Such an one is perverted - In his heart, at least. And sinneth, being self - condemned - Being convinced in his own conscience that he acts wrong.
 
 ## 3:12 :: geneva
 (5) Last of all, he writes a word or two regarding personal matters, and commends certain men.
@@ -944,6 +2736,35 @@ Artemas or Tychicus--to supply thy place in Crete. Artemas is said to have been 
 
 Nicopolis--"the city of victory," called so from the battle of Actium, in Epirus. This Epistle was probably written from Corinth in the autumn. Paul purposed a journey through Ã†tolia and Acarnania, into Epirus, and there "to winter." See my Introduction to the Pastoral Epistles.
 
+## 3:12 :: poole
+Of Artemas we read in no other place, but of
+
+Tychicus often; they were both ministers, one of which Paul intended to send to take care of the church in Crete, in the absence of Titus, whom he would have come to him to Nicopolis, where he designed to take up his winter quarters; but being very loth that the flock at Crete should for a little time be without a shepherd, he limits the time of Titus’s setting out towards him, till one of them should come into Crete.
+
+## 3:12 :: barnes
+When I shall send Artemas unto thee - This person is not elsewhere mentioned in the New Testament, and nothing more is known of him.
+
+Or Tychicus - Notes, Act 20:4.
+
+Be diligent - Notes, 2Ti 4:9. “To come unto me to Nicopolis.” It was at this place, probably, that this epistle was written. In regard to its situation, see Introduction, Section 4.
+
+For I have determined there to winter - Why Paul designed to spend the winter there, or what he purposed to do there, are questions on which no light can now be thrown. There is no evidence that he organized a church there, though it may be presumed that he preached the gospel, and that he did not do it without success. His requesting Titus to leave his important post and to come to him, looks as if his aid were needed in the work of the ministry there, and as if Paul supposed there was a promising field of labor there.
+
+## 3:12 :: clarke
+Verse 12. When I shall send Artemas - or Tychicus] These were either deacons or presbyters, which the apostle intended to send to Crete, to supply the place of Titus. Who Artemas was we know not; he is not mentioned in any other place in the New Testament. Tychicus was a native of Asia, as we learn from Ac 20:4, where see the note.
+
+Be diligent to come unto me to Nicopolis] Nicopolis was a city of Epirus, on the gulf of Ambracia, near to Actium, which Augustus built in commemoration of his victory over Mark Antony. There was another Nicopolis in Thrace, at the entrance of Macedonia, on the river Nessus; but the former is supposed to be the place here intended.
+
+For I have determined there to winter.] Hence the apostle was at liberty, seeing his spending the winter at this or at any other practicable place depended on his own determination. It was probably now pretty late in the autumn, and the apostle was now drawing near to Nicopolis; for he certainly was not yet arrived, else he would not have said, I have determined εκει, THERE, to winter.
+
+## 3:12 :: trapp
+12 When I shall send Artemas unto thee, or Tychicus, be diligent to come unto me to Nicopolis: for I have determined there to winter.
+
+Ver. 12. Come unto me to Nicopolis] The inhabitants of this city are said so to have hated the braying of an ass, that they would not endure to hear the sound of a trumpet. So some pretend such a hatred of hypocrisy, that they will not abide the profession of piety.
+
+## 3:12 :: wesley
+When I shall send Artemas or Tychicus - To succeed thee in thy office. Titus was properly an evangelist, who, according to the nature of that office, had no fixed residence; but presided over other elders, wherever he travelled from place to place, assisting each of the apostles according to the measure of his abilities. Come to me to Nicopolis - Very probably not the Nicopolis in Macedonia, as the vulgar subscription asserts: (indeed, none of those subscriptions at the end of St. Paul's epistles are of any authority:) rather it was a town of the same name which lay upon the sea - coast of Epirus. For I have determined to winter there - Hence it appears, he was not there yet; if so, he would have said, to winter here. Consequently, this letter was not written from thence.
+
 ## 3:13 :: burkitt
 Here we have a second private affair which is given in charge to Titus, namely, that he help forward on their journey Zenas and Apollos, both apostolic men, the former an expounder of the law of Moses, the other an eloquent man, and mighty in the scriptures; both these cleaved to St. Paul, and therefore were worthily to be respected by Titus, whom the apostle therefore bids him be kind and courteous to, and help them forward with their journey. Learn thence, That Christianity is no enemy to, but a great promoter of, all offices of humanity and civil courtesy towards all persons, towards strangers particularly, towards good men especially. Observe next, St. Paul desires Titus to take care that those servants of God be so supplied, that they lack nothing; such as are engaged in the Lord's work must be carefully provided for, and care taken that they lack nothing.
 
@@ -963,6 +2784,37 @@ lawyer--a Jewish "scribe," who, when converted, still retained the title from hi
 
 Apollos--with Zenas, probably the bearers of this Epistle. In Co1 16:12, Apollos is mentioned as purposing to visit Corinth; his now being at Corinth (on the theory of Paul being at Corinth when he wrote) accords with this purpose. Crete would be on his way either to Palestine or his native place, Alexandria. Paul and Apollos thus appear in beautiful harmony in that very city where their names had been formerly the watchword of unchristian party work. It was to avoid this party rivalry that Apollos formerly was unwilling to visit Corinth though Paul desired him. HIPPOLYTUS mentions Zenas as one of the Seventy, and afterwards bishop of Diospolis.
 
+## 3:13 :: poole
+Of this Zenas we read no more in holy writ, but of
+
+Apollos we read both in the Acts, and 1Co 3:4,5,22; it seemeth they were about to go to Paul to Nicopolis.
+
+That nothing be wanting unto them; the apostle would have Titus take care that they might want no necessaries that might accommodate them in their journey.
+
+## 3:13 :: barnes
+Bring Zenas the lawyer - - This person is not elsewhere mentioned in the New Testament, and nothing more is known of him. He belonged doubtless to that class of persons so often mentioned in the New Testament as lawyers; that is, who were regarded as qualified to expound the Jewish laws; see the notes at Mat 22:35. It does not mean that he practiced law, in the modern sense of that phrase. He had doubtless been converted to the Christian faith, and it is not improbable that there were Jews at Nicopolis, and that Paul supposed he might be particularly useful among them.
+
+And Apollos - Notes, Act 18:24. He was also well-skilled in the laws of Moses, being “mighty in the Scriptures” Act 18:24, and he and Zenas appear to have been traveling together. It would seem that they had been already on a journey, probably in preaching the gospel, and Paul supposed that they would be in Crete, and that Titus could aid them.
+
+Diligently - 2Ti 4:9; Greek Speedily; i. e., facilitate their journey as much as possible.
+
+That nothing be wanting unto them - Nothing necessary for their journey. Paul desired that they might meet with hospitable treatment from Christians in Crete, and might not be embarrassed for the want of that which was needful for their journey. It would seem most probable that they had been sent by Paul on a visit to the churches.
+
+## 3:13 :: clarke
+Verse 13. Bring Zenas the lawyer] This person is only mentioned in this place; whether he was a Jewish, Roman, or Greek lawyer, we cannot tell.
+
+And Apollos] Of this person we have some valuable particulars in Ac 18:24; 1Co 1:12; 1Co 3:5-6; 1Co 4:6. Either St. Paul had left these at Crete when he visited that island, or he had heard that, in their evangelical itinerancy, they were about to pass through it.
+
+On their journey diligently] Afford them the means to defray their expenses. The Churches through which these evangelists passed, bore their expenses from one to the other. See 3Jo 1:6.
+
+## 3:13 :: trapp
+13 Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.
+
+Ver. 13. That nothing be wanting] Those that labour in the Lord’s work must have all necessary accommodations and encouragements. They must be set forth and brought forward on their journey and in their negotiations worthy of God, 3 John 1:6. Deduetione honorifica, Acts 15:3; Acts 20:38; Acts 21:5. A Balaam will not deal hardly with his ass, if once he perceive the Lord to be in him, and to speak by him; shall we deal unworthily with God’s ministers, in whom God is of a truth, 1 Corinthians 14:25, and hath given unto them the ministry of reconciliation? 2 Corinthians 5:8.
+
+## 3:13 :: wesley
+Send forward Zenas the lawyer - Either a Roman lawyer or an expounder of the Jewish law.
+
 ## 3:14 :: burkitt
 Let ours, that is, either, 1. Those of our order, the ministers of the gospel, or 2. those that are our converts, such as are Christians, let them study to excel in good works, be diligent in the labours of their calling, that they may have wherewith to supply the necessities of others, to the intent that they may not appear unfruitful. Learn hence, That as Christianity is no barren and fruitless profession, but all persons professing religion ought to take care that good works may accompany their faith; so the ministers of Christ in special ought to be careful herein, and by no means to bind that duty upon others, which they do not practise themselves; they must by charity and good works second their doctrine, and so win persons to a love of religion.
 
@@ -975,6 +2827,47 @@ And let ours also learn to maintain good works,.... By which are not only meant 
 And . . . also--Greek, "But . . . also." Not only thou, but let others also of "our" fellow believers (or "whom we have gained over at Crete") with thee.
 
 for necessary uses--to supply the necessary wants of Christian missionaries and brethren, according as they stand in need in their journeys for the Lord's cause. Compare Tit 1:8, "a lover of hospitality."
+
+## 3:14 :: poole
+And let ours also; either those of our order, ministers of the gospel, or those that are Christians.
+
+Learn to maintain good works; in the Greek it is, to excel, or to be in the front, or to show forth, or maintain, and each sense hath its patrons of note.
+
+For necessary uses; for the necessary uses of the church, or of others, or for their own necessary uses. I take their sense who would expound the phrase,
+
+maintain good works, by learning some honest trade, to be foreign to the true sense of the phrase.
+
+## 3:14 :: barnes
+And let ours - Our friends; that is, those who were Christians Paul had just directed Titus to aid Zenas and Apollos himself, and he here adds that he wished that others who were Christians would be char acterized by good works of all kinds.
+
+To maintain good works - Margin, profess honest trades. The Greek will admit of the interpretation in the margin, or will include that, but there is no reason why the direction should be supposed to have any special reference to an honest mode of livelihood, or why it should be confined to that. It rather means, that they should be distinguished for good works, including benevolent deeds, acts of charity, honest toil, and whatever would enter into the conception of an upright life; see the notes at Tit 3:8.
+
+For necessary uses - Such as are required by their duty to their families, and by the demands of charity; see Tit 3:8.
+
+That they be not unfruitful - - That it may be seen that their religion is not barren and worthless, but that it produces a happy effect on themselves and on society; compare the Joh 15:16 note; Eph 4:28 note.
+
+## 3:14 :: clarke
+Verse 14. And let others also learn to maintain good works] There is something very remarkable in this expression. The words καλων εργων προιστασθαι, which we translate to maintain good works, occur also in Tit 3:8; and some think they mean, to provide for our own, and the necessities of others, by working at some honest occupation; and that this was necessary to be taught to the Cretans, let OURS also learn, c., who were naturally and practically idle gluttons. Kypke observed that the words mean,
+
+1. To be employed in good works.
+
+2. To defend good works, and to recommend the performance of them.
+
+3. To promote and forward good works to be always first in them.
+
+For necessary uses] That they may be able at all times to help the Church of God, and those that are in want.
+
+That they be not unfruitful.] As they must be if they indulge themselves in their idle, slothful disposition.
+
+## 3:14 :: trapp
+14 And let ours also learn to maintain good works for necessary uses, that they be not unfruitful.
+
+Ver. 14. To maintain good works] {See Trapp on "Titus 3:8"}
+
+That they be not unfruitful] As drone bees or body lice, living upon others’ labours, and so opening the mouths of heathens who will be ready to say, as he once did, Odi homines ignava opera, philosopha sententia, I hate those that can give fair words, but that is all they are good for. See we not how every creature in its kind is fruitful The sun, moon, and stars in their courses restlessly move to impart their light, heat, and influence to the inferior creatures. The clouds fly up and down emptying themselves, to enrich the earth, from which notwithstanding they reap no harvest. The earth is cut and wounded with shares and coulters, yet is patient, and yields her riches and strength to the tiller; yea, what herb, plant, or tree grows upon the earth which is not in its kind fruitful, spending itself and the principal parts of its sap and moisture in bringing forth some pleasant berry or such like fruit? (Plin.) And shall only man remain unfruitful, and not serve God and man with cheerfulness in the abundance of all things? Shall he be like the cypress tree, which the more it is watered, the more it is withered? Or like cyparet, whose neither fruit, nor leaves, nor berry, nor shadow is useful, but rather hurtful? Hear what Cicero saith, Pudeat illos qui ita vixerunt, ut ad vitam communem nullum fructum afferre possint. Let them learn to be ashamed of their sloth that have so lived, as to have been altogether useless and unfruitful.
+
+## 3:14 :: wesley
+And let ours - All our brethren at Crete. Learn - Both by thy admonition and example. Perhaps they had not before assisted Zenas and Apollos as they ought to have done.
 
 ## 3:15 :: burkitt
 All that are with me salute thee.--By these words St. Paul gives Titus to understand, that all the Christians that were then with him did embrace him with an endearing and loving affection, and would have their mindfulness of him witnessed by a kind and familiar salutation. These salutations had more in them than humanity, civility, and common courtesy; they were attestations of a truly Christian love and brotherly affection of one member of Christ towards another, for grace's sake. Greet them that love us in the faith--That is, as Christians, as brethern, and fellow-members in Christ, Verus Amicus qui vere & in Deo diligit. Grace binds man to man in the strongest and most indissoluble bonds and ties. Grace be with you all. Amen.--This is the salutation of St. Paul, always written with his own hand, in all his epistles, although the epistles themselves were writ by others; he did it to prevent counterfeits, that no spurious writings might be obtruded upon the church: and whereas he says, Grace be with you all, it plainly intimates, that although this epistle be written by name to Titus, that yet it was intended for the benefit and advantage of the whole church.
@@ -1000,3 +2893,83 @@ Grace--Greek, "The grace," namely, of God.
 with you all--not that the Epistle is addressed to all the Cretan Christians, but Titus would naturally impart it to his flock.
 
 Next: Philemon Introduction
+
+## 3:15 :: poole
+Greet them that love us in the faith; that love us as we are Christians, in and for the gospel.
+
+Grace be with you all. Amen: the free love of God be thy portion, and the portion of all the Christians in Crete.
+
+It was written to Titus, ordained the first Bishop of the church of the Cretians, from Nicopolis of Macedonia.
+
+## 3:15 :: barnes
+All that are with me salute thee - Notes, Rom 16:3. Paul, at the close of his epistles, usually mentions the names of those who sent affectionate salutations. Here it would seem to be implied that Titus knew who were with Paul, and also that he himself had been traveling with him. He evidently refers not to those who were residing in the place where he was, but to those who had gone with him from Crete as his companions.
+
+Greet them that love us in the faith - In the faith of the gospel, or as Christians. No names are here mentioned; compare 1Th 5:26; Col 4:15.
+
+Grace be with you all - Notes, Rom 1:7; Rom 16:20.
+
+The subscription, “It was written to Titus,” etc., is, like the other subscriptions at the close of the epistles, of no authority whatever; see the close of the notes at 1 Cor. In this subscription there are probably two errors:
+
+(1) In the statement that Titus was “ordained the first bishop of the church of the Cretians;” because:
+
+(a)There is no evidence that there was a church there called “the church of the Cretians,” as there were doubtless many churches on the island;
+
+(b)There is no evidence that Titus was the first Bishop of the church there, or that he was the first one there to whom might be properly applied the term “bishop” in the Scriptural sense. Indeed, there is positive evidence that he was not the first, for Paul was there with him, and Titus was “left” there to complete what he had begun.
+
+There is no evidence that Titus was “bishop” there at all in the prelatical sense of the term, or even that he was a settled pastor; see the notes at Tit 3:1, Tit 3:5. (2) That the epistle was written “from Nicopolis of Macedonia;” for
+
+(a)There is no certain evidence that it was written at Nicopolis at all, though this is probable;
+
+(b)There is no reason to believe that the Nicopolis referred to was in Macedonia; see Introduction 4.
+
+These subscriptions are so utterly destitute of authority, and are so full of mistakes, that it is high time they were omitted in the editions of the Bible. They are no part of the inspired writings, but are of the nature of “notes and comments,” and are constantly doing something, perhaps much, to perpetuate-error. “The opinion that Timothy and Titus were prelatical bishops, the one of Ephesus and the other of Crete, depends far more on these worthless subscriptions than on anything in the epistles themselves.” Indeed, there is no evidence of it in the epistles; and, if these subscriptions were removed, no man from the New Testament would ever suppose that they sustained this office at all.
+
+## 3:15 :: clarke
+Verse 15. All that are with me] He means his companions in the ministry.
+
+Salute thee.] Wish thee well, and desire to be affectionately remembered to thee.
+
+Greet them that love us in the faith,] All that love us for Christ's sake, and all that are genuine Christians.
+
+Grace be with you] May the Divine favour be your portion for ever.
+
+Some MSS. read, The grace of the Lord be with you all; others, The grace of God be with you all; and one, Grace be with THY spirit, as if the greeting was sent to Titus only, whereas the others send it to the whole Church at Crete.
+
+Amen.] This is wanting in ACD, and some others.
+
+The subscriptions are, as usual, various. Those of the VERSIONS are the following: -
+
+The Epistle to Titus was written from Nicopolis; and sent by the hands of Zena and Apollo. - SYRIAC.
+
+To the man Titus. - AETHIOPIC.
+
+The end of the epistle: it was written from Nicopolis. Incessant and eternal praise be to the God of glory. Amen. - ARABIC.
+
+Written in Nicopolis, and sent by Artemas, his disciple. - COPTIC.
+
+The Epistle to Titus is ended, who was the first bishop of the Church of the Cretans: and it was written from Nicopolis of Macedonia. - PHILOXENIAN SYRIAC.
+
+There is no subscription in the VULGATE.
+
+The MANUSCRIPTS are also various.
+
+To Titus. - C, and Clarom.
+
+That to Titus is completed: that to Philemon begins. - DEFG.
+
+To Titus, written from Nicopolis. - A.
+
+To Titus, written from Nicopolis of Macedonia. - of the Macedonians. - From Nicopolis, which is a province of Macedonia.
+
+Paul the apostle's Epistle to Titus.
+
+To Titus, ordained the first bishop of the Church of the Cretans: written from Nicopolis of Macedonia. - Common Greek Text.
+
+To Titus, archbishop of Crete. - One of the Vienna MSS., written A. D. 1331.
+
+THERE is not one of these subscriptions of any authority, and some of them are plainly ridiculous. We do not know that Titus was what we term bishop, much less that he was ordained bishop of Crete, as appointed to a particular see; and still less that he was the first bishop there. As to his being archbishop, that is the fiction of a time of deep darkness. That the epistle was written from some place near to Nicopolis, of Epirus, is very probable. That it was not written at Nicopolis is evident; and that this was not Nicopolis of Macedonia is also very probable. See the preface to this epistle for farther information on this point. And see a treatise by old Mr. Prynne entitled, The unbishoping of Timothy and Titus, 4to. Lond. 1636 and 1660, where, among many crooked things, there are some just observations.
+
+## 3:15 :: trapp
+15 All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen. <<It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia.>>
+
+Ver. 15. That love us in the faith] That best ligament of love. The Church is the only daughter of her mother, and is called Ecclesia , of calling all hers together. Religion hath its name of binding, because it binds men all in a bundle, and makes them be of one heart and of one soul, Acts 4:32, to serve the Lord with one shoulder, Zephaniah 3:9, to glorify God with "one mind and with one mouth," Romans 15:6, there being no such oneness in the world as among true believers.

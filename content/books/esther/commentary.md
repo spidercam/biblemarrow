@@ -16,6 +16,157 @@ over an hundred and twenty and seven provinces; there were now seven provinces m
 ## 1:1 :: keil_delitzsch
 The banquet. Est 1:1-3 mark a period. משׁתּה עשׂה, which belongs to ויהי, does not follow till Est 1:3, and even then the statement concerning the feast is again interrupted by a long parenthesis, and not taken up again and completed till Est 1:5. On the use of ויהי in historical narratives at the beginning of relations having, as in the present instance and Rut 1:1, no reference to a preceding narrative, see the remark on Jos 1:1. Even when no express reference to any preceding occurrence takes place, the historian still puts what he has to relate in connection with other historical occurrences by an "and it came to pass." Ahashverosh is, as has already been remarked on Ezra 4, Xerxes, the son of Darius Hystaspis. Not only does the name אחשׁורושׁ point to the Old-Persian name Ks'ayars'a (with א prosthetic), but the statements also concerning the extent of the kingdom (Est 1:1; Est 10:1), the manners and customs of the country and court, the capricious and tyrannical character of Ahashverosh, and the historical allusions are suitable only and completely to Xerxes, so that, after the discussions of Justi in Eichhorn's Repert. xv. pp. 3-38, and Baumgarten, de fide, etc., pp. 122-151, no further doubt on the subject can exist. As an historical background to the occurrences to be delineated, the wide extent of the kingdom ruled by the monarch just named is next described: "He is that Ahashverosh who reigned from India to Ethiopia over 127 provinces." מדינה ... שׁבע is not an accusative dependent on מלך, he ruled 127 provinces, for מלך, to reign, is construed with על or בּ, but is annexed in the form of a free apposition to the statement: "from India to Cush;" as also in Est 8:9. הדּוּ is in the Old-Persian cuneiform inscriptions, Hidhu; in Zend, Hendu; in Sanscrit, Sindhu, i.e., dwellers on the Indus, for Sindhu means in Sanscrit the river Indus; comp. Roediger in Gesenius, Thes. Append. p. 83, and Lassen, Indische Alterthumsk. i. p. 2. כּוּשׁ is Ethiopia. This was the extent of the Persian empire under Xerxes. Mardonius in Herod. 7:9 names not only the Sakers and Assyrians, but also the Indians and Ethiopians as nations subject to Xerxes. Comp. also Herod. 7:97, 98, and 8:65, 69, where the Ethiopians and Indians are reckoned among the races who paid tribute to the Persian king and fought in the army of Xerxes. The 127 מדינות, provinces, are governmental districts, presided over, according to Est 8:9, by satraps, pechahs, and rulers. This statement recalls that made in Dan 6:2, that Darius the Mede set over his kingdom 120 satraps. We have already shown in our remarks on Dan 6:2 that this form of administration is not in opposition to the statement of Herod. iii. 89f., that Darius Hystaspis divided the kingdom for the purpose of taxation into twenty ἀρχαί which were called σατραπηΐ́αι. The satrapies into which Darius divided the kingdom generally comprised several provinces. The first satrapy, e.g., included Mysia and Lydia, together with the southern part of Phrygia; the fourth, Syria and Phoenicia, with the island of Cyprus. The Jewish historians, on the other hand, designate a small portion of this fourth satrapy, viz., the region occupied by the Jewish community (Judah and Benjamin, with their chief city Jerusalem), as מדינה, Ezr 2:1; Neh 1:3; Neh 7:6; Neh 11:3. Consequently the satrapies of Darius mentioned in Herodotus differ from the medinoth of Dan 6:2, and Est 1:1; Est 8:9. The 127 medinoth are a division of the kingdom into geographical regions, according to the races inhabiting the different provinces; the list of satrapies in Herodotus, on the contrary, is a classification of the nations and provinces subject to the empire, determined by the tribute imposed on them. Est 1:2 The words: in those days, take up the chronological statement of Est 1:1, and add thereto the new particular: when King Ahashverosh sat on the throne of his kingdom in the citadel of Susa. שׁבת does not involve the notion of quiet and peaceable possession after the termination of wars (Clericus, Rambach), but that of being seated on the throne with royal authority. Thus the Persian kings are always represented upon a raised seat or throne, even on journeys and in battle. According to Herod. vii. 102, Xerxes watched the battle of Thermopylae sitting upon his throne. And Plutarch (Themistocl. c. 13) says the same of the battle of Salamis. Further examples are given by Baumg. l.c. p. 85f. On the citadel of Susa, see Neh 1:1, and remarks on Dan 8:2. Est 1:3 "In the third year of his reign he made a feast to all his princes and his servants, when the forces of Persia and Media, the nobles and princes of the provinces, were before him." משׁתּה עשׂה, to make, to prepare, i.e., to give, a feast; comp. Gen 21:8. The princes and the servants are, all who were assembled about him in Susa. These are specified in the words which follow as חיל פ. We might supply ל before חיל from the preceding words, (viz.) the forces, etc.; but this would not suit the לפניו at the end of the verse. For this word shows that an independent circumstantial clause begins with חיל, which is added to call attention to the great number of princes and servants assembled at Susa (Bertheau): the forces of Persia ... were before him: when they were before him. By חיל, the host, the forces, Bertheau thinks the body-guard of the king, which, according to Herod. vii. 40, consisted of 2000 selected horsemen, 2000 lancers, and 10,000 infantry, is intended. There is, however, no adequate reason for limiting חיל to the body-guard. It cannot, indeed, be supposed that the whole military power of Persia and Media was with the king at Susa; but חיל without כּל can only signify an lite of the army, perhaps the captains and leaders as representing it, just as "the people" is frequently used for "the representatives of the people." The Persians and Medes are always named together as the two kindred races of the ruling nation. See Dan 6:9, who, however, as writing in the reign of Darius the Mede, places the Medes first and the Persians second, while the contrary order is observed here when the supremacy had been transferred to the Persians by Cyrus. On the form פּרס, see rem. on Ezr 1:1. After the mention of the forces, the Partemim, i.e., nobles, magnates (see on Dan 1:3), and the princes of the provinces are named as the chief personages of the civil government. Est 1:4-6 "When he showed the glorious riches of his kingdom and the excellent honour of his greatness many days, one hundred and eighty days." This verse has been understood by most expositors as stating that the king magnificently and splendidly entertained all the grandees mentioned in Est 1:3 for a full half-year, and gave them a banquet which lasted 180 days. Clericus supposes proceedings to have been so arranged, that the proceres omnium provinciarum were not entertained at one and the same time, but alii post alios, because all could not be absent together per sex menses a suis provinciis. Bertheau, however, thinks that the historian did not purpose to give an exact and graphic description of the proceeding, but only to excite astonishment, and that they who are astonished will not inquire as to the manner in which all took place. The text, however, does not say, that the feast lasted 180 days, and hence offers no occasion for such a view, which is founded on a mistaken comprehension of Est 1:4, which combines וגו בּהראתו with משׁתּה עשׂה of Est 1:3, while the whole of Est 1:4 is but a further amplification of the circumstantial clause: when the forces, etc., were before him; the description of the banquet not following till Est 1:5, where, however, it is joined to the concluding words of Est 1:4 : "when these (180) days were full, the king made a feast to all the people that were found in the citadel of Susa, from great to small, seven days, in the court of the garden of the king's house." This verse is thus explained by Bertheau: after the soldiers, nobles, and princes of the district had been entertained for six months, all the male inhabitants of Susa were also entertained in a precinct of the palace garden, the women being feasted by Vashti the queen in the palace (Est 1:9), It is, however, obvious, even from Est 1:11, which says that on the seventh day of this banquet the king commanded the queen to appear "to show the people and the princes her beauty," that such a view of the occurrence is inadmissible. For this command presupposes, that the people and princes were assembled at the king's banquet; while, according to the view of Bertheau and older expositors, who insist on two banquets, one lasting 180 days, the other seven, the latter was given to the male inhabitants of Susa only. The princes and people of the whole kingdom did not, however, dwell in Susa. These princes and people, to whom the queen was to show her beauty, are undoubtedly the princes and servants of the king, the forces of Persia and Media, and the nobles and princes of the provinces enumerated in Est 1:3. With this agrees also the description of the guests invited to the seven days feast. בּשׁוּשׁן הנּמצאים כּל־העם does not signify "all the inhabitants of Susa," but all then present, i.e., then assembled in the citadel of Susa. הנּמצאים used of persons means, those who for some purpose are found or present in any place, in distinction from its usual inhabitants; comp. Ch1 29:17; Ch2 34:32; Ezr 8:25; and העם does not here signify people in the sense of population, but people who are met in a certain place, and is used both here and Neh 12:38 of an assembly of nobles and princes. קטן ועד למגּדול, moreover, does not mean old and young, but high and low, the greater and lesser servants (עבדים) of the king, and informs us that of those assembled at Susa, both princes and servants participated without exception in the banquet. This view of Est 1:3-5 is confirmed by the consideration, that if the seven days banquet were a different one from that mentioned in Est 1:3, there could be no reason for naming the latter, which would then be not only entirely unconnected with the narrative, but for which no object at all would be stated; for בּהראתו cannot be translated, as in the Vulgate, by ut ostenderet, because, as Bertheau justly remarks, ב cannot indicate a purpose. From all these reasons it is obvious, that the feast of which further particulars are given in Est 1:5-8 is the same משׁתּה which the king, according to Est 1:3, gave to his שׂרים and עבדים, and that the text, rightly understood, says nothing of two consecutive banquets. The sense of Est 1:3-5 is accordingly as follows: King Ahasuerus gave to his nobles and princes, when he had assembled them before him, and showed them the glorious riches of his kingdom and the magnificence of his greatness for 180 days, after these 180 days, to all assembled before him in the fortress of Susa, a banquet which lasted seven days. The connection of the more particular description of this banquet, by means of the words: when these (the previously named 180) days were over, following upon the accessory clause, Est 1:4, is anacoluthistic, and the anacoluthon has given rise to the misconception, by which Est 1:5 is understood to speak of a second banquet differing from the משׁתּה of Est 1:3. The purpose for which the king assembled the grandees of his kingdom around him in Susa fore a whole half-year is not stated, because this has no connection with the special design of the present book. If, however, we compare the statement of Herod. vii. 8, that Xerxes, after the re-subjection of Egypt, summoned the chief men of his kingdom to Susa to take counsel with them concerning the campaign against Greece, it is obvious, that the assembly for 180 days in Susa, of the princes and nobles mentioned in the book of Esther, took place for the purpose of such consultation. When, too, we compare the statement of Herod. vii. 20, that Xerxes was four years preparing for this war, we receive also a corroboration of the particular mentioned in Est 1:3, that he assembled his princes and nobles in the third year of his reign. In this view "the riches of his kingdom," etc., mentioned in Est 1:4, must not be understood of the splendour and magnificence displayed in the entertainment of his guests, but referred to the greatness and resources of the realm, which Xerxes descanted on to his assembled magnates for the purpose of showing them the possibility of carrying into execution his contemplated campaign against Greece. The banquet given them after the 180 days of consultation, was held in the court of the garden of the royal palace. בּיתן is a later form of בּית, which occurs only here and Est 7:7-8. חצר, court, is the space in the park of the royal castle which was prepared for the banquet. The fittings and furniture of this place are described in Est 1:6. "White stuff, variegated and purple hangings, fastened with cords of byssus and purple to silver rings and marble pillars; couches of gold and silver upon a pavement of malachite and marble, mother-of-pearl and tortoise-shell." The description consists of mere allusions to, or exclamations at, the splendour of the preparations. In the first half of the verse the hangings of the room, in the second, the couches for the guests, are noticed. חוּר from חור means a white tissue of either linen or cotton. Bertheau supposes that the somewhat larger form of ch is intended to denote, even by the size of letter employed, the commencement of the description. כּרפּס, occurring in Sanscrit, Persian, Armenian, and Arabic, in Greek κάρπασος, means originally cotton, in Greek, according to later authorities, a kind of fine flax, here undoubtedly a cotton texture of various colours. תּכלת, deep blue, purple. The hangings of the space set apart were of these materials. Blue and white were, according to Curtius Est 6:6, Est 6:4, the royal colours of the Persians; comp. M. Duncker, Gesch. des Alterthums, ii. pp. 891 and 951 of the third edition, in which is described also the royal table, p. 952. The hangings were fastened (אחוּז) with cords of white byssus and purple to rings and pillars of white marble. מטּות, couches (divans) of gold and silver, i.e., covered with cloth woven of gold and silver thread, were prepared for the guests at the feast. These couches were placed upon a tesselated, mosaic-like floor; the tesselation being composed of stones of various colours. בּהט, in Arabic a mock stone, in lxx σμαραγδίτης, a spurious emerald, i.e., a green-coloured stone resembling the emerald, probably malachite or serpentine. שׁשׁ is white marble; דּר, Arabic darrun, darratun, pearl, lxx πίννινος λίθος, a pearl-like stone, perhaps mother-of-pearl. סחרת, a kind of dark-coloured stone (from סחר = שׁחר, to be dark), black, black marble with shield-like spots (all three words occur only here). Est 1:7-8 The entertainment: "And drinks poured into vessels of gold! and vessels differing from vessels, and royal wine in abundance, according to the hand of a king. (Est 1:8) And the drinking was according to law; nine did compel: for so the king had appointed to all the officers of his house to do according to every one's pleasure." השׁקות, inf. Hiph., to give to drink, to hand drinks, is used substantively. The golden drinking vessels were of various kinds, and each differing in form from another. Great variety in drinking vessels pertained to the luxury of Persians; comp. Xenoph. Cyrop. viii. 8, 18. מלכוּת יין is wine from the royal cellar, therefore costly wine. Many interpreters understand it of the Chalybonian wine, which the Persian kings used to drink. See rem. on Eze 27:18. המּלך כּיד, according to the hand of the king, i.e., according to royal bounty; comp. Kg1 10:13. The words: "the drinking was according to law, none did compel," are generally understood to say, that the king abolished for this banquet, the prevailing custom of pledging his guests. According to Grecian information (see Baumgarten, p. 12f.), an exceedingly large quantity of wine was drunk at Persian banquets. This sense of the words is not, however, quite certain. The argument of Baumgarten, Si hic mos vulgaris fuisset in epulis regiis, sine dubio haec omnia non commemorata essent, no more holds good than his further remark: formulam illam אנס אין כּדּת non puto adhibitam fuisse, nisi jam altera contraria אנס כּדּת solemnis esset facta. The historian can have noticed this only because it was different from the Jewish custom. Bertheau also justly remarks: "We are not told in the present passage, that the king, on this occasion, exceptionally permitted moderation, especially to such of his guests as were, according to their ancestral customs, addicted to moderation, and who would else have been compelled to drink immoderately. For the words with which this verse concludes, which they imply also a permission to each to drink as little as he chose, are specially intended to allow every one to take much. על יסּד, to appoint concerning, i.e., to enjoin, comp. Ch1 9:22. בּית רב, those over the house, i.e., the court officials.
 
+## 1:1 :: poole
+Quest. Who was this king?
+
+Answ. It is confessed and manifest that this was one of the kings of Persia; but which of them it was is not yet agreed, nor is it of any necessity for us now to know. But it is sufficiently evident that this was either,
+
+1. Darius Hystaspes, as divers both Jewish and Christian writers affirm; for his kingdom was thus vast, and he subdued India, as Herodotus reports; and one of his wives was called Atossa, which differs little from Hadassah, which is Esther's other name, Est 2:7. Or,
+
+2. Xerxes, whose wife, as Herodotus notes, was called Amestris, which is not much differing from Esther; by whom all these things were transacted whilst he was potent and prosperous, before his unhappy expedition against the Grecians. Or,
+
+3. Artaxerxes Longimanus, to whom the characters of Ahasuerus represented in this book do not disagree. And whereas it is objected, that by this account Mordecai must be a man of about a hundred and forty years, and consequently Esther, who is called his uncle's daughter, Est 2:7, must be too old to make a wife for the king; as for Mordecai, it may be granted, there being divers instances of persons of greater age than that in sacred and profane historians; and for Esther, it may be said that she was his uncle's granddaughter, nothing being more frequent than for the names of sons or daughters to be given to more remote posterity.
+
+An hundred and seven and twenty provinces; so seven new provinces were added to those hundred and twenty mentioned Dan 6:1.
+
+## 1:1 :: barnes
+Ahasuerus - . Xerxes, the son of Darius Hystaspis. His empire is rightly described as from India even unto Ethiopia. The satrapies of Darius Hystaspis reached 29 in number, and the nations under Xerxes were about 60. The 127 “provinces” include probably sub-satrapies and other smaller divisions of the great governments.
+
+## 1:1 :: clarke
+THE BOOK OF ESTHER
+
+Chronological Notes relative to this Book
+
+-Year from the Creation, according to Archbishop Usher, 3540.
+
+-Year before the birth of Christ, 460.
+
+-Year before the vulgar era of Christ's nativity, 464.
+
+-Year of the Julian Period, 4250.
+
+-Year since the flood of Noah, 1904.
+
+-Year of the Cali Yuga, or Indian era of the Deluge, 2638.
+
+-Year from the vocation of Abram, 1458.
+
+-Year from the destruction of Troy, 721.
+
+-Year from the foundation of Solomon's temple. 547.
+
+-Year since the division of Solomon's monarchy into the kingdoms of Israel and Judah, 511.
+
+-Year of the era of Iphitus, 421.
+
+-Year since Coroebus won the prize at the Olympic games, 313.
+
+-First year of the seventy-ninth Olympiad.
+
+-Year of the Varronian era of the building of Rome, 290.
+
+-Year from the building of Rome, according to Cato and the Fasti Consulares, 289.
+
+-Year from the building of Rome according to Polybius the historian, 288.
+
+-Year from the building of Rome, according to Fabius Pictor, 284.
+
+-Year of the era of Nabonassar, 284.
+
+-Year since the commencement of the first Messenian war, 280.
+
+-Year since the destruction of the kingdom of Israel by Shalmaneser, the king of Assyria, 258.
+
+-Year since the commencement of the second Messenian war, 222.
+
+-Year from the destruction of Solomon's temple by Nebuchadnezzar, king of Babylon, 125.
+
+-Year since the publication of the famous edict of Cyrus, king of Persia, empowering the Jews to rebuild their temple, 72.
+
+-Year since the conquest of Egypt by Cambyses, 62.
+
+-Year since the abolition of the tyranny of the Pisistratidae at Athens, 43.
+
+-Year since the expulsion of the Tarquins from Rome, which put an end to the regal government of the Romans, 44.
+
+-Year since the famous battle of Marathon, 26.
+
+-Year after the commencement of the third Messenian war, 2.
+
+-Year before the commencement of the first sacred war concerning the temple at Delphi, 17.
+
+-Year before the commencement of the celebrated Peloponnesian war, 34.
+
+-Year before the celebrated retreat of the ten thousand Greeks, and the expulsion of the thirty tyrants from Athens by Thrasybulus, 65.
+
+-Year before the commencement of the era of the Seleucidae, 152.
+
+-Year before the formation of the famous Achaean league, 183.
+
+-Year before the commencement of the first Punic war, 200.
+
+-Year before the fall of the Macedonian empire, 296.
+
+-Year before the destruction of Carthage by Scipio, and of Corinth by Mummius, 317.
+
+-Year before the commencement of the Jugurthine war, which continued five years, 354.
+
+-Year before the commencement of the Social war, which continued for five years, and was finished by Sylla, 374.
+
+-Year before the commencement of the Mithridatic war, which continued for twenty-six years, 376.
+
+-Year before the commencement of the Servile war, under Spartacus, 392.
+
+-Year before the extinction of the reign of the Seleucidae in Syria, on the conquest of that country by Pompey, 399.
+
+-Year before the era of the Roman emperors, 433.
+
+-Year of Archidamus, king of Lacedaemon, and of the family of the Proclidae, or Eurypontidae, 6.
+
+-Year of Plistoanax, king of Lacedaemon, and of the family of the Eurysthenidae, or Agidae, 3.
+
+-Year of Alexander, the tenth king of Macedon, 34.
+
+-Year of Artaxerxes Longimanus, king of Persia, 1.
+
+-Roman Consuls, Aulus Postumius, and Sp. Furius.
+
+CHAPTER I
+
+Ahasuerus makes royal feasts for his nobles and people, 1-9.
+
+Vashti is sent for by the king, but refuses to come, 10-12.
+
+Vashti is disgraced; and a law made for the subjection of
+
+women, 13-22.
+
+The whole history of this book in its connected order, with the occurrences in the Persian empire at that time, will be found in the introduction: to which the reader is referred.
+
+Concerning the author of this book there are several opinions: some attribute the work to Ezra; some to one Joachim, a high priest; others, to the men of the Great Synagogue; and others to Mordecai. This latter is the most likely opinion: nor is that to be disregarded which gives to Mordecai for co-partner Ezra himself; though it is likely that the conclusion, from Es 9:23 to the end of the book, was inserted by another hand, and at a later time. Though some Christians have hesitated to receive the book of Esther into the sacred canon; yet it has always been received by the Jews, not only as perfectly authentic, but also as one of the most excellent of their sacred books. They call it megillah, THE VOLUME, by way of eminence; and hold it in the highest estimation. That it records the history of a real fact, the observation of the feast of Purim, to the present day, is a sufficient evidence. Indeed, this is one of the strongest evidences that any fact can have, viz., that, to commemorate it, a certain rite, procession, feast, or the like, should have been instituted at the time, which, without intermission, has been continued annually through every generation of that people, and in whatsoever place they or parties of them may have sojourned, to the present day. This is the fact concerning the feast of Purim here mentioned; which the Jews, in all places of their dispersion, have uninterruptedly celebrated, and do still continue to celebrate, from the time of their deliverance from the massacre intended by Haman to the present time. Copies of this book, widely differing from each other, exist in Hebrew, Chaldee, Syriac, Greek, and Latin. All these differ much from the Hebrew text, particularly the Greek and the Chaldee: the former has many additional paragraphs; and the latter, as it exists in the London Polyglot, contains five times more than the Hebrew text. To notice all the various readings, additions, and paraphrases, in the above copies, would require a volume of no inconsiderable magnitude. The reader who is curious may consult the above Polyglot. This book does not appear to be extant in Arabic, or in any other of the Oriental languages, besides the Hebrew and Syriac.
+
+The question may naturally arise, What was the original of this book? or, In what language was it written? Though learned men in general decide in favour of a Hebrew original, yet there are many reasons which might be urged in favour of the Persian. Several of the proper names are evidently of a Persian origin; and no doubt all the others are so; but they are so transformed by passing through the Hebrew, that they are no longer discernible. The Hebrew has even retained some of the Persian words, having done little else than alter the character, e.g., Esther, Mehuman, Mishak, Melzar, Vashti, Shushan, Pur, Darius, Paradise, c., several of which will be noted in their proper places. The Targum in the London Polyglot is widely different from that in the Complutum, Antwerp, and Paris editions. The principal additions in the Greek are carefully marked in the London Polyglot, but are too long and too numerous to be inserted here. It is a singular circumstance that the name of God does not once occur in the whole of this book as it stands in Hebrew.
+
+NOTES ON CHAP. I
+
+Verse 1. Now it came to pass] The Ahasuerus of the Romans, the Artaxerxes of the Greeks and Ardsheer of the Persians, are the same. Some think that this Ahasuerus was Darius, the son of Hystaspes but Prideaux and others maintain that he was Artaxerxes Longimanus.
+
+Reigned from India even unto Ethiopia] This is nearly the same account that is given by Xenophon. How great and glorious the kingdom of Cyrus was beyond all the kingdoms of Asia, was evident from this: Ὡρισθῃ μεν πρως ἑῳ τῃ Ερυθρᾳ θαλαττῃ· προς αρκτον δε τῳ Ευξεινῳ ποντῳ· προς ἑσπεραν δε Κυπρῳ και Αιγυπτῳ· προς μεσημβριαν δε Αιθιοπιᾳ. "It was bounded on the east by the Red Sea; on the north by the Euxine Sea; on the west by Cyprus and Egypt; and on the south by Ethiopia." - CYROP. lib. viii., p. 241, edit. Steph. 1581.
+
+## 1:1 :: trapp
+Esther 1:1 Now it came to pass in the days of Ahasuerus, (this [is] Ahasuerus which reigned, from India even unto Ethiopia, [over] an hundred and seven and twenty provinces:)
+
+Ver. 1. Now it came to pass in the days of Ahasuerus] This book is in the Hebrew called Esther, because she is a chief party therein mentioned and memorized. The Rabbis call it Megillath Esther, that is, the volume of Esther; and further tell us that there be five such volumes of Scripture books; viz. Solomon’s Song, Ruth, Lamentations, Ecclesiastes, and this of Esther: which they use to read all over in their synagogues, five times a year. 1. Solomon’s Song at the Passover; in remembrance of their one time deliverance out of Egypt, and their future salvation by the Messiah. 2. Ruth at Pentecost; because therein is set down the genealogy of David their first king. 3. The Lamentations of Jeremiah on the ninth day of the fifth month (that is, of August); in regard to the Babylonian captivity, and ruin of the Temple. 4. Ecclesiastes, at the feast of Tabernacles; in a thankful remembrance of the Divine providence asserted in that book; and exercised over them in a special manner, when they wandered in the wilderness. 5. Lastly, this of Esther, on the fourteenth and fifteenth days of the month Adar, or February; and as often as they hear mention of Haman, they do, even to this day, with their fists and hammers beat upon the benches and boards, as if they did beat upon Haman’s head (R. Abraham, Hispanus cognom, σοφος). They tell us that this book was written by Mordecai himself, an eyewitness and a main party, according to Esther 9:20, and have ever reckoned it among the Chetubin or Hagiographa, that is, the books of Holy Scripture. Indeed, because they find not the name of God or Lord in this whole book, they have a custom to cast it to the ground before they read it. But they need not; for as the ancient heathens used to write upon their books, Yεος, Yεος, God, God, so might the Jews upon this; there being nowhere in Scripture found more remarkable passages and acts of God’s immediate providence for his calamitous people than in this. Surely (saith a great divine) like as a man by a chain made up of several links, some of gold, others of silver, some of brass, iron, or tin, may be drawn out of a pit; so (it may here be seen that) the Lord, by the concurrence of several subordinate things which have no manner of dependence or natural coincidence among themselves, hath wonderfully wrought the deliverance of his Church; that it might appear to be the work of his own hand.
+
+In the days of Ahasuerus] That is, of Xerxes, the terror of Greece, called Ahasuerosh, that is, a hereditary, begotten by king Darius, and born of a king’s daughter, viz. Atossa, daughter to Cyrus, and heir of the kingdom by lineal descent. Such a hereditary prince was our Henry VIII. Greek authors also call Xerxes, Oxyastris, and his wife Amestris, which seemeth to be the same as Esther, who is called Amestris by a like composition, saith an interpreter, as Haman’s father was called Ham-Adata, an honourable addition to a name among the Persians.
+
+This is Ahasuerus which reigned from India even unto Ethiopia] viz. Inclusive, ut loquuntur. This must needs be Xerxes; for he subdued Ethiopia, and thereupon made this great feast. He was lord, we see, of a very great part of the habitable world; as is now the Great Turk, not inferior in greatness and strength, to the mightiest monarchs that ever yet were upon the face of the earth. No part of the world is left untouched by him but America only; not more fortunate, saith one, with her rich mines, than in that she is so far from so great and dangerous an enemy. Nevertheless of all this greatness (belluine rather than genuine), what saith Luther? Turcicum imperium quantum quantum est, &c. The Turkish empire in its utmost extent is but a crust cast to his dogs, by the great housekeeper of the world. The inheritance he reserves for his children; who though held here to strait allowance, yet are far dearer to him than the world’s greatest darlings; as the poor captive Jews were, than this great emperor. Those that seek a mystery in this history tell us, that Ahasuerus typically representeth God the Father ruling over all kingdoms and creatures on earth; choosing some to be heirs of heaven, and purifying them for that purpose. Mordecai (signifying bitter and contrite) setteth forth Christ, say they, broken for our sins, and suffering the bitter wrath of God. Esther (being the same with Alma, Isaiah 7:14, a pure virgin, secreted and secured from defilement) is a lively image of the Church, unspotted by the world, and provided for by her Mordecai. The disdainful Vashti (taking her name from Shatha, to drink) is a fit effigy of the world, proud and luxurious, and therefore excluded heaven. Haman (signifying a tumultuous and obstreperous person) represents the devil, restless and rageful, but to his own utter ruin, &c. These are pretty things, but not so proper. The Popish commentators are full of them.
+
+Over an hundred and seven and twenty provinces] Seven more than were in Darius the Mede’s time, Daniel 6:1. Monarchs will be still adding; and although a man were monarch of the whole world, yea, had the command of moon and stars, yet would he still be peeping beyond them for more, more. Herodotus reckons up sundry satrapies under the king of Persia, out of which he received, yearly, fourteen thousand five hundred and threescore Euboian talents: so that this monarchy is fitly compared (in Daniel) to the silver breast and arms in Nebuchadnezzar’s image.
+
+## 1:1 :: wesley
+Ahasuerus - Many suppose this to be Darius Hystapas, for his kingdom was thus vast, and he subdued India, as Herodotus reports: and one of his wives was called Atossa, differing little from Hadassah, which is Esther's other name, Esth 2:7. Provinces - So seven new provinces were added to those hundred and twenty mentioned, Dan 6:1.
+
 ## 1:2 :: geneva
 (c) That is, had rest and quietness.
 
@@ -25,6 +176,26 @@ That in those days, when the King Ahasuerus sat on the throne of his kingdom,...
 which was in Shushan the palace; that is, the throne of his kingdom was in Shushan, the royal city of the kings of Persia; of which see Gill on Nehemiah 1:1, Daniel 8:2.
 
 (e) Herodot. ib. (Thalia, sive, l. 3.) c. 7.
+
+## 1:2 :: poole
+Sat on the throne of his kingdom, i.e. either was lately advanced to it, or rather was settled in the peaceable possession of it.
+
+The palace; or, the castle; or, the chief or royal city, as both, Jewish and Christian interpreters render it. Shushan might be the proper name of the palace, which thence was given to the whole city. Here the kings of Persia used to keep their courts chiefly in winter, as ordinarily they were in Ecbatana in summer.
+
+## 1:2 :: clarke
+Verse 2. Sat on the throne of his kingdom] Having subdued all his enemies, and brought universal peace to his empire. See the commencement of the introduction.
+
+Shushan the palace] The ancient city of Susa, now called [Persian] Shuster by the Persians. This, with Ecbatana and Babylon, was a residence of the Persian kings. The word הבירה habbirah, which we render the palace, should be rendered the city, ενσουσοιςτηπολει, as in the Septuagint.
+
+## 1:2 :: trapp
+Esther 1:2 [That] in those days, when the king Ahasuerus sat on the throne of his kingdom, which [was] in Shushan the palace,
+
+Ver. 2. When the king Ahasuerus sat on the throne] Having peace with all men, being quiet and secure; though this lasted not long; for he was shamefully foiled by the Grecians (against whom he led an army of two millions of men), and forced to flee back again over Hellespont, in a poor fisher’s boat; which being overloaded, had sunk all, if the Persians by the casting away of themselves had not saved the life of their king. Omnia sunt hominum tenui pendentia filo, &c.
+
+Which was in Shushan the palace] See Nehemiah 1:1. Ptolemy, Strabo, and Pliny tell us, that in this city (situated upon the river Choaspes) was that famous palace of Cyrus, which was adorned with marble walls, golden pillars, and a great store of precious stones; shining as so many stars from the roof and sides of it, to the dazzling of the eyes of the beholders (Ptol. 1. 6, c. 3; Strab. lib. 15; Plin. 1. 6, c. 27; Herod. 1. 5; Athen. 1. 12, c. 3). Here it was, likely, that the kings of Persia sat to hear causes under a vine of gold, set with smaragds, as with so many clusters of grapes.
+
+## 1:2 :: wesley
+Sat - Was settled in the peaceable possession of it. Shushan - The chief or royal city. Shushan might be the proper name of the palace, which thence was given to the whole city. Here the kings of Persia used to keep their courts in winter, as at Exbatana in summer.
 
 ## 1:3 :: gill
 In the third year of his reign he made a feast unto all his princes, and his servants,.... The nobles and officers in his court; on what account this was cannot be said with certainty, whether the first day of it was his birthday, or the day of his coming to the throne, on which day Xerxes used to make a feast annually, as Herodotus relates (f):
@@ -38,6 +209,25 @@ the nobles and princes of the provinces being with him. The first word Aben Ezra
 ## 1:3 :: jfb
 made a feast unto all his princes and his servants--Banquets on so grand a scale, and extending over so great a period, have been frequently provided by the luxurious monarchs of Eastern countries, both in ancient and modern times. The early portion of this festive season, however, seems to have been dedicated to amusement, particularly an exhibition of the magnificence and treasures of the court, and it was closed by a special feast of seven days' continuance, given within the gardens of the royal palace. The ancient palace of Susa has been recently disinterred from an incumbent mass of earth and ruins; and in that palace, which is, beyond all doubt, the actual edifice referred to in this passage, there is a great hall of marble pillars. "The position of the great colonnade corresponds with the account here given. It stands on an elevation in the center of the mound, the remainder of which we may well imagine to have been occupied, after the Persian fashion, with a garden and fountains. Thus the colonnade would represent the 'court of the garden of the king's palace' with its 'pillars of marble.' I am even inclined to believe the expression, 'Shushan the palace,' applies especially to this portion of the existing ruins, in contradistinction to the citadel and the city of Shushan" [LOFTUS, Chaldaea and Susiana].
 
+## 1:3 :: poole
+The power of Persia, i.e. the mighty men; the chief officers of state, and commanders of all his forces; whom by this splendid entertainment he endeavoured to oblige and assure to himself.
+
+## 1:3 :: barnes
+In the third year - In this year, 483 B.C., Xerxes assembled the governors of provinces at Susa, in connection with his contemplated expedition against Greece.
+
+The nobles - literally, “the first men.” The Hebrew word used is one adopted from the Persian.
+
+## 1:3 :: trapp
+Esther 1:3 In the third year of his reign, he made a feast unto all his princes and his servants; the power of Persia and Media, the nobles and princes of the provinces, [being] before him:
+
+Ver. 3. In the third year of his reign he made a feast] Such a feast, as that all other feasts were but hunger to it, whether we regard the number of guests, the greatness of preparation, or the continuance of time; yet it had an end. But so hath not the feast of a good conscience, Proverbs 15:15. {See Trapp on "Proverbs 15:15"}
+
+Unto all his princes and his servants] To gratify them for their former valour and victory; and to inflame them to a new expedition, viz. against Greece; for the conquest whereof he was now addressing himself; as also that his glory and wealth appearing herein, might make them all the more willing to live in subjection to him, so royal and munificent a prince.
+
+The power of Persia] Or to the army of Persia and Media.
+
+The nobles] Satrapis, παραταμοπις, of which the word Parthemim is made, as some think. Others derive it of Perath, quasi principes Euphrataei, the princes that were beyond the river Euphrates (Kimchi Arias.).
+
 ## 1:4 :: gill
 When he showed the riches of his glorious kingdom,.... Xerxes was the fourth king of the Persian monarchy, and was "far richer than all" that went before him, all their riches coming into his hands, Daniel 11:2, and now that prophecy began to be fulfilled, "that by his strength, through his riches, he should stir up all against the realm of Grecia"; which he began to do in the third year of his reign, and for which these his nobles might be called together, as to have their advice, so to animate them to come in the more readily into the expedition, by showing them the riches he was possessed of; for to none of the kings of Persia does this largeness of riches better belong than to Xerxes:
 
@@ -47,6 +237,52 @@ and this he did many days, even an hundred and fourscore days; to which seven mo
 
 (i) Pausan. Laconica, sive, l. 3. p. 165. (k) Travels, p. 348. apud Patrick in loc. (l) In Martin. Sinic. Hist. l. 3. p. 78. (m) Prideaux's Connect. par. 1. p. 197.
 
+## 1:4 :: poole
+Making every day a magnificent feast, either for all his princes, or for some of them, who might come to the feast successively, as the king ordered them to do. The Persian feasts are much celebrated in authors for their length and luxury.
+
+## 1:4 :: clarke
+Verse 4. The riches of his glorious kingdom] Luxury was the characteristic of the Eastern monarchs, and particularly of the Persians. In their feasts, which were superb and of long continuance, they made a general exhibition of their wealth, grandeur, c., and received the highest encomiums from their poets and flatterers. Their ostentation on such occasions passed into a proverb: hence Horace: -
+
+Persicos odi, puer, apparatus:
+
+Displicent nexae philyra coronae
+
+Mitte sectari, rosa quo locorum
+
+Sera moretur.
+
+I tell thee, boy, that I detest
+
+The grandeur of a Persian feast;
+
+Nor for me the linden's rind
+
+Shall the flowery chaplet bind.
+
+Then search not where the curious rose
+
+Beyond his season loitering grows.
+
+FRANCIS.
+
+## 1:4 :: trapp
+Esther 1:4 When he shewed the riches of his glorious kingdom and the honour of his excellent majesty many days, [even] an hundred and fourscore days.
+
+Ver. 4. When he shewed the riches of his glorious kingdom] Or, that he might show, &c. There were other ends of this feast, as was before noted; but this is instanced by the Holy Ghost, to set forth the pride and vanity of this great monarch, abusing God’s gifts to his own ambition, and priding himself in that wealth which had been gotten by the hard labour of his poor subjects; from whom haply his exactors had received no less sums of curses than of coin. O curas hominum! O quantum est in rebus inane! O the concerns of men, O how great it is in vain things.
+
+And the honour of his excellent majesty] Atqui virtute, non vanitate acquirenda est gloria, saith the orator, glory is to be gotten by virtue, and not by these like vanities, Hezekiah smarted for his folly in this kind; Nebuchadnezzar much more. This great potentate was shortly after brought low enough.
+
+Desinat elatis quisquam confidere rebus;
+
+Magna repente ruunt, summa cadunt subito (Claudian).
+
+Let him cease from burying whoever is to divided by things, They suddenly destroy great things, the greatest things perish suddenly.
+
+Many days, even an hundred and fourscore days] A hundred, fourscore, and five days, saith Joseph Ben Gorion. So long lasted the first feast; though Lyra will have it, that so long they were in preparing, but the feasting was not till after these days expired; and that then both prince and people were feasted together seven days. Of the Sybarites indeed we read, that when they made great feasts, they invited their women twelve months before, that they might come the more richly and luxuriously attired, and might be the more sumptuously entertained. But the text plainly shows that Lyra here did delirare, is crazy, miss the meaning; for after that, the princes, from sundry parts, had been half a year in feasting.
+
+## 1:4 :: wesley
+Many days - Making every day a magnificent feast, either for all his princes, or for some of them, who might come to the feast successively, as the king ordered them to do. The Persian feasts are much celebrated in authors, for their length and luxury.
+
 ## 1:5 :: gill
 And when these days were ended,.... The one hundred and eighty, in which the nobles, princes, and great men of the kingdom were feasted:
 
@@ -55,6 +291,30 @@ the king made a feast unto all the people that were present in Shushan the palac
 seven days in the court of the garden of the king's palace; which no doubt was very large, and sufficient to hold such a number as was assembled together on this occasion, when there was not room enough for them in the palace. There is in history an account of a Persian king that supped with 15,000 men, and in the supper spent forty talents (p).
 
 (n) Midrash Esther, fol. 94. 1.((o) Apud Joseph. contr. Apion. l. 1. c. 22. (p) Ctesias & Dinon in Athenaei Deipnosoph. l. 4.
+
+## 1:5 :: poole
+All the people that were present; both such as constantly resided there, and such as were come thither upon their occasions, of whatsoever condition or quality.
+
+In the court of the garden: the Persian gardens were exceeding large and pleasant.
+
+## 1:5 :: barnes
+Feasts on this extensive scale were not unusual in the East. Cyrus is said on one occasion to have feasted “all the Persians.” Even ordinarily, the later Persian monarchs entertained 15,000 persons at their table.
+
+## 1:5 :: clarke
+Verse 5. A feast unto all the people] The first was a feast for the nobles in general; this, for the people of the city at large.
+
+In the court of the garden] As the company was very numerous that was to be received, no apartments in the palace could be capable of containing them; therefore the court of the garden was chosen.
+
+## 1:5 :: trapp
+Esther 1:5 And when these days were expired, the king made a feast unto all the people that were present in Shushan the palace, both unto great and small, seven days, in the court of the garden of the king’s palace;
+
+Ver. 5. The king made a feast unto all the people] This was not amiss, so that care were taken that no irregulares gulares unsatisfied appitites, were found among them; for kings should carry themselves toward their people as kindly as parents do toward their children, and shepherds toward their sheep. Are they not therefore called patres patriae, fathers of their country, and shepherds of their people? ποιμενες λαων. David and Cyrus were taken from the sheepfolds to feed men, Psalms 78:70.
+
+Both unto great and small] Pell-mell, one with another, to show his liberality; which yet he might better have bestowed in another away, than in belly cheer, and such open housekeeping to all comers without difference; since this is rather prodigality than bounty.
+
+Seven days] Too long together to be a feasting; since at such times men are so apt to exceed and lash out; eating that on earth that they must digest in hell; and drowning both bodies and souls in wine and strong drink, as Richard III did his brother Clarence in a butt {A cask for wine or ale, of capacity varying from 108 to 140 gallons.} of Malmsey.
+
+In the court of the garden] In the banqueting house, or sub dio, in the open air in the garden, where they had elbow room, and all manner of delights, fit to have been seasoned and allayed with the sight of a sepulchre (the Jews built their tombs beforehand in their gardens), or else of a death’s head (as was the manner of the Egyptians at their great feasts), to keep them from surfeiting.
 
 ## 1:6 :: geneva
 (d) Which they used in those countries instead of tables.
@@ -75,6 +335,39 @@ Where were white, green, and blue hangings, &c.--The fashion, in the houses of t
 
 the beds were of gold and silver--that is, the couches on which, according to Oriental fashion, the guests reclined, and which were either formed entirely of gold and silver or inlaid with ornaments of those costly metals, stood on an elevated floor of parti-colored marble.
 
+## 1:6 :: poole
+The beds; for in those eastern countries and ancient times they did not sit at tables, as we do, but rested or leaned upon beds; of which we have many testimonies, both in Scripture, as Est 7:8; Amo 2:8; 6:4; Joh 13:23, and in all other authors.
+
+## 1:6 :: barnes
+Rather, “where was an awning of fine white cotton and violet.” White and blue (or violet) were the royal colors in Persia. Such awnings as are here described were very suitable to the pillared halls and porches of a Persian summer-palace, and especially to the situation of that of Susa.
+
+The beds - Rather, “couches” or “sofas,” on which the guests reclined at meals.
+
+A pavement ... - See the margin. It is generally agreed that the four substances named are stones; but to identify the stones, or even their colors, is difficult.
+
+## 1:6 :: clarke
+Verse 6. White, green, and blue hangings] It was customary, on such occasions, not only to hang the place about with elegant curtains of the above colours, as Dr. Shaw and others have remarked, but also to have a canopy of rich stuffs suspended on cords from side to side of the place in which they feasted. And such courts were ordinarily paved with different coloured marbles, or with tiles painted, as above specified. And this was the origin of the Musive or Mosaic work, well known among the Asiatics, and borrowed from them by the Greeks and the Romans.
+
+The beds of gold and silver mentioned here were the couches covered with gold and silver cloth, on which the guests reclined.
+
+## 1:6 :: trapp
+Esther 1:6 [Where were] white, green, and blue, [hangings], fastened with cords of fine linen and purple to silver rings and pillars of marble: the beds [were of] gold and silver, upon a pavement of red, and blue, and white, and black, marble.
+
+Ver. 6. Where were white, green, and blue hangings] Rich and royal tapestry, set forth with variety of colours, pleasant to the eye.
+
+Fastened with cords of fine linen] More precious than silk.
+
+And pillars of marble] To bear up the hangings, that the guests might the better behold them, and be defended by them from wind, dust, and heat.
+
+The beds] Whereon they sat at meat (which was the manner of all those Eastern parts), their bodies so composed, as that the upper part thereof being somewhat bent and bowed, the rest lay along.
+
+Were of gold and silver] The bedsteads were. See Amos 6:4; Amos 2:8; Jeremiah 23:40.
+
+Upon a pavement of red, and blue, and white, and black, marble] Or, porphyry or crystal. All very costly and stately; and these are those things that made us desirous to live longer here, as Charles V told the duke of Venice; who had showed him his fair palace richly furnished, Haec sunt quae nos faciunt invitos mori. These are what they make for us, [who are] unwilling to die. But what said Nugas, the Scythian prince, to certain ambassadors who brought him brave and rich presents? Will these save a man from sickness? Will they stave off death? Do not these outward gauds {festivities} and gaieties carry away the heart from the love and care of better things? (Val. Max. Christian). Solomon saith as much in his sacred retractations; and Charles V (who besides other territories and dominions, had twenty-eight kingdoms) voluntarily gave over the empire as a burden; and cursing his honours in his old age, his trophies, riches, royalties, said to them all, Abite hinc, abite longe, Be gone, all of you; get you hence. Abi perdita bestia quae me perdidisti, as Cornelius Agrippa said on his death bed, to his familiar devil, Be packing, thou wretched beast, that hast undone me for ever.
+
+## 1:6 :: wesley
+Beds - For in those eastern countries, they did not then sit at tables as we do, but rested or leaned upon beds or couches.
+
 ## 1:7 :: geneva
 (e) As was befitting for so magnificent a king.
 
@@ -88,6 +381,24 @@ and royal wine in abundance, according to the state of the king; such as the kin
 ## 1:7 :: jfb
 they gave them drink in vessels of gold--There is reason to believe from this account, as well as from Est 5:6; Est 7:2, Est 7:7-8, where the drinking of wine occupies by far the most prominent place in the description, that this was a banquet rather than a feast.
 
+## 1:7 :: clarke
+Verse 7. Vessels being diverse] They had different services of plate.
+
+## 1:7 :: trapp
+Esther 1:7 And they gave [them] drink in vessels of gold, (the vessels being diverse one from another,) and royal wine in abundance, according to the state of the king.
+
+Ver. 7. And they gave them drink] Think the same of food also; but the whole feast hath its denomination in the original from drinking; because at such times they drank freely, and many times more than did them good, Quia in conviviis largiter bibi solet (Corn. Nepos in Vit. Alcibiad.). The Persians are infamous for their intemperance, though they had laws to the contrary; and Xenophon tells us that of old they were otherwise. Only once a year their king had licence to be drunk, viz. when they sacrificed to the sun (Athenaeus).
+
+In vessels of gold] Beset with precious stones (as Josephus addeth), ad delectationem et spectaculum. to pleasure and show.
+
+The vessels being diverse one from another] To show the king’s store of them, that there was not curta supellex, sparse provision, but great plenty and variety of dishes and dainties.
+
+And royal wine] Choice wine, and fit for a king’s palate. Vinum Cos, Wine of Cos, as they call it merrily at Lovain and Paris, id est, coloris, odoris, saporis optimi, of the best colour, smell, and taste (Beehive of Rome, Pref.).
+
+In abundance] They swam in wine, and the tables did even sweat with a variety of dishes; quicquid avium volitabat, quicquid piscium natabat, quicquid ferarum discurrebat, &c., whatever of the birds were flying, whatever of the fish were swiming, whatever of the wild beasts were wandering about. to use Seneca’s expression.
+
+According to the state of the king] For whom it was not unlawful to feast, so to show his liberality toward his peers, and courtesy to his people. But that which was blameworthy in him, was, 1. His vain glory. 2. His prodigality. 3. His wasting of time. 4. His neglect of business. 5. His contempt of the true God, not once acknowledged by him or his guests. Lastly, their profane mirth and jollity, without the least note of sanctity or respect to God’s glory (Merlin. in loc.).
+
 ## 1:8 :: geneva
 (f) No one was forced to drink more than it pleased him.
 
@@ -97,6 +408,101 @@ And the drinking was according to the law, none did compel,.... According to the
 for so the king had appointed to all the officers of his house, that they should do according to every man's pleasure; to let them have what wine they would, but not force them to drink more than was agreeable to them.
 
 (f) Vid. Drusium in loc. (g) Cyropaedia, l. 8. c. 51. (h) Cicero. Tusculan. Quaest. l. 5. (i) Laert. in Vit. ejus, l. 8. p. 608. (k) Semedo's History of China, par. 1. c. 13.
+
+## 1:8 :: poole
+According to the law, none did compel, i.e. according to this law which the king had now made, that none should compel another to drink more than he pleased; which the Persians and other loose and heathenish nations used to do, though that practice was condemned by the wise and sober heathens, and among others by this great prince. Or, no man did compel another to drink, according to the law, i.e. as by the laws or orders of the Persians prescribed and used in their feasts they might have done, if not restrained by this law.
+
+## 1:8 :: barnes
+According to the law - An exception to the ordinary practice of compulsory drinking had been made on this occasion by the king’s order.
+
+## 1:8 :: clarke
+Verse 8. None did compel: for so the king had appointed] Every person drank what he pleased; he was not obliged to take more than he had reason to think would do him good.
+
+Among the Greeks, each guest was obliged to keep the round, or leave the company: hence the proverb ηπιθιηαπιθι; Drink or begone. To this Horace refers, but gives more license: -
+
+Pasco libatis dapibus; prout cuique libido est.
+
+Siccat inaequales calices conviva, solutus
+
+Legibus insanis: seu quis capit acria fortis
+
+Pocula; seu modicis humescit aetius.
+
+HORAT. Sat. lib. ii., s. vi., ver. 67.
+
+There, every guest may drink and fill
+
+As much or little as he will;
+
+Exempted from the Bedlam rules
+
+Of roaring prodigals and fools.
+
+Whether, in merry mood or whim,
+
+He fills his goblet to the brim;
+
+Or, better pleased to let it pass,
+
+Is cheerful with a moderate glass.
+
+FRANCIS.
+
+At the Roman feasts there was a person chosen by the cast of dice, who was the Arbiter bibendi, and prescribed rules to the company, which all were obliged to observe. References to this custom may be seen in the same poet. ODAR. lib. i., Od. iv., ver. 18: -
+
+Non regna vini sortiere talis.
+
+And in lib. ii., Od. vii., ver. 25: -
+
+____ Quem Venus arbitrum Dicet bibendi?
+
+Mr. Herbert, in his excellent poem, The Church Porch, has five verses on this vile custom and its rule: -
+
+Drink not the third glass, which thou canst not tame
+
+When once it is within thee, but before
+
+Mayst rule it as thou list; and pour the shame,
+
+Which it would pour on thee, upon the floor.
+
+It is most just to throw that on the ground,
+
+Which would throw me there if I keep the round.
+
+He that is drunken may his mother kill,
+
+Big with his sister; he hath lost the reins;
+
+Is outlawed by himself. All kinds of ill
+
+Did with his liquor slide into his veins.
+
+The drunkard forfeits man; and doth divest
+
+All worldly right, save what he hath by beast.
+
+Nothing too severe can be said on this destructive practice.
+
+## 1:8 :: trapp
+Esther 1:8 And the drinking [was] according to the law; none did compel: for so the king had appointed to all the officers of his house, that they should do according to every man’s pleasure.
+
+Ver. 8. And the drinking was according to the law] Prescribed by the king, and it was but needful, lest men should make his house a school of intemperance; and lest shameful spueing should be on his glory, Habakkuk 2:15. And, inasmuch as of evil manners come good laws, it appeareth by this edict of the king, that the Persians were now degenerated from their ancient sobriety and moderation in meats and drinks. So likewise were the Cretans when Minos made a law that men should not drink one to another, εις μεθην, unto drunkenness; and the same we may well think of the inhabitants of this land, when King Edgar made an ordinance for putting pins in cups, to stint men how thr they should drink, and that none should quaff whole ones.
+
+Quinetian Spartae mos est laudabilis ille,
+
+Ut bibat arbitrio pocula quisque suo.
+
+Quinetian of Sparta habit is that praiseworthy, that he toasts everyone with his choice cup.
+
+None did compel] Domitius, the father of Nero, slew Liberius, an honest Roman, because he refused to drink so much as he commanded him (Sueton.). Tiberius, for his drunkenness called Caldius Biberius Mero, instead of Claudius Tiberius Nero, made Novellus Tricongius proconsul, for that he could drink three bottles of wine together with one breath. He preferred also Lord Piso to the government of the city of Rome, because he could sit drinking with him continually for two whole days and nights together. Lyra upon this text decries this detestable healthing and carousing too common in all parts of Christendom; and saith that it was brought up first by the barbarians in Normandy, who came and depopulated that country. And what a lamentable thing is it that to this day, in such a state as ours, the civil, sober, and temperate man shall be urged, and it may be forced, to swallow down needless draughts, as a horse doth a drench, by domineering drunkards. The late good act against drunkenness, if well executed, will be some curb to our roaring boys; so they will needs be called by a woeful prolepsis, here for hereafter. Oh that we could persuade such as Mahomet did his followers, that in every grape there dwelt a devil; or, that fire and brimstone storm and tempest, this shall be the portion of the drunkard’s cup.
+
+For so the king had appointed to all the officers of his house] He had appointed, Heb. he had founded or established it for an inviolable decree and officers on purpose (controllers of his house) to see it executed. John 2:8, we read of a governor of the feast. The Jews had such officers or moderators at their merry meetings (called the eyes and overseers of the feast), that took care that none should drink too much himself, Praefecti morum, governor of manners, Oινοπται οφθαλμοι. The Latins also had such, calling them dictators. The Greeks had their symposiarchs; but among these their power extended no further than to see that the feasters drank small draughts only at first; which by degrees they increased till they came to the height of intemperance. But these should have considered that which Anacharsis had told them, that the vine beareth three grapes; the first of pleasure, the second of drunkenness, and the third of misery and mischief.
+
+That they should do according to every man’s pleasure] Drink what they thought good, without stint or force. It is reported of Romulus, that being once invited to supper, he drank not much, because he had weighty business to do on the morrow after. And when one said unto him, Sir, if all men should drink as you do, wine would be far cheaper; nay, it would be dearer, said he, if every man should drink as I have done; that is, as much as he pleaseth to drink. Nam ego bibi quantum volui (Gell. lib. xi. cap. 14).
+
+## 1:8 :: wesley
+The law - According to this law which the king had now made, that none should compel another to drink more than he pleased. How does this Heathen prince shame many, that are called Christians, who think they do not make their friends welcome, unless they make them drunk, and under pretence of sending the health round, send the sin round, and death with it!
 
 ## 1:9 :: gill
 Also Vashti the queen made a feast for the women.... For it was not customary with the Persians, nor other eastern nations, to admit of women to their festivals (m), but they feasted by themselves. Who Vashti was is not known with any certainty. Bishop Usher, who takes Ahasuerus to be Darius Hystaspis, thinks Vashti was Atossa, the daughter of Cyrus, whom he married. The Targumist says, she was the daughter of Evilmerodach, the son of Nebuchadnezzar. Her name seems to be the same with Vesta, a deity worshipped by the Persians, as Xenophon (n), and signifies vehement fire, which was in great veneration with them; and therefore this queen is most likely to be of Persian original: she kept her feast
@@ -110,6 +516,31 @@ Also Vashti the queen made a feast for the women--The celebration was double; fo
 
 ## 1:9 :: keil_delitzsch
 Vashti the queen also gave a banquet to the women in the royal house (palace) which belonged to King Ahashverosh, probably in the royal apartments of the palace, which were placed at her disposal for this great feast to be given to the women. The name Vashti may be compared with the Old-Persian vahista, i.e., optimus. In Persian šty, means a beautiful woman. This statement serves as an introduction to the scene which follows. Est 1:10 and Est 1:11. On the seventh, i.e., the last day of the banquet, when the king's heart was merry with wine, he commanded his seven chamberlains to bring Vashti the queen before him, with the royal crown, to show here beauty to the people and princes. וגו לב כּטוב, when the heart of the king was merry through wine, i.e., when the wine had made him merry, comp. Sa2 13:28; Jdg 16:25. It was the office of the seven eunuchs who served before the king (את־פּני משׁרת like Sa1 2:18) to be the means of communication between him and the women, and to deliver to them messages on the part of the monarch. Their number, seven, was connected with that of the Amshaspands; see rem. on Est 1:14. The attempts made to explain their several names are without adequate foundation; nor would much be gained thereby, the names being of no significance with respect to the matter in question. In the lxx the names vary to some extent. The queen was to appear with the crown on her head (כּתר, κίδαρις or κίταρις, a high turban terminating in a point), and, as is self-evident, otherwise royally apparelled. The queen was accustomed on ordinary occasions to take her meals at the king's table; comp. Herod. ix. 110. There is, however, an absence of historical proof, that she was present at great banquets. The notice quoted from Lucian in Brissonius, de regio Pers. princ. i. c. 103, is not sufficient for the purpose.
+
+## 1:9 :: poole
+Whilst the king entertained the men; for this was the common custom of the Persians, that men and women did not feast together, but in several places.
+
+## 1:9 :: barnes
+Vashti - If Ahasuerus is Xerxes, Vashti would be Amestris, whom the Greeks regarded as the only legitimate wife of that monarch, and who was certainly married to him before he ascended the throne. The name may be explained either as a corruption of Amestris, or as a title, vahishta, (Sanskrit: vasishtha, the superlative of vasu, “sweet”); and it may be supposed that the disgrace recorded (Est 1:19-21, see the note) was only temporary; Amestris in the later part of Xerxes’ reign recovering her former dignity.
+
+## 1:9 :: clarke
+Verse 9. Also Vashti the queen] [Persian] Vashti is a mere Persian word; and signifies a beautiful or excellent woman.
+
+Made a feast for the women] The king, having subdued all his enemies, left no competitor for the kingdom; and being thus quietly and firmly seated on the throne, made this a time of general festivity. As the women of the East never mingle with the men in public, Vashti made a feast for the Persian ladies by themselves; and while the men were in the court of the garden, the women were in the royal house.
+
+## 1:9 :: trapp
+Esther 1:9 Also Vashti the queen made a feast for the women [in] the royal house which [belonged] to king Ahasuerus.
+
+Ver. 9. Also Vashti the queen made a feast for the women] Heb. A feast, or a compotation of women. This was better yet than Heliogabalus’s senate of women, with their ordinances correspondent; as what attire each woman should use, how they should take place, when salute, &c. The Romans decreed in senate that no women should drink wine. What Vashti’s practice was I know not; but by her name she should be a meribibula, a wine bibber, as was noted, Esther 1:1.
+
+Conveniunt rebus nomina saepe suis.
+
+The notables came together often with their own matters. Josephus, and after him Lyra, give her the commendation of a modest woman. ‘Tis probable she had the king’s consent to feast the women, because it was in the royal house; and it added much to the king’s munificence. But then she should have subdued her husband by obeying him, as Livia (as great an empress) did Augustus. Dio reporteth of her, that being asked how she got such a power over her husband, she answered, Multa modestia, By my much modesty (Dio in Tiberio). It is remarkable in this third feast, that, first, the women feasted within doors, not in the open court, as their husbands did, and, next, apart from the men. Which whether it were of pride, because Vashti would keep state by herself; or, of necessity, because either the custom of the country or the king’s jealousy would not allow her presence among so many of the other sex, yet surely this may condemn (as one well saith) our most lascivious mingling of both sexes together in dancing, and such like meetings; where nothing is more usual than lustful looks, filthy speeches, unclean touches. Apage omnem hanc impudentiam, shun all occasions of sin that doth so easily beset us. Lot, feasting and drinking wine with his own daughters, fell into the sin of incest. The Israelites doing the like with the daughters of Moab, were ensnared, and subverted. The dancing damsel so inflamed that old goat Herod, that, like a mad man, he sweareth to give her her desire to the half of his kingdom. In all mixed meetings of both sexes, let the husband’s eyes be eyes of adamant, which will turn only to one point; lest some Circe {a} enchant him, having faculty attractive with the jet, and retentive with the adamant. Let the wives also be like that Persian lady, who being at the marriage of Cyrus, and asked how she liked the bridegroom? How? saith she; I know not; I saw nobody but my husband.
+
+{a} In Greek and Latin mythology the name of an enchantress who dwelt in the island of Aea, and transformed all who drank of her cup into swine; often used allusively.
+
+## 1:9 :: wesley
+Women - While the king entertained the men. For this was the common custom of the Persians, that men and women did not feast together.
 
 ## 1:10 :: geneva
 (g) Which was the last day of the feast that the king made for the people as in Es 1:5.
@@ -129,12 +560,46 @@ On the seventh day, when the heart of the king was merry with wine--As the feast
 
 he commanded . . . the seven chamberlains--These were the eunuchs who had charge of the royal harem. The refusal of Vashti to obey an order which required her to make an indecent exposure of herself before a company of drunken revellers, was becoming both the modesty of her sex and her rank as queen; for, according to Persian customs, the queen, even more than the wives of other men, was secluded from the public gaze. Had not the king's blood been heated with wine, or his reason overpowered by force of offended pride, he would have perceived that his own honor, as well as hers, was consulted by her dignified conduct.
 
+## 1:10 :: poole
+Chamberlains, or eunuchs; which were much in use and in favour in the eastern courts, and particularly with the Persian emperors, as ancient histories inform us.
+
+## 1:10 :: clarke
+Verse 10. He commanded Mehuman] All these are doubtless Persian names; but so disguised by passing through a Hebrew medium, that some of them can scarcely be known. [Persian] Mehuman signifies a stranger or guest. We shall find other names and words in this book, the Persian etymology of which may be easily traced.
+
+## 1:10 :: trapp
+Esther 1:10 On the seventh day, when the heart of the king was merry with wine, he commanded Mehuman, Biztha, Harbona, Bigtha, and Abagtha, Zethar, and Carcas, the seven chamberlains that served in the presence of Ahasuerus the king,
+
+Ver. 10. On the seventh day] Here we have Luxuriosi convivii luctuosum exitum, a sad end of a luxurious feast. Sin usually endeth tragically. On the six former days of the feast, having farced his body with good cheer like a woolsack, and inflamed it with wine wherein was excess, he bethinks himself of other pleasures. Vina parant animos Veneri (Ovid). Aristophanes calleth wine the milk of Venus and fuel of lust. Ambrose saith that lust is fed with feasts, nourished with delicacies, kindled with wine, set on flame with drunkenness (lib. i. de Paenit. c. 4). A belly filled with wine foameth out filthiness, saith Jerome.
+
+When the heart of the king was merry with wine] The property whereof is to exhilarate the heart of man, as the Scripture speaketh, Judges 9:13 Psalms 104:15. Pluto calleth wine the mitigator of man’s misery. Euripides saith, Qui non hilarescit bibendo, nihil sapit. He who is not gladdened by drinking, understands nothing. But Ahasuerus’s heart was too merry; the wine was so in, that the wit was out; drunkenness had bereft this Polyphemus of his eye of right reason. This is a vice hateful in all, but in a ruler most of all. See Proverbs 31:4, {See Trapp on "Proverbs 31:4"} What mad work made Alexander the Great many times in his drunkenness, killing those then whom he would afterwards have revived, if he could, with his own heart blood! Therefore it was that the Carthaginians forbade their magistrates all use of wine. Solon punished drunkenness in a ruler with death. And Ferdinand I, emperor of Germany, sharply reproved the ambassadors of the electors and princes sent to an imperial diet, for their quaffing and careless performance of their trust, saying, Abstinete a maledicta ebrietare, &c., Abstain, for shame, from this cursed drunkenness (which is neither good for body nor soul), and look better to your offices.
+
+He commanded Mehuman] These should have advised him better (for now drunkenness had robbed him of himself, and laid a fool in his room, wine had overshadowed his wisdom, vine sapientia obumbratur, as Pliny phraseth it), and not have been so ready to execute his unreasonable and illegal commands. For the Persians had a law (Josephus saith, lib. xi. Antiq. cap. 6) that matrons should not be seen at feasts among men; though harlots might. But kings are never without their court parasites, who will humour them in anything, and whose song is, Mihi placet quicquid regi placet, That which pleaseth the king pleaseth me, howsoever.
+
 ## 1:11 :: gill
 To bring Vashti the queen before the king,.... Not against her will, or by force; but they were sent to let her know it was the king's pleasure that she should come to him immediately:
 
 with the crown royal; that is, upon her head, to make her look the more grand and majestic:
 
 to show the people and the princes her beauty; for she was fair to look upon; which was not wisely done, neither was it comely nor safe.
+
+## 1:11 :: barnes
+To bring Vashti the queen - This command, though contrary to Persian customs, is not out of harmony with the character of Xerxes; and is evidently related as something strange and unusual. Otherwise, the queen would not have refused to come.
+
+## 1:11 :: clarke
+Verse 11. To bring Vashti the queen] The Targum adds naked.
+
+For she was fair to look on.] Hence she had her name [Persian] Vashti, which signifies beautiful. See Es 1:9.
+
+## 1:11 :: trapp
+Esther 1:11 To bring Vashti the queen before the king with the crown royal, to shew the people and the princes her beauty: for she [was] fair to look on.
+
+Ver. 11. To bring Vashti the queen before the king] This was their errand, and they went readily about it (though it beseemed not their state, as being chief about the king), whether they envied the queen, and so sought occasion against her (as the bishops did against Queen Catharine Parr), or were in the king’s predicament, and therefore desired fuel to their fire.
+
+With the crown royal] In all her best, that nest of pride, as one calleth it, and incentive of lust.
+
+To shew the princes and the people her beauty] And thereby to show them all his own imprudence and impudence; this he would not have done, if sober, for any good. Quid non ebrietas designat? "Wine is a mocker, and strong drink is raging." Could he not consider what he had oft read befell Candaules, king of the Sardians, for showing his fair wife to Gyges in a vain glorious humour? (Herodot., Justin.) Knew he not that those well whittled courtiers would soon be inflamed with the sight of such a peerless beauty, and that her gay attire would not make her more comely than common?
+
+For she was fair to look on] Xenophon testifieth of the Persian and Median women, that they are proper and beautiful beyond all other nations. Vashti, we must needs think, then, was a choice beauty; and if she were (as Aspasia Milesia, wife to king Cyrus) fair and wise, it was no small commendation, καλλει τας γυναικας απασας υτερβαλλουσα (Joseph.); καλη και σοφη (Aelian.). But if (as Aurelia Orestilla in Sallust) she had nothing in her praise worthy but her beauty, it was ill bestowed on her. The Jews give a very ill character of her. They say she was daughter to Belshazzar (that notable quaffer, who might therefore call her Vashti, that is, a drinker), that she hated the Jews extremely, and abused various of their daughters (her slaves), making them work on the sabbath day, and putting them every day to the basest offices, not affording them rags to hide their nakedness, &c. This perhaps is but a Jewish fable.
 
 ## 1:12 :: gill
 But the queen refused to came at the king's commandment by his chamberlains,.... Even though he sent by them again, as the Targum; and so says Josephus (o); which might not purely arise from pride in her, and contempt of him, but because she might conclude he was drunk, and knew not well what he did; and therefore had she come at his command, when he was himself and sober, he might blame her for coming, nay, use her ill for it, and especially if she was to come naked, as say the Jews (p); and besides, it was contrary to the law of the Persians, as not only Josephus (q), but Plutarch (r) observes, which suffered not women to be seen in public; and particularly did not allow their wives to be with them at feasts, only their concubines and harlots, with whom they could behave with more indecency; as for their wives, they were kept out of sight, at home (s); and therefore Vashti might think it an indignity to be treated as an harlot or concubine:
@@ -145,6 +610,34 @@ therefore was the king very wroth, and his anger burned in him; which was the mo
 
 ## 1:12 :: keil_delitzsch
 The queen refused to appear at the king's command as delivered by the eunuchs, because she did not choose to stake her dignity as a queen and a wife before his inebriated guests. The audacity of Persians in such a condition is evident from the history related Herod. Est 1:18.
+
+## 1:12 :: poole
+Vashti refused to come; being favoured in this refusal by the laws and customs of Persia, which was to keep men’s wives, and especially queens, as much as might be from the view of other men.
+
+## 1:12 :: clarke
+Verse 12. Vashti refused to come] And much should she be commended for it. What woman, possessing even a common share of prudence and modesty, could consent to expose herself to the view of such a group of drunken Bacchanalians? Her courage was equal to her modesty: she would resist the royal mandate, rather than violate the rules of chaste decorum.
+
+Her contempt of worldly grandeur, when brought in competition with what every modest woman holds dear and sacred, is worthy of observation. She well knew that this act of disobedience would cost her her crown, if not her life also: but she was regardless of both, as she conceived her virtue and honour were at stake.
+
+Her humility was greatly evidenced in this refusal. She was beautiful; and might have shown herself to great advantage, and have had a fine opportunity of gratifying her vanity, if she had any: but she refused to come.
+
+Hail, noble woman! be thou a pattern to all thy sex on every similar occasion! Surely, every thing considered, we have few women like Vashti; for some of the highest of the land will dress and deck themselves with the utmost splendour, even to the selvedge of their fortunes, to exhibit themselves at balls, plays, galas, operas, and public assemblies of all kinds, (nearly half naked,) that they may be seen and admired of men, and even, to the endless reproach and broad suspicion of their honour and chastity, figure away in masquerades! Vashti must be considered at the top of her sex: -
+
+Rara avis in terris, nigroque simillima cygno.
+
+A black swan is not half so rare a bird.
+
+## 1:12 :: trapp
+Esther 1:12 But the queen Vashti refused to come at the king’s commandment by [his] chamberlains: therefore was the king very wroth, and his anger burned in him.
+
+Ver. 12. But the queen Vashti refused to come at the king’s commandment] She peremptorily and contumaciously refused, ουκ ηθελεν (Septuag.), though sent for again and again (as Josephus hath it), by her lord and husband, who had in his cups boasted of his wife’s beauty, courtesy, and obedience, whereof he would now make proof to the company, sending for her by such an honourable convoy; yet she would not, that she would not, as the Hebrew word signifieth, but carried herself as if she had been his mistress, and not his wife, to his great grief, and the marring of all their mirth. What if the king were not so well advised? what if he were in his cups? what though she had the law on her side and a pretence of modesty, and lest she could, by coming, occasion the king’s jealousy, &c.? yet Vashti was to have submitted herself unto her own husband (such a husband especially), as it was fit in the Lord, Colossians 3:18, to yield obedience to all his lawful commands and restraints, seem they never so unreasonable. If woman were given to man for a comforter, and in some cases for a counsellor, yet in no case for a controller, as they are apt to be that are fair ( fastus inest formae), rich ( argentum accepi, dote imperium vendidi, saith he in Plautus), better descended, &c., si vis nubere, nube pari. An insolent wife is an insufferable evil; and he hath lost half the comfort of his life who is married to such a one.
+
+Therefore was the king very wroth] He even foamed at the mouth like a wild boar, and frothed as the raging sea, as the word importeth. The Persian kings were noted by some for uxorious; such, as though they commanded the whole world, yet were commanded by their wives and concubines, Captivarum suarum captivi Enslaved by their captives! (Plut.). But here it proved otherwise. This mighty monarch could not bear such a public affront and scorn as he construed it; but rageth beyond reason (whereof his wine for the time had bereft him), and resolveth upon revenge. How much better our William the Conqueror, who though he knew that Maud, his wife, maintained her son, Robert Curtoise, in his quarrel for Normandy, and out of her own coffers paid the charge of that war against his father, and her own husband, yet because it proceeded but from a motherly indulgence for advancing her son, he took for a cause rather of displeasure than of hatred. He loved her while alive, often lamented her death with tears, and most honourably interred her (Speed).
+
+And his anger burned in him] As Nebuchadnezzar also did upon a like occasion, hotter than his seven times heated oven, or than the mountain Etna doth. Moses’s anger waxed hot in him, Exodus 32:19, so that he knew not well what he did in it, it raised such a smoke. Jonah was ready to burst with anger, Jonah 4:9, his blood boiled at his heart, as brimstone doth at the match: therefore is the heart set so near the lungs, that when it is heated with anger, it may be allayed and cooled by the blast and moisture thereof. Josephus saith that he brake off the feast upon this occasion.
+
+## 1:12 :: wesley
+Refused - Being favoured in this refusal by the law of Persia, which was to keep mens wives, and especially queens, from the view of other men.
 
 ## 1:13 :: geneva
 (h) Who had experience in things as they had learned by diligent marking in continuance of time.
@@ -164,6 +657,43 @@ Next: Esther Chapter 2
 ## 1:13 :: keil_delitzsch
 The king, greatly incensed at this disobedience to his behest, inquired of his wise men what was to be done to Queen Vashti according to law. These wise men are Est 1:13 designated as those "who knew the times," i.e., astrologers and magi, who give counsel according to celestial phenomena; comp. the wise men of Babylon, Dan 2:27; Dan 5:15; Isa 44:25; Isa 47:13; Jer 50:35. Of these he inquires, "for thus was the business of the king conducted before all that knew law and judgment." דּבר here does not signify word or speech, but matter, business; and the meaning of this parenthetical sentence is, that in every matter, the king, before deciding, applied to those who were skilled in law and judgment to hear their opinions concerning it. With this is joined a second explanatory parenthetical sentence, Est 1:14 : "And those next him were Carshena, etc., the seven princes of the Persians and Medes, who behold the king's countenance, who hold the first seat in his kingdom." אליו הקּרב is indefinite, and may be understood as expressing the plural. It is perhaps questionable how this clause should be combined with what precedes, whether with ודין דּת כּל־ידעי, before all that knew law and judgment and those next him, or with לחכמים, Est 1:13 : he spoke to the wise men ... and those next him. In any case the sense is, that the seven princes of the Persians and Medes were also numbered either among the wise men who knew the times, or those who were skilled in the law. These seven princes are the seven king's counsellors of Ezr 7:14, and by their number of seven form a counterpart to the seven Amshaspands. They who see the face of the king, i.e., are allowed direct intercourse with him. Herod. iii. 84 relates of the seven princes who conspired the overthrow of the pretended Smerdis, that they resolved, that it should be permitted them to present themselves unannounced before the future king. Hence many expositors identify these seven princes with the authorities called the seven counsellors, but without sufficient grounds. The number seven frequently recurs, - comp. the seven eunuchs, Est 1:5, the seven maidens who waited on Est 2:9, - and refers in the present case to the seven Amshaspands, in others to the days of the week, or the seven planets. ראשׁנה היּשׁבים, who sit first, i.e., in the highest place, i.e., constitute the highest authority in the realm. What the king said (Est 1:13) does not follow till Est 1:15 : "According to law, what is to be done to Queen Vashti, because she has not done the word of the king," i.e., not obeyed his command by the eunuchs? כּדת, according to law, legally, is placed first because it is intended emphatically to assert that the proceeding is to be in conformity with the law. עשׂה with בּ, to inflict something on any one.
 
+## 1:13 :: poole
+Which knew the times; either,
+
+1. The histories of former times, what princes have done in such cases as this was. Or,
+
+2. Things done or to be done in time; what was just and fit to be done, or what was the law and judgment in these cases, as the following words explain it, and how and when things were to be done. See Poole "1Ch 12:32". Times are oft put in Scripture and other authors for the things done in them, by a common figure called a metonymy of the adjunct.
+
+So was the king’s manner, to wit, to consult with them in all matters of moment.
+
+## 1:13 :: barnes
+Wise men ... - Not “astrologers,” who were unknown in Persia; but rather men of practical wisdom, who knew the facts and customs of former times.
+
+For so was the king’s manner - Some render it: “for so was the king’s business laid before all that knew law ...”
+
+## 1:13 :: clarke
+Verse 13. To the wise men] Probably the lawyers.
+
+## 1:13 :: trapp
+Esther 1:13 Then the king said to the wise men, which knew the times, (for so [was] the king’s manner toward all that knew law and judgment:
+
+Ver. 13. Then the king said to the wise men] What a sudden change is here! Ex conviviis fiunt comitia, imo et convitia, saith an interpreter. The enraged king forgets all his old love to Vashti, and breathes nothing else but reparation of his own lost honour, and revenge upon his peerless paragon. Howbeit herein he is to be commended, that he sent not for her forthwith by force, that he might dispatch her with his own hands; as Alexander did his friend Clitus and others in his cups and choler; neither ran he raging into her chamber, and kicked her out of the world, as Nero did his wife Octavia, for a less matter (Sueton. Ner.). He knew that anger is an evil counsellor.
+
+- qui non moderabitur irae,
+
+Infectum velit esse dolor quod suaserit et mens (Horat.).
+
+He that reineth not in his anger, shall do that in his haste whereof it shall repent him by leisure, and could eat his nails to have it undone again. Ahasuerus therefore calleth for his judges and counsellors, skilful in state matters.
+
+Which knew the times] And what was best to be done in them. This skill they had gotten by much reading of politics and histories, and long observation. The men of Issachar were such, 1 Chronicles 12:32. Such a one was Croesus to Cyrus, Polybius to Scipio, Agrippa to Augustus, Anaxagoras to Themistocles, &c. Xerxes here had seven such to advise with as his privy councillors; Iudices Regios, the king’s judges, Herodotus calleth them, and further saith, that they held their places for their lives, unless they very much misbehaved themselves.
+
+For so was the king’s manner] sc. To advise with them in matters of moment, but not always to take their advice. The manner was, and the fundamental laws of the land took order, for prevention of tyranny, that the kings of Persia should be ruled by this grave senate of the kingdom, and not bring in an arbitrary government. But Xerxes (who is this Ahasuerus) once at least (if not oftener), viz. in his expedition against Greece, which was not long after this great feast, called his seven princes together, and spake to them after this manner; lest, said he, I should seem to follow mine own counsel, I have assembled you, and now do you remember, that it becomes you rather to obey than advise (Val. Max. lib. 9, cap. 5).
+
+Toward all that knew law and judgment] Of these Persian privy councillors it is said, 1. That they were wise men. Now those only are wise quibus res sapiunt prout sunt. 2. They were skilful in the times, that is, well versed in histories, and well furnished with experiences. 3. That they knew the laws, which they had ready, and at their fingers’ ends, as we say. They knew also judgment, that is, equity and moderation, without which utmost right might be utmost wrong: as indeed it proved in the case in hand. Memucan not only accuseth the queen, but aggravateth her offence, and instead of healing the wound, maketh it far wider. This might become a mercenary orator, but not a grave counsellor. The business was this; the king was angry, and he meant to set him going: the queen was an eyesore, and she must be removed. Such slaves are ambitious statists to their own and their princes’ lusts, but especially when their own plough is driven forward with.
+
+## 1:13 :: wesley
+The times - The histories of former times, what princes have done in such cases as this was.
+
 ## 1:14 :: geneva
 (i) Who were his chief counsellors that always had access to him.
 
@@ -182,12 +712,50 @@ and which sat the first in the kingdom; next to the king, and were assisting to 
 
 (u) lb. (Thalia, sive, l. 3.) c. 84, 118.
 
+## 1:14 :: poole
+Which saw the king’s face; which had constant freedom of access to the king, and familiar converse with him; which is thus expressed, because the Persian kings were very seldom seen by their subjects.
+
+Which sat the first in the kingdom; which were his chief counsellors and officers, and had the precedency from all others.
+
+## 1:14 :: barnes
+In Marsena we may perhaps recognize the famous Mardonius, and in Admatha, Xerxes’ uncle, Artabanus.
+
+The seven princes - There were seven families of the first rank in Persia, from which alone the king could take his wives. Their chiefs were entitled to have free access to the monarch’s person. See the margin reference note.
+
+## 1:14 :: clarke
+Verse 14. And the next unto him - the seven princes] Probably, the privy counsellors of the king. Which saw the king's face - were at all times admitted to the royal presence.
+
+## 1:14 :: trapp
+Esther 1:14 And the next unto him [was] Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, [and] Memucan, the seven princes of Persia and Media, which saw the king’s face, [and] which sat the first in the kingdom;)
+
+Ver. 14. And the next unto him was Carshena, &c.] These were his trusty and well-beloved cousins, and counsellors, primi et proximi, first in the kingdom, and next unto the king, without whom he was to have done no business of importance. But it is recorded in story that they had no freedom nor liberty of council: for every one of them had a plate or tile of gold to stand upon in the council house; and if he gave counsel that the king thought well or; the plate of gold was given him for a reward; but if he delivered anything contrary to the king’s mind, flagris caedebatur, he was beaten with stripes. Lo, this was the manner of the Persian monarchs.
+
+The seven princes] See Ezra 7:14.
+
+Which saw the king’s face] That came at pleasure into the presence, as they call it. It was a piece of the silly glory of these kings of Persia to secrete themselves from their subjects. No man might see the king uncalled for on pain of death, cum eius persona sub specie maiestatis occuleretur, saith Justin. Only these seven might ordinarily take the boldness to see his face; which lest Haman should do, they covered his face.
+
+And which sat the first in the kingdom] Xenophon tells us that Cyrus, the first Persian monarch, ordained that the nobles should sit before the king every man according to his degree and dignity. Aben Ezra upon this text saith the same.
+
+## 1:14 :: wesley
+Saw - Who had constant freedom of access to the king, and familiar converse with him: which is thus expressed, because the Persian kings were very seldom seen by their subjects. Sat - Who were his chief counsellors and officers.
+
 ## 1:15 :: gill
 What shall we do unto the Queen Vashti, according to law,.... The king desired to know what law was provided in such a case as her's, and what to be done according to it:
 
 because she hath not performed the commandment of the king by the chamberlains? as this was the crime, disobedience to his commands, he would have those who had knowledge of the law consider what punishment was to be inflicted on her for it, according to former laws, usages, and customs, or as reason and justice required; and it being a festival, and they heated with wine, was no objection to a consultation on this head; for it was the manner of the Persians at festivals, and when inflamed with wine, to consult and determine about matters of the greatest moment (w); yea, reckoned their counsels and decrees firmer than when made when they were sober (x); so the ancient Germans (y).
 
 (w) Clio, sive, l. 1. c. 133. (x) Strabo. Geograph. l. 15. p. 505. Alex. ab Alex. Genial. Dier. l. 4. c. 11. & l. 5. c. 21. (y) Tacitus de Mor. German. c. 22.
+
+## 1:15 :: trapp
+Esther 1:15 What shall we do unto the queen Vashti according to law, because she hath not performed the commandment of the king Ahasuerus by the chamberlains?
+
+Ver. 15. What shall we do] Saith the king; who changeth the scene suddenly, the banqueting house into a council chamber, the merry meeting into a most difficult consultation, what to do with the queen, and how to repair the king’s honour so much impaired by her. How easily can the Lord stain the pride of all glory, Isaiah 23:9, cross the world’s greatest darlings, give an unsavoury verdure to their sweetest morsels, and make their very felicity miserable!
+
+Unto the queen Vashti] You should determine nothing rashly against her, but accept of her lawful excuse, hear her plea, remember that she is your companion, and the wife of your covenant, Malachi 2:14, your fellow, and not your footstool; a yoke fellow standing on even ground with you, though drawing on the left side, &c. This you should do to the queen Vashti. But Plutarch notes of the Persians, that they were none of the kindest of husbands, but harsh and jealous. And Athenaeus saith the kings of Persia lord it over their wives, as if they were their handmaids, αγριοι φυσει και χαλεποι (Plut.); ως δεσποτης αρχει της γαμετης ο βασιλευς~ (Athen. lib. 13).
+
+According to law] This you should do; retain the decency and gravity of the law, which is never angry with any man ( Lex non irascitur, sed constituit, saith Seneca), no more must those that administer it. The angry man cannot easily keep a level keel. This Archytas the Tarentine knew, and therefore being displeased with his servants for their sloth, he flung from them, saying, Farewell, I have nothing to say to you, because I am angry at you.
+
+Because she hath not performed the commandment, &c.] This was a fault, no doubt; but not so heinous as was made of it. The faults of his wife a man must either tollere or tolerare, cure or cover, and not go about to kill a fly upon her forehead with a beetle, as they say. But God had a provident hand in it for the good of his Church.
 
 ## 1:16 :: geneva
 (k) By her disobedience she has given an example to all women to do the same to their husbands.
@@ -200,6 +768,25 @@ Vashti the queen hath not done wrong to the king only, but also to all the princ
 ## 1:16 :: keil_delitzsch
 The counsel of the wise men. Est 1:16. Memucan, who was the last mentioned in Est 1:14, comes forward as spokesman for the rest, and declares before the king and the princes, i.e., in a solemn assembly, and evidently as the result of a previous joint consultation: Vashti the queen has not done wrong to the king alone, but also to all the princes and all the people, because the example of the queen will lead all the Median and Persian wives to despise their husbands. Therefore an irrevocable edict is to be published decreeing the divorce of Queen Vashti, and this law published throughout the whole realm, that all wives may show honour to their husbands. Vashti has not transgressed against the king alone (Est 1:16), but against all the princes and people in all the provinces of King Ahashverosh (Est 1:16). In what respect, then, is the latter assertion true? We are told Est 1:17 and Est 1:18. "For the deed of the queen will come abroad to (על for אל) all women, to bring their husbands into contempt in their eyes (the infin. להבזות stating the result), while they will say," etc. (the suffix of בּאמרם relates to the women, who will appeal to the disobedience of the queen). Est 1:18. "And this day (i.e., already) the princesses of the Persians and Medians, who hear of the act of the queen (דּבר, not the word, but the thing, i.e., her rejection of her husband's command), will tell it to all the princes of the king, and (there will be) enough contempt and provocation. קצף is an outburst of anger; here, therefore, a provocation to wrath. Bertheau makes the words זק בז וּכדי the object of תּאמרנה, which, after the long parenthesis, is united to the copula by w, and for, "to speak contempt and wrath," reads: to speak contemptuously in wrath. But this change cannot be substantiated. The expression, to speak wrath, is indeed unexampled, but that is no reason for making קצף stand for בּקצף, the very adoption of such an ellipsis showing, that this explanation is inadmissible. The words must be taken alone, as an independent clause, which may be readily completed by יהיה: and contempt and wrath will be according to abundance. כּדי is a litotes for: more than enough. The object of תּאמרנה must be supplied from the context: it - that is, what the queen said to her husband. In the former verse Memucan was speaking of all women; here (Est 1:18) he speaks only of the princesses of the Persians and Medes, because these are staying in the neighbourhood of the court, and will immediately hear of the matter, and "after the manner of the court ladies and associates of a queen will quickly follow, and appeal to her example" (Berth.).
 
+## 1:16 :: poole
+Memucan, though last named, spake first, either because the king first asked him; or because he was the chief of them all, either in dignity or in reputation; or because it then was, as now it is in many places, the custom for the youngest counsellors or judges to deliver their opinion first.
+
+To all the people; by giving them an example and encouragement to contemn and disobey their husbands. It is a crime of a high nature, and therefore deserves an exemplary punishment.
+
+## 1:16 :: clarke
+Verse 16. Vashti - hath not done wrong to the king only] This reasoning or arguing was inconsequent and false. Vashti had not generally disobeyed the king, therefore she could be no precedent for the general conduct of the Persian women. She disobeyed only in one particular; and this, to serve a purpose, Memucan draws into a general consequence; and the rest came to the conclusion which he drew, being either too drunk to be able to discern right from wrong, or too intent on reducing the women to a state of vassalage, to neglect the present favourable opportunity.
+
+## 1:16 :: trapp
+Esther 1:16 And Memucan answered before the king and the princes, Vashti the queen hath not done wrong to the king only, but also to all the princes, and to all the people that [are] in all the provinces of the king Ahasuerus.
+
+Ver. 16. And Memucan answered before the king] Heb. Mumchan; the junior likely, and therefore spake first, the rest concurred, Esther 1:21. A bold man he was surely (whatever else he was) that durst deliver his mind so freely of such a business, and in such a presence, &c. What if the king and queen should have grown friends again, where had Memucan been? If his cause and his conscience had been as good as his courage was great, all had been as it ought to be.
+
+And the princes] Inter pocula de rebus arduis consultabant, saith Herodotus concerning the Persian princes. In the midst of their cups they use to consult of the greatest affairs. Here they accuse and condemn the queen unheard and unconvicted, which was against all law, divine and human. King Henry VIII, though a boisterous man, dealt more civilly with his first wife, Catherine of Spain, when he had a mind to rid his hands of her; her cause was heard before the two cardinals, Wolsey and Campaine, ere the divorce was pronounced, and she sent out of the kingdom.
+
+Vashti the queen hath not done wrong to the king only] That she had done wrong or dealt perversely against the king, he taketh for granted; because the king’s commandment was not obeyed. But was that a sufficient reason? Was the king’s bare word a law, or rule of right? and is not a wife in case of sin commanded by her husband, rather to obey God than men? Or say she had done wrong, must it needs be out of perverseness? might it not be out of fear, modesty, or for some other civil reason which she might allege for herself, if called to her trial? But, here you may see (saith one) when flattery and malice gives information, shadows are made substances, and improbabilities necessities; so deceitful is flattery, malice so unreasonable. And yet herein also the Lord is exceeding righteous, who meets hereby with other sins of this insolent queen; that whereas (no doubt) she was an example of pride and vanity more generally to other women than she was likely to be in this point, therefore is she hereby found out in her sin, and by this unlikely accusation, condemned of a true fault.
+
+But also to all the princes, and to all the people] Against the king she had offended by her disobedience, against all others by her example. And indeed the sins of great ones fly far upon those two wings, scandal and example; they prove both patterns and privileges to their interiors, for the like. Howbeit we must necessarily distinguish between scandal given and scandal taken only; neither may we judge of a thing by the ill consequences that biassed and disaffected persons can draw from it; there being nothing so well carried, but that it may be liable to some men’s exceptions.
+
 ## 1:17 :: geneva
 (l) That is, her disobedience.
 
@@ -210,6 +797,13 @@ so that they shall despise their husbands in their eyes: make light of their aut
 
 when it shall be reported, the King Ahasuerus commanded Vashti the queen to be brought in before him, and she came not; was disobedient to his commands, refused to go along with the chamberlains sent by the king to fetch her.
 
+## 1:17 :: trapp
+Esther 1:17 For [this] deed of the queen shall come abroad unto all women, so that they shall despise their husbands in their eyes, when it shall be reported, The king Ahasuerus commanded Vashti the queen to be brought in before him, but she came not.
+
+Ver. 17. For this deed of the queen shall come abroad] The least aberration in a star is soon observed; so the miscarriages of great ones are quickly both noted and noticed. Public persons are by Plutarch compared to mirrors, according to which others dress themselves; to pictures in a glass window, wherein every blemish is soon seen; to common wells, which if they be poisoned, many are destroyed. The common people commonly are like a flock of cranes; as the first flies, all follow.
+
+So that they shall despise their husbands] Which indeed ought not to be, no, not in their hearts. Let the wife see that she reverence her husband, Ephesians 5:33. God hath a barren womb for mocking Michel; when Sarah is crowned and chronicled for this, that she obeyed her husband, calling him Lord. It is here taken for confessed, that Vashti despised her husband; and that others would thereby take heart to do the like, is therehence inferred. But doth that necessarily follow? and must the queen therefore be presently deposed, yea, put to death, as the Jew doctors tell us she was? King Asa deposed his grandmother, Maacha; but that was for idolatry. Our Henry VIII beheaded his wife, Anne Bullen, but that was for (supposed, and but supposed) adultery. Queen Elizabeth narrowly escaped with her life, because she was accused (but falsely) of conspiracy against the queen, her sister. But what had Vashti done? Condemned she is without reprival; and the country must come in (but was never called) to give in evidence against her, that haply never saw her, nor heard of her offence. Is this fair dealing?
+
 ## 1:18 :: geneva
 (m) Meaning, that they would take the first opportunity to do the same and the rest of the women would also do the same.
 
@@ -217,6 +811,25 @@ when it shall be reported, the King Ahasuerus commanded Vashti the queen to be b
 Likewise shall the ladies of Persia and Media say this day unto the king's princes, which have heard of the deed of the queen,.... From henceforward they will give a like answer to their husbands, when they lay their commands upon them, as Vashti has to the king; they will tell them to their faces they will not obey their orders:
 
 thus shall there arise too much contempt and wrath; there will be in wives a general contempt of their husbands, which will cause discord and strife, quarrels, wrath and anger; contempt on one part, wrath on the other, and contention between both.
+
+## 1:18 :: poole
+Contempt in the wives, and thereupon wrath in the husbands; and consequently strife in families; which may produce great and general mischiefs.
+
+## 1:18 :: barnes
+Translate it: “Likewise shall the princesses of Persia and Media, which have heard of the deed of the queen, say this day unto all the king’s princes.”
+
+## 1:18 :: clarke
+Verse 18. The ladies of Persia] שרות saroth, the princesses; but the meaning is very well expressed by our term ladies.
+
+## 1:18 :: trapp
+Esther 1:18 [Likewise] shall the ladies of Persia and Media say this day unto all the king’s princes, which have heard of the deed of the queen. Thus [shall there arise] too much contempt and wrath.
+
+Ver. 18. Likewise shall the ladies of Persia and Media say] Say what? We will not do as our lords command us. Like enough all this; for their tongues were their own, and their wills no less. That free will (about which there is so much ado made) when men once lost, the women caught it up; and hence they are so wedded to their own will, saith one merrily. Quicquid volunt, valde volunt, what they will do they will do contra gentes, saith another. And for talking and telling their minds, the rabbis have a proverb, that ten kabs (measures) of speech descended into the world, and the women took away nine of them. These ladies of Persia and Media were feasting with the queen when the king sent for her, ubi quid factum est? garritur, potitatur, saltitatur, saith an interpreter, at which time they were chatting, and bibbing, and dancing, and (when their mirth was marred) they would not spare to speak their minds and ease their stomachs, whatever came of it. We read in our own chronicles of the Lady de Breuse, that by her railing and intemperate tongue she had so exasperated King John (whom she reviled as a tyrant and a murderer), that he would not be pacified by her strange present (four hundred cows, and one bull, all milk-white, except only the ears, which were red) sent unto the queen (Speed. 572).
+
+Then shall there arise too much contempt and wrath] Contempt on the wives’ part, and wrath on the husbands’; wives shall slight their husbands, and they again shall fall foul upon their wives; so that coniugium marriage, shall become coniurgium; a dispute, and the house they dwell together in shall be no better than a fencing school, wherein the two sexes seem to have met together for nothing but to play their prizes, and to try masteries. This made Sulla say, I had been happy if I had never been married.
+
+## 1:18 :: wesley
+Contempt - Contempt in the wives, and thereupon wrath in the husbands; and consequently strife in families.
 
 ## 1:19 :: geneva
 (n) Let her be divorced and another made queen.
@@ -235,6 +848,30 @@ and let the king give her royal estate unto another that is better than she; or 
 ## 1:19 :: keil_delitzsch
 That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she. After this argument on the queen's conduct, follows the proposal: "If it please the king (על טּוב like Neh 2:5), let there go from him a word of the kingdom (i.e., a royal edict), and let it be written (entered) in the laws of the Persians and the Medes, and not pass away, that Vashti come no more before King Ahashverosh; and let the king give her queenship (her royal rank) to another who is better than she." An edict issued by the king, entered among the laws of the Persians and Medes, and sealed with the royal signet (Est 8:8), does not pass away, i.e., remains in force, is irrevocable (comp. Dan 6:9). The counsellors press for the issue of such an edict, for the purpose of making it impossible to the king to take Vashti again into favour, lest they should experience her vengeance on the restoration of her influence. רעוּתהּ, her companion, is any other woman, Vashti being here regarded merely as a woman. הטּובה includes both beauty and good behaviour (Berth.). By this means, add the counsellors in Est 1:20, all the ill effects of Vashti's contumacy will be obviated. "And when the king's decree, which he shall make, is heard in his whole kingdom, for it is great, all wives shall give honour to their husbands, from great to small." פּתגּן is according to the Keri to be pointed as the constructive state, פּתגּם. The expression עשׂה פּתגּן is explained by the circumstance, that פתגם signifies not only edict, decree, but also thing (see on Dan 3:16): to do a thing. In the present verse also it might be so understood: when the thing is heard which the king will do in his whole kingdom. The parenthetical clause, for it is great, is intended to flatter the king's vanity, and induce an inclination to agree to the proposal. "From great to small" signifies high and low, old and young.
 
+## 1:19 :: poole
+If it please the king, which this cunning politician knew it would do.
+
+That it be not altered; which caution was necessary for his own security; for if the queen should recover her state and the king’s favour, he was most likely to fall into his displeasure.
+
+## 1:19 :: barnes
+That it be not altered - Compare the margin reference. This was the theory. Practically, the monarch, if he chose, could always dispense with the law. It was therefore quite within his power to restore Vashti to her queenly dignity notwithstanding the present decree, if he so pleased.
+
+## 1:19 :: clarke
+Verse 19. That it be not altered] Let it be inserted among the permanent laws, and made a part of the constitution of the empire. Perhaps the Persians affected such a degree of wisdom in the construction of their laws, that they never could be amended, and should never be repeated. And this we may understand to be the ground of the saying, The laws of the Medes and Persians, that change not.
+
+## 1:19 :: trapp
+Esther 1:19 If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she.
+
+Ver. 19. If it please the king] Courtier-like; lest he should seem to prescribe to the king, or to prejudice the rest of the royal counsellors, he thus modestly prefaceth to his ensuing harsh and hard sentence. He knew well enough it would please the king at present, in the mind he now was in; and to prevent any alteration, he moves to have it made sure by an irrevocable law, that he might not hereafter be censured for this his immoderate and unmerciful censure, but be sure to save one howsoever.
+
+Let it be written, saith he, among the laws of the Persians] Which the king himself could not repeal, Daniel 6:8; Daniel 6:15, but once passed and registered, they remained binding for ever. I have read of a people among whom the laws they had lasted in force but for three days at utmost. This was a fault in the other extreme. Laws are to be made with due deliberation, Legem dicimus, νομον, quasi μενοντα νοον (Plato), and then to be established, and not altered without very great reason, as sometimes there is, since
+
+Tempora mutantur, nos et mutamur in illis.
+
+That Vashti come no more before king Ahasuerus] But be absolutely deposed and divorced. Here was no proportion between the offence and the sentence. This judgment was like the laws of Draco; of which Aristotle saith, that they were not worth remembrance, but only for their great severity; as being written not with black, but with blood.
+
+And let the king give her royal estate unto another] The more to vex her. Surely such an exauthoration of so great a personage, with so great disgrace and ignominy, could not but be very grievous, yea, worse than death. High seats, as they are never but uneasy; so the fall from them must needs be dangerous and dismal. How well might holy Esther sing with the Virgin Mary, God putteth down the mighty from their thrones, and exalteth them of low degree, Luke 1:52.
+
 ## 1:20 :: geneva
 (o) For he had under him a hundred and twenty-seven countries.
 
@@ -245,6 +882,13 @@ for it is great; the empire consisting of one hundred and twenty seven provinces
 
 all the wives shall give to their husbands honour, both to great and small; speaking respectfully to them, yielding a ready and cheerful obedience to all their commands; which would be done to princes and peasants, to high and low, to every rank of men.
 
+## 1:20 :: trapp
+Esther 1:20 And when the king’s decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small.
+
+Ver. 20. And when the king’s decree that he shall make shall be published] But why should any such thing be published at all, unless the king be ambitious of his own utter dishonour? Is there none wiser than other, but that the king must betray his own nest, tell all the empire that he was drunk, or little better, and did in his drink determine that against his fair queen that he so soon after repented? He should have done in this case as a man doth, that having a secret sore, clappeth on a plaster, and then covereth it with his hand, that it may stick the faster, work the better. Had Ahasuerus been wise, the world had been never the wiser for anything that Vashti had done, &c. But Memucan hath some colour for his bad counsel, a goodly veil to cast over it.
+
+All the wives shall give to their husbands honour] They shall not dare to do otherwise, unless they mean to be likewise divorced. But will terror breed true honour? is soothing right submission? Quem metuunt oderunt, fear makes hatred; and people honour none (to speak properly) but whom they love sincerely. Those lordly husbands that domineer over their wives as if they were their slaves, and carry themselves like lions in their houses, must not look for any great respect there. This man promised himself great matters when he thus said, The wives shall give iittenu in the masculine gender, to signify the wives’ voluntary subjection and obedience; but that he never had, nor any other that took the like course. Those husbands that will be honoured indeed by their wives must give honour to them as to the weaker vessels, as being heirs together of the grace of life, 1 Peter 3:7.
+
 ## 1:21 :: gill
 And the saying pleased the king and the princes,.... The king, and the other six princes and counsellors, approved of the proposal, and unanimously agreed to it:
 
@@ -252,6 +896,18 @@ and the king did according to the word of Memucan; passed a law according to his
 
 ## 1:21 :: keil_delitzsch
 The saying pleased the king and the princes, and the king carried it into execution. He sent letters into all his provinces to make known his commands, and to let all husbands know, that they were to bear rule in their own houses. "In every province according to its writing, and to every people according to their speech" (comp. Est 8:9), that his will might be clearly understood by all the subjects of his wide domain, who spoke different languages and used different alphabetical characters. The contents of these letters follow in וגו להיות, that every man should be master in his own house. These words state only the chief matter and object of the edict; but they presuppose that the fact which gave rise to the decree, viz., the refusal of Vashti, and her consequent deposition, were also mentioned. The last words: "and that he shall speak according to the language of his people," are obscure. Older expositors understand them to mean, that every man was to speak only his native language in his house, so that in case he had a foreign wife, or several who spoke other languages, they might be obliged to learn his language, and to use that alone. Bertheau, on the other hand, objects that such a sense is but imported into the words, and in no wise harmonizes with the context. Both these assertions are, however, unfounded. In the words, the man shall speak according to the language of his people, i.e., he shall speak his native tongue in his house, it is implied that no other language was to be used in the house, and the application of this law to foreign wives is obvious from the context. The rule of the husband in the house was to be shown by the fact, that only the native tongue of the head of the house was to be used in the family. Thus in a Jewish family the Ashdodite or any other language of the wife's native land could not have been used, as we find to have been the case in Judaea (Neh 13:23). All other explanations are untenable, as has been already shown by Baumgarten, p. 20; and the conjecture set up after Hitzig by Bertheau, that instead of עמּו כּלשׁון we should read עמּו כּל־שׁוה, every one shall speak what becomes him, gives not only a trivial, and not at all an appropriate thought, but is refuted even by the fact that not עם שׁוה, but only ל שׁוה (comp. Est 3:8) could bear the meaning: to be becoming to any one. Such a command may, indeed, appear strange to us; but the additional particular, that every man was to speak his native tongue, and to have it alone spoken, in his own house, is not so strange as the fact itself that an edict should be issued commanding that the husband should be master in the house, especially in the East, where the wife is so accustomed to regard the husband as lord and master. Xerxes was, however, the author of many strange facts besides this.
+
+## 1:21 :: poole
+The saying pleased the king and the princes; partly because their own authority and interest was concerned in it; and especially by the singular providence of God, who designed to bring about his own great work by this small occasion.
+
+## 1:21 :: trapp
+Esther 1:21 And the saying pleased the king and the princes; and the king did according to the word of Memucan:
+
+Ver. 21. And the saying pleased the king] Pity but itching ears should have clawing counsellors. Memucan was a fit helve for such a hatchet; and his advice fit lettuce for such lips. What marvel that such a smooth counsellor pleased the king, when as he had before given place to two such bad counsellors - Wine and Anger?
+
+And the princes] Who perceived very likely by the king’s looks and gestures, that he was much taken and tickled with Memucan’s counsel; which they therefore second and subscribe to. How rare a jewel in a prince’s ear is a faithful counsellor, that will deliver himself freely, non ad gratiam, sed ad veritatem; not to please, but to profit. Such a one was Agrippa to Augustus, Polybius to Scipio, Latimer to Edward VI, &c. There is safety in the multitude of counsellors, modo audeant quae sentiant, as the orator saith (Cic. pro Milone), so they dare speak out, and will not spare to do it.
+
+And the king did according to the word of Memucan] Dicto citius, it was forthwith done. Vashti is all on the sudden divorced, and the foolish king publicly shamed. But all this was of the Lord, that Esther might be advanced, and the Church relieved. So there was a wheel within a wheel, which the wicked discern not, nor the saints consider. God oft wraps himself in a cloud, and will not be seen till afterwards. All God’s dealings will appear beautiful in their seasons; though for the present we see not the contiguity and concatenation of one thing with another.
 
 ## 1:22 :: geneva
 (p) That is, that the wife should be subject to the husband and at his commandment.
@@ -266,6 +922,28 @@ that every man should bear rule in his own house; be prince, lord, and master th
 and that it should be published according to the language of every people; but as this is expressed, or at least implied, in the first clause of this verse, it should rather be rendered, "and that he should speak according to the language of his people"; and so is the latter Targum; it seems as if a man, who had married a woman in another country, in complaisance to her had neglected his own native tongue, and used hers in the family, by which means he lost, or seemed to lose, his authority in it: now, to guard against this, this part of the law was made; and, according to Jarchi, the husband was to compel his wife to learn and speak his language, if she was a foreigner; to which agrees the first Targum, which paraphrases the whole thus,"that a man rule over his wife, and oblige her to speak according to the language of her husband, and the speech of his people;''and, in later times, Bahram Gaur forbid any other language, besides the Persian, to be used within his port, either in speaking or writing (b).
 
 (b) Vid. Castel. Lexic. Persic. col. 266.
+
+## 1:22 :: poole
+That all sorts of persons, not men only, (who by study or travel many times understand divers languages,) but the women also, might understand it, and therefore be inexcusable if they did not comply with it; for which end it was not only written in each language, for that writing might come but to few hands, but moreover it was published in the several cities and towns by such persons as used to publish the king’s edicts. Others, that he should speak in the language of his own people, i.e. that men should not, in compliance with their wives, who were oft of other nations and languages, inure themselves to it, and bring their wives’ language into the family; but that men should use their own proper language, and cause their wives and children to use it; this being one sign of dominion, and therefore frequent after this time among the Greeks and Romans, who, together with their victorious arms, brought in their language into other countries, and in a great measure imposed it upon them.
+
+## 1:22 :: barnes
+He sent letters - The Persian system of posts incidentally noticed in the present book Est 3:12-15; Est 8:9-14, is in entire harmony with the accounts of Herodotus and Xenophon.
+
+Into every province according to the writing thereof - The practice of the Persians to address proclamations to the subject-nations in their own speech, and not merely in the language of the conqueror, is illustrated by the bilingual and trilingual inscriptions of the Achaemenian monarchs, from Cyrus to Artaxerxes Ochus, each inscription being of the nature of a proclamation.
+
+The decree was not unnecessary. The undue influence of women in domestic, and even in public, matters is a feature of the ancient Persian monarchy. Atossa completely ruled Darius. Xerxes himself was, in his later years, shamefully subject to Amestris. The example of the court would naturally infect the people. The decree therefore would be a protest, even if ineffectual, against a real and growing evil.
+
+And that it should be published ... - Render it: “and speak the language of his own people;” in the sense that the wife’s language, if different from her husband’s, should in no case be allowed to prevail in the household.
+
+## 1:22 :: clarke
+Verse 22. That every man should bear rule in his own house] Both God's law and common sense taught this from the foundation of the world. And is it possible that this did not obtain in the Persian empire, previously to this edict? The twentieth verse has another clause, That all wives shall give to their husbands honour, both to great and small. This also was universally understood. This law did nothing. I suppose the parade of enactment was only made to deprive honest Vashti of her crown. The Targum adds, "That each woman should speak the language of her husband." If she were even a foreigner, she should be obliged to learn and speak the language of the king. Perhaps there might be some common sense in this, as it would oblige the foreigner to devote much time to study and improvement; and, consequently, to make her a better woman, and a better wife. But there is no proof that this was a part of the decree. But there are so many additions to this book in the principal versions, that we know not what might have made a part of it originally.
+
+## 1:22 :: trapp
+Esther 1:22 For he sent letters into all the king’s provinces, into every province according to the writing thereof, and to every people after their language, that every man should bear rule in his own house, and that [it] should be published according to the language of every people.
+
+Ver. 22. That every man should have rule in his own house] Aequum sane edictum, modo moderatum, A righteous decree, had it been but rightly made use of, and not abused to tyranny and rough dealing. Aristotle saith, that the husband ought to have a civil power over his wife, as being her better in honour, speech, gravity, and dignity. Menander and Euripides say the same, holding it unfit that the hen should crow, that the woman should usurp authority over the man; this nature and Scripture do both condemn. But why should these Persian princes at this time send forth such an edict as this? Was it because this good law of nature began to be depraved and obliterated among them, as it was among the Egyptians, where the queen is more honoured than the king, and in private houses the wife than the husband, as Diodorus Siculus reporteth? Or had they a mind to divulge their own shame, and to tell the world that they were least masters at home, and must therefore have a law made to force obedience? Or was it not, lastly, to countenance the king’s rash and unlawful putting away of his wife, for so light a cause; like as Cambyses, their recent king, having a mind to marry his own sister, made a law, that any man should have liberty to do the like? Whatever it was that moved them to send forth this decree, surely there was little need to excite men to use their authority over their wives, since they are apt enough to do so without bidding. Therefore St Paul, after, wives submit yourselves unto your own husbands, doth not say, and subjoin, husbands rule over your wives, but, husbands love your wives, and be not bitter against them, Colossians 3:19.
+
+And that it should be published according to the language of every people] That so being particularly understood, it might appear more authentic and weighty, and so take away the hatred from the lawgivers for the wrong they had done the queen. Some render it thus, that he should speak according to the language of his own people, that is, say they, that each man should keep and observe the liberty of his own nation, by commanding his people, and governing his own family, without any contradiction.
 
 ## 2:1 :: geneva
 (a) That is, he brought the matter again into discussion. {b} By the seven wise men of his counsel.
@@ -287,10 +965,79 @@ and what was decreed against her; that she should come no more before him, but b
 ## 2:1 :: keil_delitzsch
 When, after these things, the wrath of King Ahashverosh was laid (שׁך, from שׁכך, to be sunk, spoken of wrath to be laid), he remembered Vashti and what she had done, and what was decreed against her (גּזר, to determine, to decree irrevocably; comp. גּזרה, Dan 4:14); a desire for reunion with her evidently making itself felt, accompanied perhaps by the thought that she might have been too harshly treated. To prevent, then, a return of affection for his rejected wife ensuing, - a circumstance which might greatly endanger all who had concurred in effecting her repudiation, - the servants of the king, i.e., the court officials who were about him, said: "Let there be young maidens, virgins fair to look on, sought for the king." בּתוּלות, virgins, is added to נערות, the latter word signifying merely young women of marriageable age. Est 2:3. "And let the king appoint (ויפקד is the continuation of יבקּשׁוּ) officers in all the provinces of his kingdom, that they may gather together every virgin who is fair to look on to the citadel of Susa, to the house of the women, unto the hand of Hega the king's eunuch, the keeper of the women, and let them appoint their things for purification; and let the maiden which pleaseth the king be queen instead of Vashti." To the hand of Hega, i.e., to his care and superintendence, under which, as appears from Est 2:12, every maiden received into the house of the women had to pass a year before she was brought before the king. Hega (called Hegai, Est 2:8 and Est 2:15) was an eunuch, the keeper of the women, i.e., superintendent of the royal harem. ונתון is the infin. abs., used instead of the verb. fin. to give prominence to the matter: let them appoint. תּמרקום, from מרק, to rub, to polish, signifies purification and adornment with all kind of precious ointments; comp. Est 2:12. This speech pleased the king, and he acted accordingly.
 
+## 2:1 :: poole
+He remembered Vashti with grief and shame, that in his wine and rage he had so severely punished, and so irrevocably rejected, so beautiful and desirable a person, and that for so small a provocation, to which she was easily led by the modesty of her sex, and by the laws and customs of Persia.
+
+## 2:1 :: barnes
+These events must belong to the time between the great assembly held at Susa in Xerxes’ third year (483 B.C.), and the departure of the monarch on his expedition against Greece in his fifth year, 481 B.C.
+
+## 2:1 :: clarke
+CHAPTER II
+
+The counsellors advise that a selection of virgins should be
+
+made throughout the empire, out of whom the king should choose
+
+one to be queen in place of Vashti, 1-4.
+
+Account of Mordecai and his cousin Esther, 5-7.
+
+She is chosen among the young women, and is placed under the
+
+care of Hegai, the king's chamberlain, to go through a year's
+
+purification, 8-11.
+
+The manner in which these young women were introduced to the
+
+king, and how those were disposed of who were not called again
+
+to the king's bed, 12-14.
+
+Esther pleases the king, and is set above all the women; and he
+
+makes her queen in the place of Vashti, and does her great
+
+honour, 15-20.
+
+Mordecai, sitting at the king's gate, discovers a conspiracy
+
+formed against the king's life by two of his chamberlains; he
+
+informs the king, the matter is investigated, they are found
+
+guilty and hanged, and the transaction is recorded, 21-23.
+
+NOTES ON CHAP. II
+
+## 2:1 :: trapp
+Esther 2:1 After these things, when the wrath of king Ahasuerus was appeased, he remembered Vashti, and what she had done, and what was decreed against her.
+
+Ver. 1. After these things] After the wine was out, the fuel of his anger spent, and the lust thereof satisfied.
+
+When the wrath of king Ahasuerus was appeased] There is nothing that a man is more ready to keep than his wrath; therefore the Hebrews put servare for servare iram, to keep for to keep his anger, as Jeremiah 3:5 Psalms 103:9 Leviticus 19:18. Ahasuerus, by invading Greece, had so incensed them, that their wrath αειμνηστος, unappeasable, for they thenceforth hated all barbarians for the Persians’ sake, and forbade them their sacrifices, as they used to do murderers. But Ahasuerus’s wrath against Vashti was after a time assuaged.
+
+He remembered Vashti] Not without some remorse, but without all true repentance. He forsook not his rash anger as a sin, but regretted it for a time, and laid it asleep, to be raked up again upon as slight an occasion. In graceless persons vitia raduntur, non eradicantur; absconduntur saepius, non exscinduntur; vices may be barbed or benumbed, not mastered and mortified. A merchant may part with his goods, and yet not hate them. A man may part with his sins for self-respects, and yet retain his affection to them; as Phaltiel did to Michal, when he went weeping after her afar off. He may remember his Vashti, his bosom sins from which he seemeth divorced, and by such a sinful remembering of them, recommit them. See Ezekiel 23:21 compared with Esther 2:8.
+
+And what was decreed against her] But whose fault was that? Wine and anger are the worst of all counsellors, say the ancients? and Ahasuerus found it so; as did also Alexander the Great, and many others, but all too late. Hence they came in afterwards with their Non putaram, Had I known; which Scipio said should never be heard out of a great man’s mouth (Plutarch). Augustus also was wont to say, that nothing doth so ill become a commander as hastiness and rashness (Sueton.). Cicero taxeth him for a fool, qui eundem laedit et laudat, who first wrongeth a man, and then commendeth him.
+
 ## 2:2 :: gill
 Then said the king's servants that ministered unto him,.... Fearing that, if Vashti should be restored, vengeance would be taken on them; or however to remove the grief and melancholy of the king, they gave the following advice:
 
 let there be fair young virgins sought for the king; that he might enjoy them, and choose one of them, the most agreeable to him, and put her in the room of Vashti.
+
+## 2:2 :: poole
+The king’s servants, for their own interests, were obliged to quiet the king’s mind, and procure him another amiable consort.
+
+## 2:2 :: clarke
+Verse 2. Let there be fair young virgins sought for the king] This was the usual way in which the harem or seraglio was furnished: the finest women in the land, whether of high or low birth, were sought out, and brought to the harem. They all became the king's concubines: but one was raised, as chief wife or sultana, to the throne; and her issue was specially entitled to inherit.
+
+## 2:2 :: trapp
+Esther 2:2 Then said the king’s servants that ministered unto him, Let there be fair young virgins sought for the king:
+
+Ver. 2. Then said the king’s servants] His friends, saith Josephus, to whom he had opened his mind; the young courtiers, say others (green wood is ever shrinking and warping), but most probably those seven chief counsellors, Esther 1:14, who had persuaded him to cast off Vashti, and now feared, lest if not some way diverted, he should fall as foul upon them as his predecessor Darius did upon those claw backs, Daniel 6:24 or as the Athenians did upon Timagoras, Demagores, and Euagoras, whom they condemned to die, for flattering Darius Hystaspes, the father of this Ahasuerus.
+
+Let there be fair young virgins sought for the king] They knew him to be a sensualist and effeminate; they therefore agree to feed his humour, to drown him again in pleasure, so to drive away his melancholy. Such miserable comforters are carnal physicians; so wretched is our nature, to endure no other medicine; so justly doth God fit the physician to the patient, the helve to the hatchet; so do the wicked help each other forward to their deserved destruction. Ahasuerus’s courtiers and counsellors become brokers to his lusts; neither is this anything unusual with such. Lenocinantur, produnt, blasphemant, peierant, toxica miscent, &c., saith an expositor here. What is it that such parasites and sycophants will not do to ingratiate with great ones? It was not therefore without good cause, that the primitive Christians prayed hard for the emperor, as Tertullian testifieth, that God would send him Senatum fidelem, a faithful council, and free him from flatterers.
 
 ## 2:3 :: geneva
 (c) The abuse of these countries was so great, that they invented many means to serve the lusts of princes and therefore they ordained wicked laws that the king might have whose daughters he would. They had many houses appointed, one for the virgins, another for the concubines and another for the queen. (d) Read what this purification was in Es 2:12.
@@ -306,12 +1053,68 @@ and let their things for purification be given them; such as oil of myrrh, spice
 
 (d) "Pone seram, cohibe", &c. Juvenal. Satyr. 6. ver. 346, 347.
 
+## 2:3 :: poole
+Keeper of the women; either,
+
+1. Of the virgins, who are oft called women, as here, Est 2:11,12, and elsewhere. So it is a synecdoche. Or,
+
+2. Of all the women, both virgins and concubines; only the virgins he himself took care of, as requiring more care and caution, and the concubines he committed to Shaashgaz, Est 2:14, his deputy.
+
+For purification, i.e. to cleanse them from all impurities and indecencies, to anoint, and perfume, and adorn, and every way prepare them for the king’s presence and service; for the legal purifications of the Jews he never regarded.
+
+## 2:3 :: barnes
+The house of the women - i. e. the “gynaeceon,” or “haram” - always an essential part of an Oriental palace (Compare 1Ki 7:8). In the Persian palaces it was very extensive, since the monarchs maintained, besides their legitimate wives, as many as 300 or 400 concubines (compare Est 2:14).
+
+## 2:3 :: clarke
+Verse 3. Hege the king's chamberlain] הגא סריס המלך Hege seris hammelech, "Hege, the king's eunuch;" so the Septuagint, Vulgate, Targum, and Syriac. In the Eastern countries the women are intrusted to the care of the eunuchs only.
+
+Let their things for purification be given them] תמרקיהן tamrukeyhen, their cosmetics. What these were we are told in Es 2:12; oil of myrrh, and sweet odours. The myrrh was employed for six months, and the odours for six months more, after which the person was brought to the king. This space was sufficient to show whether the young woman had been chaste; whether she were with child or not, that the king might not be imposed on, and be obliged to father a spurious offspring, which might have been the case had not this precaution been used.
+
+Instead of the oil or myrrh, the Targum says it was the oil of unripe olives which caused the hair to fall off, and rendered the skin delicate.
+
+## 2:3 :: trapp
+Esther 2:3 And let the king appoint officers in all the provinces of his kingdom, that they may gather together all the fair young virgins unto Shushan the palace, to the house of the women, unto the custody of Hege the king’s chamberlain, keeper of the women; and let their things for purification be given [them]:
+
+Ver. 3. And let the king appoint officers] Praeficiat praefectos. Costly counsel. This could not be done without much trouble and charge to the king. Two or three years are spent in gathering, purifying, and preparing these choice virgins for the impure bed of this heathen prince, while he is following the chase of his ambition, in the wars of Greece.
+
+In all the provinces of his kingdom] A large commission they must have, the whole kingdom is their circuit; and note that they went not to foreigners; which those princes that do, while thereby they seek for greatness, they many times miss goodness; while they labour to be strong abroad (and so to have a stake in store, as they say, however the dice chance to turn), they weaken themselves at home, and while by foreign matches they intend unity, it proves an occasion both of civil and foreign dissensions. We of this nation have had sad experience of these mischiefs.
+
+That they may gather together] This could not be done without the great grief and general discontent of the king’s best subjects ( nimium serviliter huic hirco subiectorum, as one hath it), thus bereft and despoiled of their dearest daughters, the staves of their age.
+
+All the fair young virgins] Beauty (the best pearl in a carnal eye) is all that is here looked after, quae plerumque virtute et pudicitia caret, which is oft without virtue and common honesty, as, where they meet, it is a rare mixture. The heathen man saith, Non est formosa mulier cuius crus laudatur aut brachium, sed illa cuius universa facies admirationem singulis partibus abstulit. Now if this be true, long enough might these commissionated officers look for fair young virgins, truly so called, there being very few that are not peccant in some minnum, some tittle of beauty, or other. It is a praise peculiar to the virgin daughter of Zion to be all fair, Song of Solomon 4:7, to be αμωμος, Ephesians 5:26, such as in whom even Momus himself could find no error.
+
+Unto Shushan the palace] In which one place there might have been found choice enough, without speaking further; but that lust is unsatisfiable. The eye is not satisfied with seeing; and in such a multitude how could it be but that the king’s mind must needs be distracted, which one to make choice of?
+
+To the house of the women] Such as is now the Turk’s Seraglio. See the description of the Grand Signior’s Seraglio, by Master John Greanes, chap. iv.
+
+Unto the custody of Hege] Who was their keeper, or rather their jailer. For what was this house of women but a perpetual prison to them, clapped under hatches, as it were, and, haply, held in as great servitude as those in Barbary are at this day; where it is death for any man to see one of the Xeriff’s concubines; and for them too, it, when they see a man, though but through a casement, they do not suddenly screek out.
+
+And let their things for purification] σμηγματα, their cleansing, to dry up the filth of the flesh, and to cleanse nature’s infirmities, that they might be six months purified with oil of myrrh, and six other months perfumed with sweet odours, as Esther 2:12. Here the maids were first purified before the king chose one. But Christ first chooseth his spouse, and then purifieth her, Ephesians 5:26.
+
+## 2:3 :: wesley
+Keeper - Of all the women, both virgins and concubines: only the virgins he himself took care of, as requiring more care and caution, and the concubines be committed to Shaashgaz, ver.14, his deputy. Purification - That is, to cleanse them from all impurities, to perfume, and adorn, and every way prepare them for the king: for the legal purification of the Jews he never regarded.
+
 ## 2:4 :: gill
 And let the maiden which pleaseth the king be queen instead of Vashti,.... Have the royal estate, that was taken from Vashti, given to her, the crown royal set on her head, &c.
 
 and the thing pleased the king, and he did so; appointed officers in all his provinces to seek out the most beautiful virgins, and bring them to his palace; so with the Chinese now, the king never marries with any of his kindred, though ever so remote; but there is sought throughout his kingdom a damsel of twelve or fourteen years, of perfect beauty, good natural parts, and well inclined to virtue; whence, for the most part, the queen is the daughter of some artisan; and in their history (e), mention is made of one that was the daughter of a mason.
 
 (e) Semedo's History of China, part 1. ch. 23.
+
+## 2:4 :: trapp
+Esther 2:4 And let the maiden which pleaseth the king be queen instead of Vashti. And the thing pleased the king; and he did so.
+
+Ver. 4. And let the maiden] Herein unhappy that she got her honour with the loss of her honesty; and that so many maids are made miserable for her sake.
+
+That pleaseth the king] Heb. That is good in his eyes. The eye is the lamp and ornament of the whole body; and yet that most lightsome part doth ofttimes draw the soul into utter darkness; while by those windows of wickedness and loopholes of lust Satan windeth himself into the heart, and maketh it impudicitiae cloacam (as Venus’s temple on the top of Lebanon is called by Eusebius), a very sink and sewer of all lewdness and abomination.
+
+Be queen instead of Vashti] This was held a great business, and a sufficient recompense. The bramble held it a goodly thing to reign over the trees: not so the vine and fig tree, Judges 9:15.
+
+And the thing pleased the king] Because it added more fuel to the fire of his lust, and that he may lengthen out his days in dalliance and wantonness: ut libidine libidinem provocante, nihil nisi muliebris fiat, saith an expositor here, that he might be the right successor of Sardanapalus, who buried himself in the bosoms of his harlots, and left behind him this infamous epitaph: πα φι λι πα λι \φι-Tαυτ εχω οσσ’ εφαγον και εφυβοισα και μετ ερωτος, πα λι φι Tεοπν επαθον τα δε αλλα και ολβια παντα λελειπται
+
+An epitaph fit for an ox, saith Aristotle. The kings of Persia are noted for effeminate, fitter for a canopy than a camp; and affecting such sights, ubi Imperator Apparator, lanx phalanx, acies facies, bella labella, spicula pocula, scutum scortum, &c.
+
+And he did so] According to the counsel of those court parasites (whose word is that of Stratocles, Mihi placer quicquid Regi placet), he walked in the ways of his heart, and in the sight of his eyes, little thinking that for all these things God would bring him into judgment, Ecclesiastes 11:9. But such governors the wicked world deserveth, as being itself totus in maligno positus, 1 John 5:19 When Phocas, that filthy traitor, reigned at Constantinople, Cedrinus saith that a certain honest poor man was very earnest with God to know why such a man, or rather monster, was set up; he was answered again by a voice, that there could not be a worse man found, and that the sins of Christians did require it.
 
 ## 2:5 :: gill
 Now in Shushan the palace was a certain Jew,.... Not one of the tribe of Judah, for he was afterwards called a Benjaminite; but was so called, because he was of the kingdom of Judah, which consisted of both tribes. Jarchi says, all that were carried captive with the kings of Judah were called Jews among the nations, though of another tribe:
@@ -324,12 +1127,89 @@ Now in Shushan the palace there was a certain Jew--Mordecai held some office abo
 ## 2:5 :: keil_delitzsch
 Before relating how this matter was carried into execution, the historian introduces us to the two persons who play the chief parts in the following narrative. Est 2:5. There was (dwelt) in the citadel of Susa a Jew of the name of Mordochai (מרדּכי, in more correct editions מרדכי), the son of Jair, the son of Shimei, the son of Kish, a Benjamite (ימיני אישׁ like Sa1 9:1). Jair, Shimei, and Kish can hardly mean the father, grandfather, and great-grandfather of Mordochai. On the contrary, if Jair were perhaps his father, Shimei and Kish may have been the names of renowned ancestors. Shimei was probably the son of Gera, well known to us from the history of David, Sa2 16:5. and Kg1 2:8, Kg1 2:36., and Kish the father of Saul, Ch1 8:33; Sa1 9:1; for in genealogical series only a few noted names are generally given; comp., e.g., Ch1 9:19; Ch1 6:24. Upon the ground of this explanation, Josephus (Ant. xi. 6) makes Esther of royal descent, viz., of the line of Saul, king of Israel; and the Targum regards Shimei as the Benjamite who cursed David. The name Mordochai occurs in Ezr 2:2 and Neh 7:7 as that of some other individual among those who returned from captivity with Zerubbabel, but can hardly be connected with the Persian mrdky, little man. Aben Ezra, Lightfoot, and others, indeed, are of opinion that the Mordochai of the present book really came up with Zerubbabel, but subsequently returned to Babylon. Identity of name is not, however, a sufficient proof of identity of person. The chronological statement, Est 2:6 : who had been carried away from Jerusalem with the captives who had been carried away with Jeconiah, king of Judah, etc., offers some difficulty. For from the captivity of Jeconiah in the year 599 to the beginning of the reign of Xerxes (in the year 486) is a period of 113 years; hence, if the אשׁר is referred to Mordochai, he would, even if carried into captivity as a child by then, have reached the age of from 120 to 130 years, and as Esther was not made queen till the seventh year of Xerxes (Est 2:16), would have become prime minister of that monarch at about the age of 125. Rambach, indeed, does not find this age incredible, though we cannot regard it as probable that Mordochai should have become minister at so advanced an age. (Note: Baumg. aptly remarks, l.c., p. 125: Etsi concedendum est, non esse contra naturam, si Mordechaeus ad illam aetatem pervenerit, et summa hac constitutus senectute gravissimis negotiis perficiendis par fuerit, tamen est hoc rarissimum et nisi accedit certum testimonium, difficile ad credendum.) On this account Clericus, Baumgarten, and others refer the relative אשׁר to the last name, Kish, and understand that he was carried away with Jeconiah, while his great-grandson Mordochai was born in captivity. In this case Kish and Shimei must be regarded as the great-grandfather and grandfather of Mordochai. We grant the possibility of this view; nevertheless it is more in accordance with the Hebrew narrative style to refer אשׁר to the chief person of the sentence preceding it, viz., Mordochai, who also continues to be spoken of in Est 2:7. Hence we prefer this reference, without, however, attributing to Mordochai more than 120 years of age. For the relative clause: who had been carried away, need not be so strictly understood as to assert that Mordochai himself was carried away; but the object being to give merely his origin and lineage, and not his history, it involves only the notion that he belonged to those Jews who were carried to Babylon by Nebuchadnezzar with Jeconiah, so that he, though born in captivity, was carried to Babylon in the persons of his forefathers. This view of the passage corresponds with that formerly presented by the list of the grandchildren and great-grandchildren of Jacob who went down with him to Egypt; see the explanation of the passage in question. (Note: Baumgarten also considers this view admissible, rightly remarking, p. 127: Scriptoribus sacris admodum familiare est singulos homines non per se et sepositos spectare, sed familias et gentes ut corpora quasi individua complecti, ita ut posteri majorum personis quasi contenti et inclusi, majores vero in posteris ipsi subsistere et vivere existimentur. Ex hac ratione Mordechaeus captus esse dici potest, quamvis ipse satis diu post Jechoniae tempora ex iis, qui a Nebucadnezaro abducti sunt, natus fuerit.) Est 2:7. Mordochai was אמן, keeper, bringer up, i.e., foster-father, to Hadassh (אמן constructed as a participle with את). הדסּה means a myrtle (הדס in the Shemitish), like the Greek name Μυρτία, Μυῤῥίνη. "That is Esther," the queen known by the name of Esther. The name אסתּר is the Old-Persian stara with א prosthetic, and corresponds with the Greek ἀστήρ, star, in modern Persian sitareh. She was בּת־דּדו, daughter of his father's brother, and adopted by Mordochai after the death of her parents; we are told, moreover, that she had a fine figure and beautiful countenance. Her father, whose name, according to Est 2:15, was Abihail, was uncle to Mordochai, and hence Esther was his cousin.
 
+## 2:5 :: barnes
+Mordecai, the eunuch Est 2:7, Est 2:11, has been conjectured to be the same as Matacas, who, according to Ctesias, was the most powerful of the eunuchs during the latter portion of the reign of Xerxes. Mordecai’s line of descent is traced from a certain Kish, carried off by Nebuchadnezzar in 598 B.C. - the year of Jeconiah’s captivity - who was his great-grandfather. The four generations, Kish, Shimei, Jair, Mordecai, correspond to the known generations in other cases, for example:
+
+High priests
+
+kings of Persia
+
+Royal stock of Judah
+
+Seraiah
+
+Cambyses
+
+Jeconiah
+
+Jozadak
+
+Cyrus
+
+Salathiel
+
+Jeshua
+
+Darius
+
+Zerubbabel
+
+Joiakim
+
+Xerxes
+
+Hananiah
+
+The age of Mordecai at the accession of Xerxes may probably have been about 30 or 40; that of Esther, his first cousin, about 20.
+
+## 2:5 :: clarke
+Verse 5. Whose name was Mordecai] The Targum says, "He was the son of Jair, the son of Shimea, the son of Gera, the son of Kish." And "this was the same Shimea that cursed David; and whom David forbade Joab to slay because he saw, in the spirit of prophecy, that he was to be the predecessor of Esther and Mordecai; but when he became old, and incapable of having children, David ordered Solomon to put him to death."
+
+## 2:5 :: trapp
+Esther 2:5 [Now] in Shushan the palace there was a certain Jew, whose name [was] Mordecai, the son of Jair, the son of Shimei, the son of Kish, a Benjamite;
+
+Ver. 5. Now in Shushan the palace] Not in Babylon, as Josephus doteth.
+
+There was a certain Jew] That had not returned to Jerusalem, as he ought to have done; and as another of his name did, Ezra 2:2.
+
+Whose name was Mordecai] That is, pure myrrh, say some; bitter contrition, say others; he is the son of contrition, that must be the son of consolation. This Mordecai was one of those few that both lived and died with glory; being not taxed for any gross sin.
+
+The son of Jair] Happy father in such a son; much more joy might he well be to his parents than Epaminondas was to his: and of him it might be sung,
+
+Tοις μακαρες τε κασιγνητοι τε, κασιγνηται τε (Homer).
+
+The son of Shimei, the son of Kish, a Benjamite] He descended, then, either from some other son of Kish, the father of Saul, or else from Jonathan, Saul’s son; for he only, of all the sons of Saul, left issue behind him. But the Kish here mentioned, though of his line, lived many years after Saul’s father.
+
 ## 2:6 :: gill
 Who had been carried away from Jerusalem,.... Which, according to some (f), is to be connected, not with Mordecai, but with Kish, his great-grandfather; and indeed otherwise Mordecai must be now a very old man, and Esther his first cousin, they being brothers' children, must be at an age, one would think, not to be reckoned among young virgins, and not be so amiable as she is represented; and indeed, according to the former Targum, she was seventy five years of age, which is not credible; and yet this, and more she must be, to be equal to Mordecai, if he was carried captive, as follows:
 
 with the captivity which had been carried away with Jeconiah king of Judah, whom Nebuchadnezzar the king of Babylon had carried away; which was eleven years before the destruction of Jerusalem, for so long Zedekiah reigned after that captivity of Jeconiah: hence Sir John Marsham (g) makes this affair of Esther to be within the time of the Babylonish captivity, and places Ahasuerus her husband between Darius the Mede and Cyrus, contrary to history and Scripture, see Daniel 6:28.
 
 (f) Vid. Rainold. de Lib. Apocryph. Praelect. 113, 117, 146. (g) Chronicon. see. 18. p. 609, 621.
+
+## 2:6 :: poole
+Who had been carried away: this may be referred either,
+
+1. To Kish, Mordecai’s grandfather last mentioned; or,
+
+2. To Mordecai, who was then carried away, either,
+
+1. In the loins of his parents, in which sense Levi is said to be tithed in Abraham, Heb 7; and as those persons named Ezr 2 are said to have been carried away by Nebuchadnezzar, Ezr 2:1, which is not true of the most of them in their own persons, but only as in their fathers’ loins. Or,
+
+2. In his own person; and then indeed he was a man of more than ordinary years. But of that See Poole "Est 1:1".
+
+## 2:6 :: trapp
+Esther 2:6 Who had been carried away from Jerusalem with the captivity which had been carried away with Jeconiah king of Judah, whom Nebuchadnezzar the king of Babylon had carried away.
+
+Ver. 6. Who had been carried away from Jerusalem] Kish had, not Mordecai; unless it were in the loins of his great grandfather. Kish and his posterity were of those good figs mentioned in Jeremiah; but goodness is no target against affliction.
+
+- nec te tua plurima Pentheu
+
+Labentem texit pietas (Virg.).
+
+With the captivity which had been carried away with Jeconiah] The good figs were carried away at the same time with the bad, but in several baskets, Jeremiah 34:1. Kish, and others like him, as Daniel, Ezekiel, Shadrach, Meshach, and Abednego, &c., were not only good men, but very good, like the figs that are first ripe, Jeremiah 24:2, such as God’s soul desireth, Micah 7:1, and yet they were carried away with Jeconiah and the rest that were nought, stark nought, Jeremiah 24:2. The best may have their share in a common calamity; but God will not fail even then to set his eyes upon them for good, Jeremiah 24:6. The husbandman cutteth down his corn and weeds together, but for different purpose. Excellently Austin, Una eademque vis irruens bonos probat, purificat, eliquat; malos damnat, vastat, exterminat: One and the same common calamity proveth, melteth, purifieth the good; damneth, wasteth, destroyeth the evil (De Civit. Dei, lib. 1, cap. 8): these have an evil, an only evil, Ezekiel 6:5, without mixture of mercy; and that because they are nought, very nought, figs that cannot be eaten, they are so nought, Jeremiah 24:2.
+
+Whom Nebuchadnezzar, king of Babylon, had carried away] Lo, here the rod in God’s hand for the chastisement of his children; that, being chastened of the Lord, they may not be condemned with the world, 1 Corinthians 11:32. This rod, when he had worn to the stumps, he cast into the fire.
 
 ## 2:7 :: gill
 And he brought up Hadassah (that is Esther) his uncle's daughter,.... Her Hebrew name was Hadassah, which signifies a myrtle, to which the Israelites, and good men among them, are sometimes compared, Zechariah 1:8. Her Persian name was Esther, which some derive from "satar", to hide, because hidden in the house of Mordecai, so the former Targum, and by his advice concealed her kindred: or rather she was so called by Ahasuerus, when married to him, this word signifying in the Persian language a "star" (h) and so the latter Targum says she was called by the name of the star of Venus, which in Greek is  though it is said (i), that the myrtle, which is called "hadassah" in Hebrew, is in the Syriac language "esta"; so "asa" in the Talmud (k) signifies a myrtle; and, according to Hillerus (l), "esther" signifies the black myrtle, which is reckoned the most excellent; and so "amestris", according to him, signifies the sole myrtle, the incomparable one. Xerxes had a wife, whose name was Amestris, which Scaliger thinks is as if it was , and the same with Esther; but to this are objected, that her father's name was Otanes, and her cruelty in the mutilation of the wife of Masistis, her husband's brother, and burning alive fourteen children of the best families of the Persians, as a sacrifice to the infernal gods; and besides, Xerxes had a son by her marriageable, in the seventh year of this reign (m), the year of Ahasuerus, in which he married Esther: but it is observed by some, that these things are confounded with the destruction of Haman's family, or told by the Persians to obliterate the memory of Esther, from whom they passed to the Greek historians:
@@ -342,6 +1222,37 @@ whom Mordecai, when her father and mother were dead, took for his own daughter; 
 
 (h) Castell. Lex. Persic. Latin. col. 329. Vid. Pfeiffer. difficil. Script. cent. 3. loc. 28. (i) Caphtor Uperah, fol. 60. 2.((k) T. Bab. Sanhedrin, fol. 44. 1.((l) Onomastic. Sacr. p. 621, 622. (m) Herodot. Calliope, sive, l. 9. c. 107. 111. & Polymnia, sive, l. 7. c. 61. 114. (n) Ut supra. (Antiqu. l. 11. c. 6. sect. 2.)
 
+## 2:7 :: poole
+That is, Esther; Hadassah was her Hebrew name before her marriage, and she was called Esther by the king after it.
+
+## 2:7 :: barnes
+Hadassah, הדסה hădassâh from הדס hădas (“myrtle”) would seem to have been the Hebrew, and Esther the Persian, name of the damsel. Esther is thought to be connected through the Zend with ἀστήρ astēr, “star.” But there is not at present any positive evidence of the existence in Old Persian of a kindred word.
+
+## 2:7 :: clarke
+Verse 7. He brought up Hadassah] הדשה hadassah signifies a myrtle in Chaldee: this was probably her first or Babylonish name. When she came to the Persian court, she was called Esther, [Persian] aster, or [Persian] sitara, which signifies a star in Persian: the name is undoubtedly Persian. Esther was the daughter of Abihail, the uncle of Mordecai, and therefore must have been Mordecai's cousin, though the Vulgate and Josephus make her Mordecai's niece: but it is safest here to follow the Hebrew.
+
+## 2:7 :: trapp
+Esther 2:7 And he brought up Hadassah, that [is], Esther, his uncle’s daughter: for she had neither father nor mother, and the maid [was] fair and beautiful; whom Mordecai, when her father and mother were dead, took for his own daughter.
+
+Ver. 7. And he brought up] He both nourished and nurtured her in the true religion and admonition of the Lord, Ephesians 6:4, he was her foster-father and her instructor.
+
+Hadassah] Not the same with Atossa, as Tremellius would have it. Hadassah was the name given her by her parents, and it signifieth a myrtle tree, which loveth to grow in a bottom; whence the Church is compared to it for her lowly mindedness, Zechariah 1:8. {See Trapp on "Zechariah 1:8"}
+
+That is, Esther] This was her Persian name, say some: in heathen histories she is called Amestris (Herod. lib. 7, Sealig.).
+
+His uncle’s daughter] Not his brother’s daughter, as the Vulgate rendereth it, after Josephus and Aben Ezra. She was his first cousin, and this was one reason that moved him to adopt her, viz. the bond of nature.
+
+For she had neither father nor mother] A poor orphan she was; but Christ left her not comfortless, John 14:18. He had provided and enabled Mordecai, to feed her and raise her; to train her up in the fear of God, and to defend her chastity from the rage of lust; besides that her head was by him destined to a diadem; Esther the captive shall be Esther the queen; Esther, the fatherless and motherless, shall be a nursing mother to the Church; and meanwhile meet with a merciful guardian, Mordecai. Why, then, should we not trust God with ourselves and our children?
+
+And the maid was fair and beautiful] {See Trapp on "Esther 2:3"} Gratior est pulchro, &c. For her beauty she was brought to the king; and not without some respect to this it was that she was raised by Mordecai. This beauty was a privilege of nature; and because of the forcible battery that would be laid to it, God gives her a guarding. Esther was now in the flower of her age, and her beauty was the flower of her virtue, as Chrysippus called it.
+
+Whom Mordecai, when her father and mother were dead] And so she might have been put to seek her bread in desolate places, being left to the wide world, as they say; but the Lord was her rereward, Isaiah 58:8, he took her up, Psalms 27:10, as the gathering army or rear guard did the lame, feeble, and sick Israelites, Joshua 6:9. In the civil law provision is made for orphans, and such as were cast out; some hospitals to entertain them, some liberties to comfort and compensate their troubles. Among us also, besides harbours and hospitals for such, to the great commendation of the founders, very good provision is made by the laws, and many lives thereby preserved. God oft professes himself the pupils’ patron; gives great charge to all not to hurt them, and menaces the Jews for their hardheartedness toward them. Let, therefore, the dying parents of such (though they have as little to leave them as Esther’s had) cast them by faith into God’s everlasting arms, who hath charged his angels with them, and hath promised heaven to them; commanding his best creatures to cater for them, Hosea 2:21-22.
+
+Took for his own daughter] He hid not his eyes from his own flesh, Isaiah 58:7, as some unnatural ostrich or sea monster; he made not, as many do, tuition a broker for private gain; he made not instead of a daughter a slave, or spunge, of his pupil; he devoured her not under pretence of devotion; but freely took her for his child, and bred her in the best manner. Now the Jews at this very day account a child’s tutor or monitor worthy of more respect than his father; for he, say they, hath given him only his being, but the other his well-being (Leo. Mod.).
+
+## 2:7 :: wesley
+Esther - Hadassah was her Hebrew name before her marriage; and she was called Esther by the king after it.
+
 ## 2:8 :: gill
 So it came to pass, when the king's commandment and decree was heard,.... In the several provinces of his kingdom:
 
@@ -353,6 +1264,14 @@ that Esther was brought also unto the king's house, to the custody of Hegai, the
 
 ## 2:8 :: keil_delitzsch
 When, then, the king's commandment and decree was heard, i.e., proclaimed throughout the kingdom, and many maidens gathered together in Susa, Esther also was received into the royal harem, under the keeping of Hegai. The maiden pleased him and won his favour (חסד נשׂא, to bear away love, i.e., to obtain favour, synonymous with חן נשׂא, Est 2:15 and Est 5:2). וגו ויבהל, and he hastened to give her her ointments for purification, and the seven maidens appointed to her from the king's house. The infinitives להּ לתת are, according to the Aramaean idiom, placed after their objects and dependent on יבהל. On תּמרוּקים, see on Est 2:3. מנות, portions, are here portions of food, as in Est 9:19, Est 9:22, and Sa1 1:4. The seven maidens (הנּערות with the article) are the maids appointed to wait upon a young virgin selected for the king. The participle ראיּות: chosen for a particular purpose-in the Talmud and rabbinical Hebrew ראוּי, dignus, decens, conveniens, - occurs only here. ישׁנּה, he changed her and her maids into the best of the house of the women, i.e., he took them out of the ordinary rooms and placed them in the best apartments, probably in the state-rooms, where those who were accustomed to be brought to the king used to dwell.
+
+## 2:8 :: poole
+Esther was brought, or taken, and that by force, as that word oft signifies. So great was the power and tyranny of the Persian kings, that they could and did take what persons they liked to their own use.
+
+## 2:8 :: trapp
+Esther 2:8 So it came to pass, when the king’s commandment and his decree was heard, and when many maidens were gathered together unto Shushan the palace, to the custody of Hegai, that Esther was brought also unto the king’s house, to the custody of Hegai, keeper of the women.
+
+Esther 2:8 So it came to pass, when the king’s commandment and his decree was heard, and when many maidens were gathered together unto Shushan the palace, to the custody of Hegai, that Esther was brought also unto the king’s house, to the custody of Hegai, keeper of the women.
 
 ## 2:9 :: gill
 And the maiden pleased him,.... Not the king, into whose presence she was not yet introduced, but the chamberlain; her beauty and her behaviour recommended her to him, and he concluded within himself that she was the person that of all would be acceptable to the king:
@@ -367,6 +1286,38 @@ and seven maidens, which were given her, out of the king's house; to wait upon h
 
 and he preferred her and her maids unto the best place of the house of the women; removed her and them to it, which was the most splendid, had large, airy, and pleasant rooms.
 
+## 2:9 :: poole
+The maiden pleased him; partly because she was very beautiful, and therefore he supposed she would be very acceptable to the king, which would be his advantage; and partly by the Divine Power, which moveth the hearts of men which way he pleaseth.
+
+## 2:9 :: clarke
+Verse 9. The maiden pleased him] He conceived a partiality for her above the rest, probably because of the propriety of her deportment, and her engaging though unassuming manners.
+
+Seven maidens] These were to attend her to the bath, to anoint and adorn her, and be her servants in general.
+
+## 2:9 :: trapp
+Esther 2:9 And the maiden pleased him, and she obtained kindness of him; and he speedily gave her her things for purification, with such things as belonged to her, and seven maidens, [which were] meet to be given her, out of the king’s house: and he preferred her and her maids unto the best [place] of the house of the women.
+
+Ver. 9. And the maiden pleased him] Hegai cast his favour upon her; not because she was the fairest, noblest, most industrious, most courtly, &c., but because God wrought his heart to it; as he did Potiphar’s and Pharaoh’s to Joseph, Jonathan’s to David, Darius’s to Daniel, &c. It is the Lord that gives favour, and fashioneth men’s opinions of us. He gave Solomon honour; and Paul prays to him that his service may be accepted of the saints, Romans 15:31.
+
+And she obtained kindness of him] His favour was not empty favour, professional only, as that of courtiers.
+
+And he speedily gave her, &c.] As resolving shortly to recommend her to the king, who, he knew, would be much ruled by him in his choice. Here were shadows of many excellent virtues in a blind ethnic; who may in some sort teach true kindness, and doth condemn those that boast of false liberality. He dealt not basely, but bountifully, with Esther.
+
+Her things for purification] See Esther 2:3; Esther 2:12.
+
+With such things as belonged to her] Heb. Her portions or allowances of food, raiment, &c., which this faithful officer interverted not for his own private gain, but rather enlarged himself in the true bestowing thereof.
+
+And seven maidens] When he might have put her off with one; he enlargeth himself, and even stretcheth his authority, that he might, by these maids of honour attending her, set her forth as a queen beforehand.
+
+Which were meet to be given her] Or, which were very comely, speciosae, vel spectatae.
+
+And he preferred] Heb. He changed her, sc. for the better, as God doth his people, when he taketh them to heaven, where they change place, but not company (as that good man, Dr Preston, saith upon his death bed), and are brought from the jaws of death to the joys of eternal life; from shadows to substances, from misery to majesty, &c., a greater change than that of Queen Elizabeth, from a prisoner to a princess; or that of our Henry IV, who was crowned the very same day that the year before he had been banished the realm. The Latins call prosperous things Res secundas, secondary things, because they are to be had hereafter; they are not the first things.
+
+Unto the best place of the house of the women] Or, Unto the best condition. God’s best children shall have the best of the best, fat things full of marrow, wines on the lees well refined, Isaiah 25:6. Jacob and his family had the best of the land of Egypt, that granary of the world, as one calleth it. His posterity had a land that flowed with milk and honey. What countries comparable to those that profess the gospel? "Godliness is profitable to all things," having the promises of both lives, &c.
+
+## 2:9 :: wesley
+Pleased - Because she was very beautiful, therefore he supposed she would be acceptable to the king; and by the Divine power, which moveth the hearts of men which way he pleaseth.
+
 ## 2:10 :: gill
 Esther had not showed her people nor her kindred,.... What nation or family she was of; it not being asked, she was under no obligation to declare it; and being born in Shushan, as very probable, she was taken to be a Persian:
 
@@ -374,6 +1325,25 @@ for Mordecai had charged her that she should not show it; lest she should be des
 
 ## 2:10 :: keil_delitzsch
 Est 2:10 contains a supplementary remark. This kind and respectful treatment was shown to Esther, because, in obedience to Mordochai's command, she had not shown her people nor her kindred, i.e., her Jewish extraction; for a Jewish maiden would hardly have experienced such friendly usage. Est 2:11 also contains an additional notice, prefixed here to enable what follows to be rightly understood, and repeated in another connection Est 2:19, and on several other occasions: Mordochai walked every day before the court or enclosure of the women's house, to know the welfare (שׁלום) of Esther and what became of her (בּה יעשׂה, properly, what was done to her). Hence Mordochai was in constant communication with Esther. How this communication was effected is not more particularly stated; probably by means of the maids appointed to wait on her. Jewish expositors are of opinion, that Mordochai held high office, and that having consequently free access to the royal palace, he could easily find the means of communicating with his relative.
+
+## 2:10 :: poole
+Lest the knowledge hereof should either make her contemptible or odious, or bring some inconvenience to the whole nation, as things might happen. But there was also a hand of God in causing this to be concealed, for the better accomplishment of that which he designed, though Mordecai was ignorant of it.
+
+## 2:10 :: barnes
+The Persians had no special contempt for the Jews; but, of course, they despised more or less all the subject races. Esther, with her Aryan name, may have passed for a native Persian.
+
+## 2:10 :: clarke
+Verse 10. Esther had not showed her people] This might have prejudiced her with the king; for it was certainly no credit at the Persian court to be a Jew; and we shall find from the sequel that those who were in the Persian dominions were far from being reputable, or in a safe state. Besides, had her lineage been known, envy might have prevented her from ever having access to the king.
+
+## 2:10 :: trapp
+Esther 2:10 Esther had not shewed her people nor her kindred: for Mordecai had charged her that she should not shew [it].
+
+Ver. 10. Esther had not shewed her people] Because the Jews were slighted as captives and forlorn (how dear to the gods that nation is, saith Cicero, it appeareth, quod est victa, quod elocata, quod servata, in that they are conquered, captivated, and not utterly destroyed by us), they were also generally hated, as different in religion, and would not so much as drink with heathens, lest they should drink things sacrificed to idols. They held it meritorious in later times to kill an idolater, as Tacitus testifieth; and at this day they say, Optimus inter gentes, &c., The very best among the Gentiles is worthy to have his head bruised as a serpent. A nasty people they are still, and blood thirsty, odious, and sordid. A historian telleth us of an emperor, travelling into Egypt, and there meeting with certain Jews, he was so annoyed with the stench of them, that he cried out, O Marcomanni, O Quadi, O Sarmatae, tandem alios vobis deteriores inveni (Ammian. lib. 2), This is the basest and most contemptible people that ever I lighted upon. The Romans would not own them, when they had conquered them, as they did other nations, though they complied never so much, and were their servants (Aug. in Psalms 58:1-11). The Turks so hate them for crucifying Christ, that they use to say, in detestation of a thing, I would I might die a Jew, then; as when they would assure anything, in execrationibus dicunt Iudaeus sim, si fallo, they curse themselves, and say, Let me be held a Jew if I deceive thee (Sanctius in Zechariah 8:13). This lieth upon them as a punishment for their unexpiable guilt in putting to death the Lord of life. But in Esther’s time they were hated chiefly for their religion. In prudence, therefore, she concealeth her kindred, as being not called to give an account of her faith; and, living private, might well perform her devotions, and yet not thrust herself into observation.
+
+For Mordecai had charged her that she should not shew it] Lest she should be cashiered the court for a Jewess, which was then held crime enough, as afterwards it was, in Nero’s days, to be a Christian; and this haud perinde in crimine, quam odio humani generis, as Tacitus hath it, not for any great fault so much, as by the hatred of mankind, incensed and set on work by the devil, doubtless, to root out the true religion, and to set up himself in the hearts of men as god of this present world. Hence those complaints of Tertullian and Justin Martyr, in their Apologies for Christians, that their name, and not their crimes, was hated and hissed out of all companies. Odio publico est confessio nominis, non examinatio criminis. Solius hominis crimea est, &c. (Tert. Apol. c. 1-3; Just. Apol. 2). Wisely, therefore, did Mordecai charge Esther to conceal herself for present; so long as it might be done without prejudice to the truth, and scandal to her profession. Worthily also did holy Esther, in obeying Mordecai, her faithful foster father, in ruling her tongue, that unruly member; and in that, although she had changed her keeper, yet she had not let go her integrity, but held with that good woman, in Jerome, who cried out, Non ideo fateri volo, ne peream: sed ideo mentiri nolo, ne peccem.
+
+## 2:10 :: wesley
+Shew it - Lest the knowledge hereof should either make her contemptible, or bring some inconvenience to the whole nation; but there was also an hand of God in causing this to be concealed, for the better accomplishment of that which he designed, though Mordecai was ignorant of it.
 
 ## 2:11 :: geneva
 (e) For though she was taken away by a cruel law, yet he did not cease to have a fatherly care for her, and therefore often sought to hear of her.
@@ -387,6 +1357,18 @@ and what should become of her; or was done to her, whether she was well used, or
 
 ## 2:11 :: jfb
 Mordecai walked every day before the court of the women's house--The harem is an inviolable sanctuary, and what is transacted within its walls is as much a secret to those without as if they were thousands of miles away. But hints were given him through the eunuchs.
+
+## 2:11 :: barnes
+Mordecai occupied, apparently, a humble place in the royal household. He was probably one of the porters or doorkeepers at the main entrance to the palace Est 2:21.
+
+## 2:11 :: trapp
+Esther 2:11 And Mordecai walked every day before the court of the women’s house, to know how Esther did, and what should become of her.
+
+Ver. 11. And Mordecai walked every day] What marvel that Esther was so obedient to Mordecai when he was so solicitous of her welfare? These mutual respects draw on one another. The centurion in the Gospel had dutiful servants (Do this, said he, and they did it), for he was a most kind master, and minded their good.
+
+Before the court of the women’s house] The Turks wonder to see a man walk to and fro, and use to ask such a one what he meaneth? and whether he be out of his way, or out of his wits? But the Persians and Greeks were great walkers. Jesus also walked in Solomon’s porch, John 10:23, &c.
+
+To know how Esther did] Heb. The peace of Esther, Omnis in Ascanio, &c. (Virg.). He had taken her for his child, and was curious of her welfare, though she were now grown up, and preferred at court. The court, he knew, was an ill air for godliness to breathe in. His care was, therefore, that she might have Gaius’s prosperity, even mentem sanam in corpore sano, a sound mind in a sound body. And although he trusted God with his niece, yet he knew that an honest care of her might well stand with faith in God’s providence. God must be trusted, but not tempted, by the neglect of lawful means, Matthew 4:7.
 
 ## 2:12 :: gill
 Now when every maid's turn was come to go in to King Ahasuerus, after that she had been twelve months, according to the manner of women,.... That were prepared in the house of the women to be presented to the king for his liking; for it seems that these virgins came in turns to him, according to the time they had been in the house; as did the wives of the kings of Persia, as Herodotus relates (p):
@@ -407,6 +1389,39 @@ Now when every maid's turn was come to go in to king Ahasuerus--A whole year was
 ## 2:12 :: keil_delitzsch
 Before relating the appearance of Esther before the king, the narrator more particularly describes in Est 2:12-14 the preparations for this event, and how Esther behaved with respect to them. Est 2:12-13 "When every maid's turn came (i.e., at every time that any maid's turn came) to go in to King Ahashverosh, after the time when it had been done to her twelve months according to the law of the women - for thus were the days of their purification accomplished: six months with oil of myrrh, and six months with balsam and ointments of purification for women - and the maiden came to the king, all that she desired was given her to go with her out of the women's house unto the king's house." תּור, turn in succession, used only here and Est 2:15. The turn to go in unto the king did not come to any maid until וגו היות מקּץ, at the end of the time when it had been done to her according to the law ... This time lasted twelve months after her reception into the house of the women; and the law of the women, according to which it was done to her, was, that she should be purified for six months with oil of myrrh, and as long with בּשׂמים, sweet odours and other ointments. בּאה הנּערה וּבזה (Est 2:13) forms the continuation of the antecedent clause commencing with כּהנּיע, or, to speak more correctly, of a second antedecent with which the conclusion כּל־אשׁר את is connected. Some expositors understand בּזה, with the lxx, of the time: illo sc. tempore; others of the condition: hoc modo ornata or ea lege (Cler.), and therefore as parallel in meaning with the כּן of Est 4:16. Either view is admissible and suits the sense, but the latter is more in harmony with the parallel passage Est 4:16, and therefore preferable. All that was to be given her, can only relate to ornaments and jewels, which were to be given that each might appear before the king adorned and dressed after her own taste. Est 2:14 In the evening she went (to the king), and on the morrow she returned to the women's house, a second (time) to the hand (under the keeping of) Shaashgaz, the king's chamberlain, who kept the concubines; she came no more to the king, except the king delighted in her and she were called by name, i.e., specially. שׁני instead of שׁנית, like Neh 3:30. Est 2:15 When Esther's turn came to go in unto the king, she required nothing (to take with her, see Est 2:13) but what Hegai the king's chamberlain appointed (hence as not concerned to please the king by special adornment), and she obtained favour in the sight of all them that looked upon her, namely, by her modesty and humility. On חן נשׂא, see remarks on Est 2:9. Est 2:16 She was taken into the king's house (מלכוּת בּית instead of המּלך בּית, the palace of the kingdom, the royal residence) in the tenth month, i.e., the month Tebeth, in the seventh year of his reign. Est 2:17 And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; and he set the royal crown upon her head, and made her queen instead of Vashti. The meaning evidently is, that the king, immediately after their first meeting, bestowed his affections upon Esther in preference to all the women and maidens, and chose her queen. Est 2:18 To celebrate Esther's elevation to the crown, the king made a great feast, called Esther's feast, to all his princes and servants, and granted release to the provinces. The verbale Hiph. הנחה is translated in the lxx ἄφεσις, Vulg. requies, and understood either of a remission of taxes or a remission of labour, a holiday. Although the Chald. understands it of a remission of taxes, yet the use of the verb עשׂה rather favours the latter meaning, viz., the appointment of a holiday, on which there would be arresting from labour. Finally, he gave gifts with royal munificence משׂאת like Amo 5:11; Jer 40:5; המּלך כּיד like Est 1:7. - It seems strange that a period of four years should intervene between the repudiation of Vashti in the third year of Ahashverosh and the elevation of Esther in the seventh, an interval whose length cannot be adequately accounted for by the statements of the present book. Only a few days could have elapsed between the disgrace of Vashti and the time when the king remembered her; for this took place, we are told, when the king's wrath was appeased. The proposal to collect virgins from all parts of his kingdom to Susa was then immediately made. Now, if the carrying out of this proposal took half a year, and the preparation of the virgins by anointing, etc., lasted a year, Esther, even if her turn to go in unto the king had not come for six months, might have been made queen two years after the repudiation of Vashti. As she obtained the favour of Hegai immediately upon her reception into the women's house, so that he hastened her purifications (Est 2:9), she would not be brought before the king among the last, but would rather be one of the first to go in. The long interval which elapsed between the repudiation of Vashti and the elevation of Esther, can only be satisfactorily explained by the history of the reign of Xerxes; in fact, by the circumstance that his campaign against Greece took place during this time.
 
+## 2:12 :: poole
+According to the manner of the women; who were kept so long, partly, for their better purification, as it here follows; partly, out of state, as that which became so great a king; and partly, that being so long in safe custody, the king might be sure that the child begotten upon any of them was his own.
+
+With oil of myrrh; which is useful both for making the skin exactly clean, and smooth, and solid, and for giving strength and rigour to the body.
+
+With sweet odours; which was the more necessary, because the bodies of men and women in those hot countries did of themselves yield very ill scents, if not corrected and qualified by art.
+
+## 2:12 :: clarke
+Verse 12. Six months with oil of myrrh] See on Es 2:3. The reason of this purification seems not to be apprehended by any writer I have seen. The most beautiful of all the young virgins of all the provinces of Babylon were to be selected; and these were taken out of all classes of the people, indiscriminately; consequently there must have been many who were brought up in low life. Now we know that those who feed on coarse strong food, which is not easily digested, have generally a copious perspiration, which is strongly odorous; and in many, though in every respect amiable, and even beautiful, this odour is far from being pleasant. Pure, wholesome, easily digested, and nourishing aliment, with the frequent use of the hot bath, continued for twelve months. the body frequently rubbed with olive oil, will in almost every case remove all that is disagreeable of this kind. This treatment will give a healthy action to all the subcutaneous vessels, and in every respect promote health and comfort.
+
+## 2:12 :: trapp
+Esther 2:12 Now when every maid’s turn was come to go in to king Ahasuerus, after that she had been twelve months, according to the manner of the women, (for so were the days of their purifications accomplished, [to wit], six months with oil of myrrh, and six months with sweet odours, and with [other] things for the purifying of the women;)
+
+Ver. 12. Now when every maid’s turn was come] Their turns then they took, and held it their happiness to lose that which was their honour. See 1 Thessalonians 4:4, {See Trapp on "1 Thessalonians 4:4"} their bodies were first adulterated, and then vitiated. This was abominable.
+
+After that she had been twelve months] Time spent without spare, and woefully wasted in making provision for the flesh to fulfil the lusts thereof; which the prophet Amos rightly calleth a thing of nought, Amos 6:13; Amos 4:5-6. Is time no better worth than to be thus rioted out in vanity? doth not eternity depend upon it, even the heaviest weights upon the weakest wires? It is therefore a good rule that one giveth,
+
+Corrige praeteritum, rege praesens, cerne futurum.
+
+According to the manner of the women] Who of themselves are apt enough (without an order to do so, as here) to cast away too much time and cost in tricking and trimming their bodies (those painted sheaths), as the comedians have tartly taxed them. Negotii quantum in muliere una est! saith Plautus. What a deal of do is there with one woman in this kind! And Nosti mores mulierum, saith Terence, dum moliuntur, dum comuntur, annus est. And as for the Persian women, Aelian saith that they were above all others most addicted to this vanity (Lib. xii. cap. 1); and yet the haughty daughters of Zion are deeply censured, and heavily threatened, Isaiah 3:18, where the prophet gives us an inventory of those ladies’ gallantry, and tells them that their fineness shall be turned into filthiness, their neatness become nastiness.
+
+For so were the days of their purification accomplished] What strange preparation was here for the impure bed of a heathen! Every virgin must be six months purified, and six months perfumed. O God, saith one, what care and cost is requisite to that soul which should be addressed a fit bride for thy holy and glorious Majesty!
+
+To wit, six months with oil of myrrh] To cleanse them, and to clear up their countenances.
+
+And six months with sweet odours] Of these there is a lawful use (why else were they created?), to please the sense, refresh the spirits, comfort the brain, &c. But the excess and abuse of them is utterly unlawful, and was justly punished in Darius, the last Persian monarch, and Muleasses, king of Tunis, who so far affected sweet odours, that he could not be without them whiles he was in the field against his enemy, thereby it came to pass, that being overcome in battle by his own son Amidas (another Absalom), and pursued among the rest that fled, he was found and known who he was by the perfumes that he had about him, though to prevent it he had besmeared himself with blood and dust. Martial, writing to his sweet friend, saith,
+
+Posthmne, non bene olet, qui bene semper olet.
+
+And another saith, That woman smells best who smells of nothing. Spiret autem foemina Christum, saith Clement of Alexandria, Let women learn and labour to smell of Christ, who is the royal unction, and let them ever be anointed with chastity, that chiefest ointment (Paedag. lib. 2, cap. 8).
+
+And with other things for the purifying of women] Here was no end of excess and of expense; and all to satisfy the lust of this impure prince. Silver is lavished out of the bag, and much wealth cast away upon these minions, who had nothing else to do but to exercise their wits in devising ornaments and artifices, whereby they might get the king’s favour, and attain to the queendom. Cicero telleth us that it was ordinary with the kings of Persia to bestow upon their women such a city to buy them bracelets, and such a city for head-tires, &c., Haec in collum, haec in crines (Orat. 5, in Verr.). This was luxus plane monstrosissimus et prodigalissimus, as one saith, most prodigious and prodigal luxury. So eagerly are the wicked bent upon the satisfying of their lusts, that they care not what cost they cast away upon them. Ask me never so much dowry, saith that Amouretto, Genesis 34:11-12. Judah let go his signet, bracelets, and staff, to the harlot. Josephus reports of one Decius Mundus (Immundus rather), a nobleman, that to one Paulina, a lady in Rome, he offered as much as came to six thousand pounds to satisfy his lusts but one night, and yet he could not bring her to his lure by such a large offer; though afterwards (under the mask of Anubis, to which dog’s head she was devoted) he found means to abuse her; which was the destruction both of those bawdy priests and their temple.
+
 ## 2:13 :: geneva
 (f) Whatever apparel she asked for, the eunuch was bound to give to her.
 
@@ -414,6 +1429,26 @@ Before relating the appearance of Esther before the king, the narrator more part
 Then thus came every virgin unto the king,.... When her twelve months were up, and she was purified in the manner before observed:
 
 whatsoever she desired was given her to go with her out of the house of the women unto the king's house; whatever she commanded the chamberlain was obliged to furnish her with, or grant it to her, whether for ornament, as jewels, rich apparel, &c. or for attendance; whatever prince or peer she required to accompany her to the king, was to be obtained for her, as the Targum: and everything for mirth, all kinds of songs, or instruments of music, as Jarchi.
+
+## 2:13 :: poole
+Then thus; thus purified and prepared; and thus as it follows.
+
+Whatsoever she desired, for ornament, or by way of attendance.
+
+## 2:13 :: clarke
+Verse 13. Whatsoever she desired] When any of the young women were called to go to the king, it appears that it was an ordinance that whatever kind of dress stuff, colour, jewels, &c., they thought best to set off their persons, and render them more engaging, should be given them.
+
+## 2:13 :: trapp
+Esther 2:13 Then thus came [every] maiden unto the king; whatsoever she desired was given her to go with her out of the house of the women unto the king’s house.
+
+Ver. 13. Then thus came every maiden to the king] Thus prepared, anointed, appointed, &c., rejoicing in that whereof they had reason rather to repent, as too many do now-a-days, while they go dancing to hell in their bolts.
+
+Whatsoever she desired was given her] Omne quod dicebat, was but ask and have; so lavish is lust, and so foolish are men to bestow cost upon so hard a reckoning.
+
+Unto the king’s house] Ad regis cubiculum, saith the old interpreter, to the king’s bed chamber.
+
+## 2:13 :: wesley
+Desired - For ornament, or by way of attendance. And it should be observed, that every one whom the king took to his bed, was his wife of a lower rank, as Hagar was Abraham's, so that it would have been no sin or dishonour to Esther, though she had not been made queen.
 
 ## 2:14 :: gill
 In the evening she went, and on the morrow she returned into the second house of the women,.... Or the other apartment of the house of the women, where were kept those the king had made his concubines or secondary wives. Aben Ezra interprets it the second time, and so the Targum by "again":
@@ -423,6 +1458,28 @@ to the custody of Shaashgaz the king's chamberlain, which kept the concubines; o
 she came in unto the king no more, except the king delighted in her, and that she was called by name; but remained shut up in the house, and might not lie with, nor be married to, another man.
 
 (q) Curt. Hist. l. 3. c. 3.
+
+## 2:14 :: poole
+Darius Nothus is reckoned to have had three hundred and sixty concubines.
+
+## 2:14 :: barnes
+The second house of the women - i. e. Esther returned to the “house of the women,” but not to the same part of it. She became an inmate of the “second house,” or “house of the concubines,” under the superintendence of a distinct officer, Shaashgaz.
+
+## 2:14 :: clarke
+Verse 14. She returned into the second house] This was the place where the king's concubines were kept. They went out no more, and were never given in marriage to any man, and saw the king's face no more unless specially called.
+
+Custody of Shaashgaz] This is probably another Persian name; [Persian] sheshkhunj, beardless, a proper epithet of a eunuch; or [Persian] sestgunj, weak loins, for the same reason. Names of this kind at once show the reason of their imposition, by describing the state of the person.
+
+## 2:14 :: trapp
+Esther 2:14 In the evening she went, and on the morrow she returned into the second house of the women, to the custody of Shaashgaz, the king’s chamberlain, which kept the concubines: she came in unto the king no more, except the king delighted in her, and that she were called by name.
+
+Ver. 14. In the evening she went] As the fittest time for a work of darkness.
+
+And on the morrow she returned] So short is the pleasure of sin. Laura venire Venus, tristis abire solet.
+
+Into the second house of the women] That having made sale of her honesty, she might converse with such as had likewise left their honesties behind them; companions in evil, and miserable comforters, with whom they might make up their measure, and God’s power on his.
+
+She came in unto the king no more] But must burn in lust, without means of allayment; being scalded, as it were, in her own grease, frying within and freezing without. Sed βορβορουμεθα ταντα λεγοντες, as Cyril saith in a like case, We do but rake a dunghill in a discourse of this nature. Let us therefore stay here no longer (as Merlin hath it) in setting forth the filthiness of this heathen prince, who yet hath too many among us that imitate his uncleanness and intemperance.
 
 ## 2:15 :: geneva
 (g) In which her modesty appeared because she did not seek to dress to command her beauty but sought the eunuch's appointment.
@@ -438,6 +1495,34 @@ she required nothing but what Hegai the king's chamberlain, the keeper of the wo
 
 and Esther obtained favour of all them that looked upon her: when she came to court, the eyes of all were attracted to her; all admired her beauty, her innocent and modest look, and her graceful mien and deportment.
 
+## 2:15 :: poole
+She required nothing, to show that she was not desirous to please the king, and that she was brought to the king without and against her own inclination and choice.
+
+Esther obtained favour in the sight of all them that looked upon her, i.e. was admired by them for her beauty.
+
+## 2:15 :: barnes
+She required nothing - The other virgins perhaps loaded themselves with precious ornaments of various kinds, necklaces, bracelets, earrings, anklets, and the like. Esther let Hegai dress her as he would.
+
+## 2:15 :: clarke
+Verse 15. She required nothing] She left this entirely to her friend Hege, who seems to have been intent on her success. She therefore left her decorations to his judgment alone, and went in that dress and in those ornaments which he deemed most suitable.
+
+## 2:15 :: trapp
+Esther 2:15 Now when the turn of Esther, the daughter of Abihail the uncle of Mordecai, who had taken her for his daughter, was come to go in unto the king, she required nothing but what Hegai the king’s chamberlain, the keeper of the women, appointed. And Esther obtained favour in the sight of all them that looked upon her.
+
+Ver. 15. Now when the turn of Esther, &c.] Then, and not till then. So when Joseph was sufficiently humbled, the king sent and loosed him; the ruler of the people let him go free, Psalms 105:20. When David was become weaned from the world, as a child from the breasts, when his heart was not haughty, nor his eyes lofty, &c., then was he advanced to the kingdom, Psalms 131:1 He that believeth maketh not haste. God’s time is best; and as he seldom cometh at our time, so he never faileth at his own.
+
+The daughter of Abihail] The seed of the righteous, and so an heiress of that precious promise: His seed shall be mighty upon earth, Psalms 112:2 She was also a daughter of Israel, and therefore God’s firstborn, higher than the kings of the earth, Psalms 89:27.
+
+Who had taken her for his daughter] This good work was so well pleasing to God, that it is once again recited, and honourably mentioned. What shall the Lord Christ then do at the last day for his people who are full of mercy and good fruits? If now he doth not only make mention of us, but mediation for us at the throne of glory; surely then he will much more make our faith, which worketh by love, to be "found unto praise and honour and glory," 1 Peter 1:7.
+
+She required nothing] As other maids had done to set out their beauty, but contenting herself with her native comeliness, and that wisdom that made her face to shine; she humbly taketh what Hegai directed her to, and wholly resteth upon the Divine providence.
+
+And Esther obtained favour in the sight of all] By her comely countenance and gracious deportment. Plutarch speaks of a Spartan woman, that when her neighbours were showing their apparel and jewels, she brought out her children virtuous and well taught, saying, These are my ornaments and accoutrements. Esther did the like by her virtues, which drew all hearts unto her; like as fair flowers in the spring do the passengers eyes. She had decked herself with the white of simplicity, with the red of modesty, with the silk of piety, with the satin of sanctity, with the purple of chastity, as Tertullian expresseth it; taliter pigmentatae Deum habebitis amatorem, saith he, and being thus adorned and beautified, women shall have God himself to be their suitor, and all godly men their admirers (Tert. de Cult. Foem.). Whereas on the other side (Plant. Mastcll. Act. i., Scen. 3),
+
+Nequaquam ornata est bene, quae morata est male.
+
+Pulchrum ornatum turpes mores peius coeno collinunt.
+
 ## 2:16 :: geneva
 (h) Which contained part of December and part of January.
 
@@ -449,6 +1534,30 @@ and this was done in the tenth month, which is the month Tebeth; and answers to 
 in the seventh year of his reign; and the divorce of Vashti being in the third year of his reign, it was four years before Esther was taken by him; who, if Xerxes, it may be accounted for by his preparation for, and engagement in, a war with Greece, which took him up all this time; and from whence he returned in the seventh year of his reign, at the beginning of it, and married Esther at the close of it, see Esther 2:1 as may be suggested.
 
 (q) Ut supra (Antiqu. l. 11. c.6. sect. 2.) (r) Strabo. Geograph. l. 1. p. 504.
+
+## 2:16 :: poole
+Into his house royal; and into his bed, as is implied; to which it is not strange if she, though a virtuous person, did in those circumstances yield, considering the infirmity of human nature, and of that sex, and the state of those times, when plurality of wives was permitted, and concubines were owned as wives; and these virgins were by this action made his wives or concubines. Besides, it is not known to us whether Mordecai and Esther had not direction or a dispensation from God in this matter; it being certain that God can dispense with his own positive laws.
+
+## 2:16 :: barnes
+Tebeth (compare the corresponding Egyptian month, “Tobi” or “Tubi”), corresponded nearly to our January.
+
+In the seventh year of his reign - In December, 479 B.C., or January, 478 B.C. Xerxes quitted Sardis for Susa in, or soon after, September, 479 B.C. It has been regarded as a “difficulty” that Vashti’s place, declared vacant in 483 B.C., was not supplied until the end of 479 B.C., four years afterward. But since two years out of the four had been occupied by the Grecian expedition, the objection cannot be considered very weighty.
+
+## 2:16 :: clarke
+Verse 16. The tenth month - Tebeth] Answering to part of our December and January.
+
+## 2:16 :: trapp
+Esther 2:16 So Esther was taken unto king Ahasuerus into his house royal in the tenth month, which [is] the month Tebeth, in the seventh year of his reign.
+
+Ver. 16. So Esther was taken unto king Ahasuerus] And so that sweet promise was fulfilled and exemplified in her: "Though ye have lien among the pots, yet shall ye be as the wings of a dove covered with silver, and her feathers with yellow gold," Psalms 68:13. God raised up this poor orphan, this despicable exile out of the dust, and lifted this needy one out of the dunghill, that he may set her with princes, even with the princes of the people, Psalms 113:7-8. Thus he raised Moses and Joseph, David and Daniel, &c.
+
+Into his house royal] A place of rest and honour. Thus
+
+Flebile principium melior fortuna secuta est.
+
+In the tenth month] Not in the twelfth month, as Josephus hath it falsely; and yet the Papists tell us, that the common people may well want the historical part of the Bible, and for it read Josephus’s Jewish Antiquities (Barclai).
+
+In the seventh year of his reign] Four or five years before Haman’s advancement. This was a sweet providence, that God should set up one to be a deliverer to his Church so long before the danger grew on. So Joseph was sent down to Egypt before; Moses was skilled in all the learning of the Egyptians, and afterwards sent to Midian, that he might be fitted to be king in Jeshurun, &c. Oh how unsearchable are God’s judgments, and his ways past finding out Oh the depth, &c.! Latimer’s three last petitions were granted.
 
 ## 2:17 :: gill
 And the king loved Esther above all the women,.... The virgins he made his concubines, as next explained; though Jarchi interprets it of married women, for such he supposes were gathered and brought to him, as well as virgins:
@@ -464,6 +1573,18 @@ the king loved Esther above all the women--The choice fell on Esther, who found 
 
 he set the royal crown upon her head--This consisted only of a purple ribbon, streaked with white, bound round the forehead. The nuptials were celebrated by a magnificent entertainment, and, in honor of the auspicious occasion, "he made a release to the provinces, and gave gifts, according to the state of the king." The dotation of Persian queens consisted in consigning to them the revenue of certain cities, in various parts of the kingdom, for defraying their personal and domestic expenditure. Some of these imposts the king remitted or lessened at this time.
 
+## 2:17 :: clarke
+Verse 17. Set the royal crown upon her head] Made her what is now called in the East the SULTANA, the queen. She was the mistress of all the rest of the wives, all of whom were obliged to pay her the most profound respect.
+
+## 2:17 :: trapp
+Esther 2:17 And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; so that he set the royal crown upon her head, and made her queen instead of Vashti.
+
+Ver. 17. And the king loved Esther] This was the Lord’s own work, who regarded the low estate of his handmaid, Luke 1:48, and framed the king’s heart to affect her. Let all such maids as desire loving husbands, and all such wives as would have their husbands loyal and loving to them, get God’s favour, and adorn themselves with humility and modesty, as Esther did. Let Christian husbands also learn (for shame) of this barbarian, to love their wives above all women, with a conjugal, chaste, and fast affection: not lusting and hankering after strange flesh. It is remarkable, that after Solomon had said, "Rejoice in the wife of thy youth, … be thou ravished always with her love; ravished with a strange woman, and embrace the bosom of a stranger?" Proverbs 5:19-20.
+
+She obtained grace and favour in his sight] Surely as meat pleaseth better in a clean dish, so virtue in comely persons is more amiable, saith Hugo. Beauty of itself is a greater commendation, saith Aristotle, than all letters testimonial.
+
+So that he set the royal crown upon her head] For queens also had their crowns, and did shine with the beams of their husbands; saying, as once those Roman ladies, Ubi tu Caius, ibi ego Caia, Wheresoever thou art king I also am queen. Severus here saith, that the king clothed Esther with a purple robe, to show that he shared the kingdom with her, but the text holdeth forth no such matter; indeed, he made her queen instead of Vashti, he made also a great wedding feast, and gave a release to the provinces, and gifts to his grandees, as it followeth.
+
 ## 2:18 :: geneva
 (i) That is, made for her sake. (k) He released their tribute. (l) That is, great and magnificent.
 
@@ -478,6 +1599,34 @@ according to the state of the king; his royal ability and munificence, and suita
 
 (t) Ut supra. (Antiqu. l. 11. c. 6. sect. 2.) (u) Erato, sive, l. 6. c. 59. (w) Thalia, sive, l. 3. c. 67. (x) Herodot. Euterpe, sive, l. 2. c. 98. Cicero in Verrem, l. 3. Orat. 8. (y) In Plat. Alcibiad.
 
+## 2:18 :: poole
+He made a release to the provinces, i.e. he took off a good part of those heavy taxes which the Persian kings laid upon their people.
+
+## 2:18 :: barnes
+A release - Either remission of taxation, or of military service, or of both.
+
+## 2:18 :: clarke
+Verse 18. Made a release to the provinces] Remitted some kind of tribute or impost, in honour of Esther, at her coronation, as our kings generally do when they are crowned, ordering a discharge from prison of many who are confined for minor offenses. As it was the custom of the Persian kings to give their queens something like what is called with us the aurum reginae, "queen gold," which was a tenth of all fines, c., above what was given to the king (for they gave them such a city to buy them clothes, another for their hair, a third for their necklaces, a fourth for their pearls, c.) it is probable that, on this occasion, Esther so wishing, he relieved those cities and provinces which had before paid this queen gold from all these expenses; and this would tend greatly to make the queen popular.
+
+## 2:18 :: trapp
+Esther 2:18 Then the king made a great feast unto all his princes and his servants, [even] Esther’s feast; and he made a release to the provinces, and gave gifts, according to the state of the king.
+
+Ver. 18. Then the king made a great feast] Feasts are never more in season than at the recovery of the lost rib. {See Trapp on "Genesis 29:22"}
+
+Unto all his princes and his servants] So did Mauritius, the emperor of Greece, when he married Constantina (Niceph. 1. 18, c. 8), and Henry III, emperor of Germany, when he married Agnes, daughter to the prince of Pictavia, at Ingelheim; whither when a great sort of players, fiddlers, jesters, and magicians resorted, he not only sent them away without reward, but also without meat and drink, which he liberally bestowed upon the poor. Funcc. ad annum 1044.
+
+Even Esther’s feast] So he called it, to testify his great affection and respect toward his spouse. This is no warrant for that Popish custom, of dedicating feasts to the honour of saints; or for that heathenish practice, in some places amongst us, of keeping wakes.
+
+And he made a release to the provinces] That is, he caused it to be kept holiday, as Josephus hath it. Or rather he granted to his subjects a relaxation, or freedom from their taxes, tributes, and public payments, for a time at least, that thereby the new queen might get favour and authority among them, and all men might wish them much joy and happiness, that the loins of the people might bless their prince and his marriage for this breathing and intermission; when as formerly his exactors received from his subjects no less sums of curses than of coin, to maintain his luxury.
+
+And gave gifts] Such as Xenophon reckoneth up, bracelets, chains of gold, garments, horses with rich trappings, dishes from his own table, &c. (Cyropaed. 1. 8). This was kingly, this was god-like, James 1:5. His son, Artaxerxes Longimarius, was wont to say, that he had therefore one hand longer than another (μακροχειρ), that he might be readier to give than to receive. Of Cyrus it is said, that he took more content in giving than receiving, Dιδους μαλλον η κτωμενος ηδετο (Xenoph.). Of Stephen, king of Hungary, and of Oswald, king of England, that their right hands did not rot off for a long while after they were dead, because oft stretched out in giving gifts, and dealing alms. Christ received that he might give, Psalms 68:18 Ephesians 4:8. And held it more blessed to give than to receive, Acts 20:35. Be wise now, therefore, O ye kings, &c.; by your bounty and liberality the people shall be obliged, the state fenced, virtue encouraged, misery relieved: that you have secured. For,
+
+Extra fortunam est quicquid donatur amicis:
+
+Quas dederis solas, semper habebis opes (Martial).
+
+According to the state of the king] Not pinchingly and sparingly, but bountifully, and as became a king; as Alexander the Great, when he sent his tutor a ship full of frankincense; and when a poor man asked him for an alms, he gave him a city, which when the poor man started at and made strange of, Alexander said unto him, Non quaero quid te accipere decent, sed quid me dare, The question is not what thou shouldest receive, but what it beseemeth me to give (Sen. de Benef. 1. 2, c. 16). And thus is the marriage of Esther solemnized with state and pomp suitable; thus is God’s promise made by Jeremiah fulfilled, that if Jechoniah would not stand out against Nebuchadnezzar, but yield up the city, and go into captivity, it should be well with him and the people in the land of their captivity. It was so with him, Jeremiah 52:31; it was so likewise with Esther, Daniel, and many others by their means. And why? God will not suffer his faithfulness to fail, nor alter the word that is gone out of his mouth, Psalms 89:33.
+
 ## 2:19 :: geneva
 (m) That is, at the marriage of Esther, which was the second marriage for the king.
 
@@ -491,10 +1640,43 @@ then Mordecai sat in the king's gate; or court, being an officer in it, promoted
 ## 2:19 :: keil_delitzsch
 Est 2:19-23 relate the intervention of an incident of great importance in the subsequent development of the narrative. When virgins were for the second time gathered together, two courtiers were incensed with the king, and sought to lay hands upon him. This thing was known to Mordochai, who sat in the gate of the palace and kept up a constant communication with Esther even after she became queen, and by him communicated to her, that she might bring it to the knowledge of the king. The matter being investigated and found to have been truly reported, the offenders were punished, and an entry of the particulars made in the chronicles of the kingdom. The words "when virgins were assembled for the second time," which serve to define the time when the conspiracy of the two courtiers took place, as is obvious from the circumstance that ההם בּיּמים, Est 2:21, refers to בת בּהקּבץ, Est 2:19, are obscure. The obscurity lies in the fact that no reason for assembling virgins can be perceived, after the choice of Ahashverosh had fallen upon Esther. The sentence שׁנית בּתוּלות וּבהקּבץ unmistakeably corresponds with נערות וּבהקּבץ of v. 8. This was already rightly perceived by Grotius, who, however, wrongly infers: est ἐπάνοδος (retrogressio), referendum enim hoc ad illa quae supra, ii. 2. This is, however, not only incompatible with שׁנית, but also with the circumstance that, according to the correct understanding of the sentences in Est 2:21 and Est 2:22, Esther was then already queen, and Mordochai was sitting in the gate of the king's palace, and thence keeping up communication with her; while as long as Esther was in the women's house preparing for her interview with the king, under the guardianship of Hegai, he walked day by day before the court of the women's house (Est 2:11). Still less admissible is the view of Drusius, received by Bertheau, that the gathering of the virgins for the second time is to be understood from the circumstance, that after going in to the king, they had to go into the second house of the women, under the stricter guardianship of Shaashgaz (Est 2:14). For, being no longer בּתוּלות, but פּילגשׁים (Est 2:14), their reception into the house of the concubines could not be called a second gathering together, since as virgins they were formerly in a different house. The only explanation of the שׁנית left us is the view, that even after the choice of Esther to be queen, a second gathering together of virgins actually took place; for this, as C. a Lapide remarks, is what the words undoubtedly declare. The matter itself was in accordance with the prevailing custom of polygamy, which kings carried to such an extent, that, as C. a Lapide points out, Solomon, e.g., had 700 wives and 300 concubines, i.e., secondarias uxores. From וּמרדּכי, Est 2:19, onwards, explanatory circumstantial clauses follow: "The Mordochai sat in the king's gate" introduces the parenthetical sentence, "Esther had not yet showed her kindred and her people (comp. Est 2:10), as Mordochai had charged her; for Esther did the commandment of Mordochai as when she was under his care;" i.e., Esther obeyed, after her elevation to be queen, the command of Mordochai not to make her Jewish descent known, as she had formerly done while she was yet his foster-daughter. אמנה, care, education, is a substantive derived from אמן.
 
+## 2:19 :: poole
+The second time; either,
+
+1. When Esther, with others, were brought to the king’s house, as it was decreed above, Est 2:2,3, which is called the second time, because they had taken this course once before, when Vashti was chosen queen. But there is no mention of any such former use; and by the manner of proposing it seems to have been a new project. Or,
+
+2. Since Esther was declared queen; for though that point was determined, the king’s lust was not yet satisfied; and therefore being pleased with the former experiment, he desired another collection of virgins, whom he might make his concubines. And this seems best to agree with the following words. For it is not probable that Mordecai sat at the king’s gate till Esther was queen; for till then he only walked before the court of the women’s house, as is expressed, Est 2:11.
+
+Mordecai sat in the king’s gate; either,
+
+1. Voluntarily, to learn the progress of affairs. Or rather,
+
+2. By office, as one of the king’s guard or ministers; being advanced to this place by Esther’s favour, though without any discovery of her relation to him.
+
+## 2:19 :: barnes
+When the virgins ... - Rather, “when virgins” etc. The words begin a new paragraph. There was a second collection of virgins (after that of Est 2:8), and it was at the time of this second collection that Mordecai had the good fortune to save the king’s life.
+
+## 2:19 :: trapp
+Esther 2:19 And when the virgins were gathered together the second time, then Mordecai sat in the king’s gate.
+
+Ver. 19. And when the virgins were gathered together, &c.] For a new supply of the king’s insatiable lust, say some, this affection soon growing cold to Esther. So unreasonable is lust, so inconstant carnal affection, so lawless are the wicked, so short is any happiness of perfection in this life. The Septuagint leave out this word [the second time], but the Hebrew version hath it. Others say, the second time, signifieth into the second house of the women. For they went not each to their own homes, because the king was now fully satisfied in his choice, as Tremellius and Junius conceive, but they remained in the custody of Shaazgar, keeper of the king’s concubines, not suffered to converse with any man ever after, as Aben Ezra observeth. Therefore they were twice gathered together. Once, when they were brought to Hegai the eunuch, and again, when, from the king’s house, they met all together in the second house of the women, under the government of Shaazgar.
+
+Then Mordecai sat in the king’s gate] As porter or other officer, saith Severus; and he attended still upon his office, not fawning on Esther, nor prowling for preferment. His ambition was to be quiet, and to do his own business, intra pelliculam suam se continere, Negotiorum familiarium curator: 1 Thessalonians 4:11, φιλοτιμεισθαι ησυχαζεν, high seats he knew were never but uneasy, and long robes cannot but contract much soil. In the place he now holdeth he can hear how it goeth with his Esther, and do the king good service, as Esther 2:21.
+
+## 2:19 :: wesley
+Sat - By office, as one of the king's guards or ministers; being advanced to this place by Esther's favour.
+
 ## 2:20 :: gill
 Esther had not showed her kindred nor her people, as Mordecai had charged her,.... As not before, so neither since she was made queen, see Esther 2:10, though, according to the Targums, she was urged to it by the king himself:
 
 for Esther did the commandment of Mordecai, like as when she was brought up with him: which showed great humility in her, notwithstanding her advancement, great respect to him, and a sense of gratitude for the kindness he had shown; and this charge to her was still continued by Mordecai, partly that she might not fall into contempt, and partly to prevent hatred and envy to the Jewish nation, through her promotion; but chiefly so it was ordered in Providence, the proper time being not yet come.
+
+## 2:20 :: trapp
+Esther 2:20 Esther had not [yet] shewed her kindred nor her people; as Mordecai had charged her: for Esther did the commandment of Mordecai, like as when she was brought up with him.
+
+Ver. 20. Esther had not yet shewed her kindred] Taciturnity is sometimes a virtue, and Tacitus the best historian. Queen Elizabeth’s motto was, Video, taceo, I see, and say nothing. Sophocles saith, nothing better becometh a woman than silence. Euripides also saith, that silence, and modesty, and keeping at home, are the greatest commendation to a woman that can be. Curtius telleth us, that the Persians never trust one whom they find to be talkative, Cui tacere grave sit (Curt. 1. 4). Why Esther concealed her kindred, see the note, {See Trapp on "Esther 2:11"}, and know that this is no warrant for Popish equivocation; a device of the Jesuits, for the comfort of afflicted Catholics (as Blackwell and Garnet profess), and for the instruction of all the godly.
+
+For Esther did the commandment of Mordecai] Her honours had not altered her manners. She was semper eadem, always the same, as obsequious and observant of Mordecai still as ever. So was Joseph, David, Solomon, Epaminondas, and others, of their old and poorer parents. Pope Benedict, a Lombard, A.D. 1303, a shepherd’s son, would not acknowledge his poor mother when she came to him lady like, but caused her to put on her shepherdess apparel, and then did her all the honour that might be. Sir Thomas Moore would in Westminster Hall beg his father’s blessing on his knees. Mordecai was Esther’s foster father, and had given her, though not her being, yet her well being; and hence she so respects him, and is so ruled by him. She had gotten from him that nurture and admonition in the Lord that was better to her than the crown of the kingdom; for what is unsanctified greatness but eminent dishonour? and what is dignitas in indigno but ornamentum in luto? (Salvian). If any parents find disobedient children, let them consider whether, Eli-like, they have not honoured (I mean cockered) their sons too much, 1 Samuel 2:29, which is the reason they honour them now so little. Will they keep meat well savoured, yet never salt it? will they have sprigs sprout right, yet never lop them? Our Henry II so cockered his eldest son, Henry, that he crowned him while himself was yet alive, which made his ambition quite turn off his obedience, to his father’s great heart break.
 
 ## 2:21 :: geneva
 (n) Meaning, to kill him.
@@ -521,12 +1703,70 @@ Next: Esther Chapter 3
 ## 2:21 :: keil_delitzsch
 The definition of time in Est 2:19 is again take up by the words: in those days; then the explanatory clause, Est 2:20, is repeated; and after this we are informed what it was that had then occurred. In those days Bigthan and Teresh, two of the king's courtiers, who were the threshold-keepers (palace-watchers, lxx ἀρχισωματοφύλακες), were wroth, and sought to lay hands on King Ahashverosh, i.e., to slay him. Est 2:22. This thing was known to Mordochai, and by him communicated to Esther, who told it, in Mordochai's name, to the king. Est 2:23. The matter was investigated (sc. by the king), and found out, sc. as Mordochai had testified. The two criminals were hanged on a tree, i.e., impaled on a stake, a sort of crucifixion, - see rem. on Est 6:11, - and the circumstance entered in the book of the chronicles, i.e., the chronicles of the kingdom. המּלך לפני, before the king, i.e., in his presence, immediately after sentence had been passed by a court over which the monarch presided.
 
+## 2:21 :: poole
+Which kept the door; either,
+
+1. Of the king’s chamber. Or,
+
+2. Of his court; and so they sat in the gate, as Mordecai did, who by that means contracting some familiar acquaintance with them, might make some discovery of their minds and design.
+
+Sought to lay hand, i.e. violent hand; to kill him, as this phrase is used, Est 3:6, and elsewhere.
+
+## 2:21 :: barnes
+Conspiracies inside the palace were ordinary occurrences in Persia. Xerxes was ultimately murdered by Artabanus, the captain of the guard, and Aspamitras, a chamberlain and eunuch.
+
+## 2:21 :: clarke
+Verse 21. Mordecai sat in the kings gate] Mordecai might have been one of the officers of the king, as the gate was the place where such usually attended to await the king's call. It is not likely that he was the porter; had he been only such, Haman could have removed him at once.
+
+Two of the king's chamberlains] Eunuchs. Why they conspired against the life of the king, we are not informed. The Targum says that they found out that Esther had intended to use her influence with the king to get them removed from their office, and Mordecai put in their place; therefore they determined to poison Esther, and slay the king in his bedchamber. It is very likely that they were creatures of Haman, who probably affected the kingdom, and perhaps were employed by him to remove the king, and so make his way open to the throne.
+
+## 2:21 :: trapp
+Esther 2:21 In those days, while Mordecai sat in the king’s gate, two of the king’s chamberlains, Bigthan and Teresh, of those which kept the door, were wroth, and sought to lay hand on the king Ahasuerus.
+
+Ver. 21. In those days] While the king was drowning himself in pleasure, and dreadeth no danger; while he was ravishing and deflouring virgins, and bragging, perhaps, as Proculus, the emperor, did, that when he made war upon the Sarmatians, in fifteen days he got with child a hundred virgins of that country, there taken prisoners; while this voluptuous prince was in the glut of his carnal delights, in the flagrancy of his sinful lusts, his life is sought for, and hell gapes for him: so slippery places are great ones set in; so doth the Lord sauce their greatest prosperity with sudden and unexpected dangers. Thus Attilas, king of Huns, was hanged up in gibbets, as it were, by God’s own hand, in the midst of his nuptials. Thus King Henry of France, upon the marriage of his sister to the king of Spain, was so overjoyed, that he called himself by a new title, Tres heureux Roy, The thrice happy king. But, to confute him, in solemnizing that marriage, he was slain, at tilt, by Montgomery, captain of his guard, though against his will, &c.
+
+Ad generum Cereris sine caede et sanguine pauci
+
+Descendunt reges, et sicca morte tyranni. (Juvenal.)
+
+While Mordecai sat in the king’s gate] See Esther 2:19.
+
+Two of the king’s chamberlains] In trust I have found treason, said Queen Elizabeth. So, before her, did David, Solomon, Rehoboam, Joash, Amaziah, Alexander the Great, Julius Caesar, and who not almost? Hence some great princes have wished never to have meddled with government; as Augustus, Adrian ( felix si non imperitasset), Pertinax, who used to say that he never in all his life committed the like fault as when he accepted the empire; and many times he motioned to leave the same, and to return unto his house. Dioclesian and Maximian did so; for they found that quot servi, tot hostes; quot custodes, tot carnifices; they could not be safe from their own servants; but, Damocles-like, they sat eating with a drawn sword hanging by a twined thread over their necks. Hence Dionysius durst not trust his own daughter to barber him. And Massinissa, king of Numidia, committed his safe keeping to a guard of dogs; for men he durst not trust.
+
+Of those which kept the door] sc. Of the king’s bedchamber. Some render it, which kept the household stuff. Men they were much intrusted, and, therefore, the more to be abhorred. Metuendum est esse sine custode, sed multo magis a custode metuendum est, said Augustus concerning his guard, whom he suspected of treachery (Dio Cass.). All or most of his successors, till Constantine, died unnatural deaths. Let great ones, therefore, commit themselves to God in well doing, as unto a faithful Creator.
+
+Were wroth] What the occasion of their discontent was is uncertain. The Greek and Chaldee say it was because Mordecai was so promoted. Others, because Vashti was deposed, and Esther advanced to her royal state. Others say that they desired the kingdom, as the Magi had done not long before. Some, again, that they were not well paid their arrears. Sure it is that ambition, envy, covetousness, all or some of these, stirred them up to this treasonable attempt. Whatsoever the sire was, the bastard is anger; and rage, likely, is the mother of treason, because it banisheth reason, and so gives way to all unruliness, so it ends in malice, and malice will have blood.
+
+And sought to lay hands on the king Ahasuerus] Kings are fair marks for traitors to shoot at. In which regard
+
+- Miser atque infelix est etiam Rex
+
+Nec quenquam (mihi crede) facit diadema beatum.
+
+Most of the Caesars got nothing by their adoption or designation to the empire, nisi ut citius interficerentur, but to be slain so much the sooner. Treasons there were so many plotted and practised against that incomparable Queen Elizabeth, that she said in Parliament, she rather marvelled that she was than mused that she should not be, were it not that God’s holy hand had protected her beyond expectation. Henry IV, of France, was first stabbed in the mouth, and after that in the heart, by those false Jesuits, whom he had admitted into his very bosom, and used with marvellous respect. But it would not serve his turn to save his life. His countryman, Cominaeus, telleth us that if he should write of all the princes which he knew in his time that, in the judgment of men, seemed to live in great felicity, and yet, to those that knew them familiarly, lived in a miserable estate, that matter alone would require a reasonable volume.
+
 ## 2:22 :: gill
 And the thing was known to Mordecai,.... But by what means does not appear; the Jewish writers say (c), these two men were Tarsians, and spoke in the Tarsian language, which they thought Mordecai did not understand; but he, being skilled in languages, overheard them, and understood what they said; but, according to Josephus (d), it was discovered to him by Barnabazus, a servant of one of the chamberlains; the latter Targum says, it was showed unto him by the Holy Ghost:
 
 who told it unto Esther, and Esther certified the king thereof in Mordecai's name; whose name she mentioned, partly as a voucher of the truth of what she reported, and partly to ingratiate Mordecai to the king, that he might be still yet more promoted in due time.
 
 (c) T. Bab. Megillah, fol. 13. 2. Targum prius & Jarchi in loc. (d) Antiqu. l. 11. c. 6. sect. 4.
+
+## 2:22 :: clarke
+Verse 22. Was known to Mordecai] Josephus says that a Jew, named Barnabasus, overheard the plot, told it to Mordecai, Mordecai to Esther, and Esther to the king, in Mordecai's name; and he was registered as the discoverer.
+
+## 2:22 :: trapp
+Esther 2:22 And the thing was known to Mordecai, who told [it] unto Esther the queen; and Esther certified the king [thereof] in Mordecai’s name.
+
+Ver. 22. And the thing was known to Mordecai] How he came to know it is uncertain. Josephus saith that it was revealed to him by one Barnabazus, a Jew, who was servant to one of the conspirators. R. Solomon saith that the eunuchs talked of the plot before Mordecai in the language of Tarsus, supposing that he had not understood them; and so it came forth. Others conceive that they solicited him, being one of the keepers of the king’s door, also to join with them. Howsoever it was that he got inkling and intelligence of their bloody purpose, God was in it, and good men are of his privy council; "The secret of the Lord is with them that fear him," Psalms 25:14. Their apprehensions of things are deep, and their observations right, their knowledge rare to bolt out mischiefs, their experience leads them oft to guess shrewdly at men’s purposes by their looks and gestures. "I, wisdom, dwell with prudence" (or subtilty), "and find out knowledge of witty inventions," Proverbs 8:12.
+
+Who told it unto Esther the queen] Haply, as holding himself a mean man, unworthy and unfit to speak to the king. Or, as fearing lest he should not be believed, or should be outfaced by the traitor, or, as conceiving that it would be better taken from Esther, whom the king so dearly loved; and might prove a good means to win her further into his favour. Yea, Mordecai himself, saith an interpreter, might safely have also a further reach herein, namely, to try the sincere affection of Esther towards him, whether she would make this an occasion to his good and preferment, or rather take the glory thereof unto herself.
+
+And Esther certified the king thereof in Mordecai’s name] She doth not conceal the treason, or further it, as some ambitious Semiramis would have done, or adulterous Livia. For although she was wont to boast that she ruled her husband Augustus by obeying him, yet Pliny and Tacitus tell us that she was overly familiar with Eudemus, her physician. And whereas Augustus’s last words to her were, O Livia, remember our marriage; and, Adieu. She did so, and, it is thought, had a hand in setting him going. And the like is reported of Clytemnestra, Olympias, Queen Isabel, wife to our Edward II. But holy Esther was none such; she, as a loyal and faithful wife, revealed to the king the danger he was in, and so saved his life. So did Michal, David’s wife, though she had no great goodness in her. The like is reported of Cleopatra, daughter to Antiochus the Great, who gave her in marriage to Ptolemaeus Epiphanes, thinking by her to destroy him, but he was deceived, according to Daniel 11:17. Valerius Maximus and Fulgosius speak much in the commendation of Thuria, Sulpitia, Chilonia, Antonia, Egnatia, &c., for loving and faithful wives. Valerius Maximus Christianus also, for like cause, celebrateth Irene, wife to Philip, the emperor; and Mary, wife to Sigismund, king of Bohemia and Hungary, &c.
+
+Verum haec (Esther) tantum alias inter caput extulit omnes,
+
+Quantum lenta solent inter viburna cupressi.
 
 ## 2:23 :: geneva
 (o) In the chronicles of the Medes and Persians, Es 10:2.
@@ -539,6 +1779,36 @@ therefore they were both hanged on a tree; Josephus (e) says they were crucified
 and it was written in the book of the chronicles before the king; in a diary kept by the king's order, in which memorable events were set down, and might be done in the presence of the king, as well as the book lay open before him to read at any time; and this is observed to agree with the manner of Xerxes, who is reported (f) to sit on a throne of gold to behold a sea fight between the Grecians and Persians, and had several scribes by him to take down whatever was done in the fight.
 
 (e) Ibid. (Antiqu. l. 11. c. 6. sect. 4.) (f) Plutarch. in Themistocle.
+
+## 2:23 :: poole
+This may be referred, either,
+
+1. To the writing, to note that this was written in the king’s presence by scribes, who were continually present with the king to write all remarkable passages happening in the court from time to time. Or,
+
+2. To the book, which was laid up before the king, that he might more easily and frequently peruse it for his own delight or direction.
+
+## 2:23 :: barnes
+Both hanged on a tree - i. e. “crucified” or “impaled” the ordinary punishment of rebels and traitors in Persia.
+
+The book of the chronicles - Ctesias drew his Persian history from them, and they are often glanced at by Herodotus.
+
+## 2:23 :: clarke
+Verse 23. It was found out] It was proved against them, in consequence of which they were hanged. Perhaps the words vaiyittalu al ets, they were hung upon wood or a tree, may refer to their being impaled. A pointed stake is set upright in the ground, and the culprit is taken, placed on the sharp point, and then pulled down by his legs till the stake that went in at the fundament passes up through the body and comes out by the side of the neck. A most dreadful species of punishment, in which revenge and cruelty may glut the utmost of their malice. The culprit lives a considerable time in excruciating agonies.
+
+It has been observed that the name of God does not once occur in this book. This is true of the Hebrew text, and all translations from it; but in the Septuagint we find the following words, in Es 2:20, after, Esther had not showed her kindred: Οὑτως γαρ ενετειλατο αυτῃ Μαρδοχαιος, φοβεισθαι τον Θεον, και ποιειν τα προσταγματα αυτου, καθως ην μετ' αυτου; "For so Mordecai had charged her to fear GOD, and to keep his commandments, as she did when with him." This, as far as the Septuagint is concerned, takes away the strange reproach from this book. It must be owned that it was not because there were not many fair opportunities that the sacred name has not been introduced.
+
+## 2:23 :: trapp
+Esther 2:23 And when inquisition was made of the matter, it was found out; therefore they were both hanged on a tree: and it was written in the book of the chronicles before the king.
+
+Ver. 23. And when inquisition was made of the matter] The king neither slighted this accusation, nor too hastily believed it. Not this, lest he should discover a needless fear, or precipitate a wrong sentence. Not that, lest he should betray his own life, and put all into a confusion, as Gedaliah did, Jeremiah 40:13-16; Jeremiah 41:1-3, and as he in the history did, who, being forewarned by a letter of a dangerous plot laid for his life, laid aside the letter with these words, εις αυριον τα σπουδαια, Tomorrow we will mind these serious businesses, but ere the morrow he was despatched. The matter was here inquired into, saith the text, lest haply it might be misreported, and so the innocent be punished. Or, if not innocent, yet doth our law condemn any before his cause be heard? Surely Pilate and Festus were far better judges than Caiaphas and Lysias, for they would execute a man in the morning, and then sit upon him in the afternoon. Aeneas Sylvius, in his twentieth chapter of Europe, tells of some places, wherein, if anyone be suspected of theft, he is forthwith taken and trussed up. Three days after they judge the suspicion; and if they find the man guilty, they let his carcase hang till it rot; as if otherwise, they take it down, and bury it honourably at the public charge. This is preposterous justice, judgment turned into gall, and righteousness into hemlock.
+
+It was found out] As treason usually is, and strangely: witness those in Queen Elizabeth’s reign, and the gunpowder plotters. Creighton, the Jesuit, a Scot, falling into Scotland, and being taken by certain Netherland pirates, had torn certain papers in pieces; but the torn pieces, being thrown out of the ship, were blown back again by the wind, and cast by a providence into the ship, not without a miracle, as Creighton said himself; which, being set together, by Wade, with much labour and singular cunning, discovered new designs of the pope and his agents here against England, A.D. 1585 (Cared. Eliz.). Detexit facinus fatuus et non implevit, saith Tacitus of one about his time. Either the traitor’s own tongue shall betray him (as it befell those two sent by Mahomet to kill Scanderbeg), or the fowls of heaven shall reveal the mischief, and that which hath wing shall tell the matter, Ecclesiastes 10:20 (it was a piece of a wing, a quill, that discovered that hellish gunpowder plot), or some other way it shall be found out, as here, and the conspirators brought to condign punishment.
+
+Therefore they were both hanged on a tree] Traitors, like bells, will be never well tuned till well hanged, till they have worn a Tyburn tippet, as father Latimer phrased it. Campian, that spider, was swept down by the hand of justice, and drew his last thread in the triangle of Tyburn. His words in his epistle to the honourable counsellors of Queen Elizabeth were these, Quamdiu vel unus quispiam e nobis supererit qui Tyburno vestro fruatur, &c., As long as there is any one of us left to enjoy your Tyburn, &c. Much joy may they have of it, since it is their ambition, and may their quarters be set as high as that false Edric’s head once was by King Canute, viz. upon the highest part of the tower of London, therein performing his promise to a traitor, of advancing him above any lord of the land.
+
+And it was written in the book of the chronicles] Heb. In the book of the words of days, in the diary of the kings, or in the book of remembrance. As the Jews, so the Persians, had their chronicles or public commentaries, wherein all memorable acts were recorded, and scribes or historiographers for that purpose appointed and maintained. Plutarch writeth, that at that great naval battle between Themistocles and the Persians, Xerxes sat in a throne of gold, and saw the conflict, having many scribes about him, whose office was to set down all that was done that day. This was a commendable custom, and might be a motive to their kings and great ones to take heed of doing aught that they would not have registered and read by succeeding ages. Suetonius telleth us that Augustus upon this account forbade his daughter and nieces to say or do anything that they would not have to be chronicled (Suet. in August.).
+
+Before the king] Perhaps in his presence, and for his special use. though Mordecai’s good service was soon forgotten, God forgat not to recompense Ahasuerus’s love to Esther and courtesy to her people, by detecting and defeating those conspirators that sought his life. But he soon forgets Mordecai, God’s instrument for his deliverance, though the matter were written in a book before him; hence he goes noted with a black coal for his ingratitude. Tamerlane had a catalogue of the names of such as had best deserved of him, which he daily perused, oftentimes saying that day to be lost wherein he had not given them something. There was a providence in it that nothing was yet done for Mordecai. God’s time is the best, and we shall one day say so; neither is there anything lost by waiting his leisure, he bottles up our tears, he books up our sighs, he writes down all we say or do in his roll of remembrance, Malachi 3:6; Malachi 3:16. {See Trapp on "Malachi 3:6"} {See Trapp on "Malachi 3:16"}
 
 ## 3:1 :: geneva
 (o) In the chronicles of the Medes and Persians, Es 10:2.
@@ -565,6 +1835,67 @@ The stage of this passage is filled by three strongly marked and strongly contra
 ## 3:1 :: keil_delitzsch
 The elevation of Haman above all the princes of the kingdom is said in a general manner to have taken place "after these things," i.e., after the matters related in Est 2. גּדּל, to make great, to make any one a great man; נשּׂא, elevated, is more precisely defined by the sentence following: he set his seat above all the princes that were with him, i.e., above the seat of all the princes about the king; in fact, advanced him to the highest post, made him his grand vizier. Haman is called the son of Hammedatha האגגי, the Agagite, or of the Agagites. אגגי recalls אגג kings of the Amalekites, conquered and taken prisoner by Saul, and hewn in pieces by Samuel, Sa1 15:8, Sa1 15:33. Hence Jewish and Christian expositors regard Haman as a descendant of the Amalekite king. This is certainly possible, though it can by no means be proved. The name Agag is not sufficient for the purpose, as many individuals might at different times have borne the name אגג, i.e., the fiery. In 1 Sam 15, too, Agag is not the nomen propr. of the conquered king, but a general nomen dignitatis of the kings of Amalek, as Pharaoh and Abimelech were of the kings of Egypt and Gerar. See on Num 24:7. We know nothing of Haman and his father beyond what is said in this book, and all attempts to explain the names are uncertain and beside the mark. Est 3:2 All the king's servants that were in the gate of the king, i.e., all the court officials, were to kneel before Haman and bow themselves to the earth. So had the king commanded concerning him. This mark of reverence was refused by Mordochai. Est 3:3-4 When the other officials of the court asked him from day to day, why he transgressed the king's commandment, and he hearkened not unto them, i.e., gave no heed to their words, they told it to Haman, "to see whether Mordochai's words would stand; for he had told them that he was a Jew." It is obvious from this, that Mordochai had declared to those who asked him the reason why he did not fall down before Haman, that he could not do so because he was a Jew, - that as a Jew he could not show that honour to man which was due to God alone. Now the custom of falling down to the earth before an exalted personage, and especially before a king, was customary among Israelites; comp. Sa2 14:4; Sa2 18:28; Kg1 1:16. If, then, Mordochai refused to pay this honour to Haman, the reason of such refusal must be sought in the notions which the Persians were wont to combine with the action, i.e., in the circumstance that they regarded it as an act of homage performed to a king as a divine being, an incarnation of Oromasdes. This is testified by classical writers; comp. Plutarch, Themist. 27; Curtius, viii. 5. 5f., where the latter informs us that Alexander the Great imitated this custom on his march to India, and remarks, 11: Persas quidem non pie solum, sed etiam prudenter reges suos inter Deos colere; majestatem enim imperii salutis esse tutelam. Hence also the Spartans refused, as Herod. 7.136 relates, to fall down before King Xerxes, because it was not the custom of Greeks to honour mortals after this fashion. This homage, then, which was regarded as an act of reverence and worship to a god, was by the command of the king to be paid to Haman, as his representative, by the office-bearers of his court; and this Mordochai could not do without a denial of his religious faith. Est 3:5-6 When, then, Haman, whose attention had been called to the fact, saw, when next he went in unto the king, that Mordochai did not fall down before him, he was full of wrath, and (Est 3:6) thought scorn, i.e., in his pride esteemed it too contemptible, to lay hands on Mordochai alone, i.e., to execute him alone, for this opposition to the royal commands; for they had showed him the people of Mordochai, i.e., had told him that as a Jew Mordochai had refused this act of worship, and that the whole Jewish nation thought and acted accordingly. Therefore he sought to destroy all the Jews that were throughout the whole kingdom of Ahashverosh, the people of Mordochai. The subject Haman is repeated before ויבקּשׁ for the sake of clearness, because it was not expressly named with ויּבן. מרדּכי עם is in apposition to כּל־היּהוּדים: all the Jews as the people of Mordochai, because they were the people of Mordochai and shared his sentiments.
 
+## 3:1 :: poole
+The Agagite, i. e. an Amalekite of the royal seed of that nation, whose kings were commonly and successively called Agag, as hath been observed before. It is true, he is called a Macedonian in the apocryphal additions to this book; and so he might be by his birth or habitation in that place, though by his original he was of another people.
+
+Set his seat above all the princes that were with him; gave him the first place and seat, which was next to the king. Compare 2Ki 25:28.
+
+## 3:1 :: barnes
+The name, Haman, is probably the same as the Classical Omanes, and in ancient Persian, “Umana”, an exact equivalent of the Greek “Eumenes.” Hammedatha is perhaps the same as “Madata” or “Mahadata”, an old Persian name signifying “given by (or to) the moon.”
+
+The Agagite - The Jews generally understand by this expression “the descendant of Agag,” the Amalekite monarch of 1 Sam. 15. Haman, however, by his own name, and the names of his sons Est 9:7-9 and his father, would seem to have been a genuine Persian.
+
+The Classical writers make no mention of Haman’s advancement; but their notices of the reign of Xerxes after 479 B.C. are exceedingly scanty.
+
+## 3:1 :: clarke
+CHAPTER III
+
+Ahasuerus exalts Haman the Agagite, and commands all his
+
+officers to do him reverence, which Mordecai refuses, 1-3.
+
+Haman, informed of Mordecai's refusal, plots his destruction,
+
+and that of the Jews, 4-6.
+
+Lots are cast to find out the proper time, 7.
+
+Haman accuses the Jews to Ahasuerus, counsels him to destroy
+
+them, and offers ten thousand talents of silver for the damage
+
+which the revenue might sustain by their destruction, 8, 9.
+
+The king refuses the money, but gives Haman full authority to
+
+destroy them, 10, 11.
+
+Letters are written to this effect, and sent to the king's
+
+lieutenants throughout the empire, and the thirteenth day of
+
+the month Adar is appointed for the massacre, 12-15.
+
+NOTES ON CHAP. III
+
+Verse 1. Haman - the Agagite] Perhaps he was some descendant of that Agag, king of the Amalekites, spared by Saul, but destroyed by Samuel; and on this ground might have an antipathy to the Jews.
+
+Set his seat above all the princes] Made him his prime minister, and put all the officers of state under his direction.
+
+## 3:1 :: trapp
+Esther 3:1 After these things did king Ahasuerus promote Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes that [were] with him.
+
+Ver. 1. After these things did Ahasuerus promote Haman] Four years after his marriage with Esther, or near upon, did Ahasuerus magnify and exalt Haman, Hominem profanum et sceleratum, as one saith, a profane wicked person; merely for his mind sake, to show his sovereignty, and that he would, like some petty god upon earth, set up whom he would, and whom he would, put down, Daniel 4:19. Alexander the Great made Abdolominus, a poor gardener, king of Sidon. Whether it were also by flattery or sycophancy, or some new projects for establishing his tyranny, and increasing his tributes, that Haman had insinuated himself into this king’s favour, it is uncertain. Sure it is that Mordecai, a better man, lay yet unlooked upon; like good corn he lay in the bottom of the heap, when this vilest of men was exalted, Psalms 12:8. Thus oft empty vessels swim aloft, rotten posts are gilt with adulterate gold, the worst weeds spring up bravest; and when the twins strove in Rebekah’s womb, profane Esau comes forth first, and is the firstborn, Genesis 25:25. But while they seek the greatest dignities, they mostly meet with the greatest shame; like apes, while they be climbing, they the more show their deformities. They are lifted up also, ut lapsu graviore ruant, that they may come down again with the greater poise. It was, therefore, well and wisely spoken by Alvarez de Luna, when he told them who admired his fortune and favour with the king of Castile, You do wrong to commend the building before it be finished, and until you see how it will stand.
+
+The son of Hammedatha the Ayagite] i.e. The Amalekite, of the stock royal; so that Haman was the natural enemy of the Jews, like as Hannibal was of the Romans. An old grudge there was, an inveterate hatred; Amalek was Esau’s grandchild, and the enmity between these two peoples was, as we say of runnet, the older the stronger.
+
+And advanced him] Set him aloft upon the pinnacle of highest preferment; as Tiberius did Sejanus; as Louis XI of France did his barber; as our Henry VIII did Wolsey; and our recent kings, Buckingham. But princes’ favourites should consider with themselves that honour is but a blast, a magnum nihil, a glorious fancy, a rattle to still men’s ambition; and that as the passenger looketh no longer upon the dial than the sun shineth upon it, so it is here.
+
+And set his seat above all the princes] This cup of honour his weak head could not bear; this blast so blew up the bubble that it burst again. Sejanus-like, he now began to sacrifice to himself, little thinking of that utter ruin to which he was hasting. Physicians used to say, that ultimus sanitatis gradus est morbo vicinus. Sure it is, that when the wicked are near unto misery, they have greatest preferment and prosperity. When Tiberius was desirous to rid his hands of Sejanus, he made him his colleague in the consulship, and set him above all his courtiers. Ahasuerus intended not any harm to Haman when he raised him to this pitch of preferment; but it puffed him up, and proved his bane. None are in so great danger as those that walk upon pinnacles; even height itself makes men’s brains to swim. Every man is not a Joseph, or a Daniel. They were set above all the princes, and could not only bear it, but improve it for the glory of God, and the good of his people. Sed o quam hoc non est omnium! High seats are not only uneasy, but dangerous, and how few are there that do not (as Isis’ ass) think themselves worshipful for the burden they bear! ( Hones onus) .
+
+## 3:1 :: wesley
+Agagite - An Amalekite of the royal seed of that nation, whose kings were successively called Agag. All the princes - Gave him the first place and seat, which was next to the king.
+
 ## 3:2 :: geneva
 (a) The Persians custom was to kneel down and reverence their kings, and such as he anointed in chief authority, which Mordecai would not do to this ambitious and proud man.
 
@@ -584,10 +1915,52 @@ all the king's servants, that were in the king's gate, bowed, and reverenced Ham
 
 But Mordecai bowed not, nor did him reverence--The obsequious homage of prostration not entirely foreign to the manners of the East, had not been claimed by former viziers; but this minion required that all subordinate officers of the court should bow before him with their faces to the earth. But to Mordecai, it seemed that such an attitude of profound reverence was due only to God. Haman being an Amalekite, one of a doomed and accursed race, was, doubtless, another element in the refusal; and on learning that the recusant was a Jew, whose nonconformity was grounded on religious scruples, the magnitude of the affront appeared so much the greater, as the example of Mordecai would be imitated by all his compatriots. Had the homage been a simple token of civil respect, Mordecai would not have refused it; but the Persian kings demanded a sort of adoration, which, it is well known, even the Greeks reckoned it degradation to express. As Xerxes, in the height of his favoritism, had commanded the same honors to be given to the minister as to himself, this was the ground of Mordecai's refusal.
 
+## 3:2 :: poole
+The reason of which obstinate refusal was, either,
+
+1. The quality of the person; that he was not only an infamously wicked man, and a heathen, but of that nation which God had obliged the Israelites to abhor and oppose from generation to generation; and therefore he durst not show outward respect to a man whom he did and ought inwardly to contemn. Or rather,
+
+2. The nature of the thing; for the worship required was not only civil, but Divine; which as the kings of Persia did undoubtedly arrogate to themselves, and expect and receive from their subjects and others who came into their presence, as is affirmed by divers authors; so they did sometimes impart this honour to some of their chief favourites, that they should be adored in like manner. And that it was so here seems more than probable, because it was wholly superfluous, and almost ridiculous, to give an express and particular command to all the king’s servants that were in the king’ s gate, as here it was, to pay a civil respect to so great a prince, which of course they used and were ever obliged to do; and therefore a Divine honour must be here intended. And that a Jew should deny this honour, or the outward expressions of it, to such a person, is not strange, seeing the wise and sober Grecians did positively refuse to give this honour to the kings of Persia themselves, even when they were to make their addresses to them; and one Timocrates was put to death by the Athenians for worshipping Darius in that manner.
+
+## 3:2 :: barnes
+Mordecai probably refused the required prostration, usual though it was, on religious grounds. Hence, his opposition led on to his confession that he was a Jew Est 3:4.
+
+## 3:2 :: clarke
+Verse 2. The king's servants, that were in the king's gate] By servants here, certainly a higher class of officers are intended than porters; and Mordecai was one of those officers, and came to the gate with the others who were usually there in attendance to receive the commands of the king.
+
+Mordecai bowed not] לאיכרע lo yichra. "He did not bow down;" nor did him reverence, ולא ישתחוה velo yishtachaveh, "nor did he prostrate himself." I think it most evident, from these two words, that it was not civil reverence merely that Haman expected and Mordecai refused; this sort of respect is found in the word כרע cara, to bow. This sort of reverence Mordecai could not refuse without being guilty of the most inexcusable obstinacy, nor did any part of the Jewish law forbid it. But Haman expected, what the Persian kings frequently received, a species of Divine adoration; and this is implied in the word שחה shachah, which signifies that kind of prostration which implies the highest degree of reverence that can be paid to God or man, lying down flat on the earth, with the hands and feet extended, and the mouth in the dust.
+
+The Targum, says that Haman set up a statue for himself, to which every one was obliged to bow, and to adore Haman himself. The Jews all think that Mordecai refused this prostration because it implied idolatrous adoration. Hence, in the Apocryphal additions to this book, Mordecai is represented praying thus: "Thou knowest that if I have not adored Haman, it was not through pride, nor contempt, nor secret desire of glory; for I felt disposed to kiss the footsteps of his feet (gladly) for the salvation of Israel: but I feared to give to a man that honour which I know belongs only to my God."
+
+## 3:2 :: trapp
+Esther 3:2 And all the king’s servants, that [were] in the king’s gate, bowed, and reverenced Haman: for the king had so commanded concerning him. But Mordecai bowed not, nor did [him] reverence.
+
+Ver. 2. And all the kiny’s servants] His courtiers and others; not his menial servants only.
+
+That were in the king’s gate] Where the courtiers used to walk, that they might be on call; and where others attended that had business at the court.
+
+Bowed, and reverenced Haman] Not with so much readiness and diligence as impudence and baseness; for should men bow to a molten calf, because made up of golden earrings? Many of these cringing courtiers could not but hate Haman in their hearts, and were as ready to wish him hanged, and to tell the king shortly after where he might have a fit gallows for him. So Sejanus’s greatest friends, who had deified him before, when once he fell out of the emperor’s favour, showed themselves most passionate against him, saying, that if Caesar had clemency, he ought to reserve it for men, not use it toward monsters.
+
+For the king had so commanded concerning him] And if the king had commanded these servile souls to worship a dog or a cat, as the Egyptians did, a golden image, as Nebuchadnezzar’s subjects did, to turn the glory of the incorruptible God into the similitude of a corruptible man, of four-footed boasts or creeping things, as Romans 1:23, they would have done it. Most people are of King Henry’s religion, as the proverb is, resolving to do as the most do, though thereby they be undone for ever. This is to be worse than some heathens. {See Trapp on "Acts 4:19"} But why should Ahasuerus be so hasty to heap such honours upon so worthless and wicked a person, but that he had a mind to proclaim his own folly to all his kingdom?
+
+But Mordecai bowed not, nor did him reverence] He did not, he durst not, though pressed and urged to it with greatest importunity. And why? not because Haman wore a picture openly in his bosom, as the Chaldee paraphrast and Aben Ezra give the reason; not merely (if at all, which some doubt of) because he was a cursed Amalekite; but because the Persian kings required, that themselves and their chief favourites (such as proud Haman was) should be reverenced with a kind of divine honour, more than was due to any man. This the Jews were flatly forbidden by their law to do. The Lacedemonians also were resolute against it, as Herodotus in his seventh book relateth. Pelopidas the Theban would not be drawn to worship the Persian monarch in this sort. No more would Conon the Athenian general. And when Timagoras did, the Athenians condemned him to die for it. It was not therefore pride or self-willedness that made Mordecai so stiff in the legs that he would not bend to Haman, but fear of sin, and conscience of duty. He knew that he had better offend all the world than God and his own conscience: Nihil praeter peccatum timeo I fear nothing before sin. (Basil).
+
+## 3:2 :: wesley
+But, &c. - Probably the worship required was not only civil, but Divine: which as the kings of Persia arrogated to themselves, so they did sometimes impart this honour to some of their chief favourites, that they should be adored in like manner. And that it was so here, seems more than probable, because it was superfluous, to give an express command to all the kings servants, to pay a civil respect to so great a prince, which of course they used, and therefore a Divine honour must be here intended. And that a Jew should deny this honour, is not strange, seeing the wise Grecians did positively refuse to give this honour to the kings of Persia themselves, even when they were to make their addresses to them: and one Timocrates was put to death by the Athenians for worshipping Darius in that manner.
+
 ## 3:3 :: gill
 Then the king's servants, which were in the king's gate,.... Observing the behaviour of Mordecai towards Haman from time to time:
 
 said unto Mordecai, why transgressest thou the king's commandment? of giving reverence to Haman, which they knew he could not be ignorant of.
+
+## 3:3 :: trapp
+Esther 3:3 Then the king’s servants, which [were] in the king’s gate, said unto Mordecai, Why transgressest thou the king’s commandment?
+
+Ver. 3. Then the king’s servants, &c.] See Esther 3:2.
+
+Said unto Mordecai] Tempting his piety and constancy not once, but often, alleging the king’s commandment, together with his aloneness in refusing to obey it, Haman’s power, displeasure, &c. Thus they presented to Mordecai both irritamenta and terriculamenta, i.e. allurements and frightenments, according to that of the apostle, Hebrews 11:37, they were tempted on both hands, but all in vain. Sapientis virtus, per ea quibus petitur, illustratur. The virtue of wisdom is shown by means of desiring these things. This constancy wicked men call obstinacy, but they speak evil of what they know not, viz. the power of the Spirit, and the privy armour of proof, that the saints have about their hearts.
+
+Why transgressest thou the king’s commandment?] Right or wrong, it matters not with many, if the king or state have commanded a thing, done it must be. But what said that martyr to the Popish bishop, pressing him with this argument, and affirming that the king’s laws must be obeyed, whether they agree with the word of God or not, yea, though the king were an infidel? If Shadrach, Mesheeh, and Abednego had been of your mind, my lord (said Roger Coo, martyr), Nebuchadnezzar had not confessed the living God. True it is that we must give unto Caesar the things that are Caesar’s. But in addition, we must see to it that we give unto God the things that are God’s, Matthew 22:21, where the three articles used in the original are very emphatical, τα του Yρου τω Yεω. And it is a saying of Chrysostom, If Caesar will take to himself God’s part, by commanding that which is sinful, to pay him such a tribute is not tributum Caesaris, but servitium diaboli, an observing of Caesar, but a serving of the devil.
 
 ## 3:4 :: geneva
 (b) Thus we see that there is no one so wicked but they have their flatterers to accuse the godly.
@@ -603,10 +1976,49 @@ for he had told them that he was a Jew; which was all the reason he gave why he 
 
 (m) Herodot. Polymnia, sive, l. 7. c. 136. Justin e Trogo. l. 6. c. 2. Aelian. Var. Hist. l. 1. 21. (n) Plutarch. in Artaxerxe, Valer. Maxim. l. 6. c. 3.((o) De Mundo, c. 6.
 
+## 3:4 :: poole
+Whether Mordecai’s matters would stand, i.e. whether he would persist in his refusal, and what the event of it would be.
+
+He had told them that he was a Jew; and therefore did not deny this reverence to Haman out of pride, or any personal grudge against him, much less out of a rebellious mind and contempt of the king’s authority and command; but merely out of conscience, because he was a Jew, who was obliged to give this honour to none but to God only.
+
+## 3:4 :: barnes
+Whether Mordecai’s matters would stand - Rather, “whether Mordecai’s words would hold good” - whether, that is, his excuse, that he was a Jew, would be allowed as a valid reason for his refusal.
+
+## 3:4 :: trapp
+Esther 3:4 Now it came to pass, when they spake daily unto him, and he hearkened not unto them, that they told Haman, to see whether Mordecai’s matters would stand: for he had told them that he [was] a Jew.
+
+Ver. 4. Now it came to pass, when they spake daily unto him] This, if they did of good-will (as at first perhaps they did), it was a friendly office, and may shame many of us who are so backward to Christian admonition (see my common-places), that spiritual alms, that we are bound freely to distribute, Judges 1:22-23. But it; as is likely, at length at least they did it to ingratiate with Haman, and out of envy to Mordecai, because he did not comply and comport with them, what did they else but act the devil’s part, and the rather, because they were importunate and impudent as not to take an answer?
+
+And he hearkened not unto them] They did but surdo fabulam (as they say), beat upon cold iron; this matter was not malleable, this man not to be prevailed with, to do aught against his conscience. The heavens shall sooner fall than I will alter mine opinion, said that martyr. This the persecutors called obstinacy; seal pro hac obstinatione fidei morimur, saith Tertullian, but for this obstinacy of faith we gladly die; and the stronger any are in faith the more resolute in warrantable purposes. The strength of Israel repenteth not, 1 Samuel 15:29. Inconstancy comes from weakness.
+
+That they told Haman] Purposely to pick a thank and curry favour. Go not about as a tale bearer, Leviticus 19:16. The word signifieth as a pedlar, that first filleth his pack with tales and slanders, and then venteth them to the hurt of others. Such are fitly joined with flatterers, Proverbs 20:19, and with murderers, Ezekiel 22:9. Such a wretched pedlar was Doeg, and such were these evil instruments in the text, whose tongues were as sharp as the quills of a porcupine, the poison of asps was under their lips. And although it was truth they told Haman, yet because they did it not for any love to the truth, nor for respect to justice, nor for the bettering of either party, but only to undo the one, and to incense the other, they were no better than slanderers.
+
+To see whether Mordecai’s matters would stand] Whether he would stick to his principles, and not start aside for any terror, Philippians 1:28.
+
+For he had told them that he was a Jew] That is, by interpretation, a confesssor; yea, more, he was a stout professor of the truth; and though he had hitherto concealed himself, yet now (since they will needs have it so) he plainly tells them his country, and his conscience, the true cause of his peremptoriness, which they held and called pride and stubbornness.
+
+## 3:4 :: wesley
+To see - What the event of it would be. For, &c. - And therefore did not deny this reverence out of pride, but merely out of conscience.
+
 ## 3:5 :: gill
 And when Haman saw that Mordecai bowed not, nor did him reverence,.... For, after the information given him, he observed and watched him, to see whether he bowed and did him reverence or not:
 
 then was Haman full of wrath; exceedingly displeased and angry; it was such a mortification to him he could not bear.
+
+## 3:5 :: trapp
+Esther 3:5 And when Haman saw that Mordecai bowed not, nor did him reverence, then was Haman full of wrath.
+
+Ver. 5. And when Haman saw] Stirred up by these pestilent flatterer, qui crabronem furiosum magis irritaverant, as one saith, he took special notice of Mordecai’s irreverence, which with more discretion he might have dissembled. When an inconsiderate fellow had stricken Cato in the bath, and afterwards cried him mercy, he replied, I remember not that thou didst strike me. It is a sign of weakness to be too soft and sensible of an indignity; "I was as a deaf man that heard not, and as one dumb, in whose mouth is no reproof," Psalms 38:13-14. The best apology to words and carriages of scorn and petulance is that of Isaac to Ishmael, viz. patience and silence.
+
+That Mordecai bowed not, &c.] A great business to enrage him so much, but that he was set on by that old man slayer.
+
+Sic leve, sic parvum est, animum quod laudis avarum
+
+Subruit, aut reficit -
+
+So trivial, so small is it, the spirit because greedy of praise, will be undermined or restored. A small wind raiseth a bubble, ambition rideth without reins, and hath inhabitatorem Dracohere Apostatam, the devil at inn with it.
+
+Then was Haman full of wrath] He swelled like a toad, glowed like a devil; being transformed as it were into a breathing devil, he seeks the utter extirpation of that people, of whom, concerning the flesh, Christ was to come, Romans 9:5, wishing the same to them which Caligula in a rage did to the people of Rome, I would ye had all but one neck, that I might cut you all off at one blow, Eιθ ενα αυχενα ειχετε. Josephus tells us, that he brake out into this blustering speech, Liberi Persae me adorant. Hic autem, servus cum sit, tamen hoc facere dedignatur: The Persians, though free men, reverence me, and yet this slave thinks himself too good to do it. This he uttered no doubt with a very harsh and hateful intention of the voice, such as was that of the two brethren in evil, whose anger was fierce and their wrath cruel, when, Genesis 34:31, they answered their aggrieved father, Should he deal with our sister as a harlot? Genesis 49:5; Genesis 49:7; where the word Zonah (harlot) hath a great letter, to note their vehemency, rage, and rudeness.
 
 ## 3:6 :: gill
 And he thought scorn to lay hands on Mordecai alone,.... That would not be a sufficient gratification of his revenge; he was too low and mean a person only to wreak his vengeance on; nothing short of his whole nation would satisfy him:
@@ -614,6 +2026,94 @@ And he thought scorn to lay hands on Mordecai alone,.... That would not be a suf
 for they had showed him the people of Mordecai; that they were the Jews; for Mordecai had told the king's servants, that talked with him on the subject, that he was a Jew, and gave that as a reason why he could not and would not reverence Haman:
 
 wherefore Haman sought to destroy all the Jews that were throughout the whole kingdom of Ahasuerus; even the people of Mordecai; and that not merely to be revenged on Mordecai, but because he plainly saw, that both by his example, and upon the same principle with him; they would all to a man refuse to give him reverence; and therefore he was resolved to root them out of the whole empire, that he might not be mortified by them.
+
+## 3:6 :: poole
+He thought scorn; he thought that particular vengeance was unsuitable to his quality, and to the greatness of the injury.
+
+Haman sought to destroy all the Jews; which he attempted, partly, from that implacable hatred which, as an Amalekite, he had against them; partly, from his rage against Mordecai; and partly, from Mordecai’s reason of this contempt, because he was a Jew, which, as he truly judged, extended itself to all the Jews, and would equally engage them all in the same neglect and hatred of his person,
+
+## 3:6 :: barnes
+To destroy all the Jews - In the East massacres of a people, a race, a class, have at all times been among the incidents of history, and would naturally present themselves to the mind of a statesman. The Magophonia, or the great massacre of the Magi at the accession of Darius Hystaspis, was an event not then fifty years old, and was commemorated annually. A massacre of the Scythians had occurred about a century previously.
+
+## 3:6 :: trapp
+Esther 3:6 And he thought scorn to lay hands on Mordecai alone; for they had shewed him the people of Mordecai: wherefore Haman sought to destroy all the Jews that [were] throughout the whole kingdom of Ahasuerus, [even] the people of Mordecai.
+
+Ver. 6. And he thought scorn to lay hands on Mordecai alone] He thought it a small matter, saith Josephus, μικρον ηγησατο, a thing below him, too little for his revenge, which, like fire, burneth all it can lay hold upon, especially when as here it ariseth from ambition, which, like choler adust, if constructed and stopped in its course, is a dangerous passion, and endeth in burning fevers and madness. Haman thought scorn, contempsit in oculis suis, contempt in his eyes, so the Hebrew, to foul his fingers with Mordecai alone, the whole nation must perish, and all the children of God that were scattered abroad, as he once said, John 11:50; John 11:52. In like manner, nostri temporis Hamanus, saith Merlin upon this text, the Haman of our time (meaning the duke of Guise, as I suppose), when as by the king’s favour he was promoted, and promised himself the crown, there being but one family only that stood in his way, he desired together with it to overturn all the Reformed religion and to root out all the remembrance of the Churches in France. Hence the Parisian Massacre, wherein Merlin had his part, being household chaplain to the admiral, and by a miracle of God’s mercy escaping those hellish cut throats. The first occasion of that bloody massacre, I have somewhere read, was this (Other things I know were pretended, as if the Protestants had plotted and practised against the king, queen mother, and the princes of the blood, and coin stamped with this inscription, Virtus in rebelles, &c. Courage in rebellion). The pope sent to the cardinal of Lorraine, brother to the duke of Guise, a table, wherein was painted our lady with a little child in her arms, by the most excellent painter in Christendom, and consecrated with his own hands, and enclosed it in a case of silk, and a letter with it, giving him high commendation and thanks for his zeal against the Huguenots. The messenger that carried the present fell sick by the way, and finding one going into France, entreated him to deliver the present to the cardinal. The cardinal read the letter, and laid the table on his bed, for he would not open it, till he might do it with greater solemnity. For this purpose he invited the duke of Guise to dinner with many other great personages. In the meanwhile one that liked not the cardinal, found means to change the table, &c. At dinner the letter was read, and the table taken out of the case in the sight of the cardinal and all his guests, wherein was painted in place of our lady and her child, the cardinal of Lorraine stark naked, the queen mother, the young Queen of Scots, and the old duchess of Guise naked also, hanging about the cardinal’s neck, and their legs wrapped between his legs. I cannot say much for the man that did this prank; but that the cardinal and his complices should thereupon design all the French Protestants to destruction, should butcher thirty thousand of them in a month, one hundred thousand of them in one year, some say three hundred thousand; that upon the news of it the pope should proclaim a jubilee for joy, and the cardinal of Lorraine give the messenger a thousand crowns, &c. This was matchless atrocious savagery, this was Haman-like hatred, this was cruelty beyond that of Simeon and Levi, which made good Jacob, in a deep detestation of that dreadfulness, cry out, "O my soul, come not thou into their secret," &c, Genesis 49:6.
+
+For they had showed him the people of Mordecai] viz. That he was a Jew. Josephus’s note upon this text is: Haman naturally hated the Jews, as those that had anciently destroyed the Amalekites’ countrymen, he might easily call to mind what Saul had done to them, and David, and, lastly, the tribe of Simeon. God had sentenced them long since to utter destruction; and yet deferred the first execution for about four hundred years’ time; and now again, after more than five hundred years, Haman, the Agagite, is thus exalted, but for a mischief, as the eagle carrieth the tortoise on high in her talons, that she may break it in the fall, and feed upon it.
+
+Patientia laesa fit furor.
+
+Wherefore Haman sought to destroy all the Jews] Ut sanguineam
+
+famem expleret; as a wolf, breaking into the fold, kills all the
+
+flock; as fowlers take away the young and the dams together, putting
+
+both into the bag (which God forbade, Deuteronomy 22:6); as Esau, that
+
+rough man, came with four hundred cut-throats at his heels, to
+
+destroy the mother with the children, Genesis 32:11; as Uladus,
+
+prince ef Wallachia, was wont, together with the offender, to execute
+
+the whole family, yea, sometimes the whole kindred; as Selilnus, the
+
+Great Turk, in revenge of the loss he received at the battle of
+
+Lepanto, resolved to put to death all the Christians in his
+
+dominions, in number infinite; as Philip of Spain sailed out of the
+
+Low Countries homewards, vowing to root out all the Lutherans there,
+
+and protesting that he had rather have no subjects than such (Hist.
+
+of Count. of Trent, 417); as cruel Dr Story, a great persecutor in
+
+Queen Mary’s reign, and hanged for a traitor in Queen Elizabeth’s,
+
+whose death he had conspired, cursing her daily in his grace at
+
+meals, and greatly repenting that he and others had laboured only
+
+about the young sprigs and twigs, as he phrased it, while they should
+
+have stricken at the root, and clean rooted it out (A.D. 1571, Camd.
+
+Eliz.); lastly, as the gunpowder Papists, who had prepared by
+
+proclamations to further that horrid plot (if it had taken effect)
+
+upon the Puritans, and under that name to have murdered all those
+
+that had but looked toward religion.
+
+That were throughout the whole kingdom] Herein he showed himself
+
+a right Amalekite, Mali corvi malum ovum, dirt kneaded with blood
+
+(Pηλος αιματι πεφυραμενος), as one said of Tiberius, He presumed
+
+he might have what he pleased of the king, and, therefore, made
+
+account to make but a breakfast of his enemies, the Jews, to whom he
+
+said in his heart, as once Caligula did to the Roman consuls,
+
+Rideo, quod uno nutu meo iugulare vos omnes possim, I cannot but
+
+laugh to think that I can nod you all to death.
+
+Even the people of Mordecai] Who were more renowned by him than
+
+Co was by Hippocrates, Thebes by Epaininondas, Stagira by Aristotle,
+
+Hippo by Augustine, &c.
+
+## 3:6 :: wesley
+Scorn - He thought that vengeance was unsuitable to his quality. Destroy - Which he attempted, from that implacable hatred which, as an Amalekite, he had against them; from his rage against Mordecai; and from Mordecai's reason of this contempt, because he was a Jew, which as he truly judged, extended itself to all the Jews, and would equally engage them all in the same neglect. And doubtless Haman included those who were returned to their own land: for that was now a province of his kingdom.
 
 ## 3:7 :: geneva
 (c) Which contains part of March and part of April. (d) To know what month and day would be good to attempt this thing, that it might be successful: but God disappointed their lots and expectations. (e) Containing part of February and part of March.
@@ -638,6 +2138,71 @@ In the first month . . . they cast Pur, that is, the lot--In resorting to this m
 ## 3:7 :: keil_delitzsch
 To ensure the success of this great undertaking, viz., the extermination of all the Jews in the kingdom, Haman had recourse to the lot, that he might thus fix on a propitious day for the execution of his project. Astrology plays an important part among all ancient nations, nothing of any magnitude being undertaken without first consulting its professors concerning a favourable time and opportunity; comp. rem. on Eze 21:26. Est 3:7 "In the first month, i.e., Nisan, in the twelfth year of King Ahashverosh, they cast Pur, i.e., the lot, before Haman from day to day, and from month to the twelfth month, i.e., the month Adar." The subject of הפּיל is left indefinite, because it is self-evident that this was done by some astrologer or magician who was versed in such matters. Bertheau tries unnaturally to make Haman the subject, and to combine the subsequent המן לפני with הגּורל: "Haman cast Pur, i.e., the lot, before Haman," which makes Pur signify: the lot before Haman. המן לפני means in the presence of Haman, so that he also might see how the lot fell. פּוּר is an Old-Persian word meaning lot (sors); in modern Persian, bâra signifies time, case (fois, cas), pâra or pâre, piece (morceau, pice), and behr, behre, and behre, lot, share, fate; comp. Zenker, Turco-Arabic and Persian Lexicon, pp. 162 and 229. The words "from day to day, from month to the twelfth month," must not be understood to say, that lots were cast day by day and month by month till the twelfth; but that in the first month lots were at once cast, one after the other, for all the days and months of the year, that a favourable day might be obtained. We do not know the manner in which this was done, "the way of casting lots being unknown to us." The words: from month to the twelfth month, are remarkable; we should expect from month to month till the twelfth month. Bertheau supposes that the words לחדשׁ ויּ פּל הגּורל על יום שׁלשׁה עשׂר were omitted after וּמחדשׁ through the eye of the transcriber passing on from the first לחדשׁ to the second. The text of the lxx actually contains such words, and the possibility of such an oversight on the part of a transcriber must certainly be admitted. In the book of Esther, however, the lxx translation is no critical authority, and it is just as possible that the author of the Hebrew book here expresses himself briefly and indefinitively, because he was now only concerned to state the month determined by lot for the undertaking, and intended to mention the day subsequently. Est 3:8-9 Haman having by means of the lot fixed upon a favourable day for the execution of the massacre, betook himself to the king to obtain a royal decree for the purpose. He represented to the monarch: "There is a people scattered abroad and dispersed among the peoples in all the provinces of thy kingdom, and their laws are different from all other people (i.e., from the laws of all other people), and they keep not the laws of the king, and it is not fitting for the king to leave them alone. Est 3:9. If it seem good to the king, let it be written (i.e., let a written decree be published) to destroy them; and I will weigh ten thousand talents of silver to those who do the business, that they may bring them into the treasuries of the king." This proposal was very subtilly calculated. First Haman casts suspicion on the Jews as a nation scattered abroad and dwelling apart, and therefore unsociable, - as refractory, and therefore dangerous to the state; then he promises the king that their extermination will bring into the royal treasury a very considerable sum of money, viz., the property of the slaughtered. Ten thousand talents of silver, reckoned according to the Mosaic shekel, are 3,750,000, according to the civil shekel 1,875,000; see rem. on Ch1 22:14. המּלאכה עשׁי, those who execute a work, builders in Kg2 12:12, are here and Est 9:3 the king's men of business, who carry on the king's business with respect to receipts and disbursements, the royal financiers. Est 3:10 The king agreed to this proposal. He drew his signet ring from his hand, and delivered it to Haman, that he might prepare the edict in the king's name, and give it by the impression of the royal seal the authority of an irrevocable decree; see rem. on Est 8:8. "To the enemy of the Jews" is added emphatically. Est 3:11 Lest it should appear as though the king had been induced by the prospect held out of obtaining a sum of money, he awards this to Haman. "The silver be given to thee, and the people to do to them (let it be done to them) as seemeth good to thee." והעם precedes absolutely: as for the people of the Jews, etc.
 
+## 3:7 :: poole
+The diviners cast lots, according to the custom of those ancient and eastern people, what day and what month would be most lucky, not for his success with the king, (of whose compliance with his request he made no doubt,) but for the most effectual and universal extirpation of the Jews; wherein appears both his implacable malice, and unwearied diligence in seeking vengeance of them with so much and so long trouble to himself; and God’s singular providence in disposing the lot to that time, that so the Jews might have sufficient space of time to get the decree reversed, as they did.
+
+## 3:7 :: barnes
+In the first month ... - i. e. in March or April of 474 B.C.
+
+“Pur” is supposed to be an old Persian word etymologically connected with the Latin “pars”, and signifying “part” or “lot.” The practice of casting lots to obtain a lucky day still obtains in the East, and is probably extremely ancient. A lot seems to have been cast, or a throw of some kind made, for each day of the month and each month of the year. The day and month which obtained the best throws were then selected. Assyrian calendars note lucky and unlucky days as early as the eighth century B.C. Lots were in use both among the Oriental and the Classical nations from a remote antiquity.
+
+“Adar,” the twelfth month, corresponds nearly to our March. It seems to have derived its name from “adar”, “splendor,” because of the brightness of the sun and the flowers at that time.
+
+## 3:7 :: clarke
+Verse 7. The first month] That is, of the civil year of the Jews.
+
+The month Nisan] Answering to a part of our March and April.
+
+The twelfth year of king Ahasuerus] According to the chronology in our Bibles, about five hundred and ten years before Christ.
+
+They cast Pur, that is, the lot] This appears to be the Hebrew corruption of the pure Persian word [Persian] pari, which signifies any thing that happens fortuitously. There is an addition here in the Greek text that was probably in the original, and which makes this place very plain. I shall set down the whole verse, and give the Greek in a parenthesis, that it may be read consecutively with what is in the Hebrew: "In the first month, that is, the month Nisan, in the twelfth year of King Ahasuerus, they cast Pur, that is, the lot, before Haman, from day to day, and from month to month." (ὡστε απολεσαι εν μιᾳ ἡμερᾳ το γενος Μαρδοχαιου, και επεσεν ὁ κληρος εις την τεσερακαιδεκατην του μηνος ὁς εστιν Αδαρ, "that they might destroy in one day the people of Mordecai; and the lot fell on the fourteenth day of the month Adar.")
+
+We see plainly intimated by the Hebrew text that they cast lots, or used a species of divination, to find which of the twelve months would be the most favourable for the execution of Haman's design; and, having found the desired month, then they cast lots, or used divination, to find out which day of the said month would be the lucky day for the accomplishment of the enterprise. But the Hebrew text does not tell us the result of this divination; we are left to guess it out; but the Greek supplies this deficiency, and makes all clear. From it we find that, when they cast for the month, the month Adar was taken; and when they cast for the day, the fourteenth (Heb. thirteenth) of that month was taken.
+
+Some have questioned whether Pur may not have signified also some game of chance, which they played before or with Haman, from day to day, to divert him from his melancholy, till the lucky time came in which he was to have the gratification of slaying all the people who were objects of his enmity; or they cast lots, or played, who should get the property of such and such opulent families. Holinshed, one of our ancient historians, informs us that, previously to the battle of Agincourt, the English army, under Henry V., were so thinned and weakened by disease, and the French army so numerous, that "Frenchmen, in the mean while, as though they had been sure of victory, made great triumphe, for the captaines had determined before how to divide the spoil; and the souldiers, the night before, had plaied the Englishmen at dice." To this the chorus of Shakspeare alludes: -
+
+"Proud of their numbers, and secure of soul,
+
+The confident and over-lusty French
+
+Do the low-rated English play at dice.
+
+_____________ The poor condemned English,
+
+Like sacrifices by their watchful fires,
+
+Sit patiently and inly ruminate
+
+The morning's danger; and their gestures sad,
+
+Investing lank-lean cheeks, and war-worn coats,
+
+Presenteth them unto the gazing moon
+
+So many horrid ghosts. HEN. V.
+
+Monstrelet, who is an impartial writer, does not mention this.
+
+Did Haman and his flatterers intend to divide the spoils of the designed-to-be-massacred Jews in some such manner as this?
+
+## 3:7 :: trapp
+Esther 3:7 In the first month, that [is], the month Nisan, in the twelfth year of king Ahasuerus, they cast Pur, that [is], the lot, before Haman from day to day, and from month to month, [to] the twelfth [month], that [is], the month Adar.
+
+Ver. 7. In the first month] The time is thus noted, ad maiorem historiae fidem et lucern, to give more credit to the history, and to lend some light to it.
+
+That is, the month Nisan] The Chaldees call it Abib, from the new fruits or ears of grain then first appearing. It was the first month unto Israel, in respect of sacred, not civil, affairs, because of their coming out of Egypt therein. It answereth to part of March with us, and part of April.
+
+In the twelfth year of king Ahasuerus] When Esther had now been queen for over four years, and, being greatly beloved, was in a capacity to do her people good. This was a sweet providence, the remedy was ready before the disease broke out. No country hath more venomous creatures than Egypt, none more antidotes. So godliness hath many troubles, and as many helps against trouble.
+
+They cast Pur, that is, the lot] The old interpreter addeth in urnam, into the pitcher. And the new annotations tell us that, about casting lots, there was a pitcher into which papers, with names of the several months written on them, and rolled up, were cast; yea, also papers with the names of every day and of every month were cast in; then one, blindfolded, put in his hand and pulled out a paper, and according to the marks which they had set down, such a month proved lucky, and such a day in the month; and, by God’s providence, it so fell out that their supposed lucky day was on the twelfth month, whereby it came to pass that their plot was defeated before the time of accomplishing thereof, Esther 9:1-11.
+
+From day to day, &c.] This is not to be taken as if they had continued twelve months about in casting of these lots; but as in the note next above.
+
+That is, the month Adar] In all which time that wicked Haman might have bethought himself (as one noteth), and returned to a better mind toward God’s people. But he, after the hardness of his heart, that could not repent, treasured up unto himself wrath against the day of wrath, &c., Romans 2:5.
+
+## 3:7 :: wesley
+They cast - The diviners cast lots, according to the custom of those people, what day, and what month would be most lucky, not for his success with the king (of which he made no doubt) but for the most effectual extirpation of the Jews. Wherein appears likewise both his implacable malice, and unwearied diligence in seeking vengeance of them with so much trouble to himself; and God's singular providence in disposing the lot to that time, that the Jews might have space to get the decree reversed.
+
 ## 3:8 :: geneva
 (f) These are the two arguments which commonly the worldlings and the wicked use toward princes against the godly, that is, the contempt of their laws and diminishing of their profit without concern as to whether God is pleased or displeased.
 
@@ -654,6 +2219,41 @@ therefore it is not for the king's profit to suffer them; that is, to dwell in h
 
 (r) "dixerat enim", Junius & Tremellius, Piscator, Drusius, so Patrick. (s) Apud Philostrat. Vit. Apollon. l. 5. c. 11. (t) Hist. l. 5. c. 4. (u) "Romanas antem soliti", &c. Satyr. 14. ver. 99.
 
+## 3:8 :: poole
+There is a certain people, mean and contemptible, not worthy to be named.
+
+Dispersed among the people; who therefore, if tolerated, may poison all thy subjects with their pernicious principles; and whom thou mayst easily crush without any great noise or difficulty.
+
+In all the provinces of thy kingdom; for though many of their brethren were returned to their own land, yet great numbers of them staid behind, either because they preferred their ease and worldly commodities before their spiritual advantages, or because they wanted conveniency or opportunity for a remove, which might happen from divers causes.
+
+Their laws are diverse from all people; they have peculiar and fantastical rites, and customs, and religion; and therefore are justly offensive to all thy people, and may either infect them with their conceits, or occasion great dissensions and distractions among them.
+
+Neither keep they the kings laws; as is manifest by Mordecai’s bold contempt of thy late edict concerning me, which being done by him as a Jew, the whole nation are involved in his crime, and are prepared to do so when they have occasion.
+
+It is not for the king’s profit to suffer them to live in his kingdom. I do not seek herein so much my own revenge as thy service.
+
+## 3:8 :: clarke
+Verse 8. Their laws are diverse from all people] Such they certainly were; for they worshipped the true God according to his own laws; and this was not done by any other people then on the face of the earth.
+
+## 3:8 :: trapp
+Esther 3:8 And Haman said unto king Ahasuerus, There is a certain people scattered abroad and dispersed among the people in all the provinces of thy kingdom; and their laws [are] diverse from all people; neither keep they the king’s laws: therefore it [is] not for the king’s profit to suffer them.
+
+Ver. 8. And Haman said unto king Ahasuerus] After that, by sortilegy (or sorcery, for it is no better, as the very name showeth, and Varro affirmeth), he had light upon a lucky day, wherein to speak to the king, and a black day, wherein to do execution, he taketh the boldness to move the king in it. Now Mr Perkins affirmeth, that, as men do put confidence in lot sorcery, or the like diabolical divinations, or else they cannot attain to any foreknowledge by them; so therein, explicitly or implicitly, they have confederacy with the devil. Oh that this were well considered!
+
+There is a certain people] Not worth the naming.
+
+Scattered abroad] But was that their fault? was it not their misery rather, that God had threatened them, Deuteronomy 3:2, and were they not, therefore, to be pitied, and not preyed upon? It is said of Queen Elizabeth, that she hated, no less than did Mithridates, such as maliciously persecuted virtue forsaken of fortune (Camd. Eliz. 531).
+
+And dispersed among the people] And, therefore, the more dangerous, since every sect strives to spread their opinions, and these, being antimagistratical, may do much harm, and draw many from their obedience, prove seedsmen of sedition. It may very well be that the sect of the Essenes were now beginning among the Jews, who taught that God alone, and no mortal man, was to be acknowledged for Lord and Prince (Joseph. l. 18, c. 2). Hence they were called Esseni, or Hashoni, that is, rebels, and for their sakes the whole nation might be the worse thought of (as if they were all such), like as the Protestants were in France, for the Anabaptists’ sake, in the reign of King Francis (Scultet. An. 454).
+
+In all the provinces of thy kingdom] Quarum proventu gaudet, alitur, insolescit. Where they do no good, but devour grain, as vermin, as excrements in human society, and deserve to be knocked on the head, which may easily be done, because they are dejected, and not able to make headway against an adversary.
+
+And their laws are diverse from all people] So they were, and better, their enemies themselves being judges, Deuteronomy 4:6-8. Prosper’s conceit was, that they were called Iudaei , because they received Ius Dei, their laws from God, who might say to them, as once Joseph did to his brethren, Genesis 45:12, Behold, your eyes see, that it is my mouth that speaketh unto you. And, therefore, if Demosthenes could say of laws in general, that they were the invention of Almighty God (ευρημα του θεου); and if Cicero could say of the laws of the twelve tables in Rome, that they far exceeded and excelled all the libraries of all the philosophers, how much more true was all this of the laws of the Jews, given by God, and ordained by angels in the hand of a mediator, Moses! Seneca, though he jeered the Jews for their weekly Sabbath as those that lost the seventh part of their time, yet he could not but say that, being the basest people, they had the best laws, and gave laws unto all the world. Those holy Levites, Nehemiah 9:13, acknowledge, with all thankfulness, that God had given them right judgments, true laws, good statutes and commandments, whereby he severed them from all other people, as his own peculiar, and this was their glory wherever they came, though the sycophant in the text turneth their glory into shame, as one that loved vanity, and sought after leasing, Psalms 4:2.
+
+Neither keep they the king’s laws] Mordecai indeed would not do him reverence, because it went against his conscience; no move would others of them keep the king’s laws in like case, but obey God rather than man, where they could not do both. Otherwise they were charged, Jeremiah 29:7, to seek the peace of the cities where they abode, and to submit to their civil and municipal laws; and so they did, doubtless, for the generality of them. But this impudent liar represents them to the king as refractories and rebels, &c. The devil began his kingdom by a lie, and by lies he upholdeth it. He was a liar and a murderer from the beginning; but first a liar, and thereby a murderer. He cannot handsomely murder, except he slander first, Song of Solomon 5:6; the credit of the Church must first be taken away, and then she is wounded; traduced she must be, and thence persecuted. Thus David is believed to seek Saul’s life; Elijah is the troubler of Israel; Jeremiah, the trumpet of rebellion; the Baptist, a stirrer up of sedition; Christ, an enemy to Caesar; Paul, a pestilent incendiary; the primitive Christians, a public mischief; the Reformed Churches, antimagistratical; this colour of right, yea, of piety, was laid upon the French Massacre, and by edicts a fair cloak sought to cover that impious fraud, as if there had been some horrid treason hatched by the Huguenots (Camd. Eliz.). The primitive persecutors used to put Christians into bears’ and dogs’ skins, or other ugly creatures, and then bait them; so wicked men put religion and its professors into ugly conceits and reports, and then speak and act against them.
+
+Therefore it is not for the king’s profit] Heb. It is not meet, equal, or profitable to the king to suffer them, ut insolescat per licentiam, so the Vulgate Latin rendereth it, but without warrant from the Orig. See how this sycophant fills his mouth with arguments, the better to achieve his desire. An elaborate set speech he maketh, neither is there a word in it but what might seem to have weight. He pretends the king’s profit and the public good, concealing and dissembling his ambition, avarice, envy, malignity, that set him awork. Politicians, when they soar highest, are like the eagle, which, while aloft, hath her eye still upon the prey, which by this means she spies sooner, and seizes upon better. In parabola ovis capras suas quaerunt, as the proverb hath it. Haman holds it not fit there should be more religions than one in a kingdom, for preventing of troubles. Nebuchadnezzar was of the same mind when he commanded all men to worship his golden image. But must all, therefore, die that will not do it? and is it for the king’s profit that the righteous be rooted out? Is not semen sanctum statumen terrae? the holy seed the stay of the State? Isaiah 6:13, the beauty and bulwark of the nation? See Jeremiah 5:1 Ezekiel 2:2-10, Absque stationibus non staret mundus.
+
 ## 3:9 :: gill
 If it please the king, let it be written, that they may be destroyed,.... That is, a law made, signed and sealed, for their destruction, and letters written and sent everywhere, ordering it to be put in execution:
 
@@ -664,6 +2264,60 @@ and I will pay ten thousand talents of silver to the hands of those who have the
 ## 3:9 :: jfb
 I will pay ten thousand talents of silver . . . into the king's treasuries--This sum, reckoning by the Babylonish talent, will be about Â£2,119,000; but estimated according to the Jewish talent, it will considerably exceed Â£3,000,000, an immense contribution to be made out of a private fortune. But classic history makes mention of several persons whose resources seem almost incredible.
 
+## 3:9 :: poole
+Let it be written; let there be a written edict from the king.
+
+Ten thousand talents of silver; whether these were Hebrew, or Babylonish, or Grecian talents we cannot certainly know; but whichsoever they were, it was a vast sum to be paid out of his own estate, which he was willing to sacrifice to his revenge. The charge of the business; either,
+
+1. Of this business, to wit, of destroying the Jews; which as soon as they have procured to be done, I will pay the money into their hands, that by them it may be paid into the king’s exchequer. Or rather,
+
+2. Of the king’s business, or of the treasures, as is implied in the following words. I will pay it to the king’s receivers, that they may put it into the king’s treasures.
+
+## 3:9 :: barnes
+Ten thousand talents of silver - According to Herodotus, the regular revenue of the Persian king consisted of 14,560 silver talents; so that, if the same talent is intended, Haman’s offer would have exceeded two-thirds of one year’s revenue (or two and one-half million British pound sterling). Another Persian subject, Pythius, once offered to present Xerxes with four millions of gold darics, or about four and one-half pounds.
+
+## 3:9 :: clarke
+Verse 9. Let it be written that they may be destroyed] Let it be enacted that they may all be put to death. By this he would throw all the odium off himself, and put it on the king and his counsellors; for he wished the thing to pass into a law, in which he could have but a small share of the blame.
+
+I will pay ten thousand talents of silver] He had said before that it was not for the king's profit to suffer them; but here he is obliged to acknowledge that there will be a loss to the revenue, but that loss he is willing to make up out of his own property.
+
+Ten thousand talents of silver is an immense sum indeed; which, counted by the Babylonish talent, amounts to two millions one hundred and nineteen thousand pounds sterling; but, reckoned by the Jewish talent, it makes more than double that sum.
+
+Those who cavil at the Scriptures would doubtless call this one of the many absurdities which, they say, are so plenteously found in them, supposing it almost impossible for an individual to possess so much wealth. But though they do not believe the Bible, they do not scruple to credit Herodotus, who, lib. vii., says that when Xerxes went into Greece, Pythius the Lydian had two thousand talents of silver, and four millions of gold darics, which sums united make near five millions and a half sterling.
+
+Plutarch tells us, in his life of Crassus, that after this Roman general had dedicated the tenth of all he had to Hercules, he entertained the Roman people at ten thousand tables, and distributed to every citizen as much corn as was sufficient for three months; and after all these expenses, he had seven thousand one hundred Roman talents remaining, which is more than a million and a half of English money.
+
+In those days silver and gold were more plentiful than at present, as we may see in the yearly revenue of Solomon, who had of gold from Ophir, at one voyage, four hundred and fifty talents, which make three millions two hundred and forty thousand pounds sterling; and his annual income was six hundred and sixty-six talents of silver, which make four millions seven hundred and ninety-five thousand two hundred pounds English money.
+
+In addition to the above I cannot help subjoining the following particulars: -
+
+Crassus, who was mentioned before, had a landed estate valued at one million six hundred and sixty-six thousand six hundred and sixty-six pounds thirteen shillings and four pence.
+
+C. Coecilius Ridorus, after having lost much in the civil war, left by will effects amounting to one million forty-seven thousand one hundred and sixty pounds.
+
+Lentullus, the augur, is said to have possessed no less than three millions three hundred and thirty-three thousand three hundred and thirty-three pounds six shillings and eight pence.
+
+Apicius was worth more than nine hundred and sixteen thousand six hundred and seventy-one pounds thirteen shillings and four pence; who, after having spent in his kitchen eight hundred and thirty-three thousand three hundred and thirty-three pounds six shillings and eight pence, and finding that he had no more left than eighty-three thousand three hundred and thirty-three pounds six shillings and eight pence, considered it so little for his support, that he judged it best to put an end to his life by poison!
+
+The superfluous furniture of M. Scaurus, which was burnt at Tusculum, was valued at no less than eight hundred and thirty-three thousand three hundred and thirty-two pounds thirteen shillings and four pence.
+
+Anthony owed, at the ides or March, the sum of three hundred and thirty-three thousand three hundred and thirty-three pounds six shillings and six pence, which he paid before the calends of April.
+
+None of these men were in trade, to account for the circulation of such immense sums through their hands. See DICKSON'S Husband. of the Anc.
+
+## 3:9 :: trapp
+Esther 3:9 If it please the king, let it be written that they may be destroyed: and I will pay ten thousand talents of silver to the hands of those that have the charge of the business, to bring [it] into the king’s treasuries.
+
+Ver. 9. If it please the king] Here he showeth himself a smooth courtier, and speaketh silken words, the sooner to insinuate. But if Solomon had been by he would have said, "When he speaketh fair, believe him not: for there are seven abominations in his heart," Proverbs 26:25.
+
+Let it be written that they may be destroyed] As Mithridates, king of Pontus, by writing one bloody letter only, destroyed eighty thousand citizens of Rome, dispersed up and down Asia for traffic’s sake (Val. Max.). That was bad, but this was worse that Haman motioned, and well near effected. And surely never did the old red dragon, saith Rupertus, lift up his head so fiercely and furiously against the woman, that is, against the Church of God, as in this place. Therefore is Haman to be reckoned among those cruel enemies, who said, Come, and let us destroy them from being a nation, that the name of Israel may be no more remembered, Psalms 83:4. But let them rage and kill up the saints as much as they can, the sheep will still be more in number than the wolves, the doves than the hawks. Plures efficimur quoties metimur, saith Tertullian, the more you crop us the faster we grow.
+
+And I shall pay ten thousand talents of silver] A vast sum, three thousand seven hundred fifty thousand pounds sterling. At so great charge would this butcher be, to satisfy his lust, and to have his pennyworths upon God’s poor people. So, in the gunpowder treason (besides their pains, digging like moles in their vault of villany), Digby offered to bring in fifteen hundred pounds, Tresham two thousand, Piercy four thousand, out of the earl of Northumberland’s rents; besides ten swift horses to steed them when the blow was past. But where should Haman have all this money, may some say? I answer, First, if he were of the seed royal of Amalek, as it is thought, he might have much left him by his ancestors. Secondly, being so great a favourite to the king of Persia, he had, doubtless, many profitable offices, and so might lay up gold as dust, and silver as the stones of the brooks, Job 22:24. Did not Wolsey so here in Henry VIII’s time? Thirdly, he had already devoured in his hopes the goods and spoils of all the slain Jews, which he doubted not but the king would bestow upon him for his good service. Like as Henry II of France gave his mistress, Diana Valentina, all the confiscations of goods made in the kingdom for cause of heresy. Hereupon many good men were burned for religion, as it was said, but, indeed, it was to satiate her covetousness (Hist. of Counc. of Trent, 387).
+
+To the hands of those, &c.] Vulg. Arcariis gazae tuae.
+
+To bring it into the king’s treasuries] That he might not be damnified in the tributes formerly paid by the Jews for their liberty of conscience. Kings use to take care that their incomes and revenues be not impaired or diminished. It is said of Soliman, the Great Turk, that, seeing a company of many thousands of his Christian subjects fall down before him, and hold up the forefinger, as their manner of conversion to the Turkish religion is, he asked what moved them to turn? they replied, it was to be eased of their heavy taxations. He, not willing to lose in tribute for an unsound accession in religion, rejected their conversion, and doubled their taxations.
+
 ## 3:10 :: gill
 And the king took his ring from his hand, and gave it unto Haman, the son of Hammedatha the Agagite, the Jews' enemy. As a token of his affection for him, and a mark of honour to him; with the Persians (w) for a king to give a ring to anyone was a token and bond of the greatest love and friendship imaginable; and it may be this was given to Haman, to seal with it the letters that were or should be written, giving order for the destruction of the Jews. It seems as if as yet Esther had not acquainted the king who her kindred and people were; or it can hardly be thought he would have so easily come into such a scheme, or so highly favoured an enemy of her people.
 
@@ -672,10 +2326,57 @@ And the king took his ring from his hand, and gave it unto Haman, the son of Ham
 ## 3:10 :: jfb
 the king took his ring from his hand, and gave it unto Haman--There was a seal or signet in the ring. The bestowment of the ring, with the king's name and that of his kingdom engraven on it, was given with much ceremony, and it was equivalent to putting the sign manual to a royal edict.
 
+## 3:10 :: poole
+Gave it unto Haman; that he might keep it as a badge of his supreme authority under the king, and that he might use it for the sealing of this decree which now he desired, or of any other, as hereafter he should see fit. Compare Est 8:2,8; Ge 41:42.
+
+The Jews’ enemy; so he was, both by inclination, as he was an Amalekite, and especially by this malicious and destructive design and resolution.
+
+## 3:10 :: clarke
+Verse 10. The king took his ring] In this ring was no doubt included his privy seal, and he gave this to Haman, that when he had formed such a decree as he thought fit, he might seal it with this ring, which would give it its due force and influence among the rulers of the provinces. The privy seal of many of our sovereigns appears to have been inserted in their rings; and the seals of Eastern potentates were worn in rings upon their fingers. One such seal, once the property of the late Tippoo Sultan, lies before me; the inscription is deeply cut in silver, which is set in a massy carriage of gold. This, as fitted to the finger, he probably kept always on his hand, to be ready to seal despatches, &c., or it might be carried by a confidential officer for the same purpose, as it seems to refer to one of the chief cutcheries, or military officers.
+
+## 3:10 :: trapp
+Esther 3:10 And the king took his ring from his hand, and gave it unto Haman the son of Hammedatha the Agagite, the Jews’ enemy.
+
+Ver. 10. And the king took his ring from his hand] And thereby gave him power to do what he pleased, Genesis 41:42 1 Kings 21:8, En regis huius inertiam et impcritiam. How weak (weak as water, Genesis 49:4) was the heart of this brutish barbarian, skilful to destroy! Ezekiel 21:31, seeing he did all these things, the work of an imperious whorish woman, Ezekiel 16:30, rather than of an able man, such as every magistrate should be, Exodus 18:21, just, and ruling in the fear of God, 2 Samuel 23:3. In the case of Vashti he could refer the matter to the consideration of a council. In the case of the two eunuchs that had conspired against his life he made inquisition of the matter, and did all things deliberately. In the case of Haman after this, though deeply displeased, yet he did nothing rashly, till he had gone into the palace garden, and considered with himself what was best to be done. But here upon the very first motion (without hearing them speak for themselves, or admonishing them to do their duty better, &c.) he gives order for the slaying of so many thousand innocents, never considering that every drop of their blood had a voice in it to cry for vengeance against him and his, Genesis 4:10 Matthew 22:7. And when the king heard it; for blood cries aloud to God; 2 Kings 9:26, "Surely I have seen yesterday the blood of Naboth." Murder ever bleeds fresh in the eye of Almighty God. To him many years, yea, that eternity that is past, is but yesterday. He will give such blood again to drink, for they are worthy, Revelation 16:6. Dealt he not so by Herod, Julian, Attilas, Felix of Wurtemburg, Farnesius, Minerius, Charles IX, king of France, who died by exceeding bleeding at sundry parts of his body, soon after the Parisian Massacre, whereof he was the author, giving as large and as bloody a commission to the duke of Guise to destroy, to kill, and to cause to perish all the French Protestants, as Ahasuerus did here to Haman? Neither was he slack to execute it with greatest inhumanity, crying out to those of his party (after that he had slain the admiral), Courage, my fellows, fall on, the king commands it, it is his express pleasure, he commands it (The Hist. of French Mass., by Mr Clark). But what followed shortly after?
+
+Quem sitiit vivens scelerata mente cruorem,
+
+Perfidus hunc moriens Carolus ore vomit.
+
+Ergo Dei tandem verbo subscribite, Reges;
+
+Ne rapiant Stygiae vos Acherontis aquae.
+
+And gave it unto Haman] Who now being his favourite, might have anything of him, like as it is said of Sejanus, that in all his designs he found in Tiberius the emperor so great facility and affection to his desire, that he needed only to ask and give thanks. He never denied him anything, and ofttimes anticipated his request, and avowed that he deserved much more. It was not, therefore, without cause that the primitive Christians prayed so hard for the emperor, that God would send him good counsellors, and deliver him from flatterers and slanderers, those pests of the court (Tertull. Apol.).
+
+The Jews’ enemy] That was his style, or rather his brand and mark of ignominy, worse than that of Cain, Genesis 4:15, that of Dathan, Numbers 26:9, of Ahaz, 2 Chronicles 28:22. It may be he affected this title, and gloried in it; as we read of John Oneal, father to the earl of Tyrone, that rebel 1598, that he inscribed himself in all places, I, great John Oneal, cousin to Christ, friend to the queen of England, and foe to all the world besides (Camden).
+
 ## 3:11 :: gill
 And the king said unto Haman, the silver is given unto thee,.... The 10,000 talents of silver Haman proposed to pay into the treasury were returned to him, or the king out of his great munificence refused to take them:
 
 the people also, to do with them as seemeth good unto thee; that is, the people of the Jews; he gave him full power to do with them as he thought fit, and who breathing revenge upon them, would not spare them.
+
+## 3:11 :: poole
+The silver is given to thee; keep it to thy own use, I do not desire it, I accept thy offer for the deed.
+
+## 3:11 :: barnes
+The silver is given to thee - Some understand this to mean that Xerxes refused the silver which Haman had offered to him; but the passage is better explained as a grant to him of all the property of such Jews as should be executed Est 3:13.
+
+## 3:11 :: trapp
+Esther 3:11 And the king said unto Haman, The silver [is] given to thee, the people also, to do with them as it seemeth good to thee.
+
+Ver. 11. And the king said unto Haman] Whom he looked upon as an honest, prudent, public spirited man, and therefore so easily empowered him to do what he would.
+
+O vanas hominum mentes! O pectora caeca!
+
+The silver is given unto thee] i.e. The ten thousand talents that thou hast proffered, and which Haman likely purposed to raise out of the spoil of the Jews; all this is remitted, and returned to Haman as a gift again. Sic ex alieno corie gigantes isti latissimas corrigias secant, saith an interpreter here, Such large thongs cut these giants out of other men’s hides. But what meant they thus to sell the hide before they had taken the beast? He that sat in heaven (and had otherwise determined it) laughed at them, the Lord had them in derision, Psalms 2:4. "With him" (alone) "is strength and wisdom: the deceived and the deceiver are his. He leadeth counsellors away spoiled, and maketh the judges fools. He leadeth princes away spoiled, and overthroweth the mighty," Job 12:16-17; Job 12:19.
+
+The people also, to do with them] Here Haman was made, here he had more than heart could wish, as Psalms 73:7, and holdeth himself, therefore, no doubt, the happiest man under heaven. But nihil sane infelicius est felicitate peccantium, saith Jerome, There cannot befall a man a greater misery than to prosper in sin: for such a one is ripening for ruin, as fatting cattle are fitting for the butcher. They prosper and live at ease, saith God, yet I am extremely displeased with them, Zechariah 1:15. As they say of the metal they make glass of, it is nearest melting when it shineth brightest; so are the wicked nearest destruction when at greatest lustre. Meanwhile see here what, many times, is the condition of God’s dearest children, viz. to fall into the power and paws of lions, leopards, boars, bears, tigers; of men more savage than any of these, whose tender mercies are mere cruelties. Poor blind men they are that offer violence to the saints, as Samson laid bands upon the pillars, to pluck the house upon their own heads.
+
+To do with them as it seemeth good to thee] Oh bloody sentence! Such words as these Leniter volant, sed non leniter violant. So Dioclesian gave leave to people to kill up Christians, without more ado, wherever they met them; the like was done by authority in the French Massacre; but though tyrants restrain not their agents, yet God will, Psalms 76:10. And though they bandy together and bend all their forces to root out true religion; yet are they bounded by him, and shall not do what themselves please, but what he hath appointed. My times are in thine hand, saith David; and Pilate had no more power to crucify Christ than what was given him from above, John 19:11.
+
+## 3:11 :: wesley
+The silver - Keep it to thy own use; I accept the offer for the deed.
 
 ## 3:12 :: gill
 Then were the king's scribes called, on the thirteenth day of the first month,.... The month Nisan, Esther 3:7, after Haman had leave and power from the king to destroy the Jews, and his ring given him in token of it; the king's scribes or secretaries of state were called together on that day, to write the letters for that purpose:
@@ -696,6 +2397,34 @@ Then were the king's scribes called . . . and there was written--The government 
 ## 3:12 :: keil_delitzsch
 Haman, without delay, causes the necessary writings to be prepared, and sent into all the provinces of the kingdom. Est 3:12. "Then were called the king's scribes in the first month, on the thirteenth day of it (בּו, in it, in the said month); and there was written according to all that Haman commanded, to the satraps of the king, and to the governors who (were placed) over every province, and to the rulers of every people, to each several province according to its writing, and to each different people according to their language (comp. rem. on Est 1:22); in the name of King Ahashverosh was it written, and sealed with the king's seal." אחשׁדּרפּנים and פּחות placed in juxtaposition, as in Ezr 8:36, are the imperial officials. Beside these are also named the שׂרים of every people, the native princes of the different races. The writing was finished on the thirteenth day of the month, because this day of the month had been fixed upon as propitious by the lot. Est 3:13 And the letters were sent (נשׁלוח, infin. abs. Niph. instead of the verb. fin.) by posts. הרצים are the post-riders, the aggaroi, who were stationed on the high roads of the realm, generally four parasangs apart, to transmit with the more speed the royal letters and messages. Herod. 5.14, 8.98 (Berth.), comp. Brisson, de reg. Pers. princ. i. c. 238f. וגו להשׁמיד, to destroy, to kill, and cause to perish all Jews from the youth to the old man, children and women, in one day, on the thirteenth day of the twelfth month, and to deprive them of their spoil. The three verbs are combined to give strength to the expression. שׁללם is their property, which is called spoil because it was delivered up to plunder. Haman having held out the prospect of a large sum as the result of exterminating the Jews, and the king having bestowed this upon Haman, the plundering of the Jews, thus permitted to all the inhabitants of the kingdom who should assist in exterminating them, must be understood as implying, that they would have to deliver a portion of the booty thus obtained to Haman. Est 3:14 The copy of the writing, that the law might be given in every province, was opened to all people, that they might be ready by this day. This verse does not announce a copy of the royal decree that had been prepared and sent by the posts, which would in that case be replaced by a mere allusion to its contents (Bertheau). The words contain no trace of an announcement such as we find in Ezr 4:11; Ezr 7:11, but the historical notice, that the copy of the writing which was sent as a law into the provinces was גּלוּי, opened, i.e., sent unclosed or unsealed to all people. גּלוּי is the predicate to the subject וגו פּתשׁגן (comp. on this word the note to Ezr 4:14), and between the subject and predicate is inserted the infinitive clause וגו דּת להנּתן for the purpose of once more briefly mentioning the contents and destination of the כּתב: that a law might be given in every province. To attain this object the more certainly, the copy of the decree, which was brought into every province by the posts, was open or unsealed, that all people might read its contents, and keep themselves in readiness for the execution of what was therein commanded on the appointed day. הזּה ליּום is the thirteenth day of the twelfth month named in the letter. Est 3:15 The posts went forth hastening (דּחף like Ch2 26:20) at the king's commandment, and the decree was given (promulgated) in the citadel of Susa, - an explanatory clause; and the king and Haman sat down to drink while the messengers went forth with the decree, but the city of Susa, in which it was first published, was in perplexity (on נבוכה comp. Exo 14:3; Joe 1:18). The cruel measure could not but fill all peace-loving citizens with horror and anxiety. - Here the question is forced upon us, why the decree should have been so prematurely published. The scribes were summoned to prepare it on the thirteenth day of the first month. For this purpose, even though many copies had to be made in different languages, no very long time would be required in a well-appointed government office. As soon as the scribes had finished their work, the decree was sent out by the posts into all quarters of the realm, and would arrive in even the most distant provinces in three weeks at furthest. This would place almost eleven, and in the remotest parts about ten months between the publication and execution of the decree. What then was the motive for such an interval? Certainly so long a time could not be required for preparing to carry it out, nor is this hinted at in the text, as Bertheau supposes. Nor could it be intended that the Jews should suffer a long period of anxiety. On the contrary, the motive seems to have been, as Clericus and others have already conjectured, to cause many Jews to leave their property and escape to other lands, for the sake of preserving their lives. Thus Haman would attain his object. He would be relieved of the presence of the Jews, and be able to enrich himself by the appropriation of their possessions. On the other hand, the providence of God overruling the event in the interest of the Jews, is unmistakeably evident both in Haman's haste to satisfy his desire for vengeance, and in the falling of the lot upon so distant a day. It was only because there was so long an interval between the publication of the decree and the day appointed by lot for its execution, that it was possible for the Jews to take means for averting the destruction with which they were threatened, as the further development of the history will show.
 
+## 3:12 :: poole
+Then were the king’s scribes called: this he did so speedily, though it was a year before the intended execution, lest the king should change his mind, either by his own clemency, or by the persuasion of others.
+
+## 3:12 :: barnes
+On the thirteenth day - Haman had, apparently (compare Est 3:7 with Est 3:13), obtained by his use of the lot the 13th day of Adar as the lucky day for destroying the Jews. This may have caused him to fix on the 13th day of another month for the commencement of his enterprise. So, the Jews throughout the empire had from 9 to 11 months of warning of the peril which threatened them.
+
+## 3:12 :: clarke
+Verse 12. Unto the king's lieutenants] אחשדרפני achashdarpeney. This is in all probability another Persian word, for there is nothing like it in the Hebrew language, nor can it be fairly deduced from any roots in that tongue. The Vulgate translates ad omnes satrapas regis, to all the satraps of the king. It is very likely that this is the true sense of the word, and that the אחשדרפני achsadrapani, as it may be pronounced, is the Chaldee or Hebrew corruption of the Persian word [Persian] satraban, the plural of [Persian] satrab, a Persian peer, though the word is now nearly obsolete in the Persian language; for since the conquest of Persia by Mohammedanism, the names of officers are materially changed, as something of Islamism is generally connected with the titles of officers both civil and military, as well as religious.
+
+## 3:12 :: trapp
+Esther 3:12 Then were the king’s scribes called on the thirteenth day of the first month, and there was written according to all that Haman had commanded unto the king’s lieutenants, and to the governors that [were] over every province, and to the rulers of every people of every province according to the writing thereof, and [to] every people after their language; in the name of king Ahasuerus was it written, and sealed with the king’s ring.
+
+Ver. 12. Then were the king’s scribes called] Then, presently upon it, so soon as the word was out of the king’s mouth, licet quod libet, the scribes were called, and all things despatched with all possible haste, art, and industry. So Judas, what he did, did quickly; he was up and at it, when Peter and the rest of the apostles were found asleep. The children of this world are wiser in their generation than the children of light; for why? they have the devil to help them, and to prick them on; and hence their restlessness.
+
+On the thirteenth day of the first month] Soon after they had begun to cast lots, Esther 3:7.
+
+And there was written according to all that Haman had commanded] Right or wrong, that was never once questioned by these overly officious officers. If the king commanded it, and Haman will have it so, the secretaries and rulers (those servile souls) are ready to say, as Tiberius once did to Justinus, Si tu volueris, ego sum; si tu non vis, ego non sum. If you are willing, so am I, if you are not willing, so am I. Or as he in Lucan did to Caesar,
+
+Iussa sequi, tam velle mihi, quam posse, necesse.
+
+We are wholly at your devotion and dispose. We are only your clay and wax, &c. It is not for us to take upon us as counsellors, but only to write what is dictated unto us, &c. But this was no sufficient excuse for them before God; as neither was it for Doeg, that he was commanded to slay all the Lord’s priests, which Abner and others of Saul’s servants rightly and stoutly refused to do, 1 Samuel 22:18. A warrant once came down under seal for Lady Elizabeth’s execution, while she was prisoner at Woodstock; Stephen Gardiner, like another Haman, being the chief engineer. But Mr. Bridges, her keeper, mistrusting false play, presently made haste to the queen, who renounced and reversed it. So might Ahasuerus haply have done this bloody edict, had his officers showed him the iniquity of it. But they took not this to be any part of their business; or if any one of them should be more conscientious, yet he might be surprised by a sudden onset, as the Lord Cromwell, when, by the instigation of Gardiner, he was commanded by King Henry VIII to read the sentence of death against Lambert the martyr, whereof he repented afterwards, sending for Lambert, and asking him forgiveness, as Mr Fox relateth.
+
+And to every people after their language] See Esther 1:22.
+
+In the name of the king Ahasuerus] For more authority’ sake, and that Haman’s malice and cruelty might lie hid under the king’s cloak. So Jezebel wrote letters in Ahab’s name against Naboth; so the Egyptians oppressed the Israelites in the name of their king; the Jews pretended to be all for Caesar, when they sought and sucked our Saviour’s blood. The Popish persecutors here did all in Queen Mary’s name, when as it might be said to her, as Josephus doth of Queen Alexandra among the Jews, Ipsa solum nomen regium ferebat, &c., She had the name only of queen, but the Pharisees ruled the kingdom; so did the bishops in those days; and some of them would have done the like in ours, and that was their downfall; after that, as rotten teeth, they had put the king and kingdom to a great deal of misery.
+
+And sealed with the king’s ring] Lest it should by any means be reversed, Daniel 6:8; Daniel 6:12-13. Of the right antiquity, use, and matter of rings let them that will, read Plin. lib. 33, cap. 1; 37, 1; Macrob. lib. 1; Saturn. cap. 13; Alexand. ab Alex. lib. 2. genial dier.; Rhodig. lib. 6, cap. 12.
+
 ## 3:13 :: gill
 And the letters were sent by post into all the king's provinces,.... Or by the runners (x); by which it seems as if these letters were carried by running footmen, men swift of foot; or rather they were running horses, on which men rode post with letters, and which the Persians called Angari; a scheme invented by Cyrus, for the quick dispatch of letters from place to place, by fixing horses and men to ride them at a proper distance, to receive letters one from another, and who rode night and day (y), as our mail men do now; and nothing could be swifter, or done with greater speed; neither snow, nor rain, nor heat, nor night, could stop their course, we are told (z): the purport of these letters was:
 
@@ -703,10 +2432,49 @@ to destroy, to kill, and to cause to perish, all Jews, both young and old, littl
 
 (x)  "in manu cursorum", Montanus; so the Tigurine version, Drusius, V. L. Junius & Tremellius, Piscator. (y) Xenophon. Cyropaedia, l. 8. c. 43. (z) Herodot. Urania, sive, l. 8. c. 98.
 
+## 3:13 :: poole
+Which was to oblige them to the greater severity and readiness, to execute this edict for their own advantage.
+
+## 3:13 :: barnes
+Present, the Jews keep three days - the 13th, the 14th, and the 15th of Adar - as connected with “the Feast of Purim;” but they make the 13th a fast, commemorative of the fast of Esther Est 4:16, and keep the feast itself on the 14th and 15th of Adar.
+
+## 3:13 :: clarke
+Verse 13. To destroy, so kill, and to cause to perish] To put the whole of them to death in any manner, or by every way and means.
+
+Take the spoil of them for a prey.] Thus, whoever killed a Jew had his property for his trouble! And thus the hand of every man was armed against this miserable people. Both in the Greek version and in the Latin the copy of this order is introduced at length, expressing "the king's desire to have all his dominions in quiet and prosperity; but that he is informed that this cannot be expected, while a certain detestable people are disseminated through all his provinces, who not only are not subject to the laws, but endeavour to change them; and that nothing less than their utter extermination will secure the peace and prosperity of the empire; and therefore he orders that they be all destroyed, both male and female, young and old," &c.
+
+## 3:13 :: trapp
+Esther 3:13 And the letters were sent by posts into all the king’s provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day, [even] upon the thirteenth [day] of the twelfth month, which is the month Adar, and [to take] the spoil of them for a prey.
+
+Ver. 13. And the letters were sent by posts] These the Persians called Angari, or (as Ruffin writeth it) Aggari. But why was this done in such post haste, so long before the day of execution? was it not to hold them all that while on the rack, and so to kill them piecemeal (as Tiberius used to do by his enemies), while, through fear of death, and expectation of that doleful day, they were all their lifetime subject to bondage? Hebrews 2:15.
+
+To destroy, to kill, and to cause to perish] Words written not with black, but with blood; and therefore multiplied in this sort, to show that it mattered not how, so they were made away by any means, and the world well rid of them. Read the history of the French Massacre; and hear reverend Merlin (who narrowly, and indeed miraculously, escaped those bloody villains, as being chaplain to the admiral, and praying with him in his chamber a little before he was murdered), hear him, I say, commenting upon this text; Sic nostro saeculo, si scribenda fuerint edicta adversus religionem, non potuerunt sibi scribae satisfacere in excogitandis verbis significantibus, quibus atrociora et magis sanguinaria redderentur, &c.; that is, in our age also if any edicts are to be written against religion, the secretaries cannot satisfy themselves in devising significant words, whereby those edicts may be rendered the more cruel and sanguinary.
+
+All Jews, both young and old, little children and women] All ages, sizes, and sexes. What could the devil himself have added to this abhorred cruelty, if it had gone on? Such a slaughter made Doeg at Nob; the Sicilians at their bloody vespers; the king of France with the Templars throughout his kingdom; Minerius, the pope’s champion, with the Protestants of Merindol and Chabriers (besides that of the Parisian Massacre before mentioned, and by Merlin upon this verse graphically described, like as that of Babylon is by Jeremiah, Jeremiah 51:34). What a woeful slaughter had here been made had Fawkes but fired the powder! What an Aceldama had this whole land been turned into in a few days’ time! Necdum interiit saevus Hamani animus. Neither yet is Haman dead, but reviveth daily in his bloody and blasphemous successors. That like as Bucholcer saith of Cain, the devil’s patriarch, there are not a few that still carry about, adore, and worship as a sacred thing, Cain’s club red with the blood of Abel; so it is here.
+
+Even upon the thirteenth day] That it was to be no sooner done was by a special providence of God, that ere that time came it might be happily prevented, as was before noted. See Esther 3:7. Haman’s folly also was not a little seen in deferring the execution so long; for how knew he what a day might bring forth? it was indeed mirabile simulque miserabile dictu, as one saith, a wonderful and in addition a miserable thing, that none should be found among the Persians, Medes, and Chaldees to pity this poor people, and to intercede for them. To have spoken to Haman for them might likely have been as bootless as once it was to Minerius in the behalf of the Merindolians. Of whom when a few had escaped his all-devouring sword, and he was entreated to give them quarter for their lives, he sternly answered, I know what I have to do, not one of them shall escape my hands; I will send them to dwell in hell among the devils. But if Haman resolved no better, yet what knew he, but that in time the king might relent and repent of that rash and wretched edict, as he did.
+
+Nam faciles motus mens generosa capit (Ovid).
+
+We read in our Chronicles, that when King Henry III had given commandment for the apprehending of Hubert de Burgo, earl of Kent, he fled into a church in Essex. They to whom the business was committed, finding him upon his knees before the high altar, with the sacrament in one hand and a cross in the other, carried him away nevertheless unto the Tower of London. The bishop taking this to be a great violence and wrong to the Church, would never leave the king until he had caused the earl to be carried to the place whence he was fetched. This was done; and although order was taken he should not escape thence, yet it gave the king’s wrath a time to cool, and himself leisure to make proof of his innocence; by reason whereof he was afterwards restored to the king’s favour and former places of honour. And the like befell these Jews, ere the thirteenth of Adar; but Haman, blinded with pride and superstition, could not foresee it.
+
+And to take the spoil of them for a prey] To be sure that none should escape, the goods of the slain are proposed for a reward to them that should slay them, and how far that would prevail with many covetous wretches who knoweth not? Covetousness is daring and desperate (Dεινος και παντολμος, Isid.), how much more when it is encouraged, as here, by a permission, nay, a precept, from the king and his chief favourite! where we may be sure, the wealthier any man was the sooner he should have been sent out of the world, as a tree with thick and large boughs is most likely to be lopped. Trithemius telleth us, that the Templars mentioned above were massacred by Philip the Fair, king of France, upon pretext of heresy; but indeed because they were rich, and Philip sore longed after their possessions. The Cyprians for their great wealth became a spoil to the Romans.
+
+- Quid non mortalia pectora cogis,
+
+Auri sacra fames?
+
 ## 3:14 :: gill
 The copy of the writing, for a commandment to be given in every province, was published unto all people,.... Not only letters were sent to the governors, but a copy, or the sum of the contents of them, was published by heralds, or stuck up as with us, in various places, that it might be publicly known by the common people everywhere:
 
 that they should be ready against that day; and fall upon the people of the Jews, and slay them, and seize on their goods as a prey.
+
+## 3:14 :: trapp
+Esther 3:14 The copy of the writing for a commandment to be given in every province was published unto all people, that they should be ready against that day.
+
+Ver. 14. The copy of the writing … was published] Phathsegin, a Syriac word, saith R. David, and not found but in the books about the captivity. The Vulgate rendereth it Summa, highest, R. Nathan τυπος, to the same sense. Transcripts of the original were sent to all places, that none might be ignorant or negligent in doing execution. But why did not the Jews upon such notice save themselves by flight, may some say? Alas, whither should the poor souls flee with their families? being compassed about with so many deadly enemies, having none that durst own them in that distress? It was a just wonder, and a special work of God, that their enemies forbore to fall upon them before the black day came, if but for the sake of spoil. We read, Esther 9:1; Esther 9:5-11 that notwithstanding the known favour of the king, the patronage of Mordecai, and the hanging up of Haman, &c., the thirteenth of Adar is still meant to be a bloody day. Haman’s abettors join together to perform that sentence, whereof the author repented, &c. But God was seen in the mount; he loveth to help those that are forsaken from their hopes, as he did these poor prisoners then, when it might seem that there was neither left unto them hope of better or place of worse. Who would not therefore trust in God? Deo confisi nunquam confusi? Trust in God will surely triumph.
+
+That they should be ready against that day] That long looked for day by Haman and his party, wherein they meant to roll themselves, and wallow in the blood of those Jews, and to say, as Hannibal did, when he saw a ditch filled with man’s blood, O iucundum spectaculum! O pleasant sight! Or as Valesus, when he had slain three hundred, O rem regiam! O kingly act! Or as that queen, who, when she saw some of her Protestant subjects lying dead and stripped upon the earth, cried out, the godliest tapestry that ever she beheld! Are not such blood suckers of the vulturine kind spoken of in Job, whose young ones glut-glut blood (the original word seemeth made from the sound), "and where the slain are there is she," Job 39:30.
 
 ## 3:15 :: geneva
 (g) That is, the Jews that were in Shushan.
@@ -724,6 +2492,35 @@ but the city Shushan was perplexed; the court was agreed, but the city was divid
 the king and Haman sat down to drink; but the city Shushan was perplexed--The completeness of the word-painting in this verse is exquisite. The historian, by a simple stroke, has drawn a graphic picture of an Oriental despot, wallowing with his favorite in sensual enjoyments, while his tyrannical cruelties were rending the hearts and homes of thousands of his subjects.
 
 Next: Esther Chapter 4
+
+## 3:15 :: poole
+By the king’s commandment; either by this decree made in the king’s name, or by some particular and succeeding command, which Haman could easily obtain from the king.
+
+The city Shushan was perplexed; not only the Jews, but a great number of the citizens, either because they were related to them, or engaged with them in worldly concerns; or out of humanity and compassion towards so vast a number of innocent people, now appointed as sheep for the slaughter; or out of a fear either of some sedition and disturbance which might arise by this means; or of some damage which might accrue to themselves or friends, who haply under this pretence might be exposed to rapine or slaughter; or of a public judgment of God upon them all for so bloody a decree.
+
+## 3:15 :: barnes
+Shushan was perplexed - Susa was now the capital of Persia, and the main residence of the Persians of high rank. These, being attached to the religion of Zoroaster, would naturally sympathize with the Jews, and be disturbed at their threatened destruction. Even apart from this bond of union, the decree was sufficiently strange and ominous to “perplex” thoughtful citizens.
+
+## 3:15 :: clarke
+Verse 15. The posts] Literally, the couriers, the hircarrahs, those who carried the public despatches; a species of public functionaries, who have been in use in all nations of the world from the remotest antiquity.
+
+The decree was given at Shushan] It was dated from the royal Susa, where the king then was.
+
+The city Shushan was perplexed.] They saw that in a short time, by this wicked measure the whole city would be thrown into confusion; for, although the Jews were the only objects of this decree, yet, as it armed the populace against them, even the Persians could not hope to escape without being spoiled, when a desperate mob had begun to taste of human blood, and enrich themselves with the property of the murdered. Besides, many Persian families had, no doubt, become united by intermarriages with Jewish families, and in such a massacre they would necessarily share the same fate with the Jews. A more impolitic, disgraceful, and cruel measure was never formed by any government; and one would suppose that the king who ordered it must have been an idiot, and the counsellors who advised it must have been madmen. But a despotic government is ever capable of extravagance and cruelty; for as it is the bane of popular freedom and happiness, so is it the disgrace of political wisdom and of all civil institutions. Despotism and tyranny in the state are the most direct curses which insulted justice can well inflict upon a sinful nation.
+
+## 3:15 :: trapp
+Esther 3:15 The posts went out, being hastened by the king’s commandment, and the decree was given in Shushan the palace. And the king and Haman sat down to drink; but the city Shushan was perplexed.
+
+Ver. 15. The posts went out, being hastened by the king’s commandment] As if the enemy had been at the gates, and his crown had hanged on the one side of his head; he could not have been more earnest and diligent in such a case than he now is. So much set upon it are God’s enemies, to bring their evil purposes to pass that till then neither themselves nor others can be suffered to rest for them. Quicquid volunt, valde volunt, bearing down with crest and breast whatsoever stands in the way of their sinful lusts. What a shame is it, then, for saints not to be zealous of good works, valiant for the truth, and violent for the kingdom.
+
+And the decree was given in Shushan the palace] Pependit, saith the Vulgate, it hung up upon the posts to be read by all, the king not shaming to have his privities seen (as the phrase is, Ezra 4:14), to traduce himself (as it were) in a public theatre, for a foolish and oppressive prince; neither caring what might be the evil consequents thereof, so that he may satisfy his own lust, and gratity his minion.
+
+And the king and Haman sat down to drink] So to drown the noise of conscience (if not altogether dead and dedolent), and so to nourish their hearts as in a day of slaughter. Thus Joseph’s brethren, when they had cast him into the pit, sat down to eat bread, Genesis 37:25, when it had been better for them to have wept for their wickedness. So did the Israelites when they had made them a golden calf, Exodus 32:6. Herod feasteth when he had cast the Baptist into prison, Matthew 14:6. The antichristian rout, revel, and riot, when they had slain the two witnesses, Revelation 11:10. The pope proclaimed a jubilee upon the Parisian Massacre. The king of France swore that he never smelled anything more sweet than the admiral’s carcase, when it stank with long lying. As for his head, he sent it for a present to the queen mother. And she, embalming it, sent it to her holy father the pope for an assurance of the death of his most capital enemy. Thuanus writeth that the pope caused that massacre to be painted in his palace. Had the gunpowder plot succeeded it should have been portrayed, surely, in his chapel or oratory. Fawkes was to get into the fields to see the sport; for they made no other reckoning, but that all was their own. No more did the king and Haman here, and hence their jollity, but it proved somewhat otherwise. God oft suffereth his enemies to have the ball on the foot till they come to the very goal, and yet then to make them to miss the game. He loveth to make fools of them, to let them go to the utmost of their tedder, and then to pull them back with shame to their task.
+
+But the city Shushan was perplexed] That is, the Jews that dwelt there; together with the rest that loved them, and wished well to them. These wept, saith the Vulgate Latin; were in heaviness, say others; they were intricated, ensnared, at their wit’s end, so that they knew not what to do (as the word here signifieth), only their eyes were toward the hills, from whence should come their help. Their comfort was to consider, that melior est tristitia iniqua patientis, quam laetitia iniqua facientis (August.). Better is the perplexity of him that suffereth evil than the jollity of him that doth evil. Deliverance would come, they believed, Esther 4:14, but whence they knew not. Hard things may be mollified, crooked things straightened. Non omnium dierum sol occidit, While there is a sun to set I will not despair of a good issue, as Queen Elizabeth said when she was most perplexed, as being to be sent prisoner to the Tower, than the which never went anything nearer to her heart.
+
+## 3:15 :: wesley
+The city - Not only the Jews, but a great number of the citizens, either because they were related to them, or engaged with them in worldly concerns; or out of humanity and compassion toward so vast a number of innocent people, appointed as sheep for the slaughter.
 
 ## 4:1 :: geneva
 (g) That is, the Jews that were in Shushan.
@@ -747,6 +2544,70 @@ and cried with a loud and bitter cry; that all the Jews in the city might be ala
 ## 4:1 :: keil_delitzsch
 Mordochai learnt all that was done, - not only what had been openly proclaimed, but, as is shown by Est 4:7, also the transaction between the king and Haman. Then he rent his garments, put on sackcloth and ashes, and went out into the midst of the city, making loud and bitter lamentation. Comp. on the last words, Gen 27:34. The combination of אפר with שׂק ילבּשׁ is an abbreviation for: put on a hairy garment and spread ashes upon his head, in sign of deep grief; comp. Dan 9:3; Job 2:12, and elsewhere. Est 4:2 And came even before the king's gate, i.e., according to Est 4:6, the open space before the entrance to the royal palace; for none might enter wearing mourning. לבוא אין, there is no entering, i.e., none may enter; comp. Ewald, 321, c. Est 4:3 Also in every province whither the king's decree arrived, there arose a great mourning among the Jews. אשׁר מקום is an adverbial accusat. loci in apposition to בּכל־מדינה: in every place to which the word of the king and his decree reached, i.e., arrived. "Sackcloth and ashes were spread for many," i.e., many sat in hairy garments upon the earth, where ashes had been spread; comp. Isa 58:5. The meaning is: All the Jews broke out into mourning, weeping, and lamentation, while many manifested their grief in the manner above described.
 
+## 4:1 :: poole
+Partly, to express his deep sense of the mischief coming upon his people; partly, to move the pity of others to do what they could to prevent it; and partly, that by this means it might come to the queen’s ear.
+
+## 4:1 :: clarke
+CHAPTER IV
+
+On hearing the king's decree to exterminate the Jews, Mordecai
+
+mourns, and clothes himself in sackcloth, 1, 2.
+
+The Jews are filled with consternation, 3.
+
+Esther, perceived Mordecai in distress at the palace gate, sends
+
+her servant Hatach to inquire the reason, 4-6.
+
+Hatach returns with the information, and also the express desire
+
+of Mordecai that she should go instantly to the king, and make
+
+supplication in behalf of her people, 7-9.
+
+Esther excuses herself on the ground that she had not been
+
+called by the king for thirty days past; and that the law was
+
+such that any one approaching his presence, without express
+
+invitation, should be put to death, unless the king should, in
+
+peculiar clemency, stretch out to such persons the golden
+
+sceptre, 10-12.
+
+Mordecai returns an answer, insisting on her compliance, 13, 14.
+
+She then orders Mordecai to gather all the Jews of Shushan, and
+
+fast for her success three days, night and day, and resolves to
+
+make the attempt, though at the risk of her life, 15-17.
+
+NOTES ON CHAP. IV
+
+Verse 1. Mordecai rent his clothes] He gave every demonstration of the most poignant and oppressive grief. Nor did he hide this from the city; and the Greek says that he uttered these words aloud: Αιρεται εθνος μηδεν ηδικηκος, A people are going to be destroyed, who have done no evil!
+
+## 4:1 :: trapp
+Esther 4:1 When Mordecai perceived all that was done, Mordecai rent his clothes, and put on sackcloth with ashes, and went out into the midst of the city, and cried with a loud and a bitter cry;
+
+Ver. 1. When Mordecai perceived all that was done] Mαθων το γινομενον, saith Josephus, when he had learned or fully informed himself, so that he knew it to be so, as the Hebrew text hath it (Jadang.). Solicitous he was of the Church’s welfare, and sat listening, as Eli did once, what would become of the ark, 1 Samuel 3:13. Now therefore, as ill news is swift of foot, saith Sophocles, αι βλαβαι ποδωκεις, and comes like ill weather, before it be sent for, Mordecai taketh knowledge of that bloody decree, though Esther and those about her had not heard of it, Esther 4:4-5. Neither sitteth he still at home, as desponding and despairing, or seeketh by sinister practices to help himself and his people, but applieth himself, first, to God, by hearty humiliation and prayer; and then to the king, by the intercession of Esther. A carnal heart would have taken other shifting courses, like as a dog that hath lost his master will follow after any other for relief.
+
+Mordecai rent his clothes] To show that his very heart was rent with sorrow for Sion. This custom of rending their clothes in time and in token of greatest grief, was in use not among the Jews only, but Persians also, and other nations, as is noted by Herodotus and Curtius.
+
+And put on sackcloth] The coarsest clothing he could get; as holding any clothes too good for so vile a captive, and showing that but for shame he would have worn none. So the Nine vites sat in sackcloth and ashes, for more humiliation. See Exodus 33:4, &c.
+
+And ashes] He put on ashes or dust, that is, a dusty garment sprinkled with ashes, saith Drusius, putting his mouth in the dust, as Lamentations 3:29, acknowledging himself to be of the earth earthy, and fit fuel for hell fire, Non e foco, sed e terra desumptum pulverem notat (Merlin).
+
+And went out into the midst of the city] That he might be a pattern to others. Si vis me flere, &c.
+
+And cried with a loud and a bitter cry] More barbarico, after the manner of that country; but there was more in it than so. It was not his own danger that so much affected him (how gladly could he have wished, with Ambrose, that God would please to turn all the adversaries from the Church upon himself, and let them satisfy their thirst with his blood? Oτι μηδεν αδικησον εθνος αναιρειται, Joseph.) as that so many innocent people should perish. This made him lift up his voice unto God on high.
+
+## 4:1 :: wesley
+Cry - To express his deep sense of the mischief coming upon his people. It was bravely done, thus publickly to espouse a just cause though it seemed to be a desperate one.
+
 ## 4:2 :: geneva
 (a) Because he would inform Esther of this cruel proclamation.
 
@@ -755,12 +2616,51 @@ And came even before the king's gate,.... Or court, that Esther might if possibl
 
 for none might enter into the king's gate clothed with sackcloth: or appear in such a dress at court, where nothing was admitted to damp the pleasures of it.
 
+## 4:2 :: poole
+None might enter into the king’s gate; and therefore he might not sit there, as he had hitherto done.
+
+Clothed with sackcloth, lest it should give the king any occasion of grief or trouble.
+
+## 4:2 :: barnes
+None might enter into the king’s gate clothed with sackcloth - This law is not elsewhere mentioned; but its principle - that nothing of evil omen is to be obtruded on the monarch - has been recognized throughout the East in all ages.
+
+## 4:2 :: clarke
+Verse 2. Before the king's gate] He could not enter into the gate, of the place where the officers waited, because he was in the habit of a mourner; for this would have been contrary to law.
+
+## 4:2 :: trapp
+Esther 4:2 And came even before the king’s gate: for none [might] enter into the king’s gate clothed with sackcloth.
+
+Ver. 2. And came even before the king’s gate] Which should have been always open to poor petitioners (as the gate of the Roman Aedilis was), but was now shut against such mourners as Mordecai. A night cap was an ill sight at Court; jolly spirits cannot endure sadness; so great enemies they are to it, that they banish all seriousness; like as the Nicopolites so hated the braying of an ass, that for that cause they would not abide to hear the sound of a trumpet.
+
+For none might enter into the king’s gate clothed with sackcloth] Behold, they that wear softs are in king’s houses, Matthew 11:8, and those that are altogether set upon the merry pin. Jannes and Jambres, those magicians, are gracious with Pharaoh when Moses and Aaron are frowned upon. Baal’s prophets are fed at Jezebel’s table when Elias is almost pined in the desert. The dancing damsel trippeth on the toe, Wρχησατο, Matthew 14:6, and triumpheth in Herod’s hall, when the rough coated Baptist lieth in cold irons; and Christ’s company there is neither cared for, nor called for, unless it be to show tricks, and do miracles for a pastime, Luke 23:8. The kings and courtiers of Persia must see no sad sight, lest their mirth should be marred, and themselves surprised with heaviness and horror. But if mourners might not be suffered to come to court, why did those proud princes so seclude up themselves, and not appear abroad for the relief of the poor oppressed? How much better the modern kings of Persia, whom I have seen, saith a certain traveller, to alight from their horses, to do justice to a poor body! How much better the Great Turk, who, whensoever he goeth forth by land, doth always ride on horseback, upon the Friday especially, which is their Sabbath, when he goeth to the temple. At which times they that go along by his stirrup have charge to take all petitions that are preferred to his Majesty, and many poor men, who dare not presume by reason of their ragged apparel to approach near, stand afar off with fire upon their heads, holding up their petitions in their hands; the which the Grand Signor seeing, who never despiseth, but rather encourageth the poor, sends immediately to take the petitions, and being returned home into his seraglio, harem and reads them all, and then gives order for redress as he thinks fit. By reason of which complaints, the king ofttimes taketh occasion suddenly to punish his greatest officers, either with death or loss of place, which maketh the bashaws and other great officers that they care not how seldom the Grand Signor stirs abroad in public, for fear lest in that manner their bribery and injustice should come to his ears. It is probable that Haman had got this also to be decreed, that none should enter into the king’s gate clothed in sackcloth; lest passion might be moved thereby in any of the courtiers, or that be a means to make a complaint to the king of his cruelty.
+
+## 4:2 :: wesley
+Sackcloth - Lest it should give the king any occasion of grief and trouble. But what availed, to keep out the badges of sorrow unless they could have kept out the causes of sorrow too? To forbid sackcloth to enter unless they could likewise forbid sickness, and trouble, and death?
+
 ## 4:3 :: gill
 And in every province whithersoever the king's commandment and his decree came,.... For destroying the Jews on such a day, in every place where they were to be found:
 
 there was great mourning among the Jews, and weeping, and wailing; which continued all day:
 
 and many lay in sackcloth and ashes: all night; made use of no other bed to lie on, nor clothes to cover them with.
+
+## 4:3 :: clarke
+Verse 3. Fasting, and weeping, and wailing] How astonishing, that in all this there is not the slightest intimation given of praying to God!
+
+## 4:3 :: trapp
+Esther 4:3 And in every province, whithersoever the king’s commandment and his decree came, [there was] great mourning among the Jews, and fasting, and weeping, and wailing; and many lay in sackcloth and ashes.
+
+Ver. 3. And in every province] Heb. In every province, and province, &c., not only in Shushan, which, say the Hebrews, was called Elam Hammedina, but throughout the king’s dominions.
+
+Whithersoever the king’s commandment and his decree] The latter was irrevocable, and therefore more dreadful.
+
+There was great mourning among the Jews] Not murmuring or mutinying, or meditating revenge against the king and Haman. Not casting away their confidence in God, or committing all to fate and blind fortune. Not crying out of religion, as unhappy, to the professors, (ω τλημων αρετη, said he in the story. Oh miserable virtue! Oh practice of no profit! &c., Brutus apud Dion). Not taking up arms or betaking themselves to flight; (how should poor galley slaves at this day flee out of the middle of Turkey?) prayers and tears were the weapons of these condemned captives and prisoners. It troubled them exceedingly (as well it might), that through fearfulness and negligence they had not, before this, gone back to their own country, with Zerubbabel or some other, when they had good leave to have gone with their brethren; and God himself cried out unto them, "Ho, ho, come forth," &c., Zechariah 2:6. "Arise, depart; this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction," Micah 2:10. This was now a bodkin at their hearts; like as it shall be one day to those in hell, to think, we might have been delivered.
+
+And fasting] The word signifieth an abstinence from food and sustenance, either a toto, totally, as 2 Samuel 12:16, or at least a tanto eta tali, partially, as Daniel 10:2-3. Hence, it is called a day of restraint, Nηστεια, Joel 2:15. Hence, Zechariah 8:19, they separated themselves, viz. from work, food, and delights, for the furtherance of their repentance, and the enforcing of their prayers. Preces nobis ieiuniis alendum, et quasi saginandum, saith one, our prayers must be pampered and grain fed with fasting. A practice in use, not among Jews and Christians only, but among Egyptian priests, Persian magi, and Indian wizards of old, and Turks to this day when they are in any great fear of pressure.
+
+And weeping, and wailing] This was the way to get in with God, though they might not come crying to the court. Oh the divine rhetoric and omnipotent efficacy of penitent tears! Psalms 6:8, Weeping hath a voice. Christ turned to the weeping women, when going to his cross, and comforted them. He showed great respects to Mary Magdalene, that weeping vine; she had the first sight of the revived Phoenix (though so bleared that she could scarce discern him), and held him fast by those feet which she had once washed with her tears, and wherewith he had lately trod upon the lion and adder, Psalms 91:13.
+
+And many lay in sackcloth and ashes] As many as were more deeply affected with their sins, and the sad consequents thereof. David lay on the bare ground, χαμαικοιτης, 2 Samuel 12:16; these, and those Joel 1:13, lodged in sackcloth and ashes, that they might watch as well as fast. See how they go linked together, Mark 13:33. See Esther 4:16.
 
 ## 4:4 :: gill
 So Esther's maids and her chamberlains came and told it her,.... Her maids of honour and eunuchs that attended her, which they might tell her merely as a piece of news, there being something shocking in it to tender minds; or perhaps nothing more than that Mordecai was in sackcloth; and they might have observed, by some incident or another, that there was some connection between Mordecai and Esther, and that she had a peculiar respect for him:
@@ -777,6 +2677,35 @@ Then was the queen . . . grieved; and . . . sent raiment to . . . Mordecai--Her 
 ## 4:4 :: keil_delitzsch
 The matter was made known to Esther by her maids and eunuchs, i.e., by her attendants. The Chethiv תּבואינה does not elsewhere occur after ו consecutive, hence the substitution of the Keri תּבואנה. The object of יגּידוּ: what they told her, is evidently, from what follows, the circumstance of Mordochai's appearance in deep mourning before the gate of the palace. On receiving this information the queen fell into convulsive grief (תּתחלחל, an intensive form of חוּל, to be seized with painful grief), and sent to Mordochai raiment to put on instead of his sackcloth, evidently for the purpose of enabling him to enter the palace and give her the particulars of what had happened. But Mordochai did not accept the raiment. Est 4:5-7 Then Esther sent Hatach, one of the eunuchs whom the king had set before her, i.e., appointed to attend her, to Mordochai to learn "what this, and why this," i.e., what was the meaning and the cause of his thus going about in mourning. When Hatach came forth to him in the open place of the city before the king's gate, Mordochai told him all that had happened, and the amount of the money which Haman had promised to weigh to the king's treasures (i.e., to pay into the royal treasury) for the Jews, to destroy them, i.e., that it might be permitted him to destroy the Jews. פּרשׁה, properly a determined, accurate statement, from פּרשׁ in the sense of to determine clearly (see rem. on Lev 24:12); here, according to the context: amount, sum. This promise of Haman is here emphatically mentioned as the chief point, not so much for the purpose of raising the indignation of Esther to the highest pitch (Bertheau), as to show the resentment and eagerness with which Haman had urged the extermination of the Jews. The Chethiv יהוּדיּים is the rarer form for יהוּדים, and is repeated Est 8:1, Est 8:7,Est 8:13; Est 9:15, Est 9:18. Est 4:8 Mordochai also gave Hatach a copy of the decree published in Susa (בּשׁוּשׁן נתּן, like Est 3:15) to show it to the queen. The להּ וּלהגּיד following is more correctly drawn towards the subsequent וּלצוּות, as by Bertheau, than connected according to the accentuation with what precedes. Before this infinitive must be supplied from the context, especially from Est 4:7 : and Mordochai commissioned him or told him (Hatach): to declare unto her and to command her (Esther) to go in unto the king, to entreat him and to make request before him for her people. על בּקּשׁ, to beg, to make request for something, like Ezr 8:23, and Est 7:7. עמּהּ על, concerning her people, i.e., in this connection: for them.
 
+## 4:4 :: poole
+She sent raiment to clothe Mordecai; that so he might be capable of returning to his former place, if not of coming to her to acquaint her with the cause of that unusual sorrow.
+
+## 4:4 :: barnes
+Esther’s maids ... told it her - Esther’s nationality and her relationship to Mordecai were probably by this time known to her attendants, though still concealed from the king. See Est 7:4.
+
+## 4:4 :: clarke
+Verse 4. Sent raiment] She supposed that he must have been spoiled of his raiment by some means; and therefore sent him clothing.
+
+## 4:4 :: trapp
+Esther 4:4 So Esther’s maids and her chamberlains came and told [it] her. Then was the queen exceedingly grieved; and she sent raiment to clothe Mordecai, and to take away his sackcloth from him: but he received [it] not.
+
+Ver. 4. So Esther’s maids came and told it her] She herself (say interpreters) was kept in a closer place than they, not having the liberty of going abroad, as others had; because the Persians that were of highest quality used so to keep in their wives; and if they went forth at any time, they were carried in a close chariot, so as that none could see them.
+
+Then was the queen exceedingly grieved] Dolens exhorruit. So Tremellius. The Hebrew is, She grieved herself, scil. for Mordecai’s heaviness; as our Saviour, when he heard of the death of his friend Lazarus, groaned in spirit, and troubled himself, John 11:33. And here we see that of Plautus disproved,
+
+Mulier nulla cordicitus dolet ex animo,
+
+that is, No woman can grieve heartily for anything. Holy Esther is here sick at heart of grief, as the word importeth; and yet (as one saith of the Lady Jane Grey) she made grief itself amiable; her night clothes becoming her as well as her day dressings, by reason of her gracious deportment.
+
+And she sent raiment to clothe Mordecai] That he might be fit to come unto her, and make known the cause of his grief, for she yet knew nothing of the public calamity. And although she was so highly advanced above Mordecai, yet she condoleth with him, and honoureth him as much as ever. This was true friendship. Ego aliter amare non didici, said Basil, to one that disliked him for stooping so low to an old friend.
+
+And to take away his sackcloth, &c.] To change his saccum in sericum, sackcloth into satin, &c. See Esther 4:2.
+
+But he received it not] Such was the greatness of his grief which he could not dissemble; such was his care of community, that he could not mind his own private concerns while it went ill with the public. Such also was his patient continuance in well doing, Romans 2:7, that he would not give over asking of God till he had received, seeking till he had found, knocking till the gate of grace was open. His clothes were good enough, unless his condition were more comfortable.
+
+## 4:4 :: wesley
+To clothe - That so he might be capable of returning to his former place, if not of coming to her to acquaint her with the cause of his sorrow.
+
 ## 4:5 :: henry
 So strictly did the laws of Persia confine the wives, especially the king's wives, that it was not possible for Mordecai to have a conference with Esther about this important affair, but divers messages are here carried between them by Hatach, whom the king had appointed to attend her, and it seems he was one she could confide in. I. She sent to Mordecai to know more particularly and fully what the trouble was which he was now lamenting (Est 4:5) and why it was that he would not put off his sackcloth. To enquire thus after news, that we may know the better how to direct our griefs and joys, our prayers and praises, well becomes all that love Sion. If we must weep with those that weep, we must know why they weep. II. Mordecai sent her an authentic account of the whole matter, with a charge to her to intercede with the king in this matter: Mordecai told him all that had happened unto him (Est 4:7), what a pique Haman had against him for now bowing to him, and by what arts he had procured this edict; he sent her also a true copy of the edict, that she might see what imminent danger she and her people were in, and charged her, if she had any respect for him or any kindness for the Jewish nation, that she should appear now on their behalf, rectify the misinformations with which the king was imposed upon, and set the matter in a true light, not doubting but that then he would vacate the decree. III. She sent her case to Mordecai, that she could not, without peril of her life, address the king, and that therefore he put a great hardship upon her in urging her to it. Gladly would she wait, gladly would she stoop, to do the Jews a kindness; but, if she must run the hazard of being put to death as a malefactor, she might well say, I pray thee have me excused, and find out some other intercessor. 1. The law was express, and all knew it, that whosoever came to the king uncalled should be put to death, unless he was pleased to hold out the golden sceptre to them, and it was extremely doubtful whether she should find him in so good a humour, Est 4:11. This law was made, not so much in prudence, for the greater safety of the king's person, as in pride, that being seldom seen, and not without great difficulty, he might be adored as a little god. A foolish law it was; for, (1.) It made the kings themselves unhappy, confining them to their retirements for fear they should be seen. This made the royal palace little better than a royal prison, and the kings themselves could not but become morose, and perhaps melancholy, and so a terror to others and a burden to themselves. Many have their lives made miserable by their own haughtiness and ill nature. (2.) It was bad for the subjects; for what good had they of a king that they might never have liberty to apply to for the redress of grievances and appeal to from the inferior judges? It is not thus in the court of the King of kings; to the footstool of his throne of grace we may at any time come boldly, and may be sure of an answer of peace to the prayer of faith. We are welcome, not only into the inner court, but even into the holiest, through the blood of Jesus. (3.) It was particularly very uncomfortable for their wives (for there was not a proviso in the law to except them), who were bone of their bone and flesh of their flesh. But perhaps it was wickedly intended as much against them as any other, that the kings might the more freely enjoy their concubines, and Esther knew it. Miserable was the kingdom when the princes framed their laws to serve their lusts. 2. Her case was at present very discouraging. Providence so ordered it that, just at this juncture, she was under a cloud, and the king's affections cooled towards her, for she had been kept from his presence thirty days, that her faith and courage might be the more tried, and that God's goodness in the favour she now found with the king notwithstanding might shine the brighter. It is probable that Haman endeavoured by women, as well as wine, to divert the king from thinking of what he had done, and then Esther was neglected, from whom no doubt he did what he could to alienate the king, knowing her to be averse to him. IV. Mordecai still insisted upon it that, whatever hazard she might run, she must apply to the king in this great affair, Est 4:13, Est 4:14. No excuse will serve, but she must appear an advocate in this cause; he suggested to her, 1. That it was her own cause, for that the decree to destroy all the Jews did not except here: "Think not therefore that thou shalt escape in the king's house, that the palace will be thy protection, and the crown save thy head: no, thou art a Jewess, and, if the rest be cut off, thou wilt be cut off too." It was certainly her wisdom rather to expose herself to a conditional death from her husband than to a certain death from her enemy. 2. That it was a cause which, one way or other, would certainly be carried, and which therefore she might safely venture in. "If thou shouldst decline the service, enlargement and deliverance will arise to the Jews from another place." This was the language of a strong faith, which staggered not at the promise when the danger was most threatening, but against hope believed in hope. Instruments may fail, but God's covenant will not. 3. That if she deserted her friends now, through cowardice and unbelief, she would have reason to fear that some judgment from heaven would be the ruin of her and her family: "Thou and thy father's house shall be destroyed, when the rest of the families of the Jews shall be preserved." He that by sinful shifts will save his life, and cannot find in his heart to trust God with it in the way of duty, shall lose it in the way of sin. 4. That divine Providence had an eye to this in bringing her to be queen: "Who knows whether thou hast come to the kingdom for such a time as this?" and therefore, (1.) "Thou art bound in gratitude to do this service for God and his church, else thou dost not answer the end of thy elevation." (2.) "Thou needest not fear miscarrying in the enterprise; if God designed thee for it, he will bear thee out and give thee success." Now, [1.] It appeared, by the event, that she did come to the kingdom that she might be an instrument of the Jews' deliverance, so that Mordecai was right in the conjecture. Because the Lord loved his people, therefore he made Esther queen. There is a wise counsel and design in all the providences of God, which is unknown to us till it is accomplished, but it will prove, in the issue, that they are all intended for, and centre in, the good of the church. [2.] The probability of this was a good reason why she should now bestir herself, and do her utmost for her people. We should every one of us consider for what end God has put us in the place where we are, and study to answer that end; and, when any particular opportunity of serving God and our generation offers itself, we must take care that we do not let it slip; for we were entrusted with it that we might improve it. These things Mordecai urges to Esther; and some of the Jewish writers, who are fruitful in invention, add another thing which had happened to him (v. 7) which he desired she might be told, "that going home, the night before, in great heaviness, upon the notice of Haman's plot, he met three Jewish children coming from school, of whom he enquired what they had learned that day; one of them told him his lesson was, Pro 3:25, Pro 3:26, Be not afraid of sudden fear; the second told him his was, Isa 8:10, Take counsel together, and it shall come to nought; the third told him his was Isa 46:4, I have made, and I will bear, even I will carry and will deliver you. 'O the goodness of God,' says Mordecai, 'who out of the mouth of babes and sucklings ordains strength!"' V. Esther hereupon resolved, whatever it might cost her, to apply to the king, but not till she and her friends had first applied to God. Let them first by fasting and prayer obtain God's favour, and then she should hope to find favour with the king, Est 4:15, Est 4:16. She speaks here, 1. With the piety and devotion that became an Israelite. She had here eye up unto God, in whose hands the hearts of kings are, and on whom she depended to incline this king's heart towards her. She went in peril of her life, but would think herself safe, and would be easy, when she had committed the keeping of her soul to God and had put herself under his protection. She believed that God's favour was to be obtained by prayer, that his people are a praying people, and he a prayer-hearing God. She knew it was the practice of good people, in extraordinary cases, to join fasting with prayer, and many of them to join together in both. She therefore, (1.) Desired that Mordecai would direct the Jews that were in Shushan to sanctify a fast and call a solemn assembly, to meet in the respective synagogues to which they belonged, and to pray for her, and to keep a solemn fast, abstaining from all set meals and all pleasant food for three days, and as much as possible from all food, in token of their humiliation for sin and in a sense of their unworthiness of God's mercy. Those know not how to value the divine favours who grudge thus much labour and self-denial in the pursuit of it. (2.) She promised that she and her family would sanctify this fast in her apartment of the palace, for she might not come to their assemblies; her maids were either Jewesses or so far proselytes that they joined with her in her fasting and praying. Here is a good example of a mistress praying with her maids, and it is worthy to be imitated. Observe also, Those who are confined to privacy may join their prayers with those of the solemn assemblies of God's people; those that are absent in body may be present in spirit. Those who desire, and have, the prayers of others for them, must not think that this will excuse them from praying for themselves. 2. With the courage and resolution that became a queen. "When we have sought God in this matter, I will go unto the king to intercede for my people. I know it is not according to the king's law, but it is according to God's law; and therefore, whatever comes of it, I will venture, and not count my life dear to me, so that I may serve God and his church, and, if I perish, I perish. I cannot lose my life in a better cause. Better do my duty and die for my people than shrink from my duty and die with them." She reasons as the lepers (Kg2 7:4): "If I sit still, I die; if I venture, I may live, and be the life of my people: if the worst come to the worst," as we say, "I shall but die." Nothing venture, nothing win. She said not this in despair or passion, but in a holy resolution to do her duty and trust God with the issue; welcome his holy will. In the apocryphal part of this book (ch. 13 and 14) we have Mordecai's prayer and Esther's upon this occasion, and both of them very particular and pertinent. In the sequel of the story we shall find that God said not to this seed of Jacob, Seek you me in vain.
 
@@ -790,15 +2719,45 @@ and gave a commandment to Mordecai, to know what it was, and why it was; what wa
 ## 4:5 :: jfb
 Then called Esther for Hatach, one of the king's chamberlains, whom he had appointed to attend upon her--Communication with the women in the harem is very difficult to be obtained, and only through the medium of the keepers. The chief eunuch receives the message from the lips of the queen, conveys it to some inferior office of the seraglio. When the commission is executed, the subaltern communicates it to the superintendent, by whom it is delivered to the queen. This chief eunuch, usually an old man who has recommended himself by a long course of faithful service, is always appointed by the king; but it is his interest, as well as his duty, to ingratiate himself with the queen also. Accordingly, we find Hatach rendering himself very serviceable in carrying on those private communications with Mordecai who was thereby enabled to enlist Esther's powerful influence.
 
+## 4:5 :: clarke
+Verse 5. Then called Esther for Hatach] This eunuch the king had appointed to wait upon her, partly, as is still the case in the East, to serve her, and partly, to observe her conduct; for no despot is ever exempt from a twofold torture, jealousy and suspicion.
+
+## 4:5 :: trapp
+Esther 4:5 Then called Esther for Hatach, [one] of the king’s chamberlains, whom he had appointed to attend upon her, and gave him a commandment to Mordecai, to know what it [was], and why it [was].
+
+Ver. 5. Then called Esther for Hatach] She snuffeth not at Mordecai’s refusal of her courtesy. She saith not, Let him choose, the next offer shall be worse, Rerum suarum satagat, si velit, et valeat, &c. Solomon reckoneth among those four things that the earth cannot bear, a handmaid advanced to the state and place of a mistress, Proverbs 30:23. But Esther was none such. In her you might have seen magnitudinem cum mansuetudine, as Seneca hath it, singular humility in height of honours. She calleth here for Hatach, a faithful servant, and perhaps a Jew, a Jew inwardly. Honesty flows from piety.
+
+One of the king’s chamberlains] Heb. Eunuchs, or gelded men, such as used to keep their women in king’s courts. The Chaldees call them rabrebanim, that is, nobles. The Persians call them spadones, saith Stephanus. The Greeks, eunuchs; either because they were princes’ chamberlains, and had the custody of their beds: or because they were egregie cordati homines, well-minded men (Pαρα το ευνην εχειν παρα το ευ νουν εχειν): for they generally proved (as likewise now they do among the Turks) subjects, though not of great courage, yet of the greatest judgment and fidelity, their minds being set on business rather than on pleasure.
+
+Whom he had appointed to attend upon her] Heb. Whom he had set before her, in obsequium et servitium, to be at her beck and obedience: probably he was happy in such a service, for goodness is communicative, and of a spreading nature. Plutarch saith of the neighbour villages of Rome in Numa’s time, that sucking in the air of that city, they breathed δικαιοσυνη, righteousness and devotion; so it might very well be here. It was so with Abraham’s servants, and Solomon’s, and Cornelius’s, Acts 10:7. Nero complained (and no wonder) that he could never find a faithful servant. What could they learn from him but villany and cruelty?
+
+And gave him a commandment to Mordecai] i.e. She commanded him to deliver her mind to Mordecai. A servant is not to be inquisitive, {John 15:15, he knoweth not what his Lord doth} but executive, ready to do what is required of him. He is the master’s instrument, and wholly his, Oλως εκεινου, saith Aristotle. The hands must take counsel of the head, and bestir them.
+
+To know what it was, and why it was] Some great matter she well knew it must needs be that put him to those loud laments. Wise men cry not till they are sorely hurt. Job’s stroke was heavier than his groaning, Job 23:2. He was not of those that are ever whining: like some men’s flesh, if their skin be but razed with a pin, it presently rankleth and festereth; or like rotten boughs, if a light weight be but hung on them, they presently creak and break. Mordecai she knew was none such. She therefore sendeth to see what was the matter, that she might help him, if possible. The tears and moans of men in misery are not to be slighted, as if they were nothing to us. Who is afflicted, and I burn not? saith Paul, 2 Corinthians 11:29. Weep with those that weep, else you add to their grief, Romans 12:15, as the priest and Levite did, by passing by the wounded man. Is it nothing to you, O ye that pass by the way? Lamentations 1:12. Are not ye also in the body, Hebrews 13:3, that is, in the body of flesh and frailty, subject to like afflictions? And may not your sins procure their sufferings, as a vein is opened in the arm to ease the pain of the head?
+
 ## 4:6 :: gill
 So Hatach went forth to Mordecai, unto the street of the city,.... Where he was, in a public manner, expressing his grief and sorrow:
 
 which was before the king's gate: that led to the royal palace.
 
+## 4:6 :: trapp
+Esther 4:6 So Hatach went forth to Mordecai unto the street of the city, which [was] before the king’s gate.
+
+Ver. 6. So Hatach went forth to Mordecai] He was obedient to his queen mistress, pleasing her in all things, not answering again, Titus 2:10, unless it were, I will, or the like. Servus sit monosyllabum Domino. Let the servant be the word of his master. Apelles painted a servant with hinds’ feet, to run on his master’s errands; with ass’s ears, and with his mouth made fast with two locks, to signify that he should be swift to hear, slow to speak.
+
+Unto the street of the city] The broad street, as the word signifieth; Rechob, πλατεια: there Mordecai kept him, and might not come nearer the court, because a mourner. See Esther 4:2. Tiberius the emperor, counterfeiting grief at the funeral of Drusus, there was a veil laid between the dead and him, because being high priest forsooth, he might not see any mournful object. The statues of the gods were transported or covered (for like cause) in those places where any punishment was inflicted. But what saith the wise man? "The heart of the wise is in the house of mourning" (whereby we must understand any place or object which occasioneth mourning), "but the heart of fools is in the house of mirth," Ecclesiastes 7:4.
+
 ## 4:7 :: gill
 And Mordecai told him of all that had happened unto him,.... How that, for refusing to reverence Haman, he was incensed against him, and against all the Jews for his sake; and had vowed revenge on them, and had formed a scheme for the ruin of them:
 
 and of the sum of money that Haman had promised to pay to the king's treasuries for the Jews, to destroy them the 10,000 talents of silver he proposed to pay into the king's exchequer in lieu of the Jews' tribute; which Mordecai observes, to show how bent he was upon the destruction of the Jews, and cared not what it cost him to gain his point; and perhaps Mordecai as yet might not know that the king had remitted it.
+
+## 4:7 :: trapp
+Esther 4:7 And Mordecai told him of all that had happened unto him, and of the sum of the money that Haman had promised to pay to the king’s treasuries for the Jews, to destroy them.
+
+Ver. 7. And Mordecai told him all that had happened unto him] Not by fate or blind fortune, κατα συγκυριαν (and yet time and chance happeneth to all, Ecclesiastes 9:11, and it was by chance to the wounded man, that the priest and the Levite came down that way, Luke 10:31), but by the providence of God, which hath a hand in ordering the most casual and fortuitous events, to the execution of his righteous counsels; neither is there ever a providence but we shall once see a wonder or a mercy wrapt up in it.
+
+And of the sum of money] See Esther 3:9. Money is the monarch of this present world. Money is to many dearer than their heart blood, yet, to gratify their lusts, they lavish silver out of the bag, and care not to purchase revenge or sensual delights with misery, beggary, discredit, damnation.
 
 ## 4:8 :: gill
 Also he gave him the copy of the writing of the decree that was given at Shushan to destroy them,.... Which had now been published in the city; by which means Mordecai had had a sight of it, and had transcribed it; see Esther 3:14
@@ -812,11 +2771,39 @@ that she should go in unto the king to make supplication unto him, and to make r
 ## 4:8 :: jfb
 charge her that she should go in unto the king--This language is exceedingly strong. As it can scarcely be supposed that Mordecai was still using authority over Esther as his adopted daughter, he must be considered as imploring rather than commanding her, in the name of her brethren and in the name of her God, to make a direct appeal to the feelings of her royal husband.
 
+## 4:8 :: poole
+To charge her; not only in his own name, to whom she manifested a singular respect, though his relation to her was yet unknown, but also in the name of the great God.
+
+## 4:8 :: clarke
+Verse 8. That she should go in unto the king] The Greek adds, "Remember the time of your low estate, and in what manner you have been nourished, and carried in my arms; and that Haman, who is next to the king, has got a decree for our destruction. Pray, therefore, to the Lord, and plead with the king, that we may be delivered from death." But there is not a word of this either in the Hebrew, Syriac, or Vulgate.
+
+## 4:8 :: trapp
+Esther 4:8 Also he gave him the copy of the writing of the decree that was given at Shushan to destroy them, to shew [it] unto Esther, and to declare [it] unto her, and to charge her that she should go in unto the king, to make supplication unto him, and to make request before him for her people.
+
+Ver. 8. Also he gave him the copy of the writing] That she might see it, and rest assured that it was even so, and no otherwise; and that therefore now or never she must bestir herself for the labouring Church.
+
+That was given at Shushan] Which if ever it were full of judgment, and white as a lily (according to the name), is now stained with blood of innocents; if ever righteousness did lodge in it, yet now murderers, as Isaiah 1:21.
+
+To show it unto Esther] That her eye might affect her heart, Lamentations 3:51, and her heart set all awork for her people; that is, herself, according to that, "Physician, heal thyself"; that is, thine own countrymen, Luke 4:23.
+
+And to declare it unto her] In the cause, viz. his refusing to bow to Haman against his conscience (whereof it no whit repented him); and in the several circumstances laid forth in the liveliest colours, for her thorough information.
+
+And to charge her that she should go in unto the king] Hoc perquam durum est, sed ita lex scripta est, This was extremely hard, but so the law was written, saith the civilian. This Mordecai knew would hardly be done; he, therefore, makes use of his ancient authority, and sets it on with greatest earnestness. So St Paul, "I charge you by the Lord," 1 Thessalonians 5:27. And, again, "I charge thee before God, and the Lord Jesus Christ," &c., 2 Timothy 4:1. So St Austin to his hearers, Per tremendum Dei iudicium vos adiuro, I require and charge you by that dreadful day of judgment, when that doom’s day book shall be opened, &c. It is a weakness to be hot in a cold matter, but it is a wickedness to be cold in a hot matter. He that is earnest in good, though he may carry some things indiscreetly, yet is he far better than a time server, and a cold friend to the truth; like as in falling forward is nothing so much danger as in falling backward. Eli was to blame with his - Do no more so, my sons. And so was Jehoshaphat with his - Let not the king say so. And the people in Ahab’s time, who, when they were pressed to express whom they were for, God or Baal? they answered not a word, 1 Kings 18:21. And yet how many such cold friends hath the truth today! lukewarm Laodiceans, neuter passive Christians! &c. When Callidus once declared against Gallus with a faint and languishing voice, Oh, saith Cicero, Tu nisi fingeres, sic ageres? Wouldest thou plead on that manner if thou wert in good earnest? Men’s faint appearing for God’s cause shows they do but feign; their coldness probably concludeth they do but counterfeit. Mordecai plays the man, and chargeth Esther to improve her interest in the king, her husband, for the Church’s deliverance. See here how he turneth every stone, tradeth every talent, leaveth no means unused, no course unattempted for the saints’ safety. And this the Spirit of God hath purposely recorded, that all may learn to lay out themselves to the utmost for the public; to be most zealous for the conservation and defence of the Church when it is afflicted and opposed by persecutors; seeing they cannot be saved unless she be in safety; neither can they have God for their Father unless they love and observe this their dear mother. Utinam, iterum autem utinam diligentius a cunctis ordinibus haec hodie considerarentur, saith one. Oh that these things were duly considered by all sorts today!
+
+To make supplication unto him] Heb. To deprecate displeasure and mischief, as 1 Kings 8:28 Zechariah 12:10.
+
+And to make request before him] Ad quaerendum a facie eius; so Pagnine from the Hebrew, to seek for good from his face, an effectul smile, a gracious aspect, that they may live in his sight. For, "in the light of the king’s countenance is life; and his favour is as a cloud of the latter rain," Proverbs 16:15. The ancient Persian kings were most fond of their wives, doing them all the honour possible in court, as partakers of all their fortunes, and carried them and their children into their farthest wars; by the presence of so dear pledges, the more to encourage their minds in time of battle. Now, therefore, Esther (whom Herodotus also witnesseth to have been Xerxes’ best beloved) is to try what she can do with him for her people, who were haply grown too secure upon Esther’s preferment; as the French Churches also were upon the queen of Navarre’s greatness, and the promise of peace by that match. God, therefore, shortly after shook them up, not by shaking his rod only at them, as here at these Jews, but by permitting that bloody massacre.
+
 ## 4:9 :: gill
 And Hatach came and told Esther the words of Mordecai. Both the case of the Jews, and the cause of it, and what he would have her do at this critical juncture.
 
 ## 4:9 :: keil_delitzsch
 When Hatach brought this information to Esther, she sent word by him to Mordochai, that she might not go in unto the king unsummoned. אל מ תּצוּהוּ, she ordered or commissioned him to Mordochai, viz., to tell him what follows, Est 4:11 : "All the king's servants and the people of the king's provinces (i.e., all the officers and subjects of the king) know, that with respect to every man or woman that shall come in unto the king, into the inner court, that is not called - one (the same) law (is) for him: to put (him) to death, except him to whom the king shall hold out the golden sceptre, that he may live." לואשּׁה כּל־אישׁ precede as nominativi absol.; these are followed by two relative clauses, which are succeeded by the anacoluthic predicate דּתו אחת: one and the same law is for him (דּתו, the law concerning him, the unsummoned appearer, the matter of which is briefly stated by להמית). In the inner court dwelt the king, seated on his throne (comp. Est 5:1). The law, that every one entering unbidden should be put to death, was subject to but one exception: וגו מאשׁר לבד, except him to whom the king stretches out, etc. הושׁיט from ישׁט, appearing only in the present book (Est 5:2; Est 8:4), but frequently in Chaldee and Syriac, signifies to hold out, to extend, with לו, to or towards him. שׁרביט, the Aramaic form for שׁבט, sceptre. Access to the royal presence had been already rendered difficult by an edict issued by Dejokes the Mede, Herod. 1:9; and among the Persians, none, with the exception of a few individuals (Herod. iii. 118), were permitted to approach the king without being previously announced (Herod. iii. 140; Corn. Nepos, Conon, 3). Any one entering unannounced was punished with death, unless the king, according to this passage, gave it to be understood by stretching forth his sceptre that he was to remain unpunished. It is, however, self-evident, and the fact is confirmed by Herod. iii. 140, that any who desired audience were allowed to announce themselves. Esther might, it seems, have done this. Why, then, did she not make the attempt? The answer lies in her further message to Mordochai: "and I have not been called to come in unto the king these thirty days." From these words it appears, that formerly she had been more frequently summoned before the king. Now, however, a whole month had passed without any invitation. Hence she concluded that the king did not much wish to see her, and for this reason dared not go unto him unbidden. Evidently, too, she was unwilling to be announced, because in that case she would have been obliged immediately to make known to the king the cause of her desiring this interview. And this she would not venture to do, fearing that, considering the great favour in which Haman stood with the king, she might, if she did not provoke his displeasure against herself through her intercession for her people, at least meet with a rejection of her petition. To set aside an irrevocable decree sealed with the king's seal, must have appeared to Esther an impossible undertaking. To have asked such a thing of the king would have been indeed a bold venture.
+
+## 4:9 :: trapp
+Esther 4:9 And Hatach came and told Esther the words of Mordecai.
+
+Ver. 9. And Hatach came and told Esther] He acted the part of a faithful messenger: so must ministers, those servants of the Churches, declare unto the people all the mind of God, Acts 20:27, and not steal God’s word every one from his neighbour, Jeremiah 23:30, not deal deceitfully with it, but as of sincerity, but as of God, in the sight of God, let them speak in Christ; and let them speak out, not fearing any colours. He that hath my word let him speak my word faithfully, saith God, Jeremiah 23:28. Aaron’s bells were all of gold; the trumpets of the sanctuary were of pure silver; they did not (as those inverse trumpets of Furius Fulvius) sound a retreat, when they should have sounded an alarm; no more must God’s messengers. Whatsoever the Lord saith unto me, that will I speak, saith Micaiah. Paul, as he received what he delivered, so he delivered whatsoever he received, 1 Corinthians 11:23. Moses was faithful in all God’s house, &c., Hebrews 3:5.
 
 ## 4:10 :: gill
 Again Esther spake unto Hatach,.... For there was no other way of corresponding and conversing but by an eunuch; the wives of kings being altogether under their watch and care:
@@ -829,6 +2816,11 @@ and gave him commandment unto Mordecai; to go unto him, and what he should say t
 ‘Again Esther spake unto Hatach, and gave him commandment unto Mordecai: 11. All the king’s servants, and the people of the king’s provinces, do know, that whosoever, whether man or woman, shall come unto the king into the inner court, who is not called, there is one law of his to put him to death, except such to whom the king shall hold out the golden sceptre, that he may live: but I have not been called to come in unto the king these thirty days. 12. And they told to Mordecai Esther’s words. 13. Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews. 14. For if thou altogether holdest thy peace at this time, then shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for such a time as this? 15. Then Esther bade them return Mordecai this answer, 16. Go, gather together all the Jews that are present in Shushan, and fast ye for me, and neither eat nor drink three days, night or day: I also and my maidens will fast likewise; and so will I go in unto the king, which is not according to the law: and if I perish, I perish. 17. So Mordecai went his way, and did according to all that Esther had commanded him. ‘Now it came to pass on the third day, that Esther put on her royal apparel, and stood in the inner court of the king’s house, over against the king’s house: and the king sat upon his royal throne in the royal house, over against the gate of the house. 2. And it was so, when the king saw Esther the queen standing in the court, that she obtained favour in his sight: and the king held out to Esther the golden sceptre that was in his hand. So Esther drew near, and touched the top of the sceptre. 3. Then said the king unto her, What wilt thou, queen Esther? and what is thy request? it shall be even given thee to the half of the kingdom.’—ESTHER iv. 10-17; v. 1-3.
 
 Patriotism is more evident than religion in the Book of Esther. To turn to it after the fervours of prophets and the continual recognition of God in history which marks the other historical books, is like coming down from heaven to earth, as Ewald says. But that difference in tone probably accurately represents the difference between the saints and heroes of an earlier age and the Jews in Persia, in whom national feeling was stronger than devotion. The picture of their characteristics deducible from this Book shows many of the traits which have marked them ever since,—accommodating flexibility, strangely united with unbending tenacity; a capacity for securing the favour of influential people, and willingness to stretch conscience in securing it; reticence and diplomacy; and, beneath all, unquenchable devotion to Israel, which burns alike in the politic Mordecai and the lovely Esther.
+
+## 4:10 :: trapp
+Esther 4:10 Again Esther spake unto Hatach, and gave him commandment unto Mordecai;
+
+Ver. 10. Again Esther spake unto Hatack] Having before found him a fit and faithful messenger, she further employeth him; so those that minister well do purchase to themselves a good degree, and great boldness in the faith which is in Christ Jesus, 1 Timothy 3:13, when others shall be laid by as broken vessels, whereof there is not left a sheard to take fire from the hearth, or to take water with it from the pit, as the prophet hath it, Isaiah 30:14.
 
 ## 4:11 :: gill
 All the king's servants and the people of the king's provinces do know,.... Not only the princes and courtiers, but all the king's subjects, the meanest of them; there is scarce a person throughout the whole empire, to whom the following law is not known; this is said, to show how notorious it was:
@@ -844,11 +2836,59 @@ but I have not been called to go in unto the king these thirty days; which looke
 ## 4:11 :: jfb
 whosoever, whether man or woman, shall come unto the king into the inner court, who is not called--The Persian kings surrounded themselves with an almost impassable circle of forms. The law alluded to was first enacted by Deioces, king of Media, and afterwards, when the empires were united, adopted by the Persians, that all business should be transacted and petitions transmitted to the king through his ministers. Although the restriction was not intended, of course, to apply to the queen, yet from the strict and inflexible character of the Persian laws and the extreme desire to exalt the majesty of the sovereign, even his favorite wife had not the privilege of entree, except by special favor and indulgence. Esther was suffering from the severity of this law; and as, from not being admitted for a whole month to the king's presence, she had reason to fear that the royal affections had become alienated from her, she had little hope of serving her country's cause in this awful emergency.
 
+## 4:11 :: poole
+The king’s servants and the people do know, by common fame, of this received custom and law.
+
+Into the inner court, within which the king’s residence and throne was.
+
+There is one law of his to put him to death: this was decreed, partly to maintain both the majesty and the safety of the king’s person; and partly by the contrivance of the greater officers of state, that few or none might have access to the king but themselves and their friends. And many such severe laws there were in the Persian court, which profane historians relate, as that if any person looked upon one of the king’s concubines, or wore any of his own clothes, or drink of that water which he had appropriated to himself; and other such-like things, he was punished with death.
+
+I have not been called to come in unto the king these thirty days; which gives me just cause to suspect and fear that the king’s affections are alienated from me, and therefore that neither my person nor petition will be acceptable to him.
+
+## 4:11 :: barnes
+The golden scepter - In all the numerous representations of Persian kings at Persepolis the monarch holds a long tapering staff (probably the scepter of Esther) in his right hand. It was death to intrude on the privacy of the Persian king uninvited.
+
+## 4:11 :: clarke
+Verse 11. Into the inner court] We have already seen that the Persian sovereigns affected the highest degree of majesty, even to the assuming of Divine honours. No man nor woman dared to appear unveiled before them, without hazarding their lives; into the inner chamber of the harem no person ever entered but the king, and the woman he had chosen to call thither. None even of his courtiers or ministers dared to appear there; nor the most beloved of his concubines, except led thither by himself, or ordered to come to him. Here was Esther's difficulty; and that difficulty was now increased by the circumstance of her not having been sent for to the king's bed for thirty days. In the last verse of the preceding chapter we find that the king and Haman sat down to drink. It is very likely that this wicked man had endeavoured to draw the king's attention from the queen, that his affection might be lessened, as he must have known something of the relationship between her and Mordecai; and consequently viewed her as a person who, in all probability, might stand much in the way of the accomplishment of his designs. I cannot but think that he had been the cause why Esther had not seen the king for thirty days.
+
+## 4:11 :: trapp
+Esther 4:11 All the king’s servants, and the people of the king’s provinces, do know, that whosoever, whether man or woman, shall come unto the king into the inner court, who is not called, [there is] one law of his to put [him] to death, except such to whom the king shall hold out the golden sceptre, that he may live: but I have not been called to come in unto the king these thirty days.
+
+Ver. 11. All the king’s servants] His courtiers and counsellors, who haply were as very slaves to him, as now the greatest lords of the court are to the Great Turk; no man having any power over himself, much less is be master of the house wherein he dwelleth, or of the land which he tilleth, but is in danger of being whipped upon the least displeasure of the tyrant, especially if he be not a natural Turk born.
+
+And the people of the king’s provinces, do know] i.e. All, both far and near: this shows that the law here mentioned was no new law procured by Haman, to prevent Jewish suppliants, as Lyra would have it, but long since made, and known to all the king’s subjects.
+
+That whosoever, whether man or woman] Yea, though she be his dearest consort, who should cohabit with him, and not be sundered for a season but by consent, 1 Corinthians 7:5.
+
+Shall come unto the king] The Persians usually hid their king, tanquam aliquod sacrum mysterium, as some precious business, and that for two reasons. First, for state and authority, lest familiarity with their subjects should breed contempt, and make them too cheap. Philip II, King of Spain, was of the same mind and practice. For, after that he had gotten into his hands the kingdom of Portugal, and therewith the wealth of the Indies, inclusit se in Curiali, he shut up and immured himself in his court, and was seldom seen of any, though never so great a man, but upon long suit, and as a singular favour. This made him to be adored as a demi-god. Secondly, for security and safety, lest, if all should be suffered to come that would, the king should be assassinated and made away, as Eglon was by Ehud; Ishbosheth, by Baanah and Rechab; Gedaliah, by Ishmael; and many kings of Israel and emperors of Rome were by their own servants. The Turks at this day allow no stranger to come into the presence of their emperor, but first they search him that he have no weapon; and so, clasping him by the arms, under colour of doing him honour, dissemblingly they bereave him of the use of his hands, lest he should offer him any violence; yet hath he alway, as he sitteth in his throne, lying at hand ready by him, a target, a scimitar, an iron mace, with bow and arrows.
+
+- Sors ista tyrannis
+
+Muniti ut gladiis vivant, cinctique venenis.
+
+How much better Agesilaus, king of Spartans, who walked daily among his subjects, doing justice, and is, therefore, by Xenophon worthily preferred before this stately king of Persia! How much better Queen Elizabeth, who often showed herself to her people, and cheerfully received bouquets, flowers, rosemary, from lowly persons. She got the heart of her subjects (which Philip of Spain, her stately contemporary, never could do), by coupling mildness with majesty, and stooping, yet in a stately manner, to those of low condition. So reserved she was, that all about her stood in a reverent awe of her very presence and aspect, but much more of her least frown or check; wherewith some of them, who thought they might presume of her favour, have been so suddenly daunted and planet-stricken, {to strike as a malignant influence, to blast} that they could not lay down the grief thereof but in their graves (Speed, 1235).
+
+There is one law of his] A wretched law it was, written not with black, but with blood, and condemned by very heathens for barbarous and pernicious to the public. For if the king may not be come at, but upon pain of death, what shall become of the poor oppressed? and how shall he ever hear of the rapines and other miscarriages of his favourites and junior officers, by whom he shall be even bought and sold, and himself never the wiser, as Aurelian, the emperor, complained. Orpheus, that oldest of poets, feigneth, that Litae (or petitions) are Jove’s daughters, and ever conversant about his throne. David heard the woman of Tekoa; Solomon the two harlots; and King Joram the affamished woman that called to him for justice with, Help, O king; Philip, of Macedon, righted the old wife that checked him for his neglect of her; and Trajan, the widow that would not be put off till another time (Plutarch). This was king-like; his office is to judge the people with righteousness, and the poor with judgment. He shall judge the poor of the people … and break in pieces the oppressor, Psalms 72:2; Psalms 72:4.
+
+To put him to death] Yανατος η ζημια (Athenaeus). No such danger in approaching God’s presence: he soliciteth suitors, and seeketh such as may come before him, John 4:23. This was anciently figured by the door of the tabernacle, not made of any hard or debarring matter, but of a veil easily penetrable; which also now is rent, to show our easy access to him, who heareth prayers, and willeth that all flesh come unto him, lifting up in all places pure hands, without wrath, and without doubting, Psalms 65:2 1 Timothy 2:8.
+
+Except such to whom the king shall hold out the golden sceptre] In token that he called for them. Thus whom he would he slew, and whom he would he kept alive, as Daniel 5:19. But Esther should (as afterwards she did) have trusted God with her life; and with a Roman resolution have said, Necesse est ut eam, non ut vivam: It is necessary that I venture, not that I live. That she was fearful when her life lay upon it, we may impute to the weakness of her sex, or rather of her faith; against which sense fights sore when it is upon its own dunghill; I mean, in a sensible danger. Nature’s retraction of itself, from a visible fear, may cause the pulse of a Christian, that beats truly and strongly in the main point (the state of the soul), to intermit and falter at such a time. Abraham showed some trepidation, and Peter much more.
+
+But I have not been called to come in to the king these thirty days] There was hot love the while; his concubines, perhaps, had engrossed him. Doves are said to draw the chariot of Venus; and those neither change their mates nor forsake their company. Haman was all the doer now about the king, as our King Richard II’s favourites, knights of Venus rather than Bellona, saith the chronicler, conversing with the king, not without suspicion of foul familiarity, as Walsingham writeth. Sodomitica labe infecti fere omnes, saith another (Speed. 746).
+
+## 4:11 :: wesley
+Inner court - Within which, the king's residence and throne was. Not called - This was decreed, to maintain both the majesty, and the safety of the king's person; and by the contrivance of the greater officers of state, that few or none might have access to the king but themselves and their friends. I have not been called, &c. - Which gives me just cause to fear that the king's affections are alienated from me, and that neither my person nor petition will be acceptable to him.
+
 ## 4:12 :: gill
 And they told to Mordecai Esther's, words. The messengers she sent to him.
 
 ## 4:12 :: keil_delitzsch
 When what Esther said was reported to Mordochai, he sent word back to her (השׁיב): "Think not in thy soul (with thyself) to be saved in the house of the king above all the Jews; for if thou holdest thy peace at this time, recovery and deliverance will arise from another place, but thou and thy father's house shall be destroyed. And who knows if thou hast attained to royalty for a time such as this?" By the words: "Think not that thou wilt be saved in the king's house above all the Jew," i.e., alone of all the Jews, Mordochai does not reproach Esther with being indifferent to the fate of her fellow-countrymen, but rather calls her attention to the fact that her own life is in danger. This is evident from the clause: if thou hold thy peace, will not intercede with the king for thy people, help will come from some other quarter. רוח = רוחה, Exo 8:11, ἀναψύξις, deliverance from oppressive restraint. יעמוד, rise up, arise, used according to later custom for קוּם, as in Ch1 20:4. The thought is: the Jewish nation cannot perish, its continuance is guaranteed by the divine promise. If thou wilt venture nothing for its safety, God will bring deliverance, but destruction will come upon thee and thy family. Though Mordochai neither speaks of God, nor alludes directly to His assistance, he still grounds his hopes of the preservation of his people upon the word and promise of God, and Brentius pertinently remarks: habes hic excellentem ac plane heroicam Mardochaei fidem, qua in praesentissimo ac periculosissimo discrimine videt futuram liberationem. The last clause of Est 4:14 is by most expositors understood as saying: and who knows whether thou hast not for a time like this attained to royalty? This agrees with the sense, but cannot be verbally justified, for אם does not mean whether not. The sentence contains an aposiopesis. The clause depending on the conditional אם is unspoken, but understood. Besides, הגּעתּ is not in the imperfect. Hence it can only be translated: Who knows, if thou hadst not attained to royalty at or for such a time? Then the clause omitted would be: what thou then wouldst have done. יודע מי more frequently has the meaning of perhaps; and Mordochai says: perhaps thou hast attained to royalty (to the dignity of queen) for a time like this, sc. to use thy position for the deliverance of thy people. In the turn thus given to the sentence it contains the most urgent injunction to Esther to use her high position for the preservation of her fellow-countrymen.
+
+## 4:12 :: trapp
+Esther 4:12 And they told to Mordecai Esther’s words.
+
+Ver. 12. And they told to Mordecai Esther’s words] {See Trapp on "Esther 4:9"} She would have been her own messenger, but might not. The greatest are not always the happiest. The Lady Elizabeth once wished herself a merry milk maid.
 
 ## 4:13 :: gill
 Then Mordecai commanded to answer Esther,.... Gave in charge to the messengers what they should say to Esther from him, by way of reply:
@@ -857,6 +2897,21 @@ think not with thyself that thou shall escape in the king's house, more than all
 
 ## 4:13 :: jfb
 Then Mordecai commanded to answer Esther--His answer was to this effect, that Esther need not indulge the vain hope she would, from her royal connection, escape the general doom of her race--that he (Mordecai) confidently believed God would interpose, and, if not through her, by some other deliverer, save His people; but that the duty evidently devolved on her, as there was great reason to believe that this was the design of Providence in her elevation to the dignity of queen, and therefore that she should go with a courageous heart, not doubting of success.
+
+## 4:13 :: poole
+i.e. Being, or because thou art, in the king’s house, and an eminent member of his family.
+
+## 4:13 :: clarke
+Verse 13. Think not - that thou shalt escape] This confirms the suspicion that Haman knew something of the relationship between Mordecai and Esther; and therefore he gives her to understand that, although in the king's palace, she should no more escape than the Jews.
+
+## 4:13 :: trapp
+Esther 4:13 Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews.
+
+Ver. 13. Then Mordecai commanded to answer Esther] He would not take her excuse, but seems to say unto her, as one once did to a philosopher (Aul. Gell.), that in a great tempest at sea asked many trifling questions: Are we perishing, and doest thou trifle? Hμεις απολλυμεθα, και συ παιζεις. So, dost thou cast off the care of community, and provide for no more than thine own safety?
+
+Think not with thyself, that thou shalt escape in the king’s house] Any more than Serena, that Christian empress, wife to Dioclesian, did, or Elizabeth, queen of Denmark, glad to flee for her life, because a Lutheran; or Queen Catharine Parr, who hardly escaped the fire by the favour of her husband, Henry VIII. Sure it is, that the fear of man bringeth a snare (as fearful birds and beasts fall into the hunter’s toil), "but he that trusteth in the Lord" (as good Mordecai did, and as he would have Esther to do), "shall be safe," Proverbs 29:25, or shall be set on high, out of harm’s way; his place of defence shall be munitions of rocks, Isaiah 33:16. Like as the coney, that weak but wise creature, Proverbs 30:24; Proverbs 30:26, flees to the holes in the rocks, and doth easily avoid the dogs that pursue her; when the hare, that trusteth to the swiftness of her legs, is at length overtaken, and torn in pieces.
+
+More than all the Jews] The law was general and irreversible. Darius sought to deliver Daniel, and could not. And Haman’s (as once Medina’s here in 1588) sword knew no difference, nor would make any in that general massacre; like as in that at Paris, they poisoned the queen of Navarre, murdered the most part of the peerless nobility in France, their wives and children, with a great sort of the common people.
 
 ## 4:14 :: geneva
 (b) Thus Mordecai spoke in the confidence of that faith which all God's children should have; which is that God will deliver them, though all worldly means fail. (c) To deliver God's Church out of these present dangers.
@@ -883,11 +2938,73 @@ It is the duty of all Christians to promote the missionary cause on the lofty gr
 
 All these are inferior considerations which do not avail to determine duty and do not go deep enough to constitute the real foundation of our obligation. They are considerations which can scarcely be shut out, and should be taken in determining the weight of our obligation, in shaping the selection of our duties, in stimulating the zeal and sedulousness with which we do what we know to be right.
 
+## 4:14 :: poole
+From another place; from another hand, and by another means; which God can, and I am fully persuaded will, raise up.
+
+Thou and thy father’s house shall be destroyed, by the righteous and dreadful judgment of God, punishing thy cowardice and self-seeking, and thy want of love to God, and to his and thy own people.
+
+Who knoweth whether thou art come to the kingdom for such a time as this? It is probable God hath raised thee to this honour for this very season; and therefore go on courageously, and doubt not of the success.
+
+## 4:14 :: barnes
+From another place - i. e. “from some other quarter.” Mordecai probably concluded from the prophetic Scriptures that God would NOT allow His people to be destroyed before His purposes with respect to them were accomplished, and was therefore satisfied that deliverance would arise from one quarter or another.
+
+Thou and thy father’s house shall be destroyed - i. e. “a divine vengeance will overtake thee and thine, if thou neglectest thy plain duty.” Though the name of God is not contained in the Book of Esther, there is in this verse a distinct, tacit allusion to God’s promises, and to the direction of human events by Divine Providence.
+
+## 4:14 :: clarke
+Verse 14. Then shall there enlargement and deliverance arise] He had a confidence that deliverance would come by some means; and he thought that Esther would be the most likely; and that, if she did not use the influence which her providential station gave her, she would be highly culpable.
+
+And who knoweth whether thou art come] As if he had said, "Is it likely that Divine providence would have so distinguished thee, and raised thee from a state of abject obscurity, merely for thy own sake? Must it not have been on some public account! Did not he see what was coming? and has he not put thee in the place where thou mayest counteract one of the most ruinous purposes ever formed?" Is there a human being who has not some particular station by an especial providence, at some particular time, in which he can be of some essential service to his neighbour, in averting evil or procuring good, if he be but faithful to the grace and opportunity afforded by this station? Who dares give a negative to these questions? We lose much, both in reference to ourselves and others, by not adverting to our providental situation and circumstances. While on this subject, I will give the reader two important sayings, from two eminent men, both keen observers of human nature, and deeply attentive in all such cases to the operations of Divine providence: -
+
+"To every thing there is a season; and a time to every purpose under heaven. Therefore withhold not good from them to whom it is due, when it is in the power of thy hand to do it.
+
+SOLOMON.
+
+There is a tide in the affairs of men,
+
+Which, taken at the flood, leads on to fortune;
+
+Omitted, all the voyage of their life
+
+Is bound in shallows, and in miseries.
+
+SHAKESPEARE.
+
+Has there not been a case, within time of memory, when evil was designed against a whole people, through the Hamans who had poisoned the ears of well-intentioned men; in which one poor man, in consequence of a situation into which he was brought by an astonishing providence, used the influence which his situation gave him; and, by the mercy of his God, turned the whole evil aside? By the association of ideas the following passage will present itself to the reader's memory, who may have any acquaintance with the circumstance:-
+
+"There was a little city, and few men within it; and there came a great king against it, and besieged it, and built great bulwarks against it. Now there was found in it a poor wise man, and he by his wisdom delivered the city; yet no man remembered that same poor man!"
+
+"Then said, I, Ah, Lord God! They say of me, DOTH HE NOT SPEAK PARABLES?" Rem acu tetigi.
+
+## 4:14 :: trapp
+Esther 4:14 For if thou altogether holdest thy peace at this time, [then] shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for [such] a time as this?
+
+Ver. 14. But if thou altogether boldest thy peace] And so make thyself guilty of a sinful silence, nay, of the death of so many innocents; for not to do good when it is in the power of a man’s hand is to do evil, and not to save is to destroy, as our Saviour showeth, Mark 3:14. Qui non cum potest, servat; occidit. Passive wickedness is deeply taxed in some of those seven Churches, Rev. ii., iii. In a storm at sea it is a shame to sit still, or to be asleep, with Jonah, in the sides of the ship, when it is in danger of drowning. Every man cannot sit at the stern; but then he may handle the ropes, or manage the oars, &c. The self-seeker, the private spirited man, may he be but warm in is own feathers, regards not the danger of the house; he is totus in se, entirely in himself, like the snail, still within doors and at home; like the squirrel, he ever digs his hole towards the sunrising; his care is to keep on the warm side of the hedge, to sleep in a whole skin, to save one, whatever become of the many. From doing thus, Mordecai deterreth Esther by a heap of holy arguments; discovering a heroical faith and a well-knit resolution.
+
+At this time] There is indeed a time to keep silence, and a time to speak, Ecclesiastes 3:7. But if ever a man will speak, let him do it when the enemies are ready to devour the Church: as Croesus’s dumb son burst out into, Kill not King Croesus. "For Zion’s sake will I not hold my peace, and for Jerusalem’s sake I will not rest," &c., Isaiah 62:1. "If I forget thee, O Jerusalem, let my right hand forget her cunning. If I do not remember thee, let my tongue cleave to the roof of my mouth," &c., Psalms 137:5-6. That noble Terentius (general to Valens the emperor) being bidden to ask what he would, asked nothing, but that the Church might be freed from Arians; and when the emperor, upon a defeat by the Goths, upbraided him with cowardice and sloth as the causes of the overthrow, he boldly replied, Yourself have lost the day, by your warring against God, and persecuting his people (Niceph.).
+
+Then shall their enlargement] Heb. Respiration, a day of refreshing should come from the presence of the Lord. Confer Job 9:18. At present they could hardly breathe, for bitterness of spirit.
+
+And deliverance arise] Heb. stand up, as on its basis or bottom, so as none shall be able to withstand. This, Mordecai speaketh, not by a spirit of prophecy, but by the force of his faith, grounded upon the promises of God’s defending his Church, hearing the cries of his afflicted, arising to their relief and succour, &c. Mira profecto ac omnibus linguis, saeculis, locisque commendabilis fides, saith one. A notable faith indeed, and worthy of highest commendation. Through the perspective of the promises (those pabulum fidei, food of faith) a believer may see deliverance at a great distance (Aσπασαμενοι); see it and embrace it, as those did, Hebrews 11:13. What though Sense saith, it will not be; Reason, it cannot be; yet Faith gets above, and says, it shall be, I spy land.
+
+Italiam, Italiam laeto clamore salutat (Virg.).
+
+But thou and thy father’s house shall be destroyed] Here he thundereth and threateneth her, if to save herself she shall desert the Church. Mordecai’s message, like David’s ditty, is composed of discords. Sour and sweet make the best sauce; promises and menaces mixed will soonest work, Psalms 101:1. God told Abraham, that for the love he bare him, he would bless those that blessed him, and curse such as cursed him, Genesis 12:3. Their sin should find them out, and they should rue it in their posterity. As one fire, so one fear, should drive out another.
+
+And who knoweth whether thou art come to the kingdom] There is often a wheel within a wheel, Ezekiel 1:16. God may have an end and an aim in businesses that we wot not of nor can see into, till event hath explained it. Let us lay forth ourselves for him, and labour to be public spirited, standing on tiptoes, {Aποκαραδοκια, Philippians 1:20} as St Paul did, to see which way we may most glorify God, and gratify our brethren.
+
+## 4:14 :: wesley
+From another place - This was the language of strong faith, against hope believing in hope. Who knoweth - It is probable God hath raised thee to this honour for this very season. We should every one of us consider, for what end God has put us in the place where we are? And when an opportunity offers of serving God and our generation, we must take care not to let it slip.
+
 ## 4:15 :: gill
 Then Esther bade them return Mordecai this answer. Which follows, and was sent by the messengers she sent the above to him.
 
 ## 4:15 :: keil_delitzsch
 This pressing monition produced its result. Esther returned answer to Mordochai: "Go, gather together all the Jews that are found in Susa, and fast ye for me: I also and my maidens will fast; and so will I go to the king against the law; and if I perish, I perish." Esther resolves to go to the king unsummoned, but begs Mordochai and all the Jews to unite in a three days' fast, during which she and her maidens will also fast, to seek by earnest humiliation God's gracious assistance in the step she proposes to take, for the purpose of averting the threatened destruction of her people. "Though 'God' and 'prayer' are not here mentioned, it is yet obviously assumed that it was before God that the Jews were to humble themselves, to seek His help, and to induce Him to grant it. Kg1 21:27-29; Joe 1:14; Jon 3:5." (Berth.). To designate the strictness of this fasting, the words: "neither eat nor drink," are added. The "three days, night and day," are not to be reckoned as three times twenty-four hours, but to be understood of a fast which lasts till the third day after that on which it begins; for according to Est 5:1, Esther goes to the king on the third day. Comp. the similar definition of time, Jon 2:1. The addition "day and night" declares that the fast was not to be intermitted. וּבכן, and in thus, i.e., in this state of fasting. כּדּת לא אשׁר: which is not according to law. לא אשׁר is used, like the Aramaean form לא דּי, in the sense of without (comp. Ewald, 222, c): without according to law = contrary to law. The last words: "if I perish, I perish," etc., are the expression not of despair, but of resignation, or perfect submission to the providence of God; comp. Gen 43:14.
+
+## 4:15 :: trapp
+Esther 4:15 Then Esther bade [them] return Mordecai [this answer],
+
+Ver. 15. Then Esther bade them return Mordecai this answer] A sweet answer, and such as fully satisfied him. No man’s labour can be in vain in the Lord. Good therefore and worthy of all acceptation is the wise man’s counsel: "In the morning sow thy seed, and in the evening withhold not thy hand; for thou knowest not whether shall prosper, either this or that, or whether they both shall be alike good," Ecclesiastes 11:6. Mordecai had filled his mouth with arguments, and now God filled his heart with comfort. Esther yielded, and resolves to obey him, whatever come of it; only she will go the wisest way to work, first seeking God, and then casting herself upon the king, Ora et labora. Words and works. God hath all hearts in his hand, and will grant good success to his suppliants.
 
 ## 4:16 :: geneva
 (d) I will put my life in danger and refer the success to God, seeing it is for his glory and the deliverance of his Church.
@@ -914,6 +3031,51 @@ I . . . and my maidens--It is probable that she had surrounded herself with Jewi
 
 Next: Esther Chapter 5
 
+## 4:16 :: poole
+Fast ye, and pray; which was the main business, to which fasting was only a help and a handmaid.
+
+Neither eat nor drink, to wit, so as you use to do, either deliciously or plentifully. Leave off your common meals, dinners by day, and suppers at night, and eat and drink no more than mere necessity requires; that so you may give yourselves to constant and fervent prayers, for which your ordinary repasts will unfit you. For it is not likely that she would impose the burden of absolute fasting so long upon all the Jews, which very few of them were able to endure. And so the like phrase is taken Act 27:33, where he saith, This is the fourteenth day that ye have continued fasting, having taking nothing.
+
+I also and my maidens; which she had chosen to attend upon her person, and were doubtless either of the Jewish nation, or proselyted by hers or others’ means to that religion.
+
+Will fast likewise; which may belong, either,
+
+1. To the thing only, that as they did first, so she would. Or rather,
+
+2. To the time of three days and three nights; for so she might do, though she went to the king on the third day. For the fast began at evening; and so she might continue her fast three whole nights, and two, whole days, and the greatest part of the third; a part of a day being reputed a day in the account of Scripture, and other authors; of which See Poole "Mat 12:40". Yea, she might fast all that day too; for it is probable she went not to the king till he had dined, when she supposed she might find him in the most mild and pleasant humour, and then returned to her apartment, where she fasted till the evening.
+
+Which is not according to the law; which is against the law now mentioned.
+
+If I perish, I perish: although my danger be great and evident, considering the expressness of that law, and the uncertainty of the king’s mind, and that severity which he showed to my predecessor Vashti; yet rather than neglect my duty to God, and to his people, I will go to the king, and cast myself cheerfully and resolutely upon God’s providence for my safety and success.
+
+## 4:16 :: barnes
+Again the religious element shows itself. Esther’s fast could have no object but to obtain God’s favor and protection in the dangerous course on which she was about to enter.
+
+## 4:16 :: clarke
+Verse 16. Fast ye for me, and neither eat nor drink three days] What a strange thing, that still we hear nothing of prayer, nor of God! What is the ground on which we can account for this total silence? I know it not. She could not suppose there was any charm in fasting, sackcloth garments, and lying on the ground. If these were not done to turn away the displeasure of God, which seemed now to have unchained their enemies against them, what were they done for?
+
+If I perish, I perish.] If I lose my life in this attempt to save my people, I shall lose it cheerfully. I see it is my duty to make the attempt; and, come what will, I am resolved to do it. She must, however, have depended much on the efficacy of the humiliations she prescribed.
+
+## 4:16 :: trapp
+Esther 4:16 Go, gather together all the Jews that are present in Shushan, and fast ye for me, and neither eat nor drink three days, night or day: I also and my maidens will fast likewise; and so will I go in unto the king, which [is] not according to the law: and if I perish, I perish.
+
+Ver. 16. Go, gather together all the Jews] Great is the power of joint prayer, it stirs heaven, and works wonders. Oh, when a Church full of good people shall set sides and shoulders to work, when they shall rouse up themselves and wrestle with God, when their pillars of incense shall come up into his presence, and their voices be heard as the voices of many waters, and as the voice of a great thunder, Revelation 14:2, what may not such thundering legions have at God’s hands? Have it? they will have it: Caelum tundimus, preces fundimus, misericordiam extorquemus, said those primitive prayer-makers. Revelation 9:13, the prayers of the saints from the four corners of the earth sound, and do great things in the world, they make it ring. It was the speech of a learned man, if there be but one sigh come from a gracious heart (how much more, then, a volley of sighs from many good hearts together!) it filleth the ears of God, so that God heareth nothing else.
+
+And fast ye for me] Who am now upon my life, and, for aught I know, am shortly to appear before the Lord (who requireth to be sanctified in all them that draw near unto him), and wherein I may not look to have leave to err twice, Non licet in belle bis errare. Point, therefore, your prayers for me with holy fastings, that they may pierce heaven and prevail. Abstinence meriteth not, saith a grave divine (Dr Hall), for religion consisteth not in the belly, either full or empty; (What are meats or drinks to the kingdom of God, which is, like himself, spiritual?) but it prepareth best for good duties. Full bellies are fitter for rest. Not the body so much as the soul is more active with emptiness; hence solemn prayer taketh ever fasting to attend it; and so much the rather speedeth in heaven, when it is so accompanied. It is good so to diet the body, that the soul may be fattened.
+
+And neither eat nor drink three days, &c.] That is, saith Drusius, two whole nights, one whole day, and part of two other days. See the like expression, Matthew 12:40. Others say, that in those hot countries they might fast three days as well as we two in these cold climates. Tully in one of his epistles telleth us, that he fasted two days together, without so much as tasting a little water. For the Romans, also, and Grecians had their fasts private and public, whether it were by a secret instinct of nature, or by an imitation of the Hebrews, Faciunt et vespae favos. The Turks likewise at this day precisely observe their fasts, and will not so much as taste a cup of water, or wash their mouths with water, all the day long, before the stars appear in the sky, be the days never so long and hot. The Hollanders and French fast, but had need, saith one, to send for those mourning women, Jeremiah 9:17, by their cunning to teach them to mourn. The English are not sick soon enough, saith another, and they are well too soon: this is true of their minds as well as of their bodies. Currat ergo poenitentia, ne praecurrat sententia; and let our fasts be either from morning till evening, Judges 20:26 2 Samuel 3:35, or from evening till evening, Leviticus 23:32, or longer, as here, and Acts 9:9, as the hand and wrath of God doth more or less threaten us, or lie upon us. There is an old Canon that defineth their continuance, till stars appear in the sky, Usque dum stellae in caelo appareant.
+
+I also and my maids will fast] She herself would be in the head of them, as Queen Elizabeth also told her soldiers at Tilbury camp for their comfort; and as Caesar used to say to his soldiers, Go we, and not Go ye, Non ite, sed eamus; and as Joshua said, I and my house will serve Jehovah, Joshua 24:15. Esther’s maids must fast and pray, or they are no maids for her.
+
+And so will I go unto the king] It is said of Achilles, that he was Styge armatus; but he that fasteth, prayeth, believeth, Est caelo, Christo, Deo armatus, armed with an undaunted resolution to obey God whatever come of it.
+
+Which is not according to the law] She slights not the law, but waves it, to obey God’s law, and save her people.
+
+And if I perish, I perish] This she speaketh not rashly or desperately, as prodigal of her life, but as sacrificing the same to God and his cause, through the obedience of faith, and saying, as that martyr, Can I die but once for Christ? See the like phrase, Genesis 43:14, {See Trapp on "Genesis 43:14"} Better do worthily, and perish for a kingdom, than unworthily, and perish with a kingdom.
+
+## 4:16 :: wesley
+Fast - And pray; so as you use to do, leave off your common dinners by day, and suppers at night, and eat and drink no more than mere necessity requires; that so you may give yourselves to constant and fervent prayers. Maidens - Which she had chosen to attend upon her person, and were doubtless either of the Jewish nation, or Proselytes. Which is not, &c. - Which may belong, either to the thing only, that as they did fast, so she would. Or, rather, to the time of three days and three nights; for so she might do, though she went to the king on the third day. For the fast began at evening, and so she might continue her fast three whole nights, and two whole days, and the greatest part of the third; a part of a day being reputed a day in the account of scripture, and other authors: of which see on Matt 12:40. Yea, she might fast all that day too: for it is probable she went not to the king 'till he had dined; when she supposed she might find him in the most mild and pleasant humour, and then returned to her apartment, where she fasted 'till the evening.
+
 ## 4:17 :: gill
 So Mordecai went his way,.... About the business he was directed to; the word used having sometimes the signification of passing over or transgressing, Jarchi interprets it of Mordecai's transgressing the command, by fasting on a festival; the letter being written on the thirteenth of Nisan, Esther 3:12, the next day was the passover, on which he supposes the fast began; and the three days were, the fourteenth, fifteenth, and sixteenth of the month, and belonged to the feast of the passover and of unleavened bread; so the Targum:
 
@@ -923,6 +3085,11 @@ and did according to all that Esther had commanded him; got the Jews together, a
 
 ## 4:17 :: keil_delitzsch
 And Mordochai went his way, i.e., from the place before the court of the king, to do what the queen had commanded him to do.
+
+## 4:17 :: trapp
+Esther 4:17 So Mordecai went his way, and did according to all that Esther had commanded him.
+
+Ver. 17. So Mordecai went his way, and did according, &c.] As he had put her upon a dangerous, but, as the cause stood, necessary, exploit (nature will venture its own particular good for the general, as heavy things will ascend to keep our vacuity, and preserve the universe); so he is ruled by her (though a woman, and once his pupil) when he perceived her counsel was good. Abraham must hear Sarah, and David Abigail, and Apollos Priscilla, when they speak reason. It is foretold of a man in Christ, that a little child shall lead him, Isaiah 11:6.
 
 ## 5:1 :: geneva
 (a) That is, after the Jews had begun to fast.
@@ -944,6 +3111,70 @@ and the king sat upon his royal throne, in the royal house, over against the gat
 ## 5:1 :: keil_delitzsch
 On the third day Esther put on her royal apparel and entered the inner court of the king's house, opposite the dwelling of the king, where he was sitting on his throne before the gate (Est 5:1). The third day must be counted from the day of the transaction between the queen and Mordochai (Est 4:14); the first day being that on which it took place. The fasting, then, would not begin till midday; and on the third day Esther went to the king to invite him on that day to a banquet, which would surely take place in the forenoon. Thus the three days' fast would last from the afternoon of the first to the forenoon of the third day, i.e., from 40 to 45 hours. מלכוּת תּלבּשׁ, she put on royalty, royal dignity, i.e., arrayed herself in royal apparel. Bertheau thinks that the word לבוּשׁ has been inadvertently omitted before מלכוּת; but such a conjecture is without sufficient support, the passages Est 6:8 and Est 8:15 being of another kind. The expression is elliptical, and מלכוּת is easily completed by the notion לבוּשׁ furnished by the verb. Est 5:2 When the king saw Queen Esther standing in the court, she obtained favour in his eyes (see rem. on Est 2:9), and he held out to her the golden sceptre that was in his hand; and Esther drew near and touched the top of the sceptre, probably kissed it, as the Vulgate renders the word. Est 5:3-4 The king, concluding from the circumstance of her appearing there unsummoned, that she had some urgent matter to bring before him, said to her: "What wilt thou, Queen Esther? and what is thy request? To the half of the kingdom it shall be granted thee." A short expression for: if thy request relates even to the half of the kingdom, it shall be granted. Est 5:4. Esther, however, for the present requested nothing further, than that on that day (to-day) the king and Haman should come to the banquet she had prepared. על טּוב אם like Est 1:19. Est 5:5 The king commanded Haman to hasten thither, to do as the queen had said. מהרוּ, hastened Haman, i.e., sent to fetch him quickly. מהר like Ch2 18:8; Kg1 22:9. לעשׂות, that the word of the queen might be done, carried out. Est 5:6 At the repast, and indeed at "the banquet of wine," when the greatest cheerfulness would prevail, the king repeated his question as to the desire of the queen, making the same promise as in Est 5:3. ותעשׂ, an abbreviated form of the imperfect תּעשׂה, is optative or jussive: and it shall be done. Est 5:7-8 Esther answered: "My petition and my request - if I have found favour in the sight of the king, and if it please the king to grant my petition and to do my request, let the king and Haman come to the banquet that I shall prepare for them, and to-morrow I will do as the king hath said," i.e., make known my request. Though the king had, in the midst of the gaiety, asked what was Esther's request, she did not esteem the time an appropriate one for expressing it. She begins: my petition and my request, - but then stops, and says only, if the king will do her the favour to come with Haman to a banquet again on the morrow, she will then bring forward her petition. Esther invited Haman with the king on both occasions, that, as Calovius remarks, eum apud regem praesentem accusaret decreti surrepti contra suos populares nomine, et in os omnes cavillandi vias ei praecluderet.
 
+## 5:1 :: poole
+On the third day; of which See Poole "Est 4:16".
+
+Esther put on her royal apparel; that she might render herself as amiable in the king’s eyes as she could, and so obtain her request.
+
+## 5:1 :: barnes
+Over against the gate - This is the usual situation of the throne in the “throne-room” of an Oriental palace. The monarch, from his raised position, can see into the court through the doorway opposite to him, which is kept open.
+
+## 5:1 :: clarke
+CHAPTER V
+
+Esther presents herself before the king, and finds favour in his
+
+sight, 1, 2.
+
+He asks what her request is, and promises to grant it, 3.
+
+She invites him and Haman to a banquet, which they accept, 4, 5.
+
+He then desires to know her request; and she promises to make
+
+it known on the morrow, if they will again come to her banquet,
+
+6-8.
+
+Haman, though overjoyed at the manner in which he was received
+
+by the queen, is indignant at the indifference with which he
+
+is treated by Mordecai, 9.
+
+He goes home, and complains of this conduct to his friends, and
+
+his wife Zeresh, 10-13.
+
+They counsel him to make a gallows of fifty cubits high, and to
+
+request the king that Mordecai may be hanged on it, which they
+
+take for granted the king will not refuse; and the gallows is
+
+made accordingly, 14.
+
+NOTES ON CHAP. V
+
+Verse 1. On the third day] Most probably the third day of the fast which she has prescribed to Mordecai and the Jews.
+
+## 5:1 :: trapp
+Esther 5:1 Now it came to pass on the third day, that Esther put on [her] royal [apparel], and stood in the inner court of the king’s house, over against the king’s house: and the king sat upon his royal throne in the royal house, over against the gate of the house.
+
+Ver. 1. Now it came to pass on the third day] That is, on the fifteenth day of the month Nisan, as the Hebrew annals say. Cum adhuc ferverent popularium suorum preces, whiles the prayers of her countrymen (like those of Cornelius, Acts 10:4), were come up for a memorial before God, she takes her opportunity and speeds accordingly. She knew that sweet passage, Psalms 145:18, "The Lord is nigh to all that call upon him, to all that call upon him in truth. He will fulfil the desire of them that fear him: he also will hear their cry, and will save them," &c. This she could afterwards seal to and say, This poor soul cried, and the Lord heard her, and saved her out of all her troubles, Psalms 34:6. Luther’s widow confessed that she never understood many of David’s Psalms till she was in deep affliction.
+
+That Esther put on her royal apparel] She knew that
+
+Hanc homines decorant, quam vestimenta decorant,
+
+Men glorify her as than they glorify her clothes. People are usually regarded as they are habited, and good clothes conduce much to the setting forth of beauty to the best. Like a right daughter of Sarah, 1 Peter 3:3; 1 Peter 3:5, she knew that the outward adorning, by plaiting the hair, wearing of gold, and putting on of apparel, would not at all commend her to God (in obedience to whom she had wanzed her face with fasting, and trusted that he would put upon her his comeliness), but considering that the king, her husband, looked much at such things, she laid aside her fasting weeds, and put on her best. Induit se regno (so the original runs), she clothed herself in rich and royal array; as Queen Mary of England did on her coronation day: her head was so laden with precious stones, that she could hardly hold it up, saith the story; and all things else were according. Whether Esther came to the king, leaning upon one maid, and having another to hold up her train, as Josephus hath it, is uncertain. It is likely she left her attendants outside, lest she should draw them into danger; and contented herself (when she went in to the king) with those faithful companions, Faith, Hope, and Charity, who brought her off also with safety, according to Proverbs 18:10; Proverbs 14:26.
+
+And stood in the inner court of the king’s house] A bold adventure questionless, but the fruit of the prayer of faith; this was it that put spirit and mettle into her. What if she were queen? so had Vashti been, and yet discarded for her disobedience. Besides, how could she tell, either, what the king’s mind towards her was; (he had not seen her of a month, and if Haman knew her to be a Jewess, what would not he suggest against her?) or, what was the mind of God, till he had signified it by the event. It was therefore a heroical courage in Esther, proceeding from her faith, which, when it is driven to work alone without sense, then God thinks it lieth upon his credit to show mercy.
+
+Over against the king’s house] Where she might see him, and be seen by him. This she did, Nec temere, nec timide, Neither rashly nor fearfully, which, saith one, is the Christian’s motto.
+
+And the king sat upon his royal throne] Royal indeed, as Athenaeus describeth it. But yet short of Solomon’s, 1 Kings 10:18, much more of the Lord Christ’s, supported aud surrounded with an innumerable company of angels. It should be our earnest desire to see this King of glory upon his throne; to see him and enjoy him. Austin wished that he might have seen three things: 1. Romam in flore; 2. Paulum in ore; 3. Christum in corpore. Rome in the flourish, Paul in the pulpit, Christ in the flesh. Venerable Bode cometh after, and correcting this last wish, saith, Imo vero Christum in solio sedentem, Let me see Christ upon his throne royal rather. Isaiah saw him so, Isaiah 6:1, and took far more delight therein than the merry Greeks did or could do at their Olympic games, celebrated at the same time, in 760-759 BC, 1590 years after the flood, in the 14th Jubilee, according to Ussher.
+
 ## 5:2 :: geneva
 (b) Which was a sign that her coming was agreeable to him, Es 4:11.
 
@@ -959,6 +3190,36 @@ the king held out to Esther the golden sceptre that was in his hand--This golden
 
 touched the top of the sceptre--This was the usual way of acknowledging the royal condescension, and at the same time expressing reverence and submission to the august majesty of the king.
 
+## 5:2 :: poole
+The king held out the golden sceptre, in testimony that he pardoned her presumption, and accepted her person, and was ready to grant her petition.
+
+Esther touched the top of his sceptre, in token of her thankful acceptance of the king’s great favour, and of her reverence and submission to his majesty, whereof that might possibly be a usual token, and it may be, at the king’s call and invitation to her to come near to him.
+
+## 5:2 :: clarke
+Verse 2. She obtained favour in his sight] The Septuagint represents "the king as being at first greatly enraged when he saw Esther, because she had dared to appear before him unveiled, and she, perceiving this, was so terrified that she fainted away; on which the king, touched with tenderness, sprung from his throne, took her up in his arms, laid the golden sceptre on her neck, and spoke to her in the most endearing manner." This is more circumstantial than the Hebrew, but is not contrary to it.
+
+The golden sceptre that was in his hand.] That the kings of Persia did wear a golden sceptre, we have the following proof in Xenophon: Ὁτι ου τοδε το χρυσουν σκηπτρον το την βασιλειαν διασωξον εστιν, αλλ' πιστοι φιλοι σκηπτρον βασιλευσιν αληθεστατον και ασφαλεστατον. See Cyrop., lib. viii., p. 139, edit. Steph. 1581. It is not, said Cyrus to his son Cambyses, the GOLDEN SCEPTRE that saves the kingdom; faithful friends are the truest and safest sceptre of the empire.
+
+## 5:2 :: trapp
+Esther 5:2 And it was so, when the king saw Esther the queen standing in the court, [that] she obtained favour in his sight: and the king held out to Esther the golden sceptre that [was] in his hand. So Esther drew near, and touched the top of the sceptre.
+
+Ver. 2. And it was so] God, the great heart disposer, so ordered it.
+
+That when the king saw Esther the queen, &c.] Beautified by God in a special manner, as was Moses, αστειος τω θεω, Acts 7:20, Stephen, Acts 6:15, &c. And some faces we know do appear most orientally fair when they are most instamped with sorrow.
+
+That she obtained favour in his sight] Josephus saith, that at first the king frowned upon her, so that she fell into a swoon before him. Rex autem, voluntate arbitror Dei, mentem mutavit, i.e. but the king, as God would have it, changed his mind, and cheered her up. How true this is I know not; but this I know, that the wrath of a king is as the roaring of a lion, which is so terrible, that it astonieth all that hear it, and that omne trahit secum Caesaris ira malum. All drag the evil wrath with Caesar himself. Sir Christopher Hatton, being checked and threatened by Queen Elizabeth, died soon after; neither could the queen, having once cast him down with her word only, raise him up again, though she visited him, and comforted him. Esther here was soon raised and relieved.
+
+Deiecit ut relevet, premit ut solaria praestet;
+
+Enecat, ut possit vivificare Deus.
+
+And the king held out to Esther the golden sceptre] He did not kick her out of his presence, as some Cambyses would have done, neither did he command her to the block, as Henry VIII did his Anne Bullen upon a mere pretence of disloyalty; neither yet did he cashier her, as he had done Vashti for a less offence: but, by holding out his sceptre, shows his gracious respects unto her. This was the Lord’s own work, as was likewise that of old, that Laban should leave Jacob with a kiss, Genesis 31:55 Esau meet him with a kiss, Genesis 33:4, where the word kissed hath a prick over each letter in the original, to show the wonder of God’s work in changing Esau’s heart from his former hatred. {Hebrew Text Note} Let a man’s ways please the Lord, and men shall quickly befriend him. This is compendiosissima hominum gratiam consequendi via, saith Lavater here, the readiest way to win favour with all others. When David was once a man after God’s heart, whatsoever he did pleased the people.
+
+So Esther drew near, and touched the top of his sceptre] With her hand, saith the Chaldee; with her mouth, saith the Vulgate translation. This she did, either in token of submission, or for the avoiding of danger; for, as Josephus saith, He that touched the king’s sceptre was out of the reach of evil, O απτομενος, ακινδυνος. Wives should submit themselves to their own husbands, as it is fit in the Lord. Submission includeth reverence (in heart, speeches, gestures) and obedience to all their husband’s lawful commands and restraints. This is no more than is meet, saith the apostle, Colossians 3:19.
+
+## 5:2 :: wesley
+Held out - In testimony that he pardoned her presumption, and was ready to grant her petition. Touched - In token of her thankful acceptance of the king's favour, and of her reverence and submission.
+
 ## 5:3 :: geneva
 (c) Meaning by this that whatever she asked would be granted as in Mr 6:23.
 
@@ -972,6 +3233,23 @@ it shall be even given thee to the half of the kingdom; as it was usual with the
 ## 5:3 :: jfb
 it shall be even given thee to the half of the kingdom--This mode of speaking originated in the Persian custom of appropriating for the maintenance of great men, or royal favorites, one city for his bread, another for his wine, a third for his clothes, &c., so that the phrase denoted great liberality.
 
+## 5:3 :: barnes
+It shall be even given thee ... - Xerxes, on another occasion, when pleased with one of his wives, offered to grant her any request whatever, without limitation. Compare the margin reference.
+
+## 5:3 :: trapp
+Esther 5:3 Then said the king unto her, What wilt thou, queen Esther? and what [is] thy request? it shall be even given thee to the half of the kingdom.
+
+Ver. 3. Then said the king unto her] He perceived both by this her bold adventure, and also by her countenance and habit, that she had some very great suit to him. He therefore accosteth her (as the Lord did the angel, Zechariah 1:13) with good words and comfortable words. And this way one man may be an angel, nay, a god, to another, Genesis 33:10. Indeed, it is God that comforteth by the creature, as by a conduit-pipe. The air yieldeth light as an instrument; the water may heat, but not of itself. The Lord put it into the heart of Ahasuerus to cheer up Esther in this sort; wherein also he did but his duty, for no man ever yet hated his own flesh, but nourisheth and cherisheth it, even as the Lord the Church: so ought men to love their wives as their own bodies. He that loveth his wife loveth himself, Ephesians 5:28-29.
+
+What wilt thou, queen Esther?] That he called her by her name, and with such an honourable attribution, was a sign of no small favour. The hearts of Joseph’s brethren were so big swollen with spite and spleen, that they could not call him by his name, but said, "Behold, this dreamer," Genesis 37:19. So the Pharisees called our Saviour, This fellow, Eκεινος, John 7:11. And the Jews sought him at the feast, and said, Where is he? they could not find in their hearts to say, Where is Jesus? So Saul asked not for David, much less for his son-in-law David, but for the son of Jesse, by way of contempt. Christ tells his disciples that their enemies shall cast out their names for naught, Luke 6:22, and chargeth them courteously to salute their enemies, calling them friendly by their names, Matthew 5:47.
+
+And what is thy request?] q.d. Fear not to utter it, I am very earnest to know it, and fully resolved to grant it. It was more troublesome to Severus the emperor to be asked nothing than to give much. When any of his courtiers had not made bold with him, he would call him and say, Quid est cur nihil petes? What meanest thou to ask me nothing? Hitherto ye have asked me nothing (saith the King of saints to his beloved Esther); ask, that your joy may be full, John 16:24. He is worthily miserable that will not make himself happy by asking.
+
+It shall be given thee to the half of the kingdom] A proverbial rather than a prodigal speech, and much in this king’s mouth. If some ambitious Semiramis had had such an offer, what ill use might she soon have made of it! The dancing damsel made no good use of the like from Herod. But a bee can suck honey out of a flower, that a fly has not the skill to do. Esther prudently and modestly improveth the immoderate offer of the king, and conceiveth good hope. How much more may we (upon those exceeding great and precious promises given us by God) of an exuberancy of love, and a confluence of all comforts for this life and a better! especially since God doth not pay his promises with words, as Sertorius is said to have done; neither is he off and on with his people ( nec mutatur, nec mentitur), but performeth all with the better, as Naaman pressed the prophet’s man to take two talents when he asked but one. The widow of Sarepta had more than she could tell what to do with; her cruse never ceased running till she had no room. The Shunammite would ask nothing of the prophet, nor make use of his offered courtesy. He sends for her again, and makes her a free promise of that which she most wanted and desired, a son, 2 Kings 4:16. God’s kindness is beyond all this. He giveth his servants what they forget or presume to ask; and sends his Spirit to help them, and to form their prayers for them, and thereby to seal them up to the day of redemption, to assure them of the kingdom.
+
+## 5:3 :: wesley
+It shall be given - God in his providence often prevents the fears and outdoes the hopes of his servants. To the half of the kingdom - A proverbial expression: that is, nothing in reason shall be denied.
+
 ## 5:4 :: gill
 And Esther answered, if it seem good unto the king,.... She humbly submits it to his pleasure, suggesting it would be exceeding grateful to her, could it be granted:
 
@@ -980,10 +3258,38 @@ let the king and Haman come this day unto the banquet that I have prepared for h
 ## 5:4 :: jfb
 let the king and Haman come this day unto the banquet that I have prepared for him--There was great address in this procedure of Esther's; for, by showing such high respect to the king's favorite, she would the better insinuate herself into the royal affections; and gain a more suitable opportunity of making known her request.
 
+## 5:4 :: poole
+She invited Haman; partly that by showing such respect to the king’s great favourite she might insinuate herself into the king’s good opinion and affection; and partly that, if she saw fit, she might then present her request to the king.
+
+## 5:4 :: barnes
+Esther seems to have been afraid to make her real request of Xerxes too abruptly. She concluded that the king would understand that she had a real petition in the background, and would recur to it, as in fact he did Est 5:6; Est 7:2.
+
+## 5:4 :: clarke
+Verse 4. Let the king and Haman come this day unto the banquet] It was necessary to invite Haman to prevent his suspicion, and that he might not take any hasty step which might have prevented the execution of the great design.
+
+## 5:4 :: trapp
+Esther 5:4 And Esther answered, If [it seem] good unto the king, let the king and Haman come this day unto the banquet that I have prepared for him.
+
+Ver. 4. And Esther answered] She did not presently pour forth her whole heart into the king’s bosom, rail against Haman, beg for her people, &c., but prudently reserveth herself till a fitter opportunity. Unadvised open-heartedness is a fruit of fool-hardiness, Proverbs 29:11 : "A fool uttereth all his mind" (ye shall have it presently, so near his mouth doth it lie, that all will out suddenly): "but a wise man keepeth it in till afterwards," or, in an inner room ( in ulteriori animi recessu), as the word may be rendered, till he see his time to produce it.
+
+If it seem good to the king] Princes must have silken words given them, as the mother of Artaxerxes (perhaps Esther) told one. The rule of old was η ηκιστα, η ηδιστα, short or sweet.
+
+Let the king and Haman come this day to the banquet] She knew that the king loved Haman’s company, and especially at a banquet. It was policy in Rebecca to provide such savoury meat as the old man loved; so here. Be wise as serpents. David is commended for his prudent (and thereby prosperous) deporting himself in Saul’s house, 1 Samuel 18:14 God gave Solomon politic wisdom exceeding much. Who is a faithful and a wise servant? saith our Saviour, &c., Matthew 24:45. And "who is a wise man and endued with knowledge (saith St James) amongst you? let him show out of a good conversation his works, with meekness of wisdom," James 3:13. But if it were policy in Esther to invite Haman, whom she hated, was it likewise piety? did she not dissemble? R. Solomon saith, she invited Haman alone with the king, that other courtiers might envy him, and so undermine him. But that is but a sorry excuse, neither doth Lyra’s allegation of her good intention much mend the matter. They answer better, who say, that she invited him, that she might accuse him to his face; and so cut off all matter of his excuse or escape. Hereby also she would show, saith Lavater, that she accused him, not out of wrath or revenge; but that she was drawn to it, and, as it were, driven by mere necessity.
+
+## 5:4 :: wesley
+Haman - Whom she invited, that by shewing such respect to the king's great favourite, she might insinuate herself the more into the king's affection; and, that if she saw fit, she might then present her request to the king.
+
 ## 5:5 :: gill
 Then the king said, cause Haman to make haste, that he may do as Esther hath said,.... That is, he ordered some of his servants to make haste and acquaint Haman with the queen's invitation, and to press him to make haste to comply with it:
 
 so the king and Haman came to the banquet that Esther had prepared; which was wisely done, to prepare for what she had to say to the king, when cheerful with wine, and when she had her adversary with him alone.
+
+## 5:5 :: trapp
+Esther 5:5 Then the king said, Cause Haman to make haste, that he may do as Esther hath said. So the king and Haman came to the banquet that Esther had prepared.
+
+Ver. 5. Then the king said, Cause Haman to make haste] Heb. Accelerate or hasten Haman, sc. to an ill bargain, as it proved the very next day. Look how thunder commonly happens when the sky seemeth most clear; so Haman saw himself enveloped with a storm in one of the fairest days of his fortune. Philosophers say, that before a snow the weather will be warmish; when the wind lies the great rain falls, and the air is most quiet when suddenly there will be an earthquake.
+
+So the king and Haman came to the banquet] Who but the king and Haman? So Tiberius called Sejanus, My Sejanus, partaker of all my cares and counsels, &c., and made him his colleague in the empire, Sιανον τον εμον, κοινωνιον φροντιδων (Dio). But he soon cast him from supreme honour to extreme ignominy, so that the same senator who accompanied him to the senate conducted him to prison; they which sacrificed unto him as to their god, which kneeled down to him to adore him, scoffed at him, and loaded him with contempt and contumelies. So Caesar Borgia, that restless ambitionist, who, emulating Julius Caesar, would needs be aut Caesar, aut nullus, either Caesar or nothing, was shortly after et Caesar, et nullus, both Caesar and nothing, being slain in the kingdom of Navarre.
 
 ## 5:6 :: geneva
 (d) Because they used to drink excessively in their banquets they called the banquet by that which was most in use or esteemed.
@@ -995,8 +3301,36 @@ what is thy petition? and it shall be granted thee: and what is thy request? eve
 
 (i) Var. Hist. l. 12. c. 1.
 
+## 5:6 :: poole
+At the banquet of wine; either,
+
+1. At the latter end of the feast, when they used to drink wine more freely, whereas in the former part most of their drink was water. Or,
+
+2. At her banquet; which is so called, because it consisted not of meals, which probably the king had plentifully eaten before at his own table, but of fruits and wines; which banquets were very frequent among the Persians.
+
+## 5:6 :: barnes
+The banquet of wine - After the meats were removed, it was customary in Persia to continue the banquet for a considerable time with fruits and wine. During this part of the feast, the king renewed his offer.
+
+## 5:6 :: clarke
+Verse 6. The banquet of wine] At that part of the banquet when the wine was introduced.
+
+## 5:6 :: trapp
+Esther 5:6 And the king said unto Esther at the banquet of wine, What [is] thy petition? and it shall be granted thee: and what [is] thy request? even to the half of the kingdom it shall be performed.
+
+Ver. 6. And the king said unto Esther at the banquet of wine] Which seemeth to have been after the other banquet of dainties and sweetmeats, during which they drank water. Only the king had aurum potabile, a golden water prepared, which he and his eldest son alone might drink; and none else might taste of it on pain of death, των δε αλλων εαν τις πιη θανατον η ζημια (Athenaeus). At this latter banquet they drank wine freely one to another; and, inter poculorum laetitiam, as Josephus hath it, Eν τω πατω, Inter pocula, when his heart was now merry within him, after he had drunk wine abundantly, as the Latin hath it, the king said unto Esther,
+
+What is thy petition? to the half of the kingdom] The promise the king reneweth, as supposing that Esther durst not propose her request because of the greatness of the matter; and assuring her that she should have it, though never so great. And saith not the God of heaven as much to his servants and suppliants? Isaiah 45:11 Jeremiah 33:3. Why, then, stand they off in a sinful shamefacedness, and improve not to the utmost this divine indulgence, this precious privilege? why say they not with Luther (who well understood the latitude of this royal charter), Fiat mea voluntas, Let my will be done: my will, I say, because the same with thine, Lord? why do they not grow upon God, and work upon his promise (which is so exceeding broad, Psalms 119:96), as David did? 1 Chronicles 17:23-25; he goes over it again, and yet still encroacheth, 1 Chronicles 17:26; he presseth and oppresseth it, till he hath expressed the sweetness out of it, and so we have all good leave to do, Isaiah 66:11, even to suck and be satisfied by those full-strutting breasts of divine consolation. But what mean those foul great babies, the Papists, to pray the Virgin Mary to exhibit unto them the breasts of her grace? &c. And what frontless blasphemers are they to say, that God the Father hath shared his kingdom with her; keeping his justice to himself, and giving his mercy to her to dispose of? And this, say they, that they may not seem to be mad without reason, was prefigured by Ahasuerus’s saying to Esther, I will grant thy request to the half of my kingdom.
+
+## 5:6 :: wesley
+Of wine - So called, because it consisted not of meats, which probably the king had plentifully eaten before, but of fruits and wines; which banquets were very frequent among the Persians.
+
 ## 5:7 :: gill
 Then answered Esther and said, my petition and my request is. What she should for the present make; the principal one she had to ask, for wise reasons, she still deferred.
+
+## 5:7 :: trapp
+Esther 5:7 Then answered Esther, and said, My petition and my request [is];
+
+Ver. 7. My petition and my request is] She speaks to the king in his own very words: and so must we if we mean to speed in heaven. Take unto you words, and say, Take away all iniquity, and give good, &c. Produce God’s own words in prayer, and say, as she did to Judah, "Whose are these?" Genesis 38:25. He loves to be set upon in his own words, to be pressed with his promise, to be sued upon his bond. This David knew, and therefore cries, Psalms 86:11, "Unite my heart to fear thy name": it is as if he should say, Thou hast promised, Lord, to give me one heart, Ezekiel 11:19; behold, I find mine heart divided, my thoughts dissipated, and myself disabled for duty (for Anima dispersa fit minor), Unite it, I beseech thee, &c. This is the way to make our prayers to be nigh the Lord day and night, as Solomon phraseth it, 1 Kings 8:59.
 
 ## 5:8 :: geneva
 (e) I will declare what I demand.
@@ -1015,6 +3349,24 @@ let the king and Haman come to the banquet that I shall prepare--The king ate al
 
 Next: Esther Chapter 6
 
+## 5:8 :: poole
+I will acquaint thee with my humble request. She did not present her petition at this time, but delayed it till the next meeting; either through modesty, or because she was a little daunted with the king’s presence, and had not yet good courage to propose her request; or in policy, because she would further engage the king’s affection to her by a second entertainment, and would also intimate to him that her petition was of a more than ordinary nature; and principally by direction and disposition of the Divine Providence, which took away her courage or utterance for this time, that she might have a better opportunity for it the next time, by that great accident which happened before it.
+
+## 5:8 :: clarke
+Verse 8. I will do to-morrow] She saw she was gaining on the king's affections; but she was not yet sufficiently confident; and therefore wished another interview, that she might ingratiate herself more fully in the king's favour, and thus secure the success of her design. But Providence disposed of things thus, to give time for the important event mentioned in the succeeding chapter.
+
+## 5:8 :: trapp
+Esther 5:8 If I have found favour in the sight of the king, and if it please the king to grant my petition, and to perform my request, let the king and Haman come to the banquet that I shall prepare for them, and I will do to morrow as the king hath said.
+
+Ver. 8. If I have found favour in the sight of the king] As she had, not so much by her beauty and bravery (wherein Vashti perhaps might easily have compared with her), but by the finger of God, who tames for his elect the fiercest creatures (as he did the lions to Daniel, and other savage beasts to the martyrs, whom they would not meddle with), and turneth the king’s heart, as the rivers of water, into what channel soever he pleaseth to put it, Proverbs 21:1, as the ploughman doth the watercourse with his paddle, or the gardener with his hand.
+
+And if it please the king] See Esther 5:4, and submit to God, James 4:7.
+
+And I will do tomorrow as the king hath said] She had learned to prefer opportunity before time. There might be some by at this first banquet whose company she liked not; or she might not yet have so clear an answer in her own heart to her former prayers, and therefore desireth some further time that night to seek God: whatever the reason of her putting it off till next day was, God’s holy hand was in it, that Mordecai might be first so greatly honoured, and Haman’s high gallows prepared: Ilium utique magis securum, Regem autem magis benevolum magisque fecit attentum, saith Rupertus. Hereby she made Haman more secure, and the king more kind and attentive.
+
+## 5:8 :: wesley
+Tomorrow - I will acquaint thee with my humble request. She did not present her petition at this time, but delayed it 'till the next meeting; either because she was a little daunted with the king's presence, or, because she would farther engage the king's affection to her, and would also intimate to him that her petition was of a more than ordinary nature: but principally by direction of Divine providence, which took away her courage of utterance for this time, that she might have a better opportunity for it the next time, by that great accident which happened before it.
+
 ## 5:9 :: henry
 This account here given of Haman is a comment upon that of Solomon, Pro 21:24. Proud and haughty scorner is his name that deals in proud wrath. Never did any man more answer that name than Haman, in whom pride and wrath had so much the ascendant. See him, I. Puffed up with the honour of being invited to Esther's feast. He was joyful and glad of heart at it, Est 5:9. Observe with what a high gust he speaks of it (Est 5:12), how he values himself upon it, and how near he thinks it brings him to the perfection of felicity, that Esther the queen did let no man come with the king to the banquet but his mighty self, and he thought it was because she was exceedingly charmed with his conversation that the next day she had invited him also to come with the king; none so fit as he to bear the king company. Note, Self-admirers and self-flatterers are really self-deceivers. Haman pleased himself with the fancy that the queen, by this repeated invitation, designed to honour him, whereas really she designed to accuse him, and, in calling him to the banquet, did but call him to the bar. What magnifying glasses do proud men look at their faces in! And how does the pride of their heart deceive them! Oba 1:3. II. Vexing and fretting at the slight that Mordecai put upon him, and thereby made uneasy to himself and to all about him. 1. Mordecai was as determined as ever: He stood not up, nor moved for him, Est 5:9. What he did was from a principle of conscience, and therefore he persevered in it, and would not cringe to Haman, no, not when he had reason to fear him and Esther herself complimented him. He knew God could and would deliver him and his people from the rage of Haman, without any such mean and sneaking expedients to mollify him. Those that walk in holy sincerity may walk in holy security, and go on in their work, not fearing what man can do unto them. He that walks uprightly walks surely. 2. Haman can as ill bear it as ever; nay, the higher he is lifted up, the more impatient is her of contempt and the more enraged at it. (1.) It made his own spirit restless, and put him into a grievous agitation. He was full of indignation (Est 5:9) and yet refrained himself, Est 5:10. Gladly would he have drawn his sword and run Mordecai through for affronting him thus; but he hoped shortly to see him fall with all the Jews, and therefore with much ado prevailed with himself to forbear stabbing him. What a struggle had he in his own bosom between his anger, which required Mordecai's death immediately (O that I had of his flesh! I cannot be satisfied! Job 31:31), and his malice, which had determined to wait for the general massacre! Thus thorns and snares are in the way of the froward. (2.) It made all his enjoyments sapless. This little affront which he received from Mordecai was the dead fly which spoiled all his pot of precious ointment; he himself owned in the presence of his wife and friends, to the everlasting reproach of a proud and discontented mind, that he had no comfort in his estate, preferment, and family, as long as Mordecai lived and had a place in the king's gate, Est 5:10-13. He took notice of his own riches and honours, the numerousness of his family, and the high posts to which he was advanced, that he was the darling of the prince and the idol of the court; and yet all this avails him nothing as long as Mordecai is unhanged. Those that are disposed to be uneasy will never want something or other to be uneasy at; and proud men, though they have much to their mind, yet, if they have not all to their mind, it is as nothing to them. The thousandth part of what Haman had would serve to make a humble modest man as much of a happiness as he expects from this world; and yet Haman complained as passionately as if he had been sunk into the lowest degree of poverty and disgrace. III. Meditating revenge, and assisted therein by his wife and his friends, Est 5:14. They saw how gladly he would dispense with his own resolution of deferring the slaughter till the time determined by the lot, and therefore advised him to take an earnest and foretaste of the satisfaction he then expected in the speedy execution of Mordecai; let him have that to please him at the moment; and having, as he thought, made sure the destruction of all the Jews, at the time appointed, he will not think scorn, for the present, to lay hands on Mordecai alone. 1. For the pleasing of his fancy they advise him to get a gallows ready, and have it set up before his own door, that, as soon as ever he could get the warrant signed, there might be no delay of the execution; he would not need so much as to stay the making of the gallows. This is very agreeable to Haman, who has the gallows made and fixed immediately; it must be fifty cubits high, or as near that as might be, for the greater disgrace of Mordecai and to make him a spectacle to every one that passed by; and it must be before Haman's door, that all men might take notice it was to the idol of his revenge that Mordecai was sacrificed and that he might feed his eyes with the sight. 2. For the gaining of his point they advise him to go early in the morning to the king, and get an order from him for the hanging of Mordecai, which, they doubted not, would be readily granted to one who was so much the king's favourite and who had so easily obtained an edict for the destruction of the whole nation of the Jews. There needed no feigned suggestion; it was enough if he let the king know that Mordecai, in contempt of the king's command, refused to reverence him. And now we leave Haman to go to bed, pleased with the thoughts of seeing Mordecai hanged the next day, and then going merrily to the banquet, and not dreaming of handselling his own gallows.
 
@@ -1028,10 +3380,53 @@ he was full of wrath against Mordecai; it was a sad mortification to him, and a 
 ## 5:9 :: keil_delitzsch
 Haman went forth from the palace satisfied and with a joyful heart. When, however, he saw Mordochai in the king's gate, who neither stood up nor trembled before him, he was full of indignation against him. וגו קם ולא are circumstantial clauses following the principal clause without a copula. קם and זע are perfects, and ולא - ולא are used in the sense of neque - neque. זוּע constructed with מן means to tremble before any one, to be disquieted. Est 5:10 Haman, however, refrained himself; and without immediately giving vent to his rage at Mordochai, went home and sent for his friends and his wife Zeresh, that he might unburden himself before them, and take counsel with them for Mordochai's destruction. Est 5:11-12 He first spoke to them of his wealth and domestic happiness, of the "glory of his riches and the multitude of his children." From Est 9:7-10 we learn that Haman had ten sons; and many sons were not looked upon as a great blessing from God by the Israelites only, but were also esteemed a signal prosperity among the Persians, the king annually sending presents to him who had the greatest number of sons. (Note: Herod. says, i. 136: Ἀνδραγαθίη δ ̓ αὕτη ἀποδέδεκται, μετὰ τὸ μάχεσθαι εἶναι ἀγαθὸν ὅς ἂν πολλοὺς ἀποδέξῃ παῖδας τῷ δὲ τοὺς πλείστους ἀποδεικνύντι δῶρα ἐκπέμπει ὁ βασιλεὺς ἀνὰ πᾶν ἔτος. Comp. Strabo. xv. 3. 17.) Haman next recounted to them the great honours he had attained; כּל־אשׁר את, all how the king had made him great, and how he had advanced him above the princes; comp. Est 3:1. אשׁר is a second accusative of the means by which something is brought to pass. Finally, Est 5:12, what high distinction had just been accorded him, by the queen having invited him alone to come to her banquet with the king. "Yea, Esther the queen did let no man come in with the king unto the banquet which she had prepared but myself; and to-morrow am I also invited unto her with the king." אף enhances the meaning: even this honour is shown me. קרוּא־להּ אני, I am her invited guest = I am invited to her and by her; comp. Ew. 295, c. Est 5:13 And yet all his good fortune is embittered to him as often as he sees the hated Jew Mordochai. "And all this availeth me not at every time when I see the Jew Mordochai sitting in the king's gate." לי שׁוה is, not being equalled to me, i.e., not answering my desires, not affording me satisfaction.אשׁר בּכל־עת, at all time when = as often as. The fortune and honour he enjoys fail to satisfy him, when he sees the Jew Mordochai refuse to show him the reverence which he claims. Est 5:14 His wife and all his friends advise: "Let a tree be made (set up) fifty cubits high, and to-morrow speak to the king, that Mordochai may be hanged thereon (i.e., impaled; see on תּלה Est 2:23); and then go in merrily with the king to the banquet." The counsellors take it for granted that the king will without hesitation agree to Haman's proposal to execute Mordochai, and therefore advise him at once to make the necessary preparations, so that the hated Jew may be hanged on the morrow before the banquet, and Haman may then go with the king to the feast prepared by the queen, free from all annoyance. גב עץ עשׂה, to make, i.e., to erect a high tree. The higher the stake, the farther would it be seen. The 3rd pers. plur. יעשׂוּ stands instead of the passive: let them make = let ... be made. So too יתלוּ for let ... be hanged. This speech pleased Haman, and he caused the stake to be erected.
 
+## 5:9 :: poole
+Mordecai stood not up, nor moved for him; partly, lest he should seem or be interpreted to give him that adoration which he hitherto had justly denied; partly, because by his bloody and barbarous design and practice he had put off all humanity, and forfeited all respect; and partly, to show how little he feared him, and that he had a firm confidence in his God that he would deliver him and his people in this great exigence; which he was the more encouraged to hope, because God had inclined Esther’s heart to that pious and valiant resolution of interceding with the king, which he doubted not would meet with good success.
+
+## 5:9 :: barnes
+He stood not up, nor moved for him - This was undoubtedly a serious breach of Persian etiquette, and may well have angered Haman.
+
+## 5:9 :: clarke
+Verse 9. That he stood not up, nor moved for him] This was certainly carrying his integrity or inflexibility to the highest pitch. But still we are left to conjecture that some reverence was required, which Mordecai could not conscientiously pay.
+
+## 5:9 :: trapp
+Esther 5:9 Then went Haman forth that day joyful and with a glad heart: but when Haman saw Mordecai in the king’s gate, that he stood not up, nor moved for him, he was full of indignation against Mordecai.
+
+Ver. 9. Then went Haman forth that day joyful] Saeculi laetitia est impunita nequitia, saith an ancient. He looked upon himself now as no less favoured by the queen than by the king, and was puffed up with this new honour, as a bubble is with a child’s blast in a walnut shell with a little soap, but it shortly after falls down again into his eyes and vexeth him.
+
+And with a glad heart] But he rejoiced, as many more do, in a thing of nought, Amos 6:13. And the end of his mirth was heaviness, Proverbs 14:13. It was risus Sardonius, mirth of Sardonius, like that of those, who being stung with the Tarantula (a viper in Italy), die laughing and capering. Or as the dolphin, that sporteth most before a storm. Or as the little fishes, that swimming merrily down the silver stream of Jordan, fall shortly after into the Dead Sea. Haman doubtless held himself now the happiest man alive; as having the royalty, not of the king’s ear only, but of the queen’s too, as he foolishly fancied. This wicked one boasted of his heart’s desire, and as for all his enemies, he puffed at them, Psalms 10:8; Psalms 10:5-6. He said in his heart, I shall not be moved, I shall never be in adversity. Herodotus saith of Apryes, king of Egypt (Pharaoh-Hophrah, Jeremiah calleth him, Jeremiah 43:9), that he conceited and bragged that his kingdom was better settled to him than that any, either God or man, could remove him; yet was he afterwards taken and hanged by his own subjects. Aelian tells us, that Dionysius, the tyrant, thought it impossible that he should have been cast out of Sicily, but it proved otherwise. How suddenly were Alexander, the great conqueror, and Julius Caesar, the perpetual dictator, cut off, and quenched, as the fire of thorns! Psalms 118:12. Sic transit gloria mundi. So passes the glory of the world. The world’s greatest darlings are in no better condition than the bull that goes to be sacrificed with garlands on his head and music before him, but suddenly feels the stroke of the murdering axe.
+
+But when Haman saw Mordecai in the king’s gate] There he sat, and would not stir an inch, for Haman’s greatness; as resolute he remained, notwithstanding the bloody edict now published, as was Rawlins White, the martyr, in Queen Mary’s days. The bishop of Llandaff pretended to pray for his conversion; after which he said, Now, Rawlins, how is it with thee? Wilt thou revoke thine opinions or no? Surely, said he, my lord, Rawlins you left me, and Rawlins you find me, and Rawlins, by God’s grace, I will continue. The heavens shall as soon fall, said another, as I will recant. This the mad world styles stiffness, self-willedness, fool-hardiness, &c., as was before noted; but the saints do it out of Christian courage, an invincible faith, and zeal for God’s cause and kingdom.
+
+That he stood not up, nor moved for him] No, not he, ne minimo quidem obsequiolo, he neither moved nor muted. For he looked upon him, first, as a vile person, and therefore fit to be slighted, Psalms 15:4. Next, as an utter enemy to God and his people, a sworn swordman to the devil. Lastly, Mordecai herein showed himself constant to his principles, and to his former practice, which a good man may not easily alter, lest all be questioned. Besides, should he but have any whit yielded, Haman would have been thereby hardened, and his pride heightened. He therefore very honestly persisteth in his purpose, and giveth that wretch less respect than ever.
+
+He was full of indignation against Mordecai] Full, as heart could hold, of hot wrath; so that he gloweth like a fire coal, Et fere crepat medius. So unsatisfiable is ambition, so restless, and so vindictive.
+
+## 5:9 :: wesley
+Nor moved - To shew how little he feared him, and that he had a firm confidence in his God, that he would deliver him and his people in this great exigency.
+
 ## 5:10 :: gill
 Nevertheless Haman refrained himself,.... From showing any outward resentment to Mordecai, from laying hands upon him or taking revenge on him, as being too much below him to avenge himself on a single person, when the whole body of the people Mordecai belonged to would shortly feel the power of his hand for such insolent treatment of him:
 
 and when he came home, he sent and called for his friends, and Zeresh his wife; who, the Targum says, was the daughter of Tatnai, the governor on the other side the river, Ezra 5:3.
+
+## 5:10 :: poole
+Haman refrained himself from taking present vengeance upon Mordecai, to which he was strongly inclined, and which he might easily have effected, either by his own or any of his servants’ hands, without any expectation or fear of inconvenience to himself, who having obtained license to destroy a whole nation, could easily get a pardon for having killed one obscure and infamous member of it. Herein therefore God’s wise and powerful providence appeared in disposing Haman’s heart, contrary to his own inclination and interest, and making him, as it were, to put fetters upon his own hands.
+
+## 5:10 :: barnes
+Zeresh - This name is probably connected with the Zend zara, “gold.” Compare the Greek “Chrysis.”
+
+## 5:10 :: trapp
+Esther 5:10 Nevertheless Haman refrained himself: and when he came home, he sent and called for his friends, and Zeresh his wife.
+
+Ver. 10. Nevertheless Haman refrained himself] Much ado he had to forbear mischieving him; he was fain to force himself thereunto, as the word signifieth; for his fingers even itched to be having him by the ears, or to be bathing in his blood. This he did not, haply because he dared not, because Mordecai was the king’s servant, his doorkeeper, as it is thought, and so went under his protection. It would therefore have reflected upon the king himself, if he should lay violent hands on him. Most sure it is, that God held his hands, and preserved Mordecai for further good to his Church. Precious in the sight of the Lord is the death of his saints; neither will he send them to bed till they have done their work.
+
+And when he came home, he sent and called for his friends] This had been a wise man’s part, if he had done it for any good purpose. But as he was in an ill case to consult, as being full of rage, so he minded nothing but revenge, and therefore advised with none but such as would say with him, and thereby hasten his downfall.
+
+And Zeresh his wife] Ut consiliariornm primam et praecipuam. That she was wise above her sex, see Esther 6:13. But had she been as wise as Pilate’s wife was she would not have given here such pestilent counsel, but have warned her husband of meddling with just men. Have these workers of iniquity no knowledge, that they eat up God’s people as they eat bread? that they make account to make but a breakfast of them? Psalms 14:4.
+
+## 5:10 :: wesley
+Refrained - From taking present vengeance upon Mordecai, which he might easily have effected, either by his own, or any of his servants hands, without any fear of inconveniency to himself. But herein God's wise and powerful providence appeared, in disposing Haman's heart, contrary to his own inclination, and making him, as it were, to put fetters upon his own hands.
 
 ## 5:11 :: geneva
 (f) Thus the wicked when they are promoted instead of acknowledging their charge and humbling themselves, wax ambitious, disdainful and cruel.
@@ -1045,6 +3440,38 @@ and how he had advanced him above the princes and servants of the king. See Esth
 
 (k) Herodot, Clio, sive, l. 1. c. 136. Strabo. Geograph. l. 15. p. 504.
 
+## 5:11 :: poole
+Haman told them of the glory of his riches; partly to gratify his own vain-glorious humour; and partly to aggravate Mordecai’s impudence in denying him civil respect, and to alleviate his own vexation caused by it.
+
+## 5:11 :: barnes
+The multitude of his children - Herodotus tells us that, next to prowess in arms, it was regarded as the greatest proof of manly excellence in Persia to be the father of many sons.” Haman had ten sons (see the margin reference).
+
+## 5:11 :: clarke
+Verse 11. The multitude of his children] The Asiatic sovereigns delight in the number of their children; and this is one cause why they take so many wives and concubines.
+
+## 5:11 :: trapp
+Esther 5:11 And Haman told them of the glory of his riches, and the multitude of his children, and all [the things] wherein the king had promoted him, and how he had advanced him above the princes and servants of the king.
+
+Ver. 11. And Haman told them of the glory of his riches] Favourites, observing their mollissima fandi tempora, get many times much wealth under princes; as did Sejanus under Tiberius; Seneca under Nero; that rich and wretched Cardinal, Henry Beaufort, bishop of Winchester, and chancellor of England, in the reign of Henry VI; Cardinal Wolsey, under Henry VIII. That Haman had feathered his nest well appears by his large offer to the king of ten thousand talents of silver, &c. Now riches render a man glorious in the world’s eye; hence they go coupled together, Proverbs 3:16; Proverbs 8:18. Hence that of Laban’s grumbling sons, Genesis 31:1, "Jacob hath taken away all that was our father’s" (nay, not all, but as avarice made Sejanus think all which he acquired not, to be lost, Quicquid non acquiritur damnum est (Sen.), so did these lowlies): "and of that which was our father’s hath he gotten all this glory." But what were all this glory of his riches if, for want of children Haman should leave it to those, Quos vel nescit vel nolit, as Austin hath it, to strangers or enemies? He tells them, therefore,
+
+Of the multitude of his children] His sons and his successors like to be. I say, likely to be, not sure to be, for
+
+Omnia sunt hominum tenui pendentia filo.
+
+God gave Leda, Luctuosam faecunditatem, as Jerome saith of her, a sorrowful fruitfulness, because she lived to bury her many children. There were twenty-two children and children’s children of the house of Portugal, between Philip II of Spain and that crown; and yet he outlived them all, as histories show, and his successors held that kingdom till within these few years. It is but a vain thing, therefore, for a man to boast of the multitude of children, since he may either lose them, or live to wish, as Augustus the emperor did, Oh that I had either lived a bachelor or died childless! Utinam aut caelebs vixissem, aut orbus perissem.
+
+And all the things wherein the king had promoted him] Wherein, but wherefore he showeth not. Dignity should wait upon desert; but many times we see it otherwise, and it was of old complained of, Psalms 12:8. He telleth what the king had done for him, but not a tittle what God. God was not in all his thoughts. He might justly have been twitted, as once that pope was pithily, when he had engraven upon the gates of his newly built college: Utrecht (where he was born) planted me; Lovain (where he was bred) watered me; but Caesar (who had promoted him to the popedom) gave increase: a merry passenger wrote below, Hic Deus nihil fecit, Here God did nothing. God had done much for him, but for a mischief to him; as he once gave the Israelites quails to choke them, and a king to vex them; as Saul gave Michal to David to be a snare to him; and as our Saviour gave Judas the bag, to discover the rottenness of his heart. This Bernard calleth, Misericordiam omni indignatione crudeliorem. God gives outward blessings to wicked persons to furnish their indictment out of them; as Joseph put a cup into his brethren’s sack to pick a quarrel with them, and lay theft to their charge.
+
+And how he had advanced him above the princes] What an impudent Thraso was this Haman! this odious bragging of his Gregory referreth to that third kind of pride, such as God’s soul abhorreth, and surely punisheth; as he did in the prince of Tyre, Nebuchadnezzar, Antiochus, Herod, whose hearts were lifted up with their estates, as a boat, that riseth with the rising of the water; whose bloods and goods rose together.
+
+Corde stat inflato pauper honore dato.
+
+But as the peacock so delighteth to be seen, and to behold his own tail, that he exposes his filthy parts behind, so do vain-glorious braggards. It is, therefore, very good counsel that a grave divine giveth to such as are advanced above others. Carry humble hearts, and add grace and virtue to your places, else they shall prove but as a high gibbet to bring you to more disgrace in this world, and torment in the next (Whateley’s Archetype). That of the poet also is very savoury and sovereign,
+
+Desinat elatis quisquam confidere rebus:
+
+Magna repente ruunt, summa cadunt subito. (Claudian.)
+
 ## 5:12 :: gill
 Haman said, moreover,.... To all which he added, and what seemed to delight him most of all, or however was a new additional honour done him:
 
@@ -1052,10 +3479,45 @@ yea, Esther the queen did let no man come in with the king unto the banquet that
 
 and tomorrow am I invited unto her also with the king; had been invited, not by a messenger, but by the queen herself, which was a double honour.
 
+## 5:12 :: poole
+Thus he makes that matter of glorying which was designed for and the occasion of his utter ruin. So ignorant are the wisest men, and subject to fatal mistakes; rejoicing when they have most cause of fear and grief, and sorrowing for those things which tend to joy and comfort.
+
+## 5:12 :: trapp
+Esther 5:12 Haman said moreover, Yea, Esther the queen did let no man come in with the king unto the banquet that she had prepared but myself; and to morrow am I invited unto her also with the king.
+
+Ver. 12. Haman said moreover] He makes no end of vaunting and vapouring; and all to aggravate the indignity done him by Mordecai, in not stooping to so great a personage.
+
+Yea, Esther the queen did let no man come in … but myself] This he mistaketh for a special favour, when as Esther’s banquet proved no better to him than Semiramis’s tomb did to them that rifled it; they expected to find treasure, but met with a deadly poison.
+
+And tomorrow am I invited, &c.] Where thou shalt (as hypocrites do at the Lord’s table) eat thy bane, and drink thy poison; yet art thou over joyed as if highly favoured. A temporary may receive both the word audible and the word visible (the sacrament) with much seeming joy; which yet is but only as the commotion of the affections in a dream: it fareth with such in the end as with one that, sleeping on the top of a steep rock, dreameth of great matters befallen him, but, starting suddenly through joy thereof, tumbleth headlong into the sea, and breaketh his neck at the bottom.
+
+## 5:12 :: wesley
+Am I - Thus he makes that matter of glorying which was the occasion of his utter ruin. So ignorant are the wisest men, and subject to fatal mistakes, rejoicing when they have most cause of fear, and sorrowing for those things which tend to joy and comfort.
+
 ## 5:13 :: gill
 Yet all this availeth me nothing,.... Is not equal or sufficient for me; it gives me no satisfaction and contentment:
 
 so long as I see Mordecai the Jew sitting at the king's gate: not rising up to bow unto him; this single circumstance spoiled all his joy and pleasure.
+
+## 5:13 :: poole
+Availeth me nothing, i.e. gives me no content. Such torment did his envy and malice bring upon him.
+
+Sitting at the king’s gate; enjoying that honour and privilege without disturbance, and denying me the worship due to me by my place, and by the king’s command; though this last and the chief cause of his rage he was somewhat ashamed to express. Either Mordecai was come, having laid by his sackcloth for this time, that he might be in a capacity of coming thither, and so of understanding how matters proceeded. Besides, this was a private fast, and so he was not obliged always to wear his sackcloth in public, during the whole time of the fast, though he did once come abroad with it, that the cause of it might be publicly known, and so come to Esther’s ears.
+
+## 5:13 :: clarke
+Verse 13. Yet all this availeth me nothing] Pride will ever render its possessor unhappy. He has such a high opinion of his own worth, that he conceives himself defrauded by every one who does not pay him all the respect and homage which he conceives to be his due.
+
+The soul was made for God, and nothing but God can fill it and make it happy. Angels could not be happy in glory, when they had cast off their allegiance to their Maker. As soon as his heart had departed from God, Adam would needs go to the forbidden fruit, to satisfy a desire which was only an indication of his having been unfaithful to his God. Solomon, in all his glory, possessing every thing heart could wish, found all to be vanity and vexation of spirit; because his soul had not God for its portion. Ahab, on the throne of Israel, takes to his bed, and refuses to eat bread, not merely because he cannot get the vineyard of Naboth, but because he had not God in his heart, who could alone satisfy its desires. Haman, on the same ground, though the prime favourite of the king, is wretched because he cannot have a bow from that man whom his heart even despised. O, how distressing are the inquietudes of vanity. And how wretched is the man who has not the God of Jacob for his help, and in whose heart Christ dwells not by faith!
+
+## 5:13 :: trapp
+Esther 5:13 Yet all this availeth me nothing, so long as I see Mordecai the Jew sitting at the king’s gate.
+
+Ver. 13. Yet all this availeth me nothing] It is seldom seen, saith a right reverend interpreter here, that God allows unto the greatest darlings of the world a perfect contentment. Something they must have to complain of that shall give an unsavoury verdure to their sweetest morsels, and make their felicity miserable. Totum hoc non est utile mihi, I enjoy nothing of all this. No more did Ahab, when sick of Naboth’s vineyard, 1 Kings 21:4. His heart did more afflict and vex itself with greedy longing for that bit of earth than the vast and spacious compass of a kingdom could counter comfort.
+
+So long as I see Mordecai the Jew sitting at the king’s gate] So full of torment is envy, if it cannot come at another man’s harm, it will feed upon its own. Who would ever set by the profits, pleasures, and preferments of this present life, that yield so little sound and sincere contentment to those that have most of them? In the very pursuit of them is much anguish, many grievances, fears, jealousies, disgraces, interruptions, &c., and after the unsanctifed enjoyment of them (if any such thing there be, for even in laughter the heart is sorrowful, Proverbs 14:13, and there is a snare, or a cord, in the sin of the wicked, Proverbs 29:6, to strangle their joy with) followeth the sting of conscience, that will inexpressibly torment the soul throughout all eternity; besides the vexation of it, to see such as Mordecai, the Jew, whom they once would not have set with the dogs of their flocks, sitting, not at the king’s gate, but on Christ’s own throne, Revelation 3:21, as partakers of all his glory.
+
+## 5:13 :: wesley
+Availeth - Gives me no content. Such torment did his envy and malice bring upon him. Sitting - Enjoying that honour and privilege without disturbance, and denying me the worship due to me by the king's command. Thus tho' proud men have much to their mind, if they have not all to their mind, it is nothing. The thousandth part of what Haman had, would give a modest, humble man, as much happiness as he expects to receive from anything under the sun. And Haman as passionately complains, as if he was in the lowest depth of poverty!
 
 ## 5:14 :: geneva
 (g) Meaning, the highest that could be found.
@@ -1073,6 +3535,43 @@ and the thing pleased Haman, and he caused the gallows to be made; but it was fo
 
 (l) Justin e Trogo, l. 18. c. 7. Vid. l. 22. c. 7. (m) Vid. Lipsium de Cruce, l. 3. c. 13. (n) Suetonius in Galba, c. 9.
 
+## 5:14 :: poole
+Fifty cubits high; that it might be more conspicuous to all, and thereby be more disgraceful to Mordecai, and strike all Haman’s enemies with the great dread of despising or opposing him.
+
+## 5:14 :: barnes
+A gallows, in the ordinary sense, is scarcely intended, since hanging was not a Persian punishment. The intention, no doubt, was to crucify (see the Est 2:23 note) or impale Mordecai; and the pale or cross was to be 75 feet high, to make the punishment more conspicuous.
+
+Speak thou unto the king ... - Requests for leave to put persons to death were often made to Persian kings by their near relatives, but only rarely by others.
+
+## 5:14 :: clarke
+Verse 14. Let a gallows be made of fifty cubits high] The word עץ ets, which we translate gallows, signifies simply wood, a tree, or pole; and this was to be seventy-five feet high, that he might suffer the greater ignominy, and be a more public spectacle. I believe impaling is here also meant. See Clarke on Es 2:23.
+
+IN former times the Jews were accustomed to burn Haman in effigy; and with him a wooden cross, which they pretended to be in memory of that which he had erected for the suspension of Mordecai; but which was, in fact, to deride the Christian religion. The emperors, Justinian and Theodosius, abolished it by their edicts; and the practice has ceased from that time, though the principle from which it sprang still exists, with the same virulence against Christianity and its glorious Author.
+
+## 5:14 :: trapp
+Esther 5:14 Then said Zeresh his wife and all his friends unto him, Let a gallows be made of fifty cubits high, and to morrow speak thou unto the king that Mordecai may be hanged thereon: then go thou in merrily with the king unto the banquet. And the thing pleased Haman; and he caused the gallows to be made.
+
+Ver. 14. Then said Zeresh his wife] Thrasos shall never want for Gnathos. Such as have first flattered themselves shall have others enough to soothe them, and to say with them. Zeresh sets the motion of revenge on foot, she was a fit helve for such a hatchet, wittily wicked. The wit of women hath wont to be noted for more sudden and more shrewd.
+
+And all his friends unto him] Indeed, no friends, because flatterers and furtherers in evil Sed divitibus ideo amicus deest, quia nihil deest. The rich hath many friends, saith Solomon, seeming friends, but true enemies, parasites, brokers coal carters, good to scour a hot oven with. Such a one was that Adullamite to Judah, Genesis 38:20; Jonadab to Amnon, 2 Samuel 13:3; 2 Samuel 13:8; those green headed counsellors to Rehoboam, &c. Haman should have made a better choice, and have come more calm to counsel. It is not good sowing in a tempest, nor taking medicine in a fit. These friends of Haman deserved to speed as ill as those of Sejanus did, who were executed with him, because they served his lust, and added fuel to his flame.
+
+Let a gallows be made of fifty cubits high] A cubit was half a yard at least. In those parts they had trees very tall, or they might piece one to another. But why so high a gallows, but for the greater disgrace to Mordecai, and terror to all that should slight the king’s favourite? So Canute, the first Danish king of England, caused the false Edric’s head to be set upon the highest part of the Tower of London. And our gunpowder traitors were served in like manner.
+
+And tomorrow] But why so soon, since in case of life, Nulla cunctatio satis diuturna esse possit? were it not fit that he were tried first? Haman’s malice will bear no delays, he is in pain till the business be despatched; he cannot sleep till he have caused this innocent man to fall, Proverbs 4:16, though he fall with him, as the dragon doth with the elephant, whose blood he sucketh out, and perisheth by his falling weight (Plin. 1. viii. c. 12).
+
+Speak thou unto the king] It will be but dictum, factum, said and done, he will lightly say as Zedekiah did to his princes, requiring Jeremiah to the stocks. The king is not he that can deny you anything. How much better that Roman emperor, who being to subscribe a warrant for execution of a certain malefactor, cried out, Non nisi coactus, full sore against my will! and another, Utinam literas nescirem, I would I could not write my name. So when one Joan Butcher was to be burned for her deserts, all the Council could not prevail with our Edward VI for a long time to set to his hand. But these wicked friends of Haman question not the king’s readiness to gratify him, though they could not but know that Mordecai had once at least saved the king’s life, Esther 2:21-23, and what could they tell, but the king might now remember it? Sed Deus quem destruit dementat, when God has a mind to undo a man, he first infatuateth him.
+
+That Mordecai may be hanged thereon] And that before Haman’s door, that he may feed his eyes on that sweet spectacle, and say as that bloody Prince Charles IX of France did, when he saw the noble admiral’s carcass hanging and stinking upon the gallows, Quam suaviter olet cadaver inimici! How sweetly smelleth the dead body of an enemy!
+
+Then go thou in merrily with the king, &c.] They knew that he could not be heartily merry till then, and forced smiles are but as counterfeit complexion, the hypocrisy of mirth. So Richard III would not sit down to dinner till the Lord Hastings were beheaded; nor Stephen Gardiner, till he had the news brought him that the bishops were burnt at Oxford. Oh that we could be as restless till the hindrances of our true spiritual joy were removed, I mean those stubborn corruptions that will not stoop to the power of grace.
+
+And the thing pleased Haman] As being agreeable to his malicious humour, and that which he doubted not to be able to effect. Man purposeth, but God disposeth.
+
+And he caused the gallows to be made] Little thought he for whom. Aequum est ut faber quas fecit compedes ipse gestet. So let thine enemies perish, O Lord.
+
+## 5:14 :: wesley
+Fifty cubits - That it may be more conspicuous to all, and thereby be more disgraceful to Mordecai, and strike all Haman's enemies with a greater dread of despising or opposing him.
+
 ## 6:1 :: geneva
 (g) Meaning, the highest that could be found.
 
@@ -1089,12 +3588,87 @@ and they were read before the king; until the morning, until it was time to rise
 ## 6:1 :: keil_delitzsch
 An unexpected turn of affairs. Est 6:1. On that night between Esther's first and second banquet, the king's sleep fled, and he commanded to bring the book of records of the chronicles and to read therefrom. On הזּכרנות ספר, comp. Ezr 4:15. The title is here more particularly stated than in Est 2:23, where the book is briefly called: The book of the chronicles. נקראים ויּהיוּ, and they (the chronicles) were read before the king. The participle denotes the long continuance of this reading. Est 6:2 And it was found written therein among other matters, that Mordochai had given information concerning the two courtiers who were plotting against the king's life. This is the conspiracy related Est 2:21-23. The name Bigthana is in Est 2:21 written Bigthan. Est 6:3 On this occasion the king asked: What honour and greatness hath been done to Mordochai for this? על־זה, for giving this information. And the king's servants answered: Nothing has been shown him. עם עשׂה, to show any one something, e.g., favour; comp. Sa2 2:6; Sa2 3:8, and elsewhere. גּדוּלה, greatness, i.e., promotion to honour. Est 6:4 To repair this deficiency, and to do honour to the man who had done good service to the king - as the Persian monarchs were accustomed, comp. Brisson, de reg. Pers. princ. i. c. 135 - he asked, "who is in the court?" i.e., whether some minister or state functionary were there with whom he might consult concerning the honour due to Mordochai. Those who desired an audience with the king were accustomed to appear and wait in the outer court, until they were summoned into the inner court to present themselves before the monarch. From this question of the king it appears that it was already morning. And Haman, it is parenthetically remarked, was come into the outer court to speak to the king, to hang Mordochai on the tree which he had prepared. Est 6:5 The attendants inform the king that Haman is in the court; whereupon the king commands: יבוא, let him come in. Est 6:6-9 As soon as he enters the king asks: What is to be done to the man in whose honour the king delighteth? i.e., whom he delights to honour. And Haman, thinking (בּלבּו אמר, to say in one's heart, i.e., to think) to whom will the king delight to show honour more than to me (ממּבּי יותר, projecting before me, surpassing me, hence adverbially, beyond me, e.g., Ecc 12:12, comp. Ecc 2:15; Ecc 7:11, Ecc 7:16)? votes immediately for the greatest possible mark of honour, and says, Est 6:7.: "As for the man in whose honour the king delighteth, let them bring the royal apparel with which the king has been clothed, and a horse on which the king has ridden, and the king's crown upon his head, and let them deliver this apparel and horse to one of the chief princes of the king, and let them array (i.e., with the royal apparel) the man in whose honour the king delighteth, and cause him to ride upon the horse through the streets of the city, and proclaim before him: Thus shall it be done to the man in whose honour the king delighteth." וגו אשׁר אישׁ, Est 6:7, precedes absolutely, and the predicate does not follow till והלבּישׁוּ, Est 6:9, where the preceding subject is now by an anacoluthon taken up in the accusative (את־האישׁ). Several clauses are inserted between, for the purpose of enumerating beforehand all that appertains to such a token of honour: a royal garment, a royal steed, a crown on the head, and one of the chief princes for the carrying out of the honour awarded. The royal garment is not only, as Bertheau justly remarks, such a one as the king is accustomed to wear, but, as is shown by the perf. לבשׁ, one which the king has himself already put on or worn. Hence it is not an ordinary state-robe, the so-called Median apparel which the king himself, the chief princes among the Persians, and those on whom the king bestowed such raiment were wont to appear in (Herod. 3.84, 7.116; Xenoph. Cyrop. 8.3.1, comp. with the note of Baehr on Her. 3.84), but a costly garment, the property of the sovereign himself. This was the highest mark of honour that could be shown to a subject. So too was the riding upon a horse on which the king had ridden, and whose head was adorned with a royal crown. נתּן is perf. Niph., not 1st pers. pl. imperf. Kal, as Maurer insists; and בּראשׁו אשׁר refers to the head of the horse, not to the head of the man to be honoured, as Clericus, Rambach, and most ancient expositors explain the words, in opposition to the natural sense of - בּראשׁו נתּן אשׁר. We do not indeed find among classical writers any testimony to such an adornment of the royal steed; but the circumstance is not at all improbable, and seems to be corroborated by ancient remains, certain Assyrian and ancient Persian sculptures, representing the horses of the king, and apparently those of princes, with ornaments on their heads terminating in three points, which may be regarded as a kind of crown. The infin. absol. ונתון is a continuation of the preceding jussive יביאוּ: and they shall give, let them give the garment - to the hand of a man, i.e., hand or deliver to him. The garment and horse are to be delivered to one of the noblest princes, that he may bring them to the individual to be honoured, may array him in the garment, set him on the horse, and proclaim before him as he rides through the city, etc. On הפּרתּמים, comp. Est 1:4, and on the matter itself, Gen 41:43. רחוב is either an open square, the place of public assemblage, the forum, or a collective signifying the wide streets of the city. יעשׂה כּכה as in Deu 25:9 and elsewhere. Est 6:10-11 This honour, then, the haughty Haman was now compelled to pay to the hated Jew. The king commanded him: "Make haste, take the apparel and the horse, as thou hast said," i.e., in the manner proposed by thee, "and do even so to Mordochai the Jew, that sitteth at the king's gate; let nothing fail of all that thou hast spoken," i.e., carry out your proposal exactly. How the king knew that Mordochai was a Jew, and that he sat in the king's gate, is not indeed expressly stated, but may easily be supplied from the conversation of the king with his servants concerning Mordochai's discovery of the conspiracy, Est 6:1-3. On this occasion the servants of the king would certainly give him particulars concerning Mordochai, who by daily frequenting the king's gate, Est 2:19; Est 5:9, would certainly have attracted the attention of all the king's suite. Nor can doubt be case upon the historical truth of the fact related in this verse by the question: whether the king had forgotten that all Jews were doomed to destruction, and that he had delivered them up to Haman for that purpose (J. D. Mich.). Such forgetfulness in the case of such a monarch as Xerxes cannot surprise us.
 
+## 6:1 :: poole
+How vain are all the contrivances and endeavours of this foolish, impotent man against the wise and omnipotent God, who hath the hearts and hands of kings and all men perfectly at his dispose, and can by such trivial accidents (as they are accounted) change their minds, and produce such momentous and terrible effects! The king’s mind being troubled, He knew not how, nor why,
+
+he commanded to bring the book of records of the chronicles; he chooseth this for a divertisement, God putting this thought and inclination to him, for otherwise he might have diverted himself, as he used to do at other times, with his wives or concubines, or voices and instruments of music, which was far more agreeable to his temper.
+
+And they were read before the king until the morning, when he intended to rise out of his bed.
+
+## 6:1 :: clarke
+CHAPTER VI
+
+That night the king, not being able to sleep, orders the
+
+chronicles of the kingdom to be read to him; and finds there
+
+the record concerning the discovery of the treason of the two
+
+eunuchs, made by Mordecai, 1, 2.
+
+He inquires whether Mordecai had been rewarded, and was answered
+
+in the negative, 3.
+
+At this time Haman arrives, in order to request the king's
+
+permission to hang Mordecai; and being suddenly asked what
+
+should be done to the man whom the king delighted to honour,
+
+supposing that himself must be meant, presented the ceremonial,
+
+4-9.
+
+The king orders him to give Mordecai those honours; which he
+
+performs, to his extreme mortification, 10, 11.
+
+He informs his wife Zeresh of these transactions, who predicts
+
+his downfall, 12-13.
+
+He is hurried by the eunuchs to the queen's banquet, 14.
+
+NOTES ON CHAP. VI
+
+Verse 1. On that night could not the king sleep] The Targum says the king had a dream, which was as follows:-"And the king sat one in the similitude of a man who spoke these words to him: Haman desireth to slay thee, and to make himself king in thy stead. Behold, he will come unto thee early in the morning, to ask from thee the man who rescued thee from death, that he may slay him: but say thou unto Haman, What shall be done for the man whose honour the king studieth? And thou wilt find that he will ask nothing less from thee than the royal vestments, the regal crown, and the horse on which the king is wont to ride."
+
+The records of the chronicles] It may be well asked, Why should the king, in such a perturbed state of mind, wish such a dry detail, as chronicles afford, to be read to him? But the truth is, as chronicles were composed among the Persians, he could not have brought before him any work more instructive, and more entertaining; because they were all written in verse, and were generally the work of the most eminent poets in the empire. They are written in this way to the present time; and the famous epic poem of the finest Persian poet, Ferdusi, the Homer of India, is nothing else than a collection of chronicles brought down from the creation to the reign of Mohammed Ghezny, in the beginning of the tenth century. After thirty years' labour, he finished this poem, which contained one hundred and twenty thousand lines, and presented it to the Sultan Mahmoud, who had promised to give him a dinar (eight shillings and sixpence) for every line. The poem was finished A.D. 984; and was formed out of compositions of a similar nature made by former poets. This chronological poem is written in all the harmony, strength, and elegance of the most beautiful and harmonious language in the universe; and what adds greatly to its worth is, that it has few Arabic words, with which the beautiful Persian tongue was loaded, and in my opinion corrupted, after the conquest of the major part of Asia by the Mohammedans. The pedants of Hindoostan, whether they speak or write, in prose or in verse, affect this commixture of Arabic words; which, though they subjugate them to Persian rules, are producing a ruggedness in a language, which in Ferdusi, flows deep and strong like a river of oil over every kind of channel. Such, I suppose, was the chronicle that was read to Ahasuerus, when his distractions prevented his sleep, and his troubled mind required that soothing repose which the gentle though powerful hand of poetry is alone, in such circumstances, capable of affording. Even our rough English ancestors had their poetic chronicles; and, among many, the chronicle of Robert of Gloucester is proof in point. I need not add, that all that is real in Ossian is of the same complexion.
+
+## 6:1 :: trapp
+Esther 6:1 On that night could not the king sleep, and he commanded to bring the book of records of the chronicles; and they were read before the king.
+
+Ver. 1. On that night] That very night before Mordecai should have been hanged on the morrow morning, and so early that Esther could not have begged his life, would she never so fain. God will appear for his poor people, εν τω καιρω, in the nick and opportunity of time, 1 Peter 5:6. He will be seen in the mount, he will come as out of an engine.
+
+Could not the king sleep] Heb. the king’s sleep fled away, and, like a shadow, it fled away so much the faster as it was more followed. Sleep is best solicited by neglect, and soonest found when we have forgotten to seek it. They are likeliest for it who, together with their clothes, can put off their cares, and say as Lord Burleigh did when he threw off his gown, Lie there, Lord Treasurer. This great Ahasuerus cannot do at present, for crowns also have their cares, thistles in their arms, and thorns in their sides. Lo, he that commanded one hundred and twenty-seven provinces cannot command an hour’s sleep: how should he when as sleep is God’s gift? Psalms 127:2. And it was he that at this time kept him awake for excellent ends, and put small thoughts into his heart for great purpose, like as he did into our Henry VIII, when the bishop of Baion (the French ambassador), coming to consult with him about a marriage between the lady Mary and the duke of Orleans, cast a scruple into his mind which rendered him restless, whether Mary were legitimate, &c. (Life and death of Card. Wolsey, 65). If it were his surfeiting and drunkenness the day before that hindered Ahasuerus from sleeping, habent enim hoc ebrii, ut neque dormiant, neque vigilent (Plin.), They have this from drinking so that they are neither asleep nor awake. God’s goodness appeareth the more, in turning his sin to the good of the Church. Venenum aliquando pro remedio fuit, saith Seneca, He can make of a poisonous viper a wholesome treacle; and by an almighty alchemy draw good out of evil.
+
+And he commanded to bring the book of records] Perhaps some special notes or commentaries, written for the king’s own use, as M. Aurelius had his τα εις εμαυτον. Julius Caesar had his commentaries written with his own hand, and for the help of his own memory, υπομνηματα. Tamerlane had the like book, wherein he read a great part of the night before the mortal battle between him and Bajazet (Turk. Hist.).
+
+Of the chronicles] Perhaps, besides the former book of remembrances, or else the same, Librum Commentariorum, Chronica, as Tremellius rendereth it, the book of commentaries, even the chronicles, but the Vulgate and Tygurine make them different books.
+
+And they were read before the king] Perhaps as a recipe, to bring on sleep, or at least to deceive the time; and yet it may be too for a better purpose, viz. to better his knowledge, and to stir up his memory, that dignity might wait upon desert; as it did in Tamerlane’s time, who kept a catalogue of their names who had best deserved of him, which he daily perused, oftentimes saying, that day to be lost wherein he had not done something for them. This Ahasuerus had not yet done for Mordecai, who therefore haply held with the poet,
+
+Omnia sunt ingrata nihil fecisse benigne est.
+
+But God was not unrighteous to forget his work and labour of love, Hebrews 6:10, though men were unthankful. Vetus gratia dormit. (Pindar). Per raro grati reperiuntur (Cicero).
+
+## 6:1 :: wesley
+Sleep - How vain are all the contrivances of foolish man against the wise and omnipotent God, who hath the hearts and hands of kings and all men perfectly at his disposal, and can by such trivial accidents (as they are accounted) change their minds, and produce such terrible effects. Were read - His mind being troubled he knew not how, nor why, he chuses this for a diversion, God putting this thought into him, for otherwise he might have diverted himself, as he used to do, with his wives or concubines, or voices and instruments of musick, which were far more agreeable to his temper.
+
 ## 6:2 :: gill
 And it was found written,.... Upon reading, and in which there was also a peculiar hand of Providence, directing to the reading of that part of them in which the affair of Mordecai was registered: and if what the latter Targum says is true, it was the more remarkable, that when Shimshai the scribe, who was ordered to bring the book and read, and who, according to the former Targum, was Haman's son, seeing what was recorded of Mordecai, turned over the leaves of the book, being unwilling to read it; but the leaves rolled back again, and he was obliged to read it:
 
 that Mordecai had told of Bigthana and Teresh, two of the king's chamberlains, the keepers of the door, who sought to lay hand on the King Ahasuerus; see Esther 2:21, and it was usual in such diaries to record the names of persons, who, by any actions, had deserved well of the king, that they might be rewarded as there was an opportunity for it; and such, in the Persian language, were called Orosangae, as Herodotus relates (o).
 
 (o) Urania, sive, l. 8. c. 85.
+
+## 6:2 :: trapp
+Esther 6:2 And it was found written, that Mordecai had told of Bigthana and Teresh, two of the king’s chamberlains, the keepers of the door, who sought to lay hand on the king Ahasuerus.
+
+Ver. 2. And it was found written] It was God who directed the reader to that very place; like as he did the eunuch to Isaiah 53:7-8, where, reading of the meekness of Jesus Christ, he was transformed into the same image; as was likewise Johannes Isaac, a Jew, converted by reading the same chapter. Hoc ego ingenue profiteor, saith he, caput illud ad fidem Christi me adduxisse: This I confess ingenuously, that lighting upon that chapter, I was brought thereby to the faith of Christ. Austin thought he heard a voice, saying, Tolle, lege, take up the Bible and read; accordingly he took it up, and opening it, fell upon that text in Romans 13:14, which was the main means of his conversion.
+
+That Mordecai had told of Bigthana, &c.] See Esther 2:21-23.
 
 ## 6:3 :: geneva
 (a) For he thought it unworthy of his estate to receive a benefit and not reward it.
@@ -1105,6 +3679,27 @@ And the king said, what honour and dignity hath been done to Mordecai for this?.
 then said the king's servants that ministered unto him; the lords of his bedchamber then in waiting:
 
 there is nothing done for him; not on that account, nothing more than what he had; he had an office at court before, but was not advanced to anything higher on this account.
+
+## 6:3 :: poole
+He hath had no recompence for this great and good service; which might happen, either through the king’s forgetfulness, or through the envy of the courtiers, or because he was a Jew, and therefore odious and contemptible.
+
+## 6:3 :: barnes
+It was a settled principle of the Persian government that “Royal Benefactors” were to receive an adequate reward. The names of such persons were placed on a special roll, and care was taken that they should be properly recompensed, though they sometimes waited for months or years before they were rewarded.
+
+## 6:3 :: clarke
+Verse 3. What honour and dignity hath been done to Mordecai] It is certain he found nothing in the record; and had any thing been done, that was the most likely place to find it.
+
+## 6:3 :: trapp
+Esther 6:3 And the king said, What honour and dignity hath been done to Mordecai for this? Then said the king’s servants that ministered unto him, There is nothing done for him.
+
+Ver. 3. And the king said, What honour and dignity hath been done to Mordecai for this?] Lyra saith that he had waited six years for reward and had none. In princes’ courts men are sure to meet with two evils, Aναβολη and Mεταβολη, not so in heaven. The butler forgat Joseph. Solomon speaketh of a poor wise man, who by his wisdom delivered the city, yet no man remembered that same poor man, Ecclesiastes 9:15. This is merces mundi, the world’s wages. Mordecai had saved the king’s life, and yet is unrewarded. The kings of Persia used to be very bountiful to those that had well deserved them, or of the commonwealth; calling such Orosangae, and setting down both their names and their acts in the Chronicles, as Herodotus testifieth. Among the rest he mentioned one Phylacus, Qui inter bene de rege meritos ascriptus est, et multo tractu soli donatus, who was put upon record for his good service to the king, and rewarded with a great deal of land given him. Others had great store of gold and silver, and a gallant house, as Democedes Crotoniates, the physician who cured Darius, had at Susis. It is well known out of Xenophon, what rich gifts Cyrus gave to his friends and followers, chains of gold, armlets, bridles embossed with gold, Persian stools, called Dorophoricae, &c. Herodotus telleth us, that this Ahasuerus, alias Xerxes, gave Megabyzus, for his good service at Babylon, a golden mill weighing six talents. Plutarch writeth, that he gave Themistocles over two hundred talents, and three cities besides, viz. Magnesia, Lampsacus, and Myuntis, to find him food, and for clothing and furniture two more, viz. Percos and Palaescepsis. How came it then to pass that good Mordecai was so forgotten? Surely it was a great fault in this ungrateful king, but God’s holy hand was in it, that Mordecai should not have a present recompense, but that it should be deferred till a fitter opportunity, when God might be more glorified in the preservation of his people and destruction of their enemies. Let us not therefore be weary of well doing; for (however men deal by us) we shall be sure to reap in due season if we faint not, Galatians 6:9. God best seeth when a mercy will be most sweet and seasonable. When his people are low enough, and the enemy high enough, then usually it appeareth that there is a God that judgeth in the earth, and a rich reward for the righteous. Men may neither remunerate nor remember the good turns we have done them; but there is a book of remembrance written before tbe Lord for all them that fear him, and that think upon his name, Malachi 3:16. See my treatise on that text, called, The Righteous Man’s Recompense, annexed to my Comment upon the Small Prophets.
+
+Then said the king’s servants] The eunuchs or gentlemen of the bedchamber: ingenuous men they were, and not disaffected to Mordecai, whom yet they could not but know to be a great eyesore to Prince Haman. Si iuvenes isti vulgari invidentiae morbo laborasscnt, saith Lavater. If these young men had been sick of that common disease of envy, they would have extenuated his good service, and have said, Mordecai is a despised Jew, a stranger, a captive. If he revealed the conspiracy, he did but his duty, and provided thereby well for his own safety. Is it not reward enough that he lives, and at court, where he hath a place, an office, &c.? Courtiers, we know, love not to have others come over their heads, but think all lost which themselves acquire not, as Seneca saith Sejanus did, Quicquid non acquiritur damnum est. Whatever he did not own, was consumed. We know how it was in the courts of Pharaoh, Saul, Herod. That is a rare commendation that is given by Xenophon of Cyrus’s courtiers, that though a man should seek or choose blindfold, he could not miss of a good man, Eνθα καν μυων βαλη τις ουκ αν αμαρτοι ανδρος αγαθου (Xen. Cyrop. 1. 8). David’s court might very well be such, Psalms 101:1-8, and Queen Elizabeth’s, and George’s, prince of Anhalt, of whom Melancthon writeth, that his chamber was Ecclesia, Academia, Curia, a church, a university, and a court; Palaestra pietatis et literarum, as Tremellius saith of Cranmer’s family, a school of piety and learning.
+
+There is nothing done for him] And yet the Apocryphal additions, Esther 12:5,6, say otherwise.
+
+## 6:3 :: wesley
+Nothing - He hath had no recompence for this great and good service. Which might either happen through the king's forgetfulness; or through the envy of the courtiers; or because he was a Jew, and therefore odious and contemptible.
 
 ## 6:4 :: geneva
 (b) Thus while the wicked imagine the destruction of others, they themselves fall into the same pit.
@@ -1122,10 +3717,43 @@ to hang Mordecai on the gallows that he had prepared for him; of which he made n
 ## 6:4 :: jfb
 Now Haman was come into the outward court--This was early in the morning. It is the invariable custom for kings in Eastern countries to transact business before the sun is hot, often in the open air, and so Haman was in all probability come officially to attend on his master.
 
+## 6:4 :: poole
+Haman was come early in the morning, because his malice probably would not suffer him to sleep; and he was impatient till he had executed his desired revenge; and he was resolved to watch for the very first opportunity of speaking to the king, before he was engaged in other matters.
+
+Into the outward court of the king’s house; where he waited, because it was dangerous to come into the inner court without special license, Est 4:11.
+
+## 6:4 :: clarke
+Verse 4. Who is in the court?] This accords with the dream mentioned by the Targum; and given above.
+
+Now Haman was come] This must have been very early in the morning. Haman's pride and revenge were both on the tenters to be gratified.
+
+## 6:4 :: trapp
+Esther 6:4 And the king said, Who [is] in the court? Now Haman was come into the outward court of the king’s house, to speak unto the king to hang Mordecai on the gallows that he had prepared for him.
+
+Ver. 4. And the king said, Who is in the court] Josephus saith, that he first asked what time it was, and understanding that it was morning’s light (for so long he had heard his servants read, and till then it was not that Mordecai’s matter was mentioned, Haman being now ready to get a warrant for his execution), he asked, who is there without? as desirous to proceed by counsel in a business of that consequence.
+
+Now Haman was come, &c.] He was early up (and at court for a mischief), but never the nearer, save only to his own utter ruin.
+
+To speak to the king to hang Mordecai] Which till it were done, he could neither sleep in quiet nor eat with comfort. Little considered he how the gallows groaned for himself. "The righteous is delivered out of trouble, and the wicked cometh in his stead," Proverbs 11:8.
+
+Vivit adhuc Christus, regnat, regnabit et usque:
+
+Atque hostes omnes sub ditione premit.
+
+## 6:4 :: wesley
+Haman - Early in the morning, because his malice would not suffer him to sleep; and he was impatient 'till he had executed his revenge; and was resolved to watch for the very first opportunity of speaking to the king, before he was engaged in other matters. Outward court - Where he waited; because it was dangerous to come into the inner court without special license, chap.4:11.
+
 ## 6:5 :: gill
 And the king's servants said unto him, behold, Haman standeth in the court,.... In the outward court; for into the inward court none might enter without being called, for which he was waiting:
 
 and the king said, let him come in; into his bedchamber; and it was of God, no doubt, that Haman should be on the spot at this very time, when the king was in the humour to do honour to Mordecai, and by him.
+
+## 6:5 :: trapp
+Esther 6:5 And the king’s servants said unto him, Behold, Haman standeth in the court. And the king said, Let him come in.
+
+Ver. 5. Behold, Haman standeth in the court] For into the presence he might not come uncalled. And to be thus called in he held it no small happiness; but was soon confuted. He came into the room (as men come to a lottery) with his head full of hopes, but he went thence with his heart full of blanks.
+
+And the king said, Let him come in] See here, saith Merlin, a sweet and special providence of God in this, that Ahasuerus should take advice about honouring Mordecai, and not of his servants that attended upon his person, but of Haman then present (though for another purpose), and concealing the man he means, should make Haman say what was fit to be done, and then do it accordingly. Neither the king nor his servants, likely, would ever have thought of doing Mordecai so great honour as Haman prescribed. See here, as in a mirror, how the Lord by a secret providence bringeth about and overruleth the wiles of men, their affairs, times, counsels, words, and speeches, to the fulfilling of his own will and decree; and this when they think least of doing God’s will or serving his providence.
 
 ## 6:6 :: gill
 So Haman came in,.... But was prevented speaking to the king about the business he came upon by the following speech of the king:
@@ -1137,10 +3765,39 @@ what shall be done unto the man whom the king delighteth to honour? he mentions 
 ## 6:6 :: jfb
 What shall be done unto the man whom the king delighteth to honour?--In bestowing tokens of their favor, the kings of Persia do not at once, and as it were by their own will, determine the kind of honor that shall be awarded; but they turn to the courtier standing next in rank to themselves, and ask him what shall be done to the individual who has rendered the service specified; and according to the answer received, the royal mandate is issued.
 
+## 6:6 :: poole
+The king names none, because he would have the more impartial answer. And probably he knew nothing of the difference between Haman and Mordecai.
+
+Haman thought in his heart; as indeed he had great reason to presume, because he had not yet forfeited that favour which the king had showed to him above all others.
+
+## 6:6 :: clarke
+Verse 6. The king said unto him] He did not give him time to make his request; and put a question to him which, at the first view, promised him all that his heart could wish.
+
+## 6:6 :: trapp
+Esther 6:6 So Haman came in. And the king said unto him, What shall be done unto the man whom the king delighteth to honour? Now Haman thought in his heart, To whom would the king delight to do honour more than to myself?
+
+Ver. 6. So Haman came in] Merry and pleasent, but went out sad and heavy hearted. These hosts (profit, pleasure, and preferment), though they welcome us into our inn with smiling countenances, yet, if we watch them not, they will cut our throats in our beds. It is observed of Edward III, that he had always fair weather at his passage into France, and foul upon his return. Pharaoh had fair weather till he was in the heart of the Red Sea. The sun shone fair upon the earth that morning that Lot came out of Sodom, but ere night there was a dismal change. He that lives in the height of the world’s blandishments is not far from destruction.
+
+And the king said unto him, What shall be done, &c.] Though the king knew of no difference between Haman and Mordecai (saith a grave interpreter, Mr Jackson), yet he suppresseth Mordecai’s name: and thus the Lord by his providence brought it about, that even Haman himself should, to his greater vexation, appoint the honours that should be done to Mordecai, and that at a time when he was come to desire of the king that he might be hanged, and with full assurance that he should have obtained his desire.
+
+Now Haman thought in his heart] Heb. Said in his heart; the language whereof God very well understood, and here uttereth, to the perpetual shame of this monstrous ambitionist.
+
+To whom would the king delight to do honour more than to myself?] Ambition (as they say of the crocodile) groweth as long as it liveth; and self-love, like to a good stomach, draws to itself what nourishment it liketh, and casts off that which offends it. It maketh men unreasonable, and teacheth them to turn the glass to see themselves bigger, others lesser, than they are. Herodotus reporteth, that after the Greeks had got the better of this Xerxes and his Persians, and came together to divide the spoil, when it was put to the question who of all the commanders had deserved the best and chief reward? none would yield to other, but every man thought himself best deserving, and second to none. In the battle at Belgrade, where Mahomet, the Great Turk, was beaten and driven out of the field, Capistranus and Huniades were the chieftains there. And whereas both of them wrote the relation of that day’s work, neither of them so much as once mentioned the other (though both of them had done their parts gallantly), but each one took the whole praise of it to himself. Haman, though altogether unworthy of the least respect, yet holds himself best worthy of the greatest honours, and therefore will be sure to be no niggard in advising those ceremonies of honour, which he presumes meant to his own person.
+
+## 6:6 :: wesley
+Man - He names none, because he would have the more impartial answer. And probably knew nothing of the difference between Haman and Mordecai. Thought - As he had great reason to do, because of the favour which the king had shewed to him above all others.
+
 ## 6:7 :: gill
 And Haman answered the king,.... At once, being very prompt to suggest the honours he hoped to have done to himself:
 
 for the man whom the king delighteth to honour; let the following things be done.
+
+## 6:7 :: trapp
+Esther 6:7 And Haman answered the king, For the man whom the king delighteth to honour,
+
+Ver. 7. And Haman answered the king] After a short pause, he had his answer ready; but making a bridge of his own shadow, he soon fell into the brook. Ambition rideth without reins, and like those horses, Amos 6:11 runneth upon the rocks, where first she breaks her hoofs, and then her neck. It seemeth, by that which followeth, that Haman aspired to the kingdom: why, else did he ask the crown royal, and the kings horse? &c. When David would declare Solomon his successor in the kingdom, he set him upon his own mule, 1 Kings 1:33. But Haman little thought that his high hopes should end in a rope. So did Hanno’s, the Carthaginian, and Roger Mortimer’s in King Edward II’s time, and the false Edric in King Canute’s days; and lastly, Hadrian de Castello, an Italian legate, made by King Henry VII bishop of Hereford, who conspired with Alphonso Petruccio, and other sacred cardinals, to murder Pope Leo X, induced thereunto by the suggestion of a witch, who foretold to him, that one Hadrian, an old man of mean parentage, of great learning and wisdom, should succeed in the Papacy, the man, Haman-like, thought it must needs be himself; but another Hadrian, schoolmaster to Charles V, proved to be the man: and this our Hadrian lost by deprivation all his promotions whatsoever (for his life could not be come at) for his nefarious attempt (Paul Jovius).
+
+For the man whom the king delighteth to honour] Heb. In whose honour the king delighteth. And what will not delight do, whether in good or evil? {See Trapp on "Micah 7:18"}
 
 ## 6:8 :: geneva
 (c) Meaning by this that the king should make him next to himself as Joseph was known to be next to Pharaoh in Ge 41:43.
@@ -1161,6 +3818,43 @@ the horse that the king rideth upon--Persia was a country of horses, and the hig
 
 and the crown royal which is set upon his head--either the royal turban, or it may be a tiara, with which, on state processions, the horse's head was adorned.
 
+## 6:8 :: poole
+The royal apparel; his outward garment, which was made of purple, interwoven with gold, as Justin and Curtius relate. The horse that the king rideth upon usually; which was well known, both by his excellency, and especially by his peculiar trappings and ornaments: compare 1Ki 1:33.
+
+Upon his head; either,
+
+1. Upon the king’s head; or,
+
+2. Upon the horse’s head; which seems best to agree,
+
+1. With that ancient Chaldee interpreter, and other Jews, who take it thus.
+
+2. With the signification and order of the Hebrew words.
+
+3. With the following verses, in which there is no further mention of this crown, but only of the apparel, and of the horse, to which the crown belonged, as one of his ornaments.
+
+4. With the custom of the Persians, which some affirm to have been this, to put the crown upon the head of that horse upon which the king rode.
+
+## 6:8 :: barnes
+The honors here proposed by Haman were such as Persian monarchs rarely allowed to subjects. Each act would have been a capital offence if done without permission. Still, we find Persian monarchs allowing their subjects in these or similar acts under certain circumstances.
+
+## 6:8 :: clarke
+Verse 8. Let the royal apparel be brought] Pride and folly ever go hand in hand. What he asked would have been in any ordinary case against his own life: but he wished to reach the pinnacle of honour: never reflecting that the higher he rose, the more terrible would be his fall. The royal apparel was never worn but by the king: even when the king had lain them aside, it was death to put them on. The Targum has purple robes.
+
+And the horse - and the crown royal] Interpreters are greatly divided whether what is called here the crown royal be not rather an ornament worn on the head of the horse, than what may be called the royal crown. The original may be understood both ways; and our version seems to favour the former opinion; but I think it more likely that the royal crown is meant; for why mention the ordinary trappings of the royal steed?
+
+## 6:8 :: trapp
+Esther 6:8 Let the royal apparel be brought which the king [useth] to wear, and the horse that the king rideth upon, and the crown royal which is set upon his head:
+
+Ver. 8. Let the royal apparel be brought, &c.] This was very glorious and gorgeous; as is to be seen in Xenophon, Plutarch, Lucian, Dion, Chrysostom, and other good authors. The Persian kings wore on their heads an upright tiara or turban very sumptuous; a diadem also made of white and purple colour. On their bodies a rich purple stole, or robe of state, reaching down to the heels; this Curtius calleth pallam Persicam, a Persian pall, beset with gold and precious stones great store, and the pictures of wild creatures and fowls of the air. Curtius, describing Xerxes’s royal apparel, saith that golden hawks, encountering one another with their beaks, adorned his robe made of cloth of gold. Besides, they wore a rich cassock (called candy) bound to them with a golden belt, breeches also of scarlet, reaching to their knees; called therefore by the Greeks Pερισκελης, as Jerome testifieth (Ep. ad Fabiol.).
+
+And the horse that the king rideth upon] The king of Persia did always ride, either on horseback or in a chariot, and had one special horse proper to himself, as had also David, 1 Kings 1:33, Alexander, Julius Caesar, &c. At this day the better sort in Persia fight, buy, sell, confer, and do all on horseback. The difference between the gentleman and the peasant is, that the peasant never rides, the gentleman never goes on foot.
+
+And the crown royal which is set upon his head] This was monstrous ambition; appoint him the kingdom also, might Ahasuerus have said. Lyra noteth here, that Haman aspired to the kingdom, because none but the king could have the crown royal set upon his head; wherefore the king also in answering to the things propounded by him, saith, Take the robe and the horse, as thou hast said, but of the crown he maketh no mention. Some of the Hebrews by head here understand the horse’s head; Nam apud Persas solebat equus deferre diadema regni, the king’s horse was wont to carry the royal crown. Vatablus thinks this sense not unlikely, because the crown is not mentioned, Esther 6:11; and this might also peradventure be the custom and fashion of Persia, saith Diodati. Merlin noteth here, that Haman maketh no mention of rewards or gifts to be conferred upon him, because he had wealth enough already, and desired only more honours, instancing the uttermost that could be done to any subject, in seeking whereof he miserably failed.
+
+## 6:8 :: wesley
+Royal apparel - His outward garment, which was made of purple, interwoven with gold, as Justin and Cartius relate.
+
 ## 6:9 :: gill
 And let this apparel and horse be delivered to the hand of one of the king's most noble princes,.... The one:
 
@@ -1175,6 +3869,23 @@ thus shall it be done to the man whom the king delighteth to honour; these were 
 ## 6:9 :: jfb
 delivered to the hand of one of the king's most noble princes . . . array the man--On grand and public occasions, the royal steed is led by the highest subject through the principal streets of the city, a ceremony which may occupy several hours.
 
+## 6:9 :: poole
+Proclaim before him, i.e. cause this to be proclaimed, to wit, by some public officer appointed for that service. Compare Gen 41:43.
+
+## 6:9 :: clarke
+Verse 9. One of the king's most noble princes] Alas, Poor Haman! Never was the fable of the dog and shadow more literally fulfilled. Thou didst gape at the shadow, and didst lose the substance.
+
+## 6:9 :: trapp
+Esther 6:9 And let this apparel and horse be delivered to the hand of one of the king’s most noble princes, that they may array the man [withal] whom the king delighteth to honour, and bring him on horseback through the street of the city, and proclaim before him, Thus shall it be done to the man whom the king delighteth to honour.
+
+Ver. 9. And let this apparel and horse be delivered, &c.] All must be done in amplest manner; and if it had been done to himself, as he desired, what had all that been but a magnum nihil, as one saith, a great nothing, a glorious fancy, a rattle, to still his ambition for a while? Forte amplior fuisset, nisi veritas esset rem suspicione neutiquam carere (Lavat.). He, simple man, had wrought himself into the fool’s paradise of a sublime dotage, like as the Spaniards have in their dream of a catholic monarchy, divinitus debita, saith one, sed in Utopia. They were laughed heartily at Captain Drake and his company, when they took Sancta Domingo, A.D. 1585, and in the town hall found the king of Spain’s arms, and under them a globe of the world, out of which arose a horse with his forefeet cast forth with this inscription, Non sufficit orbis, Not enough territory. Pyrrhus, that ambitious king of Epirotes, had the like thought; but was slain at last with a tilestone thrown upon his head by a woman. And a like evil end befell Caesar Borgia, who, in imitation of Julius Caesar, would needs be aut Caesar, aut nullus, either Caesar or nothing, and soon after proved to be et Caesar, et nullus, Both Caesar and nothing. Had Haman but contented himself with his present condition (too good for such a captive), he might have lived in the world’s account happily, and have called himself, as that French king did Tres heureuse, thrice blessed; but that insatiable thirst after honour, that gluttonous, excessive desire after more and more greatness, undid him. So true is that proverb of the ancients, Turdus ipse sibi malum cacat, Of the blackbird’s dung is made the lime wherewith he is taken; so out of the dung of men’s sins doth God make his lime twigs of judgment to take them withal.
+
+To one of the king’s most noble princes] Principibus maioribus paratimis. This would be no small addition to the honour of the man and splendour of the day, like as it was here in England, when Henry II, at the coronation of his eldest son, renounced the name of a king for that day, and, as server, served at the table.
+
+That they may array the man withal] Setting him forth to the greatest advantage, as our Henry VI did, when he crowned the Lord Beauchamp king of the Isle of Wight, and as Xerxes did Demaratus, when for honour’s sake he granted him to enter into Sardis, the chief city of Asia, arrayed like himself, with a straight tiara upon his head, which none might wear but kings only (Sen. 1. 6, de Benef.).
+
+Through the street of the city] Of Susa, that he might be seen and cried up by many, for Honor est in honorante. Honour is in honour. As the meteor liveth in the air, so doth honour in the breath of other men. Plato reckoneth it among those dei ludibria quae sursum ac deorsum sub caelo feruntur, like tennis-balls bandied up and down from one to another.
+
 ## 6:10 :: gill
 Then the king said to Haman, make haste,.... And without delay go into the royal treasury, or wardrobe, as the Targum adds: "and take the apparel"; the royal robe, the purple one, or one of the precious purple robes; and then, as the same Targum, go to the king's stable, and take thence the king's "horse", that stands in the chief place in the stable, whose name is "Shiphregaz"; but how the Targumist came by the name of it, I know not; however it was not unusual for kings to give a name to their favourite horse, as Alexander the great did to his called Bucephalus and even for all kings of Persia, as Darius Hystaspis (b):
 
@@ -1184,11 +3895,43 @@ let nothing fail of all that thou hast spoken; the king objected not to anything
 
 (b) Herodot. Thalia, sive, l. 3. c. 88.
 
+## 6:10 :: clarke
+Verse 10. Make haste, and take the apparel - and do even so to Mordecai] O mortifying reverse of human fortune! How could Haman bear this? The Targumist might speak according to nature when he said that "Haman besought the king to kill him rather than degrade him so." How astonishing is the conduct of Divine providence in all this business! From it we plainly see that there is neither counsel nor wisdom against the Lord; and that he who digs a pit for his neighbour, is sure to fall into it himself.
+
+## 6:10 :: trapp
+Esther 6:10 Then the king said to Haman, Make haste, [and] take the apparel and the horse, as thou hast said, and do even so to Mordecai the Jew, that sitteth at the king’s gate: let nothing fail of all that thou hast spoken.
+
+Ver. 10. Then the king said to Haman] The king had no intent herein to ensnare Haman, or cross his humour, but God had a hand in it for the effecting of his own ends, which cannot but be ever exceeding good, since his will is not only recta, right but regula the rule.
+
+Make haste, and take the apparel, and the horse, &c.] Here was no time left him of deliberation or liberty of contradiction; dispute he must not, but despatch what was given him in charge. Had he had but the least time, that, stepping out of the presence, he might have considered with himself or consulted with his friends, he would either have feigned himself sick, or found some other excuse, that he might not have done his enemy this honour. But God had so ordered it, and the king commanded it to be done forthwith; it was not, therefore, for Haman, vel responsare, vel repugnare, to chat or chaff, unless he would run the hazard of all; for, where the word of a king is, there is power; and who may say unto him, What dost thou?
+
+And do even so to Mordecai the Jew] This word stabbed Haman to the heart, who had run many great hazards doubtless to domineer in his undeserved dignities; and now must perforce honour him whom he had hoped to have hanged; clothe him whom he hoped to have stripped; help him up to his horse, upon whose grave he hoped to have danced; prepare a triumph for him for whom he had prepared a tree; make proclamation before him as a crier, lead his horse as a lacquey, do all offices for him as a slave or underling; oh what a cut, what a cordolium was this to a man of his mettle and making! It was a wonder his heart burst not, as did Ahitophel’s, for pride so swelleth the soul many times, that it breaketh the case, the body, I mean, and endeth the life; but this had been here to have saved the hangman a labour. But base spirits will buckle and fall down to rise, crouch and creep to mount, &c.
+
+That sitteth at the king’s gate] There you shall have him, and see that you mistake him not. Haman knew him well enough by his stiffness and stoutness, and wished him, of all the men in the world, out of the world.
+
+Let nothing fail of all that thou hast spoken] Perquam hoc durum est, sed ita lex scripta est, This is extremely hard, but so the law was written, saith the civil lawyer. This was a hard saying, and as hard meat to Haman’s stomach, that would ill go down, but there was no help for it, himself had advised it, and must therefore speedily execute it. Lata negligentia dolus est, This ignored is grief. says the lawyer; remissness is a kind of perfidiousness. Excuses would have been construed for refusals, delays for denials, &c.
+
 ## 6:11 :: gill
 Then took Haman the apparel, and the horse,.... The one out of the wardrobe, the other out of the stable, and the crown also no doubt, though no mention is made of it, since the king made no objection to it, yea, commanded that nothing fail of what had been spoken; but this was included in the pomp and state of the led horse: and brought him on horseback through the street of the city; the most grand and public part of it, thus arrayed, and in this state: and proclaimed before him, thus shall it be done to the man whom the king delighteth to honour; See Gill on Esther 6:9.
 
 ## 6:11 :: jfb
 Then Haman took, &c.--This sudden reverse, however painful to Haman as an individual, is particularly characteristic of the Persian manners.
+
+## 6:11 :: poole
+He proclaimed this either himself, or by the officer.
+
+## 6:11 :: trapp
+Esther 6:11 Then took Haman the apparel and the horse, and arrayed Mordecai, and brought him on horseback through the street of the city, and proclaimed before him, Thus shall it be done unto the man whom the king delighteth to honour.
+
+Ver. 11. Then took Haman the apparel, &c.] Full sore against stomach be sure, but how could he help it? Thus God compelleth the devil and his limbs sometimes, though against their wills, to serve him as his servants. Canes lingunt ulcers Lazari. Dogs licked the sores of Lazarus, Saul pronounceth David more righteous than he. Judas and Pilate gave testimony to Christ’s innocency. These are the servants of the High God, which show unto us the way of salvation, said the Pythoness concerning Paul and his companions, Acts 16:17.
+
+And arrayed Mordecai] Whose heart he could rather have torn out, and eaten it with salt. But courtiers are usually notable dissemblers, cunning politicians, &c. How busy is Haman now about Mordecai to array him, to mount him, and to attend upon him, whom yet he hated, and inwardly cursed to the pit of hell! Cavete ab osculo Iscariotico, ab officio Hamanitico. Beware of the eys of Judas and the office of hamen. Beware of men, Matthew 10:17 Josephus telleth us, that when Haman came to do those things to Mordecai, he (thinking that he had mocked him) answered with indignation, Thou most wicked man, dost thou thus insult over the miserable? But when he had told him, that indeed it was the king’s pleasure, he suffered him to do it. But what shall we say to reconcile those cross passions in Ahasuerus? Before he signed that decree of killing all the Jews, he could not but know that a Jew had saved his life; and now, after that he had enacted the slaughter of all the Jews as rebels, he giveth order to honour a Jew as his preserver. It were strange (saith a right reverend writer hereupon, Dr Hall) if great persons, in the multitude of their distractions, should not let fall some incongruities.
+
+And brought him on horseback] Whom before he could not endure to see sitting at the court’s gate. A great trouble it was to Haman to lead Mordecai’s horse, which another man would not have thought so: the moving of a straw troubleth proud flesh, &c.
+
+Through the streets of the city] Where all men were now in an amazement at that sudden glory of Mordecai, and study how to reconcile this day with the thirteenth of Adar.
+
+And proclaimed before him] Not without an honourable mention made of his loyalty and fidelity to the king, the cause of that great honour. This Haman was forced to proclaim, and that on foot, as a servant; when Mordecai, as a prince in his state, was on horseback. It is probable that Haman thought within himself that he should shortly have his penny worths of that vile varlet, whom now he thus far honoured, and that haply ere night yet, at the feast, he might prevail with the king to do by Mordecai as once Xerxes did by his steersman, when he came back with shame and loss from his wars with Greece. Xerxes was forced, saith the history, to flee back in a poor fisher’s boat; which, being over loaded, had sunk all, if the Persians by casting away themselves had not saved the life of their king; the loss of which noble spirits so vexed him, that having given the steersman a golden coronet for preserving his own life, he commanded him to execution as a co-author of the death of his servants.
 
 ## 6:12 :: henry
 We may here observe, I. How little Mordecai was puffed up with his advancement. he came again to the king's gate (Est 6:12); he returned to his place and the duty of it immediately, and minded his business as closely as he had done before. Honour is well bestowed on those that are not made proud and idle by it, and will not think themselves above their business. II. How much Haman was cast down with his disappointment. he could not bear it. To wait upon any man, especially Mordecai, and at this time, when he hoped to have seen him hanged, was enough to break such a proud heart as he had. He hasted to his house mourning, and having his head covered, as one that looked upon himself as sunk and in a manner condemned. What harm had it done him to stoop thus to Mordecai? Was he ever the worse for it? Was it not what he himself proposed to be done by one of the king's most noble princes? Why then should he grudge to do it himself? But that will break a proud man's heart which would not break a humble man's sleep. III. How his doom was, out of this event, read to him by his wife and his friends: "If Mordecai be, as they say he is, of the seed of the Jews, before whom thou hast begun to fall, though but in a point of honour, never expect to prevail against him; for thou shalt surely fall before him," Est 6:13. Miserable comforters were they all; they did not advise him to repent, and ask Mordecai's pardon for his bad design against him, but foretold his destiny as fatal and unavoidable. Two things they foresaw: - 1. That Haman would be disappointed in his enterprise against the Jews: "Thou shalt not prevail to root out that people. Heaven plainly fights against thee." 2. That he himself would be destroyed: Thou shalt surely fall before him. The contest between Michael and the dragon will not be a drawn battle; no, Haman must fall before Mordecai. Two things they grounded their prognostications upon: - (1.) This Mordecai was of the seed of the Jews; feeble Jews their enemies sometimes called them, but formidable Jews they sometimes found them. They are a holy seed, a praying seed, in covenant with God, and a seed that the Lord hath all along blessed, and therefore let not their enemies expect to triumph over them. (2.) Haman had begun to fall, and therefore he was certainly a gone man. It has been observed of great court-favourites that when once they have been frowned upon they have fallen utterly, as fast as they rose; it is true of the church's enemies that when God begins with them he will make an end. As for God his work is perfect. IV. How seasonably he was now sent for to the banquet that Esther had prepared, Est 6:14. He thought it seasonable, in hopes it would revive his drooping spirits and save his sinking honour. But really it was seasonable because, his spirits being broken by this sore disappointment, he might the more easily be run down by Esther's complaint against him. The wisdom of God is seen in timing the means of his church's deliverance so as to manifest his own glory.
@@ -1206,6 +3949,29 @@ and having his head covered; through grief and sorrow, confusion and shame; so D
 
 ## 6:12 :: keil_delitzsch
 After this honour had been paid him, Mordochai returned to the king's gate; but Haman hasted to his house, "sad and with his head covered," to relate to his wife and friends all that had befallen him. A deeper mortification he could not have experienced than that of being obliged, by the king's command, publicly to show the highest honour to the very individual whose execution he was just about to propose to him. The covering of the head is a token of deep confusion and mourning; comp. Jer 14:4; Sa2 15:30. Then his wise men, and Zeresh his wife, said to him: "If Mordochai, before whom thou hast begun to fall, be of the seed of the Jews, thou wilt not prevail against him, but wholly fall before him." לו תוּכל לא, non praevalebis ei, comp. Gen 32:26. תּפּול נפול with an emphatic infin. absol.: wholly fall. Instead of the חכמיו אהביו are here named, or to speak more correctly the friends of Haman are here called his wise men (magi). Even in Est 5:14 Haman's friends figure as those with whom he takes counsel concerning Mordochai, i.e., as his counsellors or advisers; hence it is very probable that there were magi among their number, who now "come forward as a genus sapientum et doctorum (Cicero, divin. i. 23)" (Berth.), and predict his overthrow in his contest with Mordochai. The ground of this prediction is stated: "If Mordochai is of the seed of the Jews," i.e., of Jewish descent, then after this preliminary fall a total fall is inevitable. Previously (Est 5:14) they had not hesitated to advise him to hang the insignificant Jew; but now that the insignificant Jew has become, as by a miracle, a man highly honoured by the king, the fact that the Jews are under the special protection of Providence is pressed upon them. Ex fato populorum, remarks Grotius, de singulorum fatis judicabant. Judaei gravissime oppressi a Cyri temporibus contra spem omnem resurgere caeperant. We cannot, however, regard as well founded the further remark: de Amalecitis audierant oraculum esse, eos Judaeorum manu perituros, which Grotius, with most older expositors, derives from the Amalekite origin of Haman. The revival of the Jewish people since the times of Cyrus was sufficient to induce, in the minds of heathen who were attentive to the signs of the times, the persuasion that this nation enjoyed divine protection.
+
+## 6:12 :: poole
+To the king’s gate; to his former place and office; showing that as he was not overwhelmed by Haman’s threats and malicious design, as appears by Est 5:9; so now he was not puffed up with all this honour. Besides, he came thither to attend the issue of the main business, and to be at hand to assist or encourage the queen, if need were; which now he was more capable of doing than hitherto he had been.
+
+Having his head covered, in token of his shame and grief for his unexpected and great disappointment of his hope and desire, and for the great honour done to his most despised and abhorred adversary, and this by his own hands, and with his own public disgrace; and for such further inconveniences as this unlucky omen seemed to presage to him.
+
+## 6:12 :: barnes
+It is quite consonant with Oriental notions that Mordecai, after receiving the extraordinary honors assigned him, should return to the palace and resume his former humble employment.
+
+## 6:12 :: clarke
+Verse 12. Mordecai came again to the king's gate] He resumed his former humble state; while Haman, ashamed to look up, covered his face, and ran home to hide himself in his own house. Covering the head and face was a sign of shame and confusion, as well as of grief, among most people of the earth.
+
+## 6:12 :: trapp
+Esther 6:12 And Mordecai came again to the king’s gate. But Haman hasted to his house mourning, and having his head covered.
+
+Ver. 12. And Mordecai came again to the king’s gate] No whit overjoyed by his new honour, or thereby (as many would have been - a small wind bloweth up a bubble), only he conceiveth hope thereby for a better condition, and taketh every former mercy for a pledge of a future: this experience breedeth confidence. He doth not rush into the court at his return, and reach after a higher room, but came again to the king’s gate, where his office was and his business lay; he took up also, as some think, his old habit again (the king’s apparel and horse being restored to the right owner, he had as little delight in it as David once had of Saul’s armour); but it is rather probable, saith an expositor, that he now left that off, being full of hope, that as God had heard his prayers, to bring him out of danger and to high honour; so he should now be able to help his brethren the Jews out of theirs also. Meanwhile, he doth not envy his superiors, insult over his inferiors, trouble his equals, threaten his enemies, &c., but committeth himself and all his affairs to God’s good pleasure and providence; and this is the guise of a godly man, Psalms 131:1-2.
+
+But Haman hasted to his house mourning] Or, vexed at heart, fretting within himself, that he was so very much disappointed. Merrily he made account to have gone to the queen’s feast, when he had first trussed up Mordecai. Of which not only missing, but made to do him public honour in that sort, and that by his own direction, this galled him and grieved him above measure; so bladder-like is the soul of an unregenerate man, that filled with earthly vanities, though but wind, it grows great, and swells in pride; but if pricked with the least pin of piercing grief it shriveleth to nothing.
+
+And having his head covered] With his cap pulled over his eyes, as ashamed to look any one in the face. See 2 Samuel 15:30 Jeremiah 14:4.
+
+## 6:12 :: wesley
+Gate - To his former place; shewing that as he was not overwhelmed by Haman's threats, so he was not puffed up with this honour. Cover'd - In token of his shame and grief for his unexpected disappointment, and for the great honour done to his abhorred adversary, by his own hands, and with his own public disgrace.
 
 ## 6:13 :: geneva
 (d) Thus God sometimes puts in the mouth of the very wicked to speak that thing which he has decreed shall come to pass.
@@ -1225,6 +3991,40 @@ thou shall not prevail against him; to get him hanged, or his people destroyed, 
 
 but shall surely fall before him: which might be concluded from his being set above him, who would not fail of using his power and interest to crush him, who had showed himself to be such an implacable enemy to him; or they might have some knowledge of the history of the Jews, and of what wonderful things God often did for them, in defeating the designs of their enemies, and in raising them up from a low to an high estate.
 
+## 6:13 :: poole
+His wise men; the magicians, whom after the Persian manner he had called together to consult with upon this great and strange emergency.
+
+If Mordecai be of the seed of the Jews; which they were told, and was generally supposed; but they were not infallibly sure of it. Thou shalt not prevail against him, but shalt surely fall before him: this they concluded, either,
+
+1. By rules of policy, because Haman’s reputation and interest was hereby sinking, and Mordecai (whom they understood to be a man of great wisdom, and courage, and government of himself) was now got into the king’s favour, and thereby was likely to gain an opportunity of making his addresses to the king, who being of a mild disposition, might easily be moved to a dislike (if not revocation) of his own bloody decree, and consequently to a detestation of that person who had procured it. Or,
+
+2. By former experience, and the observation of God’s extraordinary actions on the behalf of the Jews, and against their enemies, in this very court and kingdom. Or,
+
+3. By instinct and inspiration to their minds, either from God, who might suggest this to them, as he did other things to other wicked men, Balaam, Caiaphas, &c., for his own greater glory, and the good of his people; or from the devil, who, by God’s permission, might know this, and reveal it to them, who sought to him in their superstitious and idolatrous methods.
+
+## 6:13 :: clarke
+Verse 13. But shalt surely fall before him.] The Septuagint adds, ὁτι ὁ Θεος ὁ ζων μετ' αυτου, for the living God is with him. But this is a sentiment that could scarcely be expected to proceed from the mouth of heathens, such as these were.
+
+## 6:13 :: trapp
+Esther 6:13 And Haman told Zeresh his wife and all his friends every [thing] that had befallen him. Then said his wise men and Zeresh his wife unto him, If Mordecai [be] of the seed of the Jews, before whom thou hast begun to fall, thou shalt not prevail against him, but shalt surely fall before him.
+
+Ver. 13. And Haman told Zeresh his wife, and all his friends] Expecting comfort and counsel from them; but they read him his destiny, and add to his grief and desperation; letting him know, that his state was such as that there was neither hope for better nor place for worse; a just hand of God upon such a hard-hearted wretch, that had plotted the ruin of so many innocents. And his wife and friends, had they done well should have reminded him of, and stirred him up to repent of his wickedness against God, the cause of his present wretchedness, to be reconciled to Mordecai, whom he and they plainly saw to be God’s favourite, and now the king’s also, to take down that ugly gallows, that there were no further notice taken of it, the evidence and ensign of his insufferable pride, and their unsavoury counsel, to get the decree for the Jews’ massacre reversed or countermanded, &c. But not a word find we of anything this way tending. Graceless people neither have God in their heads, Psalms 10:4, nor hearts, Psalms 14:1, nor words, Psalms 12:4, nor ways, Titus 1:16, but stand in a posture of distance, nay, defiance, walking contrary to him; and therefore he also, to cry quittance, walketh contrary to them, Leviticus 16:1-34, showing himself as froward as they for the hearts of them, Psalms 18:26.
+
+Everything that had befallen him] The sad accidents of that day. Nothing now (as once, Esther 5:11) boasteth he to them of the glory of his riches and multitude of his children, and how the king had advanced him above all his other courtiers. Haman’s crowing was now turned into crying, &c.
+
+Then said his wise men] Wizards haply, such as he made use of when he cast Pur for a lucky day, and into whose mouths the devil might put this answer. It is his use to bring his imps into the briars, and there to leave them, as he did Saul (whose funeral sermon he preached), and Judas, Julian, Valens, and others.
+
+And Zeresh his wife said unto him] She is noted for a prudent woman, but here she proves as cold a comforter as before she had been an evil counsellor.
+
+If Mordecai be of the seed of the Jews] A nation noted as dear to God, often delivered by him, and that had also the faculty for gaining the good will of princes, by their excellent virtues, as it had been seen in Daniel and his companions, in Jechoniah, Zerubbabel, Ezra, Nehemiah, and the whole nation, so graciously licensed by Cyrus to return into their own country. It is a good note that one gives here, A Jew may fall before a Persian, and get up and prevail; but if a Persian, or whosoever of the Gentiles, begin, to fall before a Jew, he can neither stay nor rise, &c.
+
+Thou shalt mot prevail against him] But why did they not tell him this before, since they knew, as well as Haman, that Mordecai was of the seed of the Jews, and therefore advised him to prepare such a huge gallows? Surely, he that had so flattered himself deserved to be so flattered and undone by others; he that had given so evil counsel to the king against the Jews deserved by such evil counsellors to be cast into straits, and have no hand to help him out; they lead him to his bane, and there leave him, as familiars do their witches, when they have once brought them into fetters.
+
+But shalt surely fall before him] Thus is Haman judged of all, condemned by all, and this with so great assurance of such an event, as if they had seen it. Utique coram eo concides Thou shalt surely fall before him, and that irrecoverably; as Eli fell, and as those idolaters are threatened, Amos 8:14. The Hebrew is, falling thou shalt fall, viz. to the lowest and utmost ebb of disgrace and misery, προν τ αιχεσιν αλγεα πειση.
+
+## 6:13 :: wesley
+Wise men - The magicians, whom after the Persian manner he had called together to consult upon this strange emergency.
+
 ## 6:14 :: gill
 And while they were yet talking with him,.... About these things, and giving their opinion of the issue of them, upon the present appearance of them:
 
@@ -1238,6 +4038,26 @@ Next: Esther Chapter 7
 ## 6:14 :: keil_delitzsch
 During this conversation certain courtiers had already arrived, who hastily brought Haman to the banquet of the queen, to which he would certainly go in a less happy state of mind than on the preceding day.
 
+## 6:14 :: poole
+He was now slack to go thither, by reason of the great dejection of his own mind, and the fear of a worse entertainment from the king and queen than he had formerly received.
+
+## 6:14 :: clarke
+Verse 14. Hasted to bring Haman] There was a dreadful banquet before him, of which he knew nothing: and he could have little appetite to enjoy that which he knew was prepared at the palace of Esther.
+
+ONE grand design of this history is, to show that he who lays a snare for the life of his neighbour, is most likely to fall into it himself: for, in the course of the Divine providence, men generally meet with those evils in life which they have been the means of inflicting on others: and this is exactly agreeable to the saying of our Lord: "With what measure ye mete it shall be measured to you withal."
+
+## 6:14 :: trapp
+Esther 6:14 And while they [were] yet talking with him, came the king’s chamberlains, and hasted to bring Haman unto the banquet that Esther had prepared.
+
+Ver. 14. And while they were yet talking with him] But could not yield him one word of comfort. He hoped haply that they would have found out for him some good occasion, some means of supplanting Mordecai, now his co-rival and counterfactionist, and of incensing the king against him, that he might build upon his ruins. But the hope of unjust men shall perish, Proverbs 11:7, Etiam spes valentissimo perit, so some render it, and themselves with it. As Haman had not one to speak for him when the king frowned upon him; so here he hath not one to speak to his heart, or to shore him up, now that he is upon the fall. Those that before took crafty counsel against God’s people, and consulted against his hidden ones, Psalms 83:3, are now at their wits’ end, as seeing themselves taken as wild beasts in a snare, δρασσομενος, 1 Corinthians 3:19, "in their own craftiness," yea, they are mad for the sight of their eyes, which that day they should see, Deuteronomy 28:34.
+
+Came the king’s chamberlains, and hasted to brinq Haman] Heb. and hurried and headlonged in a turbulent manner; for it may be the king and queen tarried for him. Could he have been any way excused, he had no such mind to have gone. For his stomach was full, and what if he should meet Mordecai, the new favourite, there, and see him set above him? But now it is no time to consult further with friends, or cast perils by himself. Harbonah hasteneth him, having first taken notice of the lofty gallows, and (as Josephus saith) asked of one of the servants of the house what it meant, and for whom it was prepared? See Esther 7:9.
+
+Unto the banquet that Esther had prepared] That fatal feast, Ubi manducaret quod apud inferos digereret (August.), where his food in his bowels was turned, it became the gall of asps within him, Job 20:14. Why then should any saint envy the wicked man his fed bits, his murdering morsels? is not his food sauced, his drink spiced, with the bitter wrath of God? Adonijah’s feast ended in horror; the ears of his guests were filled (because their bellies had prepared deceit, Job 15:35) with the sound of those trumpets, which at once proclaim Solomon’s triumph and their confusion. Ever after the meal is ended comes the reckoning, but at this banquet of Esther it came before, Esther 7:2. And Haman sped not so well as Caesar Borgia’s nobles, whom he invited to a feast, and after they had well dined, he cut off their heads.
+
+## 6:14 :: wesley
+To bring - Who was now slack to go thither, by reason of the great dejection of his own mind.
+
 ## 7:1 :: henry
 The king in humour, and Haman out of humour, meet at Esther's table. Now, I. The king urged Esther, a third time, to tell him what her request was, for he longed to know, and repeated his promise that it should be granted, Est 7:2. If the king had now forgotten that Esther had an errand to him, and had not again asked what it was, she could scarcely have known how to renew it herself; but he was mindful of it, and now was bound with the threefold cord of a promise thrice made to favour her. II. Esther, at length, surprises the king with a petition, not for wealth or honour, or the preferment of some of her friends to some high post, which the king expected, but for the preservation of herself and her countrymen from death and destruction, Est 7:3, Est 7:4. 1. Even a stranger, a criminal, shall be permitted to petition for his life; but that a friend, a wife, should have occasion to present such a petition was very affecting: Let my life be given me at my petition, and my people at my request. Two things bespeak lives to be very precious, and fit to be saved, if innocent, at any expense: - (1.) Majesty. If it be a crowned head that is struck at, it is time to stir. Esther's was such: "Let my life be given me. If thou hast any affection for the wife of thy bosom, now is the time to show it; for that is the life that lies at stake." (2.) Multitude. If they be many lives, very many, and those no way forfeited, that are aimed at, no time should be lost nor pains spared to prevent the mischief. "It is not a friend or two, but my people, a whole nation, and a nation dear to me, for the saving of which I now intercede." 2. To move the king the more she suggests, (1.) That she and her people were bought and sold. They had not sold themselves by any offence against the government, but were sold to gratify the pride and revenge of one man. (2.) That it was not their liberty only, but their lives that were sold. "Had we been sold" (she says) "into slavery, I would not have complained; for in time we might have recovered our liberty, thought eh king would have made but a bad bargain of it, and not have increased his wealth by our price. Whatever had been paid for us, the loss of so many industrious hands out of his kingdom would have been more damage to the treasury than the price would countervail." To persecute good people is as impolitic as it is impious, and a manifest wrong to the interests of princes and states; they are weakened and impoverished by it. But this was not the case. We are sold (says she) to be destroyed, to be slain, and to perish; and then it is time to speak. She refers to the words of the decree (Est 3:13), which aimed at nothing short of their destruction; this would touch in a tender part if there were any such in the king's heart, and would bring him to relent. III. The king stands amazed at the remonstrance, and asks (Est 7:5) "Who is he, and where is he, that durst presume in his heart to do so? What! contrive the murder of the queen and all her friends? Is there such a man, such a monster rather, in nature? Who is he, and where is he, whose heart has filled him to do so?" Or, Who hath filled his heart. He wonders, 1. That any one should be so bad as to think such a thing; Satan certainly filled his heart. 2. That any one should be so bold as to do such a thing, should have his heart so fully set in him to do wickedly, should be so very daring. Note, (1.) It is hard to imagine that there should be such horrid wickedness committed in the world as really there is. Who, where is he, that dares, presumes, to question the being of God and his providence, to banter his oracles, profane his name, persecute his people, and yet bid defiance to his wrath? Such there are, to think of whom is enough to make horror take hold of us, Psa 119:53. (2.) We sometimes startle at the mention of that evil which yet we ourselves are chargeable with. Ahasuerus is amazed at that wickedness which he himself is guilty of; for he consented to that bloody edict against the Jews. Thou art the man, might Esther too truly have said. IV. Esther plainly charged Haman with it before his face: "Here he is, let him speak for himself, for therefore he is invited: The adversary and enemy is this wicked Haman (Est 7:6); it is he that has designed our murder, and, which is worse, has basely drawn the king in to be particeps criminisa partaker of his crime, ignorantly agreeing to it." V. Haman is soon apprehensive of his danger: He was afraid before the king and queen; and it was time for him to fear when the queen was his prosecutor, the king his judge, and his own conscience a witness against him; and the surprising operations of Providence against him that same morning could not but increase his fear. Now he has little joy of his being invited to the banquet of wine, but finds himself in straits when he thought himself in the fulness of his sufficiency. He is cast into a net by his own feet.
 
@@ -1249,10 +4069,57 @@ So the king and Haman came to banquet with Esther the queen. Or, "to drink with 
 ## 7:1 :: keil_delitzsch
 The king and Haman came to drink (לשׁתּות), i.e., to partake of the משׁתּה, in the queen's apartment. Est 7:2-4 At this banquet of wine the king asked again on the second day, as he had done on the first (Est 5:6): What is thy petition, Queen Esther, etc.? Esther then took courage to express her petition. After the usual introductory phrases (Est 7:3 like Est 5:8), she replied: "Let my life be given me at my petition, and my people at my request." For, she adds as a justification and reason for such a petition, "we are sold, I and my people, to be destroyed, to be slain, and to perish. And if we had been sold for bondmen and bondwomen, I had been silent, for the enemy is not worth the king's damage." In this request עמּי is a short expression for: the life of my people, and the preposition ב, the so-called בּ pretii. The request is conceived of as the price which she offers or presents for her life and that of her people. The expression נמכּרנוּ, we are sold, is used by Esther with reference to the offer of Haman to pay a large sum into the royal treasury for the extermination of the Jews, Est 3:9; Est 4:7. אלּוּ, contracted after Aramaean usage from לוּ אם, and occurring also Ecc 6:6, supposes a case, the realization of which is desired, but not to be expected, the matter being represented as already decided by the use of the perfect. The last clause, וגו הצּר אין כּי, is by most expositors understood as a reference, on the part of Esther, to the financial loss which the king would incur by the extermination of the Jews. Thus Rambach, e.g., following R. Sal. ben Melech, understands the meaning expressed to be: hostis nullo modo aequare, compensare, resarcire potest pecunia sua damnum, quod rex ex nostro excidio patitur. So also Cler. and others. The confirmatory clause would in this case refer not to החרשׁתּי, but to a negative notion needing completion: but I dare not be silent; and such completion is itself open to objection. To this must be added, that שׁוה in Kal constructed with בּ does not signify compensare, to equalize, to make equal, but to be equal; consequently the Piel should be found here to justify the explanation proposed. שׁוה in Kal constructed with בּ signifies to be of equal worth with something, to equal another thing in value. Hence Gesenius translates: the enemy does not equal the damage of the king, i.e., is not in a condition to compensate the damage. But neither when thus viewed does the sentence give any reason for Esther's statement, that she would have been silent, if the Jews had been sold for salves. Hence we are constrained, with Bertheau, to take a different view of the words, and to give up the reference to financial loss. נזק, in the Targums, means not merely financial, but also bodily, personal damage; e.g., Psa 91:7; Gen 26:11, to do harm, Ch1 16:22. Hence the phrase may be understood thus: For the enemy is not equal to, is not worth, the damage of the king, i.e., not worthy that I should annoy the king with my petition. Thus Esther says, Est 7:4 : The enemy has determined upon the total destruction of my people. If he only intended to bring upon them grievous oppression, even that most grievous oppression of slavery, I would have been silent, for the enemy is not worthy that I should vex or annoy the king by my accusation. Est 7:5 The king, whose indignation was excited by what he had just heard, asks with an agitation, shown by the repetition of the ויּאמר: "Who is he, and where is he, whose heart hath filled him (whom his heart hath filled) to do so?" Evil thoughts proceed from the heart, and fill the man, and impel him to evil deeds: Isa 44:20; Ecc 8:11; Mat 15:19. Est 7:6 Esther replies: "The adversary and enemy is this wicked Haman." Then was Haman afraid before the king and the queen. נבעת as in Ch1 21:30; Dan 8:17.
 
+## 7:1 :: clarke
+CHAPTER VII
+
+The king at the banquet urges Esther to prefer her petition,
+
+with the positive assurance that it shall be granted, 1, 2.
+
+She petitions for her own life, and the life of her people,
+
+who were sold to be destroyed, 3, 4.
+
+The king inquires the author of this project, and Haman is
+
+accused by the queen, 5, 6.
+
+The king is enraged: Haman supplicates for his life; but the
+
+king orders him to be hanged on the gallows he had prepared
+
+for Mordecai, 7-10.
+
+NOTES ON CHAP. VII
+
+## 7:1 :: trapp
+Esther 7:1 So the king and Haman came to banquet with Esther the queen.
+
+Ver. 1. So the king and Haman came to the banquet] Heb. To drink, for multorum vivere est bibere; of many, to live is to drink, and profane persons have a proverb, Bibere et sudare est vita Cardiaci. To drink and to sweat is the life of Cardiacus. Such are your chamber champions, whose teeth in a temperate air do beat in their heads at a cup of cold sack and sugar. Belshazzar’s feast days were called σακεαι ημεραι, because he was quaffing in the bowls of the sanctuary, to the honour of Shac or Bacchus (Greg. Posthum.). Little did either he or Haman think, that in the fulness of their sufficiency they should be in such straits, aud that every hand of the troublesome should come upon him; that when they were about to fill their bellies God should cast the fury of his wrath upon them, and rain it upon them while they were drinking, Job 20:22-23. But this is the portion of a wicked man from God, and the heritage appointed unto him by God, Job 20:29. Why, then, should any saint be sick of the fret, at the prosperity of the ungodly? Surely as fishes are taken in an evil net, and as birds are caught in a snare, so are such snared in an evil time, when it falleth suddenly upon them, Ecclesiastes 9:12. Of Esther’s invitation Haman might have said, as he did of the gifts one sent him,
+
+Munera magna quidem mittit, sed mittit in hamo. (Martial.)
+
+But he knew not yet what evil was toward him; though I doubt not but his conscience (if not altogether dead and dedolent) began by this time to stare him in the face; his friends having already read his destiny.
+
 ## 7:2 :: gill
 And the king said again to Esther on the second day, at the banquet of wine,.... This was the third time he put the following question to her, being very desirous of knowing what she had to ask of him; and it was of God that this was kept upon his mind, and he was moved to solicit her petition, or otherwise it would not have been so easy for her to have introduced it:
 
 what is thy petition, Queen Esther? and it shall be granted thee: and what is thy request? and it shall be performed, even to the half of my kingdom; see Esther 5:3.
+
+## 7:2 :: poole
+The banquet of wine; so it is called, to note that it was not designed for a feast to fill their bellies, but rather for a banquet to delight and please their palates with wine and other delicacies: See Poole "Est 5:8".
+
+## 7:2 :: clarke
+Verse 2. At the banquet of wine] Postquam vino incaluerat, after he had been heated with wine, says the Vulgate. In such a state the king was more likely to come into the measures of the queen.
+
+## 7:2 :: trapp
+Esther 7:2 And the king said again unto Esther on the second day at the banquet of wine, What [is] thy petition, queen Esther? and it shall be granted thee: and what [is] thy request? and it shall be performed, [even] to the half of the kingdom.
+
+Ver. 2. And the king said again unto Esther] He was very desirous to know what her suit was; and with thought thereof, as it may seem, could not rest the night before. He pursueth his desires, not a little edged by her delays; neither was he of those lusks, who
+
+Remque aliquam exoptant, intahescuntque relieta.
+
+His love to Esther made him ask again, What is thy petition, and what is thy request? &c. He presseth her to speak out; so doth God his suppliants: "Hitherto ye have asked nothing: ask, that your joy may be full." Pray, that ye may joy; ye are not straitened in me, but in your own bowels; as if no water come by the conduit, it is not because there is none in the spring, but because the pipes are broken. {See Trapp on "Esther 5:6"}
 
 ## 7:3 :: gill
 Then Esther the queen answered and said,.... Not rolling herself at the king's knees, as Severus (f) writes; but rather, as the former Targum, lifting up her eyes to heaven, and perhaps putting up a secret ejaculation for direction and success:
@@ -1264,6 +4131,24 @@ and if it please the king, let my life be given me at my petition; not riches, n
 and my people at my request; that is, the lives of her people also, that was her request; her own life and her people's were all she had to ask.
 
 (f) Hist. Sacr. l. 2.
+
+## 7:3 :: poole
+It is my humble and only request, that thou wouldst not give me up to the malice of that man that designs to take away my life, and will certainly do it, if thou dost not prevent it.
+
+And my people; and the lives (which is easily supplied out of the foregoing branch) of my people the Jews, of whom I am descended.
+
+## 7:3 :: clarke
+Verse 3. Let my life be given me] This was very artfully, as well as very honestly, managed; and was highly calculated to work on the feelings of the king. What! is the life of the queen, whom I most tenderly love, in any kind of danger?
+
+## 7:3 :: trapp
+Esther 7:3 Then Esther the queen answered and said, If I have found favour in thy sight, O king, and if it please the king, let my life be given me at my petition, and my people at my request:
+
+Ver. 3. Then Esther the queen, &c.] See Esther 5:7-8. As Abigail her family, and the woman of Abel the city, so doth Esther by her wisdom and humility deliver herself and her people, ducem sequens lucem fidei, a leader leading the light of faith, as one saith of her.
+
+Let my life be given me at my petition] Heb. my soul. See how discreetly she marshalleth her words; setting these two great requests in the head of her petition, which is simplex et non fucata, plain and downright. Truth is like our first parents, most beautiful when naked. Our words in prayer must be neque lecta, neque neglecta, neither curious nor careless; but as the words of petitioners, plain and full and direct to the point. Esther reckoneth herself here among the rest of her poor countrymen, free among the dead, free of that company, and begs for her life and theirs together; because hers was even bound up in theirs. Mortis habet vices quae trahitur vita genuitibus; to live after their death would be a lifeless life; and hence her importunity for both together, since they were in her heart, ad commoriendum et convivendum, if they died she could not live. Good blood will not belie itself. Esther had not showed her kindred and people till now that she must appear for them. See the like in Moses, Hebrews 11:25; in Nicodemus, that night-bird; John 7:51, he speaks boldly, and silences the whole company; John 19:39, he boldly beggeth the body of Jesus; neither could he any longer conceal himself. Surely, as Solomon by trial found out the true harlot mother, so doth God by hard times discover the affections of his people. Then, as Joseph could not refrain tears, so nor they the exercise of their faith and charity.
+
+## 7:3 :: wesley
+My life - It is my only request, that thou wouldst not give me up to the malice of that man who designs to take away my life. Even a stranger, a criminal, shall be permitted to petition for his life. But that a friend, a wife, a queen, should have occasion to make such a petition, was very affecting.
 
 ## 7:4 :: geneva
 (b) Haman could not profit the king by his malice as much he would hinder him by the loss of the Jews and the tribute which he had from them.
@@ -1277,6 +4162,49 @@ although the enemy could not countervail the king's damage; or, "for the enemy c
 
 (g) Alex. ab. Alex. Genial. Dier. l. 3. c. 20. (h) "adversitas", Drusius, De Dieu; "angustia", Cocc. Lexic. in rad.
 
+## 7:4 :: poole
+We are sold by the craft and cruelty of that man, who offered a great sum of money to purchase our destruction.
+
+I and my people; for we are all given up to his malice and rage, without any exception of my own person.
+
+To be destroyed, to be slain, and to perish: she useth variety of expressions to make the deeper impression upon the king’s mind.
+
+I had held my tongue, because that calamity had neither been irrecoverable, nor intolerable, nor yet unprofitable to the king, for whose honour and service I should willingly have submitted myself and people to any kind of bondage.
+
+The enemy could not countervail the king’s damage; his ten thousand talents, if paid into the king’s treasury, would not repair the king’s loss in the customs and tributes which the king receives from the Jews within his dominions.
+
+## 7:4 :: barnes
+The king now learned, perhaps for the first time, that his favorite was a Jewess.
+
+Although the enemy ... - i. e. “although the enemy (Haman) would not (even in that case) compensate (by his payment to the treasury) for the king’s loss of so many subjects.”
+
+## 7:4 :: clarke
+Verse 4. To be destroyed, to be slain] She here repeats the words which Haman put into the decree. See Es 3:13.
+
+Could not countervail the king's damage.] Even the ten thousand talents of silver could not be considered as a compensation to the state for the loss of a whole nation of people throughout all their generations.
+
+## 7:4 :: trapp
+Esther 7:4 For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for bondmen and bondwomen, I had held my tongue, although the enemy could not countervail the king’s damage.
+
+Ver. 4. For we are sold] i.e. Given up wholly into the power of the enemy, as that which a man hath bought with his money, is his own to dispose of. She refers, doubtless, to the sum proffered by Haman, Esther 3:9, not fearing the face of so potent an enemy, nor going behind his back to set him out in his colours; yea, though her discourse could not but somewhat reflect upon the king, who had given Haman his consent.
+
+I, and my people] She makes it a common cause, and saith to her countrymen, as once David did to Abiathar, 1 Samuel 22:23, or as Charles V said to Julius Pestugius, who complained that he had been much wronged by the duke of Saxony, Have a little patience, thy cause shall be my cause, neither will I sit down till I have seen you some way righted. See Esther 7:3.
+
+To be destroyed, to be slain, and to perish] These were the very words of that bloody decree which she purposely maketh use of, that he might be sensible of what he had consented to, and might see that she complained not without cause. But what a case was Haman in at the hearing of this! and how did he now repent him, but too late, of ever having a hand in so bloody a business! His iniquity was now full, and the bottle of his wickedness, filled up to the brim with those bitter waters, was even about to sink to the bottom. His gallows was finished last night, and now it groaned hard for him, that he might be destroyed, slain, and made to perish.
+
+- Neque enim lex iustior ulla est,
+
+Quam necis artifices arte perire sua.
+
+But if we had been sold for bondmen and bondwomen] Though it had been a hard and sad condition for a queen, especially (which yet was Hecuba’s case and Zenobia’s), yet it would not be grievous to them to sacrifice their liberty to the service of their life: the Gibeonites were glad they might live upon any terms, Joshua 9:24-25. Masters might slay their bondservants, but that was counted a cruelty, and when one did it at Rome, he was amerced by the censor; many times they were manumitted for their good service, and came to great estates.
+
+I had held my tongue] Silence is in some cases a crying sin. Taciturnity, I confess, is sometimes a virtue, but not at all where it tends to the betraying of a good cause, or the detriment of the labouring Church. "For Zion’s sake will I not hold my peace, and for Jerusalem’s sake I will not rest," &c., Isaiah 62:1. Terentius, that noble general, told Valens, the Arian emperor, that he had abandoned the victory and sent it to the enemy, by his persecuting God’s people, and favouring heretics (Niceph. 1. 11, c. 40). That was an excellent saying of Jerome to Vigilantius, Meam iniuriam patienter tul/i, &c., while the wrong thou didst reached only to myself I took it patiently, but thy wickedness against God I cannot bear with; so was that of Oecolampadius to Servetus (blaming him for his sharpness to the self-same purpose). And, lastly, that of Luther in a letter to his friend Staupicius, Inveniar sane superbus, &c., Let me be accounted proud, peremptory, passionate, or what men please, so that I be not found guilty of a sinful silence when called to speak for God.
+
+Although the enemy could not countervail the king’s damage] q.d. It is not his ten thousand talents, Esther 3:9, nor all that he is worth, and ten more such as he is, that can make up the loss that the king is sure to sustain by the slaughter of the Jews, a people painful and prayerful (this Daxius made high account of, Ezra 6:16), useful and profitable, careful to maintain good works in St Paul’s sense, Titus 3:8, that is, such as were noted to exceed and excel others in witty inventions, to be their craftmasters, and faithtul to their trust. Besides, if they be taken away, great damage shall redound to the king’s revenue, by non-payment of toll, tribute, and custom, as those malignants could allege, Ezra 4:12, a thing that princes usually are very sensible Of. Or if there should be lucrum in arca, money in the box, yet there would be damnum in conscientia, damnation in the conscience, the foul blur of blood guiltiness would lie heavy, both upon the king’s conscience, and his name among all nations. The Vulgate rendereth this text thus, Nunc autem hostis noster est, cuius crudelitas reduadat in regem. And now he is our enemy, whose cruelty reflecteth upon the king. Tremellius thus, Sed non est hostis iste utilis, damnosus est regi; but now this enemy is no way profitable, but to the king disadvantageous. This the king considers not, and the enemy cares not, so that he may serve his own turn, and satisfy his murderous mind.
+
+## 7:4 :: wesley
+Sold - By the cruelty of that man who offered a great sum to purchase our destruction. Countervail - His ten thousand talents would not repair the king's loss, in the customs and tributes which the king receives from the Jews, within his dominions.
+
 ## 7:5 :: gill
 Then the King Ahasuerus answered and said unto Esther the queen,.... The words in the original text lie thus, "and the King Ahasuerus said, and he said to Esther the queen"; which doubling of the word does not signify, as Jarchi suggests, that before he spoke to her by a messenger, or middle person, but, now he knew she was of a royal family, he spoke to her himself; but it is expressive of the ruffle of his mind, and the wrath and fury he was in, that he said it again and again, with a stern countenance and great vehemence of speech:
 
@@ -1286,10 +4214,61 @@ that durst presume in his heart to do so; that has boldness, impudence, and cour
 
 (i)   "qui replevit cor suum", Drusius; "implevit", De Dieu.
 
+## 7:5 :: poole
+Who is he? and
+
+where is he? The expressions are short and doubled, as proceeding from a discomposed and enraged mind.
+
+To do so, i.e. to circumvent me, and by subtlety to procure an irrevocable decree, whereby not only my estate should be so much impaired, and so many of my innocent subjects be destroyed without mercy, but my queen also should be involved in the same danger and destruction.
+
+## 7:5 :: clarke
+Verse 5. Who is he, and where is he] There is a wonderful abruptness and confusion in the original words, highly expressive of the state of mind in which the king then was:
+
+מי הוא זה ואי זה הוא אשר מלאו לבו לעשות כן mi hu zeh veey zeh hu asher melao libbo laasoth ken.
+
+"Who? He? This one? And where? This one? He? Who hath filled his heart to do thus?"
+
+He was at once struck with the horrible nature of a conspiracy so cruel and diabolic.
+
+## 7:5 :: trapp
+Esther 7:5 Then the king Ahasuerus answered and said unto Esther the queen, Who is he, and where is he, that durst presume in his heart to do so?
+
+Ver. 5. Then the king Ahasuerus answered, &c.] It seems he did not yet, by all that Esther had said, understand whom she meant; so high an opinion he had of Haman his minion, the only ornament and bulwark of the empire, the greatest publicola, and most esteemed patriot. The king, therefore, as not thinking him so near at hand, hastily asketh, He said and said (so the Heb. hath it) to the queen.
+
+Who is he, and where is he] Who is that sirrah, he, and where is that sirrah, he? Quis hic ipse, et ubi hic ille? words of utmost indignation and readiness to be revenged; such as were those of Charles V emperor: If that villain were here (speaking of Farnesius, the pope’s general, who had ravished certain ladies) I would kill him with mine own hand; or those of fiery Friar, who, openly in the pulpit at Antwerp, preaching to the people, wished that Luther were there, that he might tear him with his teeth (Paraei Medul. Hist. profan. Erasm. Ephesians 1:16, ad obtrectat). But could this king possibly so soon forget what himself had not two months before granted to be done against Esther’s people (which was with his right hand to cut off his left)? or did he not all this while know what countrywoman his beloved Esther was? and might he not expect that the Hamanists should come and take her forcibly from him to execution, by virtue of his own edict, as Daniel’s adversaries had dealt by him, though Darius laboured till the going down of the sun to deliver him, but could not? Daniel 6:14; and as Stephen Gardiner and his complices attempted to do by Queen Catharine Parr, had not her husband, Henry VIII, rated them away, and graciously rescued her out of their bloody fingers?
+
+That durst presume in his heart to do so?] Heb. Whose heart hath filled him to do so? Cuius cor persuasit ipsi, so Vatablus. Whose heart hath persuaded him thus to do. The devil had filled Haman’s heart, sitting abrood thereon, and hatching there this horrid plot, Acts 5:3. But (to do the devil right) Haman had suffered the sun (nay, many suns) to go down upon his wrath, and thereby given place to the devil, Ephesians 4:26-27. Nemo sibi de suo palpet (saith an ancient), quisque sibi Satan est; Let no man deceive his own heart, each man is a Satan to himself; and though men bless themselves from having to do with the devil, and spit at his very name, yet they fetch not up their spittle low enough; they spit him out of their mouths, but not out of their hearts, as "being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity," Romans 1:29. Haman’s heart thus stuffed might well have said to him at the gallows, as the heart of Apollodorus the tyrant seemed to say to him, who dreamed one night that he was flayed by the Scythians, and boiled in a cauldron, and that his heart spake to him out of the kettle, It is I that have drawn thee to all this. Eγω σοι τουτων αιτια. Those in hell cry so surely.
+
+## 7:5 :: wesley
+Who, &c. - The expressions are short and doubled, as proceeding from a discomposed and enraged mind. Durst - That is, to circumvent me, and procure a decree, whereby not only my estate should be so much impaired, and so many of my innocent subjects destroyed, but my queen also involved in the same destruction. We sometimes startle at that evil, which we ourselves are chargeable with. Ahasuerus is amazed at that wickedness, which he himself was guilty of. For he consented to the bloody edict. So that Esther might have said, Thou art the man!
+
 ## 7:6 :: gill
 And Esther said, the adversary and enemy is this wicked Haman,.... Who was not only an enemy to her and her people, but an adversary to the king, by advising and persuading him to that which was to the loss of his revenues, as well as of his reputation; also, she pointed at him, and gave him his just character; her charge of wickedness upon him, as it was true, it was honourably made to his face before the king, of which, if he could, he had the opportunity of exculpating himself:
 
 then Haman was afraid before the king and the queen; gave visible signs of his confusion, consternation, and trouble of mind, by the fall of his countenance, his pale looks, his trembling limbs, and quivering lips, being struck dumb, and not able to speak one word for himself.
+
+## 7:6 :: poole
+The adversary and enemy of the king, and of my person and people.
+
+## 7:6 :: trapp
+Esther 7:6 And Esther said, The adversary and enemy [is] this wicked Haman. Then Haman was afraid before the king and the queen.
+
+Ver. 6. And Esther said] Now she found her time to strike while the iron was hot; she therefore layeth hold upon the opportunity that God had even thrust into her hand, and laying aside all base fear, pointeth out the enemy present, and painteth him out in his proper colours. A well chosen season, saith one, is the greatest advantage of any action; which as it is seldom found in haste, so it is too often lost in delay. It is not for Queen Esther now to drive off any longer. The negligent spirit cries, Cras, Domine. Tomorrow thou shalt pray for me, said Pharaoh to Moses. Fools are ever futuring, semper victuri, as Seneca hath it, but "a wise man’s heart discerneth both time and judgment," Ecclesiastes 8:5. The men of Issachar in David’s days were in great account, because they had understanding of the times to know what Israel ought to do, and when to do it, 1 Chronicles 12:32.
+
+The adversary] Heb. The man adversary, the Lycanthropos, the man of might that distresseth us, angustiator, that is, our calamity; as the people of Rome once, by an elegant solecism, cried out, Calamitas nostra Magnus est Our distress is great, meaning of it Pompey, surnamed Magnus.
+
+And enemy] That is, the utter enemy, that sworn swordman of Satan, the old manslayer, from whom Haman hath drawn this ancient enmity, Genesis 3:15.
+
+Is this wicked Haman] Pessimus iste, such a most wicked one, this homo hominum quantum est, pessimus, homo post homines natos nequissimus, as wicked a man as goes on two legs, Bipedum nequissimus, a merum scelus, a man made up of mischief, a very breathing devil. Cicero telleth of one Tubulus, who was praetor a little before his time, so wicked a wretch, ut eius nomen non hominis sed vitii esse videretur, that his name seemed to be, not the name of a man, but of vice itself. And Josephus saith of Antipater, that his life was a very mystery of iniquity, Kακιας μυστηριον. Think the same of Haman, so portentously, so peerlessly wicked and malicious, that Esther can find no word bad enough for him, unless it be Harang, that naughtiest of all naughts; as St Paul could call sin no worse than by its own name, sinful sin, exceeding sinful, Romans 7:13. Tiberius was rightly characterized by his tutor Theodorus Gadareus, dirt kned with blood. Pηλος αιματι πεφυραμενος. Haman was such another, if not worse, and now he hears of it; for never till now did the man adversary hear his true title. Before some had styled him noble, others great; some magnificent, and some perhaps virtuous; only Esther gives him his own, wicked Haman. Ill deserving greatness doth in vain promise to itself a perpetuity of applause. There will be those that will deal plainly, and call a spade a spade. Thus Jeremiah dealt with Jehoiakim, and Ezekiel with Zedekiah, whom he calleth naught and polluted. Go, tell that fox, saith our Saviour, concerning Herod; and God shall smite thee, thou whited wall, saith Paul to Ananias. But what a courage had Esther to speak thus to the king, and of his favourite, and before his face! This was the work of her faith, and the fruit of her prayer.
+
+Then Haman was afraid before the king and the queen] He was amazed and amated, troubled and terrified.
+
+Obstupuit, steteruntque comae, vox faucibus haesit (Virg.).
+
+In the fulness of his sufficiency he fell into straits, Job 20:22. So that being convinced in his own conscience that the queen’s accusation was very true, and that the king knew it to be so, he had nothing to say for himself, he was even gagged, as it were, or muzzled, as Matthew 22:12-13, according to that of David, Psalms 63:11, "the mouth of them that speak lies shall be stopped." And again, Psalms 12:3, The Lord shall cut off lying lips, and the tongue that speaketh proud things. Here we see how suddenly wicked ones may be cast down upon the discovery of their wickedness, in the height of their pride, in the ruff of their jollity, as was Nebuchadnezzar, Belshazzar, Herod, Haman. Surely as thunder commonly is heard when the sky seemeth most clear; so this man saw himself enveloped in a storm in one of the fairest days that ever befell him.
+
+## 7:6 :: wesley
+Afraid - And it was time for him to fear, when the queen was his prosecutor, the king his judge, his own conscience a witness against him. And the surprising turns of providence that very morning, could not but increase his fear.
 
 ## 7:7 :: geneva
 (c) His conscience accused him that as he had conspired the death of innocents, so the vengeance of God would fall on him for the same.
@@ -1312,6 +4291,36 @@ he saw that there was evil determined against him by the king--When the king of 
 ## 7:7 :: keil_delitzsch
 The king in his wrath arose from the banquet of wine, and went into the garden of the house (קם is here a pregnant expression, and is also combined with אל־גּנּת); but Haman remained standing to beg for his life to Queen Esther (על בּקּשׁ as in Est 4:8), "for he saw that there was evil determined against him by the king" (כּלה, completed, i.e., determined; comp. Sa1 20:7, Sa1 20:9; Sa1 25:17, and elsewhere); and hence that he had no mercy to expect from him, unless the queen should intercede for him. Est 7:8 The king returned to the house, and found Haman falling (נפל as in Jos 8:10; Deu 21:1, and elsewhere) at or on the couch on which Esther was (sitting), i.e., falling as a suppliant at her feet; and crediting Haman in the heat of his anger with the worst designs, he cried out: "Shall also violence be done to the queen before me in the house?" The infin. לכבּושׁ after the interrogatory particle signifies: Is violence to be done, i.e., shall violence be done? as in Ch1 15:2 and elsewhere; comp. Ewald, 237, c. כּבשׁ, to tread under foot, to subdue, used here in the more general sense, to offer violence. Without waiting for an explanation, the king, still more infuriated, passes sentence of death upon Haman. This is not given in so many words by the historian, but we are told immediately that: "as the word went out of the king's mouth, they covered Haman's face." הדּבר is not the speech of the king just reported, but the judicial sentence, the death warrant, i.e., the word to punish Haman with death. This is unmistakeably shown by the further statement: they covered Haman's face. The subject is indefinite: the attendants present. To cover the face was indeed to begin to carry the sentence of death into execution. With respect to this custom, expositors appeal to Curtius, vi. 8. 22: Philetam - capite velato in regiam adducunt; and Cicero, pro C. Rabirio iv. 13: I lictor, colliga manus, caput obnubito, arbori infelici suspendito. Est 7:9-10 Then said Harbonah (already mentioned Est 1:10), one of the eunuchs before the king, i.e., who held office before the king: "Behold also the tree which Haman made (comp. Est 5:14) stands in the house of Haman." גּם points to the fact that the other eunuchs had already brought forward various particulars concerning Haman's crime. Mordochai, who had spoken good for the king, viz., when he gave information of the conspiracy, Est 2:22; Est 6:2. On this tree the king ordered that Haman should be hanged, and this sentence was executed without delay. - "And the king's wrath was pacified." With this remark the narrative of this occurrence is closed, and the history pursues its further course as follows.
 
+## 7:7 :: poole
+Went into the palace garden; partly, as disdaining the company and sight of so ungrateful and audacious a person; partly, to cool and allay his troubled and inflamed spirits; and partly, to consider within himself the heinousness of Haman’s crime, and the mischief which himself had done by his own rashness, and what punishment was fit to be inflicted upon so great a delinquent.
+
+He saw, by the violent commotion of the king’s mind and passions.
+
+## 7:7 :: clarke
+Verse 7. Haman stood up] He rose from the table to make request for his life, as soon as the king had gone out; and then he fell on his knees before the queen, she still sitting upon her couch.
+
+## 7:7 :: trapp
+Esther 7:7 And the king arising from the banquet of wine in his wrath [went] into the palace garden: and Haman stood up to make request for his life to Esther the queen; for he saw that there was evil determined against him by the king.
+
+Ver. 7. And the king arising from the banquet of wine in his wrath] As not able to abide the sight of such a wretch, he flings away in a chafe. This wrath of the king was to Haman a messenger of death; and so he apprehended it, as appears by that which followeth. Ashamed the king was, and vexed, that his favour and power had been so much abused, to the hazarding of the queen’s life, and the taking away of the lives of so many innocents. It troubled him also to consider how he had lost his love upon so unworthy a wretch, and trusted him with his secrets whom now he findeth treacherous, and all for his own ends. This king should first have fallen out with himself for his rashness, and then have said, as Alphonsus, that renowned king, did in a speech to the pope’s ambassadors; he professed that he did not so much wonder at his courtiers’ ingratitude to him, who had raised sundry of them from mean to great estates, as at his own to God. This one consideration would have cooled him better than the repeating of the Greek alphabet, or his taking a turn in the palace garden, before he passed sentence upon the delinquent. Rex amici memor, paulisper cunctatur, deliberandique gratia modicum secessit, saith Severus; that is, the king, mindful of the friendship that had been between him and Haman, maketh a pause, and retireth for a while, that he may deliberate with himself what to do. If these were the reasons, it was a piece of prudence in the king, for anger is known to be an evil counsellor, and as smoke in a man’s eyes hindereth his sight, so doth rash anger the use of reason. Hence wise men have refrained the act when angry. Plutarch telleth of one Architas, that displeased with his servants for their sloth, he flung from them, saying, Valete, quoniam vobis irascor Farewell, for I am angry with you, and may not therefore meddle with you. Vapulares, nisi irascerer, I would pay thee, but that I am displeased at thee, said Plato to a servant of his. And of Alphonsus, king of Arragon, it is reported, that vexed at his cupbearer’s stubbornness, he drew his dagger and ran after him; but before he came at him he threw away his dagger, ne iam prehensum iratus feriret, lest he should catch him and kill him in the heat of his anger (Val. Max. Christ. 1. 5, c. 20). This was better than Saul’s casting a javelin at Jonathan, Alexander’s killing of his friend Clitus and others in his drink, Herod’s commanding the keepers of the prison to execution, Acts 12:19. Whether Ahasuerus went into the garden (as Jonathan took his weapons and went into the field) to divert and mitigate his anger is uncertain. Possibly he might do that to edge and increase it. Of Tiberius it is said, that the more he meditated revenge the more did time and delay sharpen it; and the farther off he threatened, the heavier the stroke fell: Lentus in meditando tristioribus dictis atrocia facta coniungebat (Tacit.). Most certain it is, that Haman got little by the king’s going into the garden; for upon his return he was the more enraged, Nempe impiis omnia ad malum cooperantur, saith Lavater, to the wicked all things work together for the worse.
+
+And Haman stood up to make request for his life] See what a strange turn of things here was all upon the sudden. He that was bowed unto by all men, is now upon his knees before a woman. He that was erst the professed enemy of the Jews, is suppliant to a Jewess. He that had contrived the death of that whole people, is now begging for his own life. He that had provided a gallows for Mordecai, fears nothing more now than that himself shall be hanged on it.
+
+Discite iustitiam moniti, et non temnere sanctos.
+
+Haman hoped that Esther would have interceded for him to the king, but there was little reason for it: a drowning man will catch hold on any twig. Esther knew him too well to befriend him so far. Let him have judgment without mercy, thinks she, who showed no mercy.
+
+Quisquam nec ipsum supplicem,
+
+Quamvis iacentem sublevet. Psal. cix.
+
+Let him lie for me, and die according to his deserts. "A man that doeth violence to the blood of any person shall flee to the pit; let no man stay him," Proverbs 28:17; to mediate for such a one is no mercy; neither is it any alms deed, as we say; for, save a rogue from the gallows, and he will cut your throat if he can, as the proverb hath it, and experience hath confirmed it. Magnentius slew Constans, the emperor, A. D. 337, who had formerly saved his life from the soldiers’ fury. Parry, the traitor, offered the like to Queen Elizabeth, who had pardoned him after that he had been condemned to die for burglary. Michael Balbus slew his master, Leo Armenius, the emperor, that same night that he had pardoned him, and released him out of prison. Those that are habituated and hardened in wickedness will not be mollified or mended by any kindness that is shown them.
+
+For he saw that there was evil determined against him] Vidit quod completum esset malum, rem ad restim rediisse, he perceived himself to be altogether in as ill a condition as Judge Belknap in Richard II’s time, who said there wanted but a hurdle, a horse, and a halter to have him to the place where he might have his due; where he might wear a Tyburn-tippet, as father Latimer afterwards phraseth it.
+
+## 7:7 :: wesley
+Went - As disdaining the company and sight of so audacious a person: to cool and allay his troubled and inflamed spirits, and to consider what punishment was fit to be inflicted upon him. He saw - By the violent commotion of the king's mind.
+
 ## 7:8 :: geneva
 (d) He fell down at the couch on which she sat and made request for his life. (e) This was the manner of the Persians, when one was out of favour with the king.
 
@@ -1331,6 +4340,55 @@ Haman was fallen upon the bed whereon Esther was--We do not know the precise for
 
 they covered Haman's face--The import of this striking action is, that a criminal is unworthy any longer to look on the face of the king, and hence, when malefactors are consigned to their doom in Persia, the first thing is to cover the face with a veil or napkin.
 
+## 7:8 :: poole
+Upon the bed; or, by or beside the bed; on which the queen sat at meat, after the manner; where he was fallen upon his knees, and upon the ground, at her feet, as humble suppliants used to do, and as the queen did at the king’s feet, Est 8:3.
+
+Will he force the queen also? will he now attempt my queen’s chastity, as he hath already attempted her life? His presumption and impudence I see will stick at nothing. He speaks not this out of a real jealousy, for which there was no cause in those circumstances; but from an exasperated mind, which takes all occasions to vent itself against the person who gave the provocation, and makes the worst construction of all His words and actions.
+
+Before me in the house; in my own presence and palace.
+
+They, i.e. the king’s and queen’s chamberlains then attending upon them, covered Haman’s face; partly that the king might not be offended or grieved with the sight of a person whom he now loathed; and partly because they looked upon him as a condemned person, for the faces of such used to be covered.
+
+## 7:8 :: barnes
+Like the Greeks and Romans, the Persians reclined at their meals on sofas or couches. Haman, in the intensity of his supplication, had thrown himself upon the couch at Esther’s feet.
+
+They covered Haman’s face - The Macedonians and the Romans are known to have commonly muffled the heads of prisoners before executing them. It may have also been a Persian custom.
+
+## 7:8 :: clarke
+Verse 8. Will he force the queen] On the king's return he found him at the queen's knees; and, professing to think that he intended to do violence to her honour, used the above expressions; though he must have known that, in such circumstances, the thought of perpetrating an act of this kind could not possibly exist.
+
+They covered Haman's face.] This was a sign of his being devoted to death: for the attendants saw that the king was determined on his destruction. When a criminal was condemned by a Roman judge, he was delivered into the hands of the serjeant with these words: I, lictor; caput obnubito, arbori infelici suspendito. "Go, serjeant; cover his head, and hang him on the accursed tree."
+
+## 7:8 :: trapp
+Esther 7:8 Then the king returned out of the palace garden into the place of the banquet of wine; and Haman was fallen upon the bed whereon Esther [was]. Then said the king, Will he force the queen also before me in the house? As the word went out of the king’s mouth, they covered Haman’s face.
+
+Ver. 8. Then the king returned out of the palace garden] Where he had either increased his choler, and cast on more fuel by plodding, or, as some think, strove to digest it, as horses do by biting on the bit.
+
+Ut fragilis glacies occidit ira mora.
+
+Unto the house of the banquet of wine] Called also by the Hebrew, Bethmittoth, the house of beds, triclinium; because at beds they used to sit, as we do at tables, to eat and drink. See Esther 1:6.
+
+And Haman was fallen upon the bed whereon Esther was] He had stood up before (for he saw the queen took no felicity in his company) to make request for his life, which now was in suspense; here he falls down, either as swooning, or supplicating at the queen’s feet, to beg her favour. But she very well knew that there is both a cruel mercy and a pious cruelty, and that although the sword of justice should be furbished with the oil of mercy, yet there are cases (and this was one) wherein severity ought to cast the scale; when there is no hope of curing, men must fall to cutting, Immedicabile vulnus, &c.
+
+Then said the king, Will he force the queen also] Haman had little mind of any such matter, as being now in the hands of the king of terrors, and ready to be devoured by the firstborn of death, as Bildad hath it, Job 18:13. But the angry king was willing to misinterpret him, and to take all things at the worst. It is an easy matter to find a club for a dog, to pick a quarrel where men intend a mischief. Ahasuerus was not unwilling to misconstrue the posture of Haman’s body, while prostrate, he spread his arms in a vehement imploration up to the queen’s bed. How oft might he have done so, and more, while he was in favour, uncensured? Actions are not the same when the man alters. Men either judge or not judge, as their passions and affections carry them. See this Acts 23:9. Before Paul had reveal himself to be a Pharisee, This man is not worthy to live, said they; but when he had cried out in the council, I am a Pharisee, the son of a Pharisee, oh how finely do they mince the matter! Perhaps an angel hath revealed it to him, &c. Paul was an honest man then.
+
+Impedit ira animum, ne possit cernere verum.
+
+But though the king were unjust in judging thus amiss of Haman, yet God was righteous in measuring to him as he had meted to others, by belying and slandering so many innocents as he had designed to destruction. The devil was, and still is, first a liar, and then a murderer, he cannot murder without slandering first. But God loves to retaliate and proportion device to device, Micah 2:1; Micah 2:3, frowardness to frowardness, Psalms 18:26, spoiling to spoiling, Isaiah 33:1, tribulation to them that trouble his people, 2 Thessalonians 1:6.
+
+As the word went out of the king’s mouth] Either the former words, or else some words of command not here related, such as are Corripite, velate vultum, Take him away, cover his face. And this word was to Haman the messenger of death, driving him from the light into darkness, and chasing him out of the world, Job 18:18. Nay, worse. That Book of Job elegantly sets forth the misery of a wicked man dying, under the notion of one not only driven out of the light by devils, where he shall see nothing but his tormentors, but also made to stand upon snares or gins with iron teeth, ready to strike up and grind him to pieces, having gall poured down to his belly, with an instrument raking in his bowels, and the pains of a travailing woman upon him, and a hideous noise of horror in his ears, and a great giant with a spear running upon his neck, and a flame burning upon him round about, &c., and yet all this to hell itself is but as a prick with a pin, or a flea biting, Job 18:18; Job 20:15; Job 20:24; Job 15:20-21; Job 15:26; Job 15:30.
+
+They covered Haman’s face] In token of his irrevocable condition. See Job 9:24 Isaiah 22:17. The Turks cast a black gown upon such, as they sit at supper with the Great Turk, and presently strangle them. Many of their viziers or greatest favourites die in this sort, which makes them use this proverb, He that is greatest in office is but a statue of glass. Plutarch wittily compareth great men to counters, which now stand for a thousand pounds, and anon for a farthing. - Sic transit gloria mundi. so passes the glory of the world.
+
+Quem dies veniens vidit superbum,
+
+Hunc dies abiens vidit iacentem.
+
+Haman, for instance, and so Sejanus; the same senators who accompanied him to the senate, conducted him to prison; they which sacrificed unto him as to their god, which kneeled down to adore him, scoffed at him, seeing him dragged from the temple to the jail, from supreme honour to extreme ignominy, Ludit in humanis divina potentia rebus (Pertinax Imp. fortunae pila dictus est). One reason why the king flung out of the room, and went into the palace garden, might be because he could not endure the sight of Haman any more. Wherefore upon his return they instantly covered his face. Some say the manner was, that when the king of Persia was most highly offended with any man, his face was immediately covered, to show that he was unworthy to see the sun, whom they counted their god; or to be an eye-sore to the displeased king, Tanquam indignus qui regem oculis usurparet just as great an indignity ro see the king with their eyes. (Drus.). Among the Romans it was, Maiestas laesa si exeunti Proconsuli meretrix non summovetur, high treason for any strumpet to stand in the proconsuls way, whenever he came abroad. The statues of the gods were transported or covered in those places where any punishment was inflicted. That in Cicero and Livy is well known, I lictor colliga manus, caput abnubito, arbori infelici suspendito, Go, hangman, bind his hands, cover his face, hang him on the gallow-tree. This was their condemnatory sentence.
+
+## 7:8 :: wesley
+Bed - On which the queen sat at meat. Force - Will he attempt my queen's chastity, as he hath already attempted her life! He speaks not this out of real jealousy, but from an exasperated mind, which takes all occasions to vent itself against the person who gave the provocation. They - The king's and queen's chamberlains attending upon them. Covered - That the king might not be offended or grieved with the sight of a person whom he now loathed: and because they looked upon him as a condemned person; for the faces of such used to be covered.
+
 ## 7:9 :: geneva
 (f) Who discovered the conspiracy against the king, Es 2:21,22.
 
@@ -1346,6 +4404,39 @@ then the king said, hang him thereon; immediately, being ready prepared, the kin
 ## 7:9 :: jfb
 Harbonah, one of the chamberlains, said before the king, Behold also, the gallows--This eunuch had probably been the messenger sent with the invitation to Haman, and on that occasion had seen the gallows. The information he now volunteered, as well it may be from abhorrence of Haman's cold-blooded conspiracy as from sympathy with his amiable mistress, involved with her people in imminent peril.
 
+## 7:9 :: poole
+Harbonah knew this either by his own observation, or by the information of some of his brethren, who were lately sent to Haman’s house, Est 6:14, where they might easily see it, or at least hear of it. And this he said, either out of a distaste which he had taken against Haman for his great insolency and barbarous cruelty; or in compliance with the king’s inclinations, and the queen’s desires.
+
+Had spoken good for the king, even to the saving of the king’s life, Est 2:21-23, and therefore deserved a better requital than this even from Haman, if he had not basely preferred the satisfaction of his own revenge before the preservation of the king’s life.
+
+## 7:9 :: clarke
+Verse 9. Behold also, the gallows] As if he had said, Besides all he has determined to do to the Jews, he has erected a very high gallows, on which he had determined, this very day, to hang Mordecai, who has saved the king's life.
+
+Hang him thereon.] Let him be instantly impaled on the same post. "Harm watch, harm catch," says the proverb. Perillus was the first person burnt alive in the brazen bull which he had made for the punishment of others; hence the poet said: -
+
+____ Nec lex est justior ulla,
+
+Quam necis artifices arte perire sua.
+
+"Nor can there be a juster law than that the artificers of death should perish by their own invention."
+
+## 7:9 :: trapp
+Esther 7:9 And Harbonah, one of the chamberlains, said before the king, Behold also, the gallows fifty cubits high, which Haman had made for Mordecai, who had spoken good for the king, standeth in the house of Haman. Then the king said, Hang him thereon.
+
+Ver. 9. And Harbonah, one of the king’s chamberlains, &c.] See Esther 6:14. {See Trapp on "Esther 6:14"}
+
+Said before the king] Not a man opens his mouth to speak for Haman, but all against him. Had the cause been better, thus it would have been. Every cur is ready to fall upon the dog that he seeth worried; every man ready to pull a branch from the tree that is falling (δρυος πεσουσης πας ανηρ ξυλευεται). Cromwell had experience of this when once he fell into displeasure, by speaking against the king’s match with Lady Catherine Howard, in defence of Queen Anne, of Cleve, and discharge of his conscience, for the which he suffered death, Stephen Gardiner being the chief engineer. Had Haman’s cause been like his, albeit he had found as few friends to intercede for him as Cromwell, yet he might have died with as much comfort as he did. But he died more like to the Lord Hungerford, of Hatesby, who was beheaded together with the noble Cromwell, but neither so Christianly suffering, nor so quietly dying for his offence committed against nature, viz. buggery. (sodemy?) Cromwell exhorted him to repent, and promised him mercy from God; but his heart was hardened, and so was this wicked Haman’s. God, therefore, justly set off all hearts from him in his greatest necessity; and now, to add to his misery, brings another of his foul sins to light, that he might the more condignly be cut off.
+
+Behold also the gallows, fifty cubits high] See Esther 5:14. This the queen knew not of when she petitioned against Haman. But now they all hear of it, for Haman’s utter confusion.
+
+Which he had prepared for Mordecai] At a time when the king had done him greatest honour, as preserver and near ally by marriage, as now it appeared. This must needs reflect upon the king, and be a reproach to him. Besides, the king looked upon him as one that went about either to throttle the queen (as some understand the words, Esther 7:8), or to ravish her; and this was just upon him, say some interpreters, eo quo aliis virginibus et matronis vini intulisset, because it was common with him to ravish other maids and matrons, and hence the king’s suspicion and charge, whereof before.
+
+Who had spoken good for the king] All is now for Mordecai, but not a word for Haman; the rising sun shall be sure to be adored. And the contrary, Sejanus’s friends showed themselves most passionate against him when once the emperor frowned upon him, saying, that if Caesar had clemency, he ought to reserve it for men, and not use it towards monsters. This is courtiers’ custom, ad quamlibet auram sese inclinare, to shift their sails to the sitting of every wind, to comply with the king which way soever he inclineth. It is better, therefore, to put trust in the Lord than to put confidence in man. It is better to trust in the Lord than to put confidence in princes, Psalms 118:8-9. If Harbonah spake this out in hatred of Haman’s insolence, and in favour of Mordecai’s innocence and loyalty, he deserved commendation. However, God’s holy hand was in it for the good of his people and overthrow of their enemy; and little did this night-sprung-mushroom Haman (that sucked the earth’s fatness from far better plants than himself) take notice till now of the many hands ready to pluck him up by the roots, when the season should serve to clear the land of such weeds.
+
+Standeth in the house of Haman] Or, by the house of Haman, that he might feed his eyes with that delightful sight, and cry out, as Hannibal did when he saw a ditch filled with man’s blood, O iucundum spectaculum, O pleasant spectacle. The story of that king of France is well known, who vowed to see a certain martyr executed; but before that could be done had his eye put out at a joust, whereof not long after also he died. And that of Sir Ralph Ellerker, governor of Calais in King Henry VIII’s time, who, at the death of Adam Damlip, martyr, called to the executioner, saying, Dispatch the knave, have done, I will not away before I see the traitor’s heart out. But shortly after, in a skirmish between the French and us at Bullen, this knight was not only slain among others, but stripped, dismembered, and his heart ripped out, and so left a terrible example, saith Mr Fox, of God’s justice to all bloody and merciless men. "Thou shouldest not have looked," &c., Obadiah 1:12. See the note there.
+
+Then the king said, Hang him thereon] The kings of Persia had absolute and unquestionable power to do whatsoever they wished, Quicquid libuit, licuit. All their subjects, except their queens, were no better than their slaves: whom they would they slew, and whom they would they kept alive; whom they would they set up, and whom they would they put down, Daniel 5:19. Haman is here, without order of law, more than the king’s command, adjudged to be hanged. The truth is, it was a clear case, and the malefactor was self condemned; hang him, therefore, saith the king; a short and just sentence, and soon executed.
+
 ## 7:10 :: gill
 So they hanged Haman on the gallows that he had prepared for Mordecai,.... Not within his house, Esther 7:9, but more probably in his courtyard, in the sight of his family and friends; or, it may be, the gallows was taken from thence, and set up without the city, where he was hanged: for so it is said in the additions of the book of Esther,"For he that was the worker of these things, is hanged at the gates of Susa with all his family: God, who ruleth all things, speedily rendering vengeance to him according to his deserts.'' (Esther 16:18)that he was hanged without the gates of Shushan; see Psalm 7:15,
 
@@ -1355,6 +4446,26 @@ then was the king's wrath pacified; having inflicted punishment on such a wicked
 So they hanged Haman on the gallows that he had prepared for Mordecai--He has not been the only plotter of mischief whose feet have been taken in the net which they hid (Psa 9:15). But never was condemnation more just, and retribution more merited, than the execution of that gigantic criminal.
 
 Next: Esther Chapter 8
+
+## 7:10 :: poole
+The gallows that he had prepared; which stood in his own house, as was now said, and made the punishment more grievous and ignominious.
+
+Then was the king’s wrath pacified; judgment being now most justly executed upon this abominable criminal.
+
+## 7:10 :: trapp
+Esther 7:10 So they hanged Haman on the gallows that he had prepared for Mordecai. Then was the king’s wrath pacified.
+
+10. So they hanged Haman on the gallows] Heb. tree. Neither hanged they him only to death; but crucified or nailed his dead body to the tree, for greater ignominy. So some gather from Esther 8:5. The Septuagint also render it, So they crucified him. And here hanged the greatness of Haman, who now is fallen from the palace to the gallows, from the highest stage of honour to the lowest stair of disgrace, and lies wrapped up in the sheet of perpetual infamy. "So let all thine enemies perish, O Lord," &c. A like end befell Bonosus, the drunken emperor; Amasis, that insolent king of Egypt; Joan, that libidinous queen of Naples; our Roger Mortimer, that troubler of the realm, hanged at Tyburn; Oliver, that proud prefect, advanced to highest honours and offices by Louis, king of France, but hanged up by his son and successor upon a new and large gallows, set up for the purpose, and not without his desert. High places are not more uneasy than slippery. Even height itself maketh men’s brains to swim, and when they fall they come down with a poise.
+
+That he had prepared for Mordecai] Josephus hath here a very good note: Undo mihi contigit mirari nomen Dei, et sapientiam et iustitiam eius agnoscere, &c., I cannot but admire the Lord’s wisdom, and acknowledge his justice, in that he not only punished him for his malice to the Church, but by turning his own mischief upon himself, hath made him an example to all posterity, hanging him up in gibbets, that others may take warning. The like the Lord did by Adonibezek, Pharaoh, Goliath, Ahithophel, Absalom, Sennacherib, Maxentius, Valerianus, &c.
+
+Quam bene dispositum terris, ut dignus iniqui
+
+Fructus consilii primis authoribus instet, &c.
+
+See those sacred similes to the same sense, Ecclesiastes 10:8-9 Proverbs 26:27 Psalms 7:16, &c., and beware of making a match with mischief, lest ye have your belly full thereof, ος εν αυτω κακα τευχει ανηρ αλλω κακα τευχων (Hesiod). He that conceiveth with guile, shall (though he grow never so big) bring forth nothing but vanity and worse, Job 15:35. As he hath sown the wind, so he shall reap the whirlwind, Hosea 8:6. {See Trapp on "Hosea 8:6"} Diaboli servus et satelles praecipuus erat Haman, Haman was a servant of the devil and an accomplice in particular, saith Rupertus. Haman was a main stickler for the devil, who had paid him accordingly: the wages of sin is death, and it may well be feared that Haman was killed with death, as Jezebel’s children were, Revelation 2:23. Fuit enim homo dinae feritatis planeque αθεος, for he was a most cruel wretch, and a plain atheist. I shall shut up the story of his life as Ambrose doth that of Ahab and Jezebel’s fearful end: Fuge ergo, dives eiusmodi exitum, &c. Tremble at such ends, and be careful to avoid them. Such ends ye shall easily avoid if ye carefully flee such like foul and flagitious practices.
+
+Then was the king’s wrath pacified] Harbonah had helped to kindle it, Esther 7:9, and by executing Haman, whom he had accused, he now helpeth to quench it. For it was not unusual of old, that men of greatest rank and quality should execute malefactors; as Gideon did Zeba and Zalmunnah; as Samuel did Agag; as Benaiah did Adonijah, Joab, and Shimei, by the command of Solomon, Sententiam ocyus dicto exequuntur oculici (Merl.). The holy angels delight in such an office, as at Sodom, and in Sennacherib’s army; and how active shall they be at the last day, but chiefly against such as walk after the flesh in the lust of uncleanness, and despise government, 2 Peter 2:10. So shall God’s wrath be pacified, as once it was at the time when Phineas, the high priest, had done execution upon that unclean couple. The saints have another way of pacifying him, of preventing his judgments, and disarming his indignation; and that is by remembering their sins, and being confounded in his presence, never opening their mouths any more, Ezekiel 16:63, unless it be in a humble confession, which is the Christian’s best apology, as the apostle calleth it, 2 Corinthians 7:11. This will quiet God’s Spirit (as the phrase is, Zechariah 6:8), and cause him to say, as Job 33:24, I have found a reconciliation. Surely, if we judge ourselves, he will not judge us, 1 Corinthians 11:31. God shall be prevented, and the accuser of the brethren put out of office; our Hamans also shall be hanged up before the sun, our sturdy corruptions crucified, and the Lord shall as little repent him of any good he hath done us as Ahasuerus did of gratifying his wife Esther, and kinsman Mordecai; who were now all the doers, seeking the wealth of Israel, and speaking peace to that whole people, as appeareth in the following chapters. As for the king, he never so much as once lamented the loss of Haman, nor said se properantius quam prudentius egisse, that he had been more hasty than wise in doing him to death; but was very well pleased with what he had done; his wrath rested, saith the text, as the sea doth in a calm; it lay and slept, as the word signifieth; for anger is an eager desire of revenge, and rendereth a man restless till that be done, Ira est libido puniendi eius qui videtur laesisse iniuria (Cicero).
 
 ## 8:1 :: geneva
 (a) That is, was received into the king's favour and presence. (b) That he was her uncle, and had brought her up.
@@ -1372,6 +4483,75 @@ for Esther had told what he was unto her; what relation he stood in to her; her 
 ## 8:1 :: keil_delitzsch
 By the execution of Haman, his property was confiscated, and the king decreed that the house of the Jews' enemy should be given to Esther. The "house of Haman" undoubtedly means the house with all that pertained to it. "And Mordochai came before the king, for Esther had told him what he was to her," viz., her kinsman and foster-father, Est 2:7. This information effected Mordochai's appearance before the king, i.e., his reception into the number of the high dignitaries who beheld the face of the king, i.e., were allowed personal access to him; comp. Est 1:10, Est 1:14; Est 7:9. Est 8:2 And the king took off his seal-ring which he had taken from Haman (comp. Est 3:10), and gave it to Mordochai. מן העביר, to cause to go from some one, i.e., to take away. By this act Mordochai was advanced to the post of first minister of the king; comp. Gen 41:42, 1 Macc. 6:15. The king's seal gave the force of law to royal edicts, the seal taking the place of the signature. See rem. on Est 8:8 and Est 3:10.
 
+## 8:1 :: poole
+The house of Haman, with all his goods and estate, which being justly forfeited to the king, he no less justly bestows it upon the queen, to compensate the danger to which Haman had exposed her.
+
+Mordecai came before the king, i.e. was by the queen’s desire admitted into the king’s presence, and favour, and family, and, as it seems, made one of the seven princes.
+
+What he was unto her, i.e. how nearly he was related to her; which till this time she had wisely concealed, this being the fit season to declare it.
+
+## 8:1 :: barnes
+Give the house of Haman - Confiscation of goods accompanied public execution in Persia as in other Oriental countries.
+
+## 8:1 :: clarke
+CHAPTER VIII
+
+Ahasuerus invests Mordecai with the offices and dignities
+
+possessed by Haman, 1, 2.
+
+Esther begs that the decree of destruction gone out against the
+
+Jews may be reversed, 3-6.
+
+He informs her that the acts that had once passed the kings seal
+
+cannot be reversed; but he instructs her and Mordecai to write
+
+other letters in his name, and seal them with his seal, and
+
+send them to all the provinces in the empire, giving the Jews
+
+full liberty to defend themselves; which is accordingly done;
+
+and the letters are sent off with the utmost speed to all the
+
+provinces: in consequence, the Jews prepare for their own
+
+defence, 8-14.
+
+Mordecai appears publicly in the dress of his high office, 15.
+
+The Jews rejoice in every place; and many of the people become
+
+Jews, because the fear of the Jews had fallen upon them,
+
+16, 17.
+
+NOTES ON CHAP. VIII
+
+Verse 1. The king - give the house of Haman] As Haman was found guilty of treasonable practices against the peace and prosperity of the king and his empire, his life was forfeited and his goods confiscated. And as Mordecai had been the means of preserving the king's life, and was the principal object of Haman's malice, it was but just to confer his property upon him, as well as his dignity and office, as Mordecai was found deserving of the former, and fit to discharge the duties of the latter.
+
+## 8:1 :: trapp
+Esther 8:1 On that day did the king Ahasuerus give the house of Haman the Jews’ enemy unto Esther the queen. And Mordecai came before the king; for Esther had told what he [was] unto her.
+
+Ver. 1. On that day] This was a festival and a good day, as Esther 8:17, albo lapillo notandus, for the many signal mercies that thereon came in together, viz. Esther’s petition granted, Haman hanged, Mordecai advanced, the proscribed Jews relieved, &c. As crosses seldom come single ( Catenata piorum crux), but trooping together commonly, and treading upon the heels of one another, like Job’s messengers, James 1:2; so do blessings from God: there is oft a continued series, a concatenation; there comes a troop, as she said, when her son Gad came, Genesis 30:11. God is rich in mercy, Romans 10:12. Neither are we at any time constrained in him, but in our own heart.
+
+Did the king Ahasuerus give] For into the king’s hands was all Haman’s estate forfeited. The Turks have a proverb, He that is greatest in office is but a statue of glass. Few of their viziers die in their beds, but are cut off at a short warning, and all they have is confiscated.
+
+The house of Haman] i.e. His goods and chattels, all that glory of his riches, whereof he had so greatly boasted, Esther 5:11, and which he had been so many years heaping and hoarding. Nem0 confidat nimium secundis.
+
+The Jews’ enemy] It is ill being the Church’s enemy: she hath a champion that will stick to her, Isaiah 37:23, so that her enemies shall all be found liars unto her, Deuteronomy 33:29. Let them read their destiny in that cup of trembling, burdensome stone, hearth of fire, mentioned Zechariah 12:2-3; Zechariah 12:6, and hear the Church’s motto, Nemo me impune lacessit; no one provokes me with impunity, there cannot be a greater folly than to be her enemy, for she conquereth even when conquered; as Christ overcame as well by patience as by power, Victa tamen vinces, eversaque Troia resurges.
+
+Unto Esther the queen] So making good that of Solomon, Proverbs 13:22. The wealth of the sinner is laid up for the just. See Job 27:16-17. Thus was that of the Canaanites for the Israelites, of Nabal for David, of the former tyrants and persecutors, for Constantine the Great, to whom the good God (saith Austin, De C. D. 1. v. c. 25) gave so much worldly wealth, quantas optare nullus auderet, as no man could ever have wished. That Haman was exceeding rich, appeareth by that large offer of his, Esther 3:9; who can tell but that he might have as much as Pope John XXII, in whose coffers were found by his heirs two hundred and fifty tons of gold, as Petrarch reporteth.
+
+And Mordecai came before the king] As his continual attendant and special favourite, his cousin and counsellor; perhaps one of the seven mentioned Esther 1:14. He that hitherto sat as a servant before the king’s gate is now grown so great a man all upon the sudden. It is the Lord that thus raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory, 1 Samuel 2:8. Promotion cometh neither from the east, west, nor south (where the warm sunshine is), but God is the judge, he putteth down one, and setteth up another, Psalms 75:6-7. He advanced Jovinian and Valentinian, men of low birth, to the empire. In the year of grace 518 Justinus was first a swine herd, then a herdsman, then a carpenter, then a soldier, and lastly an emperor. Cromwell, a smith’s son of Putney or thereabouts (whose mother married after to a sheerman), what a great man grew he here to be in King Henry VIII’s time? Virtue exalteth the meanest, when villany tumbleth down the noblest.
+
+For Esther had told what he was unto her] viz. Her first cousin and foster father, her friend that was as her own soul, as Moses phraseth it, Deuteronomy 13:6, and preferreth him before brother, son, daughter, wife. His relation to Esther was as a stirrup to help him into the saddle of highest preferment.
+
+## 8:1 :: wesley
+The house - With all his goods and estate, which being justly forfeited to the king, he no less justly bestows it upon the queen, to compensate the danger to which Haman had exposed her. Came - Was by the queen's desire admitted into the king's presence, and family, and, as it seems, made one of the seven princes. Had told - How nearly he was related to her: which 'till this time she had wisely concealed.
+
 ## 8:2 :: gill
 And the king took off his ring, which he had taken from Haman, and gave it unto Mordecai,.... which, with the Persians, was a token of the strongest affection and strictest friendship (z); the Targum calls it his signatory ring, that with which he signed laws, edicts, letters, patents, &c. and so hereby made him keeper of the seals:
 
@@ -1383,6 +4563,33 @@ and Esther set Mordecai over the house of Haman; appointed him her steward of th
 the king took off his ring, . . . and gave it unto Mordecai--By that act transferring to him all the power and authority which the ring symbolized, and promoting him to the high dignity which Haman had formerly filled.
 
 Esther set Mordecai over the house of Haman--as her steward or factor, to manage that large and opulent estate which had been assigned to her.
+
+## 8:2 :: poole
+The king took off his ring; that ring which he had formerly given to Haman for that present or any further use, Est 3:10, he now gives to Mordecai, and with it that power and authority whereof this ring was a sign, making him, as Haman had been, the keeper of his signet.
+
+Esther set Mordecai over the house of Haman; as her steward, to manage that great estate for her as he thought fittest.
+
+## 8:2 :: barnes
+His ring - i. e. the royal signet by which the decrees of the government were signed.
+
+Over the house of Haman - Not only the building and the furniture, but the household - the vast train of attendants of all kinds that was attached to the residence of a Persian noble.
+
+## 8:2 :: clarke
+Verse 2. The king took off his ring] In the ring was the seal of the king. Giving the ring to Mordecai was tantamount to giving him the seal of the kingdom, and constituting him the same as lord chancellor among us.
+
+## 8:2 :: trapp
+Esther 8:2 And the king took off his ring, which he had taken from Haman, and gave it unto Mordecai. And Esther set Mordecai over the house of Haman.
+
+Ver. 2. And the king took off his ring] As a sign of intimate friendship, and a bond of strictest league of love. That this was usual among the Persians, is testified by Alexander. {ab Alexandro, Lib. i. c. 26.} Of Alexander the Great it is told, that when he died he left his ring to his dearest friend Perdiccas, but his dominions, τω κρατιστω, to the worthiest. This set up competitors, and bred much trouble. Ahasuerus knew that a worthier than Mordecai he could not easily find, and therefore besides that momentary honour he had newly done him, Esther 6:10, he now not only by this ring admitteth him into nearest friendship, but, as some think, advanceth him to be keeper of the seal, and lord chancellor of all the empire.
+
+Which he had taken from Haman] And so degraded and exauthorated him before his execution: this is usual.
+
+And gave it unto Mordecai] Acknowledging thereby his error in promoting so unworthy a man before; whom having punished for his deserts, he here pitcheth upon a better. En Imperatorem valde terribilem nec minus clementem, Behold the very emperor terrible and very little mercy, as Frederick, the elector of Saxony, said of Charles V. Let Ahasuerus be what he wishes, Almighty God is in this text set forth as bountiful to his people, and terrible to his enemies. See Psalms 34:15-16.
+
+And Esther set Mordecai over the house of Haman] As her chief steward, to see that everything went right, and were put to the best. Haman’s sons lived some months after this, but were outed of all. An inheritance may be gotten hastily at the beginning, but the end thereof shall not be blessed, Proverbs 20:21. He that by usury and unjust gain increaseth his substance, he shall gather it for him that will pity the poor, Proverbs 23:8. God will provide him both an executor and an overseer, as here he did Haman.
+
+## 8:2 :: wesley
+Ring - That ring which he had formerly given to Haman he now gives to Mordecai, and with it that power whereof this ring was a sign, making him, as Haman had been, the keeper of his signet. Set - As her steward, to manage that great estate for her as he thought fittest.
 
 ## 8:3 :: geneva
 (c) Meaning, that he should abolish the wicked decrees, which he had made for the destruction of the Jews.
@@ -1414,6 +4621,26 @@ besought him with tears to put away the mischief of Haman--that is, to repeal th
 ## 8:3 :: keil_delitzsch
 The chief enemy of the Jews was now destroyed; but the edict, written in the king's name, sealed with the royal seal, and published in all the provinces of the kingdom, for the destruction of all the Jews on the 13th day of the twelfth month, was still in force, and having been issued in due legal form, could not, according to the laws of the Persians and Medes, be revoked. Queen Esther therefore entreated the king to annul the designs of Haman against the Jews. Est 8:3 and Est 8:4. "Esther spake again before the king, and fell down at his feet, and wept, and besought him to do away with (העביר, to cause to depart) the mischief of Haman the Agagite, and his device that he devised against the Jews. And the king held out his golden sceptre towards Esther, and Esther arose and stood before the king." This verse gives a summary of the contents of Esther's speech, which is reported verbally in Est 8:5 and Est 8:6, so that we must translate the imperfects ותּתחנּן ותּבך - ותּפּל: She spoke before the king, falling at his feet and beseeching him with weeping, that he would do away with המן רעת, the evil that Haman had done, and his device against the Jews. The king stretched out his sceptre (comp. Est 4:11) as a sign that he would graciously grant her petition; whereupon she arose, stood before the king, and made known her request.
 
+## 8:3 :: poole
+To put away the mischief of Haman; to repeal that cruel decree, of which see Est 3:13.
+
+## 8:3 :: barnes
+Though Haman was dead, his work was not yet undone. The royal decree had gone forth, and, according to Persian notions, could not be directly recalled or reversed Est 8:8. Mordecai did not dare, without express permission from the king, to take any steps even to stay execution. And Esther, being in favor, once more took the initiative.
+
+## 8:3 :: trapp
+Esther 8:3 And Esther spake yet again before the king, and fell down at his feet, and besought him with tears to put away the mischief of Haman the Agagite, and his device that he had devised against the Jews.
+
+Ver. 3. And Esther spake yet again] Having sped so well before, she is encouraged to speak yet again. Heb. She added to speak before the king, Nec his contenta Esther (Vulg.). She had a further request, and having had so free access, and so good success, she takes the boldness to commence it. We should do so when we come before God. Prayer should be multiplied like those arrows of deliverance, 2 Kings 13:18, and our suits reinforced while we speak yet again; as Abraham did in his intercession for Sodom. See, for our encouragement, that fourfold comfortable, yet again uttered by the Lord, Zechariah 1:17.
+
+And fell down at his feet] This was a more humble posture than yet she had used; importing her lowly mind and most earnest desire, whereunto she added tears, these effectual orators ( - Nam lachrymae pondera vocis habent) that prevail with the hardest hearts many times, and alter the strongest resolutions. Hereof we have an instance in our chronicles, which, because it somewhat suiteth with the case in this text, I will here relate: King Edward III, laying siege to Calais, they desired parley, and had this final sentence, that six of the chief burgesses should be sent to the king, bareheaded, barefooted, in their shirts, with halters about their necks, the keys of the town and castle in their hands, and submit themselves to the king’s will; for the residue he was content to take to mercy. Those came, and the king commands them presently to be carried to execution, and would not on any suit be diverted, in regard, as he said of his oath, till the queen, great with child, fell on her knees before him, and with tears obtained their pardon, and had them given unto her. Nescit Antipater? said Alexander the Great. Knoweth not Antipater that one tear of my mother Olympias can easily wash off all his accusations of her to me?
+
+To put away the mischief of Haman the Agagite] She doth not say to reverse the bloody decree of the king of Persia, for this might have irritated that waspish prince, and made him to have rejected her request as unreasonable, impossible. She therefore useth a great deal of commendable prudence ("I wisdom dwell with prudence, and find out knowledge of witty inventions," Proverbs 8:12), and picks out her best time, that she may set her words upon the wheels, as Solomon hath it, Proverbs 25:11, and utter right words that may be forcible, Job 6:25. Such another was Abigail, the woman of Tekoah, and the matron of Abel.
+
+And his device that he had devised against the Jews] All the blame is laid upon Haman, who was indeed a man of wicked devices, and had taken counsel, both crafty and cruel, against God’s people. Him, therefore, she maketh the only author and actor in this business, not once mentioning the king, who yet had ratified the decree, but, by his late dealing with Haman, had sufficiently testified his utter dislike of his own act therein, and cried, Had I wist! ουκ ωμην.
+
+## 8:3 :: wesley
+To put - To repeal that cruel decree.
+
 ## 8:4 :: geneva
 (d) Read Es 5:2.
 
@@ -1424,6 +4651,16 @@ so Esther arose and stood before the king; she rose from the ground on which she
 
 ## 8:4 :: jfb
 Then the king held out the golden sceptre toward Esther--in token that her request was accepted, and that she needed no longer to maintain the humble attitude of a suppliant.
+
+## 8:4 :: poole
+The king held out the golden sceptre; in token that he accepted her person and petition, and that she should stand upon her feet.
+
+## 8:4 :: trapp
+Esther 8:4 Then the king held out the golden sceptre toward Esther. So Esther arose, and stood before the king,
+
+Ver. 4. Then the king held out the golden sceptre] It appeareth by this, that she once more put her life in her hand; hazarding it for her people’s safety (as Arsinoe interposed her own body between her children and the murderers sent to slay them), and so performing her promise made to Mordecai, Esther 4:16. God’s children are all such as will not lie, Isaiah 63:8; if they swear to their hurt, yet they dare not change, Psalms 15:4, dare not say and unsay, 2 Corinthians 1:18-19. Of many promises it may be said, as Tertullian doth to the peacock, that they are all in changeable colours; as often changed as moved. Holy Esther was none such; no more was that blessed martyr of Jesus Christ, Mr Hawkes, when in the flames remembering his promise to certain friends (to give them a sign whether the rage of the pain were tolerable), be reached up his hands burning on a light fire, and clapped them over his head three times together, to the great astonishment of the beholders, but especially to them who understood the matter.
+
+So Esther arose, and stood before the king] Experience had bred confidence. They likewise that humble themselves under the mighty hand of God shall be exalted in due time, 1 Peter 5:6. And as the lower the ebb the higher will be the tide; so the lower we descend in humiliation, the higher shall we ascend in exaltation.
 
 ## 8:5 :: gill
 And said, if it please the king, and if I have found favour in his sight, and the thing seem right before the king, and I be pleasing in his eyes,.... This heap of phrases, which signify much the same thing, are used to work upon the king's affections, and to show how submissive she was to his will:
@@ -1436,8 +4673,44 @@ reverse the letters devised by Haman . . . to destroy the Jews--The whole conduc
 ## 8:5 :: keil_delitzsch
 The introductory formula are in part similar to those used Est 1:19; Est 5:4, Est 5:8; Est 7:3; but the petition referring to a great and important matter, they are strengthened by two new phrases: "If the thing is advisable (כּשׁר, proper, convenient, advantageous, a later word occurring again only Ecc 11:6; Ecc 10:10, - in Ecc 2:21; Ecc 4:4-5, Ecc 4:10 of the same book, כּשׁרון) before the king, and if I be pleasing in his eyes, let it be written (let a writing be used, like Est 3:9), to frustrate (להשׁיב, i.e., to put out of force) the letters, the device of Haman ... which he wrote to destroy the Jews, who are in all the provinces of the king." המן מחשׁבת, the device, the proposal of Haman, is added to הסּפרים, briefly to characterize the contents of the letters. On the matter itself, comp. Est 3:8. and Est 3:12. "For how shall I endure to see the destruction of my people?" The verbs וראיתי אוּכל are so combined that the second is governed by the first, וראיתי standing instead of the infinitive; comp. Ew. 285, c. ראה cons. בּ denotes an interested beholding, whether painful or joyous, of something; comp. Gen 44:34. מולרת in parallelism with אם denotes those who are of like descent, the family, members of a tribe.
 
+## 8:5 :: poole
+She useth various expressions, that she might insinuate herself into the king’s favour, by such a full and repeated resignation and submission of herself to the king’s good pleasure.
+
+To reverse the letters devised by Haman; she prudently takes off all the envy and hatefulness of the action from the king, and lays it upon Haman, who had for his own wicked and selfish ends contrived the whole business, and circumvented the king in it; which she allegeth as a reason why it should be repealed, because it was surreptitiously and craftily procured.
+
+## 8:5 :: trapp
+Esther 8:5 And said, If it please the king, and if I have found favour in his sight, and the thing [seem] right before the king, and I [be] pleasing in his eyes, let it be written to reverse the letters devised by Haman the son of Hammedatha the Agagite, which he wrote to destroy the Jews which [are] in all the king’s provinces:
+
+Ver. 5. And said, If it please the king] See Esther 5:8. Thus, when we pray to God, we must take unto us words, and speak in a low language, as broken men. The poor speaketh supplications, Proverbs 19:28.
+
+And the thing seem right before the king] She taketh not upon her to prescribe, but is willing to subscribe to the king’s good pleasure. Let us do so to the only wise God. John 2:8, the mother of Christ doth not too earnestly in words press him to do that she desired, but only lays open the case, They have no wine, referring all to his discretion; so ought we in our prayers for temporal things. Socrates taught his scholars to ask no more of God but this, that he would do them good; but how, and how much, they should leave that to him, as best understanding what is best and fittest for us. Those in the Gospel that would needs be at a certainty, and bargain with the Master of the vineyard for a penny a day, when they had their penny, they went grumbling away, that it was but a penny, Matthew 20:10-12.
+
+And I be pleasing in his eyes] If my beauty please him, which is the best letter of recommendation to a prince, as the queen mother of France was wont to say.
+
+Let it be written to reverse the letter] She did not request to rule the whole empire for three days, as Semiramis once did; nor to set Persepolis on fire, as Alexander the Great did, at the motion of his concubine; but that the king her husband would revoke and rescind the letters of Haman’s device, that he would by new letters correct and over-rule (as the Vulgate Latin hath it) those formerly devised by Haman, that he would antiquate and abolish the plots and projects of that wicked man. And albeit this request of hers might seem to some uncivil and overly bold; yet in a case of such great consequence, wherein the glory of God, the preservation of his people, and the honour, of the king were so much concerned, she doubteth not to present and prosecute it. Hinc igitur satis est conspicua Esterae sancta audacia, therefore this is enough holy boldness in the eyes of Esther, saith an interpreter; such as was also that of Cranmer in the parliament house, when the Six Articles were in agitation; and that of George, marquis of Brandenburg, who professed at the imperial diet at Ausburg, Malle se flexis ibi coram Caesare genibus, speculatori cervicem feriendam statim praebere, that he would rather lose his head presently there in the presence of the emperor, than to yield his assent to the Popish Interim (Scultet. Annal.).
+
+## 8:5 :: wesley
+If &c. - She uses various expressions, that she might confirm the king's favour, by such a full submission to his good pleasure. Haman - She prudently takes off the hatefulness of the action from the king, and lay's it upon Haman, who had for his own ends contrived the whole business, and circumvented the king in it.
+
 ## 8:6 :: gill
 For how can I endure to see the evil that shall come unto my people?.... I cannot bear it; it will break my heart; I shall die to see all my people massacred throughout the realm; the thought of it is shocking and shuddering; to see it, intolerable: or "how can I endure to see the destruction of my kindred?" the same thing in different words, and somewhat more express and explanative. She explains the evil coming upon her people of the utter destruction of them, not barely an oppression, but an extermination of them; and she makes use of a word expressive of their relation to her, as more endearing, being her kindred; she and they being, as it were, of the same family, and with whom she could not but sympathize in distress.
+
+## 8:6 :: poole
+My heart will sink under it, and I shall never be able to survive it.
+
+## 8:6 :: clarke
+Verse 6. To see the destruction of my kindred?] She had now informed the king that she was cousin to Mordecai, and consequently a Jewess; and though her own life and that of Mordecai were no longer in danger, Haman being dead, yet the decree that had gone forth was in full force against the Jews; and if not repealed, their destruction would be inevitable.
+
+## 8:6 :: trapp
+Esther 8:6 For how can I endure to see the evil that shall come unto my people? or how can I endure to see the destruction of my kindred?
+
+Ver. 6. For how can I endure to see the evil, &c.] She had her life already given her at her petition; but unless she might have her people at her request, who were sold as well as herself, to be destroyed, to be slain, and to perish, Esther 7:3-4, her life would be unto her a joyless, that is, a lifeless life, Mortis enim habet vices quae trahitur vita gemitibus. It is rather a death than a life that is spent in heaviness and horror. And this would be Esther’s case if her people should be massacred, as was designed and decreed; such was her holy sympathy and endeared affection to her countrymen and fellow citizens of heaven, that she could not live to behold such a sad and bloody spectacle:
+
+Absit ut excisa possim super vivere Troia,
+
+said Anchises to his son Æneas, that would have saved his life in that common destruction of his country: Far be it from me to outlive Troy. Curtius telleth us, that Alexander the Great, when he was extremely thirsty, and had water offered to him, he would not receive it, but put it by with this brave speech, Nec solus bibere sustineo, nec tam exiguum dividere omnibus possum, There is not enough for all my soldiers to share with me, and to drink it alone I cannot find in my heart, I will never do it. Compare herewith this speech of Esther, and you will find it far the better, as being full of those precious graces (whereunto Alexander was a perfect stranger), humility, prudence, faith, zeal toward God, and ardent love toward his people. Oh how great is the number of those today (saith Lavater here), qui ne micam Spiritus Estherae habent, who have not the least parcel of Esther’s spirit, but are all for themselves, and for their own interests!
+
+Or how can I endure to see] Heb. Quomodo potero et videbo? How can I? and shall I see? how should I do otherwise than sink at the sight (as she did in the Roman History, when her son was butchered; and as the Virgin Mary felt a sword at her heart when she beheld Christ crucified, Luke 2:35). Melancthon said, that good Oecolampadius died of grief for the Church’s calamities. Nehemiah was heart sick for the breaches of Joseph, Nehemiah 2:3 Amos 6:6. Moses wished himself expunged, and Paul accursed, rather than it should go ill with God’s people.
 
 ## 8:7 :: gill
 Then the King Ahasuerus said unto Esther the queen, and to Mordecai the Jew,.... Who was present at the same time, either at the desire of Esther, or by virtue of his office, being now one of those that saw the king's face, Esther 8:1,
@@ -1450,6 +4723,22 @@ because he laid his hand upon the Jews; intended to do so, and had prepared for 
 
 ## 8:7 :: keil_delitzsch
 The king could not simply revoke the edict issued by Haman in due legal form, but, ready to perform the request of the queen, he first assures her of his good intentions, reminding her and Mordochai that he has given the house of Haman to Esther and hanged Haman, because he laid hand on the Jews (תּלוּ אתו, him they have executed); and then grants them permission, as he had formerly done to Haman, to send letters to the Jews in the king's name, and sealed with the king's seal, and to write בּעיניכם כּטּוב, "as seems good to you," i.e., to give in writing such orders as might in Esther's and Mordochai's judgment render the edict of Haman harmless. "For," he adds, "what is written in the king's name and sealed with his seal cannot be reversed." This confirmatory clause is added by the king with reference to the law in general, not as speaking of himself objectively as "the king." להשׁיב אין refers to Esther's request: להשׁיב יכּתב (Est 8:5). ונחתּום, infin. abs. used instead of the perfect.
+
+## 8:7 :: poole
+You see how ready I have been to grant your requests, and I do not repent of my favour to you, and am ready to grant your further desires, as far as the law will permit me to do.
+
+## 8:7 :: trapp
+Esther 8:7 Then the king Ahasuerus said unto Esther the queen and to Mordecai the Jew, Behold, I have given Esther the house of Haman, and him they have hanged upon the gallows, because he laid his hand upon the Jews.
+
+Ver. 7. Then the king Ahasuerus said unto Esther, &c.] Here Haman’s letters of Mark are reversed by Ahasuerus, whose answer to Esther is full of gentleness and sweetness; but yet such as discovereth a mind perplexed, and cast into straits, as princes eftsoons are by the subtilties and malice of wicked counsellors, Daniel 6:15, so that they cannot do as they would, unless they will bring all into a combustion; though usually where the word of a king is there is power, Ecclesiastes 7:4; and the old lord treasurer, Burleigh, was wont to say, that he knew not what an act of parliament could not do in England; and King James, in his speech in the Star chamber, A.D. 1616, said as much.
+
+Behold, I have given Esther the house of Haman] i.e. I have done somewhat toward the performance of my promise made to Esther, Esther 7:2, and more I am willing to do, only I must observe good order, and do things with discretion. Behold, I give you potestatem plenariam et omnimodam, all the power I have, that therewith you may help yourselves, only my former decree I cannot reverse, but I shall stir up great garboils in the kingdom. Josephus indeed telleth us, that Ahasuerus did retract the edict procured by Haman, and further, gave power to the Jews, that if any withstood the king’s will herein they should kill them, &c. But we are not bound to believe him in all things; as neither Herodotus, Livy, nor any of the historians (the sacred always excepted), for Vopiscus, who was one of them, confesseth, neminem historicorum non aliquid esse mentiturn, that there is none of them that hath not taken liberty to lie more or less (in Vita Aureliani), and it is manifest that Josephus’s manner is to recite what he thinks likely to have been done, and what is fit to be written of such a business. Baronius annales facit non scribit, saith one: think the same of Josephus, he rather maketh a history, sometimes, than writeth it. And therefore that is but a sorry excuse that the Papists make for their sacrilegious forbidding the people to read the Scriptures, when they refer them to Josephus, as having the history of the Bible more largely and plainly described.
+
+Because he laid his hand upon the Jews] He did it because he designed it. Like as Balak also arose and fought with Israel, Joshua 24:9, and yet the story saith nothing so. But that is in Scripture said to be done that is intended or attempted. And this the heathen also saw by the dim light of nature. Hence that of Seneca, Fecit quisque quantum voluit. He made anyone as great as he wished. And another saith,
+
+Quae quia non licuit, non facit, illa facit.
+
+Polybius attributeth the death of Antiochus to his sacrilege only in his purpose and will. This Josephus thinks could not be, sc. that a man having a purpose only to sin should be punished by God for it. Hence he derideth Polybius for the forecited censure; but he had no cause so to do, for the heathens herein exceeded the Pharisees, who held thought free, and Josephus was soured with their leaven.
 
 ## 8:8 :: geneva
 (e) This was the law of the Medes and Persians, as in Da 6:15 nonetheless the king revoked the former decree granted to Haman for Esther's sake.
@@ -1468,6 +4757,37 @@ Write . . . in the king's name, and seal it with the king's ring--Hence it is ev
 
 which . . . may no man reverse--This is added as the reason why he could not comply with the queen's request for a direct reversal or recall of Haman's letters; namely, that the laws of the Medes and Persians, once passed, were irrevocable.
 
+## 8:8 :: poole
+For the Jews; on their behalf, to the governors and commanders of the king’s forces, or to whom you please.
+
+Seal it with the king’s ring; I offer you my authority and seal to confirm whatsoever you shall think fit to write.
+
+For the writing which is written in the king’ s name, and sealed with the king’s ring, may no man reverse: this reason may belong either,
+
+1. To the writing of these present letters; and so the sense is, These letters will be most effectual, being no less irrevocable than the former, and coming last will repeal the former. Or,
+
+2. To the former letters, as a reason why he could not grant their desires in recalling them, because they were irrevocable by the law of the Medes and Persians. And this sense, though rejected by many, seems to be the truest, because here is no mention of reversing Haman’s letters, which Esther had desired, Est 8:5, and the king denied for the reason here alleged; and because the following letter doth not contain one word about the reversing of the former, nor doth it take away that power which was given to all rulers to destroy all the Jews, Est 3:12,13, but only gives the Jews power and authority to stand up in their own defence, Est 8:11, which, all circumstances considered, was sufficient for their preservation.
+
+## 8:8 :: barnes
+Write ... as it liketh you ... - (See the Est 1:19 note. Practically, Ahasuerus reversed the “device” of Haman).
+
+## 8:8 :: clarke
+Verse 8. May no man reverse.] Whatever had passed the royal signet could never be revoked; no succeeding edict could destroy or repeal a preceding one: but one of a similar nature to the Jews against the Persians, as that to the Persians was against the Jews, might be enacted, and thus the Jews be enabled legitimately to defend themselves; and, consequently, placed on an equal footing with their enemies.
+
+## 8:8 :: trapp
+Esther 8:8 Write ye also for the Jews, as it liketh you, in the king’s name, and seal [it] with the king’s ring: for the writing which is written in the king’s name, and sealed with the king’s ring, may no man reverse.
+
+Ver. 8. Write ye also for the Jews] Here was one syngram, or authoritative writing, crossing another. What could the people think of this, but that crowns have their cares, and it were a wonder if great persons, in the multitude of their distractions, should not let fall some incongruities. We must not think, saith Lavater here, if princes or states command things different from one another, that it proceedeth from lightness of mind; but that they make laws and set forth edicts according to the state and necessity of the times, and as the public good requireth. In the beginning of Queen Elizabeth’s reign here (when men’s minds differed concerning religion, and reformation could not safely be wrought at once) it was by one and the same proclamation commanded, that no man should speak irreverently of the sacrament of the altar, and both kinds were permitted in the administration. Religion was changed without commotion by degrees; after that the Romish superstition had stood a whole month and more, after the death of Queen Mary, as afore. The sacrifice of the mass was not abolished till half a year later; nor images cast out of churches till two months after that. Here, then, let St James’s counsel take place. "Be swift to hear, slow to speak"; to speak evil of governors when they answer not our expectations, but seem to command contradictories. There are certain Arcana imperil, secrets of state, that most men understand not; and must therefore dedicate them to victory, as the Romans did that lake the depth whereof they could not fathom nor find out. Besides, we must know that there will be faults so long as there be men, and faults will slip between the best men’s fingers; as Bishop Jewel was wont to say. And as we endure with patience a barren year if it happen, and unseasonable weather; so must we tolerate the imperfections of rulers, and quietly expect either reformation or alteration.
+
+As it liketh you] Having been so lately deceived in Haman, and by him miscarried to the ratifying of that bloody edict, he will no more trust his own judgment, but refers the managing of the Jews’ deliverance (which now he greatly desired) to their prudence, discretion, and faithfulness. Few kings would have yielded to have retracted, lest they should thereby seem light and inconstant, and confess themselves to have been in an error. Hence, right or wrong, their laws must stand; and if any demand a reason, Sic volo, sic iubeo, So I wish, so I order, must stop his mouth; and Quod ego volo pro Canone sit, Let my will be your reason and rule, as Constantius said to the orthodox bishops, refusing to communicate with the Arians. But God, who tameth the fiercest creatures, had, for his poor people’s sake, brought Ahasuerus to a better bent; so that rather than contract the stain and sting of such barbarous cruelty, he will run the hazard of being accounted inconstant; and not care though a Retraxit Retraction be entered against him; as is usually against the plaintiff when he cometh into the court where his plea is, and saith he will not proceed.
+
+In the king’s name, and seal it with the king’s ring] He was well persuaded of their fidelity, piety, and prudence. Otherwise it had been too great a weakness in this prince (who had been so lately abused by Haman) to have trusted his whole power in the hands of strangers. But natural conscience cannot but stoop to the image of God, wheresoever it meeteth therewith, and have high thoughts of such, as Pharaoh had of Joseph, Nebuchadnezzar of those three worthies, Darius of Daniel, &c. Surely, when men see in the saints that which is above ordinary, or beyond their expectations, they are afraid of the name of God which is called upon by them, Deuteronomy 28:10, and will intrust them more than any other whatsoever. It is a problem in Aristotle, why man is credited more than other creatures? The answer is, οτι θεους νομιζει μονον, because he alone reverenceth God, therefore you may trust him: honesty floweth from piety.
+
+For the writing which is written in the king’s name, &c.] Therefore you must not take it amiss that I reverse not Haman’s letters; for I also am under a law (whatever my predecessor Cambyses held to the contrary), neither need you doubt but that what you write in my name and sign with my seal will be authentic, and pass for a current countermand, fear it not.
+
+## 8:8 :: wesley
+Reverse - For this reason he could not recall the former letters, because they were irrevocable by the law of the Medes and Persians. How much more prudent is our constitution, that no law whatever can be established as to be unrepealable? It is God's prerogative, not to repent, and to say what can never be altered.
+
 ## 8:9 :: geneva
 (f) Which contains part of May and part of June. (g) That is, in such letters and languages as was usual in every province.
 
@@ -1485,6 +4805,49 @@ unto every province according to the writing thereof, and unto every people afte
 ## 8:9 :: keil_delitzsch
 These letters were prepared in the same manner as those of Haman (Est 3:12-15), on the 23rd day of the third month, the month Sivan, and sent into all the provinces. "And it was written according to all that Mordochai commanded." They were sent to the Jews and to the satraps, etc., of the whole wide realm from India to Ethiopia (see Est 1:1), while those of Haman had been issued only to the satraps, etc. The rest coincides with Est 3:12. ויּכתּב, and he (Mordochai) wrote. To show the speed with which the letters were despatched, (messengers) "on horseback, on coursers, government coursers, the sons of the stud," is added to הרצים בּיד. רכשׁ is a collective, meaning swift horses, coursers; comp. Kg1 5:8. אחשׁתּרנים (Est 8:11 and Est 8:14) answers to the Old-Persian kschatrana, from kschatra, government, king, and means government, royal, or court studs. So Haug in Ewald's bibl. Jahrb. v. p. 154. The older explanation, mules, on the other hand, is founded on the modern Persian estar, which, to judge from the Sanscrit avatara, must in ancient Persian have been apatara. רמּכים, ἁπ. λεγ. from רמּך, answering to the Syriac remakaa', herd, especially a herd of horses, and to the Arabic ramaka, stud, is explained by Bertheau as a superlative form for the animal who excels the rest of the herd of stud in activity, perhaps the breeding stallion, while others understand it of the stud in general. The contents of the edict follow in Est 8:11 and Est 8:12 : "that the king allows the Jews in every city to assemble and to stand for their life (i.e., to fight for their lives, comp. Dan 12:1), to destroy, to slay, and to cause to perish all the power (חיל, military power) of the people and province that should assault them, children and women, and to plunder their property, upon a certain day," etc. The appointed time is thus stated as in Est 3:13. The Jews were thus authorized to attack and destroy all enemies who should assault them on the day appointed for their extermination. Est 8:13 coincides with Est 3:14, with this difference, that the Jews are to be ready on this day to avenge themselves on their enemies. Est 8:14 also is similar to Est 3:15, except that the expression is strengthened by an addition to הרצים as in Est 8:10, and by that of דּחוּפים, urged on, to מבהלים, hastened, to point out the utmost despatch possible.
 
+## 8:9 :: poole
+In the third month, on the three and twentieth day thereof; which was above two months after the former decree; all which time God suffered the Jews to lie under the terror of this dreadful day partly, that they might be more thoroughly humbled for and purged from those many and great sins under which they lay; partly, and particularly, that they might be convinced of their great sin and folly in neglecting the many offers and opportunities they had of returning to their native country, and to the free and full exercise of the true religion, which could be had no where but in Jerusalem; by which means they being now dispersed in the several parts of this vast dominion, were like to be a very easy prey to their enemies, whereas their brethren in Judea were in a better capacity to preserve themselves; partly, that their most malicious and inveterate enemies might have an opportunity of discovering themselves to their ruin, as the event showed; and partly, for the greater illustration of God’s glorious power, and wisdom, and goodness, in giving his people such an admirable and unexpected deliverance. Yet God so ordered things, that this letter should be sent in due time before it was too late; for there were yet near nine months to come before that appointed day.
+
+It was written unto the Jews; that they might understand their liberty, and be encouraged to use it for their own defence.
+
+And to the lieutenants, and the deputies and rulers of the provinces; that they should publish and disperse them into all parts, that both themselves and others might take notice of the king’s pleasure and kindness to the Jews.
+
+## 8:9 :: barnes
+Sivan corresponds nearly to our June; it was the second month from the issue of the first edict Est 3:12.
+
+## 8:9 :: clarke
+Verse 9. The month Sivan] This answers to a part of our May and June.
+
+## 8:9 :: trapp
+Esther 8:9 Then were the king’s scribes called at that time in the third month, that [is], the month Sivan, on the three and twentieth [day] thereof; and it was written according to all that Mordecai commanded unto the Jews, and to the lieutenants, and the deputies and rulers of the provinces which [are] from India unto Ethiopia, an hundred twenty and seven provinces, unto every province according to the writing thereof, and unto every people after their language, and to the Jews according to their writing, and according to their language.
+
+Ver. 9. Then were the king’s scribes called] This verse is noted to be the longest in all the Bible. It was Robert Stevens, the printer (I think), that first distinguished the chapters by verses; and this he hath done not so well in some places as were to be wished. These scribes were as ready at Mordecai’s call as before they had been at Haman’s, Esther 3:12, neither cared they much what they wrote, so that they might be sure it was the king’s pleasure they should do it. As for their religion, it may seem to be the same with that of Gallio, the proconsul, Acts 18:17, a mere irreligion, their motto, Mihi placet quicquid Regi placet, Whatsoever pleaseth the king shall please me; and if their hearts could be ripped up, there would be found written therein, The god of this present world.
+
+At that time] As soon as the word was out of the king’s mouth; delay might have bred danger. Habent aulae suum cito, cito. Courtiers are quick of despatch, as they carefully observe their mollissima fandi tempera, so when once they have got a grant they lose no time, they know that opportunities are headlong, and once lost irrecoverable. Hannibal, when he could have taken Rome, would not; when he would, could not. Vincere scis Hannibal victoria uti nescis, said one to him (Plutarch). Mordecai made use of the present, the nick of time. Esther could tell him, by experience, that a well chosen season is the greatest advantage of an action, which, as it is seldom found in haste, so it is too often lost in delay. It is not for Mordecai to drive off any longer, the whole Church was in heaviness, and needed comfort; and some might be slain ere notice came to the contrary. Ad opera brevis hora ferendam est (Ovid. Metam. 1. 4).
+
+In the third month] Two months and more the poor Jews lay under the sentence of death, in a forlorn condition. God loves to help such as are forsaken from their hopes, to help at a dead lift, to comfort the abject, 2 Corinthians 7:6. Though Jacob be a worm, yet God will not crush him, but cherish him. And "I will re store health unto thee, and I will heal thee of thy wounds, saith the Lord; because they called thee an outcast, saying, This is Zion whom no man seeketh after," Jeremiah 30:17. The seasonableness of God’s mercies doth much commend them. These poor wretches cried, and the Lord heard them, and saved them out of all their troubles, Psalms 34:6.
+
+This is the month Sivan] That is, May, when all things are in their prime and pride, and the earth checkered and entrailed with variety, of flowers, and God is seen to be Magnus in minimis, great in the smallest creatures. Then did the Sun of righteousness arise to these afflicted exiles, with healing in his wings, Malachi 4:2 like as the sunbeams did to the dry and cold earth, calling out the herbs and flowers, and healing those deformities that winter had brought upon it.
+
+On the three and twentieth day thereof] The precise time is thus noted, not only to set forth the certainty and truth of the history, but also to let us see what was the present state of the Church, and what is God’s usual dispensation and dealing with his people. For two months and more they were in a very low, and as it might seem, a lost condition. Now they have eight months’ opertunity to breath and prepare themselves to their just and lawful defence yet they are not without various difficulties and discouragements, until God had given them a full and final victory over their enemies. The saints’ prosperity here, like checker-work, is interwoven with fears and crosses. They must not look for a perpetual serenity till they come to heaven. I shall die in my nest, said Job; I shall never be moved, saith David. How apt are the holiest to be proud and secure, to settle upon their lees, unless God pour them from vessel to vessel! This the wise God well knoweth, and therefore exerciseth them with interchanges. See the circle that he goeth in with his Davids, Psalms 30:5-10, and reckon upon this, that if our sorrows be long, they are light, if sharper, the shorter; as thunder, the more violent, the less permanent.
+
+Flebile principium melior fortuna sequetur.
+
+Tears first followed by better fortune.
+
+And it was written according to all that Moredecai commanded] Had he not been a man of singular parts he had not been fit for such a service. It could not otherwise be, but that many eyes were upon him, and some evil eyes, that would more curiously pry into his proceedings than Laban once did into Jacob’s stuff. It behoved him, therefore, to look to his behaviour, and to weigh well his words in dictating such a ticklish edict as this to the king’s secretaries. But God, who had called him to this high employment, did likewise gift him for it. He was with his mouth (as once with Moses, Exodus 4:11), and taught him what he should say. There is no mouth into which God cannot put fit words: and how oft doth he choose the weak and unwise to confound the learned and mighty, as he did Balaam’s ass to convince his master!
+
+Unto the Jews] To them first, because they were in their deepest dumps, and stood in need of comfort. Go, tell my disciples and Peter; let him know with the first that I am risen, for he is in greatest heaviness.
+
+And to the lieutenants, and the deputies, &c.] That they might know that the king’s mind was altered, and that the Jews were now to be favoured and furthered in their just and necessary defence. The equity of this edict, so opposite to the former, they were not to dispute but to despatch. To argue or debate the business were presumption, proud curiosity; to search the reason thereof, to detract or disobey, high offence, equal to rebellion.
+
+Unto every province according to the writing thereof] In their several characters, and manner of writing. The China and Japan writing is from the right hand to the left, but with the lines down the leaf, not crossing, &c.
+
+And unto every people after their language] The whole earth was once of one language, lip, and speech, Genesis 11:1. This was the Hebrew tongue, called the Jews’ language here, and more plainly, Isaiah 36:11 (though some fond men have given the seniority to other languages, many ages younger than the Hebrew). Ever since the building of Babel languages were confounded, and thereby a great labour laid upon the sons of men. The Hebrew doctors say, that thenceforth for one tongue there were seventy-two languages. Others think there were as many tongues as several kindreds and families; and these have multiplied also since that time exceedingly. It was Mordecai’s care here, that all nations under the Persian dominion might have the king’s edict in their various dialects, that so none might plead ignorance. It should be the magistrate’s care that their people have the law of God, the Holy Scriptures, in a known language, since the ignorance thereof is destructive to the soul. This the pope denieth to those misled and muzzled souls, that are fast locked up in his dark dungeon; and giveth this bald reason, Ne sacra verba vilescerent, lest those holy words should be undervalued, and become too cheap. This is good Turkism; the Mahometans read their Koran (which is their Bible) in the Arabic (which is their learned) tongue, lest, if translated, it should be profaned by the vulgar.
+
+## 8:9 :: wesley
+Then - Which was above two months after the former decree. All which time God suffered the Jews to lie under the error of this dreadful day, that they might be more throughly humbled for, and purged from those many and great sins under which they lay; that they might be convinced of their great sin and folly in the many offers they had had of returning to their native country, by which means being dispersed in the several parts of this vast dominion, they were like to be a very easy prey to their enemies, whereas their brethren in Judea were in a better capacity to preserve themselves: and for the greater illustration of God's glorious power, and wisdom, and goodness, in giving his people such an admirable and unexpected deliverance.
+
 ## 8:10 :: gill
 And he wrote in the King Ahasuerus' name, and sealed it with the king's ring,.... Which gave the letters authority, and made them irreversible, and for this Mordecai had the king's order, Esther 8:8
 
@@ -1498,6 +4861,37 @@ and riders on mules, camels, and young dromedaries; which were all different cre
 
 ## 8:10 :: jfb
 sent . . . by posts . . . and riders on . . . camels, and young dromedaries--The business being very urgent, the swiftest kind of camel would be employed, and so the word in the original denotes the wind-camel. Young dromedaries also are used to carry expresses, being remarkable for the nimbleness and ease of their movements. Animals of this description could convey the new rescript of Ahasuerus over the length and breadth of the Persian empire in time to relieve the unhappy Jews from the ban under which they lay.
+
+## 8:10 :: poole
+Which were not employed in the sending of the former letter; but this coming later required more care and speed, that the Jews might be eased from the torment of their present fears, and have time to furnish themselves with necessaries for their own defence.
+
+## 8:10 :: barnes
+Riders on mules, camels and young dromedaries - Most moderns translate “riders upon coursers and mules, the offspring of mares;” but the words translated “mules” and “mares,” are of very doubtful signification, since they scarcely occur elsewhere. The real meaning of the clause must remain doubtful; perhaps the true translation is, “riders upon coursers of the king’s stud, offspring of high-bred steeds.” So Est 8:14.
+
+## 8:10 :: clarke
+Verse 10. On mules, camels, and young dromedaries] What these beasts were is difficult to say. The word רכש rechesh, which we translate mules, signifies a swift chariot horse.
+
+The strange word אחשתרנים achashteranim is probably a Persian word, but perhaps incurably corrupted. The most likely derivation is that of Bochart, from the Persian [Persian] akhash, huge, large, rough, and [Persian] aster, a mule; large mules.
+
+The words בני הרמכים beney harammachim, the sons of mares, which we translate dromedaries, are supposed to signify mules, produced between the he ass and the mare, to distinguish them from those produced between the stallion and the ass, But there is really so much confusion about these matters, and so little consent among learned men as to the signification of these words, and even the true knowledge of them is of such little importance, that we may well rest contented with such names as our modern translations have given us. They were, no doubt, the swiftest and hardiest beasts that the city or country could produce.
+
+## 8:10 :: trapp
+Esther 8:10 And he wrote in the king Ahasuerus’ name, and sealed [it] with the king’s ring, and sent letters by posts on horseback, [and] riders on mules, camels, [and] young dromedaries:
+
+Ver. 10. And he wrote in the king Ahasuerus’s name] For he knew that "where the word of a king is, there is power: and who may say unto him, What doest thou?" Ecclesiastes 8:4; see Daniel 5:19. Mordecai, as he was careful not to abuse his authority, so he spareth not to improve it to the utmost for the Church’s good. We may also lawfully and comfortably improve the benefits and privileges granted us by princes and other benefactors. Constantine’s donation and Peter’s patrimony is much boasted of by that antichrist of Rome. A mere fiction, as various learned men of their own side have proved (Cusanus, Ficinus, Volater, Otho Frising). But if it were never so true, what power had Constantine to give away and alienate such a considerable part of the empire (might he not well have been therefore called Pupillus, as he was in scorn by some heathen historians for his bounty to poor Christians)? or with what conscience could the bishop of Rome have accepted of such a gift, and left it to his successors. But it was neither so nor so. Not Constantine, but Pepin, enlarged the pope’s territories; as not Peter, but Phocas, is the right craggy rock upon which is founded the pope’s supremacy.
+
+And sealed it with the king’s ring] See Esther 3:12, and observe what a strange turn of things here was all on the sudden. Merlin from this clause gathereth, that the king perused and approved whatsoever the scribes wrote by the appointment of Mordecai, he saw it, and signed it.
+
+And sent letters by posts] See Esther 3:15. That was a witty speech of him, who said of secretaries that pretend much to Scripture: they were like posts, that bring truth in their letters and lies in their mouths. And of another, that they do angariare, make posts of the Holy Scriptures; compelling them to go two miles, which of themselves would go but one.
+
+And riders on mules] Which are counted swifter than horses, and yet a horse is so swift a creature, that the Argives consecrated a horse to the sun, as the swiftest beast to the swiftest planet, Equitantes in equis angariis riding on the public couriers horse (Tremel.), O ταχιστος τω ταχυτατω.
+
+Camels] These were large strong beasts, that could endure long and hard travel. It is said of them, that they do drink, in praesens et in posterum, for the present and the future, and can hold out travelling three days together without food.
+
+And young dromedaries] These were also swift beasts, Jeremiah 2:23, and therefore it is by antiphrasis that among us a slow person is called a dromedary, Ut lucus a non lucendo, bellum quasi minime bellum.
+
+## 8:10 :: wesley
+Riders - Which were not employed in sending the former letter: but this coming later required more care and speed, that the Jews might be eased from their present fears, and have time to provide for their own defence.
 
 ## 8:11 :: geneva
 (h) That is, to defend themselves against all who would assail them.
@@ -1514,11 +4908,61 @@ but both little ones and women, and to take the spoil of them for a prey; the sa
 ## 8:11 :: jfb
 the king granted the Jews . . . to stand for their life . . . to slay . . . all . . . that would assault them--The fixed and unalterable character claimed for Persian edicts often placed the king in a very awkward dilemma; for, however bitterly he might regret things done in a moment of haste and thoughtlessness, it was beyond even his power to prevent the consequences. This was the reason on account of which the king was laid under a necessity not to reverse, but to issue a contradictory edict; according to which it was enacted that if, pursuant to the first decree, the Jews were assaulted, they might, by virtue of the second, defend themselves and even slay their enemies. However strange and even ridiculous this mode of procedure may appear, it was the only one which, from the peculiarities of court etiquette in Persia, could be adopted. Instances occur in sacred (Dan 6:14), no less than profane, history. Many passages of the Bible attest the truth of this, particularly the well-known incident of Daniel's being cast into the den of lions, in conformity with the rash decree of Darius, though, as it afterwards appeared, contrary to the personal desire of that monarch. That the law of Persia has undergone no change in this respect, and the power of the monarch not less immutable, appear from many anecdotes related in the books of modern travellers through that country.
 
+## 8:11 :: poole
+To stand for their life; to stand up and fight for the de fence of their lives against all that should seek to destroy them.
+
+All the power of the people; either governors or governed, without any exception, either of age, dignity, or sex, as it follows.
+
+Both little ones and women; which is here added, because it was put into the former decree; and to strike the greater terror into their enemies; and according to the laws and customs of this kingdom, whereby children were punished for their parents’ offences; which also in some cases was allowed and practised in sacred story. Yet we read nothing in the execution of this decree of the slaughter of women or children, nor is it probable that they would kill their innocent children, who were so indulgent to their families, as not to meddle with the spoil.
+
+## 8:11 :: barnes
+This fresh decree allowed the Jews to stand on their defense, and to kill all who attacked them. It has been pronounced incredible that any king would thus have sanctioned civil war in all the great cities of his empire; but some even of the more skeptical critics allow that “Xerxes” might not improbably have done so.
+
+## 8:11 :: clarke
+Verse 11. To destroy, to slay, and to cause to perish] The same words as in Haman's decree: therefore the Jews had as much authority to slay their enemies, as their enemies had to slay them.
+
+Little ones and women] This was the ordinary custom, to destroy the whole family of those convicted of great crimes; and whether this was right or wrong, it was the custom of the people, and according to the laws. Besides, as this edict was to give the Jews the same power against their enemies as they had by the former decree against them, and the women and children were there included; consequently they must be included here.
+
+## 8:11 :: trapp
+Esther 8:11 Wherein the king granted the Jews which [were] in every city to gather themselves together, and to stand for their life, to destroy, to slay, and to cause to perish, all the power of the people and province that would assault them, [both] little ones and women, and [to take] the spoil of them for a prey,
+
+Ver. 11. Wherein the king granted the Jews] The slaughter, therefore, that they made of their enemies was not unlawful; because, 1. They were armed with authority. 2. In their own necessary defence.
+
+To gather themselves together] Which till now they might not do, lest it should seem a riot or rebellion. Conquerors use to disarm and disperse those whom they have vanquished, ut sit
+
+Una salus victis, nullam spirare salutem,
+
+that they may not make headway and shake off the yoke.
+
+And to stand for their life] Life is a precious mercy, such as all creatures make much of, from the highest angel to the lowest worm. See the sweetness of it, 1 Kings 20:32 Jeremiah 39:18; Jeremiah 45:5; Ecclesiastes 9:4; Job 2:4. Quis vitam non vult? Who does not wish life? saith Austin. Joseph is yet alive, saith Jacob, Genesis 45:26. This was more joy to him than all his honour. A man is bound to sacrifice all he hath to the service of his life, and to die in the defence of it; to kill another rather than to be killed by another. If it be the defence of a man’s own life which the king himself attempteth, violently and iniuriously, to take away, in such a case ordinarily it shall be lawful for a subject to defend himself, although the death of the prince follow thereupon, saith Suarez. In the defence of himself and his friends, it may be lawful for a private person to lay hands upon his lawful prince that setteth upon him without cause, saith another casuist. Only such an act as this must not proceed out of hatred or desire of revenge, but out of right self-love and pure necessity; adhibita magna inculpatae tutelae moderatione, as the lawyers call it, using great moderation of harmless defence.
+
+To destroy, and to slay, and to cause to perish] Mordecai maketh use of the selfsame terms that Haman had done, Esther 3:13, that all men might know that his commission was altogether as large as the
+
+others, and that they would vim vi repellere, force to repell force, stand upon their guard, slay all such as should seek their lives, and fight stoutly, pro aris et soris. for the altars and their limbs. This, saith Cicero, is:
+
+Lex non scripta sed nata; ad quam non docti, sed facti; non iustituti, sed imbuti sumus, &c., Law is not written but born, at someone, not taught, but done, not established but absorbed, that which uncorrupted nature teacheth every man (Cic. pro Milone).
+
+Both little ones and women] This seemeth spoken in terrorem, in fear that the enemy might forbear to meddle, if not for their own sakes, yet for their wives and children, whom many hold more dear to
+
+themselves than their own lives. But the text may be better read thus: To destroy, to slay, and to cause to perish all the power of the people and province that would assault them, their little ones and women.
+
+And to take the spoil of them for a prey] This also would work much with those that had estates to lose: for money is the monarch of this present world; and many had as leave part with their blood as
+
+their goods.
+
+## 8:11 :: wesley
+To stand - To fight for the defence of their lives against all that should seek to destroy them. The power - Either governors or governed, without any exception either of age, dignity, or sex, Both little ones and women - Which is here added, to strike the greater terror into their enemies; and according to the laws and customs of this kingdom; whereby children were punished for their parents offences: yet we read nothing in the execution of this decree of the slaughter of women or children, nor is it probable, they would kill their innocent children, who were so indulgent to their families, as not to meddle with the spoil.
+
 ## 8:12 :: geneva
 (i) Which has part of February and part of March.
 
 ## 8:12 :: gill
 Upon one day, in all the provinces of King Ahasuerus, namely, upon the thirteenth day of the twelfth month, which is the month Adar. The day appointed and fixed in the former letters for the destruction of the Jews, Esther 3:13.
+
+## 8:12 :: trapp
+Esther 8:12 Upon one day in all the provinces of king Ahasuerus, [namely], upon the thirteenth [day] of the twelfth month, which [is] the month Adar.
+
+Ver. 12. Upon one day in all the provinces, &c.] That once fatal day, but henceforth (the brunt once past) festival. That long-looked-for day, wherein the enemy hoped to revel in the Church’s ruins; to frame comedies out of her tragedies; to wash their feet in her blood, yea, to ride their horses up to the saddle skirts therein, as Farnesius, the pope’s champion, threatened to do in Germany, and Minerius in France, and the Papists here in England, at the death of Queen Elizabeth, and again upon the good success of the gunpowder plot, that great crack and black day, as they called it. For the speeding and furthering whereof, they had a devilish ditty, consisting of a seven-fold psalmody, which secretly they passed from hand to hand with tunes set to be sung for the cheering up of their wicked hearts with an expectation (as they called it) of their day of Jubilee. This is one passage therein, Confirm your hearts with hope, for the day of your redemption is not far off. The year of visitation draweth to an end, and jubilation is at hand, &c. (Spec. Bell. Sacr. xx. 2). The psalter is hard to be had, for they are taken up by the Papists, as other books be that discover their shame. But do what they can, shame shall be the promotion of fools (as it was of Haman), but the wise (as Mordecai) shall inherit glory, Proverbs 3:35.
 
 ## 8:13 :: geneva
 (k) The king gave them permission to kill all who oppressed them.
@@ -1528,12 +4972,39 @@ The copy of the writing, for a commandment to be given in every province, was pu
 
 and that the Jews should be ready against that day to avenge themselves on their enemies; Abendana thinks this is to be restrained to those that were of the seed of Amalek, who were their principal enemies; but no doubt it includes all that should rise up against them.
 
+## 8:13 :: trapp
+Esther 8:13 The copy of the writing for a commandment to be given in every province [was] published unto all people, and that the Jews should be ready against that day to avenge themselves on their enemies.
+
+Ver. 13. The copy of the writing] Transcripts of the original were everywhere published and proclaimed, as the contrary edict had been before, Esther 3:14. This must needs amuse and amaze the people, but who durst say to their monarch, What doest thou? Is it safe to take a lion by the beard, or a bear by the tooth?
+
+That the Jews should be ready against that day] God sometimes taketh notice (in his vindictive justice), as of the offending member, Judges 1:6-7 Luke 16:24, so of the place where, 1 Kings 21:19 (Henry III of France was stabbed to death in that very chamber where he had contrived the Massacre of Paris), and of the time when, mischief should have been acted, to prevent and punish it, as Exodus 15:9-10. Ladislaus, king of Bohemia and Hungary, having conspired with other Popish princes to root out the true Christians in Bohemia, on such a day, on his marriage day, was immediately before, in the midst of his great, preparations, visited with a pestilent sore in his groin, whereof within thirty-six hours he died (Mr Clark’s Examples). Henry II, king of France, the selfsame day that he had purposed to persecute the Church, and burn certain of his guard whom he had in prison for religion (at whose execution be had promised to have been himself in person), in the midst of his triumph, at a tourney, was wounded so sore in the head with a spear, by one of his own subjects, that ere long he died (Acts & Mon. 1784). The duke of Guise threatened to destroy utterly the town of Orleans, but was himself slain that very evening. The constable of France made a vow, that as soon as he had taken St Quintons he would set upon Geneva; but sped as ill as Julian the apostate did, when going against the Persians, he swore that upon his return he would offer the blood of Christians. But the Galilean (as he called Christ in scorn) took an order with him ere that day came; the carpenter’s son had made ready his coffin; as was foretold him by a Christian, in answer to that bitter jeer.
+
+To avenge themselves on their enemies] This was no private revenge, but licensed by the chief magistrates, intrusted by God with the administration of his kingdom upon earth, by the exercise of vindictive and remunerative justice, Romans 13:4. And here, Bonis nocet qui malis parcit. He wrongeth the good that punisheth not the bad. True it is, that private revenge is utterly unlawful unless it be in a man’s own necessary defence, where the case is so sudden that a man cannot call in the help of the magistrate, but must either kill or be killed. Otherwise that of Lactantius holdeth true, Non minus mali est iniuriam referre quam inferre. It is no lesser evil to pay back a wrong than to inflict it. And that of Seneca, immune verbum est ultio, revenge is a cruel word, manhood some call it, but it is rather doghood. The manlier any man is the milder and more merciful, as David, 2 Samuel 1:12, and Julius Caesar, who when he had Pompey’s head presented to him, wept and said, Non mihi placet vindicta sed victoria, I seek not revenge, but victory. The Jews here sought not revenge, but safety. If they had been sold for bondmen, they had borne it in silence and sufferance, the language of the lamb, dumb before the shearer, Esther 7:4.
+
 ## 8:14 :: gill
 So the posts that rode upon mules and camels went out,.... Or on the mules, which in the Persian language were called "ahashteranim"; See Gill on Esther 8:10,
 
 being hastened and pressed on by the king's commandment; who gave them a special order to make what haste they could, that the Jews might have time to prepare for their defence, and their enemies be the more intimidated:
 
 and the decree was given at Shushan the palace; the king's counsellors agreeing to it, and perhaps signing it, as they did the former; see Esther 3:15.
+
+## 8:14 :: poole
+By the king’s commandment; by his particular. and express command to that purpose.
+
+## 8:14 :: barnes
+Being hastened - Between Sivan, the third month (June), when the posts went out, and Adar, the twelfth month (March), when the struggle was to take place, the interval would be one of more than 8 months; but all haste was made, with the object of their being no misunderstanding.
+
+## 8:14 :: clarke
+Verse 14. The decree was given at Shushan] The contrary effect which it was to produce considered, this decree was in every respect like the former. See Es 3:8-15.
+
+## 8:14 :: trapp
+Esther 8:14 [So] the posts that rode upon mules [and] camels went out, being hastened and pressed on by the king’s commandment. And the decree was given at Shushan the palace.
+
+Ver. 14. So the posts that rode upon mules and camels went out] Thus God provided that his poor afflicted should be speedily comforted, and assured that their prayers were accepted; when this good news came flying toward them, as on the wings of the wind, over the mountains of Bether, all lets and impediments. Thy words were heard, and I am come for thy words, saith the angel to Daniel, Daniel 10:12; yea, as these posts were hastened and pressed on by the king’s commandment, so was the angel Gabriel caused to fly swiftly, Daniel 9:21, or as the Hebrew hath it, with weariness of flight, to bring the prophet an answer to his prayers. Who would not then pray to such a God as maketh his angels spirits, his ministers a flame of fire, to convey seasonable relief to his poor suppliants?
+
+being hastened] Heb. Frighted and head-longed, by a solicitous celerity, hasting and hurrying for life, as we say; being driven on to a despatch with utmost expedition, they threw themselves onward their way, as the second word here used importeth.
+
+And the decree was given at Shushan the palace] So had the former decree against the Jews been, Esther 3:15; the post also hastened, as now. There is no doubt but many disaffected persons would jeer at this last decree, as extorted from the king by the queen’s importunity; and would persuade themselves and others that the king was of the same mind as before, to have the Jews rooted out; only to give his wife content he had set forth this counter edict, which they would not take notice of. Thus those that are ripe for ruin harden their own hearts, and hasten their own destruction.
 
 ## 8:15 :: henry
 It was but a few days ago that we had Mordecai in sackcloth and all the Jews in sorrow; but here is a blessed change, Mordecai in purple and all the Jews in joy. See Psa 30:5, Psa 30:11, Psa 30:12. 1. Mordecai in purple, Est 8:15. Having obtained an order for the relief of all the Jews, he was easy, he parted with his mourning weeds, and put on the royal apparel, which either belonged to his place or which the king appointed him as a favourite. His robes were rich, blue and white, of fine linen and purple; so was his coronet: it was of gold. These are things not worth taking notice of, but as they were marks of the king's favour, and that the fruit of God's favour to his church. It is well with a land when the ensigns of dignity are made the ornaments of serious piety. The city Shushan was sensible of its advantage in the preferment of Mordecai, and therefore rejoiced and was glad, not only pleased in general with the advancement of virtue, but promising itself, in particular, better times, now that so good a man was entrusted with power. Haman was hanged; and, when the wicked perish, there is shouting, Pro 11:10. Mordecai was preferred; and, when the righteous are in authority, the people rejoice. 2. The Jews in joy, Est 8:16, Est 8:17. The Jews, who awhile ago were under a dark cloud, dejected and disgraced, now had light and gladness, joy and honour, a feast and a good lay. If they had not been threatened and in distress they would not have had occasion for this extraordinary joy. Thus are God's people sometimes made to sow in tears that they may reap in so much the more joy. The suddenness and strangeness of the turn of affairs in their favour added much to their joy. They were like those that dream; then was their mouth filled with laughter, Psa 126:1, Psa 126:2. One good effect of this deliverance was that many of the people of the land, that were considerate, sober, and well inclined, became Jews, were proselyted to the Jewish religion, renounced idolatry, and worshipped the true God only. Haman thought to extirpate the Jews, but it proves, in the issue, that their numbers are greatly increased and many added to the church. Observe, When the Jews had joy and gladness then many of the people of the land became Jews. The holy cheerfulness of those that profess religion is a great ornament to their profession, and will invite and encourage others to be religious. The reason here given why so many became Jews at this time is because the fear of the Jews fell upon them. When they observed how wonderfully divine Providence had owned them and wrought for them in this critical juncture, (1.) They thought them great, and considered those happy that were among them; and therefore they came over to them, as was foretold, Zac 8:23. We will go with you, for we have heard, we have seen, that God is with you, the shield of your help, and the sword of your excellency, Deu 33:29. When the church prospers, and is smiled upon, many will come into it that will be shy of it when it is in trouble. (2.) They thought them formidable, and considered those miserable that were against them. They plainly saw in Haman's fate that, if any offered injury to the Jews, it was at their peril; and therefore, for their own security, they joined themselves to them. It is folly to think of contending with the God of Israel, and therefore it is wisdom to think of submitting to him.
@@ -1561,6 +5032,43 @@ Next: Esther Chapter 9
 ## 8:15 :: keil_delitzsch
 The joy experienced throughout the kingdom at these measures. Est 8:15. After transacting with the king this measure so favourable to the Jews, Mordochai went out from the king in a garment of deep blue and white material (comp. Est 1:6), and with a great crown of gold, and a mantle of byssus and purple. תּכריך, ἁπ. λεγ., in the Aramaean תּכריכא, a wide mantle or covering. The meaning is not, as Bertheau remarks, that he left the king in the garment which had been, according to Est 6:8., presented to him, nor that he left him with fresh tokens of his favour, clothed in a garment, crown, and mantle just bestowed on him, but that he left him in a magnificent state garment, and otherwise festally apparelled, that he might thus show, even by his external appearance, the happiness of his heart. Of these remarks, the first and last are quite correct; the second, however, can by no means be so, because it affords no answer to the question how Mordochai had obtained crown and mantle during his stay with the king and in the royal palace. The garments in which Mordochai left the king are evidently the state garments of the first minister, which Mordochai received at his installation to his office, and, as such, no fresh token of royal favour, but only his actual induction in his new dignity, and a sign of this induction to all who saw him issue from the palace so adorned. "The city of Susa rejoiced and was glad," i.e., rejoiced for gladness. The city, i.e., its inhabitants on the whole. Est 8:16 The Jews (i.e., in Susa, for those out of the city are not spoken of till Est 8:17) had light and gladness, and delight and honour." אורה (this form occurs only here and Psa 109:12), light, is a figurative expression for prosperity. יקר, honour - in the joy manifested by the inhabitants of Susa at the prevention of the threatened destruction. Est 8:17 And in every province and city ... there was joy and a glad day, a feast day, comp. Est 9:19, Est 9:22, while Haman's edict had caused grief and lamentation, Est 4:3. "And many of the people of the land (i.e., of the heathen inhabitants of the Persian empire) became Jews, for the fear of the Jews fell upon them." מתיהדים, to confess oneself a Jew, to become a Jew, a denominative formed from יהוּדי, occurs only here. On the confirmatory clause, comp. Exo 15:16; Deu 11:25. This conversion of many of the heathen to Judaism must not be explained only, as by Clericus and Grotius, of a change of religion on the part of the heathen, ut sibi hoc modo securitatem et reginae favorem pararent, metuentes potentiam Mardechaei. This may have been the inducement with some of the inhabitants of Susa. But the majority certainly acted from more honourable motives, viz., a conviction, forced upon them by the unexpected turn of affairs in favour of the Jews, of the truth of the Jewish religion; and the power of that faith and trust in God manifested by the Jews, and so evidently justified by the fall of Haman and the promotion of Mordochai, contrasted with the vanity and misery of polytheism, to which even the heathen themselves were not blind. When we consider that the same motives in subsequent times, when the Jews as a nation were in a state of deepest humiliation, attracted the more earnest-minded of the heathen to the Jewish religion, and induced them to become proselytes, the fact here related will not appear surprising.
 
+## 8:15 :: poole
+With a great crown of gold; which the chief of the Persian princes were permitted to wear, but with sufficient distinction from the king’s crown.
+
+The city of Shushan; not only Jews, but the greatest number of the citizens, who, by the law of nature written upon their hearts, had an abhorrency from bloody counsels and designs, and a complacency in acts of benignity and mercy; or for other reasons, of which See Poole "Est 3:15".
+
+## 8:15 :: barnes
+See the Est 1:6 note. The “crown” was not a crown like the king’s, but a mere golden band or coronet.
+
+A garment - Or, “an inner robe.” The tunic or inner robe of the king was of purple, striped with white.
+
+## 8:15 :: clarke
+Verse 15. Blue and white] Probably stripe interchanged with stripe; or blue faced and bordered with white fur.
+
+A great crown of gold] A large turban, ornamented with gold, jewels, c.
+
+Fine linen and purple] See on Ge 41:42. The בץ buts, here mentioned, is most probably the same with the byssus of the ancients supposed to be the beautiful tuft or beard, growing out of the side of the pinna longa, a very large species of muscle, found on the coasts of the Mediterranean Sea, of which there are a pair of gloves in the British Museum. This byssus I have described elsewhere.
+
+Shushan - was glad.] Haman was too proud to be popular; few lamented his fall.
+
+## 8:15 :: trapp
+Esther 8:15 And Mordecai went out from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a garment of fine linen and purple: and the city of Shushan rejoiced and was glad.
+
+Ver. 15. And Mordecai went out from the presence of the king] Whither he went is not set down. It is probable he either went to Haman’s house, the oversight whereof was committed to him by Esther, or that he went to some other parts of the city, upon the public employment, whereof now he had his hands full; and, therefore, all his faculties were in motion, and every motion seemed a well guided action, as one saith well of Queen Elizabeth, when she first came to the crown.
+
+In royal apparel] Suitable to his new condition. This he might lawfully do, no doubt, as did Joseph, Daniel, Solomon. Generally those that are in king’s houses are clothed in softs, and go gorgeously. There is indeed a blame worthy excess herein, Zephaniah 1:8 Isaiah 3:18. Alcisthenes’s costly cloak, prized at one hundred and twenty talents; Demetrius, king of Macedonia’s, robe of state, which none of his successors would wear, propter invidiosam impendii magnificentiam on account of their hatred of its expensive magnificance. (Athenaeus); Herod’s cloth of silver, which, by refraction of the sunbeams upon it, gave such a splendour, that the foolish people for that, and for his speech, cried him up for a god. Good Mordecai thought never a whit the better of himself for his gay clothing; neither did his heart rise with his clothes, as the boat doth with the water that carrieth it. He affecteth not this change, but rather accepteth it; he endureth it rather than desireth it. Sheep’s russet {A coarse homespun woollen cloth of a reddish-brown, grey or neutral colour, formerly used for the dress of peasants and country-folk} would please him every whit as well as cloth of tissue, but that the king will have it so; and being now the second man in the kingdom, he must go accordingly, lest he should be slighted, as Agesilaus, king of Sparta, was by the Persians for his overly plain habit. Vestis virum facit, a man is esteemed as he is arrayed: cultusque concessus atque magnificus, comely and costly attire addeth authority, as Quintilian long since observed.
+
+And with a great crown of gold] We read not that Haman had any such. It may be the king had bestowed it upon Mordecai as a special favour, for having saved his life, Esther 2:19-21. Sure it is that he gave it to him for a better cause than Alexander the Great did his crown of one hundred and eighty pounds, provided by him at a great supper, and promised to him that should drink most. Mordecai had his temporal crown upon far better terms, and yet looked for a more weighty one in heaven, 2 Corinthians 4:17, even such a weight of glory, as that if the body were not by the power of God upheld, it were impossible it should bear it.
+
+And with a garment of fine linen] Or of silk, which was anciently sold for its weight in gold, as Pliny testifieth. This rich glutton is taxed for the too frequent use of it, Luke 16:19. It was his every day’s wear, as the Greek word importeth (ενεδιδυσκετο. Verb, frequentativum).
+
+And purple] This was also much worn by great ones of old. Dives was daily clothed with it, and was so far from cloking his pride, that he proclaimed it in his cloak. This purple colour was made, saith Lavater here, of the juice or blood of a certain shell-fish. Now, they say, there is no right purple. Perhaps, when the four monarchies ceased, purple ceased with them.
+
+And the city of Shushan rejoiced and was glad] At one time they were in perplexity, Esther 3:5, now in jollity. "Then said they among the heathen, The Lord hath done great things for them." The joyful Jews there by way of antiphony answer, "The Lord hath indeed done great things for us; whereof we are glad," Psalms 126:2-3. Tremellius, after Eben Ezra, rendereth it, And the city of Shushan shone ( lucebat); the lily was now most lovely and lightsome. The word signifieth properly hinnivit, neighed as a horse; which he doeth not but when he is well pleased. The whole city was well apaid, but the poor Jews were overjoyed; so that their mouth was filled with laughter and their tongue with singing; this is the import of the metaphor here used.
+
+## 8:15 :: wesley
+Great crown - Which the chief of the Persian princes were permitted to wear but with sufficient distinction from the king's crown. The city - Not only Jews, but the greatest number of the citizens, who by the law of nature abhorred bloody counsels, and had a complacency in acts of mercy.
+
 ## 8:16 :: geneva
 (l) He showed by the words that follow, what this light was.
 
@@ -1570,6 +5078,31 @@ And the Jews had light,.... Prosperity, as opposed to the darkness of adversity 
 and gladness and joy; at the good news of their deliverance, so unexpected by them; thus light is explained by gladness, Psalm 97:11
 
 and honour: among men; from their neighbours, who before were held in contempt, as a people doomed to destruction.
+
+## 8:16 :: poole
+Light is oft put for
+
+gladness, as 2Sa 22:29; Job 18:5,6; Psa 27:1, because light is pleasant and disposeth a man to joy, whereas darkness inclines a man to sorrow.
+
+Gladness and joy: this explains the former metaphor by two words expressing the same thing, to note the greatness of the joy.
+
+Honour, instead of that contempt under which they had lain.
+
+## 8:16 :: trapp
+Esther 8:16 The Jews had light, and gladness, and joy, and honour.
+
+Ver. 16. The Jews had light and gladness] "Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun," Ecclesiastes 11:7. Such as have been long shut up in a dark dungeon, as Joseph, will surely say so. These Jews had for two months and more lain buried alive, as it were, in heaviness and horror, they walked in the very vale of the shadow of death, the darkest side of death; death, in its most hideous and horrid representations, stared them in the face.
+
+Luctus ubique pavor, et plurima mortis imago (Virg.).
+
+Their motto at the best was that of the city of Geneva out of Job, Post tenebras spero lucem, after darkness we have some faint hopes of life. But now it was otherwise with them. Light was risen to these righteous, and joy to these upright in heart. Iudaeis fuit lux et laetitia (or, as Tremellius rendereth it, illustris laetitia, famous gladness), gaudium et gloria, unspeakable joy and full of glory, as St Peter phraseth it, an exuberancy of spiritual joy and inward comfort, fitter to be believed than possible to be discoursed. For we may not think, that the joy and gladness here mentioned was no more than that of profane and carnal people, upon the receipt of some special mercy, or signal deliverance. They rejoice (harlot-like) in the gift, but not in the giver; they nibble upon the shell, but taste not of the kernel. The joy that these Jews had was the fruit of fasting and prayer, according to that of our Saviour, Ask, that your joy may he full; pray, that ye may joy. The fountain of it was the light of God’s loving countenance; it was φεγγος σωτηριον, as Josephus hath it here, a salvifical light. The matter of it was the happy change of their late lamentable condition; and this as a pledge of that light of life eternal, see Psalms 23:5-6, the end of it was a testification of their hearty thankfulness to God for his inconceivable loving kindness, a breaking forth into those or the like words of the psalmist, "Blessed be the Lord, who daily loadeth us with benefits, even the God of our salvation. Selah. He that is our God is the God of salvation; and unto God the Lord belong the issues from death," Psalms 68:19-20.
+
+And gladness] Habitual joy, solid and substantial. Crede mihi, res severa est, gaudium verum. Believe me, saith Seneca, true joy is a severe and solid business, that few men are acquainted with. It is indeed the just man’s jewel, such as the stranger may not meddle with, Proverbs 14:13, he is flatly forbidden it, Hosea 9:1. The wicked man’s joy is of another alloy than that of the righteous. The light of a candle is fed with stinking tallow, but the light of the sun hath influence from heaven to feed it, and therefore is not so soon blown out. Like as together with manna there fell a dew, so together with temporal mercies and deliverances there is a secret influence of God to a spiritual heart, as there was to these good Jews, and thence their so well-rooted gladness. It was such as did not only wet the mouth, but warm the heart, smooth the brow, but fill the breast; it was more inward, as the windows of Solomon’s temple were wider within than without. Whereas, on the contrary, the wicked’s joy is but in the face only, and not in the heart, 2 Corinthians 5:12, it is but the hypocrisy of mirth, like a counterfeit complexion. It is but a cold armful, φυχρον παραγκυλισμα, as Lycophron said of an ill wife; or, as Lamech’s second wife’s name was Zillah, that is, the shadow of a wife, so is this the shadow of gladness, the substance is wanting.
+
+And honour] Heb. weight, account, esteem. The poor Jews, formerly slighted, were now highly honoured; chari et rari, as Isaiah 43:4, bright and glorious, as the word signifieth, Job 31:26, precious and ponderous, so that their name was much set by, as 1 Samuel 18:30. This was the Lord’s own work, for it is he that gives credit, and fashioneth men’s opinions; he, besides wisdom, gave Solomon honour.
+
+## 8:16 :: wesley
+Joy - This explains the former metaphor by two words expressing the same thing, to denote the greatness of the joy. Honour - Instead of that contempt under which they had lain.
 
 ## 8:17 :: geneva
 (m) Conformed themselves to the Jew's religion.
@@ -1582,6 +5115,36 @@ the Jews had joy and gladness, a feast and a good day; they expressed their joy 
 and many of the people of the land became Jews; or were proselyted, as both the Targums and Jarchi interpret it; they embraced the Jewish religion, and submitted to the rites and ceremonies of it; were circumcised, as in the Septuagint version, and so were proselytes of righteousness; and indeed no other could they be, dwelling in their own land; many of them very probably were serious in it, observing the wonderful manner in which the Jews were delivered; wherein manifestly appeared to them the providence of God, the hand of the Supreme Being, and from hence concluded their God must be the true God, and they his favourite people, and their religion most correct; though others might only do it to gain the favour of Esther and Mordecai, who had now such great power and influence at court:
 
 for the fear of the Jews fell upon them; lest they should be slain by them, in virtue of this new edict.
+
+## 8:17 :: poole
+A feast and a good day, i.e. a time of feasting and rejoicing, and thanksgiving,
+
+The fear of the Jews; when possibly they had irritated by their former threatenings, and now gave this evidence of their repentance, that they were willing to submit to that severe precept of circumcision.
+
+## 8:17 :: barnes
+Became Jews - Joined the nation as proselytes, so casting in their lot with them.
+
+## 8:17 :: clarke
+Verse 17. Many - became Jews; for - fear] These were a species of converts not likely to bring much honour to true religion: but the sacred historian states the simple fact. They did profess Judaism for fear of the Jews, whether they continued steady in that faith or not.
+
+IT is only the Gospel which will not admit of coercion for the propagation and establishment of its doctrines. It is a spiritual system, and can be propagated only by spiritual influence. As it proclaims holiness of heart and life, which nothing but the Spirit of God can produce, so it is the Spirit of God alone that can persuade the understanding and change the heart. If the kingdom of Christ were of this world, then would his servants fight. But it is not from hence.
+
+## 8:17 :: trapp
+Esther 8:17 And in every province, and in every city, whithersoever the king’s commandment and his decree came, the Jews had joy and gladness, a feast and a good day. And many of the people of the land became Jews; for the fear of the Jews fell upon them.
+
+Ver. 17. And in every province, and in every city] Not at Shushan only, where it began, but throughout the whole empire there was a general joy among the Jews. For albeit the worst was not yet past with them, but the thirteenth of Adar is meant still by Haman’s abettors to be a bloody day (and this the Jews knew well enough, and therefore prepared for the encounter, so that they could not be without their fears and anxieties), yet the joy of the Lord was their strength. "Their hopes and prayers were like those of David," Psalms 138:8, "The Lord will perfect that which concerneth us: thy mercy, O Lord, endureth for ever: forsake not the work of thine own hands."
+
+The Jews had joy and gladness] Gaudium in re, gaudinm in spe; gaudium de possessione gaudium de promissione; gaudium de praesenti exhibitione, gaudium de futura expectatione joy in matter, joy in hope, joy about the possession, joy about promise, joy in outworking of the present, joy about the future providence. (Bern.). The Persians might revel, but the Jews only rejoiced; {See Trapp on "Esther 8:16"}
+
+A feast and a good day] Convivium et hilaria, a compotation and a merry meeting, such as the saints have here, in their foretastes of eternal life, those sweetmeats of the feast of a good conscience (so Mr Latimer called the assurance of heaven), which they have here, before they come to that full feast above. This feast and good day here mentioned was but a preparation unto that in the following chapter, when the warfare was accomplished, and all fears removed, and God said, Comfort ye, comfort ye my people, &c.
+
+And many of the people of the land became Jews] That is, they were proselyted, professing the Jewish religion, and siding with them; some in sincerity, doubtless, and some out of sinisterity, and for self-respect, because they saw the king favoured them, the queen and Mordecai were altogether of them and for them, &c.
+
+Mobile sic sequitur fortunae lumina vulgus (Ovid. Trist. 1. 1).
+
+So the common people quickly follow the light of fortune. So that mixed multitude, Exodus 12:38, moved with miracles, removed out of Egypt with the Israelites, took hold of the skirts of these Jews, and said, "We will go with you," Zechariah 8:23. So in David’s days, while he dealt prudently and prospered, so that he became the head of the heathen, a people whom he had not known offered him their service, and strangers feignedly submitted themselves unto him, Psalms 18:43-44. The like they did in Solomon’s days, as Josephus relateth; as also, that the people then were very careful how they received such Prosperity Proselytes. So, many strangers followed the captives returning out of Babylon, under the conduct of Zorobabel; and many heathens joined themselves to the Christian congregations, under Constantine, the first Christian emperor. The Huns, well beaten by the Christians, concluded that their God was the true God, and received the gospel. Thus, whether it be "in pretence or in truth" (as St Paul hath it), that people come in, God is glorified and his Church amplified, and the saints therein do rejoice, yea, and will rejoice, Philippians 1:18.
+
+For the fear of the Jews fell upon them] So that either for love or fear they conformed to the Jewish way of worship, or at least they forbare to attempt against them, whom now they looked upon as heaven’s darlings. Whether Ahasuerus himself were drawn by the faith and piety of Esther and Mordecai to embrace the true religion, is not expressed. It is hard for princes drowned in delights to deny themselves, and to yield the obedience of faith. The poor receive the gospel, Matthew 11:5, the smaller fishes bite soonest; the lamb and the dove were offered up in sacrifce, not the lion and the eagle; "Not many mighty, not many noble, are called," 1 Corinthians 1:26. That this king was not converted we know not. However, we have ground to beleive that Xerxes his son was not, when as, after this, we read that in his expedition into Greece, he was angry with mountains, winds, rivers, elements, no otherwise than as if they had been men, causing the sea to be beaten with three hundred stripes for battering his bridge of boats, and casting a pair of fetters into it, to make it know to whom it was subject. Let him be what he will, God made use of him for the good of his people, and so overawed the malignant Persians, that they had (very many of them) no mind to meddle.
 
 ## 9:1 :: geneva
 (a) This was by God's great providence, who turns the joy of the wicked into sorrow, and the tears of the godly into gladness.
@@ -1601,6 +5164,62 @@ though it was turned to the contrary, that the Jews had rule over them that hate
 ## 9:1 :: keil_delitzsch
 The Jews avenged of their enemies. - Est 9:1. In the twelfth month, on the thirteenth day of the same - the Jews gathered themselves together in their cities, etc. Several parenthetical clauses succeed this definition of time, so that the statement of what then took place does not follow till נקהלוּ, Est 9:2. These parenthetical clauses state not only the meaning of the day just named, but also give a general notice of the conflict between the Jews and their enemies. The first runs: "when the word of the king drew nigh and his decree to be done," i.e., when the execution of the royal decree approached. The second is: "on the day that the enemies of the Jews hoped to have the mastery of them, and it was changed (i.e., the contrary occurred), that the Jews had the mastery over them that hated them." בּ שׁלט, to rule, to have the mastery over. נהפוך is infin. abs., used instead of the imperf. הוּא is referred by Bertheau to יום: the day was changed from a day of misfortune to a day of prosperity for the Jews, alluding to Est 9:22; but it is not a change of the day which is here spoken of, but a change of the hope of the enemies into its opposite; hence we must regard הוּא as neuter: it was changed, i.e., the contrary occurred. The pronoun המּה serves to emphasize the subject; comp. Ewald, 314, a, who in this and similar cases takes הוּא המּה in the sense of ipse, ipsi. Est 9:2-3 בּעריהם, in their cities, i.e., the cities in which they dwelt in all the dominions of the king. יד לשׁלח, to stretch out the hand (as also in Est 2:21; Est 3:6, for the purpose of killing) against those who sought their hurt, i.e., sought to destroy them. "And no one stood before them (בּפני עמד, like Jos 10:8; Jos 21:42, and elsewhere), because the fear of them fell upon all people (see rem. on Est 8:17). And all the rulers of the provinces, and the satraps and governors (comp. Est 8:9), and those that did the king's business (המּלאכה עשׁי, see rem. on Est 3:9), supported the Jews (נשּׂא like Ezr 1:4), because the fear of Mordochai fell upon them." Est 9:4 "For Mordochai was great in the king's house (was much esteemed by the king), and his fame went through all the provinces (שׁמעו as in Jos 6:27; Jos 9:9; Jer 6:24); for this man Mordochai became continually greater;" comp. Ch2 17:12, where the partic. גּדל stands instead of the inf. abs. גּדול. Est 9:5 Thus supported, the Jews inflicted defeat upon their enemies with the sword, and with slaughter and destruction. הכּה with בּ, to deal a blow upon or against some one, to cause or bring about upon enemies a defeat; comp. e.g., Sa2 23:10; Sa2 24:17; Num 22:6. The notion is strengthened by וגו מכּת־חרב, literally, to strike a stroke of the sword, and of slaughter, and of destruction, in accordance with the decree, Est 8:11. "And did according to their will to those that hated them," i.e., retaliated upon their enemies at their discretion. Est 9:6 In the citadel of Susa they destroyed (in round numbers) 500 men. Est 9:7-10 Also they slew the ten sons of Haman, whose names are given, Est 9:7-9; (Note: The peculiar position of the names of the sons of Haman in editions of the Bible, grounded as it is upon the ancient mode of writing, must originally have been intended merely to give prominence to the names, and facilitate their computation. The later Rabbis, however, have endeavoured to discover therein some deeper meaning. This mode of writing the names has been said to be signum voti, ut a ruina sua nunquam amplius resurgant, or also a sign quod sicut hi decem filii in linea perpendiculari, unus supra alterum, suspensi fuerint. Comp. Buxtorf, Synagoga jud. pp. 157-159 of the Basle edit. 1580. What is indicated by the smaller forms of the letters ת, שׁ, and ז, in the first, seventh, and tenth names, is not known; the larger ו in the tenth may have been meant to give prominence, by the character employed, to this name as the last.) but on the spoil they laid not their hand, though this was allowed to them, Est 8:11, as it had been commanded to their enemies by Haman's edict, Est 3:13, ut ostenderent, se non aliud quam vitae suae incolumitatem quaerere; hanc enim perdere volebant ii qui occidebantur. C. a Lapide.
 
+## 9:1 :: poole
+In that day which was selected by Haman with great industry and art, as the most lucky day, and which their enemies had ofttimes formerly thought of, and no doubt threatened the Jews with it.
+
+## 9:1 :: barnes
+Drew near - Or, “arrived,” or “reached the time” specified Est 3:13; Est 8:12.
+
+## 9:1 :: clarke
+CHAPTER IX
+
+On the thirteenth of the month Adar the Jews destroy their
+
+enemies, and the governors of the provinces assist them, 1-5.
+
+They slay five hundred in Shushan, and kill the ten sons of
+
+Haman, but take no spoil, 6-10.
+
+The king is informed of the slaughter in Shushan, 11.
+
+He desires to know what Esther requests farther; who begs that
+
+the Jews may be permitted to act on the following day as they
+
+had done on the preceding, and that Haman's sons may be hanged
+
+upon the gallows; which is granted; and they slay three hundred
+
+more in Shushan, and in the other provinces seventy-five
+
+thousand, 12-16.
+
+A recapitulation of what was done; and of the appointment of the
+
+feast of Purim to be observed through all their generations
+
+every year, 17-28.
+
+Esther writes to confirm this appointment, 29-32.
+
+NOTES ON CHAP. IX
+
+Verse 1. Now in the twelfth month] What a number of providences, and none of them apparently of an extraordinary nature, concurred to preserve a people so signally, and to all human appearance so inevitably, doomed to destruction! None are ever too low for God to lift up, or too high for God to cast down. Must not these heathens have observed that the uncontrollable hand of an Almighty Being had worked in behalf of the Jews? And must not this have had a powerful tendency to discredit the idolatry of the country?
+
+## 9:1 :: trapp
+Esther 9:1 Now in the twelfth month, that [is], the month Adar, on the thirteenth day of the same, when the king’s commandment and his decree drew near to be put in execution, in the day that the enemies of the Jews hoped to have power over them, (though it was turned to the contrary, that the Jews had rule over them that hated them;)
+
+Ver. 1. Now in the twelfth month, &c.] That lucky time, as Haman had deemed it, but was deluded by the devil (the author of all such arts and lots of divination, to foretell future arbitrary events) qui etsi semel videatur verax, millies est mendax, et semper fallax; who, if he sometimes hit upon the truth, yet usually cozeneth those that trust to him (Bucholcer). Thus he served Balaam the sorcerer, slain by the sword of Israel; Croesus, taken prisoner by Cyrus; Ahab, slain at Ramoth-Gilead; Julian the apostate, going against the Persians; Walter, earl of Athol, who murdered his master, James I., king of Scots, in hope to attain the crown. Crowned indeed he was, but not, as his witches and sorcerers had ambiguously insinuated, with the crown of that realm, but with a crown of red hot iron clapped upon his bead, being one of the tortures wherewith he ended at once his wicked days and desires (Hector. Boeth.). The pope, to honour and encourage the leaguers in France, sent them consecrated pictures and medals, promising them thereby good success against the Huguenots, but God confuted and defeated them all; as he did likewise Tyrone in Ireland, to whom, among other trinkets, the pope had sent a plume of Phoenix feathers (Carlt. Rem.), a mere collusion.
+
+When the king’s commandment and decree drew near, &c.] Both that for the Jews, and the other against them. This latter was not reversed, though the former was published. The king, it seemeth, greatly cared not for the lives of his subjects, since he would not so much as privately hint to them to be quiet, and to let the Jews alone. Such an intimation as this might have saved the lives of seventy-five thousand of them. But God had a holy hand in it, for the just punishment of those blood-thirsty Persians, confident in the good success of their sorceries; having made hell their refuge, but it failed them.
+
+In the day that the enemies of the Jews hoped, &c.] But their hope ran aground, as they say; their lucky day deceived them. Wicked men’s hope, when they most need it, will be as the giving up of the ghost, and that is but cold comfort, Job 11:20, and as the spider’s web, Job 18:18-19, who gets to the top of the window, as high as she can, and then when she falls she fails to the bottom, for nothing stays her. From such high hopes fell our English Papists, first, when Queen Mary died. You hope and hope (said Dale the promoter to Julian Lining, whom he had apprehended), but your hope shall end in a rope; for though the queen fail, she that you hope for shall never come at it; for there is my Lord Cardinal’s grace and many more between her and it. Secondly, at Queen Elizabeth’s death, that long looked for day, as they called it, triumphing before the victory, and selling the hide before they had taken the beast. This they had done before in 1588, when, in assurance of victory, they had styled their forces the Invincible Armada; and also afterwards, at the gunpowder plot, when they had presumptuously disposed of the chief offices, holds, and revenues of the land; like as before the Pharsalian field was fought, the Pompeians were in such miserable security, that some of them contended for the priesthood, which was Caesar’s office; others disposed of the consulships and offices in Rome so at the battle of Agincourt in France, where our Henry V won the day, the French were so confident of a victory, that they sent to King Henry to know what ransom he would give. A presumptuous confidence goes commonly bleeding home, when a humble fear returns in triumph.
+
+Though it was turned to the contrary] By a sweet and gracious providence of God, whose glory it is to help at a pinch, to alter the scene suddenly, to begin where we have given over, and to cause a strange turn of things, according to that of the psalmist: God shall send from heaven and save me (when it might seem to some that salvation itself could not save me), he shall send forth his mercy and his truth, Psalms 57:4, and then what should hinder the Church’s happiness.
+
+That the Jews had rule over them that hated them] They domineered over their enemies as so many Sultans, ישׁלטו So true is that of the preacher, "Man knoweth not his time; but as the fishes that are taken in an evil net, and as the birds that are caught in the snare, so are the sons of men snared in an evil time, when it falleth suddenly upon them," Ecclesiastes 9:12. Security is the certain usher of destruction, and God delighteth, by turning the scale, to retaliate, as he did upon the Egyptians at the Red Sea, the Philistines at Mizpeh, these Hamanists, and our gunpowder Papists. See Psalms 7:16.
+
 ## 9:2 :: gill
 The Jews gathered themselves together in their cities, throughout all the provinces of King Ahasuerus,.... Wherever they lived:
 
@@ -1613,6 +5232,25 @@ The Jews gathered themselves . . . no man could withstand them--The tables were 
 
 the fear of them fell upon all people--This impression arose not alone from the consciousness of the all-powerful vizier being their countryman, but from the hand of God appearing so visibly interposed to effect their strange and unexpected deliverance.
 
+## 9:2 :: poole
+No man could withstand them; their enemies, though they did and were allowed to take up arms against them, yet were easily conquered and destroyed by the Jews.
+
+The fear of them; who had such potent friends at court, and so great a God on their side, who by such unusual and prodigious methods (whereof doubtless they had been particularly informed) had brought about such a mighty and unexpected deliverance.
+
+## 9:2 :: trapp
+Esther 9:2 The Jews gathered themselves together in their cities throughout all the provinces of the king Ahasuerus, to lay hand on such as sought their hurt: and no man could withstand them; for the fear of them fell upon all people.
+
+Ver. 2. The Jews gathered themselves together] They were laeti in Domino, sed non securi, cheerful in God, but not free from care, as Bernard hath it. They had prayed, but yet provided for the thirteenth of Adar, which by many was meant still to be a bloody day, notwithstanding the known favour of the king, and the patronage of Mordecai. The Hamanists would join together to perform that sentence, whereof the author repented and had rued it. (That old enmity, Genesis 3:15, will never out of the serpent’s seed.) The Jews therefore well and wisely get together, and unite their forces, that they may make a powerful resistance. They are noted by Tacitus to be a nation at great unity among themselves, and to hate all others. One of the main scandals they do to this day take from Christians is their dissension, that mother of dissolution, as Nazianzen calleth it. The Turks pray to God to keep us still at variance, and say that their fingers shall sooner be all of one length than we be of one mind (Camer. Med. Histor. Cent. 2, c. 23). What a shame is this! If nothing else will, yet our common misery, and the hatred of our enemies, should unite us, as it did these exiles; and it was foretold by Jeremiah, Jeremiah 50:4, that Judah and Israel, that could not agree at other times, yet when they should be both in a weeping condition they should better agree. So did Basil and Eusebius against the Arians; Ridley and Hooper against the Papists, &c. And it is high time for us now to set aside our private emulations and exceptions; as the creatures in the ark laid by their antipathies within, because of the common danger of an inundation without.
+
+To lay hand on such as sought their hurt] To repel force with force, to kill and spoil those that sought to do so to them. This nature promoted them to (as was forenoted), and they had also the king’s warrant for it, and they kept themselves within compass thereof, by not meddling with any but only those that molested them. See Esther 8:11.
+
+And no man could withstand them] Tantum potest bona causa bonis usa consiliis et mediis, saith an interpreter here. A good cause, a good conscience, and a good courage, what cannot these three do where they meet? How should any stand before those who are Deo armati, strong in the Lord, and in the power of his might? Ephesians 6:10. Pilate’s wife could warn him of meddling with such; and Haman’s wife could tell him, that a Jew might fall before a Persian and get up again and prevail. But if a Persian, or whosoever of the Gentiles, begin to fall before a Jew, he can neither stand nor rise, Esther 6:13. There is an invisible hand of omnipotency that striketh in for his own, and confounds their opposites.
+
+For the fear of them fell upon all the people] This was the work, not of some Pan Deus Arcadiae (as the heathens fancied); but of God, the sole giver of victory, who, when he pleaseth, affrighteth the Church s enemies, as he promiseth to do in many places. See Exodus 23:27 Deuteronomy 11:2; Deuteronomy 11:5 Jeremiah 46:27-28, &c. And as accordingly he did it on the Egyptians, Midianites, Philistines, Syrians, &c. And the like he did for Baldwin, king of Jerusalem, against the great caliph; for the Hussites, against all the force of Germany; for the Angrognians, against the pope’s army that came against them. The soldiers told their captains they were so astonished they could not strike, and that the ministers, with their prayers, conjured and bewitched them (Acts and Men. 883). So at the siege of Mountabone, whensoever the people of God began to sing a psalm (as they usually did before their sallying forth) the enemies coming, acquainted with their practice, would so quake and tremble, crying, They come, they come, as though the wrath of God had been breaking out upon them (Spec. Bel. Sacr. 282). What was this handful of captives to the whole Persian empire, that they should now become no less formidable to them than not long after those few Grecians were to Xerxes? who, having covered the seas with his ships, and with a world of men passed over into Greece, was afterwards himself alone, in a small fishing boat, glad to get back into Asia, to save his own life (Herodotus).
+
+## 9:2 :: wesley
+No man - Their enemies, though they did take up arms against them, yet were easily conquered and destroyed by them.
+
 ## 9:3 :: geneva
 (b) Honoured them and befriended them.
 
@@ -1621,12 +5259,46 @@ And all the rulers of the provinces, and the lieutenants, and the deputies, and 
 
 because the fear of Mordecai was upon them; he being now chief minister, they might fear, if they took part with the enemies of the Jews against them, they might be turned out of their places.
 
+## 9:3 :: poole
+And officers of the king, Heb. and all them that did the king’s business, i.e. not only the chief persons designed by the foregoing words, but all his other ministers or officers, of what quality soever.
+
+## 9:3 :: barnes
+All the rulers ... helped the Jews - i. e. the Persians, who formed the standing army which kept the Empire in subjection, and were at the disposal of the various governors of provinces, took the Jews’ side. The enemies of the Jews (e. g. Est 9:16) were almost entirely to be found among the idolatrous people of the subject nations, for whose lives neither the Persians generally, nor their monarchs, cared greatly.
+
+## 9:3 :: clarke
+Verse 3. And all the rulers of the provinces] Mordecai being raised to the highest confidence of the king, and to have authority over the whole realm, these officers assisted the Jews, no doubt, with the troops under their command, to overthrow those who availed themselves of the former decree to molest the Jews. For it does not appear that the Jews slew any person who did not rise up to destroy them. See Es 9:5.
+
+## 9:3 :: trapp
+Esther 9:3 And all the rulers of the provinces, and the lieutenants, and the deputies, and officers of the king, helped the Jews; because the fear of Mordecai fell upon them.
+
+Ver. 3. And all the rulers of the provinces … helped the Jews] Heb. Gave them a lift, sc. over the brook, the brake, or whatsoever lay in their way of deliverance. This they did out of their respect to the king, rather than for any great goodwill to the Jews, who were generally hated for their religion, and wished out of the world. Sit divus mode non sit virus, Let god be, only not let poison be, said the Roman emperor of his brother, whom he maliciously murdered.
+
+, Because the fear of Mordecai fell upon them] But much more, because God himself over awed them, and dispirited them {See Trapp on "Esther 9:2"} How else should he appear to be the God of the spirits of all flesh, and that in the thing wherein people deal proudly he was above them? Exodus 18:11. How should they come to know themselves to be but men, Psalms 9:20, and not God; and their horses flesh, and not spirit, &c., Isaiah 31:3; if he did not otherwhiles make their hearts heartless, Hosea 7:11, their hands feeble, Jeremiah 6:24 Isaiah 13:7 Ezekiel 21:7, their eyes fail, Deuteronomy 28:28, their knees knock together, as Belshazzar’s did, Daniel 5:6. How else would they ever be brought to bring presents unto him that ought to be feared, Psalms 76:7-8, and to say unto him, Lord, be not thou a terror to me? &c., Jeremiah 17:17. If Mordecai be feared, it is because God hath put a majesty upon him, and made him dreadful, as Abraham likewise was to Abimelech, Genesis 21:22-23, David to Saul, 1 Samuel 18:29, the Baptist to Herod, our Saviour to the Pharisees, Mark 11:18, Paul and Silas to their persecutors, Acts 16:27, &c. And this the Lord still doth, that he may dwell upon earth, Psalms 68:18, sc. in his faithful worshippers, which wicked men would not suffer, if not thus reined in and restrained. And, secondly, that praise may wait for him in Zion, and unto him may the vow be performed, Psalms 65:1.
+
 ## 9:4 :: gill
 For Mordecai was great in the king's house,.... Not only over Esther's affairs, but was one of the king's counsellors, and was the chief minister of state:
 
 and his fame went out throughout all the provinces; what a favourite he was of the king, as well as a relation of the queen, and how wise and just his administrations were:
 
 for this man Mordecai waxed greater and greater, was more and more in the king's favour, and had offices of honour and trust heaped upon him, and increased both in wealth and power.
+
+## 9:4 :: poole
+Mordecai was great, i.e. the greatest in place, and power, and favour with the king, both for his near relation to his beloved queen, and for his good service done to him in preserving his life and managing his affairs, and for those excellent abilities and virtues which he discovered in him, and especially by the disposition of the heart-ruling God.
+
+## 9:4 :: trapp
+Esther 9:4 For Mordecai [was] great in the king’s house, and his fame went out throughout all the provinces: for this man Mordecai waxed greater and greater.
+
+Ver. 4. For Mordecai was great in the king’s house] So great a favourite, as that it was dangerous to displease him; and most men coveted his favour. It was now in the court and kingdom of Persia, as it was once at Rome when Sejanus ruled the roast under Tiberius. Ut quisque Seiano intimus, ita ad Caesaris amicitiam validus. Contra quibus infensus esset, metu et sordibus conflictabantur (Tacit.). His friends were Caesar’s friends, and his enemies were in a very low and lamentable condition.
+
+And his fame went throughout all the provinces] Auditio eius, the report of him went far and near. Per ora hominum volitabat, so the Vulgate Latin. He was
+
+Claros inter habens nomina clara vires.
+
+Famous among famous man who have a reputation. It was everywhere discoursed that Mordecai was the king’s darling, kinsman, counsellor, that he had saved the king’s life, and was therefore promoted to the highest dignity; that it were good getting in with him, who both could and would reciprocate aud remunerate any that should well deserve him and his people. How thankful the Lord Cromwell was to those that had done him any courtesy. See Acts and Mon. fol. 1083. How ungrateful Bishop Banner was to the same Lord Cromwell, who had been his great patron, railing at him as the rankest heretic that had ever lived, &c.; see in fol. 1087; but this was after his death; Leoni mortuo vel mus insultat. A dead lion or a leaping mouse.
+
+For this man Mordecai] Vir ille insignis, that distinguished man, though he were but novus homo et peregrinus, a newly raised man, a stranger, and one that had brought in a strange alteration of things in the court and commonwealth; and therefore could not but be much envied and maligned, as far as men dared show themselves against him; yet
+
+He waxed greater and greater] Heb. he was going (that is, growing) and greatening. See the like Hebraism, Proverbs 4:18 Genesis 8:5. For why? he did gloria invidiam vincere, conquor, envy, and dazzle her eyes with his lustre; which, saith Sallust, is the hardest thing that can be, Difficillimum inter mortales. For as the tallest trees are weakest at the tops; so doth envy always aim at the highest. But maugre malice itself, Mordecai was in the number of those few that lived and died with glory, gotten by his piety, zeal, and other virtues; neither had his adversaries anything to complain of him more than his greatness, as Camden saith of the old earl of Essex (Camd Eliz. fol. 532).
 
 ## 9:5 :: geneva
 (c) Who had conspired their death by the permission of the wicked Haman.
@@ -1639,25 +5311,89 @@ and did what they would unto those that hated them; being then entirely at their
 ## 9:5 :: jfb
 Thus the Jews smote all their enemies--The effect of the two antagonistic decrees was, in the meantime, to raise a fierce and bloody war between the Jews and their enemies throughout the Persian empire; but through the dread of Esther and Mordecai, the provincial governors universally favored their cause, so that their enemies fell in great numbers.
 
+## 9:5 :: trapp
+Esther 9:5 Thus the Jews smote all their enemies with the stroke of the sword, and slaughter, and destruction, and did what they would unto those that hated them.
+
+Ver. 5. Thus the Jews smote all their enemies] It was the Lord’s work, and therefore to do it negligently, to keep back their swords from blood, had been to incur that curse, Jeremiah 48:10, as Saul did in sparing Agag, 1 Samuel 15:9; Ahab in showing mercy to Benhadad, whom God had destined to destruction, 1 Kings 20:42. These Jews, as so many judges, were set up by God to do to death these desperate enemies; and since there was no hope of curing, to fall to cutting, Immedicabile vulnus ense recidendum est, Incurable wound inflicted by a sword, that others might hear and fear, and do no more so, but see and say with the psalmist, Verily there is a reward for the righteous; verily there is a God that judgeth in the earth.
+
+With the strokes of the sword, and slaughter, and destruction] Here then we see what punishments they deserve that are enemies to the Church, and sooner or later they shall be sure of. For as hard weather rotteth not in the air, so neither do the judgments against persecutors. God himself hath against them, and will surely have his pennyworths of them; his hand that is lifted up in threatening, Isaiah 26:11, will not fail to fall down in punishing; and the higher it is lifted the heavier it shall fall. Subito tollitur qui diu toleratur. Suddenly he was destroyed who for a long time was endured. "They shall fall by the sword; they shall be a portion for foxes," Psalms 63:10. The spoiler shall be spoiled, Isaiah 33:1; and he that killeth with the sword must be killed with the sword, Revelation 13:10 2 Thessalonians 1:6.
+
+And did what they would unto those that hated them] Where it is to be hoped, that they furbished the sword of justice with the oil of mercy, that they remembered that of the philosopher, Posse et nolle nobile est, to be able and unwilling is noble, that in some cases a man must not do all that he may do; as there be some, again, wherein severity ought to cast the scale. The Turks’ severity I can by no means like, that will rather cut off two innocent persons than let one guilty man go free. Nor that of the Venetians, who punish with death such as steal from the State but one penny, if it be proved against them. Again, care must be taken that justice be not executed (whether in a civil or military way) with a vindictive mind, but all selfish actions carefully strained out. Private revenge leaveth a stain upon a man some ways innocent, witness Jehu; and puts an innocence upon the greatest offender, witness Abner.
+
 ## 9:6 :: geneva
 (d) Besides the three hundred that they slew the second day, Es 9:15.
 
 ## 9:6 :: gill
 And in Shushan the palace the Jews slew and destroyed five hundred men. Not in the royal palace, where it cannot be thought the Jews had so many enemies, or such a bloody slaughter of them should be made there; but in the city, where the palace was: and this may seem somewhat wonderful, that there should so many rise there against the Jews, so near the court, now altogether in the interest of the Jews; but these were men no doubt of Haman's faction, and enraged at his disgrace and death, and headed by his ten sons, who took the advantage of the decree to avenge his death; the Targum says, these were princes of the house of Amalek.
 
+## 9:6 :: poole
+In Shushan the palace, i.e. in the city so called, as was noted before, Est 1:2; it not being probable either that they would make such a slaughter in the king’s palace, or that they would be suffered so to do.
+
+Five hundred men; whom by long experience they knew to be their constant and inveterate enemies, and such as would watch all opportunities to destroy them; which also they might possibly now attempt to do. Part of them also might be friends and allies of Haman, and therefore the avowed enemies of Mordecai.
+
+## 9:6 :: barnes
+By “Shushan the palace (or the fort),” is probably meant the whole of the upper town, which occupied an area of more than 100 acres, and contained many residences besides the actual palace. The Jews would not have ventured to shed blood within the palace-precincts.
+
+## 9:6 :: clarke
+Verse 6. And in Shushan] It is strange that in this city, where the king's mind must have been so well known, there should be found five hundred persons to rise up in hostility against those whom they knew the king befriended!
+
+## 9:6 :: trapp
+Esther 9:6 And in Shushan the palace the Jews slew and destroyed five hundred men.
+
+Ver. 6. And in Shushan the palace] One would wonder that any here should offer to stir against the Jews, so much favoured by the king, patronized by Mordecai, and well appointed to withstand them. But they were mad with malice against God’s people, and ambitious of their own destruction. Haman’s death still sticks in their stomachs, and they resolve to be revenged, whatever it stands them in. With like stoutness of stomach it was that Jezebel painted her face, and tired her head, when Jehu was come to Jezreel, and looking out at a window, said, Had Zimri peace, &c. Herein certainly she showed her great stoutness, as if she would daunt Jehu, and out brave him in the midst of his pomp and triumph, 2 Kings 9:30-31. Divine vengeance suffereth not wicked people to rest, and to keep in their malice and mischief; but that they must break out and run headlong, like wild beasts into the hunter’s toil, or upon the spear’s point, whereby they perish.
+
+## 9:6 :: wesley
+Shushan - In the city so called. Slew - Whom they knew to be such as would watch all opportunities to destroy them; which also they might possibly now attempt to do.
+
 ## 9:7 :: gill
 And Parshandatha, and Dalphon, and Aspatha, and Poratha, and Adalia, and Aridatha, and Parmashta, and Arisai, and Aridai, and Vajezatha, the ten sons of Haman the son of Hammedatha, the enemy of the Jews, slew they,.... Along with the five hundred men, at the head of which they were:
 
 but on the spoil laid they not their hands; though they were allowed by the edict to do it, Esther 8:11, but this they did not, that it might appear that they did not take away their lives from a covetous desire of their estates, but purely in self-defence; and they might do this, the more to ingratiate themselves to the king, to whom the goods and estates of those men would be confiscated.
 
+## 9:7 :: barnes
+Most of these names are Persian, and readily traceable to Old Persian roots.
+
+Est 9:10
+
+On the spoil laid they not their hand - As they might have done (see the margin reference).
+
+## 9:7 :: trapp
+Esther 9:7 And Parshandatha, and Dalphon, and Aspatha,
+
+Ver. 7-9. And Parshandatha, and Dalphon … and Vajezatha] This Vajezatha was the youngest, but most malicious of them all against the Jews, as their doctors guess and gather from the little Zain and great Vau found in his name. {Hebrew Text Note}
+
 ## 9:10 :: geneva
 (e) By which they declared that this was God's just judgment on the enemies of his Church as they fought not for their own gain, but to execute his vengeance.
+
+## 9:10 :: poole
+Either because they were desirous it should come into the king’s treasury; or because they would leave it to their children, that it might appear that what they did that day was not done out of malice to their persons and families, or covetousness of their estates, but out of mere necessity, and by that great and approved law of self-preservation, and that they were ready to mix mercy with judgment and would not deal with their enemies so ill as it was apparent that their enemies intended to do against them.
+
+## 9:10 :: clarke
+Verse 10. The ten sons of Haman] Their names are given above. And it is remarked here, and in Es 9:16, where the account is given of the number slain in the provinces, that the Jews laid no hands on the spoil. They stood for their lives, and gave full proof that they sought their own personal safety, and not the property of their enemies, though the decree in their favour gave them authority to take the property of all those who were their adversaries, Es 8:11.
+
+## 9:10 :: trapp
+Esther 9:10 The ten sons of Haman the son of Hammedatha, the enemy of the Jews, slew they; but on the spoil laid they not their hand.
+
+Ver. 10. The ten sons of Haman] Of whom he had so boasted, Esther 5:12, and bore himself bold, as believing that being so full of children, he should leave the rest of his substance to his babes, Psalms 17:14. These ten likely were ringleaders to those Hamanists in Shushan, that durst appear in so bad a cause, being evil eggs of an evil bird. Non enim fieri ullo mode potest, ut ex me et Agrippina vir bonus nascatur, said Domitius, the father of Nero; It cannot be that of myself and Agrippina should come any good man. Kακου κορακος κακυν ωον (Dio. in Ner.). Haman brought up his sons to bring down his house; and was a parricide to them rather than a parent. His darling Vajezatha he corrected not, but cockered; no wonder, therefore, that he proved to be of a gastrill-kind (disquieting his own nest), of a viperous brood; and, therefore, though not hanged together with his father, and the whole family (as the Apocryphal additions of Esther, Esther 16:18, tell us, but not truly), yet slain in this insurrection at Shushan, together with the rest of his brethren; the good people crying out, as once they did at Rome, when the son of Maximinus, the emperor, was put to death, Ex pessimo genere ne catulum quidem habendum, Let not one whelp be left of so evil a litter.
+
+But on the spoil laid they not their hand] Lest the king should be damnified, or themselves justly taxed of covetousness and cruelty. "Give none offence, neither to the Jews, nor to the Gentiles, nor to the Church of God," 1 Corinthians 10:32. Non semper omnia quae licent sunt facienda Not everything which is permitted should be done. (Lavat.). This is oft repeated in this chapter, to their great commendation; that although, by the king’s grant, they might have taken the spoil, Esther 8:11, yet they did it not: 1. To show that they were God’s executioners, not thieves and robbers. 2. To gratify the king for his courtesy towards them, by leaving the spoil wholly to his treasury. 3. It is not unlikely, saith an interpreter (Fevard), that Mordecai and Esther had admonished them how ill Saul had sped with his spoils of the Amalekites, and Achan with his wedge of gold, which served but to cleave his body and soul asunder, and his Babylonish garment, which proved to be his burial sheet.
+
+## 9:10 :: wesley
+But, &c. - Because they would leave it to their children, that it might appear what they did was not done out of malice, or covetousness, but out of mere necessity, and by that great law of self - preservation.
 
 ## 9:11 :: gill
 On that day the number of those that were slain in Shushan the palace was brought before the king. Either by order of the king, that he might know how many enemies the Jews had in the city, and how many of subjects had been slain; or officiously by others, with an intention to irritate the king against the Jews.
 
 ## 9:11 :: keil_delitzsch
 When on the same day an account was given to the king of the result of the conflict, and the number of those slain in Susa reported, he announced to Queen Esther: the Jews have slain in the citadel of Susa 500 men and the ten sons of Haman; "what have they done in the rest of the king's provinces?" i.e., if they have killed 500 men in Susa, how many may they not have slain in other parts of the kingdom? and then asked her what else she wished or required. With respect to the words, comp. Est 5:6, and Est 7:2.
+
+## 9:11 :: poole
+Possibly with evil design to incense thee king against the Jews.
+
+## 9:11 :: trapp
+Esther 9:11 On that day the number of those that were slain in Shushan the palace was brought before the king.
+
+Ver. 11. On that day the number of those that were slain] This was done, haply, by some malignants, that would thereby have incensed the king against the Jews. Or else the king (as became a good shepherd of his people) taketh an account of his slain subjects, by diligent inquiry made thereinto. Similia sunt boni pastoris et boni regis opera Similar are the works of good shepherds and good kings. (Cyr. 5, apud Xenoph.). Whereupon he might have repented him (now in cold blood) of his grant to Esther and the Jews, those foreigners, against his natural subjects, who had done nothing but by his command, &c. But God so ordered it that, all this notwithstanding, the king was well content with that which was done, as supposing that Haman’s sons and complices would be seeking revenge, and plotting mischief, if left alive. He therefore goeth merrily in to the queen, acquainting her with the number of the slain, and giving her leave to ask of him whatever more she desired to be done. This was the Lord’s doing all along.
 
 ## 9:12 :: gill
 And the king said unto Esther the queen,.... After the account had been brought in to him:
@@ -1669,6 +5405,21 @@ and the ten sons of Haman: which very probably were all he had; though the Targu
 what have they done in the rest of the king's provinces? that could not be said; but it might be concluded, that if so many were slain in Shushan, the number must be great in all the provinces:
 
 now what is thy petition and it shall be granted thee: or "what is thy request further? and it shall be done"; if this was not sufficient and satisfactory, whatever else she should ask for should be granted.
+
+## 9:12 :: poole
+What have they done in the rest of the king’s provinces? in which doubtless many more were slain. So that I have fully granted thy petition. And yet, if thou hast any thing further to ask, I am here ready to grant it.
+
+## 9:12 :: trapp
+Esther 9:12 And the king said unto Esther the queen, The Jews have slain and destroyed five hundred men in Shushan the palace, and the ten sons of Haman; what have they done in the rest of the king’s provinces? now what [is] thy petition? and it shall be granted thee: or what [is] thy request further? and it shall be done.
+
+Ver. 12. And the king said unto Esther the queen] He would needs be the messenger himself, as presuming the news would be most welcome to her, whom he desired to gratify, rather out of affection of love than desire of justice; else he would never have so little respected the slaughter of his subjects, armed by his own command.
+
+What have they done in the rest of the king’s provinces?] This he should have uttered with grief and regret; accounting the blood of his subjects dear and precious, and not making light of so many men’s lives, lost by his default. But many kings make as little reckoning of their subjects’ lives as Charles IX did of the Huguenots in the French Massacre; or as the Grand Signior doth of his Asapi, a kind of common soldiers, born for the most part of Christian parents, and used by him in his wars, for no other end but to blunt the swords of his enemies, or to abate the first fury, and thereby to give the easier victory to his janizaries and better soldiers. This the Turkish tyrants hold for good policy. How much better that Roman general, who said, that he had rather save one citizen than slay twenty enemies? and Edward the Confessor, who, when his captains promised, for his sake, they would not leave one Dane alive in his land, thought it better to lead a private and unbloody life than to be a king by such bloody butcheries?
+
+Now what is thy petition? and it shall be granted thee, &c.] An uxorious prince, not propitious only to his queen, but morigerous and obsequious. He was only her clay and wax; and had she been an Eve, a Jezebel, or an Eudoxia, what might she not have done with him or had of him? Our King Edward III was wholly possessed and ruled by his mistress, dame Alice Pierce, an impudent woman, who so wrought upon the king’s impotencies, that she caused the speaker of the parliament to be committed to perpetual imprisonment at Nottingham. At length she grew so insolent, that she intermeddled with courts of justice, and other offices, where she herself would sit to effect her desires. But though holy Esther was none such; yet it behoveth kings to be less prodigal of their promises, and not to leave the lives and estates of their liege subjects to the lusts of that weaker sex especially; as having less of discretion and more of immoderation.
+
+## 9:12 :: wesley
+What - In which doubtless many more were slain. So that I have fully granted thy petition. And yet, if thou hast any thing farther to ask, I am ready to grant it.
 
 ## 9:13 :: geneva
 (f) This she requires not out of a desire for vengeance but with zeal to see God's judgment's executed against his enemies.
@@ -1690,6 +5441,26 @@ let it be granted to the Jews which are in Shushan to do to-morrow also accordin
 ## 9:13 :: keil_delitzsch
 Esther requested: "let it be granted to the Jews which are in Susa to do to-morrow also according to the decree of to-day (i.e., exactly as to-day), and let the ten sons of Haman be hanged upon the tree," i.e., their dead bodies nailed on crosses - majoris infamiae causa, according to Hebrew and Persian custom; comp. Deu 21:22 and the explanation of Ezr 6:11. On the motive for this request, see above, p. 194.
 
+## 9:13 :: poole
+According to this day’s decree, i.e. to kill their implacable enemies. For it is not improbable that the greatest and worst of them had politicly withdrawn or hidden themselves for that day; after which, the commission granted to the Jews being expired, they confidently returned to their homes, where they were taken and slain by virtue of this private and unexpected decree.
+
+Haman’s sons were slain before; now let their bodies be hanged upon their father’s gallows, for their greater infamy, and the terror of all others who shall presume to abuse the king in like manner, or to persuade him to execute such cruelties upon his own subjects. This custom of hanging up the bodies of malefactors after their death was frequent among the Jews, and Persians also, as is well known.
+
+## 9:13 :: clarke
+Verse 13. Let Haman's ten sons be hanged] They had been slain the preceding day, and now she requests that they may be exposed on posts or gibbets, as a terror to those who sought the destruction of the Jews.
+
+## 9:13 :: trapp
+Esther 9:13 Then said Esther, If it please the king, let it be granted to the Jews which [are] in Shushan to do to morrow also according unto this day’s decree, and let Haman’s ten sons be hanged upon the gallows.
+
+Ver. 13. Then said Esther, If it please the king, &c.] See Esther 5:4; Esther 5:8.
+
+Let it be granted to the Jews, &c.] The enemies at Shushan could not be all caught the first day; lest therefore those that lurked should hereafter prove troublesome to the Church by hatching new plots, she begs that they also may receive condign punishment, and Haman’s sons be hanged up for an example. This she requested not out of private and personal spleen to any, but for the glory of God and the Church’s peace. Had her aims been otherwise than good, her good actions could not have showed her a good woman. For, though a good aim doth not make a bad action good, as we see in Uzzah; yet a bad aim maketh a good action bad, as we see in Jehu. Lavater’s note may not here be let slip: the diligence that Esther used in rooting out her temporal enemies should quicken us to do the like to our spiritual, viz. those evil affections, motions, and passions, that war against the soul These be our Medes and Persians, with whom we must make no truce, but maintain a constant deadly feud, till we have mastered and mortified them all, Colossians 3:5 Romans 8:13; for till that be done effectually we must never look to have true peace, either within ourselves or with others.
+
+And let Haman’s ten sons be hanged] Had Haman been now alive, himself by right should have been their hangman. There was a young man among the Switzers that went about to usurp the government, and alter their free state. Him they condemned to death, and appointed his father for executioner, as the cause of his evil education. But because Haman was hanged before, his sons (though dead) shall now hang with him. Neither was it cruelty or revenge in Esther, to crave this of the king, but zeal to God, and fervent love to his people, whose welfare she sought by all means possible to promote. As for herself, she could joyfully say of Haman, as David did of Doeg, "Lo, this is the man that made not God his strength; but trusted in the abundance of his riches, and strengthened himself in his wickedness. But I am like a green olive tree in the house of God: I trust in the mercy of God for ever and ever. I will praise thee for ever, because thou hast done it: and I will wait on thy name; for it is good before thy saints," Psalms 52:7-9.
+
+## 9:13 :: wesley
+Let it, &c. - To kill their implacable enemies. For it is not improbable that the greatest and worst of them had hidden themselves for that day; after which, the commission granted to the Jews being expired, they confidently returned to their homes. Hanged - They were slain before; now let their bodies be hanged on their father's gallows, for their greater infamy, and the terror of all others who shall presume to abuse the king in like manner, or to persuade him to execute such cruelties upon his subjects.
+
 ## 9:14 :: gill
 And the king commanded it so to be done: and the decree was given at Shushan,.... That the Jews might have leave to seek out and slay the rest of their enemies in Shushan, on the fourteenth day, in like manner as they had on the thirteenth:
 
@@ -1697,6 +5468,19 @@ and they hanged Haman's ten sons; on the same gallows very probably their father
 
 ## 9:14 :: keil_delitzsch
 The king commanded it so to be done. "Then was a decree given at Susa, and they hanged the ten sons of Haman." The decree given in Susa does not refer to the hanging of the sons of Haman, but to the permission given to the Jews to fight against their enemies on the morrow also. This is required not only by a comparison of Est 8:13, but also by the connection of the present verse; for in consequence of this decree the Jews assembled on the 14th Adar (comp. ויּקּהלוּ, then they assembled themselves, Est 9:15), while the hanging of the sons of Haman, on the contrary, is related in an accessory clause by a simple perfect, תּלוּ.
+
+## 9:14 :: trapp
+Esther 9:14 And the king commanded it so to be done: and the decree was given at Shushan; and they hanged Haman’s ten sons.
+
+Ver. 14. And the king commanded it so to be done] He feared not that thereupon the people would rise and call him tyrant to his teeth; as when Bajazet II had cast Achmetes Bassa into prison, the janizaries in an uproar insolently answered the Great Turk, that they would by and by teach him, as a drunkard, a beast, and a rascal, to use his great place and calling with more sobriety and discretion (Turk. Hist. fol. 444). Ahasuerus well enough knew his own power, and was therefore the more bold in disposing, after this manner, of the lives of his subjects, who were ready to say to him, as once Tiberius did to Justinus, Si tu volueris, ego sum; si tu non vis, ego non sum; If you are willing, I am, if you are not willing, I am not. I am wholly yours to command.
+
+And the decree was given at Shushan] Dictum, concessum, illico factum. Spoken, agreed, immediately done. The king was not willing to cross Esther in anything, saith Josephus.
+
+And they hanged Haman’s ten sons] For greater ignominy and terror to others. Thus God commanded the heads of the twelve princes of Israel to be hanged up against the sun, Numbers 25:4. Joshua hanged the king of Ai upon a gallows until the evening, Joshua 8:29, and after that the five kings of the Amorites, Joshua 10:27 God hanged up Absalom with his own bare hand.
+
+Absalon marte furens pensilis arbore obit.
+
+Absalon died in a tree fighting punished for his rage.
 
 ## 9:15 :: gill
 For the Jews that were in Shushan gathered themselves together on the fourteenth day also of the month Adar,.... As they had on the thirteenth:
@@ -1707,6 +5491,21 @@ but on the prey they laid not their hand; See Gill on Esther 9:7.
 
 ## 9:15 :: keil_delitzsch
 On this second day the Jews slew 300 more; comp. Est 9:10. - Est 9:16. The rest of the Jews in the provinces, i.e., the Jews in the other parts of the kingdom, assembled themselves and stood for their lives, and had rest from their enemies, and slew of their foes 75,000, but upon the spoil they laid not their hand. על עמד like Est 8:11. The מאיביהם ונוח inserted between על נ ועמד and והרוג is striking; we should rather have expected the resting or having rest from their enemies after the death of the latter, as in Est 9:17 and Est 9:18, where this is plainly stated to have taken place on the day after the slaughter. The position of these words is only explained by the consideration, that the narrator desired at once to point out how the matter ended. The narrative continues in the infin. abs. instead of expressing this clause by the infin. constr., and so causing it to be governed by what precedes. Thus - as Ew. 351, c, remarks - all the possible hues of the sentence fade into this grey and formless termination (viz., the use of the infin. absol. instead of the verb. fin.). This inaccuracy of diction does not justify us, however, in assuming that we have here an interpolation or an alteration in the text. The statement of the day is given in Est 9:17, and then the clause following is again added in the inf. absol.: "and they rested on the 14th day of the same (of Adar), and made it a day of feasting and gladness."
+
+## 9:15 :: barnes
+Shushan - Here probably the lower town, which lay east of the upper one, and was of about the same size (compare the Est 9:6 note).
+
+## 9:15 :: clarke
+Verse 15. And slew three hundred men] Esther had probably been informed by Mordecai that there were still many enemies of the Jews who sought their destruction, who had escaped the preceding day; and, therefore, begs that this second day be added to the former permission. This being accordingly granted, they found three hundred more, in all eight hundred. And thus Susa was purged of all their enemies.
+
+## 9:15 :: trapp
+Esther 9:15 For the Jews that [were] in Shushan gathered themselves together on the fourteenth day also of the month Adar, and slew three hundred men at Shushan; but on the prey they laid not their hand.
+
+Ver. 15. For the Jews that were in Shushan] They did not stand to cast perils or frame excuses, but with singular courage and constancy went an end with the work, whereunto they saw themselves to be rightly called by God and man, keeping themselves still within the compass of the king’s edict, and so carrying the matter, that those that were slain were judged by their own fellow citizens to have deservedly perished.
+
+And slew three hundred men at Shushan] Besides the former five hundred. All these, with Haman, their chieftain, might have lived long in honour and safety could they have kept them quiet. But, by the just and secret judgment of God, they kindled a fire with great force, that consumed themselves, according to that in the prophet Isaiah, Isaiah 33:10-12, "Now will I rise, saith the Lord of recompenses; now will I be exalted; now will I lift up myself Ye shall conceive chaff, ye shall bring forth stubble: your breath, as fire, shall devour you. And the people shall be as the burnings of lime: as thorns cut up shall they be burnt in the fire."
+
+But on the prey they laid not, &c.] See Esther 9:10.
 
 ## 9:16 :: geneva
 (g) Read Es 8:11. (h) Meaning, that they laid hands on no one that was not the enemy of God.
@@ -1722,6 +5521,24 @@ and slew of their foes 75,000 men; that is, in all the provinces put together:
 
 but they laid not their hands on the prey; See Gill on Esther 9:7.
 
+## 9:16 :: barnes
+Seventy and five thousand - The Septuagint gives the number as 15,000; and this amount seems more in proportion to the 800 slain in Susa.
+
+## 9:16 :: trapp
+Esther 9:16 But the other Jews that [were] in the king’s provinces gathered themselves together, and stood for their lives, and had rest from their enemies, and slew of their foes seventy and five thousand, but they laid not their hands on the prey,
+
+Ver. 16. But the other Jews that were, &c.] Though they were but a nation, scattered and peeled, a contemptible and feeble folk, lately destined to destruction; yet by faith they subdue kingdoms, escape the edge of the sword, out of weakness become strong, wax valiant in fight, turn to flight whole armies of the aliens, Hebrews 11:33-34, prevail and prosper against all the malignant power of Persia: thus were they helped with a little help (as it is, Daniel 11:34), that God might have a great deal of glory, as indeed he had.
+
+Gathered themselves together] United their forces, as Esther 9:2, which while our ancestors (the old Britons) did not against the Romans who invaded them, they were easily and quickly conquered. Et dum pugnabant singuli vincebantur universi, And while they fought by themselves, they were all conquored. saith Tacitus, who was here, with his father-in-law, Agricola, an eye-witness of what he writeth.
+
+And stood for their lives] Not one whereof was lost in this hot encounter, in this sharp revenge they took off their avowed enemies. This was even a miracle of God’smercy: "Who would not fear thee, O King of nations," &c.
+
+And had rest from their enemies] Or, That they might have rest from their enemies; who would not otherwise be quieted, but by the letting out of their life-blood; but would make an assault upon the harmless Jews, though it were to die for it; so that upon the matter they were their own deathsmen, besides the wilful loss of their immortal souls, which our Saviour showeth, Matthew 16:26, to be a loss, 1. Incomparable, 2. Irreparable.
+
+And slew of their foes seventy and five thousand] Neither was it any dishonour to them to be God Almighty’s slaughtermen. Even the good angels are executioners of God’s righteous judgments, as they were at Sodom, in Sennacherib’s army, and oft in the Revelation. There cannot be a better or more noble act than to do justice upon obstinate malefactors.
+
+But they laid not their hands on the prey] They would not once foul their fingers therewith. No godly man in Scripture is taxed for covetousness, that sordid sin. {See Trapp on "Esther 9:10"}
+
 ## 9:17 :: geneva
 (i) Meaning, in all places saving Shushan.
 
@@ -1732,6 +5549,18 @@ and on the fourteenth day of the same rested they, and made it a feast of gladne
 
 (l) Lebush, c. 697. Schulchan Aruch, par. 1. c. 697.
 
+## 9:17 :: poole
+On the thirteenth day: this belongs not to the feast, but to the work done before it. The meaning is, This they did, i.e. they slew their foes, as was now said, Est 9:16, upon the thirteenth day.
+
+## 9:17 :: trapp
+Esther 9:17 On the thirteenth day of the month Adar; and on the fourteenth day of the same rested they, and made it a day of feasting and gladness.
+
+Ver. 17. On the thirteenth day of the month Adar] On this day they stood for their lives, that they might rest from their enemies. And accordingly
+
+On the fourteenth day of the same, rested they] i.e. The very next day after their deliverance. They would not defer it a day longer, but kept a holy rest with psalms and sacrifices of praise (those calves of their lips), the very next day, while the deliverance was yet fresh, and of recent remembrance. This they knew well that God expected, Deuteronomy 23:21, and that he construeth delays for denials, Haggai 1:2; Haggai 1:4. He gave order that no part of the thank offering should be kept unspent till the third day; to teach us to present our praises when benefits are newly received, which else would soon wax stale and putrefy, as fish. "I will pay my vows now, now," saith David, Psalms 116:18. Hezekiah wrote his song the third day after his recovery. Queen Elizabeth, when exalted from a prisoner to a princess, and from misery to majesty, before she would suffer herself to be mounted in her chariot, to pass from the Tower to Westminster, she very devoutly lifted up her hands and eyes to heaven, and gave God humble thanks for that remarkable change and turn of things.
+
+And made it a day of feasting and gladness] Exhilarating and cheering up their good hearts (that had long lain low) with a more liberal use of the creatures, that they might the better preach his praises, and speak good of his name; and that, since they could not offer up unto him other sacrifices prescribed in the law, because they were far from the Temple, they might not be wanting with their sacrifice of thanksgiving, which God preferreth before an ox that hath horns and hoofs, saith the psalmist. Words may seem to be but a poor and slight recompense; but Christ, saith Nazianzen, calleth himself the Word; and this was all the fee that he looks for for his cures, Go and tell what God hath done for thee. With these calves of our lips let us cover God’s altar; and we shall find, that although he will neither eat the flesh of bulls, nor drink the blood of goats, Psalms 50:13-14, yet if we offer unto God thanksgiving, and pay our vows unto the Most High, it will be looked upon as our reasonable service, Romans 12:1.
+
 ## 9:18 :: gill
 But the Jews that were at Shushan assembled together on the thirteenth day thereof, and on the fourteenth day thereof,.... Of the month Adar; that is, they gathered together to defend themselves, and destroy their enemies, on both these days, having the decree renewed for the fourteenth as they had for the thirteenth:
 
@@ -1739,6 +5568,21 @@ and on the fifteenth day of the same they rested, and made it a day of feasting 
 
 ## 9:18 :: keil_delitzsch
 The Jews in Susa, on the other hand, who were both on the 13th and 14th Adar still fighting against their enemies, and did not rest till the 15th, made this latter their day of rejoicing. - In Est 9:19 it is again stated that the Jews in the country towns and villages made the 14th their day of gladness, and this statement is appended by על־כּן to make this appear the result of what precedes. The Chethiv הפּרוזים is perhaps an Aramaic expression for פּרזים, Deu 3:5 and Sa1 6:18. פּרוזי means the inhabitants of the open, i.e., unfortified, towns and villages of the plains in contrast to the fortified capital; see on Deu 3:5. On פּרזות, compare Eze 38:11; Zac 2:8. וגו מנות משׁלוח, and of mutual sending of gifts, i.e., portions of food; comp. Neh 8:10, Neh 8:12.
+
+## 9:18 :: barnes
+See Est 3:13 note.
+
+## 9:18 :: clarke
+Verse 18. The Jews - assembled - on the thirteenth - and on the fourteenth] These two days they were employed in slaying their enemies; and they rested on the fifteenth.
+
+## 9:18 :: trapp
+Esther 9:18 But the Jews that [were] at Shushan assembled together on the thirteenth [day] thereof, and on the fourteenth thereof; and on the fifteenth [day] of the same they rested, and made it a day of feasting and gladness.
+
+Ver. 18. On the thirteenth day thereof, and on the fourteenth] What they could not do on one day they did it on another. Men must be sedulous and strenuous in God’s work, doing it with all their might, and redeeming time for that purpose, Ecclesiastes 9:10.
+
+On both these days they destroyed their enemies] They did their work thoroughly. Let us do so in slaying our spiritual enemies; not sparing any Agag, not reserving this Zoar or that Rimmon; but dealing by the whole body of sin as the king of Moab did with the king of Edom, Amos 2:1, burn the bones of it to lime; destroy it not to the halves, as Saul, but hew it in pieces before the Lord, as Samuel. As Joshua destroyed all the Canaanites he could lay hold on; as Asa spared not his own mother; as Solomon drew Joab from the altar to the slaughter; and put to death Adonijah, the darling, so must we deal with our corruptions, ferreting and fetching them out of their lurking holes, as these Jews did their enemies on the fourteenth day, that had escaped the day before. Since we must either kill them up all, or be killed by them; for as that one bastard Abimelech slew all Gideon’s sons upon one stone, so one lust left unmortified will undo the soul. And as one sinner, so one sin, may destroy much good, Ecclesiastes 9:18.
+
+And on the fifteenth day of the month they rested] So shall the saints do after death, which will be the accomplishment of mortification, for he that is dead is freed from sin, Romans 6:7, and filled with joy, Isaiah 35:10. The ransomed of the Lord shall then return and come to Zion with songs, and everlasting joy upon their heads; they shall obtain joy and gladness, and sorrow and sighing shall flee away.
 
 ## 9:19 :: geneva
 (k) As the Jews do even to this day, calling it in the Persian language Purim, that is, the day of lots.
@@ -1754,6 +5598,30 @@ and of sending portions one to another: expressive of mutual joy, and congratula
 
 ## 9:19 :: jfb
 a day of . . . feasting . . . of sending portions one to another--The princes and people of the East not only invite their friends to feasts, but it is their custom to send a portion of the banquet to those who cannot well come to it, especially their relations, and those who are detained at home in a state of sorrow or distress.
+
+## 9:19 :: poole
+Therefore, to wit, because they did their whole work upon the thirteenth day, as was noted Est 9:17, to which this manifestly relates, the 18th verse coming in as it were by way of parenthesis.
+
+In the unwalled towns, Heb. in the cities of the villages, i.e. in the lesser cities and villages, which are here opposed to the great city Shushan, and those who dwelt in it.
+
+## 9:19 :: barnes
+The Jews of the villages ... - Rather, “the Jews of the country districts, that dwelt in the country towns,” as distinguished from those who dwelt in the metropolis.
+
+## 9:19 :: clarke
+Verse 19. The Jews of the villages] They joined that to the preceding day, and made it a day of festivity, and of sending portions to each other; that is, the rich sent portions of the sacrifices slain on this occasion to the poor, that they also might be enabled to make the day a day of festivity; that as the sorrow was general, so also might the joy be.
+
+It is worthy of remark that the ancient Itala or Ante-hieronymian version of this book omits the whole of these nineteen verses. Query, Were they originally in this book?
+
+## 9:19 :: trapp
+Esther 9:19 Therefore the Jews of the villages, that dwelt in the unwalled towns, made the fourteenth day of the month Adar [a day of] gladness and feasting, and a good day, and of sending portions one to another.
+
+Ver. 19. Therefore the Jews of the villages, &c.] Pagani. This is expounded in the next words.
+
+That dwelt in the unwalled towns] Such as is the Hague in Holland, that hath two thousand households in it; and chooseth rather to be counted the principal village of Europe than a lesser city.
+
+Made the fourteenth day, &c.] See Esther 9:17, while the Jews in Shushan were destroying the remainder of their enemies. This day was afterwards called Mordecai’s holiday, H Mαρδοχαικη ημερα, 2 Maccabees 15:36.
+
+And of sending portions one to another] See Nehemiah 8:10. To the rich they sent in courtesy, to the poor in charity, and both these to testify their thankfulness to God for their lives, liberties, and estates, so lately and graciously restored unto them.
 
 ## 9:20 :: geneva
 (l) The Jews gather from this that Mordecai wrote this book, but it seems that he wrote only these letters and decrees that follow.
@@ -1774,10 +5642,37 @@ Mordecai wrote these things--Commentators are not agreed what is particularly me
 ## 9:20 :: keil_delitzsch
 The feast of Purim instituted by letters from Mordochai and Esther. Est 9:20. Mordochai wrote these things, and sent letters to all the Jews, etc. האלּה הדּברים does not mean the contents of the present book but the events of the last days, especially the fact that the Jews, after overcoming their enemies, rested in Susa on the 15th, in the other provinces on the 14th Adar, and kept these days as days of rejoicing. This is obvious from the object of these letters, Est 9:21 : וגו עליהם לקיּם, to appoint among them "that they should keep the 14th day of the month Adar and the 15th day of the same yearly, as the days on which the Jews rested from their enemies, and as the month which was turned unto them from sorrow to joy, and from mourning into a glad day, that they should keep them as days of feasting and joy, and of mutual sending of portions one to another, and gifts to the poor." יום עשׂה, to keep, to celebrate a day. The עשׂים להיות, Est 9:21, is after long parentheses taken up again in אותם לעשׂות. קיּם, to establish a matter, to authorize it, comp. Rut 4:7. Both the 14th and 15th Adar were made festivals because the Jews on them had rest from their enemies, and celebrated this rest by feasting, some on the former, some on the latter day.
 
+## 9:20 :: poole
+Mordecai wrote these things; either,
+
+1. The letters here following. But that is distinctly mentioned in the next words. Or,
+
+2. The history of these things, which was the ground of the feast; which Mordecai knew very well ought to be had in remembrance, and to be told to their children and posterity, through all ages, according to the many commands of God to that purpose, and the constant practice of the holy men of God in such cases.
+
+## 9:20 :: clarke
+Verse 20. Mordecai wrote these things] It has been supposed that thus far that part of the book of Esther, which was written by Mordecai extends: what follows to the end, was probably added either by Ezra, or the men of the Great Synagogue; though what is said here may refer only to the letters sent by Mordecai to the Jews of the provinces. From this to the end of the chapter is nothing else than a recapitulation of the chief heads of the preceding history, and an account of the appointment of an annual feast, called the feast of Purim, in commemoration of their providential deliverance from the malice of Haman.
+
+## 9:20 :: trapp
+Esther 9:20 And Mordecai wrote these things, and sent letters unto all the Jews that [were] in all the provinces of the king Ahasuerus, [both] nigh and far,
+
+Ver. 20. And Mordecai wrote these things] He wrote with authority, as a magistrate (say some), that the Jews should keep these days with greatest solemnity. He wrote the relation of these things mentioned before, say others, as the ground of this annual festivity. Or else it may be meant more generally that Mordecai was the penman of the Holy Ghost, in writing this whole Book of Esther, as was before hinted.
+
+And sent letters unto all the Jews … both nigh and far] Propinquis et longinquis, near and far, that they might all agree together about the time and manner of praising God; and so sing the great Hallelujah. See 2 Corinthians 1:11 2 Chronicles 20:26-28 Psalms 124:1-2; Psalms 126:1 Psalms 136:1-26, penned for a recorded public form, to praise God among the multitude, Psalms 109:30, and in the great congregation, Psalms 22:22; Psalms 22:25. David would go into the presses of people, and there praise the Lord, Psalms 116:18-19. This was to walk worthy of the Lord, Colossians 1:10. This was to make a proportionable return, for we are God’s soil, and our thanks his crop.
+
 ## 9:21 :: gill
 To stablish this among them,.... That it might be a settled thing, and annually observed in all future generations, what they had now done:
 
 that they should keep the fourteenth day of the month Adar, and the fifteenth day of the same, yearly; as the former had been observed by the Jews in the provinces, and both by those in Shushan, Esther 9:17 as festivals in commemoration of their great deliverance; hence the fourteenth of Adar is called the day of Mordecai, being established by him;"And they ordained all with a common decree in no case to let that day pass without solemnity, but to celebrate the thirtieth day of the twelfth month, which in the Syrian tongue is called Adar, the day before Mardocheus' day.'' (2 Maccabees 15:36)
+
+## 9:21 :: poole
+Because both these days had been set apart this year, the latter at Shushan, the former in other parts; and because that great work of God, which was the ground of this solemnity, had been done both upon the thirteenth and the fourteenth day.
+
+## 9:21 :: trapp
+Esther 9:21 To stablish [this] among them, that they should keep the fourteenth day of the month Adar, and the fifteenth day of the same, yearly,
+
+Ver. 21. To establish this among them] sc. By a law, that they should yearly on those two days rest, and repeat among themselves that signal deliverance, propagating the remembrance of it to all posterity. Mordecai well knew that eaten bread is soon forgotten, that deliverances are usually but nine days’ wonderment, that it is easy and ordinary with people to rob God and wrong themselves by their unthankfulness, which forfeiteth former mercies and forestalleth future, he therefore settleth it upon them, saith the text, statuendo eis ut facerent, he exacteth it of them by virtue of his office.
+
+That they should keep the fourteenth day, and the fifteenth day] Both days, nam gaudet produci haec solennitas, for he rejoices to promote these feasts, as Austin said of the feast of Pentecost, such a solemnity should be drawn out to the full length, as the silkworm stretcheth forth herself before she spinneth her finest thread. Jehoshaphat and his people showed themselves unsatisfiable in their praises, which they presented again and again, 2 Chronicles 20:26-27. And good Hezekiah, when he observed in his subjects such a float of affections at the passover, and that they were in so good a frame, took counsel with them to keep other seven days, and they kept other seven days with gladness, 2 Chronicles 30:21-23. See with what a flood of words holy David poureth forth his soul in prayer, Psalms 145:1-8, as if therewith he would even fill up the distance between God and himself. Sometimes he seemeth to forget himself in point of praising God; for he will, like a bird, having got a note, record it over and over, as Psalms 136:1-26. And in the last psalm there are but six verses yet twelve hallelujahs. He concludeth, Let everything that hath breath, or, Let every breath praise the Lord, let it be as the smoke of the tabernacle, when peace offerings were offered. Tam Dei meminisse opus est quam respirare, saith Chrysostom, We have as much need to remember God as to take breath.
 
 ## 9:22 :: geneva
 (m) He sets before our eyes the use of this feast which was for the remembrance of God's deliverance, the maintenance of mutual friendship and relief of the poor.
@@ -1795,6 +5690,18 @@ and gifts to the poor; alms money, as the Targum, to purchase food and drink wit
 
 (n) T. Bab. Megillah, fol. 7. 2. Lebush, par. 1. c. 695. sect. 2. Schulchan Aruch, par. 1. c. 695. sect. 2.((o) Lebush & Schulchan, ib. sect. 4. (p) Ib. c. 694. sect. 1. 2. (q) Ib. sect. 2. 3.
 
+## 9:22 :: poole
+Which they used to give upon days of thanksgiving; of which see Neh 8:10.
+
+## 9:22 :: trapp
+Esther 9:22 As the days wherein the Jews rested from their enemies, and the month which was turned unto them from sorrow to joy, and from mourning into a good day: that they should make them days of feasting and joy, and of sending portions one to another, and gifts to the poor.
+
+Ver. 22. As the days wherein the Jews rested from their enemies] And therefore they in thankfulness would consecrate the same as a holy rest unto the Lord, calling the fourteenth day, Festurn sortium minus, the lesser festivity of lots; and the fifteenth day, Festum sortium maius, the greater festivity of lots, as Drusins telleth us.
+
+And the month] They thought the better ever after of the month Adar, that magnificent month, wherein was that golden day of their deliverance. O dieculam illam, &c., dexter sane prae laetitia mihi salit oculus, said he. Oh that joyful day! Oh that the calendar of my life might be filled with such festivals!
+
+Which was turned unto them from sorrow to joy] As God remembered poor Joseph, and turned his fetters into a chain of gold, his rags into robes, his stocks into a chariot, his prison into a palace, his brown bread and water into fine bread and wine; and as he had turned again the captivity of his people as the streams in the south, Psalms 146:4; so here he had made a great alteration, bringing them from the jaws of death to the joys of a glorious deliverance; turning their sadness into gladness, their sighing into singing, their musing into music, their tears into triumph, luctum in laetitiam, saccum in sericum, ieiunium in epulum, manuum retortionem in applausum, &c. And this is no new thing in the Church.
+
 ## 9:23 :: gill
 And the Jews undertook to do as they had begun, and as Mordecai had written unto them. They engaged to keep these two days as festivals annually, as they had at this time done; not in a religious but in a civil way, not as parts of religious worship, and as additions to and innovations of the law, but by way of commemoration of a civil benefit which they had received; and yet we find in later times that this was scrupled by some as an innovation; for we are told (r) that there were eighty five elders, and more than thirty of them prophets, who were distressed about this matter, fearing it was an innovation.
 
@@ -1802,6 +5709,17 @@ And the Jews undertook to do as they had begun, and as Mordecai had written unto
 
 ## 9:23 :: keil_delitzsch
 And the Jews undertook to do as they had begun, and as Mordochai had written to them. They had begun, as Est 9:22 tells us, by keeping both days, and Mordochai wrote to them that they should make this an annual custom. This they agreed to do in consequence of Mordochai's letters. The reason of their so doing is given in Est 9:24 and Est 9:25, and the name of this festival is explained, Est 9:26, by a brief recapitulation of the events which gave rise to it. Then follows, Est 9:26 and Est 9:27, another wordy statement of the fact, that it was by reason of this letter, and on account of what they had seen, i.e., experienced, that the annual celebration of this feast was instituted for a perpetual memorial to all Jews at all times (Est 9:28 and Est 9:29).
+
+## 9:23 :: poole
+Having by this means opportunity to gather themselves together upon any occasion, the chief of them assembled together, and freely and unanimously consented to Mordecai’s desire in this matter, and bound it upon themselves and posterity.
+
+## 9:23 :: clarke
+Verse 23. The Jews undertook to do as they had begun] They had already kept the fifteenth day, and some of them in the country the fourteenth also, as a day of rejoicing: Mordecai wrote to them to bind themselves and their successors, and all their proselytes, to celebrate this as an annual feast throughout all their generations; and this they undertook to do. And it has been observed among them, in all places of their dispersion, from that day to the present time, without any interruption.
+
+## 9:23 :: trapp
+Esther 9:23 And the Jews undertook to do as they had begun, and as Mordecai had written unto them;
+
+Ver. 28. And the Jews undertook to do as they had begun] Which yet they could not do unless God gave them a heart to do it. Holy David understood this, and therefore when he found that heat and height of good affections in his people, he prayed, "O Lord God of Abraham, Isaac, and of Israel, our fathers, keep this for ever in the imagination of the thoughts of the heart of thy people, and prepare their heart unto thee," 1 Chronicles 29:18. And when he had at another time undertook for himself, that if God would deliver him from blood guiltiness his tongue should sing aloud of God’s righteousness, he subjoins (by way of correction, as if he were sensible that he had promised more than was in his power to perform), "O Lord, open thou my lips, and my mouth shall show forth thy praise," Psalms 51:14-15. The Hebrew, or rather Chaldee, word here rendered undertook is of the singular number, to show that every particular Jew undertook for himself and for his posterity to all perpetuity. And indeed they keep this feast annually to this day, and exceedingly please themselves in the reading of this history, counting and calling all such princes and states as cross them Hamans, and wishing that they may be able one day to be avenged of them, as their fathers were of these Persians.
 
 ## 9:24 :: geneva
 (n) Read Es 3:7.
@@ -1813,6 +5731,15 @@ and had cast Pur, (that is, the lot,) to consume them, and to destroy them; had 
 
 ## 9:24 :: keil_delitzsch
 For Haman, the enemy of all the Jews, had devised against the Jews to destroy them (comp. Est 3:1, Est 3:6.), and had cast Pur, that is the lot (see on Est 3:7), to consume them and to destroy them. המם, mostly used of the discomfiture with which God destroys the enemies, Exo 14:24; Deu 2:15, and elsewhere.
+
+## 9:24 :: trapp
+Esther 9:24 Because Haman the son of Hammedatha, the Agagite, the enemy of all the Jews, had devised against the Jews to destroy them, and had cast Pur, that [is], the lot, to consume them, and to destroy them;
+
+Ver. 24. Because Haman the son of Hammedatha the Agagite, &c.] In detestation of whose wicked plot, the Jews at this day, when, at this feast of Purim, they read the Book of Esther in their synagogues, as oft as they hear mention of Haman they do with their fists and hammers beat upon the benches and boards, as if they did knock upon Haman’s head (Anton. Meraanta. lib. de Jud. Cerem.). Lavater saith the Papists in some countries do the like on Good Friday, when, in reading the Gospel, mention is made of Judas the traitor. But as for Fawkes, Digby, Piercy, Catesby, and the rest of that hellish crew of Popish Hamans, treacherous Judases, these they have crowned with fresh eulogies, and little less than sainted. Garnet (that boute-feu) has his picture set among the rest of Rome’s saints, in the Jesuits’ Church at Rome, with this inscription, Voluisse sat est. To have been willing is enough. Prodigious impudency (Cornel. a Lapide in Apoc. vii. 8).
+
+And had cast Pur] But found, to his cost, that "there is no enchantment against Jacob, neither any divination against Israel," but that, "according to this time it should be said of Jacob and Israel" (said by way of wonder at God’s doing on their behalf), "What hath God wrought!" Numbers 23:23.
+
+To consume them] Heb. to crush them, ut contereret eos, as a thing crushed to pieces, as the lesser beasts are crushed by the lion, or as things are broken with a wooden hammer.
 
 ## 9:25 :: geneva
 (o) That is, Esther. (p) These are the words of the kings commandment to disannul Haman's wicked enterprise.
@@ -1826,6 +5753,13 @@ and that he and his sons should be hanged on the gallows; which he had prepared 
 
 ## 9:25 :: keil_delitzsch
 וּבבאהּ, and when it (the matter), not when she, Esther, came before the king, - for Esther is not named in the context, - he commanded by letters (Est 8:8), i.e., he gave the written order: let the wicked device which he devised against the Jews return upon his own head; and they hanged him and his sons upon the tree.
+
+## 9:25 :: trapp
+Esther 9:25 But when [Esther] came before the king, he commanded by letters that his wicked device, which he devised against the Jews, should return upon his own head, and that he and his sons should be hanged on the gallows.
+
+Ver. 25. But when Esther came] Heb. when she came. This was the subject of the Jews’ discourse upon those days, which they spent, not in idle chat, but in telling one another what great things the Lord had done for them; relating all the particulars. All honourable mention was then made of Esther and Mordecai; neither was Haman’s malice instanced without utmost detestation. So true is that of Solomon, Proverbs 10:7, "The memory of the just is blessed (or, is with praises, μετ εγκωμιων, as the Septuagint there render it); but the name of the wicked shall rot," as now doth the name of the gunpowder plotters, of Bonner, Gardiner, and other Popish persecutors. Memoria eius sicut vinum Libani, The memory of him as is the wine of Lebanon, say the Jews of those they honour (Bud. Pand.).
+
+Should return upon his own head] According to Psalms 7:17, and haply not without allusion to those Piaculares et Abominales among the Grecians, which were certain condemned persons, on whose heads they put the public guilt, and then tumbled them into the sea, Herod. 1. 2, or else to those expiatory sacrifices amongst the Egyptians, which were first cursed by them, and then cast into the river, or sold to the Grecian merchants, in an apish imitation of the Hebrews’ scape-goat, and the day of atonement.
 
 ## 9:26 :: gill
 Wherefore they called these days Purim, after the name of Pur,.... The lot; because of the lots cast by Haman; see Esther 3:7,
@@ -1844,6 +5778,28 @@ Next: Esther Chapter 10
 ## 9:26 :: keil_delitzsch
 Wherefore they called these days Purim after the name Pur. This first על־כּן refers to what precedes and states the reason, resulting from what has just been mentioned, why this festival received the name of Purim. With the second על־כּן begins a new sentence which reaches to Est 9:28, and explains how it happened that these feast-days became a general observance with all Jews; namely, that because of all the words of this letter (of Mordochai, Est 9:20), and of what they had seen concerning the matter (על־כּכה, concerning so and so), and what had come upon them (therefore for two reasons: (1) because of the written injunction of Mordochai; and (2) because they had themselves experienced this event), the Jews established, and took upon themselves, their descendants, and all who should join themselves unto them (proselytes), so that it should not fail (i.e., inviolably), to keep (to celebrate) these two days according to the writing concerning them and the time appointed thereby year by year.
 
+## 9:26 :: poole
+i.e. Both for the respect which they justly bore to Mordecai’s letter, and because they themselves had seen and felt this wonderful work of God on their behalf.
+
+## 9:26 :: clarke
+Verse 26. They called these days Purim] That is from [Persian] pari, the lot; because, as we have seen, Haman cast lots to find what month, and what day of the month, would be the most favourable for the accomplishment of his bloody designs against the Jews. See on Es 3:7.
+
+And of that which they had seen] The first letter to which this second refers, must be that sent by Mordecai himself. See Es 9:20.
+
+## 9:26 :: trapp
+Esther 9:26 Wherefore they called these days Purim after the name of Pur. Therefore for all the words of this letter, and [of that] which they had seen concerning this matter, and which had come unto them,
+
+Ver. 26. Wherefore they called these days Purim] Thereby to perpetuate the memory of that mercy, worthy to be engraven in pillars of marble. This was a notable name; for it served to remind the Jews of all that God had done for them at this bout. As there is edification in the choice of fit psalms, 1 Corinthians 14:26, so in the imposing of fit names upon persons, things, and times. As the Christian Sabbath is to good purpose called the Lord’s day; and those festivities of Easter and Whitsuntide were not so fitly called Pasch and Pentecost as the feast of the Lord’s resurrection and of the sending of the Holy Ghost. It should certainly be the constant care of us all to set up marks and monuments of God’s great mercies, so to preserve the memory of them, which else will be moth eaten. Such as were Abraham’s Jehovahjireh, Jacob’s stone at Bethel, Moses’ Jehovahnissi, Aaron’s rod and pot of manna, Hebrews 9:4, the twelve stones pitched up in Jordan, the names of Gilgal, Ramath-Lehi, Aben Ezer; those plates nailed on the altar, Numbers 16:39. Hereby God shall be glorified, the Church’s enemies convinced, our faith strengthened, our joy in the Lorcl heightened, our posterity helped, and Satan prevented, who seeketh to obliterate God’s works of wonder; or at least to alienate them, and translate them upon himself, as he endeavoured to do that famous execution of Divine justice upon Sennacherib’s army, by setting Herodotus awork to tell the world in print (Herod. 1. 2) that it was Sethon, king of Egypt, and priest of Vulcan, who obtained of his god that Sennacherib’s army, coming against Egypt, should be totally routed by reason of an innumerable company of rats, sent by Vulcan, which gnawed in pieces their bowstrings, quivers, bucklers, &c., and so made way for the Egyptians to vanquish them. Herodotus addeth that also in his time there was to be seen the statue of Sennacherib, holding a rat in his hand, in Vulcan’s temple, and uttering these words, Let him that beholdeth me learn to fear God. Eμε τις εσορεων ευσεβης εστω. Lo, the god of this world hath his trophies erected, and shall the God of heaven and earth go without? Oh, let us (who have lived in an age of miracles, and seen the out goings of God for our good more than ever did any nation) offer unto him the ransom of our lives, as they did, Exodus 21:30; Exodus 30:12, in token that they had and held all in mere courtesy from God. Let us leave some seal, some pawn of thankfulness for deliverance from so many deaths and dangers. Otherwise heathens will rise up and condemn us. They after a shipwreck would offer something; after a fit of sickness consecrate something to their gods; after a victory set up trophies of triumph, as the Philistines did to their Dagon, the Romans to their Jupiter Capitolinus.
+
+Therefore for all the words of this letter] In obedience to Mordecai, their godly magistrate.
+
+And of that which they had seen concerning this matter] And especially of God made visible all along in it, yea, palpable, so that they might feel him and find him, Acts 17:27, though his name be not found in all this book.
+
+And which had come unto them] so. By report and hearsay, but from such hands as that they were fully satisfied thereof, as Haman’s lot casting, Esther’s supplicating, the king’s reading the chronicles, &c.
+
+## 9:26 :: wesley
+Pur - This Persian word signifies a lot, because Haman had by lot determined this time to be the time of the Jews destruction.
+
 ## 9:27 :: geneva
 (q) Meaning, the fourteenth and fifteenth days of the month of Adar.
 
@@ -1860,6 +5816,27 @@ and according to their appointed time every year; whether simple or intercalated
 
 (s) Lebush & Schulchan, ib. (par. 1.) c. 689. sect. 1.((t) Vid. Buxtorf. Synagog. Jud. c. 29. p. 563. (u) Lebush, par. 1. c. 6, 7. sect. 1.
 
+## 9:27 :: poole
+All such as joined themselves unto them, i.e. Gentile proselytes; who were obliged to submit to other of the Jewish laws, and therefore to this also; the rather, because they enjoyed the benefit of this day’s deliverance; without which the Jewish nation and religion had been in a great measure, if not wholly, extinct in the world.
+
+According to their writing, i.e. according to that writing which was drawn up by Mordecai with Esther’s consent, Est 9:23,29, and afterwards confirmed by the consent of all the Jews in the several places.
+
+## 9:27 :: trapp
+Esther 9:27 The Jews ordained, and took upon them, and upon their seed, and upon all such as joined themselves unto them, so as it should not fail, that they would keep these two days according to their writing, and according to their [appointed] time every year;
+
+Ver. 27. The Jews ordained, and took upon them, and upon their seed] See Esther 9:23. Here we have a repetition of what was before recited, and this is usual in Holy Scripture, as Genesis 2:1 Exodus 15:19, that things of moment may take the deeper impression. That of Austin is here to be remembered, Verba toties inculcata viva sunt, vera sunt, plana sunt, sana sunt. The words are driven home so many times afresh, are true, are plain, are sound. Let preachers do thus, and hearers be content to have it so. Nunquam satis dicitur, quod nunquam satis discitur. Never spoken enough because never learned enough. "To write to you the same things to me is not grievous, and for you it is safe," saith that great apostle, Philippians 3:1.
+
+And upon all such as should join themselves unto them] Those proselytes, Esther 8:17, or whatever hangs-on.
+
+So as it should not fail] But stand as a law inviolable. And yet that Octogesimus octavus mirabilis annus, the 88th year of the marvelous, and that never-to-be-forgotten fifth of November, are with us almost antiquated; little would one think that God had ever done anything for us, either by land or by sea, against either fireworks or waterworks, Vae corpori nostro. Alas our body.
+
+That they would keep these two days] Keep them as before, by consecrating a rest, and feasting before the Lord; not by gormandizing and profane sports, nor by running up and down from house to house, as whiffiers and wassailers, as at this day the Jews’ manner is; witness Antonius Margarita, a baptized Jew (L. de Cerem. Jud.).
+
+According to their writing] i.e. Mordecai’s order, by themselves subscribed and ratified.
+
+## 9:27 :: wesley
+As joined - Gentile Proselytes; who were obliged to submit to other of the Jewish laws, and therefore to this also; the rather because they enjoyed the benefit of this day's deliverance; without which the Jewish nation and religion had been in a great measure, if not wholly, extinct. According - According to that writing which was drawn up by Mordecai, and afterwards confirmed by the consent of the Jews.
+
 ## 9:28 :: gill
 And that these days should be remembered, and kept throughout every generation, every family, every province, and every city,.... And accordingly these days are commemorated by them now, and by all their families, and all in their families capable of it; and these words, "every province", and "every city", are used, as Aben Ezra observes, lest a man should think he was not bound to keep this feast where there were no Jews; for, let him be where he may, he is obliged to keep it:
 
@@ -1872,6 +5849,13 @@ nor the memorial of them perish from their seed; neither the memorial of them, n
 ## 9:28 :: keil_delitzsch
 And that these days should be remembered and kept throughout every generation, every family, every province, and every city; and these days of Purim are not to pass away among the Jews, nor their remembrance to cease among their seed. The participles ונעשׂים נזכּרים still depend on להיות, Est 9:27. Not till the last clause does the construction change in להיות לא to the temp. finit. יעבור ולא is a periphrasis of the adverb: imperishably, inviolably. כּכתבם, secundum scriptum eorum, i.e., as Mordochai had written concerning them (Est 9:23). כּזמנּם, as he had appointed their time. מן סוּף, to come to an end from, i.e., to cease among their descendants.
 
+## 9:28 :: trapp
+Esther 9:28 And [that] these days [should be] remembered and kept throughout every generation, every family, every province, and every city; and [that] these days of Purim should not fail from among the Jews, nor the memorial of them perish from their seed.
+
+Ver. 28. And that these days should be remembered] That the memory of them might be kept afoot in the Church to all perpetuity. Nothing is sooner forgotten than a good turn received. David found himself faulty this way, and, therefore, sets the thorn to the breast, Psalms 103:2. Other holy men kept catalogues (see one of God’s own making, Judges 10:11-12). They also had their μνημοσυνα, or memorials, as is before noted. The very heathens had their triumphal arches, pillars, trophies, tables, histories, annals, ephemerides, &c. A foul shame for us to fall short of them, and not to wish, as Job in another case, Oh that God’s works of wonder for us were now written. "Oh that they were printed in a book! that they were graven with an iron pen and lead in the rock for ever!" Job 19:23-24. That famous fifth of November especially, which drowns in a manner the memory of all former deliverances; as the return out of Babylon did the departure out of Egypt, Jeremiah 23:7. This happy day, too much slighted, alas, in many places already, should never be put out of the English calendar while the sun courseth about the earth; but be registered for the generation to come, that the people which shall be created may praise the Lord, Psalms 102:8. (This was written Nov. 5, 1653.)
+
+Every family, every province, and every city] They should all recognize their late danger, and thereby the better relish their deliverance, as Samson did his honeycomb, which he found by turning aside to see the lion he had escaped. Every man was to consider his own share in the public safety, as the people did at Solomon’s coronation, and to be particularly thankful. This would fortify his faith, feed his hope, nourish his joy, further his obedience.
+
 ## 9:29 :: gill
 Then Esther the queen, the daughter of Abihail, and Mordecai the Jew, wrote with all authority,.... Strongly pressing the observance of this festival; before, Mordecai only recommended it, but now the queen gave a sanction to it, and laid her obligation on the Jews to observe it; perhaps some of the Jews were backward to it, or neglected to observe it, and therefore Esther and Mordecai joined in a letter to them, to press them to it; the Jewish chronologer (x) says, this was written the year following; the former Targum is, they wrote this whole volume, and the strength of the miracle, or set the miraculous deliverance in the strongest light, with this view:
 
@@ -1882,6 +5866,29 @@ to confirm this second letter of Purim; that it might have its weight and influe
 ## 9:29 :: keil_delitzsch
 A second letter from Queen Esther and Mordochai to appoint fasting and lamentation on the days of Purim. Est 9:29. And Esther the queen and Mordochai the Jew wrote with all strength, that is very forcibly, to appoint this second letter concerning Purim, i.e., to give to the contents of this second letter the force of law. הזּאת refers to what follows, in which the contents of the letter are briefly intimated. The letter is called השּׁנית with reference to the first letter sent by Mordochai, Est 9:20. Est 9:30-32 And he (Mordochai) sent letters, i.e., copies of the writing mentioned Est 9:29, to all the Jews in the 127 provinces (which formed) the kingdom of Ahashverosh, words of peace and truth, i.e., letters containing words of peace and truth (Est 9:31), to appoint these days of Purim in their portions of time according as Mordochai the Jew and Esther the queen had appointed, and as they (the Jews) had appointed for themselves and for their descendants, the things (or words = precepts) of the fastings and their lamentations. בּזמנּיהם, in their appointed times; as the suffix relates to the days of Purim, the זמנּים can mean only portions of time in these days. The sense of Est 9:29-31 is as follows: According to the injunctions of Esther and Mordochai, the Jews appointed for themselves and their descendants times also of fasting and lamentation in the days of Purim. To make this appointment binding upon all the Jews in all provinces of the Persian monarchy, Esther and Mordochai published a second letter, which was sent by Mordochai throughout the whole realm of King Ahashverosh. To this is added, Est 9:32, that the decree of Esther appointed these matters of Purim, i.e., the injunction mentioned vv. 29-31, also to fast and weep during these days, and it was written in the book. הסּפר, the book in which this decree was written, cannot mean the writing of Esther mentioned. Est 9:29, but some written document concerning Purim which has not come down to us, though used as an authority by the author of the present book. The times when the fasting and lamentation were to take place in the days of Purim, are not stated in this verse; this could, however, only be on the day which Haman had appointed for the extermination of the Jews, viz., the 13th Adar. This day is kept by the Jews as אסתּר תּענית, Esther's fast. (Note: According to 2 Macc. 15:36, the victory over Nicanor was to be celebrated on the 13th Adar, but, according to a note of Dr. Cassel in Grimm's kurzgef. exeget. Handb. zu den Apokryphen, on 2 Macc. 15:36, the festival of Nicanor is mentioned in Jewish writings, as Megillat Taanit, c. 12, in the Babylonian Talmud, tr. Taanit, f. 18b, in Massechet Sofrim 17, 4, but has been by no means observed for at least the last thousand years. The book Scheiltot of R. Acha (in the 9th century) speaks of the 13th Adar as a fast-day in memory of the fast of Esther, while even at the time of the Talmud the "Fast of Esther" is spoken of as a three days fast, kept, however, after the feast of Purim. From all this it is obvious, that a diversity of opinions prevailed among the Rabbis concerning the time of this fast of Esther.)
 
+## 9:29 :: poole
+Wrote with all authority: the former letter, Est 9:20, did only recommend, but this enjoins the observation of this solemnity; because this was not only Mordecai’s act, who yet had by the king’s grant a great power and authority over the subjects of that kingdom, and consequently over the Jews, but it was the act of all the Jews, binding themselves and posterity to it, Est 9:27. Or, with all might, or efficacy, as that word usually signifies; he pressed it with all earnestness and vehemency.
+
+## 9:29 :: barnes
+This second letter of Purim - Mordecai’s first letter Est 9:20 was to some extent tentative, a recommendation. The Jews generally having accepted the recommendation Est 9:23, Est 9:27, he and Esther now wrote a second letter which was mandatory.
+
+## 9:29 :: clarke
+Verse 29. Esther - wrote with all authority] Esther and Mordecai had the king's license so to do: and their own authority was great and extensive.
+
+## 9:29 :: trapp
+Esther 9:29 Then Esther the queen, the daughter of Abihail, and Mordecai the Jew, wrote with all authority, to confirm this second letter of Purim.
+
+Ver. 29. Then Esther the queen, &c.] See Esther 2:15. Mordecai had written thus before; now, for more authority’ sake, and to show her forwardness to further so good a work, Esther joineth with him, not for a name, or out of a humour of foolish forth-putting, but out of a holy zeal for God and a godly jealousy over her people, lest they should hereafter slight or slack this service. And, indeed, the Jews’ chronicle (called by them Sedar olam Rabbah) telleth us, that this letter of Esther was not written till a year after Mordecai’s first letter; when those days of Purim haply began to be neglected and intermitted, Anno sequenti contigit quod scriptum est, The next year it happened as it was written, Esther 9:29. She might, therefore, well say, as St Peter did afterwards, "This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance," 2 Epist. iii. 1. True grace in the best heart is like unto a dull sea coal fire; which, if it be not sometimes righted up, will of itself go out, though there be fnel enough about it. This good queen was no less active in her generation than before had been Miriam, Deborah, Bathsheba, &c., and after her were Serena, the empress, Sophia, queen of Bohemia, a Hussite, Queen Catherine Parr, the doctress, as her husband merrily called her sometimes, and that matchless Queen Elizabeth, whose sunny days are not to be passed over slightly, saith one, without one touch upon that string, which so many years sounded so sweetly in our ears, without one sigh breathed forth in her sacred memory. Oh what a happy time of life had that famous light of our Church, Mr William Perkins, who was born in the first year of her reign, and died in her last year.
+
+And Mordecai the Jew] These two joined together to add the more force to the ordinance.
+
+Wrote with all authority Heb. With all strength, viz. of spirit and of speech, of affection and expression.
+
+To confirm the second letter] Lest, for fear of the friends of such as they had slain, the Jews should be slack in observing this feast of lots.
+
+## 9:29 :: wesley
+Wrote - The former letter, ver.20, did only recommend but this enjoins the observation of this solemnity: because this was not only Mordecai's act, but the act of all the Jews, binding themselves and posterity.
+
 ## 9:30 :: geneva
 (r) Which were letters declaring to them quietness and assurance and putting them out of doubt and fear.
 
@@ -1891,6 +5898,31 @@ And he sent letters unto all the Jews,.... That is, Mordecai did, signed in the 
 to the hundred twenty and seven provinces of the kingdom of Ahasuerus; among which was Judea, that was become a province, first of the Chaldean, now of the Persian empire, see Ezra 5:8 to whom also these letters were sent, directing and ordering the Jews there to observe these days, who were also concerned in the deliverance wrought:
 
 with words of peace and truth exhorting them to live in peace with one another, and their neighbours, and to constancy in the true religion; or wishing them all peace and prosperity in the most loving and sincere manner.
+
+## 9:30 :: poole
+Or, even words of peace and truth; which may respect either,
+
+1. The form of the writing, wherein after the custom he saluted them with hearty wishes of their true peace or prosperity, or of the continuance of those two great blessings of God,
+
+truth, i.e. the true religion; and peace, either among themselves, or with all men, that they might peaceably and quietly enjoy and profess the truth. Or,
+
+2. The manner of his writing, which was
+
+with peace, i.e. friendship and kindness to his brethren;
+
+and truth, i.e. sincerity; which is the more noted and commended in him, because it is so unusual in such great courtiers as he now was; compare Est 10:3; or the matter of his writing, which was to direct and persuade them to keep both peace and truth, i.e. both to live peaceably and lovingly both one with another, and with all their neighbours, not insulting over them upon their confidence in Mordecai’s great power, or upon this late and great success, as men naturally and commonly do, nor giving them any fresh provocations, and yet holding fast the true religion in spite of all the artifices or hostilities of the Gentiles among whom they lived.
+
+## 9:30 :: trapp
+Esther 9:30 And he sent the letters unto all the Jews, to the hundred twenty and seven provinces of the kingdom of Ahasuerus, [with] words of peace and truth,
+
+Ver. 30. And he sent letters to all the Jews] Tremellius readeth it, Which letters Mordecai sent to all the Jews, sc. as monitors and remembrancers.
+
+To the hundred twenty and seven provinces] Among and above the rest, to Judea, which was one of that number.
+
+With words of peace and truth] i.e. Premising words of prosperity and settlement, saith Tremellius, or promising them peaceable enjoyment of the true religion, liberty of conscience, rightly so called; or praying, that they may "follow peace with all men, and holiness, without which no man shall see the Lord," Hebrews 12:14. Or, he sent letters full of courtesy and truth, that is, of unfeigned courtesy, as Vatablus senseth it. For there is a cut-throat courtesy, such as was that of Joab to Amasa, of Judas to our Saviour, of Julian, the apostate, to Basil, when he wrote unto him, but not with words of peace and truth, φιλος φιλω και αδελφος αδελοω.
+
+## 9:30 :: wesley
+Peace - With peace, friendship and kindness to his brethren, and truth, sincerity.
 
 ## 9:31 :: geneva
 (s) That they would observe this feast with fasting and earnest prayer, which in Hebrew is signified by this word (they cry).
@@ -1906,16 +5938,92 @@ the matters of their fastings and their cry; in commemoration of their deliveran
 
 (y) Lebush & Schulchan, ut supra, (par. 1.) c. 686. sect. 1.
 
+## 9:31 :: poole
+For or about those great and overwhelming calamities which were decreed to all the Jews, and for the removing of which, not only Esther, and the Jews in Shushan, but all other Jews in all places, as soon as they heard those dismal tidings, did doubtless according to the precepts of Scripture, and the constant practice of their godly predecessors in all ages, fly to that last and only refuge of seeking to God by fasting, and earnest prayers, and strong cries unto God; which God was pleased graciously, to hear, and in answer thereunto to give them this amazing deliverance. And this was that which they were now to remember, to wit, the greatness of their danger, and of their rescue from it. And accordingly the Jews use to observe the first of those days with fasting, and crying, and other expressions of vehement grief and fear, and the latter with feasting, and thanksgiving, and all demonstrations of joy and triumph.
+
+## 9:31 :: barnes
+The matters of the fastings and their cry - The Jews of the provinces had added to the form of commemoration proposed by Mordecai certain observances with respect to fasting and wailing, and Mordecai’s second letter sanctioned these.
+
+## 9:31 :: clarke
+Verse 31. As they had decreed for themselves and for their seed] There is no mention of their receiving the approbation of any high priest, nor of any authority beyond that of Mordecai and Esther; the king could not join in such a business, as he had nothing to do with the Jewish religion, that not being the religion of the country.
+
+## 9:31 :: trapp
+Esther 9:31 To confirm these days of Purim in their times [appointed], according as Mordecai the Jew and Esther the queen had enjoined them, and as they had decreed for themselves and for their seed, the matters of the fastings and their cry.
+
+Ver. 31. To confirm these days of Purim] That they might by no manner of means be neglected, but that, renewing their resolutions and their reasons for the same, they might remain constant and firm and peremptory in well doing, cleaving to God with full purpose of heart, and sitting close unto the Lord without distraction, 1 Corinthians 7:35.
+
+And as they had decreed for themselves] Heb. For their souls; for the soul is the man, and the greatest thing in the least compass is a good mind in a man’s body.
+
+The matters of the fastings and their cry] Heb. The words of fasting, &c., that is, the vows they then uttered when they fasted and cried; that, if God would hear and help them, they would not fail to praise him in all best manner. Now, therefore, sith the vows of God were upon them, they should by keeping these days offer unto him thanksgiving, and pay their vows unto the Most High. Some think that the fasting and crying here mentioned referreth to those in Zechariah, Zechariah 7:5, in remembrance of the desolation of Jerusalem; that, as they fasted then, so they should feast now (Aben Ezra); God having fulfilled his promise there made, of turning their fasting into feasting, and added, "Therefore love the truth and peace," Zechariah 8:19 : confer Mordecai’s words of peace and truth, supra, Esther 9:30.
+
+## 9:31 :: wesley
+Cry - For those great calamities which were decreed to all the Jews, and for the removing of which, not only Esther, and the Jews in Shushan, but all other Jews in all places, did doubtless fly to God by fasting, and strong cries.
+
 ## 9:32 :: gill
 And the decree of Esther confirmed these matters of Purim,.... As a festival to be observed by the Jews in future generations:
 
 and it was written in the book; either in this book of Esther; or in the public acts and chronicles of the kings of Persia; or in a book by itself, now lost, as Aben Ezra thinks, as many others are we read of in Scripture, as the books of the chronicles of the kings of Israel and Judah, &c.
+
+## 9:32 :: poole
+Esther had received authority and commission from the king to impose this upon all the Jews.
+
+In the book; either in the public registers of that kingdom; or rather, in the records which the Jews kept of their most memorable passages.
+
+## 9:32 :: barnes
+As “the book” elsewhere in Esther always means a particular book - “the book of the chronicles of the kings of Media and Persia” - Est 2:23; Est 6:1; Est 10:2 it seems best to give it the same sense here.
+
+## 9:32 :: clarke
+Verse 32. The decree of Esther confirmed these matters] It was received by the Jews universally with all respect, and they bound themselves to abide by it.
+
+The Vulgate gives a strange turn to this verse: Et omnia quae libri hujus, qui vocatur Esther, historia continentur; "And all things which are contained in the history of this book, which is called Esther."
+
+The Targum says, And by the word of Esther all these things relative to Purim were confirmed; and the roll was transcribed in this book. The Syriac is the same as the Hebrew, and the Septuagint in this place not very different.
+
+## 9:32 :: trapp
+Esther 9:32 And the decree of Esther confirmed these matters of Purim; and it was written in the book.
+
+Ver. 32. And the decree of Esther confirmed, &c.] Dux femina facti. Money was coined in the year 1588, in honour of Queen Elizabeth, with that posy inscribed. The like may be here said of Queen Esther, yea, we may add that in the Gospel, spoken concerning another: Wherever this history shall be read in all the world, this that she hath done shall be spoken of to her eternal commendation.
+
+And it was written in the book] Tremellius rendereth it thus, When, therefore, the edict of Esther had confirmed these things, it was written in this book. Lyra and others thus, She requested the wise men of that age, that they would reckon this history for Holy Writ. If it be meant of any other public record, which the Jews then had, it is lost; as are likewise some other pieces which never were any part of the Holy Scriptures; for God, by his providence, ever took care and course that no one hair of that sacred head should fall to the ground. That unsound conceit of Pellican here is by no means to be admitted, viz. That this latter part of the chapter, from Esther 9:25 to the end, came from the pen of some other man, not guided by the Spirit of God, and that because here is no mention made of praising God at this feast or stirring up one another to trust in him. For we know that all Scripture is of Divine inspiration, and it is to be presumed that those things were done at such solemnities, though it be not recorded in each particular.
+
+## 9:32 :: wesley
+Either - Who had received authority from the king. The book - In the records which the Jews kept of their most memorable passages.
 
 ## 10:1 :: henry
 We are here told, I. How great and powerful king Ahasuerus was. He had a vast dominion, both in the continent and among the islands, from which he raised a vast revenue. Besides the usual customs which the kings of Persia exacted (Ezr 4:13), he laid an additional tribute upon his subjects, to serve for some great occasion he had for money (Est 10:1): The king laid a tribute. Happy is our island, that pays no tribute but what is laid upon it by its representatives, and those of its own choosing, and is not squeezed or oppressed by an arbitrary power, as some of the neighbouring nations are. Besides this instance of the grandeur of Ahasuerus, many more might be given, that were acts of his power and of his might. These however are not thought fit to be recorded here in the sacred story, which is confined to the Jews, and relates the affairs of other nations only as they fell in with their affairs; but they are written in the Persian chronicles (Est 10:2), which are long since lost and buried in oblivion, while the sacred writings live, live in honour, and will live till time shall be no more. When the kingdoms of men, monarchs and monarchies, are destroyed, and their memorial has perished with them (Psa 9:6), the kingdom of God among men, and the records of that kingdom, shall remain and be as the days of heaven, Dan 2:44. II. How great and good Mordecai was. 1. He was great; and it does one good to see virtue and piety thus in honour. (1.) He was great with the king, next to him, as one he most delighted and confided in. Long had Mordecai sat contentedly in the king's gate, and now at length he is advanced to the head of his council-board. Men of merit may for a time seem buried alive; but often, by some means or other, they are discovered and preferred at last. The declaration of the greatness to which the king advanced Mordecai was written in the chronicles of the kingdom, as very memorable, and contributing to the great achievements of the king. He never did such acts of power as he did when Mordecai was his right hand. (2.) He was great among the Jews (Est 10:3), not only great above them, more honourable than any of them, but great with them, dear to them, familiar with them, and much respected by them. So far were they from envying his preferment that they rejoiced in it, and added to it by giving him a commanding interest among them and submitting all their affairs to his direction. 2. He was good, very good, for he did good. This goodness made him truly great, and then his greatness gave him an opportunity of doing so much the more good. When the king advanced him, (1.) He did not disown his people the Jews, nor was he ashamed of his relation to them, though they were strangers and captives, dispersed and despised. Still he wrote himself Mordecai the Jew, and therefore no doubt adhered to the Jews' religion, by the observances of which he distinguished himself, and yet it was no hindrance to his preferment, nor looked upon as a blemish to him. (2.) He did not seek his own wealth, or the raising of an estate for himself and his family, which is the chief thing most aim at when they get into great places at court; but he consulted the welfare of his people, and made it his business to advance that. His power, his wealth, and all his interest in the king and queen, he improved for the public good. (3.) He not only did good, but he did it in a humble condescending way, was easy of access, courteous and affable in his behaviour, and spoke peace to all that made their application to him. Doing good works is the best and chief thing expected from those that have wealth and power; but giving good words is also commendable, and makes the good deed the more acceptable. (4.) He did not side with any one party of his people against another, nor make some his favourites, while the rest were neglected and crushed; but, whatever differences there were among them, he was a common father to them all, recommended himself to the multitude of his brethren, not despising the crowd, and spoke peace to all their seed, without distinction. Thus making himself acceptable by humility and beneficence, he was universally accepted, and gained the good word of all his brethren. Thanks be to God, such a government as this we are blessed with, which seeks the welfare of our people, speaking peace to all their seed. God continue it long, very long, and grant us, under the happy protection and influence of it, to live quiet and peaceable lives, in godliness, honesty, and charity!
 
 ## 10:1 :: gill
 And the King Ahasuerus laid a tribute on the land, and upon the isles of the sea. Which include all his dominions, both on the continent, and on the sea, the Aegean sea; though Aben Ezra thinks it regards such as were not under his government, but stood in fear of him, of whom he demanded tribute. If Ahasuerus was Xerxes, perhaps his exchequer might be drained by his wars with the Grecians, which put him upon this; though some understand this of his renewing the taxes and tribute, which he remitted upon his marriage with Esther, Esther 2:18.
+
+## 10:1 :: poole
+i.e. Upon all his dominions, whether in thee main continent, or in the islands.
+
+## 10:1 :: barnes
+A tribute - Perhaps an allusion to some fresh arrangement of the tribute likely to have followed on the return of Xerxes from Greece.
+
+Upon the isles of the sea - Cyprus, Aradus, the island of Tyre, Platea, etc., remained in the hands of the Persians after the victories of the Greeks, and may be the “isles” here intended.
+
+## 10:1 :: clarke
+CHAPTER X
+
+Ahasuerus lays a tribute on his dominions, 1.
+
+Mordecai's advancement under him, 2.
+
+His character, 3.
+
+NOTES ON CHAP. X
+
+Verse 1. Laid a tribute upon the land] On the one hundred and twenty-seven provinces of which we have already heard.
+
+The isles of the sea.] Probably the isles of the AEgean sea, which were conquered by Darius Hystaspes. Calmet supposes that this Hystaspes is the Ahasuerus of Esther.
+
+## 10:1 :: trapp
+Esther 10:1 And the king Ahasuerus laid a tribute upon the land, and [upon] the isles of the sea.
+
+Ver. 1. And the king Ahasuerus laid a tribute, &c.] An extraordinary tribute to maintain war against the Grecians, who, uniting together, were then grown potent and formidable. To enable himself, therefore, the better against them, he gathered money, the sinews of war, but lost the affections of his subjects, the joints of peace. He became hereby ill-beloved of all sorts, and far a less king, by striving to be more than he was. And hence haply one letter of his name is lost here, for the Masorites tell us that in the ancient copies he is written, not Ahasuerus, but Ahasres, without a Vau (Drus. in loc.). {Hebrew Text Note}
+
+And upon the isles of the sea] Judaea was an isle, Isaiah 20:6 (but not of the sea, for it was part of the continent), because media inseparabilis unda separated from other countries, and encircled with God’s powerful protection. It was, say some, by Mordecai’s means exempted from this great taxation. Herodotus saith that a country near unto Arabia was exempted (Herod. l. 3). He meaneth Judaea, saith Junius, though he name it not. It may be so. And it may be, saith an interpreter, that this is here inserted, as being intended only of the re-imposing of the tribute, whereof there was granted a release at Esther’s marriage, Esther 2:18, yet it may be also added, to show how God punished the nations for their late greedy gaping after the lives and estates of God’s people.
 
 ## 10:2 :: gill
 And all the acts of his power, and of his might,.... As Xerxes was a very mighty and powerful prince:
@@ -1926,6 +6034,28 @@ are they not written in the book of the chronicles of the kings of Media and Per
 
 ## 10:2 :: jfb
 the declaration of the greatness of Mordecai--The experience of this pious and excellent Jew verified the statement, "he that humbleth himself shall be exalted" [Mat 23:12; Luk 14:11; Luk 18:14]. From sitting contentedly at the king's gate, he was raised to the dignity of highest subject, the powerful ruler of the kingdom. Acting uniformly on the great principles of truth and righteousness, his greatness rested on a firm foundation. His faith was openly avowed, and his influence as a professor of the true religion was of the greatest usefulness for promoting the welfare of the Jewish people, as well as for advancing the glory of God.
+
+## 10:2 :: barnes
+Power and ... might - In the later years of Xerxes his “power and might” were chiefly shown in the erection of magnificent buildings, more especially at Persepolis. He abstained from military expeditions.
+
+Kings of Media and Persia - Media takes precedence of Persia because the kingdom of Media had preceded that of Persia, and in the “book of the Chronicles” its history came first.
+
+## 10:2 :: clarke
+Verse 2. The book of the chronicles of Media and Persia?] The Persians have ever been remarkable for keeping exact chronicles of all public events. Their Tareekhs, which are compositions of this kind, are still very numerous, and indeed very important.
+
+## 10:2 :: trapp
+Esther 10:2 And all the acts of his power and of his might, and the declaration of the greatness of Mordecai, whereunto the king advanced him, [are] they not written in the book of the chronicles of the kings of Media and Persia?
+
+Ver. 2. And all the acts of his power and his might] Lyra and Rikelius observe that Ahasuerus had all this power and might given him by God, as a recompense of his courtesy to the Jews, and justice done upon their enemies. No man serveth God for nought. He is a liberal paymaster, Malachi 1:10. {See Trapp on "Malachi 1:10"}
+
+And the declaration of the greatness of Mordecai] Heb. The exposition. Many make large commentaries upon their own greatness, which a right exposition would show to be rather belluine than genuine. Great men are not always wise, saith Elihu, Job 32:9. But Mordecai was a great wise man, every way accomplished, one of God’s Rabbis, as Daniel calls them, fit to serve any prince in the world. "There is a spirit in man," a rational soul in an ordinary man; but "the inspiration of the Almighty giveth them understanding," Job 32:8.
+
+Whereunto the king advanced him] Heb. Wherewith the king greatened him; wherein he showed himself a wise and politic prince; as did likewise Pharaoh in advancing Joseph; Darius, Daniel; Constantius Chlorus, Christian officers; our Henry VIII, the Lord Cromwell, whom he made his vicar-general. Jovianus, the emperor, was wont to wish that he might govern wise men, and that wise men might govern him. Justin Martyr praiseth this sentence of divine Plato, Commonwealths will then be happy, when either philosophers reign or kings study philosophy (Justin. Apol. 1). Jethro’s justitiary must be a wise man, fearing God, &c., Exodus 18:14-26, and that famous maxim of Constantius Chlorus, recorded by Eusebius, is very memorable: He cannot be faithful to me that is unfaithful to God, religion being the foundation of all true fidelity and loyalty to king and country.
+
+Are they not written in the book of the chronicles] These chronicles of Media and Persia, if they were now to be had (as they are not), would far better acquaint us with the history of those times than the fragments of them, collected by Herodotus, Diodorus, Arrian, Justin, and Curtius. But better books than these chronicles are now wanting to the world; as the chronicles of the kings of Israel and Judah, the book of the wars of the Lord, the book of Jasher, Origen’s Octapla (the loss of which work, saith a learned man, deplorare possumus, compensare non possumus, bewail we may, but make up we cannot), Chrysostom upon Matthew (when promotions were offered Thomas Aquinas, his usual answer was, Chrysostomi Commentarium in Matthaeum mallem, I had rather have Chrysostom’s commentary upon Matthew), and many other precious pieces, which learned men would gladly buy at as dear a rate as Plato did those three books that cost him thirty thousand florins. That we have the Holy Scriptures so perfect and entire, preserved safe from the injuries of time and rage of tyrants, who sought to burn them up and abolish them, is a sweet and singular providence; and must be so acknowledged.
+
+## 10:2 :: wesley
+Chronicles, &c. - These are lost long since, and buried in oblivion, while the sacred writings remain throughout the world. When the kingdoms of men, monarchs and their monarchies are destroyed, and their memorial is perished with them, the kingdom of God among men, and the records of that kingdom, shall remain as the days of heaven.
 
 ## 10:3 :: geneva
 (a) These three points are here set forth as commendable and necessary for him that is in authority to have the favour of the people, to procure their wealth, and to be gentle and loving to them.
@@ -1951,3 +6081,95 @@ accepted of the multitude of his brethren--Far from being envious of his grandeu
 speaking peace to all his seed--While his administration was conducted with a mild and impartial hand, he showed a peculiarly warm and friendly feeling to all his countrymen when asked his counsel or his aid.
 
 Next: Job Introduction
+
+## 10:3 :: poole
+Accepted of the multitude of his brethren; who did not envy his greatness, as men most commonly do in such cases, but rejoiced in it, and blessed God for it, and praised and loved him for his right and sweet management of his vast power.
+
+To all his seed; or, for all his seed, to wit, the Jews, who were of the same seed and root from which he was descended. He spoke and acted with great kindness and friendliness to them, when they resorted to him upon any occasion.
+
+## 10:3 :: barnes
+Mordecai ... was next unto king Ahasuerus - See Est 2:5 note. Artabanus (Est 1:14 note) was favorite toward the end of Xerxes’ reign, i. e. in his 20th and 21st years.
+
+## 10:3 :: clarke
+Verse 3. Was next unto king Ahasuerus] He was his prime minister; and, under him, was the governor of the whole empire.
+
+The Targum is extravagant in its encomiums upon Mordecai: "All the kings of the earth feared and trembled before him: he was as resplendent as the evening star among the stars; and was as bright as Aurora beaming forth in the morning; and he was chief of the kings."
+
+Seeking the wealth of his people] Studying to promote the Jewish interest to the utmost of his power.
+
+Speaking peace to all his seed.] Endeavouring to settle their prosperity upon such a basis, that it might be for ever permanent. Here the Hebrew text ends; but in the ancient Vulgate, and in the Greek, ten verses are added to this chapter, and six whole chapters besides, so that the number of chapters in Esther amounts to sixteen. A translation of these may be found in the Apocrypha, bound up with the sacred text, in most of our larger English Bibles. On any part of this work it is not my province to add any comment.
+
+THIS is the last of the historical books of the Old Testament, for from this time to the birth of Christ they had no inspired writers; and the interval of their history must be sought among the apocryphal writers and other historians who have written on Jewish affairs. The most complete supplement to this history will be found in that most excellent work of Dean Prideaux, entitled The Old and New Testaments connected, in the History of the Jews and Neighbouring Nations, from the Declension of the Kingdoms of Israel and Judah to the time of CHRIST, 4 vols. 8vo. 1725. The editions prior to this date are not so complete.
+
+We have already seen what the Feast of PURIM means, and why it was instituted; if the reader is desirous of farther information on this subject, he may find it in the works of Buxtorf, Leusden, Stehlin, and Calmet's Dictionary, article Pur.
+
+MASORETIC NOTES ON THE BOOK OF ESTHER
+
+Number of verses, 167. Middle verse, Es 5:7. Sections, 5.
+
+The following excellent remarks on the history of the Jews from the Babylonish captivity, I borrow from Dr. John Taylor's Scheme of Scripture Divinity, and make no doubt I shall have the thanks of every reader whose thanks are worth having.
+
+"After the Babylonish captivity, the Jews no more lapsed into idolatry, but remained steady in the acknowledgment and worship of the one living and true God. Even then they fell into new ways of perverting religion, and the wise and holy intentions of the Divine law:
+
+1. By laying all the stress on the external and less momentous parts of it, while they neglected the weighty and substantial, true holiness of heart and life. Mankind are too easily drawn into this error; while they retain a sense of religion, they are too apt to listen to any methods by which it may be reduced to a consistency with the gratification of their passions, pride, and avarice. Thus, by placing religion in mere profession, or in the zealous observance of rites and ceremonies, instead of real piety, truth, purity, and goodness, they learn to be religious without virtue.
+
+2. By speculating and commenting upon the Divine commands and institutions till their force is quite enervated, and they are refined into a sense that will commodiously allow a slight regard instead of sincere obedience.
+
+3. By confirming and establishing the two former methods of corrupting religion by tradition, and the authority of learned rabbins, pretending that there was a system of religious rules delivered by word of mouth from Moses explanatory of the written law, known only to those rabbins, to whose judgment and decision, therefore, all the people were to submit.
+
+"This in time (the space of two hundred and nineteen years) became the general state of religion among the Jews, after they had discarded idolatry: and this spirit prevailed among them for some ages (two hundred and ninety years) before the coming of Messiah; but, however, it did not interfere with the main system of Providence, or the introducing the knowledge of God among the nations, as they still continued steadfast in the worship of the true God, without danger of deviating from it.
+
+"Thus the Jews were prepared by the preceding dispensation for the reception of the Messiah, and the just notions of religion which he was sent to inculcate; insomuch that their guilt must be highly aggravated if they rejected him and his instructions. It could not be for want of capacity, but of integrity, and must be assigned to wilful blindness and obduracy. Out of regard to temporal power, grandeur, and enjoyments, they loved darkness rather than light.
+
+"For many ages the Jews had been well known in the Eastern empire, among the Assyrians, Chaldeans, Medes, and Persians; but till the time of Alexander the Great they had no communication with the Grecians.
+
+"About the year before Christ 332 Alexander built Alexandria in Egypt; and to people his new city, removed thither many of the Jews, allowing them the use of their own laws and religion, and the same liberties with the Macedonians themselves. The Macedonians, who spake the Greek language, and other Greeks, were the principal inhabitants of Alexandria; from them the Jews learnt to speak Greek, which was the common language of the city, and which soon became the native language of the Jews that lived there, who on that account were called Hellenists, or Greek Jews, mentioned Ac 6:1; Ac 6:9; Ac 11:20. These Greek Jews had synagogues in Alexandria, and for their benefit the Five Books of Moses, which alone at first were publicly read, were translated into Greek, (by whom is uncertain,) and were read in their synagogues every Sabbath day; and in the time of Antiochus Epiphanes, about 168 years before Christ, the prophets were also translated into Greek for the use of the Alexandrian Jews.
+
+"This translation contributed much to the spreading the knowledge of true religion among the nations in the western parts of the world.
+
+"For the Jews, their synagogues and worship there, after Alexander's death, dispersed almost everywhere among the nations. Ptolemy, one of Alexander's successors, having reduced Jerusalem and all Judea about 320 years before Christ, carried one hundred thousand Jews into Egypt, and there raised considerable numbers of them to places of trust and power, and several of them he placed in Cyrene and Libya. Seleucus, another of Alexander's successors, about 300 years before Christ, built Antioch in Cilicia, and many other cities, in all thirty-five, and some of the capital cities in the Greater and Lesser Asia, in all which he planted the Jews, giving them equal privileges and immunities with the Greeks and Macedonians, especially at Antioch in Syria, where they settled in great numbers, and became almost as considerable a part of that city as they were at Alexandria. On that memorable day of Pentecost (Ac 2:5; Ac 2:9; Ac 2:11-12) were assembled in Jerusalem, Jews, devout men, out of every nation under heaven, namely, Parthians, Medes, and Persians, of the province of Elymais, inhabitants of Mesopotamia, Judea, Cappadocia, Pontus, Asia, Phrygia, Pamphylia, Egypt, Cyrene in Libya, and Rome, Cretes, and Arabs, who were all either Jews natural, or devout men, i.e., proselytes to the Jewish religion. And in every city of the Roman empire where Paul preached, he found a body of his countrymen the Jews, except in Athens, which was at that time, I suppose, a town of no considerable trade, which shows that the Jews and their synagogues, at the time of our Lord's appearance, were providentially scattered over all the Roman empire, and had in every place introduced more or less, among the nations the knowledge and worship of God; and so had prepared great numbers for the reception of the Gospel.
+
+"About the time that Alexander built Alexandria in Egypt, the use of the papyrus for writing was found out in that country. This invention was so favourable to literature, that Ptolemy Soter was thereby enabled to erect a museum or library, which, by his son and successor, Philadelphus, who died two hundred and forty-seven years before Christ, was augmented to seven hundred thousand volumes. Part of this library happened to be burnt when Julius Caesar laid siege to Alexandria; but after that loss it was again much augmented, and soon grew up to be larger, and of more eminent note, than the former; till at length it was burnt and finally destroyed by the Saracens, in the year of our Lord 642. This plainly proves how much the invention of turning the papyrus into paper contributed to the increase of books, and the advancement of learning, for some ages before the coming of our Lord. Add to all this, that the world, after many changes and revolutions, was, by God's all-ruling wisdom, thrown into that form of civil affairs which best suited with the great intended alteration. The many petty states and tyrannies, whose passions and bigotry might have run counter to the schemes of Providence, were all swallowed up in one great power, the ROMAN, to which all appeals lay; the seat of which, Rome, lay at a great distance from Jerusalem, the spring from which the Gospel was to rise and flow to all nations; and therefore as no material obstruction to the Gospel could come but from one quarter, none could suddenly arise from thence, but only in process of time, when the Gospel was sufficiently opened and established, as it did not in the least interfere with the Roman polity and government.
+
+"The Gospel was first published in a time of general peace and tranquillity throughout the whole world, which gave the preachers of it an opportunity of passing freely from one country to another, and the minds of men the advantage of attending calmly to it.
+
+"Many savage nations were civilized by the Romans, and became acquainted with the arts and virtues of their conquerors. Thus the darkest countries had their thoughts awakened, and were growing to a capacity of receiving, at the stated time, the knowledge of true religion; so that all things and circumstances conspired now with the views of heaven, and made this apparently the fullness of time, (Ga 4:4,) or the fittest juncture for God to reveal himself to the Gentiles, and to put an end to idolatry throughout the earth. Now the minds of men were generally ripe for a purer and brighter dispensation; and the circumstances of the world were such as favoured the progress of it." - P. 368.
+
+Hated and despised as the Jews were among the proud Romans, and the still more proud and supercilious Greeks, their sojourning among them, and their Greek version of the Scriptures, commonly called the Septuagint, were the means of furnishing them with truer notions, and a more distinct knowledge of vice and virtue, than they ever had before. And on examination we shall find that, from the time of Alexander's conquest of Judea, a little more than three hundred years before our Lord, both Greeks and Romans became more correct in their theological opinions; and the sect of eclectic philosophers, whose aim was to select from all preceding sects what was most consistent with reason and truth, were not a little indebted to the progress which the light of God, dispensed by means of the Septuagint, had made in the heathen world. And let it be remembered, that for Jews, who were settled in Grecian countries, this version was made, and by those Jews it was carried through all the places of their dispersion.
+
+To this version Christianity, under God, owes much. To this version we are indebted for such a knowledge of the Hebrew originals of the Old Testament, as we could never have had without it, the pure Hebrew having ceased to be vernacular after the Babylonish captivity; and Jesus Christ and his apostles have stamped an infinite value upon it by the general use they have made of it in the New Testament; perhaps never once quoting, directly, the Hebrew text, or using any other version than some copy of the Septuagint. By this version, though prophecy had ceased from the times of Ezra, Daniel, and Malachi, yet the law and the prophets were continued down to the time of Christ; and this was the grand medium by which this conveyance was made. And why is this version neglected? I hesitate not to assert that no man can ever gain a thorough knowledge of the phraseology of the New Testament writers, who is unacquainted with this version, or has not profited by such writers as derived their knowledge from it. A. CLARKE.
+
+Millbrook, February 3, 1820. Finished the correction of this volume, Oct. 16, 1828. - A. CLARKE.
+
+## 10:3 :: trapp
+Esther 10:3 For Mordecai the Jew [was] next unto king Ahasuerus, and great among the Jews, and accepted of the multitude of his brethren, seeking the wealth of his people, and speaking peace to all his seed.
+
+Ver. 3. For Mordecai the Jew was next unto king Ahasuerus] Proximus a primo, the king’s second, as 2 Chronicles 28:11, having the next chief seat to him, as Josephus expoundeth it, and set over all the princes of that monarchy (Mετα βασιλεα εχων προεδριαν); so that he might well cry out, with that noble general Iphicrates, εξ οιων εις οια, from what mean beginnings to how great an estate and dignity am I raised! How long he held it is not recorded; all the days of his life, it is likely, for the good and comfort of the Church, though not without the envy of many of the courtiers, which he overcame more by patience than pertinancy.
+
+And great among the Jews] A kind of king in Jeshurun, as Moses, as great among them as if he had been their proper king. There is mention made of one Mordecai, Ezra 2:2, who was of the first that went up with Zorobabel. Aben Ezra saith that this Mordecai was he; and that when he saw that the building of the city and temple went not on as was to be wished, he returned again out of Judea to Shushan, and lived about the king’s court, being not known to be a Jew, till Haman was in his greatness; soon after which himself became much greater than Haman.
+
+And accepted of the multitude of his brethren] He was their Corculum, sweet heart, as Scipio; their darling (Orbis deliciae), world of delight, as Titus; Mundi Mirabilia, wonder of the world, as Otho, the third emperor of Germany, was called. Of Mordecai it might be sung, as Cardanus did of our Edward VI,
+
+Deliciae saecli et gloria gentis erat.
+
+He was the delight of the generation and the glory of the nation.
+
+Seeking the wealth of his people] Far more than his own private profit, glory, and dignity, labouring their good, both of soul and body, by all means possible, that they might have Gaius’ prosperity, and be as happy as heart could wish.
+
+And speaking peace] He was gentle and courteous to all, not like Polyphemus, who was
+
+Nec visu facilis, nec dictu affabilis ulli.
+
+Now affability and courtesy in high degree easily draweth men’s minds, as fair flowers in the spring do passengers’ eyes; Queen Elizabeth, If or instance, of whom before. Moreover, he spoke good of them, and for them, to the king, and promoted their prosperity to the utmost.
+
+To all his seed] i.e. To all his countrymen, as if they had been his own children. And here that sweet promise of God, made to the good figs, was fulfilled. Jeremiah had persuaded Jehoiakim, and many others with him, to yield themselves up into the hands of the king of Assyria, assuring them that, so doing, they should fare far better than those that stood out. They did so, and Mordecai among the rest, as some will have it; and now see how well they speed, see the faithfulness of God in fulfilling his promises; the reward of the righteous, the triumph of trust.
+
+Again, to all his seed] That is, posteris suis, his posterity, so some sense it; he spoke peace to all his seed, that is, prosperity to all the Jews’ posterity; providing for their future happiness also, and taking course, that after his death, too, the welfare of the Church might be continued, Prolocutus est prosperitatem totius Iudaeorum posteritatis He spoke for the prosperity of the entire posterity of the Jews. (Merlin). This was dying David’s care, 1 Chronicles 28:1-2, &c., and Paul’s, Acts 20:29, and Peter’s, 2 Epist. i. 15, and Ambrose’s, of whom Theodosius, speaking, said, Dilexi virum, I have loved the man. I could not but love the man exceedingly for this, that, when he died, he was more solicitous of the Church’s than of his own dangers. So was Calvin, as is testified in his life. Nay, Cicero, as he could confidently sing,
+
+O fortunatam natam me consule Romam.
+
+Oh fortune that made me a consul of Rome. So he elsewhere professeth, that he was in no less care what the commonwealth would do when he was dead than whiles he was yet alive.
+
+Soli Deo Gloria in aeternum.
+
+Glory to God in eternity

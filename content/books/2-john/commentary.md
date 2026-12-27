@@ -12,6 +12,159 @@ The elder unto the elect lady and her children,.... By the "elder" is meant the 
 
 whom I love in the truth; either as being in the truth and faith of the Gospel; for though all men are to be loved as men, and to be done well to, yet they that are of the household of faith, or are in the faith, are in and especial manner to be loved and respected; see Galatians 6:10; or the sense is, that the apostle loved this lady and her children sincerely and heartily, without dissimulation; not in word and in tongue, but in deed and in truth, 1 John 3:18,
 
+## v1 :: poole
+The elder; a general name of office, fitly appropriated with eminency here, he being the only apostle, probably, now surviving on earth.
+
+The elect lady; this appears to have been some noted person, whom both her singular piety, and rank in the world, made eminent, and capable of having great influence for the support of the Christian interest, which her general value with all that had
+
+known the truth, ( i.e. the Christians in those parts), shows. The opinion that a church is intended by this appellation, had it greater probability, is of no great importance, and need not here be disputed.
+
+## v1 :: barnes
+The elder - See the introduction, Section 1, (2,d).
+
+Unto the elect lady - The elect or chosen Kyria. See the introduction, Section 2. He addresses her as one chosen of God to salvation, in the use of a term often applied to Christians in the New Testament.
+
+And her children - The word here rendered “children” (τέκνοις teknois) would include in itself both sons and daughters, but since the apostle immediately uses a masculine pronoun, τοις tois it would seem more probable that sons only were intended. At all events, the use of such a pronoun proves that some at least of her children were sons. Of their number and character we have no information, except that (the notes at 2Jo 1:4) a part of them were Christians.
+
+Whom I love in the truth - See the notes, Joh 3:18. The meaning here is, that he “truly” or “sincerely” loved them. The introduction of the article the here, which is not in the original, (ἐν ἀληθίᾳ en alēthia) somewhat obscures the sense, as if the meaning were that he loved them so far as they embraced the truth. The meaning however is, that he was sincerely attached to them. The word “whom” here, (οὓς hous,) embraces both the mother and her children, though the pronoun is in the masculine gender, in accordance with the usage of the Greek language. No mention is made of her husband, and it may thence be inferred that she was a widow. Had he been living, though he might not have been a Christian, it is to be presumed that some allusion would have been made to him as well as to the children, especially since there is reason to believe that only some of her children were pious. See the notes, 2Jo 1:4.
+
+And not I only, but also all they that have known the truth - That is, all those Christians who had had an opportunity of knowing them, were sincerely attached to them. It would seem, from a subsequent part of the Epistle 2Jo 1:10, that this female was of a hospitable character, and was accustomed to entertain at her house the professed friends of religion, especially religious teachers, and it is probable that she was the more extensively known from this fact. The commendation of the apostle here shows that it is possible that a family shall be extensively known as one of order, peace, and religion, so that all who know it or hear of it shall regard it with interest, respect, and love.
+
+## v1 :: clarke
+THE SECOND EPISTLE OF JOHN.
+
+Chronological Notes relative to this Epistle.
+
+-Year of the Constantinopolitan era of the world, or that used by the Byzantine historians, and other eastern writers, 5593.
+
+-Year of the Alexandrian era of the world, 5587.
+
+-Year of the Antiochian era of the world, 5577.
+
+-Year of the world, according to Archbishop Usher, 4089.
+
+-Year of the world, according to Eusebius, in his Chronicon, 4311.
+
+-Year of the minor Jewish era of the world, or that in common use, 3845.
+
+-Year of the Greater Rabbinical era of the world, 4444.
+
+-Year from the Flood, according to Archbishop Usher, and the English Bible, 2433.
+
+-Year of the Cali yuga, or Indian era of the Deluge, 3187.
+
+-Year of the era of Iphitus, or since the first commencement of the Olympic games, 1025.
+
+-Year of the era of Nabonassar, king of Babylon, 834.
+
+-Year of the CCXVIth Olympiad, 1.
+
+-Year from the building of Rome, according to Fabius Pictor, 832.
+
+-Year from the building of Rome, according to Frontinus, 836.
+
+-Year from the building of Rome, according to the Fasti Capitolini, 837.
+
+-Year from the building of Rome, according to Varro, which was that most generally used, 838.
+
+-Year of the era of the Seleucidae, 397.
+
+-Year of the Caesarean era of Antioch, 133.
+
+-Year of the Julian era, 130.
+
+-Year of the Spanish era, 123.
+
+-Year from the birth of Jesus Christ, according to Archbishop Usher, 89.
+
+-Year of the vulgar era of Christ's nativity, 85.
+
+-Year of Artabanus IV., king of the Parthians, 4.
+
+-Year of the Dionysian period, or Easter Cycle, 86.
+
+-Year of the Grecian Cycle of nineteen years, or Common Golden Number, 10; or the year before the fourth embolismic.
+
+-Year of the Jewish Cycle of nineteen years, 7; or the year before the third embolismic.
+
+-Year of the Solar Cycle, 10.
+
+-Dominical Letter, it being the first year after the Bissextile, or Leap Year, B.
+
+-Day of the Jewish Passover, the twenty-seventh of March, which happened in this year on the Jewish Sabbath.
+
+-Easter Sunday, the third of April.
+
+-Epact, or age of the moon on the 22d of March, (the day of the earliest Easter Sunday possible,) 9.
+
+-Epact, according to the present mode of computation, or the moon's age on New Year's day, or the Calends of January, 17.
+
+-Monthly Epacts, or age of the moon on the Calends of each month respectively, (beginning with January,) 17, 19, 18, 19, 20, 21, 22, 24, 24, 25, 27, 27.
+
+-Number of Direction, or the number of days from the twenty-first of March to the Jewish Passover, 6.
+
+-Year of the Emperor Flavius Domitianus Caesar, the last of those usually styled the Twelve Caesars, 5.
+
+-Roman Consuls, Domitianus Augustus Caesar, the eleventh time, and T. Aurelius Fulvus or Fulvius.
+
+-The years in which Domitian had been consul before were, A. D. 71, 73, 74, 75, 76, 77, 80, 82, 83, and 84.
+
+It should be observed that the date of this epistle is very uncertain. The above is only upon the supposition that it was written about A. D. 85. See the preface.
+
+II JOHN.
+
+The apostle's address to a Christian matron and her children,
+
+1-3.
+
+He rejoices to find that certain of her family had received,
+
+and continued to adorn, the truth; and he exhorts them to
+
+continue to love one another according to the commandment of
+
+Christ, 4-6,
+
+And particularly cautions them against deceivers, and to so
+
+watch, that they might not lose the benefit of what they had
+
+received, 7, 8.
+
+The necessity of abiding in the doctrine of Christ, 9.
+
+He cautions them against receiving, or in any way forwarding,
+
+those who did not bring the true doctrine of Christ, 10, 11.
+
+Excuses himself from writing more largely, and purposes to pay
+
+her and family a visit shortly, 12, 13.
+
+NOTES ON II. JOHN.
+
+Verse 1. The elder] John the apostle, who was now a very old man, generally supposed to be about ninety, and therefore he uses the term ο πρεσβυτερος, presbyter or elder, not as the name of an office, but as designating his advanced age. He is allowed to have been the oldest of all the apostles, and to have been the only one who died a natural death.
+
+This title led some of the ancients to attribute this epistle to a person called John the Presbyter, a member of the Church at Ephesus; and not to John the apostle. But this is a groundless supposition.
+
+The elect lady] εκλεκτη κυρια. As κυρια, kuria, may be the feminine of κυριος, kurios, lord, therefore it may signify lady; and so several, both ancients and moderns, have understood it. But others have considered it the proper name of a woman, Kyria; and that this is a very ancient opinion is evident from the Peshito Syriac, the oldest version we have, which uses it as a proper name [Syriac] koureea, as does also the Arabic [Arabic] kooreea.
+
+Some have thought that Eclecta was the name of this matron, from the word εκλεκτη, which we translate elect, and which here signifies the same as excellent, eminent, honourable, or the like. Others think that a particular Church is intended, which some suppose to be the Church at Jerusalem, and that the elect sister, 2Jo 1:13, means the Church at Ephesus; but these are conjectures which appear to me to have no good ground. I am satisfied that no metaphor is here intended; that the epistle was sent to some eminent Christian matron, not far from Ephesus, who was probably deaconess of the Church, who, it is likely, had a Church at her house, or at whose house the apostles and travelling evangelists frequently preached, and were entertained. This will appear more probable in the course of the notes.
+
+Whom I love in the truth] Whom I love as the Christian religion requires us to love one another.
+
+And not I only] She was well known in the Churches; many had witnessed or heard of her fidelity, and partook of her hospitality; so that she had a good report of all Christians in that quarter.
+
+## v1 :: trapp
+1 The elder unto the elect lady and her children, whom I love in the truth; and not I only, but also all they that have known the truth;
+
+Ver. 1. The elder to the elect lady] Salmeron the Jesuit saith (but very absurdly) that Seneca’s letters to St Paul, and St Paul’s to Seneca (as they are called), are for matter not much unlike this of St John to the Elect Lady, and to Gaius, and that of St Paul to Philemon. Iudicium sit penes lectorem. Methinks they are not more like than harp and harrow. See the note on Philemon, Phm
+
+19. That censure passed on him by Erasmus is very right; Si legas, &c.: If thou read Seneca as a pagan, he wrote Christianly; but if as a Christian, he wrote paganishly.
+
+## v1 :: wesley
+The elder - An appellation suited to a familiar letter, but upon a weighty subject. To the elect - That is, Christian. Kuria is undoubtedly a proper name, both here and in 2Jo 1:5; for it was not then usual to apply the title of lady to any but the Roman empress; neither would such a manner of speaking have been suitable to the simplicity and dignity of the apostle. Whom - Both her and her children. I love in the truth - With unfeigned and holy love.
+
 ## v2 :: gill
 For the truth's sake, which dwelleth in us,.... Not for her high birth, nobility, or riches; but either for Christ's sake, who is the truth, and who dwells in the hearts of believers by faith, and who is the same that dwells in one as in another; and on his account it is that saints love one another, because they belong to him, he is formed in them, and his image is stamped upon them; and every like loves its like: or for the Gospel's sake, which has a place, and dwells in every saint, and is the same for matter and substance in one as in another; and unity of mind and judgment produces unity of affection: or for the sake of the truth of grace, the inward principle of grace, which dwells in every regenerate person; a communication of the experience of which knits the saints one to another:
 
@@ -21,6 +174,31 @@ and shall be with us for ever; where Christ enters and takes up his abode, from 
 For the truth's sake--joined with "I love," Jo2 1:1. "They who love in the truth, also love on account of the truth."
 
 dwelleth in us, and shall be with us for ever--in consonance with Christ's promise.
+
+## v2 :: poole
+The indwelling of evangelical truth, which is here meant, signifies its deep radication, and powerful transforming efficacy, in the soul, so as to be productive of holiness, as Joh 17:17; than which nothing can be a greater inducement among Christians of mutual love.
+
+## v2 :: barnes
+For the truth’s sake - They love this family because they love the truth, and see it so cordially embraced and so happily exemplified. Those who love the gospel itself will rejoice in all the effects which it produces in society, on individuals, families, neighborhoods, and their hearts will be drawn with warm affection to the places where its influence is most fully seen.
+
+Which dwelleth in us - In us who are Christians; that is, the truths of the gospel which we have embraced. Truth may be said to have taken up a permanent abode in the hearts of all who love religion.
+
+And shall be with us for ever - Its abode with us is not for a night or a day; not for a month or a year; not for the few years that make up mortal life; it is not a passing stranger that finds a lodging like the weary traveler for a night, and in the morning is gone to be seen no more; it has come to us to make our hearts its permanent home, and it is to be with us in all worlds, and while ceaseless ages shall roll away.
+
+## v2 :: clarke
+Verse 2. For the truth's sake] On account of the Gospel.
+
+Which dwelleth in us] By the grace which it has proclaimed.
+
+And shall be with us] For God will preserve not only the Christian religion but its truth, all its essential doctrines for ever. And they that abide in the truth shall go whither that truth leads, i.e. to glory. The Armenian has a strange reading here: "For the truth's sake which dwelleth in us, because it is also with you; and ye shall be with us for ever." But this is supported by no other version, nor by any MS.
+
+## v2 :: trapp
+2 For the truth’s sake, which dwelleth in us, and shall be with us for ever.
+
+Ver. 2. For the truth’s sake] This is the love that will hold again, and is a sure sign of love unfeigned, when it is thus well founded. Sinisterity is opposite to sincerity. Some love the saints as Isaac loved Esau, for the venison that he brought him, &c.
+
+## v2 :: wesley
+For the truth's sake, which abideth in us - As a living principle of faith and holiness.
 
 ## v3 :: geneva
 (c) With true knowledge which always has love united with it, and following it.
@@ -40,6 +218,27 @@ grace . . . mercy . . . peace--"Grace" covers the sins of men; "mercy," their mi
 the Lord--The oldest manuscripts and most of the oldest versions omit "the Lord." John never elsewhere uses this title in his Epistles, but "the Son of God."
 
 in truth and love--The element or sphere in which alone grace, mercy, and peace, have place. He mentions truth in Jo2 1:4; love, in Jo2 1:5. Paul uses FAITH and love; for faith and truth are close akin.
+
+## v3 :: poole
+Such salutations see explained where they have formerly occurred.
+
+## v3 :: barnes
+Grace be unto you ... - See the notes at Rom 1:7. This salutation does not differ from those commonly employed by the sacred writers, except in the emphasis which is placed on the fact that the Lord Jesus Christ is “the Son of the Father.” This is much in the style of John, in all of whose writings he dwells much on the fact that the Lord Jesus is the Son of God, and on the importance of recognizing that fact in order to the possession of true religion. Compare 1Jo 2:22-23; 1Jo 4:15; 1Jo 5:1-2, 1Jo 5:10-12, 1Jo 5:20.
+
+In truth and love - This phrase is not to be connected with the expression “the Son of the Father,” as if it meant that he was his Son “in truth and love,” but is rather to be connected with the “grace, mercy, and peace” referred to, as a prayer that they might be manifested to this family in promoting truth and love.
+
+## v3 :: clarke
+Verse 3. Grace be with you] This is addressed to her, her household, and probably that part of the Church which was more immediately under her care.
+
+The Son of the Father] The apostle still keeps in view the miraculous conception of Christ; a thing which the Gnostics absolutely denied; a doctrine which is at the ground work of our salvation.
+
+## v3 :: trapp
+3 Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.
+
+Ver. 3. Grace be with you, &c.] This blessing belongs not only to the lady and her children, but to all that rightly read and hear the words of this Epistle, Revelation 1:13.
+
+## v3 :: wesley
+Grace takes away guilt; mercy, misery: peace implies the abiding in grace and mercy. It includes the testimony of God's Spirit, both that we are his children, and that all our ways are acceptable to him. This is the very foretaste of heaven itself, where it is perfected. In truth and love - Or, faith and love, as St. Paul speaks. Faith and truth are here synonymous terms.
 
 ## v4 :: geneva
 (2) This true profession consists both in love towards one another which the Lord has commanded, and also especially in wholesome and sound doctrine, which also is delivered to us: for the commandment of God is a sound and sure foundation both of the rule of conduct and of doctrine, and these cannot be separated from one another, (d) According as the truth directs them.
@@ -63,6 +262,41 @@ in truth--that is, in the Gospel truth.
 
 as--even as. "The Father's commandment" is the standard of "the truth."
 
+## v4 :: poole
+Some of her sons, it is probably conjectured, he had met with, upon their occasions, at Ephesus, where, it is thought, he now resided, and found them to have a good savour of religion, and to walk according to rule, which was matter of great joy to him.
+
+## v4 :: barnes
+I rejoiced greatly that I found ... - That I learned this fact respecting some of thy children. The apostle does not say how he had learned this. It may have been that he had become personally acquainted with them when they were away from their home, or that he had learned it from others. The word used εὕρηκα heurēka would apply to either method. Grotius supposed that some of the sons had come to Ephesus on business, and that John had become acquainted with them there.
+
+Of thy children walking in truth - That is, true Christians; living in accordance with the truth, for this constitutes the essence of religion. The expression used here, “of thy children,” (ἐκ τῶν τέκνων ek tōn teknōn,) means some of thy children; implying that he knew of a part of them who were true Christians. This is clear from the Greek construction, because:
+
+(a)If he had meant to say that he had found them all to be of this description, the sentiment would have been directly expressed, “thy children;” but as it is, some word is necessary to be understood to complete the sense; and,
+
+(b)The same thing is demanded by the fact that the participle used (“walking” - περιπατοῦντας peripatountas) is in the accusative case.
+
+If he had referred to them all, the participle would have been in the genitive, agreeing with the word “children,” (τῶν περιπατοῦντων tōn peripatountōn) - Lucke. Whether the apostle means to say that only a part of them had in fact embraced the gospel, or that he had only known that a part of them had done it, though the others might have done it without his knowledge, is not quite clear, though the former supposition appears to be the correct one, for if they had all become Christians it is to be presumed that he would have been informed of it. The probability seems to be that a part of her children only were truly pious, though there is no evidence that the others were otherwise than correct in their moral conduct. If there had been improper conduct in any of her other children, John was too courteous, and too delicate in his feelings, to allude to so disagreeable a circumstance. But “if that pious lady,” to use the language of Benson, “had some wicked children, her lot was not unique. Her consolation was that she had some who were truly good. John commended those who were good, in order to excite them in the most agreeable manner to persevere.”
+
+As we have received a commandment from the Father - That is, as he has commanded us to live; in accordance with the truth which he has revealed. The “Father,” in the Scripture, is everywhere represented as the Source of law.
+
+## v4 :: clarke
+Verse 4. That I found of thy children walking in truth] I have already supposed this Christian matron to be mother of a family, probably a widow, for no mention is made of her husband; and that she was also a deaconess in the church, and one in those house the travelling evangelists preached, and there they were entertained. The children mentioned here may either be her own children, or those members of the Church which were under her care, or some of both. The apostle was glad to find, probably by an epistle sent from herself to him, or from the information of some of the itinerant evangelists, that the work of God was prospering in the place where she lived, and also in her own household. He does not say that all were walking in the truth, but εκτωντεκνων, some of her children; there was a growing and spreading work, and there were many adversaries who strove to pervert them who had already believed, and perhaps were successful in drawing several away from their simplicity.
+
+## v4 :: trapp
+4 I rejoiced greatly that I found of thy children walking in truth, as we have received a commandment from the Father.
+
+Ver. 4. I rejoiced greatly] This cheered up his good old heart more than any outward respects or courtesies whatsoever. See 1 Thessalonians 3:8.
+
+I found] ευρηκα, I found by long and diligent observation, that which was worth finding; ευρημα.
+
+Of thy children] Not all, but some of them. It is seldom seen that all a whole family are right for religion. Noah had a Ham, Abraham an Ishmael, Isaac an Esau, &c.
+
+As we have received a commandment] The gospel also commands obedience and holy conversation. Of unruly Christians, profligate professors, we may say, There’s nothing Christian in them; as of cowards they were wont to say at Rome, There was nothing Roman in them. Truly, either this is not gospel (said learned Linaker, when he had read our Saviour’s sermon in the mount) or we are not gospellers. A young man told the senators of Rome that he came for to see Rome, and found it not; for, said he, either ye be not Romans of Rome, or else this is not Rome of the Romans. We may even marvel as much as Constantius the emperor did, and say with him, I wonder how it comes to pass that many of my people are worse now than before they became Christians.
+
+Walking in the truth] Not taking a step or two, not breaking or leaping over the hedge to avoid a piece of foul way, but persisting in a Christian course, &c., not starting aside to the right hand or the left.
+
+## v4 :: wesley
+I found of thy children - Probably in their aunt's house, 2Jo 1:13. Walking in the truth - In faith and love.
+
 ## v5 :: henry
 We come now more into the design and substance of the epistle; and here we have, I. The apostle's request: Now, I beseech thee, lady. Considering what it is that he entreats, the way of address is very remarkable; it is not any particular boon or bounty to himself, but common duty and observance of divine command. Here he might command or charge; but harsher measures are worse than needless where milder will prevail; and the apostolical spirit is, of all other, the most tender and endearing. Whether out of deference to her ladyship, or apostolical meekness, or both, he condescends to beseech: And now I beseech thee, lady. He may be supposed speaking as another apostle does to a certain master to whom he writes: Wherefore, though I might be very bold in Christ (and according to the power with which Christ hath entrusted me) to enjoin thee that which is convenient, yet, for love's sake I rather beseech thee, being such a one as the aged, the elder. Love will avail where authority will not; and we may often see that the more authority is urged the more it is slighted. The apostolical minister will love and beseech his friends into their duty. II. The thing requested of the lady and her children - Christian sacred love: That we love one another, Jo2 1:5. Those that are eminent in any Christian virtue have yet room to grow therein. But, as touching brotherly love, you need not that I write unto you; for you yourselves are taught of God to love one another. But we beseech you, brethren (and sisters), that you increase more and more, Th1 4:9, Th1 4:10. 1. This love is recommended, (1.) From the obligation thereto - the commandment. Divine command should sway our mind and heart. (2.) From the antiquity of the obligation: Not as though I wrote a new commandment unto thee, but that which we had from the beginning, Jo2 1:5. This commandment of mutual Christian love may be said to be a new one in respect of its new enaction and sanction by the Lord Christ; but yet, as to the matter of it (mutual holy love), it is as old as natural, Jewish, or Christian religion. This commandment must every where attend Christianity, that the disciples of it must love one another. 2. Then this love is illustrated from the fruitful nature of it: And this is love, that we walk after his commandments, Jo2 1:5. This is the test of our love to God, our obedience to him. This is love to ourselves, to our own souls, that we walk in obedience to divine commands. In keeping them there is great reward. This is love to one another, to engage one another to walk in holiness; and this is the evidence of our sincere, mutual, Christian love - that we (in other things) walk after God's commands. There may be mutual love that is not religious and Christian; but we know ours to be so, by our attendance to all other commands besides that of mutual love. Universal obedience is the proof of the goodness and sincerity of Christian virtues; and those that aim at all Christian obedience will be sure to attend to Christian love. This is a fundamental duty in the gospel-charter: This is the commandment, that, as you have heard from the beginning, you should walk in it (Jo2 1:6), that is, walk in this love. The foresight of the decay of this love, as well as of other apostasy, might engage the apostle to inculcate this duty, and this primordial command, the more frequently, the more earnestly.
 
@@ -81,6 +315,31 @@ not . . . new commandment--It was old in that Christians heard it from the first
 
 that we--implying that he already had love, and urging her to join him in the same Christian grace. This verse seems to me to decide that a Church, not an individual lady, is meant. For a man to urge a woman ("THEE"; not thee and thy children) that he and she should love one another, is hardly like an apostolic precept, however pure may be the love enjoined; but all is clear if "the lady" represent a Church.
 
+## v5 :: poole
+He inculcates that great precept, of which see 1Jo 2:7,8.
+
+## v5 :: barnes
+And now I beseech thee, lady - Dr, “And now I entreat thee, Kyria,” (κυρία kuria.) See the introduction, Section 2. If this was her proper name, there is no impropriety in supposing that he would address her in this familiar style. John was probably then a very old man; the female to whom the Epistle was addressed was doubtless much younger.
+
+Not as though I wrote a new commandment unto thee - John presumed that the command to love one another was understood as far as the gospel was known; and he might well presume it, for true Christianity never prevails anywhere without prompting to the observance of this law. See the notes at 1Th 4:9.
+
+But that which we had from the beginning - From the time when the gospel was first made known to us. See the notes at 1Jo 2:7; 1Jo 3:11.
+
+That we love one another - That is, that there be among the disciples of Christ mutual love; or that in all circumstances and relations they should love one another, Joh 15:12, Joh 15:17. This general command, addressed to all the disciples of the Saviour, John doubtless means to say was as applicable to him and to the pious female to whom he wrote as to any others, and ought to be exercised by them toward all true Christians; and he exhorts her, as he did all Christians, to exercise it. It was a command upon which, in his old age, he loved to dwell; and he had little more to say to her than this, to exhort her to obey this injunction of the Saviour.
+
+## v5 :: clarke
+Verse 5. That which we had from the beginning] The commandment to love one another was what they had heard from the first publication of Christianity, and what he wishes this excellent woman to inculcate on all those under her care. The mode of address here shows that it was a person, not a Church, to which the apostle wrote.
+
+## v5 :: trapp
+5 And now I beseech thee, lady, not as though I wrote a new commandment unto thee, but that which we had from the beginning, that we love one another.
+
+Ver. 5. Not as though I wrote a new commandment] A new commandment our Saviour calleth it, John 13:34. Quia exuto veteri induit nos novum hominem, as Austin gives the reason; because the old man being put off, it puts on us the new man. Or, as others, because when the scribes and Pharisees by false glosses and corrupt interpretations had put it out of date, Christ restored it by a true interpretation, Matthew 5:43-45, &c., and revived and illustrated it by his own practice and example, as Paul also observeth, Ephesians 5:2; Philippians 1:9.
+
+That we love, &c.] God lays no other commands upon us than what we may perform by love, that lighteneth and sweeteneth all. His subjects and soldiers are all volunteers, Psalms 110:3.
+
+## v5 :: wesley
+That which we had from the beginning - Of our Lord's ministry. Indeed it was, in some sense, from the beginning of the world. That we may love one another - More abundantly.
+
 ## v6 :: burkitt
 As if our apostle had said, "By this we shall make it evidently appear that there is the true love of God in us, if we endeavour to frame our lives according to his commandments;" and this, he assures them, was the great commandment, which they heard from the beginning, when the gospel was preached unto them, namely, that they should believe in Christ, and love one another, and constantly persevere in the practice of these duties. Learn hence, That obedience is the natural effect and necessary product of love, so is it the best evidence, the surest mark and sign of it. This is the love of God; that is, the surest evidence that we love him, if we keep his commandments. Learn, 2. That it is not sufficient that we profess love to God and our neighbour, but we must walk in love, and be found in the exercise, yea, in the persevering exercise, of that grace and duty: This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
@@ -95,6 +354,25 @@ ye should walk in it; that is, this is the will of God, that his people should w
 "Love is the fulfilling of the law" (Rom 13:10), and the fulfilling of the law is the sure test of love.
 
 This is the commandment--Greek, "The commandment is this," namely, love, in which all God's other commandments are summed up.
+
+## v6 :: poole
+From this particular command he passes to what is more general, requiring in all things a strict and unanimous adherence to the pure and primitive doctrine of the gospel, which would be the best expression of love to God, and the true centre and bond of love to one another, as 1Jo 5:1,3.
+
+## v6 :: barnes
+And this is love, that we walk after his commandments - This is the proper expression or evidence of love to God. See the notes at Joh 14:15, Joh 14:21.
+
+This is the commandment - That is, this is his great and special commandment; the one by which his disciples are to be especially characterized, and by which they are to be distinguished in the world. See the notes at Joh 13:34.
+
+## v6 :: clarke
+Verse 6. And this is love] That is, our love is shown and proved by our walking according to the commandments of God; for love is the principle of obedience.
+
+## v6 :: trapp
+6 And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
+
+Ver. 6. As ye have heard] He studiously declines the suspicion of novelty. Τα καινα κενα. {See Trapp on "1 John 2:7"}
+
+## v6 :: wesley
+And this is the proof of true love, universal obedience built on the love of God. This - Love. Is the great commandment which ye have heard from the beginning - Of our preaching.
 
 ## v7 :: geneva
 (3) Antichrists fighting against the person and office of Christ had already crept into the Church, in the time of the apostles.
@@ -127,6 +405,35 @@ is come--Greek, "coming." He who denies Christ's coming in the flesh, denies the
 
 This is a, &c.--Greek, "This (such a one as has been just described) is the deceiver and the Antichrist." The many who in a degree fulfil the character, are forerunners of the final personal Antichrist, who shall concentrate in himself all the features of previous Antichristian systems.
 
+## v7 :: poole
+See 1Jo 2:18,22; 4:3.
+
+## v7 :: barnes
+For - Ὅτι Hoti. This word “for” is not here to be regarded as connected with the previous verse, and as giving a reason why there should be the exercise of mutual love, but is rather to be understood as connected with the following verse, 2Jo 1:8, and as giving a reason for the caution there expressed: “Because it is a truth that many deceivers have appeared, or since it has occurred that many such are abroad, look to yourselves lest you be betrayed and ruined.” The fact that there were many such deceivers was a good reason for being constantly on their guard, lest they should be so far drawn away as not to receive a full reward.
+
+Many deceivers are entered into the world - Are abroad in the world, or have appeared among men. Several manuscripts read here, “have gone out into the world,” (ἐξῆλθον exēlthon,) instead of “have entered into,” εἰσῆλθον eisēlthon. The common reading is the correct one, and the other was originated, probably, from the unusual form of the expression, “have come into the world,” as if they had come from another abode. That, however, is not necessarily implied, the language being such as would he properly used to denote the idea that there were such deceivers in the world.
+
+Who confess not that Jesus Christ is come in the flesh - Who maintain that he assumed only the appearance of a man, and was not really incarnate. See the notes at 1Jo 4:2-3.
+
+This is a deceiver - Everyone who maintains this is to be regarded as a deceiver.
+
+And an antichrist - See the notes at 1Jo 2:18; 1Jo 4:3.
+
+## v7 :: clarke
+Verse 7. For many deceivers, c.] Of these he had spoken before, see 1Jo 4:1, &c. And these appear to have been Gnostics, for they denied that Jesus was come in the flesh. And this doctrine, so essential to salvation, none could deny but a deceiver and an antichrist. Instead of εισηλθον are entered in, many excellent MSS. and versions have εξηλθον, are gone out. The sense is nearly the same.
+
+## v7 :: trapp
+7 For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.
+
+Ver. 7. For many deceivers] Gr. πλανοι, cheaters, cozeners, (deceivers) such as can cog {a} a die to deceive the unskilful, Ephesians 4:14, cast a mist to delude even the quick sighted.
+
+Are entered into the world] Where the Church also sojourneth, as the unclean beasts were together with the clean in Noah’s ark; or as Esau was in the same womb and afterwards in the same family with Jacob; or as thieves lodge in the same inn with true men, who should therefore be sober and watch. Mundus Medaea est Iasonis, hoc est Satanae sponsa. (Aretius.) The world is the spouse of Satan, and yet the godly must lie as it were in the lap of this Delilah. Let Samson look to his locks.
+
+{a} The act of cogging or cheating at dice; a particular method or way of doing this. In quot. 1598, taken by some to mean ‘false dice for cogging’; but it is coupled with ‘devices’ and ‘shifts’. Obs. ŒD
+
+## v7 :: wesley
+Carefully keep what ye have heard from the beginning, for many seducers are entered into the world, who confess not Jesus Christ that came in the flesh - Who disbelieve either his prophetic, or priestly, or kingly office. Whosoever does this is the seducer - From God. And the antichrist - Fighting against Christ.
+
 ## v8 :: geneva
 (4) He that makes shipwreck of doctrine, loses all. (e) Beware, and take good heed.
 
@@ -148,6 +455,37 @@ we lose not . . . we receive--The oldest manuscripts and versions read, "That YE
 which we have wrought--So one oldest manuscript reads. Other very old manuscripts, versions, and Fathers, read, "which YE have wrought." The we being seemingly the more difficult reading is less likely to have been a transcriber's alteration. Look that ye lose not the believing state of "truth and love," which WE (as God's workmen, Co2 6:1; Ti2 2:15) were the instruments of working in you.
 
 a full reward--of grace not of debt. Fully consummated glory. If "which YE have wrought" be read with very old authorities, the reward meant is that of their "work (of faith) and labor of love." There are degrees of heavenly reward proportioned to the degrees of capability of receiving heavenly blessedness. Each vessel of glory hanging on Jesus shall be fully happy. But the larger the vessel, the greater will be its capacity for receiving heavenly bliss. He who with one pound made ten, received authority over ten cities. He who made five pounds received five cities; each according to his capacity of rule, and in proportion to his faithfulness. Compare Co1 15:41. "There is no half reward of the saints. It is either lost altogether, or received in full; in full communion with God" [BENGEL]. Still no service of minister or people shall fail to receive its reward.
+
+## v8 :: poole
+Such changes of the person, as we here find, are neither unusual, nor, in exhortation, inelegant; but some copies read in the two latter clauses
+
+ye. He presses to constancy in the true, incorrupt Christian profession.
+
+That we receive a full reward; that the expected recompence be not lost in the whole, or in any part, as Gal 3:3,4.
+
+## v8 :: barnes
+Look to yourselves - This seems to be addressed to the lady to whom he wrote, and to her children. The idea is, that they should be particularly on their guard, and that their first care should be to secure their own hearts, so that they should not be exposed to the dangerous attacks of error. When error abounds in the world, our first duty is not to attack it and make war upon it; it is to look to the citadel of our own souls, and see that all is well guarded there. When an enemy invades a land, the first thing will not be to go out against him, regardless of our own strength, or of the security of our own fortresses, but it will be to see that our forts are well manned, and that we are secure there from his assaults. If that is so, we may then go forth with confidence to meet him on the open field. In relation to an error that is in the world, the first thing for a Christian to do is to take care of his own heart.
+
+That we lose not those things which we have wrought - Margin: “Or, gained.” Some copies read: “which ye have gained, but that ye.” The reading here referred to in the margin is found in several manuscripts and also in the Vulgate, the Syriac, and the Aethiopic versions. It is not, however, adopted in the late critical editions of the New Testament, and the common reading is probably genuine. The sense is not materially varied, and the common reading is not unnatural. John was exhorting the family to whom this Epistle was written to take good heed to themselves while so many artful errorists were around them, lest they should be drawn away from the truth, and lose a part of the full reward which they might hope to receive in heaven. In doing this, nothing was more natural than that he, as a Christian friend, should group himself with them, and speak of himself as having the same need of caution, and express the feeling that he ought to strive also to obtain the full reward, thus showing that he was not disposed to address an exhortation to them which he was not willing to regard as applicable to himself.
+
+The truth which is taught here is one of interest to all Christians - that it is possible for even genuine Christians, by suffering themselves to be led into error, or by failure in duty, to lose a part of the reward which they might have obtained. The crown which they will wear in heaven will be less bright than that which they might have worn, and the throne which they will occupy will be less elevated. The rewards of heaven will be in accordance with the services rendered to the Redeemer; and it would not be right that they who turn aside, or falter in their course, should have the same exalted honours which they might have received if they had devoted themselves to God with ever-increasing fidelity. It is painful to think how many there are who begin the Christian career with burnings zeal, as if they would strike for the highest rewards in heaven, but who soon waver in their course, and fall into some paralyzing error, until at last they receive, perhaps, not half the reward which they might have obtained.
+
+But that we receive a full reward - Such as will be granted to a life uniformly consistent and faithful; all that God has to bestow on his people when most faithful and true. But who can estimate the “full reward” of heaven, the unspeakable glory of those who make it the grand business of their lives to obtain all they can of its bliss. And who is there that does not feel that he ought to strive for a crown in which not one gem shall be missing that might have sparkled there forever?
+
+## v8 :: clarke
+Verse 8. Look to yourselves] Be on your guard against these seducers; watch, pray, love God and each other, and walk in newness of life.
+
+That we lose not those things which we have wrought] That we apostles, who have been the means of your conversion, may not be deprived of you as our crown of rejoicing in the day of the Lord Jesus.
+
+Instead of the first person plural, απολεσωμεν, &c., WE lose, &c., many MSS., versions, and fathers, read the whole clause in the second person plural, απολεσητε, YE lose, &c. Take heed to yourselves that YE lose not the things which YE have wrought, but that YE receive a full reward. This reading is more consistent and likely, and is supported by at least as good evidence as the other. We find that if these persons did not keep on their guard they might lose their salvation, and the apostles their rejoicing in the day of the Lord Jesus. Even this intimation might put them on their guard. Had the apostle said ye cannot finally fall, what a different effect would it have produced! Griesbach has placed these readings in the margin as being very probable.
+
+## v8 :: trapp
+8 Look to yourselves, that we lose not those things which we have wrought, but that we receive a full reward.
+
+Ver. 8. That we lose not, &c.] The godly, when they fall into foul courses, or grow remiss and leave their first love, may lose what they have wrought, 1. In respect of the praise of men; 2. In respect of their own former feelings of God’s favour; 3. In respect of the fulness of their reward in heaven. The Nazarite that broke his vow was to begin all anew, Numbers 6:2-12.
+
+## v8 :: wesley
+That we lose not the things which we have wrought - Which every apostate does. But receive a full reward - Having fully employed all our talents to the glory of him that gave them. Here again the apostle modestly transfers it to himself.
 
 ## v9 :: burkitt
 Observe here, 1. The character given of the gospel, it is the doctrine of Christ: that is, the doctrine relating to Christ, and the doctrine taught by Christ. Observe, 2. What is affirmed of those that apostatize from, and abide not in, the doctrine of Christ, they have not God; that is, say some, they have not God to be their Father, nor the Spirit to be their guide and sanctifier; they have, say others, no knowledge of God, no interest in God, no influences of grace and holiness derived from God. Observe, 3. The happy condition of those that abide in the doctrine of Christ, they have both the Father and the Son: he that has one, hath both; and he that has not both, has neither: and this having may admit a threefold interpretation, thus; he has the Father and the Son: by way of abode and inhabitation; he dwelleth in God, and God in him; they have the Father and the Son with them by way of society and communion, We will come unto them, and make our abode with them. Lastly, They have the Father and the Son, by way of assistance and approbation; they have God to assist them, to accept them, to reward them.
@@ -174,6 +512,31 @@ hath not God-- (Jo1 2:23; Jo1 5:15). The second "of Christ" is omitted in the ol
 
 He--emphatical: He and He alone.
 
+## v9 :: poole
+See 1Jo 2:23.
+
+## v9 :: barnes
+Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God - In the doctrine which Christ taught, or the true doctrine respecting him. The language is somewhat ambiguous, like the phrase “the love of Christ,” which may mean either his love to us, or our love to him. Compare Joh 15:9. It is difficult to determine here which is the true sense - whether it means the doctrine or precepts which he taught, or the true doctrine respecting him. Macknight understands by it the doctrine taught by Christ and his apostles. It would seem most probable that this is the sense of the passage, but then it would include, of course, all that Christ taught respecting himself, as well as his other instructions. The essential idea is, that the truth must be held respecting the precepts, the character, and the work of the Saviour. Probably the immediate allusion here is to those to whom John so frequently referred as “antichrist,” who denied that Jesus had come in the flesh, 2Jo 1:7. At the same time, however, he makes the remark general, that if anyone did not hold the true doctrine respecting the Saviour, he had no real knowledge of God. See Joh 1:18; Joh 5:23; Joh 15:23; Joh 17:3; 1Jo 2:23.
+
+Hath not God - Has no true knowledge of God. The truth taught here is, that it is essential for piety to hold the true doctrine respecting Christ.
+
+He that abideth in the doctrine of Christ - In the true doctrine respecting Christ, or in the doctrine which he taught.
+
+He hath both the Father and the Son - There is such an intimate union between the Father and the Son, that he who has just views of the one has also of the other. Compare the Joh 14:7, Joh 14:9-11 notes; 1Jo 2:23 note.
+
+## v9 :: clarke
+Verse 9. Whosoever transgresseth] παραβαινων. He who passes over the sacred enclosure, or goes beyond the prescribed limits; and abideth not in the doctrine-does not remain within these holy limits, but indulges himself either in excesses of action or passion; hath not God for his Father, nor the love of God in his heart.
+
+Hath both the father and the Son.] He who abideth in the doctrine of Christ, his body is a temple of the Holy Trinity, and he has communion with the Father as his Father, and with the Son as his Saviour and Redeemer.
+
+## v9 :: trapp
+9 Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
+
+Ver. 9. Hath not God] And so consequently hath nothing. Habet omnia qui habet habentem omnia, He hath all that hath the haver of all. (Aug.) But sine Deo omnis copia est egestas, Plenty without God becomes penury. (Bern.) The wicked, for want of God, in the fulness of his sufficiency is in straits, Job 20:22; as he that hath God for his portion, in the fulness of his straits is in a sufficiency.
+
+## v9 :: wesley
+Receive this as a certain rule: Whosoever transgresseth - Any law of God. Hath not God - For his Father and his God. He that abideth in the doctrine of Christ - Believing and obeying it. He hath both the Father and the Son - For his God.
+
 ## v10 :: geneva
 (5) We should have nothing to do with those who defend perverse doctrine.
 
@@ -199,6 +562,37 @@ If there come any--as a teacher or brother. The Greek is indicative, not subjunc
 
 receive him not . . . neither bid him God speed--This is not said of those who were always aliens from the Church, but of those who wish to be esteemed brethren, and subvert the true doctrine [GROTIUS]. The greeting salutation forbidden in the case of such a one is that usual among Christian brethren in those days, not a mere formality, but a token of Christian brotherhood.
 
+## v10 :: poole
+Such as bring any contrary doctrine, (as Gal 1:8), ought not to be harboured or countenanced by any encouraging salutation, lest we involve ourselves in the participation of their guilt, 1Ti 5:22.
+
+## v10 :: barnes
+If there come any unto you - Any professed teacher of religion. There can be no doubt that she to whom this Epistle was written was accustomed to entertain such teachers.
+
+And bring not this doctrine - This doctrine which Christ taught, or the true doctrine respecting him and his religion.
+
+Receive him not into your house - This cannot mean that no acts of kindness, in any circumstances, were to be shown to such persons; but that there was to be nothing done which could be fairly construed as encouraging or countenancing them as “religious teachers.” The true rule would seem to be, in regard to such persons, that, so far as we have contact with them as neighbors, or strangers, we are to be honest, true, kind, and just, but we are to do nothing that will countenance them as religious teachers, We are not to aid their instruction, Pro 19:27; we are not to receive them into our houses, or to entertain them as religious teachers; we are not to commend them to others, or to give them any reason to use our names or influence in propagating error. It would not be difficult to practice this rule, and yet to show to others all the kindness, and all the attention in circumstances of need, which religion demands. A person who is truly consistent is never suspected of countenancing error, even when he is distinguished for liberality, and is ready, like the good Samaritan, to pour in oil and wine in the wounds of any waylaid traveler. The command not to “receive such an one into the house,” in such circumstances as those referred to by John, would be probably understood literally, as he doubtless designed that it should be. To do that, to meet such persons with a friendly greeting, would be construed as countenancing their doctrine, and as commending them to others; and hence it was forbidden that they should be entertained as such. This treatment would not be demanded where no such interpretation could be put on receiving a friend or relative who held different and even erroneous views, or in showing kindness to a stranger who differed from us, but it would apply to the receiving and entertaining “a professed teacher of religion, as such;” and the rule is as applicable now as it was then.
+
+Neither bid him God speed - Καὶ χαίρειν αὐτῷ μὴ λέγετε Kai chairein autō mē legete - “and do not say to him, hail, or joy.” Do not wish him joy; do not hail, or salute him. The word used expresses the common form of salutation, as when we wish one health, success, prosperity, Mat 26:49; Act 15:23; Act 23:26; Jam 1:1. It would be understood as expressing a wish for success in the enterprise in which they were embarked; and, though we should love all people, and desire their welfare, and sincerely seek their happiness, yet we can properly wish no one success in career of sin and error.
+
+## v10 :: clarke
+Verse 10. If there come any unto you] Under the character of an apostle or evangelist, to preach in your house; and bring not this doctrine, that Jesus is come in the flesh, and has died for the redemption of the world.
+
+Receive him not unto your house] Give him no entertainment as an evangelical teacher. Let him not preach under your roof.
+
+Neither bid him God speed.] Και χαιρειν αυτῳ μη λεγερε· And do not say, Health to him-do not salute him with Peace be to thee! The usual salutation among friends and those of the same religion in the east is, [Arabic] Salam aleekum, "Peace be to you;" which those of the same religion will use among themselves, but never to strangers, except in very rare cases. This is the case to the present day; and, from what John says here, it was a very ancient custom. We have often seen that peace among the Hebrews comprehended every spiritual and temporal blessing. The words mean, according to the eastern use of them, "Have no religious connection with him, nor act towards him so as to induce others to believe you acknowledge him as a brother."
+
+## v10 :: trapp
+10 If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed:
+
+Ver. 10. And bring not this doctrine] If he hold not the foundation, but be found heterodox and heretical.
+
+Receive him not, &c.] Illam domum in qua fuerit inventus haereticus diruendam decernimus, Down with that house that harbours a heretic, said the Council of Tholouse in their constitution against the Albigenses, whom they mistook for heretics.
+
+Neither bid him God speed] Show not love where you owe nothing but hatred. "I hate every false way," saith David. And I shall look upon Auxentius as upon a devil, as long as he is an Arian, said Hilarius. St John sprang out of the bath wherein Cerinthus the heretic was washing, and said, Let us be gone, lest the house fall on our heads.
+
+## v10 :: wesley
+If any came to you - Either as a teacher or a brother. And bring not this doctrine - That is, advance anything contrary to it. Receive him not into your house - As either a teacher or a brother - Neither bid him God speed - Give him no encouragement therein.
+
 ## v11 :: gill
 For he that biddeth him God speed,.... Wishes him well, and success in his ministry, or in a friendly and familiar way converses with him:
 
@@ -206,6 +600,24 @@ is partaker of his evil deeds; he has fellowship with him, instead of reproving 
 
 ## v11 :: jfb
 By wishing a false brother or teacher "God (or 'good') speed," you imply that he is capable as such of good speed and joy (the literal meaning of the Greek), and that you wish him it while opposing Christ; so you identify yourself with "his evil deeds." The Greek of "partaker" is "having communion with." We cannot have communion with saints and with Antichrist at the same time. Here we see John's naturally fiery zeal directed to a right end. POLYCARP, the disciple of John, told contemporaries of IRENÃ†US, who narrates the story on their authority, that on one occasion when John was about to bathe, and heard that Cerinthus, the heretic, was within, he retired with abhorrence, exclaiming, Surely the house will fall in ruins since the enemy of the truth is there.
+
+## v11 :: barnes
+For he that biddeth him God speed, is partaker of his evil deeds - Shows that he countenances and approves of the doctrine which is taught. Compare the notes at 1Ti 5:22.
+
+## v11 :: clarke
+Verse 11. Is partaker of his evil deeds.] He that acts towards him as if he considered him a Christian brother, and sound in the faith, puts it in his power to deceive others, by thus apparently accrediting his ministry. No sound Christian should countenance any man as a Gospel minister, who holds and preaches erroneous doctrines; especially concerning the Lord Jesus. Nor can any Christian attend the ministry of such teachers without being criminal in the sight of God. He who attends their ministry is, in effect, bidding them God speed; no matter whether such belong to an established Church, or to any congregation of dissenters from it. But what St. John says here does not mean that we should deny such the common offices of humanity, charity, and mercy. No. In these offices we are equally bound to all men; far less does it intimate that we should persecute such on account of their heretical or heterodox sentiments. No. This right has God given to no man, to no Church, to no state. They who persecute others, even for the worst heretical opinions, may expect the heaviest judgments of Almighty God.
+
+There is a remarkable addition here in several MSS. Of the Vulgate, and in some printed editions. Ecce praedixi vobis, ut in diem Domini nostri Jesu Christi non confundamini. "Behold, I have foretold this to you, that ye may not be confounded in the day of our Lord Jesus Christ."
+
+This addition is found in the edition of Pope Sixtus the Fifth, and in the Complutensian Polyglot; but it is not acknowledged by any of the versions, nor by any Greek MSS.
+
+## v11 :: trapp
+11 For he that biddeth him God speed is partaker of his evil deeds.
+
+Ver. 11. Is partaker of his evil] 1. By his sinful silence and dissimulation. 2. Next, by confirming the sinner in his evil way. 3. Lastly, by offence given to others.
+
+## v11 :: wesley
+For he that biddeth him God speed - That gives him any encouragement, is accessory to his evil deeds.
 
 ## v12 :: henry
 The apostle concludes this letter, 1. With an adjournment of many things to personal conference: Having many things to write unto you I would not write with paper and ink; but I trust to come unto you, and speak face to face, that our joy may be full. Here it is supposed that some things are better spoken than written. The use of pen and ink may be a mercy and a pleasure; but a personal interview may be more so. The apostle was not yet too old for travel, nor consequently for travelling service. The communion of saints should be by all methods maintained; and their communion should tend to their mutual joy. Excellent ministers may have their joy advanced by their Christian friends. That I may be comforted together with you by the mutual faith both of you and me, Rom 1:12. 2. With the presentation of service and salutation from some near relations to the lady: The children of thy elect sister greet thee. Grace was abundant towards this family; here are two elect sisters, and probably their elect children. How will they admire this grace in heaven! The apostle condescends to insert the nieces' duty (as we should call it), or dutiful salutation, to their aunt. The duty of inferior relations is to be cherished. Doubtless the apostle was easy of access, and would admit all friendly and pious communication, and was ready to enhance the good lady's joy in her nieces as well as in her children. May there by many such gracious ladies rejoicing in their gracious descendants and other relations! Amen.
@@ -235,6 +647,33 @@ face to face--literally, "mouth to mouth."
 
 full--Greek, "filled full." Your joy will be complete in hearing from me in person the joyful Gospel truths which I now defer communicating till I see you. On other occasions his writing the glad truths was for the same purpose.
 
+## v12 :: poole
+The latter write is not in the Greek text; but the words bear this sense, that having many things to write, I would not by
+
+paper and ink impart them to you, (the expression being elliptical), but hope to come, &c.
+
+## v12 :: barnes
+Having many things to write unto you - That I would wish to say. This language is such as would be used by one who was hurried, or who was in feeble health, or who hoped soon to see the person written to. In such a case only the points would be selected which were of most immediate and pressing importance, and the remainder would be reserved for a more free personal interview.
+
+I would not write with paper - The word “paper” here conveys an idea which is not strictly correct. “Paper,” as that term is now understood, was not invented until long after this period. The material designated by the word used by John (χάρτης chartēs) was the Egyptian papyrus, and the particular thing denoted was a leaf made out of that plant. The sheets were made from membranes of the plant closely pressed together. This plant was found also in Syria and Babylon, but it was produced in greater abundance in Egypt, and that was the plant which was commonly used. It was so comparatively cheap, that it in a great measure superseded the earlier materials for writing - plates of lead, or stone, or the skins of animals. It is probable that the books of the New Testament were written on this species of paper. Compare Hug, Introduction, chapter iii., Section 11.
+
+And ink - The ink which was commonly employed in writing was made of soot and water, with a mixture of some species of gum to give it consistency and durability - Lucke. The instrument (pen) was made of a reed.
+
+But I trust to come unto you, and speak face to face - Margin, as in Greek, “mouth to mouth.” The phrase is a common one, to denote conversation with any one, especially free and confidential conversation. Compare Num 12:8; Jer 32:4.
+
+That our joy may be full - Margin, “your.” The marginal reading has arisen from a variation in the Greek copies. The word “our” is best sustained, and accords best with the connection. John would be likely to express the hope that he would find pleasure from such an interview. See the notes at 1Jo 1:4. Compare Rom 1:11-12.
+
+## v12 :: clarke
+Verse 12. Having many things to write] That is, I have many things that I might write to thee, but I think it best not to commit them to paper, because I hope to visit thee shortly, and speak fully of those matters, which will be a means of increasing the comfort both of thee and thy family, as well as my own. There is more comfort in mutual interviews among friends than in epistolaty correspondence,
+
+## v12 :: trapp
+12 Having many things to write unto you, I would not write with paper and ink: but I trust to come unto you, and speak face to face, that our joy may be full.
+
+Ver. 12. That our joy may be full] See, saith one, an apostle furthered and quickened by the graces of a woman. When such grandees in grace have benefit by communion of saints, how much more they whose measures are less!
+
+## v12 :: wesley
+Having many things to write, I was not minded to write now - Only of these, which were then peculiarly needful.
+
 ## v13 :: gill
 The children of thy elect sister greet thee. Amen. Not the members of a sister church, as some think; but the children of one who was the sister of this lady, according to the flesh; and who, as she was either a very famous and excellent person, or rather one chosen of God likewise unto eternal life and salvation; and whose children also were walking in the truth, and here send their Christian salutation to their aunt; very likely those sister's children lived at Ephesus, where John resided.
 
@@ -242,3 +681,68 @@ The children of thy elect sister greet thee. Amen. Not the members of a sister c
 ALFORD confesses that the non-mention of the "lady" herself here seems rather to favor the hypothesis that a Church is meant.
 
 Next: 3 John Introduction
+
+## v13 :: poole
+They were, it is probable, with him at Ephesus, and took the occasion by him now writing, to transmit their salutations.
+
+Amen; this concluding Amen imports his sincerity in what he had written.
+
+## v13 :: barnes
+The children of thy elect sister greet thee - Of this “elect sister” nothing more is known. It would seem probable, from the fact that she is not mentioned as sending her salutations, that she was either dead, or that she was absent. John mentions her, however, as a Christian - as one of the elect or chosen of God.
+
+Remarks On 2 John
+
+In view of the exposition of this Epistle we may make the following remarks:
+
+(1) It is desirable for a family to have a character for piety so consistent and well understood that all who know it shall perceive it and love it, 2Jo 1:1. In the case of this lady and her household, it would seem that, as far as they were known, they were known as a well-ordered Christian household. John said he loved such a family; and he said that it was loved by all who had any knowledge of them. What is more lovely to the view than such a household? What is better fitted to make an impression on the world favorable to religion?
+
+(2) It is a matter of great rejoicing when any part of a family becomes truly religious, 2Jo 1:4. We should rejoice with our friends, and should render unfeigned thanks to God, if any of their children are converted, and walk in the truth. No greater blessing can descend on a family than the early conversion of children; and, just as angels rejoice over one sinner that is converted, we should rejoice when the children of our friends are brought to a knowledge of the truth, and devote themselves to God in early life.
+
+(3) It is our duty to be on our guard against the arts of the teachers of error, 2Jo 1:7. They abound in every age. They are often learned, eloquent, and profound. They study and understand the arts of persuasion. They adapt their instructions to the capacity of those whom they would lead astray. They flatter their vanity; accommodate themselves to their peculiar views and tastes; court their society, and seek to share their friendship. They often appear to be eminently meek, and serious, and devout, and prayerful, for they know that no others can succeed who profess to inculcate the principles of religion. There are few arts more profound than that of leading people into error; few that are studied more, or with greater success. Every Christian, therefore, should be on his or her guard against such arts; and while he should (upon all subjects) be open to conviction, and be ready to yield his own opinions when convinced that they are wrong, yet he should yield to truth, not to people; to argument, not to the influence of the personal character of the professed religious teacher.
+
+(4) We may see that it is possible for us to lose a portion of the reward which we might enjoy in heaven, 2Jo 1:8. The rewards of heaven will be apportioned to our character, and for our services in the cause of religion in this life, and those who “sow sparingly shall reap also sparingly.” Christians often begin their course with great zeal, and as if they were determined to reap the highest rewards of the heavenly world. If they should persevere in the course which they have commenced, they would indeed shine as the stars in the firmament. But, alas, their zeal soon dies away. They relax their efforts, and lose their watchfulness. They engage in some pursuit that absorbs their time, and interferes with their habits of devotion. They connive at error and sin; begin to love the comforts of this life; seek the honors or the riches of this world; and though they may be saved at last, yet they lose half their reward. It should be a fixed purpose with all Christians, and especially with such as are just entering upon the Christian life, to wear in heaven a crown as bright and studded with as many jewels as “can possibly be obtained.”
+
+(5) We may learn from this Epistle how to regard and treat the teachers of error, 2Jo 1:10. We “are not to do anything that can be fairly construed as contenancing their doctrines.” This simple rule would guide us to a course that is right. We are to have minds open to conviction. We are to love the truth, and always be ready to follow it. We are not to be prejudiced against anything. We are to treat all people with kindness; to be true, and just, and faithful in our contact with everyone; to be hospitable, and always ready to do good to any who are needy, whatever their name, color, rank, or opinions. We are not to cut the ties which bind us to our friends and kindred, though they embrace opinions which we deem erroneous or dangerous; but we are in no way to become the patrons of error, or to leave the impression that we are indifferent as to what is believed. The friends of truth and piety we should receive cordially to our dwellings, and should account ourselves honored by their presence, Psa 101:6-7; strangers we should not forget to entertain, for thereby we may entertain angels unawares, Heb 13:2; but the open advocate of what we regard as dangerous error, we are not to receive in any such sense or way as to have our treatment of him fairly construed as patronising his errors, or commending him as a teacher to the favorable regards of our fellowmen.
+
+Neither by our influence, our names, our money, our personal friendship, are we to give him increased facilities for spreading pernicious error through the world. As people, as fellow-sufferers, as citizens, as neighbors, as the friends of temperance, of the prisoner, of the widow, the orphan, and the slave, and as the patrons of learning, we may be united in promoting objects dear to our hearts, but as “religious teachers” we are to show them no countenance, not so much as would be implied in the common form of salutation wishing them success. In all this there is no breach of charity, and no want of true love, for we are to love the truth more than we are the persons of men. To the person himself we should be ever ready to do good. We should never injure that individual in any way - in his person, property, or feelings. We should never attempt to deprive him of the right of cherishing his own opinions, and of spreading them in his own way, answerable, not to us, but to God. We should impose no pains or penalties upon him for the opinions which he holds. But we should do nothing to give him increased power to propagate them, and should never place ourselves by any alliance of friendship, family, or business, in such a position that we shall not be perfectly free to maintain our own sentiments, and to oppose what we deem to be error, whoever may advocate it.
+
+## v13 :: clarke
+Verse 13. The children of thy elect sister] Probably her own sister, who lived at Ephesus; and, being acquainted with the apostle's writing, desired to be thus remembered to her. Elect, both in this and the first verse, signifies excellent, eminent, or honourable. See note on 2Jo 1:1.
+
+Amen is wanting in the most ancient MSS., and in most of the versions; but ηχαριςμετασου and μεθυμων, Grace be with thee, or with you, is found in several MSS. and versions.
+
+Subscriptions in the VERSIONS: -
+
+The end of the Second Epistle. - Syriac.
+
+The Second Epistle of John is ended. - Philox. SYRIAC.
+
+Praise be to God for ever, Amen! - ARABIC.
+
+In the MANUSCRIPTS: -
+
+The Second of John. - Codex Alexandrinus and Codex Vaticanus.
+
+The Second of John to the Parthians. - One of Colbert's MSS.
+
+The Second catholic Epistle of St. John the apostle and divine.
+
+There are other subscriptions, but, like the above, they are worthy of little regard.
+
+THIS epistle is more remarkable for the spirit of Christian love which it breathes than for any thing else. It contains scarcely any thing that is not found in the preceding; and out of the thirteen verses there are at least eight which are found, either in so many words or in sentiment, precisely the same with those of the first epistle. The most remarkable part of it is the tenth and eleventh verses, 2Jo 1:10; 2Jo 1:11 relative to the orders concerning the heretical teacher; and from them we see how such teachers were treated in the apostolic Church. They held no communion with them, afforded them no support, as teachers; but did not persecute them.
+
+On this model the conduct of all Christians should be formed, relative to the teachers of false doctrine in general. To go thus far, we have apostolical authority, to go farther, we have none. And let us still remember, in all cases it is our duty to love even our enemies, and consequently to do them any act of humanity and mercy.
+
+## v13 :: trapp
+13 The children of thy elect sister greet thee. Amen.
+
+Ver. 13. The children of thine elect] Who probably sojourned with St John for education’s sake. The lady might say to the apostle, as he in Virgil did to Aeneas,
+
+"- sub te tolerare magistro
+
+Militiam-tua cernere facta
+
+Assuescant, primis et te mirentur ab annis."
+
+## v13 :: wesley
+The children of thy elect or Christian sister - Absent, if not dead, when the apostle wrote this.

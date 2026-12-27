@@ -132,6 +132,94 @@
     "url": "https://www.studylight.org/commentaries/eng/rwp/jude-1.html"
   },
   {
+    "id": "trapp",
+    "name": "John Trapp",
+    "dates": "1601–1669",
+    "tradition": "English Puritan",
+    "work": "Commentary on the Old and New Testaments",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "An English schoolmaster and minister, Trapp draws on proverbs, classical literature and everyday life to illustrate individual verses.",
+    "url": "https://www.theword-commentary-modules.com/john-trapp-complete-commentary/"
+  },
+  {
+    "id": "poole",
+    "name": "Matthew Poole",
+    "dates": "1624–1679",
+    "tradition": "English Puritan · Presbyterian",
+    "work": "Annotations upon the Holy Bible",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "Poole explains difficult phrases and weighs competing interpretations. Fellow ministers completed the English annotations after his death.",
+    "url": "https://mysword.info/download-mysword/commentaries"
+  },
+  {
+    "id": "wesley",
+    "name": "John Wesley",
+    "dates": "1703–1791",
+    "tradition": "Methodist",
+    "work": "Explanatory Notes upon the Old and New Testaments",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "The Methodist preacher wrote brief notes for ordinary readers, often explaining a single phrase and its bearing on Christian conduct.",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Wesley"
+  },
+  {
+    "id": "clarke",
+    "name": "Adam Clarke",
+    "dates": "c. 1762–1832",
+    "tradition": "Methodist",
+    "work": "Commentary and Critical Notes on the Bible",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "An Irish Methodist minister and biblical scholar, Clarke explores ancient customs, manuscript readings and the meanings of Hebrew and Greek words.",
+    "url": "https://mysword.info/download-mysword/commentaries"
+  },
+  {
+    "id": "haldane",
+    "name": "Robert Haldane",
+    "dates": "1764–1842",
+    "tradition": "Scottish Evangelical · Reformed",
+    "work": "Exposition of the Epistle to the Romans",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "Haldane follows Paul’s argument through Romans, giving special attention to faith, justification and the grace of God.",
+    "url": "https://www.theword-commentary-modules.com/haldane-commentary-on-romans/"
+  },
+  {
+    "id": "hodge",
+    "name": "Charles Hodge",
+    "dates": "1797–1878",
+    "tradition": "Presbyterian · Princeton",
+    "work": "Commentaries on Romans, 1 and 2 Corinthians, and Ephesians",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "A professor at Princeton Theological Seminary, Hodge traces Paul’s arguments and their doctrinal implications. His notes on 2 Corinthians cover whole chapters.",
+    "url": "https://www.theword-commentary-modules.com/hodge-commentary-on-on-romans-ephesians-and-first-corinthians/"
+  },
+  {
+    "id": "barnes",
+    "name": "Albert Barnes",
+    "dates": "1798–1870",
+    "tradition": "Presbyterian",
+    "work": "Notes on the Bible",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "An American Presbyterian pastor, Barnes wrote accessible New Testament notes for teachers and families. The collected Old Testament notes include work by other commentators.",
+    "url": "https://mysword.info/download-mysword/commentaries"
+  },
+  {
+    "id": "ryle",
+    "name": "J. C. Ryle",
+    "dates": "1816–1900",
+    "tradition": "Evangelical Anglican",
+    "work": "Expository Thoughts on the Gospels",
+    "license": "public_domain",
+    "badge": "Public Domain · Passage Notes",
+    "bio": "The first bishop of Liverpool wrote these reflections on Gospel passages for family reading and private devotion.",
+    "url": "https://www.gracegems.org/Ryle/Matthew.htm"
+  },
+  {
     "id": "carson",
     "name": "D. A. Carson",
     "dates": "b. 1946",

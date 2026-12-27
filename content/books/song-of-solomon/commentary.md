@@ -3,6 +3,81 @@ The Song of songs, which is Solomon's. Wrote by Solomon, king of Israel, as the 
 
 (k) T. Bab. Bava Bathra, fol. 15. 1.((l) "de Solomone", Cocceius. (m) Maimon. Yesode Hatorah, c. 6. s. 12.
 
+## 1:1 :: poole
+The song of songs; the most excellent of all songs, whether composed by profane or sacred authors, by Solomon or by any other. So this Hebrew phrase is understood in other cases, as the holy of holies signifies the most holy; and the highest King is called King of kings; and there are multitudes of such instances, as hath been oft observed. And so this might well be called, whether you consider the author of it, who was a great prince, and the wisest of all mortal men, the two Adams only excepted; or the subject of it, which is not Solomon, but a greater than Solomon, even Christ, and his marriage with the church, as hath been noted; or the matter of it, which is most lofty and mysterious, containing in it the greatest and noblest of all the mysteries contained either in the Old or the New Testament; most pious and pathetical, breathing forth the hottest flames of love between Christ and his people; most sweet, and comfortable, and useful to all that read it with serious and Christian eyes. Nor is it the worse because profane and wanton wits abuse it, and endeavour to fasten their absurd and filthy senses upon some passages in it. The truth is, this book requires a sober and pious, not a lascivious and foolish readier; for which reason some of the ancient Hebrews advised young men to forbear the reading of it, till they were thirty years old.
+
+Which is Solomon's; which was composed by Solomon; but whether before his fall, or after his repentance, is not easy to determine, nor necessity to be known.
+
+## 1:1 :: barnes
+The “Song of songs,” i. e., the best or most excellent of songs.
+
+Which is Solomon’s - literally, “to” or “for Solomon,” i. e., belonging to Solomon as its author or concerning him as its subject. In a title or inscription, the former interpretation is to be preferred.
+
+## 1:1 :: clarke
+THE SONG OF SOLOMON
+
+-Year from the Creation of the World, according to Archbishop Usher, 2990.
+
+-Year from the Flood of Noah, according to the common Hebrew text, 1334.
+
+-Year before the birth of Christ, 1010. -Year before the vulgar era of Christ's nativity, 1014.
+
+CHAPTER I
+
+The bride's love to her spouse, 1-5.
+
+She confesses her unworthiness; desires to be directed to the
+
+flock, 6, 7;
+
+and she is directed to the shepherds' tents, 8.
+
+The bridegroom describes his bride, and shows how he will
+
+provide for her, and how comfortably they are accommodated,
+
+9-17.
+
+NOTES ON CHAP. I
+
+Verse 1. The song of songs] A song of peculiar excellence. See the Introduction. The rabbins consider this superior to all songs. TEN songs, says the Targum, have been sung; but this excels them all.
+
+1. The first was sung by Adam when his sin was pardoned.
+
+2. The second was sung by Moses and the Israelites at the Red Sea.
+
+3. The third was sung by the Israelites when they drank of the rock in the wilderness.
+
+4. The fourth was sung by Moses when summoned to depart from this world.
+
+5. The fifth was sung by Joshua when the sun and moon stood still.
+
+6. The sixth was sung by Deborah and Barak after the defeat of Sisera.
+
+7. The seventh was sung by Hannah when the Lord promised her a son.
+
+8. The eighth was sung by David for all the mercies given him by God.
+
+9. The ninth is the present, sung in the spirit of prophecy by Solomon.
+
+10. The tenth is that which shall be sung by the children of Israel when restored from their captivities. See the Targum.
+
+## 1:1 :: trapp
+Song of Solomon 1:1 The song of songs, which [is] Solomon’s.
+
+Ver. 1. The song of songs.] Not a light love song - as some profane persons have fancied, and have therefore held it no part of the sacred canon - but a most excellent Epithalamium, a very divine ditty, a heavenly allegory, a mystical marriage song, called here the Song of Songs, as God is called the God of gods, {Deuteronomy 10:17} as Christ is called the King of kings, {Revelation 19:16} as the Most Holy is called the Holy of holies, to the which the Jewish doctors liken this canticle, as they do Ecclesiastes to the holy place, and Proverbs to the court, to signify that it is the treasury of the most sacred and highest mysteries of holy Scripture. {a} It streams out all along under the parable of a marriage, that full torrent of spiritual love that is between Christ and the Church {b} "This is a great mystery," saith that great apostle. {Ephesians 5:32} It passeth the capacity of man to understand it in the perfection of it. Hence the Jews permitted none to read this sacred song before thirty years of age. Let him that reads think he sees written over this Solomon’s porch, "Holiness to the Lord." {c} Procul hinc, procul este profani, nihil hic nisi castum. If any think this kind of dealing to be too light for so grave and weighty a matter, let them take heed, saith one, that in the height of their own hearts they do not proudly censure God and his order, who in many places useth the same similitude of marriage to express his love to his Church by, and interchangeably her duty toward him, as in Hosea 2:19 2 Corinthians 11:2 Ephesians 5:25, with Ephesians 5:22-24, where the apostle plainly alludeth and referreth to this song of songs in sundry passages, borrowing both matter and frame of speech from hence.
+
+Which is Solomon’s.] He was the penman, God the author. Of many other songs he was both author and instrument. {1 Kings 4:32} Not so of this, which therefore the Chaldee paraphrast here entitleth "songs and hymns," in the plural, for the surpassing excellence of it, "which Solomon the prophet, the King of Israel, uttered by the spirit of prophecy before the Lord, the Lord of all the earth." A prophet he was, and is therefore now in the kingdom of heaven, notwithstanding his foul fall, whereof he repented. For as it is not the falling into the water that drowns, but lying in it, so neither is it the failing into sin that damns, but dying in it. Solomon was also King of Israel, and surpassed all the kings of the earth in wealth and wisdom, {2 Chronicles 9:22} yea, he was wiser than all men. {1 Kings 4:31} And as himself was a king, so he made this singular song, as David did the 45th Psalm, "concerning the King," Christ and his spiritual marriage to the Church, who is also called Solomon, {Song of Solomon 3:11} and "greater than Solomon." {Matthew 12:42} If, therefore, either the worth of the writer or the weightiness of the matter may make to the commendation of any book, this wants for neither. That is a silly exception of some against this song, as if not canonical, because God is not once named in it; for as oft as the bridegroom is brought in speaking here, so oft Christ himself speaketh, who is "God blessed for ever." {Romans 9:5} Besides, whereas Solomon made "a thousand songs and five," {1 Kings 4:32} this only, as being the chief of all, and part of the holy canon, hath been hitherto kept safe when the rest are lost, in the cabinet of God’s special providence, and in the chest of the Jews, God’s faithful library keepers. {Romans 3:1-2; John 5:39} It being not the will of our heavenly Father that any one hair of that sacred head should fall to the ground.
+
+{a} Theodoret. lib. v. De Provid. Sic caena a Dionysio caeremonia caeremoniarum, et ab alio Pascha celebritas celebritatum dicitur.
+
+{b} Jerome, Proaem. in Ezek.
+
+{c} T. W. on Cantic.
+
+## 1:1 :: wesley
+The song - The most excellent of all songs. And so this might well be called, whether you consider the author of it, who was a great prince, and the wisest of all mortal men; or the subject of it, which is not Solomon, but a greater than Solomon, even Christ, and his marriage with the church; or the matter of it, which is most lofty, containing in it the noblest of all the mysteries contained either in the Old or the New Testament; most pious and pathetical, breathing forth the hottest flames of love between Christ and his people, most sweet and comfortable, and useful to all that read it with serious and Christian eyes.
+
 ## 1:2 :: geneva
 (a) This is spoken in the person of the Church, or of the faithful soul inflamed with the desire of Christ, whom she loves.
 
@@ -12,6 +87,53 @@ Let him kiss me with the kisses of his mouth,.... That is, Solomon; Christ, the 
 for thy love is better than wine; or "loves" (p); which may denote the abundance of it; the many blessings of grace which flow from it; and the various ways in which it is expressed; as well as the high esteem the church had of it. This is said to be "better than wine"; for the antiquity of it, it being from everlasting; and for the purity of it, being free from all dregs of dissimulation and deceit on the part of Christ, and from all merit, motives, and conditions, on the part of the church; for its plenty, being shed plenteously in the hearts of believers, and who may drink abundantly of it; and for its freeness and cheapness, being to be had without money and without price; and it is preferable to wine for the effects of it; which not only revives and cheers heavy hearts, but quickens dead sinners, and comforts distressed saints; and of which they may drink plentifully, without hurt, yea, to great advantage.
 
 (n)  "uno tantum, vel altero de osculis oris sui", Michaelis; so Gussetius, p. 446. (o) Salmuth. in Pancirol. Memorab. Rer. par. 1. tit. 46. p. 215. (p) "amores tui", Pagninus, Montanus, Junius & Tremellius, Piscator, &c.
+
+## 1:2 :: poole
+Let him kiss me with the kisses of his mouth. The beginning of this book is abrupt, and may seem disorderly; but is very suitable to and usual in writings of this nature, wherein things are not related in an historical and exquisite order, but that which was first done is brought in as it were accidentally after many other passages; as we see in Homer, and Virgil, and in the Greek and Latin comedians. These are the words of the spouse, as all acknowledge, wherein she breatheth forth her passionate love to the Bridegroom, whom she doth not name, but only intimate by the pronoun relative him, which is here put without and for the antecedent, as Psa 87:1; 114:2; Joh 20:15; which manner of expression she useth, because it was needless to name him, as being so well known to the person or persons to whom site speaks, and being the only person who was continually in her thoughts and speeches. By kisses, which were the usual tokens of love and good will, she means nothing else but the communications and manifestations of his love and favour to her, as the following clause explains this; his graces and comforts breathed into her from the mouth and Spirit of Christ.
+
+Thy love: this sudden change of the person is frequent, especially in such pathetical discourses. First she speaks of him as absent, and at a distance, but speedily grows into more acquaintance with him, and by ardent desire in faith embraceth him as present.
+
+Than wine; than the most delicious meats or drinks, or than all sensual delights, this one kind being synecdochically put for all the rest, as it is Est 5:6; Job 1:13; Pro 9:2; Ecc 2:3.
+
+## 1:2 :: barnes
+the prologue. - The Song commences with two stanzas in praise of the king (now absent) by a chorus of virgins belonging to the royal household. Expositors, Jewish and Christian, interpret the whole as spoken by the Church of the heavenly Bridegroom.
+
+Son 1:2
+
+Let him kiss me - Christian expositors have regarded this as a prayer of the Church under the old covenant for closer communion with the Godhead through the Incarnation. Thus, Gregory: “Every precept of Christ received by the Church is as one of His kisses.”
+
+Thy love - Better as margin, i. e., thy endearments or tokens of affection are more desired than any other delights.
+
+Son 1:3
+
+Because ... - Better, For fragrance are thine ointments good, making with the clause that follows two steps of a climax: “thy perfumes are good, thy name the best of all perfumes.” “Ointments” here are unguents or fragrant oils largely used for anointing at entertainments (compare Psa 23:5; Luk 7:46; Joh 12:3).
+
+Thy name ... poured forth - As unguents are the sweeter for diffusion, so the king’s name the wider it is known.
+
+Son 1:4
+
+The king hath brought me - Made me a member of his household. This is true of every member of the chorus as well as of the bride.
+
+The upright love thee - Better as in the margin: uprightly do they (i. e., “the virgins” of Son 1:3) love thee. Compare the use of the same word in Psa 58:1; Pro 23:31.
+
+## 1:2 :: clarke
+Verse 2. Let him kiss me, c.] She speaks of the bridegroom in the third person, to testify her own modesty, and to show him the greater respect.
+
+Thy love is better than wine.] The versions in general translate דדיך dodeyca, thy breasts and they are said to represent, spiritually, the Old and New Testaments.
+
+## 1:2 :: trapp
+Song of Solomon 1:2 Let him kiss me with the kisses of his mouth: for thy love [is] better than wine.
+
+Ver. 2. Let him kiss me with the kisses of his mouth.] It must be premised and remembered that this book is penitus allegoricus et parabolicus, as one saith, allegorical throughout, and aboundeth all along with types and figures, with parables and similitudes. Quot verba, tot sacramenta, So many words, so many mysteries, saith Jerome of the Revelation, which made Cajetan not dare to comment upon it. {a} The like may be truly affirmed of the Canticles; nay, we may say of it in a special manner, as Possevinus doth of the whole Hebrew Bible, tot esse sacramenta, quot literae, tot mysteria, quot puncta, tot arcana, quot apices. so much is sacred, how many books, so much is mysterious, how many marked with vowel points, so much is secret, how many marked vowels. {b} Hence Psellus in Theodoret asketh pardon for presuming to expound it. But difficilium facilis est venia; et, in magnis voluisse sat est: In hard things the pardon is easy, and in high things let a man show his goodwill and it sufficeth. The matter of this book hath been pointed at already; as for the form of it, it is dramatic and dialogistical. The chief speakers are not Solomon and the Shulamite, as Castalio makes it, but Christ and his Church. Christ also hath his associates, those friends of the bridegroom, {John 3:29} viz., the prophets, apostles, pastors, and teachers, who put in a word sometimes; as likewise do the fellow friends of the bride - viz., whole churches, or particular Christians. The bride begins here abruptly, after the manner of a tragedy, through impatience of love, and a holy impotence of desire after, not a union only, but a unity also with him whom her soul loveth. "Let him kiss me," &c. Kissing is a token of love, {1 Peter 5:14 Luke 7:45} and of reconciliation. {2 Samuel 14:33} And albeit καταφιλειν ουκ εστι φιλειν, as Philo observeth, love is not always in a kiss - Joab and Judas could kiss and kill, Caveatur osculum Iscarioticum, consign their treachery with so sweet a symbol of amity {1 Peter 1:22} - yet those that "love out of a pure heart fervently," do therefore kiss, as desiring to transfuse, if it might be, the souls of either into other, and to become one with the party so beloved, and in the best sense suaviated. {kissed} That, therefore, which the Church here desireth, is not so much Christ’s coming in the flesh - that "God, who at sundry times and in divers manners had spoken in times past unto her by the prophets, would now speak unto her by his Son," {Hebrews 1:1-2} as some have sensed it - as that she may have utmost conjunction to him, and nearest communion with him, here as much as may be, and hereafter in all fulness of fruition. "Let him kiss me," and so seal up his hearty love unto me, even the "sure mercies of David." "With the kisses of his mouth"; not with one kiss only, with one pledge of his love, but with many - there is no satiety, no measure, no bounds or bottom of this holy love, as there is in carnal desires, ubi etiam vota post usum fastidio sunt. Neither covets she to kiss his hand, as they deal by kings, or his feet, as they do the pope’s, but his "mouth"; she would have true kisses, the basia, the busses of those lips, whereinto "grace is poured," {Psalms 45:2 and wherehence those words of grace are uttered {Matthew 5:2-12} "He openeth his mouth with wisdom, and in his lips is the law of kindness." {Proverbs 31:26} Hence her affectionate desires, her earnest pantings, inquietations, and unsatisfiablenesses. She must have Christ, or else she dies; she must have the "kisses of Christ’s mouth," even those sweet pledges of love in his Word, or she cannot be contented, but will complain, in the confluence of all other comforts, as Abraham did, "Lord God, what wilt thou give me, seeing I go childless?" {Genesis 15:2} or as Artabazus in Xenophon did, when Cyrus had given him a cup of gold and Chrysantas a kiss in token of his special favour, saying that the cup that he gave him was nothing so good gold as the kiss that he gave Chrysantas. The poet’s fable, that the moon was wont to come down from her orb to kiss Endymion. It is a certain truth that Christ came down from heaven to reconcile us to his Father, to unite us to himself, and still to communicate unto our souls the sense of his love, the feeling of his favour, the sweet breath of his Holy Spirit.
+
+For thy love is better than wine.] Heb., Loves. The Septuagint and Vulgate render it ubera, thy breasts; but that is not so proper, since it is the Church that here speaks to Christ, and by the sudden change of person shows the strength and liveliness of her affection, as by the plural "loves," she means all fruits of his love, righteousness, peace, joy in the Holy Ghost, assurance of heaven, which Mr Latimer calls the deserts of the feast of a good conscience. There are other dainty dishes at that feast, but this is the banquet, this is "better than wine," which yet is a very comfortable creature, {Psalms 104:15} and highly set by. {Psalms 4:7} Plato calls wine a music, miseriarum humanarum μαλακτικα, the chief allayments of men’s miseries.
+
+{a} Apocalypsin fateor me nescire exponere, &c., exponat cui Deus concesserit. - Cajet.
+
+{b} Possev. in Biblioth. Select.
+
+## 1:2 :: wesley
+Let him - The beginning is abrupt; but is suitable to, and usual in writing of this nature, wherein things are not related in an historical and exquisite order, but that which was first done is brought in, as it were accidentally, after many other passages: as we see in Homer, and Virgil, and others. These are the words of the spouse, wherein she breathes forth her passionate love to the bridegroom, whom she does not name; because it was needless, as being so well known to the persons, to whom she speaks, and being the only person who was continually in her thoughts. By kisses, the usual tokens of love and good - will, she means the communications of his love and favour, his graces and comforts breathed into her from the Spirit of Christ. Thy love - This sudden change of the person is frequent, in pathetic discourses. First she speaks of him as absent, but speedily grows into more acquaintance with him, and by ardent desire and faith, embraces him as present. Wine - Than the most delicious meat or drink, or than all sensible delights, one kind being put for all.
 
 ## 1:3 :: geneva
 (b) The feeling of your great benefits. (c) They that are pure in heart and conversation.
@@ -24,6 +146,48 @@ thy name is as ointment poured forth; which emits the greater odour for its bein
 therefore do the virgins love thee: for the preciousness of his person, the fulness of grace in him, and the truths of his Gospel: and which love shows itself in a desire of his presence, and communion with him; in a regard to his word and worship, to his truths and ordinances; and to his people, to conversation and communion with them. By these virgins are meant either congregational churches that strictly adhere to Christ, and to his pure worship; or particular believers, for their inviolate attachment to him; for the singleness and sincerity of their love to him; for their uncorruptness in the doctrine of faith; for the truth and spirituality of their worship; for the purity of their lives and conversations; for their beauty and comeliness through Christ; for their colourful and costly attire, being clothed with his righteousness; and for their modest behaviour, having the ornament of a meek and quiet spirit.
 
 (q) "Nam omuium unguentum odos prae tua nautea est", Plauti Curculio, Acts 1. Sc. 2. v. 5. (r) "Nomen nectari dulcius beato", Martial. l. 9. Epigr. 9.
+
+## 1:3 :: poole
+Because of the savour of thy good ointments; because of those excellent gifts and graces of God’s Spirit wherewith thou art replenished, and which flow from thee upon thy members,
+
+Thy name; either,
+
+1. Thou thyself;
+
+names being oft put for persons, as Act 1:15; Rev 3:4. Or rather,
+
+2. Thy fame or report, the very mention of thee, and all those things by which thou makest thyself known to men, thy word, and particularly thine offers and promises of pardon and salvation made to sinners, and all thy works, both ordinary and miraculous, especially that great work of redemption.
+
+Is as ointment poured forth; most lovely, and acceptable, and refreshing.
+
+The virgins, called the companions of the bride, Psa 45:14, particular believers, who are called virgins, 2Co 11:2; Rev 14:4, who have their senses exercised to perceive this sweetness and fulness of Christ.
+
+## 1:3 :: clarke
+Verse 3. Thy name is as ointment poured forth] Ointments and perfumes were, and still are, in great request among the Asiatics. They occur constantly in their entertainments. Thy name is as refreshing to my heart, as the best perfumes diffused through a chamber are to the senses of the guests.
+
+Therefore do the virgins love thee.] She means herself; but uses this periphrasis through modesty.
+
+## 1:3 :: trapp
+Song of Solomon 1:3 Because of the savour of thy good ointments thy name [is as] ointment poured forth, therefore do the virgins love thee.
+
+Ver. 3. Because of the savour of thy good ointments.] Or, To smell to, thy ointments are best. Odoratissimus es. As the panther casts abroad a fragrant savour; as Alexander the Great is said to have had a natural sweetness with him by reason of the good temperament of his body; so, and much more than so, the Lord Christ, that sweetest of sweets. He kisseth his poor persecuted people, as Constantine once kissed Paphnutius’s lost eye; {a} and departing, for here he comes but as a suitor only till the marriage be made up in heaven, he leaves such a sweet scent behind him, such a balmy verdure, as attracts all good hearts unto him, so that where this all-quickening carcase is there would "the eagles be also." {Matthew 24:28} The Israelites removed their tents from Mithcah, which signifies sweetness, to Hashmonah, which signifies swiftness; {Numbers 33:29} to teach us, saith one, that the saints have no sooner tasted Christ’s sweetness, but they are carried after him presently with incredible swiftness. Hence they are said to have "a nose like the tower of Lebanon," {Song of Solomon 7:4} for their singular sagacity in smelling after Christ, and to flee to the holy assemblies, where Christ’s odours are beaten out to the smell, "as the clouds," or "as the doves to their windows." {Isaiah 60:8} For what reason? they have "their senses habitually exercised to discern good and evil," {Hebrews 5:14} and "their love abounds yet more and more in knowledge and in all judgment." {Philippians 1:9}
+
+Thy name is an ointment poured forth.] There is an elegant allusion in the original between Shem and Shemen - that is, name, and ointment. And Christ hath his name both in Hebrew and Greek from ointment; {b} for these three words in signification are all one, Messiah, Christ, Anointed. See the reason, Isaiah 61:1, "The spirit of the Lord," - that oil of gladness {Hebrews 1:9} - "is upon me, because he hath anointed, and appointed, me to preach good tidings to the meek"; 2 Corinthians 2:2; 2 Corinthians 2:14-16, &c. Now when this is done to the life, when Christ crucified is preached, when the Holy Ghost in the mouth and ministry of his faithful servants shall take of Christ’s excellencies, as it is his office to do, {John 16:14} and hold them out to the world; when he shall hold up the tapestry, as it were, and shew men the Lord Christ, with an Ecce virum, Behold the man, that one mediator between God and man, the man Christ Jesus; {1 Timothy 2:5} see him in his natures, in his offices, in his works, in the blessed effects of all; this cannot but stir up wonderful loves in all good souls; with hearty wishes, that "if any one love not the Lord Jesus Christ, he may be Anathema Maranatha," {1 Corinthians 16:22} accursed upon accursed, and put over to God to punish.
+
+Therefore the virgins love thee,] i.e., All that are adjoined to me in comely sort, as chaste damosels to their mother and mistress. The elect and faithful are called virgins for their spiritual chastity. They are God’s hidden ones, as the word {c} here used signifieth, as they are called; {Psalms 83:3} they are not defiled with the corruptions that are in the world through lust, for they are virgins; {Revelation 14:4} else the bride would not suffer them about her. {Psalms 45:14} Of Queen Elizabeth it is said, that she never suffered any lady to approach her presence of whose stain she had but the least suspicion. {d} "These follow the Lamb wheresoever he goeth," (ib.), as the other creatures follow the panther for his sweet odours; as birds of prey are carried after carcases. "Whom having not seen, yet ye love," and can do no less, {1 Peter 1:8} "because he first loved you," and hath "shed abroad his love in your hearts by his holy Spirit." {1 John 4:19 Romans 5:5} Amate amorem illius, oh love his love, saith Bernard, and cry out with Ignatius, O ερως ο εμος εσταυρωται, My love was crucified. If the centurion in the Gospel were held worthy of respect because he "loved our nation," said those Jews, "and built us a synagogue," {Luke 7:5} what shall we say of Christ, who "loved us, and washed us with his own blood" &c.? {Revelation 1:5} "Herein was love," &c. And should not love be the whetstone of love? {e} should we not reciprocate? shall we be worse than publicans? shall not the love of Christ constrain us? &c. {2 Corinthians 5:14}
+
+{a} Eusebius.
+
+{b} משׁיה, χριστος
+
+{c} עלמות, puellae absconditae; propter secretiorem educationem. - Riv.
+
+{d} Speed, 1236.
+
+{e} Cos amoris amor.
+
+## 1:3 :: wesley
+Ointments - Because of those excellent gifts and graces of God's Spirit wherewith thou art replenished. Thy name - Thy report, the very mention of thee, and all those things by which thou makest thyself known to men, thy word, particularly thine offers of pardon and salvation to sinners; and all thy works, especially that great work of redemption is most acceptable, and refreshing. The virgins - called the companions of the bride, Psal 45:14, particular believers, who are called virgins, 2Cor 11:2 Rev 14:4, who have their senses exercised to perceive this sweetness and fulness of Christ.
 
 ## 1:4 :: geneva
 (d) The faithful confess that they cannot come to Christ, unless they are drawn. (e) Meaning the secret joy that is not known to the world.
@@ -43,6 +207,64 @@ the upright love thee; or "uprightnesses" (u); men of upright hearts and convers
 
 (s) "ut carramus", so some in Marekius. (t) "Quum introduxerit me", Junius & Tremellius, Piscator, so Schmidt. (u)  Sept. "rectitudines", Montanus, Vatablus, Marekius, Michaeilis, so some in Vatablus. (w) Junius & Tremellius; so Cocceius and Jarchi.
 
+## 1:4 :: poole
+Draw me; by thy grace and Holy Spirit effectually inclining my heart to come unto thee, as this phrase implies, Jer 31:3; Hos 11:4; Joh 6:44,45. As thou hast outwardly called and invited me, so do thou inwardly move me, who am naturally averse and backward to follow thee.
+
+We; both I thy spouse, and the virgins my companions. And this change of numbers teaches us that the spouse in this book is one great body, consisting of many members, of whom therefore he speaks sometimes in the singular, and sometimes in the plural number.
+
+Will run after thee; will follow thee readily, and cheerfully, and swiftly; which is opposed to her former sluggishness and listlessness. We will not receive thy grace in vain, but will improve it, and co-operate with it, and stir up all our strength to serve and obey thee.
+
+The king; Christ, my Husband and Lord, the King of his church, as he is oft called, the King of kings, &c.
+
+Hath brought me, Heb. hath caused me to come, by drawing me as I desired. He hath answered my prayer.
+
+Into his chambers, where I may most freely and familiarly converse with him, and enjoy him. He hath taken me into intimate communion with himself. These
+
+chambers seem to note either,
+
+1. Those heavenly mansions into which believers are sometimes said to be brought, even in this life, as Eph 2:6, because they have a lively faith, and a well-grounded hope and assurance, and some comfortable foretastes of that blessed state. Or rather,
+
+2. Those places and conditions upon earth in which they enjoy the special favour and fellowship of God in Christ, as the public assemblies, in which Christ is in a peculiar manner present, Mat 18:20, where his word and ordinances are dispensed, and where he poureth forth his Spirit and blessings, and speaks great peace, and gives forth his loves unto his people. Yea, even the private closets wherein believers enjoy much of Christ, by prayer, and praise, and reading, and meditation, are such chambers also; for it is not the place, but the state, or privilege, which is here signified, and which is considerable.
+
+In thee; or, for thee; in or for thy love and favour to us, which is the principal cause of our joy.
+
+Remember, or commemorate, or celebrate. This shall be the matter of our thoughts and discourses.
+
+The upright; those chaste and sincere virgins mentioned Son 1:3, who are here opposed to hypocritical professors.
+
+## 1:4 :: clarke
+Verse 4. Draw me] Let me have the full assurance of thy affection.
+
+We will run after thee] Speaking in the plural through modesty, while still herself is meant.
+
+The king hath brought me] My spouse is a potentate, a mighty king, no ordinary person.
+
+Into his chambers] He has favoured me with his utmost confidence.
+
+The upright love thee.] The most perfect and accomplished find thee worthy of their highest esteem.
+
+## 1:4 :: trapp
+Song of Solomon 1:4 Draw me, we will run after thee: the king hath brought me into his chambers: we will be glad and rejoice in thee, we will remember thy love more than wine: the upright love thee.
+
+Ver. 4. Draw me.] Those very virgins, though they love Christ, and are affected with his incomparable sweetness, to the slighting of earthly vanities, and all tasteless fooleries of this present life, yet are they sensible of sundry obstacles and back-biasses, which cause them to call for help from heaven, "Draw me," &c., scil., by the effectual working of thy mighty Spirit, and by "the cords of kindness," {Hosea 11:4} that irresistible grace of thine, whereby thou dost fortiter, but yet suaviter, powerfully, but yet sweetly work upon the wills of them that belong to thee; and by a merciful violence pull them out of Satan’s paws, yea, bring them from the jaws of hell to the joys of heaven. {Jeremiah 31:3}
+
+We will run after thee.] We will not only follow thee, as the straw follows the jet, or as iron the loadstone, as the seaman’s needle doth the north pole, or as the hop in its growing follows the course of the sun from east to west, winding about the pole, and will rather break than do otherwise; but we will "fulfil after thee," {a} as Caleb did; {Numbers 14:24} we will "run after thee," as David did; yea, we will so "run," {Psalms 119:32} that we may obtain, "finish our course, and receive our crown," {2 Timothy 4:7-8} whereof we shall not fail, if we run regularly, run forthright, {Proverbs 4:25} run after Christ, as the Church here promiseth to do, and not step before him, as Peter presumed to do, and therefore heard, "Get thee behind me, Satan." {Matthew 16:23} Christ is our "forerunner, gone before us into heaven." {Hebrews 6:10} We must "come after him," {Luke 9:23} press his footsteps, {1 Peter 2:21} follow him close, {Matthew 16:24 Ephesians 5:1} and, having him ever in our eye, "run with patience the race that is set before us." {Hebrews 12:1-2} Rubs and remoras {delays} we shall be sure to meet with, but that must not make us stop or step back. Christ ran with a courage, though he ran with the cross upon his shoulders all the way. "Gird up your loins," {1 Peter 1:13} and do likewise. Run to get the race, said blessed Bradford to his fellow sufferers, you are even almost at your journey’s end. If there be any way to heaven on horseback, it is by the cross. Look to the joy that is set before you, as Christ did; "steal a look from glory," as Moses did, απεβλεπε, {Hebrews 11:26} "lest ye be wearied and faint," or "loosened," εκλυομενοι, {Hebrews 12:3} as the nerves are in a swoon or palsy. "Lift up the hands that hang down, and the feeble knees." {Hebrews 12:12} Lift up your feet, as Jacob did, {Genesis 29:1, marg.} after the vision at Bethel, and take long strides to Christ. Think thou hearest him say, as Cicero did once to his friend, Quamobrem, si me amas tantum, quantum profecto amas, si dormis, expergiscere; si stas, ingredere; si ingrederis, curre; si curris, advola. Credibile non est quantum ego in amore et fide tua ponam, {b} i.e., Wherefore if thou lovest me, as I am sure thou dost, if thou be asleep, wake thyself; if thou standest stilI, set forward; if thou art upon thy way, run to me; if thou art a-running, fly to me: little dost thou think how much I set by thy love and faithfulness. Therefore haste, haste, haste. "The joy of the Lord shall be thy strength," {Nehemiah 8:10} so that thou shalt "walk and not be weary, run and not faint." {Isaiah 40:31}
+
+The king hath brought me into his chambers.] Into the bridechamber of heaven, and hath "made me sit together in heavenly places in Christ Jesus," mine head and husband, {Ephesians 2:6} yea, into the inward part of the bedchamber, as the word here used signifieth, {Song of Solomon 3:4} there to have familiarity with him, that I may be filled with his graces, {John 1:16} and bring forth fruit to God. {Romans 7:4}
+
+We will be glad and rejoice in thee.] Be glad inwardly, and rejoice outwardly; not in thy love tokens so much as in thyself. Vix diligitur Iesus propter Iesum. They that rejoice in anything but Christ, "rejoice in a thing of nought" (Amos 6:13, with Song of Solomon 1:4-6). The beginning of epistles and letters anciently was Gaudete in Domino, rejoice in the Lord.
+
+We will remember thy love.] Or, Rehearse it. Men cannot but think and speak much of what they love and like. If David’s "heart be inditing a good matter," a song of love, his "tongue" will soon be the "pen of a ready writer." {Psalms 45:1-2} And as people, when drunk with wine, wherein is excess, are apt to sing and shout; so those that are filled with the Spirit cannot but utter those magnalia Dei, the wonderful works of God, {Acts 2:11} yea, express their spiritual jollity in "psalms, and hymns, and spiritual songs." {Ephesians 5:18-19}
+
+The upright love thee.] Heb., Uprightness; the abstract for the concrete, as pride for proud, {Jeremiah 50:31} rebellion for rebellious. {Ezekiel 2:7} This seemeth to be added to exclude hypocrites, those hangers on. They seem to love God, none more, but it is from the teeth outward only; and Christ may well say to them, as she did to Samson, "How canst thou say thou lovest me, when thy heart is not with me?" {Judges 16:15} Their hearts are upon their covetousness, then when with their mouths they make love, {Ezekiel 33:31} as the eagle hath his eye upon the prey when he soareth highest toward heaven. They follow Christ more for the loaves than for love, {John 6:26} they "serve not God, but serve themselves" {Romans 16:18} upon him; they serve him for gain, as children will not say their prayers unless we promise them their breakfasts. Sincerity is an utter enemy to sinisterity.
+
+{a} "John fulfilled his course." {Acts 13:25}
+
+{b} Cicero, Epist. Fami’.
+
+## 1:4 :: wesley
+Draw me - By thy grace and holy spirit. We - Both I, thy spouse, and the virgins, my companions. And this change of numbers teaches us that the spouse is one great body, consisting of many members. Run - Will follow thee readily, chearfully, and swiftly. The king - Christ, the king of his church, hath answered my prayer. Chambers - Where I may freely converse with him, and enjoy him. He hath taken me into intimate communion with himself. Remember - This shall be the matter of our thoughts and discourses.
+
 ## 1:5 :: geneva
 (f) The Church confesses her spots and sin, but has confidence in the favour of Christ. (g) Kedar was Ishmael's son, of whom came the Arabians that dwelt in tents. (h) Which within were all set with precious stones and jewels.
 
@@ -56,6 +278,89 @@ as the tents of Kedar, as the curtains of Solomon: each of which are thought by 
 And for her comeliness the church compares herself either to the curtains of Solomon, about his bed, or to the rich hangings of tapestry in the several apartments of his palace, which no doubt were very costly and magnificent.
 
 (x) "Nigra per naturam, formosa per gratiam", Aug. de Tempore, serm. 201. p. 354. tom. 10. "Fusca per culpam, decora per gratiam", Ambros. in Psal. cxviii. octon. 2. col. 881. tom. 2.((y) "optabilis", Pagninus, Montanus, Tigurine version, Mercerus; so Aben Ezra. (z) Travels, p. 220. edit. 2. See Plin. Nat. Hist. l. 6. c. 28. Solin. Polyhist. c. 46.
+
+## 1:5 :: poole
+I am black. It might be objected, Who art thou, that thou shouldst have or pretend to such a royal Bridegroom, and such honours and favours? To this the church answers, I confess, as to myself and outward appearance in the eyes of the world, I have not that pomp and beauty which men admire, but am black, contemptible and deformed, both for my own infirmities and disorders, and for the scandals of some of my own members, and for the reproaches and persecutions of worldly men. She alludes to the complexion of Pharaoh’s daughter, who was black.
+
+But comely; yet I am glorious within, Psa 45:13, and comely, through the beauty which my Husband hath put upon me, by his graces and blessings conferred upon me, such as justification and sanctification, &c.
+
+Daughters of Jerusalem; by which she understands particular believers, whose mother Jerusalem is called, Gal 4:26, who had joined themselves to her, especially young converts and weak Christians, who were startled and offended at the contemplation of her blackness.
+
+Of Kedar, i.e. of the wild Arabians, the posterity of Kedar, Gen 25:13, who dwelt in tents, which were black and uncomely, both in themselves, and by the injuries of the weather, to which they were constantly exposed.
+
+As the curtains of Solomon; as the hangings wherewith Solomon’s house was furnished, which none can doubt that they were most beautiful and glorious. So these two last clauses answer to the two first, and that in the same order in which they lie.
+
+## 1:5 :: barnes
+This section is made by the Targumist and other Jewish interpreters to adumbrate the condition of Israel in the wilderness; by some Christian expositors, that of the Gentile Church on her first conversion.
+
+Son 1:5
+
+I am black ... - Dark-hued, as the tents of Kedar with their black goats’ hair coverings, rough and weather-stained, “but comely (beautiful) as the rich hangings which adorn the pavilion of Solomon. Kedar was the name of an Arab tribe Gen 25:13; Psa 120:5. The word itself signifies “dark” or “black.” Possibly “tents of Kedar” stand here poetically for shepherds’ tents in general Isa 60:7.
+
+Son 1:6
+
+Look not upon me - In wonder or scorn at my swarthy hue. It was acquired in enforced but honest toil: the sun hath scanned me (or “glared upon me”) with his burning eye. The second word rendered “looked” is a word twice found in Job Job 20:9; Job 28:7, and indicates in the latter place the piercing glance of a bird of prey.
+
+My mother’s children, - Or, sons; a more affectionate designation than “brothers,” and implying the most intimate relationship.
+
+Angry - This anger was perhaps but a form of jealous care for their sister’s safety (compare Son 8:12). By engaging her in rustic labors they preserved her from idleness and temptation, albeit with a temporary loss of outward comeliness.
+
+Mine own vineyard - A figurative expression for herself or her beauty.
+
+Son 1:7
+
+whom my soul loveth - A phrase recurring several times. It expresses great intensity of affection.
+
+Feedest - i. e., “Pursuest thy occupation as a shepherd;” so she speaks figuratively of the Son of David. Compare Son 2:16; Son 6:3; Psa 23:1.
+
+Rest - Or, lie down; a term properly used of the couching of four-footed animals: “thy flock” is here therefore easily understood. Compare Eze 34:14-15; Psa 23:2; Jer 50:6.
+
+As one that turneth aside - Or, goeth astray like an outcast.
+
+Son 1:8
+
+The chorus, and not the king, are the speakers here. Their meaning seems to be: If thy beloved be indeed a shepherd, then seek him yonder among other shepherds, but if a king, thou wilt find him here in his royal dwelling.
+
+## 1:5 :: clarke
+Verse 5. I am black, but comely] This is literally true of many of the Asiatic women; though black or brown, they are exquisitely beautiful. Many of the Egyptian women are still fine; but their complexion is much inferior to that of the Palestine females. Though black or swarthy in my complexion, yet am I comely - well proportioned in every part.
+
+As the tents of Kedar] I am tawny, like the tents of the Arabians, and like the pavilions of Solomon, probably covered by a kind of tanned cloth. The daughters of Jerusalem are said to represent the synagogue; the bride, the Church of Christ. It is easy to find spiritual meanings: every creed will furnish them.
+
+## 1:5 :: trapp
+Song of Solomon 1:5 I [am] black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
+
+Ver. 5. I am black, but comely.] Heb., Black as the morning, or day dawning, which hath light and darkness, dimness at least, mixed together. It is not Hως ροδοδακτυλος, wherein there is more light than darkness, but κροκοπεπλος, wherein there is more darkness than light, as the grammarians distinguish. {a} This morning light is lovely, though not pure; so is the Church comely, though not dear. The coy daughters of Jerusalem might make a wonderment, that so black a dowdy, as the Church appeared to them that saw not her inward beauty, should ever hope to have love from the "fairest among men." We read how Aaron and Miriam murmured against Moses, who was "fair to God," {b} because of the brown skinned woman whom he had married. {Numbers 12:1} For answer to whom the spouse here grants that she is black, or blackish at least: - (1.) As having some hypocrites in her bosom, that as that blasted grain {c} {Matthew 13:25} smutcheth and sullieth the better sort; (2.) As being not fully freed from sin till after death. Sin is dejected, indeed, in the saints, but not utterly ejected while they are here. For what reason? It is in them as the spots of the leopard, not by accident, but by nature, which no art can cure, no water can wash off, because they are not in the skin, but in the flesh and bones, in the sinews and the most inward parts. Howbeit the Church is freed from the damning and domineering power of sin. And whereas (3.) She is looked upon as "black," {Job 30:30 Lamentations 4:8 Jeremiah 8:21} because of her afflictions, those fruits of sin, and seems to have lain among the pots, as the Psalmist hath it, places where scullions use to lie, and so are black and collied, yet shall she be "as the wings of a dove that are covered with silver," &c. {Psalms 68:13} Though she "sit in darkness, the Lord shall give her light." {Micah 7:8} And as black soap makes white clothes, so do sharp afflictions make holy hearts, where God is pleased to set in with his battle door, as that martyr said. {d} Puriores caelo afflictione facti sunt, saith Chrysostom of those that were praying for Peter. {Acts 12:13-17} And "some of them of understanding shall fall, to try them, and to purge, and to make them white," saith the prophet of those suffering saints. {Daniel 11:35} The face of the Church is never so beautiful as when it is washed with its own tears; as some faces appear most orientally fair when they are most instamped with sorrow. Christ did so. {Isaiah 52:14}
+
+But comely.] Or, Goodly, lovely, desirable, delectable, viz., for my double righteousness, those righteousnesses of the saints, {Revelation 19:8} imputed and imparted. Hence the Church may better sing than Sappho did -
+
+“ Si mihi difficilis formam natura negavit,
+
+Iustitia formae damna rependo meae.
+
+Ingenio formae damna rependo meae. ” - Ovid. Epist.
+
+As the tents of Kedar, as the curtains of Solomon.] Kedar signifieth black; and the Kedarens, a people of Arabia, descended from Ishmael, dwelt in black tents, made of hair cloth, and had no other houses; {e} they also dwelt not far from the Ethiopians, or blackmoors. {2 Chronicles 21:16}
+
+As the curtains, &c., ] i.e., As his costly tapestry and other sumptuous household stuff, whereof read 1 Kings 10:1-2, &c. Josephus {f} also makes mention of the Babylonish rich furniture wherewith Solomon’s rooms were hanged. These are to set forth the Church’s comeliness, as the other did her homeliness. Let none be despised for his outward meanness; for within that leathern purse may be a pearl. Christ himself was hidden under the carpenter’s son and a poor outside. {Isaiah 53:2}
+
+“ Saepe sub attrita latitat sapientia veste. ”
+
+Often under the surface lies hidden the vesture of wisdom.
+
+{a} Eustath. in Hom. Odyss.
+
+{b} αστειος τω Yεω. {Acts 7:20}
+
+{c} ζιζανιον, frumentum adustum,
+
+{d} Acts and Mon., 1486.
+
+{e} Plin., lib. vi. cap 28; Solin., cap. 26; Isaiah 13:20
+
+{f} Joseph., Antiq., lib. viii. 5.
+
+## 1:5 :: wesley
+Black - I confess, as to myself, I am contemptible and deformed. She alludes to the complexion of Pharaoh's daughter. Comely - Yet I am glorious within, and comely through the beauty which my husband hath put upon me, by his graces conferred upon me, in justification and sanctification. Daughters - By which she understands particular believers, whose mother, Jerusalem is called, Gal 4:26. The tents - Of the wild Arabians, the posterity of Kedar, Gen 25:13, who dwelt in tents, and were black and uncomely. The curtains - As the hangings wherewith Solomon's house was furnished, which none can doubt were most beautiful and glorious. So these two last clauses answer to the two first, and that in the same order in which they lie.
 
 ## 1:6 :: geneva
 (i) Consider not the Church by the outward appearance. (k) The corruption of nature through sin and afflictions. (l) My own brethren who should have most favoured me. (m) She confesses her own negligence.
@@ -75,6 +380,58 @@ but mine own vineyard have I not kept; which made her blacker still; her church 
 
 (a) "paululum denigrata", Pagninus, Mercerus, Junius & Tremellius, Piscator, Cocceius; so Ainsworth and Aben Ezra. (b) "Valde fusca", Bochart; "prorsus vel valde, et teta nigra", Marckius, Michaelis. (c) "Perusta solibus pernicis uxor", Horat. Epod. Ode 2. v. 41, 42. Theocrit. Idyll. 10. v. 27. (d) So Horace calls his own works "Vineta", Epist. l. 2. Ep. 1. v. 220. (e) A. Gell. Noct. Attic. l. 4. c. 12.
 
+## 1:6 :: poole
+Look not upon me, with wonder and disdain, because of my blackness, as it follows.
+
+Because the sun hath looked upon me: my blackness is not essential, and inseparable, but chiefly caused by the scorching beams of the sun, i.e. of sore persecutions and tribulations, which by God’s permission have befallen me, which are represented by the sun, Mat 13:6,21.
+
+My mother’s children; false brethren, who pretend that the church is their mother, with their actions demonstrate that God, the Husband of the church, is not their Father; hypocritical professors, who are, and ever were, the keenest enemies to the true church and people of God, Isa 66:5; Gal 4:29; false teachers, and their followers, who, by their corrupt doctrines, and divisions, and contentions which they raise, bring great mischief to the church. See 2Co 11:26; Gal 2:4.
+
+Were angry with me; or, fought against me, as the ancients render it, and so marred my beauty.
+
+They made me keeper of the vineyards, i.e. of their vineyards, for to these she opposeth her own, in the next clause. Having prevailed against me, they used me like a slave, putting me upon the most dishonourable and troublesome services, such as the keeping of the vineyards was esteemed, 2Ki 25:12; Isa 61:5; Mat 20:1-7.
+
+Mine own vineyard have I not kept; they gave me such a full and constant employment in their drudging work about their vineyards, that they left me no time to mind my own; they hindered me from doing my own duty, and from minding my own concerns; and therefore it is no wonder if in this posture and condition I be uncomely, and scorched by the sun. But because churches or societies of professors of religion, whether good or bad, are oft called vineyards, as Deu 32:32; Psa 80:8; Isa 5:1,2,7, this and the foregoing clause may be thus understood, that they endeavored to seduce and corrupt the church with false doctrines, and superstitious or idolatrous worship, and to oblige her to countenance and maintain them, and thereby disturbed and hindered her from her proper work, which was the propagation and advancement of the true doctrine and worship in particular assemblies and persons belonging, or to be brought in, to her.
+
+## 1:6 :: clarke
+Verse 6. Because the sun hath looked upon me] The bride gives here certain reasons why she was dark complexioned. "The sun hath looked upon me." I am sunburnt, tanned by the sun; being obliged, perhaps, through some domestic jealously or uneasiness, to keep much without: "My mother's children were angry; they made me keeper of the vineyards." Here the brown complexion of the Egyptians is attributed to the influence of the sun or climate.
+
+My mother's children were angry with me] Acted severely. The bringing of a foreigner to the throne would no doubt excite jealousy among the Jewish females; who, from their own superior complexion, national and religious advantages, might well suppose that Solomon should not have gone to Egypt for a wife and queen, while Judea could have furnished him with every kind of superior excellence.
+
+## 1:6 :: trapp
+Song of Solomon 1:6 Look not upon me, because I [am] black, because the sun hath looked upon me: my mother’s children were angry with me; they made me the keeper of the vineyards; [but] mine own vineyard have I not kept.
+
+Ver. 6. Look not upon me, because I am black.] "Look not upon me," viz., with a lofty look, with a coy countenance; fix not your eyes upon mine infirmities and miseries so as to disdain me, or to disesteem me for them. Blackish I am, I confess, tanned, and discoloured. The old Latin translation renders it "brown" - lovely brown we call it; belle brunette, the French; others "somewhat black," - q.d., My blackness is not so much as you may think for; judge not, therefore, according to the appearance; stumble not at my seeming deformities. A faithful man may fall far, but the seed abideth in him; the new nature cannot be lost; the oil of God’s Spirit, wherewith he is anointed, setteth the colours, which are of his own tempering, so sure on, and maketh them cleave so fast together, that it is impossible he should ever return to his own hue, to be coal black, as before. Howbeit he is subject to much affliction, anguish, and distress, as it were to the scorching of the sun; and that, with many that have not senses exercised to discern good and evil, renders him despicable; but that should not be. Of Queen Elizabeth it is said that she hated, no less than did Mithridates, such as maliciously persecuted virtue forsaken of fortune; {a} as when a deer is shot, the rest of the herd push him out of their company.
+
+Because the sun hath looked upon me.] By "sun" here some have understood the Sun of righteousness, whom, when the Church looks intently upon, she is bedazzled, and sees her own nothingness, in comparison to his incomparable brightness. Others by "sun" here will have original sin to be meant; which, indeed, hath brought the blackness of darkness upon the spirit of our minds, and bored out the eye of our understandings. The same original depravity they understand by the following words, "Sons of the same mother"; and by being "kindled with wrath," they understand sin increasing and raging, as it were; and by appointing the Church to "keep other vineyards," they understand the committing of the works of the flesh and the deeds of darkness with which she was, as it were, holden, so that she could do nothing else till the Lord had loosed her out of these chains. But they do best that by "sun" in this place understand the heat of persecution, and the parching of oppression, according to Matthew 13:6; Matthew 13:21 Lamentations 1:6; Lamentations 1:13-14, &c. What bonfires were here made in Queen Mary’s days, burning the dear saints of God to a black coal, lighting them up for tapers in a dark night, as they did in Nero’s days! After John Huss was burnt, his adversaries got his heart, which was left untouched by the fire, and beat it with their staves. The story of the Maccabees’ persecutions, prophesied of in Daniel 11:32-35, and recorded in Hebrews 11:35 to the end, is exceeding lamentable. Opposition is - as Calvin wrote to the French king - evangelii genius, and ecclesia est haeres crucis, saith Luther. {b} The Church hath its cross for its inheritance. "All that will live godly in Christ Jesus," if they be set upon it so to do, "shall suffer persecution"; there is no avoiding it. {2 Timothy 3:12} When Ignatius came to the wild beasts, Now, saith he, I begin to be a Christian, and not till now. That Christian, saith Mr Bradford, hath not yet learned his A B C in Christianity that hath not learned the lesson of the cross, {c} &c. Omnis Christianus crucianus. {d} This the worldling cannot away with; and although he "make a fair show in the flesh," or ευπροσωπησαι, "set a good face" on it, as the word signifies, as if he had set his face toward Sion, yet when it comes to a matter of suffering, he stumbles at the cross, and falls backwards. He will not "suffer persecution for the cross of Christ." {Galatians 6:12} He looks at the Church with a vulture’s eye, as though he would behold nothing in her but corruption and carrion. He makes an ill construction of her infirmities, and will not stick to say, if he have a mind to shake her off, that she is black and despicable, that she provides but poorly for her followers, that the great ones favour her as little as the lords of the Philistines did David, &c. Cicero veram religionem splendore imperii, gravitate nominis Romani, maiorum institutis, et Fortunae successibus metitur, {e} Cicero’s marks of the true religion were the largeness of the Roman empire, their spreading fame, their ancestors’ ordinances, and their singular success. The Papists have the like arguments for proof of their Church. But what saith Luther? Ego non habeo aliud contra Papae regnum robustius argumentum, quam quod sine cruce regnat: {f} I have no stronger argument against the Pope’s kingdom than this, that he reigns without the cross.
+
+My mother’s children were angry with me,] i.e., Worldly men, that are of the same human race that I am; these fretted at me, as Moab did at Israel, because they were of a different religion, {Numbers 22:3-4} or as Tobiah and his complices did at Nehemiah and his Jews. {Nehemiah 6:1} It was quarrel enough to Jerusalem that it would not be miserable. Hypocrites and heretics especially are here understood, as some conceive, such as pretend to be children of the Church, and her greatest friends as the Donatists would be the only Christians, and after them the Rogatian heretics called themselves the only catholics. So did the Arians, and so do the Papists, whose anger against the true children of the Church is far hotter than Nebuchadnezzar’s oven after it had been seven times heated for those three constant worthies. Hypocritis nihil est crudelius impatientius et vindietae cupidius, saith Luther, who had the experience of it, plane sunt serpentes, &c.: There is not a more cruel creature, more impatient and vindictive, than a hypocrite. He is as angry as an asp, as revengeful as a serpent, &c. He is of the serpentine seed, and carries the old "enmity," {Genesis 3:15} Cain’s club. {Genesis 4:8 John 3:12} "Your brethren that hated you, that cast you out for my name’s sake, said, Let the Lord be glorified." {Isaiah 66:5} Here was a fair glove drawn upon a foul hand. In nomine Domini incipit omne malum, In the name of God began all wickedness, was grown to a proverb here in times of Popery. {g}
+
+They made me the keeper of the vineyards.] No marvel, therefore, that I am sunburnt, since I have "borne the burden and heat of the day"; {Matthew 20:12} it hath been my task to keep out boars, foxes, and other noisome creatures; yea, it hath been my lot to be put upon some servile offices - as those poor vinedressers were {2 Kings 25:12} - not so suitable to my place and station assigned me by God; yea, although I am "dead with Christ from the rudiments of the world, yet as though living in the world," I have by these impostors and impositors been made to dogmatise (δογματιζεσθε) after the commandments and doctrines of men. {Colossians 2:20; Colossians 2:22}
+
+But mine own vineyard have I not kept,] q.d., Being burdened with human rights and traditions, and having been the "servant of men," {1 Corinthians 7:23} I have departed from the duty that God prescribed unto me. Sane bene, "Full well truly have I rejected or slighted the commandment of God, that I might keep men’s tradition." {Mark 7:9} Thus she shames and shents {hesitates} herself; she blusheth and bleedeth before the Lord for her carelessness in duty. Yea, she tells the world the true reason of her present blackness; somewhat she had to say against others, but most against herself. "After I was made known to myself," {h} said Ephraim - scil., by looking in the glass of God’s law - "I repented." {Jeremiah 31:19} Get thee this law, as a glass to look in, said Mr Bradford, so shalt thou see thy face foul arrayed, and so shamefully saucy, mangy, pocky, and scabbed, that thou canst not but be sorry at the sight thereof. Thus he. {i} Physicians, in some kind of unseemly convulsions, wish their patients to look themselves in a glass, which will help them to strive the more, when they shall see their own deformities. It is fit we should oft reflect and see "every man the plague of his heart," {1 Kings 8:38} the "error" {Psalms 19:12} of his life, keeping our hearts soft, supple, and soluble; for softness of heart discovers sin, as blots do run abroad and seem biggest in wet paper. When the cockatrice’s egg is crushed, it "breaks out into a viper." {Isaiah 59:5}
+
+{a} Camden’s Elizabeth.
+
+{b} Luth. in Gen. xxix.
+
+{c} Acts and Mon.
+
+{d} Luth.
+
+{e} Cic. pro. L. Flavio.
+
+{f} Luth., tom. ii.
+
+{g} Acts and Mon.
+
+{h} Postquam ostensum fuerit mihi. - Trem.
+
+{i} Serm of Repent., p. 26.
+
+## 1:6 :: wesley
+Look not - With wonder and disdain. Mother's children - False brethren, who pretend that the church is their mother, when their actions demonstrate, that God, the husband of the church, is not their father; hypocritial professors, who are, and ever were, the keenest enemies; false teachers, and their followers, who by their corrupt doctrines, and divisions, and contentions, bring great mischief to the church. Made me - Having prevailed against me, they used me like a slave, putting me upon the most troublesome services, such as the keeping of the vineyards was esteemed, 2Kings 25:12 Isa 61:5 Matt 20:1 - 7. Not kept - They gave me such a full employment in the drudging work about their vineyards, that they left me no time to mind my own; they hindered me from doing my own duty, and from minding my own concerns. And therefore it is no wonder if I be uncomely and scorched by the sun.
+
 ## 1:7 :: geneva
 (n) The spouse feeling her fault flees to her husband only for comfort. (o) Whom you have called to the dignity of pastors, and they set forth their own dreams instead of your doctrine.
 
@@ -91,6 +448,70 @@ for why should I be as one that turneth aside by the flocks of thy companions? n
 
 (f)  "quomodo pascas?" Tigurine version; so the Syriac version and Jarchi; see Ainsworth. (g) "Inde, ubi quarta sitim coeli collegetit hora", Virgil. Georgic. l. 3. v. 327. (h) Platonis Phaedrus, p. 1230. (i) So Stockius, p. 302. (k) "quasi operiens se", Piscator; "ut obnubens", Cocceius; "sicut obvelans se", Marckius; "velut operta", Michaelis. (l) So Junius & Tremellius.
 
+## 1:7 :: poole
+Whom my soul loveth, notwithstanding all these discouragements mid afflictions which I suffer for thy sake, and for my love to thee. Being reproached and persecuted by others, I flee to thee, O my only refuge and joy, and I beg direction and help from thee.
+
+Where thou feedest, understand, thy flock, as Gen 29:7; 37:16. Seeing false teachers and churches bear thy name, Mar 13:21,22, and thy true church sometimes lies hid, Rev 12:14, discover to me which is thy true church, and which are those assemblies and people where thou art present, and where thine ordinances are dispensed in purity and power, and where thou dost and wilt command the blessing, even life for evermore, as it is expressed, Psa 133:3, that I may join myself to them. This is the request of particular believers. For it must be minded, as that which will be useful to explain really difficulties in this book, that the church in this book is sometimes considered, and speaketh, or is spoken of, as one entire body, and sometimes with respect unto and in the name of her particular members, and that promiscuously; and in which of these capacities each place is to be understood is left to the prudent and diligent reader to gather out of the words and context.
+
+At noon; in the heat of the day, when the shepherds in those hot countries used to carry their flocks into shady places; whereby he means the time of hot persecution, when it is hard to find and discover the true church, partly because she is deformed by it, and partly because she is obscured and driven into the wilderness, as is said, Rev 12:14.
+
+Be as one, i.e. be really one, the particle as being here a note of truth, as it is in many other places. Why wilt thou by withdrawing thyself from me, and denying thy direction to me, suffer me, or give occasion to me, to be such a one?
+
+One that turneth aside; or, a wanderer, or vagabond, like a neglected and forlorn creature, exposed both to censure and danger, from both which it belongs to thee, my Husband, to protect and save me. By, or about, or towards, as this particle is elsewhere used, the flocks of thy companions; the assemblies of corrupt and false teachers and worshippers, by which I am like to be insnared, if thou dost forsake me. These he calls Christ’s companions, partly because they profess the name of Christ, and their conjunction with him in God’s worship; and partly because they set themselves up in Christ’s stead, and usurp his power in delivering and imposing their own laws and doctrines upon men’s consciences, and behave themselves like his equals or companions, not as becometh his subjects.
+
+## 1:7 :: clarke
+Verse 7. Tell me - where thou feedest] This is spoken as if the parties were shepherds, or employed in the pastoral life. But how this would apply either to Solomon, or the princes of Egypt, is not easy to ascertain. Probably in the marriage festival there was something like our masks, in which persons of quality assumed rural characters and their employments. See that fine one composed by Milton, called COMUS.
+
+To rest at noon] In hot countries the shepherds and their flocks are obliged to retire to shelter during the burning heats of the noon-day sun. This is common in all countries, in the summer heats, where shelter can be had.
+
+One that turneth aside] As a wanderer; one who, not knowing where to find her companions, wanders fruitlessly in seeking them. It was customary for shepherds to drive their flocks together for the purpose of conversing, playing on the pipe, or having trials of skill in poetry or music. So VIRGIL: -
+
+Forte sub arguta consederat ilice Daphnis
+
+Compulerantque greges Corydon et Thyrsis in unum:
+
+Thyrsis oves, Corydon distentas lacte capellas;
+
+Ambo florentes aetatibus, Arcades ambo,
+
+Et cantare pares, et respondere parati.
+
+ECL,. vii. v. 1.
+
+"Beneath a holm repair'd two jolly swains:
+
+Their sheep and goats together grazed the plains;
+
+Both young Arcadians, both alike inspired
+
+To sing and answer as the song required."
+
+DRYDEN.
+
+This does not express the sense of the original: from the different pastures in which they had been accustomed to feed their flocks, they drove their sheep and goats together for the purpose mentioned in the pastoral; and, in course, returned to their respective pasturages, when their business was over.
+
+## 1:7 :: trapp
+Song of Solomon 1:7 Tell me, O thou whom my soul loveth, where thou feedest, where thou makest [thy flock] to rest at noon: for why should I be as one that turneth aside by the flocks of thy companions?
+
+Ver. 7. Tell me, O thou whom my soul loveth.] The sins of God’s elect turn to their good - Venenum aliquando pro remedio fuit, saith Seneca, {a} poison is by art turned into a medicine - make them cry more upon Christ, love him more with all their soul, desire more earnestly to be joined unto him, use all holy means of attaining thereunto; and that with such affection, that when others are at their rest or repast, the Christian can neither eat nor rest, unless he be with Christ.
+
+Where thou feedest.] This Book of Canticles is a kind of pastoral, a song of a beloved concerning a beloved. The Church therefore gives, and Christ takes oft herein upon himself, the term and office of a loving and skilful Shepherd, that feeds his flock daily and daintily, feedeth them among the lilies and beds of spices, makes them to "lie down in green pastures, and leads them beside the still waters" {Psalms 23:2} - his Word and sacraments; makes them also to lie down at noon, i.e., as the chief pastor of his sheep, he wholly ordereth them in all their spiritual labours, toils, and afflictions, giving them safe repose in the hottest seasons. {Isaiah 49:10} See Ezekiel 34:13 John 10:1-2 1 Peter 5:2 Jeremiah 30:10; Jeremiah 30:13.
+
+For why should I be as one that turneth aside,] q.d., This would be no less to thy dishonour than my disadvantage, if I miscarry, thou wilt be no small loser by it. To urge God with the respect of his own glory lying now at stake, is a most effectual way of speeding in prayer. "If thou destroy this people, what will the Egyptians say?" {Exodus 32:12} how will the very banks of blasphemy be broken down, and they speak evil of thee with open mouth? If the Canaanites beat us, "what shall become of thy great name,." {Joshua 7:9} Interpone, quaeso, tuas preces, apud Deum pro me, et ora Christum cuius est causa haec, ut mihi adsit: quam si obtinuerit, mihi obtenta erit: sin veto causa exciderit, nec ego eam obtinere potero: atque ita ipse solus ignominiam reportabit. {b} Please pray for me, saith Luther to a friend of his that feared how it would fare with him when he was to appear at Augsburg before the cardinal; pray for me to Jesus Christ, whose the cause is, that he would stand by me: for if he carry the day, I shall do well enough; as, if I miscarry, he alone will undergo the blame and shame of it.
+
+By the flock of thy companions.] Why should I have fellowship with thy pretended fellows, and so incur the suspicion of dishonesty. Christians must "abstain from all appearance of evil," {1 Thessalonians 5:23} shun and be shy of the very shows and shadows of sin, Quicquid fuerit male coloratum, as Bernard hath it, whatsoever looks but ill favouredly; "providing for things honest, not only in the sight of the Lord, but in the sight of men; and avoiding this, that no man should blame us," {2 Corinthians 8:20-21} avoiding it, στελλομενοι, as shipmen shuns a rock or shelf, with utmost care and circumspection. Joseph would not breathe in the same air with his mistress, nor John the evangelist with the heretic Cerinthus, but "sprang out of the bath" {c} as soon as he came into it. St Paul would not give place by subjection to those false brethren, "no, not for an hour," {Galatians 2:5} lest the truth thereby should suffer detriment. Constantine would not read the Arians’ papers, but tear them before their eyes. And Placilla the empress besought her husband, Theodosius senior, not once to confer with Eunomius, lest being perverted by his speeches he might fall into heresy. {d} Memorable is the story of the children of Samosata, that would not touch their ball, but burnt it, because it had touched the toe of a heretical bishop, as they were tossing it and playing with it.
+
+{a} De Benef., lib. ii. cap. 18.
+
+{b} Scultet. Annal.
+
+{c} εξηλατο του βαλανειου.
+
+{d} Sozom., lib. vii. cap. 7.
+
+## 1:7 :: wesley
+Tell me - Notwithstanding all these discouragements and afflictions which I suffer for thy sake, and for my love to thee. Being reproached and persecuted by others, I flee to thee, O my only refuge and joy. Feedest - Thy flock, discover to me which is thy true church, and which are those assemblies and people where thou art present. This is the request of particular believers. At noon - In the heat of the day, when the shepherds in those hot countries used to lead their flocks into shady places. Whereby he means the time of persecution, when it is hard to discover the true church, because she is deformed by it, and because she is obscured and driven into the wilderness. That turneth - Or, a wanderer, or vagabond; like a neglected and forlorn creature exposed both to censure and danger. The flocks - The assemblies of corrupt teachers and worshippers. These he calls Christ's companions because they profess the name of Christ, and their conjunction with him in God's worship.
+
 ## 1:8 :: geneva
 (p) Christ speaks to his Church, bidding them that are ignorant to go to the pastors to learn.
 
@@ -105,6 +526,32 @@ and feed thy kids beside the shepherds' tents; the faithful ministers of the wor
 
 (m) "quandoquidem", Junius & Tremellius, Piscator. (n) So the Septuagint, Syriac, Arabic, and Ethiopic versions. (o) Hexaemeron. l. 6. c. 6. & in Psal. cxviii. octon. 2. p. 883. (p) So Junius & Tremellius. (q) "Juxta", V. L. Piscator, Michaelis; apud, Mercerus, Cocceius. (r) "Hoedi petulci", Virgil. Georgic. l. 4. v. 10. "Lasciva capella", Bucol. Eclog. 2. v. 64. Horat. Carmin. l. 2. Ode 15. v. 12. (s) De Vita Mosis, l. 1. p. 610. Vid. Joseph. Antiqu. l. 2. c. 11. s. 2.
 
+## 1:8 :: poole
+If thou know not, to wit, where I feed my sheep. For this is Christ’s answer to his spouse or people.
+
+O thou fairest among women; though thou art black in thine own and others’ eyes, yet thou art very beautiful and amiable to me, as being washed white in my blood, and beautified with my gifts and graces.
+
+Go thy way forth by the footsteps of the flock; observe and follow the paths which my sheep had trodden before thee, of my faithful servants, Abraham and others, whose examples are propounded for our imitation, Rom 4:12; Heb 6:12. For the church in all ages is one and the same, and there is but one way for the substance in which all the saints from the beginning to the end of the world do walk, Christ being yesterday, and to-day, and the same for ever, Heb 13:8, and the Lamb slain from the foundation of the world, Rev 13:8.
+
+Feed thy kids; take care for the feeding or teaching of all, and especially of young and weak Christians, who do and shall associate themselves to thee, whom the Holy Ghost calls lambs, Joh 21:15,16, as here kids. For although grown and wanton goats are commonly used in Scripture in a bad sense, yet the kids of the goats do sometimes note believers, as Isa 11:6, and kids were among those sacrifices which represented Christ, Heb 9:12-14. Beside the shepherds’ tents; under the conduct, and according to the instruction, of my faithful shepherds, or pastors; first and chiefly those who have gone before thee, the prophets and apostles, and after, and in subordination to them, and to their writings, others whom I shall raise from time to time to feed my people with wisdom and understanding.
+
+## 1:8 :: clarke
+Verse 8. If thou know not] This appears to be the reply of the virgins. They know not exactly; and therefore direct the bride to the shepherds, who would give information.
+
+## 1:8 :: trapp
+Song of Solomon 1:8 If thou know not, O thou fairest among women, go thy way forth by the footsteps of the flock, and feed thy kids beside the shepherds’ tents.
+
+Ver. 8. If thou know not, O thou fairest among women.] So Christ is pleased to style her, who erst held and called herself black and sunburnt. {Song of Solomon 1:5} Nothing more commends us to Christ than humility and lowly mindedness. {1 Peter 3:5} The daughter of Zion, for this is likened to "a comely and delicate woman," her enemies to shepherds with their flocks. {Jeremiah 6:2-3} False prophets also have their flocks, seducers drag disciples after them. {Acts 20:30} Faciunt favos et vespae, faciunt Ecclesias et Marcionitae, saith Tertullian; wasps also have their honeycombs; apes imitate men’s actions. These conventiclers the Church must studiously decline, and not viam per avia quaerere, seek truth by wandering through the thicket of errors, as Junius saith one in his time did, who confessed he had spent twenty-two years in trying religions, pretending that Scripture, "Prove all things." The spouse is here directed by the archshepherd to repair to the foddering places, to frequent the public assemblies, to tread in that sheep track, the footsteps of the flock, the shepherds’ tents. There Christ hath promised to feed his lambs (that have golden fleeces, precious souls), to call them by name, as he did Moses, {Exodus 33:12; Exodus 33:17} Cornelius Acts 10:1-2), &c., to "teach them great and hidden things, such as they knew not," {Jeremiah 33:3} to give them spiritual senses, ability to examine what is doctrinally propounded to them, to try before they trust - for all Christ’s sheep are rational, they "know his voice from the voice of a stranger" {John 10:5} - to be fully persuaded of the truth that they take up and profess, {Colossians 2:2 Luke 1:1} to feel the sweetness and goodness, the life and power of it within themselves, {Colossians 1:9 Job 32:8} to hate false doctrines, and those that would persuade them thereunto, {Psalms 119:104} buzzing doubts into their heads. {Romans 16:17 John 10:5} So that, though man or angel should object against the truth they have received, they would not yield to him. {Galatians 1:8-9} They know that Satan can, and doth, "transform himself into an angel of light," {2 Corinthians 11:14} and can act his part by a good man also, as he did by Peter once and again, {Matthew 16:23 Galatians 2:11-13} and as he did in our remembrance by Mr Archer, a holy man, who yet held and broached hellish opinions. Swenckfeldio non defuit cor bonum, sed caput regulatum, saith Bucholcerus: Swenckfeldius had a good heart, but a wild head, and so became a means of much mischief to many silly, shallow headed people, whom he shamefully seduced. This to prevent, Christ hath given gifts to men; pastors and teachers after his own heart; guides, to "speak unto them the word of God," {Hebrews 12:7} to "set in order for them acceptable words, "words of truth that may be as "goads, and as nails fastened by those masters of the assemblies which are given from one Shepherd": {Ecclesiastes 12:10-11} in fine, to "take heed to themselves, and to all the flock over the which the Holy Ghost hath made them overseers, to feed the Church of God which he hath purchased with his own blood," {Acts 20:28} that they might go in and out, and find pastures, such as will breed life, and life in more abundance. {John 10:9-10}
+
+Go thy way forth by the footsteps of the flock.] Add endeavour to thy desire; up and be doing: for affection without action is like Rachel, that ancient shepherdess, beautiful, but barren. "Get thee forth therefore by the footsteps of the flock"; tread in the same track that good old Abraham, Isaac, Jacob, David, Paul, &c., did, who followed the Lamb whithersoever he went. Keep to that "good old way," the way that is called holy, "and ye shall find rest to your souls." {Jeremiah 6:16} Walk in the footsteps of faithful Abraham, and ye shall one day rest in the bosom of Abraham. "Walk in the same spirit," in the same footsteps with Paul and Titus, {2 Corinthians 12:18} so shall you shortly and surely "receive the end of your faith, the salvation of your souls." {1 Peter 1:9}
+
+And feed thy kids.] The Church also is a shepherdess, as were Laban’s and Jethro’s daughters, and hath a little little flock of young goats, that is, of green Christians, who are to be fed with "the sincere milk of the word, that they may grow thereby." {1 Peter 2:2}
+
+Beside the shepherds’ tents.] Turn to the undershepherds, the godly ministers, and so "return to the great Shepherd and Bishop of your souls." {1 Peter 2:25} Hold you close to these, and "hold fast the form of wholesome words," {2 Timothy 1:13} and linger not after unsound and unsavoury doctrines, so rife abroad - those murdering morsels that fat men indeed, but it is to the day of slaughter. Silly sheep do eat no grass more greedily than that which rots them. "But thou, O man of God, fly these things, and from such stand off." {1 Timothy 6:5; 1 Timothy 6:11}
+
+## 1:8 :: wesley
+If - This is Christ's answer. Go - Observe and follow the paths which my sheep have trodden before thee, my faithful servants, Abraham, and others. For the church in all ages is one and the same, and there is but one way for the substance, in which all the saints from the beginning of the world walk, Christ being the same yesterday, and to day, and forever. Feed - Take care for the feeding of all, and especially young and weak Christians. Beside - Under the conduct, and according to the instruction of my faithful shepherds, chiefly those who have gone before thee, the prophets and apostles, and in subordination to them, and to their writings, and to others whom I shall raise from time to time to feed my people.
+
 ## 1:9 :: geneva
 (q) For your spiritual beauty and excellency there was no worldly treasure to be compared to you.
 
@@ -115,6 +562,69 @@ to a company of horses in Pharaoh's chariots; or "I have likened thee", or recko
 
 (t) "amica mea", Pagninus, Montanus, Tigurine version, Mercerus, Michaelis. (u) "similem te judico", Tigurine version. (w)  , Sept. "equae meae", Pagninus, Montanus, Gussetius, p. 551. so Aben Ezra, Syriac and Arabic versions; "equabus", Piscator. (x) As Hippo, Hippe, Hippia, Hippodomia, Hippothoe, Hipponoe, Mercippe, Alcippe, Archippe. (y) Idyll. 18. v. 29. (z)  , Theognis Sententiae, v. 257. '-  Phocylides. So by Plato in Hippias Major, p. 1250. & Horat. Carmin. l. 3. Ode 11. v. 9.
 
+## 1:9 :: poole
+I have compared thee, Heb. I have made thee like; which may be understood either,
+
+1. Verbally, by comparing. Or,
+
+2. Really, by making a real resemblance in quality or condition. To a company of horses in Pharaoh’s chariots; either,
+
+1. For comeliness; for a horse is a very stately and beautiful creature, and the Egyptian horses were preferred before others, 1Ki 10:28; Isa 31:1, and Pharaoh’s own chariot horses were doubtless the best of their kind. Or,
+
+2. For excellent order and usefulness, as those horses did equally and orderly draw the chariot, and carried Pharaoh with ease and speed whither he designed to go. Or rather,
+
+3. For strength and courage, to overcome all thine enemies. For horses are famous for that property, Job 39:21, &c. And the strength of the battle was then thought to consist very much in horses, Pro 21:31, and chariots, and especially in a company or multitude of them. And the church in this book is represented not only as fair and beautiful, but also as terrible to her enemies, Son 6:10. Compare Rev 19:11,14.
+
+## 1:9 :: barnes
+This and the next Cant. 1:15–2:7 sections are regarded by ancient commentators (Jewish and Christian) as expressing “the love of espousals” Jer 2:2 between the Holy One and His Church, first in the wilderness of the Exodus, and then in the wilderness of the world Eze 20:35-36.
+
+Son 1:9
+
+Or, to a mare of mine in the chariots of Pharaoh I liken thee, O my friend. (The last word is the feminine form of that rendered “friend” at Son 5:16.) The comparison of the bride to a beautiful horse is singularly like one in Theocritus, and some have conjectured that the Greek poet, having read at Alexandria the Septuagint Version of the Song, may have borrowed these thoughts from it. If so, we have here the first instance of an influence of sacred on profane literature. The simile is especially appropriate on the lips, or from the pen, of Solomon, who first brought horses and chariots from Egypt 1Ki 10:28-29. As applied to the bride it expresses the stately and imposing character of her beauty.
+
+Son 1:10, Son 1:11
+
+Rows ... borders - The same Hebrew word in both places; ornaments forming part of the bride’s head-dress, probably strings of beads or other ornaments descending on the cheeks. The introduction of “jewels” and “gold” in Son 1:10 injures the sense and destroys the climax of Son 1:11, which was spoken by a chorus (hence “we,” not “I,” as when the king speaks, Son 1:9). They promise the bride ornaments more worthy and becoming than the rustic attire in which she has already such charms for the king: “Ornaments of gold will we make for thee with studs (or ‘points’) of silver.” The “studs” are little silver ornaments which it is proposed to affix to the golden (compare Pro 25:12), or substitute for the strung beads of the bride’s necklace.
+
+Son 1:12-14
+
+The bride’s reply Son 1:12 may mean, “While the king reclines at the banquet I anoint him with my costliest perfume, but he has for me a yet sweeter fragrance” Son 1:13-14. According to Origen’s interpretation, the bride represents herself as anointing the king, like Mary Joh 12:3, with her most precious unguents.
+
+Spikenard - An unguent of great esteem in the ancient world, retaining its Indian name in Hebrew, Greek and Latin. It is obtained from an Indian plant now called “jatamansi.”
+
+Son 1:13
+
+Render: A bag of myrrh is my beloved to me, which lodgeth in my bosom.
+
+Son 1:14
+
+Camphire - Rather, כפר kôpher,” from which “cyprus” is probably derived (in the margin misspelled “cypress “),the name by which the plant called by the Arabs “henna” was known to the Greeks and Romans. It is still much esteemed throughout the East for the fragrance of its flowers and the dye extracted from its leaves. Engedi was famous for its vines, and the henna may have been cultivated with the vines in the same enclosures.
+
+## 1:9 :: clarke
+Verse 9. I have compared thee - to a company of horses] This may be translated, more literally, "I have compared thee lesusathi, to my mare, in the chariots or courses of Pharaoh;" and so the versions understood it. Mares, in preference to horses, were used both for riding and for chariots in the East. They are much swifter, endure more hardship, and will go longer without food, than either the stallion or the gelding. There is perhaps no brute creature in the world so beautiful as a fine well-bred horse or mare; and the finest woman in the universe, Helen, has been compared to a horse in a Thessalian chariot, by Theocritus. Idyl. xviii. ver. 28: -
+
+Ὡδε και ἁ χρυσεα Ἑλενα διαφαινετ' εν ἡμιν,
+
+Πιειρη, μεγαλη, ἁτ' ανεδραμεν ογμος αρουρᾳ,
+
+Η καπῳ κυπαρισσος, η ἁρματι Θεσσαλος ἱππος.
+
+"The golden Helen, tall and graceful, appears as distinguished among us as the furrow in the field, the cypress in the garden, or the Thessalian horse in the chariot."
+
+This passage amply justifies the Hebrew bard, in the simile before us. See Jer 6:2.
+
+## 1:9 :: trapp
+Song of Solomon 1:9 I have compared thee, O my love, to a company of horses in Pharaoh’s chariots.
+
+Ver. 9. I have compared thee, O my love, &c.] My pastoral love, or shepherdess companion, my fellow friend, or familiar associate in the function of spiritual feeding; my neighbour, or next, as the Greek renders it. For the saints are not only like unto Christ, {1 John 3:2} but also next unto him, {Luke 22:30} yea, one with him, {John 17:21} and so above the most glorious angels, {Hebrews 1:14} as being the spouse, the bride; whereas angels are only servants of the bridegroom: and as being the members of Christ, and so in a nearer union than any creature. This the devil and his angels stomached, and so fell from their first principality.
+
+To a company of horses.] Or, To my troop of horses in the chariots of Pharaoh. The saddle horse his, the chariots Pharaoh’s, saith an interpreter. "What is this, but that the spirit of strength and speed it is Christ’s; and the untoward flesh, which is to be drawn by the same divine Spirit, it is of the world, and the very chariot of Satan. Soul and body, as wheels and axle, do run which way the devil drives, till the stronger man Jesus have freed our chariot nature from that power of hell, and joined himself by his own Spirit unto our nature, that so, with Ezekiel’s chariot, it may go forth and return as his divine Spirit directeth." Thus he. {a}
+
+{a} Clapham.
+
+## 1:9 :: wesley
+Compared thee - For strength and courage, to overcome all thine enemies. For horses are famous for that property, and the strength of the battle was then thought to consist much in horses, and chariots, especially in a company or multitude of them. And the church in this book is represented not only as fair and beautiful, but also as terrible to her enemies.
+
 ## 1:10 :: gill
 Thy cheeks are comely with rows of jewels,.... Or "beautiful as turtledoves", as the Septuagint; or it may be rendered "with turtles", since the word "jewels" is not in the text; not with images of turtles on the bridles of the horses before mentioned, as Aben Ezra; but rather some ornaments of women having such images on them may be meant, called "turtles", or "turturellas"; they seem to me to be the same with the earrings, which being fastened to a thin plate of gold or silver, which went across the forehead, or to a ribbon bound on it, as Aben Ezra on Genesis 24:22; observes, hung down by the ears in rows on both sides of the cheeks, and made but one ornament; as they did when another jewel from the same plate or ribbon hung down from the forehead to the nose, called a nose jewel, Ezekiel 16:12; (a); and such an ornament, consisting of these several parts, Abraham's servant is said to put upon the face or cheeks of Rebekah, Genesis 24:47; and these may respect the gifts and graces of the Spirit of God, with which the church is ornamented; and are many and various, and are orderly and regularly disposed, and make very comely and lovely, and may be further described in the next clause;
 
@@ -122,10 +632,60 @@ thy neck with chains of gold; the word "gold" not being in the text, the chains 
 
 (a) Vid. Hieronym. in ibid. (b) Clavis Ling. S. p. 387. (c) Virgil. Aeneid. 1. v. 650. (d) Homer. Odyss. 18. v. 295.
 
+## 1:10 :: poole
+Rows of jewels; which being fastened to the heads of brides, used to hang down upon and to adorn their cheeks, according to the manner in those times. He mentions the cheeks as the chief seat of beauty; and he intimates that the church’s beauty is not natural, nor from herself, but from the jewels wherewith Christ adorns her.
+
+Thy neck; which is mentioned as another visible part and seat of beauty, Hos 10:11. But to accommodate every part and ornament named in this book to some particular thing in the church, seems to have more of curiosity and artifice than of solidity and use.
+
+Chains of gold; whereby, as well as by the rows of jewels, he may seem to design all those persons and things wherewith the church is made beautiful in the eyes of God and of men; such as excellent ministers, and saints, righteous laws, holy ordinances, and the gifts and graces of God’s Spirit, all which are given by God to the church, and are her best ornaments.
+
+## 1:10 :: clarke
+Verse 10. Thy cheeks are comely] D'Arvieux has remarked that "the Arabian ladies wear a great many pearls about their necks and caps. They have golds chains about their necks which hang down upon their bosoms with strings of coloured gauze; the gauze itself bordered with zechins and other pieces of gold coin, which hang upon their foreheads and both cheeks. The ordinary women wear small silver coins, with which they cover their forehead-piece like fish scales, as this is one of the principal ornaments of their faces." I have seen their essence bottles ornamented with festoons of aspers, and small pieces of silver pearls, beads, &c. One of these is now before me.
+
+## 1:10 :: trapp
+Song of Solomon 1:10 Thy cheeks are comely with rows [of jewels], thy neck with chains [of gold].
+
+Ver. 10. Thy cheeks are comely,] i.e., Thy whole face, by a synecdoche, though the cheeks are instanced, as being the seat of shamefacedness modesty, and beauty - such as was found in Esther, whose son, Artaxerxes Longimanus, was held the fairest man alive; {a} Aspasia Milesia, the wife of Cyrus, who was styled καλη και σορη, fair and wise and the Lady Jane Grey, whose excellent beauty was adorned with all variety of virtues, as a clear sky with stars, saith the historian, {b} as a princely diadem with jewels. Hence she became most dear to King Edward VI, who appointed her his successor. But nothing so dear to him, nor so happy in her succession, as the Church is to Christ, who lively describes her inward beauty, which he looks upon as a rich pearl in a rude shell, or as those "tents of Kedar" aforementioned, {Song of Solomon 1:5} which though coarse and homely for the outward hue, yet, for the precious gems, jewels, and sweet odours that were couched in them, were very desirable.
+
+With rows of jewels.] A metaphor from fair women richly adorned. Holy women may be costly attired, gratior est pulchro, &c., though Seneca thinks that he was in an error that said so, since virtue needs no garnish, but is magnum sui decus, et corpus consecrat, its own greatest glory, and consecrates the body wherein it dwelleth. St Peter also prescribes ladies an excellent dress. {1 Peter 3:3-4} Tertullian comes after with his Vestite vos serico pietatis, &c., Clothe yourselves with the silk of piety, with the satin of sanctity, with the purple of purity. Taliter pigmentatae Christum habebitis amatorem, Being thus arrayed and adorned, you shall have Christ to be your suitor.
+
+Thy neck with chains,] scil., Of pearl or precious stones, that is, of heavenly graces drawn all upon that one thread of humility, which is the ribbon or string that ties together all those precious pearls. Humility is των αρετων θησαυροφυλακιον, saith Basil, the treasuress of the rest of the virtues. It is συνδεσμος των αγαθων, saith Chrysostom, the bond of all good things, the "bond of perfection," as St Paul saith of charity. Hence St Peter’s word, εγκομβωσασθε, {1 Peter 5:5} Be ye clothed with humility, comes of κομβος, for a knot; and it signifies not only alligare, to knit the graces together, and to preserve them from being made a prey to pride, but also innodare, say some, to tie knots, as delicate and curious women use to do of ribbons to adorn their necks, or other parts; as if humility was the knot of every virtue, and the ornament of every grace. On the contrary, pride is said to "compass evil men about as a chain," {Psalms 73:6} which, oh how ugly and unseemly is it on the neck of beauty, back of honour, head of learning!
+
+{a} Omnium hominum pulcherrimus. - Aenil. Prob. Aelian, lib. 12, cap. 1
+
+{b} Sir John Heywood.
+
+## 1:10 :: wesley
+Jewels - Which being fastened to the heads of brides, used to hang down upon their cheeks, in those times. He mentions the cheeks, as the chief seat of beauty. Chains - Whereby, as well as by the rows of jewels: he may seem to design all those persons and things wherewith the church is made beautiful in the eyes of God, and of men, such as excellent ministers, and saints, righteous laws, holy ordinances, and the gifts and graces of God's spirit.
+
 ## 1:11 :: gill
 We will make thee borders of gold with studs of silver. Christ here in his own name, and in the name of the other two divine Persons, promises to the church a greater glory than as yet she had enjoyed; and seems to have respect to the Gospel dispensation; for by "golden borders" studded with "silver" may be meant the ordinances of the Gospel, preferable to those under the law; and therefore said to be of "gold and silver", for their glory, splendour, and durableness: or else the doctrines of the Gospel, being of more worth than thousands of gold and silver; and being called "borders", or rather "rows" (e), may denote their orderly disposition and connection, their harmony and agreement with and dependence on each other: and the Gospel is full of silver "specks" or "studs" of exceeding great and precious promises; a variety of them useful and pleasant; a greater measure of the grace of the Spirit may be here promised: or the "borders" may intend the groundwork of the church's faith and hope, the justifying righteousness of Christ, more clearly revealed; and the "studs of silver" the curious work of sanctification, more enlarged and increased; and so take in both Christ's righteousness imputed to her, and his grace implanted in her; but perhaps these phrases may be best of all understood of the New Jerusalem state, and of the ultimate glory of the saints in heaven, sometimes set forth by such similes, Isaiah 54:11. Both grace and glory are given by Christ, and in which all the three divine Persons are concerned; for not angels, nor the daughters of Jerusalem, are here the speakers, to whom such things promised cannot agree; nor God, speaking after the manner of men, and for honour's sake, is designed: but the trinity of Persons, Father, Son, and Spirit, are meant; the ordinances are of their institution, and administered in their name, Matthew 28:19; they have all a concern it, the Gospel and the doctrines of it, which is called the Gospel of God, and the Gospel, of Christ, and the ministering of the Spirit; the grace of God, in regeneration and conversion, is sometimes ascribed to one and sometimes to another; and an increase of it in the heart is wished for from all three, Revelation 1:4; and they have a hand in all the glory the saints shall enjoy hereafter: the Father has prepared the kingdom from the foundation of the world; the Son has made way for it by his obedience, sufferings, and death; and the Spirit is the earnest of it, makes meet for it, and introduces into it.
 
 (e) "ordines", Marckius, Michaelis.
+
+## 1:11 :: poole
+We; I thy Bridegroom, with the cooperation of my Father, and of the Holy Spirit. Such plural expressions are sometimes used in Scripture concerning one God, to note the plurality of persons in one Divine essence, as hath been noted upon Gen 1:26, and elsewhere.
+
+Borders of gold with studs of silver; beautiful and honourable ornaments, such as those Son 1:10. Variety of expressions are used to signify the various kinds and improvements of the gifts and graces which are bestowed by Christ upon the church. The phrase here used may be compared with that of
+
+apples of gold in pictures of silver, Pro 25:11.
+
+## 1:11 :: clarke
+Verse 11. Borders of gold] I have observed several of the handkerchiefs, shawls, and head attire of the Eastern women, curiously and expensively worked in the borders with gold and silver, and variously coloured silk, which has a splendid effect.
+
+## 1:11 :: trapp
+Song of Solomon 1:11 We will make thee borders of gold with studs of silver.
+
+Ver. 11. We will make thee borders of gold with studs of silver.] We, the whole Trinity, will join together, as we do in all our works ad extra, in framing for thee these glorious ornaments, in putting upon thee our own comeliness, {Ezekiel 16:11-14} in increasing and embellishing thy graces, thy pure gold of holiness, with silver specks, studs, or embroidery. Thus the spouse promiseth, to make his bride, though he find her fair and fine, much fairer and finer by an addition of more and more graces and gifts, both ordinary and extraordinary, till she be "transformed into the same image from glory to glory." He will spare for neither gold nor silver to beautify her, such is his abundant love unto her. He clothes her with the particoloured {a} garment of a great variety {b} of graces, and this he borders with gold, and bespangles with silver. Her clothing is of "wrought gold," far more stately and costly than that of Esther in all her beauty and bravery; than that of Dionysius, whose mantle was sold to the Carthaginians for a hundred and twenty talents; {c} than that royal robe of Demetrius, King of Macedonia, that was so massive and magnificent that none of his successors would ever wear it, Propter invidiosam impendii magniflcentiam, for the unparalleled sumptuousness thereof.
+
+{a} Shortened from parti-coloured, esp. in reference to a dog’s coat, marked in patches of two distinct colours. Cf. rose-colour, etc. Also as n., esp. a dog whose coat is coloured in this way.
+
+{b} πολυποικιλος. {Ephesians 3:10}
+
+{c} Athenaeus.
+
+## 1:11 :: wesley
+We - I and my father. Will make - Beautiful and honourable ornaments.
 
 ## 1:12 :: geneva
 (r) The Church rejoices that she is admitted to the company of Christ.
@@ -137,6 +697,38 @@ my spikenard sendeth forth the smell thereof: or "nard", of which there are many
 
 (f) "in circuitu suo", Montanus, Piscator, Michaelis. (g) Vid. Cuperi Observ. l. 1. c. 2. p. 13. (h) Nat. Hist. l. 12. c. 12. (i) "Illius puro destillant tempora nardo", Tibullus, l. 2. Eleg. 2. v. 7. & 1. 3. Eleg. 7. v. 31. "Madidas nardo comas", Martial. l. 3. Ep. 56. "tinge caput nardi folio", ibid. "Assyriaque nardo potemus uncti", Horat. Carmin. l. 1. Ode 11. v. 16, 17. Vid. Ovid. de Arte Amandi, l. 3.((k) Athenaei Deipnosoph. l. 15. c. 13. p. 692. (l) Theodoret, Sanctius, and Marckius. (m) "Tu mihi stacte, tu cinnamomium", &c. Planti Curculio, Acts 1. Sc. 2. v. 6.
 
+## 1:12 :: poole
+The King, my royal Husband,
+
+sitteth at his table; either,
+
+1. With the spirits of just men and blessed angels in heavenly glory, to which Christ was advanced after his sufferings, and from which he poureth down his Spirit upon his people. Or rather,
+
+2. With me in his gospel and ordinances, in which Christ entertaineth his people, and is in a special, and gracious, and glorious manner present with them, Mat 18:20; 28:20, which also is oft represented in Scripture under the motion of a feast or banquet, of which see Pro 9:1-3,5; Isa 25:6; Mat 8:11; 22:2; 1Co 10:21.
+
+My spikenard; the graces of his Spirit conferred upon me, and drawn forth by his powerful presence, which is here compared to those sweet ointments which the master of the feast caused to be poured out upon the beads of the guests, of which see Mar 14:3; Luk 7:38, in which ointments spikenard was a chief ingredient, Joh 12:2,3.
+
+Sendeth forth the smell thereof; which notes the exercise and manifestation of her graces, which is a sweet-smelling savour in the nostrils of her Husband, and of her companions.
+
+## 1:12 :: clarke
+Verse 12. While the king sitteth at his table] במסבו bimsibbo, in his circle, probably meaning the circle of his friends at the marriage festivals, or a round table.
+
+## 1:12 :: trapp
+Song of Solomon 1:12 While the king [sitteth] at his table, my spikenard sendeth forth the smell thereof.
+
+Ver. 12. While the king sitteth at his table, &c.] Heb., At his round table, or ring sitting. In accubitu circulari: in orbem enim antiquitus ad mensam sedebant. "Send and fetch him, for we will not sit round till he come hither." {1 Samuel 16:11} The manner of the Turks to this day is to sit around at meat on the bare ground, with their legs gathered under them. {a} By the king is here meant "Messiah the prince," {Daniel 9:25} "Christ the Lord." {Acts 2:36} Et omnes sancti in circuitu eius, All his saints sit round about him; {Psalms 76:11} as the twelve tribes were round about the tabernacle; {Numbers 2:2} as the twenty-four elders are round about the throne {Revelation 4:4} - they are "a people near unto him"; {Psalms 148:14} they are those "Blessed that eat and drink with him in his kingdom," {Luke 14:15} first of grace, and then of glory. And while they thus sit with their King - a sign of sweetest friendsblp and fellowship - it was held a great honour and happiness to "stand before Solomon" {1 Kings 10:8} in his circled session.
+
+My spikenard sendeth forth the smell thereof.] Saith the Church; that is, my faith is actuated, and all mine other graces exercised and increased, at the Lord’s table, that heavenly love feast: Ubi cruci haeremus, sanguinem sugimus, et inter ipsa redemptoris nostri vulnera figimus linguam, {b} whereat we climb the cross, as it were, suck Christ’s blood, "suck honey out of the rock," {Deuteronomy 32:13} feed heartily and hungerly upon his flesh, as eagles do upon the slain. {Matthew 24:28} This Luther calls crapulam sanctam, a gracious gormandise; {c} whiles we lean upon his bosom and "feed without fear"; sending forth our sweet odours, our pillars of incense, by lifting up many a humble, joyful, and thankful heart to him, living by his laws, and being a savour of life to others. But what shall we think of those that stink above ground, poison the very air they breathe upon, defile the visible heavens, which must therefore be purged by the fire of the last day; and by their rotten communication and unclean conversation spread their infections, and send the plague to their neighbours, as those Ashdodites, Gittites, and Ekronites did. {1 Samuel 5:1-12}
+
+{a} Turkish History.
+
+{b} Cyprian.
+
+{c} Indulgence or connoisseurship in ‘good eating’
+
+## 1:12 :: wesley
+The king - My royal husband. Sitteth - With me in his ordinances. Spikenard - The graces of his spirit conferred upon me, here compared to those sweet ointments, which the master of the feast caused to be poured out upon the heads of the guests, Luke 7:38, in which ointments, spikenard was a chief ingredient. Sendeth - This denotes the exercise and manifestation of her graces, which is a sweet smelling savour in the nostrils of her husband, and of her companies.
+
 ## 1:13 :: geneva
 (s) He will be most dear to me.
 
@@ -146,6 +738,30 @@ A bundle of myrrh is my well beloved unto me,.... These are the words of the chu
 he shall lie all night betwixt my breasts; "it" or "he"; the bundle of myrrh, or Christ, which comes to the same sense: by her "breasts" are meant her heart, where Christ dwells by faith, which is the best room the church has, and where she desires Christ might lodge; so Alshech explains it of being in her heart: and the time in which she would have him continue here is "all night"; meaning the night of affliction, temptation, &c. or rather the whole time of this life, until the everlasting day breaks; and so it is a desire of Christ's presence with her, and of her having communion with him, as long as she lived in the world; and between her breasts, and in her bosom she desires he might be for an ornament to her, like sweet flowers, and for her delight and pleasure, refreshment and comfort; and that he might be always in her sight, and never be forgotten by her.
 
 (n) Vid. Fortunat. Schace. Eleochrism. Sacr. I. 1, c. 51. p. 256, 257. (o) "folliculus", Cocceius; "sacculum", Marckius; "fasciculus, vel sacculus", Michaelis.
+
+## 1:13 :: poole
+A bundle of myrrh; or, a bag of myrrh; in which there was a considerable quantity of the gum which droppeth from the myrrh tree. Myrrh is bitter to the taste, but sweet to the smell, and therefore was ever reckoned amongst the best perfumes. See Exo 30:23; Psa 45:8; Joh 19:39.
+
+Is my Beloved unto me; he is most precious and comfortable to me, and the author of my sweet smell last mentioned.
+
+Betwixt my breasts; in the place where bundles or bags of myrrh or other perfumes hang down, being fastened about their necks, which yet were taken away and laid aside by night. But the church intimates that she will not part with Christ, neither day nor night. Or this phrase may note the church’s intimate union with and hearty affection unto Christ.
+
+## 1:13 :: clarke
+Verse 13. He shall lie all night betwixt my breasts.] Mr. Harmer contends that it is the bundle of myrrh which the bride says shall lie all night betwixt her breasts, to which she compares the bridegroom, his name being as pleasing and refreshing to her mind, as the myrrh or stacte was to her senses, by its continual fragrance.
+
+## 1:13 :: trapp
+Song of Solomon 1:13 A bundle of myrrh [is] my wellbeloved unto me; he shall lie all night betwixt my breasts.
+
+Ver. 13. A bundle of myrrh is my well beloved, &c.] The bride proceeds to return all the glory to her bridegroom (of all that good that he had praised her for before) by a second similitude here, and by a third in the next verse; for in this argument she thinks she can never say sufficient. It is the manner of maids to wear nosegays of sweet flowers in their bosoms, and to make no small account of them. Myrrh is marvellous sweet and savoury (Psalms 45:8 Proverbs 7:17. See Plin., lib. xii., cap. 15, 16), but nothing so sweet as the Lord Christ is to those that have spiritual senses; Whom therefore the spouse here placeth between her breasts, that there hence the sweet savour may ascend into her nostrils. Again, Myrrh hath a bitter root; {Mark 15:23} Christ seems bitter at first because of afflictions, but if "we suffer with him, we shall also reign together with him." {2 Timothy 2:12} Thirdly, Myrrh was very precious; hence the wise men offered it to Christ at his birth. {Matthew 2:11} Christ is of that esteem with his people, "elect and precious," {1 Peter 2:6} that, as wise merchants, they make a thorough sale of all to purchase him. {Matthew 13:44-46} Lastly, Myrrh is of a preserving nature, and was therefore made use of at funerals. {John 19:39} In like sort Christ, as he doth by his Spirit’s heat, exsiccate, or dry up the superfluity of our degenerate nature, whereby body and soul is preserved to eternal life; so, after our bodies are turned to dust, he still preserves a substance, which he will raise again at the last day. Hence the saints are said to "sleep in Jesus," to be "dead in Christ," who shall "raise our vile bodies, and make them like unto his own glorious body," {Philippians 3:21} in beauty, brightness, grace, favour, agility, ability, and other angelical excellencies.
+
+He shall lie all night between my breasts.] This is Christ’s proper place: "My son, give me thine heart." Christ should "dwell in the heart by faith." {Ephesians 3:17} But too too often he is shut out, and adultery found between the breasts; {Hosea 2:2} there they carried the signs of their idolatry (as Papists now do their crucifixes), to testify that the idol had their hearts. But what saith Mr Bradford, martyr, in a certain letter? {a} As the wife will keep her bed only for her husband, although in other things she is content to have fellowship with others, as to speak, sit, eat, drink, go, &c.; so our consciences (which are Christ’s wives) must needs keep the bed - that is, God’s sweet promises - alonely for ourselves and our husband to meet together, to embrace and laugh together, and to be joyful together. If sin, the law, the devil, or anything would creep into the bed, and lie there, then complain to thy husband Christ, and forthwith thou shalt see him play Phinehas’s part, &c. And again, in another letter, Think on the sweet mercies and goodness of God in Christ. Here, here is the resting place - here is the spouse’s bed, creep into it, and in your arms of faith embrace him. Bewail your weakness, your unworthiness, your diffidence, and you shall see he will turn to you. What said I? - you shall see? Nay, I should have said, you shall feel, he will turn to you, &c. {b}
+
+{a} Acts and Mon., 1503.
+
+{b} Acts and Mon., 149.
+
+## 1:13 :: wesley
+Myrrh - Myrrh, was ever reckoned among the best perfumes. Shall lie - This phrase may denote the churches intimate union with, and hearty affection to Christ.
 
 ## 1:14 :: gill
 My beloved is unto me as a cluster of camphire in the vineyards of Engedi. Engedi was a place near Jericho, and famous for palm trees, as that was, hence called Hazazontamar, 2 Chronicles 20:2. Pliny (o) sneaking of this place, which he calls Engadda, says, it is second to Jerusalem for fertility and groves of palm trees; and Josephus (p) observes, that there grew the best palm trees and opobalsam; wherefore Aben Ezra, and other Jewish writers, think that dates, the fruit of the palm trees, which grow in clusters, are here meant: and because the balsam tree also, grew in this place, as observed before from Josephus, and grew in the manner of vines, as others (q) assert; and this being said to, be in vineyards, some have thought that that might be in, tended; but what is valuable in it is a gum or tear, that drops from it, and not fruit in clusters, which it bears not: nor can it be supposed that what we call "camphire" should be meant, which grows not in clusters, and was unknown to the ancients; nor the "cyperus", or "cypirus", as Cocceius and others. The Septuagint version readers it "cyprus": and there was a tree of this name which grew in Askelon in Judea, which, according to Pliny (r), bore a white flower of a sweet smell; and which, in Italy, was called "ligustrum", the privet tree, commended by the poets (s) for its peculiar whiteness; and the cypress tree is reckoned by Josephus (t) among the odoriferous trees which grew about Jericho, near to which Engedi was. The word here used is to be found in the Misnah (u); and the commentators (w) on it say, it is the same which, in Arabic, is called "alhena", the cypress tree, and refer to this place; of which Dr. Shaw (x) says,
@@ -160,6 +776,42 @@ which Christ has done for his church and people; and which makes him precious, a
 
 (o) Nat. Hist. l. 5. c. 17. (p) Antiqu. l. 9. c. 1. s. 2.((q) Justin. e Trogo, l. 36. c. 3. Plin. Nat. Hist. l. 12. c. 25. Vid. Foliot in loc. (r) Plin. Nat. Hist. l. 12. c. 29. (s) Virgil. Eclog. 2. v. 18. Ovid. Metamorph. l. 13. Fab. 8. (t) De Bello Jud. l. 4. c. 8. s. 3.((u) Sheviith, c. 7. s. 6. (w) Maimon. & Bartenora in ibid. (x) Travels, p. 113, 114. edit. 2.((y) Nat. Hist. l. 14. c. 1.((z) Misnah Sotah, c. 9. s. 9. (a) T. Bab. Temurah, fol. 15. 2. Jarchi, & Ez Chaysim in Sotah ibid. (b) "copher", Pagninus, Montanus, Cocceius, Marckius. (c) T. Bab. Sabbat, fol. 88. 2.
 
+## 1:14 :: poole
+Camphire; or, cypress, as others render it. It was an odoriferous plant growing in vineyards, and some think that it was a most pleasant kind of vine, like that which bears muscatel grapes; yea, some very learned men understand it of that plant which dropped balm, which grew in or near the place here specified, as is affirmed not only by the Jews, but also by pagan writers, as Diodorus and Trogus. Nor are we concerned to know which or what it was; it being confessed and evident, that it was some pleasant and grateful plant, and that it sets forth that great delight which the church hath in the enjoyment of Christ.
+
+En-gedi; a pleasant and well-watered place in the tribe of Judah, Jos 15:62; Eze 47:10, where there were many pleasant plants, whence it was called Hazazontamar, 2Ch 20:2.
+
+## 1:14 :: clarke
+Verse 14. A cluster of camphire] Mr. Hasselquist supposes this to mean a bunch of the Cyprus grape; but this is supposed to mean a shrub so called, not any production of the isle of Cypress; the best kinds of which were found at En-gedi. This place belonged to the tribe of Judah.
+
+Perhaps the poet alludes to the dark colour of the hair, which by the Greeks was not unfrequently compared to the bunches of grapes; by no means an unfit similitude for thick black clustering curls. The following lines represent the same idea: -
+
+[Persian]
+
+[Persian]
+
+"The dark black locks that ornament her neck
+
+Hang thick and clustering like the branchy palm."
+
+## 1:14 :: trapp
+Song of Solomon 1:14 My beloved [is] unto me [as] a cluster of camphire in the vineyards of Engedi.
+
+Ver. 14. My beloved is unto me as a cluster of camphire.] "My beloved," and "unto me." This particular application is the very quintessence and pith of faith. H πιστις ιδιοποιει ται τον Cριστον. It is the property of true faith to individuate Christ, to appropriate him to herself, as if he were wholly and solely hers. She adjudgeth him in special to herself, with "My beloved," "My strength, and my Redeemer," "My Lord, and my God." This, when Thomas did, "Now thou believest," said our Saviour. {John 20:29} Were it not for this word of possession, mine, the devil might say the Creed to as good purpose: as any of us. He believes there is a God and a Christ; but that which torments him is, he can say my to never an article of faith. Wicked men likewise may Credere Deum, et Deo, sed non in Deum; they may hear with joy, and have a taste, yea, and apply the promises, but they do it presumptuously and sacrilegiously; because they accept not Christ upon Christ’s terms, take not whole Christ in all his offices and efficacies - would have him as a Saviour but not as a Sovereign - they make not a total resignation of themselves to Christ as Paul did {Galatians 2:19-20}
+
+As a cluster of camphire.] Or, As the cypress berry, within its white flower - sweet, pleasant, and very fragrant. {a} They that talk here of the island Cyprus are as far from the sense as that island is from Engedi, which was a place in the land of Canaan, in the tribe of Judah, near unto the Dead Sea. Here fled David one time when Saul pursued him; and here Jehoshaphat had that notable victory over his enemies by the power of prayer. {2 Chronicles 20:1-28} This was a fruitful soil for gardens and vineyards. {Ezekiel 47:10} Now the cypress tree, as also other aromatic trees, grow best in vineyards; and the Church, forgetting herself, as it were, and transported with love to Christ, heaps up thus one similitude upon another. Amor Christi est ecstaticus, neque iuris se sinit esse sui. R. Solomon Jarchi doth out of their Agada note that this cophir in the text is a tree that bringeth fruit four or five times yearly. Christ is that tree of life, that yields fruit every month, {Revelation 22:2} being more fruitful than the lemon tree, or the Egyptian fig tree, that bears seven times a year, as Solinus reporteth. {b} Our English Bibles call it camphire, which being smelled unto, doth naturally keep under or weaken carnal lust, saith one. Now, if that should be here intended, how fitly is it here placed among the vines of Engedi, that is a medicine for bridling lust too soon stirred up by wine, which one well calls lac Veneris, the milk of Venus: -
+
+“ Et Venus in vinis, ignis ut igne, furit. ”
+
+Even Venus in wine, so rages fire by fire.
+
+{a} Plin., lib. xii. cap. 14.
+
+{b} Sol., cap. 45.
+
+## 1:14 :: wesley
+Camphire - We are not concerned to know exactly what this was; it being confessed, that it was some grateful plant, and that it sets forth that great delight which the church hath in the enjoyment of Christ. Engedi - A pleasant and well - watered place in the tribe of Judah, where there were many pleasant plants.
+
 ## 1:15 :: gill
 Behold, thou art fair, my love,.... These are the words of Christ, commending the beauty and comeliness of the church, expressing his great affection for her, and his high esteem of her; of her fairness and beauty; see Gill on Sol 1:5; see Gill on Sol 1:8; of the title of Christ's love, as given her by him; see Gill on Sol 1:9; a "behold" is prefixed to this account her, as a note of attention, to consider her complete comeliness in Christ, and not pore on her own blackness; and as a note of admiration, that she who was so black and uncomely in herself should be so fair and beautiful in his eyes, through his blood, righteousness, and grace; and as a note of asseveration, assuring her of the truth of it, which she might be apt to call in question; and, to prevent which, it is also repeated,
 
@@ -168,6 +820,54 @@ behold, thou art fair; exceeding fair, really so, both inwardly and outwardly; b
 thou hast doves' eyes; or "eyes like doves" (d); these are taken notice because much beauty lies in the eyes, either in the size or colour of them (e); similes taken from doves are frequently used in this sacred poem, both with respect to the bride and bridegroom; see Sol 2:14; and it may easily be observed, that this creature furnishes much matter for poets (f), which they apply to lovers: and here the eyes of the bride are compared to the eyes of doves; meaning either the ministers of the Gospel, who are to the church what eyes are to the body; are set in the more eminent part in the church, to order, guide, and direct the members of it; to watch over them, lest any hurt come to them, and give warning of danger; to hold forth the word of light to them, and instruct them how to behave in the church and in the world: and they may be compared to the eyes of doves, for their clearness and perspicuity in discerning Gospel truths; and for their sincerity and simplicity, uprightness and faithfulness, in preaching them; and for the dove like gifts of the Spirit, whereby they are qualified for it; and for, their meekness and humility; or rather the eyes of her understanding are meant, being spiritually enlightened; and particularly the eye of faith by which believers take a view of Christ, of his glory, fulness, and suitableness, and look to him alone for life and salvation. And it may be compared to the eyes of doves for the clearness and quickness, of it, being the evidence of things not seen; and, for its singleness and chastity, the dove looks only to its mate, and destroys those that look with lustful eyes on others (g); believers, being espoused as a chaste virgin to Christ, look only to him as their beloved, to him only for acceptance, righteousness, pardon, and eternal life; and for its modesty and humility, excluding all boasting in the creature, and giving all glory to Christ; and for its beautifulness in the sight of Christ, so that he is even ravished with it, Sol 4:9.
 
 (d)  "oculi tui veluti columbarum", Pagninus, Munster, so Ben Melech. (e) So Juno is called "the large-eyed Juno", and Minerva "the blue-eyed goddess", and Chryseus "the black-eyed maid", Homer. Iliad. 1. v. 99, 206, 551. (f) Vid. Barthii Animadv. ad Claudian. in Nupt. Honor. Ode 4. v. 21. (g) Plin. Nat. Hist. l. 10. c. 34. Aelian. Hist. Animal. l. 3. c. 5. p. 44.
+
+## 1:15 :: poole
+Behold, thou art fair: this is the speech of Christ. The words are doubled, partly to note the certainty of the thing, notwithstanding her mean and modest opinion of herself; and partly to manifest his high esteem and fervent affection for her, and to assure her that, notwithstanding all her infirmities, he was very well pleased with her.
+
+Thou hast doves’ eyes; which are,
+
+1. Comely and pleasant.
+
+2. Modest and humble, not lofty, as the looks of some other creatures are.
+
+3. Mild and harmless, not fierce and fiery, not looking and watching for prey, as the eyes of ravenous birds are.
+
+4. Chaste and faithful, looking only to their mates; so that if any of them cast a lustful eye upon another, her companions are enraged against her, and quickly tear her in pieces; as some natural historians write. And such are the church’s eyes said to be. And by the eyes he seems to design partly her looks and outward behaviour or conversation, and partly and chiefly the inward disposition of her mind, which is commonly discovered, and in Scripture is oft signified, by the eye; in which sense we read of an evil eye, Pro 23:6 Mat 6:23, of a bountiful eye, Pro 22:9, of a single eye, Luk 11:34, of a proud or lofty look, all which signify such tempers of men’s minds.
+
+## 1:15 :: clarke
+Verse 15. Thou hast doves' eyes] The large and beautiful dove of Syria is supposed to be here referred to, the eyes of which are remarkably fine.
+
+## 1:15 :: trapp
+Song of Solomon 1:15 Behold, thou [art] fair, my love; behold, thou [art] fair; thou [hast] doves’ eyes.
+
+Ver. 15. Behold thou art fair, my love.] Or, My fellow friend. {as Song of Solomon 1:9} And as she is his love, so he is her beloved, {Song of Solomon 1:16} and as he commends her, so she him no less. This should be all the strife between married couples, who should outstrip the other in mutual melting heartedness, and all loving respects either to other, in all passages, carriages, and behaviours whatsoever between them; accustoming themselves, as here, to speak kindly and cheerfully one to the other. This is that which will infinitely sweeten and beautify the married estate; it will make marriage a merry age, which else will prove a mar-age. And here let "husbands learn to love their wives, as Christ loved the Church," {Ephesians 5:25} celebrating her beauty in a song, repeating her just praises, to show his heartiness therein, and inviting others with an Ecce, Behold, to the due contemplation thereof. "Behold, thou art all fair, my love! behold, thou art fair!" Non est ficta aut frigida haec laudatio, This is no feigned or frigid commendation, but such as proceeds from entire affection, and breathes, abundance of goodwill. Full well might the prophet tell the Church, "Surely, as the bridegroom rejoiceth over the bride, so shall thy God rejoice over thee." {Isaiah 62:5} And again, "The Lord thy God will rejoice over thee with joy; he will rest in his love (and seek no further), he will joy over thee with singing." {Zephaniah 3:17} The Church had acknowledged {Song of Solomon 1:5} that she was "black," or at least blackish, and yet, by way of apology too, she had pleaded that she was "comely," and so not to be slighted. But Christ affirms her "fair," yea, "twice fair," yea, the "fairest among women" - sic suum cuique pluchrum, so doth he even "err in her love," as the wise man phraseth it {Proverbs 5:9} - as himself is said to be the "fairest among men," {Psalms 45:2} where the Hebrew word likewise is of double form - Thou art fair, thou art fair above the sons of Adam, to note out double, that is, excellent beauty, such as draweth love and liking. {a} Now it is a maxim in the civil law, Uxor fulget radiis mariti, The wife shineth with her husband’s beams, so doth the Church with Christ’s graces, wherewith she is decked, as Rebecca did wish Isaac’s jewels. Read Ezekiel 16:2-5, &c., and you will see that all the Church’s beauty is borrowed. The maids that were brought to Ahasuerus, besides their own native beauty, they were first purified and perfumed before he chose one {Esther 2:3} But here it is otherwise altogether, for when the Church was "in her blood, in her blood, in her blood" - three several times it is so said, that we might the better observe it, and be affected with it - Christ "sanctified and cleansed her with the washing of water by the word, that he might present her to himself a glorious church, holy and without blemish." {Ephesians 5:26-27} But a bloody spouse she was to him, who "loved her, and washed her with his blood." {Revelation 1:5}
+
+Thou hast doves’ eyes.] Sweet, amiable, single, and chaste. In the eyes beauty sits, and shines more than in any part of the body besides, γλαυκωπις βοωπις, &c., apud Homerum. The Turks tell their desperate devotees of beautiful women, with full eyes, in their fools’ paradise; and thereby hearten them on to bold attempts. {b} The Hebrews say that in oculis, loculis, poculis, the heart of a man shows itself. The Church is here said not to have eagles’, vultures’, foxes’, apes’ eyes, but doves’ eyes. Now,
+
+“ Felle columba caret, rostro non caedit, et ungues
+
+Possidet innocuos, puraque grana legit. ”
+
+The dove hath her name in the Hebrew, {c} from a root that signifieth to oppress and make a prey of any, as poor people, strangers, fatherless, &c., {Jeremiah 50:16} because, belike, this creature is subject to the prey and spoil of hawks; when pursued, they save themselves by flight, not fight; - the prophet Jonah was so called, as some think, quod columbae instar aufugeret, because he fled as a dove, when God sent him to Nineveh, but not with the wings of a dove - sometimes sitting in their dove cotes they see their nests destroyed, their young ones taken away and killed before their eyes, never offering to rescue or revenge, which all other fowls seem in some sort to do. This is very appliable to the persecuted Church, as may be seen in the Lamentations and Martyrologies. In Greek, the dove hath her name from her exceeding love to her mate and young ones. {d} Kυουσι γαρ αλληλους, saith Aristotle, they kiss one another; the Church likewise kisseth Christ, and is interchangeably kissed of Christ, {Psalms 2:12 Song of Solomon 1:2} being drawn together by a mutual dear affection, as the apostle’s word {e} imports. {Hebrews 11:13} As if at any time the dove and her mate fall out and fight; shortly after,
+
+“ Qum mode pugnarunt, iungunt sua rostra columbae,
+
+Quarum blanditias, verbaque murmur habet. ”
+
+Differences may arise between Christ and his spouse (she may thank herself, for he grieves her not willingly {Lamentations 3:35} - Ille dolet quoties cogitur esse ferox), and some household words she may have from him; but soon after he takes her "into the wilderness, and speaks to her heart," {Hosea 2:14} yea, he takes her unto his wine cellar, {Song of Solomon 2:4} then when one would think he should carry her into a dungeon rather. He kisses her, as doves do one another, with the "kisses of his mouth"; then when one would think he should, upon such high provocations, kick her, nay, kill her, then he shows her matchless mercy, such as no man would show his wife. {Jeremiah 3:1; Jeremiah 3:22} "For he is God, and not man," yea, such a "sin pardoning" God as never was heard of. {Micah 7:18} If there be but a dove’s eye in the heads of any of his, a columbine simplicity, if simple to do evil, bunglers at it, and have nothing to say in defence of it when it is done, {Romans 16:19} the amends is made; and love with her long mantle "covers a multitude of sins." {Proverbs 10:12}
+
+{a} οττι καλον φιλον. - Theog.
+
+{b} Blunt’s Voyages.
+
+{c} יונה [Jonah] of ינה
+
+{d} περιστερα παρα το περισσως εραν.
+
+{e} ασπασαμενοι ab a simul et σπαω, traho.
+
+## 1:15 :: wesley
+Behold - This is the speech of Christ. The words are doubled to manifest his fervent affection for her. Doves eyes - Which are mild and harmless, chaste and faithful. And by the eyes he seems to design both her outward behaviour, and the inward disposition of her mind.
 
 ## 1:16 :: geneva
 (u) That is, the heart of the faithful, in which Christ dwells by his Spirit.
@@ -181,6 +881,44 @@ also our bed is green; the same with "his bed which is Solomon's"; his by gift a
 
 (h) Vid. Alstorph. de Lectis Veterum, c. 1. p. 2. s. 9, 10. "Viridante toro consederat herbae", Virgil. Aeneid. 5. v. 388. "In medo torus est de mollibus ulvis impositus lecto", Ovid. Metamorph. 8. v. 685. (i) Alstorph. ibid. c. 13. p. 73, 74.
 
+## 1:16 :: poole
+Behold, thou art fair, my beloved. The church here again speaks, and retorts Christ’s words upon himself: If I am fair, it is only by thy grace and favourable acceptation; thou, and thou only, art fair indeed, thy beauty is exquisite and perfect.
+
+Pleasant; as thou art beautiful in thyself, so thou art amiable and pleasant in thy condescension to me, and converse with me, in communicating thy blessed counsels, and graces, and comforts to me. Our bed; either,
+
+1. Upon which we sit at meat, as the manner then was, Est 1:5,6; Eze 23:41. Or rather,
+
+2. Upon which we lie, our nuptial bed; for the union and communion between Christ and his church is here represented under the notion of marriage. And accordingly the bed seems to denote the place or places where the church enjoyeth sweet fellowship with Christ, by his Spirit accompanying his ordinances, and imparting his merits, and graces, and comforts to her.
+
+Is green; is pleasant, as that colour is to the eye; is prepared for us, being adorned with green garlands, or boughs and herbs, as the manner seems to have been with country brides, such as the spouse in this book is represented to be. Or, as others, both ancient and later interpreters, render it, is flourishing, i.e. fruitful. So it is a happy presage, that the church should not be barren, but bring forth many children to Christ; of which see Isa 54:1, &c. By these and the following words the church invites Christ to her bed and house, where she may freely and fully enjoy spiritual communion with him.
+
+## 1:16 :: clarke
+Verse 16. Also our bed is green.] ערס eres, from its use in several places of the Hebrew Bible, generally signifies a mattress; and here probably a green bank is meant, on which they sat down, being now on a walk in the country. Or it may mean a bower in a garden, or the nuptial bed.
+
+## 1:16 :: trapp
+Song of Solomon 1:16 Behold, thou [art] fair, my beloved, yea, pleasant: also our bed [is] green.
+
+Ver. 16. Behold thou art fair, my beloved, yea, pleasant.] Behold thou art fair, my love, &c., said he to her {a} It were fitter a fair deal for me to say so to thee, saith she here to him, since all my beauty is but borrowed of thee; it is but a spark of thy flame, a drop of thine ocean. If I shine at all, it is with thy beams only; if I be any whit comely, it is with the comeliness that thou hast put upon me. Christ as a man (how much more as God blessed for ever?) was "fairer" by far "than all the children of men," {Psalms 45:2} because free from sin, and "full of grace and truth," as in Ezekiel 28:7 there is mentioned "beauty of wisdom." And the heathen philosopher {b} could say, that if moral wisdom (how much more spiritual?) could be seen with mortal eyes, it would draw all men’s hearts unto itself. But besides his inward beauty, which was inconceivable, inasmuch as in him, as in a temple, the fulness of the Godhead dwelt bodily, that is, personally, in the body of Christ, there was a most fair form and a divine face. He had a good complexion, and such a comely countenance as did express a divinity in him. If St Stephen’s face, when he stood before the council, shone like an angel’s face, {Acts 6:15} and if his eye could pierce the heavens, {Acts 7:55} how much more may we think Christ did? True it is, that by reason of his sufferings in the flesh, "his visage was marred more than any man’s, and his form more than the sons of men." {Isaiah 52:14} And "he had no form nor comeliness" - viz., in the eyes of his perverse countrymen, who when they saw him they could discern no such beauty wherefore they should so desire him; "He was despised and rejected of men," For what reason? "He was a man of sorrows, and acquainted with grief," which had so drank up his spirits, and furrowed his fair face, that at little past thirty years of age he was reckoned to be towards fifty; he seemed to the Jews to be much older than he was indeed, as some are of the opinion. See John 8:57.
+
+Yea, pleasant.] Sweet as a flower, sweet as a honeycomb, {c} Mell in ore, melos in aure, iubilum in corde, "sweet to the soul, and health to the bones." {Proverbs 16:24} He that hath once but lightly tasted how sweet the Lord Christ is, doth soon disrelish, yea, loathe, in comparison, all this world’s homely fare, tasteless fooleries.
+
+“ Clitorio quicunque sitim de lento levarit,
+
+Vina fugit, gaudetque meris abstemius undis. ”
+
+- Ovid. Met. lib. 15.
+
+Yea, our bed is green.] Our bridal bed, which was wont to be decked with garlands and green boughs. Or, "our bedstead" - so it may be rendered - "is green," made of green and growing timber, as Christ’s house is built of living and thriving stones. {1 Peter 2:5} There is a perpetual greenness - the fruit of the vegetative Spirit of God within them - upon all Christ’s olive trees. {Psalms 52:8} And these "green things must not be hurt." {Revelation 9:4} Or if they be by a wound at the root, so as that they suffer a fit of barrenness, or seem to be sapless, yet they shall revirescere, recover their former greenness, as the Philippians did, and had a new spring after a sharp winter; they had deflourished for a time, but now reflourised. {ανεθαλετε, Philippians 4:16}
+
+{a} Inter Romanos dicebatur, Tu Caius ego Caia. Between Romans it was said, You are Gaius since I am Gaia. So here the spouse, I am Japha, because thou art Japhe. Joppa, a fair haven town, had its name from this root; like as "the fair heavens," {Acts 27:8} and the beautiful "gate." {Acts 3:2}
+
+{b} Plato.
+
+{c} ωραιος, Sept., The spring or flower of beauty.
+
+## 1:16 :: wesley
+Behold - The church here again speaks, and retorts Christ's words; thou, and thou only art fair indeed. Pleasant - As thou art beautiful in thyself, so thou art amiable and pleasant in thy condescention to me. Bed - This seems to denote the place where the church enjoys sweet fellowship with Christ, by his spirit accompanying his ordinances. Green - Is pleasant, as that colour to the eye.
+
 ## 1:17 :: gill
 The beams of our house are cedar,.... Or "houses" (k); where their bed was, and where they had fellowship and communion together. By which may be meant particular congregations or churches, in which houses Christ has a property, being of his building and beautifying; where he takes up his rest and residence, and where he feeds and feasts with his people, and to the privileges of which all the saints have a right: and by the "beams" of these houses may be intended the ministers of the word, who are pillars here, as James, John, and Cephas, were; and who are the means of supporting and strengthening such communities, by their excellent doctrines and exemplary lives: or common saints may be meant, who are also beams and pillars in the churches of Christ; and serve greatly to support, strengthen, and cement the spiritual building, fitly framed together: and these being of "cedar" wood, of a pleasant smell, and durable, may denote their gratefulness and acceptableness to Christ and his church, in the exercise of grace, and discharge of duty; and of their continuance and perseverance therein, having in them the incorruptible and immortal seed of divine grace; see Psalm 92:12;
 
@@ -188,10 +926,73 @@ and our rafters of fir; which Pliny says (l) is the best and strongest wood for 
 
 (k) "domorum nostrarum", V. L. Pagninus, Montanus, &c. "aedium nostrarum", Marckius. (l) Nat. Hist. l. 16. c. 42. (m)  Sept. "cypressina", V. L. Tigurine version; so David de Pomis, and others. (n) Plin. Nat. Hist. l. 16. c. 33. , Theocrit. Epigram. 4. v. 7. (o) Plin. Nat. Hist. l. 16. c. 33. 40, 49. (p) "E brutis", Junius & Tremellius, Ainsworth, Brightman, Marckius; "brutiua", Cocceius, Michaelis. (q) Nat. Hist. l. 19. c. 17. (r) "canales nostri"; so some in Vatablus, Tigurine version; "impluvium nostruim", Hiller. de Keri & Kethib, p. 84. (s) "Ambulachra nostra", Junius & Tremellius, Piscator, Marckius, Michaelis.
 
+## 1:17 :: poole
+The beams of our house are cedar; not only strong and incorruptible, but also fragrant and delightful. Though I am in myself but a mean and rustic person, yet the house to which I invite thee, and where thou and I shall dwell together, is, by thy favour, built with cedar; whereby is here signified the stability of God’s church upon earth, which is called God’s house, 1Ti 3:15, and the firmness and sureness of God’s word and promises.
+
+Rafters; the lesser beams. Or, as it is rendered in our margin, and by others, galleries, wherein we may walk.
+
+Of fir; or, as the ancients and others render it, of cypress, which was used in buildings, which also was strong and fragrant, and therefore suits well with cedars.
+
+## 1:17 :: clarke
+Verse 17. The beams of our house are cedar] Perhaps it was under a cedar tree, whose vast limbs were interwoven with the ברות beroth, a tree of the cypress kind, where they now sat. And this natural bower recommended itself to the poet's attention by its strength, loftiness, and its affording them a shady cover and cool retreat. How natural to break out into the praise of a bower, by whose branches and foliage we are shielded from the intense heat of the sun! Even the shelter of a great rock to a weary land is celebrated by the pen of the first of prophets and greatest of poets, Isa 32:2.
+
+With this chapter the first day of the marriage ceremonies is supposed to end.
+
+## 1:17 :: trapp
+Song of Solomon 1:17 The beams of our house [are] cedar, [and] our rafters of fir.
+
+Ver. 17. The beams of our house are cedar,] Not my, but our house, as before, our bed, and after, our galleries. All is common between the bridegroom and the bride - bed, board, house, all. It should be so between married couples, who should not have several purses, interests, &c., but both bring in what they have or get to the common hive. The Church is Christ’s house, and every faithful soul is God’s building; {1 Timothy 3:15 Hebrews 3:6} he "plants the heavens, and lays the foundation of the earth, that he may say to Zion, Thou art my people." {Isaiah 51:16} The great Architect of the world doth as wonderful a work in converting a soul to himself as he did in setting up this goodly edifice of the universe. This stately structure of the new creature he makes of the best materials, cedar, cypress, boratine, &c. A mud wall may be made up of dirt, straw, stones of the street, &c.; not so a stately palace, a marble monument. Solomon’s temple was built of cedar wood; so was the temple of Diana of the Ephesians, as Vitruvius testifieth: the devil will needs be God’s ape. He knew that cedar is a tree strong and durable; and for the dryness of it, the timber chawneth not, rotteth not; yea, it hath a property to preserve other things from putrefaction. A late writer observeth of it that viventes res putrefacit et perdit, putridas autem restituit et conservat. {a} The Church is also stable, and cannot be ruined; it is founded upon a rock; the elect cannot be finally deceived the faithful ministers, by preaching law and gospel, kill the quick Pharisee, and quicken the dead publican; {Romans 7:9 2 Corinthians 2:16} they "declare unto man his righteousness," {Job 33:23} and show him how he may be "found in Christ" (viz., when sought for by the justice of God), "not having his own righteousness," {Philippians 3:9} those filthy garments, {Zechariah 3:4} but the bride’s "fine white linen, and shining," {Revelation 19:14} and after a few turns taken here with Christ in the terrace or galleries of the Church militant made of fir, he shall have places given him in heaven, to walk among "those that stand by"; {Zechariah 3:7} that is, among the seraphim, as the Chaldee paraphrast expounds it.
+
+{a} Hinc. Horat., Cedro dignum, et cerite cera. - Scribon. in Physic., lib. ii.
+
+## 1:17 :: wesley
+Cedar - Not only strong, but also fragrant and delightful. Cypress - Which also was strong and fragrant, and therefore suits well with cedar.
+
 ## 2:1 :: gill
 I am the rose of Sharon, and the lily of the valleys. Whether Christ, or the church, is here speaking, is not certain: most of the Jewish writers (t), and some Christian interpreters (u), take them to be the words of the church, expressing the excellency of her grace, loveliness, and beauty, she had from Christ; and intimating also her being in the open fields, exposed to many dangers and enemies, and so needed his protection. The church may be compared to a "rose", for its beautiful colour and sweet odour (w), and for its delight in sunny places, where it thrives best, and is most fragrant. This figure is exceeding just; not only the beauty of women is expressed by the colour of the rose (x), as is common in poems of this kind; to give instances of it would be endless (y); some have had the name of Rhoda from hence; see Acts 12:13. No rose can be more beautiful in colour, and delightful to the eye, than the church is in the eyes of Christ, as clothed with his righteousness, and adorned with the graces of his Spirit: nor is any rose of a more sweet and fragrant smell than the persons of believers are to God and Christ, being considered in him; and even their graces, when in exercise, yea, their duties and services, when performed in faith; and, as the rose, they grow and thrive under the warming, comforting, and refreshing beams of the sun of righteousness, where they delight to be. The church may also be compared to a "lily of the valleys", as she is, in the next verse, to one among thorns. This is a very beautiful flower; Pliny (z) says it is next in nobleness to the rose; its whiteness is singularly excellent; no plant more fruitful, and no flower exceeds it in height; in some countries, it rises up three cubits high; has a weak neck or body, insufficient to bear the weight of its head. The church may be compared to a lily, for her beauty and fragrance, as to a rose; and the redness of the rose, and the whiteness of the lily, meeting in her, make her somewhat like her beloved, white and ruddy; like the lily, being arrayed in fine linen, clean and white, the righteousness of the saints; and like it for fruitfulness, as it is in good works, under the influence of divine grace, and grows up on high into her head, Christ Jesus; and though weak in herself, yet strong in him, who supports her, and not she him: and the church may be compared to a "lily of the valleys"; which may not describe any particular lily, and what we now call so; but only expresses the place where it grows, in low places, where plants are in danger of being plucked and trodden upon; though they may have more moisture and verdure than those in higher places; so the church of Christ is sometimes in a low estate, exposed to enemies, and liable to be trampled and trodden under foot by them, and to be carried away with the flood of persecution, were it not guarded by divine power; and, being watered with the dews of grace, it becomes flourishing and fruitful. But the more commonly received opinion is, that these are the words of Christ concerning himself; and which indeed best become him, and are more agreeable to his style and language, John 14:6; and suit best with the words in the Sol 2:2, as one observes (a); nor is it unfitly taken by the bridegroom to himself, since it is sometimes given by lovers to men (b). Christ may be compared to a rose for its colour and smell; to the rose for its red colour: and which may be expressive of the truth of his humanity, and of his bloody sufferings in it; and this, with the whiteness of the lily, finishes the description of him for his beauty, Sol 5:10; and for its sweet smell; which denotes the same things for which he is before compared to spikenard, myrrh, and camphire. The rose, as Pliny says (c), delights not in fat soils and rich clays, but in rubbish, and roses that grow there are of the sweetest smell; and such was the earth about Sharon (d); and to a rose there Christ is compared, to show the excellency and preferableness of him to all others. The word is only used here and in Isaiah 35:1. Where it is in many versions rendered a "lily": it seems to be compounded of two words; one which signifies to "cover" and hide, and another which signifies a "shadow"; and so may be rendered, "the covering shadow": but for what reason a rose should be so called is not easy to say; unless it can be thought to have the figure of an umbrella; or that the rose tree in those parts was so large, as to be remarkable for its shadow; like that Montfaucon (e) saw, in a garden at Ravenna, under the shadow of the branches of which more than forty men could stand: Christ is sometimes compared to trees for their shadow, which is pleasant and reviving, as in Sol 2:3. Some render it, "the flower of the field" (f); which may be expressive of the meanness of Christ in the eyes of men; of his not being of human production; of his being accessible; and of his being liable to be trampled upon, as he has been. And as he is compared to a rose, so to a "lily", for its colour, height, and fruitfulness; expressive of his purity in himself, of his superiority to angels and men, and of his being filled with the fruits and blessings of grace; and to a lily of the valleys, denoting his wonderful condescension in his low estate of humiliation, and his delight in dwelling with the humble and lowly: some render the words, "I am the rose of Sharon, with the lily of the valleys" (g); by the former epithet meaning himself; and by the latter his church, his companion, in strict union and communion with him; of whom the following words are spoken.
 
 (t) Zohar in Gen. fol. 46. 2. Targum, Aben Ezra, & Yalkut in loc. (u) Ainsworth, Brightman, Vatablus; Cocceius; Michaelis. (w) The rose, by the Arcadians, was called  that is, "sweet-smelling", Timachidas apud Athenaei Deipnosophist. l. 15. c. 8. p. 682. and "rosy" is used for "beautiful"; "rosea cervice refulsit", Virgil. Aeneid. l. 1. Vid. Servium in ibid. (x) So Helena, for her beauty, is called , in Theocrit. Idyll. 19. The rose was sacred to Venus, Pausaniae Eliac. 2. sive l. 6, p. 391. (y) Vid. Barthii Animadv. ad Claudian. de Nupt. Honor. v. 247. (z) Nat. Hist. l. 21. c. 5. (a) Durham in Ioc. (b) "Mea rosa", Plauti Bacchides, Sc. 1. v. 50. Asinaria, Acts 3, Sc. 3. v. 74. Curculio, Acts 1. Sc. 2. v. 6. (c) Nat. Hist. l. 21. c. 4. (d) Misnah Sotah, c. 8. s. 3.((e) Diar. Italic, c. 7. p. 100. (f)  , Sept. "flos campi", V. L. Pagninus, Mercerus. (g) "Ego rosa Sharon lilio vallium", Marckius.
+
+## 2:1 :: poole
+These are the words either,
+
+1. Of the spouse, continuing her discourse. Or rather,
+
+2. Of the bridegroom, drawing forth the church’s affections to him. He compares himself to the rose and lily, for fragrancy and beauty. Nor is it in the least degree indecent that Christ should thus commend himself, partly because his excellency is so transcendently great, that he is free from all suspicion of vanity and self-flattery; and partly because it is suitable to the style of such writings, and to the present design of recommending himself to the affection of his spouse. He mentions the rose of Sharon, which was a very fruitful place, as is evident from 1Ch 27:29; Isa 33:9; 65:10, and famous for roses, as may seem probable from Isa 35:1,2. Or, as others translate it, the rose of the field, which may note that Christ is not only pleasant and beautiful, but free and communicative, offering himself to all that come to him. The
+
+lily is a beautiful and glorious creature, Mat 6:29, especially to one who beholds it through a magnifying glass. He saith,
+
+the lily of the valleys, because they grew and flourished best in such low and waterish grounds.
+
+## 2:1 :: barnes
+The division of the chapters is unfortunate; Cant. 2 ought to have begun at Son 1:15, or Cant. 1 to have been continued to Son 2:7. The bride replies, “And I am like a lovely wild flower springing at the root of the stately forest-trees.” The majority of Christian fathers assigned this verse to the King (Christ). Hebrew commentators generally assign it to the bride. It is quite uncertain what flower is meant by the word rendered (here and Isa 35:1) “rose.” The etymology is in favor of its being a bulbous plant (the white narcissus, Conder). “Sharon” is usually the proper name of the celebrated plain from Joppa to Caesarea, between the hill-country and the sea, and travelers have remarked the abundance of flowers with which this plain is still carpeted in spring. But in the time of Eusebius and Jerome there was a smaller plain of Sharon (Saron) situated between Mount Tabor and the sea of Tiberias, which would be very near the bride’s native home if that were Shunem.
+
+## 2:1 :: clarke
+CHAPTER II
+
+A description of the bridegroom, and his love to the bride, 1-9.
+
+A fine description of spring, 10-13.
+
+The mutual love of both, 14-17.
+
+NOTES ON CHAP. II
+
+Verse 1. I am the rose of Sharon] Sharon was a very fruitful place, where David's cattle were fed, 1Ch 27:29. It is mentioned as a place of excellence, Isa 35:2, and as a place of flocks, Isa 65:10, Perhaps it would be better, with almost all the versions, to translate, "I am the rose of the field." The bridegroom had just before called her fair; she with a becoming modesty, represents her beauty as nothing extraordinary, and compares herself to a common flower of the field. This, in the warmth of his affection, he denies, insisting that she as much surpasses all other maidens as the flower of the lily does the bramble, So 2:2.
+
+## 2:1 :: trapp
+Song of Solomon 2:1 I [am] the rose of Sharon, [and] the lily of the valleys.
+
+Ver. 1. I am the rose of Sharon.] The Greek renders it, "the flower of the field," that grows without man’s labour, having heaven for its father, earth for its mother. So had Christ, "made of a woman," "manifested in the flesh," without father as man, without mother as God. {Hebrews 7:3; Hebrews 9:11} The tabernacle of Christ’s human nature - so called because therein "the fulness of the Godhead dwelt bodily" {Colossians 2:9} - was "not made with hands"; that is, not by man’s help; it was "not of this building," by the power of nature. But as matter in the beginning of time was taken from man to make a woman, so matter in the fulness of time was taken from woman to make the man Christ Jesus. And as Eve was a true woman without woman, so Christ was a true man without man. He is called filius hominis, but it is only of the feminine gender. He is the "flower of the field," as here; the "stone cut out without hands"; {Daniel 2:45} the phoenix that hath no parents; the pearl that is not made through any earthly copulation, but is begotten of the dew of heaven. For as pearls are bred in shell fishes of a celestial humour, so was Christ, by heavenly influence, in the Virgin’s womb. But let us weigh the words as they are commonly rendered. Sharon was a most fruitful place, situated under the hill Lebanon, {1 Chronicles 27:29} coupled with Carmel for excellence, {Isaiah 35:2} not more afield than a fold for flocks. {Isaiah 65:10} To a rose, that queen of flowers, here growing doth the Lord Christ fitly compare himself. This flower delights in shadowy places - and thence borroweth its name {a} in the original; it is orient of hue, cold of complexion, but passing redolent, and of comfortable condition. Such a flower is Jesus, saith an expositor {b} here, most delighted in temperate places, for hue white and ruddy, the chiefest of ten thousand; a cooler to the conscience, but passing savoury, and comfortable to the distressed patient.
+
+And the lily of the valleys.] Or, "Low places," which are most fat and fertile. Christ is both rose and lily, which two put together make a gallant show, and beautify the bosoms of those that bear them; but nothing like as Christ doth those that have him dwelling in their hearts by faith. These flowers do soon fade, and lose both beauty and sweetness; but so doth not Christ or his comforts. Tam recens mihi nunc Christus est, ac si hac hora fudisset sanguinem, saith Luther, Christ is as fresh to me now as if he had shed his blood this very hour. He purposely compareth himself to a vine, to a door, to bread, and many other excellent and necessary creatures, everywhere obvious, that therein (as in so many optic glasses) we may see him, and be transformed into him. For this it is also that he here commends himself, not out of arrogance or vain affectation of popular applause, but for our sakes doubtless, that we may take notice of his excellencies, and love him in sincerity. The spouse also praiseth herself sometimes, not out of pride of her parts, but to show her thankfulness to Christ, from whom she had them.
+
+{a} Habaste eth.
+
+{b} Clapham.
+
+## 2:1 :: wesley
+I - These are the words of the bridegroom. He compares himself to the rose and lilly, for fragrancy and beauty. Sharon, was a very fruitful place, and famous for roses.
 
 ## 2:2 :: geneva
 (a) Thus Christ prefers his Church above all other things.
@@ -200,6 +1001,34 @@ I am the rose of Sharon, and the lily of the valleys. Whether Christ, or the chu
 As the lily among thorns, so is my love among the daughters. These are manifestly the words of Christ concerning his church, whom he calls "my love"; see Gill on Sol 1:9; and was his love still, though in such company, and in such an uncomfortable condition. In what sense she is comparable to a lily has been shown in Sol 2:1; but here she is compared to one among "thorns": by which may be meant wicked men, comparable to thorns for their unfruitfulness and unprofitableness; for their being hurtful and pernicious to good men; and for their end, which is to be burned; especially persecutors of religion, who are very distressing to the saints who dwell among them; see 2 Samuel 23:6; and her being among such serves for a foil, to set off her excellency the more: and the simile is designed, not so much to observe that Christ's lily grows among thorns, as to show that the church is as preferable to such persons as a lily is to thorns; which is justly remarked by Carolus Maria de Veil; and which sense the comparison requires, as appears by the reddition, so is "my love among the daughters": the nations and men of the world, and even carnal professors, members of the visible church, whom she as much exceeds in beauty, grace, and fruitfulness, as the lily exceeds thorns. Ainsworth thinks the "woodbind" or "honeysuckle" is meant, which grows in thorn hedges, and is sometimes called "lilium inter spinas", as Mercer observes; this is indeed of a sweet smell, yet very weak, and cannot support itself; and therefore twists and wraps itself about other trees, their twigs and branches, "convolvens se adminiculis quibuscunque", as Pliny (h) says; hence we call it "woodbind", and for the same reason its name in Greek is "periclymenon"; so saints are of a sweet fragrance to Christ, and, weak in themselves, cannot support themselves; yet they twine about Christ, lean on him, and are upheld by him, and depend on him for all good things. But it is the same word as in Sol 2:1, and may be rendered "lily" here as there; and not a "rose", as it is in the Targum, from which it is there distinguished. The lily is often mentioned in this love song; it is said to be the delight of Verus (i). Some call it "ambrosia".
 
 (h) Nat. Hist. l. 27. c. 12. (i) Nicander apud Athenaeum, l. 15. c. 8. p. 683.
+
+## 2:2 :: poole
+As the lily among thorns; compared with thorns, which it unspeakably exceeds in glory and beauty;
+
+so is my love among the daughters; so far, and much more, doth my church or people excel all other assemblies or people. The title of daughter is oft given to whole nations; whence we read of the daughter of Babylon, and of Egypt, and of Edom, &c., Isa 47:1; Jer 46:11; Lam 4:21. These are Christ’s words, to which the spouse makes the following reply. And it is observable here, that as Christ is here represented as a shepherd, and the spouse as a country virgin, so the similitudes here used are agreeable to that estate.
+
+## 2:2 :: barnes
+The king resumes, taking up the bride’s comparison: “As the lily excels in beauty the thorny shrubs among which it grows, so my friend excels her companions.”
+
+## 2:2 :: trapp
+Song of Solomon 2:2 As the lily among thorns, so [is] my love among the daughters.
+
+Ver. 2. As the lily among the thorns.] The lily is white, pure, and pleasant, having six leaves (and thence its name {a} in Hebrew), and seven golden-coloured grains within it. The 45th Psalm (of like argument with this song) is dedicated to him that excelleth upon Shoshannim, or upon this six-leaved flower, the lily. Moreover, the chief city of Persia was called Shushan, from the multitude of lilies growing there. {b} Here Alexander found fifty thousand talents of gold; the very stones of it are said to have been joined together with gold. {c} The Church is far richer, and fuller of beauty and bravery, but beset with thorns, such as Abimelech was; a right bramble indeed, that grew in the base hedge row of a concubine, and scratched and drew blood to purpose. Wicked men are called briers, {Micah 7:4} thorns twisted and folded, {Nahum 1:10} that hurt the earth and those that handle them. Indeed, they cannot "be taken with hands," but the "man that shall touch them must be fenced with iron and the staff of a spear." But God shall "thrust them all away," scil., into hell, and "they shall be utterly burnt with fire in the same place." {2 Samuel 23:6-7} In the mean space, "who will set the briers and thorns against me in battle?" saith the Lord Christ, being jealous for his spouse with a great jealousy {Zechariah 1:14} - who dare do it? "I would march against them, I would burn them together." {Isaiah 27:4} Sin or Sinai, a thorny place in the desert, where it rained down quails and manna from heaven, was a type of the Church flourishing in the midst of her enemies, "like a lily among thorns."
+
+So is my love among the daughters,] i.e., False sisters, quae dicuntur spinae propter malignitatem morum; dicuntur filiae, propter communionem sacramentorum, saith Augustine; {d} these are called thorns for the malignity of their manners, and daughters for their profession and outward privileges. These prick, sting, and nettle the Church; they cannot but do their nature, till God take an order with them, till he "bind them in bundles, and cast them into the furnace." {Matthew 13:40} But as the lily is fresh and beautiful, and looks pleasantly (even that wild lily that we call woodbine) though among thorns; so should we amidst trouble. God hedgeth us about with these briers, that he may keep us within compass; he pricks us with these thorns, that he may let out our ill humours. O felices tribulos tribulationum! {e} O happy thorns of tribulation, that open a vein for sin to gush out at! "Be not weary, my son, of God’s correction," saith Solomon. {Proverbs 3:11} Ne eius castigationes ut spinas quasdam existimes tibi molestas, so Kabvenaki renders and expounds that text. Feel not God’s corrections troublesome to thee, as thorns in thine eyes, or prickles in thy sides. Especially since, as Gideon, by thrashing those churls of Succoth with thorns and briers of the wilderness, "taught" them better behaviour; {Judges 8:16} so God deals by his people. His house of correction is his school of instruction. {Psalms 94:12} See my Love Tokens, p. 144, 145, &c. God sets these thorns, as he did those four horns {Zechariah 1:18-21} to afflict his people which way soever they fled. Howbeit, when they had pushed them to the Lord, there were four carpenters set a-work to cut them short enough for ever doing any further hurt. {Zechariah 1:19-21}
+
+{a} Shoshannah.
+
+{b} Schindler.
+
+{c} Cassidor., lib. vii. var. eph 15.
+
+{d} Aug., Epist. 48.
+
+{e} Augustine.
+
+## 2:2 :: wesley
+2. Among - Compared with thorns, which it unspeakably exceeds in glory and beauty. So - So far, doth my church or people, excel all other assemblies. The title of daughter, is often given to whole nations. These are Christ's words, to which the spouse makes the following reply.
 
 ## 2:3 :: geneva
 (b) The spouse testifies her great desire toward her husband, but her strength fails her, and therefore she desires to be comforted, and felt it.
@@ -213,12 +1042,165 @@ and his fruit was sweet to my taste; the fruit of the apple tree, to which the a
 
 (k) "Quantum lenta solent inter viburna cupressi", Virgil. Bucolic. Eclog. 1. v. 26. "Lenta salix", &c. Eclog. 5. v. 16. (l) Scholiast. in Aristoph. Nubes, p. 180. The statue of Venus had sometimes an apple in one hand, and a poppy in the other, Pausan. Corinth. sive l. 2. p. 103. (m) Athenaei Deispnosoph. l. 3. c. 7. p. 83. Plin. Nat. Hist. l. 11. c. 53. & 12. c. 3. Solin. Polyhistor. c. 59. Macrob. Saturnal. l. 3. c. 19. (n) Nat. Hist. l. 17. c. 12. (o)  "concupivi, et sedi", Pagninus, Montanus, Mercerus, Marckius. (p) Plutarch. Conjug. Praecept. vol. 2. p. 138.
 
+## 2:3 :: poole
+As the apple tree, whose fruit is very pleasant and wholesome,
+
+among the trees of the wood, which are either barren, or bear ungrateful and worthless fruit.
+
+I sat down under his shadow; being weary and heavy laden with manifold sins and troubles, inward and outward, I confidently reposed myself under his protection, (which is commonly signified by a shadow, as Isa 4:6; 25:4, &c.,) and by him was defended from the scorching heat of God’s wrath and from the curse of his fiery law, and from the mischief or hurt of all sorts of distresses. His fruit; the benefits which I received by him, the clear, and full, and certain knowledge of God’s will, and the way of salvation, adoption, and remission of sins, faith and repentance, and all manner of grace, and assurance of glory. Thus he was to me both a sun and a shield, as is said, Psa 84:11.
+
+## 2:3 :: barnes
+The bride’s answer: “As the ‘tappuach’ with its fragrant fruit excels the barren trees of the wild wood, so my beloved his associates and friends etc.” תפוח tappûach may in early Hebrew have been a generic name for apple, quince, citron, orange etc.
+
+Son 2:4
+
+His banner - As the standard is the rallying-point and guide of the individual soldier, so the bride, transplanted from a lowly station to new scenes of unaccustomed splendor, finds support and safety in the known attachment of her beloved. His “love” is her “banner.” The thought is similar to that expressed in the name “Jehovah-nissi” (see the Exo 17:15 note).
+
+Son 2:5
+
+Flagons - More probably cakes of raisins or dried grapes (2Sa 6:19 note; 1Ch 16:3; Hos 3:1). For an instance of the reviving power of dried fruit, see 1Sa 30:12.
+
+Son 2:6
+
+Render as a wish or prayer: “O that his left hand were under my head, and that his right hand did embrace me!” Let him draw me to him with entire affection. Compare Deu 33:27; Pro 4:8.
+
+Son 2:7
+
+Render: “I adjure you ... by the gazelles, or by the hinds of the field, that ye stir not up nor awaken love until it please.” The King James Version, “my love,” is misleading. The affection or passion in itself, not its object, is here meant. This adjuration, three times significantly introduced as a concluding formula (marginal references), expresses one of the main thoughts of the poem; namely, that genuine love is a shy and gentle affection which dreads intrusion and scrutiny; hence the allusion to the gazelles and hinds, shy and timid creatures.
+
+The complementary thought is that of Son 8:6-7, where love is again described, and by the bride, as a fiery principle.
+
+## 2:3 :: clarke
+Verse 3. As the apple tree] The bride returns the compliment, and says, As the apple or citron tree is among the trees of the wood, so is the bridegroom among all other men.
+
+I sat down under his shadow] I am become his spouse, and my union with him makes me indescribably happy.
+
+## 2:3 :: trapp
+Song of Solomon 2:3 As the apple tree among the trees of the wood, so [is] my beloved among the sons. I sat down under his shadow with great delight, and his fruit [was] sweet to my taste.
+
+Ver. 3. As the apple tree among the trees, &c.] Among wild trees, moss begrown trees, trees that bring not forth food for men, but mast for hogs. Such is every natural man. {Romans 11:24} "Ephraim is an empty vine, he beareth fruit to himself," {Hosea 10:1} paltry hedge fruit. Oaks bring forth apples, such as they are, and acorns. But what saith our Saviour; John 15:2, "Every branch in me that beareth not fruit, he taketh away"; and "without me ye can do nothing." {John 15:5} That is a true saying (though Spiera the expositor censures it for a cruel sentence), Omnis vita infidelium peccatum est, et nihil bonum sine summo bono, {a} The whole life of an unbeliever is sin, neither is there anything good without Christ the chiefest good. Here he is fitly compared by the Church to an "apple tree," which yields both shade and food to the weary and hungry traveller, furnisheth him with whatsoever heart can wish or need require. Christ is cornucopia, a universal good, all-sufficient and satisfactory, proportionable, and every way fitting to our necessities. It is not with Christ as with Isaac, that had but one blessing, for "in him are hid all the treasures of wisdom," {Colossians 2:3} and whatsoever worth. So that, as a friend of Cyrus in Xenophon, being asked where his treasure was, answered, οπου Kυρος φιλος, where Cyrus is my friend; so may a Christian better answer to the like question, σπου Kυριος φιλος, where the Lord Christ is my friend; for as sine Deo omnis copia est egestas, without Christ all plenty is scarcity, so with him there can be no want of anything that is good. "In the fulness of his sufficiency he is in want, "saith Job of a wicked man. Contrariwise the godly, in the fulness of his want, is in an all-sufficiency; because he is in Christ, who hath filled παντα εν πασι {Colossians 3:11} - the neuter gender, not only all the hearts of his people, but all things; he hath filled up that emptiness that was before in the creature, and made it satisfactory.
+
+I sat down under his shadow with great delight.] Heb., I delighted and sat down. The Church, being scorched with troubles without and terrors within, ran to Christ for shelter, and found singular comfort. {Psalms 91:1 Isaiah 25:4} Tua praesentia, Domine Laurentio ipsam craticulam dulcem fecit, saith an ancient. Philip, Landgrave of Hesse, being a long time prisoner under Charles V, was demanded what upheld him all that time? Respondit, divinas martyrum consolationes se sensisse, he answered, that Christ came in to him with such cordials as kept up his spirits above belief. There be divine comforts that are felt by the suffering saints that others taste not of, nor themselves neither at other times. When the child is sick, out come the preserves and deserts; never sits he so much on his mother’s lap and in her bosom as then.
+
+And his fruit was sweet to my taste,] i.e., His word and promises, which I rolled as sugar under my tongue, and sucked therehence more sweetness than Samson did from his honeycomb. {Psalms 19:10; Psalms 119:103 Jeremiah 15:16} Luther said he would not live in paradise if he might without the Word, at cum verbo etiam in inferno facile est vivere, saith he, {b} but with the Word he could live even in hell itself. True it is that those that have not the spouse’s palate find no such sweetness in Christ or his promises. Most men are so full gorged with the devil’s dainties, so surfeited with sin’s deserts, that they find no more relish in the good Word of God than in the white of an egg, or in a dry chip. These feed upon that now that they must, without repentance, digest in hell; {c} there will be bitterness in the end. Whereas they that, by sucking those full strutting breasts of consolation, the promises, have "tasted and seen how good the Lord Christ is," as their souls are satisfied with fat things, full of marrow, with the very best of the best, {Isaiah 25:6} so he shall make them to "drink abundantly of the river of his pleasures," {Psalms 36:8} he shall take them into his wine cellar and fill them with gladness.
+
+{a} Aug. De Vera Innocen., cap. 56.
+
+{b} Oper. Lat., tom. iv.
+
+{c} Multi in terris manducant quod apud inferos digerunt. - Aug.
+
+## 2:3 :: wesley
+3. The apple-tree - Whose fruit is very pleasant and wholesome. The trees - Which are barren. I sat - I confidently reposed myself under his protection. His fruit - The benefits which I received by him, remission of sins, faith, grace, and assurance of glory.
+
 ## 2:4 :: gill
 He brought me to the banqueting house,.... Or "into" it (q). The "house of wine" (r), as it is literally in the original; either the "wine cellar" (s), as some, where stores of it were kept; or, the "place of fasting" (t), as others, and, as we render it, a "banqueting house"; where it was distributed and drank; a banquet of wine being put for a feast, and here the nuptial feast; and may design the Gospel feast in the house of God, where there is plenty of the wine of Gospel truths, and provisions of rich food, with which believers are sweetly refreshed and delightfully regaled: and to be brought hither, under the drawings and influences of divine grace, is a special privilege, a distinguishing layout; and show a great condescension in Christ, the King of kings, and Lord of lords, to take his people by the hand, as it were, and introduce them into his house, so well furnished, and to a table so well spread: and so the church relates it as an instance of divine favour, and as a fresh token of Christ's love to her; which further appears by what follows: the covenant of grace and the Scriptures of truth may be thought of as a banqueting house, well stored with blessings, and promises, and rich provisions; which, to be led and let into, is a singular kindness;
 
 and his banner over me was love; signifying, that she was brought into the banqueting house in a grand, stately, and majestic manner, with flying colours; the motto on which inscribed was "love"; the allusion may be to the names of generals being inscribed on the banners of their armies; so Vespasian's name was inscribed on the banners throughout his armies (u). Christ's name, inscribed on his, was "love", his church's love; and by which his company or band was distinguished from all others, even by electing, redeeming, calling love. It may signify the security and protection of the saints, while in the house of God, and enjoying communion with him, being under the banner of love, with which they are encompassed as a shield; and it may denote the very manifest and visible displays of it, which the church now experienced.
 
 (q) "in", Pagninus, Junius & Tremellius, Piscator, Marckius, Michaelis. (r)  "domum vini", Pagninus, Montanus, &c. (s) "Cellam vinariam", Tigurine version. (t) "Locum convivii", Junius & Tremellius. (u) Suetonii Vita Vespasian. c. 6.
+
+## 2:4 :: poole
+Banqueting-house, Heb. house of wine, or, by a common synecdoche, of feasting. By which he understands the places in which, or the means and instruments by which, believers receive the graces and blessings of Christ, to wit, the Holy Scriptures, ministers, and public assemblies, and all Christ’s institutions.
+
+His banner over me; or, to or towards me; by the lifting up or displaying whereof I was invited and encouraged to come in to him, and to list myself under him, as soldiers are by the lifting up of a banner or ensign, of which see Isa 11:10; 49:22.
+
+Was love; the love of Christ crucified, which, like a banner, is displayed in the gospel, whereby sinners are drawn and engaged to come to Christ: see Joh 3:14; 12:32; 2Co 5:14. The motto or device of Christ’s banner was not like those of other great generals, a lion, or leopard, or eagle, but love, by which alone Christ made all his conquests.
+
+## 2:4 :: clarke
+Verse 4. He brought me to the banqueting house] Literally, the house of wine. The ancients preserved their wine, not in barrels or dark cellars under ground, as we do, but in large pitchers, ranged against the wall in some upper apartment in the house, the place where they kept their most precious effects. We have a proof of this in HOMER: -
+
+Ως φαν· ὁ δ' ὑψοραφον θαλομον κατεβησατο πατρος
+
+Ευρυν, ὁθι νητος χρυσος και χαλκος εκειτο,
+
+Εσθης τ' εν χηλοισιν, ἁλις τ' ευωδες ελαιον.
+
+Εν δε πιθοι οινοιο παλαιου ἡδυποτοιο
+
+Εστασαν, ακρητον θειον ποτον εντος εχοντες,
+
+Ἑξειης ποτε τοιχον αρηροτες· ειποτ' Οδυσσευς
+
+Οικαδε νοστησειε, και αλγεα πολλα μογησας.
+
+Κληΐσται δ' επεσαν σανιδες πυκινως αραρυιαι,
+
+Δικλιδες· εν δε γυνη ταμιη νυκτας τε και ημαρ
+
+Εσχ', κ. τ. λ.. Od. lib. ii., ver. 337.
+
+Meantime the lofty rooms the prince surveys,
+
+Where lay the treasures of th' Ithacian race.
+
+Here, ruddy brass and gold refulgent blazed;
+
+There, polished chests embroider'd vestures graced.
+
+Here, pots of oil breathed forth a rich perfume;
+
+There, jars of wine in rows adorn'd the dome.
+
+(Pure flavorous wine, by gods in bounty given,
+
+And worthy to exalt the feasts of heaven.)
+
+Untouch'd they stood, till, his long labours o'er,
+
+The great Ulysses reach'd his native shore.
+
+A double strength of bars secured the gates;
+
+Fast by the door wise Euryclea waits, &c.
+
+POPE.
+
+## 2:4 :: trapp
+Song of Solomon 2:4 He brought me to the banqueting house, and his banner over me [was] love.
+
+Ver. 4. He brought me to the banqueting house.] Heb., To the house of wine, where he giveth me that which is better than apple drink, as Song of Solomon 2:3. As the sufferings of Christ abound in us, so our consolation also aboundeth by Christ. {2 Corinthians 1:5} The lower that ebb the higher this tide, as is to be seen in the martyrs, who went as merrily to die as ever they did to dine; sang in the flames, and felt no more pain than if they had lain upon beds of roses. This their persecutors counted stupidity and vainglory; but they knew not the power of the Spirit and the force of faith. As Mr Philpot told scoffing Morgan, who, coming to confer with him, asked him, "How know you that you have the Spirit of God?" Mr Philpot answered, "By the faith of Christ which is in me." "Ah! by faith," quoth Morgan: "do ye so? I think it is the spirit of the buttery which your fellows have had that have been burned before you, who were drunk the night before they went to their death, and I think went drunk unto it." Whereunto Philpot replied, "It appears, by your communication, that you are better acquainted with the spirit of the buttery than of God. Methinks you are liker a scoffer in a play than a reasonable doctor to instruct one. Thou hast the spirit of illusion and sophistry, which is not able to countervail the spirit of truth. Thou art but an ass in the things of God, &c. God shall surely rain fire and brimstone upon such scorners of his word and blasphemers of his people as thou art." {a} The like censure was passed upon Nicholas Burton, martyr, in Spain, who, because he went cheerfully to the stake, and embraced death with all gladness and patience, his tormentors and enemies said that the devil had his soul before he came to the fire, and therefore his sense of feeling was past. {b} These carnal creatures meddle not with the true Christian’s joy, neither know they the privy armour of proof, the joy of faith, that he hath as an aes triplex about his heart, making him insuperable, and "more than a conqueror." {Romans 8:37} True grace hath a fortifying, comforting virtue which the world knows not of; like as true gold comforts and strengthens the heart that alchemy gold doth not. And as a man that by good fare, and plenty of the best wines, hath his bones filled with marrow and his veins with good blood, and a fresh spring of spirits, can endure to go with less clothes than another, because he is well lined within, so it is with a heart that by oft feasting with Christ in his ordinances, and by much reading and ruminating upon the Scriptures, called here the banqueting house or wine cellar, as most are of the opinion, hath got a great deal of joy and peace, such a one will go through troubles and make nothing of them - yea, though outward comforts utterly fail. {Habakkuk 3:17-18}
+
+And his banner over me was love.] As a standard erected, as a banner displayed, so was the "love of Christ shed abroad in her heart by the Holy Ghost," {Romans 5:15} who had also, as a fruit of his love, set up a standard in her against strong temptations and corruptions, {Isaiah 59:19} and thereby assured her of his special presence; like as where the colours are, there is the captain - where the standard, there the king. The wicked also have their banners of lust, covetousness, ambition, malice, under which they fight, as the dragon and his viperous brood, {Revelation 12:7} against Christ and his people; but they may read their destiny, Isaiah 8:9-10, "Associate yourselves, O ye people!" stand to your arms, repair to your colours, yet "ye shall be broken in pieces; gird yourselves, and ye shall be broken in pieces." "Take counsel together, and it shall come to nought, &c., for God is with us"; Immanuel is our general and how many do you reckon him for? as Antigonus once said to his soldiers that feared their enemy’s numbers. Surely "if Christ be for us," and he is never from us, {Matthew 28:20} but as Xerxes was wont to do, he pitcheth his tent and sets up his standard in the midst of his people, as once in the wilderness, "who can be against us?" {Romans 8:31} And though many be, yet "no weapon that is formed against the Church shall prosper"; how should it, since she hath such a champion as Christ, who is in love with her, and will take her part, fight her quarrel? "and every tongue that shall rise against thee in judgment thou shalt condemn." {Isaiah 54:17} As the eclipsed moon, by keeping her motion, wades out of the shadow and recovers her splendour, so it shall be with the spouse - yea, she shall be able to answer those that reproach and cast dirt upon her for her keeping close to Christ’s colours and suffering hardship for him, as the Emperor Adrian did the poet Florus, who sat on an ale bench and sang,
+
+“ Nolo ego Caesar esse
+
+Ambulare per Britannos
+
+Rigidas pati pruinas, &c. ”
+
+I do not wish to be Caesar,
+
+To walk through the Britians
+
+To endure the rigours of hoar frost,
+
+The witty emperor replied upon him, as soon as he heard of it -
+
+“ Nolo ego Florus esse
+
+Ambulate per tabernas;
+
+Latitare per popinas,
+
+Pulices pati rotundos. ”{ c}
+
+I do not wish to be Florus
+
+To walk through taverns;
+
+To lie low through the bistro,
+
+To endure round flees.
+
+{a} Acts and Mon., fol. 1653.
+
+{b} Ibid., 1866.
+
+{c} Melanchthon in Chron. Carion.
+
+## 2:4 :: wesley
+4. Banquetting house - The places in which believers receive the graces and blessings of Christ. His banner - By the lifting up whereof I was invited to come to him, and to list myself under him. Love - The love of Christ crucified, which, like a banner, is displayed in the gospel.
 
 ## 2:5 :: gill
 Stay me with flagons,.... Of wine, which is a supporter of the animal spirits (w). The church was now in a house of wine, where was plenty of it; even of the love of Christ, compared to wine, and preferred unto it, Sol 1:2; the church though she had had large discoveries of it, desired more; and such that have once tasted of this love are eagerly desirous of it, and cannot be satisfied until they have their fill of it in heaven: the flagons, being vessels in which wine is put, and from thence poured out, may signify the word and ordinances, in which the love of Christ is displayed and manifested; the church desires she might be stayed and supported hereby, while she was attending on Christ in them;
@@ -229,10 +1211,63 @@ for I am sick of love; not as loathing it, but as wanting, and eagerly desirous 
 
 (w) "Vino fulcire venas cadentes", Senecae Ephesians 95. (x) "Malo me Galatea petit", Virgil. Bucolic. Eclog. 3. v. 64. Vid. Theocrit. Idyll. 3. v. 10. & Idyll. 6. v. 6, 7. & Suidam in voce  (y) "sternite ante me", so some in Vatablus; "substernite mihi", Tigurine version, Piscator. (z)  Sept. (a) "Langueo amore", V. L. so Michaelis; "aegrotus" is used in this sense, in Terent. Heautont. l. 1.
 
+## 2:5 :: poole
+Stay me; or, support me; keep me from sinking or fainting. The spouse speaks this to her bridemaids, the daughters of Jerusalem, as it is expressed, Son 2:7, or to the servants or friends of the Bridegroom there waiting, and to the Bridegroom himself; as a person ready to faint cries to any or all that are near to him or her for help.
+
+With flagons; with wine, which is a good cordial, Psa 104:15; Pro 31:6,7, and which was there present, Son 2:4. Flagons are here, and 1Ch 16:3, put for flagons of wine, as it is fully expressed, Hos 3:1, or for the wine contained in them, as the cup is put for wine, Luk 22:20, by a common metonymy.
+
+Comfort me with apples; with odoriferous apples, such as pomegranates, or the like, the smell whereof was grateful and useful to persons ready to faint. By these metaphors understand the application of the promises, and the comfortable and quickening influences of the Spirit.
+
+I am sick of love; either,
+
+1. With transports of joy, which sometimes causes a fainting of the spirits, as Gen 45:26; 1Ki 10:5. Or,
+
+2. With grief for his departure from her, of which we read Son 3:1,2, or for fear of it. Or rather,
+
+3. With ardent desire of a stricter union, and clearer discoveries of his love, and perfect and uninterrupted communion with him in glory. That sickness is sometimes the effect of love hath been oft observed by physicians.
+
+## 2:5 :: clarke
+Verse 5. Stay me with flagons] I believe the original words mean some kind of cordials with which we are unacquainted. The versions in general understand some kind of ointment or perfumes by the first term. I suppose the good man was perfectly sincere who took this for his text, and, after having repeated, Stay me with flagons, comfort me with apples, for I am sick of love sat down, perfectly overwhelmed with his own feelings, and was not able to proceed! But while we admit such a person's sincerity, who can help questioning his judgment?
+
+## 2:5 :: trapp
+Song of Solomon 2:5 Stay me with flagons, comfort me with apples: for I [am] sick of love.
+
+Ver. 5. Stay me with flagons.] Not with cups or bowls only, but with flagons, larger measures of that wine that was set before her in Christ’s wine house. "Comfort me with apples," such as fall from Christ’s apple tree, spoken of in the former verse, the precious mellifluous promises, which are sweet, like the apples of the garden of Eden, as the Chaldee here hath it. ‘Bolster me up’ with these; for I am even sinking and swooning with an excess of love, with an exuberance of spiritual joy in God my Saviour, such as I can hardly stand under. Stay me therefore, saith she to the ministers, those pillars to "support the weak," {Galatians 2:10} and to "comfort the feeble minded." {1 Thessalonians 5:14} "Stay me, or sustain me, with flagons, comfort me with apples." Solinus {a} tells of some near the river Ganges that live odore pomorum sylvestrium, by the smell {b} of forest apples, which is somewhat strange.
+
+For I am sick of love.] Surprised with a love qualm, as an honest virgin may be, meeting her love unawares, enjoying him in the fulness of joy, and fearing the loss of his company for a long season. This is timor amicalis, which Lombard {c} thus describeth, Ne offendamus quem diligimus, et ne ab eo separemur, The fear of love is, lest we should offend him whom our soul loveth, and so cause him to withdraw. Hic timor transit in charitatem, saith Gregory, This fear passeth into love, and overwhelms the spirit sometimes. This was it that made Jacob, when he saw nothing but visions of love and mercy, cry out, "How dreadful is this place!" This made that mixture of passions in those good women, that, coming to look for Christ, departed from the grave "with fear and great joy." From this cause it was that Bernard, for a certain time after his conversion, remained as it were deprived of his senses by the excessive consolations he had from God. {d} Cyprian {e} writes to his friend Donatus, that before his conversion he thought it impossible to find such raptures and ravishments as now he did in a Christian course. He begins his epistle thus, Accipe quod sentitur antequam discitur, &c.; Augustine {f} saith the like of himself. What inconceivable and unutterable ecstacies of joy, then, may we well think there is in heaven, where the Lord Christ perpetually, and without intermission, manifesteth the most glorious and visible signs of his presence and seals of his love! He pours forth all plenteous demonstrations of his goodness to his saints, and gives them eyes to see it, minds to conceive it; and then fills them with exceeding fulness of love to him again, so that they swim in pleasure, and are even overwhelmed with joy - a joy too big to enter into them, they must "enter into it." {Matthew 25:21} Oh pray! pray with that great apostle that had been in heaven, and seen that which eye never saw, that "the eyes of your understanding being enlightened, you may know the love of Christ, which passeth knowledge, and what is the riches of the glory of his inheritance in the saints." {Ephesians 1:18; Ephesians 3:19} A glory fitter to be believed than possible to be discoursed. {g} "An exceeding excessive eternal weight of glory." {2 Corinthians 4:17} Such a weight, as if the body were not upheld by the power of God, it were impossible but it should faint under it. How ready are our spirits to expire here, when any extraordinary unexpected comfort befalls us! The Church is "sick of love." Jacob’s heart fainted when he heard of Joseph’s life and honour in Egypt. The Queen of Sheba was astonished at Solomon’s wisdom and magnificence, so that she had no spirit more in her. Viscount Lisley, in Henry VIII’s time, died for joy of an unexpected pardon. What then may we think of those in heaven? And should not we hasten in our affections to that happy place? Oh do but think, saith one, though it far pass the reach of any mortal thought, what an infinite, inexplicable happiness it will be, to look for ever upon the glorious body of Christ, shining with incomprehensible beauty, far above the brightest cherub, and to consider that even every vein of that blessed body bled to bring thee to heaven! Think of it, I say, and then exhale thyself in continual sallies, as it were, of most earnest desires "to be dissolved [αναλυσαι], and to be with Christ, which is far the better." {Philippians 1:23} As in the meanwhile, let thy soul sweetly converse with him in all his holy ordinances, but especially at his holy table, where he saith unto thee, as once to Thomas, "Reach hither thy hand, and thrust it into my side, and be not faithless, but believing." Let thy soul also there reciprocate and say, "My Lord and my God!" "Whom have I in heaven but thee? and in earth, none in comparison of thee." {Psalms 73:25} "Rabboni," "Come quickly."
+
+{a} Poly. Hist., cap. 56.
+
+{b} Smelling salts are applied to the nostrils of those who faint.
+
+{c} Lomb. Sent., lib. iii. distinc. 34. Vide August. Epist., 121, ad Honorat.
+
+{d} Gosr. in Vita Bern.
+
+{e} Epist., lib. i.
+
+{f} Confess, lib. vi. cap. 22.
+
+{g} Verbis exprimi non potest, experimento opus est. - Chrys.
+
+## 2:5 :: wesley
+5. Stay me - Or, support me, keep me from fainting. The spouse speaks this to her bride-maids, the daughters of Jerusalem: or to the bridegroom himself. Flaggons - With wine, which is a good cordial. Apples - With odouriferous apples, the smell whereof was grateful to persons ready to faint. By this understand the application of the promises, and the quickening influences of the Spirit.
+
 ## 2:6 :: gill
 His left hand is under my head, and his right hand doth embrace me. The church, having desired to be stayed, supported, strengthened, and comforted, presently found her beloved with her, who with both hands sustained her; which shows his tender love to her, care of her, and regard for her; and is expressive of the near and intimate communion she had with him, as the effect of union to him, often enjoyed in his house and ordinances; likewise of blessings of every kind she received from him; temporal, mercies, or left hand blessings, which are necessary to support and carry through this wilderness; and spiritual, or right hand blessings, as justification, pardon, adoption, &c. and, moreover, may denote the safety and security of the church, being encircled in the arms of her beloved, sustained by Christ's left hand, and embraced by his right hand, out of whose hands none can pluck. Some read the words prayer wise, "let his left hand be", &c. (b); still desiring further tokens of his love to her, and more and nearer communion with him: others read it in the future, "his left hand will be", &c. (c); "his right hand shall embrace", &c. expressing the strength of her faith that she should for the future enjoy his gracious presence; and that he would support her, that she should not sink and faint.
 
 (b) Tigurine version, some in Mercer. Marckius; so Ainsworth. (c) V. L. Pagninus Montanus.
+
+## 2:6 :: poole
+Is under my head, as a pillow for me to rest upon. No sooner did I cry out for help, but he was at hand to succour me, and did manifest his tender care and dear love to me.
+
+## 2:6 :: trapp
+Song of Solomon 2:6 His left hand [is] under my head, and his right hand doth embrace me.
+
+Ver. 6. His left hand is under my head, and his right hand doth embrace me.] As if she should have said, I called unto you, my friends, to relieve and raise me, falling into a spiritual swoon; but behold the "consolation that is in Christ, the comfort of love, the fellowship of the Spirit, the bowels and mercies of my dear husband": {Philippians 2:1-2} he hath fulfilled my joy, he hath prevented your help, or at least he hath wrought together with the means, and made it successful. You have stayed me with flagons, but he hath "restored my soul": {Psalms 23:2} you have bolstered me up with apples, but when that would not do, he hath put "his left hand under my head," as a pillow to rest upon, and "with his right hand he hath embraced me," as a loving husband cherisheth his sick wife, and doth give her all the help he can. {Ephesians 5:29} The whole virtue and power of the ministry cometh from Christ. They do their worthy endeavour to stay and underprop our faith: but that notwithstanding we shall soon fall to the ground, if Christ put not to both his hands to keep us up. We stand in need of whole Christ; and having him to support us, we cannot fall finally, because fall we never so low, we shall arise, "for the Lord puts under his hand"; {Psalms 37:24} his goodness is lower than we can fall; he circleth his saints with amiable embracements, and none can pull them out of his hands. Jacob undergird Rachel till she died upon him, "died on his hand." {Genesis 48:7} The good Shunammite held her son till he died on her lap. But the love sick Church, "whether she lives or dies, she is the Lord’s"; {Romans 14:8} and whoso liveth and believeth on him cannot die eternally. But when Christ himself died, though soul and body were sundered for a season, yet neither of them were sundered from the Godhead whereunto they were personally united; so is it here: death may separate soul and body, but cannot separate either of them from Christ. And as "Christ being raised from the dead, dies no more," {Romans 6:9} so neither doth any one that is "risen with him." {Colossians 3:1} Christ may as easily die at the right hand of his heavenly Father as in the heart of a true believer.
+
+## 2:6 :: wesley
+6. His hand - No sooner did I cry out for help, but he was at hand to succor me.
 
 ## 2:7 :: geneva
 (c) Christ charges them who have to do in the Church as it were by a solemn oath, that they trouble not the quietness of it.
@@ -245,6 +1280,46 @@ by the roes, and by the hinds of the field; not that either Christ or his church
 that ye stir not up, nor awake my love, till he please; or, "till she please"; if it is the charge of the church, it may lead to observe, that Christ is the object of the church's love; and that she is his resting place; that he may not be disturbed and raised up from it by an unfriendly behavior toward him, or by animosities among themselves; that saints should be very careful that they do not provoke Christ to depart from them; and that communion with him is entirely at his pleasure, when and how long it shall continue; it depends as much upon his sovereign will as the first acts of his grace towards them. But if this is the charge of Christ, not to disturb his church, then it may be observed, that the church is the object of Christ's love, and always continues so; that the church sleeps and takes her rest in Christ's arms; which is not to be understood of a criminal drowsiness and sleep, but of comfortable repose and rest, Christ gives his beloved ones, in communion with himself; that he loves and delights in the company of his people, and would not have them disturbed in their fellowship with him; and though, while grace is in exercise, saints are desirous of enjoying Christ's presence always; yet, when it is otherwise, they become indifferent to it, which provokes Christ to depart from them; and therefore it is said, "till she please": and as this charge is given to the "daughters of Jerusalem", young converts, or weak believers; it suggests, that they are apt to disturb both Christ and his church; to disturb Christ by their impatience and frowardness, like children; hence the church acts the part of a mother charging her children to be quiet, and not disturb her loving husband, while she enjoyed his company; and to disturb the church, through their weakness, not being able to bear the sublime doctrines of the Gospel, and through their ignorance of Gospel order.
 
 (d) Not. in Lowth Praelect. de Poes. Heb. p. 158. (e) So lovers are frequently called "Amor et Amores", "love and loves", vid. Theocrit. Idyll. 2. & Ovid. Briseis Achilli, v. 12. Plauti Curculio, Acts 2. Sc. 3. v. 78. Miles, Acts 4. Sc. 8. v. 67. Poenulus, Acts 5. Sc. 3. v. 49. Mostell. arg. v. 1. Persa, arg. v. 1.((f) "Virginibus Tyriis mos est gestare pharetram", Virgil. Aeneid. l. 1.
+
+## 2:7 :: poole
+This verse is spoken either,
+
+1. By the Bridegroom, who having reposed the sick church in his arms, chargeth them not to disturb her till she please, as the last clause in this case must be rendered. Or rather,
+
+2. By the bride, as may be gathered,
+
+1. From the connexion, because both the foregoing and following words are hers.
+
+2. Because it was more decent for the bride than for the Bridegroom to give this charge to the bridemaids,
+
+the daughters of Jerusalem; and therefore in all places in this book where they are mentioned the person speaking to them is the bride, and not the Bridegroom, and particularly Son 3:5; 8:4, where this verse is repeated, and is confessedly and evidently spoken by the spouse. Daughters of Jerusalem; my bridemaids, friends, and members, over whom I have authority.
+
+By the hinds; either,
+
+1. By the kindness you have to those pretty and amiable creatures, as
+
+you would not injure nor disturb them, nor drive them away, but please yourselves with the sight of them, as shepherds and country damsels commonly do. Or,
+
+2. By the example of those creatures, which are pleasant and loving in
+
+their carriage towards one another. Of the field; which have their usual abode in the fields. That ye stir not up, nor awake; that you do not disturb nor offend him by your miscarriages, but permit him and me to enjoy a quiet repose. Do nothing to grieve him, or molest me. My love; my dearly beloved, called love emphatically, to express her great passion for him. So love is used Son 7:6, and in other authors. Till he please, i.e. never, as this word until, in such like phrases, is commonly used, as Gen 28:15; 2Sa 6:23; Isa 22:14. For neither can sin ever please him, nor can the church bear it that Christ should ever be offended, or that her sweet fellowship with him should be interrupted.
+
+## 2:7 :: clarke
+Verse 7. I charge you - by the roes] This was probably some rustic mode of adjuration. The verses themselves require little comment.
+
+With this verse the first night of the first day is supposed to end.
+
+## 2:7 :: trapp
+Song of Solomon 2:7 I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake [my] love, till he please.
+
+Ver. 7. I charge you, O ye daughters of Jerusalem.] A vehement obtestation, or rather an adjuration, I charge you, and that by an oath, taken from the manner of country speech. For in this whole chapter the allegory is so set, as if the feast or meeting were made and represented in a country house or village. These daughters of Jerusalem, therefore, the particular congregations, and all faithful men and women, {as Luke 23:28} are straitly charged, and as it were in conscience bound by the Church, the "Mother of us all," {Galatians 4:26} not to disease or offend, much or little, her well beloved spouse that "resteth in her love," {Zephaniah 3:17} and "taketh pleasure in the prosperity of his servants," {Psalms 35:27} "until he please" - that is, not at all: for he is not a God that taketh pleasure in wickedness, {Psalms 5:4} his holy Spirit is grieved by it. {Ephesians 4:30} Or, "until he please"; that is, till he waken of his own accord. Be not over hasty with him for help, but hold out faith and patience; let him take his own time, "for he is a God of judgment, and waiteth to be gracious." {Isaiah 30:18} If through impatience and unbelief you set him a day, or send for him by a post, he will first chide you before he chide the waves that afflict you, as he dealt by his disciples that wakened him ere he was willing. {Mark 4:37-40} Those that are suddenly roused out of a deep and sweet sleep are apt to be angry with those that have done it. Great heed must be taken by ourselves, and God’s charge laid upon others, that nothing be "spoken or done amiss against the God of heaven." {Daniel 3:29} "Their sorrows shall be multiplied that hasten after another god." {Psalms 16:4} "The Lord shall trouble thee, thou troubler of Israel." {Joshua 7:25} "Do ye provoke the Lord to wrath? are ye stronger than he?" {1 Corinthians 10:22} Will ye needs try a fall with him? {Psalms 18:26} "Hath ever any yet waxed fierce against God and prospered?" {Job 9:4} Surely, as Ulysses’s companions told him, when he would needs provoke Polydamas, so may we say much more to those that incense the Lord to displeasure,
+
+“Sχετλιε τιπτ εθελεις ερεθιζεμεν αγριον ανδρα.”
+
+"It is a fearful thing to fall into the hands of the living God." {Hebrews 10:31} Had men the feet of roes and hinds of the field, they could not outrun his wrath; witness Jonah. Or if they could, yet the roes and hinds, those loving creatures, {Proverbs 5:19} would be swift witnesses against them for their baseness and disloyalty, since they do such things as those poor creatures would not. See Deuteronomy 30:19 Isaiah 1:2. Be thou instructed therefore, O Jerusalem, lest Christ’s soul be disjointed from thee, lest, as well as he loves thee now, "he make thee desolate, a land not inhabited." {Jeremiah 6:8} Let him be that love of thine, as she here emphatically calls him, that taketh up thy whole heart, soul, and strength, with a love, not only of desire, but of complacency, with a God-like love. True it is that we cannot, neither are we bound to love God, in quantum est diligibilis, so much as he is loveable, for so God only can love himself; but we must love nihil supra, aeque, or ntra, nothing more, or so well, or against God. Other persons we may love with his allowance, but it must be in him, and for him, as our friends in the Lord, our foes for the Lord. Other things we may also love, but no otherwise than as they convey love to us from Christ, and may be means of drawing up our affections unto Christ. This true love will keep us from doing anything wilfully that may disease or displease him; it will also constrain the daughters of Jerusalem to "abide with the roes and with the hinds of the field," so some read this text, as Rachel did by her father’s herds, to glorify Christ in some honest and lawful vocation, and not to vex him by idleness and unprofitableness, since, as punishment hath an impulsive, so love hath a compulsive faculty. {2 Corinthians 5:14}
+
+## 2:7 :: wesley
+7. I charge you - This is spoken by the bride. By the roes - By the example of those creatures, which are pleasant and loving in their carriage towards one another. Nor awake - That you do not disturb nor offend him. 'Till - Never, as this word, until, in such phrases, is commonly used. For neither can sin ever please him, nor can the church bear it that Christ should ever be offended.
 
 ## 2:8 :: geneva
 (d) This is spoken of Christ who took on our nature to come to help his Church.
@@ -260,6 +1335,87 @@ The allusion is to the leaping of a roe, or a young hart, as in Sol 2:9, which i
 
 (g) Enarrat. in Psal. cxviii. octon. 7. p. 917. (h) Vid. Dionys. Perieg. v. 843, 844. (i) , &c. Theocrit. Idyll. 8. prope finem. (k) "The hart is said to leap sixty feet at a leap", Bochart. Hierozoic. par. 2. l. 3. c. 17. col. 882.
 
+## 2:8 :: poole
+The voice of my Beloved! methinks I hear his voice. The spouse being now refreshed and revived with Christ’s presence, awakes out of sleep, and breaks forth into this joyful exclamation. Christ’s voice is nothing else but the word of grace revealed outwardly in the gospel, or the evangelical passages of the Old Testament, and inwardly to the heart of the spouse by the Spirit of God.
+
+Behold, he cometh; either,
+
+1. He is coming, or will shortly come, into the world; which Solomon and the rest of the Old Testament prophets and saints did earnestly desire and confidently expect. Or,
+
+2. He is coming to me for my support and comfort.
+
+Leaping upon the mountains, skipping upon the hills; he saith leaping and skipping, to note that Christ came readily and swiftly, with great desire and pleasure; and he adds,
+
+upon the mountains and hills, either with respect to Mount Zion or Jerusalem, in and from which Christ first discovered himself; or to signify Christ’s fixed resolution to come, in spite of all discouragements and difficulties which stood in his way; or to show that his coming was manifest and visible to the eye of her faith. Or in this phrase he may have a respect to the roes and harts here following.
+
+## 2:8 :: barnes
+The bride relates to the chorus a visit which the beloved had paid her some time previously in her native home. He on a fair spring morning solicits her company. The bride, immersed in rustic toils, refuses for the present, but confessing her love, bids him return at the cool of day. It is a spring-time of affection which is here described, still earlier than that of the former chapter, a day of pure first-love, in which, on either side, all royal state and circumstance is forgotten or concealed. Hence, perhaps, the annual recitation of the Song of Songs by the synagogue with each return of spring, at the Feast of Passover, and special interpretations of this passage by Hebrew doctors, as referring to the paschal call of Israel out of Egypt, and by Christian fathers, as foreshadowing the evangelic mysteries of Easter - Resurrection and Regeneration. The whole scene has also been thought to represent the communion of a newly-awakened soul with Christ, lie gradually revealing Himself to her, and bidding her come forth into fuller communion.
+
+Son 2:8
+
+Voice - Better, “sound.” Not a voice, but the sound of approaching footsteps is meant (compare “noise,” Isa 13:4).
+
+Son 2:9
+
+Like a roe - Gazelle (compare Pro 5:19 note). The points of comparison here are beauty of form, grace, and speed of movement. In 2Sa 2:18; 1Ch 12:8, princes are compared to “gazelles.”
+
+Wall - The clay-built wall of the house or vineyard of the bride’s family, different from the strong wall of a city or fortress Son 5:7; Son 8:9-10.
+
+Looketh forth at the windows - The meaning evidently is, that he is looking in at, or through, the window from the outside. Compare Son 5:4 note.
+
+Shewing himself - Or, peering. Some, taking the marginal rendering, imagine that the radiant face of the beloved is thus compared to some beautiful flower entangled in the lattice-work which protects the opening of the window, from where he gazes down upon the bride.
+
+Son 2:10-13
+
+Arise, my friend, my beautiful one, and come away - The stanza begins and ends with this refrain, in which the bride reports the invitation of the beloved that she should come forth with him into the open champaign, now a scene of verdure and beauty, and at a time of mirth and mutual affection. The season indicated by six signs Son 2:11-13 is that of spring after the cessation of the latter rain in the first or paschal month Joe 2:23, i. e., Nisan or Abib, corresponding to the latter part of March and early part of April. Cyril interpreted Son 2:11-12 of our Lord’s Resurrection in the spring.
+
+Son 2:12
+
+The time of the singing ... - i. e., The song of pairing birds. This is better than the rendering of the ancient versions, “the pruning time is come.”
+
+Son 2:13
+
+The vines ... - The vines in blossom give forth fragrance. The fragrance of the vine blossom (“semadar”), which precedes the appearance of “the tender grape,” is very sweet but transient.
+
+Son 2:14
+
+The secret places of the stairs - A hidden nook approached by a zig-zag path. The beloved urges the bride to come forth from her rock-girt home.
+
+Son 2:15
+
+The bride answers by singing what appears to be a fragment of a vine-dresser’s ballad, insinuating the vineyard duties imposed on her by her brethren Son 1:6, which prevent her from joining him. The destructive propensities of foxes or jackals in general are referred to, no grapes existing at the season indicated. Allegorical interpretations make these foxes symbolize “false teachers” (compare Eze 13:4).
+
+Son 2:16
+
+Feedeth among the lilies - Pursues his occupation as a shepherd among congenial scenes and objects of gentleness and beauty.
+
+Son 2:17
+
+Until the day break - Or, rather, until the day breathe, i. e., until the fresh evening breeze spring up in what is called Gen 3:8 “the cool” or breathing time of the day.
+
+And the shadows flee - i. e., Lengthen out, and finally lose their outlines with the sinking and departure of the sun (compare Jer 6:4). As the visit of the beloved is most naturally conceived of as taking place in the early morning, and the bride is evidently dismissing him until a later time of day, it seems almost certain that this interpretation is the correct one which makes that time to be evening after sunset. The phrase recurs in Son 4:6.
+
+Mountains of Bether - If a definite locality, identical with Bithron, a hilly district on the east side of the Jordan valley 2Sa 2:29, not far from Mahanaim (Son 6:13 margin). If used in a symbolic sense, mountains of “separation,” dividing for a time the beloved from the bride. This interpretation seems to be the better, though the local reference need not be abandoned.
+
+## 2:8 :: clarke
+Verse 8. Behold, he cometh leaping] This appears to be highly characteristic of the gambols of the shepherds, and points out the ecstasy with which those who were enamoured ran to their mates. It is supposed that the second day's eclogue begins at this verse. The author of what was then called A New Translation of Solomon's Song, observes,
+
+1. The bride relates how the bridegroom, attended by his companions, had come under her window, and called upon her to come forth and enjoy the beauties of the spring, So 2:9-11, c.
+
+2. She then returns to her narration, So 3:1. The bridegroom did not come according to her wishes. Night came on she did not find him in her bed; she went out to seek him; found him, and brought him to her mother's pavilion, So 3:4; and then, as before, conjures the virgins not to disturb his repose, So 3:5.
+
+## 2:8 :: trapp
+Song of Solomon 2:8 The voice of my beloved! behold, he cometh leaping upon the mountains, skipping upon the hills.
+
+Ver. 8. The voice of my beloved! behold!] An abrupt passage, proceeding from a pang of love, whereof she was even sick, and now lay languishing, as it were, at Hope’s Hospital, lingering and listening, hankering and hearkening after her beloved. Of the ear we use to say that it is first awake in a morning. Call one that is asleep by his name, and he will soon hear and start up. Christ "calls all his sheep by their name," {John 10:3} and they "know his voice," {John 10:4} so well are they versed in his Word, and so habitually are their senses exercised, {Hebrews 5:14} yea, they know his pace. For -
+
+Behold he cometh,] viz., To "make his abode with me," according to his promise; {John 14:23} to fulfil with his hand what he had spoken with his mouth, as Solomon phraseth it in his prayer. {1 Kings 8:15} Christ sends his voice as another John Baptist, a forerunner, and this no sooner sounds in the ear, and sinks into the heart, than himself is at hand to speak comfort to the conscience. {Psalms 51:8} He thinks long of the time till it were done, as the mother’s breast aches when it is time the child had suck.
+
+He comes leaping upon the mountains, skipping upon the hills.] Look how the jealous eagle, when she flieth highest of all from her nest, and seems to seat herself among the clouds, yet still she casts an eye to her nest where are her young ones; and if she see any come near to offend, presently she speeds to their help and rescue. So doth the Lord Christ deal by his beloved spouse. Neither mountains nor hills shall hinder his coming; neither the sins of his people nor the world’s opposition. As for the former, Christ blots out the "thick cloud," as well as the "cloud"; {Isaiah 44:22} that is, enormities as well as infirmities. He casts all the sins of his saints into the bottom of the sea, which can as easily cover mountains as mole hills. And for the second, "Thou art more glorious and excellent than the mountains of prey," meaning, than all the Church’s enemies, called, for their ravenousness, mountains of lions and leopards. {Song of Solomon 4:8} The stout hearted are spoiled, &c. {Psalms 76:4-5} And "who art thou, O great mountain? before Zerubbabel thou shalt become a plain." {Zechariah 4:7} And whereas man’s soul hath naturally many mountains of pride and profaneness in it - "there is that leviathan, and creeping things innumerable," {Psalms 104:26} as the Psalmist saith of the sea - and for his body there is not a vein in it that would not swell to the height of the highest hill to make resistance to the work of grace; every such "mountain and hill is made low before the Lord Christ"; {Isaiah 40:4} and "every high thing cast down that exalts itself against the knowledge of God." {2 Corinthians 10:5} He coaxes with authority, and reigns over all impediments.
+
+## 2:8 :: wesley
+8. The voice - Christ's voice, the word of grace revealed outwardly in the gospel, and inwardly by the Spirit of God. Leaping - He saith, leaping and skipping, to denote that Christ came readily, and swiftly, with great desire and pleasure and adds, upon the mountains and hills, to signify Christ's resolution to come in spite of all difficulties.
+
 ## 2:9 :: geneva
 (e) For as his divinity was hidden under the cloak of our flesh. (f) So that we cannot have full knowledge of him in this life.
 
@@ -274,12 +1430,59 @@ showing himself through the lattice; by which may be meant the same things, only
 
 (l) "Cervi veloces", Virgil. Aeneid. 5. v. 253. (m) Vid. Pausaniae Arcad. sive l. 8. p. 472. Plin. Nat. Hist. l. 8. c. 32. Aelian de Animal. l. 2. c. 9. Solin. Polyhistor. c. 31, Frantz. Animal, Sacr. par. 1. c. 15. (n) "efflorescens", Piscator, Michaelis, so Ainsworth. (o) Nat. Hist. l. 28. c. 11.
 
+## 2:9 :: poole
+Like a roe or a young hart; either,
+
+1. In loveliness. Or rather,
+
+2. In swiftness, by comparing this verse with the former. The swiftness of roes is noted 2Sa 2:18; 1Ch 12:8. He is coming to me with all speed, and will not tarry a moment beyond the appointed and proper season.
+
+He standeth behind our wall; and whilst he doth for wise and just reasons forbear to come, he is not far from us. Though he be not yet come into the door of our house, yet he stands behind the wall of our house, and is always at hand, to give me that succour and comfort which I do or may need or desire. Both this and the following phrases seem to note the obscure and imperfect manner and degree of Christ’s manifesting himself to his people, either,
+
+1. Under the law, in comparison of his discoveries in the gospel. Or,
+
+2. In this life, in comparison of what he will do in the future life.
+
+He looketh forth, from his high and heavenly palace, towards me, to watch over me, and refresh me with the prospect of his favour.
+
+At the window: this phrase, and that,
+
+through the lattice, intimate that the church doth indeed see Christ, but, as through a glass, darkly, as it is said even of gospel revelations, 1Co 13:12, and was much more true of legal administrations.
+
+## 2:9 :: clarke
+Verse 9. He standeth behind our wall] This may refer to the wall by which the house was surrounded, the space between which and the house constituted the court. He was seen first behind the wall, and then in the court; and lastly came to the window of his bride's chamber.
+
+## 2:9 :: trapp
+Song of Solomon 2:9 My beloved is like a roe or a young hart: behold, he standeth behind our wall, he looketh forth at the windows, shewing himself through the lattice.
+
+Ver. 9. My beloved is like a roe or a young hart,] viz., For sweetness and swiftness, as in the former verse. His help seems long, because we are short. In the opportunity of time he will not be wanting to those that wait for him. The lion seems to leave her young ones till they have almost killed themselves with roaring and howling; but at last she relieves them; and hereby they become the more courageous. God seems to forget his people sometimes, but it is that they may the better remember themselves, and remind him. He seems, as here to have taken a long journey, and to be at a great distance from them, whenas indeed he is as near us as once he was to Mary Magdalene after his resurrection; but she was so bleared she could not see him. If he at any time absent himself for trial of our faith and love to him, and to let us know how ill we can be without him, yet he is no further off than behind some wall or screen. Or if he get out of doors from us, yet he looks in at the window, to see how we take it, and soon after shows himself through the lattice, that we may not altogether despond or despair of his return. Yea, he flourisheth or blossometh {a} through the lattices, like some flower or fruit tree that, growing under or near unto a window, sends in a sweet scent into the room, or perhaps some pleasant branches, to teach that Christ cometh not to his without profit and comfort to their souls.
+
+{a} מציץ, Apparuit instar floris exorientis.
+
+## 2:9 :: wesley
+9. Like a roe - In swiftness. He is coming to me with all speed and will not tarry a moment beyond the proper season. He standeth behind - And while he doth for wise reasons forbear to come; he is not far from us. Both this and the following phrases may denote the obscure manner of Christ's manifesting himself to his people, under the law, in comparison of his discoveries in the gospel. The window - This phrase, and that through the lattess, intimate that the church does indeed see Christ, but, as through a glass, darkly, as it is said even of gospel-Revelations, 1 Cor. xiii, 12, which was much more true of legal administrations.
+
 ## 2:10 :: gill
 My beloved spake, and said unto me,.... Christ, the church's beloved, being so near her, she could distinctly hear and understand what he spoke, and relate the very words: or, "he answered to me" (p); to a secret petition, put up to him for a more full enjoyment of him; for there is mental as well as vocal prayer, which Christ, as God omniscient, knows full well, and gives answer to: of this may be an answer to her petitions in Sol 2:5; and as some in Sol 2:6; however, Christ said something after related, that she well knew he spake, and not another, and to her in particular. What he said follows:
 
 Rise up, my love, my fair one, and come away; the affectionate and endearing titles of "love" and "fair one", have been met with and explained, on Sol 1:5; and are repeated to show his ardent love to her, notwithstanding the frame she was in, which was very probably a slothful one, by the exhortations given; and to remove her discouragements, arising from her present state; and to prevail upon her to get up from her bed of carnal sloth and security, at least to shake off her indolence; and to quit her seat and company, and go along with him, or where he should direct, since it would be to her own advantage: for the words may be rendered, "rise up for thyself, and come away for thyself" (q); it will turn to thy account, and to do otherwise will be detrimental to thee. The arguments follow.
 
 (p) "respondit", Montanus, Vatablus, Piscator, Marckius, Michaelis. (q)    "surge tibi, et abi tibi", Montanus, Cocceius, so Vatablus, Marckius.
+
+## 2:10 :: poole
+My Beloved spake; invited and called me outwardly by his word, and inwardly by his Spirit.
+
+Rise up; shake off sloth and security, and disentangle thyself more fully from all the snares of this world, and of thy own lusts, that thou mayst be more ready to come to me, and more fit for my embraces.
+
+Come away unto me, and with me; follow me fully, serve me more perfectly, labour for a nearer union and more satisfying communion with me.
+
+## 2:10 :: trapp
+Song of Solomon 2:10 My beloved spake, and said unto me, Rise up, my love, my fair one, and come away.
+
+Ver. 10. My beloved spake, and said.] Heb., Answered and said. She had sighed out, belike, some such request unto her beloved as David did, {Psalms 90:13} "Return, O Lord, how long!" Lovers’ hours are full of eternity. He replieth, Even now, my love; behold, here I am for thy help. "Now will I rise, now will I be exalted, now will I lift up myself." {Isaiah 33:10} Rise thou, therefore, out of the ashes wherewith thou hast been covered, {Lamentations 3:16} and come away to a better condition. Or, rise out of sin, wherein by nature thou sittest. {Luke 1:79} "Stand up from the dead," come away to Christ, and he "shall give thee light." {Ephesians 5:14} "Come, for the master calleth," as they said to blind Bartimeus. {Mark 10:49} "Come, for it is high time to come, since now is our salvation nearer than when we believed." "The night is far spent, the day is at hand." {Romans 13:11-12} "The winter is past, the flowers appear." Up, therefore, and come with me to my country house, as it were to take the pleasure of the spring tide. In heaven there is a perpetual spring; and here the saints have handsel of heaven, those "firstfruits of the Spirit," even as many as are "holy brethren, partakers of this heavenly calling." {Hebrews 3:1}
+
+## 2:10 :: wesley
+10. Spake - Invited me outwardly by his word, and inwardly by his Spirit. Rise up - Shake off sloth, and disentangle thyself more fully from all the snares of this world. Come - Unto me, and with me; follow me fully, serve me perfectly, labour for a nearer union, and more satisfying communion with me.
 
 ## 2:11 :: geneva
 (g) That is, sin and error is driven back by the coming of Christ, who is here described by the springtime, when all things flourish.
@@ -288,6 +1491,30 @@ Rise up, my love, my fair one, and come away; the affectionate and endearing tit
 For, lo, the winter is past, the rain is over and gone. A season of the year which keeps persons within doors, makes going abroad unsafe, unpleasant, and uncomfortable; very unfit for travelling, roads bad, rivers impassable, and journeying very difficult; but now this season being over, and the spring come, the weather fair, and every thing gay and pleasant, it is inviting to be abroad; winter is by some writers (r) used not for the season of the year, but for a storm or tempest. Thus the winter and rain may be descriptive of the state and condition of Jews and Gentiles before the coming of Christ (s), and which then ceased; it having been a stormy dispensation with the one, and a time of darkness and ignorance with the other, Hebrews 12:18; or rather it may in general represent the state of God's people both before and after conversion; before conversion it is a time of darkness, coldness, barrenness, and unfruitfulness; and which are removed by the powerful and efficacious grace of Christ: and after conversion it is often a winter season with them, through the blustering winds of Satan's temptations; the storms of impending wrath for sin, as they imagine; the nipping blasts of persecution, and sharp and severe afflictions they are at times exposed unto: moreover, they are often in great darkness of soul, clouds interpose between Christ and them; a great deal of coldness attends them, their hearts are frozen up and hard, and no impression made on them by the preaching of the word, or by the providences of God; there is a coolness in their love to God and Christ, his people, ordinances, cause, and interest; great barrenness and unfruitfulness in them, they look like trees in winter, and no appearance of fruit on them; their hands are sealed up from working, and they become indolent and inactive; and by all these fellowship with Christ is greatly interrupted: but, when the spring returns again, light breaks in upon them, and their hearts are melted with a sense of love; they become lively in their frames, and in the exercise of grace, and are fruitful in good works; and enjoy much calmness and serenity, peace and joy in the Holy Ghost: sometimes they think the winter is not over when it is, and fear more storms are behind, even of divine wrath and vengeance, though without reason; since Christ has bore all wrath for them, and has satisfied law and justice, and has delivered them from wrath to come; and he that has done this says, "the winter is past", &c.
 
 (r) "Grandaevumque patrem supplex, miseranda rogabo unam hyemem", Statii Achill. l. 1. v. 50, 51. Vid. Valer. Flacc. l. 1. v. 197. (s) "Ante adventum Christi hyems erat, venit Christus, fecit aestatem", Ambros. Enarrat. in Paul. cxviii. octon. 7. p. 821.
+
+## 2:11 :: poole
+The winter; which made the ways in some sort unpassable, and so might seem to hinder or affright thee from coming to me. This
+
+winter, and the following
+
+rain, may be understood either,
+
+1. Of worldly tribulations, which he intimates to be past and gone, to wit, so far that they shall not destroy nor hurt the church, but, on the contrary, do her much good, both by multiplying her members, and increasing her graces; and promoting her eternal happiness. Or rather,
+
+2. Of spiritual troubles arising in the minds and consciences of sinners, from a deep sense of the guilt of sin, the justice and wrath of God, the sentence and curse of the law; all which made them afraid to come unto God, and desirous, if possible, to run away from him. But, saith Christ, I have removed this great impediment, God is ready to be reconciled, and therefore cast off all discouragements and excuses, and come unto me.
+
+## 2:11 :: clarke
+Verse 11. The winter is past] Mr. Harmer has made some good collections on this part, from Drs. Shaw and Russel, which I shall transcribe. One part of the winter is distinguished from the rest of it by the people of the East, on account of the severity of the cold. At Aleppo it lasts about forty days, and is called by the natives maurbanie. I would propose it to the consideration of the learned, whether the word here used, and translated winter, may not be understood to mean what the Aleppines express by the term maurbanie. It occurs nowhere else in the Old Testament; and another word is used for the rainy part of the year in general. If this thought be admitted, it will greatly illustrate the words of the bridegroom: Lo, the winter is past; the rain is over, and gone. For then the last clause will not be explanatory of the first, and signify that the moist part of the year was entirely past; with which, Dr. Russel assures us, all pleasantness withdraws at Aleppo; but the words will import: "The maurbanie is past and over; the weather is become agreeably warm; the rain too is just ceased, and consequently hath left us the prospect of several days of serenity and undisturbed pleasantness."
+
+The weather of Judea was in this respect, I presume, like that at Algiers; where, after two or three days of rain, there is usually, according to Dr. Shaw, "a week, a fortnight, or more, of fair and good weather. Of such a sort of cessation of rain alone, the bridegroom, methinks, is here to be understood; not of the absolute termination of the rainy season, and the summer droughts being come on. And if so, what can the time that is past mean but the maurbanie? Indeed, Dr. Russel, in giving us an account of the excursions of the English merchants at Aleppo, has undesignedly furnished us with a good comment on this and the two following verses. These gentlemen, it seems, dine abroad under a tent, in spring and autumn on Saturdays, and often on Wednesdays. They do the same during the good weather in winter; but they live at the gardens in April, and part of May. In the heat of the summer they dine at the gardens, as once or twice a week they dine under a tent in autumn and spring." The cold weather is not supposed by Solomon to have been long over, since it is distinctly mentioned; and the Aleppines make these incursions very early; the narcissus flowers during the whole of the maurbanie; the hyacinths and violets at least before it is quite over. The appearing of flowers, then, doth not mean the appearing of the first and earliest flowers, but must rather be understood of the earth's being covered with them; which at Aleppo is not till after the middle of February, a small crane's bill appearing on the banks of the river there about the middle of February, quickly after which comes a profusion of flowers. The nightingales, too, which are there in abundance, not only afford much pleasure by their songs in the gardens, but are also kept tame in the houses, and let out at a small rate to divert such as choose it in the city; so that no entertainments are made in the spring without a concert of these birds. No wonder, then, that Solomon makes the bridegroom speak of the singing of birds; and it teaches us what these birds are, which are expressly distinguished from turtle doves.
+
+## 2:11 :: trapp
+Song of Solomon 2:11 For, lo, the winter is past, the rain is over [and] gone;
+
+Ver. 11. For, lo, the winter is past, the rain is over and gone.] In winter the clouds commonly "return after the rain." {Ecclesiastes 12:2} A shower or two doth not clear the air; but though it rain much, yet the sky is still overcast with clouds; and as one shower is unburdened another is brewed. Lo, such is the doleful and dismal condition of such as are not effectually called by Christ. Omnis illis dies hybernus est, it is ever winter with them; no spring of grace, no sunshine of sound comfort. It is with such as it was with Paul and his fellow sailors, when, "as neither sun nor stars in many days appeared, and no small tempest lay on them, all hope that they shall be saved was then taken away." {Acts 27:20} All the hope is that God, who by his all-quickening voice "raiseth the dead, and calleth things that are not as if they were," {Romans 4:17} that calleth those "his people that were not his people, and her beloved which was not beloved." {Genesis 9:25} Together with his voice, there goeth forth a "power," {as Luke 5:17} as when he bade Lazarus come forth, he made him rise and come away; so here. Of carnal, Christ makes us a people created again; {Psalms 102:18 Ephesians 2:10} of a wild ass colt he makes a man, {Job 11:12} and of a hollow person (as empty and void of heart as the hollow of a tree is of substance) he makes a solid Christian, fit to be set in the heavenly building. This is as great a work as the making of a world with a word. God "plants the heavens, and lays the foundation of the earth, that he may say to Zion, Thou art my people." {Isaiah 51:16} Hence Christ is called "the beginning of the creation of God." {Revelation 3:14} And the apostle in Romans 5:10 argues from vocation to glorification as the lesser.
+
+## 2:11 :: wesley
+11. The winter - Spiritual troubles arising from a deep sense of the guilt of sin, the wrath of God, the curse of the law; all which made them afraid to come unto God. But, saith Christ, I have removed these impediments, God is reconciled; therefore cast off all discouragements, and excuses, and come to me.
 
 ## 2:12 :: gill
 The flowers appear on the earth,.... One of the first signs of the spring being come (t); and make the season delightful and pleasant; the sun returning with its warming influences, herbs and plants are quickened and spring up; fields and meadows, as well as gardens, are covered with a variety of beautiful flowers, which make walking abroad very delightful. By these "flowers" may be meant either the graces of the spirit in the saints, which, when a wintertime with them, seem to be dead, at least are hid; but, upon a return of the sun of righteousness, revive and are seen again: or the saints themselves, when in a flourishing condition, and in the exercise of grace; who may be compared to the flowers of the field for the production of them in the spring, which is a kind of re-creation of them, Psalm 104:30; and fitly expresses the renovation of the Holy Ghost, to which the revival of them is owing; and for the fragrancy of them, their persons and services being of a sweet savour through the grace and righteousness of Christ; and for their beauty and ornament to the fields in which they grow, as saints are through Christ in themselves, and to the churches and interest of Christ; and for the gaiety and cheerfulness in which the flowers appear in the spring season, and so a proper emblem of the joy and consolation of the saints; where grace revives, Christ returns, and they are favoured with communion with him. It may not be improper to observe, that this may represent the large conversions of souls to Christ, and the numerous appearance of so many beautiful flowers in the church of Christ in the first ages of Christianity, after a long winter of Jewish and Gentile darkness;
@@ -298,6 +1525,31 @@ and the voice of the turtle is heard in our land; so one part of rural pleasures
 
 (t) "Ver praebet flores", Ovid. de Remed. Amor. l. 1. v. 188. "Omnia tum florent", ibid. Metamorph. l. 15. Fab. 9. So flowers are called , "the children of the spring", in Athenaei Deipnosoph. l. 13. c. 9. p. 608. "Vernus sequitur color, omnis in herbas turget humus", Claudian. de Rapt. Proserp. l. 2. v. 90. (u)  "tempus palmitis", Gussetius, p. 231. (w)  , Sept. "tempus putationis", V. L. Pagninus; so the Syriac, Arabic, and Ethiopic versions. (x) Plin. Nat. Hist. l. 17. c. 22. Hesiod. Opera & Dies, l. 2.((y) , Theocrit. Idyll. 7. (z) Plin. ut supra, l. 18. c. 28. (a) Myndius apud Athenaeum in Deipnosophist. l. 9. c. 11. p. 394. So Pliny, "hyeme mutis, vere vocalibus", l. 10. c. 35. Vid. l. 18. c. 28. (b) In Zohar in Gen. fol. 121. 3.((c) So Pesikta in Yalkut in loc. (d) Vid. Stockium, p. 1181.
 
+## 2:12 :: poole
+The flowers appear on the earth: this and the following clauses are here alleged as evidences of the spring time, which in the mystical and principal sense seems to signify the day of grace, or the glad tidings of salvation proposed to sinners in the time of the law, by types, and shadows, and promises, but much more clearly and fully in the gospel, and all the discoveries and communications of God’s grace to mankind in holy ordinances, in the gifts, and graces, and comforts of the Holy Spirit, vouchsafed unto and appearing in believers, as buds and blossoms do in the spring time.
+
+The time of the singing of birds; when birds sing most freely and sweetly, as they do in the spring. Or, as the ancient translator’s render it, of cutting or cropping, not trees, which agrees not with that season, but the flowers, last mentioned, for nosegays, or other uses.
+
+The turtle; which changeth its place according to the season, as is observed. Jer 8:7, and by all other writers, who affirm that it disappears in winter, and appears in the spring, as some other birds also do; but this seems particularly to be mentioned, because it doth not only give notice of the spring, but also doth aptly represent the Spirit of God, which even the Chaldee paraphrast understands by this turtle, which appeared in the shape of a dove, and which worketh a dove-like meekness, and chastity, and faithfulness in believers.
+
+In our land; in Immanuel’s land, as Canaan is called, Isa 8:8, in the church.
+
+## 2:12 :: trapp
+Song of Solomon 2:12 The flowers appear on the earth; the time of the singing [of birds] is come, and the voice of the turtle is heard in our land;
+
+Ver. 12. The flowers appear on the earth.] Here we have a most dainty description of the spring or prime time - prin-temps, as the French call it - far surpassing that of Horace and the rest of the poets, who yet have shown themselves very witty that way. For the sense; by "flowers" (made rather to smell than to feed upon) are understood, saith an interpreter, the firstfruits of the Spirit, whereby the elect give a pleasant smell; and therein lieth sweetness of speech, and words going before works, even as flowers before fruits. For the which cause, as the apostle exhorteth that our speech be gracious always, "ministering edification to the hearer," {Colossians 4:6} so the prophet calls it a "pure language," which the Lord will give to as many as love him, as are called according to his purpose. {Zephaniah 3:9}
+
+The time of the singing of birds is come.] Hic autem garritus avium plurimum facit ad veris commendationem, this chirping of birds makes much to the spring’s commendation, saith Genebrard. How melodiously sing the ministers of the gospel, while they are unto God’s people as "a very lovely song of one that hath a pleasant voice." {Ezekiel 33:32} It is mel in ore, moles in aure, to the elect, as it was to Augustine, who, coming to hear Ambrose, had his ears tickled, his heart touched; so had that unlearned Corinthian, {1 Corinthians 14:25} and the whole city of Samaria, wherein there was "great joy" at the receiving of the gospel. {Acts 8:8} "Behold we bring you good tidings of great joy to all people," {Luke 2:10} said those angels to the shepherds that sang Christ into the world, and from whom the preaching of the gospel was afterwards taken and given to the ministers, whose proper office it is "to publish peace, to bring good tidings of good." "Thy watchmen shall lift up the voice; with the voice together shall they sing." {Isaiah 52:7-8} If they do otherwise to any, if they sing doleful accents to guilty persons, if the voice of these gospel birds be to such, like that of Abijah to Jeroboam’s wife, "I am sent to thee with heavy tidings," {1 Kings 14:6} they may thank themselves. To fall out with the minister is as great folly, as if some fond people should accuse the herald or the trumpet as the cause of their war; or as if some ignorant peasant, when he sees his fowls bathing in his pond, should cry out of them as the causes of foul weather. What do faithful ministers do more - what can they do less, if they will be true to their souls? - than tax men’s sins, foretell their judgments? This when they do, it is diversely taken. Ravenous and unclean birds, like the ravens of Arabia, screech horribly, scratch terribly. Turtles and doves {a} (whose voice is here said to be heard in the land when other birds are sweetly singing) come in with a mournful tone, mixed with a groaning sadness (whence also the turtle hath its name, scil., a sono quem edit, per onomatopaeiam), and may well serve to set forth the unutterable groans of gracious spirits grieving for their sins, mourning bitterly {Zechariah 12:10} over Christ crucified before their eyes, {Galatians 3:1} and evidently set forth by their faithful ministers (so that they need no other crucifix to draw tears from them) "tabering upon their breasts with the voice of doves," {Nahum 2:7} yea, smiting upon their breasts, with the penitent publican, and saying, or rather sighing, out each for himself, "Lord be merciful to me a sinner." And here affert solatium lugentibus suspiriorum societas. {b} It is a heavenly hearing when a church full of good people, wrought upon by their godly preachers, send up a volley of sighs to God; and as "hinds by calving," so they by weeping "cast out their sorrows," {Job 39:3} such as show their hearts to be as so many Hadadrimmons. Augustine {c} persuades a preacher so long to insist upon some needful point, until by the groans and looks of his hearers he perceive that they understand it, and are affected with it. Such hearers Paul had at Athens, that wept as he did; {Acts 20:37} but this is but few men’s happiness. Turtle doves are rare birds in our land.
+
+{a} See Ezekiel 7:16. Isidor.
+
+{b} Basil.
+
+{c} Aug. in Psa. x.
+
+## 2:12 :: wesley
+12. The flowers - The communications of God's grace, the gifts, and graces, and comforts of the Holy Spirit, are vouchsafed unto, and appear in believers, as buds and blossoms do in the spring. The turtle - This seems particularly to be mentioned because it not only gives notice of the spring, but aptly represents the Spirit of God, which even the Chaldee paraphrast understands by this turtle, which appeared in the shape of a dove, and which worketh a dove-like meekness, and chastity, and faithfulness, in believers.
+
 ## 2:13 :: gill
 The fig tree putteth forth her green figs,.... Another sign of spring being come, nay, of its being pretty much advanced, since Christ makes this a token of summer being at hand, Matthew 24:32. Theopompus (e) speaks of figs in the middle of the spring. This tree puts forth its fruit at once, and does not flower or blossom (f), wherefore Habakkuk 3:17 is wrongly translated; See Gill on Habakkuk 3:17, though Arianus (g) speaks of its flowering: Aben Ezra thinks the word signifies the sweetening of the figs, and so points at the time when they are sweet and eatable. By the "fig tree" may be meant the saints putting forth their grace in exercise on Christ, who may be compared to fig trees for their leaves and fruit, and for the putting forth the latter before the former (h); for the fig tree is a tree full of large leaves, which may be an emblem of a profession of religion, and of a conversation agreeably to it, which yet are no covering, only the righteousness of Christ is that, yet ought to be and are ornamental; and for the fruit of it, which is wholesome, pleasant, and delightful, as are the fruits of the Spirit, the fruits of grace and righteousness, fruits meet for repentance, which ought to appear before a profession of religion is made. If the Egyptian fig tree is meant, that is a very fruitful tree; it is said to bear fruit seven times a year, but ripens no other way than by scratching it with iron hooks (i); and its wood cut down and cast into water, being dry, sinks, but when thoroughly wet will swim. Saints should bear fruit always, and ever continue to do so, even to old age; nor do any ever become fruitful until their hearts have been pricked and cut by the word of God; and they never grow better, or are more fruitful, than when attended with afflictions and tribulations; when they first enter into the waters of affliction, like Peter, they sink, but, when more used to them, they lift up their heads above them, and bear up with great courage and resolution. By the "green figs" may be meant the beginnings of grace in the soul, some stirrings of affection to Christ, desires of knowledge of him, pantings and breathings after his ordinances, love to his people; all which appear soon, are very imperfect, and, like unripe figs, liable to be shaken off; and it is a miracle of grace that the first impressions of it are not destroyed by the force of corruption and temptation; and it may be observed, that grace in its first appearance, though but small, is not despised, but taken notice of by Christ: yea, he makes use of it as exercised by young converts to stir up old professors, as here the church, to be more active and vigorous in it;
 
@@ -306,6 +1558,38 @@ and the vines with the tender grape give a good smell; or "being in flower give 
 Arise, my love, my fair one, and come away; repeated from Sol 2:10; which shows sluggishness on the part of the church, that she needed one exhortation after another; and great love on the part of Christ, that notwithstanding this he persists in calling her; and even importunity in him, that he will have no denial (p): and it may be observed, that what is entertaining to most of the senses is mentioned to engage the church to arise and go along with her beloved; the flowery fields would be pleasing to her eye, the chirping birds to her ear, the sweet and ripening figs to her taste, and the refreshing odour of the vines to her smell.
 
 (e) Apud Atheanei Deipnosoph. l. 3. c. 4. p. 77. (f) Plutarch. Sympos. l. 6. problem. 9. Macrob. Saturnal. l. 3. c. 20. (g) In Epictet. l. 16. c. 15. (h) Plin. Nat. Hist. l. 16. c. 26. (i) lbid. l. 13. c. 7. Athenaei Deipnosoph. l. 2. c. 11. p. 11. Solin. Polyhistor. p. 45. (k) "in flore constitutae", Mercerus, Michaelis; "vitis pars florens", Munster; "vineae florentes", Tigurine version; "nihil gratius florentis odore vitis", Ambros. Hexaemeron, l. 3. c. 12. (l) Plin. Nat. Hist. l. 16. c. 25. & l. 17. c. 22. "Si bene floruerit vinea", &c. Ovid. Fasti, l. 5. so Horat. Epod. Ode 16. v. 44. (m) Danaeus in Hosea 14.7. Levini Lemn. Herb. Biblic. c. 2.((n) Hipponax apud Athenaei Deipnosoph. l. 3. c. 4. p. 78. (o) Nat. Hist. l. 14. c. 1.((p) "Odit verus amor, nec patitur moras", Senecae Hercul. Fur. v. 587.
+
+## 2:13 :: poole
+Green figs; which it shooteth forth as soon as it doth leaves, in the spring time, Mat 24:32.
+
+A good smell; which, though not strong, is pleasant and grateful, and given by it in the progress of the spring.
+
+Come away: these words are here repeated, to show both the church’s infirmity and indisposition, which needs so many calls and arguments to press so necessary and advantageous a duty; and Christ’s tender compassion to her weakness, and fervent desire of converse with her.
+
+## 2:13 :: clarke
+Verse 13. The fig tree putteth forth her green figs] The fig tree in Judea bears double crops; the first of which is ripe in spring. But the tree, as I have elsewhere observed, bears figs all the year through, in the climes congenial to it. That is, the fig tree has always ripe or unripe fruit on it. I never saw a healthy tree naked. But in the beginning of spring they grow fast, and become turgid.
+
+The vines with the tender grape] The versions understand this of the flowers of the vine. These were formerly put into the new wine (2 lbs. to every cask) to give it a fine flavour.
+
+## 2:13 :: trapp
+Song of Solomon 2:13 The fig tree putteth forth her green figs, and the vines [with] the tender grape give a [good] smell. Arise, my love, my fair one, and come away.
+
+Ver. 13. The fig tree putteth forth her green figs, and the vines with the tender grapes, &c.] These two trees put forth their fruits first, when other trees for the most part put forth first flowers, and then fruits {a} in their season. Pliny {b} numbers the fig tree among the trees of quick nature. And our Saviour {Luke 21:29-30} makes the shooting forth of the fig tree to be a sign of summer’s approaching. When himself came hungry to that fig tree, {Matthew 21:19} he thought to have found something on it more than leaves only; for though the time of figs was not yet (that is, of ripe figs, Mark 11:13), yet grossuli, green figs, at least, he looked for, those untimely figs that she casteth when she is shaken by a mighty wind; {Revelation 6:13} his hunger would have made somewhat of them. It was at Bethphage (that house of green figs, as the word {c} signifieth), or near unto it, that he cursed this barren fig tree, {Mark 11:1; Mark 11:13} and therefore cursed it, because it answered not his expectation. It behoves us, therefore, not only to make a flourish of goodly words, with Naphtali, but to be fruitful boughs, with Joseph, being filled with the fruits of righteousness, which are by Jesus Christ unto the glory and praise of God. {Philippians 1:11} Joseph is a fruitful bough, {Genesis 49:22} that is, of the vine, saith the Chaldee paraphrast there. But it may be Jacob meant it of the Egyptian fig tree, whereof Solinus reporteth that it beareth fruit seven times a year. {d} Pull off one fig, and another presently puts forth. {e} Now, if the fig tree slack not her duty, but laboureth quickly to bring forth her firstfruit, that so again and again she may be more fruitful, how much more should we hasten the fruits of holiness, break off our sins, and be abrupt in our repentance, {Daniel 4:27} cut the cart ropes of vanity, and cast away the deeds of darkness, {Romans 13:12} bring forth fruits meet for repentance, parallel to it and tantamount, such as were to be seen in the penitent thief that suffered with our Saviour? Aaron’s rod was not sooner changed from a withered stick into a flourishing tree, than he was from a barren malefactor into a fruitful professor; for see what a deal of fruit he bears in an instant; he confesseth his own sin, rebuketh his companion, giveth a good testimony unto Christ, and prays that Christ would remember him when he came into his kingdom. This encouragement, among many others we have, that Christ will bless our very buds {f} {Isaiah 44:3} - see the Geneva translation. He will taste of our green figs, of our tender grapes, which, if not yet of a good taste, yet because they give a good smell, as this text hath it, they are well resented. Christ, when he comes into his garden, takes all he finds well aworth. He "gathereth his myrrh with his spice; he eats not only of his honey, but of his honeycomb; and drinks not only of his wine, but of his milk." {Song of Solomon 5:1}
+
+{a} Post flores fructus. After thye flowers, the fruit.
+
+{b} Lib. xvii. cap. 13.
+
+{c} פג, grossus. Hinc ficus, et fig. Hinc puto Bethphage dictum quasi locum grossorum. - Mercer.
+
+{d} Uno anno septies fructus sufficit.
+
+{e} Unde pomum decerpseris alterum protuberat.
+
+{f} Una minutula. - R. David.
+
+## 2:13 :: wesley
+13. Her figs - Which it shoots forth in the spring.
 
 ## 2:14 :: geneva
 (h) You who are ashamed of your sins, come and show yourself to me.
@@ -327,6 +1611,46 @@ and thy countenance is comely; fair and beautiful, and therefore need not cover 
 
 (q) "Mea columba", Plauti Casina, Acts 1. Sc. 1. v. 50. Doves were birds of Venus; her chariot was drawn by them, Chartar. de Imag. Deor. p. 218. Vid. Apulci Metamorph. l. 6. (r) "Quails spelunca subito commota columba, cui domus et dulces latebroso in pumice nidi", Virgil. Aeneid. 5. v. 213. (s) Theatrum Terrae S. p. 171. (t) Iliad. 21. v. 493, 494. (u) "In tegimento petrae", i.e. "tuta praesidio passionis meae et fidei munimento", Ambros. de Isaac, c. 4. p. 281. (w) Euterpe, sive l. 2. c. 55.
 
+## 2:14 :: poole
+My dove; so the church is called, partly for her dove-like temper and disposition, because she is chaste, and mild, and harmless, &c.; and partly for her dove-like condition, because she is weak, and exposed to persecution, and given to mourning, as doves are, Isa 38:14; 59:11; Eze 7:16, and subject to many fears, and therefore forced to hide herself in rocks, as it follows, in the clefts of the rock; where she hid herself, either,
+
+1. For fear of her enemies, whom to avoid she puts herself into the protection of the Almighty. Or,
+
+2. Out of modesty, and a humble sense of her own deformities and, infirmities, which makes her endeavour to hide herself even from her Beloved, as ashamed to appear, in his presence, which is frequently the case of God’s people, especially after falls into sin. And this sense seems to be favoured by the following words, in which Christ relieveth her against such discouraging thoughts.
+
+In the secret places of the stairs; in the holes of craggy and broken rocks, which resemble stairs. So the same thing is here repeated in other words.
+
+Let me see thy countenance; be not afraid nor ashamed to appear before me; come boldly into my presence, and acquaint thyself with me.
+
+Thy voice; thy prayers and praises.
+
+Sweet is thy voice, and thy countenance is comely; thy person and services are accepted by me, and are amiable in my sight.
+
+## 2:14 :: clarke
+Verse 14. My dove - in the clefts of the rock] He compares his bride hiding herself in her secret chambers and closets to a dove in the clefts of the rock.
+
+## 2:14 :: trapp
+Song of Solomon 2:14 O my dove, [that art] in the clefts of the rock, in the secret [places] of the stairs, let me see thy countenance, let me hear thy voice; for sweet [is] thy voice, and thy countenance [is] comely.
+
+Ver. 14. Oh, my dove! that art in the clefts of the rock.] The dove is meek, mournful, simple, sociable, fearful, beautiful, faithful to her mate, fruitful, neat, so is the Church. And because the dove is sought after by birds of prey, therefore she builds in strong and steep places, in clefts of rocks, in the sides of "the hole’s mouth," as Jeremiah hath it. {Jeremiah 48:28} The Church also is forced many times to "flee into the wilderness," {Revelation 12:6} into the further parts of the world, and hide itself in corners, to avoid persecution. So many, so mighty, and so malicious are the Church’s enemies, that she dare scarce peep out or appear abroad with the dove, but she is in danger to become hawk’smeat. Hence Hilary saith of the primitive Christians, that they were not to be sought in tectis et exteriori pompa, in palaces and outward pomp, but rather in deserts and in mountains, and "in dens and caves of the earth," as the apostle also hath it. {Hebrews 11:38} Concerning the Christian congregation in Queen Mary’s time, saith Mr Foxe, {a} there were sometimes forty, sometimes a hundred, sometimes two hundred came together, as they could, in some private place in London, for mutual edification. They are utterly out, therefore, that hold that the true Church must be evermore glorious and conspicuous for her outward splendour. She is soon like the moon in her eclipse, which appeareth dark towards the earth, but is bright and radiant in that part which looks toward heaven. The Papists would have this moon always in the full. However if she show but little light to us, or be eclipsed, they will not yield she is the moon. And yet (except it be in the eclipse) astronomers demonstrate that the moon hath at all times as much light as in the full. But oftentimes a great part of the bright side is turned to heaven, and a lesser part to the earth. And so the Church is ever conspicuous to God’s eye, though it appear not always to ours.
+
+In the secret places of the stairs.] Whither thou art retired, as for security, so for secrecy, that thou mayest the more freely, and without suspicion of hypocrisy, pour out thy heart before me, and seek my protection. Or, where thou liest close out of modesty, or conscious of infirmity, not daring to show thy face.
+
+Shew me thy face.] Or, Let me see thy countenance; leave none of thy particular congregations or members behind thee, but present yourselves before the Lord. "Come boldly to the throne of grace," {Hebrews 4:16} in "full assurance of faith." {Hebrews 10:22} Quid enim per faciem nisi fidem qua a Deo cognoscimur, saith Gregory upon this text. What can we understand by the face but faith, since by it we are known of God, and "without it, it is impossible to please God; for he that cometh to God" - that shows his face before the "King, eternal, immortal, invisible," &c., {1 Timothy 1:17} must come in his best - "must believe that he is" - scil., optimus maximus, and more particularly - "that he is a rewarder of all that diligently seek him," {Hebrews 11:6} that seek him out, as the Greek {b} hath it, viz., that fetch him out of his retiring room, as the Syrophenisse, by the force of her faith did, {Mark 7:24-30} and as the spouse here would never give him over till she had recovered him out of the country, and drawn from him this sweetest invitation to go along with him, and incitation to make bold with him.
+
+Let me hear thy voice.] In holy exercises, preaching, prayer, conference, &c. See here how the Lord Christ woos attendance, solicits suitors. "The Father seeketh such to worship him." {John 4:24} "Hitherto ye have asked me nothing," saith the Son; nothing to what you might have done, and should do well to do hereafter. "Ask that your joy may be full." {John 16:24} Pray that ye may joy; "draw waters with joy out of this well spring of salvation." Ply the throne of grace; follow your work close. It was more troublesome to Severus the emperor - to Christ you may be sure it is - to be asked nothing of his courtiers, than to grant them much. "Ask, and you shall have," saith Christ. And is he not worthily miserable that will not make himself happy by asking?
+
+Sweet is thy voice.] Because uttered by "the Spirit of grace and supplication," whose very breath prayer is, and without whom prayer is no better than a "sounding brass or tinkling cymbal."
+
+And thy countenance is comely,] scil., By reason of the image of God repaired in thee, clearly shining in thy heart and life. This renders thee comely indeed, so that I am the better to see thy face, and to hear thy voice. To lovers nothing can be more pleasing than mutual converse and conference.
+
+{a} Acts and Mon., fol. 1881.
+
+{b} τοις εκζητουσιν.
+
+## 2:14 :: wesley
+14. My dove - So the church is called, for her dove-like temper, and for her dove-like condition, because she is weak, and exposed to persecution, and therefore forced to hide herself in rocks. The stairs - In the holes of craggy and broken rocks, which resemble stairs. Let me see - Be not afraid to appear before me. Hear - Thy prayers and praises. For - Thy person and services are amiable in my sight.
+
 ## 2:15 :: geneva
 (i) Suppress the heretics while they are young, that is, when they begin to show their malice, and destroy the vine of the Lord.
 
@@ -341,12 +1665,72 @@ for our vines have tender grapes: or "flowers"; See Gill on Sol 2:13. The "vines
 
 (x) Vid. Theocrit. Idyll. 1. v. 48, 49. & Idyll. 5. v. 112, 113. So soldiers are compared to foxes, because they eat the grapes in the countries they come into, Aristoph. Equites, Acts 3. Sc. 1. p. 350.
 
+## 2:15 :: poole
+The Bridegroom gives this charge to his bridemen or friends, whose office it is to attend upon him, and to observe his commands; by whom he understands those magistrates and ministers to whom, under Christ, the custody of the vineyards, to wit, the churches, principally belong. These he commands to take the
+
+foxes, i.e. to restrain them from doing this mischief.
+
+Us, Heb. for us, i.e. at our instance, and for our common good, as this spoiling of the vines was injurious and grievous to them both.
+
+The foxes; the disturbers of the vineyard, or the church; seducers or false teachers, who are fitly compared to foxes here, and Eze 13:4, partly to distinguish them from great tyrants and persecutors, who are compared to wild boars, or other wild beasts, Psa 80:13, as to lions, 2Ti 4:17; and partly for their fox-like qualities and actions, because they are very crafty and deceitful, 2Co 11:13,14; Eph 4:14, and very mischievous also, Eze 34:2,3; 2Ti 4:17; Tit 1:10,11; 2Pe 2:2. He mentions foxes, because these abounded in that country, as is manifest from Jdg 15:4; Psa 63:10; Lam 5:18, &c., but under them he comprehends all noxious creatures, upon the same reason.
+
+The little foxes: this he adds, not as if the great foxes were excused or exempted, but for more abundant caution, to teach the church to prevent errors and heresies in the beginnings of them, before they spread and grow strong and incurable.
+
+That spoil the vines, which foxes do many ways, as those who write of them have observed, by gnawing and breaking the little branches and leaves, and the bark, by digging holes in the vineyards, and so spoiling the roots, by eating the grapes, and other ways.
+
+Have tender grapes; which gives us hopes of a good vintage, and which are easily spoiled, if great care be not used to prevent it.
+
+## 2:15 :: clarke
+Verse 15. Take us the foxes] That these were ruinous to vines all authors allow. They love the vine, and they are eaten in autumn in some countries, according to Galen, when they are very fat with eating the grapes. They abounded in Judea; and did most damage when the clusters were young and tender. It is likely that these are the words of the bridegroom to his companions, just as he was entering the apartment of his spouse. "Take care of the vineyard: set the traps for the foxes, which are spoiling the vines; and destroy their young as far as possible."
+
+## 2:15 :: trapp
+Song of Solomon 2:15 Take us the foxes, the little foxes, that spoil the vines: for our vines [have] tender grapes.
+
+Ver. 15. Take us the foxes, the little foxes,] i.e., The heretics and schismatics. For as fox cubs will be foxes one day, and of little will become great; so schismatics, if not timely taken, will turn heretics. Whence it is that the apostle, in 1 Corinthians 11:18-19, having said, "I hear that there be divisions, or schisms, among you," he presently subjoins, "For there must be also heresies among you," God having so foreappointed and foretold it, "that they which are approved may be made manifest among you." Now these heretics and schismatics are fitly called foxes, both here and Ezekiel 13:4. Herod is also called a fox, {Luke 13:32} as being a sect master, {Matthew 22:16} and as it is thought, to still the noise of his conscience, a Sadducee - first, For their craft; secondly, For their cruelty. Foxes are famous for their craftiness, even to a proverb - ‘As subtle as a fox’ -
+
+“ Astutam vapido servans sub pectore vulpem. ” - Persius
+
+They are passing cunning to deceive those that hunt them, feigning themselves simple when there is nothing more subtle, and looking pitifully when taken in a snare, but it is only that they may get out; there is no trusting to their looks, for Vulpes pellem murat; non naturam, saith the proverb, The fox may alter his countenance, but not his condition. And for cruelty, besides the harm foxes do among lambs and fowls - for, lacking meat, they feign themselves dead, and so the birds, hasting down as to a carcase, volucres rapiunt et devorant, saith Isidore, {a} they seize upon the birds and devour them - they are noted here to mar the vineyards, Vulpes vitibus maxime nocivae, saith one. And for grapes, the fox loves them exceedingly - yea, though they be but tender and unripe. Hence the Latins call him Legulus, a gatherer - namely, of grapes; and we ironcally say of a man, the fox loves no grapes, he will not eat them, but it is because he cannot get them; howbeit, by his leering one may know he loves them. Heretics and schismatics are therefore to be taken by the vinedressers - that is, detected, refuted, and if need be, "delivered up to Satan," {1 Timothy 1:20} by the ministers, chased out of the vineyard, and pursued to death, if incorrigible, by the magistrate, as Jehu dealt by the Baalites, and after him Josiah. The sword is put into their hands for such a purpose, {Romans 13:4} and our Saviour with a civil whip expelled those Church foxes, the money merchants, giving therein a taste of that civil authority which he naturally derived from David, as one observeth. The apostles, being convented before civil authority about matters of religion, never pleaded, You have no power to meddle with us in these things that belong to Jesus Christ. No; their plea was only the justness of their cause, their obedience to God, &c. This heretics can never make good. Well they may pretend that they suffer for righteousness sake, and style themselves, as the Swenckfeldians did, the confessors of the glory of Christ! Well they may cry out, as that heretic Dioscorus did in the Council of Chalcedon, ‘I am cast out with the fathers, I defend the doctrine of the fathers, I transgress them not in any point! Well they may seem to be ambitious of wearing a Tyburn tippet, as Campian, and cry out with Gentilis, the Anti-trinitarian, that he suffered death for the glory of the most high God! {b} "He that hateth dissembleth with his lips," saith Solomon of such subtle foxes, "and layeth up deceit within him. When he speaketh fair believe him not, for there are seven abominations in his heart." {Proverbs 26:24-25} Heretics are notably cunning and no less cruel, as the Arians and Donatists were of old, the Papists, Socinians, and others of the same brand to this day. These "foxes have holes"; {Matthew 8:20} they cunningly creep, or shoot themselves into houses by their pithanology and counterfeit humility, they "lead captive silly women," {2 Timothy 3:6} and by them their husbands; they take them prisoners, as the word signifies, and then make prize of them; {2 Peter 2:3} they bring them into bondage and devour them, as St Paul saith of those deceitful workers, the foxes of his time; {2 Corinthians 11:13; 2 Corinthians 11:20} they fraudulently foist in false doctrines, {2 Peter 2:1} heresies of perdition, and so corrupt the vineyard as the master of the vineyard complains, {Jeremiah 12:10} "shipwreck the faith," {1 Timothy 1:19} "subvert whole houses," {Titus 1:11} and are therefore to be taken, or clubbed down as pests and common mischiefs to mankind - to the younger sort especially, those tender grapes which they chiefly covet and catch at. And here, in hunting of these cruel crafties, that counsel would be taken that Saul gave the Ziphites concerning an innocent man that deserved it not: "Go, I pray you, prepare ye and know and see his place where his haunt is, and who hath seen him there, for it is told me that he dealeth very subtlely. See, therefore, and take knowledge of all the lurking places where he hideth himself." {1 Samuel 23:22-23}
+
+{a} Isidor. Etym., lib, xii. 1.
+
+{b} Se pro gloria Altissimi Dei pati.
+
+## 2:15 :: wesley
+15. Take us - The bridegroom gives this charge to his bridemen or friends. By whom he understands those magistrates and ministers to whom, under Christ, the custody of the vineyards, the churches, principally belong. These he commands to take the foxes, to restrain them from doing this mischief. Foxes - The disturbers of the vineyard, or the church, seducers or false teachers. Little foxes - This he adds for more abundant caution, to teach the church to prevent errors and heresies in the beginnings. Spoil vines - Which foxes do many ways, by gnawing and breaking the little branches and leaves, by digging holes in the vineyards, and so spoiling the roots. Tender grapes - Which are easily spoiled, if great care be not used to prevent it.
+
 ## 2:16 :: gill
 My beloved is mine, and I am his,.... These are the words of the church; who, having had such evidences of Christ's love to her, and care of her, expresses her faith of interest in him, and suggests the obligations she lay under to observe his commands. The words are expressive of the mutual interest had property Christ and his church have in each other: Christ is the church's, by the Father's gift of him to her, to be her Head, Husband, and Saviour; and by the gift of himself unto her, to be her Redeemer and ransom price; and by marriage, having espoused her to himself, in righteousness and lovingkindness; and by possession, he living and dwelling in her, by his Spirit and grace: the church also acknowledges herself to be his, as she was, by the Father's gift of her to Christ, as his spouse and bride, his portion and inheritance; and by purchase, he having bought her with his precious blood; and by the conquest of her, by his grace in effectual calling; and by a voluntary surrender of herself unto him, under the influence of his grace: hence all he is, and has, are hers, his person, fulness, blood, and righteousness; and therefore can want no good thing. Moreover, these words suggest the near union there is between Christ and his church; they are one in a conjugal relation, as husband and wife are one; which union is personal, of the whole person of Christ to the whole persons of his people; it is a spiritual one, they having the same Spirit, the one without measure, the other in measure; it is a vital one, as is between the vine and its branches; and it is a mysterious one, next to that of the union of the three Persons in the Godhead, and of the two natures in Christ; it is an indissoluble one, the everlasting love of Christ being the bond of it, which call never be dissolved; and from this union flow a communication of the names of Christ to his church, conformity to him, communion with him, and an interest in all he has. Likewise these phrases express the mutual affliction, complacency, and delight, Christ and his church have in each other; he is beloved by his church, and she by him; she seems to have a full assurance of interest in him, and to make her boast of him; excluding all other beloveds, as unworthy to be mentioned with him: of whom she further says,
 
 he feedeth among the lilies; which is either an apostrophe to him, "O thou that feedest", &c. thou only art my beloved; or is descriptive of him to others, inquiring who he was, and where to be seen: the answer is, he is the person that is yonder, feeding among the lilies; either recreating and delighting himself in his gardens, the churches, where his saints are, comparable to lilies; See Gill on Sol 2:1, and See Gill on Sol 2:2; or feeding his sheep in fields where lilies grow: and it may be observed, it is not said, he feedeth on, or feeds his flock with lilies, but among them; for it is remarked (y), that sheep will not eat them: or the sense may be, Christ feeds himself, and feeds his people, and feeds among them, as if he was crowned with lilies, and anointed with the oil of them; as was the custom of the ancients at festivals (z), thought to be here alluded to by some who read the words, "that feeds"; that is, sups in or with lilies, being anointed and crowned with them. The lily is a summer flower (a); the winter was now past, Sol 2:11.
 
 (y) Tuccius in Soto Major in loc. (z) Vid. Fortunat. Schacc. Eleochrysm. Sacr. l. 1. c. 28. p. 137. (a) Theophrast. apud Athenaeum in Deipnosoph. l. 15. c. 7. p. 679.
+
+## 2:16 :: poole
+My Beloved is mine, and I am his: these are the words of the bride, who having come to him upon his gracious invitation, now maketh her boast of him, and of that intimate union and communion which was between them.
+
+He feedeth among the lilies; either,
+
+1. He feedeth his flock in sweet and lovely pastures, where there is not only herbage to feed them, but lilies to delight them. Or rather,
+
+2. He feedeth himself, i.e. he abideth and refresheth himself amongst his faithful people, which are compared to lilies, above, Son 2:2, and Hos 14:5, as Christ also is here, Son 2:1.
+
+## 2:16 :: clarke
+Verse 16. My beloved is mine] The words of the bride on his entering: "I am thy own; thou art wholly mine."
+
+He feedeth among the lilies.] The odour with which he is surrounded is as fine as if he passed the night among the sweetest scented flowers.
+
+## 2:16 :: trapp
+Song of Solomon 2:16 My beloved [is] mine, and I [am] his: he feedeth among the lilies.
+
+Ver. 16. My beloved is mine, and I am his.] Hitherto the Church hath related Christ’s words to herself and others. Now she shuts up the whole discourse with praise of Christ here, and prayer to him in Song of Solomon 2:17. In praising him, she preacheth her own blessedness in that spiritual union, that mystical marriage that is between them, "My beloved is mine," &c. - q.d., I am sure he is mine, and I can boldly speak it. Many lay claim to him which have no share in him; they deeply affirm of him, but have no manner of right to him; their faith is but fancy, their confidence presumption; they are like that madman of Athens that claimed every rich ship that came to shore, whereas he had no part in any; or Haman, who hearing that the king would honour a man, concluded, but falsely, that himself was the man; like idolatrous Micah, they conceit that God will bless them for the Levite’s sake, {Judges 17:13} which was no such matter; and like Sisera, they dream of a kingdom, whereas Jael’s nail is nearer their temples than a crown. The condition of such self-soothers and self-seekers is nothing different from his, that, dreaming upon a steep place of some great happiness befallen him, starts suddenly for joy, and falling down with the start, breaks his neck at the bottom. The true believer is upon a far better ground; his faith is "unfeigned," his hope is "unfailable." He "knows whom he hath trusted," he "knows and believes the love that God hath to him"; {1 John 4:16} he hath gotten a full grip of Christ, and is sure that "neither death nor life, &c., shall separate him from Christ." He hath comprehended him, or "rather is comprehended of him." {Philippians 3:12} Christ hath laid hold on him by his Spirit, and he hath laid hold on Christ by faith, the property whereof is to put on close to Christ, and Christ to him; yea, to unite us to Christ, so that "he that is joined to the Lord is one spirit"; {1 Corinthians 6:17} as truly one as those members are one body which have the same soul, or as man and wife are one flesh; as they two are one matrimonial flesh, so Christ and his people are one mystical Christ. {1 Corinthians 12:12} Well, therefore, may the Church here glorify Christ, and glory in her own happiness by him, saying, "My beloved is mine," and I am sure of it, and cannot be deceived, for "I am his"; all that I am is his - I have made a total resignation of my whole self unto him, and have put him in full possession of all. "I am crucified with Christ; nevertheless I live; yet not I, but Christ liveth in me." {Galatians 2:20} Christ is all-sufficient to me, and I am altogether his. His is as a covenant of mercy, mine of obedience, wherein I do as it were by indenture, with highest estimations, most vigorous affections, and utmost endeavours, bestow myself upon him, and I accept of whole Christ in all his offices and efficacies.
+
+He feedeth among the lilies.] Before she was to seek, and goes to Christ to be resolved where he fed. {Song of Solomon 1:7} Now, after more intimate communion with him, she is able to resolve herself and others where he feeds his flock - viz., "among the lilies"; that is, in sweet and soft pastures, {Psalms 23:2} in those "mountains of spices," {Song of Solomon 8:14} those "beauties of holiness," the glorious ordinances wherein Christ feeds his people, and feasts them daily and daintily, pleasantly and plentifully, with the best of the best, "fat things full of marrow, wines on the lees well refined," {Isaiah 25:6} to the gladdening of their hearts and greatening of their faith, so that they "grow up as the lilies," {Hosea 14:5} as the "calves of the stall," {Malachi 4:2} "as the willows by the water-courses." {Isaiah 44:4} And as lilies are not more beautiful than fertile, Una radiae quinquagenos saepe emittente bulbos, {a} yea, the dropping of the lily will cause and beget more lilies; so the lily white saints will be working upon others, and bringing them to Christ, as Andrew did Peter, and Philip, Nathaniel. {John 1:41; John 1:45} True goodness is generative; charity is no churl.
+
+{a} Plin.
+
+## 2:16 :: wesley
+16. My beloved - These are the words of the bride, who having come to him upon his gracious invitation, now maketh her boast of him. He feedeth - Abideth and refresheth himself amongst his faithful people, who are compared to lillies, ver. 2.
 
 ## 2:17 :: geneva
 (k) The church desires Christ to be most ready to help her in all dangers.
@@ -362,6 +1746,50 @@ and be thou like a roe, or a young hart upon the mountains of Bether; the same w
 
 (b)   , Sept. "donec, vel dum spiret", Mercerus, Cocceius; "aspirat", Marckius; "spiraverit", Michaelis. (c) Plin. Nat. Hist. l. 2. c. 47. Senecae Nat. Quaest. l. 5. c. 8. (d) lbid. Aristot. Problem. s. 25. c. 4. "Adspirant aurae in noctem", Virgil. Aeneid. 7. v. 8. (e) "circui", Montanus, Sanctius; "circumito"; some in Michaelis. (f) "Complectere", Marckius. (g) Theatrum Terrae Sanctae, p. 16. (h)   "in montibus divisionis", Vatablus, Piscator; "scissionis", Cocceius; "dissectionis", Marckius; "sectionis vel separationis", Michaelis.
 
+## 2:17 :: poole
+Until the day break, and the shadows flee away; until the morning of that great and blessed day of the general resurrection and judgment, when all the shadows, not only of ignorance, and sin, and calamity, but even of all ordinances and outward administrations, shall cease, and make way for the immediate enjoyment of my Beloved. And this clause may be joined either,
+
+1. With the foregoing words; and so the sense is, Christ doth and will abide with his church as long as this life and world lasts; which agrees with Christ’s promises of being with his church to the end of the world, Mat 28:20. But neither that nor this place imply that Christ will then forsake his people, but only secures God’s people against that which was the chief, if not only, matter of their fear, to wit, lest Christ should leave them, and cast them off in this life, which, if he did not, they were assured that hereafter they should be
+
+ever with the Lord, 1Th 4:17. For it is well known, and hath been oft observed already, that the word until doth not always exclude the time to come. Or,
+
+2. With the following words,
+
+Turn thou, my Beloved, until the day break, & c.
+
+Turn; return to me. For although Christ had come to her, and she had gladly received and embraced him, yet he was gone again, as is here implied, and evidently appears from the next following verse; which sudden change is very agreeable both to the nature and method of such dramatical writings and amatorious transactions, and to the state of God’s people in this world, where they are subject to frequent changes and vicissitudes of Christ’s withdrawing from them, and returning to them again.
+
+Like a roe or a young hart, in swiftness; make haste to help me, for I am ready to faint.
+
+Bether; a place in the Land of Promise, possibly the same called Bithron, 2Sa 2:29, where it seems those creatures were in great abundance, or where they were commonly hunted, and so being pursued, they made all possible haste to escape.
+
+## 2:17 :: clarke
+Verse 17. Until the day break] Literally, until the day breathe; until the first dawn, which is usually accompanied with the most refreshing breezes.
+
+The shadows flee away] Referring to the evening or setting of the sun, at which all shadows vanish.
+
+The mountains of Bether.] Translated also mountains of division, supposed to mean the mountains of Beth-horon.
+
+There was a place called Bithron, 2Sa 2:29, on the other side of Jordan; and as the name signifies PARTITION, it might have had its name from the circumstance of its being divided or separated from Judea by the river Jordan.
+
+With this chapter the second night is supposed to end.
+
+## 2:17 :: trapp
+Song of Solomon 2:17 Until the day break, and the shadows flee away, turn, my beloved, and be thou like a roe or a young hart upon the mountains of Bether.
+
+Ver. 17. Until the day break, and the shadows flee away.] Until that day dawn, {a} that last and glorious day, when Christ the Sun of righteousness shall appear, and chase away the shadows of sin and misery wherewith I am here benighted.
+
+Turn about, my beloved.] And though thou leave me for a time, as "thou art a God that hidest thyself," {Isaiah 45:15} yet never forsake me, but let thine heart be ever upon me, and thine hand ready to help at a dead lift.
+
+Yea, be thou like a roe or a young hart.] Come sweetly and seasonably to my relief and succour. To set thee a time were to set the sun by my dial. But when thine own time is come, then "come, Lord Jesus, come quickly," be as nimble as a roe or young hart upon the mountains of Bether, called elsewhere "Bithron," beyond Jordan, {2 Samuel 2:29} which mountains were much hunted by hunters. Mountains of division, some render it, and one {b} descants thus: The spouse of Christ in that heavenly marriage song calleth him a young hart on the mountains of division. Tell me, then, whither will you go for truth, if you will allow no truth but where there is no division?
+
+{a} Umbra terrae noctem facit. The shadow of earth makes the night. - Isidor. Etym., lib. v. cap. 13.
+
+{b} Dr Hall Epist., v. dec. 3.
+
+## 2:17 :: wesley
+17. Until - Until the morning of that blessed day of the general resurrection, when all the shadows, not only of ignorance, and sin, and calamity, but even of outward administrations, shall cease. Turn - Return to me. For although Christ had come to her, and she had gladly received him, yet he was gone again, as is here implied, and evidently appears from the following verse. Which sudden change is very agreeable to the state of God's people in this world, where they are subject to frequent changes. A roe - In swiftness; make haste to help me. Of Bether - A place in the land of promise, where it seems those creatures were in great abundance.
+
 ## 3:1 :: geneva
 (a) The Church by night, that is, in troubles, seeks Christ, but is not incontinently heard.
 
@@ -371,6 +1799,49 @@ By night on my bed I sought him whom my soul loveth,.... The day being not yet b
 I sought him, but I found him not; because she sought him not aright; not timely, nor fervently and diligently, nor in a proper place; not in her closet, by prayer, reading, and meditation, nor in public ordinances, she afterwards did; but on her bed.
 
 (i) , Sept. "per noctes", V. L. Junius & Tremeilius, Piscator; "in noctibus", Pagninus, Montanus, Tigurine versions, Marckius, Michaelis.
+
+## 3:1 :: poole
+By night on my bed; either,
+
+1. In a time of tribulation, which is commonly signified by the night, and sometimes by a bed, as Rev 2:22. Or,
+
+2. When I expected to find him; for the husband who by his occasions is oft forced to be absent from his wife in the day time, but at night returns to her, and beds with her. Or,
+
+3. When others compose themselves to rest and sleep, my thoughts were troubled and my affections were working towards him, and I was very desirous to enjoy him.
+
+I sought him; I sought for Christ’s gracious and powerful presence, in and by the word, and prayer, and meditation. I sought him: this repetition notes her perseverance and unweariedness in seeking him.
+
+But I found him not; for he had withdrawn himself and the manifestations of his love from me, either because I had not sought him diligently, or because I had abused his favour, or to try and exercise my faith, and patience, and love, and other graces.
+
+## 3:1 :: barnes
+By night - i. e., In the night-hours.
+
+## 3:1 :: clarke
+CHAPTER III
+
+The bride mentions the absence of her spouse, her search after
+
+him, and her ultimate success, 1-5.
+
+A description of the bridegroom, his bed, chariot, &c., 6-11.
+
+NOTES ON CHAP. III
+
+Verse 1. By night on my bed I sought him] It appears that the bridegroom only saw the bride by night: that on the night referred to here he did not come as usual. The bride troubled on the account, rose and sought him, inquired of the city guards, and continued to seek till at last she found him, and brought him to her apartment, So 3:2-4.
+
+## 3:1 :: trapp
+Song of Solomon 3:1 By night on my bed I sought him whom my soul loveth: I sought him, but I found him not.
+
+Ver. 1. By night on my bed I sought him whom my soul loveth.] She had not a name good enough for him, she therefore makes use of this powerful periphrasis. Before he had been "her beloved," but now "the love of her soul," because now he had withdrawn himself. It was night with her now; she "walked in darkness, and had no light," as Isaiah 50:10, and as before daybreak the darkness is greatest, so was it now with the woeful spouse. She was indeed upon her bed of ease, but to her in this case it was a little ease, a bed of unrest; her soul was tossed and troubled with solitary seeking, longing and looking after him whom "her soul loved." "By night," therefore, or "night after night," sundry nights together, as some read it, "she sought and sought," being constant, instant, and indefatigable in the search; she sought him early and earnestly, with utmost attention and affection, with her "whole heart and soul," {Jeremiah 29:13} according to the measure of her love to him, which was modus sine modo, as Bernard hath it. Now whatsoever a man loves, that he desires, and what he desires, that he seeks after, especially if he apprehend some singular worth in it. "In Christ are hid all the treasures of wisdom and knowledge." {Colossians 2:3} He is "better than rubies," saith Solomon, "and all the things that may be desired are not to be compared unto him." {Proverbs 8:11} Hence the good soul seeks him as eagerly as the mammonist seeks silver, the ambitionist honour, the famished man bread, the condemned prisoner a pardon, or as one that seeks for a lost jewel, he overlooks all till he hath found it; Christ I must have, saith she, whatever it cost me - this gold cannot be bought too dear. She longeth sore, as David did, saying, "Oh that one would give me of the water of the well of Bethlehem!" {1 Chronicles 11:17} Oh for a blessed armful of the babe of Bethlehem! such as Simeon once had; give me Christ or else I die. None but Christ, none but Christ. All is but dung and dross to Christ. {Philippians 3:8} God offered Moses an angel to go along with them in the wilderness; he would have no angel, nor stir a step unless God himself would conduct them. Barak would not march without Deborah, &c.
+
+I found him not,] i.e., I had not so full a presence nor so fast hold of him as I desired. He had got behind the wall or the window, as in the former chapter, and, Joseph like, concealed his love out of increasement of love, as also that he may stir up strong affections after him in the hearts of his people, for he well enough knows how to commend his mercies to us, as Laban did his daughter Rachel to Jacob - by holding us off - by suspending us for a season. Even barren Leah, when unloved and unlooked on, becomes fruitful; and the drowsy spouse, when she misseth her beloved, becomes restless till she have recovered him. "In their affliction they will seek me early." {Hosea 5:15} Affliction excites devotion, and makes the saints seek again with a redoubled diligence, as here. See Psalms 78:34-35. It fares with the best sometimes as it did with St Paul and his company in the shipwreck, {Acts 27:20} when they saw neither sun nor stars for many days and nights together. In this dismal and disconsolate condition, if they can but cast anchor and pray still for day, Christ will appear (as here, Song of Solomon 3:3), and all shall clear up; the day will dawn, and the daystar appear in their hearts. "Mourning lasteth but till morning," {Psalms 30:5} and "the vision is yet for an appointed time, but at the end it shall speak, and not lie: it will surely come, it will not tarry." {Habakkuk 2:3} But what shall we do in the meanwhile? may some say. How shall we sustain our spirits, since "hope deferred makes the heart sick?" "Though it tarry, wait for it," saith the prophet. Have patience, and learn to "live by faith. The just shall live by his faith." {Song of Solomon 3:4} We are usually too hasty, and do antedate the promises. Neither will any reason satisfy us, unless we may have all Christ’s sweetness at once, and at present. Excellent is that discourse that Mr Bradford the martyr makes in a consolatory letter to a good woman that was troubled in conscience. {a} You are not content, saith he, to kiss Christ’s feet, with Magdalen, but you would be kissed even with the kisses of his mouth. You would see his face, with Moses, forgetting how he biddeth to seek his face, {Psalms 27:8} yea, and that for ever, {Psalms 105:4} which signifieth no such sight as you desire to see in this present life, which would see God now face to face, whereas he cannot be seen but covered under something, yea, sometime in that which is clean contrary unto God, as to see his mercy in his anger, &c. How did Job see God, but, as ye would say, under Satan’s cloak? &c. You know that Moses, when he went to the mount to talk with God, he entered into a dark cloud; and Elias had his face covered when God passed by. Both these dear friends of God heard God, but saw him not. But you would be preferred before them. See now, my dear heart, how covetous you are. All, be thankful! be thankful! But, God be thanked, your covetousness is Moses’ covetousness. Well, with him you shall be satisfied. But when? Forsooth when he shall appear, &c. God would have his people discontentedly contented with what measures of grace and feelings they have attained unto, and to know that tota vita boni Christiani sanctum desiderium est, {b} the whole life of a good Christian is a holy desire after more, and that those very pantings, inquietations, and dissatisfaction cannot but spring from truth of grace and some taste of Christ.
+
+{a} Acts and Mon., 1490.
+
+{b} Bernard.
+
+## 3:1 :: wesley
+By night - When others compose themselves to sleep, my affections were working towards him. I sought - I sought for Christ's gracious and powerful presence. I sought - This repetition denotes her perseverance and unweariedness in seeking him. Found him not - For he had withdrawn the manifestations of his love from me, either because I had not sought him diligently, or because I had abused his favour.
 
 ## 3:2 :: geneva
 (b) Showing that although we are not heard at first, yet we must still continue in prayer, till we feel comfort.
@@ -388,6 +1859,31 @@ I sought him, but I found him not; this was to chastise her for her former negli
 
 (k) "Audacem faciebat amor". Ovid. Metamorph. l. 4. Fab. 4. (l) Homer. Iliad. 2. v. 29, 66, 141, 329. & 14. v. 88. Odyss. 22. v. 230. (m) Ib. Odyss. 7. v. 80.
 
+## 3:2 :: poole
+I will rise now; I will immediately apply myself to seek him, without whom my bed can give me no rest nor comfort.
+
+The city; the city of God, the church, in which Christ resides.
+
+In the streets, and in the broad ways: not finding him in private prayer and meditation, I sought him in the places of public assemblies and ordinances; for the people frequently met together in the streets, not only for civil, but for religious ends, 2Ch 32:6; Neh 8:1,3,16; Pr 1:20,21; Lu 13:26.
+
+I found him not; he saw fit still to delay the discoveries of his grace, partly, to chastise my former folly; partly, to try my sincerity and constancy; and partly, that he might be more welcome when he came to me.
+
+## 3:2 :: trapp
+Song of Solomon 3:2 I will rise now, and go about the city in the streets, and in the broad ways I will seek him whom my soul loveth: I sought him, but I found him not.
+
+Ver. 2. I will rise now, and go about the city, &c.] The holy city Jerusalem, whither "the tribes went up, the tribes of the Lord, unto the testimony of Israel." {Psalms 122:4} There was the likeliest place to find Christ; there his parents found him once, after three days’ search, {Luke 2:46} sitting in the temple; there he dwelt among men; there he gave gifts unto men, and therehence he went forth abroad the whole world, "conquering, and to conquer." {Revelation 6:2} Here, therefore, the spouse seeks him among the people of God, and in his word and ordinances. She knew well that he fed his flock among those lilies, used to go down into that his garden of spices {Song of Solomon 6:1-2} to take a turn amidst those golden candlesticks, {Revelation 1:13} to take a view of his wedding guests, {Matthew 22:11} yea, to eat and drink in their presence, and to teach in their streets. {Luke 13:26} Abroad she gets, therefore, and that presently.
+
+I will rise now.] Saith she, lest I lose mine opportunity; for if so, I may seek it with tears, and go without it with sorrow. Men may purpose, promise, and expect a time of healing and curing, when they shall be deceived, and find a time of trouble. {Jeremiah 14:17} "Many, I say unto you, shall seek to enter, and shall not be able," {Luke 13:24} yea, "they shall go with their flocks, and with their herds, to seek the Lord; but they shall not find him: he hath withdrawn himself from them." {Hosea 5:6} They came too late, belike; they sought not the Lord while he was to be found ( vel sero, vel certe non serlo qucerebant); they called not upon him while he was near; they stayed till he was out of call; {Proverbs 1:28} till he was resolved to return either no answer at all, or such a sad answer as the Jews had from him, because they stood out their day of grace: "Ye shall seek me, and shall not find me: and where I am, thither ye cannot come." {John 7:34} And again, "I go my way, and ye shall seek me, and shall die in your sins." {John 8:21} Oh, dreadful sentence! The Church herself here, though never so dear to Christ, seems to some to be guilty of sloth and slackness in seeking after Christ, and doing it in her bed (as loath at first to disease herself), or in holding him while she had him, if, while she was sleeping, he slipped away from her side. The wise virgins also were napping and nodding, {Matthew 25:1-46} and holy Augustine {a} confesseth that he could not answer that clear text, whereby he was called out of his sinful course. "Awake, thou that sleepest, and stand up from the dead," &c., but only by that wish of the sluggard, Modo et ecce modo, Sinite paululum, &c. A little more sleeps, a little more slumbers, &c.; little, and yet sleeps, in the plural. Thus, Modo et modo non habent modum, et Sinite paululum ibit in Iongum, as that father hath it. Somewhat it was, surely, that makes the Church resolve, as here, "I will rise now," or "Let me rise now"; I will stir up the gift of God that is in me; I will stir up myself to take better hold of Christ. Here is a tacit taxing herself for some former slackness, after her former enjoyments and familiar intercourse with Christ. We are too ready, after we have run well, to lie down and take cold, which may cause a consumption; to please ourselves in unlawful liberties, when we have pleased the Lord in lawful duties. Hezekiah, after his notable service, both of prayer and thanksgiving, fondly over-shoots himself to the Babylonish ambassadors. Jonah, after his embassage, faithfully discharged, to the Ninevites, breaks forth into anger against the Lord. Peter, being commended by Christ for the profession of his faith, fell presently so far wide, that he heard, "Get thee behind me, Satan." {Matthew 16:1-28}
+
+I sought him, but I found him not.] For trial and exercise of her faith and constance. "Then shall ye know, if ye follow on to know the Lord." {Hosea 6:3} So then shall we find, if we follow on to seek Christ, fetching him out of his hidingplace, as the woman of Canaan did. For he would have hid himself, saith the text, but he could not, for a certain woman, &c. {Mark 7:24-25} And as she set him out, so she followed him close, refusing to be either said nay, or sit down with silence or sad answers. The like did Jacob. {Genesis 32:1-32} He wrestled with might and slight. He would have a blessing whether God would or no, as we may say with reverence. "Let me go," saith God. No, thou shalt not, saith Jacob. "Let me alone, that I may destroy this people." No, by no means, saith Moses. In seeking of Christ, faith is not only importunate, but even impudent, {Luke 11:8} {b} and threatens heaven, as Nazianzen said of his sister Gorgonia. If he have lost his mercy, she will find it for him. {Isaiah 63:15} If he look strange and stern, she will both know him, and claim him amidst all his austerities. Isaiah 63:16, "Art not thou our father?" If he be gone never so far, she will "follow hard after him," {Psalms 63:8} so David’s phrase is; even as hard as her old legs will carry, as Father Latimer said; with "Return, for thy servant’s sake. We are thine." {Isaiah 63:17; Isaiah 63:19} O Lord, saith the Church in Habakkuk, "Art not thou from everlasting, my God, and mine Holy One?" It was a bold question, but God assents to it in a gracious answer, ere he went further. We shall not die, say they abruptly. {Habakkuk 1:12} Nay, "after two days" - for so long, it may be, he will hold us off, to try how we will hold out seeking - "he will revive us; in the third day he will raise us up, and we shall live in his sight." {Hosea 6:2} Or if we should die in this waiting condition, and in a spiritual desertion, yet we could not miss heaven, because he hath said, "Blessed are all they that wait for him." {Isaiah 30:18}
+
+{a} Confess., lib. viii. cap. 5.
+
+{b} αναιδειαν propter improbitatem.
+
+## 3:2 :: wesley
+The city - The city of God, the church in which Christ resides. Broadways - Not finding him in private prayer, and meditation, I sought him in the places of public assemblies and ordinances. Found not - He saw fit still to delay the discoveries of his grace.
+
 ## 3:3 :: geneva
 (c) Which declares that we must seek to all of whom we hope to have any help.
 
@@ -397,6 +1893,32 @@ The watchmen that go about the city found me,.... By whom are meant the minister
 to whom I said, took an opportunity privately to discourse with them, and put this question to them,
 
 Saw ye him whom my soul loveth? meaning Christ; who was still the object of her love, and uppermost in her thoughts; whom she thus describes, without mentioning his name, as if he was the only "Him" in the world worthy of any regard; which shows how much he was in her mind, how much the desires and affections of her soul were towards him, and that these ministers needed no other description of him. No answer is returned to her question that is recorded; not because they were not able to give one, nor because they did not; and if they did not, it might be owing to her haste, not waiting for one; and if they did, she not being able to apply it to her case, no notice is taken of it: however, though she did not find immediate relief by them, yet she met with something from them that was of use to her afterwards, as appears by what follows.
+
+## 3:3 :: poole
+The watchmen; the ministers of Christ, and rulers of the church, who are oft called watchmen, as Isa 62:6; Eze 3:17, and elsewhere.
+
+That go about the city, to prevent disorders and dangers by night.
+
+Found me, whilst they walked round about the city, according to their duty.
+
+To whom I said, without either fear or shame, as being transported and wholly swallowed up with love,
+
+Saw ye him whom my soul loveth? she doth not name him, because she thought it needless, as supposing that a person of such transcendent excellency could not be unknown to men in that public capacity. Their answer is not mentioned, either because they gave her no answer, at least no satisfactory answer, or because by their silence she gathered that they were unable or unwilling to inform her; and being eager in the pursuit of her Beloved, she would not lose time in impertinent discourses with them.
+
+## 3:3 :: barnes
+The city - One near the bride’s native home, possibly Shunem.
+
+## 3:3 :: trapp
+Song of Solomon 3:3 The watchmen that go about the city found me: [to whom I said], Saw ye him whom my soul loveth?
+
+Ver. 3. The watchmen that go about the city found me,] i.e., The angels, who are God’s watchmen {a} over the world, and are so called somewhere in Scripture, as also ministering spirits, guardians of the saints, &c. But here I conceive are meant either those princes of the world, strangers to the mystery of Christ, {1 Corinthians 2:8} and therefore can tell no tale nor tidings of him. For what reason? They are of Gallio’s religion, which is no better than a mere irreligion, {Acts 18:15} being de regione magis soliciti quam de religione, as one saith: or else, the officers and ministers of the Church, set as "Watchmen upon Jerusalem’s walls, with charge never to hold their peace, day nor night." {Isaiah 62:6} But they, alas! prove too too oft "blind watchmen, dumb dogs; sleeping, lying down, loving to slumber." {Isaiah 56:10} And such it seems were these here, by the small directions they gave the Church, or intelligence of her best beloved. Howbeit, because the priests’ lips should preserve knowledge, and they are given for guides to God, {Hebrews 13:17} however they prove, she repairs to them, or rather, lighting upon them, inquires for Christ.
+
+Saw ye him whom my soul loveth?] They that love Christ in sincerity, are apt to imagine that others also do love him no less than they. So much worth they find in him, that they wonder how any can do otherwise than affect and admire him. This made Mary Magdalene, who "loved much," to ask the gardener, for so she took him to be, what he had done with the Lord’s body, {John 20:15} whereabout she thought he had been as solicitous as herself. So the Church here, Have you seen him? when they perhaps were perfect strangers to him. But be they as they will, they should have known and loved the Lord Jesus Christ, upon pain of utter cutting off, {1 Corinthians 16:22} and whether they do or do not, they shall know that she loves him; Quis enim celaverit ignem? For who can hide fire in his boston, or musk in his pocket? The love of Christ cannot possibly be concealed. A man may as easily hide the wind with his fist, and the ointment of his right hand, which bewrayeth itself, as Solomon speaketh in another case. {Proverbs 27:16} He that "believes with his heart, will confess with his mouth." {Romans 10:10} Christ’s true worshippers are marked "in their foreheads." {Revelation 7:3} Antichrist’s limbs receive his mark "in their hands," {Revelation 13:16} which they can cover or discover, as they see the occasion. We have also many political professors among us, who for want of true love to Christ, either run away in the plain field, {Hebrews 10:36-39} and so incur the danger of martial law; or else, under a colour of discretion, fall back into the rearward: the battle is sharp, and it is not good to be too forward. "But is this thy love to thy friend?" as he said to Hushai the Archite. David’s parents and brethren came down to him to the cave of Adullam, though to their great danger; {1 Samuel 22:1} and Basil being blamed for his forwardness to appear for his friend in danger, answered, Ego aliter amare non didici. A friend is made for the day of adversity.
+
+{a} εγρηγοροι. {Daniel 4:10 Ezekiel 33:2}
+
+## 3:3 :: wesley
+The watch - men - The ministers of Christ, and rulers of the church. Go about - To prevent disorders and dangers. Him - She does not name him, because she thought it needless, as supposing a person of such transcendent excellency could not be unknown to men in that capacity. Their answer is not mentioned, either because they gave her no satisfactory answer, or because by their silence she gathered that they were unable to inform her; and being eager in the pursuit, she would not lose time.
 
 ## 3:4 :: gill
 It was but a little that I passed from them,.... Either a small moment of time, as the Targum and Aben Ezra; or a little distance of place, that is, from the watchmen or ministers, from whom she passed; not through disrespect to them, much less contempt of them; nor because she received no benefit at all from them; but her going on shows she did not rest in means, but looked beyond them, and went on further in the exercise of her faith, and hope of finding her beloved: and meeting with him a little after she had passed from the ministers suggests that Christ is not far from his ministers and ordinances; for it follows,
@@ -409,6 +1931,45 @@ until, says she,
 
 I had brought him into my mother's house, and into the chambers of her that conceived me; the allusion is to the tents and apartments women had in former times, distinct from their husbands, Genesis 24:67; and all this may be understood either of the visible church, and the ordinances of it, the mother of all true believers, where they are born again, brought up and nourished; and where Christ may be said to be brought, when his name is professed, his Gospel is embraced, and his ordinances are submitted to; and here the church is desirous of introducing Christ, that she with others might magnify him, and praise him for all the instances of his grace and goodness, and have communion with him: or else the heart, and the inmost recesses of it, may be meant; where the incorruptible seed of divine grace is cast; where the new creature; conceived, born, and brought up, until it becomes a perfect man; and where Christ is desired to be, and to dwell by faith, and saints may have uninterrupted communion with him: unless the heavenly mansions are intended, the house of the Jerusalem above, the mother of us all; where saints long to be with Christ, enjoy him, and never lose his presence more; till then the church resolves to hold him fast in the arms of faith, hope, and love, and not let him go.
 
+## 3:4 :: poole
+I found him; Christ met me, and manifested his love to me, according to his promise made to those that seek him constantly and diligently, Pro 8:17; Mat 7:7, &c.
+
+I held him, and would not let him go, being taught by my late experience how doleful a thing it was to lose him, and how hard it was to find and recover him when he was lost.
+
+Until I had brought him into my mother’s house, that there I might entertain and embrace him, and gain my mother’s consent, and so proceed to the consummation of the marriage. She saith her
+
+mother’s rather than her father’s house, because the men and the women had several and separated apartments in the house. For the mystical meaning, which is the principal sense intended in this book, as the spouse here, and in many other places of this book, signifies particular believers, so her mother is the universal church, or the true Jerusalem, which hath its rise from above, which is the mother of us all, Gal 4:26, in which Christ and believers are united, and have sweet communion together in holy ordinances, into which believers are said to bring Christ by faith and prayer, and the preparation of their hearts for him, whereby they invite and in some sort engage Christ to go with them into the public assemblies, and there to give them his loves, although otherwise it is Christ who properly brings believers into the church. But all particulars in allegorical scriptures are not to be strictly urged, as all learned interpreters agree, many being added only for the decency of the allegory.
+
+Her that conceived me; Christ is as it were the father that begets, and the church the mother that conceiveth and bringeth forth, believers.
+
+## 3:4 :: barnes
+I held him - This begins the fourth stanza. The bride’s mother is mentioned again in Son 6:9; Son 8:2.
+
+## 3:4 :: clarke
+Verse 4. Into my mother's house] The women in the East have all separate apartments, into which no person ever attempts to enter except the husband. We find Isaac bringing Rebecca into his mother's tent, when he made her his wife, Ge 24:67. What is here related appears to refer to the third night of the nuptials.
+
+## 3:4 :: trapp
+Song of Solomon 3:4 [It was] but a little that I passed from them, but I found him whom my soul loveth: I held him, and would not let him go, until I had brought him into my mother’s house, and into the chamber of her that conceived me.
+
+Ver. 4. It was but a little that I passed from them.] It is probable that, lighting upon these watchmen, she promised herself much counsel and comfort from them, but was disappointed. It pleaseth God many times to cross our likeliest projects, that himself alone may be leaned upon. The poor soul in distress is apt to knock at the creature’s door for comfort, to shark abroad, and to look this way and that way, as David did, for help. Yea, many use the means as mediators, and so fall short of Christ. It is a good note that one {a} makes upon this text, that she was a little past the watchman; which shows, saith he, that the Lord delays comfort, to draw his Church, through all his means, from the lowest to the highest, where she findeth in short time comfort; but many times not till she is past, that they might not attribute it to the excellence of the means, but unto God.
+
+But I found him whom my soul loveth.] Christ, as he therefore threateneth that he may not be put to punish, {b} so he therefore hides himself, otherwhise, that he may come in again to his people with more comfort: and his usual time to come in to them is, when they have well-nigh done looking after him, as he dealt by those two that were travelling to Emmaus, {Luke 24:13} when they have hanged up their hopes and their harps together, and are ready to cast away their confidence, and to leave looking any longer. "When the Son of man comes" - viz., with an answer to his people’s prayers, which they have now even given up for lost labour - "shall he find faith upon the earth?" {Luke 18:8} i.e., Will anybody ever think that, having stayed so long, he would yet come at last? Christ loves to comfort those that are forsaken of their hopes, and to give a blessing to those times and means whereof we despair. The pains cannot be cast away which we resolve to lose for Christ.
+
+I held him, and would not let him go.] She held him with both hands earnestly; for faith hath two hands, one receiving Christ from God, the other giving the believer to God. With both she holds Christ - "the king is held in her galleries" by the bonds of love, by the cords of kindness, {Song of Solomon 7:5} he is even held prisoner in her company - but especially with the former. She holds him as Jacob did, {Genesis 32:26} though with much conflict. The devil strikes hard at her hand, and would make her loose her hold. Hence faith is fain to tug and wrestle, even till it sweat again. And therefore Paul calls it το εργον, the difficult "work of faith," {1 Thessalonians 1:3} because the believer hath such ado to hold his own. If he cannot hold with his hands, he will make use of his teeth - as it is reported {c} of Cynegirus, that noble Athenian, and of our Sir Thomas Challoner, {d} in the wars of Charles V - any shift he will make rather than part with Christ, whom his soul loveth: having fastened on the tree of life, rather than drown, he is resolved to pull it up by the very roots. Let God fight against him with his own hand, and offer, as it were, to kill him, yet he will hang on still; he will trust, in an angry God, in a killing God, as Job; and as Jacob, he will wrestle, and not let go, though alone, and in the night, and upon one leg. "Lo! this is the generation of them that seek him, of them that seek thy face": this is Jacob; {Psalms 24:6} these be "Israelites indeed." {John 1:47}
+
+Until I had brought him into my mother’s house.] That is, Into my conscience, say some - where faith dwelleth, and Christ by faith. {Romans 10:10 Galatians 4:19} Into the synagogues of the Jews, say others, or into the congregations of the Gentiles. They do best that understand it of the Catholic Church, the supernal Jerusalem, that "Mother of us all," figured by Sarah, {Galatians 4:24; Galatians 4:26} where Christ hath most delightful dwelling, a comfortable commoration, and, as it were, conjugal cohabitation with his spouse, chamber fellowship. {Judges 15:1}
+
+{a} Mr Dudley Fenner.
+
+{b} Ideo minatur, ut non puniat. - Chrys.
+
+{c} Aelian,
+
+{d} Camden.
+
+## 3:4 :: wesley
+Found him - Christ met me, and manifested his love to me. Mother's house - As the spouse here, signifies particular believers, so her mother is the universal church, or the true Jerusalem, which hath its rise from above, which is the mother of us all, Gal 4:26, in which Christ and believers are united, and have sweet communion together in holy ordinances, into which believers are said to bring Christ, by faith and prayer. Conceived me - Christ is as it were the father that begets, and the church the mother that conceives and brings forth believers.
+
 ## 3:5 :: geneva
 (d) Read Geneva "So 2:7"
 
@@ -416,6 +1977,20 @@ I had brought him into my mother's house, and into the chambers of her that conc
 I charge you, O ye daughters of Jerusalem,.... Which are either the words of Christ, adjuring the young converts not to disturb the church; who had now Christ in her arms, taking repose with him, being wearied with running about in search of him: or they are the words of the church; who having experienced a long absence of Christ, and having been at much pains in search of him, and now had found him, was very unwilling to part with him; and fearing these young converts should by any unbecoming word or action provoke him to depart, she gives them a solemn charge;
 
 by the roes and by the hinds of the field, that ye stir not up, nor awake my love, till he please; See Gill on Sol 2:7.
+
+## 3:5 :: poole
+This verse is repeated from Son 2:7, where it is explained. The spouse exhorts herself and all her fellow members to be very circumspect, lest by any unkind or provoking carriage they should give Christ any cause to depart from them. He is supposed to allude to the custom of awakening the bridegroom and bride by songs and musical instruments.
+
+## 3:5 :: barnes
+See Son 2:7 note.
+
+## 3:5 :: clarke
+Verse 5. I charge you] The same adjuration as before, So 2:7.
+
+## 3:5 :: trapp
+Song of Solomon 3:5 I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake [my] love, till he please.
+
+Ver. 5. I charge you, O ye daughters of Jerusalem.] As a further fruit of her revived faith, she renews her contestation and charge of sanctification of life, such as becometh the gospel; that Christ, whom she resolves now to retain with her, be not provoked by sin to leave his people. {Numbers 32:15} And in this vehement adjuration, no doubt, saith an interpreter, but the Church had a special regard to the custom used then, and yet even at this day used among us - namely, that songs are sung before the bride chamber, and certain noises of instruments brought to wake the bride and bridegroom from sleep. {See Trapp on "Song of Solomon 2:7"}
 
 ## 3:6 :: geneva
 (e) This refers to the Church of Israel which was led in the wilderness for forty years.
@@ -429,6 +2004,83 @@ with all powders of the merchant: odorous ones, such are the graces of the Spiri
 
 (n) "ut columnae ad formam palmae assurgntes", Buxtorf; "ut palmae", Mercerus, Cocceius; "instar palmarum", Tigurine version, Michaelis. (o) so Junius & Tremellius, Piscator, Schmidt. (p)  Sept. "pigmentarii", V. L. Pagninus, Montanus; "pharmacopolae", Tigurine version; "seplasiarii", Mercerus, Cocceius; "aromatarii", Junius & Tremellius, Marckius.
 
+## 3:6 :: poole
+Who is this? the persons speaking seem to be the daughters of Jerusalem, who, upon occasion of the bride’s speech to them, make this reply; or the friends of the Bridegroom. The person spoken of is the spouse or bride.
+
+That cometh out of the wilderness; from the country, which, in comparison of cities, is oft called a wilderness, as Isa 42:11; Luk 1:80; 3:2, and elsewhere, from whence we little expected to see so beautiful and glorious a bride to come, such persons being usually bred in courts or noble cities. This phrase implies that believers were, and were to be, called out of the world, which for its barrenness, and disorder, and replenishment with wild beasts, may fitly be compared to a wilderness; and not only out of the Holy Land, which was as the garden of God, but also out of the Gentile world, which in prophetical writings is frequently described under the notion of a
+
+wilderness, as Isa 35:1; 43:19,20. Withal he seems to allude to the people of Israel, which to the wonder and astonishment of all those parts came up out of the wilderness into Canaan.
+
+Pillars of smoke; to which the church may not unfitly be compared, partly for its excellent order and comely proportions; partly, for its direct and constant motion towards heaven; and partly, to imply that though she was really and inwardly glorious, yet she was outwardly obscure and despicable in the eyes of the world. Possibly the words may rendered thus, as with (which particle is very frequently understood, as hath been showed in divers foregoing texts)
+
+pillars, or a pillar, (for the plural number is oft put for the singular,)
+
+of smoke. And so the sense may be either,
+
+1. Being conducted out of the wilderness as by a pillar of smoke going before them, as the Israelites were led through the wilderness to Canaan by a pillar of cloud and fire, Exo 13:21,22. Or rather,
+
+2. Attended with many prayers and praises, and other holy performances, which are perpetually ascending from her and offered by her unto God. So he alludes to those pillars of smoke which all the day long ascended from those numerous sacrifices which were offered in the temple, which also was a type of the prayers of the saints offered by Christ unto his Father, as may be gathered from Rev 8:3-5. But this I only propose.
+
+Perfumed: this doth not belong to the pillars, as appears by the difference of the numbers in the Hebrew words, the pillars being plural, and this word singular; but to the person, to wit, the spouse, who is said to be thus perfumed, partly, for her good name or renown, which is compared to perfumes, Ecc 7:1; partly, for her excellent virtues and religious services, which are pleasant and acceptable to God, and to angels, and to men; and partly, for the merits and graces of Christ, which are a sweet savour to God, Eph 5:2, and wherewith she is enriched and beautified.
+
+Powders of the merchant; which are fetched by the merchants from Arabia, or other remote parts of the world, for the use of perfuming.
+
+## 3:6 :: barnes
+The principal and central action of the Song; the bride’s entry into the city of David, and her marriage there with the king. Jewish interpreters regard this part of the poem as symbolizing the “first” entrance of the Church of the Old Testament into the land of promise, and her spiritual espousals, and communion with the King of kings, through the erection of Solomon’s Temple and the institution of its acceptable worship. Christian fathers, in a like spirit, make most things here refer to the espousals of the Church with Christ in the Passion and Resurrection, or the communion of Christian souls with Him in meditation thereon.
+
+Son 3:6-11
+
+Two or more citizens of Jerusalem, or the chorus of youths, companions of the bridegroom, describe the magnificent appearance of the bride borne in a royal litter, and then that of the king in festive joy wearing a nuptial crown.
+
+Son 3:6
+
+“wilderness” is here pasture-land in contrast with the cultivated districts and garden-enclosures round the city. Compare Jer 23:10; Joe 2:22; Isa 42:11; Psa 65:12.
+
+Pillars of smoke - Here an image of delight and pleasure. Frankincense and other perfumes are burned in such abundance round the bridal equipage that the whole procession appears from the distance to be one of moving wreaths and columns of smoke.
+
+All powders of the merchant - Every kind of spice forming an article of commerce.
+
+Son 3:7
+
+Bed - Probably the royal litter or palanquin in which the bride is borne, surrounded by his own body-guard consisting of sixty mighties of the mighty men of Israel.
+
+Son 3:8
+
+Because of fear in the night - i. e., Against night alarms. Compare Psa 91:5.
+
+Son 3:9, Son 3:10
+
+A stately bed hath king Solomon made for himself of woods (or trees) of the Lebanon. The word rendered “bed” occurs nowhere else in Scripture, and is of doubtful etymology and meaning. It may denote here
+
+(1) the bride’s car or litter; or
+
+(2) a more magnificent vehicle provided for her reception on her entrance into the city, and in which perhaps the king goes forth to meet her.
+
+It has been made under Solomon’s own directions of the costliest woods (ceda and pine) of the Lebanon; it is furnished with “pillars of silver” supporting a “baldachin” or “canopy of gold” (not “bottom” as in the King James Version), and with “a seat (not ‘covering’) of purple cushions,” while “its interior is paved with (mosaic work, or tapestry of) love from (not ‘for’) the daughters of Jerusalem;” the meaning being that this part of the adornment is a gift of love, whereby the female chorus have testified their goodwill to the bride, and their desire to gratify the king.
+
+Son 3:11
+
+Daughters of Zion - So called here to distinguish them from the bride’s companions, who are always addressed by her as “daughters of Jerusalem.”
+
+His mother - Bathsheba 1Ki 1:11. This is the last mention of her in sacred history.
+
+## 3:6 :: clarke
+Verse 6. Who is this that cometh out of the wilderness] Going to Egypt was called descending or going down, coming from it was termed coming up. The bride, having risen, goes after her spouse to the country, and the clouds of incense arising from her palanquin seemed like pillars of smoke; and the appearance was altogether so splendid as to attract the admiration of her own women, who converse about her splendour, excellence, &c., and then take occasion to describe Solomon's nuptial bed and chariot. Some think that it is the bridegroom who is spoken of here.
+
+With this verse the third night is supposed to end.
+
+## 3:6 :: trapp
+Song of Solomon 3:6 Who [is] this that cometh out of the wilderness like pillars of smoke, perfumed with myrrh and frankincense, with all powders of the merchant?
+
+Ver. 6. Who is this that cometh out of the wilderness?] "Who is this?" say the angels, those friends of the bridegroom, as some will have it, admiring the Church’s high expressions, and continual ascensions in her affection to Christ. But I rather think it is the voice of the bridegroom himself, ravished with the beauty and sweetness of his spouse, and wondering at his own comeliness put upon her; as well he may, for quantum mutatur ab illa. {a} Such a change he hath wrought in her, as never was known in any. {Ezekiel 16:6-14} Moses married an Ethiopian woman, and could not change her hue. David married a scornful dame, a mocking Michal, and could not mend her conditions. Job’s wife continued to be, as it is said of Helena, after the Trojan troubles caused by her, η παλαι γυνη, the same woman still - no changeling she: but the Church and all her genuine children are strangely altered and metamorphosed - as the apostle’s word is {Romans 12:2, μεταμορφουσθε} - and this change is not moral, formal, merely mental, temporal, partial, but spiritual, real, universal, both in respect of subject and object; for it is an entire change of the whole man, from the whole service of Satan to the living and true God, in sincere obedience to the whole law, the whole course of his life throughout. A change so conspicuous and so stupendous, that not only strangers take notice of it, ξενιζονται, strange at it, {1 Peter 4:4} and marvel much at the matter, saying, Who is this? {Matthew 21:10} What is come to the man of late, that now it is, Ego non sum? But Christ himself stands wondering at his own work, as he did once in Nathanael, "Behold an Israelite indeed" {John 1:47} - an Ishmaelite by nature, but an Israelite by grace, as Gether, {1 Chronicles 7:17 2 Samuel 17:3} and as before that in Araunah, that famous Jebusite. {2 Samuel 24:18 Zechariah 9:7}
+
+That cometh out of the wilderness,] scil., Of this world, fitly called a wilderness, for the paucity of good people in it - the wilderness of Judea, where John preached was so called, because but thinly inhabited - and plenty of bears and boars, lions and leopards, and other wild creatures, whereunto wicked men for their savageness are commonly compared in Scripture. This ascending of the Church out of the world, as Israel did out of Egypt, and their orderly marching through the wilderness into the promised inheritance is worthily called a wonderful separation. {Exodus 33:16} And as that angel that appeared to Manoah, by ascending up in the flame of the altar, is said to do wondrously, {Judges 13:19-20} so do the saints by their daily devotions, as so many pillars of smoke, elationibus fumi, aspiring to eternity, and coming up, as Cornelius’s prayers and alms did, "for a memorial before God." {Acts 10:4} And albeit their best performances are as smoke, black and sooty in regard to infirmities and imperfections, yet they have a principle in them to carry them upward; they have also the high priest of the New Testament, not to present them only, but to perfume and scent them, as it is here, with myrrh and frankincense, and sweetest powders of the spice merchant - that is, with the merit and mediation of his own most precious passion, {Hebrews 9:24} those sweet odours poured as out of vials into the prayers of saints, {Revelation 5:8; Revelation 8:4} and so making both them and their services acceptable to his Father. And as he promised, {John 12:32} that "being lifted up" himself by the cross to the kingdom, he would "draw all his to him"; so we see it fulfilled in the saints, those heavenly eagles, soaring out of sight - lowly in their speeches, lofty in their actions, but especially in their affections carried above all earthly objects, {Colossians 3:2} and not content till they are gotten home to heaven; their commoration is here, their conversation above. These heavenly stars, though seen sometimes in a puddle, though they reflect there, yet they have their situation in heaven. These birds of paradise, though they may touch happily upon earth, yet they are mostly upon the wing, and those outward comforts and creatures are to them but scalae et alae, "wings, and wind in their wings," {Zechariah 5:9} to carry them upward. Let shallow men wonder at worldly things, as the disciples did at the huge and fair stones of the temple; {Matthew 24:1-3} let them be nailed fast to the earth, as Sisera was by Jael; let them ever bow downward, as that woman in the gospel that had a spirit of infirmity; let them grovel and go upon their bellies and feed upon earth, as the serpent. {Genesis 3:14} The saints are of another alloy; their "civil conversation (πολιτευμα) is in heaven," {Philippians 3:20} their political bent, aim, and fetch is for heaven; they are immortalitatis candidati, as the ancients called Enoch and Elias; they do paradisum mente deambulare, as Jerome bids the young hermit take a turn ever and anon in paradise, and after some serious thoughts of that blessed place they break out as Monica, Augustine’s mother did, into a Quid hic facio? What make I here? why hasten I not home to mine own country? They send up many pious ejaculations, many holy sallies, and as it were egressions of soul, many a humble, joyful, and thankful heart to God. Mittunt preces et lachrymas cordis legatos, as he saith, pillars of prayers, volleys of hearty wishes they send up continually, laying up treasure in heaven, and thinking long of the time or ere they get thither.
+
+{a} Virg.
+
+## 3:6 :: wesley
+Who - The persons speaking seem to be the daughters of Jerusalem, who upon occasion of the bride's speech to them, make this reply. The person spoken of is the spouse. Wilderness - Believers were to be called, not only out of the holy land, which was as the garden of God, but also out of the Gentile - world, which in prophetical writings is frequently described under the notion of a wilderness. Pillars - Being conducted out of the wilderness as by a pillar of smoak going before them, as the Israelites were led through the wilderness to Canaan, by a pillar of cloud and fire. Perfumed - The spouse is said to be thus perfumed, for her excellent virtues and religious services which are pleasant and acceptable to God, and for the merits and graces of Christ, which are a sweet savour to God, wherewith she is enriched and beautified. Of merchants - Which are fetched by the merchants from Arabia, or other remote parts.
+
 ## 3:7 :: geneva
 (f) By the bed is meant the temple which Solomon made.
 
@@ -438,6 +2090,30 @@ Behold his bed which is Solomon's,.... Not Solomon the son of David, and penman 
 threescore valiant men are about it, of the valiant of Israel; ministers of the Gospel, such as are Israelites indeed, faithful and upright; and who are valiant, and heartily concerned for the good and welfare of Christ's people, and are careful that nothing hurt them, nor disturb their rest and repose. In the number of them, the allusion may be to the guard about Solomon's bed; which might consist of so many, partly for the security of his royal person, and partly for grandeur and majesty: and were just double the number of his father's worthies, he excelling him in greatness and glory; though it may be a certain number is put for an uncertain; and this is a competent and sufficient one.
 
 (q) Targum, Aben Ezra, Jarchi, Kimchi, Ben Melech, and Abendana.
+
+## 3:7 :: poole
+Behold his bed: these are the words either,
+
+1. Of the bridemen, who spake Son 3:6, and here continue their speech, and from the admiration of the bride proceed to the admiration of the Bridegroom. Or,
+
+2. Of the spouse, who being admired by the bridemen, turns their eyes and thoughts to the Bridegroom, and directs them to the study of his excellencies, and intimates that all her comfort and safety is from him. The bed, the place of rest and conjugal converse, seems to denote the church, which is comely through Christ’s beauty, and safe by his protection, in which Christ is glorified, and believers enjoy sweet fellowship with him, both here in the church militant, and especially hereafter in the church triumphant.
+
+Which is Solomon’s; which is the bed, not of an ordinary man, but of a great King, whom Solomon represents or typifies, and who is greater than Solomon. Nor is it hard to understand the Messias under the name of Solomon, his type and progenitor, seeing he is, upon the same reason, called David, Jer 30:9; Eze 34:23, and elsewhere, especially considering that this whole book is by the confession both of Jewish and Christian interpreters to be mystically understood.
+
+Threescore, i.e. very many, the certain number being put for an uncertain, as is frequent.
+
+The valiant of Israel; he alludes to Solomon’s guard, or watchmen, whereby he designs all those creatures, whether angels, princes, ministers, or others, whose ministry God useth for the protection of his church.
+
+## 3:7 :: clarke
+Verse 7. Threescore valiant men] These were the guards about the pavilion of the bridegroom, who were placed there because of fear in the night. The security and state of the prince required such a guard as this, and the passage is to be literally understood.
+
+## 3:7 :: trapp
+Song of Solomon 3:7 Behold his bed, which [is] Solomon’s; threescore valiant men [are] about it, of the valiant of Israel.
+
+Ver. 7. Behold his bed, which is Solomon’s, &c.] Or, Behold the bed of Solomon, as the Greek, explaining the Hebrew, hath it. Solomon was a famous figure of Christ; of his bed we read nothing, but may well conceive it was, as everything else about him, stately and costly, and thereby is meant here heaven, say some, whither the Church is brought in ascending in the preceding verse, and by the valiant warders they understand the angels, those mighties. {Psalms 103:20} But because they are said to be "valiant men of Israel," I rather assent to those that think the godly ministers are here meant by the "mighties," and the Church by Christ’s "bed," where he reposeth and "resteth in his love," {Zephaniah 3:17} lodging "between her breasts." {Song of Solomon 1:13} There is nothing more sure than that the blessed angels do watch over the Church. {Hebrews 1:14} What a guard by them had Jacob at Mehanaim, {Genesis 32:1-2} where they made a lane for him, as the word imports, to provide for his safety! The like we may say of Elisha at Dothan, and various others. I doubt not, saith one, but as the angels waited at Christ’s sepulchre, so for his sake they watch also over our graves, called our beds. {Isaiah 57:2} Howbeit here understand we it of the ministers of the word that "watch for men’s souls," and are frequently called watchmen. Sixty of them they are said to be, because a great number, as the Levites were scattered up and down the tribes of Israel, as salt is strawed thick upon flesh to keep it from putrifying. Ye are the salt of the earth {Matthew 5:13-16} And "valiant" they are said to be, for valour and courage invincible is necessary to a minister who shall be sure to be put hard to it, and therefore had need to be, as Athanasius was, an adamant for his resolute stout carriage, and to partake with the diamond in the high priest’s breastplate for hardness and hardiness in standing to and for the truth. Israelites also they ought to be Jews inwardly, not scoffing Ishmaelites, profane Edomites, false Philistines, but the valiants of Israel, such as David’s band of worthies was; {1 Chronicles 11:10-47; 1 Chronicles 12:1-37} faithful and godly patterns of piety such as will "take heed to themselves and to the flock," waiting upon the Lord’s work and "watching for men’s souls as they that must give account," &c. {Hebrews 13:17} It is a great matter to be of Christ’s bodyguard. Remember what David said of Abner. {1 Samuel 26:15}
+
+## 3:7 :: wesley
+Behold - The bride - men continue their speech, and from the admiration of the bride, proceed to the admiration of the bridegroom. Bed - The bed seems to denote the church, which is comely through Christ's beauty, and safe by his protection, in which Christ is glorified, and believers enjoy sweet fellowship with him. Solomon's - Which is the bed, not of an ordinary man, but of a great king, whom Solomon typifies, and who is greater than Solomon. Threescore - Very many, the certain number being put for an uncertain. He alludes to Solomon's guard, whereby he designs all those creatures, whether angels, princes, ministers, or others, whose ministry God uses for the protection of his church.
 
 ## 3:8 :: geneva
 (g) He alludes to the watch which kept the temple.
@@ -453,10 +2129,64 @@ because of fear in the night: when there is most danger; hence Cyrus considering
 
 (r) Sept. "gladium", Pagninus, Junius & Tremellius, Cocceius. (s) Ebr. Comment. p. 23. (t) Xenophon. Cyropaedia, l. 6. c. 29. (u) "in noctibus", Pagninus, Montanus, Piscator, Marckius, Michaelis.
 
+## 3:8 :: poole
+Hath his sword upon his thigh; is prepared and ready to fight, as this phrase notes, Exo 32:27; Psa 45:3. Because of fear in the night; to prevent those dangers and mischiefs which are most frequent and most dreadful in the night season.
+
+The night may note either,
+
+1. The time of tribulation, temptation, or desertion. Or,
+
+2. The whole time of this life, which may well be called night, in respect of that ignorance, and error, and other kinds of darkness wherewith it is attended, as the future life is compared to a day, this life being the only time wherein such a guard is necessary.
+
+## 3:8 :: clarke
+Verse 8. They all hold swords] They are swordsmen. Every man has a sword, and is well instructed how to use it.
+
+## 3:8 :: trapp
+Song of Solomon 3:8 They all hold swords, [being] expert in war: every man [hath] his sword upon his thigh because of fear in the night.
+
+Ver. 8. They all hold swords, being expert in war.] They not only bear arms, but can handle them. Young Jether wore a sword, but he durst not draw it, {Judges 8:20} or strike with it when he should have killed Zeba and Zalmunna. Themistocles said of the Eretrians, a cowardly people, that they were like the sword fish, which hath a sword indeed, but wants a heart. {a} Such white livered soldiers, such faint hearted swordmen our Solomon hath no need of; our Gideon will not employ them so far as to break a pitcher or to bear a torch. {Judges 7:3} The fearful and unbelieving shall never set foot in his kingdom, much less be esquires of his body; those in that office must hold fast the faithful word, that sword of the Spirit, that twoedged sword, far beyond that of Goliath, and yet David said there was none to that, that they may be able and apt by sound doctrines both to exhort the tractable and to "convince the gainsayer." {Titus 1:9} Those that either cannot or will not do thus, are no way fit to be of Christ’s guard, because they are more likely to betray him into the hands of his enemies than to defend him from them, to act a Judas’s part than a Peter’s, who manfully cut off Malchus’s ear, and chose rather to be held temerarious than timorous. Jeremiah complains of the pastors of his time that they were "not valiant for the truth," {Jeremiah 9:3} they had no spiritual metal in them; but as harts and stags have great horns and strength, but want courage, so it was with these. St Augustine professeth this was it that heartened him, and made him to triumph in his former Manicheeism, that he met with feeble opponents, and such as his nimble wit was easily able to overturn. If gainsayers be not powerfully convinced, how will they set up their crests and cry victoria! If they be not stoned with arguments, {b} how will they start up and outstare the truth! There must be, therefore, skill and will in all her champions. They must also every man have his sword upon his thigh, and be ready for an assault. Seneca reports of Caesar that he had quickly sheathed his sword, but never took it off. And Suetonius tells us that he would never tell his soldiers of any set time of removal or onset, that he might never find them unready, {c} Christ expects the like care and courage in his ministers, lest the proverb be verified on them, ungirt, unblest.
+
+And because of fear in the night.] Lest evil should befall Solomon, as it did Ishbosheth, who was slain upon his bed by the sons of Rimmon; lest deeds of darkness be done in a land of light, and while the watchmen slack their duty, the rulers of the darkness of this world break in and play their pranks. While men slept, tares were sown by the evil man. {Matthew 13:25}
+
+{a} Mαχαιραν μεν εχει, καρδιαν δε ου - Plutarch.
+
+{b} Haeretici argumentis lapidandi. - Hilar.
+
+{c} Scilicet ut paratum et intentum momentis omnibus, &c.
+
+## 3:8 :: wesley
+Every man - Is prepared and ready to fight, to prevent those dangers which are frequent in the night season. The night may denote the whole time of this life, which may well be called night in respect of that ignorance and error wherewith it is attended, (as the future life is compared to day) this life being the only time wherein such a guard is necessary.
+
 ## 3:9 :: gill
 King Solomon made himself a chariot of the wood of Lebanon. The word translated chariot is only used in this place; some render it a bride chamber (u); others a nuptial bed (w), such as is carried from place to place; it is used in the Misnah (x) for the nuptial, bed, or open chariot, in which the bride was carried from her father's house to her husband's. The Septuagint render it by  a word near in sound to that in the Hebrew text, and was the "lectica" of the ancients, somewhat like our "sedan"; some of which were adorned with gold and precious stones, and had silver feet (y), or pillars, as follows: it seems upon the whole to be the nuptial chariot in which, according to Pausanias (z), three only were carried, the bride, who sat in the middle, then the bridegroom, and then the friend of the bridegroom: something of this kind is the "palki" or "palanquin" of the Indians, in which the bride and bridegroom are carried on the day of marriage on four men's shoulders (a): and by this "chariot" may be meant either the human nature of Christ, in which he descended and ascended to heaven; or his church, in which he shows himself to his people in his ordinances, where he rides in triumph, conquering and to conquer, by his Spirit and grace, in his word; or the covenant of grace, in which Christ shows the freeness and sovereignty of his love in being the Mediator, surety, and messenger of it; and in which his people are bore up and supported under and carried through many trials and exercises in this life, and are brought triumphantly to heaven; or rather the Gospel, and the ministration of it, in which Christ shows himself as in a chariot, in the glory of his person, offices, grace, and love; in this he is carried up and down in the world, Acts 9:15; and by it is conveyed to the souls of men; and in it he triumphs over his enemies, and causes his ministers to triumph also: and he is the subject, sum, and substance of it, and the alone author of it; for he is the Solomon here spoken of that made it; it is not a device of men's, but a revelation of his, and therefore called "the Gospel of Christ"; and which he gives to men to preach, a commission to preach it, and qualifications for it: and this he does "for himself", to set forth the glories of his person and office, to display the riches of his grace, and to show himself to be the only way of salvation to host sinners: and this chariot being said to be "of the wood of Lebanon", cedar, which is both incorruptible and of a good smell; may denote the uncorruptness of the Gospel, as dispensed by faithful ministers, and the continuance and duration of it, notwithstanding the efforts of men and devils to the contrary; and the acceptableness of it to the saints, to whom is the savour of life unto life; and it being a nuptial chariot that seems designed, it agrees with the Gospel, in the ministry of which souls are brought to Christ, and espoused as a chaste virgin to him, 2 Corinthians 11:2.
 
 (u) "thalamum sponsarum", Montanus. (w) So Schmidt, Marckius, David de Pomis, Kimchi in Sopher Shorash. rad. & Ben Melech in loc. (x) Sotah, c. 9. s. 14. & Jarchi in ibid. (y) Vid. Alstorph. de Lecticis Veter. c. 3.((z) Vid. Suidam in voce  (a) Agreement of Customs between the East Indians and Jews, artic. 17. p. 68.
+
+## 3:9 :: poole
+A chariot, in which the royal Bridegroom and bride might ride together in state, as the manner was in the nuptial solemnities of such persons. By this chariot he seems to understand the word of Christ dispensed by his ministers in the church, whereby both Christ is exalted and rides triumphantly in the world, conquering his enemies, and subduing the world to the obedience of the gospel, and all believers are carried with safety and comfort through this present evil world, into those blessed mansions of heavenly glory.
+
+Of the wood of Lebanon, i.e. of cedars, for which Lebanon was famous; which wood, being incorruptible, doth fitly signify the word of the gospel, which endureth forever, 1Pe 1:25, and is called the everlasting gospel, Rev 14:6, in opposition to the legal institutions, which were to continue only until the time of reformation, as we read Heb 9:10.
+
+## 3:9 :: clarke
+Verse 9. Of the wood of Lebanon.] Of the cedar that grew on that mount. It is very likely that a nuptial bed, not a chariot, is intended by the original word אפיון appiryon. Montanus properly translates it sponsarum thalamum, a nuptial bed. It may, however, mean a palanquin.
+
+## 3:9 :: trapp
+Song of Solomon 3:9 King Solomon made himself a chariot of the wood of Lebanon.
+
+Ver. 9. King Solomon made himself a chariot.] Hic locus lubricus est et difficilis. This is a hard text, saith one. It had been easier, perhaps, if commentators had not made it so hard. The word rendered chariot, is by others rendered a bridechamber, a bed, a throne, a palace. The Hebrew word is found in this place only; {a} it hath the name of fairness and fruitfulness. Rabbi Solomon saith it is thalamus honorificus, a bedchamber of honour, whereby we are to understand again the Church, as we did by "bed" in the former verse. She is oft compared to a house, here to a bridechamber, and Solomon’s bridechamber, which must needs be supposed very trim, and set forth to the best. It is further set forth here by the causes: efficient, Solomon himself; material, cedar, silver, gold, &c.; formal, paved with love; final, for himself first, and then for the daughters of Jerusalem. First, Solomon himself made it, though a king. Stupenda sane dignatio, a wonderful condescension. The Church is Christ’s own "workmanship," his "artificial facture," or creature (as the Greek word signifieth, Ephesians 2:10, ποιημα), that masterpiece of his architecture, wherein he hath showed singular skill, by erecting that glorious fabric of the new man, that "new heaven and new earth wherein dwelleth righteousness." {2 Peter 3:13} For "he planteth the heavens and layeth the foundations of the earth, that he may say to Zion, Thou art my people," that he may "rejoice in the habitable part of God’s earth," {Proverbs 8:31} that he may say, "I will dwell in them, and walk in them, and I will be their God, and they shall be my people." {1 Corinthians 6:16} Christ wrought the centurion’s faith, as God; he wondered at it, as man. God wrought, and man marvelled; he did both to teach us where to bestow our wonder. Paul prays for his Ephesians, that their eyes might be enlightened to see the power that wrought in them. {Ephesians 1:18}
+
+Of the wood of Lebanon.] {See Trapp on "Song of Solomon 1:17"} The saints are the Church’s materials. {Romans 1:7 1 Corinthians 1:2} "The precious sons of Zion are comparable to fine gold." {Lamentations 4:2} "Her Nazarites are purer than snow, whiter than milk, more ruddy than rubies; their polishing is of sapphire." {Song of Solomon 3:7} And yet Bellarmine is not ashamed to say, Nos etiamsi credimus in ecclesia inveniri omnes virtutes, &c. {b} Although we doubt not but that all virtues are found in the Church; yet that a man may be absolutely called a member of that true Church spoken of in Scripture, we hold not that any inward virtue is required, but only an external profession of the faith, and participation of the sacraments. Belle hoc convenit Ecclesiae Romanae, saith a learned man. {c} This description suits very well with the Church of Rome. For certainly if there be any virtuous persons in that Church, id eis convenit per accidens, it is by mere accident, and not as they are in that Church, but as they dissent from it; like as Cicero saith wittily of the Epicureans, that if any were good among them, it was merely from the goodness of their nature, for they taught and thought otherwise. And as Peter Moulin said of many of the priests of France, that they were for their loyalty not beholden to the maxims of Italy; and yet Bellarmine hath the face to say, Sunt quidem in Ecclesia Catholica plurimi mali, sed ex haeriticis nullus est bonus: {d} Among Papists there are many bad men, but among Protestants not one good man is to be found.
+
+{a} Aπαξ λεγομ.
+
+{b} Lib. iii. cap. 2, De Eccles. Militante.
+
+{c} Cameron, De Eccles., p. 167.
+
+{d} De Notis Eccles., lib. iv. cap. 13.
+
+## 3:9 :: wesley
+A chariot - In which the royal bridegroom and bride might ride together in state. By this chariot he seems to understand the word of Christ dispensed by his ministers, whereby Christ rides triumphantly in the world, and believers are carried into heavenly glory. Of Lebanon - Of cedars, which wood being incorruptible, doth fitly signify the word of the gospel, which endureth forever, 1Pet 1:25.
 
 ## 3:10 :: gill
 He made the pillars thereof of silver,.... The truths and doctrines of the Gospel are the "pillars" of it; which, like pillars, are solid and substantial, and continue firm and immovable, and are of great use to support the children of God under the several trials and exercises they are attended with; and, for their utility, value, and duration, are said to be of "silver", and are as carefully to be sought for and into as that is, and even to be preferred to it, being of more worth than "thousands of gold and silver"; the ministers of the Gospel are sometimes compared to pillars, and the church itself is said to be the pillar and ground of truth, Galatians 2:9;
@@ -469,6 +2199,66 @@ the midst thereof being paved with love, for the daughters of Jerusalem; the car
 
 (b) "pavimentum ejus", Vatablus, Grotius. (c)  Sept. "reclinatorium ejus", Arabic interpreter. (d) "succcensum", Montanus, Marckius; "accensum, sive exustum", some in Vatablus, so Aben Ezra. (e) "a filiabus", Montanus, Cocceius; so Sept. "a puellis", Junius & Tremellius, Piscator. (f) "Amore foeminarum", Tigurine version; "amore filiarum", Vatablus, Mercerus.
 
+## 3:10 :: poole
+The pillars thereof; whereby the chariot is either supported or adorned; which may signify either,
+
+1. Ministers, who are called pillars, Gal 2:9, and that of silver, because they are, or should be, pure and precious, like silver. Or,
+
+2. The firmness and certainty of Christ’s word, both of his doctrines and promises, which also are pure as silver, Psa 12:6. Although there is no necessity that either this or the following particulars should be distinctly applied to several things in or about the gospel; but this in the general may suffice, that as all these particulars are added to show the perfection and beauty of the chariot, so they do imply that Christ’s word is every way amiable, and perfect, and able to make the man of God perfect. The bottom; either,
+
+1. The couch or seat, which was made of or covered with cloth of gold. Or,
+
+2. The under and lower part, which was at least covered with pure gold. Whereby he may seem to understand the foundation of the word and promises, which is either God’s covenant, or Christ’s mediation, in whom all the promises are yea and amen.
+
+The covering; either,
+
+1. The curtains, whereby persons in the chariot are covered or hid from the sight of the people. Or rather,
+
+2. The uppermost part of it, either in the outside or the inside of it. Some render the word, the seat or seats. Of purple; which represents Christ’s blood, which is our propitiatory or covering to shelter us from God’s wrath.
+
+The midst; the inward parts, especially those between the upper and lower parts, which have been already mentioned.
+
+Paved, covered and adorned,
+
+with love; with beautiful and lovely ornaments, such as curious embroidery, enriched with gold and precious stones; love being here put for lovely objects, as fear is oft put for terrible things, as hath been oft noted. Whereby we may understand the love of Christ to the sons of men, or his lovely life, and death, and resurrection, &c.; which is the most amiable part and matter of the word or gospel.
+
+For the daughters of Jerusalem; for their delight and comfort, who are all concerned and bear a part in this marriage.
+
+## 3:10 :: clarke
+Verse 10. The pillars - of silver] The bedposts were made of silver, or cased with wrought silver plates, like the king's chairs brought from Hanover, now, in one of the staterooms in Windsor Castle.
+
+The bottom thereof of gold] This may refer to cords made of gold thread, or to the mattress, which was made of cloth ornamented with gold.
+
+The covering - of purple] Most probably the canopy.
+
+The midst - paved with love] The counterpane, a superb piece of embroidery, wrought by some of the noble maids of Jerusalem, and, as a proof of their affection, respect, and love, presented to the bride and bridegroom, on their nuptial day. This is most likely to be the sense of the passage, though some suppose it to refer to the whole court.
+
+A Turkish couch is made of wooden lattices painted and gilded; the inside is painted with baskets of flowers and nosegays, intermixed with little mottoes according to the fancy of the artist. Solomon's couch may have been of the same kind, and decorated in the same way; and the paving with love may refer to the amatory verses worked either on the counterpane, hangings, or embroidered carpet. And as this was done by the daughters of Jerusalem, they might have expressed the most striking parts of such a chaste history of love as Halaly's Leely and Mejnoon on the different parts. I see that Dr. Good is of this opinion. It is sufficiently probable.
+
+## 3:10 :: trapp
+Song of Solomon 3:10 He made the pillars thereof [of] silver, the bottom thereof [of] gold, the covering of it [of] purple, the midst thereof being paved [with] love, for the daughters of Jerusalem.
+
+Ver. 10. He made the pillars thereof,] i.e., The faithful ministers, called "pillars," {Galatians 2:9} and that, Atlas-like, bear up the pillars of it. {Psalms 75:3} Those that offer violence to such, Samson-like, they lay hands upon the pillars to pluck the house upon their own heads. Yea, they attempt to pull stars out of Christ’s hand, {Revelation 1:16} which they will find a work not feasible.
+
+Of silver.] For the purity of matter, and clearness of sound; for their beauty, stability, and incorruption. Let ministers hereby "learn how they ought to behave themselves in the house of God, which is the Church of the living God, the pillar and ground of truth." {1 Timothy 3:15}
+
+The bottom thereof of gold.] Understand it either of God’s Word, which is compared to the finest gold, or of that precious grace of faith, the root of all the rest; whence it is laid by St Peter as the bottom and basis, the foundation and fountain of all the following graces: 2 Peter 1:5, "Add to your faith virtue, and to virtue knowledge," &c. They are all in faith radically. Every grace is but faith exercised; hence we read of the "joy of faith," the "obedience of faith," the "righteousness of faith," &c. She is the mother grace, the womb wherein all the graces are conceived. Hence the bottom of Christ’s fruitful bed, the pavement of his glorious bride chamber, the Church, is here said to be of gold; that is, of faith, which is called gold, {Revelation 3:18 1 Peter 1:7} "that the trial of your faith" (or your well tried faith, for it seems to be a Hebraism), "being much more precious than that of gold." And here, Melius est pallens aurum quam fulgens aurichalcum, {a} gold, though paler, is better than glittering copper. The faith of God’s elect is far more precious than the shining sins {b} of the beautiful abominations of mere moralists. Suppose a simple man should get a stone, and strike fire with it, and thence conclude it a precious stone; why, every flint or ordinary stone will do that. So to think one hath this golden grace of faith, because he can be sober, just, chaste, liberal, &c.; why, ordinary heathens can do this. True, gold will comfort the fainting heart, which alchemy gold will not. Think the same of faith.
+
+The covering of it of purple.] I am of their mind that expound it of Christ’s blood, wherewith, as with a canopy, or a kind of heaven overhead, the Church is covered and cured. {Revelation 5:9-10; Revelation 7:14; Romans 6:3-4} Purple was a rich and dear commodity among them. {Proverbs 31:22; Proverbs 7:5 Mark 15:17 Luke 16:19} The precious blood of Christ is worthily preferred before gold and silver. {1 Peter 1:18-19}
+
+The midst thereof being paved with love.] For Christ loved us, and washed us with his blood. {Revelation 1:5} He also fills his faithful people with the sense of his love, who therefore cannot but find a great deal of pleasure in the ways of God, because therein they let out their souls into God, and taste of his unspeakable sweetness; they cannot also but reciprocate and love his love. So the bottom, the top, and the middle of this reposing place are answerable to those three cardinal graces, faith, hope, and love. {1 Corinthians 13:1-13}
+
+For the daughters of Jerusalem.] This chariot or bridal bed he made for himself, he made it also for the daughters of Jerusalem; for all his is theirs, union being the ground of communion. As we must do all for Christ - according to that, Quicquid agas propter Deum agas; and again, Propter te, Domine, propter te; choice and excellent spirits are more taken up with what they shall do for God than what they shall receive from God - so Christ doth all for us, and seeks how to seal up his dearest love to us in all his actions and achievements. "Christ’s death and bloodshed," saith Mr Bradford, "is the great seal of England, yea, of all the world, for the confirmation of all patents and perpetuities of the everlasting life whereunto he hath called us. This death of Christ, therefore, look on as the very pledge of God’s love towards thee, &c. See, God’s hands are nailed, they cannot strike thee; his feet also, he cannot run from thee. His arms are wide open to embrace thee, his head hangs down to kiss thee; his very heart is open, so that therein look, nay, even spy, and thou shalt see nothing therein but love, love, love to thee. Hide thee, therefore, lay thine head there with the beloved disciple, join thee to Christ’s chariot, as Philip did to the noble eunuch’s. This is the cleft of the rock wherein Elias stood. This is for all aching heads a pillow of down," &c. {c}
+
+{a} Bernard.
+
+{b} Splendida peccata.
+
+{c} Sermon of Repent., 63.
+
+## 3:10 :: wesley
+He made - There is no necessity that either this or the following particulars should be distinctly applied to several things in the gospel; this in the general may suffice, that as all the particulars are added to shew the perfection and beauty of the chariot, so they do imply that Christ's word is every way amiable and perfect. The bottom - The under and lower part. Whereby he may seem to understand the foundation of the word and promises, which is either God's covenant, or Christ's mediation, in whom all the promises are yea and amen. Covering - The uppermost part of it. Midst - The inward parts. Paved - Covered and adorned. Love - The love of Christ to the sons of men. For the daughters - For their delight and comfort, who all bear a part in this marriage.
+
 ## 3:11 :: geneva
 (h) All you that are of the number of the faithful. (i) Christ became man, was crowned by the love of God with the glorious crown of his divinity.
 
@@ -480,6 +2270,40 @@ and behold King Solomon with the crown wherewith his mother crowned him in the d
 the day of the gladness of his heart; when Christ gladly and cheerfully receives such souls into his embraces, and rejoices over them as the bridegroom over the bride: now the church would have the daughters of "Jerusalem behold", look at this glorious person with an eye of faith and love, with attention and admiration; see Zechariah 9:9; there being such astonishing, incomparable, and transcendent excellencies in him, which require such looks as these;
 
 (g) Misnah Sotah, c. 9. s. 14. (h) Vid. Paschalium de Coronis. l. 2. c. 16. p. 126. & Barthii Animadv. ad Claudian de Raptu Proserp. l. 2. v. 148. "Magnisque coronis conjugium fit", Claudian. Laus Serenae, v. 189, 190.  Bion. Idyl. 1. prope finem.
+
+## 3:11 :: poole
+Go forth; the bride, to wit, the church, bids particular believers go forth to see this sight; whereby is implied that Christians must go out of the world, to wit, in affection, and out of themselves, by denying themselves, and putting off the old man, their corrupt nature, if they desire to see and enjoy Christ.
+
+Daughters of Zion; the same with daughters of Jerusalem; for Zion and Jerusalem are ofttimes promiscuously used in Scripture.
+
+Behold king Solomon; looking in and through him upon the Messias, who is the King of peace, and of whom Solomon was an illustrious type.
+
+The crown wherewith his mother crowned him; which being applied to Solomon, may design either,
+
+1. The crown royal, wherewith his mother, Bathsheba, is said to have crowned him, because Solomon was crowned by David’s order upon her suggestion, and by virtue of his promise confirmed by an oath to her, 1Ki 1:16, &c. Or,
+
+2. That garland or crown which was usually worn in nuptial solemnities, as may be gathered from Eze 16:12, and is expressly affirmed by divers ancient writers. But being applied to Christ, it notes that honour and glory which was given to him, which though principally done by his Father, yet is here ascribed to his mother, i.e. to the universal church, or congregation of believers, which in respect of his humanity may be called his mother, partly because he was born in and of her, and one of her members, and therefore was subject to her institutions, whence she is represented as a woman in travail, bringing forth a man child, to wit, Christ, Rev 12:1-5; and partly because in a spiritual sense she is said to conceive and bring forth Christ in particular believers, Gal 4:19. And this mother may be said to crown Christ, both because it is the great design and business of the church to advance Christ’s honour in the world, and because she brings forth believers, whom Christ esteems as his crown and glory, as God calls them, Isa 62:3. In the day of his espousals; when the church is betrothed or married to him, Jer 2:2; Hos 2:19; 2Co 11:2; which is done when the covenant is made or confirmed between them, or when faithful persons are converted and united to Christ, and more completely when they are received by Christ into his more full and immediate fellowship in the kingdom of glory.
+
+In the day of the gladness of his heart; when he rejoineth over his bride, as the phrase is used, Isa 62:5. So this is the same thing expressed in other words. The conversion and salvation of sinners is the joy of Christ, as appears from Isa 53:11; Luk 15:32, and many other places of Scripture.
+
+## 3:11 :: clarke
+Verse 11. Go forth, O ye daughters of Zion] This is the exhortation of the companions of the bride to the females of the city to examine the superb appearance of the bridegroom, and especially the nuptial crown, which appears to have been made by Bathsheba, who it is supposed might have lived till the time of Solomon's marriage with the daughter of Pharaoh. It is conjectured that the prophet refers to a nuptial crown, Isa 61:10. But a crown, both on the bride and bridegroom, was common among most people on such occasions. The nuptial crown among the Greeks and Romans was only a chaplet or wreath of flowers.
+
+In the day of the gladness of his heart.] The day in which all his wishes were crowned, by being united to that female whom beyond all others he loved.
+
+Here the third day is supposed to end.
+
+## 3:11 :: trapp
+Song of Solomon 3:11 Go forth, O ye daughters of Zion, and behold king Solomon with the crown wherewith his mother crowned him in the day of his espousals, and in the day of the gladness of his heart.
+
+Ver. 11. Go forth, O ye daughters of Zion,] i.e., All ye faithful souls which follow the Lord Christ, the Lamb that stands upon Mount Zion. {Revelation 14:1; Revelation 14:4} Ye shall not need to go far - and yet far ye would go, I daresay, to see such a gallant sight as King Solomon in his royalty: the Queen of Sheba did - behold he is at hand, "Tell ye the daughters of Zion, Behold, thy King cometh," &c. {Matthew 21:5} Go forth therefore, forth of yourselves, forth from your friends, means, all, as Abraham did, and the holy apostles, confessors, and martyrs, and as the Church is bid to do, "forget also thine own people, and thy father’s house." {Psalms 45:10} Good Nazianzen was glad that he had something of value - to wit, his Athenian learning - to part with for Christ. Horreo quicquid de meo est, ut meus sim, saith Bernard. He that will come to me, must go utterly out of himself, saith our Saviour. All St Paul’s care was, that he might be found in Christ, but lost in himself. Ambula in timore et contemptu tui, et ora Christum, ut ipse tun omnia faciat, et tu nihil facias, sed sis sabbatum Christi, saith Luther, {a} Walk in the fear and contempt of thyself, and rest thy spirit in Christ; this is to go forth to see King Solomon crowned, yea, this is to set the crown upon Christ’s head. When Queen Elizabeth undertook the protection of the Netherlands against the Spaniard, all princes admired her fortitude; and the king of Sweden said, that she had now taken the diadem from her own head, and set it upon the doubtful chance of war. {b} He that forsakes all for Christ, and puts himself by faith under his protection, submitting to the sceptre of his kingdom, and "sending a lamb to this ruler of the land," {Isaiah 16:1} in token of homage and fealty, his "eyes shall see the King in his beauty"; and instead of a Vivat Rex, Let the king live, he shall break forth into this glorious acclamation, "The Lord is our judge, the Lord is our lawgiver; the Lord is our king, and he will save us." {Isaiah 33:17; Isaiah 33:22} It was St Augustine’s wish that he might see Romam in flore, Paulum in ore, et Christum in corpore, Rome, as of old, flourishing; Paul, as he did once, preaching; and Christ, as in the days of his flesh, going up and down doing good. There are those who hold, that by Solomon crowned here is meant Christ incarnated, taking flesh, as a crown, off his mother Mary; and that this was "the day of his espousals," when "the Word was made flesh," and "the day of the gladness of his heart," when he "rejoiced in the habitable part of God’s earth," - that is, in the human nature, wherein the fulness of the Godhead dwelt bodily - "and his delights were with the sons of men." {Proverbs 8:31} Some understand it to be the crown of thorns set upon him by his mother, the synagogue. Others, the resurrection, and that name above all names {Philippians 2:9} that he got by his death. I am of Mercer’s mind, who expounds it to be that glory which Christ hath when he is preached up as the sole and absolute Saviour, and so believed on in the world, {1 Timothy 3:16} that the obedience of faith is yielded unto him. When faith and obedience make a perfect pair of compasses, then Christ’s head is compassed with a crown. Faith, as the one foot, is pitched upon the crown of Christ’s head; while obedience, as the other, walks about in a perfect circle of good duties, "whereby he is made glad." {Psalms 45:8}
+
+{a} Epist. ad Gabr. Vydym.
+
+{b} Camb. Elisab., Anno 1585.
+
+## 3:11 :: wesley
+Go - The church bids particular believers go forth to see this sight. Solomon - The Messiah, of whom Solomon was an illustrious type. The crown - Which being applied to Solomon, may design that garland or crown which was usually worn in nuptial solemnities: but being applied to Christ, it denotes the honour that was given him, which though principally done by his Father, yet is here ascribed to his mother, the universal church, which in respect to his humanity may be called his mother, because he was born in, and of her, and one of her members. In the day - When the church is married to him, which is done when the covenant is confirmed between them, or when persons are converted to Christ, and more compleatly when they are received by Christ into his immediate fellowship in the kingdom of glory. Gladness - When he rejoiceth over his bride.
 
 ## 4:1 :: geneva
 (a) Because Christ delights in his Church, he commends all that is in her. (b) He has respect for the multitude of the faithful, which are many in number.
@@ -503,6 +2327,73 @@ the Vulgate Latin version is, "that ascend from Mount Gilead", from a lower to a
 
 (i) "intra ligamina tua", some in Vatablus; "vittam suam", Cocceius; "constrictam comam tuam", Michaelis, so Jarchi. Vid. Horat. Carmin. l. 2. Ode 11. v. 23, 24. (k) Vid. Barthii Animadv. ad Claudian. Nupt. Honor. Ode 1. v. 12. (l) Metamorph. l. 2.((m) Juno, Iliad. 10. v. 5. Diana, Odyss. 20. v. 80. Minerva, Iliad. 6. v. 92. Latona, Iliad. 1. v. 36. & 19. v. 413. Circe, Odyss. 10. v. 136, 220, 310. Calypso, Odyss. 5. v. 30. Helena, Iliad. 3. v. 329. & passim; Thetis, Iliad. 18. v. 407. & 20. v. 207. Ceres, Odyss. 5. v. 125. Nymphs and others, Odyss. 6. v. 222, 238. & 12. v. 132. & 19. v. 542. So Venus is described by Claudian. de Nupt. Honor. v. 99. "Casariem tunc forte Venus subnixa corusco fingebat solio". (n) "Quae crine vincit Boetici gregis vellus", Martial. l. 5. Ephesians 38. (o) "Nondum illi flavum", &c. Virgil. Aeneid. 4. prope finem. Vid. Horat. Carmin. l. 1. Ode 5. v. 4. Martial. Epigr. l. 5. Ephesians 65. (p) "Aurea Caesaries", Virgil. Aeneid. 8. v. 659. Vid. Barthii Animadv. ad Claudian. de Rapt. Proserp. l. 3. v. 86. (q) Vid. Braunium de Vest. Sacerdot. l. 1. c. 9. p. 201. (r) "Hoedina tibi pelle", &c. Martial. Epigr. l. 12. Ephesians 38. (s) Theocrit. Idyll. 3. v. 1, 2.((t) Animadv. in loc. (u) Hierozoic. par. 1. l. 2. c. 5. col. 628.
 
+## 4:1 :: poole
+These and the following words are evidently spoken by the Bridegroom to and concerning his spouse.
+
+Thou art fair, not in thyself, but by my beauty, being clothed with my righteousness, and adorned with all the graces of my Spirit, which I acknowledge to be in thee.
+
+Thou art fair; he repeats it, both to confirm the truth of his assertion, and to show the sincerity and fervency of his affection to her.
+
+Thou hast dove’s eyes; thou art harmless, chaste, &c., as appears by thine eyes, which commonly discover the temper of the mind or person. See more of this phrase Son 1:15. And whereas the beauty of the spouse is here described in her several parts, we need not labour much about the application of each particular to some distinct member or grace of the church, this being the chief design of this description of a bride which is beautiful in all points, to show that completeness and absolute perfection which the church hath in part received, and shall more fully receive from Christ in the future life. Yet because the church is a body, consisting of divers members, and enriched with variety of gifts and graces, I know no reason but the several parts of this description may have a more special regard to one or other of them. And so her eyes may here note, either,
+
+1. Her teachers, who are instead of eyes to her, as the phrase is, Num 10:31, whence they are called seers and guides, &c. Or,
+
+2. The disposition of her mind or heart, which is compared to the eye, Mat 6:22,23, and is oft discerned in the eye.
+
+Within thy locks; which being decently composed, make the eyes appear more amiable: withal this intimates the modesty of her looks; her eyes are not wanton, and wandering, or lofty, but sober, and humble, and confined within their proper bounds, looking directly upon her husband, not looking asquint upon other lovers, nor minding other Gods or Christs. If the eyes signify teachers, the locks may note the people assembled together to hear their teachers, to whom they are a great ornament when they thrive by his teaching.
+
+Thy hair; the hair of thine head, which is a great ornament to the female sex, 1Co 11:15. This hair may signify either,
+
+1. The inward thoughts and meditations; or rather,
+
+2. The outward conversation and visible fruits of holiness, which do greatly adorn the professors and profession of religion, as hair doth the head, as is implied, 1Ti 2:9,10; 1Pe 3:3-5.
+
+As a flock of goats; which are comely and orderly in going, Pro 30:29,31, and afford a goodly prospect. Or rather, as the hair (which word is here to be understood, as appears both from the comparison itself, and from divers places where goats are put for goats’ hair, as it is in the Hebrew text, Exo 25:4; 26:7; 35:26) of a flock of goats, which in these parts was of extraordinary length, and thickness, and softness, and comeliness, and much more like to the hair of a man or woman than the hair of our goats is, as is evident both from Scripture, as Gen 27:16; 1Sa 19:13; and from the testimony of other ancient writers, as Apulcius, Martial, &c.
+
+That appear from Mount Gilead; that feeding there, or coming down thence, or going up thither, show themselves evidently to those who stand below it, or near them. Or, as it is rendered in our margin, and by others, that eat, or graze of, or upon. He mentions it as a very fruitful place, and fit for the breeding of all sorts of cattle, as is manifest from Num 32:1; Jer 1 19; Mic 7:14; and especially of goats, partly because it was a hilly and woody, country, and partly because it abounded with resinous, and oily, and gummy trees, as appears from Gen 37:25; Jer 8:22; 46:11, wherewith the goats are much delighted, as Dioscorides observes. And some affirm that the hair of these goats was commonly of a yellow colour, as may seem probable from 1Sa 19:13,16, compared with 1Sa 16:12, and from Son 7:5; which also was in ancient times esteemed a beauty in men or women, as the learned know.
+
+## 4:1 :: barnes
+Thou hast doves’ eyes ... - Thine eyes are doves behind thy veil. So also in Son 4:3; Son 6:7; Isa 47:2, “veil” is better than “locks.”
+
+That appear from ... - Or, “that couch upon Mount Gilead.” The point of comparison seems to be the multitudinousness of the flocks seen browsing on the verdant slopes of the rich pasture-lands Num 32:1; Mic 7:14.
+
+## 4:1 :: clarke
+CHAPTER IV
+
+The bridegroom's description of his bride, her person, her
+
+accomplishments, her chastity, and her general excellence,
+
+1-16.
+
+NOTES ON CHAP. IV
+
+Verse 1. Thou hast doves' eyes within thy locks] Perhaps this refers rather to a sort of veil worn by many of the Eastern women, but especially in Egypt. It is a species of black cloth made of the hair of some animal, probably the black goat; is suspended from the head by silken cords, one of which comes from the crown of the head, down the forehead, to the upper part of the nose, just under the eyes, at which place the veil begins; for the forehead and the eyes are uncovered, except the cord above mentioned, which is ornamented with gold, silver, and precious stones, according to the circumstances of the wearer. This partial veil not only covers all the face, the eyes and forehead excepted, but the neck also, and hangs loosely down over the bosom. One of them, lately brought from Egypt, now lies before me.
+
+But the clause, within thy locks, מבעד למתך mibbaad letsammathech, is not well translated, either by ourselves or by the versions. Jerome's translation is an indication of the meaning: Absque eo quod intrinsecus latet; without that, or independently of that, which lies hidden within. The Septuagint, Syriac, and Arabic have, besides thy silence. Calmet contends that none of these gives the true meaning, and that the word tsemath has not the meaning of hair or locks wherever it occurs, and has quite a different meaning in Isa 47:2. St. Jerome on this place expresses himself thus: Nolentibus qui interpretati sunt transferre nomen quod in Sancta Scriptura sonat turpitudinem.-Ergo tsammathech, quod Aquila posuit, verenda mulieris appellanatur cujus etymologia apud eos sonat sitiens tuus. Calmet translates: Vous etes toute belle, won amie; vous etes toute belle: vos yeux sont des yeux de colombe; sans ce que la pudeur et la modestie tiennent cache. I leave the translation of these to the learned reader. See another description under So 4:7.
+
+As a flock of goats] Because it was black and sleek, as the hair of the goats of Arabia and Palestine is known to be; which, with its fine undulation, is supposed to bear some resemblance to the curls or plaits of a woman's tresses. The mountains of Gilead were beyond Jordan, on the frontiers of Arabia Deserta.
+
+## 4:1 :: trapp
+Song of Solomon 4:1 Behold, thou [art] fair, my love; behold, thou [art] fair; thou [hast] doves’ eyes within thy locks: thy hair [is] as a flock of goats, that appear from mount Gilead.
+
+Ver. 1. Behold thou art fair, my love, behold thou art fair.] Thou art, thou art; and I am much taken with it, so that I cannot but set an Ecce admirantis Behold, wonder at it, upon it. I am so rapt and ravished; yea, I would that others also should behold it, and be enamoured with it. As the Church called upon her daughters of Zion, in the last verse of the former chapter, to go forth and see her Bridegroom in all his bravery, and to help to crown him; so here interchangeably, Christ calls upon all sorts to contemplate his beautiful bride in all the "comeliness that he hath put upon her," {Ezekiel 16:14} and that crown of twelve stars that he hath set upon her head, {Revelation 12:1} so that "in everything she is enriched by him, and cometh behind in no gift." {1 Corinthians 1:5; 1 Corinthians 1:7}
+
+Thou hast doves’ eyes.] Particularly Christ commendeth her eyes, hair, teeth, lips, temples, neck, and breasts. He that would praise another, is careful to take in whatsoever of him may be thought praiseworthy. Christ only is able to give his Church her due commendation; because he only "knows all men, and needeth not that any should testify of man, for he knoweth what is in man." {John 2:24-25} All others that shall undertake such a business had need say, as Mr Bradford the martyr saith of that peerless King Edward VI; So many things are to be spoken in commendation of God’s graces in this child - who yet was but one of those many that make up the Church; but yet such a one, that as he was the chiefest, so I think the holiest and godliest in the realm of England, saith the same blessed Bradford - that as Sallust writes of Carthage, I had rather speak nothing than too little, in that too much is too little. {a} An exact face, saith Pliny, is seldom drawn but with great disadvantage; {b} how much more when a bungler hath it in hand? In which regard Alexander the Great forbade his portraiture to be painted by any other than Apelles, or to be carved by any other but Lysippus, men famous in those faculties. Behold here one that goes far beyond them both (the greatest artisan in the world), pencilling out to the life, and setting forth a complete character of his dearest spouse, whom he had "in his heart to die and to live with," {2 Corinthians 7:3} as the high priest had the twelve tribes, {Exodus 28:29} and St Paul his Corinthians, though "the more he loved, the less he was beloved." {2 Corinthians 12:15} But to come to her particular praises - "Thou hast doves’ eyes," that is, fair, full, clear, chaste. {See Trapp on "Song of Solomon 1:15"} Eyes the true Church hath, and those both opened and enlightened. {Acts 26:18} She cries not up ignorance as the mother of devotion, neither doth she send forth blind guides, to require blind obedience, as the Popish Padres do with their novices; to put out the eyes of those poor misled and muzzled ignoramuses, and to lead them blindfold into the midst of their deadly enemies, as Elisha did the Syrians into Samaria. The Church here described hath (as Solomon’s wise man) her eyes in her head; yea, she hath two eyes, when the rest of the world hath but one (as the Chinese vainly brag of themselves), {c} a praise proper to the Church of Christ. She lifteth not up her eyes unto idols, {Ezekiel 18:6} but to the Holy One of Israel, {Isaiah 17:7} her eyes are doves’ eyes. Every child of Christ’s Church hath a spiritual eyesight, an insight into the mystery of Christ, communication of Christ’s secrets, "the mind of Christ." {1 Corinthians 2:16} She hath no blind children; for, though born blind, yet Christ hath anointed them with his eye-salve, {Revelation 3:18} and given both light and sight. But by "eyes" here we are chiefly to understand pastors and ministers, those "seers," as they were called of old, {1 Samuel 9:9} those "lights of the world," {Matthew 5:14-16} "burning and shining lights," {John 5:35} as the Baptist was called, whose office is to be to God’s people "instead of eyes," {Numbers 10:31} and "to open the eyes of the blind, to turn them from darkness to light, and from the power of Satan to God," &c. {Acts 26:18} And these are to have doves’ eyes, seeking to present unto Christ every man chaste and pure in the simplicity of the gospel. {2 Corinthians 11:2-3}
+
+Within thy locks.] Seemly tied up and covered, as the word imports, without pride or affectation; not laid out, as the manner is, of vain and unshamefaced women, but thick, fair, and modestly made up, to show the Church’s modesty and humility, which is the knot of every virtue, and ornament of every grace, as St Peter’s word, εγκομβωσασθε, holds it forth. {1 Peter 5:5}
+
+Their hair is as a flock of goats, &c.] They are fat and well liking; and so their hair lay smooth, slick, and shining. By the Church’s hair here may be meant the community of true Christians, that, being as the hair innumerable, do adhere to Christ as to their head, and have a promise that not one hair of that sacred head shall fall to the ground; and that if any son of Belial shall offer to shear or shave them, he shall answer it as dearly as the Ammonites did the like abuse done to David’s ambassadors. {2 Samuel 10:3-4}
+
+{a} Serm. of Repent., 37.
+
+{b} Pic ores pulchram absolutamque faciem raro nisi in peius effiingunt.
+
+{c} Description of the World, Chap., Of China.
+
+## 4:1 :: wesley
+Behold - These words are evidently spoken by the bridegroom. Fair - Being clothed with my righteousness, and adorned with all the graces of my spirit. Fair - He repeats it both to confirm his assertion, and to shew the fervency of his affection. Dove's eyes - Whereas the beauty of the spouse is here described in her several parts, we need not labour much about the application of each particular to some distinct grace of the church, this being the chief design of the description to shew that compleatness and absolute perfection which the church hath in part received, and shall more fully receive in the future life. Goats - Which in these parts was of extraordinary length, and softness, and comeliness. Mount Gilead - A very fruitful place, fit for breeding all sorts of cattle, and especially of goats, because it was an hilly and woody country.
+
 ## 4:2 :: gill
 Thy teeth are like a flock of sheep,.... That is, like the teeth of a flock of sheep; as her eyes were like the eyes of doves, and her hair like the hair of goats: and Galen long ago observed, that human teeth are much like the teeth of sheep, in figure, order, and structure, as well as are small and white; neatly set, innocent and harmless, not ravenous and voracious, cropping herbs and grass only (w); the whiteness of the teeth is chiefly intended, in which the beauty of them lies, for which they are sometimes compared (x) to Parian marble for whiteness. The Targum interprets these teeth of the priests and Levites; but it is much better to understand them of the ministers of the Gospel: teeth are bony, solid, firm, and strong, sharp to cut and break the food, and prepare it for the stomach: all which well agree with ministers; who are strong in the Lord, and in his grace, to labour in the word and doctrine; to oppose gainsayers, withstand Satan's temptations; bear the reproaches of the world, and the infirmities of weaker saints; and remain firm and unmoved in their ministry; unshaken by all they meet with, from without and from within: they are sharp to rebuke such who are unsound in the faith, or corrupt in their morals, and to penetrate into Gospel truths; to cut and rightly divide the word of truth, and break the bread of life to others, and so chew and prepare spiritual food for souls; not raw and crude; not hard and difficult of digestion, but plain and easy to be understood. And they are like to a flock of sheep,
 
@@ -514,6 +2405,53 @@ whereof everyone bear twins, and none is barren among them; the figures are just
 
 (w) In Salazar apud Marckium in loc. (x) Theocrit. Idyll. 6. v. 37, 38. (y) "caesae vel dedolatae", Bochart. Hierozoic. par. 1. I. 2. c. 45. col. 493. "aequarum", Junius & Tremellius; "statura aequalium", Cocceius. (z) Aristot. de Animal. Hist. l. 6. c. 19. (a) Theocrit. Idyll. 1. v. 25. & 3. v. 34. & 5. v. 54. & 8. v. 44.
 
+## 4:2 :: poole
+Thy teeth are like a flock, numerous, and placed in due order, of sheep; which is here fitly supplied out of Son 6:6, where it is expressed.
+
+Even shorn; smooth and even, as also clean and white, whereas unshorn sheep retain much filth in their wool, even after their washing.
+
+Every one bear twins; which seems to note the two rows of teeth, like twins, one directly answering to the other; which is a great part of the beauty or comeliness belonging to the teeth. Nor let any wonder to hear of sheep bearing. twins; for that there were many such in the Eastern countries is apparent, not only from Holy Scripture, but also from the express testimony of Aristotle, and other ancient writers.
+
+None is barren among them; not one tooth is lacking. By the teeth some understand the teachers, which may be compared to teeth, because they prepare, and as it were chew, spiritual food for the people, and to such teeth as are here described for their great number and excellent order, and for that purity and fruitfulness which is required of them. Others understand some gracious qualification or action of the faithful, either their faith, which is compared to eating, Joh 6:41, &c., and elsewhere; which also purifies the heart and life, and produceth good works in abundance; or their meditation or study of God, and of his word, whereby, like the clean beasts under the law, they chew the cud; which also much promotes their purity and fertility. But, as I said on the first verse, there is no need of a distinct application of every particular, as it is in parables, where many things are added for decency, which belong not to the main scope, and therefore are neglected in the interpretation of them. The scope of this place is only to set forth the church’s perfection and beauty by the resemblance of a beautiful woman, and one part of beauty consists in the colour and order of the teeth.
+
+## 4:2 :: barnes
+Whereof ... - Or, “all of them are equal pairs, and none is bereft among them,” i. e., none has lost her mate. The points of comparison in this simile are of course brilliant whiteness, regularity, and completeness of number.
+
+## 4:2 :: clarke
+Verse 2. Thy teeth are like a flock] This comparison appears to be founded on the evenness, neatness, and whiteness of the newly shorn and newly washed sheep.
+
+## 4:2 :: trapp
+Song of Solomon 4:2 Thy teeth [are] like a flock [of sheep that are even] shorn, which came up from the washing; whereof every one bear twins, and none [is] barren among them.
+
+Ver. 2. Thy teeth are like a flock of sheep, &c.] Handsome teeth set forth a woman very well, and they are then held handsome when they are (1.) Even and well matched; (2.) Fair and white; (3.) Thick and full. All this we have here daintily set forth in an allegory. And by teeth the Chaldee paraphrast will have meant (and I dissent not) the priests and Levites of the law, the pastors and preachers, think I, of the Church; who, as they must be "eyes" to see, so they nmst be "teeth" in another regard - viz. (1.) To chew; (2.) To bite. First, They must champ and chew the children’s meat for them, as good nurses, such as Paul was, {1 Thessalonians 2:7} and before him Isaiah. {Isaiah 28:9} Whom shall he teach knowledge, and whom shall he make to understand? Not the wise and prudent, not conceited persons, that make divinity only a matter of discourse, or come to hear only to exercise their critics, and to sit as judges on their ministers’ gifts. But such as are "weaned from the milk, and drawn from the breasts." And how will he do to deal with such, and to "divide the word aright" {ορθοτομειν, 2 Timothy 2:25} to them? He will praemansum cibum in os indere, mollify their harder meat for them, that it hurt not the tender toothless gums of these weanlings, weaklings "Precept," saith he, "shall be upon precept, precept upon precept, line upon line, line upon line, here a little, and there a little." They shall have it as they can take it, neither will he put that upon them that is not fit for them. They shall have milk, and not strong meat; or if they have, it shall be ready chewed for them. Our Saviour spake "as the people could hear," {Mark 4:33} and not as he could have spoken. "If we have spoken to you," saith he, "of earthly things" (that is, of spiritual matters under earthly similitudes borrowed from wind, water, &c.) "and ye believe not, how shall ye believe if I tell you of heavenly things?" {John 3:12} that is, of more sublime matters and mysteries of eternal life. Ministers must stoop to their hearers’ capacities, and not be up in their altitudes, or deliver their discourses in a high language, in a Roman English, &c. For what is that but to "beat the air," to lose their labour, and to be "as barbarians to their hearers?" &c. Non oratorum filii sumus, sed piscatorum; nec verborum πευροχη, sed Spiritus επιδειξει, said that great divine to Libanius the rhetorician. We are not orators, but preachers; neither come we with "excellence of words," but with "evidence of the Spirit and of power," and "by manifestation of the truth, commending ourselves to every man’s conscience in the sight of God." {1 Corinthians 2:4 2 Corinthians 4:2} This is preaching; the art whereof plus operis habet quam ostentationis, as Quintillian saith of the art of grammar, is not a matter of show, but of service. And to the ears of that which St Peter calls "the hidden man of the heart," the plain song always makes the best music.
+
+But, secondly, As ministers must masticate the children’s meat, and make it fit for eating, so they are bound to bite - that is, to "rebuke sharply" {a} those that are unsound in their faith, or enormous in their practice; {Titus 1:13} to gore their very souls with smarting pain, and to sting their consciences to the quick, with the forked arrows of biting reproofs and unquestionable convictions. "Thine arrows are sharp in the hearts of the king’s enemies, whereby the people fall under thee." {Psalms 45:5} Ministers must not only whet their teeth against the wicked (as boars do their tusks when provoked), but set their teeth in the sides of those boars that root up the vineyard, and those foxes that destroy the grapes. Thus the ancient prophets pricked and pierced the hearts of their hearers; so did the holy apostles, St Peter for instance. He so handled the matter that they were punctually "pricked at heart" {b} {Acts 2:37} they felt the nails wherewith they had crucified Christ sticking fast in their own spirits, and driven home to the head by that "Master of the assembly." {Ecclesiastes 12:11} Penitence and pain are words of one derivation, and are very near of kin. Hardly will men be made to repent till touched to the quick, till the Preacher do mordaci radere vero, {c} deal plainly and roundly with them, stab them to the heart with the menaces of the law, and lay them for dead at Christ’s feet, that he may revive them, as the pelican doth her young ones with her blood. It is said of Chrysostom, that he took the same liberty to cry down sin that men did to commit it. {d} Of Mr Bradford, that as he did earnestly persuade to a godly life, and sweetly preach Christ crucified, so he did sharply reprove sin, and zealously impugn errors. Of Mr Perkins, that he came so close in his applications, that he was able almost to make his hearers’ hearts fall down, and their hairs to stand upright. This was preaching indeed, preaching in the life of it. I know well that most men are sick of a Noli me tangere, and are apt to hate him that reproveth in the gate. As loath they are to be searched as Rachel, when she sat upon the idols; to have their lusts mortified, as David was to have Absalom executed. "Handle him gently, for my sake," &c. Cannot preachers meddle only with toothless truths, say they, as Balak bade Balaam neither curse nor bless at all. But why hath Christ given his ministers teeth, but to bite and be bitter against sin and wickedness? personal invectives, indeed, proceeding from private grudge, he allows not. Spiritus Christi nec mendax, nec mordax. The Spirit of Christ is neither deceitful nor caustic. The rule here is,
+
+“ Parcere nominibus, dicere de vitiis. ”
+
+“To space by names, is to say concerning the crimes.”
+
+Of Erasmus it is said that he was Mente et dente potens, sharp with discretion. Every minister should be so; and his doctrine should distil as honey, as the property whereof is to purge wounds, but to bite ulcers; {e} it causeth pain to exulcerate parts, though of itself sweet and medicinable.
+
+That are even shorn.] The commendations of a set of teeth, whereof before. (1.) Even they must be and well matched; so should ministers be "likeminded, having the same love; being of one accord, and of one mind," {Philippians 2:2} serving the Lord with one shoulder, {Zephaniah 3:9} not shouldering one another, and striving for precedence, but content with a parity, and in giving honour, going one before another. The six branches in the golden candlestick joined all in one, and the cherubims in the temple looked one toward another, which some think signified the agreement and oneness that should be between the ministers of the gospel.
+
+Which came up from the washing.] (2.) Fair and white, washed in the king’s bath of Christ’s blood, famous and eximious for their extraordinary and exemplary holiness. It is their office to be fullones animarum, to make and keep white the fleeces of their flocks, the people’s souls. And therefore themselves had need be as Jerusalem’s Nazarites were, Lamentations 4:7, "Purer than snow, whiter than milk," &c.
+
+Whereof every one bears twins.] Gemelliparae. It must be ministers’ care to bring many to God, whom they may one day present with, Here am I, and the children whom thou hast given me. Aaron’s sons, by generation, are said to be Moses’ sons by institution and instruction. {Numbers 3:1} See Galatians 4:19 1 Corinthians 4:15. "Happy is the man that hath his quiver full of them."
+
+{a} αποτομως, cuttingly.
+
+{b} Kατενυγησαν τη καρδια.
+
+{c} Horat.
+
+{d} Osiand. Hist. Eccles., cent. 5, lib. i. c. 6.
+
+{e} τοις ελκεσι δριμυ. - Alex. Aphrod. Probl.
+
+## 4:2 :: wesley
+A flock - Numerous, and placed in due order. Even - Smooth and even, as also clean and white. Twins - Which seems to denote the two rows of teeth. Barren - Not one tooth is lacking.
+
 ## 4:3 :: gill
 Thy lips are like a thread of scarlet,.... To a "thread" for thinness, to "scarlet" for colour; thin red lips being beautiful, as well as white teeth; so the beautiful Aspasia had red lips (b), and teeth whiter than snow; hence we read of red and purple lips (c). Now as lips are the instruments of speech, the words of the church, and of all true believers, may be designed; what is said by them in their prayers, which are filled, not with great swelling words of vanity, exalting themselves, and magnifying their works, like the Pharisee; but with humble confessions of sin, and acknowledgments of their unworthiness of mercy; and they are constant, like one continued thread, they go on praying all their days: and the scarlet colour may denote the fervency of them, whereby they become available with God; and the acceptableness of them to God, through the mediation of Christ, whose blood, and not any worthiness of theirs, is pleaded in them: their words of praise also may be signified hereby; which are not filled with big swollen encomiums of themselves, and of what they have done; but with expressions of the goodness and grace of God to them; and with thankfulness for all mercies, both temporal and spiritual, bestowed upon them; and these are hearty and sincere, coming from a heart inflamed with the love of God, which make such lips look like scarlet; and that being in great esteem may intimate the acceptableness of them to God, through the blood and sacrifice of Christ. To which may be added, that the doctrines of the Gospel, delivered by the ministers of the church, who are her lips, may be taken into the sense of this clause; which are like a "thread", spun out of the Scriptures, and are harmonious and all of a piece, consistent and closely connected; the subject and matter of which are the blood, sufferings, and death of Christ, and the blessings that come thereby; and which also, like scarlet, are valuable and precious;
 
@@ -523,12 +2461,86 @@ thy temples are like a piece of a pomegranate within thy locks; not like a piece
 
 (b) Aelian. Var. Hist. l. 12. c. 1.((c) , Theocrit. Idyll. 15. "Purpureis labellis", Ovid. Amor. l. 3. Eleg. 13. (d) , Sept. "sicut fragmen", V. L. Pagninus, Montanus, Junius & Tremellius; "pars vel frustum", Michaelis. (e) Boeotica, sive l. 9. p. 578. (f) "tenuis faciei pars", Marckius; "tenuior", Michaelis. Vid. Kimchii Sepher Shorash. rad.  (g)     . (h) , Sept. "genae tuae", Pagninus, Cocceius. (i) "Purpureas genas", Ovid. Amor. l. 1. Eleg. 4. Statii Thebaid. l. 1. v. 538. Ausonii Parental. 23. v. 16. "Purpurissatae buccae", Plauti Trucul. Acts 2. Sc. 2. v. 35. "genre", Apulei Apolog. p. 239.
 
+## 4:3 :: poole
+Thy lips are like a thread of scarlet; fine, and smooth, and soft, and round, and red, in which the beauty of the lips consisteth. Thy speech is comely; which is added, partly as another ingredient of an amiable person, and partly to explain the foregoing metaphor. The communication or discourse of believers is edifying, and comfortable, and acceptable to God and to serious men. Compare Psa 45:2; Col 4:6. Thy temples; under which doubtless he comprehends the cheeks, which are joined to them, and in which a great part of beauty lies, which therefore would not have been omitted in this description.
+
+Like a piece of a pomegranate; in which there is a lovely mixture of red and white. This may note both the church’s beauty and her modesty, which showeth itself by blushes in those parts when she hath fallen into any sin, as the highest believers in this world sometimes do.
+
+Within thy locks; a further evidence both of beauty and modesty. See on Son 4:1.
+
+## 4:3 :: barnes
+Thy speech is comely - Perhaps, “thy mouth,” i. e., the organ of speech.
+
+## 4:3 :: clarke
+Verse 3. Thy lips are like a thread of scarlet] Both lips and cheeks were ruddy; sicut fragmen mali punici. - VULGATE. Like the section of a pomegranate, that side cut off on which is the finest blush. This is a good and apt metaphor. But the inside may be referred to, as it is finely streaked with red and white melting into each other. She had beautiful hair, beautiful eyes, beautiful cheeks and lips, and a most pleasing and dulcet voice.
+
+Within thy locks.] See on So 4:1, and on So 4:7.
+
+## 4:3 :: trapp
+Song of Solomon 4:3 Thy lips [are] like a thread of scarlet, and thy speech [is] comely: thy temples [are] like a piece of a pomegranate within thy locks.
+
+Ver. 3. Thy lips are like a thread of scarlet.] Which hath two comely properties, small and ruddy. A thin lip is a sign of eloquence; {Job 12:20} Pitho sits upon it. As, on the other side, a thick lip is an uncircumcised lip, {Exodus 6:12} a polluted lip. {Isaiah 6:5} Scarlet or coralline lips are counted a great grace, as white, black, bluish lips are held no small deformity. The Church’s lips are her Christian confessions, whether to God or men. To God, when she acknowledgeth his favours (and so covereth his altar with the calves of her lips), or confesseth her sins with all the aggravations, bringing them forth as they did the vessels of the sanctuary, {Ezra 8:34} by tale and by weight, bewailing and begging pardon for all their transgressions in all their sins, as the words are. {Leviticus 16:21} To man she confesseth when she makes a wise and bold profession of the truth; not "afraid with any amazement," {1 Peter 3:6} but ready to "resist even unto blood." {Hebrews 12:4} The tabernacle was covered over with red (and the scarlet whore would fain persuade us that she takes up that colour for the same intent), to note that we must stand to the profession of the truth, even to effusion of blood. This confession of the mouth {Romans 10:10} is set forth here by lips red as scarlet, because it must be lively, not fady or frigid, but full of faith, and dyed in Christ’s blood. It is also described by a thread of scarlet, because, as a thread, it must be drawn out to the full length, and not cut off, so long as life lasteth, for any fear or other by respect whatsoever. Surely, as Augustine said of the feast of Pentecost, Gaudet produci haec solennitas; so may we say of Christian confession, It rejoiceth to be held out to the last breath. And as the silk worm stretcheth forth herself before she spin, and ends her life in her long wrought clue, so it is with the faithful confessor.
+
+And thy speech is comely.] Because grave and gracious, framed in Scripture phrase as much as may be, and therefore comely and delectable. Loquamur verba Scripturae, utamur sermone Spiritus Sancti, &c., said that incomparable man Peter Ramus; Let us speak the very words of Scripture, let us make use of the language of the Holy Ghost, and for ever abominate those logodaedali, learned asses, that profanely disdain at the stately plainness of God’s blessed book, and that think to correct the divine wisdom and eloquence with their own infancy and sophistry. It is the Church only that speaks handsomely, because holily, and as the oracles of God. {1 Peter 4:11} She is, as one well saith of Basil, suaviter gravis, et graviter suavis, nihil habens affectatae loquacitatis, sweetly grave, and gravely sweet, neither troublesomely talkative nor sinfully silent; verborum parca, sententiarum dives, as another {a} saith of Livy, few words, but full of matter.
+
+Thy temples are like a piece of a pomegranate.] A pomegranate hath many grains within his case, and a little round circle or crown without upon his head. Now these grains being sweet in taste, and red in colour, are orderly set one by another, and point up, and as it were look up altogether unto the crown; to intimate thus much, say Beda and Haimo, that the children of the Church must grow on still toward the mark, not only when they enjoy the sweet taste of pleasant prosperity, but also when they bear the red colour of bloody persecution; and, consenting in a kind of conformity and perfect peace, they must point up altogether with the finger of faith to Christ, and look up continually with the eye of love to their head, Christ, who, being first crossed, is now come to be crowned with honour and glory. Some do explain this "piece of a pomegranate," when it is cut, to signify the reverend and modest countenance of tbe Church, as fearing and taking heed lest she should speak or do amiss, or blushing, if she hath failed. Others expound it of the good works of God’s people - compared to an "orchard of pomegranates" {Song of Solomon 4:9} - beautiful and comely, but yet imperfect; like as there is no pomegranate that hath not one rotten grain in it.
+
+{a} Casaub.
+
+## 4:3 :: wesley
+Thy speech - Which is added as another ingredient of an amiable person; and to explain the foregoing metaphor. The discourse of believers is edifying and comfortable, and acceptable to God, and to serious men. Temples - Under which he comprehends the cheeks. Pomegranate - In which there is a lovely mixture of red and white.
+
 ## 4:4 :: gill
 Thy neck is like the tower of David, builded for an armoury,.... This was either the strong hold of Zion; or some tower erected by David for an armoury, wherein his worthies or mighty men bring up their shields; Mr. Sandys (k) says, it stood aloft in the utmost angle of a mountain, whose ruins are yet extant: though the neck is compared to this, not for its height, seeing a high and outstretched neck is a token of pride and haughtiness with the Jews, Isaiah 3:16; see Psalm 74:5; and so the phrase is used in Latin writers (l); but for its being ornamented with spoils hung up in it, as golden shields after mentioned, as the neck is with pearls, jewels, and chains of gold, Sol 1:10; The word for "armoury" is from "alaph", "to teach"; not as being a pattern to teach artificers, as Jarchi; nor to show passengers their way, as R. Jonah and others, who think this tower was built as a "pharus", for such a purpose (m); but it was as an arsenal, in which young learners of the art of war laid up their weapons, as well as what were taken from an enemy; or what were made and laid up here, as a store in time of need. By the church's neck may be meant either the ministers of the word, set in the highest part of the body, the church, next to Christ the Head, and in subjection to him; to whom they hold, and whose name, cause, and interest, they bear up and support in the world; and are the means of conveying spiritual food from him to the souls of men; and are adorned with the gifts and graces of the Spirit: and may be compared to the "tower of David", for their integrity and uprightness, and for their strength and immovableness, standing firm and unmoved against the batteries of Satan and the world, and for the defence of the Gospel; and to that "built for an armoury", they being furnished with the whole armour of God. An ancient writer (n) supposes the Apostle Paul is particularly meant; that eminent exalter of Christ the Head, and who was set for the defence of the Gospel: or it may be rather the Scriptures themselves are meant; which point out and hold forth Christ the Head, and make him manifest to the sons of men; and are a means of conveying spiritual breath; when attended with a divine power, then are they spirit and life; and of conveying food to the souls of men, very nourishing and satisfying; and are bespangled with glorious truths and precious promises; where every truth is a golden link, and every promise a pearl, to a believer: and they may be compared to the "tower of David" for their sublimity, being out of the reach and above the capacity of a natural man; and for their firmness and immovableness, which Satan and all his emissaries will never be able to remove out of the world; and like to that as "built for an armoury",
 
 whereon there hang a thousand bucklers, all shields of mighty men: no other armour is mentioned, as in this armoury, but shields; they being a principal part of armour, and are especially (o) so called, as in the Septuagint version of 1 Kings 14:26; these shields are armour of mighty men; mighty, through God and his grace, to perform mighty actions, and do great exploits; being furnished from the spiritual armoury with the whole armour of God, to repel Satan's temptations, to defend the Gospel, and refute error; particularly the ministers of the word are those mighty men; though it is applicable to all saints.
 
 (k) Travels, p. 139. Vid. Adrichom. Theatrum Terrae Sanctae, p. 168. (l) Vid. Barthii Animadv. ad Claudian. in Rufin. l. 1. v. 53. & l. 2. v. 294. (m) Vid. Castell. Lexic. col. 3904. so Pagninus and Tigurine version. (n) Psellus in ioc. (o) Vid. Cuperi Observ. l. 1. c. 7. p. 42. & Gutberleth. de Saliis, c. 12. p. 69.
+
+## 4:4 :: poole
+Thy neck: this may seem to represent the grace of faith, by which we are united to Christ, as the body is to the head by the neck, and through which Christians receive their spiritual food, and consequently their strength and ability for action.
+
+Is like the tower of David; round, and smooth, and white, long, and straight, and upright, firm, and strong; and moreover, adorned with chains of gold or pearl, or the like ornaments; all which things, as they set forth the beauty of the neck, so they may signify the various excellencies and uses of faith. By this tower he understands either,
+
+1. The strong hold of Zion, of which see 2Sa 5:7. Or rather,
+
+2. Some other tower built by David, when he repaired, and enlarged, and fortified his royal city, 1Ch 11:8, and used by him as an armoury. See Neh 3:19,25-27.
+
+A thousand bucklers, all shields of mighty men; either,
+
+1. Such as are fit and reserved for the use of mighty men. Or,
+
+2. Such as had been used either by themselves, or by their enemies, from whom they took them by force, and were hung up there as trophies or monuments of victory; which is added, to show that the church is not only beautiful and glorious, but also strong and victorious over all her enemies, and to intimate the great power and exploits of faith, of which read Heb 11, and which is compared to a shield, Eph 6:16.
+
+A thousand is here put indefinitely for a great number.
+
+## 4:4 :: barnes
+The “tower of David” may be that mentioned in Neh 3:25-27; Mic 4:8. For the custom of hanging shields and other weapons in and upon buildings suited for the purpose, see Eze 27:10-11.
+
+## 4:4 :: clarke
+Verse 4. Thy neck is like the tower of David] It is certain that bucklers were frequently hung about towers, both for their ornaments, and to have them at hand when their use was required; see Eze 27:10. But the allusion here may be to those pillars which are often seen in armouries on which weapons of various kinds are hung, formed into a great variety of shapes and very splendid. Whoever has seen the armoury in the tower of London, or such like places, has most probably seen something very similar to that of which the poet speaks.
+
+## 4:4 :: trapp
+Song of Solomon 4:4 Thy neck [is] like the tower of David builded for an armoury, whereon there hang a thousand bucklers, all shields of mighty men.
+
+Ver. 4. Thy neck is like the tower of David,] i.e. Fair and forcible - erectum et celsum, upright and lofty. It betokeneth the invincible courage and comfortable carriage of the Church, not "giving place to her enemies by subjection, no, not for an hour." {Galatians 2:5} "Many a time have they afflicted me from my youth, may Israel now say, yet never have they prevailed against me," &c. {Psalms 129:1-4} Neither shall the gates of hell ever do it. She shall set her feet in the necks of her enemies; but her neck (as the horse’s, Job 39:19) shall be clothed with thunder, so long as, with outstretched neck, she "looks up unto the hills from whence cometh her help" {Psalms 121:1} - even those everlasting hills {Genesis 49:26} where her David, the Lord Christ, dwells as in a tower, and from thence succours her, as the people said once to David. {2 Samuel 18:3} Besides the fresh supply {a} of his free Spirit, {Philippians 1:19} fortifying their hearts against the tyranny of sin and terror of hell, he hath furnished for her a most admirable armoury - viz., the sacred Scriptures - with armour that is polished and prepared for most necessary uses. {b} So that the saints are those true Argyraspides, as Alexander’s old soldiers were called: for defence they have, besides that privy armour of peace with God {Philippians 4:7} and joy in the Holy Ghost, {Nehemiah 8:13} the breastplate of righteousness, the girdle of truth, the shield of faith, and shoes of patience; and for offence, they have the sword of the Spirit and darts of prayer. {Ephesians 6:14-16}
+
+All weapons of mighty men.] Meet for such, and not for mean men; and all to be fetched out of the armoury of the Scriptures by our Saviour’s own example. {Matthew 4:4} The Word of God hath a power in it to quail and quell all our spiritual enemies, far better than that wooden dagger, that leaden sword of the Papists - their holy waters, crossings, medals, relics, &c. This the devil knows, and therefore sets his Antichristian instruments on work to take away this armoury from the common people (as the Philistines took away all weapons from the Israelites), and to give this wicked advice, as Bristow {c} did, to get heretics out of their weak and false tower of holy Scriptures into the plain field of councils and fathers, &c.; which if they should do, as we trust they never shall, yet we dare be bold to say, with learned Whitaker, Patres in maximis sunt nostri, in multis varii, in minimis vestri. {d} The Fathers, in most material points, are for us, and not them. As for the Papists, we know how disdainfully they reject the Fathers when they make against them. Bellarmine {e} saith, To Irenaeus, Tertullian, Eusebius, and Luther, I answer, Omnes manifesti haeretici sunt, They are all manifest heretics. When anything in Gregory, or other ancients, pleaseth them not, the gloss upon that saith, Hoc non credo, I do not believe this, or sets Palea chaff, upon it; or Hoc antiquum est, This is in old time, and happened in illo tempore at that time. And Cornelius Mus, on Romans 3:1-31, speaks out the sense of the whole rabble of them, Plus uni Pontifici crederem, quam mille Augustinis; I would sooner believe one Pope than a thousand Augustines. How much better that learned Picus Mirandula {f} (a Papist too), Simplici potius rustico et infanti et aniculae magis quam Pontifici Maximo et mille Episcopis credendum est, si isti contra Evangelium, illi pro Evangelio faciant; We should sooner and rather believe a plain countryman, an infant, or an old wife, than the Pope and a thousand bishops, if the former speak or do according to the Scripture, the latter against it. And what a strong neck had Luther, scorning to stoop to Antichrist’s yoke, when he professeth that if the Pope, as Pope, should command him to receive the communion in both kinds, he would but receive in one kind, though he were otherwise very earnest to have it administered in both, according to the Gospel, lest he should seem to receive the mark of the beast!
+
+{a} επεχορηγια του πνευματος.
+
+{b} Justin.
+
+{c} Motive 48.
+
+{d} Whitaker in Campian.
+
+{e} De Christo, lib. i. cap. 9.
+
+{f} Quaest. An papa sit sup. concil.
+
+## 4:4 :: wesley
+Thy neck - This may represent the grace of faith, by which we are united to Christ, as the body is to the head by the neck. By which Christians receive their spiritual food, and consequently their strength and ability for action. The tower - Upright, firm, and strong; and moreover adorned with chains of gold or pearl, or the like ornaments. Of David - Some tower built by David, when he repaired, and enlarged his royal city, and used by him as an armory. Bucklers - Such as are reserved for the use of mighty men. A thousand is put indefinitely for a great number.
 
 ## 4:5 :: geneva
 (c) In which are knowledge and zeal two precious jewels.
@@ -544,6 +2556,26 @@ or rather to the creatures mentioned, the roes and hinds, which feed among lilie
 
 (p) De Liberis Educand. vol. 2. p. 3.((q) Aristot. de Animal. l. 6. c. 29. (r) "En aspicis ilium, candida qui medius cubat inter lilia, cervum?" Calphurnius apud Bochart. Hierozoic. par. 1. l. 3. c. 24. col. 924.
 
+## 4:5 :: poole
+Thy two breasts; another part in which beauty consists, Eze 16:7. By which some understand the two testaments, or the two sacraments; but these are rather Christ’s than the church’s breasts. Others, the church’s fervent love to Christ, and to all the saints, for the breasts signify love, Pro 5:9; Son 1:13. Others, her fruitfulness, both in good works, and in bringing up children unto Christ, like a nurse with her breasts. But the following similitude seemeth not to respect the use of the breasts, or the love which is signified or manifested by them, but their comeliness. And therefore this is generally to be understood of the church’s beauty in all parts, as hath been said.
+
+Among the lilies, i.e. in the fields where lilies grew, as is evident, both from Mat 6:28, where they are called the lilies of the field, and from other scriptures, and from the testimony of other writers. The lilies being white and swelling, and the roes of a reddish colour, and their bodies being hid from sight by the lilies, their heads only appearing above them, bear some resemblance to the red nipples appearing in the top of the lily white breasts. But we must remember that this book is a sacred pastoral, and the Bridegroom is represented as a shepherd, and the bride as a country maid; and therefore such similitudes are used as are agreeable to persons of that quality, and such are usual in profane writers of this kind, as the learned have observed. They are compared to
+
+roes for their loveliness, of which see Pro 5:19; to young ones for their smallness, which in breasts is a beauty; to twins for their exact likeness.
+
+## 4:5 :: clarke
+Verse 5. Thy two breasts are like two young roes] I have met with many attempts to support this similitude, or rather to show that there is a similitude; but I judge them unworthy of citation. The poet speaks the language of nature; and in a case of this kind, where the impassioned lover attempts to describe the different perfections of his bride, language often fails him, and his comparisons and similitudes are often without strict correctness. In love songs we have heard ladies' necks compared to that of the swan, not only for its whiteness, but also for its length! The description here shows more of nature than of art, which I consider a high recommendation.
+
+Feed among the lilies.] It may be the nipples especially, which the poet compares to the two young roes; and the lilies may refer to the whiteness of the breasts themselves.
+
+## 4:5 :: trapp
+Song of Solomon 4:5 Thy two breasts [are] like two young roes that are twins, which feed among the lilies.
+
+Ver. 5. Thy two breasts are like two young roes, &c.] From the neck he descendeth to the breasts, and by these descriptions of beauty in all parts (for the rest are to be understood, though not here specified) is signified, that the spirit of regeneration worketh upon the whole man in all manner of virtue. Holiness in the heart, as the candle in the lantern, appears in the body, and every member thereof. Spirit, soul, and body are sanctified throughout, {1 Thessalonians 5:23} like as the most holy place, the sanctuary, and the outer court of Solomon’s temple, were filled with the cloud. The Church’s breasts here are said to be fair, full, and equally matched. Hereby some understand the two testaments, those "breasts of consolation," {Isaiah 66:11} fair and full, strutting with "sincere milk," that her children may all suck and be satisfied - viz., batten, grow up, and increase with the increase of God, to a full stature in Christ. {1 Peter 2:2} These breasts are also suitable and equal, as twins. The two testaments are so in sundry respects; for, as the Old Testament hath four sorts of books - viz., legal, historic, wisdom, prophetic, so hath the New in a due proportion. Answerable to the legal are the evangelical; to the historical are the Acts of the Apostles; to the wisdom or dogmatic are the epistles - wherein, as St Paul principally presseth faith, so St Peter hope, and St John charity - and to the prophetical, Apocalyps, ut sic mira sit conformitas, saith Bonaventure, non solum in continentia sensuum, sed in quadriformitate partium, so that there is a wondrous conformity of one testament to another, not only in the similarity of sense, but in the quadriformity also of parts. And this was mystically set forth, saith he, by Ezekiel in his vision of the wheel with four faces, and this wheel within a wheel, implying the Old Testament in the New, and the New Testament in the Old.
+
+## 4:5 :: wesley
+Lillies - In the fields where lillies grow.
+
 ## 4:6 :: gill
 Until the day break, and the shadows flee away,.... Until the day of grace breaks on every elect sinner, and the shadows of darkness, ignorance, and unbelief, are in a great measure fled and gone; or until the everlasting day breaks, and there will be no more night, nor any darkness of affliction, nor any more desertion, doubts, and fears; see Sol 2:17. They are the words of Christ, declaring whither he would go till that time came, as follows:
 
@@ -551,10 +2583,106 @@ I will get me to the mountain of myrrh, and to the hill of frankincense: the all
 
 (s) Florus de Gest. Roman. l. 3. c. 5. (t) Vid. Gabr. Sionita de Orient. Urb. c. 6. p. 14.
 
+## 4:6 :: poole
+Until the day break, and the shadows flee away: these words are uttered by the bride, Son 2:17, and here returned by the Bridegroom, as an answer to that request. And this place may be understood either,
+
+1. Of the day of the gospel, when all legal shadows shall vanish; or,
+
+2. Of the day of glory, or of the general resurrection, when all manner of shadows and ordinances shall cease; till which time either the spouse feeds among lilies, as was now said, Son 2:5, or the Bridegroom gets him to the mountains, &c., as it follows. For the words are by most joined with the foregoing, and by some with the following clause.
+
+To the mountain of myrrh, and to the kill of frankincense; either,
+
+1. To the temple at Jerusalem, which is oft and fitly expressed by the name of a mountain or hill, because it was built upon a mountain, and which may be called a mountain of myrrh and frankincense, because of the abundance of myrrh and frankincense which was there used and offered; in which place the church was to feed, and Christ would continue his presence, until the dawning of the gospel day. Or,
+
+2. To my church upon earth, which was typified by the mountain of Moriah, and the temple upon it, and which in prophetical writings is called a mountain, as Isa 2:2,3; Mic 4:1,2, and elsewhere; and which may well be called
+
+a mountain of myrrh and frankincense, both for the acceptable services which are there offered to God, and for the precious gifts, and graces, and comforts of the Holy Spirit, which are of a sweet-smelling savour to God and men, and which there, and there only, are poured forth. Thus Christ directs his bride, to wit, particular believers, where they may find and enjoy him, namely, in his church and ordinances.
+
+## 4:6 :: clarke
+Verse 6. Until the day break] Until the morning breeze. See So 2:17.
+
+The shadows flee away] Till the sun sets.
+
+Mountain of myrrh] Probably the same as the mountains of Bether, So 2:17. Mountains where the trees grew from which myrrh and incense were extracted.
+
+## 4:6 :: trapp
+Song of Solomon 4:6 Until the day break, and the shadows flee away, I will get me to the mountain of myrrh, and to the hill of frankincense.
+
+Ver. 6. Until the day break, and the shadows flee away,] i.e., Till that last and great day of the Lord dawn, that "day of refreshing," {Acts 3:19} that day of consolation, as the Syriac hath it, {John 11:24} when "everlasting joy shall be upon the heads of all believers; they shall obtain joy and gladness, and sorrow and sighing shall flee away." {a} Till that blessed time, Christ, in answer to his spouse’s request, {Song of Solomon 2:17} promiseth to get him "to the mountains of myrrh"; that is, not to heaven, as some sense it, but to his Church militant, frequently called God’s holy mountain, and here "mountains of myrrh, and hills of incense," as in allusion to Mount Moriah, whereon the temple was builded, so especially in reference to the prayers and good works of the saints, those evangelical sacrifices wherewith God is well pleased. Some there are that, comparing this with Song of Solomon 2:17, make these to be the Church’s words; that as there she requested speedy help of Christ in the time of her sorrow, so here in like temptation she fleeth for refuge to the "mount of myrrh, and hill of frankincense," to the holy ordinances where she hopeth for comfort.
+
+{a} Benuchama. {Isaiah 35:10}
+
+## 4:6 :: wesley
+Until - These words are uttered by the bride, chap.2:17, and here returned by the bridegroom as an answer to that request. And this place may be understood of the day of glory, when all shadows and ordinances shall cease. To the hill - To my church upon earth, which was typified by the mountain of Moriah and the temple upon it. This in prophetic writings is called a mountain, and may well be called a mountain of myrrh and frankincense, both for the acceptable services which are there offered to God, and for the precious gifts and graces of the Holy Spirit, which are of a sweet smelling savour to God and men. Thus Christ directs believers, where they may find him, namely in his church and ordinances.
+
 ## 4:7 :: gill
 Thou art all fair, my love,.... Being justified by the righteousness of Christ, washed in his blood, and sanctified by his Spirit; of the title, my "love", see Sol 1:9. The church is often said by Christ to be "fair", his "fair one", and the "fairest among women", Sol 1:8; but here "all fair", being a perfection of beauty, and perfectly comely through his comeliness: this is said to show her completeness in Christ, as to justification; and that, with respect to sanctification, she had a perfection of parts, though not of degrees; and to observe, that the church and "all" the true members of it were so, the meanest and weakest believer, as well as the greatest and strongest. It is added,
 
 there is no spot in thee; not that the saints have no sin in them; nor any committed by them; nor that their sins are not sins; nor that they have no spots in them, with respect to sanctification, which is imperfect; but with respect to their justification, as having the righteousness of Christ imputed to them, and covered with that spotless robe, they are considered as having no spot in them; God sees no sin in them, so as to reckon it to them, and condemn them for it; and they stand unblamable and unreproveable in his sight; and will be presented by Christ, both to himself and to his father, and in the view of men and angels, "not having spot or wrinkle, or any such thing", Ephesians 5:27, upon them.
+
+## 4:7 :: poole
+Thou art all fair; it is needless to mention the several beauties of all thy parts, for, in one word, thou art wholly beautiful; and it may be said more truly of thee than it was of Absalom, 2Sa 14:25, that from the sole of thy foot to the crown of thy head there is no blemish in thee.
+
+There is no spot in thee; which is not to be understood simply and absolutely, as if the people of God were really perfect, and free from all sin; but either,
+
+1. Comparatively, no such spot or blemish as is in wicked men, or as is inconsistent with true grace, of which Moses speaks, Deu 32:5. Or,
+
+2. In regard of God’s gracious acceptation, in which respect he is said not to behold iniquity in Jacob, Num 23:21. God doth not look upon them with a severe eye, as they are in themselves, but in and through Christ, in whom he accepts them as if they were perfect, partly because it is their chief design, desire, and endeavour to be so, and partly because Christ hath undertaken to make them so, Eph 5:25,27, and they shall one day be such.
+
+## 4:7 :: barnes
+Section 4:7–5:1: The king meeting the bride in the evening of the same day, expresses once more his love and admiration in the sweetest and tenderest terms and figures. He calls her now “bride” (spouse, Son 4:8) for the first time, to mark it as the hour of their espousals, and “sister-bride” (spouse, Son 4:9-10, Son 4:12; Son 5:1), to express the likeness of thought and disposition which henceforth unites them. At the same time he invites her to leave for his sake her birthplace and its mountain neighborhood, and live henceforth for him alone.
+
+## 4:7 :: clarke
+Verse 7. Thou art all fair - there is no spot in thee.] "My beloved, every part of thee is beautiful; thou hast not a single defect."
+
+The description given of the beauties of Daphne, by OVID, Metam. lib. i. ver. 497, has some similarity to the above verses: -
+
+Spectat inornatos collo pendere capillos.
+
+Et, quid si comantur? ait. Videt igne micantes
+
+Sideribus similes oculos; videt oscula, quae non
+
+Est vidisse satis. Laudat digitosque, manusque,
+
+Brachiaque, et nudos media plus parte lacertos.
+
+Si qua latent meliora putat.
+
+Her well-turn'd neck he view'd, (her neck was bare,)
+
+And on her shoulders her disheveled hair.
+
+O, were it comb'd, said he, with what a grace
+
+Would every waving curl become her face!
+
+He view'd her eyes, like heavenly lamps that shone,
+
+He view'd her lips, too sweet to view alone;
+
+Her taper fingers, and her panting breast.
+
+He praises all he sees; and, for the rest,
+
+Believes the beauties yet unseen the best.
+
+DRYDEN.
+
+Jayadeva describes the beauty of Radha in nearly the same imagery: "Thy lips, O thou most beautiful among women, are a bandhujiva flower; the lustre of the madhuca beams upon thy cheek; thine eye outshines the blue lotos; thy nose is a bud of the tila; the cunda blossom yields to thy teeth. Surely thou descendedst from heaven, O slender damsel! attended by a company of youthful goddesses; and all their beauties are collected in thee." See these poems, and the short notes at the end.
+
+The same poet has a parallel thought to that in So 4:5, "Thy two breasts," &c. The companions of Radha thus address her: "Ask those two round hillocks which receive pure dew drops from the garland playing on thy neck, and the buds on whose tops start aloft with the thought of thy beloved."
+
+## 4:7 :: trapp
+Song of Solomon 4:7 Thou [art] all fair, my love; [there is] no spot in thee.
+
+Ver. 7. Thou art all fair, my love.] Christ, having graciously answered his spouse’s petition with a promise of his gracious presence with her and providence over her, proceeds in her commendation. A perfection of parts he here grants her, though not of degrees, a comparative perfection also in regard of the wicked, whose "spot is not the spot of his children." {Deuteronomy 31:5} He calls her his spouse in the next verse. The Hebrew word {a} imports that, being dressed in all her bride attire, she is all fair, and hath perfection of beauty, {Jeremiah 2:32} and is all glorious within and without, not having spot, wrinkle, or any such thing, but holy and spotless. {Ephesians 5:26-27} Fair he called her before, {Song of Solomon 4:1} but new,
+
+All fair.] And therefore "the fairest among women," a suitable mate for him who is "fairer than all the children of men." {Psalms 45:2} Not but that she hath, while here, her infirmities and deformities, as the moon hath her blots and blemishes but these are ut naevi in vultu Veneris; these serve as foils to set off her superexcellent beauty, or rather the superabundant grace of Christ, who "seeth no sin in Jacob"; that is, imputeth none but freely accepteth his own work in his people, and sweetly passeth by whatsoever is amiss in them. Perfection is what they breathe after, and that which is already begun in them; they have the firstfruits of the Spirit, and all their strife is to "attain to the resurrection of the dead"; that is, to that perfection of holiness that accompanieth the state of the resurrection. {Philippians 3:11}
+
+There is no spot in thee,] i.e., None in mine account none such as the wicked are full of {See Trapp on "Deuteronomy 32:5"} - no leopard spots that cannot be washed away with any water. Faults will escape the best man between his fingers: Nimis angusta res est nusquam errare, In many things we offend all. {James 3:2} But as David saw nothing in lame Mephibosheth but what was lovely, because he saw in him the features of his friend Jonathan; so God, beholding his offending people in the face of his Son, takes no notice of anything amiss in them. They are, as that tree of paradise, {Genesis 3:6} fair to his eye, and pleasant to his palate; or as Absalom, in whom there was no blemish from head to foot, so are they irreprehensible and without blemish before the throne of God. {Revelation 14:5}
+
+{a} Calab of Calol, to profit.
 
 ## 4:8 :: geneva
 (d) Christ promises his Church to call his faithful from all the corners of the world.
@@ -569,6 +2697,83 @@ look from the top of Amana, from the top of Shenir and Hermon, from the lions' d
 Now these words may be considered as a call of Christ to his people, to come out from among wicked men, comparable to such creatures; and he makes use of two arguments to enforce it: the one is taken from the nature of such men, and the danger of being with them; who are like to lions, for their cruel and persecuting temper; and to leopards, for their being full of the spots of sin; and for their craftiness and malice, exercised towards those who are quiet in the land; and for their swiftness and readiness to do mischief; wherefore it must be both uncomfortable and unsafe to be with such persons: the other argument is taken from their enjoyment of Christ's company and presence, which must be preferable to theirs, for pleasure, profit, and safety, and therefore most eligible. Besides, Christ chose not to go without his church; she was so fair, as before described, and so amiable and lovely in his sight, as follows.
 
 (u) "venies", Pagninus, Montanus, Mercerus, Junius & Tremellius. (w) Plin. Nat. Hist. l. 5. c. 22. Mela de Situ Orbis, l. 1. c. 12. Solin. Polyhistor. c. 51. (x) Geograph. l. 5. c. 8. (y) Antiqu. l. 5. c. 6. s. 1.((z) De Animal. l. 5. c. 56. (a) Aristot. Hist. Animal. l. 6. c. 3, Plin. Nat. Hist. l. 8. c. 16. (b) Vid. Ignatii Epist. ad Roman. p. 58. Brocard. in Cocceii Lexic. p. 123. (c) Geograph. l. 14. p. 465. & l. 16. p. 517. (d) Pharsalia, l. 3. v. 244. "vencre feroces, et cultor", Amana. (e) Ad Attic. l. 5. Ephesians 20. (f) Theatrum Terrae Sanctae, p. 186.
+
+## 4:8 :: poole
+Come with me unto the mountains of myrrh, &c., mentioned Son 4:6,
+
+from Lebanon, a known mountain in the north of Canaan, which is sometimes mentioned as a pleasant and glorious place, as Son 5:15; Isa 35:2; Hos 14:6, &c., in regard of its goodly cedars; and sometimes as a barren wilderness, as Isa 29:17, and seat of wild beasts, as 2Ki 14:9, &c. Which latter sense seems more agreeable, both to the opposition which is here tacitly made between this mountain and the mountain of myrrh, and to the quality of the other mountains here joined with Lebanon, and to the last clause of the verse. My spouse; this is the first time that Christ gives her this name, which he now doth, both to encourage and oblige her to go with him. Look to the place to which I invite thee to go, which from those high mountains thou mayst easily behold, the sight of which will certainly inflame thee with desire to go thither. He alludes to Moses’s beholding the Promised Land from Mount Pisgah.
+
+Amana; not that Amana which divided Syria from Cilicia, which was too remote from these parts, but another of that name, not far from Lebanon.
+
+Shenir and
+
+Hermon may be the names of two tops of the same mountain, as Horeb and Sinai seem to have been. Or, Shenir or (the copulative and being put disjunctively for or, as it is in many places, which have been observed before)
+
+Hermon, for this mountain is called both Shenir and Hermon, Deu 3:9, and the latter name, Hermon, may be added to the former, as being better known to the Israelites.
+
+From the lions’ dens, from the mountains of the leopards; from these or other such-like mountains, which are inhabited by lions and leopards; which seems to be added as an argument to move the spouse to go with him, because the places where now she was were not only barren, but also dangerous, as being the habitations of tyrants and persecutors, and wild or savage people, who are oft described by the names of wild beasts, whose natures they have, and whose practices they imitate.
+
+## 4:8 :: barnes
+The order and collocation of words in the Hebrew is grand and significant. With me from Lebanon, O bride, with me from Lebanon thou shalt come, shalt look around (or wander forth) from the height (literally “head”) of Amana, from the height of Shenir and Hermon, from dens of lions, from mountain-haunts of leopards. It is evidently a solemn invitation from the king in the sense of Psa 45:10-11. Four peaks in the same mountain-system are here named as a poetical periphrasis for northern Palestine, the region in which is situated the native home of the bride.
+
+(1) Amana (or Abana, 2Ki 5:12), that part of the Anti-libanus which overlooks Damascus.
+
+(2) Shenir or Senir, another peak of the same range (according to Deu 3:9, the Amorite name for Hermon, but spoken of here and in 1Ch 5:23 as distinct from it).
+
+(3) Hermon, the celebrated mountain which forms the culminating point of the Anti-libanus, on the northeastern border of the holy land.
+
+(4) Lebanon, properly the western range overlooking the Mediterranean, but here used as a common designation for the whole mountain system.
+
+Leopards are still not unfrequently seen there, but the lion has long since disappeared.
+
+## 4:8 :: clarke
+Verse 8. My spouse.] The כלה callah which we translate spouse, seems to have a peculiar meaning. Mr. Harmer thinks the Jewish princess is intended by it; and this seems to receive confirmation from the bridegroom calling her sister, So 4:9, that is, one of the same stock and country; and thus different from the Egyptian bride.
+
+Mr. Harmer's opinion is very probable, that TWO queens are mentioned in this song: one Pharaoh's daughter, the other a Jewess. See his outlines. But I contend for no system relative to this song.
+
+Look from the top of Amana, c.] Solomon, says Calmet, by an admirable poetic fiction, represents his beloved as a mountain nymph, wholly occupied in hunting the lion and the leopard on the mountains of Lebanon, Amana, Shenir, and Hermon. As a bold and undisciplined virgin, who is unwilling to leave her wild and rural retreats, he invites her to come from those hills and promises to deck her with a crown and to make her his bride. Thus the poets represent their goddess Diana, and even Venus herself: -
+
+Per juga, per sylvas, dumosaque saxa vagatur
+
+Nuda genu, vestem ritu succincta Dianae;
+
+Hortaturque canes; tutaeque animalia praedae,
+
+Aut pronos lepores, aut celsum in cornua cervum,
+
+Aut agitat damas: at fortibus abstinet apris.
+
+MET. lib. x., ver. 535.
+
+Now buskin'd like the virgin huntress goes
+
+Through woods, and pathless wilds, and mountain snows.
+
+With her own tuneful voice she joys to cheer
+
+The panting hounds that chase the flying deer.
+
+She runs the labyrinth of the fearful hares,
+
+But fearless beasts and dangerous prey forbears.
+
+Mount Libanus separates Phoenicia from Syria. Amanus is between Syria and Silicia. Shenir and Hermon are beyond Jordan, to the south of Damascus and Mount Libanus, and northward of the mountains of Gilead. Hermon and Shenir are but different parts of the same chain of mountains which separates Trachonitis, or the country of Manasses, from Arabia Deserta. For these places, see 2Kg 5:12, and De 3:9, where they are probably meant.
+
+## 4:8 :: trapp
+Song of Solomon 4:8 Come with me from Lebanon, [my] spouse, with me from Lebanon: look from the top of Amana, from the top of Shenir and Hermon, from the lions’ dens, from the mountains of the leopards.
+
+Ver. 8. Come with me from Lebanon, &c.] Or, Thou shalt come with me - by way of promise. And it is doubled for more certainty; q.d., Nothing shall hinder thee, but thou shalt indeed come with me, and enjoy my continual presence. This she had begged hard for in the former chapters, and this she is now sweetly assured of, with a new largesse of love sealed up in the kindest compellation, "spouse," which signifies the wife married and already joined to her husband. Yea, in the next verse he calleth her both "sister" and "spouse." The nearest affinity is spouse, and the nearest blood sister. Thus Christ is better to his people than their prayers - better than their hopes. Hezekiah asked one life; God gave him two, adding fifteen years to his days. David asked life, and God "gave him life for ever and ever." {Psalms 21:4} "Hitherto ye have asked me nothing," {John 16:24} saith Christ; that is, nothing to what I am ready to give you. He stands disposed to his suitors, as Naaman did toward Gehazi. {2 Kings 5:22-23} Gehazi asked but one talent. Nay, take two, saith Naaman; one is too little, take two. And he pressed him, and heaped them upon him. God deals with his servants as the prophet did with that widow, when he bade her borrow vessels, and the cruse never ceased running till there was no room. {2 Kings 4:1-7} Or as he dealt with the Shunammite in the same chapter, when he bade her ask what she needed, and she found not anything to request at his hands; he sends for her again, and makes her a free promise of that which she most wanted and desired, and tells her that God would give her a son.
+
+From Lebanon, look from the top of Amana.] Or Abanah, as the river running under it was called. {2 Kings 5:12} And Strabo saith, {a} that it was a mountain forcibly possessed by many tyrants. Of Shenir and Hermon, see Deuteronomy 3:9. These all were haunted with wild beasts, even Lebanon also, {2 Kings 14:9} though otherwise a pleasant and plentiful place. {Deuteronomy 3:25} Hereby is signified, that the Lord Christ from all parts will call and collect unto himself a people; and although he find them lions and leopards, as here, untameable and untractable, he will soon subdue them to the obedience of the faith, so that "the lion shall dwell with the lamb, and the leopard lie down with the kid." {Isaiah 11:6} All bloodiness and rapine shall be laid aside, as it was with the wild beasts in Noah’s ark. Thus Paul, that ravening wolf of the tribe of Benjamin, {Genesis 49:27} is made to "preach the faith which once he destroyed." {Galatians 1:23} Thus the ancient Britons, our forefathers, though like that demoniac in the Gospel, "fierce above measure," and inhospitable savages, so that the Romans could not come at them, Christo tamen subditi, saith Tertullian; yet they were easily subdued by Christ; and then sensim evanuit feritas indies, exulavit immanitas, corruit crudelitas, {b} saith one, they were suddenly and strangely altered - not civilised only, but sanctified. So was Justin Martyr, Cyprian, Augustine, Vergerius, Latimer, Julius Palmer, that Popish priest of Canterbury, who said mass on one day, and the next day after came into the pulpit and made a long sermon against it, desiring the people to forgive him, for he had betrayed Christ, &c. As long before him, in Wycliffe’s days, and by his means, one that was the Pope’s chaplain renounced him, professing that he came out of his order, as out of the devil’s nest, &c. And although not a scholar in Oxford would look upon the good Bishops Ridley and Cranmer, prisoners in Bocardo, but generally set against them, yet the whole body of that university gave a glorious testimony under their public seal of Wycliffe’s religious life, profound learning, orthodox opinions, exquisite writings, all furthest from any stain of heresy. {c} See what Christ can do where he pleaseth to come in by his mighty Spirit.
+
+{a} Lib. xiv.
+
+{b} Bond in Horat. Carm., lib. iii. od. 3.
+
+{c} Acts and Mon., 924 and 1555. - Ibid., Anno 1755. - Speed, 761. - Acts and Mon., 1565. - Speed, ibid.
+
+## 4:8 :: wesley
+Come - Unto the mountains of myrrh. Look - To the place to which I invite thee to go, which from those high mountains thou mayest easily behold. Of Leopards - From these or other mountains, which are inhabited by lions and leopards. This seems to be added as an argument to move the spouse to go with him, because the places where now she was, were not only barren, but also dangerous.
 
 ## 4:9 :: geneva
 (e) Christ calls his Church sister in respect that he had taken the flesh of man. (f) In that he made his Church beautiful and rich, he loved his gifts in her.
@@ -586,6 +2791,49 @@ with one chain of thy neck; with the several graces of the Spirit, linked togeth
 
 (g) "Sive tibi conjux, sive futura soror", Tibullus. (h) "vulnerasti cor meum", V. L. so Ben Melech; and Kimchi Sepher Shorash. rad.  (i) Jarchi, David de Pomis, Lexic fol. 69. 3.((k) "Cor copulasti mihi", Buxtorf. Hottinger. Smegma, p. 164. Vid. Misn. Sabbat, c. 5. s. 2.((l) "Occupasti", Lutherus, Marckius; "vendicasti", Tigurine version. (m) "Animasti me", Cocceius, Schmidt. (n) Tertuilian. de. Virg. Veland. c. 17. Le Bruyn's Voyage to the Levant, ch. 40. p. 157. (o) See Prov. vi. 25. So the poet says of Helena,  '   , Theocrit. Idyll. 18. "Perque tuos oculos qui rapuere meos", Ovid. Amor. l. 3, Eleg. 10. Vid. Barthii ad Claudian. Nupt. Honor. v. 6. (p)  "uno aspecto oculorum tuorum", Junius & Tremellius, so Ainsworth. (q) '  ' , Theocrit. Idyll. 5.
 
+## 4:9 :: poole
+Thou hast ravished my heart; I am overcome with thy beauty, and therefore am so desirous of thy company.
+
+My sister; so he calls her, partly because both he and she had one and the same father, to wit, God, yea, and mother too, being both at this time born in and of the commonwealth and church of Israel; and partly to show the greatness of his love to her, which is such, as cannot be sufficiently expressed by any one relation, but must borrow the perfections and affections of all to describe it.
+
+With one of thine eyes; with one glance of one of thine eyes: by which phrase he intimates the modesty and humility of the church, which was ashamed or afraid to look fully and directly upon the Bridegroom with both her eyes; and withal alludes to the ancient custom of virgins, who used to cover their faces with a veil, and to look out only with one of their eyes for the direction of their steps. By this one eye he seems to mean that fundamental grace of faith, by which Christians look upon Christ, and discern his beauty, and which is precious in the sight of God and of Christ.
+
+With one chain of thy neck; with one of those other graces and perfections wherewith thou art adorned. How then should I be ravished if thou didst discover both thine eyes, and thy whole countenance, and all thy excellent gifts and graces!
+
+## 4:9 :: barnes
+The similes employed refer to the graces of adornment, speech, and gesture, as expressions of inward character and sentiment.
+
+Son 4:9
+
+With one of thine eyes - Rather, with one look of thine.
+
+Son 4:11
+
+Honeycomb - literally, Thy lips distill a dropping (of pure honey). Compare the marginal references.
+
+## 4:9 :: clarke
+Verse 9. Thou hast ravished my heart] לבבתני libbabtini, "Thou hast hearted me," i.e., taken away my heart; as we say, "He has barked the tree," i.e., he has stripped it of its bark; "He has fleeced the flock," i.e., deprived them of their wool.
+
+With one of thine eyes] באצד מעיניך beachad meeynayich. This has been thought a harsh expression, and various emendations have been sought. The Masoretes have put beachath, "at once," in the margin; and this is confirmed by twenty of Kennicott's MSS. but De Rossi does not notice it. It is scarcely necessary; the sense to me is clear and good without it. "Even one of thine eyes, or one glance of thine eyes, has been sufficient to deprive me of all power; it has completely overcome me;" for glance may be understood, and such forms of speech are common in all languages, when speaking on such subjects. If even taken literally, the sense is good; for the poet may refer to a side glance, shot in passing by or turning away, where only one eye could be seen. I think this a better sense than that which is obtained from the Masoretic emendation.
+
+With one chain of thy neck] Probably referring to the play of the cervical muscles, rather than to necklaces, or ringlets of hair.
+
+## 4:9 :: trapp
+Song of Solomon 4:9 Thou hast ravished my heart, my sister, [my] spouse; thou hast ravished my heart with one of thine eyes, with one chain of thy neck.
+
+Ver. 9. Thou hast ravished mine heart, &c.] Thou hast caught it, and carried it from me, so that I am least master of it; for Animus est potius ubi amat, quam ubi animat, {a} The heart is the place where it loves, and not where it lives. The Hebrew is, "Thou hast behearted me" (as we say, one is beheaded, behipt, &c.). Thou hast robbed me of my heart, and laid thyself in the room; thy love is fixed in the table of my heart, so the Chaldee expoundeth it. Excellently spake he, {b} who called the Holy Scripture Cor et animam Dei, the heart and soul of God: and another {c} father is bold to say, Cor Pauli, est cor Christi, Christ and Paul had exchanged hearts as it were. For, "we have the mind of Christ," {1 Corinthians 2:16} saith he, - communication of Christ’s secrets. And surely when the saints hide Christ’s words in their hearts, as his mother Mary did, when they give themselves wholly up to it, as the Macedonians did, so that the word of Christ, "indwells richly in them in all wisdom," {Colossians 3:16} and he by his Spirit putteth "his laws into their minds," so that they assent unto them, and "into their hearts," {Hebrews 8:10} so that they consent unto them, and have the comfort, feeling, and fruition of them, then is his heart ravished with his own handiwork; then is he so far in love with such a soul, as that, Esther like, she may have anything of the King. "The King is not he that can do anything against you"; {Jeremiah 38:5} Christ saith seriously so. His heart is become a very lump of love toward his sister, as nearest unto him in consanguinity, his spouse is nearest also in affinity, Sanctior est copula cordis, quam corporis. Christ is endeared to his people in all manner of nearest relations. For whosoever shall do the will of his Father, the same is his brother, and sister, and mother; {Matthew 12:50} "And in every nation he that feareth God, and worketh righteousness, is accepted of him." {Acts 10:35}
+
+With one of thine eyes.] With that single eye of thine, {Matthew 6:22} that looks on me singly abstracted from all other things, and affects thine heart with pure love to me for myself, more than for my Love Tokens; that eye of faith that looks up to my mercy seat, yea, that pierceth heaven, as St Stephan’s bodily eye did, he being "full of the Holy Ghost, looked up steadfastly into heaven, and saw Jesus standing on the right hand of God." {Acts 7:55} Heaven is so high above the earth, that it is a just wonder that we can look up to so admirable a height, and that the very eye is not tired in the way. But faith hath a visive faculty peculiar to itself; it is the evidence of things not seen, {Hebrews 11:1} while it "looks not at the things which are seen" - scil., with the eye of sense - "but at the things that are not seen," viz., but by the eye of faith, {2 Corinthians 4:18} whereby Moses "saw him who is invisible." {Hebrews 11:27} Let as many as would "behold the King in his beauty," study Moses’ optics, get a patriarch’s eye, "see Christ’s day afar off," as Abraham did, and "set him at their hand," as David. {Psalms 16:11} "So shall the King greatly desire their beauty," yea, set them at his right hand with the queen, his spouse, in gold of Ophir. {Psalms 45:9; Psalms 45:11} But then Christ must see their chain of obedience, as well as their eye of faith, even the whole chain of spiritual graces linked one to another. These are the daughters of faith, and good works, the products of them, are the fruits of faith. As chains adorn the neck, so do true virtues a true Christian; these as chains are visible and honourable testimonies of a lively faith, which works by love. These make the true Manlii Torquati {See Trapp on "Song of Solomon 1:10"}
+
+{a} Augustine.
+
+{b} Greg. in Rev. iii.
+
+{c} Chrysost.
+
+## 4:9 :: wesley
+My sister - So he calls her to shew the greatness of his love, which cannot sufficiently be expressed by any one relation. With one - With one glance. One chain - With one of those other graces and perfections wherewith thou art adorned.
+
 ## 4:10 :: gill
 How fair is thy love, my sister, my spouse!.... Of these titles; see Gill on Sol 4:8; See Gill on Sol 4:9; and of the love of the church to Christ; see Gill on Sol 1:3; here said to be "fair", lovely and delightful, grateful and acceptable; as it is to Christ, in the several acts and effects of it, and therefore the word is plural, "thy loves" (r); being exceeding beautiful in his eye, and extremely well pleasing to him; therefore says, "how fair!" as admiring it, it being hard to say how fair it was; and this appears from the large manifestations of Christ's love to those that love him; and from his causing all things to work together for the good of such; and from his preparing and laying up things, unseen and unheard of, for them;
 
@@ -594,6 +2842,32 @@ how much better is thy love than wine! which is saying the same thing of her lov
 and the smell of thine ointments than all spices! the same with Christ's ointments, commended Sol 1:3; namely, the graces of the Spirit, which are in Christ without measure, and from him communicated to his people; and when exercised by them, are very delightful to him, and preferred by him to "all spices": even to all those used in the holy anointing oil, typical of them, Exodus 30:23.
 
 (r) "amores tui", Pagninus, Montanus, &c.
+
+## 4:10 :: poole
+How fair, how amiable and acceptable to me, is thy love! I do not disdain thy love, as I might do, but take it kindly, and prize it highly.
+
+How much better is thy love than wine! of which See Poole "Son 1:2", See Poole "Son 1:4".
+
+Of thine ointments; of the gifts and graces of God’s Spirit, wherewith thou art anointed. Compare Isa 61:1; 1Jo 2:20,27.
+
+## 4:10 :: clarke
+Verse 10. How much better is thy love] דדיך dodayich; Hebrew. μαστοισου; Septuagint. Ubera tua; Vulgate. "Thy breasts." And so all the versions, except the Chaldee.
+
+Smell of thine ointments] Perfumes.
+
+## 4:10 :: trapp
+Song of Solomon 4:10 How fair is thy love, my sister, [my] spouse! how much better is thy love than wine! and the smell of thine ointments than all spices!
+
+Ver. 10. How fair is thy love.] Heb., Loves, in the plural, noting not only their multitude, but excellence also, such as do far preponderate all carnal affections. These are said to be inexpressibly fair and lovely (noted by the exclamation and repetition here used, as if words were too weak to utter it), because (1.) It is undissembled - a man may paint fire, but he cannot paint heat; a man may dissemble actions in religion, but he cannot dissemble affections - (2.) It is rare, and in respect of common Christians it may be said, as in Ephesians 3:19, to "pass knowledge," since most have little of the life of it in their breasts, less of the light and lustre of it in their lives.
+
+How much better is thy love than wine.] This same she had said of him in Song of Solomon 1:2. Now he returns it upon her, as is usual among lovers. He had confessed himself ravished with her love. {Song of Solomon 4:9} Now here he shows why he was so. He found her not lovely only, but loving; he had made her so, aud now takes singular delight and complacency in his own work, as once he did in his work of creation. He well perceived that he had not lost his love upon his Church, as David did upon his Absalom, as Paul did upon his Corinthians (of whom he complains, that the more he had loved, the less he was beloved), as Job upon his miserable comforters, whom he compares to the brooks of Tema, that in a moisture swell, in a drought fail. {Job 6:15-17} But Christ finds no such fickleness or false heartedhess in his beloved - he had love for love; and as he had been a sweet friend to her, so was she to him. Her love was better than the best wine (which yet is both costly and comfortable), yea, than all the delights that this life can afford; so much is implied by "wine" here, and so he is pleased to esteem it. Unworthy she of so kind acceptance of that little she can do this way, if she do not her utmost; if she cry not out with her son David, "I will love thee dearly," or entirely, with mine utmost bowels - with the same tenderness of affections as is in mothers towards the fruit of their bodies, so the Hebrew word signifies. {Psalms 18:1} And again, "I love" (so he abruptly expresseth himself by a passionate pang of love), "because the Lord hath heard the voice of my supplications," &c. {Psalms 116:1} He saw, and we may all see, so much cause to love the Lord, as that he must needs be a monster, and not a man, that loves not the Lord Jesus Christ in sincerity. It was a miracle that those worthies in Daniel should be in the midst of a fiery furnace, and not burn. It is no less that men should be in the midst of mercies on all hands, and not love Christ. It would be as great a wonder men should fail here, as for a river to run backwards. "I have drawn them by the bands of love, by the cords of a man," {Hosea 11:4} that is, with reasons and motives of love befitting the nature of a man, of a rational creature. But most men, alas! (and those that profess to be the children of the Church too), move like the river Araris, backward or forward, who can tell? {a} This is to give Christ vinegar for wine; this is as lukewarm water to his nice and nauseating stomach. {Revelation 3:16} There is a prophecy reported in Telesphorus, that Antichrist shall never overcome Venice, nor Paris, nor London. But we have a more certain word, and let us take heed, lest for our lukewarmness Christ spew us out of his mouth. What hath been the opinion and fear of some not inconsiderable divines, that Antichrist, before his abolition, shall once again overflow the whole face of the west, and suppress the whole Protestant Churches for a punishment of their loss of their first love, I pray Christ to avert.
+
+And the smell of thine ointments, than all spice!] That is, Of thy sweet graces actuated and exercised. {Psalms 89:20 John 1:20; John 1:27} It was an aggravation of the fall of Saul, that he fell "as though he had not been anointed"; {2 Samuel 1:21} so for the saints to fall from their first love or from their own steadfastness. Such a dead fly will cause their once sweet ointments to send forth a stinking savour. {Ecclesiastes 10:1} Corruptio optimi est pessima. The best things are the worst things I corrupt.
+
+{a} Oculis in utram partem fluat iudicari non potest. - Caesar. de bello Gal., lib. i.
+
+## 4:10 :: wesley
+Fair - How amiable and acceptable to me. Ointments - Of the gifts and graces of God's Spirit, wherewith thou art anointed.
 
 ## 4:11 :: geneva
 (g) Because of your confession and thanksgiving.
@@ -611,12 +2885,133 @@ and the smell of thy garments is like the smell of Lebanon; the ancients formerl
 
 (s) Vid. Theocrit. Idyll. 21. v. 26, 27. Homer. Iliad. 1. v. 249. (t) Plauti Asinaria, Acts 3. Sc. 3. v. 24. (u) Vid. Cohen de Lara, Ir David, p. 52. The word is used in T. Hieros. Challah, fol. 57. 4. (w) Athenaeus, l. 1. c. 8. p. 9. & l. 14. c. 13. p. 644. Suidas in voce,  Aristoph. Pax, & Florent. Christian. in ibid. p. 633. (x) Lib. de Bono Sapore, c. 4. (y) Lactant. de Fals. Relig. l. 1. c. 22. See Isaiah 7.15. (z) Nemea, Ode 3. d. 10, 11. (a) Trucul. Acts 1. Sc. 2. v. 75, 76, (b) "Nec pigeat tritum niveo cum lacte papaver sumere, et expressis, mella liquata favis", Ovid. Fasti, l. 4. v. 149, 150. (c) , Homer. Odyss. 5. v. 264. & 21. v. 52.
 
+## 4:11 :: poole
+Thy lips drop as the honey-comb; thy speeches both to me in prayer and praises, and to men for their edification, are highly acceptable to me.
+
+Honey and milk; words more sweet and comfortable than honey or milk.
+
+Under thy tongue; by which phrase he may possibly intimate that her words were not uttered in hypocrisy, or with evil design, as many fair and smooth speeches are, but proceed from her very heart, which is under her tongue, as mischief is said to be under his tongue, Psa 10:7, who devised it in his heart. The smell of thy garments; of that righteousness wherewith I have clothed and adorned thee. Christ and the graces of the Spirit are oft, compared to garments, as Rom 13:14; Eph 4:24; 1Pe 5:5.
+
+The smell of Lebanon; which is also mentioned and commended Hos 14:6, which must needs be very sweet and grateful in regard of the great numbers of sweet-smelling spices and trees which grew in that mountain.
+
+## 4:11 :: clarke
+Verse 11. Thy lips - drop as the honey-comb] Thy words are as delicious to my heart as the first droppings of the honey-comb are to the palate.
+
+Honey and milk are under thy tongue] Eloquence and persuasive speech were compared among the ancients to honey and milk.
+
+Thus Homer, Iliad, lib. i., ver. 247: -
+
+Τοισι δε Νεστωρ
+
+Ηδυεπης ανορουσε, λιγυς Πυλιων αγορητης.
+
+Του και απο γλωσσης μελιτος γλυκιων ῥεεν αυδη.
+
+Experienced Nestor, in persuasion skill'd,
+
+Words sweet as honey from his lips distill'd.
+
+But the figure is common to all writers and languages. A similar expression will be seen in the Gitagovinda.
+
+## 4:11 :: trapp
+Song of Solomon 4:11 Thy lips, O [my] spouse, drop [as] the honeycomb: honey and milk [are] under thy tongue; and the smell of thy garments [is] like the smell of Lebanon.
+
+Ver. 11. Thy lips, O my spouse, drop as an honeycomb.] Heb., Drop the honeycomb. So Christ calls the doctrines and prayers of the Church, her thanksgivings, confessions, conferences, &c., which are things most pleasing to Christ, and do much comfort and edify the faithful. That golden mouthed preacher did so please the people, that it was grown to a proverb, Better the sun shine not, than Chrysostom preach not. Bilney the martyr, a little before he was burned, entreated much on that text, {Isaiah 43:2} "Fear not; when thou walkest through the fire, thou shalt not be burnt, neither shall the flame kindle upon thee"; so that some of his friends present took such sweet fruit thereby, saith Mr Foxe, {a} that they caused the whole sentence to be fair written in tables, and some in their books; the comfort whereof in several of them was never taken away from them to their dying day. The same author saith {b} of Bishop Ridley, martyr, that he usually preached every Sunday and holiday, to whose sermons the people resorted, swarming about him like bees, and coveting the sweet juice of his heavenly doctrine. How pleasant and profitable to Latimer was the private conference he had with Bilney! and the like benefit had Ridley by Bradford, Luther by Staupicius, Galeacius by Peter Martyr, Junius by a countryman of his not far from Florence. Oο και απο γλωττης μελιτος γλυκιων ρεεν αυδη. {c}
+
+Honey and milk are under thy tongue.] The language of Canaan is thy proper dialect; for Canaan was a land that flowed with milk and honey - with things both pleasant and profitable. Yea, I doubt not, saith an interpreter, but that under these terms the Holy Ghost meaneth fit food, as well for strong men as for weak ones in the Church. Milk most properly belongs to children; {1 Corinthians 3:2 Hebrews 5:12-13} and honey to them of more strength, as examples of the word and reason itself teacheth sufficiently, in Jonathan, {1 Samuel 14:27} and John Baptist. {Matthew 3:4} By these comparisons also may well be understood the good housekeeping that is in Christ’s Church. Honey and milk she hath ever at hand. And why hath he put these provisions under her tongue, but that she should look to lip feeding? {Proverbs 10:22} Let our words be "always with grace." {Colossians 4:6} Mel in ore, verba lactis, this becomes the Church’s children. Fel in corde, fraus in factis, is for those brats of fathomless perdition, that have adders’ poison under their lips, {Psalms 140:3} that being "in the gall of bitterness and bond of perdition," show themselves by their words and actions to be the sons of the sorceress, the seed of the adulterer and of the whore, whose lips also drop the honeycomb, but her end is bitter as wormwood. {Proverbs 5:3-4 Isaiah 57:3}
+
+And the smell of thy garments is like the smell of Lebanon.] Which was passing pleasant, by reason of the odoriferous and sweet smelling trees that grew there. Now what are these garments but the Church’s inward graces, say some; outward behaviour, say others, which is most gracious, amiable, and sweet, as far above all worldly grace as the smell of Lebanon is above the savour of common woods.
+
+{a} Acts and Mon., 923.
+
+{b} Ibid., 1559.
+
+{c} Homer.
+
+## 4:11 :: wesley
+Thy lips - Thy speeches both to me in prayer and praises, and to men for their edification, are highly acceptable to me. Milk - Words more sweet and comfortable than honey or milk. Garments - Of that righteousness wherewith I have adorned thee. Lebanon - Which was very sweet and grateful in regard of the great numbers of sweet - smelling spices and trees which grow on that mountain.
+
 ## 4:12 :: gill
 A garden enclosed is my sister, my spouse,.... At a little distance from Bethlehem are pools of water, and below these runs a narrow rocky valley, enclosed on both sides with high mountains which the friars, as Mr. Maundrell says (d) will have to be the enclosed garden here alluded to; but it is more likely that the allusion is to a garden near Jerusalem, called the king's garden, Adrichomius (e) makes mention of, which was shut up, and only for the king's use and pleasure: to which the church may be compared; for its being distinguished from the world's wide waste, by the sovereign grace of God; and for the smallness of it in comparison of that; and for its pleasantness and fruitfulness, having pleasant and precious plants of great renown; or consisting of persons of different gifts and graces; in whose hearts these are not naturally, or do not grow there of themselves; but are sown or planted and raised up by the Spirit of God, for which the fallow ground of their hearts is thrown up: and that everything may be kept in good order, as in a garden, the plants are watered with the grace of God; the trees of righteousness are pruned by Christ's father, the vinedresser; the fences are kept up, and the whole is watched over night and day; and here Christ, the owner of it, takes his delightful walks, and grants his presence with his people. And the church is like an "enclosed" garden; for distinction, being separated by the grace of God, in election, redemption, effectual calling, &c. and for protection, being encompassed with the power of God, as a wall about it; and for secrecy, being so closely surrounded, that it is not to be seen nor known by the world; and indeed is not accessible to any but to believers in Christ; and is peculiarly for his use, who is the proprietor of it; see Sol 4:16;
 
 a spring shut up, a fountain sealed; the allusion may be to the sealed fountains great personages reserved for their own use; such as the kings of Persia had, of which the king and his eldest son only might drink (f); and King Solomon might have such a spring and fountain in his garden, either at Jerusalem or at Ethan, where he had pleasant gardens, in which he took great delight, as Josephus (g) relates: and near the pools, at some distance from Bethlehem, supposed to be his, is a fountain, which the friars will have to be the sealed fountain here alluded to; and, to confirm which, they pretend a tradition, that Solomon shut up these springs, and kept the door of them sealed with his signet, to preserve the waters for his own drinking; and Mr. Maundrell (h), who saw them, says it was not difficult so to secure them, they rising underground, and having no avenue to them, but by a little hole, like to the mouth of a narrow well. Now the church may be thus compared, because of the abundance of grace in her, and in each of her members, which is as a well of living water, springing up unto everlasting life, John 4:14; and because of the doctrines of the Gospel, called a fountain, Joel 3:18; with which Gospel ministers water the plants in Christ's garden, the members of the church; whereby they are revived, refreshed, and flourish; and their souls become as a watered garden, whose springs fail not. Though some read this clause in connection with the former; "a garden enclosed art thou, with a spring" or flow of water "shut up, and with a fountain sealed" (i); meaning Christ and his fulness; from whence all grace is received by the church and its members; and with which they are supplied, and their souls are watered: and the phrases, "shut up" and "sealed", which, whether applied to the doctrines of grace and truth, in and from Christ, may denote the secrecy and safety of them from the men of the world; or to the grace of Christ, communicated by him to the saints, may denote the security of it, the invisible operations of it, and the sole exercise of it on him: for these phrases denote the inviolable chastity of the church to Christ, in her faith, love, service, and worship; see Proverbs 5:15; and are used in the Jewish writings (k), to express the chastity of the bride. Ambrose affirms (l), that what Plato (m) says concerning Jove's garden, elsewhere called by him the garden of the mind, is taken out of Solomon's Song.
 
 (d) Journey from Aleppo, &c. p. 89. Edit. 7. (e) Theatrum Terrae Sanctae, p. 170. (f) Theatrum Deipnosoph. l. 12. c. 2. p. 515. (g) Antiqu. l. 8. c. 7. s. 3. Vid. Adrichom. p. 170. (h) Journey from Aleppo &c. p. 88, 89. (i) "Cum fluctu obserato, cum fonte obsignato", Marckius, so some in Michaelis. (k) T. Bab. Yoma, fol. 75. Apud Wagenseil. Sota, p. 240. Seder Tephillot, fol. 203. 1. Ed. Basil. vid. Targum, Jarchi & Aben Ezra in loc. (l) De Bono Mortis, c. 5. (m) In Sympos. p. 1194.
+
+## 4:12 :: poole
+A garden, for order and beauty, for pleasant walks, and flowers, and fruits.
+
+Enclosed; either,
+
+1. Defended by the care of my providence; or,
+
+2. Reserved for my proper use. She will not admit of other lovers, either false teachers or worldly lusts, but keeps herself close for me. She is chaste, and pure, and modest, as virgins are or should be.
+
+A spring; either,
+
+1. For others, sending forth the wholesome streams of saving doctrine, for the refreshing, and healing, and cleansing of those who receive it. Or,
+
+2. Within herself, being well watered, i.e. replenished with spiritual graces and blessings, which are frequently compared to waters, both in the Old and New Testament, as Isa 44:3; Joh 4:10; 7:38, for which the church is compared to a watered garden, or a spring of water, Isa 58:11.
+
+Shut up; either,
+
+1. To preserve it from all pollution or injury; or,
+
+2. To reserve it for the use and service of its owner, for which reason springs were shut up in those countries where water was scarce and precious, as Gen 29:3.
+
+A fountain sealed; the same thing is here repeated in other words.
+
+## 4:12 :: barnes
+The loveliness and purity of the bride are now set forth under the image of a paradise or garden fast barred against intruders, filled with rarest plants of excellent fragrance, and watered by abundant streams. Compare Pro 5:15-20.
+
+Son 4:12
+
+A fountain sealed - i. e., A well-spring covered with a stone Gen 29:3, and sealed with “the king’s own signet” (Dan 6:17; compare Mat 27:66).
+
+Son 4:13
+
+Orchard - This is the renderlng here and in Ecc 2:5 of “pardes” (see Neh 2:8 note). The pomegranate was for the Jews a sacred fruit, and a characteristic product of the land of promise (compare Exo 28:33-34; Num 20:5; Deu 8:8; 1Ki 7:18, 1Ki 7:20). It is frequently mentioned in the Song, and always in connection with the bride. It abounds to this day in the ravines of the Lebanon.
+
+Camphire - Cyprus. See Son 1:14 note.
+
+Son 4:13-15
+
+Seven kinds of spices (some of them with Indian names, e. g. aloes, spikenard, saffron) are enumerated as found in this symbolic garden. They are for the most part pure exotics which have formed for countless ages articles of commerce in the East, and were brought at that time in Solomon’s ships from southern Arabia, the great Indian Peninsula, and perhaps the islands of the Indian Archipelago. The picture here is best regarded as a purely ideal one, having no corresponding reality but in the bride herself. The beauties and attractions of both north and south - of Lebanon with its streams of sparkling water and fresh mountain air, of Engedi with its tropical climate and henna plantations, of the spice-groves of Arabia Felix, and of the rarest products of the distant mysterious Ophir - all combine to furnish one glorious representation, “Thou art all fair!”
+
+## 4:12 :: clarke
+Verse 12. A garden enclosed - a spring shut up, a fountain sealed.] Different expressions to point out the fidelity of the bride, or of the Jewish queen. See the outlines. She is unsullied, a chaste, pure virgin. None has ever entered into this garden; none has yet tasted of this spring; the seal of this fountain has never been broken. Among the Athenians, the interior part of the house, called the women's apartment, was not only locked but sealed; so Aristophan., Thesmoph. ver. 422: -
+
+Ειτα δια τουτον ταις γυναικωνιτισιν
+
+Σφραγιδας εμβαλλουσιν ηδη και μοχλους.
+
+And on this account, to the women's apartment
+
+They place seals as well as bolts.
+
+And seal, as applicable to chaste conduct, is a phrase well known to the Greeks. AEschylus, in the Agamemnon, praises a woman, σημαντη ριον ουδεν διαφψειρασαν, who had not violated her seal of conjugal faith. But Nonnus, lib. ii., uses the form of speech exactly as Solomon does with reference to a pure virgin; he says, Αψαυστον ἑης σφρηγιδα κορειης; "She had preserved the seal of her virginity untouched." All this is plain; but how many will make metaphors out of metaphors!
+
+## 4:12 :: trapp
+Song of Solomon 4:12 A garden inclosed [is] my sister, [my] spouse; a spring shut up, a fountain sealed.
+
+Ver. 12. A garden inclosed is my sister, my spouse.] Fair and sweet he had before affirmed her; now, because
+
+“ Lis est cum forma magna pudicitae. ”
+
+The quarrel is with her great form of modesty. Fair women have many that wish them and lie in wait for them. Eι μεν καλην, εξεις κοινην, said he to his friend, dissuading him from marriage. {a} If she be fair, she will lightly be common. Christ therefore here commends her for her purity and chastity, and shows that she was so hedged and defenced by discipline and government, that none could come at her to hazard her virginity, no more than they could enter into a well walled garden. She openeth the gates, that the righteous nation which keepeth the truth may enter in; {Isaiah 26:2} those which subscribe with their hands unto the Lord; {Isaiah 44:5} that when he shall say, Who is on my side? who? do heartily avouch him for their God; {Deuteronomy 24:18} that fly to her as a cloud, and flock to her as a flight of doves. {Isaiah 60:8} As for the unclean, or anything that defileth, she hath her porters on purpose to keep them out; {2 Chronicles 23:19 Revelation 21:27} no dirty dog shall trample on her golden pavement. {Isaiah 5:2; Isaiah 35:8-10; Isaiah 62:8 1 Corinthians 5:11-13} It was not permitted to a dog to enter into the Acropolis or tower at Athens, for his heat in venery and for his ill favour, saith Plutarch. {b} Goats likewise, saith Varro, come not there, lest they should hurt the olive. Irish air will sooner brook a toad or snake to live therein than the true Church, if she may freely exercise her power, scandalous and heretical persons. Papists teach that the Catholic Church consisteth of good and bad; and that a man may be a true member thereof, though he have no inward virtues. {c} We confess that in all particular congregations there are hypocrites, as appears in the parable of the tares, of the net, &c. But yet we deny that the holy Catholic Church mentioned in the creed hath a mixture of good and bad, since she is the chaste spouse of Jesus Christ, who owneth no wicked man or hypocrite in her; for how should he love such, unless it be with a common, not with a conjugal, love, so as he loved that tame young man, {Mark 10:21} whom he pitied as a self-deceiver, like as we pity moderate and devout Papists. In Christ’s garden, as there is no ground but what is specially good, set apart for the purpose, fit for him to sit and walk in for his recreation - my well beloved hath his orchard in a very fruitful hill, {Isaiah 5:1} in a cornucopia country - so it is furnished and filled with the choicest fruits and flowers, plants of renown, and pleasant trees, yielding fruit according to their kind. And though all cannot bear cinnamon and balsam, yet as in Spain there is said to be nihil infructuosum, nihil sterile, nothing barren or unfruitful, so all that "are planted in the house of the Lord, do flourish in the courts of our God; they do still bring forth fruit in old age, they are fat and flourishing"; {Psalms 92:13-14} they are both actuosi and fructuosi, "neither barren nor unfruitful in the knowledge of our Lord Jesus Christ." {2 Peter 1:8} And indeed how can it be otherwise with God’s garden, whenas he "himself keeps it, and watereth it every moment; lest any hurt it, he keepeth it night and day." {Isaiah 27:3} God fenceth it with his omnipotent arm, keepeth it from the wild boar and other devoratory evils, as Tertullian phraseth it, better than the garden of Eden was kept with the flaming sword. And whereas the Church may seem to lie open to all incursions, this verse shows that it hath a well within it and a wall without it. Yea, himself is a "wall of fire round about Jerusalem," {Zechariah 2:5} in allusion to the custom of those Eastern countries where, by reason of the great number of wild beasts, shepherds and travellers guard themselves by making great fires round about their night lodgings to keep off their approach.
+
+A spring shut up, a fountain sealed.] A preciously purling current of grace, "a spring of water whose waters fail not," {Isaiah 58:11} and whereof "whosoever drinketh shall never thirst" {John 4:14} For which end it is carefully shut up, nay, sealed, that the "stranger meddle not with his joy," and that the envious man stop not up this wellspring with earth, as the Philistines served Isaac; or cast bags of poison into it, as the spiteful Jews did once in this kingdom, and were therefore banished hence for ever. It was wittily said of Polydor Virgil, Regnum Angliae, regnum Dei, the kingdom of England is the kingdom of God. He meant because God seemed to take special care of it, as having walled it about with the ocean, and watered it with the upper and nether springs, like that land which Caleb gave his daughter. Hence it was called Albion, quasi Olbion, the happy country, whose valleys are like Eden, saith our English chronicler, {d} whose hills are as Lebanon, whose springs are as Pisgah, whose rivers are as Jordan, whose walls are the ocean, and whose defence is the Lord Jehovah. Foreign writers have termed our country "the granary of the western world," "the fortunate island," "the paradise of pleasure, and garden of God." All this may much more fitly be applied to the Catholic Church. If Judea were called the "glorious land" because of God’s presence there, {Daniel 11:16} and an "island," though part of the continent, because surrounded with God’s powerful protection, {Isaiah 20:6} and the commonwealth of Israel Yεοκρατεια by Josephus, a God-like polity, what shall we think of that "Jerusalem above, that is the mother of us all"; of those sealed saints; {Revelation 7:3-4} this "sealed fountain," sealed up as to keep it filth free, that no camels stir up the mud, nor great he-goats foul it with their feet, {Ezekiel 34:18} so to denote an excellence - as in Isaiah 28:25, hordeum signatum is put for excellent barley - and a propriety, "who hath also sealed us, and given the earnest of the Spirit in our hearts," {2 Corinthians 1:22} like as the merchant sets his seal upon his goods, and marks them for his own?
+
+{a} Aul. Gell.
+
+{b} δια του ακολαστου, και δυσωδους. - Plut. Eλλην.
+
+{c} Bellar., lib. iii. cap. 2, De Eccles. Militan.
+
+{d} Speed.
+
+## 4:12 :: wesley
+A garden - For order and beauty, for pleasant walks, and flowers, and fruits. Inclosed - Defended by the care of my providence: and reserved for my proper use. Shut up - To preserve it from all pollution, and to reserve it for the use of its owner, for which reason, springs were shut up in those countries where water was scarce and precious.
 
 ## 4:13 :: gill
 Thy plants are an orchard of pomegranates,.... These plants are the members of the church, true converts, believers in Christ; pleasant plants, plants of renown, planted in the church by Christ's heavenly Father, and shall never be plucked up; or, thy gardens, as it may be rendered (n); particular churches, well taken care of and watered; these make an orchard, or are like one, even a paradise, as the word (o) signifies: it is generally thought to be a Persic word; see Nehemiah 2:8; but Hillerus (p) derives it from  to "separate", it being a garden, separated and enclosed as before; one like Eden's garden, exceeding pleasant and delightful: and not like an orchard of any sort of trees, but of "pomegranates", of which there were plenty in Canaan, hence called a "land of pomegranates", Deuteronomy 8:8; many places in it had their names from thence, Joshua 15:32. To which believers in Christ may be compared, for the various sorts of them (q), for their largeness, fruitfulness, and uprightness; saints have gifts and grace, differing from one another as to size, but all pomegranates, trees of righteousness; some are larger, and excel others, are full of all the fruits of righteousness; but all are, more or less, fruitful and upright in heart: and so the saints of the higher class may be here designed, as those of a lower are by other trees and spices after mentioned;
@@ -627,6 +3022,26 @@ camphire, with spikenard; or "cypresses", or "cyprusses with nards" (r); both in
 
 (n) Vid. Guisium in Misn. Sheviith, c. 2. s. 2.((o)  Sept. "paradisus", Pagninus, Montanus, Tigurine version, Cocceius, Marckius, Michaelis. (p) Onomastic. Sacr. p. 291. (q) Plin. Nat. Hist. l. 13. c. 19. (r) So Junius & Tremellius, Piscator.
 
+## 4:13 :: poole
+Thy plants, the plants of thy garden, believers which are planted in thee,
+
+are an orchard; are like the plants or fruits of an orchard, which are pleasant to the eye, and delicious to the taste or smell, such as are here mentioned in the following words; whereby he signifies the variety and excellency of gifts and graces in the several members of the church.
+
+Spikenard; which he mentions both here with camphire or cypress, and in the next verse with saffron, because it is mixed with both these, and being so mixed, yieldeth the more grateful smell.
+
+## 4:13 :: clarke
+Verse 13. Thy plants are an orchard of pomegranates] This seems to refer to the fecundity of the bride or Jewish queen; to the former it would be a prediction; to the latter, a statement of what had already taken place. The word פרדס pardes, which we translate an orchard, is the same which has given birth to our paradise, a garden of pleasure. The other expressions, in this and the following verse, seem to refer wholly to matters of a connubial nature.
+
+## 4:13 :: trapp
+Song of Solomon 4:13 Thy plants [are] an orchard of pomegranates, with pleasant fruits; camphire, with spikenard,
+
+Ver. 13. Thy plants are as an orchard of pomegranates.] By plants are to be understood either particular churches or several saints. These are those shoots or sprouts {a} that spread abroad God’s paradise - that the word here used, and nowhere else in Scripture, save Ecclesiastes 2:5 Nehemiah 2:8 so called for the curious variety and excellence of all sorts of precious and pleasant trees there growing; some for profit, as pomegranates, which are known to be healthful and preservative, some for pleasure; and these again were either more common and copious in Jewry, as camphires and spikenards - plurals both in the original, for the plenty of them in those parts - or more rare and costly, as those mentioned in the next verse.
+
+{a} Emissiones, propagines.
+
+## 4:13 :: wesley
+Plants - Believers, which are planted in thee, are like the plants or fruits of an orchard, which are pleasant to the eye, and delicious to the taste or smell, whereby he signifies the variety and excellency of the gifts and graces in the several members of the church. Spikenard - Which he mentions here with camphire, and in the next verse with saffron, because it is mixed with both these, and being so mixed, yields. the more grateful smell.
+
 ## 4:14 :: gill
 Spikenard and saffron,.... The former is the best sort of nard, and therefore mentioned and repeated, to which saints may be compared, because of the graces of the Spirit in them; which, when exercised, give a sweet odour, and are exceeding grateful to Christ; see Sol 1:12; and the latter, according to Schindler (s), seems to have been read "carcos", the same with "crocus", and is a plant well known by us for its cheering nature; and has its name from the Arabic, "zaffran", because of its yellow or golden colour; but "crocus", from "Corycus" (t), a mountain in Cilicia, where it grew; it is properly joined with spikenard, since itself is a "spica", and is sometimes called "spica Cilissa" (u). Next follow
 
@@ -635,6 +3050,23 @@ calamus and cinnamon, with all trees of frankincense; "calamus" is the sweet can
 myrrh and aloes, with all the chief spices; Solomon's gardens might be furnished with all these; and with the above trees, plants, and spices, from Arabia Felix, where, as Appianus (z) says, "cassia" grew in marshy places; myrrh and frankincense were gathered from trees, cinnamon from shrubs, and their meadows naturally produced nard; hence called "aromatifera", the spicy country (a): myrrh was also an ingredient in the anointing oil; and aloes, according to the Targum, is the same with lign aloes; see Numbers 24:6; not the herb which has a very bitter juice, but the tree of a sweet odour, which Isidore (b) distinguishes, and is what is meant in Psalm 45:8; and were both of a very fragrant smell. Now all these trees, plants, and spices, signify truly precious souls, possessed of the graces of the Spirit; comparable to them for their valuableness and excellency, their sweet smell, and the reviving and refreshing nature of them; which make the subjects of these graces very agreeable to Christ, and to one another. What a garden is the church thus planted!
 
 (s) Lexic. Pentaglott. col. 910. (t) "Corycii pressura croci", Lucan. Pharsal. l. 9. v. 809. (u) Ovid. Fast. l. 1. v. 76. in Ibin, v. 200. Propert. l. 4. Eleg. 6. v. 74. (w) Plin. Nat. Hist. l. 12. c. 19, 22. Strabo, l. 15. p. 478. (x) Herodot. Thalia, c. 107. "Cinnamoni et multi pastor odoris Araba", Propert. l. 3. Eleg. 13. v. 8, 9. (y) Plin. Nat. Hist. l. 12. c. 14. (z) Apud Schindler. Lexic. col. 1192. (a) Strabo. Geograph. l. 16. p. 538. Vid. p. 535. (b) Origin. l. 17. c. 8, 9.
+
+## 4:14 :: poole
+Trees of frankincense; such trees as produce frankincense. Or, as others, both ancient and modern, render it, trees of Lebanon; such sweet-smelling trees and plants as grew in Lebanon, of which See Poole "Son 4:11".
+
+## 4:14 :: trapp
+Song of Solomon 4:14 Spikenard and saffron; calamus and cinnamon, with all trees of frankincense; myrrh and aloes, with all the chief spices:
+
+Ver. 14. Nard.] Called in Mark 14:3; John 12:3, "spikenard very costly," or rather, as some learned men will have it, nard of Opis, a town near Babylon, where grew the most precious spikenard, and whence it was transported to other places. {a} Of this plant, see Pliny, lib. xii. c. 11; as of cypress or camphire, lib. xii. c. 14; of saffron, lib. xii. c. 15; of calamus, lib. xii. c. 23; of cinnamon and myrrh, lib. xii. c. 23, 19. For pomegranates, {See Trapp on "Song of Solomon 4:3"} for camphire, {See Trapp on "Song of Solomon 1:14"} Saffron is in the Hebrew carcom: Shindler saith it should be read carcos with samech; and so it will exactly agree with κροκος, crocus, the one likely coming of the other. Our English comes of the Arabic zaphran, so called by the yellow colour. Calamus or sweet cane is a precious aromatical reed bought and brought out of far countries, as appeareth by Jeremiah 6:20 Isaiah 43:24. Cinnamon was very rare in Galen’s time, and hard to be found, except in princes’ storehouses. {b} Pliny reports that a pound of cinnamon was worth a thousand denarii, - that is, 150 crowns of our money. As for those trees of frankincense, myrrh, and aloes, &c., Brightman thinks they betoken tall and eminent Christians, as calamus and cinnamon, shrubs of two cubits high or thereabouts, do Christians of a middle stature; and nard and saffron, herbs that scarce lift up themselves above the ground, represent those of a lower rank and lesser degree of holiness; which yet have all of them their place in God’s garden, and their several sweetnesses; the Spirit of grace being magnus in magnis, nec parvus in minimis, as Augustine hath it, - Great in God’s greater children, and not little in the least. And though there be diversity of gifts, yet are they from one Spirit, as the diverse smells of pleasant fruits and chief spices are from the same influence, and the divers sounds in the organs from the same breath. The Spirit of grace are those two golden pipes, {Zechariah 4:12} through the which the two olive branches empty out of themselves the golden oils of all precious graces into the candlestick, the Church. Hence grace is called the "fruit of the Spirit"; {Galatians 5:22} yea, "Spirit"; {Galatians 4:17} and albeit, "as the man is, so is his strength," as they said to Gideon; and God hath his children of all sizes, - babes, young men, old men; {1 John 2:13} yet Philadelphia, with her "little strength," may "keep Christ’s word, and not deny his name" (while those churches that had more strength are not so commended), and in "that little strength I have set open a door for thee," even the door of heaven, wide enough so that none could shut it. {Revelation 3:8} Why, then, should any "despise the day of small things?" God, who "hath begun a good work, his hands shall finish it: and he that hath laid the foundation, shall in due time bring forth the topstone thereof with shouting, crying, Grace, grace unto it." {Zechariah 4:7-10} An infant of days shall proceed from degree to degree, till he be like the Ancient of days; and "those that be planted in the house of the Lord, shall once flourish in the courts of our God. They shall still bring forth fruit in old age: they shall be fat and flourishing." {Psalms 92:13-14} The seeds of the cypress tree are so very small, that they can scarce be seen with eyes, et tamen in iis tanta est arbor, tamque procera, {c} and yet in some one of them is potentially so large and so tall a tree. Despair not therefore of further measures, but aspire still to perfection. {Philippians 3:12-13 Hebrews 5:14} The blessing on man in the first creation was, "increase and multiply," in the second, "grow in grace." {Isaiah 61:3; Isaiah 61:11} And remember that growth is not always to be measured by joy, and other accessory graces. These sweet blooms may fall off when fruit comes on, &c.
+
+{a} πιστικης, melius vero ποιστικης ab oppido prope Babylonem Opis dicto. - Scultet, ex Hartungi Criticis.
+
+{b} Gal., lib. i. Antidot.
+
+{c} Plin., lib. xi. cap. 2.
+
+## 4:14 :: wesley
+All trees - Such trees as produce frankincense.
 
 ## 4:15 :: geneva
 (h) The Church confesses that all her glory and beauty comes from Christ who is the true fountain of all grace.
@@ -647,6 +3079,42 @@ A fountain of gardens, a well of living waters, and streams from Lebanon. Some (
 and these streams gave rise to some rivers, as Jordan, Eleutherus, &c. (k) to which the allusion is here. There were two cities, one in the tribe of Judah, and the other in the tribe of Issachar, called Engannim, the fountain of gardens, Joshua 15:34.
 
 (c) So Cocceius, Schmidt, Heunischius, Marckius, Michaelis. (d) So Ainsworth, Junius & Tremellius, Piscator, Marckius. (e) "Flumine vivo", Virgil. Aeneid. l. 2. v. 715, "Semper fluenti", i.e. "naturali", Servius in ibid. (f) Adrichom. Theatrum Terrae Sanctum, p. 107, 108. (g) Ibid. p. 6. (h) Journey from Aleppo, &c. p. 142, 143. (i) Travels, part. 2. ch. 12. p. 187, 188. Ed. Ray. (k) Plin. Nat. Hist. l. 5. c. 20. Joseph. Antiqu. l. 5. c. 3. s. 1.
+
+## 4:15 :: poole
+These are the words either,
+
+1. Of the bride, who returns this answer to the Bridegroom. Thou callest me a fountain, but in truth thou only art that fountain from whence I derive all my streams of comfort; or rather,
+
+2. Of the Bridegroom, who hath hitherto been speaking to and of the church, and still continues his speech. He seems to add this by way of correction to or exposition of what he said, Son 1:12. Though my spouse be in some sort a fountain shut up or sealed, yet that is not so to be understood as if she kept her waters to herself, for she is like a fountain or well of living or running water, which floweth into gardens, and maketh tho flowers and plants to grow and flourish. The church conveyeth those waters of life which she receiveth from Christ unto particular believers and congregations.
+
+Streams from Lebanon; like those sweet and refreshing rivers which flow down from Mount Lebanon, of which Jordan is one.
+
+## 4:15 :: clarke
+Verse 15. A fountain of gardens] Perhaps גנים gannim, "gardens," was originally ציים chaiyim, "lives," a living fountain, a continual spring. See Houbigant. But this is expressed afterwards; though there would be nothing improper in saying, "a living fountain, a well of living waters, and streams from Mount Lebanon." A fountain of gardens may mean one so abundant as to be sufficient to supply many gardens, to water many plots of ground, an exuberant fountain. This is the allusion; the reference is plain enough.
+
+## 4:15 :: trapp
+Song of Solomon 4:15 A fountain of gardens, a well of living waters, and streams from Lebanon.
+
+Ver. 15. A fountain of gardens, a well, &c.] Or, O fountain of the gardens, &c. For they do best in mine opinion that make this to be the Church’s speech to Christ, grounded upon his former commendation of her. And it is as if she should say, Callest thou me, Lord, a garden enclosed, a spring shut up, a fountain sealed? True it is I am the garden which thine own right band hath planted, walled, watered, &c., but for all that I am or have, the entire praise belongs to thee alone. All my plenty of spiritual graces, all my perennity of spiritual comforts, all my pleasance and sweetness, is derived from thee, no otherwise than the streams of Jordan are from Mount Lebanon; "all my springs are in thee," as in their well head. Certam est nos facere quod facimus, sed ille facit, ut faciamus, saith Augustine. True it is that we do what we do; but it is as true that Christ maketh us to do what we do; for "without him we can do nothing"; {John 15:5} "in him is our fruit found": {Hosea 14:8} it is he that "works all our works in us." {Isaiah 26:12} Hence it is that the Church is nowhere in all this book described by the beauty of her hands or fingers, because he alone doth all for her. The Church of Rome, that will needs hammer out her own happiness (like the spider climbing up by a thread of her own weaving, and boasting with her in the emblem, Mihi soli debeo I own to myself alone.), shows thereby of what spirit she is. That wretched monk died blasphemously who said, Redde mihi aeternam vitam quam debes, Pay me heaven which thou owest me. And what an arrogant speech was that of Vega, Caelum gratis non accipiam, I will not have heaven of free cost? Haec ego feci, haec ego feci, shows men to be no better than mere faeces, said Luther wittily. This I have done, and that I have done, speaks them dregs, and dogs that shall stand without doors. {Revelation 22:15} Hear a child of our Church speaking thus of himself: {a}
+
+“ Fabricius studuit bene de pietate mereri;
+
+Sed quicquid potuit, gloria, Christe, tua est. ”
+
+This was matrissare, to be like his mother, whose motto hath ever been, Non nobis Domine, - "Not unto us, Lord, not unto us, but to thy name give the praise." {Psalms 115:1} If I be thy garden, thou art my fountain, from whence, unless I be continually watered, all will be soon withered, and I shall be as one that inhabiteth the parched places in the wilderness, in a salt land, and not inhabited. {Jeremiah 17:6} In the island of St Thomas (on the back side of Africa), in the midst of it is a hill, and over that a continual cloud, wherewith the whole island is watered, {b} Such is the Lord Christ to his Church, {Hosea 14:5-7} which therefore, as Gideon’s fleece, must needs be wet and moist, when all the earth besides is dry and desolate, as the mountains of Gilboa, or as St David’s in Wales, which is said to be a place neither pleasant, fertile, nor safe.
+
+A well of living.] Or, A pit of living and life giving waters, {c} Christus et coelum non patiuntur hyperbolen, A man cannot say too much in commendation of Christ and his kingdom; hence the Church here cannot satisfy herself. A fountain she calls him, a well, a stream, such as "makes glad the city of God," even that "pure river of the water of life proceeding out of God’s throne." {Revelation 22:1 Ezekiel 47:6} Gregory makes this fountain to be the Scriptures, which, he saith, are like both to a fountain and to a pit. Some things in them are plain and open, and may be compared to a spring which runs in an open and eminent place. Other things therein are dark and deep, and like unto a pit, that a man must dive into, and draw out with hard labour.
+
+And streams from Lebanon.] Watering the whole Church (as Jordan did the Holy Land), and tasting no doubt of that sweetness mentioned before; {Song of Solomon 4:11} even as we see by experience, saith one, that the waters that come out of the hills of some of the islands of Molucca taste of the cinnamon, cloves, &c., that grow there.
+
+{a} Georg. Fab. Chemnicensis de seipso.
+
+{b} Abbot’s Georg., 251.
+
+{c} Godw. Catal. Giral. Camb. Puteus effosus ubi est aqua viva scaturiens et clara. - Merc.
+
+## 4:15 :: wesley
+Living water - Though my spouse be in some sort a fountain shut up, yet that is not so to be understood as if she kept her waters to herself, for she is like a fountain of living or running water, which flows into gardens, and makes its flowers and plants to flourish. The church conveys those waters of life which she receives from Christ to particular believers. Streams - Like those sweet and refreshing rivers which flow down from mount Lebanon, of which Jordan is one.
 
 ## 4:16 :: geneva
 (i) She desires Christ to comfort her and to pour the graces of his Spirit on her, which is meant by the North and South wind.
@@ -664,6 +3132,55 @@ and eat his pleasant fruits; meaning either the graces of the Spirit, which are 
 
 (l) So Cocceius, Marckius, Michaelis. (m) Foliot, Sanctius, & Tig. Not. in loc. So Ambrose is Psal. i. 5. p. 686. (n) Aristot. Meteorolog. l. 2. c. 6. (o) Jarchi & Aben Ezra in loc. (p) "Floribus austrum perditus", Bucolic. Eclog. 2. v. 58.
 
+## 4:16 :: poole
+Awake; or, arise; either,
+
+1. To be gone, as being commonly hurtful to plants and gardens; or rather,
+
+2. To come, as the next clause explains it. For both the north wind and the south wind have their several uses in gardens; the former to purge and cool the air, and to bring fair weather; the latter to warm and moisten the earth, and cherish the plants. And these winds may signify the several dispensations either of God’s providence, or rather of his Spirit, which is compared to the wind, Joh 3:8, whereby the following effects are produced.
+
+My garden: this verse is spoken; by the spouse, as appears from the last clause of it. And she calls the garden both hers and his, because of that oneness which is between them, Son 2:16, whereby they have a common interest one in another’s person and concerns.
+
+That the spices thereof may flow out; that my graces may be exercised to thy glory, the edification of others, and my own comfort.
+
+Let my Beloved come into his garden, let Christ afford his gracious presence more and more to his church, and eat his pleasant fruit; and let him delight himself in that service and glory which is given to him, both by the religious worship and by the holy conversations of his people.
+
+## 4:16 :: barnes
+The bride’s brief reply, declaring her affection for the king and willingness to belong to him.
+
+## 4:16 :: clarke
+Verse 16. Awake, O north wind; and come, thou south] It is granted that the south wind in Palestine, in the summer, is extremely hot and troublesome; therefore, another interpretation of this passage has been proposed by Mr. Harmer; who thinks בואי boi, which we render come, signifies enter into thy repositories; and, therefore, supposes the true interpretation of the words to be as follows: "Arise, thou north wind, (and retire, thou south,) blow upon my garden; let the spices thereof flow forth, that my beloved may come into his garden, invited by the coolness and fragrancy of the air, and may eat his pleasant fruits; for, if the south wind blow, the excessive heat will forbid his taking the air, and oblige him to shut close the doors and windows of his apartments." Others think that he wishes the winds from all directions to carry throughout the land the fume of his spices, virtue, and perfections.
+
+Let my beloved come into his garden] This is the invitation of the bride: and if we look not for far-fetched meanings, the sense is sufficiently evident. But commentators on this song sometimes take a literal sense where the metaphor is evident; at other times they build an allegory upon a metaphor. The Gitagovinda has an elegant passage similar to this. See the place, Part VII., beginning with Enter, sweet Radha.
+
+The whole of this chapter is considered to be unconnected with any particular time of the marriage ceremonies.
+
+## 4:16 :: trapp
+Song of Solomon 4:16 Awake, O north wind; and come, thou south; blow upon my garden, [that] the spices thereof may flow out. Let my beloved come into his garden, and eat his pleasant fruits.
+
+Ver. 16. Awake, O north wind; come, thou south, &c.] These winds she supposeth to be asleep, because they blew not. Rupertus calls the winds Mundi scopas, the world’s besoms, because God makes use of them to sweep out his large house, and to purge the air. The Spirit of God first purgeth, and then watereth the faithful, whom the Church here calleth her garden, though, indeed it be Christ’s, by reason of the nigh conjunction that is between him and her, {Ephesians 5:30} so that they both make but one mystical Christ. {1 Corinthians 12:12} Now, we all know that to a complete garden are necessary (1.) That it be well enclosed; (2.) Well planted; (3.) Well watered; (4.) That it be amoena caeli aspiratione perflabilis, well situated for wind and air; (5.) That it be fruitful and profitable. The Church’s garden hath every one of these good properties, as appears here; and for the fourth, Christ is all the diverse winds, both cold and hot, moist and dry, binding and opening, north and south, fit for every season. What wind soever blows it blows good to the Church, for Christ speaks to them, as David did to his captains, "Do this young man no hurt; handle him gently for my sake." The sun may not smite him by day, nor the moon by night. {Psalms 121:6} The nipping north of adversity, the cherishing south wind of prosperity, must both make for him.
+
+That the spices thereof may flow out.] That I may be some way serviceable to God and profitable to men. She knew that in God’s account to be idle is all one as to be evil, {Matthew 25:26} to be unthankful is to be wicked. {Luke 6:35} Paulum sepultae distat inertiae, celata virtus, {a} could one poet say; and another,
+
+“ Vile latens virtus: quid enim submersa tenebris
+
+Proderit, obscuro veluti sub remige puppis,
+
+Vel lyra quae reticet, vel qui non tenditur arcus? ”{ b}
+
+Christ had made his Church a garden of sweetest sweets. Her desire is therefore that her fruits being rightly ripened, her graces greatened and made mature by the benign breath of the Holy Ghost (compared here, as elsewhere, to the several winds), their sweetness may be dispread, and conveyed to the nostrils of such as have "their senses habitually exercised to discern good and evil." {Hebrews 5:14} As for others, their heads are so stuffed with the stenches of the world, that great muck hill, and themselves so choked up with earth, as Core and his complices were, that they cannot resent or savour the things of the Spirit; but, as vultures, they hunt after carrion carcases, and as tigers they are enraged with the sweet smell of the Church’s spices.
+
+Let my beloved come and eat his pleasant fruits.] For "who plants a vineyard or orchard, and eats not of the fruit thereof?" {1 Corinthians 9:7} The garden is Christ’s: the precious graces of his Spirit and all acts of grace, those pleasant fruits are all his. He alone is the true proprietary: "for of him, and through him, and to him are all things." {Romans 11:36} Of him, as the efficient cause; through him, as the administering cause; and to him as the final cause. Well therefore may it follow, "to whom be glory for ever." Christ counts the fruits that we bear to be ours, because the judgment and resolution of will whereby we bear them is ours. This he doth to encourage us. But because the grace whereby we judge, will, and work aright, comes from Christ, ascribe we all to him, as the Church doth in the former verse; and presenting him with the best fruits, as they did Joseph, {Genesis 43:11} say as David, and after him Justinian, {c} τα σα εκ των σων σοι προσφερομεν, "Of thine own have we given thee." {1 Chronicles 29:14}
+
+{a} Horat.
+
+{b} Claudian. De Consul. Honor.
+
+{c} Cedren. ad an. 32 Justin.
+
+## 4:16 :: wesley
+North wind - These winds may signify the several dispensations of God's spirit. My garden - This verse is spoken by the spouse. And he calls the garden both hers and his, because of that oneness which is between them, chap.2:16. May flow - That my graces may be exercised. Let - Let Christ afford his gracious presence to his church. And eat - And let him delight himself in that service which is given him, both by the religious worship, and by the holy conversation of his people.
+
 ## 5:1 :: geneva
 (a) The garden signifies the kingdom of Christ, where he prepares the banquet for his elect.
 
@@ -679,6 +3196,67 @@ I have drunk my wine with my milk; a mixture of wine and milk was used by the an
 eat, O friends; drink, yea, drink abundantly, O beloved; the individuals, of which the church consists, are the "friends" who are reconciled to God by the death of Christ, and to himself by his Spirit and grace; and whom he treats as such, by visiting them, and disclosing the secrets of his heart to them, John 15:14; and "beloved", beloved of God, and by Christ and by the saints there is a mutual friendship and love between Christ and his people: and these he invites to eat of the provisions of his house, of all the fruits of his garden, to which they are welcome; and of his love and grace, and all the blessings of it, which exceed the choicest wine; and of which they may drink freely, and without danger; "yea, be inebriated with loves" (u), as the words may be rendered; see Ephesians 5:18. With the eastern people, it was usual to bid their guests welcome, and solicit them to feed on the provisions before them; as it is with the Chinese now, the master of the house takes care to go about, and encourage them to eat and drink (w).
 
 (q)  Sept. "messui", V. L. (r) Comment. Ebr. p. 179, 337. (s) "Et nivei lactis pocula mista mero", Tibullus, l. 3. Eleg. 5. v. 34. (t) Paedagog. l. 1. c. 6. p. 107. (u)  "et inebriamini amoribus", Mercerus, Schmidt, Cocceius, so Ainsworth. (w) Semedo's History of China, par. c. 1. 13.
+
+## 5:1 :: poole
+I am come into my garden: this is the Bridegroom’s answer to her request, delivered in the next foregoing words.
+
+I have eaten my honey-comb with my honey; I have drunk my wine, with my milk; I have eaten of my pleasant fruits, as thou didst desire. I have taken notice of, and delight in, the service and obedience of my people.
+
+Friends; the friends of the Bridegroom; whereby he understands either,
+
+1. The holy angels and glorified saints, who in a sublime and spiritual sense may be said to eat and drink in heaven, the happiness whereof is frequently represented under the name and notion of a feast. Or rather,
+
+2. Believers or members of the church militant upon earth, who by the argument of Christ’s gracious presence with them, and acceptation of their works signified in the last words, are here invited and encouraged with great freedom and cheerfulness to eat and drink their spiritual food, to feed upon God’s holy word and sacraments, to eat the flesh and drink the blood of the Son of God, who here gives them a hearty welcome to this feast.
+
+## 5:1 :: barnes
+My honeycomb - literally, “my reed” or “my wood,” i. e., the substance itself, or portions of it in which the comb is formed. The bees in Palestine form their combs not only in the hollows of trees and rocks, but also in reeds by the river-banks. The king’s meaning appears to be: “All pleases me in thee, there is nothing to despise or cast away.”
+
+Eat, O friends - A salutation from the king to his assembled guests, or to the chorus of young men his companions, bidding them in the gladness of his heart Son 3:11 partake of the banquet. So ends this day of outward festivity and supreme heart-joy. The first half of the Song of Songs is fitly closed. The second half of the poem commences Son 5:2 with a change of tone and reaction of feeling similar to that of Son 3:1. It terminates with the sealing Son 8:6-7 of yet deeper love.
+
+## 5:1 :: clarke
+CHAPTER V
+
+The bridegroom calls on his spouse to admit him, 1-3.
+
+She hesitates; but arising finds him gone, seeks him, and
+
+is treated unworthily by the city watch, 4-7.
+
+Inquires of the daughters of Jerusalem, who question her
+
+concerning her beloved, 8, 9.
+
+This gives her occasion to enter into a fine description of
+
+his person and accomplishments, 10-16.
+
+NOTES ON CHAP. V
+
+Verse 1. I am come into my garden] באתי bathi, I came, or have come; this should be translated in the past tense, as the other preterite verbs in this clause. I think the latter clause of the preceding verse should come in here: "Let my beloved come into his garden, and eat his pleasant fruits. I have come into my garden, my sister, callah, or spouse; I have gathered my myrrh," c. I have taken thee for my spouse, and am perfectly satisfied that thou art pure and immaculate.
+
+Eat, O friends-drink abundantly] These are generally supposed to be the words of the bridegroom, after he returned from the nuptial chamber, and exhibited those signs of his wife's purity which the customs of those times required. This being a cause of universal joy, the entertainment is served up and he invites his companions, and the friends of both parties, to eat and drink abundantly, as there was such a universal cause of rejoicing. Others think that these are the words of the bride to her spouse: but the original will not bear this meaning; the verbs are all plural.
+
+## 5:1 :: trapp
+Song of Solomon 5:1 I am come into my garden, my sister, [my] spouse: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk: eat, O friends; drink, yea, drink abundantly, O beloved.
+
+Ver. 1. I am come into my garden.] So ready is the Lord Christ to fulfil the desires of them that fear him. {Psalms 145:19} Sometimes he not only grants their prayer, but fulfils their counsel, {Psalms 20:4} fits his mercy ad cardinero desiderii, as Augustine {a} hath it, lets it be to his, even as they will. Or if he cross them in the very thing they crave, they are sure of a better; their prayers they shall have out either in money or money’s worth. Christ, though he be a God that hideth himself, yet he scorns to say unto the seed of Jacob, "Seek ye me in vain"; {Isaiah 45:15; Isaiah 45:19} that is enough for the heathen idols. {Isaiah 45:16; Isaiah 45:18} He is not like Baal, who, pursuing his enemies, couId not hear his friends; or as Diana, that being present at Alexander’s birth, could not at the same time rescue her Ephesian temple from the fire. He is not like Jupiter, whom the Cretans painted without ears, as not being at leisure to attend small matters; {b} and whom Lucian the atheist feigneth to look down from heaven through certain crevices or chinks at certain times; at which time, if petitioners chance to pray unto him, they may have audience, otherwise not. No, no; "the eyes of the Lord are upon the righteous, and his ears are always open to their prayers." {Psalms 34:15} Flectitur iratus voce rogante Deus. Basil compares prayer to a chain, the one end whereof is linked to God’s ear, and the other to man’s tongue. Sozomen saith of Apollonius, that he never asked anything of God in all his life that he obtained not. And another saith of Luther, Iste vir potuit apud Deum quod voluit. That man could do what he would with God; it was but ask and have with him.
+
+I have gathered my myrrh with my spice,] i.e., I have highly accepted thy graces and good works: these are to be gathered only in Christ’s garden. Hedge fruits and wild herbs, or rather weeds, are everywhere almost to be had. Moral virtues may be found in a Cato, who was homo virtuti similimus, a man as like virtue as may be, saith Velleius. {c} And he adds, but I am not bound to believe him, Qui nunquam recte fecit, ut facere videretur, sed quia aliter facere non poterat, that Cato never did well that he might seem to do so, but because he could not do otherwise than well. But why then, might a man have asked the historian, did your so highly extolled Cato take up the trade of griping usury? Why did he so shamefully prostitute his wife, so cowardly kill himself? Was it not because he lived in the wild world’s waste, and grew not in the Church’s garden, hence his fruits were not genuine? His moral virtues are but shining sins, beautiful abominations, a smoother way to hell. Civil honest men are but wolves chained up, tame devils, swine in a fair meadow, &c. Operam praestant, natura fera est, as the civil law saith of those mixed beasts, elephants and camels, they do the work of tame beasts, yet have the nature of wild ones. They are cried up for singularly honest as ever lived by such as are strangers to the power of godliness, and aliens from the commonwealth of Israel; like as in Samaria’s famine, a cab of doves’ dung was sold at a great rate, and an ass’s head at four pound. But Christ, and such as have the mind of Christ, are otherwise minded: they look upon an unregenerate man, though sober, just, chaste, liberal, &c., as a "vile person," and upon all their specious works as "dead works"; whenas contrarily they "honour them that fear the Lord," {Psalms 15:4} and set a high price, as Christ here doth, upon their good parts and practices. Myrrh and spices, or aromatic fruits, are but dark shadows and representations of them.
+
+I have eaten mine honeycomb with mine honey.] As it were crust and crumb together: not rejecting my people’s services for the infirmities I find cleaving unto them, but accepting what is good therein, and bearing with the rest, I take all well aworth, and am as much delighted therewith as any man is in eating of honey, whereof he is so greedy that withal he devours the comb too sometimes. Christ feedeth, saith an expositor {d} here, upon all the fruits of his garden; he so much delighteth in it as he eateth not only the honey, as it were the most excellent duties or works of the Church, {Hebrews 13:15-16; Hebrews 13:21} but also the "honeycomb," as it were the baser services and fruits of his Spirit, of least account: that he receiveth of all sorts most sweetly mingled together, both the common and daily fruits of godliness, understood in "milk," and the more rare of greater price, as solemn fasts and feasts, signified by "wine"; both which he drinketh together, that is, accepteth of them all.
+
+Eat, O friends.] That is, O you holy angels (saith the former interpreter), which as my nobles, accompany me, the King of glory, in heaven, and have some communion with me in the gifts I bestow on you. Mr Diodate also thinks the same: but I rather incline to those that by Christ’s friends here understand those earthly angels, the saints, {John 15:14 Isaiah 41:8 James 2:23} whom he cheereth up and encourageth to fall to it lustily, and by a sancta crapula, as Luther calls a holy gluttony, to lay on, to feed hard, and to fetch hearty draughts, till they be even drunk with loves, as the Hebrew here hath it, being ravished in the love of God, where they are sure to find it, as in honey pots, the deeper, the sweeter. Such as so eat, are called Christ’s friends, by a specialty, and such as so drink, his beloved, as Gregory here well observeth; and they only do thus that hear the Word with delight, turn it in succum et sanguinem, concoct it, incorporate it, as it were, into their souls, and are so deeply affected with it, that like drunken men, they forget and let go all things else, that they may retain and practise it. These are "not drunk with wine, wherein is excess, but filled with the Holy Ghost." {Ephesians 5:18}
+
+{a} Confess., lib. v. c. 1,
+
+{b} Non vacat exiguis, &c.
+
+{c} Lib. ii.
+
+{d} Mr Dudley Fenner.
+
+## 5:1 :: wesley
+I come - This is the bridegroom's answer. I have - I have eaten of my pleasant fruits, I have taken notice of, and delight in the service and obedience of my people. O friends - Believers are here encouraged with freedom and chearfulness to eat and drink their spiritual food.
 
 ## 5:2 :: geneva
 (b) The spouse says that she is troubled with the cares of worldly things, which is meant by sleeping. (c) Declaring the long patience of the Lord toward sinners.
@@ -698,6 +3276,57 @@ for head is filled with dew, and my locks with the drops of the night; through s
 
 (x) Familiar. Epist. l. 7. Ephesians 1. (y) "Qui vigilans dormiat", Plauti Pseudolus, Acts 1. Sc. 3. v. 151. (z) Pesikta in Jarchi, & Tanchama in Yalkut in loc. (a) "Meum mel, meum cor", Plauti Poenulus, Acts 1. Sc. 2. v. 154, 170, 175. "Meum corculum, melliculum", ibid. Casina, Acts 4. Sc. 4, v. 14. (b) "Janua vel domina", &c, Propert. Eleg. 16. v. 17, 18, 19. (c) , Sept. "perfecta mea", Montanus, Tigurine version, Marckius; "integra mea", Junius & Tremellius, Piscator, Cocceius, Michaelis. (d) "Me mediae noctes", &c. Propert. ut supra. (Eleg. 16.) v. 22, &c.
 
+## 5:2 :: poole
+I sleep, Heb. I was asleep, i.e. I was dull, and sluggish, and insensible of his kind expressions and offers of grace.
+
+But my heart waketh; yet in my very sleep my thoughts were running upon my Beloved, as is not unusual in such cases, which at last awakened me. Thus she implies the conflict which was between the flesh and the Spirit, and the Spirit’s victory in the combat.
+
+It is the voice of my Beloved; between sleeping and waking I fancied that I heard his voice.
+
+That knocketh, by his word, and providence, and Spirit, at the door of mine heart, desirous that I would receive him by faith and love. Compare Rev 3:20. Saying,
+
+Open to me; inviting me to accept of his gracious offers, and to let him in to my soul.
+
+My sister, my love, my dove, my undefiled: this heap of kind compellations signifies Christ’s sincere and fervent affection to his people, notwithstanding her manifold imperfections and infirmities. The title of
+
+dove signifies her chastity and constant faithfulness to her Husband, for which doves are famous. How she is undefiled, See Poole "Son 4:7".
+
+My head is filled with dew, whilst I wait without thy door. He alludes to the custom of lovers, which oft and willingly suffer such inconveniences for their hopes and desires of enjoying their beloved, and signifies his sufferings for the church’s good.
+
+The drops of the night; the dew which falls in the end of the night, or towards the morning, whence it is called morning dew, Hos 6:4.
+
+## 5:2 :: barnes
+Some time may be supposed to have elapsed since the bride’s solemn espousals with the king Cant. 4:7–5:1. A transient cloud of doubt or estrangement is now passing over her soul, as by the relation of this dream she intimates to her friends. Ancient allegorical interpreters find here a symbol of the condition and feelings of Israel during the Babylonian captivity, when the glories and privileges of Solomon’s Temple were no more, and the manifested presence of the Holy One had been withdrawn. Israel in exile seeks the Lord Son 5:8, and will find Him again in the second temple Son 6:3-9.
+
+I sleep, but my heart waketh - A poetical periphrasis for “I dream.” Compare the ancient saying: “Dreams are the vigils of those who slumber, hopes are waking dreams.”
+
+The voice - Or, “sound.” Compare Son 2:8, note. She hears him knocking before he speaks.
+
+My undefiled - literally, “my perfect one.” Vulgate “immaculata mea.” Compare Son 4:7.
+
+## 5:2 :: clarke
+Verse 2. I sleep, but my heart waketh] This is a new part; and some suppose that the fifth day's solemnity begins here. Though I sleep, yet so impressed is my heart with the excellences of my beloved, that my imagination presents him to me in the most pleasing dreams throughout the night. I doubt whether the whole, from this verse to the end of the seventh, be not a dream: several parts of it bear this resemblance; and I confess there are some parts of it, such as her hesitating to rise, his sudden disappearance, &c., which would be of easier solution on this supposition. Or part of the transactions mentioned might be the effects of the dream she had, as rising up suddenly, and going out into the street, meeting with the watchmen, &c., before she was well awake. And her being in so much disorder and dishabille might have induced them to treat her as a suspicious person, or one of questionable character. But it is most likely the whole was a dream.
+
+For my head is filled with dew] She supposed he had come in the night, and was standing without, wet, and exposed to the inclemency of the weather.
+
+## 5:2 :: trapp
+Song of Solomon 5:2 I sleep, but my heart waketh: [it is] the voice of my beloved that knocketh, [saying], Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, [and] my locks with the drops of the night.
+
+Ver. 2. I sleep, but my heart waketh.] It was no sound sleep that she took. She did not snort aloud in the cradle of security, as those do whom the devil hath cast into a deep lethargy, but napped and nodded a little, and that by candlelight too, as those wise virgins did; {Matthew 25:5} she slept with open eyes as the lion doth, she slept but half-sleep; the spirit was willing to wake, but the flesh was weak and overweighed it, as it fared with those sleepy disciples. {Matthew 26:41} Fain would this flesh make strange that which the Spirit doth embrace. O Lord, how loath is this loitering sluggard to pass forth into God’s path! said Mr Sanders {a} in a letter to his wife, a little before his death, with much more to like purpose. As in the state of nature, men cared not for grace, but thought themselves well enough and wise enough without; so, in the state of grace, they are not so careful as they should. Heaven must be brought to them, they will scarce go seek it. {1 Peter 1:13} And as the seven tribes are justly taxed by Joshua for their negligence and sloth in not seeking speedily to possess the land God had offered them, {Joshua 18:2} so may the most of God’s people be justly rebuked for grievous security about the heavenly Canaan. They content themselves with a bare title, or hang in suspense, and strive not to full assurance; they follow Christ, but it is, as the people followed Saul, trembling; they are still troubled with this doubt, or that fear, and all because they are loath to be at the pains of "working out their salvation." {Philippians 2:12} Something is left undone, and their conscience tells them so. Either they are lazy and let fall the watch of the Lord, neglecting duty, or else they lose themselves in a wilderness of duties, by resting in them, and by making the means their mediators, or by pleasing themselves (with the Church here) in unlawful liberties, after that they have pleased the Lord in lawful duties. The flesh must be gratified and such a lust fulfilled. A little more sleep, a little more slumber in Jezebel’s bed, as Mr Bradford was wont to phrase it. {b} Solomon must have his wine, and yet think to retain his wisdom. {Ecclesiastes 2:3} Samson must fetch a nap on Delilah’s knees, till God, by his Philistines, send out summons for sleepers, wake them in a fright, cure security by sorrow, as physicians use to cure a lethargy by casting the patient into a burning fever. Cold diseases must have hot and sharp remedies. The Church here found it so. And did not David, when he had sinned away his inward peace and wiped off, as it were, all his comfortables? {Psalms 51:1-19}
+
+It is the voice of my beloved that knocketh.] She was not so fast asleep, but that the "hidden man of the heart," as St Peter calls him, {1 Peter 3:4} was awake, and his ears erect and attentive, so that she soon heard the first call or knock of Christ; whose care was to arouse her, that though she slept awhile through infirmity of the flesh, yet she might not "sleep the sleep of death," {Psalms 13:3} die in her sins, as those Jews did. {John 8:21} In the sweating sickness (that reigned for many years together in this kingdom), those that were suffered to sleep (as all in that case were apt to do), died within a few hours. The best office therefore that any one could do them, was to keep them waking, though against their wills. Similiarily our Saviour, solicitous of his Church’s welfare, and knowing her present danger, comes calling and clapping at the door of her heart, and sweetly woos admission and entertainment, but misseth it. He knocketh and bounceth by the hammer of his Word and by the hand of his Spirit, {Revelation 3:20 2 Peter 1:13} and if the Word work not on his people, they shall "hear the rod, and who hath appointed it," {Micah 6:9} that they may by some means be brought to summon the sobriety of their senses before their own judgments, and seeing their danger, to go forth and shake themselves, as Samson did. {Judges 16:9; Judges 16:12; Judges 16:14}
+
+Open to me, my sister, my love, &c.] What irresistible rhetoric is here! what passionate and most pithy persuasions! Ipsa suada, credo, si loqui posset, non potuisset εμφατικοτερως, ubi quot verba tot tela, quae sponsae animum percellant, fodicent, lancinent. She was not so dead asleep, but that she could hear at first and tell every tittle that he said. And this she doth here very finely and to the full, that she may aggravate against herself the foulness of her fact in refusing so sweet an offer, in turning her back upon so blessed and so bleeding an embracement. The terms and titles he here giveth her are expounded before. Undefiled or perfect, he calleth her for her dove-like simplicity, purity, and integrity.
+
+For mine head is filled with dew:] i.e., I have suffered much for thy sake, and waited thy leisure a long while; and must I now go look my lodging? Dost thou thus requite (repulse) thy Lord, O thou foolish woman and unwise? Is this thy kindness to thy friend? Woe unto thee, O Jerusalem, wilt thou not be made clean? when shall it once be. {Jeremiah 13:27} It is the ingratitude that makes the saint’s sins so heinous, which otherwise would be far less than other men’s, since his temptations are stronger and his resistance is greater. Oh, when God’s grace shall come sueing to us, nay, kneeling to us; when Christ shall come with hat in hand and stand bareheaded, as here, and that in foul weather too, begging acceptance and beseeching us to be reconciled, and we will not, what an inexcusable fault is this!
+
+{a} Acts and Mon., fol. 1359.
+
+{b} Acts and Mon.
+
+## 5:2 :: wesley
+Asleep - I was dull, and sluggish. But - Yet in my very sleep my thoughts were running upon my beloved. It is - Between sleeping and waking, I heard his voice. Knocketh - By his word, and providence, and spirit, at the door of my heart. Open - Inviting me to let him into my soul. My love - This heap of kind compellations signifies Christ's fervent affection to his people. With dew - While I wait without thy door, which signifies his sufferings for the church's good. The drops - The dew which falls in the night.
+
 ## 5:3 :: geneva
 (d) The spouse confesses her nakedness, and that of herself she has nothing, or seeing that she is once made clean she promises not to defile herself again.
 
@@ -712,10 +3341,60 @@ how shall I defile them? by rising out of bed, and treading on the floor, and go
 
 (e) Homer. Odyss. 19. v. 317.
 
+## 5:3 :: poole
+I have put off my coat, my day clothes, as persons use to do when they go to rest.
+
+How shall I put it on? it is inconvenient and troublesome to do it at this time. Thus she tacitly reflects upon the Bridegroom for coming to her so unseasonably, and giving her such disturbance, and puts him off to another time, and excuseth her non-admission of him by her present indisposition, and the difficulty of the thing required of her.
+
+I have washed my feet; which the Eastern people commonly did when they went to bed, partly to cool their feet, and partly to cleanse them from that dust and sweat which they had contracted in the day time by labour and travel, as being used to go barefoot.
+
+## 5:3 :: barnes
+She makes trivial excuses, as one in a dream.
+
+## 5:3 :: clarke
+Verse 3. I have put off my coat] The bride must have been in a dream or in much disorder of mind to have made the frivolous excuses here mentioned. The words relate to the case of a person who had gone to take rest on his bed. As they wore nothing but sandals, they were obliged to wash their feet previously to their lying down. I have washed my feet, taken off my clothes, and am gone to bed: I cannot therefore be disturbed. A Hindoo always washes his feet before he goes to bed. If called from his bed, he often makes this excuse, I shall daub my feet; and the excuse is reasonable, as the floors are of earth; and they do not wear shoes in the house. - WARD.
+
+## 5:3 :: trapp
+Song of Solomon 5:3 I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?
+
+Ver. 3. I have put off my coat.] Thus the flesh shows itself not only weak but wayward, treacherous, and tyrannical; rebel it doth in the best, and reign it would if it might be suffered. This bramble would feign be playing Rex, King, and doth so at other times, till he be well buffeted, as St Paul served it, {1 Corinthians 9:27} and brought into subjection. But what a silly excuse maketh the Church here for herself? "Trouble me not, for I am in bed," as he said to his friend. {Luke 11:7} My clothes are off, my feet are washed, and I am composed to a settled rest. But are you so? might Christ have regested. And is that the part and posture of a vigilant Christian? Might it not better have beseemed you to have had your loins girt up, your lamp in your hand, and yourself to have waited for your Lord’s return, that when he came and knocked you might have opened unto him immediately? {Luke 12:35-36} Or, being got to bed, must you needs mend one fault with another? Is it such a pains to start up again and let in such a guest, as comes not to take anything from you, but to enrich you much more than once the ark did Obed Edom? And in this sense some take those words in the former verse, "for mine head is filled with dew," as if Christ came unto her, full of the dew of blessings, to enrich her. Sure it is that Christ is no beggarly or niggardly guest. His "reward is with him"; he brings better commodities than Abraham’s servants did to Laban, or the Queen of Sheba to Solomon - even purest gold, whitest raiment, sovereign eye salve, anything, everything, that heart can wish, or need require. {Revelation 3:17; Revelation 3:19} How unworthily therefore deal they, and how ill do they provide for themselves that either deny or delay to entertain him, when either by the motions of his Spirit, by the words of his mouth, or by the works of his hands, he knocks at the doors of their hearts, and would come in to them! How do they "make void or reject the counsel of God against themselves" with those unhappy lawyers, {Luke 7:30} being ingrati gratiae Dei, as Ambrose speaketh, and judging themselves unworthy of everlasting life, with those perverse Jews! {Acts 13:46} Who can say it is otherwise than righteous that Christ should regest one day upon such ungrateful Gadarenes, "Depart from me ye wicked"; that such as say to him, as Felix did once to Paul, "Go thy way for this time; when I have a convenient season I will call for thee," {Acts 24:26} should hear from him, Get you to the gods whom ye have chosen, for I will not help you, &c.; and that those that would not obey this sweet precept, "Open to me," &c., "Come down, Zaccheus, for today I must abide at thy house," {Luke 19:5} should have no other left to obey but that dreadful "Go ye cursed," &c. The Church here did but lust awhile and linger, when she should have been up and about; and she soon rued it dearly, bewailed it bitterly. Now, what was it that she did? Did she rate Christ for coming at such unseasonable hours? did she answer him currishly, or drive him front her door? No, surely; but only pleads excuse, and pretends inconvenience. She had put off her clothes, washed her feet, &c. A great char she had done; and it would have undone her doubtless to have dressed her again, and set her fair feet on the foul ground. There is none so wise as the sluggard. {Proverbs 26:16} He hath got together a great many excuses, which he thinks will go for wisdom; because by them he thinks to sleep in a whole skin. Sin and shifting came into the world together. But what saith the apostle? Surely his counsel is most excellent, and worthy of all acceptation, "See that ye refuse not him that speaketh," {Hebrews 12:25} scil., By his blood, Word, sacraments, motions of his Spirit, mercies, &c. "Look to it," as the Greek hath it, "that ye refuse not," παραιτησησθε, "that ye shift him not off" by frivolous pretences and idle excuses, as those recusant guests did, {Matthew 22:5} as Moses would have done; {Exodus 3:11; Exodus 3:14; Exodus 4:1; Exodus 4:10} and Jeremiah. {Jeremiah 1:6} So again, Hebrews 2:3, "How shall we escape if we neglect so great salvation?" He saith not, if we reject, renounce, persecute; but if we neglect, let slip, undervalue, &c. If, when God "sends forth his mercy and his truth," {Psalms 57:3} and looks that we should send a lamb to that Lamb of God, the ruler of the land; {Isaiah 16:1} we send messages after him, saying, "We will not have this man to rule over us"; {Luke 19:14} we break his cords, those "cords of love," {Hosea 11:4} and kick against his heart; and instead of serving him, "make him to serve with our sins, and even weary him with our iniquities." {Isaiah 43:24} How shall we escape? What hill shall hide us What will ye do in the end thereof?
+
+## 5:3 :: wesley
+My coat - My day clothes, as persons use to do when they go to rest. How - It is inconvenient and troublesome to do it at this time. Washed my feet - Which the eastern people commonly did when they went to bed.
+
 ## 5:4 :: gill
 My beloved put in his hand by the hole of the door,.... To remove the bolt or bar which kept him from entering in. By the "door" is meant the door of her heart, which was in a great measure shut against Christ, through the prevalence of corruption; and the "hole" in it shows that it was not entirely shut up, there was a little love broke out from her to him; a little light broke in from him upon her; but her heart was much narrowed and straitened, her grace low in exercise, yet there were some faith, some love, &c. wherefore Christ takes the advantage of the little hole or crevice there was, and "put in his hand"; which is to be understood of powerful and efficacious grace, and the exertion of it on her; which is as necessary to awake a drowsy saint, and reclaim a backsliding professor, and to quicken to the exercise of grace, and performance of duty, as to the conversion of a sinner, Acts 11:22; and this is a proof of the greatness of Christ's love to his church; that notwithstanding her rude carriage to him, he does not utterly forsake her, but left something behind that wrought upon her; as well as of his mighty power, in that what calls, knocks, raps, good words, and melting language, could not do, his hand did at once;
 
 and my bowels were moved for him; the passions of her soul; her grief and sorrow for sin, in using him in so ill a manner; her shame for being guilty of such ingratitude; her fear lest he should utterly depart from her; her love, which had been chill and cold, now began to kindle and appear in flames; her heart, and the desires of it, were in motion towards him; and a hearty concern appeared that he should be used so unfriendly by her; that his company and communion with him should be slighted, who had so greatly loved her, and endured so much for her; other effects follow.
+
+## 5:4 :: poole
+My Beloved put in his hand by the hole of the door; he assayed to open the door. When his word would not prevail, his Spirit, which is called the finger of God, Luk 11:20, compared with Mat 12:28, wrought inwardly upon my conscience, and affected mine heart. My bowels were moved for him, with compassion for him and his sufferings, and with affection to him; for both these ways is this phrase off used, as Job 37:1; Phi 2:1,2, &c.
+
+## 5:4 :: barnes
+Put in his hand - Through (literally “from”) the hole (of the lock), in order to raise the pins by which the bolt was fastened. The Oriental lock is a hollow piece of wood attached to the doorpost, into which a sliding-bolt is made to run. As soon as the bolt has been driven home a number of pins drop into holes prepared in it for their reception. To raise these pins, and so enable the bolt to be withdrawn, is to unfasten the lock. This is commonly done by means of the key (literally “opener”), but may often be accomplished by the fingers if dipped in paste or some other adhesive substance. For such a purpose the beloved inserts his fingers here anointed with the costly unguent, which will presently distil on those of the bride when she rises to open to him.
+
+## 5:4 :: clarke
+Verse 4. My beloved put in his hand] If it were a real scene, which is mentioned in this and the two following verses, it must refer, from the well-known use of the metaphors, to matrimonial endearments. Or, it may refer to his attempts to open the door, when she hesitated to arise, on the grounds mentioned So 5:3. But this also bears every evidence of a dream.
+
+## 5:4 :: trapp
+Song of Solomon 5:4 My beloved put in his hand by the hole [of the door], and my bowels were moved for him.
+
+Ver. 4. My beloved put in his hand by the hole.] Or, He let fall his hand from the hole, {a} where he was lifting at the latch, or seeking to put by the bar; he took it so unkindly to be so ill answered, that he departed in displeasure, and would be no further troublesome. "Sleep on now," quoth he, {as Mark 14:41} "and take your rest." He that will hear, let him hear, and he that hath a mind to forbear, let him forbear. {Ezekiel 3:27} but at his own peril; the best that can come of it is repentance, that fair and happy daughter of an ugly and odious mother. {b} Delicata res est Spiritus Dei, saith one, The Spirit of God is a delicate thing; and he that grieves that holy thing whereby he is sealed, by giving way to a spirit of sloth and slumber, may lose his joy of faith, and go mourning to his grave. And although with much ado he may get assurance of pardon, yet his conscience will be still trembling, as David’s, {Psalms 51:1-19} till God at length speak further peace. Even as the water of the sea after a storm is not presently still, but moves and trembles a good while after the storm is over. Take heed, therefore: Cavebis autem si pavebis Moreover, if you are terrified, you will beware. {Romans 11:21} But to take the words as they are here translated, "My beloved put in his hand by the hole"; that is, he touched mine earthly heart by his Holy Spirit; and notwithstanding my discourteous dealing with him, left a sweet remembrance of himself behind him. As he would not away, but continued still knocking till he had an answer, so, though the answer pleased him not, yet he called not for his lovetokens back again, he cast her not off, as Ahasuerus did Vashti - no, "he hates putting away"; {Malachi 2:16} but as the sun with his bright beams follows the passenger that hath turned his back upon it, so deals Christ by his backsliding people. {Jeremiah 3:22} Surely goodness and mercy shall follow me all the days of my life, {Psalms 23:6} saith David; follow me, though I forsake mine own mercies, saith Jonah. {Jonah 2:8} And as the same sunbeams do convey the heat and influence thereof to the earth, thereby calling out the herbs and flowers, and healing those deformities that winter had brought upon it, so doth Christ, that sun of righteousness, arise (to his servants that are benighted with sin and sorrow) "with healing in his wings"; that is, with the gracious influence of his Holy Spirit, conveying the virtues of his blood to their consciences, and causing them, as by a new spring of holy desires and endeavours, to reflourish. {Philippians 4:10}
+
+And my bowels were moved for him.] They rumbled, tumultuated, and made a humming noise, as the Hebrew hath it. She means that she had no rest in her spirit, her heart (that chiefest of the bowels, or inwards) did even quake and ache within her; her thoughts afflicted her, she was greatly disquieted, and all "for him," for the unkindness she had offered him, or concerning him, or over him, as those penitentiaries in Zechariah, that "looked upon him whom they had pierced, and" (by an instinct of the spirit of grace poured plentifully upon them) "mourned for him," or over him, till their hearts became a very Hadadrimmon, and fell asunder in their bosoms like drops of water, and all for the indignities and injuries they had done to Christ. This is a sorrow according to God; {c} or, as God would have it, {1 Corinthians 7:9} this is a repentance never to be repented of. {Song of Solomon 5:10} This is that rainbow which, if God see shining in our hearts, he will remember his holy covenant. The Church here, for instance. That she sorrowed after a godly sort appears by those seven signs set down in 2 Corinthians 7:11, and here in this chapter exemplified and evidenced. "I sleep"; "there is indignation." But "my heart waketh"; there is "apology," or clearing herself. "I arose to open"; there is "study," or "carelessness," and diligence. "My soul failed when he spake"; there is her "zeal." "I called on him, I sought him"; there is her "vehement desire." "The watchmen found me; they smote me, they unveiled me"; there is her "self-revenge," while she shrank not from any danger, but bearing patiently the Lord’s indignation, because she had sinned against him; she followed him through thick and thin, in the night, among the watch, &c., followed him hot afoot, and would not rest till she had recovered him. Lo, this is the guise of a godly heart; it runs into sin sometimes, but riseth again soon after by repentance; it is at as much unrest, till reconciled to God, as he that hath broke a bone till it be well set again. Whenas a profane Esau can sell his birthright (and with it his title to heaven), and when he hath so done, he can "eat, and drink, and rise up, and go his way," {d} without any the least remorse or regret. {Genesis 25:34} Wicked men grow worse and worse, saith the apostle, and take long strides towards hell, as if they feared it would be full ere they come there. Some seek to out sin one another, like unhappy boys, that strive who shall go furthest in the dirt. Noluit solita peccare, He does not wish to make sin a habit, saith Seneca; Et pudet non esse impudentes, And it is not permitted to be shameless, saith Augustine. Sin hath woaded {e} an impudence in their faces; "their spot is not the spot of God’s children." {Deuteronomy 32:5}
+
+{a} Dimissit manus a foramine.
+
+{b} εχθρου πατρος φιλτατον τεκνον. - De Pompeio Romano ap. Plutarch.
+
+{c} H κατα θεον λυπη.
+
+{d} Hac congerie impenitentia Esaui describitur. - Piscat.
+
+{e} To dye, colour, or stain with woad, sometimes (in dyeing) as a ground for another colour.
+
+## 5:4 :: wesley
+By the hole - He assayed to open the door. When his word would not prevail, his spirit, which is called the finger of God, Luke 11:20, wrought inwardly upon my conscience. Were moved - With compassion for him and his sufferings, and with affection to him.
 
 ## 5:5 :: geneva
 (e) The spouse who should be anointed by Christ will not find him if she thinks to anoint him with her good works.
@@ -726,6 +3405,37 @@ I rose up to open to my beloved,.... As soon as touched by the hand of mighty gr
 and my hands dropped with myrrh, and my fingers with sweet smelling myrrh, upon the handles of the lock; when she put her hand upon it to draw it back, and let her beloved in; the myrrh, which he had gathered, Sol 5:1, and left there when he put in his hand at the hole of the door: the allusion seems to be to lovers shut out, who used to cover the threshold of the door with flowers, and anoint the door posts with sweet smelling ointment (f): as by the "door" is meant the heart of the church, so by the "lock", which fastened and kept it shut, unbelief may be designed; and by the "handles" of it lukewarmness and sluggishness, which strengthen unbelief, and keep the heart closer shut against Christ; and by her "hands" and "fingers", faith in exercise, attended with the fruits of it, attempting to draw back the lock of unbelief; which while the church was trying to do, she met with some fresh experience of the grace of Christ: her "hands and fingers dropped with sweet smelling myrrh, passing" or "current" (g); such as weeps and drops from the tree of itself, and, being liquid, runs upon and overflows the hands and fingers; and being excellent and valuable, is passing or current as money; and the odour of it diffusive, it passes afar off: now this is either to be understood of myrrh brought by the church, a pot of ointment of it to anoint her beloved with, who had been long waiting at her door in the night season, to refresh him with it; and this pot being broke unawares, or designedly, or being in a panic her hands shook, the myrrh run over her hands and fingers as she was drawing back the lock; which may denote that her grace was now in exercise and on the flow, in great abundance; which put her on her duty, and which became odorous and acceptable to Christ: or it may signify myrrh brought and left there by Christ; and may express the abundance of grace from him, communicated by him, to draw and allure her to him, to supple and soften her hard heart, to take off the stiffness of her will, and the rustiness of her affections, and make the lock of unbelief draw back easier, and so open a way for himself into her heart; and to excite grace in her, her faith and love, and cause her to come forth in exercise on him: and her hands and fingers "dropping" herewith shows that all the grace a believer has is from Christ, from whom, in the way of his duty, he receives a large measure of it: while the church was on her bed of sloth there was no flow of sweet smelling myrrh; but, now she is up and doing her duty, her hands and fingers are overflowed with it.
 
 (f) "At lachrymans exclusus amator,----posteisque superbos unguit amaracino", Lucret. l. 4. prope finem. (g)  "myrrham transeuntem", Pagninus, Montanus, &c. "probam", Tigurine version; "lachrymantem", Bochart; "quam Dioscorides vocat Myrrham Galiraeam".
+
+## 5:5 :: poole
+I rose up to open to my Beloved; I repented of my former drowsiness and neglect, and went forth to receive him.
+
+My hands dropped with myrrh, i.e. with oil or ointment made of myrrh, which either,
+
+1. She had taken out of her own stock to prepare herself for the entertainment of the Bridegroom; or rather,
+
+2. Dropped from the Bridegroom’s hand upon the door in great abundance, when he put it into the hole of the door, Son 5:4, and consequently upon her hands and fingers when she touched the door to open it. By which she signifies that Christ, though he withdrew himself from her, yet left a sweet savour behind him, infusing into her, and stirring up in her, the graces of the Spirit, such as repentance, which is bitter as myrrh, earnest desire after Christ, &c.
+
+With sweet-smelling myrrh, upon the handles of the lock, Heb. with myrrh passing or flowing upon the handles of the lock, which place the Bridegroom had touched when he attempted to open it.
+
+## 5:5 :: barnes
+Sweet smelling myrrh - Or (as in the margin) “running myrrh,” that which first and spontaneously exudes, i. e., the freshest, finest myrrh. Even in withdrawing he has left this token of his unchanged love.
+
+## 5:5 :: clarke
+Verse 5. My hands dropped with myrrh] It was a custom among the Romans, as Brissonius, Isidore, and others relate, to conduct the bride to the house of the bridegroom with lighted torches; and those who brought her anointed the door-posts with fragrant oils, whence the name uxor, or as it was formerly written unxor, for a wife or married woman, because of the anointing which took place on the occasion; for sometimes the bride herself anointed the door-posts, and sometimes those who brought her; probably both at the same time. The same custom might have existed among the Jews. See Vossius' Etymologicon.
+
+## 5:5 :: trapp
+Song of Solomon 5:5 I rose up to open to my beloved; and my hands dropped [with] myrrh, and my fingers [with] sweet smelling myrrh, upon the handles of the lock.
+
+Ver. 5. I rose up to open to my beloved.] This was repentance from sin, as that in the former verse was repentance for sin. To repent, and yet to lie still in sin, is to repent with a contradiction, saith Tertullian; Optima et aptissima poenitentia est nova vita, saith Luther. A new life is the best repentance. Up gets the Church, when once soundly sensible of her sin; and, leaving her bed of carnal security, makes after Christ with all her might, with a redoubled diligence, to make some amends for her former negligence. Nunquam sero, si serio. Late though it were ere she started and stirred, yet better late than not at all. We are too much after witted for the most part, post masters, Epimetheuses; we see not our folly (but cry with him, In crastinum seria), till we have smarted for it, and then wish, O mihi praeteritos, &c.
+
+And my hands drop with myrrh.] That is, with the testimonies of his sweetness left behind him on the lock handles, the better to allure her to his love. Philip Beroaldus, {a} and many others, tell us of a very precious unguent Cinnamimum, because made of cinnamon and other sweet odours; whose chief commendation is, that the very smell thereof, if a man carries it about him, draws any woman, though passing by and minding other things, to draw nigh to him. What truth is in this relation I know not; but sure it is, that the smell of the gospel, and those spiritual blessings which the presence of Christ had left behind it, did notably attract and draw after him the Church’s affections. Goodness is of itself attractive. The Greeks call it καλον from καλειν, and Aγαθον from αγαν θεειν; because it doth, as it were, invite and call to it, and every man is willing to run after it. {b} Christ puts a secret instinct into his people to do so; like as nature hath put an instinct into the bee, the stork, and other creatures. And as the needle in a sundial that hath been touched with an adamant, though it may be forced this way and that way, yet it rests not till it look toward the north pole; so the soul that hath aliquid Christi something of Christ in it, that hath been once hand fasted to Christ by a lively faith, though for a season it may, by the malice of Satan working with corruption, suffer some decays of her first love, be drawn aside by some lust, and enticed so as to fall from former steadfastness; {James 1:14 2 Peter 3:17} yet after a while her thoughts will work, and the sweet remembrance that Christ hath left behind him, will make her to say, "I will go and return to my first husband, for then it was better with me than now." {Hosea 2:7}
+
+{a} In Apuleium, lib. ii. M. Les.
+
+{b} Velut aliqui volunt Aγαθον quasi αγαν θεατον. Sic Aρετη quasi Aιρετη.
+
+## 5:5 :: wesley
+I rose - I went forth to receive him. Dropped - With oil or ointment made of myrrh, which dropped from the bridegroom's hand upon the door in great abundance, when he put it into the hole of the door, and consequently upon her hands and fingers when she touched the door to open it. By which she signifies, that Christ, though he withdrew himself from her, yet left a sweet savour behind him. The handles - Heb. with myrrh passing or flowing upon the handles of the lock, which place the bridegroom had touched when he attempted to open it.
 
 ## 5:6 :: gill
 I opened to my beloved,.... Which was what he desired, and was done in virtue of his putting in his hand by the hole of the door; or by the exertion of his efficacious grace, working in her both to will and to do, without which it would not have been done; namely, her heart dilated, the desires and affections of her soul enlarged towards Christ, and every grace drawn forth and exercised on him; and though the heart of a believer is sometimes shut to Christ, yet when it is opened, it is only patent to him; the church thought Christ was still at the door, and might be the more confirmed in it by what she found on the handles of the lock; but lo her mistake,
@@ -740,6 +3450,39 @@ I called him, but he gave me no answer; called him by his name as she went along
 
 (h) "verteret se", Pagninus; "circuerat", Montanus. (i)  Sept. "egressa est", Pagninus, Montanus, Marckius. (k)  , Sept. "in loquela ejus", Marckius.
 
+## 5:6 :: poole
+Withdrawn himself; denied me his gracious and comfortable presence, as a just punishment for my former neglect and folly.
+
+And was gone; either she repeats the same thing to show how deeply she was affected with it; or this is added to imply that he had not only stepped aside, but was quite gone away.
+
+My soul failed, Heb. went out of me. I fainted and was ready to die away through excessive passion, as this phrase is used, Gen 35:18; 42:28, and elsewhere.
+
+When he spake; or, for what he spoke; for those endearing expressions related Son 5:2, which then I did not heed, but this sad occasion brings them to my remembrance; as ofttimes that word which is ineffectual when it is preached, is afterwards brought to a man’s mind, and, produceth blessed effects.
+
+I sought him by diligent inquiry and importunate prayer. He gave me no answer; that so he might both chastise her folly, and quicken her desires, and prepare the way for a more hearty welcome, and his longer abode with her.
+
+## 5:6 :: trapp
+Song of Solomon 5:6 I opened to my beloved; but my beloved had withdrawn himself, [and] was gone: my soul failed when he spake: I sought him, but I could not find him; I called him, but he gave me no answer.
+
+Ver. 6. I opened to my beloved, but my beloved had withdrawn himself and was gone.] Or, "He was gone, he was gone"; a passionate complaint for his departure, which lay so much the heavier upon her spirit, because, by her unworthy usage of him, she had foolishly occasioned it. "Fools, because of their transgression, and because of their iniquity, are afflicted." And when affliction comes with a sting in the tail, it is very grievous. But then they "cry unto the Lord in their trouble; he saveth them out of their distress; he sendeth his word and healeth them," {Psalms 107:17-20} he sendeth for them by his Spirit, and brings them back again into his own bosom, "that his banished be not expelled from him," {2 Samuel 14:14} though to themselves and others they may for the present seem to be as "water spilled on the ground, that cannot be gathered up again." Those fragrant footsteps and heart attracting stamps of his favour, that sweet smelling myrrh, mentioned in the former verse, had so eneagered and edged her affections, that she could not rest till she had recovered him. She opened unto her beloved, and, presuming upon his patience, was in good hope to have had him at hand; but patientia loesa fit furor, Christ will not always bear with our evil manners, {a} "but hide his face from us, like as we have behaved ourselves evil in our doings." {Micah 3:4} And whereas spiritual desertions are of three sorts, (1.) Cautional, for preventing of sin, as Paul’s seems to be; (2.) Probational, for trial and exercise of grace, as Job’s; (3.) Penal, for chastisement of spiritual sloth and sluggishness, as here in the Church; this last is far the heaviest.
+
+My soul failed when he spake.] Or, Because of his speech, that sweet speech of his when he so passionately wooed her. {Song of Solomon 5:2} Then he could have no audience nor admittance; now, if he would but offer himself he might be sure of both. The word spoken doth not always presently take effect in the hearers, but lies long as the seed under a clod, till Christ the good husbandman come with some temptation, as with his clotting beetle, and give it room to rise. Then as the water casts up her dead after a time, so do their memories cast up that which seemed buried therein, by the help of the Holy Ghost, their remembrancer. {John 14:26 John 2:22} The new birth of some, the recovery of others out of their relapses, is like the birth of the elephant, fourteen years after the seed is inserted into the womb. Peter remembered Christ’s words and repented. {Matthew 26:75} If we remember not what hath been preached unto us, all is lost. {1 Corinthians 15:2} If we leak, {b} and let slip, actum est de nobis. The deed is by us. {Hebrews 2:1} If we keep the word, the word will keep us. {Proverbs 6:22}
+
+I sought him.] So soon as recovered out of my swoon, I set to seek him. The Church went not to bed again to sleep as before, neither stays she longer within than to cast her veil or her scarf over her head; without any further dress, abroad she gets to seek him whom her soul loveth. She sought him by serious and set meditation of the word and promises; but after all that toil and travail she took therein she found him not. This is the greatest grief that can befall a good heart in this present world; it is to such little better than hell itself. "Thou didst hide thy face and I was troubled" saith David. {Psalms 30:8} Non frustra praedicant mentes hominum nitere liquido die, coacta nube flaccescere, saith Symmachus. Men’s minds are either clear or cloudy, as the weather is; but more truly, good men’s minds are as God’s countenance is. It is with the godly in desertion, as with vapours drawn up by the sun, which, when the extracting force of the sun leaves them, fall down again to the earth. And as in an eclipse of the sun there is a drooping in the whole frame of nature; so it is with the saints, when Christ withdraws himself. Hell itself is said to be a separation from his presence; the pain of loss there is worse than the pain of sense, the tears of hell are not sufficient to bewail the loss of heaven. Laetemur igitur in Domino, sed caveamus a recidivo. {c}
+
+I called him, but he gave me no answer.] And it was but just, for she had dealt so by him. {Song of Solomon 5:2} Christ loves to retaliate. Such a proportion many times one may see between sins and punishments, that you may say, such a sin brought forth this affliction, it is so like the father. Howbeit, "his ear is not heavy that he cannot hear; but your iniquities have hid his face from you that he will not hear." {Isaiah 59:1-2} And this the saints take, as well they may, for a sore affliction, {Lamentations 3:8} when to all other their miseries, he addeth this, that he will not come at them, that he casteth out their prayers, that he deals by them as the lionness doth by her young ones, which she seems sometimes to leave, till they have almost killed themselves with roaring. This is to make them more careful another time. None look at the sun but when it is in the eclipse; neither prize we, for the most part, God’s loving countenance till we have lost it. In this case, the course is to set up a loud cry after him, as Micah did after his gods. {Judges 18:23} Or rather as the Church here doth after her beloved, in many strong cries and bitter tears, continuing instant in prayer. {Romans 12:12} The Greek word {d} imports a metaphor from hunting dogs, that do not stop pursuing the game till they have got it. For encouragement, see the happy success the Church here had; and further, take that saying of Brentius, Etiamsi fides tua nec lucem hominibus, nec calorem cordi tuo afferat, tamen non abiecit Christus, modo incrementum ores, i.e., Although thy faith, as smoking flax, yield neither light to others nor heat to thine own heart, yet Christ will not cast thee off, so thou pray for more and follow thy work close till thou have gotten it.
+
+{a} Heu rara hora, et parva mora. - Bernard.
+
+{b} μηποτε παραρυωμεν.
+
+{c} Bernard.
+
+{d} προσκαρτερουντες.
+
+## 5:6 :: wesley
+With - drawn - Denied me his comfortable presence, as a just punishment for my former neglect. Faded - Heb. went out of me: I fainted and was ready to die away, for those endearing expressions related, ver.2, which then I did not heed. I sought - By diligent enquiry and importunate prayer.
+
 ## 5:7 :: geneva
 (f) These are the false teachers who wound the conscience with their traditions.
 
@@ -751,6 +3494,32 @@ they smote me, they wounded me; taking her for a night walker, they gave her ill
 the keepers of the walls took away my veil from me; there were two sorts of watchmen in a city, one that went about to see that all was right and safe within; and others placed on the walls of it, who kept their stand, and whose business it was to give notice of an enemy approaching, and to defend the city from outward attacks upon it; and such are the ministers of the word, Isaiah 62:6; but here false teachers are meant as before, as appears from their abuse of the church, taking away her veil from her, such as women wore for ornament, or as a sign of modesty or as a token of subjection to their husbands, Isaiah 3:23, Genesis 24:65; and may here design either their falsely accusing her good conduct, which was her outward covering; or their attempt to take away from her the doctrine of Christ's imputed righteousness, which is her covering, the wedding garment, the nuptial robe, as Gregory Nyssene (m) calls the veil here: and such a veil was given by the bridegroom with the Romans, and was called "flammeum", from its being of a flame colour (n), either yellow or red, expressive of the blushing modesty of the newly married bride (o); and the like custom might obtain with the Jews.
 
 (l) De Legibus, l. 2. p. 602. (m) Homil. 12. in Cant. p. 651. (n) "Non timidum nuptae leviter tinctura padorem, lutea demissos velarunt flammea vultus", Lucan. Pharsal. l. 2. v. 360, 361. Vid. Plin. Nat. Hist. l. 21. c. 8. "Uti tibi corycio glomerarem flammea luto", Virgil. Cyris. Vid. Barthii ad Claudian. Fescen. Ode 4. v. 4. (o) Vid. Chartarium de Imag. Deorurn, p. 84, 89. & Kipping. Antiqu. Roman. l. 4. c. 2. p. 693, 694.
+
+## 5:7 :: poole
+The watchmen that went about the city; the governors of the church, as Son 3:3, who, though by their place and office they be obliged, to comfort and protect the faithful, do frequently discourage and oppress them, as they manifestly did both in the days of Isaiah, and Jeremiah, and the other holy prophets, and in the time of Christ and his apostles, and in divers other ages.
+
+They wounded me with bitter calumnies and persecutions.
+
+The keepers of the walls; the same with the watchmen, whose office is to keep the gates and walls of the city.
+
+Took away my veil; which was an ornament of her sex, Isa 3:23, and a badge of her modesty, Gen 24:65, or an ensign of her relation and subjection to Christ, Gen 20:16; 1Co 11:5. And so the taking of this veil away signifies their contemptuous and injurious usage of her, their endeavours to blast her reputation, and to represent and treat her as a common and impudent prostitute, and as one that had no relation to Christ.
+
+## 5:7 :: clarke
+Verse 7. Took away my veil] They tore it off rudely, to discover who she was. See on So 5:2. To tear the veil signifies, in Eastern phrase, to deflower or dishonour a woman.
+
+## 5:7 :: trapp
+Song of Solomon 5:7 The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.
+
+Ver. 7. The watchmen that went about the city, &c.] {See Trapp on "Song of Solomon 3:3"} The ministers that walk the round, that watch for men’s souls, {Hebrews 13:17 Isaiah 61:6} that know how to "time a word," {Isaiah 51:4} these smote her with the tongue, they buffeted her by just and sharp reproofs for her negligence, they unveiled her for being abroad at that time of night (which she needed not to have been, but for her own slothfulness), they dealt little better with her, than as if she had been some light and lewd woman; and all this they might well do out of zeal to God, and godly jealousy for her soul’s good - unless it were that hypocrisy of jealousy exercised by the false apostles over the Galatians; {Galatians 4:17} not pastors, but impostors; not overseers, but by seers, {a} potius grassatores, quam custodes, ηομονθμως tamen sic dicti, cut throats rather than keepers, wicked men taking upon them to be watchmen, church officers in name, but church robbers in deed. Such were those {Isaiah 66:5} that hated and cast out the true worshippers, under a pretence of "Let the Lord be glorified." Such a one was Diotrephes, that prating {b} prelate, that villanously entreated God’s faithful people. {3 John 1:9-10} And such is that man of sin, that antichrist of Rome, who, for so many hundred years together, hath smitten with the fist of wickedness, hath wounded and drawn blood from Christ’s dearest spouse, and despoiled her of her veil; that is, laboured to disprivilege her, and deprive her of that purity and soundness of doctrine that he hath committed unto her, as a means to hold her in the duty of all holy obedience and subjection unto him. {1 Corinthians 11:5-6; 1 Corinthians 11:10} Of these false friends and deadly enemies the Church here heavily complains, and might well have proceeded against them, as those six martyrs burnt by Harpsfield, Archdeacon of Canterbury, when Queen Mary lay a-dying. One of those six that were then burnt, and those were the last, John Cornford, stirred with a vehement zeal of God when they were excommunicated, pronounced sentence of excommunication against all Papists in these words: In the name of our Lord Jesus Christ, and by the power of his Holy Spirit, and authority of his holy catholic and apostolic Church, we do give here into the hands of Satan, to be destroyed, the bodies of all those blasphemers and heretics that do maintain any error against his most holy Word, or do condemn his most holy truth for heresy, to the maintenance of any false church or feigned religion; so that by this thy most just judgment, O most mighty God, against thine adversaries, thy true religion may be known, to thy great glory and our comfort, and the edifying of all our nation. Good Lord, so be it. {c}
+
+{a} Non Episcopi, sed Aposcopi.
+
+{b} φλυαρων.
+
+{c} Acts and Mon., fol. 1862.
+
+## 5:7 :: wesley
+Watch - men - The governors of the church, who, though by their place they are obliged to comfort the faithful, do frequently discourage them. Smote - With bitter calumnies and persecutions. The keepers - The same with the watchmen, whose office it is to keep the gates and walls of the city. My vine - Which was an ornament of her sex, and an ensign of her relation to Christ. And so the taking of this veil away, signifies their contemptuous usage of her, and endeavours to represent her, as one that had no relation to Christ.
 
 ## 5:8 :: geneva
 (g) She asks of them who are godly (as the law and salvation should come out of Zion and Jerusalem) that they would direct her to Christ.
@@ -764,6 +3533,27 @@ that ye tell him that I am sick of love; or, "what shall ye", or "should ye tell
 
 (p)  Sept. "adjuro", V. L. Pagninus, &c. (q)   "quid narrabitis ei?" Pagninus, Michaelis; "quid indicabitis ei?" Montanus, Marckius.
 
+## 5:8 :: poole
+Daughters of Jerusalem; of whom See Poole "Son 1:5", See Poole "Son 2:7". The church having passed the watchmen, and patiently borne, and in a manner forgotten, their injuries, proceeds in the pursuit of her Beloved, and inquires of every particular believer or professor whom she meets concerning him.
+
+That I am sick of love; that I am ready to faint for want of his presence, and the tokens of his favour. Use all your interest and importunity with him on my behalf.
+
+## 5:8 :: barnes
+The bride, now awake, is seeking her beloved. The dream of his departure and her feelings under it have symbolized a real emotion of her waking heart.
+
+## 5:8 :: clarke
+Verse 8. I am sick of love.] "I am exceedingly concerned for his absence; and am distressed on account of my thoughtless carriage towards him." The latter clause may be well translated, "What should ye tell him?" Why, "that I am sick of love." This ends the transactions of the third day and night.
+
+## 5:8 :: trapp
+Song of Solomon 5:8 I charge you, O daughters of Jerusalem, if ye find my beloved, that ye tell him, that I [am] sick of love.
+
+Ver. 8. I charge you, O daughters of Jerusalem.] Being evil entreated by her enemies, she turns her to her friends, those damsels or daughters of Jerusalem. See Song of Solomon 2:7; Song of Solomon 3:5. So the Lord Christ, being tired out with the untractableness of his untoward hearers, turns him to his Father. {Matthew 11:25-26} Kings, as they have their cares and cumbers above other men, so they had of old their friends, by a specialty, as Hushai was David’s friend, {2 Samuel 15:37} to whom they might ease themselves, and "take sweet counsel." {Psalms 55:14} The servants of God are "princes in all lands"; {Psalms 45:16} and as they have their crosses not a few, so their comforts, in and by the communion of saints. The very opening of their grievances one to another doth many times ease them, as the very opening of a vein cools the blood. Their mutual prayers one with and for another prevail much, if they be fervent, or thorough well wrought, {a} as in this case they likely will be; for as "iron whets iron, so doth the face of a man his friend." {Proverbs 27:17} And as ferrum potest quod aurum non potest, iron can do what sometimes gold cannot do - an iron key may open a chest wherein gold is laid up - so a meaner man’s prayer may be more effectual sometimes than a better man’s for himself. His own key may be rusty, or out of order, and another man’s do it better. Hence the Church is so importunate with the daughters of Jerusalem - who were far behind her in grace, and in the knowledge of our Lord Jesus Christ, as appears by that which follows - to commend her and her misery to Christ, to tell him, wherever they meet with him, "Behold, she whom thou lovest is sick," thy Church - in whom thy love is concentrated, as it were, and gathered to a head - doth even languish with love, and is in ill case. "Tell him," saith she. "What shall ye tell him?" as the Hebrew hath it. An earnest and passionate kind of speech, somewhat like that in Hosea, "Give them, O Lord. What wilt thou give them?" {Hosea 9:14} as if she should say, Would you know what you should tell him even that which followeth, that "I am sick of love." See Song of Solomon 2:5.
+
+{a} ενεργουμενη. {James 5:16}
+
+## 5:8 :: wesley
+O daughters - The church having passed the watchmen, proceeds in the pursuit of her beloved, and enquires of every particular believer whom she meets concerning him. Tell him - That I am ready to faint for want of his presence.
+
 ## 5:9 :: geneva
 (h) Thus say they of Jerusalem.
 
@@ -774,12 +3564,56 @@ what is thy beloved more than another beloved? to show their surprise it the cha
 
 that thou dost so charge us? so awfully and solemnly, so seriously and strictly, with so much warmth and vehemence.
 
+## 5:9 :: poole
+What is thy Beloved more than another beloved? wherein doth he excel them? which professors of religion might ask, because they were ignorant of Christ’s excellency; and true believers might ask it, that they might be more fully informed of it, and might give the spouse occasion to discourse of that subject which was very grateful to them.
+
+O thou fairest among women; whose beauty may command the respects and affections of the most worthy persons; and therefore we conclude it must be some person of transcendent excellency with whom thou art so highly enamoured.
+
+## 5:9 :: barnes
+Section 5:9–6:3: The bride’s commendation of the beloved. In the allegorical interpretations of Jewish expositors all is here spoken by exiled Israel of the Holy One whose praise she sings “by the waters of Babylon” Psa 137:1. Christian interpreters apply the description directly to the Incarnate Son, partly in His Eternal Godhead, but chiefly in His risen and glorified Humanity.
+
+## 5:9 :: clarke
+Verse 9. What is thy beloved more than another beloved] This question gives the bride an opportunity to break out into a highly wrought description of the beauty and perfections of her spouse.
+
+## 5:9 :: trapp
+Song of Solomon 5:9 What [is] thy beloved more than [another] beloved, O thou fairest among women? what [is] thy beloved more than [another] beloved, that thou dost so charge us?
+
+Ver. 9. What is thy beloved more than another beloved?] This capital question is here doubled for the more vehemence, as also for the strangeness of the matter, wherein they desire much to be better informed, and the rather because she so straightly chargeth, or rather sweareth them. Something they must needs think was in it more than ordinary, since good people do not use to be hot in a cold matter. But as in the Revelation, whensoever heaven opened, some singular thing ensued; so when the saints be so serious in a business, sure it is of very great concernment. Great matters are carried with great movings: as "for the divisions of Reuben there were great thoughts of heart," {Judges 5:15-16} great impressions, great searchings. It is a common saying, Admiratio peperit philosophiam, wonderment at the works of God, set men awork to inquire into the natural causes of them. Similarily, these damsels of Jerusalem, friends to the Church, little knowing the love of the spouse to Christ, which passed their knowledge, {Ephesians 3:18-19} and yet willing to comprehend with all saints the several dimensions thereof. First, they acknowledge her, amidst all her miseries, to be the "fairest among women." {Song of Solomon 1:8} As gold is gold, though found in the dirt, or cast into the furnace, and stars have their glory, though we see them sometimes in a puddle, in the bottom of a well, nay, in a stinking ditch. Secondly, They propound to her two most profitable questions: the one concerning his person, whereof we have here a very lively and lofty description, both generally and in his parts. The other concerning the place of his abode, and where he may be had, {Song of Solomon 6:1} to the which she makes answer, {Song of Solomon 5:2} and so her faith begins to revive, {Song of Solomon 5:3} which was the blessed effect of this their gracious communication. Conference in all arts and sciences is a course of incredible profiting. Est aliquid quod ex magno viro vel tacente proficias, the very sight, nay, thought of a good man oft doth good; how much more when he openeth his mouth with wisdom, and in his tongue is the law of kindness! {Proverbs 31:26} And surely it is a fine art to be able to pierce a man that is like a vessel full of wine, and to set him a-running. {Proverbs 20:5} Elihu would "speak that he might be refreshed." {Job 32:20} It would be an ease to him, it would be a great benefit to others, as the mother is in pain till the child hath sucked, and the child not at quiet till he hath done so. "Foolish and unlearned questions" about those things whereof we can neither have proof nor profit, we are bound to "avoid," {2 Timothy 2:23} knowing that they do "gender strifes," and breed crudities, fill men with wind, and make them question sick. {1 Timothy 6:4} But profitable questions are frequently to be propounded with a desire to learn, and resolution to practise, as the Virgin Mary demanded of the angel, {Luke 1:34} the disciples of our Saviour, {John 16:17; John 16:19-24} and he resolved them, which he refused to do for the Jews that asked him the same question, {John 7:35-36} because not with the same mind and desire. So that frolic self-seeker, with his fair offer of following Christ, was rejected, when those that had more honest aims and ends heard, "Come and see." {Matthew 8:19-20 John 1:46} These daughters of Jerusalem do not, therefore, ask because they were utterly ignorant of Christ, but (1.) That they might hear the Church what she had to say of him, as they that love Christ love to hear talk of him; his very name is mel in ore, melos in aure, &c.; ( 2.) That by her discourse they might better their knowledge; for the very angels know not so much of this mystery, but they would know more, and do therefore curiously pry into it. {1 Peter 1:12} Yea, to these very "principalities and powers in heavenly places is made known by the Church the manifold wisdom of God" in contriving man’s salvation by Christ; they cannot but see an abundance of curious variety in this divine wisdom, such as is to be seen in the best pictures or textures, as the apostle’s word, πολυποικιλος, importeth. {Ephesians 3:10}
+
+## 5:9 :: wesley
+What is - Wherein doth he excel them? Believers might ask this, that they might be more fully informed of it.
+
 ## 5:10 :: gill
 My beloved is white and ruddy,.... This, and the following verses, contain the church's answer to the question of the daughters; she first gives a general description of her beloved, and then descends to particulars: the description of him in general is, that he is "white and ruddy"; having the whiteness of the lily, and the redness of the rose, Sol 2:1; which make a perfect beauty. Some understand this of the two natures in Christ, divine and human; with respect to his divine nature, "white", expressive of his simplicity, purity and holiness; which colour, Cicero says (r), is chiefly becoming God, it being simple, and having no mixture and composition in it: with respect to his human nature, "red", being a partaker of the same flesh and blood with his people. Others, only of the human nature; "white" denoting the purity and holiness of it, being without either original or actual sin; "red", or "ruddy", his bloody sufferings in it for the sins of his people. But it may denote, in general, his fairness, beauty, and glory; being, as a divine Person, the brightness of his Father's glory; as man; fairer than the children of men; as the Mediator, full of grace and truth; and in all his offices, as Prophet, Priest, and King, and in all the relations he stands in to his, as Father, Husband, Brother, and Friend, he appears most lovely and amiable;
 
 the chiefest among ten thousand; whether angels or men; he is the Creator of angels, the object of their worship; and has a more excellent name and nature than they, to whom they are subject, and are ministering spirits; he is superior to men, good and bad, high and low; Lord of all, King of kings, and Head of saints, and has the pre-eminence over all creatures. The Septuagint version is, "chosen out of" or "from ten thousand"; Christ, as man, is chosen of God, from among the myriads of the individuals of human nature, to union with the divine Word, or Son of God; see Psalm 89:19; as God-man and Mediator, to be the alone Saviour and Redeemer of his people; to be the Head of the body, the church; and to be the Judge of quick and dead; and he is chosen by sensible sinners to be the object of their love; to be their only Saviour; and to be their Ruler and Governor, whose laws, commands, and ordinances, they choose to obey; see Psalm 73:24; The words may be rendered, "the standard bearer", or "one standarded by" or "over ten thousand" (s); the church is militant, and has many enemies; in the name of the Lord, she sets up her banners against them, and the banner over her is the "love" of Christ, Sol 2:4; and he is the standard bearer, who has a multitude of angels and saints under his standard; and how stately and majestic does he look, and what a noble sight is it to see him bearing the standard before such a company! Revelation 7:9. Or the sense is, Christ is a more excellent standard bearer than all others (t); there may be ten thousand persons that carry a flag, but none to be compared with him, for comeliness, strength, and courage: or he is lifted up, as a standard, above others, angels and men; as he was upon the cross, and now, in the ministry of the word, that souls may gather unto him, and enlist themselves in his service; see Isaiah 11:10.
 
 (r) De Legibus, l. 2.((s)  "vexillatus a decem millibus", Montanus; "sub signis habens exercitum decem millium", Tigurine version. (t) "Insignis prae decem millibus", Pagninus, so Cocceius, Marckius.
+
+## 5:10 :: poole
+White and ruddy; which two colours rightly mixed together make a face beautiful. Or the white may note his pure and spotless innocency, and the brightness of his glory and majesty, and the ruddy colour may intimate his bloody passion, which made him amiable both to God and men.
+
+The chiefest, Heb. the standard-bearer; for such are usually persons of great eminency, both for stature, and courage, and dignity.
+
+Among ten thousand; among all persons, angels or men. A certain number is put for an uncertain. There are other kings, and priests, and prophets, but none to be compared with him.
+
+## 5:10 :: barnes
+My beloved is white and ruddy - Compare 1Sa 16:12; Dan 7:9. The complexion most admired in youth. Jewish interpreters remark that he who is elsewhere called “the Ancient of Days” is here described as the Ever-Young. “White in His virgin-purity,” says Jerome, “and ruddy in His Passion.”
+
+The chiefest among ten thousand - literally, “a bannered one among a myriad;” hence one signalized, a leader of ten thousand warriors.
+
+## 5:10 :: clarke
+Verse 10. My beloved is white and ruddy] Red and white, properly mixed, are essential to a fine complexion; and this is what is intimated: he has the finest complexion among ten thousand persons; not one in that number is equal to him. Literally, "He bears the standard among ten thousand men;" or "He is one before whom a standard is borne," i.e., he is captain or chief of the whole.
+
+## 5:10 :: trapp
+Song of Solomon 5:10 My beloved [is] white and ruddy, the chiefest among ten thousand.
+
+Ver. 10. My beloved is white and ruddy, &c.] Love lacks no rhetoric to lay forth the thing beloved in liveliest colours. "White and ruddy!" What can be more laudable and lovely? What can come nearer to a perfect symmetry, to a sound and sure constitution and complexion? Sure it is that these two, being comelily mixed, do make the most beautiful or orient look or colour; see the prophet’s description of the Nazarites, Lamentations 4:7. And note, saith an expositor, that the Holy Ghost joineth both these together - the whiteness making the ruddiness more fresh and fair, and the ruddiness discerning the whiteness from paleness of face, or phlegmatic complexion. Sed sunt in his mysteria investiganda, saith another, itaque candor refert divinam Christi naturam, rubor humanam. White and red may signify Christ’s Godhead and manhood. God is called the "Ancient of days"; {Daniel 7:9} his "head and his hairs are white like wool, as white as snow." {Revelation 1:14} Man had his name Adam of the red earth, out of which he was taken. {Genesis 2:7} Christ also, the second Adam, became red with his own blood, whereby he "purchased the Church" {Acts 20:28} - a bloody spouse she was unto him - and paved for her "a new and lively way into the most holy place"; {Hebrews 10:20} upon the battlements whereof he hangs out still (as once that warlike Scythian did) a white flag of grace and mercy to penitent persons, that humble themselves at his feet for favour; but a red flag of justice and severity to those his enemies that will not have him to rule over them - in token whereof his raiment is said to be red, {Isaiah 63:1-3} his vesture dipped in blood. {Revelation 19:13}
+
+The chiefest among ten thousand.] Heb., Vexillatus prae decem millibus; that is, famous and conspicuous among and above many, as "Saul was higher than the people by the head and shoulders," as the Hachmonite was the chief of David’s mighties; {1 Chronicles 11:11} or, "the standardbearer of ten thousand." Now the goodliest, and with it the ablest, men used to carry the banner or standard. Christ standeth "for an ensign of the people," {Isaiah 11:10} and hath ten thousand times ten thousand standing before him, following him wheresoever he goeth, {Revelation 7:9; Revelation 7:14} and singing, "We will rejoice in thy salvation, and in the name of our God (vexillabimus) we will set up our banner." {Psalms 20:6} The Church’s design here is to hold out Christ as altogether matchless and incomparable, that there is none like him in the earth, as God said of Job; {Song of Solomon 1:8} to teach us to esteem him, as the people did David, more worth than ten thousand others; {2 Samuel 18:3} to set him upon the chief chariot, and to give him the sole command of all, as Pharaoh dealt by Joseph. And as the sun, moon, and eleven stars in Joseph’s vision did obeisance to him, so let our souls, bodies, all our temporal, natural, moral, and spiritual abilities, be subject and serviceable to Christ, who, if he be the chiefest of ten thousand, ought to have as much love as ten thousand hearts put into one could hold.
+
+## 5:10 :: wesley
+White - The white may denote his pure and spotless innocency, and the ruddy colour his bloody passion.
 
 ## 5:11 :: geneva
 (i) She describes Christ to be of perfect beauty and comeliness.
@@ -790,6 +3624,41 @@ His head is as the most fine gold,.... Here the church enters into a particular 
 his locks are bushy, and black as a raven; which figures are used to set forth the beauty and comeliness of Christ: thick, bushy, well set hair, or "pendulous" (b), as some render the word, hanging down upon the forehead and cheeks in a beautiful manner, makes very comely; and black hair was reckoned comely (c); and the blackness of a raven is accounted a very fine black: and naturalists (d) say, that the eggs, brains, and blood of ravens, have been used to make the hair black. By these "bushy and black locks" of Christ some understand the thoughts and purposes of God, the Head of Christ; which, like hair, and like black bushy hair, are intricate, dark, and obscure, unsearchable and incomprehensible; and yet, so far as known, are beautiful and delightful; especially as they appear in the scheme of salvation, drawn in the eternal mind: or rather, as by others, believers in Christ are meant, for their numbers, dependence on Christ, and nourishment from him; See Gill on Sol 4:1; and, being like "locks" of hair beautifully set, as when congregated and united together in Gospel order, are an ornament to Christ the Head, and afford a delightful sight to spectators, Colossians 2:5; and these being like "crisped" or "curled" hair (e), as some render the word, may denote the hardiness and strength of believers, to perform duty, withstand enemies, and endure hardness, as good soldiers of Christ; curled hair being the hardest and strongest (f). But it seems best to understand by them the administrations of Christ's kingly office; which are executed with the utmost prudence, vigour, and strength; for curled hair is a sign of a dry brain (g), which produces acuteness and sharpness of wit, as well as of vigour, strength, and courage; and which, how dark and obscure they may seem to be, and to carry in them severity to enemies; yet being managed with wisdom, as before observed, and also according to the rules of justice and equity, look very beautiful when made manifest, and are admired by the saints, Revelation 15:3.
 
 (u) Antiqu. l. 8. c. 7. s. 3.((w) Vid. Bochart. Hierozoic. par. 1. l. 3. c. 9. col. 154. (x) Leo African. Descript. Africae, l. 3. p. 273. (y) Comment. in Proverbs 8.19. & xxi. 5. (z) Bibliothec. l. 2. p. 133. & l. 3. p. 179. (a)  "aurum auri", Mercerus. (b) "penduli", Arabic, Bochart, so Jarchi. (c) "Spectandum----nigroque capillo", Horat. de Arte Poet. v. 37, "nigroque crine decorum", ib. Sermon. l. 1. Ode 32. v. 11. (d) Plin. Nat. Hist. l. 29. c. 6. Aelian de Animal. l. 1. c. 48. (e) "Crispi", Pagninus, Montanus, Piscator, Cocceius; "crispaturae", Buxtorf. Marckius. (f) Aristot. de Gen. Animal. l. 5. c. 3.((g) Ibid.
+
+## 5:11 :: poole
+His head is as the most fine gold; it shines like gold, not in respect of the hair, which is black, as it followeth, but by reason of his crown of pure gold upon his head, Rev 14:14; whereby she implies that her Bridegroom was a King, which she declared above, Son 5:11.
+
+His locks; in which a part of man’s beauty consists. I shall not trouble my reader with a distinct application of this and the following particulars unto some special part or excellency of Christ, because such things are mere conjectures without any solid grounds, and the only design of this description seems to be this, to set forth the beauty of Christ under the notion of a most complete and amiable person, in whom there is no defect nor blemish, from the crown of his head to the sole of his feet.
+
+Black as a raven; which is mentioned, partly because this was esteemed a beauty, and partly because it was an evidence of his youth and rigour, as grey hairs are characters of age and infirmity, Hos 7:9.
+
+## 5:11 :: barnes
+His head is as the most fine gold - Perhaps in the sense of noble and precious as the finest gold. Lam 4:2.
+
+Bushy - Waving like branches of the palm.
+
+## 5:11 :: clarke
+Verse 11. His head is as the most fine gold] He has the most beautiful head, fine and majestic. Gold is here used to express excellence.
+
+His locks are bushy] Crisped or curled. This may refer to his mustachios.
+
+Black as a raven.] His hair is black and glossy.
+
+## 5:11 :: trapp
+Song of Solomon 5:11 His head [is as] the most fine gold, his locks [are] bushy, [and] black as a raven.
+
+Ver. 11. His head is as the most fine gold.] Here she begins her particular praise of his various parts; and here she may seem to speak with the tongues of men and of angels, performing, as lovers used to do, that for him which he had done for her before, {Song of Solomon 4:1-4, &c.} though all she could say falleth far short of him; and well she might say after all, as Nazianzen sometime said of Basil, ‘There wants but his own tongue to commend him with’; Loquimur de Deo non quantum debemus, sed quantum possumus. In speaking of Christ’s excellencies, men may speak what they can; they cannot possibly speak so much as they ought, they cannot hyperbolise. If any shall think the Church doth here, he must needs be of those that either know him not, or are not able to judge aright of his worth, as once Cicero {a} said of Crassus and Antony, the orators. Nusquam Origines non ardet, sed nusquam est ardentior, &c., saith Erasmus. {b} Origen is never but earnest; howbeit he is never more earnest than when he discourseth about Christ; in other things he may seem to excel others, but in this he excelleth himself. The same we may well say of the Church in this place, in setting forth the surpassing purity and perfection of her spouse: Quem manibus propriis finxit cordata Minerva. And first she makes his head to be of the finest and firmest gold - Fess- gold, so the Arabic, from the Hebrew, calleth it; and the land of Fess seemeth to be named of such gold there. David’s Michtam, or Golden Psalm, comes from one of the words here used; for in the original thus it is, "His head is most glistering gold, yea, most solid gold"; {c} that is, his deity which dwells in him is most pure and glorious - for "the head of Christ is God" {1 Corinthians 11:3} - and that fulness of grace which is communicated to his human nature is wondrously beautiful, and so sets it forth as black curled locks do a fresh countenance.
+
+“ Spectandus nigris oculis, nigroque capillo est. ”
+
+{a} Tull. de Orator.
+
+{b} Erasmus in Praef. ad Orig. Opera.
+
+{c} Or, He is the gold of gold, as Athens was the Greece of Greece.
+
+## 5:11 :: wesley
+As gold - It shines like gold, by reason of the crown of pure gold upon his head. We need not aim at a distinct application of this and the following particulars, unto some special excellency of Christ, because such things are mere conjectures, and the only design of this description is, to set forth the beauty of Christ under the notion of a most amiable person, in whom there is no defect or blemish, from the crown of his head to the sole of his feet.
 
 ## 5:12 :: gill
 His eyes are as the eyes of doves,.... the church's eyes are said to be, Sol 1:15; which are her ministers, endowed with dove like gifts in measure, as Christ is without measure, in fulness; but these are Christ's eyes, which may signify his omniscience, who has seven eyes, Zechariah 3:9; especially as that has respect unto and is concerned with his people in a way of grace and mercy, and so must look very beautiful in their view: his eyes are like "doves' eyes"; not fierce and furious, but loving and lovely; looking upon his people, under all their trials and afflictions, with sympathy and concern, to deliver them out of them: and like the eyes of doves
@@ -802,6 +3671,39 @@ fitly set; or "sitting in fulness" (l); such as exactly fill up their holes; are
 
 (h) Aeneid. l. 5. So Ovid. Fast. l. 6. "animique oculique natabant". (i) Nat. Hist. l. 10. c. 34. (k) Varro de Rustic. c. 3. s. 7. (l)  "siti insitione", Junius & Tremellius, Piscator. (m) "Ad plenitudinem", Tigurine version, Bochart; "juxta plenitudinem", Vatablus; so some in Brightman; "juxta fluenta plenissima" V. L. Septuagint, Syriac, and Arabic versions. (n) "Super plenitudinem", Montanus, Mercerus.
 
+## 5:12 :: poole
+His eyes are as the eyes of doves, lovely and pleasant, chaste and innocent.
+
+By the rivers of waters; where they delight to abide, and wherewith they bathe themselves, and wash their eyes; where also their eyes are most lively and beautiful, both by the reflection of the waters, and from that pleasure which they take in such places.
+
+Washed with milk; which may belong either,
+
+1. To the eyes, which are supposed to be washed with water, as white and pure as milk; or,
+
+2. To the doves, which are intimated to be of a milk-white colour, which in those parts was most esteemed, which colour also made the eyes appear more lovely.
+
+Fitly set; neither sinking into the head, nor standing out too much, but in a moderate and comely situation. Heb. sitting in fulness; which may note a full and competently large eye, which is esteemed one beauty of the eye.
+
+## 5:12 :: barnes
+Or, His eyes are doves. The comparison is to doves seen by streams of water washing in milk (i. e., milk-white), and sitting on fulness (i. e., on the full or abundant water-flood).
+
+Fitly set - This rendering supposes that the eyes within their sockets are compared to precious stones set in the foil of a ring (see the margin); but the other rendering is preferable. The milk-white doves themselves, sitting by full streams of water, or reflected in their flittings athwart the glassy surface, present images of the calm repose and vivid glances of the full pure lustrous eyes of the beloved.
+
+## 5:12 :: clarke
+Verse 12. His eyes are as the eyes of doves] See on So 4:1.
+
+Washed with milk] The white of the eye, exceedingly white. By the use of stibium, in the East, the eye is rendered very beautiful; and receives such a lustre from the use of this article, that, to borrow the expression of a late traveller, "their eyes appear to be swimming in bliss." I believe this expression to be the meaning of the text.
+
+Fitly set.] Or, as the margin, very properly, sitting in fullness; not sunk, not contracted.
+
+## 5:12 :: trapp
+Song of Solomon 5:12 His eyes [are] as [the eyes] of doves by the rivers of waters, washed with milk, [and] fitly set.
+
+Ver. 12. His eyes are as the eyes of doves by the rivers of water, &c., ] i.e., they are full of all innocence, singleness, and chastity; {See Trapp on "Song of Solomon 1:15"} {See Trapp on "Song of Solomon 4:1"} where Christ had attributed the very same to the Church, who is his image and glory, as the woman is of the man, {1 Corinthians 11:7} the very looking glass of his dignity and reflex of his comeliness. His eyes are elsewhere said to be as a "flame of fire," {Revelation 1:14 Daniel 10:6} sharp and terrible, such as pierce into the inward parts, and need no outward light. Here they are as the "eyes of doves," casting an amiable, gracious, joyful, and comfortable look upon his Church. As his "eyes behold, his eyelids try the children of men" {Psalms 11:4} - the one points out his knowledge, the other his critical descant - so he casteth an eye of singular providence and tender affection upon his afflicted people. "I have seen, I have seen," saith he, "the sufferings of my people; I know their sorrows, and am come down to deliver them." {Exodus 3:7-8} His "eye affects his heart," and his heart sets his hand to work for their help and safety. In Ezekiel 1:8, we read of faces, eyes, wings, hands, &c., all to express the sufficiency of God’s providence for all means of help; see Psalms 33:18-19; Psalms 34:16. The Church is like the land of Canaan, which is said to be "a hind which the Lord careth for: the eyes of the Lord are always upon it." {Deuteronomy 11:11} He seeth that loveliness in her that he overlooks all, as it were, to look upon her; he beholds that worth in her that the buzzards of the world cannot ken. Therefore the "world knows us not," respects us not, "because it knew not him," {1 John 3:1} saw "no such beauty that they should desire him." {Isaiah 53:2} Nicostratus in Aelian, himself being a cunning artisan, finding a curious piece of work, and being wondered at by one, and asked by one what pleasure he could take to stand gazing as he did on the picture, answered, Hadst thou mine eyes, thou wouldst not wonder, but rather be ravished, as I am, at the inimitable art of this piece. Similarily, had men those dove like single eyes that Christ and his people have, "washed in milk," that is, in milk white waters, cleansed from the dust of sinful prejudice, and "fitly set," as a precious stone in the foil of a ring, or as the precious filling stones in the holy ephod, {Exodus 25:7} they would "kiss the Son" and admire his spouse; whereas, for want of spiritual eyes, the northern proverb is verified, "unkent, unkist," unknown, unrespected.
+
+## 5:12 :: wesley
+Of doves - Lovely and pleasant, chaste and innocent. Rivers - Where they delight to abide. Milk - Doves of a milk white colour.
+
 ## 5:13 :: gill
 His cheeks are as a bed of spices, as sweet flowers,.... Which may intend the presence of Christ with his people in his word and ordinances; often called his "face", which he shows, and they seek after, than which nothing is more desirable; walking in the light of his countenance is preferable to walking among spicy beds, where fragrant plants and odoriferous flowers grow: or the cheeks, being the seat of modesty and blushing, may denote the great humility of Christ, seen in his assumption of our nature, throughout the whole course of his life, and especially at his death, and which renders him very delightful to his people; how lovely does the meek and lowly Jesus look! how beautiful are those blushing cheeks of his, who, being equal with God, took upon him the form of a servant! The cheeks may intend not bare cheeks, but with the hair growing upon them, the hair of the beard; which puts forth itself, and grows upon the cheeks or "jaws" (o), as it may be rendered, which makes a man look graceful and majestic; so Aben Ezra interprets the word of the beard, and so many Christian (p) interpreters, which puts out like aromatic plants on spicy beds. This was literally true of Christ, who was a grown man when he suffered, and gave his cheeks to the smiters, and who plucked off the hair of his beard: and in a mystical sense it may intend either believers in Christ, who are the hair of his cheeks, as well as of his head; and who, like spicy beds and fragrant flowers, are odoriferous to Christ and to one another; or "as towers of perfumes" (q) as some, which ascend upwards in the exercise of faith, hope, and love: or rather the graces of the Spirit in Christ, as man and Mediator; which, like the hair of the beard, are in Christ, in great numbers, without measure, and make him very lovely and graceful; and are like beds of spices and sweet flowers, for the variety and sweet smelling savour of them. Though it seems, best of all, to be expressive of the manliness, courage, prudence, gravity, and majesty of Christ; of which the beard, thick set and well grown, is an indication; all which appeared in the whole conduct and deportment of Christ among men; in his ministry, in his life and conversation, at his apprehension, arraignment, condemnation, sufferings, and death. The cheeks rising, and being a little elevated, are fitly described by beds in a garden, by "towers of perfumes", or fragrant flowers and fruit trees, reared up in the form of towers, or pyramids; or by a dish of fruit preserves, placed in such a figure: and the hair of the cheeks, or beard, are aptly represented by spices, rising up from a bed of them; and all denote the beauty, savour, and majesty of Christ. Or, as the Vulgate Latin version, "as beds of spices set by confectioners"; not as aromatic plants, set in rows by the gardener; but the spices themselves, set in rows by the confectioner in vessels (r), placed in his shop in rows to be sold; which being of various colours, especially white and red, the cheeks, for colour and eminence, are compared unto them;
 
@@ -809,12 +3711,84 @@ his lips like lilies dropping sweet smelling myrrh; by which are meant the words
 
 (o) "maxillae ejus", Pagninus, Montanus, Marckius, Michaelis. (p) Sanctius, Cocceius, Ainsworth, Marckius, Michaelis. (q)  "turribus pigmentorum", Marckius; "condimentorum", Schmidt, Michaelis. (r) Vid. Fortunat. Scacchi Eleochrys. Sacr. l. 1. c. 18. p. 90. (s) Nat. Hist. l. 21. c. 5. (t) Theophrast. apud Athenaei Deipnosophist. l. 15. c. 8. p. 681. Maimon. in Misn. Sheviith, c. 7. s. 6. & Alshech in loc. Midrash Esther, s. 4. fol. 91. 1.((u) Dioscorides, l. 1. c. 163. Apud Fortunat. Scacch. ut supra, (Eleochrys. Sacr.) l. 1. c. 27. p. 134. (w) Herodot. Euterpe, sive l. 2. c. 92. (x) Scacch. ibid. l. 1. c. 28. p. 138, 139. (y) "Olent tua basia myrrham", Martial. Epigr. l. 2. Ep. 10.
 
+## 5:13 :: poole
+His cheeks; his face or countenance, an eminent part whereof is the cheeks, in which the beauty or deformity of a face doth much consist.
+
+As a bed; which being higher than other parts of the garden, fitly represents the cheeks, which are higher than other parts of the face.
+
+Of spices; not of dry spices, for they are not in beds; but of aromatical flowers, which delight both the eye with a pleasant prospect, and the smell with their fragrancy. This may also signify the down or hair upon the Bridegroom’s cheeks, which is the evidence of his mature and vigorous age, and may denote that Christ’s sweetness and gentleness is accompanied with majesty, and gravity, and just severity.
+
+Sweet flowers: this may be added to explain the former phrase. Or,
+
+towers of perfumes, i.e. boxes in which perfumes were put, which by their height or form had some resemblance to a turret.
+
+His lips like lilies; beautiful and pleasant. Or this is meant of that sort of lilies which were of a red or purple colour, as ancient writers affirm, and so signify the grateful colour of the lips. This may note that grace which was poured into Christ’s lips, and which flowed from them in sweet and excellent discourses.
+
+Dropping sweet smelling myrrh; not only graceful to the eye, as lilies are, but also fragrant to the smell.
+
+## 5:13 :: barnes
+Sweet flowers - Better as in the margin, i. e., plants with fragrant leaves and flowers trained on trellis-work.
+
+Like lilies - Are lilies dropping liquid myrrh (see the Son 5:5 note). Perhaps the fragrance of the flowers, or the delicate curl of the lip-like petals, is here the point of comparison, rather than the color.
+
+## 5:13 :: clarke
+Verse 13. His cheeks are as a bed of spices] Possibly meaning a bed in the garden, where odoriferous herbs grew. But it has been supposed to refer to his beard, which in a young well-made man is exceedingly beautiful. I have seen young Turks, who had taken much care of their beards, mustachios, c., look majestic. Scarcely any thing serves to set off the human face to greater advantage than the beard, when kept in proper order. Females admire it in their suitors and husbands. I have known cases, where they not only despised but execrated Europeans, whose faces were close shaved. The men perfume their beards often and this may be what is intended by spices and sweet-smelling myrrh.
+
+His lips like lilies] The שושנם shoshannim may mean any flower of the lily kind, such as the rubens lilium, mentioned by Pliny, or something of the tulip kind. There are tints in such flowers that bear a very near resemblance to a fine ruby lip.
+
+## 5:13 :: trapp
+Song of Solomon 5:13 His cheeks [are] as a bed of spices, [as] sweet flowers: his lips [like] lilies, dropping sweet smelling myrrh.
+
+Ver. 13. His cheeks are as a bed of spices,] i.e., Comely and pleasant to the sight, sweet also to the smell; areolis similes, aromatum plenis; flourishing with a goodly, comely, fresh, and sweet beard; so declaring his face not only to be gracious and amiable, but also full of gravity, glory, and majesty. There are those who would have all these things to be taken literally about Christ’s natural body, and that here is set down his prosopograpohy; but this was written long before Christ was incarnated, and therefore it must needs be meant in a metaphorical and allegorical sense, hard to be explained. Ego quid de singulis statuam fateor me nescire, saith a learned interpreter. Allegorically to handle all these is not in my purpose or power, saith another: since the graces of Christ, as they cannot well be expressed, so, by reason of our weakness, they cannot better be declared. The drift of the Holy Ghost is to paint out unto us the spiritual and heavenly love of his Church to Christ, who doth not and cannot satisfy herself with any words or comparisons of this kind; and, secondly, to stir up our heartiest and liveliest affections to him that hath such a world of worth and wealth in him. As the worth and value of many pieces of silver is in one piece of gold, so all the petty excellencies scattered abroad in the creatures are united in Christ; yea, all the whole volume of perfections which is spread through heaven and earth is epitomised in him. Why do we not then make out to him, and despise all for him with Paul? Why do we not, with David, chide ourselves and others for loving vanity and seeking after leasing? {Psalms 4:2} "How long wilt thou go about, O backsliding daughter," {Jeremiah 31:22} and fetch a compass? knowest thou not that "the Lord hath created a new thing in the earth? a woman shall compass a man"; {Isaiah 7:14} that is, "a virgin shall conceive and bear a son," even the man Christ Jesus, in whom it pleased the Father that there should dwell all fulness. {Colossians 1:19} Make we therefore straight paths for our feet; {Hebrews 12:13} let us go speedily to Christ, {Zechariah 8:21} as bees do to a meadow full of flowers; as merchants do to the Indies, that are full of fruits and spices, that we may return from him full fraught with treasures of truth and grace.
+
+His lips, like lilies, dropping sweet smelling myrrh,] i.e., His word and doctrine is white, sweet, pleasant, far spreading as lilies, sweet to the smell, and yet bitter to the taste as myrrh, no way pleasing to the flesh, which it mortifieth, calling upon men to repent, reform, walk by rule, strive to enter in at the strait gate, resist unto blood, striving against sin. "These things are good and profitable to men," as the apostle speaks in another case, {Titus 3:8} but they naturally care not to hear about them. Drop not ye, say they; we like not your lilies dropping myrrh and nitre; let those drop or prophesy that preach pleasing things. We like your lilies, but care not for your myrrh; or, if we smell it, we like not to taste of it, because little toothsome, however it may be wholesome. See Micah 2:6.
+
+## 5:13 :: wesley
+Cheeks - His face or countenance, an eminent part whereof is the cheeks. Spices - Of aromatic flowers which delight both the eye with a pleasant prospect, and the smell with their fragrancy. Lillies - Beautiful and pleasant.
+
 ## 5:14 :: gill
 His hands are as gold rings, set with the beryl,.... Beryl is with great propriety mentioned, because it was usual to wear it on the fingers (z). This was one of the precious stones in the breastplate of the high priest, a type of Christ, Exodus 28:20; one of the pearl foundations of the New Jerusalem, Revelation 21:20; the appearance of the wheels in Ezekiel's vision was like it, Ezekiel 1:16; the body of the glorious person, seen by Daniel, is said to be as that, Daniel 10:6; so that it is no wonder the hands of Christ should be compared to gold rings set with it. The word "tarshish", here rendered by "beryl", is sometimes used for the "sea"; and naturalists (a) tell us, that the best beryl is that which most resembles the colour of the sea; so all the three Targums, on Exodus 28:20; call it , from its sea colour; and some versions have it here, "the sea coloured beryl" (b). Some think the chrysolite is meant, so called from Tarshish, a city in the Indian sea, from whence it was brought, 1 Kings 10:22; which is a precious stone, of a golden colour. Others take it to be the "hyacinth", or "jacinth", which is of a violet or purple colour. Cocceius is of opinion that the "sardonyx" in intended, a composition of the "sardius" and "onyx" stones; and is of a white and ruddy colour, and much resembles the nail of a man's hand; which it was usual to set in rings wore on the hand; and a hand adorned with a ring set with a sardonyx, Martial calls "sardonychata manus" (c). Now Christ's hands, which are the instruments of action, may be compared to "gold rings", set with one or other of these stones; because of the variety of his works in nature, providence, and grace; and because of the preciousness and value of them; and because of their perfection and completeness; the circular form being reckoned the most perfect: and never do the hands of Christ appear as thus described, and look more beautiful and lovely, than when he is beheld as grasping, holding, and retaining his people in his hands, out of which they never be plucked; and who are as so many gold rings, jewels, pearls, and precious stories, in his esteem; and as holding the bright stars, the ministers of the word, in there, who sparkle in their gifts and graces, like so many gems there: and particularly this may be expressive of the munificence and liberality of Christ, in the distribution of his gifts and graces to his people, so freely and generously, so largely and plenteously, and so wisely and faithfully, as he does; and a beautiful sight it is, to the eye of faith, to behold him with his hands full of grace, and a heart ready to distribute it;
 
 his belly is as bright ivory, overlaid with sapphires: which most of the ancient interpreters understand of the human nature of Christ, described by one part of it, because of its frailty and weakness in itself; and is compared to bright ivory, partly because of its firmness and constancy in suffering, and partly because of its purity, holiness, and innocence; and is said to be "overlaid with sapphires", because of its exaltation and glory at the right hand of God. The words may be rendered, "his bowels are as bright ivory", &c. (d); as in Sol 5:4; and may express the love, grace, mercy, pity, compassion of Christ to the sons of men; compared to "ivory", or the elephant's teeth, for the excellency of it, Christ's love being better than life itself; and for the purity and sincerity of it, there being no hypocrisy in it; and for the firmness, constancy, and duration of it, it being from everlasting to everlasting, without any change or variation; and to an overlay or enamel of "sapphires", for the riches, worth and value of it, it being preferable to all precious stones, or that can be desired. Some interpreters are of opinion, that not any part of the body, the belly or bowels, are here meant, but rather some covering of the same; for seems not so agreeable with the rules of decency, nor consistent with the spouse's modesty, to describe her beloved by those parts to the daughters of Jerusalem; nor with the scope of the narration, which is to give distinguishing marks and characters, by which they might know him from another. Aben Ezra thinks the girdle is meant; which either may be his royal girdle, the girdle of righteousness and faithfulness; or his priestly girdle, said to be of gold; see Isaiah 11:5; or his prophetic girdle, the girdle of truth. The allusion may be to the embroidered coat of the high priest: in the holes and incisures of which, as Jarchi says, were put jewels and precious stones: or rather to the ephod with the breastplate, in which were twelve precious stones, and among these the sapphire; and which may represent Christ, as the great High Priest, bearing all his elect upon his heart in heaven; having entered there, in their name, to take possession of it for them, until they are brought into the actual enjoyment of it.
 
 (z) "Et solitum digito beryllum adederat ignis", Propert. l. 4. Eleg. 7. v. 9. (a) Plin. Nat. Hist. l. 37. c. 5. Solin. Polyhistor. c. 65. Ruaeus de Gemmis, l. 9. c. 8. De Boot Hist. Gemm. l. 2. c. 70.  Dionys. Perieg. v. 1012. (b) "beryllo thalassio", Junius & Tremellius, Piscator. (c) Epigr. l. 2. Ep. 25. (d) "viscera ejus", Marckius, Michaelis.
+
+## 5:14 :: poole
+His hands; the instruments of action and of distribution, which may design the actions of Christ, and particularly his distributing gifts and graces to his members.
+
+As gold rings set with the beryl; beautiful and precious, and richly adorned, as it were with gold rings set with precious stones.
+
+His belly; which seems to be here used, either,
+
+1. Metonymically for the bowels, which are contained in the belly. Or rather,
+
+2. Synecdochically, for the whole body, reaching from the neck, to the bottom of the belly, which is distinguished from the face and the joints, which are described in the other clauses. For he speaks here of those parts which are visible to the eye. And thus here is a complete description of Christ’s beauty in all parts, from his head to his feet.
+
+As bright ivory overlaid with sapphires; of a pure and bright white colour, intermixed with blue veins; for some sapphires are of a bright blue colour.
+
+## 5:14 :: barnes
+His hands ... - Are golden rings or cylinders. The fingers of the bent or closed hand are compared to a massive ring or set of rings; or, if outstretched or straightened, to a row of golden rods or cylinders.
+
+The beryl - The “tarshish” (compare Exo 28:20), probably the chrysolite of the ancients (so called from its gold color), the modern topaz.
+
+His belly ... - His body (the Hebrew term applies to the whole body, from the shoulders to the thighs) is a piece of ivory workmanship overlaid with sapphires. The sapphire of the ancients seems to have been the lapis lazuli.
+
+## 5:14 :: clarke
+Verse 14. His hands - gold rings set with the beryl] This really seems to refer to gold rings set with precious stones on the fingers, and perhaps to circlets or bracelets about the wrists. Some suppose it to refer to the roundness and exquisite symmetry of the hand and fingers. תרשיש tarshish, which we translate beryl, a gem of a sea-green tint, had better be translated chrysolite, which is of a gold colour.
+
+His belly - bright ivory overlaid with sapphires.] This must refer to some garment set with precious stones which went round his waist, and was peculiarly remarkable. If we take it literally, the sense is plain enough. His belly was beautifully white, and the blue veins appearing under the skin resembled the sapphire stone. But one can hardly think that this was intended.
+
+## 5:14 :: trapp
+Song of Solomon 5:14 His hands [are as] gold rings set with the beryl: his belly [is as] bright ivory overlaid [with] sapphires.
+
+Ver. 14. His hands are as gold rings set with the beryl.] Or, Chrysolite; Heb., Tarshish, whence our word turkeis, as it may seem, a precious stone, of colour blue like the sky, or, as others say, green like the sea. Asher was graven upon this stone, who dwelt near the sea. {Exodus 28:20} Some write, that in former times this stone was most usually set in such rings as lovers did use to give one to another, or in marriage rings; because of the power that was thought to be in it to procure and continue love and liking one of them towards another. Whatsoever stone it is, whether a beryl, chrysolite, carbuncle, hyacinth, onyx (for all these ways it is rendered), the Church’s meaning is, that all the works of Christ, whether in the state of humiliation or of exaltation - for redemption we have by his abasement, application of it by his advancement - are most rare, dear, precious, and glorious, as numbers of rings filled with all manner of costly stones; they are acceptable and hononrable before God and man. And like as great men are known by their rings and rich jewels, so is Christ by his saints, the work of his hands. {Isaiah 64:8}
+
+His belly is as bright ivory, overlaid with sapphires.] Heb., His bowels, in the dual - meaning his breast and belly, and there the heart and lights, those seats of the will and affections; here, the liver, stomach, entrails, which serve for nutrition and generation. By all this we may well understand Christ’s inward affections outwardly manifested. These are true and sincere, as bright and white "ivory"; they are also hearty and heavenly, as "sapphires"; various also and manifold, sicut sapphiri caeruleae sunt, his bowels yearn towards his afflicted people, his heart is turned within him, his "repentings are kindled together"; {Hosea 11:8} so the poet,
+
+“ Ingemuit miserans graviter, dextramque tetendit. ” - Virg.
+
+## 5:14 :: wesley
+Beryl - Beautiful, and precious, and richly adorned, as it were with gold rings set with precious stones. Belly - Which seems to be here used, for the whole body, reaching from the neck to the bottom of the belly. Saphires - Of a pure and bright white colour, intermixt with blue veins; for some saphires are of a bright blue colour.
 
 ## 5:15 :: gill
 His legs are as pillars of marble, set upon sockets of fine gold,.... The allusion may be to the "femoralia", or garments on the thighs of the high priest when he ministered in holy things, who was a type of Christ; which were made of thee twined linen, and, as the Rabbins say (e), of thread six times doubled; and so must sit very full and stiff, and be like pillars of marble, for colour, firmness, and stiffness; and below which was the hem of the holy robe: and, round about that, were pomegranates and golden bells, and which may be alluded to in the next clause, "set upon sockets of fine gold"; or else the allusion may be to the custom (f) of the eastern countries, where they sandals, bound about the feet with golden ribbons; or had their shoes adorned with gold and precious stones; or were made of gold, as were those which Demetrius wore: snow white feet, with golden knots, as Manilius (g) expresses it, must look very beautiful; and marble legs or feet, as the poet (h) calls them, with golden shoes, suggest the same idea. Now if a covering of the thighs is alluded to, this may respect the pure and spotless righteousness of Christ, and the glory and excellency of it; which covers the nakedness of saints; hides all their impurities, their sins, original and actual; and renders them acceptable in the sight of God: or the legs of Christ being thus compared may denote the strength and power of Christ, to bear up and support what has been or is laid upon him; as the whole universe, the earth, and all that is in it; the covenant of grace, its blessings and promises, which he is the basis and foundation of; the whole church, the persons of all the elect, whom he represented in eternity, and now in time; all their sins and transgressions, laid upon him and bore by him, in his body on the cross; the government of his people on his shoulder; their burdens, and them under all their trials, temptations, and afflictions; and as all the vessels, so all the glory of his Father's house: and these may set forth also the power of Christ, in treading under and trampling upon all his and his people's enemies, both when on the cross, and now in heaven, where he must reign until all enemies are put under his feet. Or legs, being the instruments of walking, may intend either his ways of love, grace, and mercy, in the covenant before time, in favour of his people; and which, like marble pillars, are pure, firm, and constant, and like such, in golden sockets, glorious and excellent: or his walk and conversation, when incarnate and in his state of humiliation; which was always upright, even, and constant; and upon which were a beauty, glory, and lustre, answerable to the metaphors here used: or his walks in the churches, his golden candlesticks; among whom he delights to be, and to whom his presence is desirable, beautiful, and glorious: or his providential dispensations towards his people; which are straight, upright, and equal, holy and righteous, firm and sure; the basis of which are his eternal purposes and decrees;
@@ -824,6 +3798,37 @@ his countenance is as Lebanon: his shape, form, personage, appearance, and mien;
 excellent as the cedars; which grew on Lebanon; being the choicest, and preferable to all others: to which Christ may be compared, for tallness, stateliness, fragrancy, and durableness (i); especially the former, which is always thought to add gracefulness and majesty to men; See Gill on 1 Samuel 9:2.
 
 (e) Kimchi Sepher Shorash. rad.  Maimon. Hilchot Cele Hamikdash, c. 8. s. 14. Jarchi in loc. (f) Vid. Plin. Nat. Hist. l. 9. c. 35. & l. 37. c. 2.((g) De Margaritis, l. 5. (h) "Litora marmoreis pedibus signanda puellae", Ovid. Amor. l. 2. Eleg. 11. v. 5. (i) "Et cedro digna locutus", Persii Satyr. 1. v. 42.
+
+## 5:15 :: poole
+His legs; the instruments of local motion, and the supporters of the body.
+
+As pillars of marble; white, and straight, and well shaped, and strong; which may note the firmness and stability of Christ’s kingdom in spite of all opposition.
+
+Set upon sockets of fine gold; which add both beauty and strength to them. These may note his feet compared to gold, either for their great price and worth, or for their singular brightness, for which they are compared to fine brass, Rev 1:15; or, as others, for his golden shoes, wherewith they were covered or adorned, as the spouse is commended from her shoes, Son 7:1.
+
+His countenance, Heb. his aspect or appearance; his form or person, as this Hebrew word is elsewhere used.
+
+As Lebanon, in respect of its cedars, as the next words explain it, to wit, tall, and upright, and stately, and withal pleasant to the eye.
+
+## 5:15 :: barnes
+His countenance - Or, his appearance (his whole port and mien, but especially head and countenance) “is as the Lebanon.”
+
+## 5:15 :: clarke
+Verse 15. His legs are as pillars of marble] Exquisitely turned and well-shaped; the sockets of gold may refer to his slippers. On these a profusion of gold and ornaments are still lavished in Asiatic countries.
+
+His countenance is as Lebanon] As Lebanon exalts its head beyond all the other mountains near Jerusalem, so my beloved is tall and majestic, and surpasses in stature and majesty all other men. He is also as straight and as firm as the cedars.
+
+## 5:15 :: trapp
+Song of Solomon 5:15 His legs [are as] pillars of marble, set upon sockets of fine gold: his countenance [is] as Lebanon, excellent as the cedars.
+
+Ver. 15. His legs are as pillars of marble.] A sign of Christ’s firmness in his kingdom, works, word, and government, saith a learned expositor, and of his strength to trample upon his enemies, as also of his united power to accomplish the course of his threefold office. Pillars both bear up the building and beautify it; neither can anything be more sure and solid than these, if set upon a firm foundation. The pillars here mentioned are said to be "set upon fine gold" - that is, upon a foundation both fine and firm, for gold hardly rusteth or cankereth; whence it was likely that Tithonus and his son Memnon, when they built the city of Susa, in Persia, they joined the stones together with gold, as Cassiodorus writeth: Christ’s power is founded upon his divine nature; and this is the rock upon which the Church is built, and whereby it is set in safety from all miseries and molestations, satanic or secular. The gates of hell shall not prevail against her. Christ and the father are one; therefore none shall take her out of his hands. God hath "laid help upon one that is mighty," {Psalms 89:19} even upon Emmanuel, the mighty strong God, as he is called, {Isaiah 9:6} "declared to be the Son of God with power according to the spirit of holiness, by the resurrection from the dead," {Romans 1:4} that your "faith and hope might be in God." {1 Peter 1:21} Trust perfectly therefore to, or hope to the end, {a} "for the grace that is to be brought unto you at the revelation of Jesus": {1 Peter 1:13} since he is "able to save them to the uttermost that come unto God by him." {Hebrews 7:25}
+
+His countenance is as Lebanon.] His aspect, his look, or general view - i.e., whatsoever of himself Christ is pleased to manifest and lay open unto us is pleasant and delightful, goodly and glorious, excellent and eximious, choice as the cedars, that are chosen before other trees; and why? {See Trapp on "Song of Solomon 1:17"}
+
+{a} Eις το παντελες. Prorsus, perpetuo, perfecte.
+
+## 5:15 :: wesley
+Marble - White, and strait, and well shaped and strong. Gold - His feet are compared to gold, for their singular brightness, for which they are compared to fine - brass, Rev 1:15. Countenance - Heb. his aspect or appearance, his form or person. Lebanon - In respect of its cedars, tall, and upright, and stately.
 
 ## 5:16 :: flavel
 **Cant. 5:16.**
@@ -873,6 +3878,29 @@ O ye daughters of Jerusalem, is not this enough to describe my beloved to you, t
 
 (k) So  is used of lovers by Solon in Plutarch. in Erotica, p. 751. and in Apulei Apolog. p. 192. (l) "dulcedines", Pagninus, Montanus, Marckius, Michaelis. (m)   &c. Theocrit Idyll. 8. v. 82. (n)  "et totus ipsa desideria", Marckius, Michaelis. (o) "Omnia Caesar erat", Lucan. Pharsal. l. 3. v. 108. "Id unum dixero, quam ille omnibus omnis fuerit", Paterculus, l. 2.
 
+## 5:16 :: poole
+His mouth is most sweet, which was said before in other words, Son 5:13, and is here justly repeated, because it was a principal part of Christ’s beauty, and the chief instrument of the spouse’s comfort and happiness, which wholly depends upon his sweet and excellent speeches, his holy precepts and gracious offers and promises contained in the gospel. He is altogether lovely; not to run out into more particulars, in one word, there is no part of him which is not exquisitely beautiful.
+
+This is my Beloved, and this is my Friend, O daughters of Jerusalem, and therefore you have no cause to wonder or to blame me if I am transported with love to so excellent a personage.
+
+## 5:16 :: barnes
+He is altogether lovely - literally, the whole of him desires or delights; the plural substantive expressing the notion of the superlative. Theodoret, applying to our Lord the whole description, interprets well its last term: “Why should I endeavor to express His beauty piecemeal when He is in Himself and altogether the One longed-for, drawing all to love, compelling all to love, and inspiring with a longing (for His company) not only those who see, but also those who hear?”
+
+## 5:16 :: clarke
+Verse 16. His mouth is most sweet] His eloquence is great, and his voice is charming. Every word he speaks is sweetness, mildness, and benevolence itself. Then, her powers of description failing, and metaphor exhausted she cries out, "The whole of him is loveliness. This is my beloved, and this is my companion, O ye daughters of Jerusalem."
+
+## 5:16 :: trapp
+Song of Solomon 5:16 His mouth [is] most sweet: yea, he [is] altogether lovely. This [is] my beloved, and this [is] my friend, O daughters of Jerusalem.
+
+Ver. 16. His mouth is most sweet.] Heb., His palate - that is, his word and promises, which are, as it were, the breath of Christ’s mouth - is all sweet. This she had celebrated before, {Song of Solomon 5:13} but, as not satisfied therewith, she repeats it, and rolls it again as sugar under her tongue. She doubles this commendation, to show that that is the chief lovely thing in Christ, his word; this fruit she had found sweet unto her palate, {Song of Solomon 2:3} and she spareth not to set it forth, as here, the second time, Mallemus carere, &c. We had rather be without fire, water, bread, sun, air, &c, saith a Dutch divine, than that one sweet sentence of our blessed Saviour, "Come unto me all ye that are weary," &c.
+
+Yea, he is altogether lovely.] Totus totus desiderabilis, wholly amiable, every whit of him to be desired. Moses thought him so, when he preferred the "reproach of Christ," the worst part of him, the heaviest piece of his cross, before "all the treasures in Egypt," that treasure chest of the world. {Hebrews 11:26} Those of this world see no such excellence and desirableness in Christ and his ways, {Psalms 22:6-7} nor can do, till soundly shaken; "I will shake all nations, and then the desire of all nations" - that is, Christ - "shall come," {Haggai 2:7} with stirring affections, saying, {as Isaiah 26:9} "With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early." Lo, this is the voice of every true child of the Church; and these "desires of the righteous shall be satisfied." {Proverbs 10:24}
+
+This is my beloved, &c., ] q.d., You may see I have cause to look after him; neither can you do better than to do likewise: howsoever, when you see him, do my errand to him. {as Song of Solomon 5:7} And here we have most excellent rhetoric, which, in the beginning of a speech, requires τα ηοη, milder affections; in the end of it, τα παθν, stronger passions, that may leave deepest impressions.
+
+## 5:16 :: wesley
+Altogether - Not to run out into more particulars.
+
 ## 6:1 :: geneva
 (k) Hearing of the excellency of Christ, the faithful desire to know how to find him.
 
@@ -884,6 +3912,39 @@ whither is thy beloved turned aside? which way did he take? on what hand did he 
 that we may seek him with thee; it was not mere speculation or curiosity that led them to put the above questions; they were desirous to go into practice, to join with the church in the search of Christ, to seek him with her in the word and ordinances; upon which they were determined, could they get any hint from her whither he was gone, and where it was most likely to find him: for so the words may be rendered, "and we will seek him with thee" (p); this they had resolved on among themselves, and only wanted directions which way to steer their course, or a grant to go along with the church in quest of her beloved.
 
 (p)  Sept. "quaeremus", V. L. Pagninus, Montanus, Marckius, &c.
+
+## 6:1 :: poole
+These are the words of the daughters of Jerusalem, last mentioned, whom this full and pathetical description of the Bridegroom’s excellency had inflamed with love to him.
+
+Whither is thy Beloved turned aside, to wit, from thee, as thy words imply, Son 6:6,8; where dost thou use to look for him, and to find him, when thou hast lost him? O thou who art well acquainted with all the places both of his usual abode, and of his diversion, inform us who are ignorant of them. That we may seek him with thee; we ask not with any evil design, but only because we desire an interest in him.
+
+## 6:1 :: barnes
+The question put by the chorus, and the answer it receives from the bride, show that the loss and seeking are not to be taken too seriously.
+
+## 6:1 :: clarke
+CHAPTER VI
+
+The companions of the bride inquire after the bridegroom, 1-3.
+
+A description of the bride, 4-13.
+
+NOTES ON CHAP. VI
+
+Verse 1. Whither is thy beloved gone] These words are supposed to be addressed to the bride by her own companions, and are joined to the preceding chapter by the Hebrew and all the versions.
+
+## 6:1 :: trapp
+Song of Solomon 6:1 Whither is thy beloved gone, O thou fairest among women? whither is thy beloved turned aside? that we may seek him with thee.
+
+Ver. 1. Whither is thy beloved gone? &c.] All Christ’s disciples are ζητητικοι, inquisitive after the "truth that is in Jesus," {Ephesians 4:21} and are fellow helpers to it. {3 John 1:8} There is also nescio quid divinum in auscultatione, as one well noteth; that is, a strange and strong energy or forcibleness in hearing, whether publicly or in private conference, Christ and his excellencies displayed and discoursed of. Let but his name, as an ointment, be poured out, and the virgins can do no less than love him. {Song of Solomon 1:3} These daughters of Jerusalem are, by hearing the Church describing her spouse, and painting him out in lively colours, fired up to a holy contention in godliness, and, might they but know where to have him, they would be at any pains to "partake of the benefit." {1 Timothy 6:2} They wondered at first why she should make such ado about Christ; but when they conversed a while with her, and had heard her speak with such affection and admiration, they are turned, and will now go seek him with her. God is pleased many times to water the holy meetings and conferences of his people with blessing, beyond expectation or belief. We should frame ourselves to an easy discourse of the "glory of Christ’s kingdom, and talk of his power." {Psalms 145:8-9} Our tongues in this argument should be "as the pen of a ready writer," {Psalms 45:1} that we may be able to speak oft to one another, with profit and power in the best thing. {Malachi 3:16} Little do we know what a deal of good may be done hereby. Mr Foxe, speaking of God’s little flock in the days of Henry VIII, saith: In such rarity of good books and want of teachers, this one thing I cannot but marvel and muse at, to note in the registers, and consider how the Word of God did multiply so exceedingly among them; for I find that one neighbour, resorting and conferring with another, eftsoons, with a few words of their first or second talk, did win and turn their minds to that wherein they desired to persuade them touching the truth of God’s Word and sacraments, &c. {a} In all ages such as were ordained to eternal life "believed"; {Acts 13:48} after that they had "heard the word of truth they believed, and were sealed." {Ephesians 1:13} Contrariwise, reprobates either refuse to hear the Church preaching Christ, {John 8:47} or else they hear and jeer - as Pilate, with his What is truth? - in mere mockery {b} {John 18:38} hear and blaspheme, {Acts 13:45} or, at best, hear and admire, and that is all. They leave the Word where they found it, for anything they will practise. They think they do a great char to sit out a sermon, and then commend it. But wisdom’s children will not only "justify" her, {Matthew 11:19} but also "glorify" her. {Acts 13:48} They will "seek the Lord and his strength, seek his face evermore"; {Psalms 105:4} seek him in his holy temple; seek him in and with the Church, as here. They know that extra Ecclesiam nulla salus. The Church is "the pillar and ground of truth," {1 Timothy 3:15} inasmuch as, by her ministry, the authority, dignity, knowledge, virtue, and use of the truth of the gospel, is preserved in the world, and "held out," {Philippians 2:16} as the hand holds forth the torch, or the watchtower the light, and so the haven to the weather beaten mariners.
+
+That we may seek him with thee.] For he is not like to seek long that seeks alone, there being a notable tie to constancy in the communion of saints. Surely, as sincerity is the life of religion, so society is the life of sincerity. The Philippians had no sooner received the gospel, but they were in fellowship, to a day. {Philippians 1:5}
+
+{a} Acts and Mon., fol. 750.
+
+{b} Irridentis vox, non interrogantis.
+
+## 6:1 :: wesley
+Gone - From thee.
 
 ## 6:2 :: geneva
 (a) That is, is conversant here in earth among men.
@@ -899,10 +3960,51 @@ and to gather lilies; to crop them with the hand (u); lilies are liable to be cr
 
 (q) Antiqu. l. 8. c. 7. s. 3.((r) See Lightfoot's Chorograph. Inquiry on John, c. 5. s. 4. p. 509. (s) Ebr. Comment. p. 642. (t) "ut ubi pascatur", V. L. Munster, Mercerus. (u)  , Theocrit. Idyll. 19. v. 32. (w) Carmin. l. 1. Ode 36, v. 16.
 
+## 6:2 :: poole
+The spouse had hitherto been at a loss for her Beloved, but having diligently sought him, and inflamed both her own and others’ affections with love to him by her just commendations, now at last she meets with a gracious answer from God, directing her where to find him, which also comes very seasonably, not only for her own relief and comfort, but also for the benefit of others, who inquired after him. The
+
+garden seems to signify the church catholic, and the gardens, as it follows here, as also the beds, may note the particular assemblies of the faithful, in which Christ affordeth his presence and his blessing.
+
+Beds of spices; in which the gifts and graces of God’s Spirit, which are fitly compared to spices or aromatical flowers, do appear and grow.
+
+To feed; to refresh and delight himself, or to gather the flowers and fruits of it, as men use to do in their gardens.
+
+To gather lilies; which may note either,
+
+1. Particular believers, whom Christ gathereth to himself in his church, who are compared to lilies, Son 2:2. Or,
+
+2. The prayers and praises tendered to him by his people in the public congregations, and all their gracious dispositions and actions.
+
+## 6:2 :: clarke
+Verse 2. My beloved is gone down into his garden] The answer of the bride to her companions.
+
+## 6:2 :: trapp
+Song of Solomon 6:2 My beloved is gone down into his garden, to the beds of spices, to feed in the gardens, and to gather lilies.
+
+Ver. 2. My beloved is gone down into his garden.] Now she can tell where Christ is, and inform others who before was to seek of him, and sought infor mation from others. Post tenebras lux is the Church’s motto. "Though I sit in darkness, the Lord shall give me light"; he will, with the temptation, give the issue - a way to get out of it, as the moon wades out of a cloud, as the seed gets up from under a clod. And see how forward she is to share; her friends shall know all that she can tell them. There is no envy in spiritual things, because they may be divided in solidum. in the whole. One may have as much as another, and all alike. Yea, God’s people know that the "manifestation of the Spirit is given them to profit withal," {1 Corinthians 12:7} and that it is not pouring out, but want of pouring out, that dries up the streams of grace, as that of off. {2 Kings 4:6} What is meant by Christ’s garden? {See Trapp on "Song of Solomon 4:16"} He is said to go down to it, in allusion to the situation of Jerusalem, which was on a hill, their gardens being below in the fruitful valleys. Christ came down to his Church; he "descended into the lower parts of the earth"; that is, into his mother’s womb; {Ephesians 4:9 Psalms 139:15} yea, he "emptied himself" {a} of all his excellencies, and took upon him the form of a servant, yea, of an evil servant that was to be beaten. Yea, more, he "humbled himself, and became obedient unto death, even the death of the cross." {Philippians 2:9} Oh, humble Saviour, whither wilt thou descend? Facinus vincire civem Romanum. {b} It was much for the Son of God to be bound, more to be beaten, most of all to be slain. Quid dicam in crucem tolli, &c. Well might the apostle say, "He humbled himself"
+
+To the beds of spices,] i.e., To the particular churches, or to the companies of believers. These beds or rows of renewed souls, Christ, as a good gardener, treadeth out, soweth, planteth, watereth, fenceth, filleth with sundry gifts and graces.
+
+To feed in the gardens, and to gather lilies.] Like as men go to their gardens, either to make merry, as we say, or to gather fruits. So Christ here, either to "eat his pleasant fruits," {Song of Solomon 4:16} his people’s holy performances, better to him than any Ambrosia, and then to "gather his lilies," to transplant them into heaven. Pascitnr Christus, quando suorum virtutes videt, saith one. Lilia decerpit, quando optimum quemque ex hac vita traducit: Christ "feedeth in the gardens," when he beholdeth the virtues of his people. He "gathereth lilies" when he translateth good souls into his kingdom above.
+
+{a} εκενωσεν εαυτον, ex omni ad nihilum seipsum redegit. - Beza.
+
+{b} Cicero.
+
+## 6:2 :: wesley
+Is gone - The spouse had hitherto been at a loss for her beloved, but having diligently sought him, now at last she meets with a gracious answer from God, directing her where to find him. The garden may signify the church catholic, and the gardens, as it follows, as also the beds, the particular assemblies of the faithful, in which Christ affords his presence. Spices - In which the gifts and graces of God's spirit, fitly compared to spices, grow. To feed - To refresh and delight himself. Lillies - Which may denote either, particular believers, whom Christ gathers to himself in his church; or, the prayers and praises of his people in the publick congregations.
+
 ## 6:3 :: gill
 I am my beloved's, and my beloved is mine,.... Expressive of interest in Christ, and union to him, and of her faith therein; which still continued, notwithstanding her unbecoming behavior toward Christ, and her many infirmities, Sol 5:2. Aben Ezra connects the words with the preceding, "my beloved is gone", &c. but though he is, and I am left alone, I know I am his, and he is mine; which throws a beauty upon the words, and declares the excellency and strength of her faith; for herein lies the glory and excellency of faith, to believe in an unseen Christ: though it may be the Shechinah was with her, as the Targum has it; or Christ had now appeared to her, and was found by her, and therefore, like Thomas, says, "my Lord and my God";
 
 he feedeth among the lilies; See Gill on Sol 2:16.
+
+## 6:3 :: trapp
+Song of Solomon 6:3 I [am] my beloved’s, and my beloved [is] mine: he feedeth among the lilies.
+
+Ver. 3. I am my beloved’s, &c.] Or, I am for my beloved, and he is for me; i.e., for me only. He resteth in his love, and I in mine. We will seek no further. And here her faith reviveth who in her late temptation and desertion was in a mist, and could not read her own graces, {a} {See Trapp on "Song of Solomon 2:16"} It reviveth, I say, and fetcheth out Christ, that had hid himself, as that brave woman did. {Mark 7:24-25}
+
+{a} Flamma redardescit, quae modo nulla fuit. - Ovid.
 
 ## 6:4 :: geneva
 (b) Which was a fair and strong city, 1Ki 14:17.
@@ -916,6 +4018,65 @@ terrible as an army with banners; to her enemies, though so lovely to Christ. Th
 
 (x) Theatrum Terrae Sanctae, p. 74. (y) , Sept.  Symmachus. (z) Siphri in Jarchi, & Shir Hashirim Rabba in loc. (a) Nat. Hist. l. 5. c. 14.
 
+## 6:4 :: poole
+Thou art beautiful, O my love: these are the words of Christ, who had now again manifested himself to his church; whereby he declares, that though he had for a season hid his face from her, yet still he retained a sincere and fervent affection to her, and that, notwithstanding her manifold infirmities, she was yet beautiful in his eyes.
+
+Tirzah; a very pleasant city, as its very name signifies, and therefore made the royal seat of the kings of Israel; of which see 1Ki 14:17; 15:31,33; 16:6, &c.
+
+Comely as Jerusalem; which was beautiful, both for its situation, Psa 48:2, and for its goodly buildings, especially the temple. See Lam 2:15.
+
+Terrible; either,
+
+1. To strangers, whom by her grave and, majestic looks and carriage she affrights from rude or bold attempts, whereas some women invite others to familiarity with them by their loose and wanton carriage. Or,
+
+2. To her enemies, whom God will certainly destroy.
+
+## 6:4 :: barnes
+The section might be entitled, “Renewed declaration of love after brief estrangement.”
+
+Son 6:4
+
+Tirzah ... Jerusalem - Named together as the then two fairest cities of the land. For Jerusalem compare Psa 48:2. “Tirzah” (i. e., “Grace” or “Beauty “)was an old Canaanite royal city Jos 12:24. It became again a royal residence during the reigns of Baasha and his three successors in the kingdom of the ten tribes, and may well therefore have been famed for its beauty in the time of Solomon.
+
+Terrible as ... - Awe-inspiring as the bannered (hosts). The warlike image, like others in the Song, serves to enhance the charm of its assured peace.
+
+Son 6:5
+
+Even for the king the gentle eyes of the bride have an awe-striking majesty. Such is the condescension of love. Now follows Son 6:5-7 the longest of the repetitions which abound in the Song, marking the continuance of the king’s affection as when first solemnly proclaimed Son 4:1-6. The two descriptions belong, according to some (Christian) expositors, to the Church of different periods, e. g. to the primitive Church in the splendor of her first vocation, and to the Church under Constantine; other (Jewish) expositors apply them to “the congregation of Israel” under the first and second temples respectively.
+
+Son 6:9
+
+The king contrasts the bride with the other claimants for her royal estate or favor Son 6:8. She not only outshines them all for him, but herself has received from them disinterested blessing and praise.
+
+This passage is invaluable as a divine witness to the principle of monogamy under the Old Testament and in the luxurious age of Solomon.
+
+## 6:4 :: clarke
+Verse 4. Beautiful - as Tirzah] This is supposed to be the address of Solomon to the bride. Tirzah was a city in the tribe of Ephraim, (Jos 12:24,) and the capital of that district. It appears to have been beautiful in itself, and beautifully situated, for Jeroboam made it his residence before Samaria was built; and it seems to have been the ordinary residence of the kings of Israel, 1Kg 14:17; 1Kg 15:21; 1Kg 16:6. Its name signifies beautiful or delightful.
+
+Comely as Jerusalem] This was called the perfection of beauty, Ps 48:2-3; Ps 50:2. And thus the poet compares the bride's beauty to the two finest places in the land of Palestine, and the capitals of the two kingdoms of Israel and Judah.
+
+Terrible as an army with banners.] This has been supposed to carry an allusion to the caravans in the East, and the manner in which they are conducted in their travels by night. The caravans are divided into companies, called cottors, according to Thevenet; and each company is distinguished by the form of the brazier in which they carry their lights. After night, these braziers are placed on the ends of long poles, and carried by a person who walks at the head of the company. Some have ten or twelve lights, and are of different forms; some triangular, or like an N; some like an M, by which each pilgrim readily knows his own company, both by night and day. A whole caravan, composed of many thousands of hadgees or pilgrims, divided into various cottors or companies, each having its own distinguishing brazier or light, must necessarily produce a very splendid, if not a terrible, appearance.
+
+## 6:4 :: trapp
+Song of Solomon 6:4 Thou [art] beautiful, O my love, as Tirzah, comely as Jerusalem, terrible as [an army] with banners.
+
+Ver. 4. Thou art beautiful, O my love, as Tirzah.] A most neat and elegant city, where the kings of Israel kept their courts. A place of pleasure it was, as the very name imports; hence the Greeks translate it here good pleasure, {a} like as the Italians call a city of theirs Placenza. Of the Church’s exquisite beauty much hath been said before. Let it ever be remembered that all her beauty is but borrowed. {Ezekiel 16:14} Uxor fulget radiis mariti, as they say in the civil law. Isaac, when he was to marry Rebecca, sent her jewels aforehand, that, having them, she might be more lovely in his eye. So doth Christ the spirit of faith, and other graces, besides the imputation of his own perfect righteousness, that he may delight in his spouse. And albeit she had so discourteously dealt with him, {as Song of Solomon 5:3} and thereupon he had stepped aside for a while; yet that she might know that he was still the same, without shadow of change, and that he "hated putting away," {Malachi 2:16} meeting her again, he doth marvellously commend her, that is, his own graces in her, and all is as well as ever between them. Homo agnoscit, Deus ignoscit: it is but acknowledging the debt, and Christ will soon cross the book, and cancel the handwriting. {Colossians 2:14} Quem poenitet peccasse, pene est innocens, - Repent, and the amends is made. "Return, ye backsliding children, and I will heal your backslidings." {Jeremiah 3:22}
+
+Comely as Jerusalem.] That "city of the great king," great among the nations, and "princess among the provinces," {Lamentations 1:1} the glory of the whole earth; Urbium totius Orientis clarissima, saith Pliny, {b} the most famous of all the cities of the East. Orbis totius lumen, as another calls it; yea, an earthly paradise, as Josephus, soli coelique fertilitate omnes civitates superans - a city compact together. {Psalms 122:3} The Church is all this in Christ’s esteem, and though the least, yet "not the least among the princes of Judah," as it is said of Bethlehem in a different respect. {Micah 5:2 Matthew 2:6}
+
+Terrible as an army with banners,] i.e., Of invincible faith and spiritual courage: terrible also and full of majesty, either to draw hearts or to daunt them; as Nazianzen saith of Athanasius, that he was magnes et adamas, a lodestone in his sweet gentle drawing nature, and yet an adamant in his resolute stout carriage against those that were evil and erroneous. How terrible were the Israelites, encamped and bannered in the wilderness, unto the Moabites, Canaanites! &c. {Exodus 15:14-16 Psalms 48:5-6} And the like may be said of the Hussites in Bohemia, when all Germany were up in arms against them, and worsted by them; of the Britons under the conduct of Germanus, fighting against a mighty army of Pelagian Picts and Saxons in this kingdom, and prevailing only by the three times pronouncing the word Hallelujah. {c} Of the Protestants in France at the siege of Mountalban, where the people of God using daily humiliation, immediately before their sallying forth, sang a psalm, which when the enemy heard, they would so quake and tremble, crying, They come, they come, as though the wrath of God had been rushing out upon them. {d} God is both van and rear in the Church’s army. "The Lord will go before you, and the God of Israel will be your rereward." {Isaiah 52:12} Even he that is "the great, the mighty, and the terrible God"; {Nehemiah 9:32} so that although, Loricatus incedat Satan, et cataphractus, as Luther hath it, Satan, muster up all his forces, tyrants, heretics, &c., that invade the Church and assault her on all sides, yet they shall find her invincible: Oppugnatur, sed non expugnatur. "Many a time have they afflicted me from my youth, may Israel say, yet they have not prevailed against me." {Psalms 129:1-2} Populus Rom. saepe proelio victus, nunquam bello, saith Florus. The people of Rome lost many battles, but were never overcome in a set war; at the longrun they crushed all their enemies. So the Church. Nay, it may be truly affirmed of her, that she conquereth, even then, when she is conquered; as Christ overcame as well by patience as by power. So that more truly it may be written upon her gates, that is at this day upon the gates of Venice, Intacta manet, Let them remain intact, because it was never yet subdued by any enemy.
+
+{a} ευδοκια.
+
+{b} Lib. v. cap. 14.
+
+{c} Dr. Ussher, De Britan. Eccles. Primord., 337.
+
+{d} Spec. Belli Sac, 282.
+
+## 6:4 :: wesley
+Thou - These are the words of Christ, who had now again manifested himself to his church. Tirzah - A very pleasant city, the royal seat of the kings of Israel. Jerusalem - Which was beautiful both for its situation, and for its goodly buildings. Terrible - To her enemies, whom God will certainly destroy.
+
 ## 6:5 :: geneva
 (c) This declares the exceeding love of Christ toward his Church.
 
@@ -928,11 +4089,52 @@ thy hair is as a flock of goats that appear from Gilead; from Mount Gilead; see 
 
 (b) , Sept. "ex adverso mei"; Junius & Tremellius, Piscator, Marckius; so Montanus and Ainsworth. (c) "corroborant me", Marckius; so Kimchi, and Ben Melech. (d) "Fortiores fuerunt me", Pagninus; so Aben Ezra. (e) So the Septuagint and Vulgate Latin versions. (f) Mercerus, Ainsworth. (g) Tigurine version, Piscator; so Jarchi. (h) Montanus, Cocceius.
 
+## 6:5 :: poole
+Turn away thine eyes from me, for I can scarce bear the lustre of them. It is a poetical and amatorious expression, signifying how beautiful the church was in Christ’s eyes, and how passionately he loved her.
+
+Thy hair is as a flock of goats that appear from Gilead: this clause, and the whole following verse, are repeated from Son 4:1,2. And this repetition is not vain nor absurd, but very agreeable to the nature of a pastoral and song of love, as being an effect and testimony of vehement affection, and besides it confirms what was said before, and showeth that the church’s miscarriages, and Christ’s desertion of her upon it, had not made him change his opinion of her, or affection to her.
+
+## 6:5 :: clarke
+Verse 5. Turn away thine eyes] As the sight of so many fires after night was extremely dazzling, and the eye could not bear the sight, so the look of the bride was such as pierced the heart, and quite overwhelmed the person who met it. Hence the bridegroom naturally cries out, "Turn away thine eyes from me, for they have overcome me."
+
+Thy hair is as a flock of goats] See on So 4:1.
+
+## 6:5 :: trapp
+Song of Solomon 6:5 Turn away thine eyes from me, for they have overcome me: thy hair [is] as a flock of goats that appear from Gilead.
+
+Ver. 5. Turn away thine eyes from me.] Or, Turn thine eyes right upon me; so {Song of Solomon 6:13} he calls, "Return, return, O Shulamite"; and then the sense is, Look up unto me by faith. "Look unto me, and be ye saved, all the ends of the earth." {Isaiah 45:22; Isaiah 31:1; Isaiah 42:18} But to keep to our translation. Christ had before confessed himself ravished with one of her eyes; and here he saith the same in effect. Stupenda sane dignatio, a wonderful condescension. We use to say, Majesty and love cannot meet or cohabit: {a} because love is the abasing of the soul to all services. But it is otherwise in Christ: majesty and love, even unto ravishment, meet in his holy heart. If the Church be sick of love toward him, he would she should know that he is overcome with love towards her, and that there is no love lost between them.
+
+Thy hair is as a flock of goats, &c.] Grazing upon, and gazing from Gilead - q.d., I like thee as well as ever I did, thy late relapse notwithstanding; for I find thee more humble, watchful, thankful for a Saviour, merciful to others, desirous of the state of perfection, &c. And as a limb once broke, and well set again, knits and grows stronger there than in any other place; so by thy late falling in some sort from me, I find thee more firmly fastened unto me. Thus God changeth, saith one, our griefly wounds into beauty spots, and maketh the horrible sting of Satan to be a pearl pin to pin upon us the long white robe of Christ, and to dress us with the garment of gladness. {Song of Solomon 4:1-6} And observe here an addition of some other parts described, and a more full description of some of the former: to show that his love was no whit diminished, but rather increased. Something it was surely that made Mr Foxe, the martyrologue say, that he got by his infirmities, and lost by his graces.
+
+{a} Non bene conveniunt nec in una sede morantur, maiestas et amor.
+
+## 6:5 :: wesley
+Turn away - It is a poetical expression, signifying how beautiful the church was in Christ's eyes. Thy hair - This clause, and the whole following verse are repeated from, chap.4:1, 2. And this repetition is not vain but confirms what was said before, that the churches miscarriage had not alienated Christ's affection from her.
+
 ## 6:6 :: gill
 Thy teeth are as a flock of sheep which go up from the washing, whereof everyone beareth twins, and there is not one barren among them. See Gill on Sol 4:2.
 
+## 6:6 :: clarke
+Verse 6. Thy teeth] See on So 4:2.
+
+## 6:6 :: trapp
+Song of Solomon 6:6 Thy teeth [are] as a flock of sheep which go up from the washing, whereof every one beareth twins, and [there is] not one barren among them.
+
+Ver. 6. Thy teeth are as a flock of sheep, &c.] See Song of Solomon 6:4-5; Song of Solomon 4:2. {See Trapp on "Song of Solomon 6:4"} {See Trapp on "Song of Solomon 6:5"} {See Trapp on "Song of Solomon 4:2"}
+
 ## 6:7 :: gill
 As a piece of a pomegranate are thy temples within thy locks. The same descriptions are given in Sol 4:3; See Gill on Sol 4:3; and these are repeated, to show the reality of the church's beauty, and for the sake of confirmation; and that it still continued the same, notwithstanding her failings and infirmities; and that Christ had the same esteem of her, and love to her, he ever had. That part of the description, respecting the church's lips and speech, in Sol 4:3; is here omitted, though added at the end of Sol 6:6; by the Septuagint; but is not in the Hebrew copies, nor taken notice of in the Targum; yea, the Masorah, on Sol 4:2, remarks some words as only used in that place, and therefore could not be repeated here in the copies then in use.
+
+## 6:7 :: poole
+This is also repeated from Son 4:3.
+
+## 6:7 :: clarke
+Verse 7. As a piece of a pomegranate] See on So 4:3.
+
+## 6:7 :: trapp
+Song of Solomon 6:7 As a piece of a pomegranate [are] thy temples within thy locks.
+
+Ver. 7. As a piece of a pomegranate are thy temples within thy locks.] See Song of Solomon 6:4-5; Song of Solomon 4:2. {See Trapp on "Song of Solomon 6:4"} {See Trapp on "Song of Solomon 6:5"} {See Trapp on "Song of Solomon 4:2"}
 
 ## 6:8 :: geneva
 (d) Meaning that the gifts are infinite which Christ gives to his Church: or that his faithful are many in number.
@@ -941,6 +4143,24 @@ As a piece of a pomegranate are thy temples within thy locks. The same descripti
 There are threescore queens, and fourscore concubines, and virgins without number. In this verse and Sol 6:9 the church is commended as she stood related to others; and is compared with them, and preferred to them. The words may be considered either as an assertion, "there are", &c. or as a supposition, "though there be", &c. yet Christ's church is but one, and excels them all. "Queens" are principal and lawful wives of kings; "concubines", secondary or half wives, as the word (i) signifies; who were admitted to the bed, but their children did not inherit: "virgins", unmarried persons, maids of honour, who waited on the queen. The allusion is to the custom of kings and great personages, who had many wives, and more concubines, and a large number of virgins to wait on them; see 1 Kings 11:3; or to a nuptial solemnity, and the ceremony of introducing the bride to the bridegroom, attended with a large number of persons of distinction; and so Theocritus (k) speaks of four times sixty virgins attending the nuptials of Menelaus and Helena; see Psalm 45:9. By all which may be meant either the kingdoms and nations of the world; by "queens", the more large, rich and flourishing kingdoms; by "concubines", inferior states; and by "virgins without number", the vast multitudes of inhabitants that fill them; but all, put together, are not equal to the church; see Sol 2:2; or else false churches; by "queens", such who boast of their riches and number, as the church of Rome, Revelation 18:7; by "concubines", such as are inferior in those things, but equally corrupt, as Arians, Socinians, &c. and by "virgins without number", the multitudes of poor, weak, ignorant people, seduced by them; and what figure soever these make, or pretensions to be the true churches of Christ, they are none of his, his spouse is preferred to them all. Or rather true believers in Christ, of different degrees, are here meant; queens, those that have the greatest share of gifts grace, most nearness to Christ, and communion with him; by "concubines", believers of a lower class, and of a more servile spirit, and yet sometimes are favoured with, fellowship with Christ; and by "virgins", young converts, who have not so large an experience as the former; and this distribution agrees with 1 John 2:13; and the rather this may be the sense, since each of these are said to praise the church in Sol 6:9, who is preferable to them, and includes them all.
 
 (i) "secundariae uxores", Michaelis. (k) Idyll. 18. v. 24.
+
+## 6:8 :: poole
+Threescore queens, and fourscore concubines; a certain number for an uncertain. The sense seems to be this, There are many beautiful queens and concubines in the world, in the courts of princes, and particularly in Solomon’s court; but none of them is to be compared with my spouse, and my heart is set upon none of them, but only upon my spouse, as the following verse declareth. Or the queens and concubines may note the particular congregations which are called by Christ’s name, and the virgins may signify the particular believers or professors; all which do make up one catholic church, as it follows. See Poole "Psa 45:10", See Poole "Psa 45:14", See Poole "Psa 45:15". Virgins; either,
+
+1. Which wait upon the queens and concubines. Or,
+
+2. Which were reserved as a nursery, out of which queens and concubines were to be taken.
+
+## 6:8 :: clarke
+Verse 8. There are threescore queens] Though there be sixty queens, and eighty concubines, or secondary wives, and virgins innumerable, in my harem, yet thou, my dove, my undefiled, art אצת achath, ONE, the ONLY ONE, she in whom I delight beyond all.
+
+## 6:8 :: trapp
+Song of Solomon 6:8 There are threescore queens, and fourscore concubines, and virgins without number.
+
+Ver. 8. There are threescore queens, and fourscore, &c.] Or as some read it, hypothetically, Be there sixty queens, and eighty concubines, which were secondary wives - usurary, the lawyers call them, that had right to the bed, but no rule in the family - and virgins, or waiting gentle women without number; although there be of other sorts never so many, yet "My dove," albeit but one, is an "only one," and beloved accordingly. {see Jeremiah 31:20} For the allegory here - some go one way to work, some another. Let there be never so great a number, saith one, of peoples and nations, of churches and assemblies, which challenge my name and love, and perhaps by their outward prosperities may seem to plead much interest in me, and much worth in themselves, yet "My dove," &c. Others think, that by "queens" are meant true believers; by "concubines," hypocrites and formal professors; and by "virgins," profane persons, that have not yet so much as a form of godliness. The first are the fewest, and the last are the greatest number. Lastly, There are those who make "queens," "concubines," and "virgins," to signify three different sorts or degrees of true Christians in the Catholic Church, which yet is but one. Some have made but small progress in piety; these are compared to "virgins," and are the far greater in number: Some are got further onward, and are of better proof; these are like "concubines," and do exceed the "queens" in number; quo enim perfectiores, eo pauciores. Some again are eminent and eximious Christians; these are queens, and have more close communion with Christ: and to this highest degree we must all aspire and endeavour, striving to perfection. Nature, art, grace, do all proceed from less perfect to more perfect. We read in Scripture of a Christian’s conception, {Galatians 4:19} birth, {1 Peter 1:23; 1 Peter 2:2} childhood, {1 Corinthians 3:1-2 1 John 2:13} youth, or well grown age, {Ephesians 4:13} old age. {Acts 21:16} Mnason was a gray-headed experienced Christian, a father. {1 John 2:13} All must exact of themselves a daily growth, and be still bringing forth fruit in their old age, {Psalms 92:13-14} so shall the king take pleasure still in their beauty; so shall he one day set them upon his right hand, as place of dignity and safety, in gold of Ophir. {Psalms 45:9; Psalms 45:11}
+
+## 6:8 :: wesley
+Threescore - A certain number for an uncertain. The sense seems to be this, there are many beautiful queens and concubines in the world, in the courts of princes, but none of them is to be compared with my spouse.
 
 ## 6:9 :: gill
 My dove, my undefiled, is but one,.... Of these titles, see Sol 2:14. Christ's church is called one, in distinction from the many before mentioned; and either designs her small number, in comparison of the nations of the world, and of false churches, like one to sixty or eighty, and even to an innumerable company; see Ecclesiastes 9:14, Luke 12:32; or else her unity in herself, being but one general assembly and church of the firstborn, made up of various particular congregated churches; and "one body", consisting of various members, united together in affection, and partakers of the same grace, blessings, and privileges; actuated by "one Spirit", the Spirit of God, Ephesians 4:4; and having but "one Head", Christ Jesus, Ephesians 4:15, and it may signify that the church is the spouse of Christ; that though other princes may have sixty queens, and eighty concubines, and virgins without number, to wait on them, Sol 6:8; Christ had but one, and was well pleased with her, and desired no other;
@@ -952,6 +4172,38 @@ she is the choice one of her that bare her; esteemed and loved best of all her m
 The daughters saw her, and blessed her; yea, the queens and the concubines, and they praised her: it may seem strange that concubines should praise a queen; but it was not unusual in the eastern countries; with the Persians, as the queen admitted of many concubines by the order of her lord the king, so the queen was had in great veneration, and even adored by the concubines (m): which may respect either the great esteem the church had, or should have, in the world, even from the great men of it, as she will have in the latter day, Isaiah 49:23; or which young converts have for her; who may more especially be meant by the "daughters" and "virgins", who, in Sol 6:1, call the church the "fairest among women": these blessed her, and pronounced her happy, and wished all happiness to her; they "praised her", spoke well of her, and commended her for her beauty; which was pleasing to Christ, and therefore observed by him.
 
 (l) "munda", Montanus, Mercerus; "pura", Vatablus, Junius & Tremellius, Piscator, Cocceius, Marckius, Michaelis. (m) Dinon in Persicis apud Athenaei Deipnosoph. l. 13. c. 1. p. 556.
+
+## 6:9 :: poole
+Is but one; the only beloved of my soul, my only spouse, in comparison of whom I despise all others.
+
+She is the only one of her mother; of Jerusalem above, which is the mother of us all, Gal 4:26. Or if this seem to confound the mother and daughter, the words may be thus rendered,
+
+she is the only one of her mother, i.e. she is as dear and as precious to me as only children use to be to their parents, and especially to their mothers. So there is only a defect of the note of similitude, which is frequently understood, as hath been formerly noted and proved by undeniable instances.
+
+Daughters, called virgins, Son 6:8.
+
+They praised her; as more beautiful and worthy than themselves, which was so evident that they were forced to confess it.
+
+## 6:9 :: clarke
+Verse 9. The daughters saw her, and blessed her] Not only the Jewish women in general spoke well of her on her arrival, but the queens and concubines praised her as the most accomplished of her sex.
+
+With this verse the fourth night of the marriage week is supposed to end.
+
+## 6:9 :: trapp
+Song of Solomon 6:9 My dove, my undefiled is [but] one; she [is] the [only] one of her mother, she [is] the choice [one] of her that bare her. The daughters saw her, and blessed her; [yea], the queens and the concubines, and they praised her.
+
+Ver. 9. My dove, mine undefiled is but one.] For though all the afore named may be called spouses, yet they all make but one. "He that hath the bride (not brides) is the bridegroom," saith the Baptist. And this is "a great mystery," saith Paul, "but I speak concerning Christ and the Church," not churches. {Ephesians 5:32} Una ecclesia, quia ex una fide, per unum Spiritum nascitur, saith Epiphanius. "Beware therefore of the concision" {Philippians 3:2} - that is, of those that make divisions, and cut the Church in minutula frustula, as Augustine saith of the Donatists, into little pieces, and sucking congregations, making separations. {a} Peter himself was blamed for this, {Galatians 2:11-12} and others branded for profligate professors. "These are they that separate themselves, sensual, having not the Spirit." {Judges 1:19} The primitive Christians were famous for their unity, animo animaque inter se miscebantur, saith Tertullian. The very heathens acknowledged that no people in the world did hold together, and love one another, so as Christians did. As the curtains of the tabernacles were joined by loops, so were they by love; and as the stones of the temple were so close cemented together, that they seemed to be all but one stone, so was it among them. Neither need we wonder, since Christ’s dove is but one; neither is there any such oneness or entireness anywhere as among the saints. Other societies are but as the clay in the toes of Nebuchadnezzar’s image: they may cleave together, but not incorporated one into another.
+
+She is the only one of her mother,] i.e., Of the world, say some; of the flesh, say others: but they say best that expound it of Jerusalem, "that is above, the mother of us all." {Galatians 4:26} Epiphanius makes faith and religion the mother of the Church.
+
+The daughters saw her, and blessed her,] i.e., Called and counted her blessed above all other people. "Happy art thou, O Israel! Who is like unto thee, O people saved by the Lord?" &c. {Deuteronomy 33:29} And yet at that time they seemed to be nothing so happy as the Moabites, Edomites, &c., as being in a very unsettled condition in the wilderness. So David, What one nation in the earth is like thy people, like Israel? {2 Samuel 7:23} Oh "blessed is the people whose God is the Lord." {Psalms 144:15} Est Ecclesiae Scoticanae privilegium rarum prae multis in quo eius nomen apud caeteros fuit celebre, &c. {b} It is the singular privilege of the Church of Scotland, and they are deservedly famous for it, that for this fourscore years and upwards they have kept a unity, together with purity of doctrine, without heresy, or so much as schism. This "the daughters" - other Christian reformed churches - "have seen and blessed her; yea, the queens and concubines, and they praised her."
+
+{a} Christi tunica est unica.
+
+{b} Sic in Elogio Proefator. De Confess. in Princip. Syntag. Confess., p. 6.
+
+## 6:9 :: wesley
+But one - The only beloved of my soul, my only spouse. The only one - She is as dear and as precious to me as only children use to be to their parents, and especially to their mothers. Daughters - Called virgins, ver.8. Praised - As more beautiful and worthy than themselves.
 
 ## 6:10 :: geneva
 (e) He shows that the beginning of the Church was small, but that it grew up to a great multitude.
@@ -967,6 +4219,47 @@ and terrible as an army with banners, fighting the good fight of faith, under th
 
 (n) Theocrit. Idyll. 18. v. 26. (o) , Iliad. 1. v. 477. & passim. (p) , Iliad. 8, v. 1. & 19. v. 1.((q) Iliad. 18. v. 255. (r) Odyss. 5. v. 390. (s) Odyss. 15. v. 56, 250. (t) "Tanto formosis, formosior omnibus illa est", Ovid. Leander Heroni, v. 73. "Pulchrior tanto tua forma lucet", Senecae Hippolylus, Acts 2. chorus, v. 740. (u) Vid. Barthii Animadv. ad Claudian. de Nupt. Honor. v. 243.
 
+## 6:10 :: poole
+These are the words, either,
+
+1. Of the Bridegroom; or,
+
+2. of the queens and concubines last mentioned, as praising of her. And they are either words of inquiry, or rather of admiration and commendation:
+
+Who, i.e. what manner of person, is this? how excellent and glorious! and so this pronoun who is understood Psa 24:8; Mar 4:41, compared with Mat 8:27.
+
+As the morning; as the morning light, which coming after the darkness of the night is very pleasant and amiable, which also suddenly spreadeth itself from the east to the west.
+
+Fair as the moon, to wit, when it is full and walking in brightness, as the phrase is, Job 31:26. But withal he seems to intimate that the church, like the moon, may have her eclipse, and be in darkness for a time.
+
+Clear as the sun; without any such spots or dark specks as are in the moon; which is to be understood in the same sense that she is said to be without spot, or wrinkle, or blemish, Eph 5:27, which she is partly by God’s gracious acceptation of her as such in Christ, and through his righteousness; and partly because she shall be such in the future life.
+
+Terrible as an army with banners: see Son 6:4.
+
+## 6:10 :: barnes
+The chorus address the bride here only as the Shulamite, and beg her to perform for their entertainment a sacred dance (see Son 6:13) of her own country. The bride, after complying with their request, while they sing some stanzas in her praise Son 7:1-5, and after receiving fresh commendations from the king Son 7:6-10, invites him to return with her to her mother’s house Cant. 7:11–8:4. Many Jewish allegorists interpret the whole as referring to the times of the second temple, and to the present dispersion of Israel, during which, God continuing to vouchsafe His mercy, Israel prays for final restoration, the coming of Messiah, and the glory of the latter day. Christian interpreters have made similar applications to the now militant Church looking for the Second Advent, or to the ancient synagogue praying for the Incarnation.
+
+As the morning - The glorious beauty of the bride bursts upon them like a second dawn, as she comes forth to meet them at the commencement of another day. Special poetical words are used for “sun” (burning heat) and “moon” (white one). The same terms are applied to sun and moon in Isa 24:23; Isa 30:26.
+
+## 6:10 :: clarke
+Verse 10. Looketh forth as the morning] The bride is as lovely as the dawn of day, the Aurora, or perhaps the morning star, VENUS. She is even more resplendent, she is as beautiful as the MOON. She even surpasses her, for she is as clear and bright as the SUN; and dangerous withal to look on, for she is as formidable as the vast collection of lights that burn by night at the head of every company in a numerous caravan. See Clarke on So 6:4. The comparison of a fine woman to the splendour of an unclouded full moon is continually recurring in the writings of the Asiatic poets.
+
+## 6:10 :: trapp
+Song of Solomon 6:10 Who [is] she [that] looketh forth as the morning, fair as the moon, clear as the sun, [and] terrible as [an army] with banners?
+
+Ver. 10. Who is she that looketh forth as the morning.] This is the commendation that the queens and concubines give her, and it is expressed by way of question, not because they doubted, but for that they admired her excellence. See the like in Psalms 77:13 Micah 7:17. First, The Church is compared to the "morning," which hath no full light, but mixed, so that light seems to strive with darkness. "Then shall thy light break forth as the morning." {Isaiah 58:8} The Hebrew word {a} here used hath its name from blackness or dimness. Next, she is said to be "fair as the moon," which is called here Lebanah, ab albedine, from her whiteness or bright shining. In her full, the moon is a very beautiful and fair creature, and even in her eclipse, though she appear dark toward the earth, yet is she bright and radiant in that part which looketh toward heaven; so is the Church. The Papists would have this moon always in the full, and if she show but little light to us, or be eclipsed, they will not yield she is the moon. And yet, except in the eclipse, astronomers demonstrate that the moon hath at all times as much light as in the full; but oftentimes a great part of the bright side is turned to heaven, and a lesser part to the earth, and so the Church is ever conspicuous to God’s eye, though it appear not always so to us. The Church waxeth and waneth as the moon, nonnunquam etiam in deliquio est et aspici non potest; adeo exiguus humerus fidelium aliquando apparet. Elijah complained of his aloneness. Christ, when he came, scarce found faith upon the earth. Papists themselves yield that there, was but Mary and some few others that "looked for the consolation of Israel." "Christ came to his own, and his own received him not," {John 1:11} he wondered at one good Nathanael, and sets him forth with an Ecce admirantis. "Behold an Israelite indeed." The mad multitude cried crucifige with one consent. The "whole world" went wondering after the beast. {Revelation 13:3-4} Of Luther it is said, Iste vir totius orbis impetum sustinuit, that he had all the world against him, as once Athanasius had. Latimer saw so few good in his time, that he thought the last day had been come. Our Saviour foretold that toward that day "the love of many should wax cold, but he that endureth to the end shall be saved." {Matthew 24:12-13} Lo, it is but a "he," a single man, a very few, that holdeth out, in comparison of the "many" apostates that fall from their own steadfastness. Here then falls to the ground that Popish and sottish mark of the true Church, universality and visibility. We deny not that the Church is a multitude of believers, and a catholic company, to the which we must join ourselves, but that she is always visible and aspectable, as a city on a hill, as the sun in heaven, can never be proven. As the moon, she hath her wanes and non-appearances, and when at the very brightest and broadest she may be muffled up and overcast with a cloud of persecution. Such was the paucity and obscurity of Christians in the Arian times, that Basil cries out, An ecclesias suas prorsus dereliquit Dominus? Hath the Lord utterly left his churches? &c. The ship of the Church was then almost overwhelmed saith Jerome. The Church was not then to be sought in tectis et exteriori pompa, in palaces and external pomp, but in dens, mines, and prisons, saith Hillary. God hath set the moon lowest in the heavens and nearest the earth, that it might daily put us in mind of the constance of the one and inconstance of the other, herself in some sort partaking of both.
+
+Clear as the sun.] As having put on Christ that Sun of righteousness. {Galatians 3:27 Malachi 4:1-6 : 2 Kings 12:1} The sun is so glorious a creature that the heathens, over admiring it, deified it, and from the Hebrew word, Chammah, here used, called it Jupiter Hammon. The Greeks called it ηλιος, from gnelion, the most high God. Eudoxes said that he was made for no other purpose but to behold it, and that he could be content to be presently burnt up by the heat of the sun, so he might be admitted to come so near it as to learn the nature of it. Chrysostom {b} cannot but wonder, that whereas all fire naturally tends upwards, the sun should shoot down his rays to the earth, and send his light abroad all below him. Christ, "the Father of lights," {James 1:17} doth the like for his spouses. And as the pearl, by the often beating of the sunbeams upon it, becomes radiant and orient as the sun itself, so doth the Church, and shall do much more when she shall "appear with him in glory." "Then shall the righteous shine forth as the sun in the kingdom of their father." {Matthew 13:43} The sun in his strength, compared to them, shall be but as a clod of clay, or as those things that shine in the dark, but it is only from their rottenness. Three glimpses of this surpassing glory expected by the saints were seen: in Moses’s face when he came from the mount; in Christ’s transfiguration, when "his face did shine as the sun, his raiment was white and glistering, so as no fuller can white them"; {Matthew 17:2 Mark 9:3 Luke 9:29} and in St Stephen’s countenance when he stood before the council. It should suffice for the present that the Church looketh forth, or is looked for, so some render this text, at first, "as the morning," somewhat dark and duskish: she shall be "fair as the moon," at least in regard of sanctification; and for justification she is "clear as the sun," so that God seeth no sin in her, or if he do, yet, as the sun, he "blots out the thick cloud as well as the cloud," the thickest mist as well as the thinnest vapour. {Isaiah 44:22} And therefore to the devil and his angels she must needs be "terrible as an army with banners"; because, as she marcheth under the banner of Christ’s mercy and love, {Song of Solomon 2:4} so "the weapons of her warfare are not carnal but mighty through God, to the pulling down of strongholds," {2 Corinthians 10:4} and do strike as great a terror into her enemies as once Christ did into those ruffian soldiers that came to apprehend him, or as Basil did into Valens the emperor, that came to disturb him when he was in holy exercises. {c} {See Trapp on "Song of Solomon 6:4"}
+
+{a} שׁחר.
+
+{b} Hom. 8, Ad. Pop. Anti.
+
+{c} Greg. Orat. de Laude Basil.
+
+## 6:10 :: wesley
+Who - These are the words of the queens and concubines. Who, what manner of person is this, how excellent and glorious! Morning - As the morning light, which coming after the darkness, is very pleasant and amiable.
+
 ## 6:11 :: geneva
 (f) He went down into the synagogue to see what fruits came from the law, and the prophets.
 
@@ -981,6 +4274,41 @@ and the pomegranates budded; of which, see Sol 4:13; the budding, of them may de
 
 (u) Vid. Chartarium de Imag. Deorum, p. 89. & Kipping. Antiqu. Rom. l. 4. c. 2. p. 697. "Sparge marite nuces", &c. Virgil. Bucolic. Eclog. 8. v. 30. "Da nuces pueris", Catuili Juliae Epithal. Ephesians 59, v. 131. (w) Plin. Nat. Hist. l. 13. c. 5. Athenaei Deipnosophist. l. 14. c. 17. p. 649. (x)  "hortos putatos", Junius & Tremellius; Heb. "tonsionis", Piscator; "hortum putationis", Marckius.
 
+## 6:11 :: poole
+I went down, to wit, when I went away from thee. So this is an account of the reason of his former departure from her. Or, I am come down to visit thee, my garden, Son 4:12. Either way these are the words of the Bridegroom.
+
+Into the garden of nuts; in which nuts and other fruits are planted. By nuts may be meant, either,
+
+1. Ordinary nuts; and so this is supposed to intimate the mean and contemptible condition of the church in her outward estate, and that her sweetness is all inward and spiritual. Or,
+
+2. Aromatical nuts, to wit, nutmegs; and so this notes how acceptable the church and her productions are to Christ.
+
+The valley; which being low, and well watered, is most fruitful.
+
+To see whether the vine flourished, and the pomegranates budded; what beginnings or appearances there were of good fruits or works among believers; whether their practices answered their professions.
+
+## 6:11 :: barnes
+The bride’s words may be paraphrased: “You speak of me as a glorious beauty; I was lately but a simple maiden engaged in rustic toils. I went down one day into the walnut-garden” (the walnut abounded on the shores of Lake Gennesaret, and is still common in Northern Palestine) “to inspect the young plants of the vale” (i. e., the wady, or watercourse, with now verdant banks in the early spring after the rainy season), “and to watch the budding and blossoming of vine and pomegranate.” Compare Son 2:11-13 notes. “Then, suddenly, ere I was myself aware, my soul” (the love-bound heart) “had made me the chariot of a lordly people” (i. e., an exalted personage, one who resides on the high places of the earth; compare 2Ki 2:12; 2Ki 13:14, where Elijah and Elisha, as the spiritual leaders of the nation, are “the chariot and horsemen of Israel,” compare also Isa 22:18). This last clause is another instance of the love for military similitudes in the writer of the Song.
+
+Ammi-nadib - literally, my people a noble one. The reference is either to Israel at large as a wealthy and dominant nation, under Solomon, or to the bride’s people (the Shulamites) in particular, to the chief place among whom, by her union with the king, she is now exalted.
+
+## 6:11 :: clarke
+Verse 11. I went down into the garden of nuts] I believe this and the following verse refer at least to the preparations for a farther consummation of the marriage, or examination of the advancement of the bride's pregnancy. But many circumstances of this kind are so interwoven, and often anticipated and also postponed, that it is exceedingly difficult to arrange the whole so as to ascertain the several parts, and who are the actors and speakers. But other writers find no difficulty here, because they have their system; and that explains all things.
+
+It is probably not the hazel but the almond nut, that is referred to here.
+
+## 6:11 :: trapp
+Song of Solomon 6:11 I went down into the garden of nuts to see the fruits of the valley, [and] to see whether the vine flourished, [and] the pomegranates budded.
+
+Ver. 11. I went down into the garden of nuts.] Or, Nutmegs. Tremellius and those that follow him render it the well dressed, or pruned gardens. These are the particular churches and various saints, Christ’s mystical and spiritual garden, that need much pruning and trimming. Of all possessions, Nulla maiorem operam requirit, saith Cato, none requireth so much pains to be taken with it as a garden or orchard. Grain comes up and grows alone, ripeneth and cometh to perfection, the husbandmen sleeping and waking, "he knows not how." {Mark 4:27} But gardens must be dressed, trimmed, pruned, pared almost every day, or else all will be out of order. Christ, therefore, as a careful gardener, αιρει, καθαιρει, Putat, purgat, amputat, weeds, lops, prunes his garden. {John 15:2} Be careful, therefore, saith a worthy divine: Christ walks in his garden, spies how many raw, unripe, undigested prayers, &c., hang on such a branch; what gum of pride, what leaves or luxuriant sprigs and rotten boughs there are, and with his pruning knife cuts and slashes where he sees things amiss, &c. Thus he. Neither may we think that Christ doth this or any of this in ill-will, but out of singular love and faithfulness to our souls, which else would soon be woefully overgrown with the weeds of wickedness, as a neglected garden. The wicked God never meddleth with, as I may so say, till he come with his axe to hew them down to the fire; because he finds them incorrigible. "Let him alone," {Hosea 4:17} saith God concerning Ephraim; and "why should ye be smitten any more, since ye revolt more and more?" {Isaiah 1:5} They have a great deal of freedom for present, but the end is utter extirpation. Non surget hic afflictio {Nehemiah 1:9} they shall totally and finally be consumed at once.
+
+To see the fruits of the valley.] Green valley plants - that is, the humble spirits which "tremble at God’s word," and present him with the "first ripe fruits, which his soul desireth." {Micah 7:1}
+
+And to see whether the vine flourished.] These vines and pomegranates are the faithful, who are compared to these trees, for the plenty and sweetness of their fruits. Christ came to see whether the former were flowering, and the latter budding; to see if there were any hopes of ripe fruit in due time; for he liketh not those outlandish plants, that every year bud and blossom, but never bring any fruit to its perfection. No. When he hath done all that can be done for his vineyard, he looks for fruit. {Isaiah 5:2 Matthew 21:34} "For who," saith he, "planteth a vineyard, and eateth not of the fruit thereof?" {1 Corinthians 9:7} Danda igitur est opera ut huius agricolae votis respondeamus. Answer Christ’s expectation, or else he will lay down his basket, and take up his axe. {Luke 13:7}
+
+## 6:11 :: wesley
+I went - When I went away from thee these are the words of the bridegroom. Valley - Which being low, and well watered is very fruitful. To see - What beginnings or appearances there were of good fruits or works among believers.
+
 ## 6:12 :: geneva
 (g) I found nothing but rebellion. (h) Or, Set me on the chariots of my willing people.
 
@@ -988,6 +4316,26 @@ and the pomegranates budded; of which, see Sol 4:13; the budding, of them may de
 Or ever one was aware, my soul made me like the chariots of Amminadib. These are either the words of the church or of Christ, saying, "I know not" (y) as the first clause may be rendered: if the words of the church, the sense may be, that though she knew not where her beloved was gone, when he went from her, yet she ran about in search of him as swiftly as the chariots of Amminadib; and when she did know that he was gone down into the garden, immediately, on a sudden, at an unawares, such was the strength of her love and affection to him, the she moved as swiftly after him as if she had been in one of those chariots; and this may signify also her courage and resolution, that, notwithstanding all difficulties and discouragements she met with, she drove on as briskly and as courageously after him as ever Amminadib did, in one of his chariots, in the field of battle: or, "I know not"; whether in the body or out of the body; such was the rapture and ecstasy she was in, when she heard her beloved say, "I went down into the garden of nuts", &c. or, when she heard the daughters' commendations of her, she did not think that such belonged to her, and therefore said, "I know not"; however, this caused her to make the greater haste to answer such characters, and to enjoy the company of her beloved. But rather they are the words of Christ, who was now in his garden, observing the condition it was in, and says, "I know not", or do not perceive (z), that it was in a fruitful and flourishing case, and therefore took all the speedy methods he could to bring it into a better; or being in a transport of love to his church, it caused him speedily to return unto her, and grant her his presence; offer all necessary assistance, and be as chariots to her, to carry her through difficulties, and to protect and defend her from all enemies: and this his soul caused him to do, not her worth and worthiness, love and loveliness, but his own good will and pleasure, and cordial affection for her. Many take Amminadib to be the proper name of a person, who was one of Solomon's chariot drivers, that understood his business well, and drove swiftly, and with success, to whom Christ compares himself, when returning to his church with haste: but I rather think, with Jarchi, Aben Ezra, and others, that it is an appellative, consisting of two words, "ammi", my people, and "nadib", willing or princely, and may be rendered, "the chariots of my willing" or "princely people" (a); meaning, not angels, nor ministers, but the people of Christ themselves, to whom he is as chariots; for so I should choose to translate the words, "my soul made me as chariots to my willing" or "princely people"; and so describes the persons who share in this instance of his grace; they are such who are made willing by Christ, in the day of his power on them, to be saved by him, and serve him, Psalm 110:3; and who are of a free, princely, and munificent spirit, Psalm 2:12; being princes, and the sons and daughters of a prince, Sol 7:1; to these Christ makes himself as chariots, as he now was to the church, and took her up along with him to enjoy his presence, she had sought for and desired. Wherefore the daughters of Jerusalem, who had accompanied her hitherto in search of him, perceiving she was going from then, say what follows.
 
 (y)  , Sept. "nescivi", V. L. "non novi", Montanus. (z) "Nondum percipientem haec", Junius & Tremellius, Piscator. (a)  "populi mei spontanei", Pagninus; "voluntari", Piscator, Cocceius, Marchius, Michaelis.
+
+## 6:12 :: poole
+Or ever I was aware; I was surprised with a sudden and vehement desire of enjoying my spouse; which is to be understood figuratively, and so as to agree with the majesty and omnisciency of Christ.
+
+My soul made me; I made myself; which may signify Christ’s activity in stirring up his affections to the church: or, I was made; for the active phrase is oft understood passively, and the soul is commonly put for the person.
+
+Like the chariots of Ammi-nadib; eager in my desire and swift in my motion towards the church. Ammi-nadib is supposed to be some eminent charioteer then well known, and famous for his speed in driving chariots. But this clause with the former is otherwise rendered, both in the margin and by others, and that very agreeably to the Hebrew words, my soul set me on the chariots of my willing (or, as others, noble or princely) people, i.e. which mine and the bride’s friends had prepared to bring me to the bride with more expedition, into which I ascended with all my soul, as longing to come to my bride.
+
+## 6:12 :: clarke
+Verse 12. The chariots of Amminadib.] Probably for their great speed these chariots became proverbial. The passage marks a strong agitation of mind, and something like what we term palpitation of the heart. As I am not aware of any spiritual meaning here, I must be excused from commenting on that which is literal. Amminadib signifies my noble or princely people; but it may here be a proper name, and Amminadib might be celebrated for his skill and rapidity in driving, as Jehu was.
+
+## 6:12 :: trapp
+Song of Solomon 6:12 Or ever I was aware, my soul made me [like] the chariots of Amminadib.
+
+Ver. 12. Or ever I was aware, my soul, &c.] Heb., I knew not. So Christ speaketh after the manner of men. And it is as if he should say, I could not conceive that my people were in so good a forwardness, as indeed I found them; for they have over and above answered mine expectation, being "full of goodness," as those believing Romans, {Romans 15:14} "filled with all knowledge," and always abounding in the work of the Lord; from whom therefore they shall be sure to receive "a full reward." {2 John 1:8} Or thus, "I know not," that is, I perceived not that the vines flourished, the pomegranates budded, that all was ripe and ready; therefore I withdrew myself for a season, O my spouse; and therein I dealt with thee no otherwise, than as good gardeners and vinedressers do, who coming (perhaps before the time of fruit) to look for fruit, and finding none, depart for present, till a more convenient season. But that thou mayest know my dear love and tender care of thy comfort, behold my haste to call thee to thy former feelings again. For dicto citius, I say more quickly, "my soul set me on the chariots of Amminadib," who may seem to be some famous chariot driver of Solomon’s, that could outdrive all the rest. There is another sense given of these words, and perhaps a better. For by some these are thonght to be the words of the Church confessing her ignorance. I knew not, Lord, saith she, that thou wast gone down into the garden to do those things. I thought rather that thou hadst departed in great anger against me for my negligence; and therefore I sought thee carefully, I made out after thee with all my might; my soul made me like the chariots of Amminadib; Amor addidit alas, I drove furiously till I had found thee. I was like unto those two women in Zechariah, that "had wings, and wind in their wings." {Zechariah 5:9} This was well; that missing her spouse, she followed so hard after him. "My soul cleaveth after thee," saith David, {Psalms 63:8} thereby showing his love, constance, and humility. But then that was not so well; that she so far mistook Christ, as to think that he went away from her in deep displeasure, and kept away from her, as loathing her company. Such hard conceits of Christ, and heavy conceits we are apt to have of ourselves, as if he had forsaken us, because we cannot presently find him, whenas he is only gone down in his garden to prune it, or to see how things thrive there, as if he had cast off the care of us; because, finding us too light, he "make us heavy (as there is need) with manifold temptations." {1 Peter 1:6} We are therefore "judged of the Lord, that we may not be condemned with the world": {1 Corinthians 11:32} He leaves us on the other side the stile (as fathers sometimes do their children), and then helps us over when we cry. To say God hath cast us off, because he hath hid his face, is a fallacy fetched out of the devil’s topics. Non est argumentum aversi Dei quemadmodum diabolus interpretatur, sed potius paternae ipsius benevolentiae, saith learned Lavater. {a} It is not an argument of God’s wrath and displeasure, as the devil would make it, but rather of his fatherly love and affection; he hides his love, as Joseph did, out of increasement of love. And yet how apt are we to say in this case, with those malcontents in Malachi, In quo dilexisti nos? Wherein hast thou loved us? and with those Israelites in the wilderness, "Is God among us?" as if that could not be, and they athirst. {Exodus 17:7} "O my Lord," said Gideon, "If the Lord be with us, why then is all this evil befallen us?" {Judges 6:12} And, "Lord God," said Abraham, when he had received many gracious promises, "what wilt thou give me, seeing I go childless?" {Genesis 15:1-2} We see then how ready the best of us are to cast the helve after the hatchet, as they say; and, like little children, because we may not have what we would, sullenly to say, God loves us not, and we will not have what he thinks good to give unto us. "My soul refused comfort," saith he in Psalms 77:2; and "I said, My hope and my strength is perished from the Lord: remembering mine afflictions and my misery, the wormwood and the gall." {Lamentations 3:18-19} This our folly and fault we must confess to Christ, as the Church here doth; and beseech him, by his Spirit, to teach us better things, that we may not mistake the cause of our calamities, and make them heavier than God meant them, by our frowardness and impatience. Pondus ipsa iactatione incommodius sit, saith Seneca.
+
+{a} Lavat. in Prov. iii.
+
+## 6:12 :: wesley
+Or ever - I was surprized with a vehement desire of my spouse, which is to be understood figuratively, and so as to agree with the majesty and omnisciency of Christ. Ammi - nadib - Eager in my desire, and swift in my motion towards the church. Ammi - nadib is supposed to be some eminent charioteer then well known, and famous for his speed in driving chariots.
 
 ## 6:13 :: geneva
 (i) O ye people of Jerusalem, for Jerusalem was called Shalem which signifies peace.
@@ -1002,6 +4350,63 @@ What will ye see in the Shulamite? which question is put, either by the daughter
 As it were the company of two armies: either by the daughters, declaring what they expected to see in the church; either such a glorious and joyful meeting between Christ and her, as is often between great persons, attended with singing and dancing; so the word for company is rendered by the Septuagint (c) "choroi", a "company" of those that dance and sing; see Psalm 68:24; or such an appearance as an army makes at the reception of their prince, when it is divided into two bands, for the sake of greater honour and majesty. Or rather this answer is returned by the church herself; signifying that nothing was to be seen in her but two armies, flesh and Spirit, sin and grace, continually warring against each other; which surely, she thought, could be no desirable and pleasing sight to them; see Romans 7:23.
 
 (b)  Sept. "convertere", Sanctius, Marckius. (c) , Sept. "sicut chorus", Vatablus, Marckius, Michaelis, & alii.
+
+## 6:13 :: poole
+Return: Christ recalls his spouse, who as when Christ was gone she pursued after him, so now when Christ was coming or come to her, she was ready to wander and go astray from him, according to the common and corrupt disposition and custom of mankind; and therefore he seeks to stop or to reclaim her, and to oblige her to return to her first love, and to repent more thoroughly than she had yet done. Return: this word is here repeated four times, to signify both Christ’s passionate love to her, and earnest desire of her return, and her backwardness to it, which made so many calls necessary.
+
+Shulamite: this title signifies either,
+
+1. One born in or belonging to Jerusalem, called also Salem, Psa 76:2. Or,
+
+2. The wife of Solomon, thus called after her husband’s name: see Isa 4:1. And as Christ is called by the name of Solomon, Son 3:7,9,11, so the church is fitly described by the title of Solomon’s wife.
+
+That we may look upon thee; that I and my companions and friends may contemplate thy beauty.
+
+What will ye see? but what do you my friends expect to discover in her? Christ proposeth the question, that he may give the following answer, and that they should take special notice of this as a very remarkable thing in her.
+
+The company, whereby he intimates that this one and only spouse was made up of the whole multitude of believers, of two armies; either,
+
+1. Opposite one against the other; and so this may note the conflict between the flesh and Spirit which is in all the faithful in this life. Or,
+
+2. Confederate together; and so this may signify either,
+
+1. The re-collection and union of Jews and Gentiles which shall one
+
+day be under Christ as their common Head, Eph 2:15. Or,
+
+2. The safety and strength of the church, which is compared to an army
+
+with banners, above, Son 6:4,10, and here to a numerous host distributed into two armies; wherein also there may be an allusion to that story, Gen 32:1, where this very word, here rendered two armies, is used.
+
+## 6:13 :: barnes
+Return, return - About to withdraw, the bride is recalled by the chorus, desiring yet a little longer to contemplate a grace and beauty which has won all hearts.
+
+Shulamite - Probably the same as “Shunamite,” i. e., a native of the town or district of Shunem, situated in the territory of Issachar Jos 19:18, on the slopes of the Little Hermon, overlooking the plain of Jezreel. It is now called Salem.
+
+See - Look or gaze at. The bride’s modest reply, taking up their words, and wondering at their request. The chorus answer with a further petition.
+
+As it were the company of two armies - Or, rather, the dance of Mahanaim (see the margin), a well-known sacred dance, taking its name from the locality in which it originated Gen 32:2; Jos 21:38. Some, taking “Mahanaim” to be an ordinary designation for “the Angels” or “Angelic Hosts,” render here “a dance as it were of angel-choirs,” i. e., one of special grace and beauty. The former of these interpretations is to be preferred.
+
+## 6:13 :: clarke
+Verse 13. Return, O Shulamite] This appears to be addressed to the bride, as now the confirmed, acknowledged wife of Solomon; for שולמית shulammith, appears to be a feminine formed from שלמה shelomoh, or שלמון shelomon, as we form Charlotte from Charles; Henrietta, from Henry; Janette, from John, c.
+
+The company of two armies.] Or the musicians of the camps. She is as terrible as hosts of armed men, on the ground of what is said on Son 6:4-5. The two armies may refer to the choirs of the bride's virgins, and the bridegroom's companions but the similitude is not very perceptible. The Targum explains it of "the camps of Israel and Judah:" as if the bridegroom should say, "My beloved possesses all the perfections both of the Israelitish and Jewish women." But how little satisfaction do the best conjectures afford!
+
+With this chapter the fifth night is supposed to end.
+
+## 6:13 :: trapp
+Song of Solomon 6:13 Return, return, O Shulamite; return, return, that we may look upon thee. What will ye see in the Shulamite? As it were the company of two armies.
+
+Ver. 13. Return, return, O Shulamite.] The Church is so called from her peace and perfection with God in Christ. Brightman gathers from this word, that the Church of the Jews in special is meant (the Church in general being usually before signified by the daughters of Jerusalem), and applies it to the recalling of the Jews, according to Romans 11:25, &c., which is yet to be fulfilled. Solomon’s wife, saith another, was after his name called the Shulamite, according to Isaiah 4:1. And as Christ in this book is named Solomon, so the Church is called Shulamite, to show the communion that she hath with him; and therefore also the forming of the Hebrew word is rather passive than active. That which she is again and again called upon to do, is to return. It seems she had so posted apace after Christ (as on swift chariots, Song of Solomon 6:12), that she had gone quite beyond him. He therefore, as it were by houting and shouting to her, calls her back. How easily we overshoot and run into extremes, may be seen in Peter, {John 13:9} and the Galatians. {Galatians 4:9-10} It is best to hold the golden mean. Howbeit, as in falling forward, is nothing so much danger as backward; so he that is earnest in good, though he may overdo, and carry some things indiscreetly, yet is he far better than a lusk or apostate, especially if he afterwards return and discern, and hearken to better counsel. But some are so set upon it, that, like a man that is running a race, though you give them never so good advice, they will not stay to hear it. Of these the proverb is verified, "He that hasteth with his feet, sinneth" {Proverbs 19:2} {See Trapp on "Proverbs 19:2"}
+
+That we may look upon thee.] Or, Contemplate thee with complacence and delight. This is the speech of the bridegroom and his friends. The Church, though in her fright and grief for want of her beloved, though unveiled and evil entreated by the watchmen, &c., and so not so slightly as at some other times, yet wanted not that beauty that made her desirable; like as some faces appear most oriently beautiful when they are most instamped with sorrow, and as the sky is most clear after a storm.
+
+What will ye see in the Shulamite? as it were the company of two armies.] Ready to join battle, or maintaining civil war within her. For in the Christian conflict, the very same faculties are opposed; because in every faculty "the flesh lusteth against the spirit, and the spirit against the flesh, and these are contrary the one to the other." {Galatians 5:17} These maintain civil broils within the Shulamite (as the two babes did in Rebecca’s womb), so that she cannot do what she would. And this the apostle spake by woeful experience, as appears from Romans 6:15; Romans 6:21. Something lay at the fountain head, and stopped it. There is a continual contest with spiritual wickednesses about heavenly privileges {a} {Ephesians 6:12} Put fire and water together, there is no quiet till one of them get the victory. So in sicknesses. Let a man have a strong disease and a strong body, he shall never have any rest as long as they both continue in their strength. When Christ was born, all Jerusalem was troubled. When Paul came to Ephesus, "there arose no small stir about that way"; {Acts 19:23} so when grace is wrought once, there is somewhat to do within, though till then all was jolly, quiet. When cold saltpetre and hot brimstone meet they make a great noise; so do the flesh and spirit in their skirmishes and encounters. Now these two duellers meet and fight in every faculty of the soul; as hot and cold do in lukewarm water; as light and darkness meet in the morning light; or as wine and water in a cup mixed with both. In the wicked one faculty may, and sometimes doth, oppose another; as sensual appetite may resist natural reason, &c. But in such as are sanctified, the understanding is against the understanding, the will against the will, &c., as the sick patient both wills and nills those physical slibber sauces. But Satan is not so "divided against himself." {Luke 11:18} No more is the flesh. It is in the Shulamite only, and in every part of her, that this conflict is found which maketh her cry out with Rebecca sometimes, "If it be so, why am I thus?" and with Paul, "Wretched creature that I am!" &c.
+
+{a} εν τοις επουρανιοις.
+
+## 6:13 :: wesley
+Return - Christ recalls his spouse, who as when Christ was gone, she pursued after him, so now when Christ was coming to her, she was ready to wander from him. Return - This word is repeated four times, to signify both Christ's passionate love to her, and her backwardness. Shulamite - This title signifies, the wife of Solomon, thus called after her husband's name, and as Christ is called by the name of Solomon, so the church is fitly described by the title of Solomon's wife. May look - That I and my companions may contemplate thy beauty. What - But what do you my friends expect to discover in her? Christ proposes the question, that they might take special notice of this as a very remarkable thing in her. The company - Whereby he intimates that this one spouse was made up of the whole multitude of believers. Two armies - Confederate together, and so this may signify the union of Jews and Gentiles, and the safety and strength of the church, which is compared to a numerous host, distributed into two armies.
 
 ## 7:1 :: geneva
 (a) He describes the comely beauty of the Church in every part, which is to be understood spiritually.
@@ -1019,6 +4424,57 @@ the joints of thy thighs are like jewels, the work of the hands of a cunning wor
 
 (d) Odyss. 11. v. 602, 603. "Auratos pedes", Ovid. Amor. l. 3. Eleg. 12. (e) Euterpe, sivw l. 2. c. 98. (f) Vid. Braunium de Vest. Sacerd. Heb. l. 1. p. 295, 306. (g) "Virginibus Tyrriis mos est", &c. Virgil. Aeneid. 1.((h) Vid. Persii Satyr. 5. v. 169. Virgil. Bucolic. Eclog. 7. v. 32. (i) "Pes maslus in niveo", &c. Ovid. de Arte Amandi, l. 3. Vid. Martial. l. 7. Epigr. 27. (k)  "puella nobills", Castalio; "filia voluntarie", Marckius; "principalis, nobills, et ingenua virgo, sc. filia", so some in Michaelis. (l) "vertebra", Pagninus, Montanus, Vatablus; "signat illam agilem versatilem juncturam, qua capite femorum in suis foraminibus expedite moventur", Brightman. (m) Durham in loc.
 
+## 7:1 :: poole
+The Bridegroom, who spake the last words, here continueth his speech, and breaks forth into an elegant and particular description and commendation of the spouse, partly from the parts of her body, and partly from her ornaments; in which the same thing is to be observed which was noted concerning her description of the Bridegroom, that there is no necessity of a distinct application of every parcel of it, the design being only this, to describe the beauty and glory of the church under the representation of a beautiful and noble woman. This also is observable, that in the description of Christ she begins at the head, and so goeth downward, Son 5:11, &c., but Christ in the description of the spouse proceedeth from the feet upwards.
+
+Feet being the chief instrument of our motion from place to place, is oft used metonymically for the motion itself, and so may here signify either the inward motions, the workings of the affections, or the outward motions, the steps or actions of the life, both which are right and amiable in believers.
+
+Shoes were anciently evidences of a free and comfortable state, whereas slaves and mourners use to go barefoot, 2Sa 15:30; Isa 20:4, which also in women of high quality were adorned with gold and other ornaments; of which see Isa 3:18. These may also signify that the feet of believers should be shod with the preparation of the gospel of peace, Eph 6:15. Prince’s daughter, both by birth, being born of God, and by disposition and deportment agreeable to that quality.
+
+The joints of thy thighs; either,
+
+1. The hollow place in which the hip or thigh-bone moveth and turneth itself; or rather,
+
+2. The hip or thighbone which moveth there; for this is more fitly compared to a jewel well set. Some understand this of some ornaments worn by women upon those parts; for the word rendered joints may signify girdles, or any ornament which encompasseth any part of the body, and the same words which signify thighs are both in Hebrew and other languages sometimes used concerning the legs; which being admitted, this might seem to be understood of the bride’s garters, about her legs, which not unfitly follows the shoes upon her feet last mentioned. But this sense seems not to suit so well with the following comparison as the former doth.
+
+Like jewels, the work of the hands of a cunning workman; like jewels orderly and excellently set by a skillful artist. So this signifies the uprightness and decency of her going, which depends very much upon the right situation of the hip or thigh-bone, which when it is dislocated or disordered causeth a lameness or uncomeliness in going; whereby he understands the orderliness and amiableness of her conversation.
+
+## 7:1 :: barnes
+Thy feet with shoes - Or, thy steps in the sandals: the bride’s feet are seen in motion in the dance. “Joints” might be rendered circling movements.
+
+Prince’s daughter - Or, daughter of a noble; the bride is of honorable though not of kingly birth.
+
+Like jewels - The image suggested is that of large well-formed pearls or other jewels skillfully strung or linked together.
+
+## 7:1 :: clarke
+CHAPTER VII
+
+A farther description of the bride, 1-9.
+
+Her invitation to the bridegroom, 10-13.
+
+NOTES ON CHAP. VII
+
+Verse 1. How beautiful are thy feet with shoes] "How graceful is thy walking." In the sixth chapter the bridegroom praises the Shulamite, as we might express it, from head to foot. Here he begins a new description, taking her from foot to head.
+
+The shoes, sandals, or slippers of the Eastern ladies are most beautifully formed, and richly embroidered. The majestic walk of a beautiful woman in such shoes is peculiarly grand. And to show that such a walk is intended, he calls her a prince's daughter.
+
+The joints of thy thighs] Must refer to the ornaments on the beautiful drawers, which are in general use among ladies of quality in most parts of the East.
+
+## 7:1 :: trapp
+Song of Solomon 7:1 How beautiful are thy feet with shoes, O prince’s daughter! the joints of thy thighs [are] like jewels, the work of the hands of a cunning workman.
+
+Ver. 1. How beautiful are thy feet with shoes, &c.] Before he had described her from head to foot; now back again, from foot to head, taking in ten parts of his spouse, concerning whom - such was his love - he thought he could never say sufficient. He begins at the lowest and most abject part, the feet, not without admiration of them. O quam pulchri sunt pedes tui! "Oh, how beautiful are thy feet with shoes!" A temporal calling honours our profession; so some understand it. Others make the meaning to be, the Church’s being "shod with the preparation of the gospel of peace"; {Ephesians 6:15} ready pressed to "run with patience the race that is set before her." {Hebrews 12:1} To run is active; to run with patience is passive. This prince’s daughter (Atalanta-like) can only skill of this "running with patience," as being shod with Tachash skin, {Ezekiel 16:10} bestowed upon her by her spouse, as a love token, that is, with sound affections and holy actions. Whereas wicked men are carried captive by the devil, as the Egyptians once were by the Assyrians, {Isaiah 20:4} "naked and barefoot," and so "perish from the way." {Psalms 2:12}
+
+O prince’s daughter.] Thou that hast him for thy father "in whose hands are all the corners of the earth," and is supreme King of the universe. This is such a privilege and preferment as St John stands amazed at. {1 John 3:1} "Behold," saith he, qualem et quantum, "what manner of love the Father hath showed unto us, that we should be called the sons" and daughters "of God Almighty." {2 Corinthians 6:18} All privileges are summed up in this; and in John 1:12 it is called a power or prerogative {a} royal; it is to be of royal blood of heaven; it is to be an heir of God and co-heir with Christ. Kings can make their firstborn only heirs, as Jehoshaphat. {2 Chronicles 21:3} But all God’s children are firstborn, and so "higher than the kings of the earth." {Psalms 89:27}
+
+The joints of thy thighs are like jewels, &c., ] i.e., Thy loins are compassed with the belt of truth; for so some render it, The compassing of thy thighs or loins. And here, if ever, ungirt, unblest. "Gird up therefore the loins of your minds"; {1 Peter 1:13} gird yourselves and serve God. {Luke 17:8} Girding implies readiness, nimbleness, handiness, handsomeness. A loose, discinct, and diffluent mind is unfit for holy actions.
+
+{a} εξουσια
+
+## 7:1 :: wesley
+Shoes - Were anciently evidences of a free and comfortable state, whereas slaves and mourners used to go bare - foot.
+
 ## 7:2 :: gill
 Thy navel is like a round goblet,.... According to some, not the navel itself is meant; but a covering of it, a jewel or plate of gold in the shape of it; and because the word for "round", in the Chaldee language, signifies the "moon", and so Ben Melech interprets it, some have thought of the "round tire like the moon", Isaiah 3:18; though that was rather an ornament about the neck. Bishop Patrick is of opinion that it refers to "the clothing of wrought gold", Psalm 45:13; which had, on the part that covered the belly, a raised embossed work, resembling a heap or sheaves of wheat; about which was an embroidery of curious flowers, particularly lilies; and, in the midst of the whole, a fountain or conduit, running with several sorts of liquor, into a great bowl or basin: and Fortunatus Scacchus (n) interprets it of a garment, covering this part, embroidered with lilies. All which may represent the beautiful robe of Christ's righteousness the church is adorned with. But rather the part itself is meant, and designs the ministers of the Gospel; who, in the administration of the word and ordinances, are that to the church as the navel is to a human body; that is in an eminent part of it, is the strength of the intestines, conduces much to the health of the body, and by which the child in the womb is supposed to receive its nourishment: ministers are set in the highest place in the church; are strong in themselves, through the grace and power of Christ and the means of strengthening others; and of keeping the church a good plight and healthful state, by the wholesome words and sound doctrines they preach; and also of nourishing souls in embryo, and when new born, with the sincere milk of the word: and as the navel is said to be like a "round goblet", cup, bowl, or basin, this aptly describes that part; and may express the perfection of Gospel ministers, their gifts and grace, not in an absolute, but comparative sense, the round or circular form being reckoned the most perfect; and also the workmanship bestowed on them, the gifts and grace of the Spirit, a round goblet being turned and formed by some curious artist; and likewise their capacity to hold and retain Gospel truths. And they are compared, not to an empty one, but to one
 
@@ -1028,11 +4484,50 @@ thy belly is like a heap of wheat; which denotes the fruitfulness of the church 
 
 (n) Eleochrysm. Sacr. l. 3. p. 1016. (o)  Sept. "mixtio", Mercerus, Junius & Tremellius, Piscator; "mixtura", Marckius, Michaelis. (p) T. Bab. Sabbat, fol. 77. 1. Nidda, fol. 19. 1.((q) So Junius & Tremellius, Ainsworth. (r) Vid. Selden. Uxor. Heb. l. 2. c. 15. p. 195. (s)  Sept. "vallatus", V. L. "circumseptus", Tigurine version, Michaelis; "septus", Pagninus, Montanus, Brightman, Cocceius, Marckius, & alii.
 
+## 7:2 :: poole
+Thy navel is like a round goblet, to which it is not unfitly compared, because it is of a round form, and hollow, and hath windings and circlings in it,
+
+which wanteth not liquor; thy navel is not only comely, but fruitful. For the navel is the proper instrument of nourishing the child or children which are in the womb. And so this seems to signify the church’s fruitfulness, partly in herself, in cherishing and improving all the graces and good motions of God’s Spirit within her; and principally in reference to those many children which she bears and feeds in her womb with the wholesome liquor of God’s ordinances. Thy belly, in which thy children are for a time contained and fed, is like a heap of wheat, i.e. of wheat corn, round and swelling, as it is in women with child, and full of nourishment, not only of liquor, as was last said, but also of meat, which may note the various provisions which Christ hath laid up in his church according to the several capacities of her children, milk for babes, and stronger meat for those who are grown up. Set about with lilies; not for defence, which the church doth not need, having the strong God for her Protector, but for ornament and beauty; whereby is implied that she is not only fruitful, but beautiful, and that her children are not only numerous and well fed, but also comely and delightful to the eye, as lilies are, and withal pure and innocent, in which respect both Christ and the church are compared to lilies, Son 2:1,2.
+
+## 7:2 :: barnes
+Or, Thy lap is like a moon-shaped bowl where mixed wine faileth not.” The wine in the bowl rising to the brim adds to the beauty of the vessel, and gives a more pleasing image to the eye. Some interpret, “thy girdle is like a moon-shaped bowl,” or “bears a moon-shaped ornament” (compare Isa 3:18).
+
+Set about with lilies - The contrast is one of colors, the flowers, it may be, representing the purple of the robe. “The heap of wheat is not seen because covered by the lilies.”
+
+## 7:2 :: clarke
+Verse 2. Thy navel is like a round goblet] This may also refer to some ornamental dress about the loins. These suppositions are rendered very probable from hundreds of the best finished and highly decorated drawings of Asiatic ladies in my own collection, where every thing appears in the drawings, as in nature.
+
+A heap of wheat set about with lilies.] This is another instance of the same kind. The richly embroidered dresses in the above drawings may amply illustrate this also. Ainsworth supposes the metaphor is taken from a pregnant woman; the child in the womb being nourished by means of the umbilical cord or navel string, till it is brought into the world. After which it is fed by means of the mother's breasts, which are immediately mentioned. Possibly the whole may allude to the bride's pregnancy.
+
+## 7:2 :: trapp
+Song of Solomon 7:2 Thy navel [is like] a round goblet, [which] wanteth not liquor: thy belly [is like] an heap of wheat set about with lilies.
+
+Ver. 2. Thy navel is like a round goblet, &c.] There are those who expound this text as the two sacraments. The navel is baptism, that nourisheth newborn babes in the womh of the Church. See hence the use of it, even to infants, who can receive nourishment by the navel, though they can neither take nor chew nor suck meat with hand or mouth. Note this against Anabaptists, saith Mr Cotton upon these words, this navel never wants liquor; there is a continual matter of instruction and comfort to be fetched from baptism against all temptations. A Christian, saith Chrysostom, should never step out of doors, or lie down in his bed, or go into his closet, but he should remember that word, Abrenuncio, I forsake the devil and all his works, &c. Luther tells of a certain holy virgin, that used to quench the devil’s fiery darts with the water of baptism: for as often as she was tempted to do anything not beseeming her profession, she would resist the devil, steadfast in the faith, and stop his mouth with this short but full answer, Christiana sum, I am a Christian; I have been "baptized into the death of Christ"; I have also "put on Christ by baptism"; I am a votary, the vows of God are upon me, &c. But what a horrible shame is that to the Papists, and what a sore stumblingblock must it needs be to the poor Jews that live among them, that in Rome a Jewish maid may not be admitted into the stews of whoredom, unless she will be first baptized? This is related and bewailed by Espencaeus, {a} a moderate Papist.
+
+Thy belly is like an heap of wheat, set about with lilies.] Some understand hereby that other sacrament of the Lord’s Supper, called a "heap of wheat," for its store of excellent nourishment; and said to be "set about with lilies" - that is, with Christians, white and of holy conversation. Basil calls such, stars of the world and flowers of the churches {b} Chrysostom calls them earthly angels, and saith that they were puriores coelo, purer than the heaven in their common conversation, but especially when they came to the Lord’s table - that dreadful {c} table, as he calleth it - whereunto all must come with the best preparation they can make, wash and be clean - wash their hands in innocence before they compass God’s altar, wash their "hearts," {Jeremiah 4:14} their "feet." {John 13:10} "He that is washed (sc., for the outside) needeth not save to wash his feet, but is clean every whit"; an allusion to those that, having bathed their bodies, foul their feet by going out of the bath, and so are fain to wash them again. The inwards and the feet in a sacrifice were to be washed above the rest, because the entrails contain the excrements, and the legs tread in the dirt. The soul is apt to gather soil by meddling with earthly things, though lawful; how much more to be defiled with the soot of sin, as if she had "lain among the pots." All Christ’s Nazarites, his votaries, must come to his feast "purer than snow, whiter than milk," &c., {Lamentations 4:7} since at this sacrament they do renew the nuptials of Christ, and take a corporal oath to cleave close to him with full purpose of heart all the days of their lives. As for those that presume to come unpreparedly, that want their wedding garment, they are no otherwise bidden to the feast of the King than Haman was to Queen Esther’s. Sin brought to the Sacrament petitions against a man, as Esther did against Haman at the banquet of wine; {Esther 7:2; Esther 7:6} pick out that time, and he shall find God no less angry than Haman did Ahasuerus. For "this is that which the Lord hath said, I will be sanctified in all them that draw near unto me." Of communicants, God seems to say, as Solomon did of Adonijah, "If he show himself a worthy man, there shall not one hair of him fall to the earth: but if wickedness be found in him, he shall die." {1 Kings 1:52}
+
+{a} De Contin., lib. iii. cap. 4.
+
+{b} Aστερας της οικουμενης ανθε των εκκλησιων.
+
+{c} φρικωδης
+
 ## 7:3 :: geneva
 (b) Read Geneva "So 4:5"
 
 ## 7:3 :: gill
 Thy two breasts are like two young roes that are twins. See Gill on Sol 4:5.
+
+## 7:3 :: poole
+Which is repeated from Son 4:5, where it is explained.
+
+## 7:3 :: clarke
+Verse 3. Thy two breasts] Where the hair and breasts are fine, they are the highest ornaments of the person of a female.
+
+## 7:3 :: trapp
+Song of Solomon 7:3 Thy two breasts [are] like two young roes [that are] twins.
+
+Ver. 3. Thy two breasts are like two young roes.] Fresh and lusty, even and equal. Understand the two Testaments; hereunto resembled for their perfect agreement, amiable proportion, and swift running all the world over in a short time. Eusebius saith, that the doctrine of both Testaments was presently after our Saviour’s resurrection carried abroad into all countries, as it were, upon eagle’s wings. The like may be said of Luther and his colleagues in Germany at the first Reformation there, which, as lightning, was soon seen from one end of the heaven to the other. "So mightily grew the Word of God and prevailed." {Acts 19:20} {See Trapp on "Song of Solomon 4:5"}
 
 ## 7:4 :: gill
 Thy neck is as a tower of ivory,.... Two things recommend the neck, erectness and whiteness; both are here expressed, the one by a "tower", the other by "ivory"; hence a fine beautiful neck is called an ivory one (t); and for the same reason it sometimes has the epithet of "snowy" (u), and sometimes of "marble" (w). Of the church's neck, as it may design either the ministers of the word, or the Scriptures of truth; see Gill on Sol 4:4; where it is compared to "the tower of David", and here to "a tower of ivory": Marckius conjectures that they may be the same, or that this is the name of, vine ancient structure known at this time; however, it is used as expressive of the purity of the lives of Gospel ministers, and the evenness of their doctrines, and of the purity, beauty, glory, axial harmony of the Scriptures;
@@ -1042,6 +4537,57 @@ thine eyes like the fish pools in Heshbon, by the gate of Bathrabbim; Heshbon wa
 thy nose is as the tower of Lebanon, which looketh towards Damascus; a tower on that part of Mount Lebanon which faced Damascus, which lay in a plain, and so open to view, as well as exposed to winds; hence called, by Lucan (z), Ventosa Damascus; which tower was so high, as Adrichomius (a) says, that from thence might be numbered the houses in Damascus: by which also may be meant the ministers of the word; nor need it seem strange that the same should be expressed by different metaphors, since the work of ministers is of different parts; who, as they are as eyes to see, so like the nose to smell; and having a spiritual discerning of Gospel truths, both savour them themselves, and diffuse the savour of them to others; and are both the ornament and defence of the church: the former is signified by the "nose", which is an ornament of the face, and the latter by the "tower of Lebanon", and this is looking towards Damascus, the inhabitants of which were always enemies to the people of Israel; and so may denote the vigilance and courage of faithful ministers, who watch the church's enemies, and their motions, and, with a manful courage, face and attack them. Moreover, this description may respect the majesty and magnanimity of the church herself; the former may be intimated by her nose, which, when of a good size, and well proportioned, adds much grace and majesty to the countenance; and the latter by its being compared to the impregnable tower of Lebanon, looking towards Damascus, signifying that she was not afraid to look her worst enemies in the face: or the whole may express her prudence and discretion in spiritual things: by which she can distinguish truth from error, and espy dangers afar off, and guard against them.
 
 (t) "Eburnea cervix", Ovid. Epist. 20. v. 57. "Eburnea colla", ib. Metamorph. l. 3. Feb. 6. v. 422. & l. 4. Fab. 5. v. 335. (u) Ovid. Amor. l. 2. Eleg. 4. v. 41. (w) Ib. Fasti, l. 4. v. 135. Virgil. Georgic. 4. in fine. (x)   Sept. "filiae muititudinis", V. L. "magnatum", Montanus; "nobilium", Pagninus. (y) a rad. "benedixit". (z) Pharsal. l. 3. v. 215. (a) Theatrum Terrae Sanctae, p. 100.
+
+## 7:4 :: poole
+Thy neck, of which See Poole "Son 4:4",
+
+is as a tower of ivory, clear, and smooth, and long, and straight, and erected.
+
+Thine eyes, See Poole "Son 1:15"; See Poole "Son 4:1",
+
+like the fishpools, full, and clear, and quiet, and pleasant. Possibly here were two fish-pools, which being conveniently seated in a large field, might bear some resemblance to the eyes placed in the head.
+
+Heshbon; a pleasant and well-watered city, beyond Jordan, as we may guess from Num 32, where doubtless there were some eminent and well-known fish-pools, as further appears by the exact description of the particular place here following, in which they were.
+
+Thy nose; the instrument of smelling, and discerning between pleasant and loathsome things; which may signify the church’s sagacity in discerning between good and evil;
+
+is as the tower of Lebanon; which though it be not elsewhere mentioned, was in all probability built by Solomon in the mountain of Lebanon, which was the northern border of the land of Israel towards Damascus, and therefore a very fit place for a watch-tower. To this tower her nose is compared, not for its greatness, but for its comely and convenient proportions, and beautiful aspect, which doubtless were in this as well as in the rest of Solomon’s buildings.
+
+Which looketh toward Damascus; which words seem to be added to distinguish this from another tower or building in or near to Jerusalem, which was called the house of the forest of Lebanon, 1Ki 7:2.
+
+## 7:4 :: barnes
+A tower of ivory - The tower of ivory, the allusion being to some particular tower, built probably by Solomon 1Ki 10:21.
+
+Fishpools in Heshbon - Or, simply pools. Among the ruins to the south of Heshbon still remain a number of deep wells cut in the rock, and a large reservoir of water. The simile well sets forth the appearance of a large clear liquid eye (compare Son 5:12 note).
+
+Gate of Bath-rabbim - Perhaps the gate looking toward Rabbath-Ammon on the north side of the city, though this does not agree with the wells above mentioned; or, the gate of the city “full of people” Lam 1:1; or, an expression indicating the gate itself as the scene of numerous gatherings.
+
+Nose - Better perhaps “face “or “brow.”
+
+The tower of Lebanon - Possibly “the house of the forest of Lebanon” or part of it 1Ki 7:2; 1Ki 9:19, built by Solomon in the early part of his reign; or possibly a watchtower erected by David to overawe Damascus after his war with Hadadezer 2Sa 8:6.
+
+## 7:4 :: clarke
+Verse 4. Thy neck - as a tower of ivory] High, white, and ornamented with jewellery, as the tower of David was with bucklers. See on So 4:4.
+
+The fish - pools in Heshbon] Clear, bright, and serene. These must have been very beautiful to have been introduced here in comparison. These two fountains appear to have been situated at the gate that led from Heshbon to Rabba, or Rabboth Ammon. There is a propriety in this metaphor, because fountains are considered to be the eyes of the earth.
+
+Thy nose - as the tower of Lebanon] There was doubtless a propriety in this similitude also, which cannot now be discerned. If we are to understand the similitude as taken from the projecting form of the nose, even here I see nothing striking in the metaphor; for surely the tower of Lebanon did not project from the mountain as the human nose does from the face. It is better to acknowledge that there was undoubtedly some fit resemblances; but in what circumstance we know not. But some commentators are always extolling the correctness of the imagery in those very difficult places, where no soul sees the similitude but themselves.
+
+## 7:4 :: trapp
+Song of Solomon 7:4 Thy neck [is] as a tower of ivory; thine eyes [like] the fishpools in Heshbon, by the gate of Bathrabbim: thy nose [is] as the tower of Lebanon which looketh toward Damascus.
+
+Ver. 4. Thy neck is as a tower of ivory.] Most smooth, white, and upright. Some do hereby understand magistrates, that support the State, as the neck doth the head. "I bear up the pillars of it," saith David. Others will have the ministers meant, who, being aloft in the Church, are to the same instead of watch towers or towers of defence. And especially then when they are in their pulpits - called towers in the Hebrew {Nehemiah 8:4} - reading and expounding God’s law unto his people.
+
+Thine eyes like the fishpools in Heshbon.] Glazed with tears of compunction and compassion - Nam faciles motus mens generosa capit - and well cleared to look into her own heart and life. Tears instead of gems were the ornaments of David’s bed, saith Chrysostom. And surely that sweet singer never sang more melodiously than when his heart was broken most penitentially. {Psalms 6:1-10} {Psalms 51:1-19} Thus birds in the spring sing most sweetly when it rains most sadly; and tears of true contrition are pillulae lucis, pills made on purpose to clear the eyesight. When John wept, the sealed book was set open to him; Lilium lachryma sun seritur. Light is sown for the righteous.
+
+Thy nose is as the tower of Lebanon, &c.] Si verborum faciem consideremus, quid poterit magis dici ridiculum? saith Titleman upon the words: If we look upon the outside only of this text, what may seem to have been spoken more ridiculous? Is it so great a commendation to have a nose like a tower? That which we must herehence learn is, that seeing Christ is now risen again, and ascended up into heaven, we ought to bear our noses aloft, as it were, savouring things of the Spirit of Christ, discerning things that are excellent, and by a spiritual sagacity aspiring to eternity.
+
+That looketh toward Damascus.] The chief city of Syria, having its name from the bloody excursions of thieves, as Peter Martyr {a} thinks; or else, as others, from the blood of righteous Abel there spilled, whence the place was called Damsech, "a bag of blood."
+
+{a} Pet. Mart. in 1 Reg. xvi.
+
+## 7:4 :: wesley
+Like fishpools - Full, and clear, and quiet, and pleasant. Heshbon - A pleasant and well watered city, beyond Jordan. The tower - Which was in all probability built by Solomon in the mountain of Lebanon, the northern border of the land of Israel towards Damascus; and therefore a very fit place for a watch - tower. Which looketh - There was another tower or building in or near Jerusalem, which was called the house of the forest of Lebanon, 1Kings 7:2.
 
 ## 7:5 :: geneva
 (c) He delights to come near you, and to be in your company.
@@ -1055,10 +4601,94 @@ the king is held in the galleries; the same with the Head of the church, the Kin
 
 (b) "veluti coccinum", Pagninus, Vatablus, Mercerus; "simile est coccineo", Junius & Tremellius; "est ut coccus", Piscator; so Ainsworth; "sicut carmesinum", Schindler. (c) Ovid. Metamorph. l. 8. Fab. 1. v. 301. De Arte Amandi, l. 1. & de Remed. Amor. l. 1. v. 68. Hygin. Fab. 198. Pausan. Attica, p. 33. (d) Pindar. Olymp. Ode 6. Pyth. Ode 1. v. 2.((e) Homer. Odyss. 6. v. 231. & 23. v. 155. (f) Paradise Lost, Book 4.
 
+## 7:5 :: poole
+Thine head, which may signify the church’s mind or understanding, which is seated in the head,
+
+upon thee, which is upon thee, or above the rest of thy body,
+
+is like Carmel, eminent and pleasant to the eye, and fruitful as Mount Carmel was, as hath been formerly noted; which may note that her mind was adorned and replenished with knowledge and other excellent gifts of the Holy Ghost. Or, as others render it, like crimson or purple, which is called Carmel, 2Ch 2:7; 3:14, because those fishes out of which they had their purple were taken in the sea bordering upon Mount Carmel. And so the same thing is repeated in the next clause in other words.
+
+Like purple; which colour was anciently much esteemed and commended, as by sacred, so also by profane writers.
+
+The king is held in the galleries; in which he walketh, and having once espied thee, is captivated by thee, and unable or unwilling either to depart or to take off his eyes from thee, as if he were fast bound and chained to thee. The galleries may note either the ordinances, or rather the churches, in which Christ walketh, Rev 2:1, in which Christ and believers converse together.
+
+## 7:5 :: barnes
+Compare and contrast with Son 5:15. The rendering in the margin takes “Carmel” as the name of a color, equivalent to “carmine” (rendered “crimson” in 2Ch 2:7, 2Ch 2:14; 2Ch 3:14). This interpretation is favored by the parallelism with “purple,” but removes a beautiful image.
+
+Purple - A deep violet black.
+
+The king ... - Rather, “A king is bound in the tresses or windings of thy hair.” These last words indicate the king’s approach.
+
+## 7:5 :: clarke
+Verse 5. Thine head - like Carmel] Rising majestically upon thy neck, and above thy shoulders, as Mount Carmel does in its district. Carmel was the name of the mountain where Elijah had his contest with the prophets of Baal. See 1Kg 18:19, &c.
+
+The hair of thine head like purple] Ornamented with ribbons and jewellery of this tint.
+
+The king is held in the galleries.] Or is detained in the antechamber. His heart is captivated by thy person and conduct. Some understand the ringlets of the bride's hair.
+
+## 7:5 :: trapp
+Song of Solomon 7:5 Thine head upon thee [is] like Carmel, and the hair of thine head like purple; the king [is] held in the galleries.
+
+Ver. 5. Thine head upon thee is like Carmel.] This head is Christ himself, for he is the sole head of his Church: "God hath put all things under his feet" - hence he is here compared to Carmel, because he is high over all - "and given him to be head over all things" - that is, over all persons - "to the Church." {Ephesians 1:18; Ephesians 1:22} Angels are under Christ as a head of government, of influence, of confirmation, not of redemption, as the saints are. The angels are great friends to the Church, but not members of it. {Hebrews 2:16} The Church Christ sanctified and washed with his blood. {Ephesians 5:26} Not so the angels. He was but a poor patron of the Pope’s headship that said - and, as he thought, very wisely too - that he had read in some vocabulary that Cephas signified a head, therefore Peter was head of the Church. But if that should have been granted him, yet it would not follow that the Pope is therefore so too; for Bellarmine, {a} a better scholar by far, is forced to say, Forte non est de iure divino Rom. pontificem Petro succedere, perhaps it is not by any divine right that the Pope succeedeth Peter. And again, Rom. pontificem Petro succedere non habetur expresse in Scripturis, it is not expressly set down in the Scriptures that the Pope succeedeth Peter.
+
+And the hair of thine head like purple.] Which was the colour of kings and princes. The saints - called here the hair of the Church’s head for their number or multitude - are "princes in all lands"; {Psalms 45:16} yea, they are kings in righteousness, as Melchisedec was a king, but somewhat obscure. Compare Matthew 13:17 Luke 10:24. "Many righteous," saith one, "Many kings," saith the other, "have desired to see those things that ye see," &c.
+
+The king is held in the gallaries,] i.e., There is no king in the world wo great and glorious but might find in his heart to be tied to these walks, and to be held prisoner in the sight of thee and thy bravery; like as King James, coming first into the public library at Oxford, and viewing the little chains wherewith each book there is tied to its place, wished that if ever it were his destiny to be a prisoner, that library might be his prison, those books his fellow prisoners, those chains his fetters. {Psalms 138:4-5; Psalms 119:72} {b} The Psalmist shows by prophesying that even kings, coming to taste the excellence of the comforts of godliness, and to feel the power of God’s Word, should sing for joy of heart, and greatly acknowledge the excelling glory of Christ’s spouse the Church. See David’s desire. {Psalms 27:4 Psalms 84:1-12} Constantine and Valentinian, two emperors, called themselves Vasallos Christi, as Socrates reports, the vassals of Christ. And Theodosius, another emperor, professed that it was more honour and comfort to him to be membrum ecclesiae, quam caput imperii, a member of the Church, than head of the empire. Nay, Numa, second king of Rome, though but a heathen, held it a higher honour to serve God than to reign over men. {c} Some interpreters by the king here understand Christ, coveting the Church’s beauty, {Psalms 45:11} and held fast bound unto her in the bands of pure affection, of spiritual wedlock.
+
+{a} De Rom. Pontif., lib. ii. cap. 12.
+
+{b} Rex Platon., page 123.
+
+{c} Tου Yεου υπηροσιαν βασιλευειν ενομεζεν - Plutarch.
+
+## 7:5 :: wesley
+Carmel - Eminent and pleasant to the eye, and fruitful as mount Carmel was. Which may denote that her mind was replenished with knowledge, and other excellent gifts of the Holy Ghost. Purple - Which colour was anciently much esteemed. Is held - In which he walks, and having once espied thee, is unable to take off his eyes from thee.
+
 ## 7:6 :: gill
 How fair and how pleasant art thou, O love, for delights! These are the words of the King in the galleries, wondering at the church's beauty, it being incomparable and inexpressible, it could not be said well how great it was; and expressing the strength of his love to her, which was invariably the same as ever. Of the "fairness" of the church, and of this title, "love", see Sol 1:9; and here she is said also to be "pleasant" to him, as his spouse and bride, in whom he takes infinite delight and pleasure, loving her with a love of complacency and delight; and therefore adds, "for delights", which he had in her before the world was, Proverbs 8:31. She was all delight (g) to him; her words, her actions and gestures, her comely countenance, her sweet and pleasant voice in prayer and praise, her ravishing looks of faith and love, her heavenly airs, and evangelic walk; in all which she appeared beautiful and delightful, beyond all human thought and expression.
 
 (g) "Meae deliciae", Plauti Stichus, Acts 5. Sc. 5.
+
+## 7:6 :: poole
+How fair and how pleasant art thou? it were infinite to reckon up all the particulars of thy beauty; in one word, thou art universally amiable beyond expression.
+
+For delights; for those various lovely features which are in thee, and for the great and manifold delights which are or may be enjoyed in conversing with thee.
+
+## 7:6 :: barnes
+A brief dialogue; Son 7:6-9 are spoken by the king, Son 7:9 and Son 7:10 by the bride.
+
+Son 7:6
+
+A general sentiment.
+
+How fair, and what a charm hast thou,
+
+O love! Among delightsome things!
+
+Compare Son 2:7, note; Son 8:6-7, note.
+
+Son 7:7
+
+This thy stature - The king now addresses the bride, comparing her to palm, vine, and apple-tree for nobility of form and pleasantness of fruit; and the utterances of her mouth to sweetest wine.
+
+Son 7:9
+
+For my beloved, that goeth down sweetly - Words of the bride interrupting the king, and finishing his sentence, that goeth smoothly or pleasantly for my beloved. Compare Pro 23:31.
+
+Son 7:10
+
+His desire is toward me - All his affection has me for its object. The bride proceeds to exercise her power over his loving will.
+
+## 7:6 :: clarke
+Verse 6. How fair and how pleasant] Thou art every way beautiful, and in every respect calculated to inspire pleasure and delight.
+
+## 7:6 :: trapp
+Song of Solomon 7:6 How fair and how pleasant art thou, O love, for delights!
+
+Ver. 6. How fair and how pleasant art thou, O love, for delights.] Emphatica haec admodum sunt, cum toties exclamatio ponatur, saith one. This is a most emphatic exclamation, proceeding from admiration, and importing that all he could say of her was too little. Well might the prophet say, "As the bridegroom rejoiceth over his bride, so doth thy God over thee." {Isaiah 62:5} Hence he can make no end here of commending her; but, having finished one praise, he presently begins another. This yields infinite matter of comfort to the saints, that Christ loves them so dearly, prizeth them so highly, praiseth them so heartily. Howbeit, let not them hereupon "turn again to folly," {Psalms 85:8} or give way to carnal security. Laetemur in domino, sed caveamus a recidivo. Argue not from mercy to liberty - that is the devil’s logic - but from mercy to duty, as those good souls do. {Ezra 9:13-14} Having received such and such, both privative and positive favours, should we again break thy commandments? There is so much unthankfulness and disingenuity in such an entertainment of mercy, that holy Ezra thinks heaven and earth would be ashamed of it. "Shall we continue in sin that grace may abound?" saith the apostle. {Romans 6:1} And it is as if he should say, that were most unreasonable, and to a good heart, impossible. A man may as well say the sea burns, or fire cools, as that assurance of Christ’s love breeds careless and loose living. They that hold so, know not the compulsive power of Christ’s love, {2 Corinthians 5:14} nor what belongs to the life of God {Ephesians 4:18}
+
+## 7:6 :: wesley
+Delights - For those various lovely features which, are in thee.
 
 ## 7:7 :: gill
 This thy stature is like to a palm tree,.... Made up of the above parts commended, and others had in view, as appears from the relative "this". The word for "stature" properly signifies height, tallness, and erectness; and which were reckoned agreeable in women, as well as men; See Gill on 1 Samuel 9:2; hence methods are often made use of to make them look taller, as by their head dresses, their shoes, and by stretching out their necks, Isaiah 3:16; and the simile of a tree is not an improper one: and so Galatea is, for height and tallness, compared to an alder and to a plane tree (h); and Helena, to a cypress tree in a garden (i), on the same account; and here the church to a palm tree: the Egyptian palm tree is said to be the best (k); and if Solomon here has any reference to Pharaoh's daughter, his wife, he might think of that, which is described
@@ -1070,6 +4700,32 @@ and fitly expresses a good shape and stature. The church's stature is no other t
 and thy breasts to clusters of grapes; on a vine which might be planted by and run up upon a palm tree, as Aben Ezra suggests: though rather clusters of dates, the fruit of the palm tree, are designed, since this fruit, as Pliny (m) observes, grows in clusters; and to clusters of the vine the church's breasts are compared in Sol 7:8. And by these "breasts" may be meant either the ministers of the Gospel, who communicate the sincere milk of the word to souls; and may be compared to clusters for their numbers, when there is plenty of them, which is a great mercy to the church; and for their unity, likeness, and agreement in their work, in their ministrations, and in the doctrine they preach, though their gifts may be different; or else the two Testaments, full of the milk of the word; and comparable to "clusters" of grapes or dates, because of the many excellent doctrines and precious promises in them; which, when pressed by hearing, reading, meditation, and prayer, yield both delight and nourishment to the souls of men. Some think the two ordinances of the Gospel, baptism and the Lord's supper, are intended, which are breasts of consolation; and, when the presence of Christ, and the manifestations of his love, are enjoyed in them, they afford much pleasure and satisfaction; and as those breasts are full in themselves, they are beautiful in the eye of Christ, and as such commended; See Gill on Sol 4:5.
 
 (h) Ovid. Metamorph. l. 13. Fab. 8. (i) Theocrit. Idyll. 18. v. 30. (k) A. Gellii Nect. Attic. l. 7. c. 16. Vid. Strabo. Geograph. l. 17. p. 563. (l) Sandys's Travels, l. 2. p. 79. (m) Nat. Hist. l. 13. c. 4.
+
+## 7:7 :: poole
+Like to a palm tree, tall and straight, or upright, as a tree. And he seems to mention the palm tree rather than any other, partly because it grows more directly upward than other trees; and partly because it is constantly green and flourishing, and groweth upward in spite of all pressures, and therefore was used in festival solemnities, Lev 23:40; Joh 12:13, and was a symbol of victory, Rev 7:9; in all which respects it fitly represents the state of believers.
+
+Clusters, large, and round, and full of juice. See Poole "Son 7:3". This particular is added as an evidence of her maturity and married estate, and of her fruitfulness.
+
+Grapes; which word may easily be supplied out of the next verse. Although the fruit of the palm tree also is said to grow in clusters.
+
+## 7:7 :: clarke
+Verse 7. Like to a palm tree] Which is remarkably straight, taper, and elegant.
+
+And thy breasts to clusters of grapes.] Dates are the fruit of the palm tree; they grow in clusters; and it is these, not grapes, which are intended.
+
+## 7:7 :: trapp
+Song of Solomon 7:7 This thy stature is like to a palm tree, and thy breasts to clusters [of grapes].
+
+Ver. 7. This thy stature is like to a palm tree.] This thy whole stature and feature of body, that hath been already portrayed and described particularly and piecemeal, is "like to a palm tree," strong and straight, fresh and flourishing, so that thou mayest say with the palm in the emblem, Nec premor, nec perimor. Pliny, Aristotle, Plutarch, and Gellius have written of the palm tree, that it is always green, bearing pleasant fruit; and that it will not bow downward or grow crooked, though heavy weights be hanged upon it. The Church is all this and more; ever green, even in the winter of affliction, when the oak loseth her leaves {See Trapp on "Song of Solomon 1:16"} full of the "fruits of righteousness, which are by Jesus Christ, unto the glory and praise of God." {Philippians 1:11} {See Trapp on "Philippians 4:14"} {See Trapp on "Philippians 4:11"} Neither can she be long kept under by any pressure of persecution or heavy affliction, Premi potest, opprimi non potest. As Paul, when stoned, started up with Sic petitur caelum, sic, sic oportet intrare. Tyrants might curse the saints, as he did that cried out to those ancient confessors, O miseri, num vobis desunt restes et rupes? O wretches, cannot you hang or drown yourselves, but that I must be thus troubled with you to put you to death? - but crush them they never could. The valour of the patients, the savageness of the persecutors, have striven together, till both, exceeding nature and belief, bred wonder and astonishment in beholders and readers. Hence Trajan forbade Pliny to seek after Christians; but if any were brought to him, to punish them. Antoninus Pius set forth an edict in Asia, that no Christian should be persecuted; for, said he, it is their joy to die - they are conquerors, and do overcome you, &c.
+
+Trucidabantur et multiplicabantur, saith Augustine of the ancient martyrs: they were martyred, and yet they were multiplied. Plures efficimur quoties metimur, saith Tertullian, the more we are cropped, the more we are increased; as the lily is increased by its own juice that flows from it. {a} Hence {Revelation 7:9} the saints that by their victorious faith overcame the world, are brought in with palm branches in their hands, in token of victory. Plutarch tells us that the Babylonians made three hundred and sixty commodities of the palm tree, and did therefore very highly honour it. The world hath a great deal of benefit by the Church, could they but see it; for absque stationlbus non staret mundus, were it not for the saints, "a short work would the Lord make upon the earth, and cut it short in righteousness." {Romans 9:28} And great is the gain of godliness, even a hundredfold here, and life eternal hereafter. Who would not then turn spiritual merchant? who would not pass from strength to strength, and "flourish in God’s house like a palm tree," {Psalms 92:12} till he attain to the measure of the stature of the fulness of Christ? {Ephesians 4:13}
+
+And thy breasts to clusters of grapes.] Not well fashioned only, {as Ezekiel 16:7} but full strutting with milk, yea, with wine, plenty and dainty, to lay hunger and slake thirst, to nourish and cherish her children, even as the Lord doth the Church. {Ephesians 5:29} {See Trapp on "Song of Solomon 4:5"}
+
+{a} Plin.
+
+## 7:7 :: wesley
+Palm - tree - Tall and strait, or upright. And he seems to mention the palm - tree, rather than any other, because it is constantly green and flourishing, and grows upward in spite of all pressures.
 
 ## 7:8 :: gill
 I said, I will go up to the palm tree,.... Which is easy of ascent; having, in the bark of the trunk or body of the tree, rings like steps, whereby the eastern people climb it with incredible swiftness, as Pliny (n) relates: these steps are made by the lower boughs being lopped off, whose knots, or "pollices", as Dr. Shaw (o) calls them, being gradually left upon the trunk of the tree, serve, like so many rungs of a ladder, to climb up the tree; either to fecundate it, or to lop it, or to gather the fruit; and Lucian says (p),
@@ -1086,6 +4742,40 @@ and the smell of thy nose like apples; See Gill on Sol 7:4. Here it may denote t
 
 (n) Ibid. So Sandys's Travels, l. 2. p. 79. (o) Travels, tom. 1. p. 142. Edit. 2.((p) De Dea Syria. (q) Vid. Buxtorf. Lex. Talmud. in rad. col. 2005. (r) Plutarch. de San. Tuend. vol. 2. p. 133. Plin. Nat. Hist. l. 13. c. 4. (s) Athenaei Deipnosophist. l. 2. c. 28. p. 71.
 
+## 7:8 :: poole
+I said within myself, I resolved,
+
+I will go up to the palm tree; I will climb up, that so I may
+
+take hold, as it follows, of the boughs, which do not grow out of the sides, as in other trees, but only at the top of it.
+
+I will take hold of the boughs thereof, partly to prune and dress them, and partly to gather the fruit; whereby is signified Christ’s care of his church, and his delight in her.
+
+Of thy nose; of thy breath; which is oft called the breath of or in a man’s nostrils, Gen 7:22; Isa 2:22; Lam 4:20.
+
+Like apples; either,
+
+1. Common apples, which sometimes yield a very pleasant smell. Or,
+
+2. Odoriferous apples. See Poole "Son 2:5".
+
+## 7:8 :: clarke
+Verse 8. I will go up to the palm tree] I will take hold on the boughs of this tree, and climb up by them, in order to gather the clusters of dates at the top. The rubric here in the old MS. interprets this of the cross of Christ.
+
+## 7:8 :: trapp
+Song of Solomon 7:8 I said, I will go up to the palm tree, I will take hold of the boughs thereof: now also thy breasts shall be as clusters of the vine, and the smell of thy nose like apples;
+
+Ver. 8. I said, I will go up to the palm tree, &c.] I said it, and I will do it; for Christi dicere est facere, together with Christ’s word there goes forth a power, as it did. {Luke 5:17} David said he "would confess his sins," and "take heed to his ways," {Psalms 32:5; Psalms 39:1} and accordingly he did it. Shall Christ purpose and promise mercy to his people, and not perform it? Is he yea and nay? {2 Corinthians 1:19} Can he say and unsay? Doth not the constant experience of all ages fully confute any such fond conceit of him? The saints will not lie, {Isaiah 63:8} Christ cannot. {Titus 1:2} {a} He will not suffer his faithfulness to fail, nor alter the thing that is gone out of his lips. {Psalms 89:33} All his sayings are the issue of a most faithful and right will, void of all insincerity and falsehood. Now when Christ promiseth to climb his palm tree, and to take hold of the boughs thereof, he meaneth that he will dwell most familiarly with his Church, even in the branches thereof, pruning and trimming it, and accepting the fruits of his Spirit in his spouse. Or thus, he will so join himself unto his Church, as he may cause her to be fruitful; he will lay hold on her boughs, which are very fit and apt to climb, so covertly and elegantly noting the work of spiritual generation. The effect follows.
+
+Now also thy breasts shall be as clusters of the vine.] Whatsoever they have been heretofore, now at this time, and for ever hereafter, they shall be delightful to me, and nourishable to thy children, who shall "suck and be satisfied." {Isaiah 66:11} Albeit some interpreters of good note conceive that all this is nothing else but a figurative description of Christ’s perfect conjunction with his Church in the kingdom of heaven, and of the unspeakable pleasure which Christ will take in her for ever.
+
+And the smell of thy nose like apples,] i.e., The breath that comes out of thy nostrils is sweet as spice apples. The breath that the Church draweth into her lungs, and sends out again, is the spirit of grace, without which she can as little live as we can without air. This sweet spirit is the joy of her heart and the breath of her nostrils, and thereby she draws many into her company. If that be true that one here noteth, that the fruit of the palm partaketh of the nature both of the grape, having a sweet and pleasant juice, and of the apple, for pleasant meat, it may well signify that the Word of God is both meat and drink to the soul.
+
+{a} αφευδης
+
+## 7:8 :: wesley
+I said - Within myself, I resolved. I will - Climb up, that so I may take hold of the boughs, which do not grow out of the sides, as in other trees, but only at the top of it. Take hold - Partly to prune and dress them, and partly to gather the fruit. The smell - Of thy breath; which is often called the breath of a man's nostrils.
+
 ## 7:9 :: gill
 And the roof of thy mouth like the best wine,.... Which may intend, either her taste, as the word is rendered in Sol 2:3; by which she can distinguish good wine from bad, truth from error; or her breath, sweet and of a good smell, like the best wine; the breathings of her soul in prayer, which are sweet odours, perfumed with the incense of Christ's mediation; or rather her speech, the words of her mouth; the roof of the mouth being an instrument of speech; the same word is sometimes rendered "the mouth", Sol 5:16; and may denote both her speech in common conversation, which is warming, refreshing, comforting, and quickening; and in prayer and praise, which is well pleasing and delightful to Christ; and especially the Gospel preached by her ministers, comparable to the best wine for its antiquity, being an ancient Gospel; for its purity, unadulterated, and free from mixture, and as faithfully dispensed; its delight, flavour, and taste, to such who have their spiritual senses exercised; and for its cheering, refreshing, and strengthening nature, to drooping weary souls. It follows,
 
@@ -1094,6 +4784,44 @@ for my beloved, that goeth down sweetly; is received and taken down with all rea
 causing the lips of those that are asleep to speak; either such who are in the dead sleep of sin; who, when the Gospel comes with power, are quickened by it; and it produces in them humble confessions of sin; causes them to speak in praise of Christ, and his grace, and of the salvation which he has procured for lost sinners; it brings them to Zion, to declare what great things God has done for them: or else drowsy professors, in lifeless frames, and much gone back in religion; who, when aroused and quickened by the Gospel, and brought out of their lethargy, are ready to acknowledge their backslidings with shame; to speak meanly and modestly of themselves, and very highly of Christ and his grace, who has healed their backslidings, and still loves them freely; none more ready to exalt and magnify Christ, and speak in praise of what he has done for them. Some render the words, "causing the lips of ancient men to speak" (x); whose senses are not so quick, nor they so full of talk, as in their youthful days: wherefore this serves to commend this wine; that it should have such an effect as to invigorate ancient men, and give them a juvenile warmth and sprightliness, and make them loquacious, which is one effect of wine, when freely drunk (y); and softens the moroseness of ancient men (z): wine is even said to make an ancient man dance (a).
 
 (t) "ad rectitudines", Montanus; "ad ea quae roetissima sunt", Tigurine version. (u) "Directe", Mercerus; "rectissime", Brightman. (w) "Ad rectitudines", i.e. "rectos homines", Marckius, Michaelis. (x) "veterum", Pagninus; "antiquorum", Vatablus. (y) Philoxenus apud Athenaei Deipnosoph. l. 2. c. 1. p. 25. Vid. T. Bab. Sanhedrin, fol. 38. 1.((z) Philoxenus apud Athenaei Deipnosoph. l. 11. c. 3. p. 463. (a) Ibid. l. 4. c. 4. p. 134. l. 10. c. 7. p. 428.
+
+## 7:9 :: poole
+The roof of thy mouth; either,
+
+1. Thy speech, the palate being one of the principal instruments of speech; or rather,
+
+2. Thy taste, whereof the palate or roof of the mouth is the most proper and principal instrument, Job 34:3. But then this is not to be understood actively of her taste, but passively of the taste or relish which her Beloved had of her; as in the foregoing clause, the smell of her nose was not meant subjectively or actively of that sense of smelling which was seated in her nose, but objectively or passively of the breath of her nostrils, which was sweet to the smell of her Beloved.
+
+Like the best wine, grateful and refreshing. For my beloved; either,
+
+1. For thee my beloved, who reapest the comfort and benefit of that pleasure which I take in time; or,
+
+2. For me thy Beloved, or, according to thy usual expression,
+
+for my Beloved; which words Christ takes as it were out of her mouth, and repeats them emphatically; which agrees very well to the style and usage of these dramatical and amaropious writings. And this clause further intimates the church’s loyalty or faithfulness to Christ, that she reserves herself and all her loves for Christ alone.
+
+That goeth down sweetly; whereas bad wine either goeth down slowly and tediously, or is not permitted to go down at all; Heb. that walketh directly; or, that moveth itself aright; which is given as the character of good wine, Pro 23:31.
+
+Causing the lips of those that are asleep to speak; causing the most dull, and stupid, and sleepy-headed persons to speak, and that fluently and eloquently, which is a common effect of good wine.
+
+## 7:9 :: clarke
+Verse 9. The roof of thy mouth like the best wine] The voice or conversation of the spouse is most probably what is meant.
+
+Causing the lips of those that are asleep to speak.] As good wine has a tendency to cause the most backward to speak fluently when taken in moderation; so a sight of thee, and hearing the charms of thy conversation, is sufficient to excite the most taciturn to speak, and even to become eloquent in thy praises.
+
+## 7:9 :: trapp
+Song of Solomon 7:9 And the roof of thy mouth like the best wine for my beloved, that goeth [down] sweetly, causing the lips of those that are asleep to speak.
+
+Ver. 9. And the roof of thy mouth like the best wine.] Her word and doctrine (for the palate is an instrument of speech), often before commended by Christ, and here again, like as she comes over it in him the second time. {Song of Solomon 4:13; Song of Solomon 4:16} {See Trapp on "Song of Solomon 4:13"} {See Trapp on "Song of Solomon 4:16"} This he resembleth to the best and most generous wine. Such the word of God’s grace is to those that have spiritual palates, that do not carry fel in aure, - their galls in their ears (as some creatures are said to do), that have their ears healed (as Demosthenes said of his Athenians), and their inward senses habitually exercised to discern good and evil. The doctrine of the Church seems to some bitter and grievous; it goeth down like the waters of Marah, or that water that caused the curse in case of jealousy. {Numbers 5:12-31} It becomes a savour of death unto them, as the viper is killed with palm branches, and vultures with oil of roses. {a} But this is merely their own fault; for "doth not my word do good to them that are good?" saith the Lord. {Micah 2:6} Excellently St Augustine, Adversarius est nobis, quamdiu sumus et ipsi nobis: quamdiu tu tibi inimicus es, inimicum habebis sermonem Dei, - God’s Word is an enemy to none but to such as are enemies to themselves, and sinners against their own souls. This holy word in the mouths of God’s ministers is like Moses’s rod, which, while held in his hand, flourished, and brought forth almonds; but, being cast to the ground, it became a serpent. The application is easy. {See Trapp on "Song of Solomon 1:2"}
+
+For my beloved.] These are Christ’s words; but he speaks as if the Church spake, to show her great affection, that had dedicated all her good things to him. Some read it thus, which "goeth straight to my well beloved"; q.d., It is such excellent wine as I would wish it, or send it even to the dearest and best friend I have, even to her that I love as myself, if not before myself. Or thus, "which springs and sparkles in the cup." See Proverbs 23:31.
+
+Causing the lips of those that are asleep to speak.] "Utterance" is called a "gift," {1 Corinthians 1:5; 1 Corinthians 1:7} and dumb Christians are blame worthy as well as dumb ministers. We should all strive to a holy ability and dexterity of savoury discourse. And for this end the word of Christ should dwell richly in us in all wisdom: our hearts should indite a good matter, that our tongues might be as the pen of a ready writer. Let there be a good treasure within our hearts, and the law of kindness will soon be in our lips; for out of the abundance of the heart the mouth speaketh. Graceless men are gagged by the devil; they cannot so much as lisp out one syllable of good language; if they attempt it, they show themselves but bunglers, and say Sibboleth for Shibboleth; you may soon see they speak by rote, and not by experience. But those that have well drunk of this wine of the Word, made effectual by the Spirit, talk lustily, yea, their tongues never cease talking and preaching forth the praises of him who hath drawn them out of darkness into his marvellous light: they speak "as the Spirit gives them utterance." {Acts 2:4; Acts 2:11; Acts 2:14} Those that were in a dead sleep of sin, are soon set to work to "awake and sing." {Isaiah 26:19} This should stir us up to study the Word of God, and therehence to learn language. The ll9th Psalm is by David set before it as a poem of commendation, mentioning it in every verse, testimonies, laws, statutes, &c. Like as when a book is set forth, verses of commendation are oft prefixed. Such another, but far shorter, is that in Psalms 19:7-11. The Holy Ghost doth so much the more highly there extol it, because men are wont to have it in very light account, and to hold it a disparagement to be eloquent and mighty in the Scriptures.
+
+{a} Pausanias, Aristot.
+
+## 7:9 :: wesley
+Thy mouth - Thy speech, the palate being one of the principal instruments of speech. Wine - Grateful and refreshing for thee my beloved, who reapest the comfort and benefit of that pleasure which I take in thee. Causing - The most dull, and stupid, and sleepy persons to speak.
 
 ## 7:10 :: geneva
 (d) This the spouse speaks.
@@ -1105,6 +4833,24 @@ and his desire is towards me; and only to her, as his spouse and bride: it was t
 
 (b) So Junius & Tremellius, Piscator.
 
+## 7:10 :: poole
+This and the following verses contain the words of the bride, in answer to the Bridegroom’s most endearing expressions delivered in the foregoing verses.
+
+His desire is toward me; I perceive, and am fully satisfied, that he heartily loves me. It is my duty to have my desire towards him as my Husband, according to God’s sentence, Gen 3:16, but it is a wonderful condescension in him, that his desire is towards me.
+
+## 7:10 :: clarke
+Verse 10. I am my beloved's, and his desire is toward me.] It is worthy of remark that the word which we translate his desire is the very same used Ge 3:16: Thy desire, thy ruling appetite, תשוקתך teshukathech, shall be to thy husband, and he shall rule over thee. This was a part of the woman's curse. Now here it seems to be reversed; for the bride says, I am my beloved's, and his desire or ruling appetite and affection, תשוקתו teshukatho, is עלי ali, UPON ME. The old MS. translates this with considerable force:-I to my leef, and to me the turnynge of him.
+
+## 7:10 :: trapp
+Song of Solomon 7:10 I [am] my beloved’s, and his desire [is] toward me.
+
+Ver. 10. I am my beloved’s.] I see I am so, saith the spouse, by that ample commendation that he hath now again given me, notwithstanding all my former failings in duty towards him. There fall out some faliings out between married couples sometimes; but then they fall in again: they cannot agree together haply so well at first, but being well pieced again, they love better than before. So is it here. The sins we commit make no change in Christ, no substantial alteration. For, first, Upon the same grounds he chose us, he loves us still. He chose us freely, because he would; he chose us for his love, and loves us for his choice. Secondly, There is the same bent of mind and frame of heart towards him remains in us still. And therefore, as there is a transient act of sin passeth from us, so a transient act of chastisement for sin may pass from him. Christ "looked upon Peter," after his denial, with the same familiarity as before. Jehoshuah the high priest, though he were so ill-clothed, and had Satan at his right hand to accuse him, yet he "stood before the angel." {Zechariah 3:1} Christ did not abhor his presence nor reject his service. Ephraim, repenting after his revolt, is re-entertained with all sweetness. {Jeremiah 31:20} {See Trapp on "Song of Solomon 2:16"} {See Trapp on "Song of Solomon 6:3"}
+
+And his desire is towards me.] His desirous affection; he loves me as passionately as any woman doth her dearest husband; {Genesis 3:16} his love to me is wonderful, passing the love of women. "His desire is so toward me," that, as Livia, by obeying her husband Augustus, commanded him, and might have what she would of him, so may I of Christ. Compare Genesis 4:7 Isaiah 45:11. The Church here well understood the latitude of that royal charter, and makes it a prop to her faith and a pledge for her perseverance.
+
+## 7:10 :: wesley
+I am - This and the following verses contain the words of the bride, in answer to the bridegroom's endearing expressions delivered in the foregoing verses.
+
 ## 7:11 :: gill
 Come, my beloved,.... The word come is often used by Christ, and here by the church, in imitation of him; see Sol 2:10. This call is the call of the church upon Christ, to make good his promise, Sol 7:8; and is an earnest desire after the presence of Christ, and the manifestations of his love; which desire is increased the more it is enjoyed; and it shows the sense she had of her own insufficiency for the work she was going about: she knew that visiting the several congregations of the saints would be to little purpose, unless Christ was with her, and therefore she urges him to it; not that he was backward and unwilling to go with her, but he chooses to seem so, to make his people the more earnest for his presence, and to prize it the more when they have it; and it is pleasing to him to hear them ask for it. The endearing character, "my beloved", is used by the church, not only to express her affection for Christ, and faith of interest in him, but as an argument to engage him to go along with her. Her requests follow;
 
@@ -1113,6 +4859,26 @@ let us go forth into the field; from the city, where she had been in quest of Ch
 let us lodge in the villages; which, though places of mean entertainment for food and lodging, yet, Christ being with her, were more eligible to her than the greatest affluence of good things without him; and, being places of retirement from the noise and hurry of the city, she chose them, that she might be free of the cares of life, and enjoy communion with Christ, which she would have continued; and therefore was desirous of "lodging", at least all night, as in Sol 1:13. Some (d) render the words, "by", "in", or "among the Cyprus trees"; see Sol 1:14; by which may be meant the saints, comparable to such trees for their excellency, fragrancy, and fruitfulness; and an invitation to lodge by or with these could not be unwelcome to Christ, they being the excellent in the earth, in whom is all his delight.
 
 (c) Shir Hashirim Rabba in loc. (d) Junius & Tremellius, Piscator, Brightman, Michaelis.
+
+## 7:11 :: poole
+Let us go forth into the field; that being retired from the crowd, we may more freely and sweetly converse together, and may observe the state of the fruits of the earth. In the villages; in one of the villages, as cities is put for one of the cities, Jdg 12:7.
+
+## 7:11 :: clarke
+Verse 11. Let us go forth into the field] It has been conjectured that the bridegroom arose early every morning, and left the bride's apartment, and withdrew to the country; often leaving her asleep, and commanding her companions not to disturb her till she should awake of herself. Here the bride wishes to accompany her spouse to the country, and spend a night at his country house.
+
+## 7:11 :: trapp
+Song of Solomon 7:11 Come, my beloved, let us go forth into the field; let us lodge in the villages.
+
+Ver. 11. Come, my beloved, let us go forth into the field.] Being now fully assured of Christ’s love, she falls to praying. She makes five requests unto him in a breath as it were: (1.) That he would "come"; (2.) "Go forth with her into the field"; (3.) "Lodge with her in the villages"; (4.) "Get up early to the vineyards"; (5.) "See if the vine flourish, pomegranates bud," &c. And further promiseth that there she will "give him her loves." Assurance of Christ’s love is the sweetmeats of the feast of a good conscience, said Father Latimer. Now, it were to be wished that every good soul, while it is banqueting with the Lord Christ by full assurance, as once Esther did with Ahasuerus, would seasonably bethink itself what special requests it hath to make unto him, what Hamans to hang up, what sturdy lusts to subdue, what holy boons to beg, &c. How sure might they be to have what they would, even to the whole of his kingdom! Suitors at court observe their mollissima fandl tempora, their fittest opportunities of speaking, and they speed accordingly. A courtier gets more many times by one suit than a tradesman can do with twenty years’ painstaking. So a faithful prayer, made in a fit season, "in a time when God may be found," as David hath it, {Psalms 32:6} is very successful. Beggary here is the best trade, as one said. Common beggary is indeed the easiest and poorest trade: but prayer is the hardest and richest. The first thing that she here begs of him is, that he would "come," and that quickly, and this we all daily pray, "Thy kingdom come," both that of grace and the other of glory. The Jews also, in their expectation of a Messiah, pray almost in every prayer they make, "Thy kingdom come," and that "Bimherah Bejamenu," quickly, even in our days, that we may behold the King in his beauty. Let our hearts’ desire and prayer to God be for those poor seduced souls that they may be saved; and the rather because "they have a zeal of God and his kingdom, but not according to knowledge," {Romans 10:1-2} as also because their progenitors prayed hard for us; and so some take it to be the sense of the spouse’s second request here, "Let us go forth into the field," that is, into the world, for the field in the parable is the world; {Matthew 13:38} let us propagate the gospel all abroad, and send forth such as may "teach all nations," {Matthew 28:19} and reveal "the mystery that hath been kept secret since the world began, that obedience may be everywhere yielded to the faith." {Romans 16:25-26}
+
+Let us lodge in the villages.] That is, In the particular churches; for, vilissimus pagas, est palatium eburneum, in quo est pastor et credentes aliqui, saith Luther, {a} the poorest village is to Christ and his spouse an ivory palace, if there be but in it a godly minister and some few believers. Melanchthon, going once upon some great service for the Church of Christ, and having many fears of the good success of his business, was much cheered up and confirmed by a company of poor women and children whom he found praying together for the labouring Church, and casting it by faith into Christ’s everlasting arms. {b}
+
+{a} Tom. iii. p. 81.
+
+{b} Selneccer. Paedag. Christ.
+
+## 7:11 :: wesley
+Go forth - That being retired from the crowd, we may more freely and sweetly converse together.
 
 ## 7:12 :: geneva
 (e) If the people that are called to Christ bring forth any fruit.
@@ -1130,6 +4896,38 @@ there will I give thee my loves; in the fields, villages, and vineyards, when al
 
 (e)  "num si, vel gemmas suas aperuerit flos vitis", Michaelis; to the same sense Pagninus, Montanus, Tigurine version, Junius & Tremellius. (f) "Naias amat Thyrsin, Glauce Almona, Nisa Theonem; Nisa rosas, Glauce violas, dat lilia Nais". Cythereus Sidonius apud Auson.
 
+## 7:12 :: poole
+Let us get up early: the church having offended and lost her Beloved by her former laziness, now doubles her diligence, and discovers how earnestly she was set upon the following work.
+
+To the vineyards; to particular congregations. See Son 6:11; Isa 5:1.
+
+Let us see if the vines flourish &c.; let us inquire into the success of our labours, what souls are brought in and built up, how they prosper and grow in grace, whether they abound in good works, &c.
+
+There will I give thee my loves; there I will discover the sincerity and fervency of my affections to thee, and maintain communion with thee in thy holy ordinances.
+
+## 7:12 :: clarke
+Verse 12. Let us get up early to the vineyards] When in the country, we shall have the better opportunity to contemplate the progress of the spring vegetation; and there she promises to be peculiarly affectionate to him.
+
+## 7:12 :: trapp
+Song of Solomon 7:12 Let us get up early to the vineyards; let us see if the vine flourish, [whether] the tender grape appear, [and] the pomegranates bud forth: there will I give thee my loves.
+
+Ver. 12. Let us get up early to the vineyards.] Heb., Let us morning it. Manicemas (that is, Gellius’ {a} word), Let us be up early and at it. Here she promiseth not to be found henceforth unready, drowsy, sluggish, but night and day to watch and attend that hour, and to inquire and learn out all the signs and tokens when she may come to be perfectly knit to Christ. But it is worthy of our observation that she would neither go any way nor do anything without Christ’s company, for she had lately felt the grief of being without him, though but "for a small moment," as the prophet hath it. She had felt herself that while in the suburbs of hell as it were. She therefore holds him as fast as the restored cripple did Peter and John; {Acts 3:11} she cleaves as close to him as Ruth did to Naomi; or Elisha did to his master Elijah, when now be knew he should be taken from his head. {2 Kings 2:2} She seems here to speak to Christ as once Barak did to Deborah, "If thou wilt go with me, then I will go; but if thou wilt not go with me, I will not go." {Judges 4:8} And whereas she seemeth, as the forwarder of the two, to excite and exhort Christ to "get up early to visit the vines," &c., we may not imagine any unwillingness in him to the performance of his office as "shepherd and bishop of our souls," {1 Peter 2:25} or any need on his part to be quickened and counselled by her, as Manoah was by his wife, or Aquila by Priscilla, whence she is set before him, {Romans 16:3} for "who hath directed the Spirit of the Lord, or being his counsellor hath taught him?" {Isaiah 40:13} But the Church requesteth these things of Christ for her own encouragement and further benefit; that having his continual presence and fellowship, she may the more cheerfully and successfully go on with her duty. So when we press God with arguments in prayer, it is not so much to persuade him to help us, "for the Father himself loveth you," {John 16:27} saith Christ, and needs no arguments, σποι δοντα και αυτον οτσυνειν, {b} to incite or entice him to show us mercy, as to persuade our own hearts to more faith, love, humility, &c., that we may be in a capacity to receive that mercy that of his own accord he hath for us, and even waits to confer upon us. {Isaiah 30:18} Look how a man that would make a bladder capacious to hold sweet spices, blows it and rubs it, and blows it, and rubs it many times over to make it hold the more: so it is here. And as when a man that is in a ship plucks a rock, it seems as if he plucked the rock nearer the ship, whenas in very deed the ship is plucked nearer the rock: so when God’s people think they draw God to them with their arguments, in truth they draw themselves nearer to God, who sometimes ascribeth that to us which is his own work, that we may abound more and more. Certum est nos facere quod facimus, sed ille facit ut faciamus. {c} True it is that we do what we do, but it is he that giveth us to do what we do in his service. The bowls of the candlestick had no oil but that which dropped from the olive branches.
+
+Whether the tender grape appear.] Heb., Open, and so prove itself to be a grape, which in the bud can hardly be discerned. True grace may be doubted about as long as it is small and feeble. Weak things are oft so obscured with their contraries that it remaineth uncertain whether they be or no. He that cried out, and that with tears, "I believe, Lord, help mine unbelief" {Mark 9:24} - that is, my weak faith - could not well tell whether he had any faith at all or not. Add growth to grace, and it will be out of question. Meanwhile that is a sweet promise, "I will pour my Spirit upon thy seed, and my blessing upon thy buds." {Isaiah 44:3} And again, "Thus saith the Lord, As the new wine is found in the cluster, and one saith, Destroy it not, for a blessing is in it, so will I do for my servants’ sake, that I may not destroy them all." {Isaiah 65:8}
+
+And the pomegranates bud forth.] {See Trapp on "Song of Solomon 4:13"}
+
+There will I give thee my loves,] i.e., The fruition of my graces, and fruits of thy faith, thanks, good works, &c. And this is that which Christ requireth of us all - viz., that we bestow all our loves upon him, even the liveliest and warmest of our affections. Love him we must truly, that there be no halting, and totally, that there he no halving. Hold him we must "better, dearer to us than ten sons," &c., and communicate all our loves to him as best worthy. What he gives us back again we may bestow upon others; we may love other things, but no otherwise than as they convey love to us from Christ, and may be means of drawing our affections unto Christ. We must love all things else as they have a beam of Christ in them, and may lead us to him; accounting that we rightly love ourselves no further than we love the Lord Jesus Christ with a love of complacence.
+
+{a} A. Gel. lib. iii., cap. 29.
+
+{b} Homer.
+
+{c} Augustine.
+
+## 7:12 :: wesley
+Early - The church having lost her beloved by her former laziness, now doubles her diligence. Vineyards - To particular congregations. Let us see - Let us inquire into the success of our labours, what souls are brought in and built up, and how they prosper and grow in grace. There - There I will discover the fervency of my affections to thee, and maintain communion with thee in thy holy ordinances.
+
 ## 7:13 :: gill
 The mandrakes give a smell,.... Or, "those lovely flowers", as Junius and Tremellius, and Piscator, translate the words; even those the church proposed to give to her beloved, when in the fields Some take them to be violets; others, jessamine; others, more probably, lilies (g); as the circumstances of time and place, when and where they flourished, and their fragrant smell, and figure like cups, show. Ravius (h) contends, that the word signifies, and should be rendered, "the branches put forth their sweet smelling flowers"; and thinks branches of figs are meant, which give a good smell, agreeably to Sol 2:13; and which he supposes to be the use of the word in Jeremiah 24:1; and to his sense Heidegger (i) agrees; only he thinks the word "branches" is not to be restrained to a particular species, but may signify branches of sweet smelling flowers, and fruits in general. Ludolphus (k) would have the fruit the Arabians, call "mauz", or "muza", intended; which, in the Abyssine country, is as big as a cucumber, and of the same form and shape, fifty of which grow upon one and the same stalk, and are of a very sweet taste and smell; from which cognation of a great many on the same stalk he thinks it took the name of "dudaim", the word here used, and in Genesis 30:14. But the generality of interpreters and commentators understand by it the mandrakes; and so it is rendered by the Septuagint, and in both the Targums of Onkelos and Jonathan, on Genesis 30:14; but it is questionable whether the same plant that is known among us by that name is meant, since it is of a strong ill scented and offensive smell; and so Pliny says (l) of it: though Dioscorides, Levinus, Lemnius (m), and Augustine (n) (who says he saw the plant and examined it), say it is of a very sweet smell; which though it does not agree with the plant that now bears the name, yet it does with that here intended; for though it is only said to give a smell, no doubt a good one is meant, and such Reuben's mandrakes gave. And by them here may be intended, either the saints and people of God, compared to them for their fragrancy, being clad with the garments of Christ, which smell of myrrh, aloes, and cassia, and are anointed with the savoury ointments of the grace of the Spirit; whose prayers are sweet odours; and their works, with their persons, accepted with God in Christ: or rather the graces of the Spirit in lively exercise may be meant; such as those lovely flowers of faith, hope, love, repentance, patience, self-denial, humility, thankfulness, and others;
 
@@ -1140,6 +4938,42 @@ new and old; denoting the plenty of grace and blessings of it, of old laid up in
 which I have laid up for thee, O my beloved; Christ, whom her soul loved; for though the above fruits, the blessings, promises, and doctrines of grace, which she laid up in her heart, mind, and memory, to bring forth and make use of at proper times and seasons, were for her own use and benefit, and of all believers, yet in all for the honour and glory of Christ, the author and donor of them. Respect may be had to a custom with lovers, to lay up fruits for those they love; at least such custom may be compared with this (p).
 
 (g) Pfeiffer. Dubia Vexata, cent. 1. loc. 59. p. 79. (h) Dissert. de Dudaim. (i) Hist. Patriarch. tom. 2. exercit. 19. s. 9, 15. (k) Hist. Ethiop. l. 1. c. 9. (l) Nat. Hist. l. 25. c. 13. (m) Herb. Bibl. Explic. l. 2.((n) Contr. Faustum, l. 22. c. 56. (o) Vid. Plutarch. Amator. vol. 2. p. 755. & Barthium ad Claudian. de Nupt. Honor. v. 208. "Longos erexit janua ramos", Juvenal. Satyr. 12. v. 91. "Necte coronam postibus", Satyr. 6. v. 51, 52. "Ornantur postes", v. 79. "Ornatas paulo ante fores", &c. v. 226, 227. "Junua laureata", Tertull. ad Uxor. l. 2. c. 6. (p) "----Sunt poma gravantia ramos Sunt auro similes longis in vitibus uvae, Sunt et purpureae, tibi et has servamus et ilias". Ovid. Metamorph. l. 13. Fab. 8.
+
+## 7:13 :: poole
+Mandrakes: this Hebrew word is used Gen 30:14,15, and the signification of it is very much doubted and disputed by interpreters; of which see my Latin Synopsis on that place. But this is certain, that the word signifies sweet and pleasant flowers; and therefore if it be understood of mandrakes, they were of another sort than ours, as it is no unusual thing for flowers of the same kind in several climates to have very differing natures and qualities.
+
+At our gates; either,
+
+1. Growing there upon the walls, or in gardens, or orchards, near the door of our dwellinghouse. Or rather,
+
+2. Brought thither by divers persons to congratulate and adorn our nuptials, or laid up for our entertainment, as may be gathered from the nature of the fruits, which were not only new, and growing, but also old, and laid up, as it here follows.
+
+Fruits new and old; fruits of this year and of the former, that the variety might delight; which seems to be spiritually meant of the various fruits and operations of the Spirit and degrees of grace in several believers.
+
+Which I have laid up for thee; which have been produced by my ministry for thy service and glory.
+
+## 7:13 :: clarke
+Verse 13. The mandrakes give a smell] See Clarke on Ge 30:14, where the mandrake is particularly described; from which this passage will receive considerable light. The reader is requested to consult it.
+
+All manner of pleasant fruits] Fruits new and old; flowers and herbs of every kind which the season could yield. The literal sense, allowing for the concealing metaphors, is, I believe, of a widely different nature from what is generally given. But this must be left to the reader's sagacity and prudence.
+
+## 7:13 :: trapp
+Song of Solomon 7:13 The mandrakes give a smell, and at our gates [are] all manner of pleasant [fruits], new and old, [which] I have laid up for thee, O my beloved.
+
+Ver. 13. The mandrakes give a smell.] Loves and mandrakes grow both upon one Hebrew root and Tremellius renders it not mandrakes, but lovely flowers, yielding a savour pleasant to the eye, and sweet to the smell. The Chaldee paraphrast calleth it balsam. ( Legesis August. lib. xxii. contra Faust. Manichaeum, cap. lvi.; Jun. in Genesis 30:14; Drus. in fine Comment. in Ruth). Aben Ezra saith that mandrakes are fragrant, and yield a pleasant savour; that they have head and hands like unto a man. But how they should be good to cause conception he wondereth, since by nature they are cold. Augustine saith that he made trial, and could not find any such operation to be in them, and that Rachel coveted them merely for their rarity, beauty, and sweetness. There is enough of these in the Church to draw all hearts unto her; but that many men have brawny breasts and horny heart strings.
+
+And at our gates are all manner of pleasants] Or, Delicacies, precious and pleasant commodities whether fruits, metals, gems, jewels, quicquid in deliciis habetur, whatsoever is excellent and exquisite in any kind; this is the import of the Hebrew word. There is nothing of any worth but it is to be found in the Church. Her wise merchants, not content with the pearl of price, seek out other "goodly pearls," common gifts, which also have their use and excellence, {Matthew 13:45-46} they "learn to maintain good works, or honest professions for necessary uses; these things are good and profitable to men" {Titus 3:8; Titus 3:14} Some think that the Holy Ghost here alludeth to the order of old, and still in use, of strawing the wedding house doors with sweet smelling flowers; others to the customs of those that have orchards, to lay up their fruits over the gate house.
+
+New and old.] As a good storer, that hath plenty and variety wherewith to please all palates, new for delights, and old for wholesomeness. The good scribe, well instructed to the kingdom of heaven, "throweth out {a} of his treasury things new and old," - new for the unlearned, and old for the stronger stomach. Some delight in the sweetness of things, as in new wine. David tells them the Word is sweeter than live honey dropping from the honeycomb. Others say "the old is better," are all for profit, as elder people; he tells them there it is better than gold. {Psalms 19:10} In the Church’s storehouse men shall be sure to meet with all that heart can wish, or need require.
+
+Which I have laid up for thee, O my beloved!] Propter te, Domine, propter te, "Because of you, O God, because of you," is the Church’s motto. As all his springs are in her, and all his offices and efficacies for her, so all that she has and is, is only for him, and a great deal more she could beteem him. Let Ephraim, that "empty" vine, "bear fruit to himself," {Hosea 10:1} and those hypocrites {Zechariah 7:5} fast to themselves; Christ’s hidden ones hide all for him, set up and seek him in all they do or suffer, are wholly devoted to his whole service. {b}
+
+{a} εκβαλλει, {Matthew 13:52} Extrudit copiose et alacriter.
+
+{b} ει πλεον ειχον, πλεον δειδουν, dixit ille Graeculus Augusto.
+
+## 7:13 :: wesley
+Mandrakes - This Hebrew word is used Gen 30:14, 15, and the signification of it is very much doubted and disputed by interpreters. The word here signifies sweet and pleasant flowers, and therefore if it be understood of mandrakes, they were of another sort than ours, as flowers of the same kind in several climates have very different natures and qualities. At our gates - Brought thither by divers persons to congratulate our nuptials. All fruits - Fruits of this year and of the former. Which seems to be meant of the various fruits and operations of the Spirit, and degrees of grace in several believers.
 
 ## 8:1 :: geneva
 (a) The Church called of the Gentiles speaks thus to the Church of Jerusalem.
@@ -1157,6 +4991,53 @@ yea, I should not be despised; for taking such freedom with Christ, her brother.
 
 (q)  "quis det te?" Pagninus, Montanus, Marckius. (r) Targum in loc. Zohar in Gen. fol. 104. 1. Tzeror Hammor, fol. 73. 3. Caphtor Uperah, fol. 5. 2.((s) "in platen", Montanus, Brightman, Marckius; "in publico", Cocceius, Michaelis. (t)   "non contemnent, vel contemnerent me", Montanus, Brightman, Marckius.
 
+## 8:1 :: poole
+Oh that thou wert as my brother, most intimate, and free, and familiar with me, as brethren and sisters commonly are,
+
+that sucked the breasts of my mother! that came out of the same womb, and sucked the same breasts, and consequently were brother and sister by father and mother too; for such are most dear to one another. See Gen 43:29; Deu 13:6. Heb. sucking the breasts, &c.; so she wisheth that he were as a little sucking brother, with whom she might innocently and inoffensively delight herself, as sister: do with such a brother. The church here expresseth her passionate desire of a stricter union and closer communion with Christ than yet she had attained. And in particular these may be the breathings of the ancient Jewish church after Christ’s incarnation, whereby he was to be their brother, Rom 8:29; Heb 2:11,12, and a sucking infant.
+
+Without; in the open streets; I might then express my affections to thee, and kiss thee openly, without any scandal or contempt. Or, without, i.e. come forth from the Father’s bosom into the world, Joh 16:28.
+
+I would kiss thee; I would demonstrate my reverence, and subjection, and affection to thee, of all which kissing was a token in those times and places, as hath been oft observed in divers foregoing texts.
+
+Yet I should not be despised; then should I not be ashamed or censured, as if I had done an indecent or immodest action, because such expressions of love are usual amongst persons so nearly and dearly related.
+
+## 8:1 :: barnes
+Royal rank and splendor are grown wearisome. The king once called her “sister” and “sister-bride.” Would he were indeed as a “brother,” her mother’s own child whom she might meet, embrace, and welcome everywhere without restraint or shame. Her love for him is simple, sacred, pure, free from the unrest and the stains of mere earthly passion.
+
+## 8:1 :: clarke
+CHAPTER VIII
+
+The love of the bride to her spouse, and the nature of that
+
+love, 1-7.
+
+The younger sister, 8-10.
+
+Solomon's vineyard, 11, 12.
+
+The confidence of the bride and bridegroom in each other,
+
+13, 14.
+
+NOTES ON CHAP. VIII
+
+Verse 1. O that thou wert as my brother] The bride, fearing that her fondness for her spouse might be construed into too great a familiarity, wishes that he were her little brother; and then she might treat him in the most affectionate manner, and kiss him even in the streets without suspicion, and without giving offense to any one.
+
+## 8:1 :: trapp
+Song of Solomon 8:1 O that thou [wert] as my brother, that sucked the breasts of my mother! [when] I should find thee without, I would kiss thee; yea, I should not be despised.
+
+Ver. 1. Oh that thou wert as my brother.] Heb., Who will give thee for a brother to me? - q.d., Men may give me many other things, but God alone can give me thy brotherhood, love, and communion, which I wish above all, saith the bride here. "Spiritual blessings in heavenly things in Christ" {Ephesians 1:3} are chiefly to be desired and endeavoured after. Quaerite primum bona animi, saith philosophy, Seek first the good things of the mind. Quaerite primum regnum Dei, saith divinity, "Seek ye first the kingdom of God and his righteousness": and then other things shall seek you, shall be cast into the bargain as it were. Let the "many say, Who will show any good?" David prefers one glance from God’s countenance before all the world’s wealth. {Psalms 4:7} "Oh that Ishmael might live in thy sight," said Abraham. Oh that he might be "written among the living in Jerusalem," be an heir of life truly so called, for Aeterna vita vera vita! {a} "The Lord make his face to shine upon you," said the priests to the people. {Numbers 6:24-25} "Grace be to you, and peace," saith Paul; whatever else be wanting, "Covet earnestly the best things," saith he. {1 Corinthians 12:31} "With all thy getting, get understanding," saith Solomon. {Proverbs 4:7} He desired wisdom above wealth; and despatched the temple in seven years’ time, whenas he was thirteen years ere he finished his own house, as holding it a work of less haste and care. Elisha begs a "double portion": the spouse {Song of Solomon 2:5} calls for whole "flagons"; nothing less would content her. The prophet Isaiah chides men for laying out their money on "that which is not bread," {Isaiah 55:1-2} or but panis lapidosus, bread made of gravel; and our Saviour bids, "Labour not for the meat that perisheth, but for the meat that endureth to eternal life." {John 6:27} Mors privare potest opibus, non operibus: these die not with us (as Hortentius’s orations did with him), but follow us to heaven when we die, and shall be "found to praise, honour, and glory at that day." {1 Peter 1:7} Hence the Church so earnestly desireth here to have more close conjunction and consociation with Christ "as a brother"; yea, as a most natural and kind hearted brother that had "sucked the breasts of her mother," that had been her collactaneus, and so more inwardly affected toward her, as Joseph was toward his brother Benjamin. {Genesis 43:29-30; Genesis 43:34} In sum, she wisheth that she may feel Christ dwelling in her heart; that he would remove all impediments of their happy conjunction, and hasten the accomplishment thereof in heaven.
+
+When I should find thee without (or at the door), I would kiss thee.] As the bride was wont to do the bridegroom, receiving and welcoming him with all comely familiarity and sweetness. "Kiss the son," and covet his kisses. {Psalms 2:12 Song of Solomon 1:2} Be not ashamed or afraid to perform all duties of a holy love and sound obedience towards him. He was not ashamed of us, when we had never a rag to our backs. {Ezekiel 16:3-13} He stretched the skirt of his love over us, and said unto us, "Live"; when he might well enough have loathed to look on us. {ib. Ezekiel 16:6}
+
+Yea, I should not be despised.] Heb., They should not despise me; or if they did, yet they should not dishearten me from duty. "If this be to be vile, I will be yet more vile," said David to his mocking Michal. {2 Samuel 6:22} We may not suffer ourselves to be mocked out of our religion. Barren Michal hath too many sons that scorn the holy habit and exercises; but they shall be plagued, as their mother was, with continual fruitlessness; they shall also one day - viz., when they are in hell - behold those with envy whom now they behold with scorn; as the scoffers of the old world, from the tops of the mountains that could not save them, beheld Noah’s ark floating upon the waters. It is as impossible to avoid, as necessary to contemn, the lash of lewd tongues, whether by bitter scoffs or scurrilous invectives, as full of scorn commonly as the wit of malice can make them. The Church here resolveth so to deport herself, as that none shall have cause to contemn her; or if they do, bravely to slight all contumelies and contempts for her conscience, taking them as crowns and confirmations of her conformity to Christ.
+
+{a} Aug., De Pec. Mort., lib. i. cap. 11.
+
+## 8:1 :: wesley
+O that - The church here expresses her desire of a stricter union, and closer communion with Christ. Without - In the open streets.
+
 ## 8:2 :: gill
 I would lead thee, and bring, thee into mother's house,.... The general assembly and church of the firstborn is mother to the church visible, to particular churches and believers, where they are born, educated, and brought up; for which they have a great affection, as persons usually have for the place of their nativity and education. And here the church desires to have Christ with her; either to consummate the marriage between them, Genesis 24:67; or to have the knowledge of him spread among her relations, those of her mother's house, who belonged to the election of grace; or to enjoy his presence there, with great delight and pleasure: the act of "leading" thither shows great familiarity with him, great love and respect for him, a hearty welcome to her mother's house; and was treating him becoming his majesty, great personages being led, Isaiah 60:11; all which is done by prayer, in the exercise of faith: and the act of "bringing" denotes on her part the strength of faith in prayer; and on his part great condescension; see Sol 3:4. Her end in all was, as follows,
 
@@ -1166,6 +5047,45 @@ I would cause thee to drink of spiced wine, of the juice of my pomegranate; or, 
 
 (u) "docebis me", V. L. Pagninus, Montanus, & alii; "doceres me", Brightman, Michaelis. (w)  "de vino dulci mali granati mei", Montanus. (x) T. Bab. Sabbat, fol. 143. 2. Maimon. Hilch. Maacolot Asurot, c. 7. s. 7. (y) Plin. Nat. Hist. l. 14. c. 16. (z)  Theocrit. Idyll. 14. v. 15, 16. (a) Athenaei Deipnosophist. l. 1. c. 95. p. 32. (b) Ibid. l. 11. c. 3. p. 464. (c) Plin. Nat. Hist. l. 14. c. 13, 16. Plauti Persa, Acts 1. Sc. 3. v. 7, 8. (d) Munster. Dictionar. Chaldaic. p. 22, 27. (e) Apud Chartar. de Imag. Deorum, p. 139. (f) Athenaeus, ut supra (Deipnosophist.), l. 3. c. 8. p. 84.
 
+## 8:2 :: poole
+Bring thee, with joy and triumph, as the bridegroom was usually brought to the bride’s house. See Psa 45:14,15.
+
+Into my mother’s house; either,
+
+1. My mother’s-inlaw, my husband’s mother, as the custom was, Gen 24:61; Jdg 12:9. Or,
+
+2. My own mother’s, to show her extraordinary respect and affection to him. In the mystical sense both come to one; for the universal church was in some sort both his and her mother.
+
+Who would instruct me, to wit, how I should behave myself towards thee. Or, where she did instruct or educate me.
+
+I would cause thee to drink of spiced wine of the juice of my pomegranate; I would give thee the best entertainment which the house affords. My gifts and graces should all be employed to serve and glorify thee.
+
+## 8:2 :: barnes
+Who would instruct me - Or, thou shouldest teach me Isa 54:13. Some allegorists make the whole passage Cant. 7:11–8:2 a prayer of the synagogue for the Incarnation of the Word, like Son 1:2 (see note). Others, a prayer of the Church under both covenants for that complete union with the Incarnate Godhead which is still future.
+
+## 8:2 :: clarke
+Verse 2. Would - bring thee into my mother's house, who would instruct me] She would teach me how to conduct myself towards thee, as she would how to nurse a young child.
+
+To drink of spiced: wine] Wine rendered peculiarly strong and invigorating. The bride and bridegroom on the wedding day both drank out of the same cup, to show that they were to enjoy and equally bear together the comforts and adversities of life.
+
+## 8:2 :: trapp
+Song of Solomon 8:2 I would lead thee, [and] bring thee into my mother’s house, [who] would instruct me: I would cause thee to drink of spiced wine of the juice of my pomegranate.
+
+Ver. 2. I would lead thee and bring thee.] With solemnity and joy. She speaks it twice, as fully resolved to do it; and hereby to bind herself more straitly to a performance, I would not only kiss thee at the door, but bring thee into the house. Many are strict abroad and in company, but much too loose at home and in their own houses; follow these stage players to their dressing rooms, where they disrobe themselves, and you shall soon see what they are. Heed must be taken, say the very heathen, Aedibus in propriis quae prava aut recta gerantur. Religion admits not of that distinction between a good man and a good governor. If you will be for the public, be good in private; bear your own fruit, work in your own hives, reform your own hearts and houses, man your own oars, and make good your own standing. Cato could say that he could pardon all men’s faults but his own. {a} And Augustus, going about to redress some abuses in the state, was upbraided with his own domestic disorders. Abraham had a well ordered family; so had Joshua, {Joshua 24:15} David. {Psalms 101:1-8} And although his house were not so with God, yet that was all his desire. {2 Samuel 23:5} And he well knew that it was the care, not the cure, of his charge that he stood charged with. {b} Noah may bring the Lord Christ into his house, and labour to set him up in the hearts of his children, speaking persuasively to that purpose; but when all is done, God must "persuade Japheth," and speak to his heart. Now this the Lord doth, Monendo potius quam minando, docendo quam ducendo. Hence the Church in the next words cries out,
+
+Thou shalt instruct me.] For so the text is to be rendered. Thou who art the arch-prophet, a teacher sent from God, anointed and appointed for the purpose to put divine learning into us, "thou shalt instruct or learn us." Now, quando Christus magister, quam cito discitur quod docetar? saith Augustine. Christ is a quick teacher; and all his scholars are very forwardly. Nescit tarda molimina gratia Spiritus Sancti, saith Ambrose. God’s people must needs be well taught, because they are "all taught of God." {c}
+
+I would cause thee to drink of spiced wine.] Such as we call Ipocras, which, besides the nature and strength of the wine itself, hath, by the mixture of many spices with it, great power and pleasantness, to the comforting of the heart, and satisfying of the smell. And this was the διδακτρον Minervale, recompense, that Christ should have for teaching her. She resolveth to testify her thankfulness by her obedience, rendering unto him such fruits of faith and holiness as should be sweetened and spicened with his own Spirit in her, and should exceedingly delight him. Contrary to these λιπαρα και λαμπρα, these "dainty and goodly fruits," {Revelation 18:14} are those nasty and naughty ones, {Isaiah 5:4} that, besides their stench, are so offensive to the taste that they cannot be eaten, they are so naught. {Jeremiah 24:2} Wicked men’s grapes are of gall, and their wine is venom; {Deuteronomy 32:32-33} both their natures and practices are abominable.
+
+{a} Plut.; Dio.
+
+{b} Curam exegeris, non curationem. - Bern.
+
+{c} Yεοδιδακτοι. {John 6:45}
+
+## 8:2 :: wesley
+Instruct me - Or, where she did instruct or educate me. I would - My gifts and graces should all be employed to serve and glorify thee.
+
 ## 8:3 :: geneva
 (b) Read So 2:6.
 
@@ -1173,6 +5093,28 @@ I would cause thee to drink of spiced wine, of the juice of my pomegranate; or, 
 His left hand should be under my head, and his right hand should embrace me. That is, when she should have the presence of Christ in her mother's house. Or the words are a petition that so it might be, "let his left hand", &c. (g); or a declaration of what she did enjoy, "his left hand is under my head", &c. (h); see Gill on Sol 2:6.
 
 (g) Tigurine version, Marckius, some in Michaelis. (h) Mercerus, Piscator, Cocceius, Michaelis.
+
+## 8:3 :: poole
+The same expressions are used Son 2:6. The sense is, He would not despise me for my forwardness in showing my affections to him, as men commonly do in like cases, but would kindly accept of my love, and return love for it.
+
+## 8:3 :: barnes
+The bride now turns to and addresses the chorus as before (marginal reference).
+
+## 8:3 :: clarke
+Verse 3. His left hand] See on So 2:6.
+
+With the fourth verse the SIXTH night of the marriage week is supposed to end.
+
+## 8:3 :: trapp
+Song of Solomon 8:3 His left hand [should be] under my head, and his right hand should embrace me.
+
+Ver. 3. His left hand should be under my head.] Or, prayerwise, Let his left hand, &c. Conscious and sensible of her own inability, she begs the benefit of both Christ’s hands, and all little enough - his whole power and providence to support and relieve her.
+
+“ Una est in tenui mihi re medicina, Iehovae
+
+Cor patrium, os verax, omnipotensque manus. ”
+
+{See Trapp on "Song of Solomon 2:6"}
 
 ## 8:4 :: geneva
 (c) Read So 3:5.
@@ -1184,6 +5126,19 @@ nor awake my love, until he please. The phrase, "by the roes and by the hinds of
 
 (i)  "cur", Montanus, Schmidt. (k) Vid. Theocrit. Idyll. 18.
 
+## 8:4 :: poole
+This verse is here repeated again, from Son 2:7; 3:5, See Poole "2:7", See Poole "Son 3:5".
+
+## 8:4 :: barnes
+That ye stir not up - literally, as in the margin. For “my love” read as before love. The omission of “the roes and hinds” here is noticeable. Hebrew scholars regard this charge here and elsewhere Son 2:7; Son 3:5 as an admonition to Israel not to attempt obtaining a possession of, or restoration to, the promised land, and union or reunion there with the Holy One, before being inwardly prepared for it by the trials of the wilderness and the exile. This interpretation comes very near to what appears to be the genuine literal meaning (see Son 2:7 note). They suppose the words here to be addressed by Messiah to Israel in “the wilderness of the people” Eze 20:35, in the latter day, and the former words Son 3:5 by Moses in the wilderness of Sinai.
+
+## 8:4 :: trapp
+Song of Solomon 8:4 I charge you, O daughters of Jerusalem, that ye stir not up, nor awake [my] love, until he please.
+
+Ver. 4. I charge you, O daughters of Jerusalem.] {See Trapp on "Song of Solomon 2:7"}
+
+Why should you stir up?] What shall you get by it? or what reason can ye give for it? But lust is headlong, and considers not what an "evil and bitter thing sin is." {Jeremiah 2:19} Besides, it so blears the understanding that a man shall think he hath reason to be mad, and that there is great sense in sinning.
+
 ## 8:5 :: gill
 (Who is this that cometh up from the wilderness?.... Which words are spoken by the daughters of Jerusalem, occasioned by her charge to them, by which they were excited to look more earnestly at her, whom Christ had indulged with so much nearness to him; at which they express their surprise, and describe her by her ascent "from the wilderness"; that is, of the world, out of which she was chosen and called; and from a state of nature, out of which she was brought; and was rising up in a state of grace to a state of glory; See Gill on Sol 3:6;
 
@@ -1194,6 +5149,51 @@ I raised thee up under the apple tree; not the words of Christ concerning the ch
 there thy mother brought thee forth, there she brought thee forth that bare thee; which may be said either concealing the Old Testament church, who conceived hope of the coming of Christ, waited for it, and was often like a woman in pain until he was brought forth, which at length was done, to the joy of those that looked for him; or of the New Testament church, hoping, looking, waiting for the second coming of Christ, in the exercise of faith and prayer, and is like a woman in travail, and will be until he makes his appearance; and both may be meant, the one by the former, the other by the latter phrase, and may be the reason of the repetition of it. It may be applied to the apostles of Christ, who travailed in birth, until Christ was brought forth into the Gentile world, through the preaching of the Gospel; and so to all Gospel ministers, who are in like case until Christ be formed in the souls of men; which is no other than the new birth, and is attended with pain like that of a woman in travail; and every regenerate person may be said, in this sense, to be Christ's mother, as well as his brother and sister, Matthew 12:50; and each of the above things are usually done under and by the means of the word and ordinances; which may be signified by the apple tree, or, however, the shadow of it.
 
 (l) "injiciens se", Cocceius. (m) "Adjungens se", Montanus; "associans se", Brightman, Schmidt, Marckius, Michaelis; so Aben Ezra, Jarchi, Joseph Kimchi, & R. Sol. Urbin. Ohel. Moed, fol. 19. 1.((n) "Raphak, comes fuit; rephik, comes itineris; socius", Golius, col. 1018, 1019. (o) "Deliciis affluens", V. L. "delicians", some in Mercerus, so Kimchi.
+
+## 8:5 :: poole
+Who is this that cometh up from the wilderness? These Words are repeated from Son 3:6, See Poole "Son 3:6". This and the next clause are the words either,
+
+1. Of the daughters of Jerusalem, or the friends of the bride and Bridegroom, admiring and congratulating this happy conjunction. Or,
+
+2. Of the Bridegroom, who proposeth the question, that he may give the answer here following.
+
+Leaning upon her Beloved; which implies both great freedom and familiarity, and fervent affection, and dependence upon him. If these be the Bridegroom’s words, he speaketh of himself in the third person, which is usual in the Hebrew language.
+
+I raised thee up, when thou wast fallen, and laid low, and wert dead in trespasses, and in the depth of misery I revived thee.
+
+Under the apple tree; under my own shadow; for she had compared him to an apple tree, and declared that under the shadow of the tree she had both delight and fruit, Son 2:3, which is the same thing with this raising up.
+
+There thy mother brought thee forth; under that tree either the universal or the primitive church did conceive and bring thee forth.
+
+## 8:5 :: barnes
+The scene changes from Jerusalem to the birthplace of the bride, where she is seen coming up toward her mother’s house, leaning on the arm of the great king her beloved.
+
+Who is this - Compare and contrast with Son 3:6. In the former scene all was splendor and exaltation, but here condescension, humility, and loving charm.
+
+I raised thee up ... - Beneath this apple-tree I wakened thee. The king calls the bride’s attention to a fruit-tree, which they pass, the trysting-spot of earliest vows in this her home and birthplace. The Masoretic pointing of the Hebrew text (the most ancient traditional interpretation) assigns these words to the bride, but the majority of Christian fathers to the king. The whole passage gains in clearness and dramatic expression by the latter arrangement.
+
+## 8:5 :: clarke
+Verse 5. That cometh up from the wilderness] Perhaps the words of the daughters of Jerusalem, who, seeing the bride returning from the country, leaning on the arm of her beloved, are filled with admiration at her excellent carriage and beauty.
+
+I raised thee up under the apple tree] The original of this clause is obscure, and has given birth to various translations. The following is nearly literal: "Under the apple tree I excited thee (to espouse me:) there, thy mother contracted thee;-there, she that brought thee forth contracted thee (to me.) Or it may be understood of the following circumstance: The bridegroom found her once asleep under an apple tree, and awoke her; and this happened to be the very place where her mother, taken in untimely labour, had brought her into the world." And here the bridegroom, in his fondness and familiarity, recalls these little adventures to her memory.
+
+The Vulgate gives this an abominable meaning.
+
+Sub arbore malo suscitavi te: ibi corrupta est mater tua; ibi violata est genetrix tua; "I raised thee up under the apple tree: it was there that thy mother was corrupted; it was there that she who brought thee forth was violated." Spiritually, all this is applied to Eve losing her purity by sin; and Jesus as the promised seed raising her up by the promise of mercy, through the blood of his cross. But the text says nothing of this.
+
+## 8:5 :: trapp
+Song of Solomon 8:5 Who [is] this that cometh up from the wilderness, leaning upon her beloved? I raised thee up under the apple tree: there thy mother brought thee forth: there she brought thee forth [that] bare thee.
+
+[Ver. 5. Who is this that cometh up from the wilderness?] {See Trapp on "Song of Solomon 3:6"} There are continual ascensions in the hearts of God’s people while here. And whereas the men of this world, "which have their portion here," {Psalms 17:14} animus etiam incarnaverunt, as Bernard complaineth, and are borne downward to hell by their own weight; the saints of God are ever aspiring, and do "groan, being burdened," as knowing that "while they are at home in the body," such a home as it is, "they are absent from the Lord," {2 Corinthians 5:4; 2 Corinthians 5:6} from their heavenly home. Either Egypt was not Moses’s home, or but a miserable one; and yet, in reference to it, he called his son, born in Midian, Gershom - i.e., a "stranger there." If he so thought of his Egyptian home, where was nothing but bondage and tyranny, what marvel though the saints think of that home of theirs above, and hasten to it in their affections, where is nothing but rest and blessedness?
+
+Leaning upon her beloved.] For otherwise she could not ascend, as unable to sustain her steps. {Jeremiah 10:23} The Church, as the vine, is the most fruitful, but the weakest of all trees, and must have a supporter; hence she "leans upon her beloved," which phrase, beside recumbency, denotes a more than ordinary familiarity, qua solent amantes in sinus amasiorura se proiecere, like as lovers throw themselves sometimes into their sweethearts’ arms or bosoms. {a} Now thus to lean upon Christ is an act of faith, of "the faith of God’s elect." Others seem to lean upon Christ, but it is no otherwise than as the apricot, which leaneth against the walls, but is fast rooted in the earth. So these lean upon Christ for salvation, but are rooted in the world, in pride, filthiness, &c., and though they make some assays, yet, like the door upon the hinges, they will not come off. See the folly and confidence of these wretched men (the same Hebrew word signifies both, and may both ways be taken, Psalms 49:13) graphically described by the prophet, "The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money; yet will they lean upon the Lord, and say, Is not the Lord among us? none evil can come upon us." {Micah 3:11} These men perish by catching at their own catch, hanging on their own fancy, making a bridge of their own shadow; they will not otherwise believe but that Christ is their sweet Saviour, and so doubt not but they are safe, when it is no such matter. They grow aged and crooked with such false conceits, and can seldom or never be set straight again. These must know that to rely upon Christ is to be utterly unbottomed of a man’s self, and of every creature; and so to lean upon Christ alone, that if he fail thou sinkest, if he set not in thou art lost for ever. Papists think that as he that standeth on two firm branches of a tree is surer than he that standeth upon one; so he that trusteth to Christ and his own works too. But it must be considered, first, That he which looketh to be justified by the law is fallen from grace; "Christ is of no effect" unto him. {Galatians 5:4} He will not mingle his purple blood with our puddle stuff, his rich robes with our tattered rags, his eagles’ feathers with our pigeons’ plumes. There can be but one sun in heaven, Sol quasi solus, and they set up rush candles to the sun that join other saviours to this Sun of righteousness. Secondly, He that hath one foot on a firm branch, another on a rotten one, stands not so sure as if wholly on that which is sound. Away then with all such mock stays. See the fruit of creature confidence, Job 6:17; Job 8:15, and know that no man trusts Christ at all that trusts him not alone. He that stands with one foot on a rock, and another foot on a quicksand, will sink and perish as certainly as he that standeth with both feet on a quicksand. See Psalms 6:2; Psalms 2:5-6.
+
+I raised thee up under the apple tree, &c.] Here the bride answereth to the bridegroom’s question, Who is this? or, What woman is this that cometh up from the wilderness? &c., that goes in a right line to God, leaning on her beloved, that will not break the hedge of any commandment to avoid any piece of foul way? I am she, saith the Church, even the very same that raised thee up under the appletree, &c., viz., by mine earnest prayers. When thou wast asleep under the apple tree, and I had straightly charged the damsels of Jerusalem not to disquiet thee by their sins, yet I took the boldness to arouse thee, and say, as in Psalms 44:23, "Awake; why sleepest thou, O Lord? Arise, cast us not off for ever"; and with those drowning disciples, "Master, carest thou not that we perish?" Sometimes, saith one, God seems to lose his mercy, and then we must find it for him, as Isaiah 63:10, sometimes to sleep, and then we must waken him, quicken him. {Psalms 40:17 Isaiah 62:7} God will come, but he will have his people’s prayers lead him, as in Daniel 10:12, "I am come for thy words." Christ himself is the apple tree here mentioned, as Song of Solomon 2:3. Though there are that interpret it as the cross, that tree whereon he "bare our sins in his own body." {1 Peter 2:24} Others better, of the tree of offence, the forbidden fruit. {Genesis 2:16-17} And that when Eve tasted of that fruit, which they herehence conclude to have been an apple, though the word be more general, Nux enim pomum dicitur, then, as Christ’s mother, she brought him forth, by believing the promise there made unto her, that Messiah of her seed should break the serpent’s head. Look how the Virgin Mary conceived Christ when she yielded her assent. When the angel spake to her, what said she presently? "Be it as thou hast said," let it be even so. She yielded her assent to the promise, that she should conceive a son, and she did conceive him. So Eve believed the promise of pardon and salvation, she "saw it afar off, was persuaded of it, and embraced it," {Hebrews 11:13} and is therefore said here to bear and bring forth Christ, yea, to travail of him with sorrow, as the word signifies; for as there is no other birth without pain, so neither is the newbirth. Those that have passed through the narrow womb of repentance, and been born again, will say as much. See Isaiah 26:17. If God broke David’s bones, and the angel’s back, saith one, he will break thy heart too, if ever he save thee. No sound heart ever went to heaven, as, in another sense, none but sound could ever come thither. Cot integrum cor scissum, "Rend your hearts."
+
+{a} Brightman. Sunt qui exponunt dilicians.
+
+## 8:5 :: wesley
+Who - This and the next clause are the words of the bridegroom, who proposes the question, that he may give the answer following. Her beloved - He speaks of himself in the third person, which is usual in the Hebrew language. I raised - When thou wast dead in trespasses and in the depth of misery. Under - Under my own shadow; for she had compared him to an apple tree, and declared, that under the shadow of the tree she had both delight and fruit, chap.2:3, which is the same thing with this raising up. There - Under that tree, either the universal or the primitive church, did conceive and bring thee forth.
 
 ## 8:6 :: geneva
 (d) The spouse desires Christ to be joined in perpetual love with him.
@@ -1211,10 +5211,101 @@ which hath a most vehement flame; nothing is, nor, common with other writers (u)
 
 (p) Apud Ludolph. Lexic. Ethiopic. p. 341. (q) "Omnia vincit amor, et nos cedamus amori", Virgil. (r) "Nostros non rumpit funus amorea", Lucan. Pharsal. l. 5. v. 761, 762. (s) "zelus", Junius & Tremellius, Piscator, Cocceius, Marckius. (t) "Crudelis amor", Bucolic. Eclog. 10. v. 29. (u) Vid. Barthii Animadv. ad Claudian. de Nutpt. Honor. v. 16. & Laude Stilico, v. 74. So love is said to kindle a more vehement flame than at Vulcan's forge, Theocrit. Idyll. 2. prope finem. (w) "flamma Domini", Montauus, Mercerus; "Dei", Tigurine version, Cocceius; "Jah", Vatablus, to Marckius. (x) So the Tigurine version, Castalio.
 
+## 8:6 :: poole
+Set me as a seal upon thine heart, as a seal upon thine arm: these are undoubtedly the words of the bride. The sense is, Let thy mind and thy heart be constantly set upon me, let me be engraven upon the tables of thine heart. He seems to allude to the engraven tablets which are frequently worn upon the breast, and to the signet on a man’s arm or hand, which men prize at a more than ordinary rate, as appears from Jer 22:24; Hag 2:23, and which are continually in their sight.
+
+For love, my love to thee, from whence this desire proceeds,
+
+is strong as death; which conquers every living thing, and cannot be resisted nor vanquished.
+
+Jealousy, or zeal; my ardent love to thee, which also fills me with fears and jealousies, lest thou shouldst bestow thine affections upon others, and cool in thy love to me, or withdraw thy love from me; for true believers are subject to these passions.
+
+Cruel, Heb. hard; grievous and terrible, and sometimes ready to overwhelm me, and swallow me up; and therefore have pity upon me, and do not leave me.
+
+Are coals of fire; it burns and melts my heart like fire.
+
+## 8:6 :: barnes
+The bride says this as she clings to his arm and rests her head upon his bosom. Compare Joh 13:23; Joh 21:20. This brief dialogue corresponds to the longer one Cant. 4:7–5:1, on the day of their espousals. Allegorical interpreters find a fulfillment of this in the close of the present dispensation, the restoration of Israel to the land of promise, and the manifestation of Messiah to His ancient people there, or His Second Advent to the Church. The Targum makes Son 8:6 a prayer of Israel restored to the holy land that they may never again be carried into captivity, and Son 8:7 the Lord’s answering assurance that Israel henceforth is safe. Compare Isa 65:24; Isa 62:3-4.
+
+Son 8:6
+
+The key-note of the poem. It forms the Old Testament counterpart to Paul’s panegyric 1Co 13:1-13 under the New.
+
+(a) Love is here regarded as an universal power, an elemental principle of all true being, alone able to cope with the two eternal foes of God and man, Death and his kingdom.
+
+“For strong as death is love,
+
+Tenacious as Sheol is jealousy.”
+
+“Jealousy” is here another term for “love,” expressing the inexorable force and ardor of this affection, which can neither yield nor share possession of its object, and is identified in the mind of the sacred writer with divine or true life.
+
+(b) He goes on to describe it as an all-pervading Fire, kindled by the Eternal One, and partaking of His essence:
+
+“Its brands are brands of fire,
+
+A lightning-flash from Jah.”
+
+Compare Deu 4:24.
+
+(c) This divine principle is next represented as overcoming in its might all opposing agencies whatsoever, symbolized by water.
+
+(d) From all which it follows that love, even as a human affection, must be reverenced, and dealt with so as not to be bought by aught of different nature; the attempt to do this awakening only scorn.
+
+## 8:6 :: clarke
+Verse 6. Set me as a seal upon thine heart] It was customary in the Levant and other places to make impressions of various kinds upon the arms, the breast, and other parts. I have seen these often: some slight punctures are made, and the place rubbed over with a sort of blue powder that, getting between the cuticle and cutis, is never discharged; it continues in all its distinctness throughout life. The figures of young women are frequently thus impressed on the arms and on the breasts. If the bride alludes to any thing of this kind, which is very probable, the interpretation is easy. Let me be thus depicted upon thine arm, which being constantly before thy eyes, thou wilt never forget me; and let me be thus depicted upon thy breast, the emblem of the share I have in thy heart and affections. Do this as a proof of the love I bear to thee, which is such as nothing but death can destroy; and do it to prevent any jealousy I might feel, which is as cruel as the grave, and as deadly as fiery arrows or poisoned darts shot into the body.
+
+A most vehement flame.] שלהבתיה shalhebethyah, "the flame of God;" for the word is divided שלהבת יה shalhebeth Yah, "the flame of Jehovah," by one hundred and sixteen of Dr. Kennicott's MSS., and by one hundred and fourteen of those of De Rossi. It may mean the lightning; or, as our text understands it, a most vehement or intense fire.
+
+## 8:6 :: trapp
+Song of Solomon 8:6 Set me as a seal upon thine heart, as a seal upon thine arm: for love [is] strong as death; jealousy [is] cruel as the grave: the coals thereof [are] coals of fire, [which hath a] most vehement flame.
+
+Ver. 6. Set me as a seal upon thine heart,] i.e., Be thou as "a merciful and faithful high priest in things pertaining to God." {Hebrews 2:17 Exodus 28:21; Exodus 28:29} Remember me for good, and make mention of me to thy father. Have me also in precious esteem, as great men have the signets upon their right hands; and as whatsoever is sealed with a seal, that is excellent in its own kind, as in Isaiah 28:25, hordeum signatum, excellent barley. Christ wears his people as a signet, or as great men wear their jewels, to make him glorious in the eyes of men; neither will he be plundered of them by the Church’s enemies; to touch them is to "touch the apple of his eye," {Zechariah 2:8} that tenderest piece of the tenderest part. The proverb is, Oculus et fama non patiuntur iocos; The eye and the good name can bear with no jests. As the saints are in Christ’s heart, ad commoriendum et convivendum, so they are also "upon his arm"; so that if they do out come and say in any danger or difficulty, "Awake, awake, put on strength, O arm of the Lord; awake as in the ancient days," &c. {Isaiah 51:9} he will "redeem his people with his arm"; {Psalms 77:15} yea, with his "outstretched arm," {Exodus 6:6} that is, with might and open manifestation of his love; he will "awake as one out of sleep, and like a man that shouteth by reason of wine." {Psalms 78:65}
+
+For love is strong as death.] And yet death is so strong that it passeth over all men, {Romans 5:12} and devoureth them as sheep; {Psalms 49:14} as a rot it overruneth the whole flock, having for its motto Nulli cedo, I yield to none. Only love is "strong as death," nay, stronger. Jonathan would have died for the love of David, David of Absalom. Arsinoe interposed herself between the murderers’ weapons, sent by Ptolemy, her brother, to kill her children. Priscilla and Aquila for St Paul’s life laid down their own necks. {Romans 16:4} Paul was "in deaths often" for Jesus’ sake. Those primitive martyrs "loved not their lives unto the death." {Revelation 12:11} Certatim gloriosa in certamina ruebantur, saith Sulpicius; they were prodigal of their dearest lives, and even ambitious of martyrdom, that thereby they might seal up their entire love to the Lord Jesus. If every hair of mine head were a man, I would suffer death in the opinion and faith that I am now in, said John Ardley, martyr, to Bishop Bonner. {a} Ignis, crux, bestiarum conflictationes, ossium distractiones, &c. Let me suffer fire, cross, breaking of my bones, quartering of my members, crushing of my body, and all the torments that men or devils can devise, so I may enjoy my Lord Jesus Christ, saith holy Ignatius, whose motto was Amor meus crucifixus, My love was crucified. Love is itself a passion, and delights to show itself in suffering for the party beloved; yea, though it were to pass through a thousand deaths for his sake. And this is here yielded as a reason why the spouse first awakened Christ, and now desires to be so nearly knit unto him, to be "set as a seal upon his hand, yea, upon his heart." "The love of Christ constrained" her, and lay so hard upon her, that she could do no less than beg such a boon of him, than covet such a courtesy as a compensation of her dearest love to him. And surely to account Christ precious as a tree of life, although we be fastened to him as to a stake to be burned; this is love; and this our labour of love cannot be in vain in the Lord.
+
+Jealousy is cruel as the grave.] Or, Zeal is hard as hell. This follows well upon the former, for, Non amat qui non zelat, saith Augustine. {b} Zeal is the extreme heat of love and other affections for and toward any whom we esteem; burning in our love to him, desire of him, delight in him, indignation against any that speak or do aught against him. The object of zeal is either man, as 2 Corinthians 7:7 Colossians 4:17; - Basil, venturing himself very far for his friend, and by some blamed for it, answered, Ego aliter amare non didici, I cannot love a man, but I must do mine utmost for him; or, secondly, God, as John 3:17 2 Corinthians 7:11 Revelation 3:19. And here our love will be, and must appear to be fervent, desire eager, delights ravishing, hopes longing, hatred deadly, anger fierce, fear terrible, grief deep, deeper than those black deeps (a place so called) at the Thames’ mouth, whereinto Richard III caused the dead bodies of his two smothered nephews to be cast, being first closed up in lead, &c. {c}
+
+The coals thereof are coals of fire.] Or, Fiery darts that set the soul all on a light fire, and turn it into a coal or lump of love to Christ. The word here used is elsewhere taken for fiery thunderbolts, {Psalms 78:48} and for brass tipped arrows, that gather heat by motion, {Psalms 76:3-4} also for a carbuncle or burning fever. {Deuteronomy 32:24} The Church had said before, more than once, that she was "sick of love"; here she feels herself in a fever, as it were, or as if her liver were struck through with a love dart, by that "spirit of judgment and of burning" {Isaiah 4:4} kindling this flame of God, as she calls it here, upon the hearth of her heart. The word signifies the consuming flame of God; and zeal may be very fitly so called. For as it comes from above, even from the Father of lights, as the fire of the altar did, so it tends to him, and ends in him; it carries a man up, as it were, in a fiery chariot, and consumes his corruptions by the way. It quencheth also those fiery darts of the devil (as the sunbeams will put out the kitchen fire), and sets the tongue awork, as the Holy Ghost set on fire the apostles’ tongues, {Acts 2:2-4} whenas wicked men’s tongues, full of deadly poison, are yet further "set on fire from hell"; {James 3:6} yea, the whole man to work for God and his glory, as Elias with his Zelando zelavi (he sucked in fire with his mother’s breast, as some have legended). St Paul is mad for God (so some misjudged him, 2 Corinthians 5:13), as ever he had once been against him. {Acts 26:11} Peter was a man made all of fire, walking among stubble, saith Chrysostom. And of one that desired to know what manner of man Basil was, it is said, there was presented in a dream a pillar of fire with this motto, Talis est Basilius; such a one is Basil. Such also was Savonarola, Farel, Luther, Latimer, that bold Valiant for Truth, who, when he was demanded the reason why there was so much preaching, and so little practised, answered roundly, deest ignis, the flame of God is wanting in men’s hearts.
+
+{a} Acts and Mon., fol. 1438.
+
+{b} Contra Adamant., c. 13.
+
+{c} Speed, 935.
+
+## 8:6 :: wesley
+Set me - These are undoubtedly the words of the bride. Let thy heart be constantly set upon me. He seems to allude to the engraven tablets which are frequently worn upon the breast, and to the signet on a man's arm or hand, which they prized at a more than ordinary rate, and which are continually in their sight. For love - My love to thee. Jealousy - Or, zeal; my ardent love to thee. Cruel - Heb. hard, grievous and terrible, and sometimes ready to overwhelm me; therefore have pity upon me, and do not leave me. Fire - It burns and melts my heart like fire.
+
 ## 8:7 :: gill
 Many waters cannot quench love, neither can the floods drown it,.... The love of the church to Christ, which is inextinguishable and insuperable, by the many waters and floods of wicked and ungodly men; neither by their flattery and fair promises; nor by their cruel edicts, force and persecution; by neither can they withdraw the love of the saints from Christ, nor tempt them to desert his interest: nor by all the afflictions God is pleased to bring upon them; rather their love is increased thereby, which they consider as effects of the love, wisdom, and faithfulness of God, as designed for their good: nor even by their sins and corruptions; for though, through the aboundings of these, their love may wax cold, yet it never becomes extinct; it may be left, but not lost; its fervency may be abated, but that itself remains: nor by Satan's temptations, who sometimes comes in like a flood, threatening to carry all before him; but the Spirit lifts up a standard against him, and maintains his own work of faith and love, Isaiah 59:19; nor by the terrors of the law, and the apprehensions of divine wrath, they are sometimes pressed with, signified by waves and floods, Psalm 88:6; nor by all the hardships and difficulties, scoffs and reproaches, which attend believers in their Christian race; which are so far from alienating their affections from Christ, that they rather endear him the more unto them, and make heaven, and the enjoyment of him there, the more desirable;
 
 if a man would give, all the substance of his house for love, it would utterly be contemned; it is true of the love of Christ to his people, as also what is said before; but is rather to be understood of the love of the church to Christ; which is a grace so valuable, as not to be purchased with money: if this, or any other grace, is to be bought, it is to be bought without money and without price; it is to be had freely of Christ; and, where possessed, will not be parted with for anything that may be offered; if a rich man's whole estate was offered for it, to a lover of Christ; yea, the riches of the Indies, or the vast treasures of the whole globe, on condition of his parting with him, and deserting his cause and interest, and dropping or neglecting his love to him, it would be treated by him with the, almost disdain and contempt; see Philippians 3:8. Now all this is used by the church as an argument to gain her request, "set me as a seal", &c. Sol 8:6; since my soul is all in flames of love to thee, which cannot be quenched by all I suffer on thy account; nor will be parted with for all that the world can give me. This love of the church reaches to Christ, and to all that belong to him, even to a little sister, as in Sol 8:8.
+
+## 8:7 :: poole
+It is the nature of love in general, and of my love to thee, that it cannot be taken off, neither by terrors and afflictions, which are commonly signified in Scripture by waters and floods, Psa 32:6; 52:7, and elsewhere; not by temptations and allurements. Nothing but the presences and favour of the beloved person can quiet and satisy it. And therefore do not put me off with other things, but give me thyself, without whom, and in comparison of whom, I despise all other persons and things.
+
+## 8:7 :: clarke
+Verse 7. Many waters] Neither common nor uncommon adversities, even of the most ruinous nature, can destroy love when it is pure; and pure love is such that nothing can procure it. If it be not excited naturally, no money can purchase it, no property can procure it, no arts can persuade it. How vain is the thought of old rich men hoping to procure the affections of young women by loading them with presents and wealth! No woman can command her affections; they are not in her power. Where they do not rise spontaneously, they can never exist. "If a man would give all the substance of his house for love, it would be utterly contemned." Let the old, as well as the gay and the giddy, think of this.
+
+## 8:7 :: trapp
+Song of Solomon 8:7 Many waters cannot quench love, neither can the floods drown it: if [a] man would give all the substance of his house for love, it would utterly be contemned.
+
+Ver. 7. Many waters cannot quench love.] Water was proven long since to be above fire, in that ancient contest between those two nations about the precedence and precellence of their gods, the one worshipping fire and the other water. But though there be "gods many," and "lords many," yet to the Church there is but "one Lord," and to him she will go through thick and thin, through fire and water. Her love to him is such as no good can match it, no evil overmatch it; it cannot be quenched with any calamity; nay, it is much kindled by it, as fire in the smith’s forge, or as lime that is the hotter for the water that is cast upon it. Elias would have water poured on the sacrifice (covered therewith), that the power of God might the more appear in the fire from heaven. Similarily Christ suffers the ship of his Church to be covered sometimes with waves of persecutions and afflictions, that the strength of their love to him may be the more manifested, and the "thoughts of many hearts may be revealed." {Luke 2:35} It is easy to swim in a warm bath, and every bird can sing in a summer’s day, but to swim to heaven (as Queen Elizabeth did to her throne) through a sea of sorrows, to sing (as some birds will do in the spring) most sweetly, then when it rains most sadly, that is a true trial indeed. Many will embark themselves in the Church’s cause in a calm, that, with the mariners in the Acts, will flee out of the ship in a storm. Many will own a prospering truth, a blessing ark, but he is an Obed Edom indeed that will own a persecuted, tossed, banished ark, an ark that brings the plague with it. God sets a high price on their love that stick to him in affliction, as David did on those men that were with him at Gath, those Cherethites and Pelethites that stuck to him when Absalom was up. {2 Samuel 15:18} And notwithstanding their recent rebellion at Ziklag, he takes them to Hebron with him (where he was to be crowned), that as they had shared with him in his misery, so they might partake of his prosperity. Lo, thus likewise deals our heavenly David with all his fellow sufferers. He removes them at length from the ashes of their forlorn Ziklag to the Hebron of heaven. And at the general judgment, in that great amphitheatre of men and angels, Christ will stand forth and say, "Ye are they that continued with me in my temptations, and I appoint unto you a kingdom," &c. {Luke 22:28-29}
+
+Neither can the floods drown it.] Surgit hic afflictio {Nehemiah 1:9} This is not a vain repetition; but serves to show that no persecution, tribulation, anguish, though never so grievous - though the devil should cast out of his mouth water enough to carry us down the stream {a} {as Revelation 12:15} - shall be able to separate the saints from the love of Christ. {Romans 8:35}
+
+If a man would give all the substance of his house, &c., ] i.e., To buy this love of me, or to get it from me, I should cry out with Peter, "Thy money perish with thee," or with Luther, " Contemptus est a me Romanus et favor et furor, I care neither for Rome’s favour nor fury. When they offered to make him a cardinal if he would be quiet, he replied, No, not if I might be Pope. And when they consulted about stopping his mouth with money, one wiser than the rest cried out, Hem! Germana illa bestia non carat aurum, Alack! that German beast cares not for money. Galiacius Caracciolus, {b} that noble Italian convert, left all for the love of Christ, and went to live a poor obscure life at Geneva. Where, when he was tempted to defect for money, he cried out, Let their money perish with them, who esteem all the gold in the world worth one day’s society with Jesus Christ and his Holy Spirit. And cursed be that religion for ever, that by such baits of profit, pleasure, and preferment, seeks to draw men aside from the way of truth and holiness. The Papists propose rewards to such as shall relinquish the Protestant religion and turn to theirs: as in Augsburg, where they say there is a known price for it of ten florins per year, and in France, where the clergy have made contributions for the maintenance of apostate ministers. {c} Stratagema nunc est Pontificum ditare multos ut pii esse desinant, saith one {d} that was no stranger to them: It is a cunning trick that the popes have taken up to enrich men, that they may rob them of their religion. And though Luther would not swallow that hook, yet there are those that will, not a few. Tell men a tale of utile, usefulness, promise them preferment, and you may persuade them to anything. Fac me Pontificem et ero Christianus, said one Pammachius, a heathen, once to the Pope: Make me a bishop, and I’ll turn Christian. But, as one said of Papists, that they must have two conversions ere they come to heaven - one from Popery and another from profaneness (like as grain must be first threshed and then winnowed) - so this money merchant, this preferment proselyte might have been a Christian at large, had he had his desired bishopric; but Christ never favoured any such self-seeking followers; {Matthew 8:20 John 6:26} their love he knows to be no better than meretricious and mercenary. It is a sad thing that any Augustine should have cause to comphdn, Vix diligitur Iesus propter Iesum, that scarce any man loves Christ but for his rewards; like the mixed multitude that came up with Israel out of Egypt, for a better fortune; or those Persians that, in Mordecai’s days, for self-respect became Jews. All God’s people should be like those Medes in Isaiah that "regarded not silver, and as for gold they delighted not in it." {Isaiah 13:17} Christ’s love should be "better to them than wine" {Song of Solomon 1:2} and when in exchange for it, the devil doth offer them this world’s good, they should answer him as the witch of Endor did Saul, "Wherefore layest thou a snare for my soul to cause me to die?" {1 Samuel 28:9} or, as the vine and fig tree in Jotham’s parable answered the rest of the trees, "Should I leave my fatness and sweetness," {Judges 9:11} derived unto me from Christ, and so go out of God’s blessing into the world’s warm sun? God forbid that I should part with my patrimony, as Naboth said; take an apple for paradise, as Adam did; lose the love of Christ for the world’s blandishments, &c.
+
+{a} ποταμαφορητον.
+
+{b} His life, by Mr. Crashaw.
+
+{c} Spec. Europ.
+
+{d} Joh. Bapt. Gell., dial. 5.
+
+## 8:7 :: wesley
+Many waters - My love to thee cannot be taken off, either by terrors and afflictions, which are commonly signified in scripture by waters and floods; or by temptations and allurements. Therefore, give me thyself, without whom, and in comparison of whom, I despise all other persons and things.
 
 ## 8:8 :: geneva
 (e) The Jewish Church speaks this of the Church of the Gentiles.
@@ -1230,6 +5321,55 @@ in the day when she shall be spoken for, or "with", or "unto" (y): when she shou
 
 (y)  "alloquenda est", V. L. "fiet sermo cum ea", Pagninus; "in colloquendum", Tigurine version. (z) "Sermo fiet de ea", Brightman, Mercerus, Junius & Tremellius, Piscator, Michaelis, so Cocceius. (a) So the Targum, Shir Hashirim Rabba, & Jarchi in loc. Bereshit Rabba, s. 39. fol. 34. 1.
 
+## 8:8 :: poole
+These are manifestly the words of the bride, still continuing her speech. The present church, which was that of the Jews, speaks of another future church, which was to consist of the Gentiles, which she calls
+
+little, because she was the younger sister, and then scarce had a being; and she calls her her
+
+sister, partly because she was so in the purpose of God, their common Father, though at present she was a stranger to him; and partly to intimate that the Gentile church should be admitted to the participation of the same privileges with that of the Jews.
+
+She hath no breasts; no grown and full breasts, as virgins have when they are ripe for marriage, Eze 16:7. This signifies the present doleful estate of the Gentiles, which as yet were not grown up into a church estate, and wanted the milk or food of life, as for itself so also for its members.
+
+What shall we do for our sister? teach us to know and perform our duty to them, which is to embrace them with sincere and fervent affections, to promote their coming in to Christ, and to rejoice in it, and not to envy it, and murmur at it, as the Jews did in the days of Christ and of his apostles.
+
+In the day when she shall be spoken for, to wit, for bringing her into the state of matrimony; when Christ and his apostles, and others, the first ministers of the gospel, who were members of the Jewish church, did speak and act for the conversion of the Gentiles.
+
+## 8:8 :: barnes
+A brief dialogue commencing with a question and answer probably made by brothers of the bride concerning a younger sister who will soon be old enough to be asked in marriage. The answer is given in the form of a parable: “If she be a wall,” i. e., stedfast in chastity and virtue, one on whom no light advances can be made, then let us honor and reward her. This fortress-wall shall be crowned as it were with a tower or battlement of silver. But “if she be a door,” light-minded and accessible to seduction Pro 7:11-12, then let us provide against assailants the protection of a cedar bar or panel.
+
+Son 8:10
+
+The bride herself replies with the pride of innocence and virtue already crowned. She has shown herself to be such a fortress-wall as her brothers have alluded to, and her reward has been the royal favor.
+
+Son 8:11, Son 8:12
+
+She next turns to the king, and commends her brothers to his favorable regard by means of another parable. Solomon owns a vineyard in Baal-hamon (possibly Baalbak, or identical with Amana (Conder)), situated in the warm and fertile plains of Coele-Syria, overshadowed by the heights of Lebanon Son 4:8. This vineyard he has let out to tenants etc.
+
+The bride also has a vineyard of her own Son 1:6, her beauty and virtue faithfully guarded by these same brothers in time past. This vineyard now belongs to Solomon. Let him have “the thousand” which is his due - she is indeed herself henceforth entirely his - but let the faithful keepers have their meed as well. At least two hundred silverlings should be theirs - a double tithe of royal praise and honor.
+
+## 8:8 :: clarke
+Verse 8. We have a little sister] This young girl belonged most probably to the bride.
+
+She hath no breasts] She is not yet marriageable.
+
+What shall we do for our sister] How shall we secure her comfort and welfare?
+
+In the day when she shall be spoken for?] When any person shall demand her in marriage.
+
+## 8:8 :: trapp
+Song of Solomon 8:8 We have a little sister, and she hath no breasts: what shall we do for our sister in the day when she shall be spoken for?
+
+Ver. 8. We have a little sister.] Thou, Lord, and I have such a sister - sc., the Church of the Gentiles, known to thee, and afore appointed to conversion, as James speaketh in that first Christian council, {Acts 15:18} from the beginning of the world; unknown to me - more than by hearsay from the holy prophets, who "prophesied of the grace that should come" {1 Peter 1:10} unto her - but not unloved or undesired. Now, therefore, as a fruit of my true love unto thee, such as no floods of troubles can quench or drench, no earthly commodity can compass or buy off, I desire not only to deliberate with thee about the enlargement of thy kingdom, by the accession of the elect Gentiles thereunto, but also by making, as I may say, large and liberal offers, set forth my care and study for their eternal salvation. See the like affection in St Paul toward his countrymen the Jews, proceeding from that full assurance that he found in himself. {Romans 8:38-39; Romans 9:1} And learn we to pray as earnestly for their conversion as they have done for ours; longing after them from the very heart rooted in Jesus Christ, {as Philippians 1:8} and turning to the Lord, that they may sooner find compassion. It is Hezekiah’s reason, and a very remarkable one {2 Chronicles 30:9}
+
+And she hath no breasts,] i.e., She is not yet Nubilis apta viro, marriageable and fit for Christ, to be presented as a chaste virgin unto him; she wanted such paranymphs as Paul was to do it for her. {2 Corinthians 11:2} She had not an established ministry to nurse up her children with it. And at this same pass was the old Church at first, not only small, but unshapen. {Ezekiel 16:7-8} A society of men without the preaching of the Word is like a mother of children without breasts. All the Church’s children must "suck and be satisfied"; {Isaiah 66:11} they must desire the sincere milk of the Word and grow thereby, {1 Peter 2:2} not like the changeling Luther speaks of, ever sucking, never battling. Such shall be made to know that their mother hath verbera as well as ubera - rods as well as dugs. Their father will also repent him, as once David did of his kindness to Nabal, and take up his old complaint, Isaiah 1:2, "I have nourished and brought up children, and they have rebelled against me. The ox knoweth his owner," &c., the most savage creatures will be at the beck and check of those that feed them; disobedience, therefore (under means of grace especially), is against the principles of nature. It is to be "like the horse and mule," yea, like the young mule, which hath no sooner done sucking her dam’s teats, but she turns up her heels and kicks her.
+
+What shall we do for our sister.] Love is not more cogitative than operative, and delights to be doing for the beloved. "I love the Lord," &c., "What shall I render unto him? I will pay my vows," &c. {Psalms 116:14} Jonathan will disrobe and strip himself even to his sword and belt for David, because he "loved him as his own soul." {1 Samuel 18:3-4} Shechem will do all that can be done for his beloved Dinah. The Macedonians will over do it for their poor brethren; Paul’s love to the Jews was like the ivy, which if it cleave to a stone or an old wall, will rather die than forsake it. {Romans 9:3} He tells his Hebrews of their labour of love. {Hebrews 6:10} All love is laborious.
+
+In the day when she shall be spoken for.] Or, Wherein speech shall be had concerning her, viz., for a husband for her; how we may best prefer her in marriage. The care of disposing young people to fit yoke fellows, lay upon their parents and other kindred, The Church, as an elder sister, shows herself solicitous, and propounds the matter to Christ, as the only best husband for her, the partition wall being broken down.
+
+## 8:8 :: wesley
+We - These are still the words of the bride. The present church, which was that of the Jews, speaks of a future church, which was to consist of the Gentiles, which she calls little, because she was the younger sister, and then scarce had a being; and she calls her sister to intimate that the Gentile-church should be admitted to the same privileges with the Jews. She hath - No grown and full breasts, as virgin have when they are ripe for marriage, Ezek xvi, 7. This signifies the present state of the Gentiles, which as yet were not grown up, and wanted the milk or food of life, as for itself, so also for its members. When spoken for - In order to her marriage. How shall we supply that defect?
+
 ## 8:9 :: geneva
 (f) If she is sure and fast, she is fit for her husband to dwell in.
 
@@ -1241,6 +5381,36 @@ we will build upon her a palace of silver; though at first but as a side wall, y
 and if she be a door, we will enclose her with boards of cedar; if the door of the Gospel was opened among the Gentiles, it should be succeeded to the building a holy temple to the Lord; which should be not only ornamented, but so well fenced, that it should not be in the power of their enemies to deface and demolish it: or if the door of their hearts was opened, to receive Christ, and his glorious train of grace, they should be adorned and beautified with a larger measure of them; or if being come into a church state, and the door of it was set open to receive good men, and exclude bad men, this would be to their honour comfort and safety: or this phrase is expressive of the finishing of the building, the gate or door being set up; though it rather seems to intend the low and mean estate of the Gentile church at first, when there was but little appearance of a building, only a door set up; which afterwards grew up into a stately and magnificent palace, like that of Solomon's, built of cedar boards of the wood of Lebanon; which may denote her fragrancy, perpetuity, and incorruptibleness.
 
 (b) So Ajax is called the wall of the Grecians, Homer. Iliad. 6. v. 5. & 7. v. 211. (c)  "propugnaculum argenteum", Tigurine version; "arcem argenteam", Mercerus; "castellum argenti", Michaelis.
+
+## 8:9 :: poole
+This seems to be Christ’s answer to the foregoing question of the Jewish church concerning their sister church of the Gentiles, for which they were very solicitous. Christ therefore engageth himself to take care of her, and to provide for her, as the matter doth require, and as suits best with her condition. If the Gentiles, when they are converted, shall be like a
+
+wall, strong and firm in faith, stedfast against all assaults and temptations, for a wall in Scripture use signifies strength, Isa 26:1; Jer 15:20, and elsewhere,
+
+we, my Father, and I, and the Holy Ghost, as the principal builders, and my ministers as workers with and under us,
+
+will build upon her a palace of silver; will add more strength and beauty to her, will enlarge and adorn her, make her more amiable in mine eyes, and more visible and glorious in the eyes of the world.
+
+And if she be as a door, which is weaker than a wall, and where the enemy doth or may break in upon her; if she be weak in faith, and sometimes overcome by the tempter, yet we will not therefore reject and forsake her, but
+
+we will enclose, or (as many others render the word) strengthen, or fortify, her with boards of cedar, which are not only beautiful, but also strong and durable. If she be sincere, and open the door of her heart to me, though she be weak, I will come in to her, and make her stronger.
+
+## 8:9 :: clarke
+Verse 9. If she be a wall] All these expressions, says Calmet, show that it was necessary to provide a husband for this young sister. For a woman without a husband is like a wall without towers, and without defense; is like a gate or door without bar or lock; and like a city without walls. They must therefore provide for their sister a rich, powerful, and illustrious man; qualities here figured by towers or palaces of silver, and doors of cedar. As it is customary to build towers upon a wall, and to put bolts and bars upon a door in order to secure it, so the expressions may point out the defense, protection, and guardianship which they imagined this young woman to require.
+
+## 8:9 :: trapp
+Song of Solomon 8:9 If she [be] a wall, we will build upon her a palace of silver: and if she [be] a door, we will inclose her with boards of cedar.
+
+Ver. 9. If she be a wall, we will build upon her, &c.] Christ answers, If she be, as she ought to be, strong and well grounded in the faith, able to bear a good weight laid upon her, as a wall, pillar, and ground of truth, not sinking or fainting under the heaviest burden of these light afflictions, which are but for a moment, but patient and perseverant in the faith unto the death, then will I do all for her that may be done, to make her happy. This speech is somewhat like that of Solomon concerning Adonijah, "If he show himself a worthy man," &c. {1 Kings 1:52}
+
+We will build upon her a palace of silver.] The whole blessed Trinity will have a hand in building the Church of the Gentiles upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone. {Ephesians 2:20} God "plants the heavens, and lays the foundation of the earth, that he may say to Zion, Thou art my people." {Isaiah 51:16} None can come to Christ except God the Father draw him. {John 6:44} Christ the second person is both "author and finisher of our faith." {Hebrews 12:2} The Holy Ghost is "the same Spirit of faith" in David and Paul, {2 Corinthians 4:13} and is received by "the hearing of faith." {Galatians 3:2} He is "the God of all grace," {2 Peter 1:19} antecedent, concomitant, subsequent. We have nothing of which any of us can say, Mihi soli debeo., I am not bound to God for it.
+
+And if she be a door, &c.] As she is "the house of God, and gate of heaven." {Genesis 28:17} If she will open the "everlasting doors to the King of glory," {Psalms 24:7} and open "a great door and effectual" to his faithful ministers, {1 Corinthians 16:9} who come to "build her for a habitation of God through the Spirit." {Ephesians 2:22} If she open the gates, "that the righteous nation, which keepeth the truth, may enter in," {Isaiah 26:2} then will the Lord Christ "enclose her," board her, and beautify her with fair, sweet, and strong cedars, as with curious and costly wainscot, which shall be monimentum, munimentum, ornamentum, &c. But all this is promised upon the condition that she be a wall and a door, that is, that she receive and retain Christ with her; for otherwise she can claim nothing. He may desert her without breach of covenant, as he did the old Church, and many particular Churches of the New Testament now under the Turk, for their perfidy and apostacy. The Church of Rome, though utterly revolted, yet lays strong claim to Christ still; and concludes, "I sit as a queen, and shall see no sorrow. Therefore shall her plagues come in one day. For, strong is the Lord God who judgeth her." {Revelation 18:7-8} {See Trapp on "Revelation 18:7"} {See Trapp on "Revelation 18:8"} About the year of grace 1414, Theodoricus Urias, an Augustine friar in Germany, said that the Church of Rome was, even so long since, become ex aurea argenteam, ex argentea ferream, ex ferrea terream, superesse ut in stercus abiret, {a} of gold silver, of silver brass, of brass iron, of iron clay. There remains nothing now, but that of clay she become dung, to be swept out of doors with the besom of destruction.
+
+{a} Jac. Revius, De Vit. Pontif., p. 229.
+
+## 8:9 :: wesley
+If - This seems to be Christ's answer to the foregoing question of the Jewish church. Christ engages himself to provide for her, as suits best with her condition. If the Gentiles when they are converted shall be like a wall, strong and firm in faith; We, my Father, and I, and the Holy Ghost, as the principal builders, and my ministers as workers with, and under us, will build upon her a palace of silver, will add more strength and beauty to her, will enlarge and adorn her; and if she be as a door, which is weaker than a wall; if she be weak in faith, yet we will not therefore reject her, but we will inclose or (as many others render the word) strengthen or fortify her with boards of cedar, which are not only beautiful, but also strong and durable.
 
 ## 8:10 :: geneva
 (g) The Church promises fidelity and constancy.
@@ -1254,6 +5424,26 @@ then was I in his eyes as one that found favour; from the time that the Gentile 
 
 (d) "Hoc est, nolite dubitare ultrum murus sum", Ambros. Enarrat. in Psal. cxviii. octon. 22. p. 1087. (e)  Sept. "pacem", Pagninus, Montanus, Marckius, Michaelis.
 
+## 8:10 :: poole
+These seem to be the words of the Jewish church to Christ: O Lord, by thy grace I am what thou wouldst have my sister to be, a wall, and therefore do humbly beg and hope that, according to thy promise to her in that case, thou wilt build upon me a palace of silver.
+
+My breasts like towers; which stand out from and above the wall, and are an ornament and defence to it. Of the church’s breasts, see before, Son 4:5; 7:3,7.
+
+Then was I in his eyes as one that found favour; when by his grace I was made a wall, he was well-pleased with me, and with his own workmanship in me.
+
+## 8:10 :: clarke
+Verse 10. I am a wall, and my breasts like towers] I am become marriageable, and I stood in need of the defense I have now in my beloved; and as soon as I was so, and became pleasing in the eyes of my beloved, I was given to him in marriage, and have ever since found favour in his sight. As soon then as my sister is in my state, let a proper match be sought out for her. These expressions show the solicitude which the bride felt for her sister, and in her favour she wishes to interest her spouse.
+
+## 8:10 :: trapp
+Song of Solomon 8:10 I [am] a wall, and my breasts like towers: then was I in his eyes as one that found favour.
+
+Ver. 10. I am a wall; and my breasts like towers.] If she be a wall, saith Christ. I am a wall, saith this Church of the Gentiles; I will carefully keep the doctrine of truth committed unto me, I will stand firm in the faith, being founded upon the rock of ages. And whereas lately I was looked upon as breastless, {Song of Solomon 8:8} now my breasts are fashioned, {Ezekiel 16:7} yea, they are grown far greater than those of mine elder sister’s; so that they look "like towers." The Church of the Gentiles, though little at first, and scarce considerable, yet after Christ’s ascension, was marvellously increased and multiplied; so that she herself stood amazed to see her children come from far, flying to her as a cloud, most swiftly, and in such flocks, as if a whole flight of doves, driven by some hawk or tempest, should scour into the columbary, and rush into the windows. {Isaiah 60:8}
+
+Then was I in his eyes as one that found favour.] Heb., Peace: even as that Jerusalem Shulamite; nothing inferior to the old Church; yea, before her in this, that she for present is fallen off, and "through her fall, salvation is come unto the Gentiles, for to provoke them to jealousy." {Romans 11:11} But when God shall have united these two sticks, {Ezekiel 37:19} and made way for those kings of the east, {Revelation 16:12} then it shall be said of Jacob and Israel, "What hath God wrought?" {Numbers 23:23}
+
+## 8:10 :: wesley
+I am - These seem to be the words of the Jewish church. O Lord, by thy grace I am what thou wouldst have my sister to be, and therefore humbly hope, according to thy promise to her in that case, thou wilt build upon me a palace of silver. Towers - Which stand out from and above the wall, and are an ornament and defence to it. Then - When by his grace I was made a wall, he was well - pleased with me, and with his own workmanship in me.
+
 ## 8:11 :: geneva
 (h) This is the vineyard of the Lord hired out, Mt 21:33.
 
@@ -1266,6 +5456,24 @@ everyone for the fruit thereof was to bring a thousand pieces of silver; or shek
 
 (f)  "in ea quae habet populos", V. L. "in domino multitudinis", Piscator. (g)  Sept. "dedit", Marckius, Michaelis.
 
+## 8:11 :: poole
+Baal-hamon; a place not far from Jerusalem, where Solomon had, as it seems, a noble vineyard.
+
+Every one was to bring a thousand pieces of silver; whereby he signifies both the vast extent of the vineyard, which required so many keepers, and its singular fertility, which afforded so great a rent.
+
+## 8:11 :: clarke
+Verse 11. Solomon had a vineyard] Calmet translates and paraphrases the Hebrew of these two verses thus: "Ver. 11. Solomon has a vineyard at Baal-hamon: he has let it out to keepers, each of whom for the fruit of it was to bring a thousand pieces of silver. Ver. 12. As for me, my vineyard is before me; that is, it is my own; I am its proprietor. Keep thyself, O Solomon, thy thousand pieces of silver, and let those who dress (thy vineyard) have two hundred for their trouble. I neither envy thee thy vineyard, nor them their profits. I am satisfied with my own. My beloved is my vineyard-my heritage; I would not change him for all the riches of the universe."
+
+Some suppose that there is a reference here to some property which Pharaoh had given to Solomon with his daughter. See Harmer's Outlines, where this subject is considered at large.
+
+## 8:11 :: trapp
+Song of Solomon 8:11 Solomon had a vineyard at Baalhamon; he let out the vineyard unto keepers; every one for the fruit thereof was to bring a thousand [pieces] of silver.
+
+Ver. 11. Solomon had a vineyard in Baalhamon.] So hath Christ in a "very fruitful hill." {Isaiah 5:1} Solomon’s vineyard must needs be of the best, for he abounded both with wealth and wit, to make it so. He let it also to farm for a very great rent, which showeth the fruitfulness of it, so many vines set for so many silverings. {Isaiah 7:23} But Solomon’s vineyard falls far short of Christ’s (wherewith it is here compared in many respects). For as it is nothing so fruitful, so he was fain to let it out to vinedressers. He could not dress and manure it himself, keep it in his own hands, as his father David his; {1 Chronicles 27:27} neither could he take all the fruit, for the tenant also must live, and reason good. If Solomon have a thousand, the poor labourers may well have two hundred. But I, saith Christ here, neither let out the Church, my vineyard, but look to it myself, though I have a great deal of pains with it; nor suffer any part of the profits to go from me, so jealous I am of mine inheritance, being ever in the midst of it.
+
+## 8:11 :: wesley
+Baal - hamon - A place not far from Jerusalem. A thousand - Whereby he signifies both the vast extent of the vineyard which required so many keepers, and its singular fertility.
+
 ## 8:12 :: gill
 My vineyard, which is mine, is before me,.... These are either the words of Christ, asserting and confirming his right and property in his vineyard, the church; and which he distinguishes from and prefers to all others; and which being said to be before him denotes his exact knowledge of every vine in it, not a plant escaping his watchful eye; his presence in it, his care of it, the delight and complacency he has therein: or else the words of the church, expressing her care, watchfulness, and diligence in the vineyard, and her concern for the welfare of the several vines and plants in it; see Sol 1:6; And certain it is that the next clause is spoken by her:
 
@@ -1274,6 +5482,25 @@ thou, O Solomon, must have a thousand; a thousand pieces or shekels of silver, a
 and those that keep the fruit thereof two hundred; by which may be meant an honourable maintenance for themselves and families, and much esteem and respect among the people to whom they minister; this is the double honour in 1 Timothy 5:17. Christ has the greatest share, as in reason he should, being the proprietor of the vineyard, and having the chief care and oversight of it, and gives it its increase: however, faithful ministers have their reward, which lies greatly in the conversion of sinners, and edification of saints; for that is their joy, and crown of rejoicing; and in eternal happiness they shall enjoy hereafter, 1 Thessalonians 2:19.
 
 (h) Shir Hashirim Rabba, & Alshech in loc. R. Abendamae Not. in Miclol Yophi in Psal. lxxii. 20.
+
+## 8:12 :: poole
+My vineyard; my church, which is oft compared to a vineyard, and is here opposed to Solomon’s vineyard. It is much doubted and disputed whether this verse be spoken by Christ or by the spouse; the first clause seems to agree best to the former, and the following clause to the latter. Possibly the difficulty may be reconciled by ascribing the first clause to Christ, and the latter to the spouse; such interlocutions being familiar in this book, and in other writings of this kind. Which is mine: this repetition is not idle, but very emphatical, to show that Christ had a more eminent and special title to his vineyard, the church, than Solomon had to his vineyard, because it was purchased not by his money, but by his blood, and because it was his, not only for the short time of this present life, as Solomon’s was, but to all eternity.
+
+Is before me; is under my own eye and care, and is not wholly committed to the care and management of others, as Solomon’s was: I the Lord do keep it night and day, as we read, Isa 27:3. I am with it to the end of the world, Mat 28:20.
+
+Thou, O Solomon, must have a thousand: these are the church’s return to Christ, who is here called Solomon, as he was Son 3:9,11, as elsewhere he is called David. Dost thou, O Christ, keep thine own vineyard, which Solomon did not? Then surely it is meet that thou shouldst receive, and thou shalt receive, as large a revenue from thy vineyard as he did from his.
+
+Those that keep the fruit thereof two hundred; though the chief revenue belongeth and is justly given to thee, yet thy ministers who serve thee in thy vineyard shall have, and are allowed by thee to receive, some encouragement for their service. See 1Co 9:7.
+
+## 8:12 :: trapp
+Song of Solomon 8:12 My vineyard, which [is] mine, [is] before me: thou, O Solomon, [must have] a thousand, and those that keep the fruit thereof two hundred.
+
+Ver. 12. My vineyard, which is mine, &c.] And therefore most dear unto me, for ownness makes love. Patriam quisque amat: non quia pulchram, sed quia suam. {a} Every man loves his own things best. The Church is Christ’s own by a manifold right, by donation, conquest, purchase - not with silver and gold, but with the dearest and warmest blood in all his heart. {1 Peter 1:18} No wonder therefore though she be always before him; though he look carefully to her that cost him so dear, that he trust not others with her, as Solomon was forced to do; but whomsoever he employs about her - "for we are labourers together with God," saith the apostle; "ye are God’s husbandry" {1 Corinthians 3:9} - himself is ever one. Ipse adest et praeset, he is present and president. "Feed my sheep," said he to Peter, but do it for me, as the Syriac translator, respecting the sense, adds there. {John 21:15} "Take not unto thee the instruments of a foolish shepherd," {Zechariah 11:11} that is, forcipes et mulctram, as an ancient saith, like those that are more intent, attonsioni gregis quam attentioni, fisco quam Christo. Peter must not do any of this, much less must he "lord it over God’s inheritance," as his pretended successors do, with whose carcases therefore Christ shall shortly dung his vineyard, and water the roots of his vines with their blood. He must look to lip feeding, and, when himself is converted, "strengthen his brethren"; neither must he intervert or take to himself any part of the fruits, as Solomon’s farmers did. He may not seek his own things, but the things of Jesus Christ. "Paul may plant, and Apollos water," but, since it is "God that gives the increase," let God reap all the glory; they shall also "reap in due season, if they faint not," if they grow not "weary of well doing." {Galatians 6:9} {See Trapp on "Song of Solomon 8:11"}
+
+{a} Seneca.
+
+## 8:12 :: wesley
+My vineyard - My church, which is here opposed to Solomon's vineyard. Possibly we may ascribe the first clause to Christ, and the latter to the spouse: such interlocutions being familiar in this book. Mine - This repetition is very emphatical, to shew that Christ had a more eminent title to his vineyard, the church, than Solomon had to his vineyard, because it was purchased not by his money, but by his blood. Before me - Is under my own eye and care. Thou - These words are the church's return to Christ, who is here called Solomon, as he was chap.3:9, 11, as elsewhere he is called David. Dost thou, O Christ, keep thine own vineyard, which Solomon did not? Then surely it is meet that thou shouldst receive as large a revenue from thy vineyard, as he did from his. Two hundred - Though the chief revenue is justly given to thee, yet thy ministers, who serve thee in thy vineyard, are allowed by thee to receive some encouragement for their service.
 
 ## 8:13 :: geneva
 (i) Christ dwells in his Church, whose voice the faithful hear.
@@ -1287,6 +5514,35 @@ cause me to hear it; that is, her voice; so sweet and charming to him, as in Sol
 
 (i) "quae habitas", V. L. Pagninus, Brightman, Junius & Tremellius, Piscator, Mercerus, Michaelis; "quae sedes", Cocceius. (k) Enarrat. in Psal. lxxii. octon. 22. p. 1068. (l) "in praedica me", Junius & Tremellius.
 
+## 8:13 :: poole
+Thou that dwellest: the Hebrew word is of the feminine gender, which plainly showeth that Christ speaks hero to his spouse, being about to depart from her for a season, as the next verse showorb.
+
+In the gardens; not in the wilderness of the world, for believers are chosen or called out of the world, Joh 15:19; but in the church, the garden of God, which God hath fenced and appropriated to himself. He saith gardens, because of the many particular congregations into which the church is divided.
+
+The companions, the friends of the bride and Bridegroom,
+
+hearken to thy voice; diligently observe all thy words and carriages towards me, and all the transactions between thee and me.
+
+Cause me to hear it; when I am gone from thee, let me hear thy prayers, and praises, and the preaching of my gospel in the world.
+
+## 8:13 :: barnes
+The poem having opened with the song of a chorus in praise of the king Son 1:2-4, concludes with a versicle recited by the bride, repeating the last words of her former strain Son 2:17, with one significant change. She no longer thinks of the possibility of separation. The “Mountains of Bether” (division) of Son 2:17, are now “Mountains of Besamim” (spices). His haunts and hers are henceforth the same (compare Son 4:6).
+
+## 8:13 :: clarke
+Verse 13. Thou that dwellest in the gardens] This is supposed to refer to the bridegroom asking permission of his spouse early in the morning to retire, as was his usual custom. He intimates the companions were waiting to hear, and he wished to hear it in the way of permission to depart.
+
+## 8:13 :: trapp
+Song of Solomon 8:13 Thou that dwellest in the gardens, the companions hearken to thy voice: cause me to hear [it].
+
+Ver. 13. Thou that dwellest in the gardens,] i.e., O thou Church universal, that dwellest in the particular churches, frequently called gardens in this book. The French Protestants at Lyons called their meeting house paradise.
+
+The companions hearken to thy voice.] The angels, so some interpret it, learn of the Church, and profit in the knowledge of the "manifold wisdom of God" in man’s redemption. {Ephesians 3:10 1 Corinthians 11:10 1 Peter 1:12} Or rather, thy fellowChristians, thine obedient children, that will hearken to their mother’s counsel. No sooner can she say, "Hear and give ear, be not proud, for the Lord hath spoken it," but they "give glory to the Lord their God," {Jeremiah 13:15-16} glorify his Word, {Acts 13:48} set to their seals, {John 3:33} dispute not Christ’s commands, but despatch them; Illi garriant, nos credamus, said Augustine of heretics that would not be satisfied. The philosophers called the Christians credentes, believers, by way of reproach; because they believed God upon his bare word. "We believe and know," saith Peter. {John 6:69} And "we believe and speak," saith Paul after David. {2 Corinthians 4:13} And we believe and practise, as Noah, and those other worthies did, {Hebrews 11:7} laying faith for a foundation of all their doings and sufferings in and for the Lord, like as {Ezra 6:4} the foundation of the temple was laid with "three rows of great stones, and a row of new timber." This is the guise of the Church’s children; they are soon persuaded to believe and obey their mother, whom they look upon as the pillar and ground of truth.
+
+Cause me to hear it.] {See Trapp on "Song of Solomon 2:14"} Tremellius renders it, Fac ut me audiant, Cause them to hear me: deliver nothing to them for truth but what is consonant to my word of truth; let all thy doctrines bear my stamp, come forth cum privilegio, carry mine authority. What said Augustine to an adversary - it was Faustus the Manichee, I thing - What matter is it what either thou sayest or I say to this or that point Audiamus ambo quid dicit Dominus, Let us both hear what God saith, and sit down by it.
+
+## 8:13 :: wesley
+Thou - Christ speaks here to his spouse. The gardens - Not in the wilderness of the world, but in the church, the garden of God. He saith, gardens, because of the many particular congregations, into which the church is divided. Companions - The friends of the bride and bridegroom. Hearken - Diligently observe all thy words towards me. Cause me - When I am gone from thee, let me hear thy prayers, and praises, and the preaching of my gospel in the world.
+
 ## 8:14 :: geneva
 (k) The Church desires Christ that if he depart from them, yet he would haste to help them in their troubles.
 
@@ -1296,3 +5552,43 @@ Make haste, my beloved,.... These are the words of the church, to Christ, callin
 and be thou like to a roe, or to a young hart upon the mountains of spices; where spices and aromatic plants grow, as on Lebanon: of Christ, compared to a roe or a young hart; see Gill on Sol 2:9. These creatures being remarkable for their swiftness (n) in running upon mountains and other high places, see Habakkuk 3:19; the church desires that Christ would be as swift in his motion as those creatures, and come quickly and speedily, and take her with him to the "spicy mountains", the heavenly state, and all the joys and glories of it; and there have everlasting and uninterrupted communion with Christ; be out of the reach of every troublesome enemy; be in the utmost safety and security; and in the possession of pleasures that will never end. This state may be expressed by "mountains of spices": because of the height and sublimity of it; and because of the permanency and everlasting duration of it; and because of its delightfulness and pleasantness; where will be fulness of joy, and pleasures for evermore.
 
 (m)  Sept. "fuge", V. L, Pagninus, Montanus, & alii. (n) "Veloces cervos", Virgil. Aeneid. l. 5. Vid. Plauti Poenulum, Acts 3. Sc. 1. v. 26, 27.
+
+## 8:14 :: poole
+Seeing we must part for a time, make haste, O my beloved Bridegroom, and speedily finish the work which thou hast to do in the world, that so thou mayst take me to thyself, that I may live in thine everlasting embraces. The words of this verse are borrowed from Son 2:17. where they are explained.
+
+## 8:14 :: clarke
+Verse 14. Make haste, my beloved] These appear to be the words of the bride giving permission, but entreating him to speed his return. What these mountains of spices were, we cannot particularly tell; but they must have been thus named from their producing the trees on which the spices grew. They might have been the same as the mountains of Bether, So 2:17, or the mountains of myrrh, So 4:6; where see the notes. See Clarke on So 4:6.
+
+Here ends the seventh night of the marriage week.
+
+Thus ends this most singular book; the oldest pastoral in the world, if it may be ranked among this species of writing. To whatever species of composition it belongs, it is, beyond all controversy, the finest, the most sublime for imagery and colouring, that ever came from the pen of man.
+
+In the preceding notes I have carefully avoided all attempts to spiritualize this song. My reasons I have already given in the introduction; and in the course of writing these short notes I have seen no cause to alter my opinion. Any man may allegorize it; that is an easy matter; for when he once considers it to be an allegory, his own creed will furnish him with enough to say, write, or preach, upon the spiritual meanings of every part, which will be an exhibition of his own confession of faith! But when he has finished his work, the question will recur, By what authority do you give it these meanings? And till the day of judgment none shall be able to say, "I have the authority of God for my exposition."
+
+MASORETIC NOTES
+
+Number of verses in Canticles, 117.
+
+Middle verse So 4:14.
+
+See Ancillary data for Targum or Chaldee paraphrase, on the Song of Songs.
+
+Also
+
+See Ancillary data for The Gitagovinda or the Songs of Jayadeva
+
+## 8:14 :: trapp
+Song of Solomon 8:14 Make haste, my beloved, and be thou like to a roe or to a young hart upon the mountains of spices.
+
+Ver. 14. Make haste, my beloved.] Heb., Flee, or speed thee away, as Amaziah said to Amos, "Go, flee thee away into the land of Judah." {Amos 7:12} And as a senator of Hala in Suevia wrote to Brentius, Fuge, fuge, Brenti, cito citius citissime, Make all possible speed, haste, haste, haste; so the Church is at it here, with her "Come, Lord Jesus, come quickly." {Revelation 22:20} O mora! Christe, veni. Oh delay, Christ come. Thus, as this book began with a wish, so it ends. Tota vita boni Christiani sanctum desiderium est: {a} The whole life of a good Christian is a holy wish. He loves, and longs, and looks for Christ’s second appearance, and even spends and exhales himself in continual sallies and egressions of affection unto him in the meanwhile. He hath taken some turns with Christ upon those "mountains of spices," - so heaven is called for its unconceivable height and sweetness; he hath tasted of the grapes of this celestial Canaan; hence he is as eager after it as once the Gauls were after Italy, when they had once tasted of the sweet wine of those grapes that grew there. {b} The old character of God’s people was, they waited for the consolation of Israel, Christ’s first coming. Now they long as much for his second as the espoused maid doth after the marriage, as the apprentice for his freedom, the captive for his ransom, the traveller for his inn, the mariner for the haven, "looking for, and hasting {c} the coming of that day of God." {2 Peter 3:12}
+
+{a} Augustine
+
+{b} Plut. in Vita. Camilli.
+
+{c} σπευδοντας την παρουσιαν, see /LXXE Isaiah 16:5, Septuag.
+
+Soli Deo gloria aeternum
+
+## 8:14 :: wesley
+Make haste - Seeing we must part for a time, make haste, O my beloved bridegroom, and speedily finish the work which thou hast to do in the world, that so thou mayest take me to thyself, that I may live in thine everlasting embraces.

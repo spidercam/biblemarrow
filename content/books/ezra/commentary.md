@@ -27,6 +27,131 @@ Cyrus captured Babylon 538 B.C., and the ‘first year’ here is the first afte
 ## 1:1 :: keil_delitzsch
 In the first year of his rule over Babylon, Cyrus king of Persia proclaimed throughout his whole kingdom, both by voice and writing, that the God of heaven had commanded him to build His temple at Jerusalem, and called upon the Jews living in exile to return to Jerusalem, and to build there the house of the God of Israel. At the same time, he exhorted all his subjects to facilitate by gifts the journey of the Jews dwelling in their midst, and to assist by free-will offerings the building of the temple (Ezr 1:1-4). In consequence of this royal decree, those Jews whose spirit God had raised up prepared for their return, and received from their neighbours gifts and free-will offerings (Ezr 1:5 and Ezr 1:6). Cyrus, moreover, delivered to Sheshbazzar, the prince of Judah, the vessels of the temple which Nebuchadnezzar had brought from Jerusalem to Babylon. Ezr 1:1 The edict of Cyrus. - Ezr 1:1 The opening word, "and in the first year," etc., is to be explained by the circumstance that what is here recorded forms also, in Ch2 36:22 and Ch2 36:23, the conclusion of the history of the kingdom of Judah at its destruction by the Chaldeans, and is transferred thence to the beginning of the history of the restoration of the Jews by Cyrus. כּורשׁ is the Hebraized form of the ancient Persian Kurus, as Κῦρος, Cyrus, is called upon the monuments, and is perhaps connected with the Indian title Kuru; see Delitzsch on Isa 44:28. The first year of Cyrus is the first year of his rule over Babylon and the Babylonian empire. (Note: Duplex fuit initium, Cyri Persarum regis; prius Persicum, idque antiquius, posterius Babylonicum. de quo Hesdras; quia dum Cyrus in Perside tantum regnaret, regnum ejus ad Judaeos, qui in Babylonia erant, nihil adtinuit. - Cleric. ad Esr. 1:1.) פּרס - in the better editions, such as that of Norzi and J. H. Mich., with Pathach under ר, and only pointed פּרס with a graver pause, as with Silluk, 4:3, in the cuneiform inscriptions Praa - signifies in biblical phraseology the Persian empire; comp. Dan 5:28; Dan 6:9, etc. לכלות, that the word of Jahve might come to an end. כּלה, to be completed, Ch2 29:34. The word of the Lord is completed when its fulfilment takes place; hence in the Vulg. ut compleretur, i.e., למלּאות, Ch2 36:21. Here, however, כּלות is more appropriate, because the notion of the lapse or termination of the seventy years predominates. The statement of the prophet Jeremiah (Jer 25:11, etc., Jer 29:10; comp. Ch2 36:21) concerning the desolation and servitude of Judah is here intended. These seventy years commenced with the first taking of Jerusalem by Nebuchadnezzar, when Daniel and other youths of the seed-royal were carried to Babylon (Dan 1:1-2) in the fourth year of King Jehoiakim; see the explanation of Dan 1:1. This year was the year 606 b.c.; hence the seventy years terminate in 536 b.c., the first year of the sole rule of Cyrus over the Babylonian empire. Then "Jahve stirred up the spirit of Coresh," i.e., moved him, made him willing; comp. with this expression, Ch1 5:26 and Hag 1:14. ויּעבר־קול, "he caused a voice to go forth," i.e., he proclaimed by heralds; comp. Exo 36:6; Ch2 30:5, etc. With this is zeugmatically combined the subsequent בּמכתּב וגם, so that the general notion of proclaiming has to be taken from יעבר קול, and supplied before these words. The sense is: he proclaimed throughout his whole realm by heralds, and also by written edicts. Ezr 1:2 The proclamation - "Jahve the God of heaven hath given me all the kingdoms of the earth; and He hath charged me to build Him an house at Jerusalem, which is in Judah" - corresponds with the edicts of the great kings of Persia preserved in the cuneiform inscriptions, inasmuch as these, too, usually begin with the acknowledgment that they owe their power to the god Ahuramazd (Ormuzd), the creator of heaven and earth. (Note: Comp. e.g., the inscription of Elvend in three languages, explained in Joach. Mnant, Expos des lments de la grammaire assyrienne, Paris 1868, p. 302, whose Aryan text begins thus: Deus magnus Auramazd, qui maximus deorum, qui hanc terram creavit, qui hoc coelum creavit, qui homines creavit, qui potentiam (?) dedit hominibus, qui Xerxem regem fecit, etc. An inscription of Xerxes begins in a similar manner, according to Lassen, in Die altperisischen Keilinschriften, Bonn 1836, p. 172.) In this edict, however, Cyrus expressly calls the God of heaven by His Israelitish name Jahve, and speaks of a commission from this God to build Him a temple at Jerusalem. Hence it is manifest that Cyrus consciously entered into the purposes of Jahve, and sought, as far as he was concerned, to fulfil them. Bertheau thinks, on the contrary, that it is impossible to dismiss the conjecture that our historian, guided by an uncertain tradition, and induced by his own historical prepossessions, remodelled the edict of Cyrus. There is, however, no sufficient foundation for such a conjecture. If the first part of the book of Ezra is founded upon contemporary records of the events, this forbids an priori assertion that the matter of the proclamation of Cyrus rests upon an uncertain tradition, and, on the contrary, presupposes that the historian had accurate knowledge of its contents. Hence, even if the thoroughly Israelitish stamp presented by these verses can afford no support to the view that they faithfully report the contents of the royal edict, it certainly offers as little proof for the opinion that the Israelite historian remodelled the edict of Cyrus after an uncertain tradition, and from historical prepossessions. Even Bertheau finds the fact that Cyrus should have publicly made known by a written edict the permission given to the Jews to depart, probable in itself, and corroborated by the reference to such an edict in Ezr 5:17 and Ezr 6:3. This edict of Cyrus, which was deposited in the house of the rolls in the fortress of Achmetha, and still existed there in the reign of Darius Hystaspis, contained, however, not merely the permission for the return of the Jews to their native land, but, according to Ezr 6:3, the command of Cyrus to build the house of God at Jerusalem; and Bertheau himself remarks on Ezr 6:3, etc.: "There is no reason to doubt the correctness of the statement that Cyrus, at the time he gave permission for the re-settlement of the community, also commanded the expenses of rebuilding the temple to be defrayed from the public treasury." To say this, however, is to admit the historical accuracy of the actual contents of the edict, since it is hence manifest that Cyrus, of his own free will, not only granted to the Jews permission to return to the land of their fathers, but also commanded the rebuilding of the temple at Jerusalem. Although, then, this edict was composed, not in Hebrew, but in the current language of the realm, and is reproduced in this book only in a Hebrew translation, and although the occurrence of the name Jahve therein is not corroborated by Ezr 6:3, yet these two circumstances by no means justify Bertheau's conclusion, that "if Cyrus in this edict called the universal dominion of which he boasted a gift of the god whom he worshipped as the creator of heaven and earth, the Israelite translator, who could not designate this god by his Persian name, and who was persuaded that the God of Israel had given the kingdom to Cyrus, must have bestowed upon the supreme God, whom Cyrus mocked, the name of Jahve, the God of heaven. When, then, it might further have been said in the document, that Cyrus had resolved, not without the consent of the supreme God, to provide for the rebuilding of the temple at Jerusalem, - and such a reference to the supreme God might well occur in the announcement of a royal resolution in a decree of Cyrus, - the Israelite translator could not again but conclude that Cyrus referred to Jahve, and that Jahve had commanded him to provide for the building of the temple." For if Cyrus found himself impelled to the resolution of building a temple to the God of heaven in Jerusalem, i.e., of causing the temple destroyed by Nebuchadnezzar to be rebuilt, he must have been acquainted with this God, have conceived a high respect for Him, and have honoured Him as the God of heaven. It was not possible that he should arrive at such a resolution by faith in Ahuramazd, but only by means of facts which had inspired him with reverence for the God of Israel. It is this consideration which bestows upon the statement of Josephus, Antt. xi. 1. 1, - that Cyrus was, by means of the predictions of Isaiah, Isa 41:25., Isa 44:28; Isa 45:1., who had prophesied of him by name 200 years before, brought to the conviction that the God of the Jews was the Most High God, and was on this account impelled to this resolution, - so high a degree of probability that we cannot but esteem its essence as historical. For when we consider the position held by Daniel at the court of Darius the Mede, the father-in-law of Cyrus, - that he was there elevated to the rank of one of the three presidents set over the 120 satraps of the realm, placed in the closest relation with the king, and highly esteemed by him (Dan 6), - we are perfectly justified in adopting the opinion that Cyrus had been made acquainted with the God of the Jews, and with the prophecies of Isaiah concerning Coresh, by Daniel. (Note: Hence not only ancient expositors, but also in very recent times Pressel (Herzog's Realencycl. iii. p. 232), and A. Koehler, Haggai, p. 9, etc., defend the statement of Josephus, l.c., ταῖτ ̓ (viz., the previously quoted prophecy, Isa 44:28) οὖν ἀναγνόντα καὶ θαυμάσαντα τὸ θεῖον ὁρμή τις ἔλαβε καὶ φιλοτιμία ποιῆσαι τὰ γεγραμμένα, as historically authentic. Pressel remarks, "that Holy Scripture shows what it was that made so favourable an impression upon Cyrus, by relating the rle played by Daniel at the overthrow of the Babylonian monarchy, Dan 5:28, Dan 5:30. What wonder was it that the fulfiller of this prediction should have felt himself attracted towards the prophet who uttered it, and should willingly restore the vessels which Belshazzar had that night committed the sin of polluting?" etc. The remark of Bertheau, on the contrary, "that history knows of no Cyrus who consciously and voluntarily honours Jahve the God of Israel, and consciously and voluntarily receives and executes the commands of this God," is one of the arbitrary dicta of neological criticism.) Granting, then, that the edict of Cyrus may have been composed in the current language of the realm, and not rendered word for word in Hebrew by the biblical author of the present narrative, its essential contents are nevertheless faithfully reproduced; and there are not sufficient grounds even for the view that the God who had inspired Cyrus with this resolution was in the royal edict designated only as the God of heaven, and not expressly called Jahve. Why may not Cyrus have designated the God of heaven, to whom as the God of the Jews he had resolved to build a temple in Jerusalem, also by His name Jahve? According to polytheistic notions, the worship of this God might be combined with the worship of Ahuramazd as the supreme God of the Persians. - On וגו עלי פּקד, J. H. Mich. well remarks: Mandavit mihi, nimirum dudum ante per Jesajam Isa 44:24-28, Isa 45:1-13, forte etiam per Danielem, qui annum hunc Cyri primum vivendo attigit (Dan 1:21; Dan 7:1) et Susis in Perside vixit Dan 8:2 (in saying which, he only infers too much from the last passage; see on Dan 8:2). Ezr 1:3 In conformity with the command of God, Cyrus not only invites the Jews to return to Jerusalem, and to rebuild the temple, but also requires all his subjects to assist the returning Jews, and to give free-will offerings for the temple. מי בכם, who among you of all his people, refers to all those subjects of his realm to whom the decree was to be made known; and all the people of Jahve is the whole nation of Israel, and not Judah only, although, according to Ezr 1:5, it was mainly those only who belonged to Judah that availed themselves of this royal permission. עמּו אלהיו יהי, his God be with him, is a wish for a blessing: comp. Jos 1:17; 1 Esdras 2:5, ἔστω; while in Ch2 36:23 we find, on the other hand, יהוה for יהי. This wish is followed by the summons to go up to Jerusalem and to build the temple, the reason for which is then expressed by the sentence, "He is the God which is in Jerusalem." Ezr 1:4 וגו וכל־הנּשׁאר are all belonging to the people of God in the provinces of Babylon, all the captives still living: comp. Neh 1:2.; Hagg. Ezr 2:3. These words stand first in an absolute sense, and וגו מכּל־מּקמות belongs to what follows: In all places where he (i.e., each man) sojourneth, let the men of his place help him with gold, etc. The men of his place are the non-Israelite inhabitants of the place. נשּׂא, to assist, like Kg1 9:1. רכוּשׁ specified, besides gold, silver, and cattle, means moveable, various kinds. עם־הנּדבה, with, besides the free-will offering, i.e., as well as the same, and is therefore supplied in Ezr 1:6 by על לבד. Free-will offerings for the temple might also be gold, silver, and vessels: comp. Ezr 8:28; Exo 35:21.
 
+## 1:1 :: poole
+In the first year of Cyrus king of Persia, to wit, of his empire or reign in Babylon; for he had now been king of Persia for many years. Stirred up the spirit of Cyrus, i.e. put into him a mind and will to his work.
+
+## 1:1 :: barnes
+By the first year of Cyrus is to be understood the first year of his sovereignty over the Jews, or 538 B.C.
+
+## 1:1 :: clarke
+THE BOOK OF EZRA
+
+Chronological Notes relative to this Book
+
+-Year from the Creation, according to Archbishop Usher, whose system of chronology is most generally received, 3468.
+
+-Year before the birth of Christ, 532.
+
+-Year before the vulgar era of Christ's nativity, 536.
+
+-Year of the Julian Period, 4178.
+
+-Year since the flood of Noah, according to the English Bible, 1812.
+
+-Year of the Cali Yuga, or Indian era of the Deluge, 2566.
+
+-Year from the vocation of Abram, 1386.
+
+-Year from the destruction of Troy, 649. This we collect from three passages in Dionysius of Halicarnassus, (who flourished in the Augustan ages) which state that an interval of four hundred and thirty-two years elapsed from the destruction of Troy to the building of Rome.
+
+-Year from the foundation of Solomon's temple, 475.
+
+-Year since the division of Solomon's monarchy into the kingdoms of Israel and Judah, 439.
+
+-Year of the era of Iphitus, who re-established the Olympic games, three hundred and thirty-eight years after their institution by Hercules, or about eight hundred and eighty-four years before the commencement of the Christian era, 349.
+
+-Year since the conquest of Coroebus at Elis, usually styled the first Olympiad, (being the twenty-eighth Olympiad after their re-establishment by Iphitus,) 241.
+
+-First year of the sixty-first Olympiad.
+
+-Year of the Varronian or generally received era of the building of Rome, 218. This is upon the supposition that Rome was built in the last year of the sixth Olympiad.
+
+-Year from the building of Rome, according to Cato and the Fasti Consulares, 217. Dionysius of Halicarnassus follows this account; for he says that the metropolis of the Roman work was built in the first year of the sixth Olympiad, which was the first year of Charops, the first decennial archon of the Athenians.
+
+-Year from the building of Rome, according to Polybius, 216.
+
+-Year from the building of Rome, according to Fabius Pictor, who lived about two hundred and twenty-five years before the Christian era, 212.
+
+-Year of the Nabonassarean era, 212.
+
+-Year since the destruction of the kingdom of Israel by Shalmaneser, king of Assyria, 186.
+
+-Year from the destruction of Solomon's temple by Nebuchadnezzar, king of Babylon, 53.
+
+-Year of Servius Tullius, the sixth king of the Romans, and father-in-law of Tarquin the Proud, 43.
+
+-Year of Ariston, king of Lacedaemon, and of the family of the Proclidae, or Eurypontidae, 29.
+
+-Year of Anaxandrides, king of Lacedaemon, and of the family of the Eurysthenidae, or Agidae, 28.
+
+N. B. The kings of the Lacedaemonians of the families of the Proclidae and the Eurysthenidae sat on the throne together for several hundred years.
+
+-Year of Amyntas, the ninth king of the Macedonians, 12.
+
+-Year of the reign of Cyrus, computing from the year in which he dethroned his grandfather Astyages, the last king of Media, 24. But this was only his first year, if with the Holy Scriptures, as well as Xenophon in the eighth book of his Institutes, we compute the years of his reign from the time in which he was put in possession of the whole Eastern empire. See Ezr 1:1.
+
+-Year of the Babylonish captivity, 70. The years of this captivity are generally reckoned from 606 B.C., when Jehoiakim king of Judah was put in chains to be carried to Babylon; and are supposed to be terminated by the edict of Cyrus to rebuild the temple at Jerusalem. But others are of opinion that the seventy years' captivity are to be computed from the total destruction of the Jewish monarchy; and that they reach down to the second year of Darius king of Persia, at which time Zerubbabel and Joshua were encouraged by the prophets Haggai and Zechariah to proceed with the rebuilding of the temple.
+
+CHAPTER I
+
+The proclamation of Cyrus for the rebuilding of the temple, 1-4.
+
+The people provide for their return, 5, 6.
+
+Cyrus restores to Sheshbazzar the vessels taken by
+
+Nebuchadnezzar out of the temple of Solomon, 7-11.
+
+In the introduction to this book the reader will find the history of Ezra detailed at considerable length. It is only necessary to say here that he is generally allowed among the Jews to have been of the sacerdotal family, and therefore he is called οιερευς, the priest by the Septuagint. Among the rabbins he passes for a most extraordinary critic, Divinely authorized to collect and arrange the different portions of the sacred writings, and digest them into a system. How far all they say on this subject is true, we cannot tell; he was, beyond all controversy, a very eminent man; and in all that he did, acted under the immediate direction and inspiration of the Almighty.
+
+This history contains the transactions of about eighty-two years; from the first year of Cyrus in Babylon, according to Archbishop Usher, A.M. 3468, to the nineteenth year of Ardsheer Diraz Dest, or Artaxerxes Longimanus, who sent Nehemiah to Jerusalem, about A.M. 3550. For all other particulars, see the introduction.
+
+NOTES ON CHAP. I
+
+Verse 1. Now in the first year] This is word for word with the two last verses of the preceding book; which stand here in their proper place and connection, but there are entirely destitute of chronological connection and reference.
+
+Cyrus] This prince, so eminent in antiquity, is said to have been the son of Cambyses king of Persia, and Mandane, daughter of Astyages king of the Medes; and was born about six hundred years before Christ. Josephus accounts for his partiality to the Jews from this circumstance; that he was shown the places in Isaiah the prophet where he is mentioned by name, and his exploits and conquests foretold: see Isa 44:28; Isa 45:1, c. Finding himself thus distinguished by the God of the Jews, he was anxious to give him proofs of his gratitude in return and so made the decree in favour of the Jews, restored their sacred vessels, gave them liberty to return to their own land, and encouraged them to rebuild the temple of Jehovah, c.
+
+It is very probable that when Cyrus took Babylon he found Daniel there, who had been long famed as one of the wisest ministers of state in all the East and it is most likely that it was this person who pointed out to him the prophecy of Isaiah, and gave him those farther intimations relative to the Divine will which were revealed to himself. Of his death there are contradictory accounts. Herodotus says, that having turned his arms against the Massagetes, and killed the son of Tomyris their queen, the mother, impatient to avenge the death of her son, sent him a defiance; promised to glut him with blood; and, having attacked him, pretended to be worsted and to fly; and thus she drew him and his army into an ambuscade, where he was routed and slain, and a considerable part of his army destroyed. The enraged queen having found his body, cut off his head, and threw it into a vessel full of human blood, with this most bitter sarcasm: -
+
+Ευ μεν, εμευ ζωσης τε και νικωσης ες μαχην,
+
+απωλεσας παιδα τον εμον, ἑλων δολῳ· σε δ' εγω,
+
+καταπερ ηπειλησα, αἱματος κορεσω. - HEROD. Clio, c. 214.
+
+"Although living and victorious, thou hast destroyed me in slaying my son, whom thou hast overcome by deceit; but, as I have threatened, I will now slake thy thirst with blood."
+
+Cyrus, thy thirst was blood, now drink thy fill.
+
+By-Jeremiah] This prophet, Jer 25:12; Jer 29:11, had foretold that the Babylonish captivity should last only seventy years: these were now ended; Cyrus had given the Jews permission and encouragement to return to Judea, and rebuild the temple of the Lord; and thus the prediction of Jeremiah was fulfilled.
+
+## 1:1 :: trapp
+Ezra 1:1 Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and [put it] also in writing, saying,
+
+Ver. 1. Now] Heb. And; for the former history, recorded in the Chronicles, is continued by Ezra, that ready scribe, and perfect in the law, Ezra 7:6. Yet not so prompt or perfect can I deem him, as that he should, by memory, restore the Bible that was burnt, together with the temple, by the Babylonians. And yet that was the opinion of many ancients, grounded upon some passages in that Apocryphal Esdras (Irenae., Tertull., Clem. Alex., Jerome, Aug., Euseb.). We read also of one Johannes Gatius Ciphaleditanus, who, out of the vain confidence of his learning and memory, was wont to give out, that if the Holy Scripture should be lost out of the world, he would not doubt, by God’s grace, to restore it whole again. Of Cranmer indeed (a far better man, and a profounder divine) it is storied, that he had memorised most of the New Testament by heart. And of Beza, that, being more than eighty years of age, he could say perfectly, without the book, any Greek chapter in St Paul’s Epistles (Mr Leigh, Annot. on John 5:39).
+
+In the first year] Heb. In the one year. The Hebrews oft use one for first. So do also the apostles in Greek, Matthew 28:1-20 : John 20:1; John 20:19 1 Corinthians 16:1-24 : 2 Kings 6:1; one being the first number; neither was it without a mystery that Pythagoras bade his scholars ever to have respect, εις μοναδα; as Moses also his, saying, "Hear, O Israel: The Lord our God is one Lord," Deuteronomy 6:4.
+
+Of Cyrus] Heb. Coresh, so named by God more than a hundred years before he was born, Isaiah 40:28, and so honoured by the Persians (as the founder of their monarchy) that they liked the better of all that were hawk-nosed, like unto him. See the like of Josiah, 1 Kings 13:2. The Persian word signifieth a lord, or great prince, as Hen. Stephanus noteth; and thence the Greeks have their κυρος, authority, κυριος, lord; and we our word sir, as some will have it. Plutarch, in Artaxerxes, saith that the Persians call the sun Cyrus. And it may very well be so, for the Hebrews also call the sun הרס Cheres, from its glistering brightness.
+
+King of Persia] So he had been more than twenty years before this, and done many great exploits; but this was the first year of his empire, of his cosmocraty {Ruler of the world}, of the monarchy translated from the Babylonians to the Persians. The greatest kingdoms have their times and their turns, their rise and their ruin, when they shall live by fame only. Persia, having oft changed her masters since Cyrus, remaineth a flourishing kingdom to this day; but wholly Mahometan. Which abominable superstition the Turks received from them when, in the year 1030, they won that country under their Sultan Tangrolipix. Where it is hard to say, saith mine author, whether nation lost more, the Persians, by the loss of so great a kingdom, or the Turks, by embracing so great a vanity. To this day they acknowledge the Persians better Mahometans than themselves, which maketh the Turks far better soldiers upon the Christian than upon the Persian.
+
+That the word of the Lord] For it was he that spake by the mouth of his holy prophets, Luke 1:70, and his word cannot be broken, John 10:35, for he is the God of Amen, as the prophet David calleth him, Psalms 31:5; and all his promises are the issue of a most faithful and right will, void of all insincerity and falsehood, Proverbs 8:8.
+
+By the mouth of Jeremiah] That admirable preacher (as Keckerman calleth him), that most eminent prophet (as another), with whose writings, about this very restoration, Daniel consulted, and therehence collected, that the time was come, Daniel 9:2, which put him upon that heavenly prayer; for he knew that God’s promises must be put in suit; and it was to him that the angel afterwards said, I came for thy word, Daniel 10:14. God will come, according to his promise, but he will have his people’s prayers lead him. This liberty here granted to the Jews, after so long captivity, was the fruit of many prayers, founded upon the promise, Jeremiah 25:12; Jeremiah 29:10.
+
+Might be fulfilled] As indeed it was exactly by the death of Belshazzar, slain by Cyrus, who succeeded him: Daniel 5:30, "In that night was Belshazzar slain," because then exactly the seventy years were ended. So, for the same reason it is noted, Exodus 12:40-41, that at midnight the firstborn of Egypt were slain, because just then the four hundred or four hundred and thirty years foretold were expired. So punctual is God in keeping his word. It is not here, as with men, A day breaketh no square, &c., for he never faileth at his time.
+
+The Lord stirred up the spirit] It was the mighty and immediate work of God (in whose hand are the hearts of all, both kings and captives, lords and lowlies) to bring this wise and great prince, in the very first entrance into his monarchy, before things were fully settled, to dismiss so great and so united a people, in respect of their custom and religion, and so given to insurrection (as was generally held) into their own country, with such a fair and full patent. This was the Lord’s own work, and it was justly marvellous in the eyes of his people; who could hardly believe their own eyes, but were for a while like those who dream. Then was their mouth filled with laughter, and their tongue with singing, &c., Psalms 126:1-2. Then was the great power and goodness of God, in stirring up Cyrus to do this, acknowledged. Then also was the king’s clemency and courtesy no less cried up and magnified than was that of Flaminius, the Roman general, at Athens, where, for delivering them from servitude, he was little less than deified; or that of our Queen Elizabeth, who, for her merciful returning home certain Italians that were taken prisoners in the eighty-eight invasion, was termed St. Elizabeth by some at Venice; whereof one told the Lord Carleton (afterwards Viscount Dorchester), being there ambassador, that although he was a Papist, yet he would never pray to any other saint but that St. Elizabeth.
+
+That he made proclamation] Heb. He caused a voice to pass, sc. by his messengers and ministers. The posts went out, being hastened by the king’s commandment, Esther 3:15, even those Angarii. The Lord Christ also proclaiming liberty to the captives, and the opening of the prison to them that are bound, Isaiah 61:1, causeth his word to run and to be glorified, to spread like a sunbeam, as Eusebius saith the gospel did at first; to be carried as on eagles’ wings, or on angels’ wings, as it was through all Christendom, when Luther first sent forth his book, De Captivitate Babylonica, of the Babylonish Captivity.
+
+And put it also in writing] That it might be posted up, and everywhere published. Vox audita perit: littera scripta manet. Christ hath written for us also the great things of his law; and should they, then, be counted a strange thing? Hosea 8:12. {See Trapp on "Hosea 8:12"} His Gospel likewise he hath written to you that believe on the name of the Son of God, 1 John 5:13, and ponder his passion especially, which is, therefore, so particularly set down by four faithful witnesses, that men may get it written, not on the nails of their hands (as one once did), but upon the tables of their hearts, there to abide as a perpetual picture; Non scripta solum, sedet sculpta, as he said; that we therein beholding, as in a glass, the love of our Lord, might be changed into the same image, till our hearts became a very lump of love to him who "loved us, and washed us from our sins in his own blood, and made us kings and priests unto God and his Father," Revelation 1:5-6.
+
+## 1:1 :: wesley
+Fulfilled - Nebuchadnezzar carried many of the Jews into captivity in the first year of his reign (the fourth of Jehoiakim). He reigned forty - five years, his son Evil - merodach twenty - three, and his grandson Belshazzar, three years, which make up the seventy years foretold by Jeremiah. First year - Of his reign in Babylon: for he had been king of Persia for many years.
+
 ## 1:2 :: geneva
 (d) For he was chief monarch and had many nations under his dominion, which this heathen king confesses to have received from the living God.
 
@@ -44,6 +169,39 @@ The Lord God of heaven hath given me all the kingdoms of the earth--Though this 
 
 he hath charged me to build him an house at Jerusalem--The phraseology of this proclamation, independently of the express testimony of JOSEPHUS, affords indisputable evidence that Cyrus had seen (probably through means of Daniel, his venerable prime minister and favorite) those prophecies in which, two hundred years before he was born, his name, his victorious career, and the important services he should render to the Jews were distinctly foretold (Isa 44:28; Isa 46:1-4). The existence of predictions so remarkable led him to acknowledge that all his kingdoms were gifts bestowed on him by "the Lord God of heaven," and prompted him to fulfil the duty which had been laid upon him long before his birth. This was the source and origin of the great favor he showed to the Jews. The proclamation, though issued "in the first year of Cyrus" [Ezr 1:1], did not take effect till the year following.
 
+## 1:2 :: poole
+All the kingdoms of the earth, to wit, in those parts of the world; all that vast empire formerly under the Assyrians and Babylonians. The gift of which he ascribes to the great God, either by virtue of those common notions which were in the minds of the heathens, who though they worshipped idols, yet many of them did acknowledge a true and supreme God; or by that clear and express prophecy of Isaiah concerning him, Isa 44:28; 45:1,13, so long before he was born; which prophecy the Jews had doubtlessly showed him, which also carried a great evidence with it, especially to him, who was so highly gratified and encouraged by it; or by a special illumination which God vouchsafed to him, as he did to Nebuchadnezzar and Darius, and some others of the heathen princes.
+
+He hath charged me; either by his prophets, Isaiah formerly, or Daniel now; or by an inward suggestion to his mind.
+
+## 1:2 :: barnes
+The Lord God of heaven - Or, “Yahweh, the God of heaven.” In the original Persian, the document probably ran - “ Ormazd, the God of heaven.” The Hebrew transcript took “Yahweh” as the equivalent of “Ormazd.” The Persian notion of a single Supreme Being - Ahura-Mazda, “the much-knowing, or much-bestowing Spirit” - did, in fact, approach nearly to the Jewish conception of Yahweh.
+
+Hath given me all the kingdoms ... - There is a similar formula at the commencement of the great majority of Persian inscriptions.
+
+He hath charged me to build him an house - It is a reasonable conjecture that, on the capture of Babylon, Cyrus was brought into contact with Daniel, who drew his attention to the prophecy of Isaiah Isa 44:28; and that Cyrus accepted this prophecy as a “charge” to rebuild the temple.
+
+## 1:2 :: clarke
+Verse 2. The Lord God of heaven] It is not unworthy of remark, that in all the books written prior to the captivity, Jehovah is called The Lord of Hosts; but in all the books written after the captivity, as 2 Chronicles, Ezra Nehemiah, and Daniel, he is styled The God of Heaven. The words however have the same meaning.
+
+All the kingdoms of the earth. At this time the empire of the Medo-Persians was very extensive: according to ancient writers, Cyrus, at this time, reigned over the Medes, Persians, Hyrcanians, Armenians, Syrians, Assyrians, Arabians, Cappadocians, Phrygians, Lydians Phoenicians, Babylonians, Bactrians, Indians, Saci, Cilicians, Paphlagonians, Moriandrians, and many others. His empire extended on the EAST, to the Red Sea; on the NORTH, to the Euxine Sea; on the WEST, to the island of Cyprus and Egypt; and on the SOUTH, to Ethiopia.
+
+## 1:2 :: trapp
+Ezra 1:2 Thus saith Cyrus king of Persia, The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which [is] in Judah.
+
+Ver. 2. The Lord God of heaven hath given me] This good language Cyrus might well learn of Daniel, who flourished under his reign, Daniel 5:28, and probably acquainted him with the prophecies that went before of him, Isaiah 44:28; Isaiah 45:1. Jaddeus, the high priest, did the like, many years after, to Alexander the Great; who not only thereupon spared the Jews, but highly honoured them, as Josephus relateth. Here, then, we see this potentate of the earth giveth unto the Lord the glory due unto his name, Psalms 29:1-2, acknowledging him the blessed and only potentate, 1 Timothy 6:16. One that both is in the heavens, and also doeth whatsoever he pleaseth, both in heaven and in earth, Psalms 115:3; Psalms 135:6. The God of heaven, saith he, hath given me all the kingdoms of the earth. This was far better than that of Alexander the Great, whom, when Lysippus had pictured looking up to heaven with this posy, Iupiter asserui terrain mihi, tu assere ccelum, &c., Alexander was so delighted with it, that he proclaimed that none should take his picture but Lysippus (Plin. lib. 6, cap. 16).
+
+All the kingdoms of the earth] i.e. Many of them, so that he was Aυτοκρατωρ, a mighty monarch, an absolute emperor. But to be κοσμοκρατωρ, sole lord of the whole world, was never yet granted to any; though the great Cham of Cataia is reported to cause his trumpets to be sounded every day as soon as he hath dined, in token that he giveth leave to other princes of the earth (whom he supposeth to be his vassals) to go to dinner. And the proud Spaniard, who affecteth to be catholic monarch, was well laughed at by Sir Francis Drake and his company, for his device of a Pegasus, flying out of a globe of the earth set up in the Indies with this motto - totus non sufficit orbis. But he affecteth a universal monarchy; and so perhaps did Cyrus, which maketh him here speak so largely
+
+And he hath charged me] Et ipse commisit mihi, so Junius rendereth it. The word signifieth to visit one, either for the better or the worse. But according to the Chaldee and Syriac use, it signifieth to charge or command, as it is here, and 2 Chronicles 36:22, fitly rendered. But how knew Cyrus this charge of Almighty God, otherwise than by books? Like as Daniel (who probably showed him those prophecies of Isaiah concerning him) understood by Jeremiah 25:12; Jeremiah 29:10, that the seventy years’ captivity were accomplished; and by Ezekiel 31:1-3, &c. (which he had read, likely, and revolved) he was the better able to give a right interpretation of Nebuchadnezzar’s dream, Daniel 4:19-27.
+
+To build him an house at Jerusalem] i.e. To rebuild that which had been once built by Solomon (whence Hegesippus, not having the Hebrew tongue, will have Jerusalem so named; quasi ιερος Sολομωντος, Solomon’s temple), a stately house indeed, and one of the seven wonders of the world. For albeit it was but one hundred and twenty feet long, and forty feet broad, whereas the temple at Ephesus was two hundred forty and five feet long, and two hundred and twenty feet broad; yet for costly and choice materials, for intricate and exact workmanship, for spiritual employment, and for mystical signification, never was there the like edifice in the world. And happy had it been for Cyrus, it, laying aside all his warlike expeditions and achievements, he had wholly applied himself to the building of his holy house, and to the study of those things that there he might have learned for his soul’s health.
+
+Jerusalem, which is in Judah] Jerusalem was part of it in Judah, and part in the tribe of Benjamin. The house here mentioned, viz. the temple, stood in Benjamin, as was foretold it should by Moses, four hundred and forty years before it was first built by Solomon, Deuteronomy 33:12, "And of Benjamin he said, The beloved of the Lord," that is, Benjamin, his darling, "shall dwell in safety by him; and the Lord shall cover him all the day long, and he shall dwell between his shoulders," that is, betwixt those two mountains, Moriah and Sion, wherein the temple was built. Now because Benjamin was the least of all the tribes of Israel, and because so much of it as lay within Judah {Joshua 19:1; Joshua 19:9} was comprised under Judah, {1 Kings 11:13} therefore is the temple here said to be in "Jerusalem, which is in Judah." Hereby also this Jerusalem in Judah is distinguished from any other Jerusalem, if there were any place in the world so called besides. We read of Pope Sylvester II. (who sold his soul to the devil for the popedom), that, saying mass in a certain church in Rome, called Jerusalem, he fell suddenly into a fever, whereof he died, the devil claiming his own; for the bargain between them was, that he should continue pope till he sang mass in Jerusalem: and now intellexit se a Diabolo amphibolia vocis circumventum: little dreamed the pope of any other Jerusalem but this in Judah, and this cost him his life, A.D. 1003. Eusebius telleth us (Lib. 5, cap. 17) that Montanus, the haeresiarch, called his Pepuza and Tymium (two pelting parishes in Phrygia) Jerusalem; as if they had been the only churches in the world. Hofman, the Anabaptist, had the like conceit of Strasburg, in Germany, and Becold, of Munster; both which places they called the new Jerusalem.
+
+## 1:2 :: wesley
+All, &c. - In those parts of the world; all that vast empire formerly under the Assyrians and Babylonians. The gift of which he ascribes to the great God; by that express prophecy of Isaiah concerning him, Isa 44:28 45:1,13, so long before he was born; which prophecy the Jews had doubtlessly shewed him, which also carried a great evidence with it, especially to him who was so highly encouraged by it: or by a special illumination which God vouchsafed to him, as he did to Nebuchadnezzar and Darius, and some other Heathen princes.
+
 ## 1:3 :: gill
 Who is there among you of all his people?.... The people of God, the Israelites, as well of the ten tribes, as of the two of Judah and Benjamin; for this edict was published throughout all his dominions, where were the one as well as the other:
 
@@ -56,6 +214,28 @@ which is in Jerusalem; who has been in former times, and is to be worshipped the
 ## 1:3 :: jfb
 Who is there among you of all his people--The purport of the edict was to grant full permission to those Jewish exiles, in every part of his kingdom, who chose, to return to their own country, as well as to recommend those of their countrymen who remained to aid the poor and feeble on their way, and contribute liberally towards the rebuilding of the temple.
 
+## 1:3 :: poole
+Of all his people, to wit, of Israel. A material clause; by virtue of which they justly refused the help of those aliens who pretended to join with them in the building, Ezr 4:2,3.
+
+His God be with him; let his God help him, as I also shall do.
+
+Which is in Jerusalem, or only
+
+in Jerusalem, as it is in the Hebrew. So it notes the place where he allows and requires them to build it.
+
+## 1:3 :: trapp
+Ezra 1:3 Who [is there] among you of all his people? his God be with him, and let him go up to Jerusalem, which [is] in Judah, and build the house of the LORD God of Israel, (he [is] the God,) which [is] in Jerusalem.
+
+Ver. 3. Who is there among you of all his people?] Many there were among them that affirmed deeply of being the people of God, who yet ( tanquam monstra marina) passed by this proclamation with a deaf ear; and preferring haram domesticam arae dominicae, a swine sty before a sanctuary, chose rather to abide in Babylon, and there to dwell amongst plants and hedges, 1 Chronicles 4:23, making pots for the king’s garden, than to go up to Jerusalem. So that, besides this O yes, by the king, God was fain to cry, "Ho, ho, come forth, and flee from the land of the north." "Deliver thyself, O Zion, that dwellest with the daughter of Babylon," Zechariah 2:6-7. "Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction," Micah 2:10. Look how the eagle hath much ado to get her young ones out of the nest, pricking and beating them with her wings and talons; so was it here: and neither so could the Lord prevail with the most of them, being as loth to depart as Lot was out of Sodom, vel canis ab uncto corio, or a dog from a fat morsel.
+
+His God be with him] And then he needs no better company, no greater happiness; for he is sure of a confluence of all comforts, of all that heart can wish or need require. Tua praesentia, Domine, Laurentio ipsam craticulam fecit dulcem, saith an ancient, Thy presence sweeteneth all our occurrences (Aug.). This was, therefore, a good wish of King Cyrus; neither did he therein any disservice to himself; for God hath promised to bless those that bless any of his, Genesis 12:3, and not to let a good wish to such go unrewarded, 2 Corinthians 13:9.
+
+Let him go up and build, &c.] As God had charged him, Ezra 1:2, so doth he them. And it is as if he should have said with that father (Bernard), Unless I stir up your hearts, as the Lord hath done mine, unless I lay God’s charge upon you to set strenuously upon this service of his, Vobis erit damnosum, mihi periculosum. Timeo itaque damnum vestrum, timeo damnationem meam, si tacuero. If now you go not up upon so great encouragement, God will surely meet with you.
+
+He is the God] The only true God, John 17:3, none like him, Micah 7:18. "The Lord your God is God of gods, and Lord of lords, a great God, a mighty and a terrible," Deuteronomy 10:17. Is it not fit, therefore, that he have a temple, a place of Divine worship, which the heathens deny not to their dunghill deities?
+
+Which is in Jerusalem] The city of the great King, where he kept his court, and afforded his special presence, not of grace only in his ordinances, but of glory also sometimes in his holy temple, 2 Chronicles 5:14, as in another heaven.
+
 ## 1:4 :: geneva
 (e) If any through poverty were not able to return, the king's commission was that he should be furnished with all he needed. (f) Which they themselves should send for the repairing of the temple.
 
@@ -65,6 +245,40 @@ And whosoever remaineth in any place where he sojourneth,.... Is left behind, an
 let the men of his place keep him with silver, and with gold, and with goods, and with beasts; with money to bear the expenses of his journey, with goods to furnish his house, or trade with, when he came to Judea, and with cattle to carry him, and his goods, and to till the ground with, when he came thither; and the men exhorted to this are either the Gentiles that dwelt in the cities where these poor Jews were, or the richer Jews, who chose as yet not to go up until they saw how things would succeed; and are therefore called upon to assist their brethren who had a will, but not ability:
 
 besides the freewill offering for the house of God that is in Jerusalem: which they freely gave, and sent by them for the rebuilding of the temple.
+
+## 1:4 :: poole
+Whosoever remaineth; who, when his brethren were gone up, was desirous to go with them, but forced to tarry there for want of necessaries for his journey.
+
+Let the men of his place help him; I require my officers to take care that they may be supplied, either by the voluntary contributions of the people, or by a moderate tax to be laid either only upon those Jews who were resolved to stay, or upon the Gentiles also, which the Persian monarchs, being absolute, had a power to do; and which was the more reasonable, because the king himself submitted to it, and bore a great part of the burden, and because it was for the house of that great God to whom they all owed their present peace and great felicity.
+
+With silver and with gold, which upon this occasion I give you leave to transport.
+
+## 1:4 :: barnes
+Let the men of his place help him - i. e., “Let the pagan population help him” (see Ezr 1:6).
+
+The freewill offering - Probably that made by Cyrus himself Ezr 1:7-11.
+
+## 1:4 :: clarke
+Verse 4. Whosoever remaineth in any place] Every one was at liberty to go, but none was obliged to go. Thus their attachment to God was tried; he whose heart was right with God went; he who was comfortably settled in Babylon, might go if he chose. Those who did not go, were commanded to assist their brethren who went.
+
+## 1:4 :: trapp
+Ezra 1:4 And whosoever remaineth in any place where he sojourneth, let the men of his place help him with silver, and with gold, and with goods, and with beasts, beside the freewill offering for the house of God that [is] in Jerusalem.
+
+Ver. 4. And whosoever remaineth in any place where he sojourneth] Heb. Gershom. A name that Moses gave his eldest son born in his banishment; for he said, "I have been a stranger in a strange land," Exodus 2:22. These poor captives had been longer so than Moses in Midian, and met with more hard measure, Psalms 137:1; Psalms 137:8. But as those who are born in hell know no other heaven (as the proverb is), so fared it not with a few of these; loth to be at the pains and run the hazard of a voyage to the Holy Land. A little with ease is held best. Let us, who are strangers here, haste homeward, heavenward. Some of these poor Jews had a mind to return, but wanted means. For these necessitous people the king takes care and course here, that they be supplied and set forward on their journey, after a godly sort, or worthy of God, as St John phraseth it, 3 John 1:6, who else will require it.
+
+Let the men of his place] Whether Jews or proselytes, brethren by race, grace, or place only.
+
+Help him with silver] Heb. Give him a lift out of the dust, as Job’s friends did him off the dunghill; as Joseph did his brethren when he filled their bags, and returned them their moneys; and as all Christians are bound and bid to support or shore up their weaker brethren, 1 Thessalonians 5:14 (Aντεχεσθε των ασθενων).
+
+With silver, and with gold] These are notable good levers at a dead lift in this present world where money bears the mastery, and answereth all things, Ecclesiastes 10:14, a satisfactory answer it giveth to whatsoever is desired or demanded. He that helpeth a man, therefore, in his necessity with silver and gold is a friend indeed. Let a man make God his friend, and then (saith Eliphaz) the Almighty shall be his gold, and he shall have plenty of silver, Job 22:25; Jacob shall be sure of so much as shall bring him to his journey’s end, a sufficiency, if not a superfluity, of all things needful to life and godliness.
+
+And with goods] Heb. Recush (whence haply our English words riches and cash), chattels, movables, gathered substance, as the word signifieth, which whosoever he was that first called substance was utterly mistaken; sith wisdom only (that is, godliness) is durable substance, Proverbs 8:21. Wealth is but a semblance, Proverbs 23:5 1 Corinthians 7:31 And he that first called riches goods was a better husband than divine. But it may be thought the most are such husbands; since the common cry is, Who will show us any good? a good booty, a good bargain, a good beast? &c., Psalms 4:6. That one thing necessary, that is both Bonum hominis, the good of man, Micah 6:8, and Totum hominis, the whole of man, Ecclesiastes 12:13, lieth wholly neglected by the most.
+
+And with beasts] Those most serviceable creatures, both ad esum and ad usum, for food and other uses, as sheep, horses, camels, dromedaries, swift, patient, painful.
+
+Besides the freewill offering] Which the king presumeth all God’s free-hearted people (volunteers, every soul of them, Psalms 110:3) will be most forward unto in so good a work, so acceptable a service. See Leviticus 5:6; Leviticus 5:12; Leviticus 14:10; Leviticus 14:21; Leviticus 14:30. God straineth upon no man, Exodus 25:2; Exodus 35:5. Lex quaerit voluntarios, The law calleth for volunteers, saith Ambrose, see Isaiah 56:6 2 Corinthians 8:12; 2 Corinthians 9:7, and learn to come off roundly and readily in works of piety and charity; for else all is lost; since Virtus nolentium nulla est, unwilling service is nothing set by.
+
+That is in Jerusalem] This city he so often nameth, that he may seem delighted with the very mention of it; and to be of the same mind with those pious captives that vowed to prefer Jerusalem (that joy of the whole earth) before their chief joy, to make it ascend above the head of their joy, as the Hebrew hath it, Psalms 137:6. How then should it cheer up our hearts to think of heaven, and that we are written among the living in Jerusalem, Isaiah 4:3; fellow-citizens with the saints, and of the household of heaven, Ephesians 2:19.
 
 ## 1:5 :: henry
 We are here told, I. How Cyrus's proclamation succeeded with others. 1. He having given leave to the Jews to go up to Jerusalem, many of them went up accordingly, Ezr 1:5. The leaders herein were the chief of the fathers of Judah and Benjamin, eminent and experienced men, from whom it might justly be expected that, as they were above their brethren in dignity, so they should go before them in duty. The priests and Levites were (as became them) with the first that set their faces again towards Zion. If any good work is to be done, let ministers lead in it. Those that accompanied them were such as God had inclined to go up. The same God that had raised up the spirit of Cyrus to proclaim this liberty raised up their spirits to take the benefit of it; for it was done, not by might, nor by power, but by the Spirit of the Lord of hosts, Zac 4:6. The temptation perhaps was strong to some of them to stay in Babylon. They had convenient settlements there, had contracted an agreeable acquaintance with the neighbours, and were ready to say, It is good to be here. The discouragements of their return were many and great, the journey long, their wives and children unfit for travelling, their own land was to them a strange land, the road to it an unknown road. Go up to Jerusalem! And what should they do there? It was all in ruins, and in the midst of enemies to whom they would be an easy prey. Many were wrought upon by these considerations to stay in Babylon, at least not to go with the first. But there were some that got over these difficulties, that ventured to break the ice, and feared not the lion in the way, the lion in the streets; and they were those whose spirits God raised. He, by his Spirit and grace, filled them with a generous ambition of liberty, a gracious affection to their own land, and a desire of the free and public exercise of their religion. Had God left them to themselves, and to the counsels of flesh and blood, they would have staid in Babylon; but he put it into their hearts to set their faces Zionward, and, as strangers, to ask the way thither (Jer 50:5); for they, being a new generation, went out like their father Abraham from this land of the Chaldees, not knowing whither they went, Heb 11:8. Note, Whatever good we do, it is owing purely to the grace of God, and he raises up our spirits to the doing of it, works in us both to will and to do. Our spirits naturally incline to this earth and to the things of it. If they move upwards, in any good affections or good actions, it is God that raises them. The call and offer of the gospel are like Cyrus's proclamation. Deliverance is preached to the captives, Luk 4:18. Those that are bound under the unrighteous dominion of sin, and bound over to the righteous judgment of God, may be made free by Jesus Christ. Whoever will, by repentance and faith, return to God, his duty to God, his happiness in God, Jesus Christ has opened the way for him, and let him go up out of the slavery of sin into the glorious liberty of the children of God. The offer is general to all. Christ makes it, in pursuance of the grant which the Father has made him of all power both in heaven and in earth (a much greater dominion than that given to Cyrus, Ezr 1:2) and of the charge given him to build God a house, to set him up a church in the world, a kingdom among men. Many that hear this joyful sound choose to sit still in Babylon, are in love with their sins and will not venture upon the difficulties of a holy life; but some there are that break through the discouragements, and resolve to build the house of God, to make heaven of their religion, whatever it cost them, and they are those whose spirit God has raised above the world and the flesh and whom he has made willing in the day of his power, Psa 110:3. Thus will the heavenly Canaan be replenished, though many perish in Babylon; and the gospel-offer will not be made in vain. 2. Cyrus having given order that their neighbours should help them, they did so, Ezr 1:6. All those that were about them furnished them with plate and goods to bear the charges of their journey, and to help them in building and furnishing both their own houses and God's temple. As the tabernacle was made of the spoils of Egypt, and the first temple built by the labours of the strangers, so the second by the contributions of the Chaldeans, all intimating the admission of the Gentiles into the church in due time. God can, where he pleases, incline the hearts of strangers to be kind to his people, and make those to strengthen their hands that have weakened them. The earth helped the woman. Besides what was willingly offered by the Jews themselves who staid behind, from a principle of love to God and his house, much was offered, as one may say, unwillingly by the Babylonians, who were influenced to do it by a divine power on their minds of which they themselves could give no account. How this proclamation was seconded by Cyrus himself. To give proof of the sincerity of his affection to the house of God, he not only released the people of God, but restored the vessels of the temple, Ezr 1:7, Ezr 1:8. Observe here, 1. How careful Providence was of the vessels of the temple, that they were not lost, melted down, or so mixed with other vessels that they could not be known, but that they were all now forthcoming. Such care God has of the living vessels of mercy, vessels of honour, of whom it is said (Ti2 2:19, Ti2 2:20), The Lord knows those that are his, and they shall none of them perish. 2. Though they had been put into an idol's temple, and probably used in the service of idols, yet they were given back, to be used for God. God will recover his own; and the spoil of the strong man armed shall be converted to the use of the conqueror. 3. Judah had a prince, even in captivity. Sheshbazzar, supposed to be the same with Zerubbabel, is here called prince of Judah; the Chaldeans called him Sheshbazzar, which signifies joy in tribulation; but among his own people he went by the name of Zerubbabel - a stranger in Babylon; so he looked upon himself, and considered Jerusalem his home, though, as Josephus says, he was captain of the life-guard to the king of Babylon. He took care of the affairs of the Jews, and had some authority over them, probably from the death of Jehoiachin, or Jeconiah, who made him his heir, he being of the house of David. 4. To him the sacred vessels were numbered out (Ezr 1:8), and he took care for their safe conveyance to Jerusalem, Ezr 1:11. It would encourage them to build the temple that they had so much rich furniture ready to put into it when it was built. Though God's ordinances, like the vessels of the sanctuary, may be corrupted and profaned by the New Testament Babylon, they shall, in due time, be restored to their primitive use and intention; for not one jot or tittle of divine institution shall fall to the ground.
@@ -82,6 +296,28 @@ Then rose up the chief of the fathers, &c.--The paternal and ecclesiastical chie
 ## 1:5 :: keil_delitzsch
 In consequence of this royal summons, the heads of the houses of Judah and Benjamin, of the priests and Levites, - in short, all whose spirit God stirred up, - rose to go up to build the house of God. The ל in לכל serves to comprise the remaining persons, and may therefore be rendered by, in short, or namely; comp. Ewald, 310, a. The relative sentence then depends upon כּל without אשׁר. The thought is: All the Jews were called upon to return, but those only obeyed the call whom God made willing to build the temple at Jerusalem, i.e., whom the religious craving of their hearts impelled thereto. For, as Josephus says, Antt. xi. 1: πολλοὶ κατέμειναν ἐν τῇ Βαβυλῶνι τὰ κτήματα καταλιπεῖν οὐ θέλοντες. Ezr 1:6 All their surrounders assisted them with gifts. The surrounders are the people of the places where Jews were making preparations for returning; chiefly, therefore, their heathen neighbours (Ezr 1:4), but also those Jews who remained in Babylon. חזּקוּ בידיהם is not identical in meaning with יד חזּק, to strengthen, e.g., Jer 23:14; Neh 2:18; but with החזיק בּיד, the Piel here standing instead of the elsewhere usual Hiphil: to grasp by the hand, i.e., to assist; comp. Lev 25:34. על לבד, separated to, besides; elsewhere joined with מן, Exo 12:37, etc. התנדּב connected with כּל without אשׁר, as the verbum fin. in Ezr 1:5, Ch1 29:3, and elsewhere. האלהים לבית must, according to Ezr 1:4, be supplied mentally; comp. Ezr 2:68; Ezr 3:5; Ch1 29:9, Ch1 29:17.
 
+## 1:5 :: poole
+The chief of the fathers of Judah and Benjamin; and with them some of other tribes, as appears from 1Ch 9:3; but these only are named, because they were most considerable for number and quality.
+
+Whose spirit God had raised to go up; to whom God had given that pious disposition, and that fortitude and resolution, which it required to break through their difficulties, which were great and many, such as their present penury, the length, and hazards, and costliness of the journey, their settlements in comfortable habitations, their dispersion in several and distant places, which hindered the conjunction of their counsels and actions, the multitude of their enemies, the actual possession of their country by others, the great backwardness of many of their own brethren to go with them, and many other discouragements.
+
+## 1:5 :: barnes
+Only a portion of the Israelites took advantage of the permission of Cyrus. Many remained in Babylon, since they were disinclined to relinquish their property. They who returned were persons whom God had especially stirred up to make sacrifices for His glory.
+
+## 1:5 :: trapp
+Ezra 1:5 Then rose up the chief of the fathers of Judah and Benjamin, and the priests, and the Levites, with all [them] whose spirit God had raised, to go up to build the house of the LORD which [is] in Jerusalem.
+
+Ver. 5. Then rose up the chief of the fathers] Those, who are therefore crowned and chronicled in the next chapter. Those magnates magnites, that drew on others by their example. Those Viri gregis, he-goats before the flocks, men of public places and authority, active for reformation, who hearkened to that divine call, Jeremiah 50:8, "Remove out of the midst of Babylon, and go forth out of the land of the Chaldeans, and be as the he-goats before the flocks." These nobles arose, being roused and raised by that noble spirit of God, Psalms 51:12, that kingly spirit, the Chaldee rendereth it; such as was found in Araunah, that famous Jebusite, 2 Samuel 24:23 Zechariah 9:7; and is a quickening spirit in every good soul, causing them to make riddance, as Baruch did, Nehemiah 3:20, and to take long strides toward heaven, as Jacob did toward Padanaram, Genesis 28:5 for, Nescit tarda molimina spiritus sancti gratia, The spirit of grace knoweth no slow paces, but is quick of despatch (Ambrose). Up get these chieftains when once they hear, Surge, age, Summe Pater, as one said once to the bishop of Rome, exciting him to make war upon the Turk.
+
+And the priests, and the Levites] Fit it was that these should be of the first and most forward at temple work; whose proper employment it was to teach Jacob God’s judgments, and to put incense before him continually, Deuteronomy 33:10, to wait at the altar, and to be partakers with the altar, 1 Corinthians 9:13.
+
+With all them whose spirit God had raised up] Not of Judah and Benjamin only (those best of the tribes, and truest to their princes and principles), but also of Ephraim and Manasseh, 1 Chronicles 9:3, with Ezekiel 37:16-17; Ezekiel 37:21-22, even as many of the Israelites as were acted by God’s spirit of judgment and of burning, Isaiah 4:4, firing them up to a holy contention in so noble and necessary a business, and leading them into the land of uprightness, Psalms 143:10. The fruit of this good spirit is in all goodness and righteousness and truth, Ephesians 5:9; the work of it upon the sons of God who are led by it, Romans 8:14, is not only an external invitation by the word and sacraments, or a mere moral persuasion (Cyrus’s proclamation here would have availed but little with this people, if God had not moved their hearts), but an effectual drawing of the heart, whereby operating irresistibly, the sinner is converted; and whereby co-operating infallibly, he persevereth in grace unto the very end, John 6:44. This conduct of the Holy Spirit we must both earnestly beg with David, Psalms 143:10, and as carefully observe and obey his motions as ever David did the out goings of God in the tops of the mulberry trees, 1 Chronicles 14:15, for these are the sound of his goings, and the footsteps of his anointed, Psalms 89:51.
+
+To build the house of the Lord] This was what they aimed at, rather than their own liberty. Choice and excellent spirits can easily drown all self respects in the glory of God. It was the care of those good people in Joel’s days, that there might be a meat offering and a drink offering unto the Lord their God, whatever became of their own carcases, Joel 2:14. And when the daily sacrifice ceased by the tyranny of Antiochus, they looked upon it as an abomination of desolation, Daniel 9:27. The Jews at this day are very earnest to be rebuilding the destroyed temple at Jerusalem, out of their blind zeal; but they have neither any Cyrus to encourage them (Julian the apostate once did, in spite to the Christians, but it came to nothing) nor the Spirit of God to excite them to such an unwarrantable work.
+
+## 1:5 :: wesley
+Then rose up, &c. - These being a new generation, went out like their father Abraham, from this land of the Chaldees, not knowing whither they went.
+
 ## 1:6 :: geneva
 (g) The Babylonians and Chaldeans gave them these presents: thus rather than have the children of God be in need, he would stir the heart of the infidels to help them.
 
@@ -91,6 +327,28 @@ And all they that were about them,.... Their neighbours, the Chaldeans:
 strengthened their hands with vessels of silver, with gold, with goods, and with beasts, and with precious things; which they either did of themselves at their own motion, or by the direction and example of Cyrus, Ezra 1:4 and perhaps many of them to ingratiate themselves into the favour of their new monarch:
 
 besides all that was willingly offered: by the rich Jews, who thought fit, at least for the present, to remain in Babylon.
+
+## 1:6 :: poole
+Strengthened their hands; either because they had embraced, or at least favoured the Jewish religion, concerning which they were instructed by the Israelites that had now for a long time dwelt among them; or rather, that they might hereby gratify the king’s humour, and purchase his favour; for they perceived him to be hearty and forward in the work.
+
+## 1:6 :: clarke
+Verse 6. Vessels of silver] Articles of silver, gold, &c.
+
+## 1:6 :: trapp
+Ezra 1:6 And all they that [were] about them strengthened their hands with vessels of silver, with gold, with goods, and with beasts, and with precious things, beside all [that] was willingly offered.
+
+Ver. 6. And all they that were about them] Both their countrymen the Jews (that thought not good to themselves or not yet, till they should see further: there is none so wise as the sluggard, Proverbs 26:16), and others of the neighbourhood: for the Egyptians may lend jewels to the Israelites, dogs may lick Lazarus’s ulcers, and the earth may help the woman, by opening her mouth, and swallowing up the flood cast out after her by the dragon to drown her, Revelation 12:16.
+
+Strengthened their hands] Which else, for want of such support, would have hung down, and their feeble knees buckled under them, ere they had come to their own country; neither could they without such supplies have so comfortably carried on the work they went about. For, if wisdom be a defence, or a shadow, to those that have seen the sun (as in the former verse) and are scorched with the heat of it, so is money too, saith Solomon, Ecclesiastes 7:12; and though wisdom without wealth is good, yet it is better with inheritance, Ezra 1:11, which is not only an ornament, but an instrument of virtue. When men go on Virtute dace, comite fortuna, then it is well with them as it was with good Josiah, Jeremiah 22:15-16. But Agur would not be poor, lest he should be put upon ill courses, Proverbs 30:9, put to his shifts. Poor Hagar, when the water was spent in the bottle, cast the child under the shrubs, Genesis 21:15.
+
+With vessels of silver, with gold, with goods, and with beasts] See the note on Ezra 1:4. These are things that men do not usually so easily part with to others till they needs must. Euclio in the comedian sits abrood upon his heaps and hoards, and will not be drawn off. Shall Nabal take his bread and his flesh, and give it to those he knows not? 1 Samuel 25:23-31 Misers will as soon part with their blood as their gold; whence the Chaldees call their money dam, that is, blood. Many a man shows himself like the Cornish crow, which will steal a piece of money, and hiding it in some hole, will never help herself or any other with it afterwards. Hermocrates, being loth that any man should enjoy his goods after him, made himself, by his will, heir of his own goods. Athenaeus telleth of one, that at his death devoured many pieces of gold, and sewed the rest in his coat, commanding that they should be all buried with him. But these in the text seem to have been of the race of those Persians spoken of, Isaiah 13:17, which regarded not silver, and as for gold, they cared not much for it. Or if they were proselytes to the Church, then they had learned (with Tyrus, now also converted) to give over heaping and hoarding of wealth, and therewith to feed and clothe God’s poor saints; and so to furnish them for their journey to their Father’s house, that they may eat sufficiently, and have durable clothing, Isaiah 23:18. This was God’s work upon their hearts; and Quando Christus magister, quam cito discitur quod decatur? (Augustin.) Whereunto may be added, that Cyrus, who set forth this edict, as he was an absolute sovereign (and so his word went for a law), so he was a gracious and courteous prince, ita ut Patris nomen meruerit, so that he merited the name and title of Father of his Country, and might command anything of them.
+
+And with precious things] Even the very best of the best they had. The word signifieth praestantissimum et pretiosissimum in quocunque genere fructuum, metallorum, gemmarum, vestium, the choicest and chiefest of all kind of commodities. Such as Eliezer gave to Rebekah and her brother, Genesis 24:53, and as Jehoshaphat gave his younger son, 2 Chronicles 21:3. For the purchase of the pearl of price, the wise merchant makes a thorough sale of all. Barnabas parteth with his lands, Zaccheus with his goods, Matthew with his meat, the centurion with his money, to build those synagogues that wicked Antiochus had thrown down; and these in the text, with their most precious things, to refurnish that temple that Nebuchadnezzar had burnt.
+
+Beside all that was willingly offered] A freewill offering then there was {Ezra 1:4} brought in by God’s willing people, Psalms 110:3, that wait for God’s law, as Isaiah 42:8-9, and hold with that ancient, that it is nimis augusta innocentia ad legem bonum esse, to do no more service to God than needs must, to get so much grace only as will keep life and soul together (that is, soul and hell asunder), this they judge to be a low and unworthy strain of some good people. David voweth freewill offerings often, and could beteem God a great deal more love and service than he is able to perform to him, Psalms 5:6 1 Chronicles 29:8-9. Those good souls, Zechariah 8:21, call upon themselves and one another to be continually going before the Lord, and to seek the Lord of hosts: I (saith each for himself) will go also. Hannah went up with her husband every year to the feast, 1 Samuel 1:4; 1 Samuel 1:21; so did the Virgin Mary to the passover with her son Jesus, Luke 2:41-42; yet none were expressly commanded so to do but males, and those also nothing under twenty years of age, as fit to be numbered, Exodus 30:14. So those among us that hear weekday sermons, as Mary did, Luke 10:42, and many other good people in our Saviour’s days, Luke 19:47-48; Luke 21:37-38. Hereby we shall show our love, and do a service highly accepted in heaven.
+
+## 1:6 :: wesley
+Strengthened their hands - God can, when he pleases, incline the hearts of strangers to be kind to his people; yea, make those strengthen their hands, who formerly weakened them.
 
 ## 1:7 :: gill
 And Cyrus brought forth the vessels of the house of the Lord,.... Or ordered them to be brought forth:
@@ -107,6 +365,38 @@ Cyrus . . . brought forth the vessels of the house of the Lord--Though it is sai
 ## 1:7 :: keil_delitzsch
 King Cyrus, moreover, caused those sacred vessels of the temple which had been carried away by Nebuchadnezzar to be brought forth, and delivered them by the hand of his treasurer to Sheshbazzar, the prince of Judah, for the use of the house of God which was about to be built. הוציא, to fetch out from the royal treasury. The "vessels of the house of Jahve" are the gold and silver vessels of the temple which Nebuchadnezzar, at the first taking of Jerusalem in the reign of Jehoiakim, carried away to Babylon, and lodged in the treasure-house of his god (Ch2 36:7 and Dan 1:2). For those which he took at its second conquest were broken up (Kg2 24:13); and the other gold and silver goods which, as well as the large brazen implements, were taken at the third conquest, and the destruction of the temple (Kg2 25:14.; Jer 52:18.), would hardly have been preserved by the Chaldeans, but rather made use of as valuable booty. Ezr 1:8 Cyrus delivered these vessels יד על, into the hand of the treasurer, to whose care they were entrusted; i.e., placed them under his inspection, that they might be faithfully restored. ממרדת is Mithridates. נּזבּר, answering to the Zend gazabara, means treasurer (see comm. on Dan. p. 514, note 4). This officer counted them out to the prince of Judah Sheshbazzar, undoubtedly the Chaldee name of Zerubbabel. For, according to Ezr 5:14, Ezr 5:16, שׁשׁבּצּר was the governor (פּחה) placed by Cyrus over the new community in Judah and Jerusalem, and who, according to Ezr 1:11 of the present chapter, returned to Jerusalem at the head of those who departed from Babylon; while we are informed (Ezr 2:2; Ezr 3:1, Ezr 3:8, and Ezr 4:3; Ezr 5:2) that Zerubbabel was not only at the head of the returning Jews, but also presided as secular ruler over the settlement of the community in Judah and Jerusalem. The identity of Sheshbazzar with Zerubbabel, which has been objected to by Schrader and Nldeke, is placed beyond a doubt by a comparison of Ezr 5:16 with Ezr 3:8, etc., Ezr 5:2 : for in Ezr 5:16 Sheshbazzar is named as he who laid the foundation of the new temple in Jerusalem; and this, according to Ezr 5:2 and Ezr 3:8, was done by Zerubbabel. The view, too, that Zerubbabel, besides this his Hebrew name, had, as the official of the Persian king, also a Chaldee name, is in complete analogy with the case of Daniel and his three companions, who, on being taken into the service of the Babylonian king, received Chaldee names (Dan 1:7). Zerubbabel, moreover, seems, even before his appointment of פּחה to the Jewish community in Judah, to have held some office in either the Babylonian or Persian Court or State; for Cyrus would hardly have entrusted this office to any private individual among the Jews. The meaning of the word שׁשׁבּצּר is not yet ascertained: in the lxx it is written Σασαβασάρ, Σαβαχασάρ, and Σαναβάσσαρος; 1 Esdras has Σαμανασσάρ, or, according to better MSS, Σαναβασσάρ; and Josephus, l.c., Ἀβασσάρ. Ezr 1:9-10 The enumeration of the vessels: 1. אגרטלים of gold 30, and of silver 1000. The word occurs only here, and is translated in the Septuagint ψυκτῆρες; in 1 Esdr. 2:11, σπονδεῖα. The Talmudic explanation of Aben Ezra, "vessels for collecting the blood of the sacrificed lambs," is derived from אגר, to collect, and טלה, a lamb, but is certainly untenable. עגרטל is probably connected with Arab. qarṭallah, the rabbinical קרטיל, the Syriac karṭālā', the Greek κάρταλλος or κάρταλος, a basket (according to Suidas), κάρταλος having no etymology in Greek; but can hardly be derived, as by Meier, hebr. Wurzelwrterbuch, p. 683, from the Syriac ‛rṭl, nudavit, to make bare, the Arabic ‛arṭala, to make empty, to hollow, with the sense of hollow basins. 2. מחלפים 29. This word also occurs only here. The Sept. has παρηλλαγμένα (interpreting etymologically after חלף), 1 Esdr. θυΐ́σκαι, the Vulg. cultri, sacrificial knives, according to the rabbinical interpretation, which is based upon חלף, in the sense of to pierce, to cut through (Jdg 5:26; Job 20:24). This meaning is, however, certainly incorrect, being based linguistically upon a mere conjecture, and not even offering an appropriate sense, since we do not expect to find knives between vessels and dishes. Ewald (Gesch. iv. p. 88), from the analogy of מחלפות (Jdg 16:13, Jdg 16:19), plaits, supposes vessels ornamented with plaited or net work; and Bertheau, vessels bored after the manner of a grating for censing, closed fire-pans with holes and slits. All is, however, uncertain. 3. כּפורים, goblets (goblets with covers; comp. Ch1 15:18) of gold, 30; and of silver, 410. The word משׁנים is obscure; connected with כּסף כּפורי כּס it can only mean goblets of a second order (comp. Ch1 15:18). Such an addition appears, however, superfluous; the notion of a second order or class being already involved in their being of silver, when compared with the golden goblets. Hence Bertheau supposes משׁנים to be a numeral corrupted by a false reading; and the more so, because the sum-total given in Ezr 1:11 seems to require a larger number than 410. These reasons, however, are not insuperable. The notion of a second order of vessels need not lie in their being composed of a less valuable metal, but may also be used to define the sort of implement; and the difference between the separate numbers and the sum-total is not perfectly reconciled by altering משׁנים into אלפים, 2000. 4. 1000 other vessels or implements.
 
+## 1:7 :: poole
+Object. These are said to have been cut in pieces, 2Ki 24:13; how then are they here returned?
+
+Answ. That Hebrew word used 2Ki 24:13, signifies not so properly to
+
+cut in pieces as to
+
+cut off, as from the use of the word, Deu 25:12; 2Sa 4:12; 2Ki 18:16; Jer 9:26. And these vessels, when they were taken away from the temple, might very well be said to be cut off from it, because they had for so long time been so constantly, and as it were inseparably, united to it, and kept in it. In like manner,
+
+the meat-offering and drink-offering are said to be cut off from the house of the Lord, Joe 1:9. And it is very improbable that they should deface and cut in pieces these magnificent vessels, which they could so easily transport whole to Babylon. Although, if some of the larger of them had been cut into two or more parts, yet the parts of them might be delivered to the Jews, who could, without great difficulty, restore them to their former unity and form.
+
+## 1:7 :: barnes
+The house of his gods - Rather, “of his god” Dan 1:2, i. e., Merodach, “his lord” (see 2Ch 36:7 note).
+
+## 1:7 :: clarke
+Verse 7. The king brought forth the vessels] See on Ezr 1:9-11.
+
+## 1:7 :: trapp
+Ezra 1:7 Also Cyrus the king brought forth the vessels of the house of the LORD, which Nebuchadnezzar had brought forth out of Jerusalem, and had put them in the house of his gods;
+
+Ver. 7. Also Cyrus the king brought forth the vessels] For example to others, et iussit, et gessit, he did himself what he commanded to be done, and so became a living law, a walking statute. So Justinian would not put the vessels of the Temple (taken by Titus, and recovered from Gensericus) into the public treasury, but restored them.
+
+Which Nebuchadnezzar had brought forth] With profane and sacrilegious hands some of these sacred vessels and utensils of the Temple he had cut in pieces, 2 Kings 24:13, and others he carried away, 2 Chronicles 36:7, whole and entire. This he did out of covetousness (that auri sacra fames) and in scorn of all religion (rather than hatred of the Jewish superstition, or to avenge the quarrel of God’s covenant), like as for the same reason his successor Cambyses destroyed the Egyptian idols, Isaiah 10:26.
+
+And had put them] There was a sweet providence in that; to the end that being there reserved, they might in due time be restored (as here they are) to the house of God at Jerusalem. And although that was a most unfit place to keep them in (for "what agreement hath the temple of God with idols?" 2 Corinthians 6:16), and Belshazzar most profanely abused them, Daniel 5:2, in that drunken feast of his (hence he is called the festival king, Ezekiel 21:5-6), yet being sanctified again, and dedicated to the true and first owner, the God of Israel, they might lawfully be made use of. Not only things indifferent abused may yet be used in the service of God (as those six waterpots were by our Saviour John 2:6-7, though they had been superstitiously abused for private purification), but also idolatrous things and places. As Gideon took the bullock appointed for Baal and the grove, and offered the bullock with that wood in sacrifice to the Lord, Judges 6:26. The like the Bethshemites did by the Philistines’ cart and kine. The Mount of Olives was shamefully abused to idolatry by Solomon and others, so that it was called the mount of corruption, 2 Kings 23:13, and yet was it our Saviour’s usual oratory or place of prayer.
+
+In the house of his gods] Bel and Nebo, Isaiah 46:1. These were Babylon’s chief gods. The original of Bel is said to be this: Ninus having made an image of his father Belus, all that came to see it were pardoned for all their offences; whence in time that image came to be worshipped, and then afterwards a multitude more; insomuch as that in Hesiod’s time the number of heathenish gods was grown to thirty thousand, πρις γαρ μυριοι εισιν. And in China at this day some tell us that there are no fewer than a hundred thousand idols.
+
+“ O curas hominum! O quantum est in rebus inane! ”
+
+Gods these idols are called here, not because they were so (for there is one God only, said Pythagoras, and other heathens, Eις μονος εστι θεος, &c.), but because Nebuchadnezzar falsely held them so. Like as elsewhere the gods of Damascus are said to have smitten Ahaz, who therefore sacrificed to them, 2 Chronicles 28:23, not as if those idols were anything in the world, or could do anything at all to him, Jeremiah 10:5 1 Corinthians 8:4; but only that he conceited so, and that the devil (who is ειδωλοχαρης, as Synesius truly saith) abused his credulity.
+
 ## 1:8 :: geneva
 (h) So the Chaldeans called Zerubbabel who was the chief governor, so that the preeminence still remained in the house of David.
 
@@ -120,6 +410,33 @@ and numbered them unto Sheshbazzar prince of Judah; delivered them by tale to hi
 ## 1:8 :: jfb
 Shesh-bazzar, the prince of Judah--that is, Zerubbabel, son of Salathiel (compare Ezr 3:8; Ezr 5:16). He was born in Babylon, and called by his family Zerubbabel, that is, stranger or exile in Babylon. Shesh-bazzar, signifying "fire-worshipper," was the name given him at court, as other names were given to Daniel and his friends. He was recognized among the exiles as hereditary prince of Judah.
 
+## 1:8 :: poole
+Numbered them, i.e. he caused them to be delivered to the Jews by number.
+
+Unto Sheshbazzar, i.e. Zorobabel, as appears by comparing Ezr 3:8, with Ezr 5:16, to whom the Persians, or rather the Chaldeans, had given this name of Sheshbazzar, as they gave other names to Daniel and his companions, Dan 1:7.
+
+The prince of Judah, and the captain and governor of these returning Jews, Ezr 2:2. So the sceptre is not yet departed from Judah.
+
+## 1:8 :: barnes
+Mithredath - Or, “Mithridates.” The occurrence of this name, which means “given by Mithra” or “dedicated to Mithra,” is an indication that the sun-worship of the Persians was at least as old as the time of Cyrus.
+
+Sheshbazzar - i. e., Zerubbabel. On his royal descent, see 1Ch 3:19 note.
+
+## 1:8 :: clarke
+Verse 8. Sheshbazzar, the prince of Judah.] This was probably the Chaldean name of him who was originally called Zerubbabel: the former signifies joy in affliction; the latter, a stranger in Babylon. The latter may be designed to refer to his captive state; the former, to the prospect of release. Some think this was quite a different person, a Persian or Chaldean, sent by Cyrus to superintend whatever officers or men Cyrus might have sent to assist the Jews on their return; and to procure them help in the Chaldean provinces, through which they might be obliged to travel.
+
+## 1:8 :: trapp
+Ezra 1:8 Even those did Cyrus king of Persia bring forth by the hand of Mithredath the treasurer, and numbered them unto Sheshbazzar, the prince of Judah.
+
+Ver. 8. Even those did Cyrus king of Persia] So styled, because, though he was monarch of many countries, yet Persia was his hereditary kingdom, and Persepolis the place of his residence; which great city was afterwards burnt by Alexander the Great, at the motion and by the request of a base harlot.
+
+By the hand of Mithredath the treasurer] Heb. Gizhar; Inde Gasper, saith one. Mithridates, king of Pontus, was famous in later ages, or, rather infamous, for his craft in saving himself, and his cruelty to the Roman merchants, trading through his territories, killing eighty thousand of them with one letter (Val. Max.).
+
+And numbered them unto Sheshbazzar] Joy in tribulation, this is the signification of the word; a fit name for a prince, who should be Deliciae orbis, as Titus the emperor, of whom it is said, that he never sent away any suitor sad or discontented, Neminem a se dimisit tristem (Sueton.); and remembering on a day that he had not done any poor man good, he cried out to his friends, Hodie non regnavimus: Amici, diem perdidi, accounting that day lost wherein he had not showed some man courtesy. Such a gracious prince was Job, Job 29:12, "I delivered the poor that cried," saith he, "and the fatherless, and him that had none to help him." The Great Turk styleth himself, The world’s refuge; professing that all that lament unto him shall have redress and help. James V of Scotland was called "The poor man’s king," for his readiness to right and relieve the afflicted. Zerubbabel, however he came by this name Sheshbazzar for that he was the man I take for granted, Ezra 5:16; Ezra 3:8 Zechariah 4:9, though Junius thinks otherwise), he deserved it doubtless; and of him it might well be said, as the historian Vopiscus doth of Probus the emperor, Si probi nomen non haberet, habere cognomen posset, pity he had been called anything but Probus, so honest a prince he was: think the like here. The parliament here held A.D. 1376 was called The Good Parliament; and another not long after Parlamentum benedictum, The Blessed Parliament. God grant us such a one next (this was written, May 18, 1653); for at present we are without any, but not without cause to cry out, as those in Jeremiah 8:20; Jeremiah 8:22, The harvest is past, the summer is ended, and we are not helped. "Is there no balm in Gilead; is there no physician there? why then is not the health of the daughter of my people recovered? We looked for peace, but no good came; and for a time of health, and behold trouble!" Jeremiah 8:15
+
+## 1:8 :: wesley
+Sheshbazzar - Zerubbabel; the Chaldeans called him Sheshbazzar, that is, Joy in tribulation, but among his own people he was called Zerubbabel, a stranger in Babylon. So he looked upon himself, tho' (Josephus says) he was captain of the life - guard.
+
 ## 1:9 :: geneva
 (i) Which served to kill the beasts that were offered in sacrifice.
 
@@ -132,6 +449,23 @@ nine and twenty knives; which, because the handles of them were of gold or silve
 
 (r) T. Hieros. Yoma, fol. 41. 1.
 
+## 1:9 :: poole
+Large knives used in the killing of the sacrifices, which are here mentioned, because the hafts of them were made of or covered with gold or silver.
+
+## 1:9 :: barnes
+Chargers - The word in the original thus translated occurs only in this passage. Its meaning is doubtful. Some derive it from a Hebrew root, “to hollow out,” and translate “cup” or “vessel.”
+
+Knives - This is another doubtful word, only used here. The etymology points to some employment of basket-work.
+
+## 1:9 :: trapp
+Ezra 1:9 And this [is] the number of them: thirty chargers of gold, a thousand chargers of silver, nine and twenty knives,
+
+Ver. 9. And this is the number of them] Had they not been things of great price and use, they would not have been numbered: Song of Solomon 6:8, the queens and concubines are numbered how many; but not the virgins, that bring not forth fruit to God. Men use not to count how many pebbles they have in their yard, or piles of grass in their field, as they do how many pence in their purse, or sheep in their fold. When the Great God shall count his people’s flittings, bottle up their tears (as sweet water), book up their sighs (as memorable matters), Psalms 56:8, shall we not say of them as the Jews did of Lazarus, when Jesus wept, Behold, how he loves them? When the very hairs of their head are all numbered, Matthew 10:30, so that not one of them falleth to the ground without their heavenly Father’s knowledge, what store, think we, setteth he by their persons, by their performances? I know thy work, and thy labour, Revelation 2:19. I pity this people, they have been with me now three days, and fasting they are, and far from home, and faint they may, if sent away empty, Matthew 15:32. Lo, is not this a wonderful condescension, that Christ should consider tantos tantillos et tales, and reckon every circumstance of their service so particularly and punctually, that he might give to every man according to his works? Oh, his jewels, his book of remembrance, &c., Malachi 3:16-17; {See Trapp on "Malachi 3:16"} {See Trapp on "Malachi 3:17"}
+
+Thirty chargers] Serving to hold such parts of the sacrifices as were to be eaten by the priests and others.
+
+Nine and twenty knives] Sacrificing knives, richly hafted.
+
 ## 1:10 :: gill
 Thirty basins of gold,.... Cups or dishes with covers, as the word seems to signify; but, according to Jarchi and Aben Ezra, they were vessels in which the blood of sacrifices was received, and out of which it was sprinkled on the altar:
 
@@ -140,6 +474,22 @@ silver basins of a second sort four hundred and ten; perhaps lesser than the oth
 and other vessels a thousand; which are not particularly mentioned; Junius and Tremellius render the words:
 
 other vessels by thousands, there being near 3000 that are not described.
+
+## 1:10 :: poole
+Basons of a second sort; the first or chief were of gold, and these of silver are called the second, or next to them of worth and use.
+
+Other vessels a thousand: he speaks of vessels of a middle size; for great and small were five thousand four hundred, as it follows here. Or, as some render it,
+
+other vessels by
+
+thousands: they were not distinctly numbered according to their various forms and uses, but were promiscuously put together by thousands.
+
+## 1:10 :: trapp
+Ezra 1:10 Thirty basons of gold, silver basons of a second [sort] four hundred and ten, [and] other vessels a thousand.
+
+Ver. 10. Thirty basons of gold] These were to hold the sprinkling water, or blood.
+
+And other vessels] Of sundry sorts, whereof see 1 Kings 7:50.
 
 ## 1:11 :: geneva
 (k) With the Jews who had been kept captive in Babylon.
@@ -159,6 +509,99 @@ Next: Ezra Chapter 2
 ## 1:11 :: keil_delitzsch
 "All the vessels of gold and of silver were five thousand and four hundred." But only 30 + 1000 אנרטלים, 29 מחלפים, 30 + 410 covered goblets, and 1000 other vessels are enumerated, making together 2499. The same numbers are found in the lxx. Ancient interpreters reconciled the difference by the supposition that in the separate statements only the larger and more valuable vessels are specified, while in the sum-total the greater and lesser are reckoned together. This reconciliation of the discrepancy is, however, evidently arbitrary, and cannot be justified by a reference to Ch2 36:18, where the taking away of the greater and lesser vessels of the temple at the destruction of Jerusalem is spoken of. In Ezr 1:11 it is indisputably intended to give the sum-total according to the enumeration of the separate numbers. The difference between the two statements has certainly arisen from errors in the numbers, for the correction of which the means are indeed wanting. The error may be supposed to exist in the sum-total, where, instead of 5400, perhaps 2500 should be read, which sum may have been named in round numbers instead of 2499. (Note: Ewald (Gesch. iv. p. 88) and Bertheau think they find in 1 Esdr. 2:12, 13, a basis for ascertaining the correct number. In this passage 1000 golden and 1000 silver σπονδεῖα, 29 silver θυΐ́σκαι, 30 golden and 2410 silver φιάλαι, and 1000 other vessels, are enumerated (1000 + 10000 + 29 + 30 + 2410 + 1000 = 5469); while the total is said to be 5469. But 1000 golden σπονδεῖα bear no proportion to 1000 silver, still less do 30 golden φιάλαι to 2410 silver. Hence Bertheau is of opinion that the more definite statement 30, of the Hebrew text, is to be regarded as original, instead of the first 1000; that, on the other hand, instead of the 30 golden כּפורים, 1000 originally stood in the text, making the total 5469. Ewald thinks that we must read 1030 instead of 1000 golden אגרטלים (σπονδεῖα), and make the total 5499. In opposition to these conjectures, we prefer abiding by the Hebrew text; for the numbers of 1 Esdras are evidently the result of an artificial, yet unskilful reconciliation of the discrepancy. It cannot be inferred, from the fact that Ezra subsequently, at his return to Jerusalem, brought with him 20 golden כּפורים, that the number of 30 such כּפורים given in this passage is too small.) הגּולה העלות עם, at the bringing up of the carried away, i.e., when they were brought up from Babylon to Jerusalem. The infinitive Niphal העלות, with a passive signification, occurs also Jer 37:11.
 
+## 1:11 :: barnes
+The sum of the numbers as they stand in the present Hebrew text is 2,499, instead of 5,400. In the Apocryphal Book of Esdras the sum given is 5,469, and with this sum the items in that place exactly agree (1 Esdras 2:13, 14). Most commentators propose to correct Ezra by the passage of Esdras; but the items of Esdras are improbable. Probably the sum total in the present passage has suffered corruption.
+
+## 1:11 :: clarke
+Verse 11. All the vessels - were five thousand and four hundred.] This place is without doubt corrupted; here it is said the sum of all the vessels, of every quality and kind, was five thousand four hundred; but the enumeration of the articles, as given in Ezra 1:9; Ezra 1:10, gives the sum of two thousand four hundred and ninety-nine only. But we can correct this account from 1Esdras 2:13, 14.
+
+I shall set both accounts down, that they may be compared together.
+
+EZRA, Ezr 1:9-11.
+
+Golden chargers ......
+
+30
+
+Silver chargers .......
+
+1000
+
+Knives ...................
+
+29
+
+Golden basons ........
+
+30
+
+Silver ditto, second sort ...
+
+410
+
+Other vessels .........
+
+1000
+
+------
+
+Said to be 5400 .......
+
+only 2499
+
+------
+
+Difference of the first account from itself ..
+
+2901
+
+1 ESDRAS, 1Esdras 2:13, 14.
+
+Golden cups .......
+
+1000
+
+Silver cups .........
+
+1000
+
+Silver censers ....
+
+29
+
+Golden vials ........
+
+30
+
+Silver vials .........
+
+2410
+
+Other vessels ......
+
+1000
+
+------
+
+Total ................
+
+5469
+
+------
+
+Difference of the second account from the first ...
+
+69
+
+According, therefore, to the sum total in Ezra, the sum total in Esdras is only 69 different. See the next chapter.
+
+It may be said that the vessels did actually amount to 5400, and that the chief of them only were intended to be specified; and these happen to amount to 2499; but that it was not the design of Ezra to insert the whole; and that the ninth verse should be considered as stating, And of the chief of them, that is, the gold and silver articles, this is the number. But the expression in Ezr 1:10, other vessels, sets this conjecture aside: the place is most manifestly corrupted.
+
+## 1:11 :: trapp
+Ezra 1:11 All the vessels of gold and of silver [were] five thousand and four hundred. All [these] did Sheshbazzar bring up with [them of] the captivity that were brought up from Babylon unto Jerusalem.
+
+Ver. 11. All the vessels of gold and of silver] Those best of metals, and therefore fittest for his use and service who is good, Psalms 106:1, better, Psalms 108:9, best, Philippians 1:23, goodness itself, Matthew 19:17. Whose great purse is the earth, with all that is either on it or in it, Psalms 24:1; whose great storehouse are the stars and planets, the sun especially making these metals, and causing plenty, Deuteronomy 28:12. Let us lavish out of the bag, and when we have honoured the Lord with the best of our best, cry out with David, Of thine own, Lord, have we given thee, 1 Chronicles 29:16; and with Justinian, dedicating a very rich communion table, τα σα εκ των σων σοι προσφερομεν οι δαυλοι σου, &c.
+
 ## 2:1 :: geneva
 (a) Meaning Judea, which was a province that is, a country which was in subjection.
 
@@ -175,6 +618,75 @@ and came again unto Jerusalem and Judah, everyone unto his city; that he dwelt i
 ## 2:1 :: keil_delitzsch
 The title. - "These are the children of the province that went up out of the captivity, of the carrying away (i.e., of those which had been carried away), whom Nebuchadnezzar king of Babylon had carried away unto Babylon, and who returned to Jerusalem and Judah, every one to his city." In Neh 7:6 לבבל is omitted, through an error of transcription caused by the preceding בּבל; and וליהוּדה stands instead of ויהוּדה, which does not, however, affect the sense. המּדינה is the province whose capital was Jerusalem (Neh 11:3), i.e., the province of Judaea as a district of the Persian empire; so Ezr 5:8; Neh 1:2. The Chethiv נבוכדנצור is similar to the form Nebucadrezor, Jer 49:28, and is nearer to the Babylonian form of this name than the usual biblical forms Nebucadnezzar or Nebucadrezzar. For further remarks on the various forms of this name, see on Dan 1:1. They returned "each to his city," i.e., to the city in which he or his ancestors had dwelt before the captivity. Bertheau, on the contrary, thinks that, "though in the allotment of dwelling-places some respect would certainly be had to the former abode of tribes and families, yet the meaning cannot be that every one returned to the locality where his forefathers had dwelt: first, because it is certain (?) that all memorial of the connection of tribes and families was frequently obliterated, comp. below, Neh 7:61-64; and then, because a small portion only of the former southern kingdom being assigned to the returned community, the descendants of dwellers in those towns which lay without the boundaries of the new state could not return to the cities of their ancestors." True, however, as this may be, the city of each man cannot mean that "which the authorities, in arranging the affairs of the community, assigned to individuals as their domicile, and of which they were reckoned inhabitants in the lists then drawn up for the sake of levying taxes," etc. (Bertheau). This would by no means be expressed by the words, "they returned each to his own city." We may, on the contrary, correctly say that the words hold good potiori, i.e., they are used without regard to exceptions induced by the above-named circumstance. אשׁר־בּאוּ, Ezr 2:2, corresponds with the העלים of Ezr 2:1; hence in Neh 7:7 we find also the participle בּאים. They came with Zerubbabel, etc., that is, under their conduct and leadership. Zerubbabel (Ζοροβάβελ, זרבּבל or זרוּבבל, probably abbreviated from בּבל זרוּע, in Babylonia satus seu genitus) the son of Shealtiel was a descendant of the captive king Jehoiachin (see on Ch1 3:17), and was probably on account of this descent made leader of the expedition, and royal governor of the new settlement, by Cyrus. Jeshua (ישׁוּע, the subsequently abbreviated form of the name Jehoshua or Joshua, which is used Neh 8:17 also for Joshua the son of Nun, the contemporary of Moses) the son of Josedech (Hagg. Jos 1:1), and the grandson of Seraiah the high priest, who was put to death by Nebuchadnezzar at Riblah, was the first high priest of the restored community; see on Ch1 6:15. Besides those of Zerubbabel and Joshua, nine (or in Nehemiah more correctly ten) names, probably of heads of families, but of whom nothing further is known, are placed here. 1. Nehemiah, to be distinguished from the well-known Nehemiah the son of Hachaliah, Neh 1:1; 2. Seraiah, instead of which we have in Neh 7:7 Azariah; 3. Reeliah, in Nehemiah, Raamiah; 4. Nahamani in Nehemiah, Εὐηνέος in 1 Esdras 5:8, omitted in the text of Ezra; 5. Mordecai, not the Mordecai of the book of Esther (Est 2:5.); 6. Bilshan; 7. Mispar, in Nehemiah Mispereth; 8. Bigvai; 9. Rehum, in 1 Esdras Ροΐ́μος; 10. Baanah. These ten, or reckoning Zerubbabel and Joshua, twelve men, are evidently intended, as leaders of the returning nation, to represent the new community as the successor of the twelve tribes of Israel. This is also unmistakeably shown by the designation, the people of Israel, in the special title, and by the offering of twelve sin-offerings, according to the number of the tribes of Israel, at the dedication of the new temple, Ezr 6:16. The genealogical relation, however, of these twelve representatives to the twelve tribes cannot be ascertained, inasmuch as we are told nothing of the descent of the last ten. Of these ten names, one meets indeed with that of Seraiah, Neh 10:3; of Bigvai, in the mention of the sons of Bigvai, Ezr 8:14; of Rehum, Neh 3:17; Neh 12:3; and of Baanah, Neh 10:28; but there is nothing to make the identity of these persons probable. Even in case they were all of them descended from members of the former kingdom of Judah, this is no certain proof that they all belonged also to the tribes of Judah and Benjamin, since even in the reign of Rehoboam pious Israelites of the ten tribes emigrated thither, and both at and after the destruction of the kingdom of the ten tribes, many Israelites might have taken refuge and settled in Judah. The last words, Ezr 2:2, "The number of the men of the people of Israel," contain the special title of the first division of the following list, with which the titles in Ezr 2:36, Ezr 2:40, Ezr 2:43, and Ezr 2:55 correspond. They are called the people of Israel, not the people of Judah, because those who returned represented the entire covenant people.
 
+## 2:1 :: poole
+The children of the province, i.e. the Israelites, called the children of the province, either,
+
+1. Of Babylon, of which province we oft read, as Ezr 7:16; Dan 2:48; Dan 3:1,2,30, called the province by way of eminency; of which they are called children, because of their birth and habitation in it for a long time, it being usual to call the inhabitants of any city or place its children. Or rather,
+
+2. Of Judea, called a province, Ezr 5:8. And he calls it thus emphatically, to mind himself and his brethren of that sad change which their sins had made among them, that from an illustrious, independent, and formidable kingdom, were fallen to be an obscure, servile, and contemptible province, first under the Chaldeans, and now under the Persians. Every one unto his city; either unto those cities or towns which belonged to their several ancestors; or rather, to those which were now allotted to them, and from this time possessed by them. For their former cities were either demolished. or possessed by other persons, which they were not now in a capacity of disturbing.
+
+## 2:1 :: barnes
+The province - Judaea was no longer a kingdom, but a mere “province” of Persia. “The children of the province” are the Israelites who returned to Palestine, as distinct from those who remained in Babylonia and Persia.
+
+Every one unto his city - That is, to the city whereto his forefathers had belonged. Of course, in the few cases where this was not known Ezr 2:59-62, the plan could not be carried out.
+
+Two other copies of the following list have come down to us - one in Neh. 7:7-69, and the other in 1 Esdras 5:8-43. All seem to have been taken from the same original document, and to have suffered more or less from corruption. Where two out of the three agree, the reading should prevail over that of the third.
+
+## 2:1 :: clarke
+CHAPTER II
+
+An account of those who returned from Babylon, 1-35.
+
+The children of the priests who returned, 36-39.
+
+Of the Levites, 40.
+
+Of the singers, 41.
+
+Of the porters, 42.
+
+Of the Nethinim, and the children of Solomon's servants, 43-58.
+
+Others who could not find out their registers, 59-62.
+
+The number of the whole congregation, 63, 64.
+
+Of their servants, maids, and singers, 65.
+
+Their horses and mules, 66.
+
+Their camels and asses, 67.
+
+The offerings of the chief men when they came to Jerusalem,
+
+68, 69.
+
+The priests, Levites, singers, porters, and Nethinim, betake
+
+themselves to their respective cities, 70.
+
+NOTES ON CHAP. II
+
+Verse 1. These are the children of the province] That is, of Judea; once a kingdom, and a flourishing nation; now a province, subdued, tributary, and ruined! Behold the goodness and severity of God! Some think Babylon is meant by the province; and that the children of the province means those Jews who were born in Babylon. But the first is most likely to be the meaning, for thus we find Judea styled, Ezr 5:8. Besides, the province is contradistinguished from Babylon even in this first verse, The children of the province-that had been carried away unto Babylon.
+
+## 2:1 :: trapp
+Ezra 2:1 Now these [are] the children of the province that went up out of the captivity, of those which had been carried away, whom Nebuchadnezzar the king of Babylon had carried away unto Babylon, and came again unto Jerusalem and Judah, every one unto his city;
+
+Ver. 1. Now these are the children of the province] That is, of Judaea, now a province, though formerly a princess; now solitary and tributary that was once populous and great among the nations, Lamentations 1:1. Medinah, the word here rendered province, sometimes signifieth Metropolis, aliis ius dicens, a place that giveth laws to other places, and so Judaea in her flourish had been. See Ezra 4:20. But now it was otherwise, and so it is at this day, not only with Judaea, but with other renowned empires and kingdoms not a few, all which (together with most of those Churches and places so much mentioned in Scripture) are swallowed up in, the greatness of Turkish Empire. That Medina, a city in Arabia (where Mahomet lieth buried, and where his sepulchre is no less visited than is Christ’s sepulchre at Jerusalem), holdeth this Medina in hard subjection; making her children pay for the very heads they wear; and so grievously afflicting them, that they have cause enough to take up anew Jeremiah’s elegy over their doleful captivity.
+
+That went up out of the captivity] That lifted themselves in Babylon, to go up. Which if any failed to do (as by comparing Ezra 2:5 of this chapter with Nehemiah 7:10, it appeareth some did), it was because either they changed their minds or their lives before they came there. When that noble Marquis Galeacius Caracciolus set forward for Geneva, some of his most familiar friends promised and vowed to accompany him there (His Life by Crashaw); but various of them, when they came to the borders of Italy, turned back again, &c.; and so might many of these engagers, magis amantes mundi delicias, quam Christi divitias, et graviorem ducentes iacturam regionis, quam religionis.
+
+Which had been carried away] But had God’s promise that they should return, be built up, planted, and not rooted out, Jeremiah 24:6, and his command to marry and beget children, Jeremiah 29:6, which should inherit the promises: for they are good surehold.
+
+Whom Nebuchadnezzar the king of Babylon] That Metus Orbis, et Flagellum Dei, as Attilas, king of Huns, proudly styled himself, that is, the terror of the world, and scourge in God’s hand. See Isaiah 10:5. That Ira Dei et Orbis Vastitas as Tamerlane loved to be called: The wrath of God and ruin of the world (Bucholc.).
+
+Had carried away unto Babylon] As to his lions’ den, Nahum 2:11, but God sent from heaven and saved them with such a mighty salvation, as eclipsed that deliverance out of Egypt, Jeremiah 23:7-8.
+
+Every one unto his city] Appointed him by the present governors. For during their abode in Babylon Judaea lay utterly waste and uninhabited. The land kept her sabbaths, resting from tillage, and God, by a wonderful providence, kept the room empty till the return of the natives.
+
+## 2:1 :: wesley
+The province - Of Judah, called a province, chap.5:8. And he calls it thus emphatically to mind himself and his brethren of that sad change which their sins had made among them, that from an illustrious, independent, and formidable kingdom, were fallen to be an obscure, servile, and contemptible province, first under the Chaldeans, and now under the Persians.
+
 ## 2:2 :: geneva
 (b) Zerubbabel was chief captain and Joshua the high priest: but Nehemiah a man of great authority did not come now, but came after 64 years. (c) This was not the Mordecai who was Esther's kinsman. (d) Meaning, of the common people.
 
@@ -188,6 +700,60 @@ the number of the men of the people of Israel; either of the principal of them b
 ## 2:2 :: jfb
 Which came with Zerubbabel--He was the chief or leader of the first band of returning exiles. The names of other influential persons who were associated in the conducting of the caravans are also mentioned, being extracted probably from the Persian archives, in which the register was preserved: conspicuous in the number are Jeshua, the high priest, and Nehemiah.
 
+## 2:2 :: poole
+As for this catalogue, it differs in some names and numbers from that Ne 7, which might be from divers causes, partly because several names were given to one and the same person; and partly because of the many changes which might happen in the same families between the time of the first making of this catalogue by Ezra, and the making of it anew so many years as that catalogue, Ne 7, was made after the former.
+
+## 2:2 :: clarke
+Verse 2. Which came with Zerubbabel] There are many difficulties in this table of names; but as we have no less than three copies of it, that contained here from Ezr 2:1-67, a second in Ne 7:6-69, and a third in 1Esdras 5:7-43, on a careful examination they will be found to correct each other. The versions also, and the Variae Lectiones of Kennicott and De Rossi, do much toward harmonizing the names.
+
+Though the sum total at the end of each of these enumerations is equal, namely 42,360, yet the particulars reckoned up make in Ezra only 29,818, and in Nehemiah 31,089. We find that Nehemiah mentions 1765 persons which are not in Ezra, and Ezra has 494 not mentioned by Nehemiah. Mr. Alting thinks that this circumstance, which appears to render all hope of reconciling them impossible, is precisely the very point by which they can be reconciled; for if we add Ezra's surplus to the sum in Nehemiah, and the surplus of Nehemiah to the number in Ezra, the numbers will be equal.
+
+Thus: - The number in Ezra ...
+
+29,818
+
+Surplus in Nehemiah .......
+
+1,765
+
+--------
+
+Sum total ............
+
+31,583
+
+The number in Nehemiah....
+
+31,089
+
+The surplus in Ezra .....
+
+494
+
+--------
+
+Sum total ............
+
+31,583
+
+If we subtract this sum 31,583 from 42,360, we shall have a deficiency of 10,777 from the numbers as summed up in the text; and these are not named here, either because their registers were not found, or they were not of Judah and Benjamin, the tribes particularly concerned, but of the other Israelitish tribes; see Ezr 2:36.
+
+## 2:2 :: trapp
+Ezra 2:2 Which came with Zerubbabel: Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, Baanah. The number of the men of the people of Israel:
+
+Ver 2. That came with Zerubbabel] That famous prince of Judah, Ezra 1:8, governor of Judah, Haggai 1:1, who was born in Babylon, and accordingly had a Babylonian name. His hands laid the foundation of the second temple, his hands also finished, Zechariah 4:9, whence some conclude that the Lord gave him a life much longer than ordinary. His children shall not to bed till their work be done.
+
+Jeshua] This was that Jehoshuah the high priest, the great assistant of Zerubbabel in building the Temple, Ezra 5:2 Haggai 1:14. These were those faithful witnesses of God in their generation, as before them had been Moses and Aaron, Elijah and Elisha, and as after them Paul and Barnabas, Luther and Melancthon, Oecolampadius and Zwinglius, &c. Christ sent out his disciples by two and two: for two is better than one; and why? see Ecclesiastes 4:9-12.
+
+Nehemiah, Saraiah, Reelaiah, Mordecai] Not that famous Nehemiah nor that renowned Mordecai so much spoken of in the Book of Esther but others of the same name. Reasons see in Mr Pemble’s Period of the Persian Monarchy, pp. 30, 31.
+
+Bilshan, Mizpar, Bigvai, Rehum, Baanah] These were all of them guides and governors to the rest, eminent and eximious. To whom in Nehemiah is added a twelfth man, Nahumani by name, who better bethought himself belike; and having answered with that young man in the Gospel, and said, I will not, yet afterwards repented and went. Nunquam sere, si serio. This was better than those many that answered and said, We go, sir, and yet went not, Matthew 21:29-30.
+
+The number of the men of the people of Israel] The former were names, men of renown in the congregation. {confer Acts 1:15 Revelation 3:3} The rest that follow are but numbers, Nos numeri sumus, &c., men of common condition, the many, οι πολλοι, who are set down in the sequel of the chapter.
+
+## 2:2 :: wesley
+Who came, &c. - This catalogue, differs in some names and numbers from that Neh 7:6 - 64, which might be because several names were given to the same persons; and because of the many changes which might happen in the same families between the time of the first making of this catalogue by Ezra, and the making it anew so many years after.
+
 ## 2:3 :: gill
 The children of Parosh, two thousand an hundred and seventy two. From hence, to the end of Ezra 2:35, a list is given of the captives that returned, described by the families they were of, their ancestors from whence they sprung, or the towns and cities to which they originally belonged, and by their numbers; otherwise nothing more of them is known.
 
@@ -197,17 +763,62 @@ The children--This word, as used throughout this catalogue, means "posterity" or
 ## 2:3 :: keil_delitzsch
 List of the houses and families of the people. Comp. Neh 7:8-38. - To show the variations in names and numbers between the two texts, we here place them side by side, the names in Nehemiah being inserted in parentheses.
 
+## 2:3 :: poole
+i.e. The posterity (as that word is for the most part, if not constantly, taken in this catalogue) that descended either from Parosh, or from that family whereof Parosh was the chief. And so for the rest.
+
+## 2:3 :: clarke
+Verse 3. The children of Parosh] Where the word children is found in this table, prefixed to the name of a man, it signifies the descendants of that person, as from Ezr 2:3-21. Where it is found prefixed to a place, town, &c., it signifies the inhabitants of that place, as from Ezr 2:21-35.
+
+## 2:3 :: trapp
+Ezra 2:3 The children of Parosh, two thousand an hundred seventy and two.
+
+Ver. 3. The children of Parosh] Question is here made by some, whether this and other like chapters, that are nothing but names and numbers, should be read in course, since they may seem to be of no great use to us? To this Chrysostom answereth, In sacris libris nihil contemnatur aut obiter praetereatur, etiamsi nomina recenseantur, that is, let no part of the Holy Scripture be slighted or skipped over, no, though we meet with nothing but names only. But forasmuch as there is never a leaf, nay, line, nay, letter in God’s book, that is not pure, precious, and profitable, Proverbs 30:5 Psalms 12:6 2 Timothy 3:16 (the Rabbins have a saying that there is a mountain of sense hanging upon every apex or tittle of the word of God); therefore must we read all, in obedience to him, who hath written for us these excellent things in counsel and knowledge, Proverbs 22:20, and if anything be yet hid, God shall reveal even this unto us, Philippians 3:15. Joseph understood not his own dreams at first, till he saw his brethren prostrate before him; then Joseph remembered the dreams that he dreamed of them, Genesis 42:9. The disciples conceived not, believed not, many things done by and to their Master, till he was glorified, and they further enlightened, John 2:22; John 12:6. Surely if Hippocrates could say of medicine, that there was nothing to be accounted little in it, nothing contemptible (ουδεν μικρον, ουδεν καταφρονητεον); how much more may we say the same of divinity and of the Scriptures!
+
+## 2:3 :: wesley
+The children - The posterity, as that word is constantly taken in this catalogue. Of Parosh - That descend either from Parosh, or from that family whereof Parosh was the chief. And so for the rest.
+
 ## 2:5 :: jfb
 children of Arah, seven hundred seventy and five--The number is stated in Neh 7:10 to have been only six hundred fifty-two. It is probable that all mentioned as belonging to this family repaired to the general place of rendezvous, or had enrolled their names at first as intending to go; but in the interval of preparation, some died, others were prevented by sickness or insurmountable obstacles, so that ultimately no more than six hundred fifty-two came to Jerusalem.
+
+## 2:5 :: poole
+In Neh 7:10, they were only six hundred and fifty-two. It seems seven hundred and seventy-five marched out of Babylon, or gave in their names that they would go; but some of them died, others changed their minds, others were hindered by sickness, or other casualties, happening to themselves or near relations; and so there came only six hundred and fifty-two to Jerusalem. And the like is to be said in the like differences; which it suffices to hint once for all.
+
+## 2:5 :: wesley
+Seven hundred, &c. - In Neh 7:10, they were only six hundred and fifty two, it seems seven hundred and seventy five marched out of Babylon, but some of them died, others were hindered by sickness, or other casualties, and so there came only six hundred and fifty two to Jerusalem. And the like is to be said in the like differences: which it suffices to hint once for all.
+
+## 2:6 :: poole
+Of Jeshua and Joab, or of Jeshua-joab, as the former was Palath-moab.
 
 ## 2:16 :: geneva
 (e) Who were of the posterity of Hezekiah.
 
+## 2:16 :: poole
+Of Ater the son
+
+of Hezekiah, not the king, but another famous person so called.
+
 ## 2:21 :: geneva
 (f) That is inhabitants, for so this word (some) signifies when it is joined with the names of places.
 
+## 2:21 :: poole
+Either of a man called
+
+Beth-lehem, or the Beth-lehemite, by way of eminency; or of the place so called. And so these were the remainders of the inhabitants of that city. And the like may be said of the two following names, Netophah and Anathoth, or others of the like nature.
+
+## 2:21 :: clarke
+Verse 21. The children of Beth-lehem] The inhabitants: see before.
+
+## 2:21 :: wesley
+Beth - lehem - And so these were the remainders of the inhabitants of that city. (And the like may be said of the two following names, Netophah and Anathoth, or others of the like nature.) So little was Beth - lehem among the thousands of Judah! Yet thence must the Messiah arise.
+
 ## 2:23 :: jfb
 The men of Anathoth--It is pleasant to see so many of this Jewish town returning. It was a city of the Levites; but the people spurned Jeremiah's warning and called forth against themselves one of his severest predictions (Jer 32:27-35). This prophecy was fulfilled in the Assyrian conquest. Anathoth was laid waste and continued a heap of ruins. But the people, having been brought during the captivity to a better state of mind, returned, and their city was rebuilt.
+
+## 2:25 :: poole
+Kirath-arim, or Kirjath-jearim, as it is Neh 7:29.
+
+## 2:33 :: clarke
+Verse 33. The children of Lod, Hadid, and Ono] These were cities in the tribe of Benjamin; see on 1Ch 8:12.
 
 ## 2:36 :: geneva
 (g) Before he has declared the two tribes of Judah and Benjamin, and now comes to the tribe of Levi and begins at the priests.
@@ -228,6 +839,15 @@ The list of the priests is identical, both in names and numbers, with that of Ne
 
 The sons of Jedaiah, of the house of Jeshua 973 The sons of Immer 1052 The sons of Pashur 1247 The sons of Harim 1017 Total 4289 Jedaiah is the head of the second order of priests in Ch1 24:7. If, then, Jedaiah here represents this order, the words "of the house of Jeshua" must not be applied to Jeshua the high priest; the second order belonging in all probability to the line of Ithamar, and the high-priestly race, on the contrary, to that of Eleazar. We also meet the name Jeshua in other priestly families, e.g., as the name of the ninth order of priests in Ch1 24:11, so that it may be the old name of another priestly house. Since, however, it is unlikely that no priest of the order from which the high priest descended should return, the view that by Joshua the high priest is intended, and that the sons of Jedaiah were a portion of the house to which Joshua the high priest belonged, is the more probable one. In this case Jedaiah is not the name of the second order of priests, but of the head of a family of the high-priestly race. Immer is the name of the sixteenth order of priests, Ch1 24:14. Pashur does not occur among the orders of priests in 1 Chron 24; but we find the name, Ch1 9:12, and Neh 11:12, among the ancestors of Adaiah, a priest of the order of Malchijah; the Pashur of Jer 20 and Jer 21:1-14 being, on the contrary, called the son of Immer, i.e., a member of the order of Immer. Hence Bertheau considers Pashur to have been the name of a priestly race, which first became extensive, and took the place of an older and perhaps extinct order, after the time of David. Gershom of the sons of Phinehas, and Daniel of the sons of Ithamar, are said, Dan 8:2, to have gone up to Jerusalem with Ezra, while the order to which they belonged is not specified. Among the priests who had married strange wives (Ezr 10:18-22) are named, sons of Jeshua, Immer, Harim, Pashur; whence it has been inferred "that, till the time of Ezra, only the four divisions of priests here enumerated had the charge of divine worship in the new congregation" (Bertheau). On the relation of the names in Ezr 2:36-39 to those in Neh 10:3-9 and 12:1-22, see remarks on these passages.
 
+## 2:36 :: clarke
+Verse 36. The priests] The preceding list takes in the census of Judah and Benjamin.
+
+## 2:39 :: poole
+The head of one of the twenty-four courses which David appointed, 1Ch 24:8; of all which courses, some observe, here are not above four or five that returned. There is another Harim mentioned above, Ezr 2:32, but that was no priest as this was, Ezr 2:35.
+
+## 2:39 :: wesley
+Harim - The head of one of the twenty four courses which David appointed, 1Chron 24:8, of all which courses, some observe here are not above four or five that returned. There is another Harim mentioned above, ver.32, but that was no priest, as this was ver.36.
+
 ## 2:40 :: gill
 The Levites,.... Singers and porters, who are reckoned in this, and the two following verses, whose numbers were no more than three hundred and forty one; whereas, in the times of David, they were 38,000, 1 Chronicles 23:3.
 
@@ -242,11 +862,39 @@ Ezra Neh. Levites: the sons of Jeshua and Kadmiel, of the sons of Hodivah 74 74 
 ## 2:43 :: gill
 The Nethinims,.... Supposed by Aben Ezra and Jarchi to be the Gibeonites, who were "given" by Joshua, as the word Nethinims signifies, to the congregation, to be hewers of wood and drawers of water; but rather were those that were given by David to assist the Levites; of these is an account from hence to the end of Ezra 2:58, together with those who descended from Solomon's servants, who seem to be the remains of the Canaanites in the land, whom Solomon made bondservants of, 1 Kings 9:20, who, and their posterity, became proselytes; or those sprung from men that were domestic servants of Solomon's, and valued themselves on that account; the number of the Nethinims and these together were three hundred ninety and two.
 
+## 2:43 :: poole
+The Nethinims; the persons devoted to the inferior services of the priests and Levites; of whom see 1Ch 9:2.
+
+## 2:43 :: barnes
+The Nethinims - The hieroduli or sacred slaves, “given” to the Levites to assist them in their work (see 1Ch 9:2 note).
+
+## 2:43 :: trapp
+Ezra 2:43 The Nethinims: the children of Ziha, the children of Hasupha, the children of Tabbaoth,
+
+Ver. 43. The Nethinims] i.e. Deodati, men given to God, devoted to the service of his house. These were those Gibeonites that, having saved their lives by a lie, were made drawers of water to the temple for a punishment. God made this cross a mercy: for the nearer they were to the Church the nearer to God. Their employment was to minister to the Levites, as the Levites did to the priests, Joshua 9:21; and this gave them occasion to partake of the things of God, and to behold his face in righteousness.
+
+## 2:43 :: wesley
+Nethinims - Persons devoted to the inferior services of the priests and Levites. Commonly supposed to be the Gibeonites, given, (so their name signifies) by Joshua first, and again by David, when Saul had expelled them, to the priests and Levites, for those services.
+
 ## 2:55 :: geneva
 (i) Which came of them that Solomon had appointed for the work of the temple.
 
 ## 2:55 :: jfb
 The children of Solomon's servants--either the strangers that monarch enlisted in the building of the temple, or those who lived in his palace, which was deemed a high honor.
+
+## 2:55 :: poole
+The children of Solomon’s servants; either of those strangers and proselytes whom Solomon used in the building of the temple, 1Ki 9:21, to the service of which, as some add, he devoted them, as there should be occasion hereafter; or others who had lived in Solomon’s family, and after his death called themselves and their families by that name, as esteeming it, a great honour to them that they had been servants to so great a prince.
+
+## 2:55 :: clarke
+Verse 55. The children of Solomon's servants] The Nethinim, and others appointed to do the meaner services of the holy house.
+
+## 2:55 :: trapp
+Ezra 2:55 The children of Solomon’s servants: the children of Sotai, the children of Sophereth, the children of Peruda,
+
+Ver. 55. The children of Solomon’s servants] These also were strangers, that had been employed by Solomon, and becoming proselytes, were incorporated into the commonwealth of Israel. God is no respecter of persons, Acts 10:34. He takes where he likes; strangers shall sit down with Abraham, Isaac, and Jacob, when the children of the kingdom shall be cast out, Matthew 8:11-12; Solomon’s servants may have a name and a nail in God’s house, when his sons may be excluded; Jether, an Ishmaelite, 1 Chronicles 7:38, may become an Israelite, 2 Samuel 17:25, and Araunah the Jebusite an exemplary prosalyte, Zechariah 9:7.
+
+## 2:55 :: wesley
+Servants - Who had lived in Solomon's family, and after his death, called themselves and their families by that name, esteeming it a great honour that they had been servants to so great a prince.
 
 ## 2:59 :: gill
 And these were they that went up from Telmelah, Telharsa,.... Places in the land of Babylon, see Isaiah 37:12.
@@ -255,6 +903,19 @@ Cherub, Addan, and Immer; but they could not show their father's house, and thei
 
 ## 2:59 :: keil_delitzsch
 Those who went up with, but could not prove that they pertained to, the nation of Israel. Comp. Neh 7:61 and Neh 7:62. - Three such families are named, consisting of 652, or according to Nehemiah of 642, persons. These went up, with those who returned, from Tel-melah (Salthill) and Tel-harsa (Thicket or Forest Hill), names of Babylonian districts or regions, the situations of which cannot be ascertained. The words also which follow, אמּר אדּן כּרוּב, are obscure, but are certainly not the names of individuals, the persons who went up not being specified till Ezr 2:60. The words are names of places, but it is uncertain whether the three are used to express one or three places. In favour of the notion that they designate but one locality, may be alleged that in Ezr 2:60 only three races are named, which would then correspond with the districts named in Ezr 2:59 : Tel-melah, Tel-harsa, and Cherub-Addan-Immer; a race from each district joining those who went up to Jerusalem. The three last words, however, may also designate three places in close proximity, in which one of the races of Ezr 2:60 might be dwelling. These could not show their father's house and their seed, i.e., genealogy, whether they were of Israel. הם, as well as the suffixes of זרעם and בּית־אבותם, refers to the persons named in Ezr 2:60. They could not show that the houses of Delaiah, Tobiah, and Nekoda, after which they were called, belonged to Israel, nor that they themselves were of Israelitish origin. Cler. well remarks: Judaicam religionem dudum sequebantur, quam ob rem se Judaeos censebant; quamvis non possent genealogicas ullas tabulas ostendere, ex quibus constaret, ex Hebraeis oriundos esse. One of these names, Nekoda, Ezr 2:48, occurring among those of the Nethinim, Bertheau conjectures that while the sons of Nekoda here spoken of claimed to belong to Israel, the objection was made that they might belong to the sons of Nekoda mentioned Ezr 2:48, and ought therefore to be reckoned among the Nethinim. Similar objections may have been made to the two other houses. Although they could not prove their Israelite origin, they were permitted to go up to Jerusalem with the rest, the rights of citizenship alone being for the present withheld. Hence we meet with none of these names either in the enumeration of the heads and houses of the people, Neh 10:15-28, or in the list Ezra 10:25-43.
+
+## 2:59 :: poole
+Tel-mela, Tel-harsa; the names of the places whence they came, and where they had lived in the time of their captivity.
+
+Cherub, Addan, and Immer; the names either of the heads of the families living in the places last mentioned, or of other places where the persons here understood had dwelt.
+
+## 2:59 :: barnes
+Tel-melah, Tel-harsa, Cherub, Addan, and Immer, were probably cities, or villages, of Babylonia, at which the Jews here spoken of had been settled. The first and third have been reasonably identified with the Thelme and Chiripha of Ptolemy. Of the rest, nothing is known at present.
+
+## 2:59 :: trapp
+Ezra 2:59 And these [were] they which went up from Telmelah, Telharsa, Cherub, Addan, [and] Immer: but they could not shew their father’s house, and their seed, whether they [were] of Israel:
+
+Ver. 59. And these were they which went up from Telmelah, Telharsa, Cherub, &c.] Places in Chaldaea where these Jews were scattered; as at this day their posterity are up and down in Turkey, and some parts of Christendom, a dejected and despised people.
 
 ## 2:60 :: gill
 The children of Delaiah, the children of Tobiah, and the children of Nekoda, six hundred fifty and two. These, though their immediate parents were known, yet by their being mentioned here, it seems as if they could not carry their genealogy further, and make it clearly appear what was the house of their fathers, or what their family.
@@ -275,12 +936,31 @@ the children of Barzillai--He preferred that name to that of his own family, dee
 ## 2:61 :: keil_delitzsch
 Priests who could not prove themselves members of the priesthood. Comp. Neh 7:63-65. - Three such families are named: the sons of Habaiah, the sons of Hakkoz, the sons of Barzillai. These could not discover their family registers, and were excluded from the exercise of priestly functions. Of these three names, that of Hakkoz occurs as the seventh order of priests; but the names alone did not suffice to prove their priesthood, this being also borne by other persons. Comp. Neh 3:4. The sons of Barzillai were the descendants of a priest who had married a daughter, probably an heiress (Num), of Barzillai the Gileadite, so well known in the history of David (Sa2 17:27; Sa2 19:32-39; Kg1 2:7), and had taken her name for the sake of taking possession of her inheritance (the suffix שׁמם refers to בּנות; see on Num 27:1-11). That by contracting this marriage he had not renounced for himself and his descendants his priestly privileges, is evident from the fact, that when his posterity returned from captivity, they laid claim to these privileges. The assumption, however, of the name of Barzillai might have cast such a doubt upon their priestly origin as to make it necessary that this should be proved from the genealogical registers, and a search in these did not lead to the desired discovery. כּתבם is their ספר יחשׂ, Neh 7:5, the book or record in which their genealogy was registered. The title of this record was המּתיחשׁים, the Enregistered: the word is in apposition to כּתבם, and the plural נמצאוּ agrees with it, while in Neh 7:64 the singular נמצא agrees with כתבם. They were declared to be polluted from the priesthood, i.e., they were excluded from the priesthood as polluted or unclean. The construction of the Pual יגאלוּ with מן is significant.
 
+## 2:61 :: poole
+To wit, Barzillai; which name he preferred before that of his own family, accounting it, as it seems, a greater honour to be allied to so noble a family, than to be a priest of the Lord. But by this ambition he deprived himself of the honour and advantage of the priesthood, as it is here noted, Ezr 2:62.
+
+## 2:61 :: trapp
+Ezra 2:61 And of the children of the priests: the children of Habaiah, the children of Koz, the children of Barzillai; which took a wife of the daughters of Barzillai the Gileadite, and was called after their name:
+
+Ver. 61. And was called after their name] After the name of his wife’s father, that noble Gileadite; as holding it a greater honour to be allied to Barzillai than to be looked upon as a priest. It was therefore just upon such proud and insolent people, that as they had once scorned the priesthood, so the priesthood should now scorn them.
+
 ## 2:62 :: gill
 These sought their register among those that were reckoned by genealogy,.... To find their names written and registered there; for the Jews kept public registers of their priests, their descent, marriages, and offspring, that it might be known who were fit, and who not, to officiate as such:
 
 but they were not found; their names were not there, nor any account taken of them:
 
 therefore were they, as polluted, put from the priesthood; were not suffered to attend at the altar, and offer sacrifice, and enjoy the privileges belonging to that office.
+
+## 2:62 :: poole
+The Jews were generally very exact and careful in their genealogies, partly from their own choice and interest, that they might preserve the distinctions of the several tribes and families, which was necessary both to make out their claims or titles to offices or inheritances, which might belong to them by death, or otherwise, as here we see, and to govern themselves thereby in the matter of marriages, and some other things wherein the practice of some laws required the knowledge of these things; and partly by the special providence of God, that so it might be certainly known of what tribe and family the Messiah was born. For as they took care of all their families, so doubtless they took a more punctual and singular care about the royal family, upon which all their hopes depended.
+
+## 2:62 :: trapp
+Ezra 2:62 These sought their register [among] those that were reckoned by genealogy, but they were not found: therefore were they, as polluted, put from the priesthood.
+
+Ver. 62. But they were not found] They could not prove themselves to be of the seed of Aaron; and were therefore worthily turned off. So shall all be at the last day that are not written among the living in Jerusalem, that are not registered in the Lamb’s book of life, that have been ashamed of Christ and of his words, Mark 8:38.
+
+## 2:62 :: wesley
+Genealogy - The Jews were generally very exact in their genealogies from their own choice and interest, that they might preserve the distinctions of the several tribes and families, which was necessary both to make out their titles to offices or inheritances, and to govern themselves thereby in the matter of marriages, and from the special providence of God, that so it might be certainly known of what tribe and family the Messiah was born.
 
 ## 2:63 :: geneva
 (l) This is a Chaldee name, and signifies him who has authority over others. (m) Read Ex 28:30.
@@ -300,6 +980,33 @@ Tirshatha--a title borne by the Persian governors of Judea (see also Neh 7:65-70
 ## 2:63 :: keil_delitzsch
 The Tirshatha, the secular governor of the community, i.e., as is obvious from a comparison of Neh 7:65 with Neh 7:70, Zerubbabel, called Hag 1:1 יהוּדה פּחת. תּרשׁתא, always used with the article, is undoubtedly the Persian designation of the governor or viceroy. Nehemiah is also so called in Neh 8:9 and Neh 10:2, and likewise הפּחה, Neh 12:26. The meaning of the word is still matter of dispute. Some derive it from the Persian trsı̂dn, to fear, and trs, fear = the feared or respected one (Meier, Wurzelb. p. 714); others from Persian trš, acer, auster, the strict ruler; others, again (with Benfey, die Monatsnamen, p. 196), from the Zend. thvôrestar (nom. thvôresta), i.e., praefectus, penes quem est imperium: comp. Gesenius, thes. p. 1521. The Tirshatha decided that they were not to eat of the most holy things till there should arise a priest with Urim and Thummim, i.e., to give a final decision by means of Urim and Thummim. עמד, according to the later usage of the language, is equivalent to קוּם, comp. Dan 8:3; Dan 11:2, and other places. The prohibition to eat of the most holy things (comp. on Lev 2:3) involved the prohibition to approach the most holy objects, e.g., the altar of burnt-offering (Exo 29:37; Exo 30:10), and to enter the most holy place, and thus excludes from specific priestly acts: without, however, denying a general inclusion among the priestly order, or abolishing a claim to the priestly revenues, so far as these were not directly connected with priestly functions. On Urim and Thummim, see on Exo 28:30. From the words, "till a priest shall arise," etc., it is evident that the then high priest was not in a position to entreat, and to pronounce, the divine decision by Urim and Thummim. The reason of this, however, need not be sought in the personality of Joshua (Ewald, Gesch. iv. 95), nor supposed to exist in such a fact as that he might not perhaps have been the eldest son of his father, and therefore not have had full right to the priesthood. This conjecture rests upon utterly erroneous notions of the Urim and Thummim, upon a subjectivistic view, which utterly evaporates the objective reality of the grace with which the high priest was in virtue of his office endowed. The obtainment of the divine decision by Urim and Thummim presupposes the gracious presence of Jahve in the midst of His people Israel. And this had been connected by the Lord Himself with the ark of the covenant, and with its cherubim-overshadowed mercy-seat, from above which He communed with His people (Exo 25:22). The high priest, bearing upon his breast the breastplate with the Urim and Thummim, was to appear before Jahve, and, bringing before Him the judgment of Israel, to entreat the divine decision (Exo 28:30; Num 27:21). The ark of the covenant with the mercy-seat was thus, in virtue of the divine promise, the place of judgment, where the high priest was to inquire of the Lord by means of the Urim and Thummim. This ark, however, was no longer in existence, having been destroyed when Solomon's temple was burned by the Chaldeans. Those who returned with Zerubbabel were without the ark, and at first without a temple. In such a state of affairs the high priest could not appear before Jahve with the breastplate and the Urim and Thummim to entreat His decision. The books of Samuel, indeed, relate cases in which the divine will was consulted by Urim and Thummim, when the ark of the covenant was not present for the high priest to appear before (comp. Sa1 23:4, Sa1 23:6, Sa1 23:9, etc., Sa1 14:18); whence it appears that the external or local presence of the ark was not absolutely requisite for this purpose. Still these cases occurred at a time when the congregation of Israel as yet possessed the ark with the Lord's cherubim-covered mercy-seat, though this was temporarily separated from the holy of holies of the tabernacle. Matters were in a different state at the return from the captivity. Then, not only were they without either ark or temple, but the Lord had not as yet re-manifested His gracious presence in the congregation; and till this should take place, the high priest could not inquire of the Lord by Urim and Thummim. In the hope that with the restoration of the altar and temple the Lord would again vouchsafe His presence to the returned congregation, Zerubbabel expected that a high priest would arise with Urim and Thummim to pronounce a final decision with regard to those priests who could not prove their descent from Aaron's posterity. This expectation, however, was unfulfilled. Zerubbabel's temple remained unconsecrated by any visible token of Jahve's presence, as the place where His name should dwell. The ark of the covenant with the cherubim, and the Shechinah in the cloud over the cherubim, were wanting in the holy of holies of this temple. Hence, too, we find no single notice of any declaration of the divine will or the divine decision by Urim and Thummim in the period subsequent to the captivity; but have, on the contrary, the unanimous testimony of the Rabbis, that after the Babylonian exile God no longer manifested His will by Urim and Thummim, this kind of divine revelation being reckoned by them among the five things which were wanting in the second temple. Comp. Buxtorf, exercitat. ad historiam Urim et Thummim, c. 5; and Vitringa, observat. ss. Lib. vi. c. 6, p. 324f.
 
+## 2:63 :: poole
+The Tirshatha, i.e. the governor, to wit, Zerubbabel; whence Nehemiah also is so called, Neh 8:9; 10:1.
+
+Till there stood up a priest with Urim and with Thummim; that this point, which could not be found out by any human skill or industry, might be determined by Divine direction. Hereby it appears that the Urim and Thummim were lost in the destruction of the city and temple, though the Jews fed themselves with hopes of recovering them, but in vain. Of the Urim and Thummim, see Exo 28:30 Num 27:21; 1Sa 23:9.
+
+## 2:63 :: barnes
+The Tirshatha - i. e., Zerubbabel. See margin. The word is probably old Persian, though it does not occur in the cuneiform inscriptions. Some derive it from a root “to fear.” See the introduction to the Book of Ezra, first note.
+
+A priest with Urim and with Thummim - See Exo 28:30 note. According to the rabbinical writers, the second temple permanently lacked this glory of the first. Zerubbabel, it would seem by the present passage (compare Neh 7:65), expected that the loss would be only temporary.
+
+## 2:63 :: clarke
+Verse 63. The Tirshatha] This is generally supposed to be Nehemiah, or the person who was the commandant; see Neh 8:9; Neh 10:1, for the word appears to be the name of an office. The Vulgate and Septuagint write it Atershatha, the Syriac and Arabic render it the princes of Judah. Some suppose the word to be Persian, but nothing like it of the same import occurs in that language at present. If, as Castel supposed, it signifies austerity, or that fear which is unpressed by the authority of a governor, it may come from [Persian] ters, FEAR, or [Persian] tersh, ACID, the former from [Persian] tarsidan, to FEAR or DREAD.
+
+Should not eat of the most holy things] There was a high priest then, but no Urim and Thummim, these having been lost in the captivity.
+
+## 2:63 :: trapp
+Ezra 2:63 And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood up a priest with Urim and with Thummim.
+
+Ver. 63. And the Tirshatha said unto them] i.e. Zerubbabel, the chief magistrate, a man of great power and no less courage, who would not be guilty of passive injustice.
+
+That they should not eat of the most holy things] Make a gain of the priesthood, which they had slighted when nothing was to be obtained by it. Now they should neither do the work nor have the means. Caietan commenting upon Matthew, then when the French soldiers brake into Rome, and made a scorn and prey of the Popish clergy, acknowledged that it was a just hand of God upon them, because they were grown unsavoury salt, good for little else but to look after the rights and revenues of the Church.
+
+Till there stood up a priest with Urim and Thummim] That is, never, or not in haste. Some faint hopes the governor might have that such an ephod with Urim and Thummim, as was now burnt or otherwise lost, might be had again, but it seemed not very likely. The great High Priest was now at hand, and the ceremonials to cease shortly.
+
+## 2:63 :: wesley
+Tirshatha - The governor, Zerubbabel. With Urim, &c. - That this point which could not be found out by human skill, might be determined by Divine direction. Hereby it appears that the Urim and Thummim were lost in the destruction of the city and temple, tho' the Jews fed themselves with hopes of recovering them, but in vain. And by the want of that oracle, they were taught to expect the great oracle, the Messiah.
+
 ## 2:64 :: henry
 Here is, I. The sum total of the company that returned out of Babylon. The particular sums before mentioned amount not quite to 30,000 (29,818), so that there were above 12,000 that come out into any of those accounts, who, it is probable, were of the rest of the tribes of Israel, besides Judah and Benjamin, that could not tell of what particular family or city they were, but that they were Israelites, and of what tribe. Now, 1. This was more than double the number that were carried captive into Babylon by Nebuchadnezzar, so that, as in Egypt, the time of their affliction was the time of their increase. 2. These were but few to begin a nation with, and yet, by virtue of the old promise made to their fathers, they multiplied so as before their last destruction by the Romans, about 500 years after, to be a very numerous people. When God says, "Increase and multiply," a little one shall become a thousand. II. Their retinue. They were themselves little better than servants, and therefore no wonder that their servants were comparatively but few (Ezr 2:65) and their beasts of burden about as many, Ezr 2:66, Ezr 2:67. It was not with them now as in days past. But notice is taken of 200 singing-men and women whom they had among them, who, we will suppose, were intended (as those Ch2 35:25) to excite their mourning, for it was foretold that they should, upon this occasion, go weeping (Jer 50:4), with ditties of lamentation. III. Their oblations. It is said (Ezr 2:68, Ezr 2:69), 1. That they came to the house of the Lord at Jerusalem; and yet that house, that holy and beautiful house, was now in ruins, a heap of rubbish. But, like their father Abraham, when the altar was gone they came with devotion to the place of the altar (Gen 13:4); and it is the character of the genuine sons of Zion that they favour even the dust thereof, Psa 102:14. 2. That they offered freely towards the setting of it up in its place. That, it seems, was the first house they talked of setting up; and though they came off a journey, and were beginning the world (two chargeable things), yet they offered, and offered freely, towards the building of the temple. Let none complain of the necessary expenses of their religion, but believe that when they come to balance the account they will find that it clears the cost. Their offering was nothing in comparison with the offerings of the princes in David's time; then they offered by talents (Ch1 29:7), now by drams, yet these drams, being after their ability, were as acceptable to God as those talents, like the widow's two mites. The 61,000 drams of gold amount, by Cumberland's calculation, to so many pounds of our money and so many groats. Every maneh, or pound of silver, he reckons to be sixty shekels (that is, thirty ounces), which we may reckon 7l. 10s. of our money, so that this 5000 pounds of silver will be above 37,000l. of our money. It seems, God had blessed them with an increase of their wealth, as well as of their numbers, in Babylon; and, as God had prospered them, they gave cheerfully to the service of his house. 3. That they dwelt in their cities, Ezr 2:70. Though their cities were out of repair, yet, because they were their cities, such as God had assigned them, they were content to dwell in them, and were thankful for liberty and property, though they had little of pomp, plenty, or power. Their poverty was a bad cause, but their unity and unanimity were a good effect of it. Here was room enough for them all and all their substance, so that there was no strife among them, but perfect harmony, a blessed presage of their settlement, as their discords in the latter times of that state were of their ruin.
 
@@ -314,15 +1021,47 @@ The whole congregation together was forty and two thousand three hundred and thr
 ## 2:64 :: keil_delitzsch
 The whole number of those who returned, their servants, maids, and beasts of burden. Comp. Neh 7:66-69. - The sum-total of the congregation (כּאחד, as one, i.e., reckoned together; comp. Ezr 3:9; Ezr 6:20) is the same in both texts, as also in 1 Esdras, viz., 42,360; the sums of the separate statements being in all three different, and indeed amounting in each to less than the given total. The separate statements are as follow: -
 
+## 2:64 :: poole
+The particular sums here recited come only 29,818; unto whom are added in this total sum, 12,542; which either were of the other tribes beside Judah and Benjamin, or were such as were supposed by themselves and others to be Israelites, but could not prove their pedigree by their genealogies, and therefore could not be so punctually and particularly described as the former.
+
+## 2:64 :: barnes
+The sum total is given without any variation by Ezra, by Nehemiah (see the marginal reference), and by Esdras (1 Esdras 5:41), who adds, that in this reckoning only those of twelve years of age and upward were counted.
+
+It is curious that the total 42,360, is so greatly in excess of the items. Ezra’s items make the number 29,818; Nehemiah’s 31,089, Esdras, 33,950. The original document was probably illegible in places, and the writers were forced to make omissions.
+
+## 2:64 :: trapp
+Ezra 2:64 The whole congregation together [was] forty and two thousand three hundred [and] threescore,
+
+Ver. 64. Forty and two thousand] Ten or twelve thousand whereof seem to be of the ten tribes that were first carried captive, and, together with Judah and Benjamin, made up that Dωδεκαφυλον St Paul speaketh of, Acts 26:7.
+
+## 2:64 :: wesley
+The whole, &c. - The particular sums here recited, come only to twenty and nine thousand eight hundred and eighteen. Unto whom are added in this total sum twelve thousand five hundred and forty two. Which, either were of the other tribes beside Judah and Benjamin: or were such as were supposed to be Israelites, but could not prove their pedigree by their genealogies.
+
 ## 2:65 :: gill
 Besides their servants and their maids, of whom there were seven thousand three hundred thirty and seven,.... This shows that the greater part of those that returned were of the poorer sort, since there were so few servants that belonged unto them; these came not into the above account:
 
 and there were among them two hundred singing men and singing women; among the servants, who were kept by persons of figure for their pleasure and recreation, see Ecclesiastes 2:8, for that these were such as were employed in sacred service is not so clear, especially the latter, though some conclude it from 1 Chronicles 25:5, but rather they were such as were employed at marriages, festivals, and funerals; though Jarchi thinks they were employed by the returning captives, to make them cheerful as they travelled along; see Gill on Isaiah 55:12.
 
+## 2:65 :: poole
+For women as well as men were devoted to and employed in this exercise in the temple service, as appears from 1Ch 25:5,6. And the parents of these persons had taken care to instruct and exercise them as far as they could in this art, both for God’s service, and for their own benefit, when Jerusalem and the temple should be rebuilt; which they knew would be done after Jeremiah’s seventy years were expired.
+
+## 2:65 :: trapp
+Ezra 2:65 Beside their servants and their maids, of whom [there were] seven thousand three hundred thirty and seven: and [there were] among them two hundred singing men and singing women.
+
+Ver. 65. Beside their servants, &c.] Their masters’ necessary instruments, και ολως εκεινων, saith Aristotle, and wholly at their command. See Proverbs 12:9.
+
+Two hundred singing men and singing women.] That sang at feasts and funerals. See Ecclesiastes 2:8. These perhaps might have been as well spared. Nam ad quod prosunt eiusmodi artes (saith one), et quis eiusmodi hominum eas profitentium usus, nisi ut aliis sint oneri, et cibum potumque egenorum, sicut locustae, praerodant atque consumaut? (Funccius).
+
+## 2:65 :: wesley
+Women - For women as well as men were employed in this exercise in the temple - service.
+
 ## 2:66 :: gill
 So that the far greatest part of them must walk on foot, since these can be thought to be little more than sufficient to carry their goods or baggage; some copies of the Vulgate Latin read six hundred and thirty six horses (c).
 
 (c) Ed. of Sixtus V. and the Lovain in James's Contrariety of Popish Bibles, p. 295.
+
+## 2:66 :: clarke
+Verse 66. Their horses - seven hundred, c.] They went into captivity, stripped of every thing they now return from it, abounding in the most substantial riches, viz., horses 736, or, according to Esdras, 7036; mules, 245; camels, 435; asses, 6720; besides gold, and silver, and rich stuffs. See below.
 
 ## 2:68 :: gill
 And some of the chief of the fathers, when they came to the house of the Lord that is at Jerusalem,.... That is, when they came to the place where it formerly stood, and where were still the ruins of it:
@@ -334,6 +1073,17 @@ some of the chief of the fathers, when they came to the house of the Lord offere
 
 ## 2:68 :: keil_delitzsch
 Contributions towards the rebuilding of the temple, and concluding remarks. Comp. Neh 7:70-73. - Some of the heads of houses, when they came to the house of Jahve, i.e., arrived at the site of the temple, brought free-will offerings (התנדּב; comp. Ch1 29:5) to set it up in its place (העמיד, to set up, i.e., to rebuild; identical in meaning both here and Ezr 9:9 with הקים). After their ability (כּכוחם; comp. Ch1 29:2) they gave unto the treasure of the work, i.e., of restoring the temple and its services, 61,000 darics of gold = 68,625, and 5000 mina of silver, above 30,000, and 100 priests' garments. The account of these contributions is more accurately given in Neh 7:70-72, according to which some of the heads of houses gave unto the work (מקצת as Dan 1:2 and elsewhere); the Tirshatha gave to the treasure 1000 darics of gold, 50 sacrificial vessels (see on Exo 27:3), 30 priests' garments, and 500 ... This last statement is defective; for the two numbers 30 and 500 must not be combined into 530, as in this case the hundreds would have stood first. The objects enumerated were named before 500, and are omitted through a clerical error, מנים וכסף "and silver (500) mina." And some of the heads of houses (others than the Tirshatha) gave of gold 20,000 darics, of silver, 2200 mina; and that which the rest of the people gave was-gold, 20,000 darics, silver, 2000 mina, and 67 priests' garments. According to this statement, the Tirshatha, the heads of houses, and the rest of the people, gave together 41,000 darics in gold, 4200 mina in silver, 97 priests' garments, and 30 golden vessels. In Ezra the vessels are omitted; and instead of the 30 + 67 = 97 priests' garments, they are stated in round numbers to have been 100. The two other differences have arisen from textual errors. Instead of 61,000 darics, it is evident that we must read with Nehemiah, 41,000 (1000 + 20,000 + 20,000); and in addition to the 2200 and 2000 mina, reckon, according to Neh 7:70, 500 more, in all 4700, for which in the text of Ezra we have the round sum of 5000. The account of the return of the first band of exiles concludes at Ezr 2:70, and the narrative proceeds to the subsequent final statement: "So the priests, etc ... .dwelt in their cities." העם וּמן, those of the people, are the men of the people of Israel of Ezr 2:2, the laity as distinguished from the priests, Levites, etc. In Nehemiah the words are transposed, so that העם מן stand after the Levitical door-keepers and singers. Bertheau thinks this position more appropriate; but we cannot but judge otherwise. The placing of the people, i.e., the laity of Israel, between the consecrated servants of the temple (the priests and their Levitical assistants in the sacrificial service) and the singers and door-keepers, seems to us quite consistent; while, on the other hand, the naming of the שׁוערים before the משׁררים in Nehemiah seems inappropriate, because the performance of the choral service of the temple was a higher office than the guardianship of the doors. Neither can we regard Bertheau's view, that בּעריהם, which in the present verse follows והנּתינים, should be erased, as a correct one. The word forms a perfectly appropriate close to the sentence beginning with ויּשׁבוּ; and the sentence following, "And all Israel were in their cities," forms a well-rounded close to the account; while, on the contrary, the summing up of the different divisions by the words כל־ישׂראל in Nehemiah, after the enumeration of those divisions, has a rather heavy effect. (Note: In 1 Esdr. 5:46, this verse, freely carrying out the texts of Ezra and Nehemiah, with regard also to Neh 12:27-30, runs thus: "And so dwelt the priests, and the Levites, and the people, in Jerusalem and in the country, the singers also and the porters, and all Israel in their villages.")
+
+## 2:68 :: poole
+To the house of the Lord, i.e. to the ruins of the house; or to the place where that house stood.
+
+## 2:68 :: trapp
+Ezra 2:68 And [some] of the chief of the fathers, when they came to the house of the LORD which [is] at Jerusalem, offered freely for the house of God to set it up in his place:
+
+Ver. 68. And some of the chief] And but some. All were not alike enlarged or enabled.
+
+## 2:68 :: wesley
+The house - That is, to the ruins of the house; or to the place were it stood.
 
 ## 2:69 :: geneva
 (n) Which in our money amounts to 24,826 pounds, 13 shillings and 4 pence, valuing the french crown at 6 shillings and 4 pence for the dram is the eighth part of an ounce, and the ounce the eighth part of a mark. (o) Which are called "mina" and contain 2 marks apiece, so 50,000 minas make 55,000 franks which in our money amounts to 69,666 pounds, 13 shillings and 4 pence so that the whole sum was 94,493 pounds, 6 shillings, and 8 pence.
@@ -354,10 +1104,55 @@ priests' garments--(compare Neh 7:70). This--in the circumstances--was a very ap
 
 Next: Ezra Chapter 3
 
+## 2:69 :: poole
+A dram of gold is supposed to be of the weight of the fourth part of a shekel, and of the value of a French crown.
+
+## 2:69 :: barnes
+The numbers here and in Nehemiah (see the marginal reference) vary.
+
+## 2:69 :: clarke
+Verse 69. Threescore and one thousand drams of gold] דרכמונים darkemonim, drakmons or darics; a Persian coin, always of gold, and worth about 1£. 5s., not less than £76,250 sterling in gold.
+
+Five thousand pounds of silver] מנים manim, manehs or minas. As a weight, the maneh was 100 shekels; as a coin, 60 shekels in value, or about 9£.; 5000 of these manehs therefore will amount to £45,000, making in the whole a sum of about £120,000; and in this are not included the 100 garments for priests.
+
+Thus we find that God, in the midst of judgment, remembered mercy, and gave them favour in the land of their captivity.
+
+## 2:69 :: trapp
+Ezra 2:69 They gave after their ability unto the treasure of the work threescore and one thousand drams of gold, and five thousand pound of silver, and one hundred priests’ garments.
+
+Ver. 69. They gave after their ability] Men must take heed they stretch not beyond the staple, and so mar all. But few are herein faulty; few Macedonians, that, to their power and beyond, are willing of themselves, &c., 2 Corinthians 8:8. Rari quippe boni.
+
+Threescore and one thousand drams of gold] That is, nineteen thousand sixty-two pounds ten shillings.
+
+And five thousand pound of silver] i.e. Fifteen thousand pounds sterling. These sums of money, together with the costly priests’ garments, though they fall far short of what was provided and given in David’s days, 1 Chronicles 22:1-19 1 Chronicles 29:1-30, towards the building of the first temple; yet, considering the mind of this poor people, and their small ability, this gift was as great in God’s account. See Luke 21:1-2. The widow’s mite was beyond the rich man’s magnificence, because it came out of a richer mind.
+
+## 2:69 :: wesley
+Sixty one thousand drams - Sixty one thousand drams of gold amount to something more than so many pounds of our money. So bishop Cumberland, who likewise supposes five thousand pounds of silver, to be about thirty seven thousand pounds sterling.
+
 ## 2:70 :: gill
 So the priests and the Levites, and some of the people, and the singers, and the Nethinims, dwelt in their cities,.... Which were assigned to them out of the several tribes, and in which they or their forefathers had dwelt before the captivity:
 
 and all Israel in their cities; as those of the tribes of Judah and Benjamin, so of the other ten, as many as returned and joined those who were left in the land.
+
+## 2:70 :: barnes
+All Israel - That the Israelites of the ten tribes returned to Palestine with Zerubbabel is apparent:
+
+(1) from 1Ch 9:3;
+
+(2) from the enumeration of twelve chiefs (Neh 7:7; 1 Esd. 5:8); and
+
+(3) from various expressions in Ezra Ezr 2:2, Ezr 2:59; Ezr 3:1.
+
+## 2:70 :: clarke
+Verse 70. Dwelt in their cities] They all went to those cities which belonged originally to their respective families.
+
+## 2:70 :: trapp
+Ezra 2:70 So the priests, and the Levites, and [some] of the people, and the singers, and the porters, and the Nethinims, dwelt in their cities, and all Israel in their cities.
+
+Ver. 70. And some of the people] For not half of them, as may be probably thought, returned; but condemned the rest of rashness and weakness, to their no small prejudice.
+
+## 2:70 :: wesley
+And all Israel in their cities - And they dwelt in peace, in perfect harmony, a blessed presage of their settlement, as their discord in the latter times of that state, was of their ruin.
 
 ## 3:1 :: geneva
 (a) Called Tishri which had part of September and part of October.
@@ -382,6 +1177,43 @@ the people gathered themselves together as one man to Jerusalem; the thing was u
 ## 3:1 :: keil_delitzsch
 The building of the altar, the restoration of the daily sacrifice, and the celebration of the feast of tabernacles. - Ezr 3:1 When the seventh month was come, and the children of Israel were in the cities, the people gathered themselves together as one man to Jerusalem. The year is not stated, but the year in which they returned from Babylon is intended, as appears from Ezr 3:8, which tells us that the foundations of the temple were laid in the second month of the second year of their return. The words, "and the children of Israel were in the cities," are a circumstantial clause referring to Ezr 2:70, and serving to elucidate what follows. From the cities, in which each had settled in his own (Ezr 2:1), the people came to Jerusalem as one man, i.e., not entirely (Bertheau), but unanimously (ὁμοθυμαδόν, 1 Esdr. 5:46); comp. Neh 8:1; Jdg 20:1. (Note: The more precise statement of 1 Esdr. 5:46, εἰς τὸ εὐρύχωρον τοῦ πρώτου πυλῶνος τοῦ πρὸς τῇ ἀνατολῇ, according to which Bertheau insists upon correcting the text of Ezra, is an arbitrary addition on the part of the author of this apocryphal book, and derived from Neh 8:1.) Ezr 3:2 Then the two leaders of the people, Joshua the high priest and Zerubbabel the prince (see on Jos 2:2), with their brethren, i.e., the priests and the men of Israel (the laity), arose and built the altar, to offer upon it burnt-offerings, as prescribed by the law of Moses, i.e., to restore the legal sacrifices. According to Ezr 3:6, the offering of burnt-offerings began on the first day of the seventh month; hence the altar was by this day already completed. This agrees with the statement, "When the seventh month approached" (Ezr 3:1), therefore before the first day of this month. Ezr 3:3 They reared the altar על־מכונתו, upon its (former) place; not, upon its bases. The feminine מכונה has here a like signification with the masculine form מכון, Ezr 2:68, and מכוּנה, Zac 5:11. The Keri מכונתיו is an incorrect revision. "For fear was upon them, because of the people of those countries." The ב prefixed to אימה is the so-called ב essentiae, expressing the being in a condition; properly, a being in fear had come or lay upon them. Comp. on ב essentiae, Ewald, 217, f, and 299, b, though in 295, f, he seeks to interpret this passage differently. The "people of those countries" are the people dwelling in the neighbourhood of the new community; comp. Ezr 9:1; Ezr 10:2. The notion is: They erected the altar and restored the worship of Jahve, for the purpose of securing the divine protection, because fear of the surrounding heathen population had fallen upon them. J. H. Mich. had already a correct notion of the verse when he wrote: ut ita periculi metus eos ad Dei opem quaerendam impulerit. (Note: Bertheau, on the contrary, cannot understand the meaning of this sentence, and endeavours, by an alteration of the text after 1 Esdras, to make it signify that some of the people of the countries came with the purpose of obstructing the building of the altar, but that the Israelites were able to effect the erection because a fear of God came upon the neighbouring nations, and rendered them incapable of hostile interference.) Comp. the similar case in Kg2 17:25., when the heathen colonists settled in the deserted cities of Samaria entreated the king of Assyria to send them a priest to teach them the manner of worshipping the God of the land, that thus they might be protected from the lions which infested it. The Chethiv ויאל must be taken impersonally: "one (they) offered;" but is perhaps only an error of transcription, and should be read ויּעלוּ. On the morning and evening sacrifices, see on Exo 28:38., Num 28:3. Ezr 3:4 They kept the feast of tabernacles as prescribed in the law, Lev 23:34. "The burnt-offering day by day, according to number," means the burnt-offering day by day, according to number," means the burnt-offerings commanded for the several days of this festival, viz., on the first day thirteen oxen, on the second twelve, etc.; comp. Num 29:13-34, where the words כּמשׁפּט בּמספּרם, Num 29:18, Num 29:21, Num 29:24, etc., occur, which are written in our present verse כּם בּמספּר, by number, i.e., counted; comp. Ch1 9:28; Ch1 23:31, etc. Ezr 3:5-6 And afterward, i.e., after the feast of tabernacles, they offered the continual, i.e., the daily, burnt-offering, and (the offerings) for the new moon, and all the festivals of the Lord (the annual feasts). עלות must be inserted from the context before לחדשׁים to complete the sense. "And for every one that willingly offered a free-will offering to the Lord." נדבה is a burnt-offering which was offered from free inclination. Such offerings might be brought on any day, but were chiefly presented at the annual festivals after the sacrifices prescribed by the law; comp. Num 29:39. - In Ezr 3:6 follows the supplementary remark, that the sacrificial worship began from the first day of the seventh month, but that the foundation of the temple of the Lord was not yet laid. This forms a transition to what follows. (Note: Bertheau, comparing Ezr 3:6 with Ezr 3:5, incorrectly interprets it as meaning: "From the first day of the seventh month the offering of thank-offerings began (comp. Ezr 3:2); then, from the fifteenth day of the second month, during the feast of tabernacles, the burnt-offerings prescribed by the law (Ezr 3:4); but the daily burnt-offerings were not recommenced till after the feast of tabernacles, etc. Hence it was not from the first day of the seventh month, but subsequently to the feast of tabernacles, that the worship of God, so far as this consisted in burnt-offerings, was fully restored." The words of the cursive manuscript, however, do not stand in the text, but their opposite. In Ezr 3:2, not thank-offerings (זבהים or שׁלמים), but burnt-offerings (עלות), are spoken of, and indeed those prescribed in the law, among which the daily morning and evening burnt-offering, expressly named in Ezr 3:3, held the first place. With this, Ezr 3:5, "After the feast of tabernacles they offered the continual burnt-offering, and the burnt-offerings for the new moon," etc., fully harmonizes. The offering of the continual, i.e., of the daily, burnt-offerings, besides the new moon, the feast-days, and the free-will offerings, is named again merely for the sake of completeness. The right order is, on the contrary, as follows: The altar service, with the daily morning and evening sacrifice, began on the first day of the seventh month; this daily sacrifice was regularly offered, according to the law, from then till the fifteenth day of the second month, i.e., till the beginning of the feast of tabernacles; all the offerings commanded in the law for the separate days of this feast were then offered according to the numbers prescribed; and after this festival the sacrifices ordered at the new moon and the other holy days of the year were offered, as well as the daily burnt-offerings, - none but these, neither the sacrifice on the new moon (the first day of the seventh month) nor the sin-offering on the tenth day of the same month, i.e., the day of atonement, having been offered before this feast of tabernacles.) Ezr 3:7 Preparations were also made for the rebuilding of the temple; money was given to hewers of wood and to masons, and meat and drink (i.e., corn and wine) and oil to the Sidonians and Tyrians (i.e., the Phoenicians; comp. Ch1 22:4), to bring cedar trees from Lebanon to the sea of Joppa (i.e., to the coast of Joppa), as was formerly done by Solomon, Kg1 5:6., Ch2 2:7. כּרשׁיון, according to the grant of Cyrus to them, i.e., according to the permission given them by Cyrus, sc. to rebuild the temple. For nothing is said of any special grant from Cyrus with respect to wood for building. רשׁיון is in the O.T. ἁπ. λεγ.; in Chaldee and rabbinical Hebrew, רשׁא and רשׁי mean facultatem habere; and רשׁוּ power, permission.
 
+## 3:1 :: poole
+When the seventh month was come
+
+, or rather, was coming, or drew near; for the altar was set up after this time, Ezr 3:3, which yet was employed the first day of this month, Ezr 3:6. This was a sacred kind of month, wherein there were divers festivals, as appears from Le 23 for which the people had been preparing themselves, and now came to Jerusalem to the celebration of them.
+
+## 3:1 :: barnes
+The seventh month - i. e., the month Tisri (nearly our September), the most sacred month in the Jewish year Exo 23:16; Lev. 23:24-41.
+
+## 3:1 :: clarke
+CHAPTER III
+
+The altar of burnt-offerings is set up, 1-3.
+
+They keep the feast of tabernacles, 4-6.
+
+They make provision for rebuilding the temple; and lay its
+
+foundation in the second month of the second year, 7, 8.
+
+Ceremonies observed in laying the foundation, 9-11.
+
+Some weep aloud, and others shout for joy, 12-18.
+
+NOTES ON CHAP. III
+
+Verse 1. When the seventh month was come] The month Tisri, which answers to the latter part of our September, and beginning of October. It seems that the Israelites had left Babylon about the spring of the year; that on their arrival at Jerusalem they constructed themselves huts and sheds to lodge in among the ruins, in which they must have spent some months. After this they rebuilt the altar of burnt-offerings, and kept the feast of tabernacles, which happened about this time, and continued to offer sacrifices regularly, as if the temple were standing.
+
+## 3:1 :: trapp
+Ezra 3:1 And when the seventh month was come, and the children of Israel [were] in the cities, the people gathered themselves together as one man to Jerusalem.
+
+Ver. 1. And when the seventh month was come] Heb. And the seventh month approached; a month of many festivities, Leviticus 23:24; Leviticus 23:27; Leviticus 23:34 1 Kings 8:2, and so, to the good, a foretaste of eternal life, where it shall be holiday every day, where they have no rest, Revelation 4:8 (and yet no unrest), praising the God of heaven, for heaven’s happiness, Psalms 136:1-3; Psalms 136:26 (the same that these good souls sang together, Ezra 3:11 of this chapter). God is praised five and twenty times for his mercies; but the conclusion is, "O give thanks unto the God of heaven," &c. Christ hath cast up such a causeway to it, that we may well travel thither from all coasts, as these Jews did to Jerusalem from all their cities.
+
+As one man to Jerusalem] There to serve the Lord with one shoulder, Zephaniah 3:9. Neither counted they it any trouble to travel thither, though they were scarce yet warm in their nests, as we say.
+
+## 3:1 :: wesley
+Seventh month - This was a sacred kind of month wherein there were divers festivals, for which the people had been preparing themselves, and now came to Jerusalem to the celebration of them.
+
 ## 3:2 :: geneva
 (b) Meaning nephew, for he was the son of Pedaiah, 1Ch 3:19.
 
@@ -405,6 +1237,37 @@ Zerubbabel--was, according to the order of nature, son of Pedaiah (Ch1 3:17-19);
 
 builded the altar of the God of Israel, to offer burnt offerings thereon--This was of urgent and immediate necessity, in order, first, to make atonement for their sins; secondly, to obtain the divine blessing on their preparations for the temple, as well as animate their feelings of piety and patriotism for the prosecution of that national work.
 
+## 3:2 :: poole
+Jeshua the son of Jozadak, the high priest.
+
+The son of Shealtiel, i.e. the grandson; for he was the son of Pedaiah, 1Ch 3:17-19.
+
+Built the altar; which was of more present and urgent necessity than the temple, both to make atonement to God for all their sins, and to obtain God’s assistance for the building of the temple, and to strengthen their own hearts and hands in that great work, wherein they saw they should have many enemies.
+
+## 3:2 :: barnes
+Jeshua, the high priest, was the son of Jozadak, who was carried into captivity by Nebuchadnezzar 1Ch 6:15.
+
+Zerubbabel was really the son of Pedaiah, Shealtiel’s (or Salathiel’s) younger brother. But Shealtiel having no sons, and the royal line being continued in the person of his nephew, Zerubbabel, the latter was accounted Shealtiel’s son.
+
+## 3:2 :: clarke
+Verse 2. Jeshua the son of Jozadak] He was grandson of Seraiah the high priest, who was put to death by Nebuchadnezzar, 2Kg 25:18; 2Kg 25:21. This Jeshua or Joshua was the first high priest after the captivity.
+
+## 3:2 :: trapp
+Ezra 3:2 Then stood up Jeshua the son of Jozadak, and his brethren the priests, and Zerubbabel the son of Shealtiel, and his brethren, and builded the altar of the God of Israel, to offer burnt offerings thereon, as [it is] written in the law of Moses the man of God.
+
+Ver. 2. Then stood up Jeshua] Ministers, of all others, should be most forward and forth putting, ready prest and prepared to every good work, as patterns to the people, who are led more by their eyes than by their ears, &c.
+
+And Zerubbabel the son of Shealtiel] These two ever went hand in hand; and hence the work so prospered in their hand. It must needs be so (said Queen Elizabeth once to the Suffolk gentlemen who came to meet her with their ministers by their sides) where the word and the sword go together.
+
+And builded the altar of the God of Israel] Which therefore, in their father Jacob’s sense, Genesis 33:20, they might safely have called El, Elohe-Israel, that is, God, the God of Israel, putting the sign for the thing signified. Thus also the ark is called God’s face, Psalms 105:4; yea, even God himself, Psalms 132:5.
+
+As it is written in the law of Moses] This was the rule they wrought by. God requireth to have a reasonable service, Romans 12:1, such as whereof we can render a reason out of his word; he hateth a Samaritan service, John 4:22, and will not endure Popish will-worship. Who requireth these things at their hands, their altars, crucifixes, penances, pilgrimages, &c.? The whole number of the beast is but the number of a man, Revelation 13:18. Men will have it so, and this is the sum of all Popish religion. All their superstructions are human inventions.
+
+Moses, the man of God] The prophet, the lawgiver, a man of much communion with God above any other, Numbers 12:8. One calleth him heaven’s chancellor.
+
+## 3:2 :: wesley
+Altar - Which was of more present necessity than the temple, both to make atonement to God for all their sins, and to obtain God's assistance for the building of the temple, and to strengthen their own hearts and hands in that great work.
+
 ## 3:3 :: geneva
 (c) In the place where Solomon had placed it.
 
@@ -422,6 +1285,24 @@ they set the altar upon his bases--They reared it upon its old foundation, so th
 
 they offered burnt offerings . . . morning and evening--Deeming it their duty to perform the public rites of religion, they did not wait till the temple should be rebuilt and dedicated; but, at the outset, they resumed the daily service prescribed by the law (Exo 29:38-39; Lev 6:9, Lev 6:11), as well as observed the annual seasons of solemn observance.
 
+## 3:3 :: barnes
+Upon his bases - They restored the old altar of burnt-offerings, which stood directly in front of the temple-porch, upon the old foundation. This became apparent on the clearing away of the ruins, and on a careful examination of the site.
+
+## 3:3 :: clarke
+Verse 3. They set the altar upon his bases] Rebuilt it on the same spot on which it had formerly stood. As it was necessary to keep up the Divine worship during the time they should be employed in re-edifying the temple, they first reared this altar of burnt-offerings; and all this they did, "though fear was upon them," because of the unfriendly disposition of their surrounding neighbours.
+
+## 3:3 :: trapp
+Ezra 3:3 And they set the altar upon his bases; for fear [was] upon them because of the people of those countries: and they offered burnt offerings thereon unto the LORD, [even] burnt offerings morning and evening.
+
+Ver. 3. And they set the altar upon his bases] Upon the old foundation in the priests’ court, being glad of any place where to worship God jointly and publicly; for temple, as yet, there was none. Our worship-scorners are rightly styled by one, The last brood of Beelzebub.
+
+For fear was upon them] Though that was a lewd speech of the poet Statius, Primus in orbe Deos fecit Timor, It was timorousness that first made men religious; yet there’s no question but fear of danger driveth men to God, as it did these here. Their malignant neighbours, bandying and bending their forces against them, make them hasten up an altar, that they might get God on their side, and run to him reconciled, whatever evil should befall them. Be not thou a terror to me, Lord, saith holy Jeremiah, Jeremiah 17:17, and then I fear no creature. Let us sing the forty-sixth Psalm (said Luther once in a great strait), and then let the devil do his worst. "What time I am afraid, I will trust in thee," Psalms 56:3. Some read the text thus, Though fear was upon them, yet that hindered not their setting up God’s altar; but they brake through all discouragements, and did their duty. It is well observed that the very light of nature taught heathens, that the services they performed to their gods with peril and hazard to themselves were best accepted. Caius Fabius ventured through the enemies’ camp to offer a solemn anniversary sacrifice, and returned in safety satis sperans (saith the historian) propitios fore Deos, quorum culture ne mortis quidem metu prohibitus intermisis set, trusting that in such a case his gods would secure him. When Numa, the second king of the Romans, heard, as he was sacrificing, that the enemies were coming, he made this answer, At ego rem divinam facio, Eγω δε θυω (Plut.); "if God be for us, who shall be against us?"
+
+And they offered burnt offerings thereon] That their sins might be expiated, and their persons protected. The ceremonial law was Christ in figure, it was their gospel.
+
+## 3:3 :: wesley
+For fear - So they made the more haste, lest they should be hindered. Apprehension of dangers should quicken us in our duty. Have we many enemies? We have the more need to have God for our friend and to keep up our correspondence with him.
+
 ## 3:4 :: gill
 They kept also the feast of tabernacles, as it is written,.... According to the rules prescribed for the observation of it in Leviticus 23:34 this began on the fifteenth day of the seventh month:
 
@@ -431,6 +1312,26 @@ and offered the daily burnt offerings by number, according to the custom, as the
 OFFERINGS RENEWED. (Ezr 3:4-7)
 
 They kept also the feast of tabernacles . . . From the first day of the seventh month--They revived at that time the daily oblation, and it was on the fifteenth day of that month the feast of tabernacles was held.
+
+## 3:4 :: poole
+The feast of tabernacles seems to be mentioned synecdochically for all the solemnities of this month, whereof this was the most eminent and most lasting. Otherwise it is not probable that they would neglect the day of atonement, which was so severely enjoined, Lev 23:27-29, and was so exceeding suitable to their present condition: See Poole "Ezr 3:6".
+
+The daily burnt-offerings, Heb. burnt-offerings day by day, i.e. every day of that feast they offered as many sacrifices as were prescribed; of which see Num 29:13, &c.
+
+## 3:4 :: clarke
+Verse 4. They kept also the feast of tabernacles, as it is written] This began on the fifteenth day of the seventh month; but they had begun the regular offerings from the first day of this month, Ezr 3:6. And these were religiously continued all the time they were building the temple.
+
+## 3:4 :: trapp
+Ezra 3:4 They kept also the feast of tabernacles, as [it is] written, and [offered] the daily burnt offerings by number, according to the custom, as the duty of every day required;
+
+Ver. 4. They kept also the feast of tabernacles] Or booths, built of boughs or branches of thick trees, Nehemiah 8:15, in a grateful memorial of God’s gracious preservation of them in the wilderness, where they dwelt in tents or tabernacles. It signified also (the prophet Zechariah being interpreter, Zechariah 14:16-19) that the remembrance of our redemption by Christ should be perpetuated with all spiritual gladness.
+
+by number, according to the custom] There is an elegance in the original. The book of God hath many such, as I have elsewhere noted.
+
+As the duty of every day required] Heb. The matter of the day in his day. Here we are all travellers, having no certain habitation, Hebrews 11:13, αστατουμεν, 1 Corinthians 4:11. Let us account duty a debt, and be daily doing at it. Let us keep holy day, keep the feast, εορταζωμεν, 1 Corinthians 5:8. Let us be "in the fear of the Lord all the day long." Proverbs 23:17
+
+## 3:4 :: wesley
+Tabernacles - This seems to be mentioned for all the solemnities of this month, whereof this was the most eminent, otherwise it is not probable, that they would neglect the day of atonement which was so severely enjoined, Lev 23:27 - 29, and was so exceeding suitable to their present condition.
 
 ## 3:5 :: geneva
 (d) That is, after the feast of tabernacles.
@@ -442,12 +1343,50 @@ both of the new moons, and of all the set feasts of the Lord that were consecrat
 
 and of everyone that willingly offered a freewill offering unto the Lord; these they were careful also to offer in their proper time.
 
+## 3:5 :: poole
+The continual burnt offering; thee morning and evening sacrifice; of which see on Num 28:6.
+
+Consecrated, i.e. set apart for the solemn and holy service of God.
+
+## 3:5 :: trapp
+Ezra 3:5 And afterward [offered] the continual burnt offering, both of the new moons, and of all the set feasts of the LORD that were consecrated, and of every one that willingly offered a freewill offering unto the LORD.
+
+Ver. 5. And afterward offered] Finding a float of holy affections in their hearts, they passed from one good exercise to another, and were indefatigable in the Lord’s work. David, finding such a heat and height in his people, prays God to "keep it ever in the imagination of the thoughts of their hearts," which he knew well to be fickle and false, 1 Chronicles 29:18.
+
+Both of the new moons] Kept in thankfulness to God for their time renewed upon them, from month to month, and his mercies every morning and moment.
+
+And of all the set feasts of the Lord that were consecrated] By a holy resting, both from corporal labour and from spiritual idleness.
+
+A freewill offering] {See Trapp on "Ezra 1:4"}
+
+## 3:5 :: wesley
+Offering - The morning and evening, sacrifice. The law required much; but they offered more; for tho' thy had little wealth, they had much zeal. Happy they that bring with them out of the furnace of affliction, such a holy heat as this!
+
 ## 3:6 :: gill
 From the first of the seventh month began they to offer burnt offerings unto the Lord,.... And which day was not only a new moon, but a grand festival, the feast of blowing of trumpets, Leviticus 23:24, and no doubt but they observed the tenth day of this month, with all the rites of it, which was the day of atonement, Leviticus 23:27,
 
 but the foundation of the temple of the Lord was not yet laid; they began first with sacrifices, that having thereby given thanks to God for their return to their own land, and for all the benefits they enjoyed, and made atonement for their sins in a typical way, they might be the more prepared and fit for the work of building the temple; or, "though the foundation" of it was not laid (z), yet they offered the above sacrifices.
 
 (z) Etsi, Michaelis.
+
+## 3:6 :: poole
+To offer burnt-offerings, and the other sacrifices which were to be offered with them upon that day, being the feast of trumpets, Num 29:1, &c. Burnt-offerings are oft put for all sacrifices, as hath been observed once and again.
+
+The foundation of the temple was not yet laid; though it is probable they had done something towards the removing of the rubbish, and preparing the way for it.
+
+## 3:6 :: trapp
+Ezra 3:6 From the first day of the seventh month began they to offer burnt offerings unto the LORD. But the foundation of the temple of the LORD was not [yet] laid.
+
+Ver. 6. From the first day of the seventh month] Which was the feast of blowing of trumpets, signifying the just man’s joyfulness, and serving to put life and spirit into them.
+
+Began they to offer] And so held on: for this month had as many feasts in it as were celebrated in all the year besides: so, as the Sabbath was the queen of days ( Regina dierum), so was this of months. {See Trapp on "Ezra 3:1"}
+
+But the foundation of the temple] Heb. of the kingly palace, aula basilica, used here and elsewhere for the place where God’s honour dwelleth. God is a great King, Malachi 1:14, and requires to be served like himself.
+
+Was not yet laid] Heb. Was not yet founded. Nevertheless they would be worshipping God as they could at an altar till they had a temple. All the power of Persia could not keep God and Daniel asunder, Daniel 6:10; the trade of godliness never standeth still. Demosthenes (Contra Arist.) could say that a heart beautified with piety, justice, and modesty is the best temple, and to God most acceptable.
+
+## 3:6 :: wesley
+Burnt - offerings - And the other sacrifices which were to be offered with them upon that day, being the feast of trumpets. Burnt - offerings are often put for all sacrifices.
 
 ## 3:7 :: gill
 They gave money also to the masons, and to the carpenters,.... To buy stone and timber with for the building of the temple:
@@ -462,6 +1401,25 @@ according to the grant that they had of Cyrus king of Persia; for Tyre and Zidon
 
 ## 3:7 :: jfb
 They gave . . . meat . . . drink, and oil, unto them of Zidon--They opened negotiations with the Tyrians for workmen, as well as for timber, on the same terms and with the same views as Solomon had done (Kg1 5:11; Ch2 2:15-16).
+
+## 3:7 :: barnes
+According to the grant - i. e., in accordance with the permission granted them by Cyrus to rebuild their temple Ezr 1:1-4.
+
+## 3:7 :: clarke
+Verse 7. They gave money also] They copied the conduct of Solomon while he was building his temple; see 1Kg 5:11. He employed the Tyrians, gave them meat and drink, c. and this permission they now had from Cyrus.
+
+## 3:7 :: trapp
+Ezra 3:7 They gave money also unto the masons, and to the carpenters; and meat, and drink, and oil, unto them of Zidon, and to them of Tyre, to bring cedar trees from Lebanon to the sea of Joppa, according to the grant that they had of Cyrus king of Persia.
+
+Ver. 7. They gave money also unto the masons and carpenters] Who usually get it and eat it, laying up little; their life is called the life of their hands, because maintained by the labour of their hands, Isaiah 57:10; Isaiah 57:14; day wages they must have, or they cannot subsist; and these good Jews spared for no cost, but gave money out of the bag freely to these workmen. Idolaters care not what cost they cast away upon their dumb idols: Drum alienum dotant, so some read that text, Psalms 16:4. The Turkish stately mosques, and Popish Basilicae, stuffed with vowed presents and memories, as they call them, are things known to all. When the famous artificer Phidias advised the Athenians to make the statue of Minerva rather of marble than of ivory, 1. Because more durable, this passed with allowance; 2. Because less chargeable, this they abhorred, and bade him say no more of such a matter.
+
+And meat, and drink, and oil] More prized by the Tyrians and Sidonians than money, because their country was nourished by this country, Acts 12:20, as being barren, and not bringing forth provision enough for themselves. Diogenes deeply taxed the folly of his Athenians, that prized money so much and bread grain so little; when as the life of man could be without that, but not without the other.
+
+To bring cedar trees] Smooth and durable, and every way fit for fair buildings; and, therefore, made choice of by God himself, 2 Samuel 7:7, by Solomon for the first temple, 1 Kings 5:6, and by these Jews for the second. The temple of Diana at Ephesus was likewise built of cedar; as the devil affecteth to be God’s ape.
+
+To the sea of Joppa] This was a harbour, Joshua 19:46 Acts 9:43 Jonah 1:3, and hath its name, a pulchritudine et elegantia, from its beauty and bravery, such as draweth love and liking. It might have been called The Fair Havens, as well as that place nigh unto the city of Lasea, Acts 27:8, which retaineth the same name unto this day.
+
+According to the grant] Or licence, which they took in the largest extent, as we also ought to do God’s gracious promises. Promissa sunt amplianda; and we must labour to see our own names written in them.
 
 ## 3:8 :: geneva
 (e) Which contains part of April and part of May, for in the mean season they had provided for things needed for the work.
@@ -488,6 +1446,19 @@ appointed the Levites . . . to set forward the work--that is, to act as overseer
 ## 3:8 :: keil_delitzsch
 The foundation of the temple laid. - Ezr 3:8 In the second year of their coming to the house of God at Jerusalem, i.e., after their arrival at Jerusalem on their return from Babylon, in the second month, began Zerubbabel and Joshua to appoint the Levites from twenty years old and upwards to the oversight of the work (the building) of the house of the Lord. That is to say, the work of building was taken in hand. Whether this second year of the return coincides with the second year of the rule of Cyrus, so that the foundations of the temple were laid, as Theophil. Antioch. ad Autolic. lib. 3, according to Berosus, relates, in the second year of Cyrus, cannot be determined. For nothing more is said in this book than that Cyrus, in the first year of his reign, issued the decree concerning the return of the Jews from Babylon, whereupon those named in the list, Ezra 2, set out and returned, without any further notice as to whether this also took place in the first year of Cyrus, or whether the many necessary preparations delayed the departure of the first band till the following year. The former view is certainly a possible though not a very probable one, since it is obvious from Ezr 2:1 that they arrived at Jerusalem and betook themselves to their cities as early as the seventh month of the year. Now the period between the beginning of the year and the seventh month, i.e., at most six months, seems too short for the publication of the edict, the departure, and the arrival at Jerusalem, even supposing that the first year of Cyrus entirely coincided with a year of the Jewish calendar. The second view, however, would not make the difference between the year of the rule of Cyrus and the year of the return to Jerusalem a great one, since it would scarcely amount to half a year. ויּעמידוּ...החלּוּ, they began and appointed, etc., they began to appoint, i.e., they began the work of building the temple by appointing. Those enumerated are-1. Zerubbabel and Joshua, the two rulers: 2. The remnant of their brethren = their other brethren, viz., a, the priests and Levites as brethren of Joshua; b, all who had come out of captivity, i.e., the men of Israel, as brethren of Zerubbabel. These together formed the community who appointed the Levites to preside over, i.e., to conduct the building of the temple. For the expression, comp. 1 Chron 23:4-24. Ezr 3:9 The Levites undertook this appointment, and executed the commission. The singular ויּעמד stands before a plural subject, as is frequently the case when the verb precedes its subject. Three classes or orders of Levites are named: 1. Jeshua with his sons and brethren; 2. Kadmiel with his sons, the sons of Hodaviah; 3. The sons of Henadad, their sons and brethren. Jeshua and Kadmiel are the two heads of orders of Levites already named (Ezr 2:40). From a comparison of these passages, we perceive that יהוּדה בּני is a clerical error for הודויה (or הודיּה) בּני. This more precise designation is not "a comprehensive appellation for all hitherto enumerated" (Bertheau), but, as is undoubtedly obvious from Ezr 2:40, only a more precise designation of the sons of Kadmiel. כּאחד, as one, i.e., all, without exception. The third class, the sons of Henadad, are not expressly named in Ezr 2:40 among those who returned from Babylon; but a son of Henadad appears, Neh 3:24 and Neh 10:10, as head of an order of Levites. The naming of this order after the predicate, in the form of a supplementary notice, and unconnected by a ו cop., is striking. Bertheau infers therefrom that the construction of the sentence is incorrect, and desires to alter it according to 1 Esdr. 5:56, where indeed this class is named immediately after the two first, but יהוּדה בּני is separated from what precedes; and of these בני יהודה is made a fourth class, υἱοὶ Ἰωδά τοῦ Ἡλιαδούδ. All this sufficiently shows that this text cannot be regarded as authoritative. The striking position or supplementary enumeration of the sons of Henadad may be explained by the fact to which the placing of כּאחד after בני יהודה points, viz., that the two classes, Jeshua with his sons and brethren, and Kadmiel with his sons, were more closely connected with each other than with the sons of Henadad, who formed a third class. The הלויּם at the end of the enumeration offers no argument for the transposition of the words, though this addition pertains not only to the sons of Henadad, but also to the two first classes. hm' עשׂה is plural, and only an unusual reading for עשׁי; see on Ch1 23:24. Ezr 3:10-11 When the builders laid the foundation of the temple of the Lord, they (Zerubbabel and Joshua, the heads of the community) set the priests in their apparel with trumpets, and the Levites the sons of Asaph with cymbals, to praise the Lord after the ordinance of David. The perf. ויסּדוּ, followed by an imperf. connected by a Vav consecutive, must be construed: When they laid the foundations, then. מלבּשׁים, clothed, sc. in their robes of office; comp. Ch2 5:12; Ch2 20:21. ידי על as Ch1 25:2. On Ezr 3:11, comp. remarks on Ch1 16:34, Ch1 16:41; Ch2 5:13; Ch2 7:3, and elsewhere. Older expositors (Clericus, J. H. Mich.), referring to Exo 15:21, understand בהלּל ויּענוּ of the alternative singing of two choirs, one of which sang, "Praise the Lord, for He is good;" and the other responded, "And His mercy endureth for ever." In the present passage, however, there is no decided allusion to responsive singing; hence (with Bertheau) we take יענוּ in the sense of, "They sang to the Lord with hymns of thanksgiving." Probably they sang such songs as Ps 106-107, or Ps 118, which commence with an invitation to praise the Lord because He is good, etc. All the people, moreover, raised a loud shout of joy. גּדולה תּרוּעה is repeated in Ezr 3:13 by השּׂמחה תּרוּעת. הוּסד על, on account of the founding, of the foundation-laying, of the house of the Lord. הוּסד as in Ch2 3:3. Ezr 3:12 But many of the priests and Levites, and chief of the people, the old men who had seen (also) the former temple, at the foundation of this house before their eyes (i.e., when they saw the foundation of this house laid), wept with a loud voice. Solomon's temple was destroyed b.c. 588, and the foundation of the subsequent temple laid b.c. 535 or 534: hence the older men among those present at the latter event might possibly have seen the former house; indeed, some (according to Hagg. Ezr 2:2) were still living in the second year of Darius Hystaspis who had beheld the glory of the earlier building. Upon these aged men, the miserable circumstances under which the foundations of the new temple were laid produced so overwhelming an impression, that they broke into loud weeping. בּיסדו is connected by its accents with the words preceding: the former temple in its foundation, i.e., in its stability. But this can scarcely be correct. For not only does no noun יסד, foundation, occur further on; but even the following words, "of this house before their eyes," if severed from בּיסדו, have no meaning. Hence (with Aben Ezra, Cler., Berth., and others) we connect בּיסדו with the parenthetical sentence following, "when the foundation of this house was laid before their eyes;" and then the suffix of the infinitive יסדו expressly refers to the object following, as is sometimes the case in Hebrew, e.g., Ch2 26:14; Ezr 9:1, and mostly in Chaldee; comp. Ew. 209, c, "But many were in rejoicing and joy to raise their voice," i.e., many so joyed and rejoiced that they shouted aloud. Ezr 3:13 And the people could not discern (distinguish) the loud cry of joy in the midst of (beside) the loud weeping of the people; for the people rejoiced with loud rejoicings, and the sound was heard afar off. The meaning is not, that the people could not hear the loud weeping of the older priests, Levites, and heads of the people, because it was overpowered by the loud rejoicings of the multitude. The verse, on the contrary, contains a statement that among the people also (the assembly exclusive of priests, Levites, and chiefs) a shout of joy and a voice of weeping arose; but that the shouting for joy of the multitude was so loud, that the sounds of rejoicing and weeping could not be distinguished from each other. הכּיר, with the acc. and ל, to perceive something in the presence of (along with) another, i.e., to distinguish one thing from another. "The people could not discern" means: Among the multitude the cry of joy could not be distinguished from the noise of weeping. למרחוק עד as Ch2 26:15.
 
+## 3:8 :: barnes
+Unto the house of God - i. e., to the place where the house of God had been, and where God was believed still to have His special dwelling.
+
+And appointed the Levites - This is the emphatic clause of the present verse. Though so small a number of Levites had returned from Babylon Ezr 2:40, yet they were especially singled out to be entrusted with the task of superintending and advancing the building of the temple.
+
+## 3:8 :: clarke
+Verse 8. In the second year] The previous time had been employed in clearing the ground, felling timber, hewing stones, and transporting them to the place, and making other necessary preparations for the commencement of the building.
+
+## 3:8 :: trapp
+Ezra 3:8 Now in the second year of their coming unto the house of God at Jerusalem, in the second month, began Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and the remnant of their brethren the priests and the Levites, and all they that were come out of the captivity unto Jerusalem; and appointed the Levites, from twenty years old and upward, to set forward the work of the house of the LORD.
+
+Ver. 8. To set forward the work] To urge the continuance of it to the end, as the word siguifieth; to encourage and call upon the workmen to hasten and go through; to be as so many Eργοδιωκται, that the business might go on end, and come to a good upshot.
+
 ## 3:9 :: geneva
 (f) They gave them exhortations and encouraged every man forward in the work.
 
@@ -503,6 +1474,26 @@ the sons of Henadad, with their sons and their brethren the Levites: two of this
 ## 3:9 :: jfb
 Jeshua with his sons--not the high priest, but a Levite (Ezr 2:40). To these, as probably distinguished for their mechanical skill and taste, the duty of acting as overseers was particularly committed.
 
+## 3:9 :: poole
+Jeshua; not the high priest so called, but a Levite, of whom see Ezr 2:40.
+
+To set forward the workmen; by their presence and favour to encourage them to a cheerful and vigorous prosecution of the work.
+
+## 3:9 :: barnes
+Jeshua - See the marginal reference. Not the high priest, but the head of one of the two Levitical houses which had returned.
+
+Together - The Hebrew phrase is very emphatic - “they stood up as one man.”
+
+## 3:9 :: trapp
+Ezra 3:9 Then stood Jeshua [with] his sons and his brethren, Kadmiel and his sons, the sons of Judah, together, to set forward the workmen in the house of God: the sons of Henadad, [with] their sons and their brethren the Levites.
+
+Ver. 9. Then stood Jeshua] Not the high priest, but another, a Levite.
+
+The sons of Henadad, with their sons] A generation of godly and active men in the things of God, see Nehemiah 3:18; Nehemiah 3:24; Nehemiah 10:9. Grace is not hereditary, the white halcyons hatch black young ones, Heroum filii noxae. Nevertheless, nurture helpeth nature; and good men strive to mend that by education which they have marred by propagation. They cocker not, but correct their children; they pray for them, and drop good principles into them; they smooth them as arrows, Psalms 128:3-4, getting off the knottiness of their nature; and leave not till they see them the work of God’s hands, so as to sanctify the Holy One of Jacob, and to fear the God of Israel, Isaiah 29:23. These sons of Henadad, as they attended upon the temple work, so themselves were as the polished corners of the temple, Psalms 144:12.
+
+## 3:9 :: wesley
+Joshua - Not the high - priest so called, but a Levite, of whom see chap.2:40. To set forward - To encourage them to a vigorous prosecution of the work.
+
 ## 3:10 :: gill
 And when the builders laid the foundation of the temple of the Lord,.... The masons, whose work it was, Ezra 3:7
 
@@ -511,6 +1502,26 @@ they set the priests in their apparel with trumpets; these were set in a proper 
 and the Levites the sons of Asaph, with cymbals to praise the Lord, after the ordinance of David king of Israel; these were instruments of brass, and made a tinkling sound, and were by the order of David; and the persons that made use of them; and the songs of praise they were played upon unto; all by his appointment, as well as harps and psalteries, which might now be used, though not expressed; see 1 Chronicles 15:16. So the Messenians, when the walls of their city were raised by Epaminondas, and their houses and temples erected, attended it with sacrifices and prayer, and with piping and singing (b).
 
 (b) Pausan. Messenica, sive, l. 4. p. 368.
+
+## 3:10 :: poole
+After the ordinance of David, Heb. by or according to the hands of David, i.e. in such manner and with such psalms, or songs, and instruments as God hath appointed by the hands or ministry of David.
+
+## 3:10 :: barnes
+They set the priests - Or, according to another reading, “The priests stood.”
+
+The Levites the sons of Asaph - i. e., “such of the Levites as were descendants of Asaph.” It would seem as if no descendants of Heman or Jeduthun had returned.
+
+## 3:10 :: clarke
+Verse 10. After the ordinance of David] With psalms which he composed, acting in the manner which he directed.
+
+## 3:10 :: trapp
+Ezra 3:10 And when the builders laid the foundation of the temple of the LORD, they set the priests in their apparel with trumpets, and the Levites the sons of Asaph with cymbals, to praise the LORD, after the ordinance of David king of Israel.
+
+Ver. 10. With trumpets] These were used on all occasions of rejoicing.
+
+With cymbals] Instruments of a shrill sound used also by the heathens at offering of their sacrifices (Aelian.). So, in imitation of the Urim and Thummim, Exodus 28:30, the Egyptian high priest wore about his neck a sapphire stone which was called Aληθεια. Satan Dei Mimus ut et Momus. See before, Ezra 3:7.
+
+After the ordinance of David] He very much added to the Church music. He likewise anticipated the age of the priests, entering into their service five years earlier than the Mosaical appointment.
 
 ## 3:11 :: gill
 And they sang together by course,.... They sang by turns in responses, and answered one another, as the word signifies; when one company had performed their part, another took theirs:
@@ -522,6 +1533,18 @@ because he is good, for his mercy endureth for ever towards Israel; which words 
 and all the people shouted with a great shout when they praised the Lord; to express their joy, in the best manner they could, on this solemn occasion:
 
 because the foundation of the house of the Lord was laid; which gave them hope the temple in due time would be rebuilt, and the service of it restored; see Job 38:6.
+
+## 3:11 :: trapp
+Ezra 3:11 And they sang together by course in praising and giving thanks unto the LORD; because [he is] good, for his mercy [endureth] for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid.
+
+Ver. 11. And they sang together by course] Amant alterna Camaenae. Antiphonies are of ancient use.
+
+In praising and giving thanks] Men praise God for his excellencies, thank him for his benefits.
+
+Because he is good] So they sang David’s Psalms, a good warrant for us so to do. Heretofore happy were they held that could sound out aliquid Davidicum :now some have found out new inventions.
+
+## 3:11 :: wesley
+Sung - That everlasting hymn, which will never be out of date, and to which our tongue should never be out of tune, the burden of Psalm 136:1 - 26. Whatever our condition is, let it be owned, that God is good, and whatever fails, that his mercy fails not.
 
 ## 3:12 :: geneva
 (g) Because they saw that it was not nearly as glorious as the temple Solomon had built, nonetheless Aggeus comforted them and prophesied that it would be more beautiful than the first, meaning the spiritual temple, they who are the members of Christ's body.
@@ -544,6 +1567,31 @@ and many shouted aloud for joy; of the younger sort, who had never seen the gran
 ## 3:12 :: jfb
 But many of the priests and Levites and chief of the fathers . . . wept with a loud voice--Those painful emotions were excited by the sad contrast between the prosperous circumstances in which the foundations of the first temple had been laid and the desolate, reduced state of the country and city when the second was begun; between the inferior size and less costliness of the stones used in the foundations of the second (Kg1 7:9-10), and the much smaller extent of the foundation itself, including all the appurtenances of the building (Hag 2:3); between the comparative smallness of their present means and the immense resources of David and Solomon. Perhaps, however, the chief cause of grief was that the second temple would be destitute of those things which formed the great and distinguishing glory of the first; namely, the ark, the shekinah, the Urim and Thummim, &c. Not that this second temple was not a very grand and beautiful structure. But no matter how great its material splendor was, it was inferior in this respect to that of Solomon. Yet the glory of the second far outshone that of the first temple in another and more important point of view, namely, the receiving within its walls the incarnate Saviour (Hag 2:9).
 
+## 3:12 :: poole
+Had seen the first house; which divers of them might very well do, because it was destroyed not quite sixty years ago, as is manifest from 2Ki 25; 2Ch 36; Eze 40:1.
+
+Wept with a loud voice; partly, because of the poor and small preparations made for this in comparison of what was made for the other temple; partly, because this temple was divested and destitute of those things which were the principal glory of the former temple, to wit, the ark, and the Urim and Thummim, &c.; partly, because these foundation stones were far inferior to the former, both for quantity and price, 1Ki 7:9,10; and partly, because these foundations were of a far narrower compass than the former; for although the foundations of this house of the Lord, strictly so called, were at least of equal largeness with those of the former, by comparing 1Ki 6:2, and Ezr 6:1-3; yet the foundations of the whole building belonging to the first temple, and adjoining to it, or in the courts of it, were far larger than these.
+
+## 3:12 :: barnes
+Wept ... shouted ... for joy - Compare the marginal reference and Zec 4:10. It is implied that the dimensions of the second temple were smaller than those of the first. Hence, the feeling of sorrow which came upon some. They, however, who had not seen the former temple, and so could not contrast the two, naturally rejoiced to see the sanctuary of their religion begin to rise from its ruins.
+
+## 3:12 :: clarke
+Verse 12. Wept with a loud voice] They saw that the glory had departed from Israel; in their circumstances it was impossible to build such a house as the first temple was; and had this been even possible, still it would have been greatly inferior, because it wanted the ark of the covenant, the heavenly fire, the mercy-seat, the heavenly manna, Aaron's rod that budded, the Divine shechinah, the spirit of prophecy, and most probably the Urim and Thummim.
+
+Many shouted for joy] Finding they were now restored to their own land, and to the worship of their God in his own peculiar city: these, in general, had not seen the original temple; and therefore could not feel affected in that way which the elderly people did.
+
+The sight must have been very affecting: a whole people, one part crying aloud with sorrow; the other shouting aloud for joy; and on the same occasion too, in which both sides felt an equal interest! The prophet Haggai comforted them on this occasion by assuring them that the glory of this latter house should exceed that of the former, because the Lord (Jesus Christ) was to come to this temple, and fill it with his glory. See Haggai, Hag 2:1-9.
+
+## 3:12 :: trapp
+Ezra 3:12 But many of the priests and Levites and chief of the fathers, [who were] ancient men, that had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice; and many shouted aloud for joy:
+
+Ver. 12. Who were ancient men] From seventy years of age and upwards; for it was but seventy years before this that the temple was burnt.
+
+Wept with a loud voice] Considering the disproportion. Let us do the like when we compare our state of creation with our state of corruption.
+
+## 3:12 :: wesley
+Had seen - Which divers of them might well do; because it was destroyed not sixty years ago. Wept - Because of the poor preparations made for this, in comparison of what was made for the other temple: because this was destitute of those things which were the principal glory of the former temple, namely, the ark, and the Urim and Thummim; because these foundation - stones were far inferior to the former, both for quantity and price, 1Kings 7:9,10, and because these foundations were of a far narrower compass than the former: for although the foundations of this house of the Lord, strictly so called, were of equal largeness with those of the former, yet the foundations of the whole building belonging to the first temple, were far larger than these.
+
 ## 3:13 :: gill
 So that the people could not discern the noise of the shout of joy from the noise of the weeping of the people,.... That is, not clearly and distinctly, they were so mixed and confounded together, and made such a jarring and discord:
 
@@ -553,6 +1601,14 @@ for the people shouted with a loud shout, and the noise was heard afar off; the 
 the people could not discern the shout of joy from the noise of the weeping of the people--Among Eastern people, expressions of sorrow are always very loud and vehement. It is indicated by wailing, the howl of which is sometimes not easily distinguishable from joyful acclamations.
 
 Next: Ezra Chapter 4
+
+## 3:13 :: trapp
+Ezra 3:13 So that the people could not discern the noise of the shout of joy from the noise of the weeping of the people: for the people shouted with a loud shout, and the noise was heard afar off.
+
+Ver. 13. The noise of the shout of joy from the noise, &c.] Nam partim iubilabant, partim eiulabant. Our joys, while we are here, will be mixed joys. Let those that would have joys unspeakable stir up sighs unutterable.
+
+## 3:13 :: wesley
+Could not discern - The mixture of sorrow and joy here, is a representation of this world. In heaven all are singing and none sighing; in hell all are wailing, and none rejoicing: but here on earth we can scarce discern the shouts of joy from the noise of the weeping, let us learn to rejoice with them that rejoice, and weep with them that weep. Meantime let us ourselves rejoice as though we rejoiced not, and weep as though we wept not.
 
 ## 4:1 :: geneva
 (a) Meaning, the inhabitants of Samaria, whom the king of Assyria had placed in the place of the ten tribes, 2Ki 17:24,19:37. They professed God but worshipped idols and therefore were the greatest enemies to the true servants of God.
@@ -580,6 +1636,43 @@ though they began by offers of friendship and alliance. The name implies that th
 
 One can easily understand that the Samaritans looked with suspicion on the new arrivals, the ancient possessors of the land, coming under the auspices of the new dynasty, and likely to interfere with their position if not reduced to inferiority or neutralised somehow. The proposal to unite in building the Temple was a political move; for, in old-world ideas, co-operation in Temple-building was incorporation in national unity. The calculation, no doubt, was that if the returning exiles could be united with the much more numerous Samaritans, they would soon be absorbed in them. The only chance for the smaller body was to keep itself apart, and to run the risk of its isolation.
 
+## 4:1 :: poole
+The adversaries of Judah and Benjamin; the Samaritans, as appears from Ezr 4:2,10.
+
+## 4:1 :: barnes
+Adversaries - i. e., the Samaritans, a mixed race, partly Israelite but chiefly foreign, which had replaced to some extent the ancient inhabitants after they were carried into captivity by Sargon (see 2Ki 17:6 note).
+
+## 4:1 :: clarke
+CHAPTER IV
+
+The Samaritans endeavour to prevent the rebuilding of the
+
+temple, 1-5.
+
+They send letters to Artaxerxes, against the Jews, 6-9.
+
+A copy of the letter, 10-16.
+
+He commands the Jews to cease from building the temple, which
+
+they do; nor was any thing farther done in the work till the
+
+second year of Darius, 17-24.
+
+NOTES ON CHAP. IV
+
+Verse 1. Now when the adversaries] These were the Samaritans, and the different nations with which the kings of Assyria had peopled Israel, when they had carried the original inhabitants away into captivity, see Ezr 4:9-10.
+
+## 4:1 :: trapp
+Ezra 4:1 Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the LORD God of Israel;
+
+Ver. 1. Now when the adversaries of Judah] Aroused by those loud acclamations and outcries, Ezra 3:12-13. These adversaries were those Samaritans, Ezra 4:3, the kind of mongrels who wore religion as a cloak, which they either put on or threw off at pleasure, and as occasion required. Satan, saith one, doth not always appear in one and the same fashion; but hath as many several shapes as Proteus among the poets. Here he pretends devotion to his mischievous designs, but was frustrated.
+
+That the children of the captivity] Istos deportatos, by way of contempt, as Junius rendereth it; as if the Jews were, therefore, hated of God because they had been transported, captivated. Cicero passeth the same censure of them in his oration, pro L. Flacco: Ista gens quam chara diis immortalibus esset docuit, quod est victa, quod elocata, quod servata. It appears how dear to God they be by their frequent captivities.
+
+## 4:1 :: wesley
+The adversaries - The Samaritans. The relicks of the ten tribes, and the foreigners who had joined with them.
+
 ## 4:2 :: gill
 Then they came to Zerubbabel, and the chief of the fathers,.... These they addressed, as knowing that if they could not prevail with them, they could never succeed in their design; and these were no doubt the principal of the Samaritans that applied:
 
@@ -593,6 +1686,37 @@ since the days of Esarhaddon, king of Assur, who brought us up hither; to Samari
 
 ## 4:2 :: jfb
 we seek your God, as ye do; and we do sacrifice unto him since the days of Esar-haddon . . . which brought us up hither--A very interesting explanation of this passage has been recently obtained from the Assyrian sculptures. On a large cylinder, deposited in the British Museum, there is inscribed a long and perfect copy of the annals of Esar-haddon, in which the details are given of a large deportation of Israelites from Palestine, and a consequent settlement of Babylonian colonists in their place. It is a striking confirmation of the statement made in this passage. Those Assyrian settlers intermarried with the remnant of Israelite women, and their descendants, a mongrel race, went under the name of Samaritans. Though originally idolaters, they were instructed in the knowledge of God, so that they could say, "We seek your God"; but they served Him in a superstitious way of their own (see on Kg2 17:26-34, Kg2 17:41).
+
+## 4:2 :: poole
+Let us build with you: this they spake not sincerely, as appears from their disposition and designs discovered in the following history; but that by this conjunction with them they might pry into their counsels, and thereby get an opportunity to find some matter or pretences of accusation against them.
+
+We seek your God, as ye do; for so they did, though in a mongrel way: see 2Ki 17:26, &c.
+
+Esar-haddon king of Assur; son of Sennacherib, and after him king of Assyria, 2Ki 19:37; who brought or sent these persons hither, either,
+
+1. In the days of Salmaneser, who lived and reigned in Assyria but eight years before Esar-haddon’s reign; and so Esar-haddon might be one of his most eminent commanders, and the man by whom that colony was sent. Or,
+
+2. In the reign of Esar-haddon, who sent this second colony to supply and strengthen the first.
+
+## 4:2 :: barnes
+Compare 2Ki 17:24-28 notes.
+
+Since the days - Esar-haddon reigned from 681-668 B.C. Thus, the Samaritans speak of what had taken place at least 130 years previously. There appear to have been at least three colonizations of Samaria by the Assyrian kings. The first is mentioned in 2Ki 17:24. Later in his reign Sargon added to these first settlers an Arabian element. Some 30 or 40 years afterward, Esarhaddon, his grandson, largely augmented the population by colonists drawn especially from the southeast parts of the Empire Ezr 4:10. Thus, the later Samaritans were an exceedingly mixed race.
+
+## 4:2 :: clarke
+Verse 2. Let us build with you] We acknowledge the same God, are solicitous for his glory, and will gladly assist you in this work. But that they came with no friendly intention, the context proves.
+
+## 4:2 :: trapp
+Ezra 4:2 Then they came to Zerubbabel, and to the chief of the fathers, and said unto them, Let us build with you: for we seek your God, as ye [do]; and we do sacrifice unto him since the days of Esarhaddon king of Assur, which brought us up hither.
+
+Ver. 2. Let us build with you] Craftily and treacherously do they offer their cost and pains, ut illis intermixti personas committerent, atque ita opus interverterent, saith one well; that, mingling with them, they might set them together by the ears, and so put a stop to the work. Thus Julian, to spite the Christians, first set the Jews to work to rebuild their temple; and when that would not be, he called home the Arian bishops out of banishment, to breed new broils in the Church. The Jesuits have a practice at this day of running over to the Lutheran Church, pretending to be converts, and to build with them; but it is only to keep up that bitter contention that is between the Calvinists and the Lutherans. And what ill offices they do among us at this day to heighten our divisions, and hinder the Reformation (by their wiles, much ensnared and hindered), good men are very sensible of. The Lord detect and defeat them.
+
+For we seek your God, as ye do] Nay, not as ye do. See 2 Kings 17:32-34, they feared the Lord, not filially, but for his lions; as the old Romans worshipped their Veiones, lest they should hurt them; and as the Caffrani (a people in India) worship devils in most terrible figure, that they may not punish them.
+
+Since the days of Esarhaddon] Son and successor to Sennacherib, 2 Kings 19:37, grandson to Salmaneser; after whom, it seems, he brought a new colony into the land of Samaria, who proved deadly enemies to God’s people.
+
+## 4:2 :: wesley
+With you - This they spake not sincerely, but that by this conjunction with them, they might pry into their counsels, and thereby find some matter of accusation against them. We seek - For so they did, though in a mongrel way, 2Kings 17:26, &c. Esarhaddon - Son of Sennacherib, and after him king of Assyria, who brought or sent these persons hither, either, in the day's of Salmanasar, who reigned in Assyria but eight years before Esarhaddon; and so Esarhaddon might be one of his commanders, and the man by whom that colony was sent. Or, in the reign of Esarhaddon, who sent this second colony to strengthen the first.
 
 ## 4:3 :: geneva
 (b) For they knew their pretence, that is to erect idolatry instead of true religion.
@@ -612,6 +1736,33 @@ But Zerubbabel and Jeshua . . . said . . . Ye have nothing to do with us to buil
 ## 4:3 :: keil_delitzsch
 Zerubbabel and the other chiefs of Israel answer, "It is not for you and for us to build a house to our God;" i.e., You and we cannot together build a house to the God who is our God; "but we alone will build it to Jahve the God of Israel, as King Cyrus commanded us." יחד אנחנוּ, we together, i.e., we alone (without your assistance). By the emphasis placed upon "our God" and "Jahve the God of Israel," the assertion of the adversaries, "We seek your God as ye do," is indirectly refuted. If Jahve is the God of Israel, He is not the God of those whom Esarhaddon brought into the land. The appeal to the decree of Cyrus (Ezr 1:3, comp. Ezr 3:6, etc.) forms a strong argument for the sole agency of Jews in building the temple, inasmuch as Cyrus had invited those only who were of His (Jahve's) people (Ezr 1:3). Hence the leaders of the new community were legally justified in rejecting the proposal of the colonists brought in by Esarhaddon. For the latter were neither members of the people of Jahve, nor Israelites, nor genuine worshippers of Jahve. They were non-Israelites, and designated themselves as those whom the king of Assyria had brought into the land. According to Kg2 17:24, the king of Assyria brought colonists from Babylon, Cuthah, and other places, and placed them in the cities of Samaria instead of the children of Israel. Now we cannot suppose that every Israelite, to the very last man, was carried away by the Assyrians; such a deportation of a conquered people being unusual, and indeed impossible. Apart, then, from the passage, Ch2 30:6, etc., which many expositors refer to the time of the destruction of the kingdom of the ten tribes, we find that in the time of King Josiah (Ch2 34:9), when the foreign colonists had been for a considerable period in the country, there were still remnants of Manasseh, of Ephraim, and of all Israel, who gave contributions for the house of God at Jerusalem; and also that in Kg2 23:15-20 and Ch2 34:6, a remnant of the Israelite inhabitants still existed in the former territory of the ten tribes. The eighty men, too, who (Jer 41:5, etc.) came, after the destruction of the temple, from Shechem, Shiloh, and Samaria, mourning, and bringing offerings and incense to Jerusalem, to the place of the house of God, which was still a holy place to them, were certainly Israelites of the ten tribes still left in the land, and who had probably from the days of Josiah adhered to the temple worship. These remnants, however, of the Israelites inhabitants in the territories of the former kingdom of the ten tribes, are not taken into account in the present discussion concerning the erection of the temple; because, however considerable their numbers might be, they formed no community independent of the colonists, but were dispersed among them, and without political influence. It is not indeed impossible "that the colonists were induced through the influence exercised upon them by the Israelites living in their midst to prefer to the Jews the request, 'Let us build with you;' still those who made the proposal were not Israelites, but the foreign colonists" (Bertheau). These were neither members of the chosen people nor worshippers of the God of Israel. At their first settlement (Kg2 17:24, etc.) they evidently feared not the Lord, nor did they learn to do so till the king of Assyria, at their request, sent them one of the priests who had been carried away to teach them the manner of worshipping the God of the land. This priest, being a priest of the Israelitish calf-worship, took up his abode at Bethel, and taught them to worship Jahve under the image of a golden calf. Hence arose a worship which is thus described, Kg2 17:29-33 : Every nation made gods of their own, and put them in the houses of the high places which the Samaritans, i.e., the former inhabitants of the kingdom of the ten tribes, had made, every nation in their cities wherein they dwelt. And besides their idols Nergal, Asima, Nibhaz, Tartak, they feared Jahve; they sacrificed to all these gods as well as to Him. A mixed worship which the prophet-historian (Kg2 17:34) thus condemns: "They fear not the Lord, and do after their statutes and ordinances, not after the law and commandment which the Lord commanded to the sons of Jacob." And so, it is finally said (Kg2 17:41), do also their children and children's children unto this day, i.e., about the middle of the Babylonian captivity; nor was it will a subsequent period that the Samaritans renounced gross idolatry. The rulers and heads of Judah could not acknowledge that Jahve whom the colonists worshipped as a local god, together with other gods, in the houses of the high places at Bethel and elsewhere, to be the God of Israel, to whom they were building a temple at Jerusalem. For the question was not whether they would permit Israelites who earnestly sought Jahve to participate in His worship at Jerusalem-a permission which they certainly would have refused to none who sincerely desired to turn to the Lord God-but whether they would acknowledge a mixed population of Gentiles and Israelites, whose worship was more heathen than Israelite, and who nevertheless claimed on its account to belong to the people of God. (Note: The opinion of Knobel, that those who preferred the request were not the heathen colonists placed in the cities of Samaria by the Assyrian king (Kg2 17:24), but the priests sent by the Assyrian king to Samaria (Kg2 17:27), has been rejected as utterly unfounded by Bertheau, who at the same time demonstrates, against Fritzsche on 1 Esdr. 5:65, the identity of the unnamed king of Assyria (Kg2 17:24) with Esarhaddon.) To such, the rulers of Judah could not, without unfaithfulness to the Lord their God, permit a participation in the building of the Lord's house.
 
+## 4:3 :: poole
+Ye have nothing to do with us; as being of another nation and religion, and therefore not concerned in Cyrus’s grant, which was confined to the Israelites and to the worshippers of the true God.
+
+We ourselves together, i.e. who are united together by Cyrus’s grant in this work; or, alone, as this word is sometimes used, as Job 34:29; Psa 33:15; Hos 11:7.
+
+## 4:3 :: barnes
+Ye have nothing to do with us - Because the Samaritans had united idolatrous rites with the worship of Yahweh 2Ki 17:29-41. To have allowed them a share in restoring the temple would have been destructive of all purity of religion.
+
+As king Cyrus ... commanded us - The exact words of the edict gave the right of building exclusively to those who should “go up” from Babylonia to Judaea Ezr 1:3.
+
+## 4:3 :: clarke
+Verse 3. Ye have nothing to do with us] We cannot acknowledge you as worshippers of the true God, and cannot participate with you in anything that relates to his worship.
+
+## 4:3 :: trapp
+Ezra 4:3 But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the LORD God of Israel, as king Cyrus the king of Persia hath commanded us.
+
+Ver. 3. But Zerubbabel, and Jeshua] Jeshua would be one to keep them out, though they slighted him in their application to Zerubbabel and the chief of the fathers, Ezra 4:2.
+
+Ye have nothing to do with us] You shall neither conquer us nor compound with us. This was right Roman resolution. They were wont to say of cowards in Rome, that there was nothing Roman in them. I can never sufficiently admire, saith one, the speech of blessed Luther, who, though he was very earnest to have the communion administered in both kinds, contrary to the doctrine and custom of Rome, yet he professes, if the pope, as pope, commanded him to receive in both kinds, he would receive but in one kind, lest he should seem to receive the mark of the beast. As for these reconcilers and moderators, saith another learned man, were they the wisest under heaven, and should live to the world’s end, they would be brought to their wit’s end before they could accomplish this work’s end, to make a reconciliation between Rome and us. They have nothing to do with us to build a house unto our God. From such stand off, saith the apostle, 1 Timothy 6:5. Say to them, when they offer their cost and service, as here, Pura Deus mens est: procul, o procul este profani. This was one of those ancient laws of the twelve tables among the Romans, Impius ne audeto placare donis iram deorum, Let no profane person presume to think to pacify the gods with their pains or presents.
+
+But we ourselves together will build, &c.] This the adversaries call combination, conspiracy, faction, sedition, &c., see Ezra 4:13. But what saith Tertullian? Cum boni, cum probi coeunt non est factio dicenda, sed curia. Et e contra, illis nomen factionis accommodandum est, qui in odium piorum et proborum conspirant (Apol. advers, gent. Num 520). When good men get together, and hold together, it is not to be called a faction, but a court. As on the other side, they are to be counted factious, who conspire against the godly, as these malignants in the text did.
+
+As king Cyrus, &c.] They had good authority for what they did, and they hold them to it.
+
+## 4:3 :: wesley
+With us - As being of another nation and religion, and therefore not concerned in Cyrus's grant, which was confined to the Israelites. Take heed, whom you go partners with, and on whose hand you lean. While we trust God with an absolute confidence, we must trust men with a prudent caution.
+
 ## 4:4 :: gill
 Then the people of the land weakened the hands of the people of Judah, and troubled them in building. By threatening them, or by dissuading the workmen from going on, by endeavouring to hinder their having materials from the Tyrians and Zidonians, or money out of the king's revenues to bear the expenses as ordered; see Ezra 6:4.
 
@@ -620,6 +1771,23 @@ Then the people of the land weakened the hands of the people of Judah, &c.--Exas
 
 ## 4:4 :: keil_delitzsch
 In consequence of this refusal, the adversaries of Judah sought to weaken the hands of the people, and to deter them from building. הארץ עם, the people of the land, i.e., the inhabitants of the country, the colonists dwelling in the land, the same who in Ezr 4:1 are called the adversaries of Judah and Benjamin. ויהי followed by the participle expresses the continuance of the inimical attempts. To weaken the hands of any one, means to deprive him of strength and courage for action; comp. Jer 38:4. יהוּדה עם are the inhabitants of the realm of Judah, who, including the Benjamites, had returned from captivity, Judah being now used to designate the whole territory of the new community, as before the captivity the entire southern kingdom; comp. Ezr 4:6. Instead of the Chethiv מבלּהים, the Keri offer מבהלים, from בהל, Piel, to terrify, to alarm, Ch2 32:18; Job 21:6, because the verb בלה nowhere else occurs; but the noun בּלּהה, fear, being not uncommon, and presupposing the existence of a verb בּלהּ, the correctness of the Chethiv cannot be impugned.
+
+## 4:4 :: poole
+The people of the land, Heb. of that land; the present inhabitants of that province, to wit, the Samaritans.
+
+Troubled them in building; by false reports and threats, and other means, described afterwards.
+
+## 4:4 :: clarke
+Verse 4. Weakened the hands] Discouraged and opposed them by every possible means.
+
+## 4:4 :: trapp
+Ezra 4:4 Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
+
+Ver. 4. Then the people of the land] Who the nearer they came unto a conjunction with the Jews in matters of religion the deeper hatred they bare them. Thus at this day, a Jew hates a Christian worse than he doth a Pagan; so doth a Turk hate a Persian worse than he doth a Christian; a Papist, a Protestant worse than he doth a Turk; a formalist, a Puritan worse than he doth a Papist, Odia Theologica sunt acerbissima. Religious hatred is most shep.
+
+Weakened the hands of the people of Judah] Discouraged them all they could, endeavouring to transfuse, as it were, a dead palsy into their fingers, that they might surcease, or, at least, slack their pains. Well might Solomon say, Wrath is cruel, and anger is outrageous: but who can stand before envy? surely the venom of all vices is found in this sharp fanged malignity.
+
+And troubled them in building] Heb. Kept ado about them, and terrified them. This was to do the work of their father, the devil, that troubler of God’s Israel ( ad iniuriam inferendam totus comparatus, ο πονηρος), set upon it to vex such as begin but to build the tower of godliness, and to hinder them to the utmost.
 
 ## 4:5 :: geneva
 (c) They bribed the governors under the king to hinder their work, thus they that hinder cannot understand that God would be purely served.
@@ -633,6 +1801,35 @@ even until the reign of Darius king of Persia; who was Darius Hystaspis, between
 
 ## 4:5 :: keil_delitzsch
 And they hired counsellors against them, to frustrate their purpose (of building the temple). וסכרים still depends on the ויהי of Ezr 4:4. סכר is a later orthography of שׂכר, to hire, to bribe. Whether by the hiring of יועציט we are to understand the corruption of royal counsellors or ministers, or the appointment of legal agents to act against the Jewish community at the Persian court, and to endeavour to obtain an inhibition against the erection of the temple, does not appear. Thus much only is evident from the text, that the adversaries succeeded in frustrating the continuance of the building "all the days of Koresh," i.e., the yet remaining five years of Cyrus, who was for the space of seven years sole ruler of Babylon; while the machinations against the building, begun immediately after the laying of its foundations in the second year of the return, had the effect, in the beginning of the third year of Cyrus (judging from Dan 10:2), of putting a stop to the work until the reign of Darius, - in all, fourteen years, viz., five years of Cyrus, seven and a half of Cambyses, seven months of the Pseudo-Smerdis, and one year of Darius (till the second year of his reign).
+
+## 4:5 :: poole
+Hired counsellors against them; who by their artifices and interests in the Persian court should give some stop to their work.
+
+All the days of Cyrus king of Persia; for though Cyrus still favoured the Jews, yet he was then diverted by his wars, and his son Cambyses was left his viceroy, who was a very wicked prince, and an enemy to the Jews and their religion.
+
+Even until the reign of Darius, Heb. and until, &c., i.e. not only in the reign of Cyrus, but also of Cambyses, and of the magician, after whom was this Darius; of whom see Ezr 5; 6.
+
+## 4:5 :: barnes
+Hired counselors - Rather, “bribed” officials at the Persian court to interpose delays and create difficulties, in order to hinder the work.
+
+Darius - i. e., Darius, the son of Hystaspes
+
+## 4:5 :: clarke
+Verse 5. Hired counsellors] They found means to corrupt some of the principal officers of the Persian court, so that the orders of Cyrus were not executed; or at least so slowly as to make them nearly ineffectual.
+
+Until the reign of Darius] This was probably Darius the son of Hystaspes.
+
+## 4:5 :: trapp
+Ezra 4:5 And hired counsellors against them, to frustrate their purpose, all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.
+
+Ver. 5. And hired counsellors against them] But good counsellors would not have been hired, either to bolster out a bad cause, or to outface a good; to justify the wicked for a reward, or to take away the righteousness of the righteous from him. There is a notable instance of this in Papinian, a Pagan counsellor. Thou mayest (said he to Antoninus, the fratricide) command my neck to the block, but not my tongue to the bar. I prize not my life to the pleading of an ill cause. These sordida poscinummia in the text were none such. Some think they were courtiers and counsellors to the king; such as by whom the king was even bought and sold, as Aurelian, the good emperor was, who might know nothing but as his counsellors informed him. This made Alphonsus, king of Aragon, say, that kings were herein most miserable, that whereas they abounded with all things else, the truth of matters they could seldom come by.
+
+All the days of Cyrus king of Persia] Who, warring abroad, committed the government of his kingdom to his son Cambyses, a light and lewd lowly, easily prevailed with to hinder so good a work.
+
+Even until the reign of Darius] i.e. Of Darius Nothus, say some, the son of Artaxerxes Longimanus, {named Ezra 4:7} the father of Artaxerxes Mnemon. But they do better, in my opinion, that understand the text of Darius Hystaspis, who succeeded Cambyses, and married his sister; seeking to ingratiate with the people by ratifying whatsoever Cyrus had decreed, and this of the temple among the rest, see Ezra 6:1.
+
+## 4:5 :: wesley
+Cyrus - For though Cyrus still favoured the Jews, yet he was then diverted by his wars, and his son Cambyses was left his vice - roy, who was a wicked prince, and an enemy to the Jews. Until - Heb. and until, &c. not only in the reign of Cyrus but also of Cambyses, and of the magician, after whom was Darius.
 
 ## 4:6 :: geneva
 (d) He was also called Artaxerxes which is a Persian name, some think it was Cambises Cyrus' son, or Darius, as in Ezr 4:5.
@@ -652,6 +1849,35 @@ in the reign of Ahasuerus, in the beginning of his reign, wrote they . . . an ac
 
 ## 4:6 :: keil_delitzsch
 Complaints against the Jews to Kings Ahashverosh and Artachshasta. - The right understanding of this section depends upon the question, What kings of Persia are meant by Ahashverosh and Artachshasta? while the answer to this question is, in part at least, determined by the contents of the letter, Ezr 4:8-16, sent by the enemies of the Jews to the latter monarch. Ezr 4:6-7 And in the reign of Ahashverosh, in the beginning of his reign, they wrote an accusation against the inhabitants of Judah and Jerusalem. שׂטנה, not to mention the name of the well, Gen 26:21, occurs here only, and means, according to its derivation from שׂטן, to bear enmity, the enmity; hence here, the accusation. ישׁבי על belongs to שׂטנה, not to כּתבוּ; the letter was sent, not to the inhabitants of Judah, but to the king against the Jews. The contents of this letter are not given, but may be inferred from the designation שׂטנה. The letter to Artachshasta then follows, Ezr 4:7-16. In his days, i.e., during his reign, wrote Bishlam, Mithredath, Tabeel, and the rest of their companions. כּנותו, for which the Keri offers the ordinary form כּנותיו mrof yra, occurs only here in the Hebrew sections, but more frequently in the Chaldee (comp. Ezr 4:9, Ezr 4:17, Ezr 4:23; Ezr 5:3, and elsewhere), in the sense of companions or fellow-citizens; according to Gesenius, it means those who bear the same surname (Kunje) together with another, though Ewald is of a different opinion; see 117, b, note. The singular would be written כּנת (Ewald, 187, d). And the writing of the letter was written in Aramaean (i.e., with Aramaean characters), and interpreted in (i.e., translated into) Aramaean. נשׁתּון is of Aryan origin, and connected with the modern Persian nuwishten, to write together; it signifies in Hebrew and Chaldee a letter: comp. Ezr 4:18, where נשׁתּונא is used for אגּרתּא of Ezr 4:11. Bertheau translates הנּשׁתּון כּתב, copy of the letter, and regards it as quite identical with the Chaldee אגּרתּא פּרשׁגן, Ezr 4:11; he can hardly, however, be in the right. כּתב does not mean a transcript or copy, but only a writing (comp. Est 4:8). This, too, does away with the inference "that the writer of this statement had before him only an Aramaean translation of the letter contained in the state-papers or chronicles which he made use of." It is not כּתב, the copy or writing, but הנּשׁתּון, the letter, that is the subject of ארמית מתרגּם, interpreted in Aramaean. This was translated into the Aramaean or Syrian tongue. The passage is not to be understood as stating that the letter was drawn up in the Hebrew or Samaritan tongue, and then translated into Aramaean, but simply that the letter was not composed in the native language of the writers, but in Aramaean. Thus Gesenius rightly asserts, in his Thes. p. 1264, et lingua aramaea scripta erat; in saying which תרגם does not receive the meaning concepit, expressit, but retains its own signification, to interpret, to translate into another language. The writers of the letter were Samaritans, who, having sprung from the intermingling of the Babylonian settlers brought in by Esarhaddon and the remnants of the Israelitish population, spoke a language more nearly akin to Hebrew than to Aramaean, which was spoken at the Babylonian court, and was the official language of the Persian kings and the Persian authorities in Western Asia. This Aramaean tongue had also its own characters, differing from those of the Hebrew and Samaritan. This is stated by the words ארמית כּתוּב, whence Bertheau erroneously infers that this Aramaean writing was written in other than the ordinary Aramaean, and perhaps in Hebrew characters. This letter, too, of Bishlam and his companions seems to be omitted. There follows, indeed, in Ezr 4:8, etc., a letter to King Artachshasta, of which a copy is given in Ezr 4:11-16; but the names of the writers are different from those mentioned in Ezr 4:7. The three names, Bishlam, Mithredath, and Tabeel (Ezr 4:7), cannot be identified with the two names Rehum and Shimshai (Ezr 4:8). When we consider, however, that the writers named in Ezr 4:8 were high officials of the Persian king, sending to the monarch a written accusation against the Jews in their own and their associates' names, it requires but little stretch of the imagination to suppose that these personages were acting at the instance of the adversaries named in Ezr 4:7, the Samaritans Bishlam, Mithredath, and Tabeel, and merely inditing the complaints raised by these opponents against the Jews. This view, which is not opposed by the כּתב of Ezr 4:7, - this word not necessarily implying an autograph, - commends itself to our acceptance, first, because the notion that the contents of this letter are not given finds no analogy in Ezr 4:6, where the contents of the letter to Ahashverosh are sufficiently hinted at by the word שׂטנה; while, with regard to the letter of Ezr 4:7, we should have not a notion of its purport in case it were not the same which is given in Ezr 4:8, etc. (Note: The weight of this argument is indirectly admitted by Ewald (Gesch. iv. p. 119) and Bertheau, inasmuch as both suppose that there is a long gap in the narrative, and regard the Aramaean letter mentioned in Ezr 4:7 to have been a petition, on the part of persons of consideration in the community at Jerusalem, to the new king, - two notions which immediately betray themselves to be the expedients of perplexity. The supposed "long gaps, which the chronicler might well leave even in transcribing from his documents" (Ew.), do not explain the abrupt commencement of Ezr 4:8. If a petition from the Jewish community to the king were spoken of in Ezr 4:7, the accusation against the Jews in Ezr 4:8 would certainly have been alluded to by at least a ו adversative, or some other adversative particle.) Besides, the statement concerning the Aramaean composition of this letter would have been utterly purposeless if the Aramaean letter following in Ezr 4:8 had been an entirely different one. The information concerning the language in which the letter was written has obviously no other motive than to introduce its transcription in the original Aramaean. This conjecture becomes a certainty through the fact that the Aramaean letter follows in Ezr 4:8 without a copula of any kind. If any other had been intended, the ו copulative would not more have been omitted here than in Ezr 4:7. The letter itself, indeed, does not begin till Ezr 4:9, while Ezr 4:8 contains yet another announcement of it. This circumstance, however, is explained by the fact that the writers of the letters are other individuals than those named in Ezr 4:7, but chiefly by the consideration that the letter, together with the king's answer, being derived from an Aramaean account of the building of the temple, the introduction to the letter found therein was also transcribed. Ezr 4:8 The writers of the letter are designated by titles which show them to have been among the higher functionaries of Artachshasta. Rehum is called טעם בּעל, dominus consilii v. decreti, by others consiliarius, royal counsellor, probably the title of the Persian civil governor (erroneously taken for a proper name in lxx, Syr., Arab.); Shimshai, ספרא, the Hebrew סופר, scribe, secretary. כּנמא is interpreted by Rashi and Aben Ezra by כּאשׁר נאמר, as we shall say; נמא is in the Talmud frequently an abbreviation of נאמר or נימר, of like signification with לאמר: as follows. Ezr 4:9-11 After this introduction we naturally look for the letter itself in Ezr 4:9, instead of which we have (Ezr 4:9 and Ezr 4:10) a full statement of who were the senders; and then, after a parenthetical interpolation, "This is the copy of the letter," etc., the letter itself in Ezr 4:11. The statement is rather a clumsy one, the construction especially exhibiting a want of sequence. The verb to אדין is wanting; this follows in Ezr 4:11, but as an anacoluthon, after an enumeration of the names in Ezr 4:9 and Ezr 4:10 with שׁלחוּ. The sentence ought properly to run thus: "Then (i.e., in the days of Artachshasta) Rehum, etc., sent a letter to King Artachshasta, of which the following is a copy: Thy servants, the men on this side the river," etc. The names enumerated in Ezr 4:9 and Ezr 4:10 were undoubtedly all inserted in the superscription or preamble of the letter, to give weight to the accusation brought against the Jews. The author of the Chaldee section of the narrative, however, has placed them first, and made the copy of the letter itself begin only with the words, "Thy servants," etc. First come the names of the superior officials, Rehum and Shimshai, and the rest of their companions. The latter are then separately enumerated: The Dinaites, lxx Δειναῖοι, - so named, according to the conjecture of Ewald (Gesch. iii. p. 676), from the Median city long afterwards called Deinaver (Abulf. Gegr. ed. Paris. p. 414); the Apharsathchites, probably the Pharathiakites of Strabo (15:3. 12) (Παρητακηνοί, Herod. i. 101), on the borders of Persia and Media, described as being, together with the Elymaites, a predatory people relying on their mountain fastnesses; the Tarpelites, whom Junius already connects with the Τάπουροι dwelling east of Elymais (Ptol. vi. 2. 6); the Apharsites, probably the Persians (פרסיא with א prosthetic); the Archevites, probably so called from the city ארך, Gen 10:10, upon inscriptions Uruk, the modern Warka; the בּבליא, Babylonians, inhabitants of Babylon; the Shushanchites, i.e., the Susanites, inhabitants of the city of Susa; דּהוא, in the Keri דּהיא, the Dehavites, the Grecians (Δάοι, Herod. i. 125); and lastly, the Elamites, the people of Elam or Elymais. Full as this enumeration may seem, yet the motive being to name as many races as possible, the addition, "and the rest of the nations whom the great and noble Osnapper brought over and set in the city of Samaria, and the rest that are on this side the river," etc., is made for the sake of enhancing the statement. Prominence being given both here and Ezr 4:17 to the city of Samaria as the city in which Osnapper had settled the colonists here named, the "nations brought in by Osnapper" must be identical with those who, according to Ezr 4:2, and Kg2 17:24, had been placed in the cities of Samaria by King Esarhaddon. Hence Osnapper would seem to be merely another name for Esarhaddon. But the names Osnapper (lxx Ἀσσεναφάρ) and Asarhaddon (lxx Ἀσαραδάν) being too different to be identified, and the notion that Osnapper was a second name of Asarhaddon having but little probability, together with the circumstance that Osnapper is not called king, as Asarhaddon is Ezr 4:2, but only "the great and noble," it is more likely that he was some high functionary of Asarhaddon, who presided over the settlement of eastern races in Samaria and the lands west of the Euphrates. "In the cities," or at least the preposition ב, must be supplied from the preceding בּקריה before נהרה עבר שׁאר: and in the rest of the territory, or in the cities of the rest of the territory, on this side of Euphrates. עבר, trans, is to be understood of the countries west of Euphrates; matters being regarded from the point of view of the settlers, who had been transported from the territories east, to those west of Euphrates. וּכענת means "and so forth," and hints that the statement is not complete. On comparing the names of the nations here mentioned with the names of the cities from which, according to Kg2 17:24, colonists were brought to Samaria, we find the inhabitants of most of the cities there named - Babylon, Cuthah, and Ava - here comprised under the name of the country as בּבליא, Babylonians; while the people of Hamath and Sepharvaim may fitly be included among "the rest of the nations," since certainly but few colonists would have been transported from the Syrian Hamath to Samaria. The main divergence between the two passages arises from the mention in our present verse, not only of the nations planted in the cities of Samaria, but of all the nations in the great region on this side of Euphrates (נהרה עבר). All these tribes had similar interests to defend in opposing the Jewish community, and they desired by united action to give greater force to their representation to the Persian monarch, and thus to hinder the people of Jerusalem from becoming powerful. And certainly they had some grounds for uneasiness lest the remnant of the Israelites in Palestine, and in other regions on this side the Euphrates, should combine with the Jerusalem community, and the thus united Israelites should become sufficiently powerful to oppose an effectual resistance to their heathen adversaries. On the anacoluthistic connection of Ezr 4:11. פּרשׁגן, Ezr 4:11, Ezr 4:23; Ezr 5:6; Ezr 7:11, and frequently in the Targums and the Syriac, written פּתשׁגן Est 3:14 and Est 4:8, is derived from the Zendish paiti (Sanscr. prati) and enghana (in Old-Persian thanhana), and signifies properly a counterword, i.e., counterpart, copy. The form with ר is either a corruption, or formed from a compound with fra; comp. Gildemeister in the Zeitschr. fr die Kunde des Morgenl. iv. p. 210, and Haug in Ewald's bibl. Jahrb. v. p. 163, etc. - The copy of the letter begins with עבדּיך, thy servants, the men, etc. The Chethib עבדיך is the original form, shortened in the Keri into עבדּך. Both forms occur elsewhere; comp. Dan 2:29; Dan 3:12, and other passages. The וכענת, etc., here stands for the full enumeration of the writers already given in Ezr 4:9, and also for the customary form of salutation. Ezr 4:12-16 The letter. Ezr 4:12 "Be it known unto the king." On the form להוא for יהוא, peculiar to biblical Chaldee, see remarks on Dan 2:20. "Which are come up from thee," i.e., from the territory where thou art tarrying; in other words, from the country beyond Euphrates. This by no means leads to the inference, as Schrader supposes, that these Jews had been transported from Babylon to Jerusalem by King Artachshasta. מלק answers to the Hebrew עלה, and is used like this of the journey to Jerusalem. "Are come to us, to Jerusalem," עלינא, to us, that is, into the parts where we dwell, is more precisely defined by the words "to Jerusalem." "They are building the rebellious and bad city, and are setting up its walls and digging its foundations." Instead of מרדתּא (with Kamets and Metheg under )ר the edition of J. H. Mich. has מרדתּא, answering to the stat. abs. מרדא, Ezr 4:15; on the other hand, the edition of Norzi and several codices read מרדתּא, the feminine of מרוד. For בּאוּשׁתּא Norzi has באישׁתּא, from בּישׁ, a contraction of בּאישׁ. For אשׁכללוּ must be read, according to the Keri, שׁכללוּ שׁוּריּא. The Shaphel שׁכלל from כּלל, means to complete, to finish. אשּׁין, bases, foundations. יחיטוּ may be the imperf. Aphel of חוּט, formed after the example of יקּים for יקים, omitting the reduplication, יחיט. חוּט means to sew, to sew together, and may, like רפא, be understood of repairing walls or foundations. But it is more likely to be the imperf. Aphel of חטט, in Syriac hat, and in the Talmud, to dig, to dig out, fodit, excavavit - to dig out the foundations for the purpose of erecting new buildings. Ezr 4:13 "Now be it known unto the king, that if this city be built up and ... they will not pay toll, tribute, and custom, and it (the city) will at last bring damage to the king." The three words מנדּה בלו והלך occur again, Ezr 4:20 and Ezr 7:24, in this combination as designating the different kinds of imposts. מנדּה, with resolved Dagesh forte, for מדּה (Ezr 4:20), signifies measure, then tax or custom measured to every one. בּלו, probably a duty on consumption, excise; הלך, a toll paid upon roads by travellers and their goods. The word אפּהם, which occurs only here, and has not been expressed by old translators, depends upon the Pehlevi word אודום: it is connected with the Sanscrit apa, in the superl. apama, and signifies at last, or in the future; comp. Haug, p. 156. מלכים, a Hebraized form for מלכין, Ezr 4:15, is perhaps only an error of transcription. Ezr 4:14 "Now, because we eat the salt of the palace, and it does not become us to see the damage of the king, we send (this letter) and make known to the king." מלח מלח, to salt salt = to eat salt. To eat the salt of the palace is a figurative expression for: to be in the king's pay. See this interpretation vindicated from the Syriac and Persian in Gesen. thes. p. 790. (Note: Luther, in translating "all we who destroyed the temple," follows the Rabbis, who, from the custom of scattering salt upon destroyed places, Jdg 9:45, understood these words as an expression figurative of destruction, and היכלא as the temple.) ערוה, deprivation, emptying, here injury to the royal power or revenue. אריך, participle of ארך, answering to the Hebrew ערך, means fitting, becoming. Ezr 4:15 "That search may be made in the book of the chronicles of thy fathers, so shalt thou find in the book of the Chronicles that this city has been a rebellious city, and hurtful to kings and countries, and that they have from of old stirred up sedition within it, on which account this city was (also) destroyed." יבקּר is used impersonally: let one seek, let search be made. דּכרניּא ספר, book of records, is the public royal chronicle in which the chief events of the history of the realm were recorded, called Est 6:1 the book of the records of daily events. Thy fathers are the predecessors of the king, i.e., his predecessors in government; therefore not merely the Median and Persian, but the Chaldean and Assyrian kings, to whose dominions the Persian monarchs had succeeded. אשׁתּדּוּר, a verbal noun from the Ithpeal of שׁדר, rebellion. עלמא יומת מן, from the days of eternity, i.e., from time immemorial. יומת is in the constructive state, plural, formed from the singular יומא. This form occurs only here and Ezr 4:19, but is analogous with the Hebrew poetical form ימות for ימים. Ezr 4:16 After thus casting suspicion upon the Jews as a seditious people, their adversaries bring the accusation, already raised at the beginning of the letter, to a climax, by saying that if Jerusalem is rebuilt and fortified, the king will lose his supremacy over the lands on this side the river. דּנה לקבל, on this account, for this reason, that the present inhabitants of the fortified city Jerusalem are like its former inhabitants, thou wilt have no portion west of Euphrates, i.e., thou wilt have nothing more to do with the countries on this side the river-wilt forfeit thy sway over these districts. Ezr 4:17-22 The royal answer to this letter. פּתגּמא - a word which has also passed into the Hebrew, Ecc 8:11; Est 1:20 - is the Zend. patigama, properly that which is to take place, the decree, the sentence; see on Dan 3:16. עבר וּשׁאר still depends upon בּ: those dwelling in Samaria and the other towns on this side the river. The royal letter begins with וּכעת שׁלם, "Peace," and so forth. כּעת is abbreviated from כּענת. Ezr 4:18 "The letter which you sent to us has been plainly read before me." מפרשׁ part. pass. Peal, corresponds with the Hebrew part. Piel מפרשׁ, made plain, adverbially, plainly, and does not signify "translated into Persian." Ezr 4:19 "And by me a command has been given, and search has been made; and it has been found that this city from of old hath lifted itself (risen) up against kings," etc. מתנשּׁא, lifted itself up rebelliously, as (in Hebrew) in Kg1 1:5. Ezr 4:20 "There have been powerful kings in Jerusalem, and (rulers) exercising dominion over the whole region beyond the river" (westward of Euphrates). This applies in its full extent only to David and Solomon, and in a less degree to subsequent kings of Israel and Judah. On Ezr 4:20, comp. Ezr 4:13. Ezr 4:21 "Give ye now commandment to hinder these people (to keep them from the work), that this city be not built until command (sc. to build) be given from me." יתּשׂם, Ithpeal of שׂוּם. Ezr 4:22 "And be warned from committing an oversight in this respect," i.e., take heed to overlook nothing in this matter (זהיר, instructed, warned). "Why should the damage become great (i.e., grow), to bring injury to kings?" Ezr 4:23 The result of this royal command. As soon as the copy of the letter was read before Rehum and his associates, they went up in haste to Jerusalem to the Jews, and hindered them by violence and force. אדרע with א prosthetic only here, elsewhere דּרע (= זרוע), arm, violence. Bertheau translates, "with forces and a host;" but the rendering of אדרע or זרוע by "force" can neither be shown to be correct from Eze 17:9 and Dan 11:15, Dan 11:31, nor justified by the translation of the lxx, ἐν ἵπποις καὶ δυνάμει.
+
+## 4:6 :: poole
+In the reign of Ahasuerus; which is supposed by divers learned men to be from this time a common name to divers succeeding kings of Persia. And this makes it seem doubtful who this was. This was either,
+
+1. Xerxes the fourth and rich king of Persia, as he is called, Dan 11:2. Or rather,
+
+2. Cambyses the son and successor of Cyrus, as may appear,
+
+1. Because none but he and Smerdis were between Cyrus and this Darius.
+
+2. Because Cambyses was known to be no friend to the Jewish nation nor religion; and therefore it is very improbable that these crafty, and malicious, and industrious enemies of the Jews would omit so great an opportunity when it was put into their hands.
+
+## 4:6 :: barnes
+Ahasuerus - Or, Cambyses, the son and successor of Cyrus. Persian kings had often two names.
+
+## 4:6 :: clarke
+Verse 6. In the reign of Ahasuerus] This is the person who is called Cambyses by the Greeks. He reigned seven years and five months; and during the whole of that time the building of the temple was interrupted.
+
+## 4:6 :: trapp
+Ezra 4:6 And in the reign of Ahasuerus, in the beginning of his reign, wrote they [unto him] an accusation against the inhabitants of Judah and Jerusalem.
+
+Ver. 6. And in the reign of Ahasuerus] That is, of Cambyses, who is also called Artaxerxes in the next verse; for these two names were given to many kings of Persia; like as Pharaoh was to the kings of Egypt, as a title of honour. Ahasuerus signifieth a hereditary prince. Daniel calleth him the prince of the kingdom of Persia, Daniel 10:13, because he was viceroy in his father’s absence. Infamous he is for many lewd pranks (as that he killed his brother, and then his own sister, after he had first married her, and made a law that any man might do the like), yet was he not so ungracious a son to Cyrus as our Henry II’s eldest son was; whom he not only crowned king during his own life, but also, to do him honour at his coronation, renounced the name of a king for that day, and, as sewer, served at the table. For which he was thus requited, My father, said he, is not dishonoured by attending on me; for I am both a king’s and a queen’s son, and so is not he.
+
+In the beginning of his reign] As loth to lose time (Esau began in the very womb to persecute Jacob), and as taking their fittest season for granting of suits.
+
+Wrote they an accusation] Heb. a Satanical suggestion, a diabolical accusation, hatched in hell, and dictated by the devil. He it is that acteth and agitateth the saints’ adversaries and accusers; sitting upon their tongues and pens, and setting an edge on them.
+
+## 4:6 :: wesley
+Ahasuerus - A common name to divers kings of Persia. Cambyses the son and successor of Cyrus, was known to be no friend to the Jewish nation.
 
 ## 4:7 :: geneva
 (e) Called Artaxerxes, which signifies in the Persian tongue an excellent warrior.
@@ -674,10 +1900,56 @@ in the days of Artaxerxes wrote Bishlam, &c.--The three officers named are suppo
 
 the Syrian tongue--or AramÃ&brvbran language, called sometimes in our version, Chaldee. This was made use of by the Persians in their decrees and communications relative to the Jews (compare Kg2 18:26; Isa 36:11). The object of their letter was to press upon the royal notice the inexpediency and danger of rebuilding the walls of Jerusalem. They labored hard to prejudice the king's mind against that measure.
 
+## 4:7 :: poole
+In the days of Artaxerxes; either,
+
+1. Artaxerxes the son of Xerxes. Or,
+
+2. Smerdis the magician. Or rather,
+
+3. The same Cambyses, called by his Chaldee name Ahasuems, Ezr 4:6, and here by his Persian name Artaxerxes; by which name he is here called in the inscription of this letter, because so he was called by himself and others in the letters written either by him or to him. Interpreted, or exposed, or declared. The sense is, It was written in the Chaldee or Syrian language, and in the Syrian character; for sometimes the Chaldee or Syrian words are written in the Hebrew character, as Hebrew words are oft written in an English character.
+
+## 4:7 :: barnes
+Artaxerxes - Gomates, the Pseudo-Smerdis. He succeeded Cambyses (521 B.C.), and reigned for seven months, when he was deposed and executed by Darius Hystaspis.
+
+Written in the Syrian tongue ... - Or, “written in Syriac characters and translated into Syriac.” On the use of this tongue as a medium of communication between the Jews and their Eastern neighbors, see 2Ki 18:26 note.
+
+## 4:7 :: clarke
+Verse 7. In the days of Artaxerxes] After the death of Cambyses, one of the Magi named Oropaestus by Trogus Pompeius, Smerdis by Herodotus, Mardus by AEschylus, and Sphendatates by Ctesias, usurped the empire, feigning himself to be Smerdis, the brother of Cambyses, who had been put to death. This is the person named Artaxerxes in the text: or, following the Hebrew, Artachshasta. It is generally believed, that from the time of Cyrus the great, Xerxes and Artaxerxes were names assumed by the Persian sovereigns, whatever their names had been before.
+
+Written in the Syrian tongue] That is, the Syrian or Chaldean character was used; not the Hebrew.
+
+Interpreted, in the Syrian tongue.] That is, the language, as well as the character, was the Syriac or Chaldaic.
+
+## 4:7 :: trapp
+Ezra 4:7 And in the days of Artaxerxes wrote Bishlam, Mithredath, Tabeel, and the rest of their companions, unto Artaxerxes king of Persia; and the writing of the letter [was] written in the Syrian tongue, and interpreted in the Syrian tongue.
+
+Ver. 7. And in the days of Artaxerxes] This seems to be Cambyses’ Persian name, as Ahasuerus was his Chaldee name. It is as much as Bellator egregius, an excellent warrior. So Scipio was called Fulmen belli, the lightening bolt of war; Bajazet, the Great Turk, Gilderun, or lightning; Albert, Marquis of Brandenburg, was called Achilles Teutonicus (Bucholc.). Our Black Prince was so named, not of his colour, but of his courage, and of his dreaded acts in battle; for he assailed no nation which he overcame not, he besieged no city which he took not (Speed). Cambyses had great success in his wars, and added Egypt, and other countries, to the Persian monarchy.
+
+Wrote Bishlam, Mithredath] These were the king of Persia’s toparchs or deputies, beyond the river Euphrates.
+
+Written in the Syrian tongue] Called also the Chaldee, Babylonish, and Assyrian; commonly spoken by the Jews, who, in the seventy years’ captivity, lost the purity of their own language; like as the Latins also did, when the Goths, Vandals, and other barbarous nations overran them, and mingled with them.
+
+And interpreted in the Syrian tongue] i.e. With Syrian characters, Et Scriptura et lingua erat Syriaca, ut sine interprete in aula regis intelligeretur, saith Shindler. It was so written that it might be understood at court without an interpreter.
+
+## 4:7 :: wesley
+Artaxerxes - Cambyses, called by his Chaldee name, Ahashuerus, ver.6, and here by his Persian name, Artaxerxes: by which he is here called in the inscription of this letter, because so he was called by himself, and others in the letters written either by him; or to him. Interpreted - It was written in the Chaldee or Syrian language, and in the Syrian character: for sometimes the Chaldee or Syrian words are written in the Hebrew character.
+
 ## 4:8 :: gill
 Rehum the chancellor, and Shimshai the scribe, wrote a letter against Jerusalem to Artaxerxes the king in this sort. This means the same letter as before; which, according to Jarchi, was sent in the name of Mithredath Tabeel and his company, was endited by Rehum, master of words or sense, and written by Shimshai the scribe, whom he makes to be a son of Haman (i); but it was written rather in all their names.
 
 (i) So Midrash Esther, fol. 85. 3.
+
+## 4:8 :: barnes
+The chancellor - literally, “Lord of judgment;” the title, apparently, of the Persian governor of the Samaritan province. Every Persian governor was accompanied to his province by a “royal scribe” or “secretary,” who had a separate and independent authority.
+
+## 4:8 :: clarke
+Verse 8. Rehum the chancellor] With this verse the Chaldee part of the chapter begins; and the same language continues to the end of Ezr 6:18. These men wrote to Darius in their own language; and the king in the same dialect returns an answer, chap. v. This circumstance adds authenticity to what is written: so scrupulous was the inspired penman, that he not only gave the words which each spoke and wrote, but he gave them also in the very language in which they were conceived and in the character peculiar to that language.
+
+## 4:8 :: trapp
+Ezra 4:8 Rehum the chancellor and Shimshai the scribe wrote a letter against Jerusalem to Artaxerxes the king in this sort:
+
+Ver. 8. Rehum the chancellor] Or, president of the council. It is of the Chaldee termination; the whole history also following to Ezra 6:19, is Chaldee, transcribed, as some think, out of the rolls and registers of the Chaldees, and here inserted.
 
 ## 4:9 :: geneva
 (f) These were people whom the Assyrians placed in Samaria instead of the ten tribes.
@@ -691,6 +1963,27 @@ the Dinaites, the Apharsathchites, the Tarpelites, the Apharsites, the Archevite
 
 ## 4:9 :: jfb
 the Dinaites--The people named were the colonists sent by the Babylonian monarch to occupy the territory of the ten tribes. "The great and noble Asnappar" was Esar-haddon. Immediately after the murder of Sennacherib, the Babylonians, Medes, Armenians, and other tributary people seized the opportunity of throwing off the Assyrian yoke. But Esar-haddon having, in the thirtieth year of his reign, recovered Babylon and subdued the other rebellious dependents, transported numbers of them into the waste cities of Samaria, most probably as a punishment of their revolt [HALES].
+
+## 4:9 :: poole
+Several people thus called from the several places of that vast Assyrian empire, from whence they were fetched, and who were united together into one body, and sent as one colony by the Assyrian monarchs into these parts.
+
+## 4:9 :: barnes
+These verses form the superscription or address of the letter (Ezr 4:11, etc.) sent to Artaxerxes.
+
+The Dinaites were probably colonists from Dayan, a country often mentioned in the Assyrian inscriptions as bordering on Cilicia and Cappadocia. No satisfactory explanation can be given of the name Apharsathchites (see Ezr 5:6 note). The Tarpelites were colonists from the nation which the Assyrians called Tuplai, the Greeks “Tibareni,” and the Hebrews generally “Tubal.” (It is characteristic of the later Hebrew language to insert the letter “r” (resh) before labials. Compare Darmesek for Dammesek, 2Ch 28:23 margin). The Apharsites were probably “the Persians;” the Archevites, natives of Erech (Warka) Gen 10:10; the Susanchites, colonists from Shushan or Susa; the Dehavites, colonists from the Persian tribe of the Dai; and the Elamites, colonists from Elam or Elymais, the country of which Susa was the capital.
+
+Ezr 4:10
+
+A snapper was perhaps the official employed by Esar-haddon Ezr 4:2 to settle the colonists in their new country.
+
+On this side the river - literally, “beyond the river,” a phrase used of Palestine by Ezra, Nehemiah, and in the Book of Kings, as designating the region west of the Euphrates.
+
+And at such a time - Rather, “and so forth.” The phrase is vague, nearly equivalent to the modern use of et cetaera. It recurs in marginal references.
+
+## 4:9 :: trapp
+Ezra 4:9 Then [wrote] Rehum the chancellor, and Shimshai the scribe, and the rest of their companions; the Dinaites, the Apharsathchites, the Tarpelites, the Apharsites, the Archevites, the Babylonians, the Susanchites, the Dehavites, [and] the Elamites,
+
+Ver. 9. The Dinaites, the Apharsathchites, the Tarpelites] This was not unity, but conspiracy, of a rabble of rebels against God and his people. So Psalms 83:5-6, &c., "They have consulted together with one consent: they are confederate against thee: the tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes," &c. A whole legion of devils could agree to enter into one poor man, to vex him; and to act as one in that possession.
 
 ## 4:10 :: geneva
 (g) Some think it was not Sennacherib, but rather Salmanasar. (h) That is, Euphrates, and he means in respect to Babel that they dwelt beyond it. (i) Or Cheeneth, who were a certain people who envied the Jews.
@@ -706,10 +1999,48 @@ and at such a time; which may respect the date of the letter, which, no doubt, w
 
 (l) Kimchi Sepher Shorash. fol. 166. 2. & Vajikra Rabba in ib. T. Bab. Sanhedrin, fol. 94. 1.((m) Connexion, &c. vol. 1. p. 30. (n) Tzemach David, fol. 63. 3.
 
+## 4:10 :: poole
+Asnappar; either Esar-haddon, or some other person then of great eminency, especially with his subjects and followers, who was captain of this colony, and conducted them hither.
+
+On this side the river, to wit, Euphrates.
+
+At such a time: the date of the epistle was particularly expressed in the epistle, but here it was sufficient to note it in the general.
+
+## 4:10 :: clarke
+Verse 10. The great and noble Asnapper] Whether this was Shalmaneser, or Esar-haddon, or some other person, learned men and chronologists are not agreed. The Syriac terms him Asphid; but of this person we know no more than we do of Asnapper. He might have been the military officer who was appointed to escort this people to Judea.
+
+## 4:10 :: trapp
+Ezra 4:10 And the rest of the nations whom the great and noble Asnappar brought over, and set in the cities of Samaria, and the rest [that are] on this side the river, and at such a time.
+
+Ver. 10. The great and noble Asnapper] Some great commander under the Assyrian monarch. There is, they say, a greatness belluine, and a greatness genuine. Asnapper, notwithstanding his big-swollen titles, might be rather great than good; and more notable than noble, Nobilitas sola est atque unica virtus (Juvenal).
+
+On this side the river] That ancient river, the river Euphrates, which the more I see the more I admire, saith one.
+
+## 4:10 :: wesley
+Asnapper - Either Esarhaddon, or some other person of eminency, who was captain of this colony, and conducted them hither. The river - Euphrates. Time - The date of the epistle was particularly expressed therein, but here it was sufficient to note it in general.
+
 ## 4:11 :: gill
 This is the copy of the letter they sent unto him, even unto Artaxerxes the king,.... Which Ezra brought with him from Babylon, and is contained in the five following verses:
 
 thy servants the men on this side the river, and at such a time; this was the inscription of the letter, or the beginning of it.
+
+## 4:11 :: clarke
+Verse 11. And at such a time.] The word וכענת ucheeneth has greatly perplexed all commentators and critics. The versions give us no light; and the Vulgate translates it et dicunt salutem, "and they wish prosperity." Some translate it and so forth; and our translators supposed that it referred to the date, which however is not specified, and might have been as easily entered as the words and at such a time.
+
+In our first translation of the Bible, that by Coverdale, in 1535, the passage stands thus: "And other on this syde the water, and in Canaan."
+
+In that by Becke, 1549, it is thus: "And other on this syde the water, and in Ceneeth:" and in the margin he enters "or peace," "or health."
+
+In Cardmarden's Bible, printed at Rouen, 1566, it stands thus: "And other that are nowe on thys syde the water."
+
+In that printed by Barker, 1615, we find the text thus: "AND OTHER that are beyond the river, and Cheeneth;" on which is the following marginal note: "To wit, Euphrates: and he meaneth in respect of Babel, that they dwelt beyond it." And the note on Cheeneth is, "Which were a certain people that envied the Jews." All this is merely guessing, in the midst of obscurity; most of these having considered the original word כענת Ceeneth as the name of a people; and in this they follow the Syriac, which uses the word Acaneth.
+
+Calmet thinks we should read ובעת ubaeth, "and at this time; " as if they had said, "We wish thee to enjoy the same health and prosperity at all future times, which thou dost at present." This is not remote from the meaning of the Chaldee original.
+
+## 4:11 :: trapp
+Ezra 4:11 This [is] the copy of the letter that they sent unto him, [even] unto Artaxerxes the king; Thy servants the men on this side the river, and at such a time.
+
+Ver. 11. Thy servants] Not thy subjects only, but thine officers.
 
 ## 4:12 :: gill
 Be it known unto the king,.... The intent of this letter was, that it might be known to the king what follows:
@@ -722,6 +2053,25 @@ and have set up the walls thereof, and joined the foundations; which was a false
 
 ## 4:12 :: jfb
 the Jews which came up from thee to us--The name "Jews" was generally used after the return from the captivity, because the returning exiles belonged chiefly to the tribes of Judah and Benjamin. Although the edict of Cyrus permitted all who chose to return, a permission of which some of the Israelites availed themselves, the great body who went to settle in Judea were the men of Judah.
+
+## 4:12 :: poole
+Have set up the walls thereof: either,
+
+1. The Jews had begun to build or repair some part of the walls which Nebuchadnezzar had left, which they aggravate in this manner. Or,
+
+2. This is a mere fiction, which, being confidently affirmed, they thought would easily find belief with a king whose heart and ears they possessed by their hired counsellors, and others of their friends, or the enemies of the Jews.
+
+## 4:12 :: trapp
+Ezra 4:12 Be it known unto the king, that the Jews which came up from thee to us are come unto Jerusalem, building the rebellious and the bad city, and have set up the walls [thereof], and joined the foundations.
+
+Ver. 12. The rebellious and the bad city] After so many years doth Jerusalem rue one perfidious act of Zedekiah; and, having once been treacherous, it still hears, "The rebellious and bad city," as if it had been a very πονηροπολις, a professed sanctuary of roguery (as the Jesuits say of Geneva), and as Florus saith of the temple at Jerusalem, that it was impiae gentis arcanum.
+
+And have set up the walls thereof] This was no less false than scandalous. But malice careth not how true the accusation is, but how mischievous.
+
+And joined the foundations] Chald. sewed together. Or, rather these false informers had sewed a lie together with great art, that it might seem a truth, Psalms 119:69. The proud have forged a lie against me, assuunt mendacium mendacio, they have taught their tongues to speak lies, Jeremiah 9:5, and are artists at it.
+
+## 4:12 :: wesley
+Be it known, &c. - This is a mere fiction, which being confidently affirmed, they thought would easily find belief with a king whose heart and ears they possessed by their hired counsellors.
 
 ## 4:13 :: geneva
 (k) Meaning, the gifts that are wont to be given to kings when they pass by any country.
@@ -738,6 +2088,23 @@ this they thought would be a very striking and powerful argument with him.
 ## 4:13 :: jfb
 toll, tribute, and custom--The first was a poll tax; the second was a property tax; the third the excise dues on articles of trade and merchandise. Their letter, and the edict that followed, commanding an immediate cessation of the work at the city walls, form the exclusive subject of narrative at Ezra 4:7-23. And now from this digression [the historian] returns at Ezr 4:24 to resume the thread of his narrative concerning the building of the temple.
 
+## 4:13 :: barnes
+Toll, tribute, and custom - Rather, “tribute, provision, and toll” (so Ezr 4:20). The “tribute” is the money-tax imposed on each province, and apportioned to the inhabitants by the local authorities; the “provision” is the payment in kind, which was an integral part of the Persian system; the “tolI” is probably a payment required from those who used the Persian highways.
+
+The revenue - The word thus translated is not found elsewhere, and can only be conjecturally interpreted. Modern commentators regard it as an adverb, meaning “at last,” or “in the end,” and translate, “And so at last shall damage be done to the kings.”
+
+## 4:13 :: clarke
+Verse 13. Toll, tribute, and custom] The first term is supposed to imply the capitation tax; the second, an excise on commodities and merchandise; the third, a sort of land tax. Others suppose the first means a property tax; the second, a poll tax; and the third, what was paid on imports and exports. In a word, if you permit these people to rebuild and fortify their city, they will soon set you at naught, and pay you no kind of tribute.
+
+## 4:13 :: trapp
+Ezra 4:13 Be it known now unto the king, that, if this city be builded, and the walls set up [again, then] will they not pay toll, tribute, and custom, and [so] thou shalt endamage the revenue of the kings.
+
+Ver. 13. Be it known now unto the king] q.d. This is no light business, but of greatest importance; and, therefore, fit to be noted and noticed.
+
+Then will they not pay toll, tribute, &c.] This is an old device of the devil and his imps, to represent God’s people to the world as anti-magistratical, and disturbers of the public peace. Thus they dealt by the primitive Christians, who were the emperors’ best subjects, and yielded them greatest respect and profit. Thus Francis, king of France, pretended and professed to the princes of Germany, whose friendship he desired, that he pursued the Lutherans with fire and sword, for no other cause but for that they were levellers, and enemies to civil government. This drew from Calvin, who was then but twenty-five years of age, that golden book of his, Institutions of Christian Religion, to free the Reformed Churches of that slur and slander. The like was suggested by the Arminians in the Low Countries, and by the Episcopal party here. It was in Tacitus’s time, unum crimen eorum qui crimine vacabant, the only fault of such as were indeed without fault.
+
+And so thou shalt endamage the revenue] Diminish the annual revenues of the crown, which are well called the king’s strength here, because if these fail little good can be done, either at home or abroad, Henry, king of Navarre (afterwards king of France), was wont to say, that he was a husband without a wife, a soldier without money, and a king without a kingdom. What would the king of Spain’s greatness soon come to were it not for his yearly incomes, his mines of America?
+
 ## 4:14 :: gill
 Now because we have maintenance from the king's palace,.... Have posts under the king, to which salaries were annexed, by which they were supported, and which they had from the king's exchequer; or "salt" (o), as in the original, some places of honour and trust formerly being paid in salt; hence, as Pliny (p) observes, such honours and rewards were called "salaries":
 
@@ -750,6 +2117,24 @@ therefore have we sent and certified the king; of the truth of what is before re
 ## 4:14 :: jfb
 we have maintenance from the king's palace--literally, "we are salted with the salt of the palace." "Eating a prince's salt" is an Oriental phrase, equivalent to "receiving maintenance from him."
 
+## 4:14 :: poole
+Thus they pretend the king’s service to their own malicious designs and private interests.
+
+## 4:14 :: barnes
+We have maintenance - See the margin. The phrase “to eat a man’s salt” is common in the East to this day; and is applied not only to those who receive salaries, but to all who obtain their subsistence by means of another. The Persian satraps had no salaries, but taxed their provinces for the support of themselves and their courts.
+
+## 4:14 :: clarke
+Verse 14. Now because we have maintenance from the king's palace] More literally: Now because at all times we are salted with the salt of the palace; i.e., We live on the king's bounty, and must be faithful to our benefactor. Salt was used as the emblem of an incorruptible covenant; and those who ate bread and salt together were considered as having entered into a very solemn covenant. These hypocrites intimated that they felt their conscience bound by the league between them and the king; and therefore could not conscientiously see any thing going on that was likely to turn to the king's damage. They were probably also persons in the pay of the Persian king.
+
+## 4:14 :: trapp
+Ezra 4:14 Now because we have maintenance from [the king’s] palace, and it was not meet for us to see the king’s dishonour, therefore have we sent and certified the king;
+
+Ver. 14. Now because we have maintenance from the king’s palace] Chaldee, are salted with the salt of the palace, Salarium de regis palatio pereipimus, have our salary from the court, as Junius rendereth it. The great use of salt makes it here put for all kind of commodity; like as bread is called pants, as if it were το παν, the all and whole of our sustenance, Deuteronomy 8:3.
+
+And it was not meet for us to see the king’s dishonour] Chaldee, nakedness, privities, which uncovered, cause contempt, as it befell Noah in his drunkenness; and the king of Spain, when by Queen Elizabeth proclaimed bankrupt.
+
+Therefore have we sent and certified the king] As knowing that Beneficium postulat officium, Bounty commands duty. Ingratitude is a monster in nature, a solecism in good manners, &c. Lycurgus would make no law against it, because he held that none could be so unreasonable as to be guilty of it. Yet Alphonsus complained of his ungrateful courtiers; and so did Frederick III, emperor of Germany. Queen Elizabeth also said, that in trust she had oft found treason. That traitor Parry had vowed her death, although he had been condemned for burglary, and saved by her pardon (Speed).
+
 ## 4:15 :: gill
 That search may be made in the book of the records of thy fathers,.... That is, his predecessors in the Babylonian monarchy; though, as the Medes and Persians were included in that, and joined the Babylonians in their wars with others, and particularly with the Jews, the records of the Medes and Persians might also be applied to:
 
@@ -757,10 +2142,33 @@ so shalt thou find in the book of the records, and know that this city is a rebe
 
 for which cause was this city destroyed; as it was by Nebuchadnezzar; see 2 Kings 24:1.
 
+## 4:15 :: poole
+The records of thy fathers; political fathers, i.e. thy predecessors, the former emperors of this empire, namely, in the Assyrian and Babylonish records, which together with the empire were now in the hands of the Persian kings, to be searched or read as the king’s pleasure was, or as the affairs of the empire required.
+
+## 4:15 :: barnes
+The book of the records - Compare Est 2:23; Est 6:1; Est 10:2. The existence of such a “book” at the Persian court is attested also by Ctesias.
+
+Of thy fathers - i. e., thy predecessors ripen the throne, Cambyses, Cyrus, etc. If Artaxerxes was the Pseudo-Smerdis (Ezr 4:7 note), these persons were not really his “fathers” or ancestors; but the writers of the letter could not venture to call the king an impostor.
+
+## 4:15 :: clarke
+Verse 15. The book of the records of thy fathers] That is, the records of the Chaldeans, to whom the Persians succeeded.
+
+## 4:15 :: trapp
+Ezra 4:15 That search may be made in the book of the records of thy fathers: so shalt thou find in the book of the records, and know that this city [is] a rebellious city, and hurtful unto kings and provinces, and that they have moved sedition within the same of old time: for which cause was this city destroyed.
+
+Ver. 15. In the book of the records] Chaldee, of the remembrances, that is, the chronicles usual in all kingdoms.
+
+And know that this city is a rebellious city] {See Trapp on "Ezra 4:1"} {See Trapp on "Ezra 4:2"} Learn, that fidelity to governors is ever both safe and honourable. Zedekiah’s falsifying his oath to the king of Babylon, was the overthrow of that commonwealth. See what God himself saith, not without great indignation, Ezekiel 17:18, "Seeing he" (Zedekiah) "despised the oath by breaking the covenant, when, lo, he had given his hand, and hath done all these things, he shall not escape."
+
 ## 4:16 :: gill
 We certify the king, that if this city be builded again, and the walls thereof set up,.... As it formerly was, and now attempted, as they suggest:
 
 by this means thou shalt have no portion on this side the river; the river Euphrates; intimating that the Jews would not only shake off his yoke, and refuse to pay tribute themselves, but would seize on all his dominions on that side the river, and annex them to their own.
+
+## 4:16 :: trapp
+Ezra 4:16 We certify the king that, if this city be builded [again], and the walls thereof set up, by this means thou shalt have no portion on this side the river.
+
+Ver. 16. We certify the king] They doubt not of audience, while they sang a song of Utile, which therefore they thus set on with more confidence than charity.
 
 ## 4:17 :: geneva
 (l) Or Shalom, salvation or greeting. (m) Or, Cheeth, also called Cheeneth as in Ezr 4:10.
@@ -777,30 +2185,83 @@ and unto the rest beyond the river; the river Euphrates, the rest of the nations
 
 Peace, and at such a time: that is, all health and prosperity, &c.
 
+## 4:17 :: clarke
+Verse 17. Peace, and at such a time] The word וכעת ucheeth is like that which we have already considered on Ezr 4:10, and probably has the same meaning.
+
+## 4:17 :: trapp
+Ezra 4:17 [Then] sent the king an answer unto Rehum the chancellor, and [to] Shimshai the scribe, and [to] the rest of their companions that dwell in Samaria, and [unto] the rest beyond the river, Peace, and at such a time.
+
+Ver. 17. Peace, and at such a time] As the Latins saluting say, Ave, or Salve, the Greeks χαιρε, so the Hebrews and Syrians say, Shalom lach, that is, Peace be to thee (Hieron.). The Turks’ salutation at this day also is, Salaam aleek, the reply, Aleek Salaum, peace is a complexive blessing (Blount).
+
 ## 4:18 :: gill
 The letter which ye sent unto us,.... The plural number is used, being now become courtly for kings thus to speak of themselves:
 
 hath been plainly before me; by such that understood both the Syrian and Persian languages; the letter was written in the Syrian language, and the king being a Persian, it was necessary it should be interpreted and explained to him.
+
+## 4:18 :: barnes
+Hath been ... read - It is doubtful if the Persian monarchs could ordinarily read. At any rate, it was their habit to have documents read to them (compare Est 6:1). This is still the ordinary practice in Eastern courts.
+
+## 4:18 :: trapp
+Ezra 4:18 The letter which ye sent unto us hath been plainly read before me.
+
+Ver. 18. Hath been plainly read before us] This in the general was commendable; but he should have reserved (as Alexander used to do) ους αδιαβλητον, one ear free, and have heard both parties.
 
 ## 4:19 :: gill
 And I commanded, and search hath been made,.... In the records of his predecessors, whether Chaldeans or Persians:
 
 and it is found that this city of old time hath made insurrection against kings, and that rebellion and sedition have been made therein: and yet this could not be carried higher than to the times of Zedekiah and Jehoiakim, as before observed, which was not one hundred years ago, unless the rebellion of Hezekiah against the king of Assyria could be thought to be in these records, 2 Kings 18:7, and yet from hence it is concluded as if in ages past they had been guilty of rebellion and sedition, and even always.
 
+## 4:19 :: barnes
+The archives of the Babylonian kingdom would contain accounts of the insurrections raised, or threatened, by Jehoiakim, Jehoiachin, and Zedekiah 2Ki 24:1, 2Ki 24:10, 2Ki 24:20. It does not appear that there had ever been any rebellion against Persia.
+
+## 4:19 :: clarke
+Verse 19. Hath made insurrection against kings] Mow true is the proverb, "It is an easy thing to find a staff to beat a dog!" The struggles of the Israelites to preserve or regain their independency, which they had from God, are termed insurrection, rebellion, and sedition: because at last they fell under the power of their oppressors. Had they been successful in these struggles, such offensive words had never been used. In 1688 the people of England struggled to throw off an oppressive government, that was changing the times and the seasons, and overthrowing the religion of the country, and setting up in its place the spurious off-spring of popery and arbitrary government. They were successful; and it is called the Revolution: had they failed it would have been called rebellion; and the parties principally concerned would have been put to death.
+
+## 4:19 :: trapp
+Ezra 4:19 And I commanded, and search hath been made, and it is found that this city of old time hath made insurrection against kings, and [that] rebellion and sedition have been made therein.
+
+Ver. 19. Hath made insurrection against kings] Chaldee, lift up itself against kings. Pride is painted with a triple crown on her head; upon the first whereof is written Transcendo; , I ascend; upon the second, Non obedio; , I disobey; upon the third, Perturbo. , I throw into confusion; Wat Tyler the rebel dared to say, that all the laws of England should come out of his mouth.
+
 ## 4:20 :: gill
 There have been mighty kings also over Jerusalem, which have ruled over all countries beyond the river,.... As David and Solomon; and the account of these they had in their records, see 2 Samuel 8:1
 
 and toll, tribute, and custom, was paid unto them; as appears from the places referred to; and this served to strengthen the insinuation made to the king, that if these people were suffered to go on building, he would lose his tribute and taxes in those parts.
+
+## 4:20 :: barnes
+Mighty kings ... - If this reference can scarcely have been to David or Solomon (see marginal reference), of whom neither the Babylonian nor the Assyrian archives would be likely to have had any account - it would probably be to Menahem 2Ki 15:16 and Josiah (2Ch 34:6-7; 2Ch 35:18).
+
+## 4:20 :: clarke
+Verse 20. Beyond the river] That is, the Euphrates. Both David and Solomon carried their conquests beyond this river. See 2Sa 8:3, c., and 1Kg 4:21, where it is said, Solomon reigned over all kingdoms from the river (Euphrates) unto the land of the Philistines and unto the borders of Egypt.
+
+## 4:20 :: trapp
+Ezra 4:20 There have been mighty kings also over Jerusalem, which have ruled over all [countries] beyond the river; and toll, tribute, and custom, was paid unto them.
+
+Ver. 20. Beyond the river] Euphrates, the boundary of Solomon’s empire, 1 Kings 4:21; 1 Kings 4:24, as it was also promised, Genesis 15:18 Exodus 23:31 Deuteronomy 11:24 Joshua 1:4.
 
 ## 4:21 :: gill
 Give ye now commandment to cause these men to cease,.... From building:
 
 and that this city be not builded until another commandment shall be given from me; he might suspect that this case, in all its circumstances, was not truly stated, and that hereafter he might see reason to recede from the present orders he gave; and the rather, as by searching, and perhaps on his own knowledge, must have observed, that his father Cyrus had shown favour to the Jews, and had not only set them at liberty, but had encouraged them to rebuild their temple; which might be what they were about, and was the case, and nothing else, except their houses to dwell in.
 
+## 4:21 :: clarke
+Verse 21. Until another commandment shall be given from me.] The rebuilding was only provisionally suspended. The decree was, Let it cease for the present; nor let it proceed at any time without an order express from me.
+
+## 4:21 :: trapp
+Ezra 4:21 Give ye now commandment to cause these men to cease, and that this city be not builded, until [another] commandment shall be given from me.
+
+Ver. 21. Give you now commandment] Chaldee, Make a decree; which yet did but carry on God’s decree; for while persecutors sit backward to his command, they row forwards to his decree.
+
 ## 4:22 :: gill
 Take heed now that ye fail not to do this,.... To put his orders into execution, and at once, without any loss of time, oblige the Jews to desist from rebuilding the walls of their city, which he was told they were doing, though a great falsehood:
 
 why should damage grow to the hurt of the kings? of him and his successors, to be deprived of their toll, tribute, and customs, and to have insurrections, mutinies, and rebellions, in the dominions belonging to them.
+
+## 4:22 :: trapp
+Ezra 4:22 Take heed now that ye fail not to do this: why should damage grow to the hurt of the kings?
+
+Ver. 22. Take heed now that ye fail not] This was to spur a free horse; like as letters were sent from King Philip and Queen Mary to Bishop Bonner, complaining that heretics were not so reformed as they should be, and exhorting him to more diligence.
+
+Why should damage grow] Take heed of that howsoever. Multi reges graviorem ducunt iacturam regionis, quam religionis, &c. (Bucholcer). Many kings consider it more serious to about to be thrown out of their kingdom than of their religion.
 
 ## 4:23 :: gill
 Now when the copy of King Artaxerxes letter was read before Rehum, and Shimshai the scribe, and their companions,.... By him or them to whom it was particularly directed:
@@ -808,6 +2269,17 @@ Now when the copy of King Artaxerxes letter was read before Rehum, and Shimshai 
 they went up in haste to Jerusalem unto the Jews; not only in obedience to the king's command, but from an eagerness of spirit to put a stop to the proceedings of the Jews, to whom they had an aversion, instigated by the Samaritans:
 
 and made them to cease by force and power; from going on with the building of the temple, which they reckoned a part of the city, and within their commission; this they did by showing the power and authority they had under the king's hand, and by the forces they brought with them to compel them to it, should they refuse to obey; or, however, they threatened them highly what they would do, if they did not desist.
+
+## 4:23 :: clarke
+Verse 23. Made them to cease by force and power.] Commanded them on pain of the king's displeasure not to proceed, obliging all to remit their labours, and probably bringing an armed force to prevent them from going forward.
+
+## 4:23 :: trapp
+Ezra 4:23 Now when the copy of king Artaxerxes’ letter [was] read before Rehum, and Shimshai the scribe, and their companions, they went up in haste to Jerusalem unto the Jews, and made them to cease by force and power.
+
+Ver. 23. They went up in haste] Perurgente diabolo, the devil driving them, and their own malicious dispositions egging them thereunto (Bern.). So, when Queen Mary lay a dying, Harpsfeild, arch-deacon of Canterbury, being at London, made all post-haste home to dispatch those martyrs whom he had then in his cruel custody (Acts and Mon. 1562). So ambitious are wicked men of hell, they take long strides, and mend their pace, as if they feared lest it should be taken up before they come thither.
+
+## 4:23 :: wesley
+To cease. &c. - As they abused the king by their misinformations, in the obtaining of this order, so they abused him in the execution of it; for the order was only to prevent the walling of the city. But having power in their hands, they, on this pretence, stopt the building of the temple. See what need we have to pray, not only for kings, but for all in authority under them: because the quietness of our lives depends much on the integrity and wisdom of inferior magistrates as well as the supreme.
 
 ## 4:24 :: geneva
 (n) Not altogether for the prophets exhorted them to continue but they used less diligence because of the troubles.
@@ -825,6 +2297,29 @@ Next: Ezra Chapter 5
 ## 4:24 :: keil_delitzsch
 "Then ceased the work of the house of God at Jerusalem. So it ceased unto the second year of Darius king of Persia." With this statement the narrator returns to the notice in Ezr 4:5, that the adversaries of Judah succeeded in delaying the building of the temple till the reign of King Darius, which he takes up, and now adds the more precise information that it ceased till the second year of King Darius. The intervening section, Ezr 4:6, gives a more detailed account of those accusations against the Jews made by their adversaries to kings Ahashverosh and Artachshasta. If we read Ezr 4:23 and Ezr 4:24 as successive, we get an impression that the discontinuation to build mentioned in Ezr 4:24 was the effect and consequence of the prohibition obtained from King Artachshasta, through the complaints brought against the Jews by his officials on this side the river; the בּאדין of Ezr 4:24 seeming to refer to the אדין of Ezr 4:23. Under this impression, older expositors have without hesitation referred the contents of Ezr 4:6 to the interruption to the building of the temple during the period from Cyrus to Darius, and understood the two names Ahashverosh and Artachshasta as belonging to Cambyses and (Pseudo) Smerdis, the monarchs who reigned between Cyrus and Darius. Grave objections to this view have, however, been raised by Kleinert (in the Beitrgen der Dorpater Prof. d. Theol. 8132, vol. i) and J. W. Schultz (Cyrus der Grosse, in Theol. Stud. u. Krit. 1853, p. 624, etc.), who have sought to prove that none but the Persian kings Xerxes and Artaxerxes can be meant by Ahashverosh and Artachshasta, and that the section Ezr 4:6 relates not to the building of the temple, but to the building of the walls of Jerusalem, and forms an interpolation or episode, in which the historian makes the efforts of the adversaries of Judah to prevent the rebuilding of the walls of Jerusalem under Xerxes and Artaxerxes follow immediately after his statement of their attempt to hinder the building of the temple, for the sake of presenting at one glance a view of all their machinations against the Jews. This view has been advocated not only by Vaihinger, "On the Elucidation of the History of Israel after the Captivity," in the Theol. Stud. u. Krit. 1857, p. 87, etc., and Bertheau in his Commentary on this passage, but also by Hengstenberg, Christol. iii. p. 143, Auberlen, and others, and opposed by Ewald in the 2nd edition of his Gesch. Israels, iv. p. 118, where he embraces the older explanation of these verses, and A. Koehler on Haggai, p. 20. On reviewing the arguments advanced in favour of the more modern view, we can lay no weight at all upon the circumstance that in Ezr 4:6 the building of the temple is not spoken of. The contents of the letter sent to Ahashverosh (Ezr 4:6) are not stated; in that to Artachshasta (Ezr 4:11) the writers certainly accuse the Jews of building the rebellious and bad city (Jerusalem), of setting up its walls and digging out its foundations (Ezr 4:12); but the whole document is so evidently the result of ardent hatred and malevolent suspicion, that well-founded objections to the truthfulness of these accusations may reasonably be entertained. Such adversaries might, for the sake of more surely attaining their end of obstructing the work of the Jews, easily represent the act of laying the foundations and building the walls of the temple as a rebuilding of the town walls. The answer of the king, too (Ezr 4:17), would naturally treat only of such matters as the accusers had mentioned. The argument derived from the names of the kings is of far more importance. The name אחשׁורושׁ (in Ezr 4:6) occurs also in the book of Esther, where, as is now universally acknowledged, the Persian king Xerxes is meant; and in Dan 9:1, as the name of the Median king Kyaxares. In the cuneiform inscriptions the name is in Old-Persian Ksayarsa, in Assyrian Hisiarsi, in which it is easy to recognise both the Hebrew form Ahashverosh, and the Greek forms Ξέρξης and Κυαξάρης. On the other hand, the name Cambyses (Old-Persian Kambudshja) offers no single point of identity; the words are radically different, whilst nothing is known of Cambyses having ever borne a second name or surname similar in sound to the Hebrew Ahashverosh. The name Artachshasta, moreover, both in Est 7:1-10 and 8, and in the book of Nehemiah, undoubtedly denotes the monarch known as Artaxerxes (Longimanus). It is, indeed, in both these books written ארתּחשׁסתּא with ס, and in the present section, and in Ezr 6:14, ארתּחששׁתּא; but this slight difference of orthography is no argument for difference of person, ארתחשׁשׁתא seeming to be a mode of spelling the word peculiar to the author of the Chaldee section, Ezra 4-6. Two other names, indeed, of Smerdis, the successor of Cambyses, have been handed down to us. According to Xenophon, Cyrop. viii. 7, and Ktesias, Pers. fr. 8-13, he is said to have been called Tanyoxares, and according to Justini hist. i. 9, Oropastes; and Ewald is of opinion that the latter name is properly Ortosastes, which might answer to Artachshasta. It is also not improbable that Smerdis may, as king, have assumed the name of Artachshasta, Ἀρταξέρξης, which Herodotus (vi. 98) explains by μέγας ἀρήΐος. But neither this possibility, nor the opinion of Ewald, that Ortosastes is the correct reading for Oropastes in Just. hist. i. 9, can lay any claim to probability, unless other grounds also exist for the identification of Artachshasta with Smerdis. Such grounds, however, are wanting; while, on the other hand, it is priori improbable that Ps. Smerdis, who reigned but about seven months, should in this short period have pronounced such a decision concerning the matter of building the temple of Jerusalem, as we read in the letter of Artachshasta, Ezr 4:17, even if the adversaries of the Jews should, though residing in Palestine, have laid their complaints before him, immediately after his accession to the throne. When we consider also the great improbability of Ahashverosh being a surname of Cambyses, we feel constrained to embrace the view that the section Ezr 4:6 is an episode inserted by the historian, on the occasion of narrating the interruption to the building of the temple, brought about by the enemies of the Jews, and for the sake of giving a short and comprehensive view of all the hostile acts against the Jewish community on the part of the Samaritans and surrounding nations. The contents and position of Ezr 4:24 may easily be reconciled with this view, which also refutes as unfounded the assertion of Herzfeld, Gesch. des Volkes Israel, i. p. 303, and Schrader, p. 469, that the author of the book of Ezra himself erroneously refers the document given, Ezr 4:6, to the erection of the temple, instead of to the subsequent building of the walls of Jerusalem. For, to say nothing of the contents of Ezr 4:6, although it may seem natural to refer the בּאדין of Ezr 4:24 to Ezr 4:23, it cannot be affirmed that this reference is either necessary or the only one allowable. The assertion that בּאדין is "always connected with that which immediately precedes," cannot be strengthened by an appeal to Ezr 5:2; Ezr 6:1; Dan 2:14, Dan 2:46; Dan 3:3, and other passages. בּאדין, then (= at that time), in contradistinction to אדין, thereupon, only refers a narrative, in a general manner, to the time spoken of in that which precedes it. When, then, it is said, then, or at that time, the work of the house of God ceased (Ezr 4:24), the then can only refer to what was before related concerning the building of the house of God, i.e., to the narrative Ezr 4:1. This reference of Ezr 4:24 to Ezr 4:1 is raised above all doubt, by the fact that the contents of Ezr 4:24 are but a recapitulation of Ezr 4:5; it being said in both, that the cessation from building the temple lasted till the reign, or, as it is more precisely stated in Ezr 4:24, till the second year of the reign, of Darius king of Persia. With this recapitulation of the contents of Ezr 4:5, the narrative, Ezr 4:24, returns to the point which it had reached at Ezr 4:5. What lies between is thereby characterized as an illustrative episode, the relation of which to that which precedes and follows it, is to be perceived and determined solely by its contents. If, then, in this episode, we find not only that the building of the temple is not spoken of, but that letters are given addressed to the Kings Ahashverosh and Artachshasta, who, as all Ezra's contemporaries would know, reigned not before but after Darius, the very introduction of the first letter with the words, "And in the reign of Ahashverosh" (Ezr 4:6), after the preceding statement, "until the reign of Darius king of Persia" (Ezr 4:5), would be sufficient to obviate the misconception that letters addressed to Ahashverosh and Artachshasta related to matters which happened in the period between Cyrus and Darius Hystaspis. Concerning another objection to this view of Ezr 4:6, viz., that it would be strange that King Artaxerxes, who is described to us in Ezra 7 and in Nehemiah as very favourable to the Jews, should have been for a time so prejudiced against them as to forbid the building of the town and walls of Jerusalem, we shall have an opportunity of speaking in our explanations of Neh 1:1-11. - Ezr 4:24, so far, then, as its matter is concerned, belongs to the following chapter, to which it forms an introduction.
 
+## 4:24 :: poole
+Then ceased the work of the house of God; for they neither could nor might proceed in that work against their king’s prohibition, without a special command from the King of heaven, which they had, Ezr 5:1,2.
+
+Darius king of Persia, to wit, Darius the son of Hystaspes, successor of Cambyses; not, as some would have it, Darius Nothus, the son of Artaxerxes Longimanus, who was not emperor till above one hundred years after Cyrus, and consequently from the beginning of the building of the temple to the finishing of it must be about one hundred and thirty years, which is not credible to any one that considers,
+
+1. That the same Zerubbabel did both lay the foundations and finish the work, Zec 4:9.
+
+2. That some of the same persons who saw the finishing of this second house, had seen the glory of the first house, Hag 2:3.
+
+## 4:24 :: barnes
+It ceased - The stoppage of the building by the Pseudo-Smerdis is in complete harmony with his character. He was a Magus, devoted to the Magian elemental worship, and opposed to belief in a personal god. His religion did not approve of temples; and as he persecuted the Zoroastrian so would he naturally be hostile to the Jewish faith. The building was resumed in the second year of Darius (520 B.C.), and was only interrupted for about two years; since the Pseudo-Smerdis reigned less than one year.
+
+## 4:24 :: clarke
+Verse 24. So it ceased unto the second year of - Darius] They had begun in the first year of Cyrus, B.C. 536, to go up to Jerusalem, and they were obliged to desist from the building B.C. 522; and thus they continued till the second year of Darius, B.C. 519. See the chronology in the margin [Hag 1:1 (note) and Zec 1:1 (note)] and the following chapter [Ezr 5].
+
+## 4:24 :: trapp
+Ezra 4:24 Then ceased the work of the house of God which [is] at Jerusalem. So it ceased unto the second year of the reign of Darius king of Persia.
+
+Ver. 24. Then ceased the work of the house of God] And now the adversaries have got the ball on the foot, thinking to carry the game before them; but "the triumphing of the wicked is short," Job 20:5, and that they prosper at all in their designs it is non ad exitium, sed ad exercitium Sanctorum, not for the ruin of the Church, but for the exercise of the faith and patience of God’s people.
+
+## 4:24 :: wesley
+Darius - Darius the son of Hystaspes, successor of Cambyses.
+
 ## 5:1 :: geneva
 (n) Not altogether for the prophets exhorted them to continue but they used less diligence because of the troubles.
 
@@ -839,6 +2334,55 @@ prophesied unto the Jews that were in Judah and Jerusalem, in the name of the Go
 ## 5:1 :: keil_delitzsch
 "The prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied to the Jews in Judah and Jerusalem, in the name of the God of Israel upon them." חתנבּי without א, which this word occasionally loses in Hebrew also, comp. Sa1 10:6, Sa1 10:13; Jer 26:9. The epithet נביּאה added to the name of Haggai serves to distinguish him from others of the same name, and as well as הנּביא, Hagg. Hag 1:1, Hag 1:3, Hag 1:12, and elsewhere, is used instead of the name of his father; hence, after Zechariah is named, the prophets, as designating the position of both, can follow. על־יהוּדיא, they prophesied to (not against) the Jews; על as in Eze 37:4, = אל, Eze 37:9; Eze 36:1. The Jews in Judah and Jerusalem, in contradistinction to Jews dwelling elsewhere, especially to those who had remained in Babylon. עליהון belongs to אלהּ בּשׁם, in the name of God, who was upon them, who was come upon them, had manifested Himself to them. Comp. Jer 15:16. Ezr 5:2 "Then rose up Zerubbabel ... and Joshua ... and began to build the house of God at Jerusalem, and with them the prophets of God helping them." The beginning to build is (Ezr 3:6, etc.) the commencement of the building properly so called, upon the foundations laid, Ezr 3:10; for what was done after this foundation-laying till a stop was put to the work, was so unimportant that no further notice is taken of it. The "prophets of God" are those mentioned Ezr 5:1, viz., Haggai, and Zechariah the son, i.e., grandson, of Iddo, for his father's name was Berechiah (see Introd. to Zechariah). Haggai entered upon his work on the first day of the sixth month, in the second year of Darius; and his first address made such an impression, that Zerubbabel and Joshua with the people set about the intermitted work of building as early as the twenty-fourth day of the same month (comp. Hag 1:1 and Hag 1:14.). Two months later, viz., in the eighth month of the same year, Zechariah began to exhort the people to turn sincerely to the Lord their God, and not to relapse into the sins of their fathers.
 
+## 5:1 :: poole
+Zechariah the son of Iddo, i.e. Iddo’s grandchild; for he was the son of Berechiah. In the name of the God of Israel; commanding them from God to return to the work of building the temple, with promise of his favour and assistance.
+
+## 5:1 :: barnes
+Haggai and Zechariah stirred up Zerubbabel and Joshua Ezr 5:2; Hag 1:14, and warned the people against neglecting the building of the temple, in order to give themselves to the beautifying of their own houses (see Hag 1:4, Hag 1:9). Zechariah was the son of Berechiah, and grandson of Iddo (see the marginal reference; Mat 23:35). Compare a similar application of “son” in the case of Jehu (see the 2Ki 9:20 note).
+
+In the name of the God of Israel, even unto them - Rather, “in the name of the God of Israel, which was upon them.” The two prophets addressed the Jews, in respect of their being God’s people, or, in Hebrew phrase (see the Jer 15:16 margin), “having God’s name called upon them.”
+
+## 5:1 :: clarke
+CHAPTER V
+
+Haggai and Zechariah the prophets encourage Zerubbabel and
+
+Jeshua to proceed with the building of the temple, 1, 2.
+
+Tatnai, the governor of the provinces on this side the
+
+Euphrates, and his companions, inquire by what authority
+
+they do this, 3-5.
+
+They write to Darius; a copy of the letter, 6-16.
+
+They request to know how they are to proceed, 17.
+
+NOTES ON CHAP. V
+
+Verse 1. Haggai - and Zechariah] These are the same whose writings we have among the twelve minor prophets.
+
+The son of Iddo] That is, the grandson of Iddo; for Zechariah was the son of Barachiah, the son of Iddo. See his prophecy, Zec 1:1.
+
+## 5:1 :: trapp
+Ezra 5:1 Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that [were] in Judah and Jerusalem in the name of the God of Israel, [even] unto them.
+
+Ver. 1. Then the prophets] He that is now called a prophet was previously called a seer, 1 Samuel 9:9, because his eyes were enlightened, Numbers 24:3, and he saw visions of God, Ezekiel 1:1 Daniel 1:17, prophets they were afterwards called, that is, interpreters of God’s will by his command: Exodus 7:1, "Aaron thy brother shall be thy prophet," that is, thine interpreter. By the mouth of these holy prophets God spake to his people in all ages, Luke 1:70. Yet not without some intermissions of prophecy, as the Church complaineth, Psalms 74:9, till that Cathimath Chazon (as the Jews call it), the sealing up of prophecy, which they place between the prophet Malachi and John Baptist, who was more than a prophet. The original word, Nabi, signifieth one that, from the inward counsel of God, uttereth oracles.
+
+Haggai the prophet] Who was not an angel incarnate, as Origen and Jerome held; but a young saint (as Epiphanius describeth him), and might therefore well be an old angel, if he lived to be old: Iuvenis admodum ex Babylone profectus est Hierosolymam, &c. An exceedingly young man left from Babylon for Jerusalem. (Epiph. lib. de Proph. Vit.). See more of him, Haggai 1:1. {See Trapp on "Haggai 1:1"}
+
+And Zechariah the son of Iddo] That is, of "Berechiah the son of Iddo," Zechariah 1:1, {See Trapp on "Zechariah 1:1"} These two God sent within two months of each other, in the eighteenth year of the people’s return out of Babylon; which happened to be in the second year of the reign of Darius Hystaspes, in 520 BC. according to Ussher’s Chronology. Christ usually sent his prophets and apostles by couples, for mutual comfort, and greater confirmation.
+
+Prophesied unto the Jews] Who had brought a judgment of sore famine upon themselves by their slackness and backwardness to rebuild the house of God, Haggai 1:4; Haggai 1:6; {See Trapp on "Haggai 1:4"} {See Trapp on "Haggai 1:6"} and learn, of the heathen historian, to prefer God’s interest before thine own, or else to look for his curse, τα του Yεου πρεσβυτερα η τα των ανθρωπων (Herodot.). For he is a great King, and stands upon his seniority, Malachi 1:14; he will have us first to seek his kingdom, Matthew 6:33, and to give unto God the things that are God’s, or we shall hear of him, to our small comfort, Matthew 22:21.
+
+In the name of the God of Israel] Who both authorized and enabled them. God sendeth none whom he gifteth not. The apostles also were ambassadors in the same name, 2 Corinthians 5:20, and so colleagues to the prophets, Luke 10:16, see 1 Peter 1:12; angels admiring the matter of their embassy, and their happy harmony.
+
+Even unto them] Who yet were very little amended by their seventy years’ captivity. Afflictions (God’s hammers) had but beaten upon cold iron (as it were), as appears by this history, and by the prophecies of Haggai and Zechariah; whom, for his labour and love to their souls, they afterwards slew between the temple and the altar, Matthew 23:35, serving him as Hercules did his tutor Linus, whom, for a few sharp words given him, he knocked on the head, Hoc ictu ceu didactro accepto Linus mortuus est (Buchol.). Or, as their ancestors did the prophet Isaiah, whom they sawed asunder (saith Jerome out of the Rabbis), because he had called them princes of Sodom and people of Gomorrah, Isaiah 1:10. This is the world’s wages to faithful ministers.
+
+## 5:1 :: wesley
+The son - His grand - child; for he was the son of Baraciah. Prophesied - Commanding them from God to return to building the temple, with a promise of his favour and assistance.
+
 ## 5:2 :: geneva
 (a) Who encouraged them to go forward, and cursed them because they were more careful to build their own houses, than zealous to build the temple of God.
 
@@ -851,6 +2395,31 @@ and with them were the prophets of God helping them; with words of counsel, comf
 
 ## 5:2 :: jfb
 Then rose up Zerubbabel . . . and Jeshua . . . began to build the house of God--The strong appeals and animating exhortations of these prophets gave a new impulse to the building of the temple. It was in the second year of the reign of Darius Hystaspes that the work, after a long interruption, was resumed.
+
+## 5:2 :: poole
+Encouraging the people to work by their presence, and assurance of success.
+
+## 5:2 :: barnes
+Began to build - i. e., “made a second beginning” - recommenced the uncompleted work.
+
+Helping them - By infusing zeal into the people (see Hag 1:12).
+
+## 5:2 :: clarke
+Verse 2. Then rose up Zerubbabel] Here we find three classes of men joining in the sacred work: Zerubbabel the civil governor; Jeshua the high priest or ecclesiastical governor; and Haggai and Zechariah the prophets. How glorious it is when we see the civil government joining with the sacerdotal and prophetic for the establishment and extension of true religion!
+
+## 5:2 :: trapp
+Ezra 5:2 Then rose up Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and began to build the house of God which [is] at Jerusalem: and with them [were] the prophets of God helping them.
+
+Ver. 2. Then rose up Zerubbabel] Called before Sheshbazzar, the Tirshata. Philo calleth him Barachias. Men in those days had sundry names; which must be noted, or else confusion will not be avoided; according to the notation of Zerubbabel’s name, Alienus a confusione, ut quidam perhibent. It is said of him, that he brought back some of the people in the seventeenth year of his age; that he continued governor fifty-eight years (some say many more), and that he began to make use of the ministry of these prophets in the thirty-fourth year of his life. His rising up here implieth his forwardness, speed, and diligence in the work.
+
+And Jeshua the son of Jozadak] Colleague to Zerubbabel and συμπαραστατης, as Aaron was to Moses. This Johoshua or Jeshua began his office of high priest in 536 BC, and held it thirty-six years, eight whereof were spent in an embassage to Darius, king of Persia, say historians.
+
+And began to build the house of God] i. e. They went on with the building begun before, Ezra 3:10, and not forbidden by the king of Persia to be finished; only he commanded them to desist from building the city, Ezra 4:12; Ezra 4:21. It was therefore the people’s sloth and self-seeking that kept back the work. See the notes on Haggai 1:2; Haggai 1:4. {See Trapp on "Haggai 1:2"} {See Trapp on "Haggai 1:4"}
+
+And with them were the prophets of God helping them] Verbo et opere, saith Junius; both by word and deed. "The words of the wise are as goads," Ecclesiastes 12:11, pricking men forward to duty; and especially when themselves set sides and shoulders to the work, as haply these prophets did, for the people’s greater encouragement, Exemplis sciola hac aetate magis aedificant ministri, quam concionibus.
+
+## 5:2 :: wesley
+Helping - Encouraging the people to work by their presence, and assurance of success. It is supposed, the work had stopt about fifteen years. The first chapter of Haggai is the best comment on these two verses.
 
 ## 5:3 :: henry
 We have here, I. The cognizance which their neighbours soon took of the reviving of this good work. A jealous eye, it seems, they had upon them, and no sooner did the Spirit of God stir up the friends of the temple to appear for it than the evil spirit stirred up its enemies to appear against it. While the people built and ceiled their own houses their enemies gave them no molestation (Hag 1:4), though the king's order was to put a stop to the building of the city (Ezr 4:21); but when they fell to work again at the temple then the alarm was taken, and all heads were at work to hinder them, Ezr 5:3, Ezr 5:4. The adversaries are here named: Tatnai and Shethar-boznai. The governors we read of (ch. 4) were, it is probable, displaced at the beginning of this reign, as is usual. It is the policy of princes often to change their deputies, proconsuls, and rulers of provinces. These, though real enemies to the building of the temple, were men of better temper than the other, and made some conscience of telling truth. If all men have not faith (Th2 3:2), it is well some have, and a sense of honour. The church's enemies are not all equally wicked and unreasonable. The historian begins to relate what passed between the builders and those inquisitors (Ezr 5:3, Ezr 5:4), but breaks off his account, and refers to the ensuing copy of the letter they sent to the king, where the same appears more fully and at large, which he began to abridge (Ezr 5:4), or make an extract out of, though, upon second thoughts, he inserted the whole. II. The care which the divine Providence took of this good work (Ezr 5:5): The eye of their God was upon the elders of the Jews, who were active in the work, so that their enemies could not cause them to cease, as they would have done, till the matter came to Darius. They desired they would only cease till they had instructions from the king about it. But they would not so much as yield them that, for the eye of God was upon them, even their God. And, 1. That baffled their enemies, infatuated and enfeebled them, and protected the builders from their malicious designs. While we are employed in God's work we are taken under his special protection; his eye is upon us for good, seven eyes upon one stone in his temple; see Zac 3:9; Zac 4:10. 2. That quickened them. The elders of the Jews saw the eye of God upon them, to observe what they did and own them in what they did well, and then they had courage enough to face their enemies and to go on vigorously with their work, notwithstanding all the opposition they met with. our eye upon God, observing his eye upon us, will keep us to our duty and encourage us in it when the difficulties are ever so discouraging. III. The account they sent to the king of this matter, in which we may observe, 1. How fully the elders of the Jews gave the Samaritans an account of their proceedings. They, finding them both busy and prosperous, that all hands were at work to run up this building and that it went on rapidly, put these questions to them: - "By what authority do you do these things, and who gave you that authority? Who set you to work? Have you that which will bear you out?" To this they answered that they had sufficient warrant to do what they did; for, (1.) "We are the servants of the God of heaven and earth. The God we worship is not a local deity, and therefore we cannot be charged with making a faction, or setting up a sect, in building this temple to his honour: but we pay our homage to a God on whom the whole creation depends, and therefore ought to be protected and assisted by all and hindered by none." It is the wisdom as well as duty of kings to countenance the servants of the God of heaven. (2.) "We have a prescription to this house; it was built for the honour of our God by Solomon many ages ago. It is no novel invention of our own; we are but raising the foundations of many generations," Isa 58:12. (3.) "It was to punish us for our sins that we were, for a time, put out of the possession of this house; not because the gods of the nations had prevailed against our God, but because we had provoked him (Ezr 5:12), for which he delivered us and our temple into the hands of the king of Babylon, but never intended thereby to put a final period to our religion. We were only suspended for a time, not deprived for ever." (4.) "We have the royal decree of Cyrus to justify us and bear us out in what we do. He not only permitted and allowed us, but charged and commanded us to build this house (Ezr 5:13), and to build it in its place (Ezr 5:15), the same place where it had stood before." He ordered this, not only in compassion to the Jews, but in veneration of their God, saying, He is the God. He also delivered the vessels of the temple to one whom he entrusted to see them restored to their ancient place and use, Ezr 5:14. And they had these to show in confirmation of what they alleged. (5.) "The building was begun according to this order as soon as ever we had returned, so that we have not forfeited the benefit of the order for want of pursuing it in time; still it has been in building, but, because we have met with opposition, it is not finished." But, observe, they mention not the falsehood and malice of the former governors, nor make any complaint of them, though they had cause enough, to teach us not to render bitterness for bitterness, nor the most just reproach for that which is most unjust, but to think it enough if we can obtain fair treatment for the future, without an invidious reference to former injuries, Ezr 5:16. This is the account they give of their proceedings, not asking what authority they had to examine them, nor upbraiding them with their idolatry, and superstitions, and medley religion. Let us learn hence with meekness and fear to give a reason of the hope that is in us (Pe1 3:15), rightly to understand, and then readily to declare, what we do in God's service and why we do it. 2. How fairly the Samaritans represented this to the king. (1.) They called the temple at Jerusalem the house of the great God (Ezr 5:8); for though the Samaritans, as it should seem, had yet gods many and lords many, they owned the God of Israel to be the great God, who is above all gods. "It is the house of the great God, and therefore we dare not oppose the building of it without orders from thee." (2.) They told him truly what was done, not stating, as their predecessors did, that they were fortifying the city as if they intended war, but only that they were rearing the temple as those that intended worship, Ezr 5:8. (3.) They fully represented their plea, told him what they had to say for themselves, and were willing that the cause should be set in a true light. (4.) They left it to the king to consult the records whether Cyrus had indeed made such a decree, and then to give directions as he should think fit, Ezr 5:17. We have reason to think that if Artaxerxes, in the foregoing chapter, had had the Jews' cause as fairly represented to him as it was here to Darius, he would not have ordered the work to be hindered. God's people could not be persecuted if they were not belied, could not be baited if they were not dressed up in bears' skins. Let but the cause of God and truth be fairly stated, and fairly heard, and it will keep its ground.
@@ -866,6 +2435,29 @@ At the same time came to them Tatnai, governor on this side the river--The Persi
 ## 5:3 :: keil_delitzsch
 When the building was recommenced, the governor on this side Euphrates, and other royal officials, evidently informed of the undertaking by the adversaries of the Jews, made their appearance for the purpose of investigating matters on the spot. עליהון אתּה, came to them, to the two above-named rulers of the community at Jerusalem. Tatnai (lxx Θανθαναΐ́) was פּחה, viceroy, in the provinces west of Euphrates, i.e., as correctly expanded in 1 Esdras, of Syria and Phoenicia, to which Judaea with its Pecha Zerubbabel was subordinate. With him came Shethar-Boznai, perhaps his secretary, and their companions, their subordinates. The royal officials inquired: "Who has commanded you to build this house, and to finish this wall?" The form לבנא here and Ezr 5:13 is remarkable, the infinitive in Chaldee being not בנא, butמבנא; compare Ezr 5:2, Ezr 5:17, and Ezr 6:8. Norzi has both times לבּנא, as through the Dagesh forte were compensating for an omitted .מ אשּׁרנא which occurs only here and Ezr 5:9, is variously explained. The Vulgate, the Syriac, and also the Rabbins, translate: these walls. This meaning best answers to the context, and is also linguistically the most correct. It can hardly, however, be derived (Gesenius) from אשׁר, but rather from אשׁן, in Chaldee אשׁוּן, firm, strong-walls as the strength or firmness of the building. The form אשּׁרנא has arisen from אשׁנּא, and is analogous to the form בּשׁנה. (Note: The interpretations of the lxx, τὴν χορηγίαν ταύτην, meaning these building materials, and of 1 Esdr. 6:4, τὴν στέγην ταύτην καὶ τὰ ἄλλα πάντα, this roof and all besides, for which Bertheau decides, without considering that שׁכלל may mean to complete, and not to prepare for anything, are but conjectures.) Ezr 5:4 Then told we them after this manner (כּנמא, Ezr 4:8), what were the names of the men who were building this building. From אמרנא, we said, it is obvious that the author of this account was an eye-witness of, and sharer in, the work of building. These is not a shadow of reason for altering אמרנא into אמרוּ, or into the participle אמרין (Ew., Berth., and others); the εἴποσαν of the lxx being no critical authority for so doing. The answer in Ezr 5:4 seems not to correspond with the question in Ezr 5:3. The royal officials asked, Who had commanded them to build? The Jews told them the names of those who had undertaken and were conducting the building. But this incongruity between the question and answer is merely caused by the fact that the discussion is reported only by a short extract restricted to the principal subjects. We learn that this is the case from the contents of the letter sent by the officials to the king. According to these, the royal functionary inquired not merely concerning the author of the command to build, but asked also the names of those who were undertaking the work (comp. Ezr 5:9 and Ezr 5:10); while the rulers of the Jews gave a circumstantial answer to both questions (Ezr 5:11-15). Ezr 5:5 Tatnai and Shethar-Boznai had power to prohibit them from proceeding; they allowed them, however, to go on with their work till the arrival of an answer from the king, to whom they had furnished a written report of the matter. In these dealings, the historian sees a proof of the divine protection which was watching over the building. "The eye of their God was over the elders of the Jews, that they should not restrain them (from building) till the matter came to Darius; and they should then receive a letter concerning this matter." Bertheau incorrectly translates יהך לד עד־טעמא: until the command of King Darius should arrive. ל is only used as a paraphrase of the genitive in statements of time; otherwise the genitive, if not expressed by the status construc., is designated by דּ or דּי. יהך, fut. Peal of הלך, formed by the rejection of ל, construed with ל, signifies to go to a place (comp. Ezr 7:13), or to come to a person. טעמא (טעם) does not here mean commandment, but the matter, causa, which the king is to decide; just as פּתגּן, Ezr 6:11, means thing, res. The clause יתיבוּן ואדין still depends upon עד: and till they (the royal officials) then receive a letter, i.e., obtain a decision.
 
+## 5:3 :: poole
+Tatuai and Shethar-boznai; not Rehum and Shimshai &c., who were either dead, or removed from their offices by the new emperor Darius, as is very usual.
+
+## 5:3 :: barnes
+Governor on this side the river - Compare Ezr 4:10 note. Tatnai was apparently satrap of Syria, which included the whole tract west of the Euphrates from Cilicia to the borders of Egypt. Zerubbabel must have been, to some extent, under his authority.
+
+Who hath commanded you to build? - There was no doubt a formal illegality in the conduct of Zerubbabel and Jeshua: since all edicts of Persian kings continued in force unless revoked by their successors. But they felt justified in disobeying the decree of the Pseudo-Smerdis (see the Ezr 4:7 note), because the opposition between his religious views and those of his successor was matter of notoriety.
+
+## 5:3 :: clarke
+Verse 3. Tatnai, governor] He was governor of the provinces which belonged to the Persian empire on their side of the Euphrates, comprehending Syria, Arabia Deserta, Phoenicia, and Samaria. He seems to have been a mild and judicious man; and to have acted with great prudence and caution, and without any kind of prejudice. The manner in which he represented this to the king is a full proof of this disposition.
+
+## 5:3 :: trapp
+Ezra 5:3 At the same time came to them Tatnai, governor on this side the river, and Shetharboznai, and their companions, and said thus unto them, Who hath commanded you to build this house, and to make up this wall?
+
+Ver. 3. At the same time] So soon as ever they began but to build God’s house they meet with opposition; which is still Evangelii Genius, guardian spirit of the truth, saith Calvin, the bad angel that haunts the cause of God, and dogs it at the heels. Satan, out of his inveterate envy and enmity, can in no wise brook the propagation of the truth and dilatation of Christ’s curtains. No sooner is Israel out of Egypt, but Pharaoh pursueth them. No sooner had Hezekiah kept that solemn passover, but Sennacherib comes up against him. Esau began to jostle Jacob in the womb, that no time might be lost; and when he set his face homewards, Laban follows him with one troop, Esau meets him with another; both with hostile intentions. Dream not of a delicacy in God’s ways, but suffer hardship, as a good soldier of Jesus Christ.
+
+And their companions] Cum collegio suo (Junius), a company of captives combined to do mischief. See Ezra 4:9. {See Trapp on "Ezra 4:9"}
+
+Who hath commanded you to build this house?] Their own houses they built, and were never once questioned. All the while our Saviour lay in his father’s shop, and meddled only with carpenter’s chips, the devil and his imps never troubled him; but when he was entering upon his ministry he is sharply assaulted in the wilderness. And when he took upon him to purge the temple, and better inform the people, presently the leaders came upon him as he was teaching, and said, "By what authority doest thou these things? and who gave thee this authority?" Matthew 21:23. Like unto these were the questions put by the Papists to those noble reformers, Luther, Zuinglius, &c. Farellus was at his first coming to Geneva more harshly handled, and by the bishop and his clerks thus accosted: Quid tu, diabole nequissime, ad hanc civitatem perturbandam accessisti? What a devil makest thou here to make this disturbance &c., and so was driven out of the city, where afterwards he wrought a glorious reformation (Scultet. Annal.).
+
+## 5:3 :: wesley
+Shethar - boznai - Not Rehum and Shimshai, &c. who were either dead, or removed from their office by Darius.
+
 ## 5:4 :: geneva
 (b) That is, the enemies asked this, as in Ezr 5:10.
 
@@ -873,6 +2465,31 @@ When the building was recommenced, the governor on this side Euphrates, and othe
 Then said we unto them after this manner,.... In answer to their questions; namely, Ezra and other Jews replied; for though Ezra is said after this to come from Babylon in the seventh year of Artaxerxes, he might go thither on some business, and then return again at that time; some indeed think these are the words of Tatnai and those with him; so Ben Melech, which seems to be favoured by Ezra 4:10, and by reading the words with an interrogation, as we do; Aben Ezra says they are either the words of the builders, or of the scribes, the secretaries that came to question them; but they are the words of the former, as order requires, or otherwise no answer would be returned, at least as expressed; and the next clause may be read without an interrogation, and the sense be, that they told them not only that they acted according to an edict of Cyrus king of Persia, for this was said, as appears from Ezra 5:13, but they declared
 
 what were the names of the men that did make this building; or employed them in it, namely, Zerubbabel, Jeshua, and the chief men of the Jews; they made no scruple of telling them who they were; neither ashamed of their masters nor of their work, nor afraid of any ill consequences following hereafter.
+
+## 5:4 :: poole
+Then said we; either,
+
+1. We Tatnai and Shethar-boznai. And so this is an additional and more express inquiry concerning the names of the builders. And this sense is favoured by comparing Ezr 5:9,10, where the same questions here severally made, Ezr 5:3,4, are in like manner distinguished. And so the sacred writer speaks this in their person; such variation of persons being frequent in the Hebrew language, as the learned know. Or,
+
+2. We Jews; and so the translation must be a little varied, and the words read without an interrogation, thus, Then we told them accordingly (i.e. according to what they asked)
+
+what were the names of the men that made this building, i.e. who were the chief undertakers and encouragers of this work; for although the Hebrew particle mah, rendered what, seems always to be used interrogatively, yet the Chaldee particle man, here rendered what, is used otherwise, as is manifest from Dan 4:17.
+
+## 5:4 :: barnes
+Then said we - The Septuagint, Syriac, and Arabic versions have “Then said they,” which brings this verse into exact accordance with Ezr 5:10.
+
+## 5:4 :: clarke
+Verse 4. What are the names] It is most evident that this is the answer of the Jews to the inquiry of Tatnai, Ezr 5:3, and the verse should be read thus: Then said we unto them after this manner: THESE are the names of the men who make this building.
+
+## 5:4 :: trapp
+Ezra 5:4 Then said we unto them after this manner, What are the names of the men that make this building?
+
+Ver. 4. Then said we unto them] We (Tatnai, Shetherboznai, and their companions) thus said, and thus inquired; see Ezra 5:16, and be sensible how wicked men conceive mischief, and bring forth iniquity, "and their belly prepareth deceit," Job 15:35. Not their heads only are hammering it, but their bellies are hatching it; they take a kind of contemplative kind of pleasure in their wily projects, as the epicure doth in his dainties; he delights to be acting them over beforehand.
+
+What are the names of the men] They that are minded to do mischief unto others will do what they can to know their names. I have heard of one (saith Master Fox) who being sent to the Christian congregation in Queen Mary’s days in London to take their names, and to espy their doings, yet in being among them was converted, and cried them all mercy (Acts and Mon. fol. 1881). Tremellius readeth this text otherwise. Then answered we them thus, and [told them] what were the names of the men who built this building. He means, as I conceive, We were not ashamed or afraid to make them around and ready answer; and to give them the names of our chieftains, Zerubbabel, Jeshua, Haggai, Zechariah, &c. This was better than that of those cold friends to religion, 1 Kings 18:11, who (when the prophet had said, If the Lord be God, follow him) held their peace, and thought it good policy to reserve themselves. Better also than that of the bondslaves of Antichrist, who receive his mark in their hand, the which they may, as occasion serveth, cover or discover, Revelation 13:16. The servants of the God of heaven and earth (such as were these in this chapter, Ezra 5:11) receive his mark in their foreheads, where it may be seen and read of all, Revelation 7:3. The primitive Christians were called in derision Confitentes; and Chrysostom saith of them, that they would not be kept from visiting the martyrs in prison, tametsi multis terroribus, &c., though they were much threatened, and punished for so doing (Hom. Deuteronomy 2:1-37 Martyr.).
+
+## 5:4 :: wesley
+We - Jews. Accordingly - According to what they asked. That made this building - That were the undertakers and encouragers of it.
 
 ## 5:5 :: geneva
 (c) His favour and the spirit of strength.
@@ -887,6 +2504,23 @@ and then they returned answer by letter concerning this matter; that is, Tatnai 
 ## 5:5 :: jfb
 But the eye of their God was upon the elders of the Jews, &c.--The unusual presence, the imposing suite, the authoritative enquiries of the satrap appeared formidable, and might have produced a paralyzing influence or led to disastrous consequences, if he had been a partial and corrupt judge or actuated by unfriendly feelings towards the Jewish cause. The historian, therefore, with characteristic piety, throws in this parenthetical verse to intimate that God averted the threatening cloud and procured favor for the elders or leaders of the Jews, that they were not interrupted in their proceedings till communications with the court should be made and received. Not a word was uttered to dispirit the Jews or afford cause of triumph to their opponents. Matters were to go on till contrary orders arrived from Babylon. After surveying the work in progress, he inquired: first, by what authority this national temple was undertaken; and, secondly, the names of the principal promoters and directors of the undertaking. To these two heads of enquiry the Jews returned ready and distinct replies. Then having learned that it originated in a decree of Cyrus, who had not only released the Jewish exiles from captivity and permitted them to return to their own land for the express purpose of rebuilding the house of God, but, by an act of royal grace, had restored to them the sacred vessels which Nebuchadnezzar had carried off as trophies from the former temple, Tatnai transmitted all this information in an official report to his imperial master, accompanying it with a recommendatory suggestion that search should be made among the national archives at Babylon for the original decree of Cyrus, that the truth of the Jews' statement might be verified. The whole conduct of Tatnai, as well as the general tone of his despatch, is marked by a sound discretion and prudent moderation, free from any party bias, and evincing a desire only to do his duty. In all respects he appears in favorable contrast with his predecessor, Rehum (Ezr 4:9).
 
+## 5:5 :: poole
+They could not cause them to cease; because God overruled their hearts and hands, that they did not hinder them by force, as they could have done.
+
+## 5:5 :: clarke
+Verse 5. The eye of their God was upon the elders] The watchful care of God was upon the elders. They were assured of his favour; and they found his especial providence working in their behalf.
+
+## 5:5 :: trapp
+Ezra 5:5 But the eye of their God was upon the elders of the Jews, that they could not cause them to cease, till the matter came to Darius: and then they returned answer by letter concerning this [matter].
+
+Ver. 5. But the eye of their God was upon the elders] Not the eye of his general providence only (which like unto a well drawn picture vieweth every one that cometh into a room), but the eye of his special grace and favour, Psalms 34:15. He looked upon them; as afterwards the Son of man stood and looked upon St Stephen combating with his cruel persecutors, and clapt him on the shoulders, as it were, saying, Cheer up, Vincenti dabo, &c., Acts 7:56. They also looked up to him, and were lightened: and their faces were not ashamed, Psalms 34:5. Yea, they were steeled, as it were, and made more mettleful; like as Moses and Micaiah, when they had once seen God in his favour, they cared not for the menaces of angry monarchs.
+
+That they could not cause them to cease] Saints dare undertake and undergo anything for the glory of their God. The heavens shall sooner fall than I will go against my conscience, said that martyr. In nothing be terrified by your adversaries, Philippians 1:28.
+
+Till the matter came to Darius] Nor then neither; for he encouraged and furthered them, Ezra 6:1-15
+
+And then they returned answer] Or, Then answer was returned from the court, and the Jews had a sufficient authority for what they did.
+
 ## 5:6 :: gill
 The copy of the letter that Tatnai, governor on this side the river, and Shetharboznai, and his companions the Apharsachites, which were on this side the river,.... Which is thought by some to be one of the nations mentioned, Ezra 4:9 the name being pretty near alike to two of them; but perhaps might be a distinct colony in those parts Tatnai was governor of:
 
@@ -895,10 +2529,28 @@ these sent unto Darius the king; and is as follows.
 ## 5:6 :: keil_delitzsch
 In Ezr 5:6-17 follows the letter which the royal officials sent to the king. Ezr 5:6 and Ezr 5:7 form the introduction to this document, and correspond with Ezr 5:8-11 in Ezra 4. Copy of the letter (comp. Ezr 4:11) which Tatnai, etc., sent. The senders of the letter are, besides Tatnai, Shethar-Boznai and his companions the Apharsachites, the same called Ezr 4:9 the Apharsathchites, who perhaps, as a race specially devoted to the Persian king, took a prominent position among the settlers in Syria, and may have formed the royal garrison. After this general announcement of the letter, follows the more precise statement: They sent the matter to him; and in it was written, To King Darius, much peace. פּתגּן here is not command, but matter; see above. כלּא, its totality, is unconnected with, yet dependent on שׁלמא: peace in all things, in every respect. The letter itself begins with a simple representation of the state of affairs (Ezr 5:8): "We went into the province of Judaea, to the house of the great God (for so might Persian officials speak of the God of Israel, after what they had learned from the elders of Judah of the edict of Cyrus), and it is being built with freestone, and timber is laid in the walls; and this work is being diligently carried on, and is prospering under their hands." The placing of wood in the walls refers to building beams into the wall for flooring; for the building was not so far advanced as to make it possible that this should be said of covering the walls with wainscotting. The word אספּרנא here, and Ezr 6:8, Ezr 6:12-13; Ezr 7:17, Ezr 7:21, Ezr 7:26, is of Aryan origin, and is explained by Haug in Ew. Janro. v. p. 154, from the Old-Persian us-parna, to mean: carefully or exactly finished-a meaning which suits all these passages.
 
+## 5:6 :: poole
+The Apharsachites; a people so called, sent hither as a colony. As the other people, mentioned Ezr 4:9 they seem to have had a greater power with Rehum and Shimshai that with these new officers, who made choice of other companions.
+
+Which were on this side the river, whereby they are distinguished from those of their brethren who yet continued in their native country beyond the river, and were not transplanted hither.
+
+## 5:6 :: barnes
+Apharsachites, like Apharsites, and Apharsathchites Ezr 4:9, are thought by some to be forms of the word “Persians,” which is applied here generally to the foreign settlers in Samaria. (Others identify the first and the third names with the “Paretaceni,” a people on the Medo-Persian border.)
+
+## 5:6 :: trapp
+Ezra 5:6 The copy of the letter that Tatnai, governor on this side the river, and Shetharboznai, and his companions the Apharsachites, which [were] on this side the river, sent unto Darius the king:
+
+Ver. 6. The Apharsachites] That is, Persians, sent as deputies by the king of Persia, to see the peace kept, and good orders observed.
+
 ## 5:7 :: gill
 They sent a letter unto him, wherein was written thus,.... Or this was the inscription of it:
 
 unto Darius the king, all peace; wishing him all kind of happiness and prosperity.
+
+## 5:7 :: trapp
+Ezra 5:7 They sent a letter unto him, wherein was written thus; Unto Darius the king, all peace.
+
+Ver. 7. All peace] {See Trapp on "Ezra 4:17"} Peace is a complexive mercy - Pacem te poscimus omnes. It is well with bees when they make a noise in their hive; but with men when they are at quiet in their hearts, in their houses, and in the public.
 
 ## 5:8 :: gill
 Be it known unto the king,.... This seems to have been the usual form of beginning a letter to a king in those days, Ezra 4:12 that we went into the province of Judea; which from a kingdom was reduced to a province, and was become a part of the Babylonian, now Persian, monarchy, see Ezra 2:1 to the house of the great God; as the Jews called the Lord their God; and even the Heathens had a notion that there was one supreme God, though they worshipped inferior ones; and some had a notion that Jehovah the God of the Jews was he:
@@ -914,6 +2566,23 @@ and this work goeth fast on, and prospereth in their hands; and, unless timely p
 ## 5:8 :: jfb
 the house of the great God, which is builded with great stones--literally, "stones of rolling"; that is, stones of such extraordinary size that they could not be carried--they had to be rolled or dragged along the ground.
 
+## 5:8 :: poole
+The great God; whom the Jews account the great God, the God of gods, esteeming all others to be but little and false gods.
+
+## 5:8 :: barnes
+Great stones - literally, as in the margin; i. e., stones so large that they were rolled along, not carried. Others translate “polished stones.”
+
+## 5:8 :: clarke
+Verse 8. With great stones] They are making a very strong and a very costly building.
+
+## 5:8 :: trapp
+Ezra 5:8 Be it known unto the king, that we went into the province of Judea, to the house of the great God, which is builded with great stones, and timber is laid in the walls, and this work goeth fast on, and prospereth in their hands.
+
+Ver. 8. To the house of the great God] So they style him, because the Pews called and counted him so. The Lord your God, saith Moses, is God of gods, and Lord of lords, a great God, a mighty, and a terrible, &c., Deuteronomy 10:17. He is Fortissimus Maximus, Most strong and most great. as Tremelius there renders it: yea, he is a degree above the superlative. Not only is God great, as here; greater, Job 33:12; greatest, Psalms 95:3; but greatness itself, Psalms 145:3, and to him all other gods (whether deputed or reputed) are but deastri, deunculi, dii minorum gentium, petty deities, poor businesses.
+
+## 5:8 :: wesley
+Great God - And indeed, thus far the greater part of the Samaritans agreed with them.
+
 ## 5:9 :: gill
 Then asked we those elders,.... The elders of the province of Judea; the chief men of it:
 
@@ -922,10 +2591,22 @@ who commanded you to build this house, and to make up these walls? see Ezra 5:3.
 ## 5:9 :: keil_delitzsch
 Hereupon the royal officials asked the elders of the Jews who had commanded them to build, and inquired concerning their names, that they might write to the king the names of the leading men (see the remark on 3 and 41). בראשׁהם דּי does not mean, who are at the head of them: but, who act in the capacity of heads.
 
+## 5:9 :: trapp
+Ezra 5:9 Then asked we those elders, [and] said unto them thus, Who commanded you to build this house, and to make up these walls?
+
+Ver. 9. Who commanded you?] Chaldee, Who hath made you a decree? {See Trapp on "Ezra 5:3"}
+
 ## 5:10 :: gill
 We asked their names also,.... The names of the elders, those that set men about this work:
 
 to certify that we might write the names of the men that were the chief of them; take the names of them in writing, that they might with certainty acquaint the king who they were, and that if it was necessary they might be called to an account for what they were doing.
+
+## 5:10 :: trapp
+Ezra 5:10 We asked their names also, to certify thee, that we might write the names of the men that [were] the chief of them.
+
+Ver. 10. We asked their names also] See Ezra 5:4.
+
+That were the chief of them] For the rude multitude follow as they are led. And as in a beast, the whole body goeth after the head, so do most people after their rulers and ringleaders; hence that severity of God, Numbers 25:4, "Take all the heads of the people, and hang them up before the Lord against the sun."
 
 ## 5:11 :: geneva
 (d) That is, Solomon.
@@ -942,6 +2623,16 @@ which a great king of Israel builded and set up; King Solomon, who was a great k
 ## 5:11 :: keil_delitzsch
 The answer of the elders of the Jews. They returned us answer in the following manner (לממר = לאמר): "We are His, the servants of the God of heaven and earth, and build the house which was built many years ago; and a great king of Israel built and completed it." דּנה מקּדמת, of before this, i.e., before the present; to which is added the more precise definition: many years (accusative of time), i.e., many years before the present time.
 
+## 5:11 :: clarke
+Verse 11. We are the servants of the God of heaven] How simple, plain, and ingenuous is this confession! They were the servants of the God of heaven. How came they then into bondage! Why, they provoked the God of heaven - repeatedly sinned against him, and then he gave them into the hands of their enemies.
+
+## 5:11 :: trapp
+Ezra 5:11 And thus they returned us answer, saying, We are the servants of the God of heaven and earth, and build the house that was builded these many years ago, which a great king of Israel builded and set up.
+
+Ver. 11. We are the servants of the God of heaven] And in that respect, higher than all the kings on the earth, Psalms 89:27 (for all his servants are sons, heirs of God, and co-heirs with Christ, Romans 8:17), who have held it no small honour to be called his vassals. See how bold these brave men bear themselves upon this relation to the God of heaven and earth, and how courageously they stand to their work, and stout it out with their adversaries. {See Trapp on "Proverbs 28:1"}
+
+These many years ago] Five hundred at least.
+
 ## 5:12 :: gill
 But after that our fathers had provoked the God of heaven unto wrath,.... By their idolatries; which accounts for it how it was that they who were the servants of the great God of heaven and earth, and this temple built for the honour of his name, were not preserved by him; but they were carried captive, and this house left desolate: it was for their sins for which
 
@@ -949,6 +2640,13 @@ he (God) gave them into the hand of Nebuchadnezzar the king of Babylon the Chald
 
 ## 5:12 :: keil_delitzsch
 For this reason (להן), because (מן־דּי = מאשׁר, e.g., Isa 43:4) our fathers provoked the God of heaven, He gave them into the hand of Nebuchadnezzar king of Babylon, the Chaldean, and he (Nebuch.) destroyed this house, and carried the people away into Babylon. For כּסדּיא the Keri requires כּסדּאה, the ordinary form of the absolute state of the noun in ai. סתר, Pael, in the sense of destroy, appears only here in biblical Chaldee, but more frequently in the Targums. עמּה, its people, would refer to the town of Jerusalem; but Norzi and J. H. Mich. have עמּהּ, and the Masora expressly says that the word is to be written without Mappik, and is therefore the stat. emphat. for עמּא.
+
+## 5:12 :: trapp
+Ezra 5:12 But after that our fathers had provoked the God of heaven unto wrath, he gave them into the hand of Nebuchadnezzar the king of Babylon, the Chaldean, who destroyed this house, and carried the people away into Babylon.
+
+Ver. 12. But after that our fathers had provoked] Sin is the breeder of dissention that sets heaven and earth at odds, and hurleth confusion over the whole creation, Isaiah 59:2 Numbers 11:31. There were more remarkable expressions of God’s anger upon man’s sin in the dead body of a man than of a beast: one made unclean but till the evening; the other, for seven days.
+
+He gave them into the hands of Nebuchadnezzar] This is still the property of sin unpardoned, to raise the Posse comitatus, all the armies of God against the sinner.
 
 ## 5:13 :: geneva
 (e) Read Ezr 1:1,2.
@@ -964,14 +2662,29 @@ Cyrus the king . . . made a decree--The Jews were perfectly warranted according 
 ## 5:13 :: keil_delitzsch
 In the first year, however, of Cyrus king of Babylon, King Cyrus made a decree, etc.; comp. Ezr 1:3. The infin. לבנא like Ezr 5:3. - On Ezr 5:14 and Ezr 5:15, comp. Ezr 1:7-11. ויחיבוּ, praeter. pass. of Peal; they were given to one Sheshbazzar, (is) his name, i.e., to one of the name of Sheshbazzar, whom he had made pechah. Zerubbabel is also called פּחה, Hag 1:1, Hag 1:14, and elsewhere.
 
+## 5:13 :: trapp
+Ezra 5:13 But in the first year of Cyrus the king of Babylon [the same] king Cyrus made a decree to build this house of God.
+
+Ver. 13. But in the first year of Cyrus] {See Trapp on "Ezra 1:1"}
+
 ## 5:14 :: geneva
 (f) Read Ezr 1:8.
 
 ## 5:14 :: gill
 Of which, and of what is said concerning them, and particularly of the delivery of them to Sheshbazzar, whom Cyrus made governor of Judah, and ordered him to carry them to Jerusalem, and build the temple there, and put them in it, see Ezra 1:7.
 
+## 5:14 :: trapp
+Ezra 5:14 And the vessels also of gold and silver of the house of God, which Nebuchadnezzar took out of the temple that [was] in Jerusalem, and brought them into the temple of Babylon, those did Cyrus the king take out of the temple of Babylon, and they were delivered unto [one], whose name [was] Sheshbazzar, whom he had made governor;
+
+Ver. 14. The temple of Babylon] For there also was a temple built for Bel. Faciunt et vespae favos: simiae imitantur homines. The devil will needs be God’s ape, and affects to be semblably worshipped.
+
 ## 5:15 :: keil_delitzsch
 Take these vessels, go forth, place them in the temple. For אלּה the Keri reads אל, according to Ch1 20:8. אחת is imperat. Aphel of נחת. The three imperatives succeed each other without any copula in this rapid form of expression. The last sentence, "and let the house of God be built in its place," i.e., be rebuilt in its former place, gives the reason for the command to deposit the vessels in the temple at Jerusalem, i.e., in the house of God, which is to be rebuilt in its former place.
+
+## 5:15 :: trapp
+Ezra 5:15 And said unto him, Take these vessels, go, carry them into the temple that [is] in Jerusalem, and let the house of God be builded in his place.
+
+Ver. 15. Take these vessels, go, carry them] Go thyself in person, and see that all things be well carried there. This pleased Zerubbabel well; it confined him to live in that element where he would live; as if one should be confined to paradise.
 
 ## 5:16 :: gill
 Then came the same Sheshbazzar, and laid the foundation of the house of God which is in Jerusalem,.... Which makes it clear, that by Sheshbazzar is meant Zerubbabel; for he it was that laid the foundation of the temple, or at least by whose order it was laid, see Zechariah 4:9
@@ -988,6 +2701,22 @@ Next: Ezra Chapter 6
 ## 5:16 :: keil_delitzsch
 In virtue of this command of Cyrus, this Sheshbazzar came (from Babylon to Jerusalem), and laid then the foundations of the house of God, and from that time till now it has been building, and is not (yet) finished. שׁלים, part. pass. of שׁלם, often used in the Targums and in Syriac for the Hebrew תּמם; hence in Dan 5:26 the Aphel, in the meaning of to finish, and Eze 7:19, to restore. This statement does not exclude the cessation from building from the last year of Cyrus to the second of Darius, narrated Ezra 4-6:7, as Bertheau and others suppose, but only leaves the unmentioned circumstance which had been the cause of the delay. If the section Ezra 4:6-23 does not refer to the building of the temple, then neither is a "forcible interruption" of the building spoken of in Ezra 4; but it is only said that the adversaries frustrated the purpose of the Jews to rebuild the temple till the time of Darius, and weakened the hands of the people, so that the work of the house of God ceased.
 
+## 5:16 :: poole
+Even until now; allowing for some interruptions.
+
+## 5:16 :: barnes
+Since that time even until now - Sixteen years - from 536 B.C. to 520 B.C. The adversaries of the Jews here overstep the truth; since, in point of fact, the work had been suspended for a while Ezr 4:24.
+
+## 5:16 :: clarke
+Verse 16. Sheshbazzar] Probably the military officer that conducted the people from Babylon, and had the oversight of the work; but some think that Ezra is meant.
+
+## 5:16 :: trapp
+Ezra 5:16 Then came the same Sheshbazzar, [and] laid the foundation of the house of God which [is] in Jerusalem: and since that time even until now hath it been in building, and [yet] it is not finished.
+
+Ver. 16. Then came the same Sheshbazzar] All this is truly and fairly related (as was likewise that of Doeg to Saul, against Ahimelech), but with no good intent. Now to speak the truth not for any love to the truth, nor for respect to justice, nor for the bettering of the hearer or of the offender, but only to incense the one and prejudice the other, this is plain slandering.
+
+And yet it is not finished] And all by reason of such ill conditioned persons as yourselves, who retarded it.
+
 ## 5:17 :: geneva
 (g) Meaning in the library or places where lay the register or record of times.
 
@@ -1000,6 +2729,24 @@ and let the king send his pleasure to us concerning this matter; whether the Jew
 
 ## 5:17 :: keil_delitzsch
 After thus representing the state of affairs, the royal officials request Darius to cause a search to be made among the archives of the kingdom, as to whether a decree made by Cyrus for the erection of the temple at Jerusalem was to be found therein, and then to communicate to them his decision concerning the matter. "And if it seem good to the king, let search be made in the king's treasure-house there at Babylon, whether it be so, that a decree was made of Cyrus the king." על טב הן, like the Hebrew על טּוב אם, Est 1:19, for which in older Hebrew לו טּוב, Deu 23:17, or בּעינים טוב, Gen 19:8; Jdg 10:15, and elsewhere, is used. גּזיּא בּית, house of the treasure, more definitely called, Ezr 6:1, house of the rolls, where also the royal treasures were deposited. Hence it is obvious that important documents and writings were preserved in the royal treasury. תּמּה, there, is explained by "which at Babylon." רעוּת, chald. voluntas, comp. Ezr 7:18. Concerning the behaviour of these officials Brentius well remarks: vides differentiam inter calumniatores et bonos ac probos viros. Una eademque causa erat aedificii templi, unus idemque populus Judaeorum; attamen hujus populi causa aliter refertur ab impiis calumniatoribus, aliter a bonis viris.
+
+## 5:17 :: barnes
+Let there be search made ... at Babylon - They perhaps doubted whether proof of the decree of Cyrus remained in the archives. The Pseudo-Smerdis had had the records in his power for seven months; and, when he reversed the policy of his predecessors, might have been expected to destroy their edicts. The decree was not found at Babylon, the most natural place for it, but in the provincial capital of Ecbatana, which Tatnai and his friends had not asked Darius to have searched (see Ezr 6:2).
+
+## 5:17 :: clarke
+Verse 17. The - treasure house] גנזיא ginzaiya. This is a Persian word, [Persian] gunji, a treasury.
+
+There is a great deal of good sense and candour in this letter. Nothing of passion or prejudice appears in it. They laid before the king a fair statement without any attempt to prejudice his mind, and gave him those directions which were most likely to lead him to the truth, and to form a correct judgment on a business which, however it issued, must be of considerable importance to the state. God was in all this business; he was now giving an additional proof of his continued regard for a disobedient people, whom, though he had punished in his justice, he had spared in his mercy.
+
+## 5:17 :: trapp
+Ezra 5:17 Now therefore, if [it seem] good to the king, let there be search made in the king’s treasure house, which [is] there at Babylon, whether it be [so], that a decree was made of Cyrus the king to build this house of God at Jerusalem, and let the king send his pleasure to us concerning this matter.
+
+Ver. 17. Now, therefore, if it seem good] Verba byssina. Flaxen words.
+
+Whether it be so] They supposed it was nothing so, and hoped that these Jews would he found falsaries, but it fell out far otherwise; like as St Paul’s persecutions at Rome fell out "rather unto the furtherance of the gospel" than else, Philippians 1:12.
+
+## 5:17 :: wesley
+Now therefore. &c. - If the case had been so fairly stated to Artaxerxes, he would hardly have hindered the work. The people of God could not be persecuted, if they were not belied.
 
 ## 6:1 :: geneva
 (g) Meaning in the library or places where lay the register or record of times.
@@ -1019,6 +2766,55 @@ where the treasures were laid up in Babylon; where things of worth and value wer
 ## 6:1 :: keil_delitzsch
 The decision of Darius. - Ezr 6:1-5. At the command of Darius, search was made in the archives of the royal treasury; and in the fortress of Achmetha in Media, was found the roll in which was recorded the edict published by Cyrus, concerning the building of the temple at Jerusalem. Ezr 6:1 Search was made in the house of the books where also the treasures were deposited in Babylon. מהחתין, partic. Aphel of נחת; see Ezr 5:15. Ezr 6:2-4 "And there was found at Achmetha, in the fortress that is in the land of Media, a roll; and thus was it recorded therein." In Babylon itself the document sought for was not found; though, probably the search there made, led to the discovery of a statement that documents pertaining to the time of Cyrus were preserved in the fortress of Achmetha, where the record in question was subsequently discovered. אחמתא, the capital of Great Media - τὰ Εκβάτανα, Judith 1:1, 14, or Ἀγβάτανα (Herod. i. 98) - built by Dejokes, was the summer residence of the Persian and Parthian kings, and situate in the neighbourhood of the modern Hamadan. Achmetha is probably the Old-Median or Old-Persian pronunciation of the name, the letters אחם on Sassanidian coins being explained as denoting this city (Mordtmann in the Zeitschrift der deutsch morgenl. Gesellschaft, viii. p. 14). The citadel of Ecbatana probably contained also the royal palace and the official buildings. For בּגוּהּ is found in some MSS and editions בּגוּהּ; but Norzi and J. H. Mich. have Pathach under ו as the better authorized reading. דּכרונה, stat. emph. of דּכרון, memorandum, ὑπόμνημα, a record of anything memorable. The contents of this document follow, Ezr 6:3-5. First, the proclamation of King Cyrus in the first year of his reign: "The house of God at Jerusalem, let this house be built as a place where sacrifices are offered." The meaning of the words following is doubtful. We translate מסובלין ואשּׁוחי: and let them raise up its foundations, i.e., its foundations are to be again raised up, restored. אשּׁין, foundations (Ezr 4:12); מסובלין, part. Poel of סבל, to carry, to raise (not to be raised). סבל often stands for the Hebrew נשׂא, to carry, to raise up, to erect; compare the Samaritan translation of Gen 13:10 : וסבל את עגין, he lifted up his eyes. סובל אשּׁין analogous with מוסדי ד קומם, Isa 58:12, and signifies to erect buildings upon the foundations. (Note: The Vulgate, following a rabbinical explanation, has ponant fundamenta supportantia, which is here unsuitable. The conjecture of Bertheau, who labours, by all sorts of critical combinations of the letters in the words מסובלין ואשּׁוחי, to produce the text תמנים מאה אמין אשוהי, "its foundation length 180 cubits," is as needless as it is mistaken. The interpretation of the words in the lxx, καὶ ἔθηκεν ἔπαρμα, and Pseudo-Ezra 6, διὰ πυρός ἐνδελεχους, are nothing else than unmeaning suppositions.) Expositors are divided as to the dimensions of the new temple, "its height 60 cubits, and its breadth 60 cubits," Antiq. xi. 4. 6; while Solomon's temple was but 30 cubits high, and, without the side-buildings, only 20 cubits broad. We nevertheless consider the statements correct, and the text incorrupt, and explain the absence of the measure of length simply by the fact that, as far as length was concerned, the old and new temples were of equal dimensions. Solomon's temple, measured externally, inclusive of the porch and the additional building at the hinder part, was about 100 cubits long (see the ground plan in my bibl. Archaeol. Table II. fig. 1). To correspond with this length, the new temple was, according to the desire of Cyrus, to be both higher and broader, viz., 60 cubits high, and as many wide, - measurements which certainly apply to external dimensions. Zerubbabel's temple, concerning the structure of which we have no further particulars, was externally of this height and breadth. This may be inferred from the speech of King Herod in Joseph. Ant. xv. 11. 1, in which this tyrant, who desired to be famous for the magnificence of his buildings, endeavoured to gain the favour of the people for the rebuilding of the temple, which he was contemplating, by the remark that the temple built by their forefathers, on their return from the Babylonian captivity, was 60 cubits too low, - Solomon's temple having been double that height (sc. according to the height given in Ch2 3:4, 120 cubits) - and from the fact that Herod made his temple 100 or 120 cubits high. Hence the temple of Zerubbabel, measured externally, must have been 60 cubits high; and consequently we need not diminish the breadth of 60 cubits, also given in this verse, by alterations of the text, because Herod's temple was likewise of this width, but must understand the given dimensions to relate to external height and breadth. For in Herod's temple the holy places were but 60 cubits high and 20 wide; the holy place, 40 cubits long, 20 wide, and 60 high; the holy of holies, 20 cubits long, 20 wide, and 60 high. And we may assume that the dimensions of Zerubbabel's temple preserved the same proportions, with perhaps the modification, that the internal height did not amount to 60 cubits, - an upper storey being placed above the holy place and the holy of holies, as in Herod's temple; which would make the internal height of these places amount to only about 30 or 40 cubits. (Note: While we acknowledge it possible that the holy and most holy places, measured within, may have been only 40 cubits high, we cannot admit the objection of H. Merz, in Herzog's Realencycl. xv. p. 513, that 20 cubits of internal breadth is an inconceivable proportion to 60 cubits, this being the actual proportion in Herod's temple, as Merz himself states, p. 516, without finding it in this instance "inconceivable.") In like manner must the 60 cubits of breadth be so divided, that the 5 cubits internal breadth of the side-buildings of Solomon's temple must be enlarged to 10, which, allowing 5 cubits of thickness for the walls, would make the entire building 60 cubits wide (5 + 10 + 5 + 20 + 5 + 10 + 5). (Note: The conjecture of Merz in his above-cited article, and of Bertheau, that the dimensions of Zerubbabel's temple were double those of Solomon's, - viz. the holy and most holy places 40 cubits high and 40 wide, the upper chambers 20 cubits high, the side-chambers each 10 cubits high, and the whole building 120 cubits long, - must be rejected as erroneous, by the consideration that Herod's temple was only the length of Solomon's, viz., 100 cubits, of which the holy of holies took up 20, the holy place 40, the porch 10, the additional building behind 10, and the four walls 20. For Herod would by no means have diminished the length of his building 20, or properly 40 cubits. We also see, from the above-named dimensions, that the 60 cubits broad cannot be understood of internal breadth.) The statement in Ezr 6:4, "three layers of great stones, and a layer of new timber," is obscure. נדבּך means row, layer, and stands in the Targums for the Hebrew טוּר, "used of a layer of bricks;" see Gesen. Thes. p. 311, and Levy, chald. Wrterbuch, ii. p. 93. גּלל אבן, stone of rolling, one that is rolled and cannot be carried, i.e., a great building stone. חדת, novus, as an epithet to אע, is remarkable, it being self-evident that new wood is generally used for a new building. The lxx translates εἷς, reading the word חדה (Ezr 6:3). This statement involuntarily recalls the notice, Kg1 6:36, that Solomon built the inner court, ארזים כּרתת וטוּר גזית טוּרי שׁלשׁה; hence Merz expresses the supposition that "this is certainly a fragment, forming the conclusion of the whole design of the building, which, like that in Kg1 6:36, ends with the porch and the walls of the fore-court," Thus much only is certain, that the words are not to be understood, as by Fritzsche on 1 Esdr. 6:25, as stating that the temple walls were built of "three layers of large stones, upon which was one layer of beams," and therefore were not massive; such kind of building never being practised in the East in old times. "And let the expenses be given out of the king's house." This is more precisely stated in Ezr 6:8 of the royal revenues on this side the river. נפקא the expense (from נפק, Aphel, to expend), therefore the cost of building. Ezr 6:5 "And also let the vessels ... be restored, and brought again to the temple at Jerusalem, to their place, and (thou) shalt place them in the house of God." On the matter of this verse, comp. Ezr 1:7 and Ezr 5:14. The sing. יהך (comp. Ezr 5:5) is distributive: it (each vessel) to its place. ותחת (comp. אחת Ezr 5:15) cannot, according to the sense, be third pers. fem. (neutr.), but only second pers. imperf. Aphel: thou shalt place. None but Sheshbazzar can be addressed (Ezr 5:15), though he is not named in Ezr 6:3. The historian is evidently not giving the contents of the document word for word, but only its essential matter; hence he infers the address to Sheshbazzar from the answer of the Jewish elders (Ezr 5:15). Perhaps it was also remarked in the document, that Coresh caused the sacred vessels to be delivered to Sheshbazzar (Ezr 1:8). Ezr 6:6-12 Acting upon the discovered edict, Darius warned the governor and royal officials on this side the Euphrates, not to hinder the building of the house of God at Jerusalem. On the contrary, they were to promote it by furnishing what was necessary for the work, and paying the expenses of the building out of the royal revenues to the elders of the Jews (Ezr 6:6-8). They were also to provide for the worship of God in this temple such animals as the priests should require for sacrifice (Ezr 6:9, Ezr 6:10), under pain of severe punishment for transgressing this command as also for any injury done to the temple (Ezr 6:11, Ezr 6:12). This decree was undoubtedly communicated to the governor in the form of a written answer to his inquiries (Ezr 6:13). Without, however, expressly stating this to be the case, as Ezr 6:1 and Ezr 4:17 would lead us to expect, the historian gives us in Ezr 6:6. the actual contents of the royal edict, and that in the form of a direct injunction to the governor and his associates on this side the river: "Now Tatnai, governor, ... be ye far from thence." The suffix וּכנותהון, and their associates, is indeed unsuitable to the form of an address, of which Tatnai and Shethar-Boznai are the subjects; the narrator, however, in using it, had in mind the title or introduction of the royal letter. On this matter, comp. Ezr 5:6. רחק and רחיק, to be far from, figuratively to keep from anything, e.g., from good, Psa 53:2. מן־תּמּה, from thence, from Jerusalem; in other words, trouble yourselves no longer, as, according to Ezr 5:3, you have done about what is being done there. Ezr 6:7 "Let the work of the house of God alone." שׁבק with an accusative, to leave anything, to let it go on without hindrance. "Let the Pechah of the Jews (Sheshbazzar, Zerubbabel) and the elders of the Jews build this house of God in its place." The ל to לשׂבי introduces a second subject with special emphasis: And as far as regards the elders of the Jews, i.e., the Pechah, and especially the elders. Ezr 6:8 "And a decree is (hereby) made by me, what ye shall do to these elders of the Jews, i.e., how you shall behave towards them (עם עבד = עם עשׂה, Gen 24:12.), to build this house, i.e., that this house may be built: namely, (ו expl.) of the royal moneys, of the custom (מדּה, see remarks on Ezr 4:13) on this side the river, let expenses (the cost of building) be punctually given to these men, that there be no hindrance." לבטּלא דּי־לא, that there be no cessation or leisure from work, i.e., that the work is not to be discontinued. On the construction of the לא with the following infinitive, comp. Dan 6:9. The Vulgate renders the sense correctly by ne impediatur opus. Ezr 6:9 "And what is needful, both young bullocks and rams and lambs, for the burnt-offerings of the God of leaven, wheat, salt, wine, and oil, according to the word of the priests at Jerusalem (i.e., as the priests shall require for the service of God), let it be given them day by day without fail." מה is joined with the plur. fem. of the partic. חשׁחן, and is defined by the enumeration which follows. משׁח, properly the anointing, then oil as the means of anointing. On להוא and להון, see remarks on Ezr 4:12. שׁלוּ דּי־לא, that there be no failure. Ezr 6:10 The end the king had in view in all this follows: "That they (the priests) may offer sacrifices well-pleasing to the God of heaven, and pray for the life of the king and of his sons." ניחוחין (comp. Dan 2:46) are sacrifices agreeable to God, ניחוחין ריח (Lev 1:9, Lev 1:13, and elsewhere), i.e., sacrifices pleasing to God. Cyrus had commanded the rebuilding of the temple at Jerusalem, because he acknowledged the God of Israel to be the God of heaven, who had given him the kingdoms of the earth (Ezr 1:2). Darius was treading in his footsteps by also owning the God of the Jews as the God of heaven, and desiring that the blessing of this God might rest upon himself and his dynasty. Such an acknowledgment it was possible for the Persian kings to make without a renunciation of their polytheism. They could honour Jahve as a mighty, nay, as the mightiest God of heaven, without being unfaithful to the gods of their fathers; while the Jews could also, in the interest of their own welfare, pray and offer sacrifices in the temple of the Lord for the life of the king to whom God had caused them to be subject (comp. Jer 29:7). Accordingly we find that in after times sacrifices were regularly offered for the king on appointed days: comp. 1 Macc. 7:33, 12:11; 2 Macc. 3:35, 13:23; Joseph. Antiq. xii. 2. 5, and elsewhere. Ezr 6:11 To inculcate obedience to his command, Darius threatens to punish its transgression with death: "If any one alters this command, let a beam be torn from his house, and let him be fastened hanging thereon." To alter a command means to transgress or abolish it. אע, a piece of wood, a beam. זקיף, raised on high, is in Syriac the usual word for crucified, and is to be so understood here. מחא, to strike, with על, strike upon, fasten to, nail to. This kind of capital punishment was customary among the Assyrians (Diod. Sic. ii. 1), the ancient Persians, and many other nations, but seems to have been executed in different manners among different people. Among the Assyrians it generally consisted in the impalement of the delinquent upon a sharp strong wooden post; comp. Layard, Nineveh and Babylon, p. 355, and Nineveh and its Remains, p. 379, with the illustration fig. 58. According to Herod. iii. 159, Darius impaled as many as 3000 Babylonians after the capture of their city (ἀνεσκολόπισε). Crucifixion proper, however, i.e., nailing to a cross, also occurred among the Persians; it was, however, practised by nailing the body of the criminal to a cross after decapitation; see the passages from Herodotus in Brissonii de regio Persarum princip. l. ii. c. 215. "And let his house be made a dunghill." See remarks on Dan 2:5 and Kg2 10:27. Ezr 6:12 Finally, Darius adds the threat: "The God who has caused His name to dwell there, destroy every king and (every) people that shall stretch forth the hand to alter (this command), to destroy this house of God at Jerusalem." The expression, "the God who has caused His name to dwell there," is indeed specifically Israelitish (comp. Deu 12:11; Deu 14:23; Jer 7:12; Neh 1:9), and therefore undoubtedly originated with the Jewish historian; but the matter itself, the wish that God Himself would destroy him who should injure His temple, recalls the close of the inscription of Bisitun, wherein the judgments of Ahuramazda are imprecated upon him who should dare to injure the image and inscription, and his blessing invoked upon him who should respect them (Berth.).
 
+## 6:1 :: poole
+Darius made a decree; either,
+
+1. To search the rolls. Or rather,
+
+2. To permit and promote the building of the temple. And so the following words may be rendered, after search was made, &c., the Hebrew particle vau being oft so used, as hath been noted before. In Babylon; either,
+
+1. In the kingdom or empire of Babylon, which he now possessed; or rather,
+
+2. In the city of Babylon, where search was first made, supposing that this edict, which was made presently after Cyrus had taken Babylon, was kept there; but not finding it there, they searched in Achmetha, and found it there.
+
+## 6:1 :: barnes
+A “house of the rolls” was discovered at Koyunjik, the ancient Nineveh, in 1850 - a set of chambers, i. e., in the palace devoted exclusively to the storing of public documents. These were in baked clay, and covered the floor to the depth of more than a foot. Such a “house” was probably that at Babylon.
+
+## 6:1 :: clarke
+CHAPTER VI
+
+Darius orders search to be made for the edict of Cyrus, 1.
+
+It is found at Achmetha, 2.
+
+A transcript of this edict, 3-5.
+
+Darius confirms it, 6-12.
+
+Tatnai encourages the Jews to proceed; and they finish the
+
+temple in the sixth year of Darius, 13-15.
+
+They dedicate the temple, 16-18;
+
+keep the Passover, 19-21,
+
+and the feast of unleavened bread, 22.
+
+NOTES ON CHAP. VI
+
+Verse 1. In the house of the rolls] בית ספריא beith siphraiya, the house of the books, the king's library. This is the first time we hear of a library.
+
+## 6:1 :: trapp
+Ezra 6:1 Then Darius the king made a decree, and search was made in the house of the rolls, where the treasures were laid up in Babylon.
+
+Ver. 1. Then Darius the king] DARIUS HYSTASPES, who succeeded Cambyses, being chosen by the princes of the Persians, as saith Herodotus. Plato commendeth him for a restorer of the Persian monarchy, much defaced under Cambyses. Howbeit he discommends him for this, that he bred not his son Xerxes so well as he might have done, and further testifieth, that to him it might be said: O Darius, how little care hast thou taken to shun Cyrus’s slackness! for thou hast bred Xerxes every whit as ill as he did Cambyses, W Dαρειε ως του Kυρου κακον ουκ εμα- Yες..
+
+In the house of the rolls] So called, because rolled up together, volumes rolled up, like the web upon the pin.
+
+## 6:1 :: wesley
+A decree - To search the rolls in Babylon, where search was first made; but not finding the edict there, they searched in Achmetha, or Ecbatana, and found it.
+
 ## 6:2 :: geneva
 (a) In which were the acts of the kings of the Medes and Persians.
 
@@ -1036,6 +2832,27 @@ and therein was a record thus written; as follows.
 ## 6:2 :: jfb
 Achmetha--long supposed to be the capital of Greater Media (the Ecbatana of classical, the Hamadan of modern times), [is] at the foot of the Elwund range of hills, where, for its coolness and salubrity, Cyrus and his successors on the Persian throne established their summer residence. There was another city, however, of this name, the Ecbatana of Atropatene, and the most ancient capital of northern Media, and recently identified by COLONEL RAWLINSON in the remarkable ruins of Takht-i-Soleiman. Yet as everything tends to show the attachment of Cyrus to his native city, the Atropatenian Ecbatana, rather than to the stronger capital of Greater Media, COLONEL RAWLINSON is inclined to think that he deposited there, in his fortress, the famous decree relating to the Jews, along with the other records and treasures of his empire [Nineveh and Persepolis].
 
+## 6:2 :: poole
+Here the king’s answer may seem to begin, and this following account he sends to them, and after that lays down his commands.
+
+Achmetha; the royal city of the Medes and Persians.
+
+## 6:2 :: barnes
+“Achmetha” is the “Ecbatana,” or “Agbatana,” of the Greeks, the Persian name for which, as we find in the Behistun Inscription, was HaGMaTANa.
+
+We must suppose that, when Babylon had been searched in vain, the other cities which possessed record-offices were visited, and the decree looked for in them. Ecbatana was the capital of Cyrus.
+
+## 6:2 :: clarke
+Verse 2. At Achmetha] Ecbatana in India, whither it is probable all the records of Cyrus had been carried. This was a sort of summer residence for the kings of Persia.
+
+## 6:2 :: trapp
+Ezra 6:2 And there was found at Achmetha, in the palace that [is] in the province of the Medes, a roll, and therein [was] a record thus written:
+
+Ver. 2. And there was found at Achmetha] Or Ecbatana. This was occasioned by the malice of the Jews’ adversaries, and proved a great furtherance to the finishing of the temple. Sic canes lingunt ulcera Lazari. So dogs licked the sores of Lazarus. All things work together for good to them that love God, Romans 8:28. Venenum aliquando pro remedio fuit, At length a poison will be for a medicine. saith Seneca.
+
+## 6:2 :: wesley
+Achmetha - The royal city of the Medes and Persians.
+
 ## 6:3 :: gill
 In the first year of Cyrus the king; the same Cyrus the king made a decree concerning the house of God at Jerusalem, let the house be builded,.... See Ezra 1:1,
 
@@ -1049,6 +2866,25 @@ and the breadth thereof sixty cubits; whereas the breadth of Solomon's temple wa
 
 (y) Apud Joseph. Antiqu. l. 15. c. 11. sect. 1.
 
+## 6:3 :: poole
+He did not command them to make it so large, for he left the ordering of the proportions of the building to their skill and choice; but he restrained them that they should make it no larger, lest they should hereafter make use of it to other purposes against himself: but those proportions differ much from those of Solomon’s temple, which was but thirty cubits high, only the porch was one hundred and twenty cubits high, and but twenty cubits in breadth. Either therefore Solomon’s cubits were sacred cubits, which were larger than the other, and these were but common cubits; or the sixty cubits of height are meant only of the porch, which he would not have to be so high and magnificent as that of Solomon’s was, lest they should be puffed up with it, and by degrees arrive at their former height and insolence. And the word rendered
+
+breadth, may be, and is by some, rendered more generally, the extension, or amplitude, or the length of it; it being improbable that the king should give orders about the breadth, and none about the length of it.
+
+## 6:3 :: barnes
+It is difficult to reconcile the dimentions here with expressions in Zechariah Zec 4:10, Haggai Hag 2:3, and even Ezra Ezr 3:12, which imply that the second temple was smaller than the first (compare 1Ki 6:2). Perhaps the dimensions here are those which Cyrus required the Jews not to exceed.
+
+## 6:3 :: clarke
+Verse 3. The height thereof threescore cubits] This was much larger than the temple of Solomon. This was sixty cubits high, and sixty cubits broad; whereas Solomon's was only twenty cubits broad, and thirty cubits high.
+
+## 6:3 :: trapp
+Ezra 6:3 In the first year of Cyrus the king [the same] Cyrus the king made a decree [concerning] the house of God at Jerusalem, Let the house be builded, the place where they offered sacrifices, and let the foundations thereof be strongly laid; the height thereof threescore cubits, [and] the breadth thereof threescore cubits;
+
+Ver. 3. The height thereof threescore cubits] Yet was it less than Solomon’s temple, Haggai 2:3 Ezra 3:12. Solomon’s cubits therefore were longer (likely) than these here mentioned.
+
+## 6:3 :: wesley
+Cubits - Those proportions differ from those of Solomon's temple, which was but thirty cubits high, only the porch was a hundred and twenty cubits high, and but twenty cubits in breadth. Either therefore Solomon's cubits were sacred cubits, which were larger than the other, and these but common cubits. Or, the sixty cubits of height are meant only for the porch. And the word rendered breadth, may be rendered the extension or the length of it; it being improbable that the king should give orders about the breadth, and none about the length of it.
+
 ## 6:4 :: gill
 With three rows of great stones,.... Which Jarchi interprets of the walls of it, and these stones of marble; and so Ben Melech:
 
@@ -1056,11 +2892,37 @@ and a row of new timber; of cedar wood upon the rows of stone, see 1 Kings 6:36 
 
 and let the expenses be given out of the king's house; treasury, or exchequer; but it does not appear that this part of the decree was observed, at least hitherto; but the Jews built at their own expense, and perhaps did not exactly observe the directions given as to the dimensions of the house.
 
+## 6:4 :: poole
+With three rows of great stones, and a row of new timber; as Solomon’s temple was built, 1Ki 6:36; whereof Darius was informed by some of the Jews, who also desired that it might be done in this manner.
+
+## 6:4 :: barnes
+The word translated “row” occurs only in this passage. Some regard it as a “course,” and suppose that after every three courses of stone there followed a course of timber. Others understand three “storeys” of stone, with a fourth “storey” of woodwork on the summit (compare 1Ki 6:5-6). Others consider that Cyrus intended to limit the thickness of the walls, which were not to exceed a breadth of three rows of stone, with an inner wooden wainscotting.
+
+Let the expenses be given out of the king’s house - i. e., “out of the Persian revenue,” a portion of the decree which was probably not observed during the later years of Cyrus and during the reign of Cambyses, and hence the burthen fell upon the Jews themselves Ezr 2:68-69.
+
+## 6:4 :: clarke
+Verse 4. Three rows of great stones, and a row of new timber] We have noticed this kind of building before, three courses of stones, and then a course of strong balk; and this continued to the square of the building.
+
+And let the expenses be given] Cyrus had ordered wood to be cut at Libanus, and conveyed to Joppa at his expense; but it does not appear that he furnished the other expenses of the building, for we have already seen that the Jews contributed for the defraying of all others. But it appears that he provided at his own expense the sacrifices and offerings for the temple. See Ezr 6:9.
+
+## 6:4 :: trapp
+Ezra 6:4 [With] three rows of great stones, and a row of new timber: and let the expenses be given out of the king’s house:
+
+Ver. 4. Out of the king’s house] i.e. Out of the royal revenue in those parts, Ezra 7:20. Herodotus testifieth that Cyrus and Darius (who married his daughter Atossa, and made him his pattern for imitation) were highly honoured among the Persians for their kingly munificence; God hath threatened that the nation and kingdom that will not serve the Church shall perish; yea, those nations shall be utterly wasted, Isaiah 60:12 Ezra 6:12.
+
 ## 6:5 :: geneva
 (b) Meaning Zerubbabel to whom he gives charge.
 
 ## 6:5 :: gill
 And also let the golden and silver vessels,.... See Ezra 1:7 and which confirms what the Jews said to Tatnai, Ezra 5:14.
+
+## 6:5 :: poole
+Be restored to Sheshbazzar; for this is part of Cyrus’s decree, (which is here recited,) and not Darius’s, which does not begin till the next verse.
+
+## 6:5 :: trapp
+Ezra 6:5 And also let the golden and silver vessels of the house of God, which Nebuchadnezzar took forth out of the temple which [is] at Jerusalem, and brought unto Babylon, be restored, and brought again unto the temple which [is] at Jerusalem, [every one] to his place, and place [them] in the house of God.
+
+Ver. 5. And also let the golden and silver vessels] This was decreed, and this was done accordingly, Ezra 1:7-8. Let good resolutions be put in execution; purpose without performance is like a cloud without rain; and not unlike Hercules’s club in the tragedy, of a great bulk, but stuffed with moss and rubbish.
 
 ## 6:6 :: geneva
 (c) Meddle not with them neither hinder them.
@@ -1072,10 +2934,29 @@ Shetharboznai, and your companions the Apharsachites, which are beyond the river
 
 (z) Ibid. (Antiqu.) l. 11. c. 4. sect. 7.
 
+## 6:6 :: poole
+i.e. From hindering or discouraging the work.
+
+## 6:6 :: barnes
+This verse gives the words of the decree of Darius, which was grounded upon, and probably recited, the decree of Cyrus.
+
+## 6:6 :: clarke
+Verse 6. Be ye far from thence] Do not interrupt the Jews in their building; but, on the contrary further them all in your power.
+
+## 6:6 :: trapp
+Ezra 6:6 Now [therefore], Tatnai, governor beyond the river, Shetharboznai, and your companions the Apharsachites, which [are] beyond the river, be ye far from thence:
+
+Ver. 6. Be ye far from thence] i.e. Come not at them, to hinder them at all. Thus, though the Church’s enemies bandy together and bend all their forces against her; yet are they bounded by Almighty God (who saith unto them, Be ye far from thence), as is the raging sea, Jeremiah 5:22. Surely, saith the psalmist, the wrath of man shall praise thee: the remainder of wrath shalt thou restrain, Heb. gird, that is, keep it within compass, as with a girdle. The Septuagint render it thus, The remnant of wrath shall keep holy day to thee, that is, it shall rest from working, or acting, how restless soever it be within.
+
 ## 6:7 :: gill
 Let the work of this house of God alone,.... Suffer them to go on with it, and do not hinder them; it looks, by these expressions, as if he had some suspicion or hint given him that they were inclined to molest them, or that there were some that stirred them up to it, and were desirous of it:
 
 let the governor of the Jews, and the elders of the Jews, build this house of God in his place; where it formerly stood; that is, go on with the building of it.
+
+## 6:7 :: trapp
+Ezra 6:7 Let the work of this house of God alone; let the governor of the Jews and the elders of the Jews build this house of God in his place.
+
+Ver. 7. Let the work of this house of God alone] Meddle not, make no disturbance; this was doubtless a hard task to them, for their spirits were irked, as Moab, Numbers 22:3, and their fingers even itched at these builders. They sleep not, except they may do mischief, Proverbs 4:16.
 
 ## 6:8 :: geneva
 (d) For lack of money.
@@ -1092,6 +2973,14 @@ that forthwith expenses be given unto these men, that they be not hindered; from
 ## 6:8 :: jfb
 of the king's goods, even of the tribute beyond the river . . . expenses be given unto these men--The decree granted them the privilege of drawing from his provincial treasury of Syria, to the amount of whatever they required for the furthering of the work and providing sacrifice for the service of the temple, that the priests might daily pray for the health of the king and the prosperity of the empire.
 
+## 6:8 :: poole
+From proceeding in their work for want of money.
+
+## 6:8 :: trapp
+Ezra 6:8 Moreover I make a decree what ye shall do to the elders of these Jews for the building of this house of God: that of the king’s goods, [even] of the tribute beyond the river, forthwith expenses be given unto these men, that they be not hindered.
+
+Ver. 8. Moreover I make a decree] So did some of the heathen emperors for the persecuted Christians, Charles V for the Lutherans (at the motion of Albertus, archbishop of Mentz, and Ludovicus, palatine of Rhine), and Henry III of France for the Protestants; which yet was but sorrily observed though sworn to. It is written by an Italian (no stranger to the court of Rome) that their proverb is, Mercatorum est, non regum stare iuramentis, that it is for merchants, and not for kings, to keep to their oaths.
+
 ## 6:9 :: gill
 And that which they have need of, both young bullocks, and rams, and lambs, for the burnt offerings of the God of heaven,.... All which were used for burnt offerings, see Leviticus 1:2
 
@@ -1099,12 +2988,27 @@ wheat, salt, wine, and oil; "wheat", or "fine flour", for the "minchah" or meat 
 
 according to the appointment of the priests which are at Jerusalem, let it be given them day by day without fail; for the daily sacrifice, and the meat and drink offerings which attended it, Exodus 29:38.
 
+## 6:9 :: trapp
+Ezra 6:9 And that which they have need of, both young bullocks, and rams, and lambs, for the burnt offerings of the God of heaven, wheat, salt, wine, and oil, according to the appointment of the priests which [are] at Jerusalem, let it be given them day by day without fail:
+
+Ver. 9. Of the God of heaven] Heathens have this notion by nature, that God is the God of heaven, and that there he is, as in his place; howbeit we must not conceive that God is commensurable by any place, since he filleth all places, and is everywhere all-present, totally present wheresoever present; but in heaven is his glory most manifested, and on earth is he alone to be worshipped.
+
 ## 6:10 :: gill
 That they may offer sacrifices of sweet savours unto the God of heaven,.... Such as will be acceptable to him, Genesis 8:21
 
 and pray for the life of the king, and of his sons; prayer being wont to be made at the time of the morning and evening incense; and the Jews used to pray for other people besides themselves, and especially when desired, and particularly for kings and civil magistrates, to whom they were subject, see Jeremiah 29:7, the sons of Darius Hystaspis, for whose life, as well as his own, he would have prayer made, were, according to Herodotus (d), three by his first wife, the daughter of Gobryas, before he began to reign, the eldest of which was Artobazanes; which sons must be here meant, since this was towards the beginning of his reign; he had afterwards four more by Atossa the daughter of Cyrus, the eldest of which was Xerxes, who succeeded him: many of the Heathens had an high opinion of the God of the Jews, and of their prayers to him for them; even the Emperor Julian (e) styles him the best of all the gods, and desired the Jews to pray to him for the welfare of his kingdom; nor need it seem strange that Darius should desire the same, since he was a devout prince; his father Hystaspes is supposed by some to be the same that was one of the most famous among the Persian Magi, or ministers in sacred things; and Darius himself had so great a veneration for the men of that sacred order, that he commanded that it should be put upon his sepulchral monument, that he was master of the Magi (f); and by his familiarity with the priests of Egypt, and learning their divinity, had the honour, while alive, to have deity ascribed to him (g).
 
 (d) Polymnia, sive, l. 7. c. 2.((e) Opera, par. 2. ep. 25. p. 153. (f) Porphyr. de abstinentia, l. 4, c. 16. (g) Diodor. Sic. l. 1. p. 85.
+
+## 6:10 :: clarke
+Verse 10. And pray for the life of the king, and of his sons.] Even heathens believed that offerings made in their behalf to the God of the Jews would be available. And this principle has had considerable influence in certain states where there was even a form of religion established by the law, to induce them to tolerate other forms, that the state might have the benefit of their prayers.
+
+## 6:10 :: trapp
+Ezra 6:10 That they may offer sacrifices of sweet savours unto the God of heaven, and pray for the life of the king, and of his sons.
+
+Ver. 10. That they may pray for the life of the king] For God, at his pleasure, cutteth off the spirits of princes, Psalms 76:12, he crops them off with ease, as one would do a flower; slips them off, as one would do a bunch of grapes; as he dealt by Alexander the Great, Attila, that terror of the world, and King Henry II of France, who upon the marriage of his sister to the king of Spain, was so puffed up, that he called himself by a new title, Tres-heureuse Roy, the thrice happy king. But, to confute him, in solemnizing that marriage, he was slain at tilt, by the captain of his guard (though against his will, but not without God’s determinate counsel), in the very beginning of his supposed happiness. Death is the only king against whom there is no rising up. The mortal scythe is master of the royal sceptre, saith one, and it moweth down the lilies of the crown as well as the grass of the field; pray, therefore, for the life of the king, saith this king here; let the priests shout and say, Let the king live for ever, Nehemiah 2:3.
+
+And of his sons] Some of whom had soon died, say some: he therefore calleth for prayers for the preservation of the rest.
 
 ## 6:11 :: gill
 Also I have made a decree, that whosoever shall alter this word,.... Act contrary to this command, will not obey it, but as much as in him lies changes and revokes it:
@@ -1115,6 +3019,19 @@ and let his house be made a dunghill for this; be pulled down, and never rebuilt
 
 ## 6:11 :: jfb
 whosoever shall alter this word--The warning was specially directed against the turbulent and fanatical Samaritans. The extremely favorable purport of this edict was no doubt owing in some measure to the influence of Cyrus, of whom Darius entertained a high admiration, and whose two daughters he had married. But it proceeded still more from the deep impressions made even on the idolatrous people of that country and that age, as to the being and providence of the God of Israel.
+
+## 6:11 :: barnes
+Being set up, let him be hanged thereon - Rather, “let him be lifted up and crucified upon it.” Crucifixion was the most common form of capital punishment among the Persians.
+
+## 6:11 :: clarke
+Verse 11. Let timber be pulled down] Whether this refers to the punishment of hanging and gibbeting of whipping at a post, or of empaling, is not quite clear. In China they tie culprits to posts; and the executioner cuts them open while alive, takes out their bowels, &c. Empaling thrusting a sharp stake through the body till it comes out at the side of the neck, or hanging, seems to be intended here.
+
+Let his house be made a dunghill] Let it be reduced to ruins, and never more used, except for the most sordid and unclean purposes.
+
+## 6:11 :: trapp
+Ezra 6:11 Also I have made a decree, that whosoever shall alter this word, let timber be pulled down from his house, and being set up, let him be hanged thereon; and let his house be made a dunghill for this.
+
+Ver. 11. Let timber be pulled down from his house] 1. Let his house be pulled down for a penalty. The Popish Council of Toulouse called together against the Albigenses (those ancient Protestants) made this cruel constitution, We decree that that house, wherein is found a heretic, be pulled down to the ground. 2. Let that timber be set up for a gibbet, and let him be hanged thereon Chaldee, destroyed. Compare that of the apostle, 1 Corinthians 3:17, If any man destroy the temple of God (which temple ye are), him shall God destroy; and let those look to it who turn it into a den of thieves, into a brothel house, slaughter house, pest house of noisome lusts, qui podicem ex ore faciunt, by their unsavoury speeches, and spoil themselves worse than by tumbling in an out house.
 
 ## 6:12 :: geneva
 (e) Who has appointed that place to have his Name called on there.
@@ -1127,6 +3044,23 @@ destroy all kings and people; let them be who they will, high or low:
 that shall put to their hand to alter and to destroy this house of God, which is at Jerusalem; this he said to deter from hindering the building of it now, and from attempting to destroy it hereafter:
 
 I Darius have made a decree, let it be done with speed; be carried immediately into execution, especially with respect to the disbursement for the building of the temple, and for the sacrifices of it.
+
+## 6:12 :: barnes
+Destroy all - A similar malediction is found at the end of the great inscription of this same king Darius at Behistun: If anyone injures the tablet which he has set up, he prays that Ormazd will be their enemy, and that they may have no offspring, and that whatever they do, Ormazd may curse it for them.
+
+To alter and to destroy this house - i. e., to alter the decree, and then proceed to destroy the house.
+
+## 6:12 :: trapp
+Ezra 6:12 And the God that hath caused his name to dwell there destroy all kings and people, that shall put to their hand to alter [and] to destroy this house of God which [is] at Jerusalem. I Darius have made a decree; let it be done with speed.
+
+Ver. 12. And the God that hath caused his name] i. e. His word and true worship, Acts 9:15 Psalms 138:2 Micah 4:5 1 Kings 5:3; 1 Kings 5:5.
+
+Destroy all kings and people] A dreadful curse, and such as God saith Amen to. Let all persecutors and church robbers look to themselves. God’s hand hath ever been very heavy upon such and their posterity. See Proverbs 20:25, with the note.
+
+Let it be done with speed] It hath been too much retarded and delayed already; let it now be expedited. David made haste, and delayed not to keep God’s commandments, Psalms 119:60. And Austin crieth out, Nimis sere te amavi, Domine. Too late I loved you, God. It was a great burden to his good soul that he began no sooner to love God. He resolveth therefore to redeem time, and to redouble his diligence; not leaving till his soul was turned into a lump of love. Morus novissime omnium germinat; et tamen parit inter primas; the mulberry tree buds last, but fruits with the first.
+
+## 6:12 :: wesley
+Destroy - Tho' this temple was at length most justly destroyed by the righteous hand of God, yet perhaps the Romans, who were the instruments of that destruction, felt the effects of this curse. For that empire sensibly declined ever after, 'till it was wholly destroyed.
 
 ## 6:13 :: henry
 Here we have, I. The Jews' enemies made their friends. When they received this order from the king they came with as much haste to encourage and assist the work as their predecessors had done to put a stop to it, Ezr 4:23. What the king ordered they did, and, because they would not be thought to do it with reluctance, they did it speedily, Ezr 6:13. The king's moderation made them, contrary to their own inclination, moderate too. II. The building of the temple carried on, and finished in a little time, Ezr 6:14, Ezr 6:15. Now the elders of the Jews built with cheerfulness. For aught I know, the elders themselves laboured at it with their own hands; and, if they did, it was no disparagement to their eldership, but an encouragement to the other workmen. 1. They found themselves bound to it by the commandment of the God of Israel, who had given them power that they might use it in his service. 2. They found themselves shamed into it by the commandment of the heathen kings, Cyrus formerly, Darius now, and Artaxerxes some time after. Can the elders of the Jews be remiss in this good work when these foreign princes appear so warm in it? Shall native Israelites grudge their pains and care about this building when strangers grudge not to be at the expense of it? 3. They found themselves encouraged in it by the prophesying of Haggai and Zechariah, who, it is likely, represented to them (as bishop Patrick suggests) the wonderful goodness of God in inclining the heart of the king of Persia to favour them thus. And now the work went on so prosperously that, in four hears' time, it was brought to perfection. As for God, his work is perfect. The gospel church, that spiritual temple, is long in the building, but it will be finished at last, when the mystical body is completed. Every believer is a living temple, building up himself in his most holy faith. Much opposition is given to this work by Satan and our own corruptions. We trifle, and proceed in it with many stops and pauses; but he that has begun the good work will see it performed, and will bring forth judgment unto victory. Spirits of just men will be made perfect. III. The dedication of the temple. When it was built, being designed only for sacred uses, they showed by an example how it should be used, which (says bishop Patrick) is the proper sense of the word dedicate. They entered upon it with solemnity and probably with a public declaration of the separating of it from common uses and the surrender of it to the honour of God, to be employed in his worship. 1. The persons employed in this service were not only the priests and Levites who officiated, but the children of Israel, some of each of the twelve tribes, though Judah and Benjamin were the chief, and the rest of the children of the captivity or transportation, which intimates that there were many besides the children of Israel, of other nations, who transported themselves with them, and became proselytes to their religion, unless we read it, even the remnant of the children of the captivity, and then, we may suppose, notice is hereby taken of their mean and afflicted condition, because the consideration of that helped to make them devout and serious in this and other religious exercises. A sad change! The children of Israel have become children of the captivity, and there appears but a remnant of them, according to that prediction (Isa 7:3), Shear-jashub - The remnant shall return. 2. The sacrifices that were offered upon this occasion were bullocks, rams, and lambs (Ezr 6:17), for burnt-offerings and peace-offerings; not to be compared, in number, with what had been offered at the dedication of Solomon's temple, but, being according to their present ability, they were accepted, for, after a great trial of affliction, the abundance of their joy, and their deep poverty, abounded to the riches of their liberality, Co2 8:2. These hundreds were more to them than Solomon's thousands were to him. But, besides these, they offered twelve he-goats for sin-offerings, one for every tribe, to make atonement for their sins, which they looked upon as necessary in order to the acceptance of their services. Thus, by getting iniquity taken away, they would free themselves from that which had been the sting of their late troubles, and which, if not removed, would be a worm at the root of their present comforts. 3. This service was performed with joy. They were all glad to see the temple built and the concerns of it in so good a posture. Let us learn to welcome holy ordinances with joy and attend on them with pleasure. Let us serve the Lord with gladness. Whatever we dedicate to God, let it be done with joy that he will please to accept of it. 4. When they dedicated the house they settled the household. Small comfort could they have in the temple without the temple service, and therefore they set the priests in their divisions and the Levites in their courses, Ezr 6:18. Having set up the worship of God in this dedication, they took care to keep it up, and made the book of Moses their rule, to which they had an eye in this establishment. Though the temple service could not now be performed with so much pomp and plenty as formerly, because of their poverty, yet perhaps it was performed with as much purity and close adherence to the divine institution as ever, which was the true glory of it. No beauty like the beauty of holiness. IV. The celebration of the passover in the newly-erected temple. Now that they were newly delivered out of their bondage in Babylon it was seasonable to commemorate their deliverance out of their bondage in Egypt. Fresh mercies should put us in mind of former mercies. We may suppose that they had kept the passover, after a sort, every year since their return, for they had an altar and a tabernacle. But they were liable to frequent disturbances from their enemies, were straitened for room, and had not conveniences about them, so that they could not do it with due solemnity till the temple was built; and now they made a joyful festival of it, it falling out in the next month after the temple was finished and dedicated, Ezr 6:19. Notice is here taken, 1. Of the purity of the priests and Levites that killed the passover, Ezr 6:20. In Hezekiah's time the priests were many of them under blame for not purifying themselves. But now it is observed, to their praise, that they were purified together, as one man (so the word is); they were unanimous both in their resolutions and in their endeavours to make and keep themselves ceremonially clean for this solemnity; they joined together in their preparations, that they might help one another, so that all of them were pure, to a man. The purity of ministers adds much to the beauty of their ministrations; so does their unity. 2. Of the proselytes that communicated with them in this ordinance: All such as had separated themselves unto them, had left their country and the superstitions of it and cast in their lot with the Israel of God, and had turned from the filthiness of the heathen of the land, both their idolatries and immoralities, to seek the Lord God of Israel as their God, did eat the passover. See how the proselytes, the converts, are described. They separated themselves from the filthiness of sin and fellowship with sinners, joined themselves with the Israel of God in conformity and communion, and set themselves to seek the God of Israel; and those that do so in sincerity, though strangers and foreigners, are welcome to eat of the gospel feast, as fellow-citizens with the saints and of the household of God. 3. Of the great pleasure and satisfaction wherewith they kept the feast of unleavened bread, Ezr 6:22. The Lord had made them joyful, had given them both cause to rejoice and hearts to rejoice. It was now about twenty years since the foundation of this temple was laid, and we may suppose the old men that then wept at the remembrance of the first temple were most of them dead by this time, so that now there were no tears mingled with their joys. Those that are, upon good grounds, joyful, have therefore reason to be thankful, because it is God that makes them to rejoice. He is the fountain whence all the streams of our joy flow. God has promised to all those who take hold of his covenant that he will make them joyful in his house of prayer. The particular occasion they had for joy at this time was that God had turned the heart of the emperor to them, to strengthen their hands. If those that have been, or who we feared would have been, against us, prove to be for us, we may rejoice in it as a token for good, that our ways please the Lord (Pro 16:7), and he must have the glory of it.
@@ -1143,6 +3077,11 @@ Then Tatnai . . . did speedily--A concurrence of favorable events is mentioned a
 
 ## 6:13 :: keil_delitzsch
 The execution of the royal decree, the completion of the building, and the dedication of the new temple. - Ezr 6:13 Tatnai and his associate diligently executed the commands of Darius. "Because Darius the king sent (i.e., despatched to them the letter, whose contents have just been given, Ezr 6:6), they speedily acted accordingly in the manner stated" (כּנמא). Ezr 6:14 The elders of the Jews, moreover, built, and they prospered through the prophesying of Haggai and Zechariah, who thereby effected the resumption of the work, and promised them success. ב is used of the rule by which, or manner in which anything is done. "They built and finished (the building) according to the commandment of the God of Israel, and according to the command of Cyrus, Darius, and Artachshasta, kings of Persia." The naming of Artachshasta presents some difficulty; for since it is impossible to conceive that a predecessor of Darius is intended by a name which follows the name of that monarch, none but Artaxerxes Longimanus can be meant, and he did not reign till long after the completion of the temple. Cleric. and J. H. Mich. explain the mention of his name by the consideration that Artaxerxes, by his edict (Ezr 7:15, Ezr 7:21), contributed to the maintenance, though not to the building, of the temple. (Note: "Nam etsi," remarks Calovius in J. H. Mich., adnotatt. uber. ad h. l., "non ad structuram templi conduxerit proprie edictum Artaxerxis, quae Darii secundo anno incepta et sexto absoluta fuit, Ezr 6:15 ad ornamenta tamen et additamenta eam spectasse dubium non est: quae ab ipso, ceu rege post Cyrum et Darium erga Judaeos Persarum omnium benignissimo, profecta hic celebratur." Similarly but more briefly explained by Clericus.) It may in this instance be questionable whether the name ארתחשׁשׁתא was added by the author of the Chaldee section, or by Ezra when he introduced this into his book. We believe the latter to be the correct view, because the Chaldee section, to judge by the אמרנא, Ezr 5:4, was composed by one who lived contemporaneously with the building of the temple, while from the date of the completion of the temple to the seventh year of Artaxerxes fifty-seven years elapsed. Ezr 6:15 And this house was finished on the third day of the month Adar (the twelfth month), which is the sixth year of the reign of King Darius. שׁיציא, according to the Keri שׁיצי, with the א dropped, is the Shaphel of יצא, to bring a thing to an end, to finish it. The form שׁיציא is not a participle pass. formed from the Shaphel (Gesen.), for this would be משׁיציא, but a Hebraized passive form of the Shaphel in the meaning of the Targumistic Ishtaphal, like חיתיוּ, Dan 3:13, and חיתית, Dan 6:18, with the active היתיו, Dan 6:17. In the Targums שׁיצי has mostly an active, and only in a few passages the intransitive meaning, to end, to be at the end; comp. Levy, chald. Wrterbuch, s.v. (Note: Instead of the "third day," which the lxx also has, in accordance with the Hebrew text, 1 Esdr. 7:5 gives the three-and-twentieth day of the month Adar, - a statement which Bertheau arbitrarily insists upon regarding as the original reading, because "the view that the compiler altered the third into the twenty-third day, because it seemed to him more fitting to assume an eight days' celebration of the dedication (comp. Kg1 8:60; Ch2 29:18), and to fill up therewith also the eight last days of the year, is rather far-fetched." Such a view, however, would be entirely consistent with the whole spirit of 1 Esdras.) Ezr 6:16-17 The sons of Israel, more exactly the priests and the Levites, and the rest of the sons of the captivity, kept the dedication of this house of God with joy. חנכּה עבד = the Hebrew חנכּה עשׂה, to celebrate the dedication (Ch2 7:9). בּחדוה, Hebrew בּשׂמחה; see Neh 8:10. They brought for the dedication a hundred bullocks, two hundred rams, four hundred lambs as burnt-offerings, and twelve he-goats for a sin-offering for all Israel, according to the number of the tribes of Israel, because the temple was intended for the entire covenant people, whose return to the Lord and to the land of their fathers, according to the predictions of the prophets, was hoped for (comp. e.g., Eze 37:15., Jer 31:27.), not, as older expositors thought, because certain families of the ten tribes, who had before settled in Judah, were also among those who returned (J. H. Mich. ad h. l.). Ezr 6:18 At the same time, the priests and Levites were appointed, according to their classes and divisions, to the service of the temple, that they might henceforth fulfil their office, each class in its week (Ch2 23:4; Kg2 11:9). והקימוּ corresponds with the Hebrew ויּעמידוּ, Ezr 3:8, and elsewhere. As Bertheau justly remarks, "The services of public worship, which after the completion of the temple were to be performed by the priests and Levites, according to ancient ordinance, are here spoken of." With these words the Chaldee section closes.
+
+## 6:13 :: trapp
+Ezra 6:13 Then Tatnai, governor on this side the river, Shetharboznai, and their companions, according to that which Darius the king had sent, so they did speedily.
+
+Ver. 13. So they did speedily] This they did, because they durst do no otherwise; their obedience was wrung out of them, as sour juice is out of a crab, or as distilled water is forced out by the heat of the fire. Thus some perform duties, aud yet hate them; part with sins, and yet love them. Show the malefactor the rack, and he will say or do anything. This is to fear God for his lions, as those mongrels did, 2 Kings 17:33-34, timore servili, non amicali, fearing slavery not God, which yet may addere alas, add to their strength, lest they fall under the lash, the correction of the law, for refusing the direction thereof (Beda).
 
 ## 6:14 :: geneva
 (f) Whom God stirs up to assure them that he would give their work good success.
@@ -1169,6 +3108,35 @@ There are three events recorded in this passage,—the completion of the Temple,
 
 I. The prosperous close of the long task (vers. 14, 15). The narrative enumerates three points in reference to the completion of the Temple which are very significant, and, taken together, set forth the stimulus and law and helps of work for God.
 
+## 6:14 :: poole
+They prospered through the prophesying of Haggai: this is a seasonable intimation that this great and unexpected success was not to be ascribed to chance, nor to the kindness or good humour of Darius; but unto God only, who by his prophets had required and encouraged them to proceed in the work, and by his mighty power disposed Darius’s heart to such kind and noble purposes and actions.
+
+Artaxerxes; who is thought to be either,
+
+1. Xerxes, Darius’s son and successor, who is called also Artaxerxes, and Ahasuerus, who is here joined with his father Darius, possibly because he favoured the Jews, and promoted their cause with his father, and saw to the execution of his father’s decree, and was his father’s viceroy, if not made co-emperor with his father in his lifetime, which was not unusual. Or,
+
+2. Artaxerxes Longimanus, the son of Xerxes, who was best known by the name of Artaxerxes; who is here joined with Cyrus and Darius, because though the temple was finished, as to the substance of the work, in Darius’s reign, Ezr 6:15, yet it was afterwards more fully completed and adorned by Artaxerxes, as is evident from Ezr 7:20,27, by whom Nehemiah was sent to Jerusalem with a large commission and full power to take care about the building of the city, and all other things concerning the Jewish nation and religion.
+
+## 6:14 :: barnes
+Artaxerxes - The Artaxerxes of marginal reference seems to be meant (i. e., Longimanus); he was one of those who together with Cyrus and Darius helped forward the completion of the work.
+
+## 6:14 :: clarke
+Verse 14. According to the commandment of the God of Israel] He first gave the order, and stirred up the hearts of the following Persian kings to second that order.
+
+Of Cyrus] This sovereign gave his orders for the rebuilding of the temple about A.M. 3468.
+
+And Darius] Darius Hystaspes confirmed the above orders, A. M. 3485.
+
+And Artaxerxes] Artaxerxes Longimanus sent Ezra to Judea with new privileges, A.M. 3547. With the permission of the same king, Nehemiah came to Judea in 3550. The writer recapitulates the different sovereigns who favoured the Jews after the Babylonish captivity. See Calmet.
+
+## 6:14 :: trapp
+Ezra 6:14 And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded, and finished [it], according to the commandment of the God of Israel, and according to the commandment of Cyrus, and Darius, and Artaxerxes king of Persia.
+
+Ver. 14. And Artaxerxes] This is Xerxes (called also Ahasuerus, husband of Esther), or, as some think, Artaxerxes Longimanus, the son of Xerxes by Esther; by whom the temple, finished before, might be much beautified, and, haply, enlarged also.
+
+## 6:14 :: wesley
+Through the prophesying - This is a seasonable intimation that this great and unexpected success was not to be ascribed to chance, or to the kindness or good humour of Darius, but unto God only, who by his prophets had required and encouraged them to proceed in the work, and by his mighty power disposed Darius's heart to such kind and noble purposes.
+
 ## 6:15 :: geneva
 (g) This is the twelfth month and contains part of February and part of March. (h) The 42nd year after their first return.
 
@@ -1176,6 +3144,17 @@ I. The prosperous close of the long task (vers. 14, 15). The narrative enumerate
 And this house was finished on the third day of the month Adar,.... The twelfth month of the year with the Jews, and answers to part of our February and part of March:
 
 which was in the sixth year of the reign of Darius the king; four years after the decree came forth.
+
+## 6:15 :: barnes
+“Adar” was the twelfth or last month of the Jewish year, corresponding nearly with our March. The sixth year of Darius was 516-515 B.C.
+
+## 6:15 :: clarke
+Verse 15. This house was finished] The sixth year of Darius mentioned here was about A.M. 3489, twenty years after the foundation had been laid by Zerubbabel, under the reign of Cyrus.
+
+## 6:15 :: trapp
+Ezra 6:15 And this house was finished on the third day of the month Adar, which was in the sixth year of the reign of Darius the king.
+
+Ver. 15. And this house was finished] About fifteen years after that the foundation had been laid, or twenty at most. The Jews therefore either were out in their account, John 2:20, Forty and six years was this temple in building; or else they meant it of Herod’s temple, which was long in building and beautifying, whereby he sought to ingratiate with the Jews, which yet he could never do.
 
 ## 6:16 :: gill
 And the children of Israel,.... Those of the ten tribes that remained after the body of the people were carried captive, or came with the Jews at their return:
@@ -1189,6 +3168,11 @@ FEASTS OF THE DEDICATION. (Ezr 6:16-18)
 
 the children of Israel . . . kept the dedication . . . with joy--The ceremonial was gone through with demonstrations of the liveliest joy. The aged who had wept at the laying of the foundation [Ezr 3:12] were most, if not all of them, now dead; and all rejoiced at the completion of this national undertaking.
 
+## 6:16 :: trapp
+Ezra 6:16 And the children of Israel, the priests, and the Levites, and the rest of the children of the captivity, kept the dedication of this house of God with joy,
+
+Ver. 16. Kept the dedication … with joy] So they did at the dedication of the first temple, 2 Chronicles 7:10. God had required all his worships to be celebrated with joy, Deuteronomy 12:7, and made it a condition of an acceptable service, Deuteronomy 26:14. Sacrifices offered with mourning were abomination, Hosea 9:4, yea, accursed by God, Deuteronomy 28:47. What a general joy was there at Samaria when Christ first was preached and believed on among them, Acts 8:8, when they first became God’s building, 1 Corinthians 3:9, a temple for God to dwell in and walk in, 2 Corinthians 6:16! The like was at Bern, at Geneva, at Zurich, when the reformed religion was first received among them. They caused (for joy thereof) the day and year to be engraven in a pillar in letters of gold, for a perpetual memory to all posterity. Like as at Heidelberg, A.D. 1617, on the first of November, they kept, for three days time, an evangelical Jubilee, for joy of the Reformation begun by Luther, a hundred years before (Vita Parei, operib, praefix.).
+
 ## 6:17 :: gill
 And offered, at the dedication of this house of God, an hundred bullocks, two hundred rams, four hundred lambs,.... Hecatombs of various sorts, which were always reckoned grand sacrifices, even among Heathens, of which Homer sometimes speaks; some of these were for burnt offerings, and others peace offerings, by way of thankfulness to God for the finishing of the temple; part of which belonging to the offerers, they feasted upon it with great gladness of heart:
 
@@ -1196,6 +3180,21 @@ and for a sin offering for all Israel, twelve he goats, according to the number 
 
 ## 6:17 :: jfb
 twelve he-goats--as at the dedication of the tabernacle (Num 7:87; Num 8:17).
+
+## 6:17 :: barnes
+Compare with this modest sacrifice, which suits well “the day of small things” Zec 4:10, the lavish offering of Solomon (see the marginal reference “n”).
+
+## 6:17 :: clarke
+Verse 17. Twelve he-goats] This was a sin-offering for every tribe.
+
+## 6:17 :: trapp
+Ezra 6:17 And offered at the dedication of this house of God an hundred bullocks, two hundred rams, four hundred lambs; and for a sin offering for all Israel, twelve he goats, according to the number of the tribes of Israel.
+
+Ver. 17. An hundred bullocks, &c.] This little (in comparison of what was done at Solomon’s dedication, 1 Kings 8:63) was highly accepted in heaven: as was likewise Noah’s sacrifice, which yet could not be great: because that after a great trial of affliction, "the abundance of their joy, and their deep poverty abounded unto the riches of their liberality," 2 Corinthians 8:2; which, saith Aristotle, is not to be measured by the worth of the gift, but by the will of the giver, Oυ τω πληθει των διδομενων, αλλα τη του διδοντος εξει (Arist. Ethic. lib. 4). {See Trapp on "Ezra 2:6"}
+
+Twelve he-goats] A fit creature for a sin offering, because nasty, unruly, &c.
+
+According to the number of the tribes of Israel] All whom (wheresoever dispersed) they remember in their prayers; as we should likewise do all the Israel of God, in all places.
 
 ## 6:18 :: gill
 And they set the priests in their divisions, and the Levites in their courses, for the service of God which is at Jerusalem,.... All in their proper classes and courses, to do the work of the temple at Jerusalem in their turns:
@@ -1207,11 +3206,33 @@ as it is written in the book of Moses; see Numbers 3:6, from hence it is plain t
 ## 6:18 :: jfb
 they set the priests in their divisions, and the Levites in their courses . . . as it is written in the book of Moses--Although David arranged the priests and Levites in courses according to their families, it was Moses who assigned to the priests and Levites their rights and privileges, their stations and several duties.
 
+## 6:18 :: clarke
+Verse 18. And they set the priests] With this verse the Chaldee or Aramitic part of this chapter ends.
+
+## 6:18 :: trapp
+Ezra 6:18 And they set the priests in their divisions, and the Levites in their courses, for the service of God, which [is] at Jerusalem; as it is written in the book of Moses.
+
+Ver. 18. For the service of God] According to that, Exodus 12:25, Ye shall keep this service, where the same word (Gnabhodah) is used that elsewhere serveth to set forth their servile service, their bondage in Egypt. God lets them know that they must serve still, though another master, and after another manner. So Christ calleth upon his, to take his yoke upon them: free though they be, yet they must not look to be yokeless, lawless, aweless, but to serve God with reverence and godly fear, Hebrews 12:28.
+
+As it is written in the book of Moses] Moses then was the penman of the Pentateuch, and not Ezra, as some have said; grounding upon that Apocryphal Esdras.
+
 ## 6:19 :: gill
 And the children of the captivity kept the passover upon the fourteenth day of the first month. The month Nisan or Abib, which was the month following that in which the temple was finished, Ezra 6:15, this passover was kept at the exact time the law commanded, Exodus 12:2.
 
 ## 6:19 :: keil_delitzsch
 Celebration of the feast of the passover, and of the feast of unleavened bread, in the year following the dedication, as an historical testimony to the fact that the worship of God with its festivals was regularly carried on in the new temple. Ezr 6:19-20 The feast of the passover, on the fourteenth day of the first month, took place only a few weeks after the dedication of the temple. The reason given in Ezr 6:20 - for the priests and Levites had purified themselves without exception (כּאחד, like Ezr 3:9); they were all clean, and they killed the passover for all the sons of the captivity (i.e., the laity who had returned from exile), and for their brethren the priests, and for themselves - has in this connection the meaning: Then the congregation celebrated the passover, and they were able to keep and to eat the passover, because the priests had purified themselves that they might be qualified for performing the office incumbent upon them of sprinkling the blood; and the Levites were also clean, that they might be able to kill the lambs for the whole congregation (comp. the remarks on Ch2 30:17, etc., and Ch2 35:11, Ch2 35:14). From the days of Josiah, it seems to have been customary for the Levites to take the place of the heads of families (Exo 12:6, etc.) in slaughtering the passover lambs for the whole community, both priesthood and laity: for the laity, that no person who was unclean might kill the paschal lamb; for the priests, that their labours might be lightened, the sprinkling of blood and the offering of sacrifices occupying them far into the night (Ch2 35:11, Ch2 35:14-15). And this custom was followed at this time also. The priests are called אחיהם, brethren of the Levites, as in Ch2 29:34; Ch2 35:15. Ezr 6:21 Thus the sons of Israel who had returned from captivity, and all that had separated themselves unto them from the uncleanness of the heathen of the country to seek Jahve the God of Israel, could eat the passover. הארץ גּויי = הארץ עמּי, Ezr 10:2, Ezr 10:11, are the heathen races dwelling in Palestine. The expression is not essentially different from הארצות עמּי, Ezr 9:1., Ezr 3:3, and is only distinguishable therefrom, inasmuch as the latter appellation includes not merely the heathen inhabitants of Palestine, but also the heathen of other lands, as the Moabites, Ammonites, Egyptians, etc. (Ezr 9:1.). Those who had separated themselves from the uncleanness of the heathen to them (the Jews) to seek Jahve, are not proselytes from heathenism (Aben Ezra, Rashi, Clericus, and others), but Israelites, who had till now lived in Palestine, and mingled with the heathen inhabitants of the land. They were descended from those Israelites whom the kings of Assyria and Babylon had not carried away from the realms of Israel and Judah, and who with respect to religion had combined heathenism and the worship of Jahve (Kg2 17:32, etc.), and thus defiled themselves with heathen impurity, but who now, after the erection of the temple, joined themselves to the new community, for the purpose of worshipping with them the God of their fathers in His temple, according to the law of Moses. For, as Bertheau rightly remarks, "in the days of Ezra the princes of the new community complain that the laity, the priests, and Levites do not separate from the people of the lands (Ezr 9:1); reference is made to the dangers which threaten the Israelites, because they dwell in the holy land among the unclean (Ezr 9:10). To separate from the uncleanness of the nations means to renounce intermarriage and other connection with them. Ezr 10:2, Ezr 10:10. They are Israelites who are summoned, Ezr 10:11, to separate from the peoples of the land; the seed of Israel is, in Neh 9:2, separated from the sons of the stranger, and in Neh 10:29 they who separate from them are evidently Israelites, for, when they bind themselves to walk according to the law of God, they are said to join their brethren, i.e., their fellow-countrymen." Hence in this passage also we cannot but regard those who separated themselves as Israelites, dissolving their connection with the heathen for the sake of the God of Israel. Ezr 6:22 Hereupon they kept the feast of unleavened bread for seven days with joy; for the Lord had made them joyful, and turned to them (i.e., had made them joyful by turning to them) the heart of the king of Assyria. With regard to the expression, comp. Ch2 20:27; Neh 12:43. The king of Assur is the Persian king Darius, who as ruler of the former realm of Assyria is thus designated. The turning of this king's heart to them consisted in this, that their hands were strengthened for the work of the house of God, i.e., that through the goodwill of the king they were enabled to complete the building of their temple, and to restore the worship of the God of Israel. On בּ ידיהם חזּק, comp. Sa1 23:19.
+
+## 6:19 :: barnes
+With this verse the writer resumes the use of the Hebrew language, which he had discarded for the Chaldee from Ezr 4:8. With the exception of the letter of Artaxerxes Ezr 7:12-26, all the remainder of the book is in Hebrew.
+
+## 6:19 :: trapp
+Ezra 6:19 And the children of the captivity kept the passover upon the fourteenth [day] of the first month.
+
+Ver. 19. And the children of the captivity] So the returned captives are called, first, to keep still afoot the remembrance of their late misery, lest they should despise the chastening of the Lord, Hebrews 12:5. Secondly, to remind them of that signal mercy of their return to their own country. Hence doth the evangelist Matthew so oft mention their transportation to Babylon, and rings it in the ears of his ungrateful countrymen, Matthew 1:11-12; Matthew 1:17.
+
+Kept the passover] In remembrance, that the punishing angel passed over their ancestors in Egypt, Exodus 12:12-14, and for confirmation of their faith in Christ, the true paschal Lamb. Hast thou escaped a danger? offer a passover. Hath Christ delivered thee from the wrath to come? keep the feast with the unleavened bread of sincerity and truth 1 Corinthians 5:8.
+
+Upon the fourteenth day of the first month] See Exodus 12:2, with the note.
 
 ## 6:20 :: gill
 For the priests and the Levites were purified together, all of them were pure,.... They were all to a man pure, and all purified as one man; all were of one mind to purify themselves, and took care to do it, and did it with as much dispatch as if only one man was purified; so that they were more generally prepared for service now than in the times of Hezekiah, 2 Chronicles 29:34
@@ -1219,6 +3240,25 @@ For the priests and the Levites were purified together, all of them were pure,..
 and killed the passover for all the children of the captivity, and for their brethren the priests and for themselves; which seems to have been done by the Levites, for themselves and for the priests, and for all the people, who were not so pure as the priests and Levites; or otherwise they might have killed it themselves, Exodus 12:6, as Bochart (n) thinks.
 
 (n) Hierozoic. par. 1. l. 2. c. 50. col. 576.
+
+## 6:20 :: barnes
+Some render, “And the priests were purified; and the Levites, as one man, were all of them pure.” A contrast is drawn between the universal purity of the Levites and the merely general purity of the priests 2Ch 29:34; 2Ch 30:3, which made it fitting that the former should undertake the slaughter of all the Paschal lambs, even of those which the priests were to consume. In later times the ordinary practice was for each head of a family to kill for himself.
+
+## 6:20 :: clarke
+Verse 20. The Levites were purified together] They were all ready at one time to observe the proper rites and ceremonies, and had no need of having a second passover, which was appointed by the law for those who had been accidentally defiled, or were at a distance from the tabernacle. See 2Ch 30:3.
+
+## 6:20 :: trapp
+Ezra 6:20 For the priests and the Levites were purified together, all of them [were] pure, and killed the passover for all the children of the captivity, and for their brethren the priests, and for themselves.
+
+Ver. 20. Were purified together] Misery had framed them to unanimity. See 2 Chronicles 29:34.
+
+All of them were pure] Ritually at least, if not really.
+
+And killed the passover] i.e. The paschal lamb, whereof see Exodus 12:1-51 with the notes.
+
+For all the children] {See Trapp on "Ezra 6:1"}
+
+And for themselves] For they also were sinners, and needed a Saviour, Hebrews 7:27. That Popish expositor was utterly out when, from Exodus 30:31-32, he will needs infer that priests, when once anointed with the holy oil, were thenceforth angels, spirits, not having human flesh, or infirmities.
 
 ## 6:21 :: geneva
 (i) Who were of the heathen and forsook their idolatry to worship the true God.
@@ -1232,6 +3272,28 @@ and all such as had separated themselves unto them, from the filthiness of the H
 AND OF THE PASSOVER. (Ezr 6:19-22)
 
 all such as had separated themselves . . . from the filthiness of the heathen of the land--that is, who had given satisfactory evidence of being true proselytes by not only renouncing the impure worship of idolatry, but by undergoing the rite of circumcision, a condition indispensable to a participation of the passover.
+
+## 6:21 :: poole
+From the filthiness of the heathen, i.e. such as had forsaken that filthy and idolatrous religion of the heathens, and were proselyted to the Jewish religion; for such were allowed to eat the passover, Exo 12:48; Num 9:14.
+
+## 6:21 :: clarke
+Verse 21. And all such as had separated themselves] These were the proselytes who had embraced the Jewish religion by having mingled with the Jews in their captivity. This proves that there the poor captives had so acted according to the principles of their religion, that the heathens saw it, and walked in the light of the Lord with them. A good example is very persuasive; and particularly so when founded on pure principles.
+
+## 6:21 :: trapp
+Ezra 6:21 And the children of Israel, which were come again out of captivity, and all such as had separated themselves unto them from the filthiness of the heathen of the land, to seek the LORD God of Israel, did eat,
+
+Ver. 21. And the children of Israel] The whole community, of what tribe soever.
+
+And all such as had separated themselves] Who were the better to like, because not prosperity proselytes, such as came in (not a few) in Solomon’s time; but the Jews were very careful how they received them, as Josephus relateth.
+
+From the filthiness of the heathen] Who had filled the land from one end to the other with their uncleannesses, Ezra 9:11. Great sins do greatly pollute.
+
+To seek the Lord God of Israel] To seek not his omnipresence (for that none need to do, since he is not far from any one of us, Acts 17:27), but his gracious presence. And such a seeker is every good soul: Psalms 24:6, This is the generation of them that seek him, that seek thy face, that is, Jacob.
+
+Did eat] Edebant, id est, credebant, They were eating, it is, they were believing, for even Christ their passover was sacrificed for them, 1 Corinthians 5:7.
+
+## 6:21 :: wesley
+Children of Israel - Probably some out of each of the twelve tribes.
 
 ## 6:22 :: geneva
 (k) Meaning Darius who was king of the Medes, Persians and Assyrians.
@@ -1263,6 +3325,35 @@ kept the feast . . . with joy: for the Lord . . . turned the heart of the king o
 
 Next: Ezra Chapter 7
 
+## 6:22 :: poole
+The heart of the king of Assyria, i.e. of the king of Persia, which was now king of Assyria also, or emperor of that vast and famous Assyrian empire; which was first subdued by the king of Babylon, who therefore is somewhere called the Assyrian; and for the same reason the Persian monarch is here so called emphatically, to note the great power and goodness of God in turning the hearts of these great monarchs, whose predecessors had been the chief persecutors and oppressors of God’s people.
+
+## 6:22 :: barnes
+The king of Assyria - i. e., Darius. Assyria had so long been the great monarchy of western Asia that the sacred writers continue the title to those who had inherited the old Assyrian power, as first to the Babylonians 2Ki 23:29, and secondly to the Persians. With similar inexactness we find Herodotus calling Cyrus “king of the Medes.”
+
+## 6:22 :: clarke
+Verse 22. Turned the heart of the king of Assyria] I am of Calmet's mind, that king of Assyria is here put for king of Persia. Cyrus and his successors possessed all the rights and estates of the ancient kings of Assyria, and therefore the same monarch may be styled king of Assyria as well as king of Persia.
+
+DARIUS had a very high character, as a wise, just, and merciful prince. To strengthen his title to the crown, he married two of the daughters of Cyrus, and, no doubt, to show his affection to this family, he the more cheerfully confirmed the edict which Cyrus had made in favour of the Jews.
+
+## 6:22 :: trapp
+Ezra 6:22 And kept the feast of unleavened bread seven days with joy: for the LORD had made them joyful, and turned the heart of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel.
+
+Ver. 22. And kept the feast of unleavened bread] See 1 Corinthians 7:8 Exodus 12:35, with the notes.
+
+Seven days] This began on the fifteenth day, and lasted till the one and twentieth day, Numbers 28:16-17 Exodus 34:25.
+
+With joy] {See Trapp on "Ezra 6:16"}
+
+For the Lord had made them joyful] Given them cause of joy, and a heart enlarged accordingly, a mind right set for the purpose. St James’s word, ευθυμειν, James 5:13, shows that all true mirth is from the rectitude of a man’s mind, which God only giveth.
+
+And turned the heart of the king] It is he alone that gives favour, that frameth men’s opinions and affections, that maketh a good man’s enemies to be at peace with him.
+
+To strengthen their hands] As Ezra 6:8. And this did more ennoble him than all his warlike achievements.
+
+## 6:22 :: wesley
+Joyful - He had given them both cause to rejoice, and hearts to rejoice. God is the fountain whence all the streams of true joy flow. Of Assyria - Of the king of Persia, who was now king of Assyria also, here so called emphatically, to note the great power and goodness of God in turning the hearts of these great monarchs, whose predecessors had been the chief persecutors and oppressors of God's people.
+
 ## 7:1 :: geneva
 (a) The Hebrews write that many of the kings of Persia were called by this name, as Pharaoh was a common name to the kings of Egypt and Caesar to the Romans emperors.
 
@@ -1279,8 +3370,71 @@ Ezra the son of Seraiah; the high priest slain by Nebuchadnezzar Jeremiah 52:24,
 ## 7:1 :: keil_delitzsch
 Ezr 7:1-10 form the introduction to the narrative which follows of Ezra's return to Jerusalem and his ministry there, and speak in general terms of himself and his arrival at Jerusalem with a band of exiles. They are followed, vv. 11-26, by a copy of the royal commission, and a thanksgiving, Ezr 7:27, Ezr 7:28, on the part of Ezra, for the mercy of God bestowed upon him. Ezr 7:1-6 What follows is slightly combined with the former occurrences by the formula "after these things," without any more exact chronological definition; comp. Gen 15:1; Gen 22:1, and elsewhere. Between the dedication of the temple in the sixth year of Darius and the arrival of Ezra in Jerusalem, a period of fifty-seven years had elapsed. "In the reign of Artachshasta king of Persia, went up Ezra," etc. The verb of the subject עזרא does not follow till Ezr 7:6, where, after the interposition of the long genealogy, Ezr 7:1-5, the distant subject is again taken up in עזרא הוּא. It is all but universally agreed that Artaxerxes Longimanus is intended by ארתּחשׁסתּא; the explanation of this appellation as Xerxes in Joseph. Antiq. xi. 5. 1, for which Fritzsche (on 1 Esdr. 8:1) has recently decided, being a mere conjecture on the part of that not very critical historian. The fact that the Artachshasta of the book of Nehemiah (Neh 1:1; Neh 5:14; Neh 13:6) can be no other than Artaxerxes, is decisive of this point: for in Neh 13:6 the thirty-second year of Artachshasta is mentioned; while according to Neh 8:9; Neh 12:26, Neh 12:36, Ezra and Nehemiah jointly exercised their respective offices at Jerusalem. (Note: Very superficial are the arguments, and indeed the whole pamphlet, Etude Chronologique des livres d'Esdras et de Nhmie, Paris 1868, p. 40, etc., by which F. de Saulcy tries to show that the Artachshasta of Ezra 7 and of Nehemiah is Artaxerxes II (Mnemon).) Ezra is called Ben Seraiah, whose pedigree is traced to Eleazar the son of Aaron; Seraiah the son of Azariah, the son of Hilkiah, was the father of Josedec the high priest carried into captivity (Ch1 6:14, etc.), and was himself the high priest whom Nebuchadnezzar slew at Riblah (Kg2 25:18-21). Between the execution of Seraiah in the year 588 and the return of Ezra from Babylon in 458 b.c., there is a period of 130 years. Hence Ezra could have been neither the son nor grandson of Seraiah, but only his great or great-great-grandson. When we consider that Joshua, or Jeshua (Ezr 2:2), the high priest who returned from Babylon with Zerubbabel, was the grandson of Seraiah, we cannot but regard Ezra, who returned thence 78 years later, as a great-great-grandson of Seraiah. Moreover, we are justified in inferring from the fact that Ezra is not, like Joshua, designated as Ben Josedech, that he did not descend from that line of Seraiah in which the high-priestly dignity was hereditary, but from a younger son, and hence that his immediate ancestors were not (though his forefathers from Seraiah upwards were) of high-priestly descent. Hence the names of Ezra's ancestors from Seraiah up to Aaron (Ezr 7:1-5) agree also with the genealogy of the high-priestly race (Ch1 6:4-14), with the one deviation that in Ezr 7:3, between Azariah and Meraioth, six members are passed over, as is frequently the case in the longer genealogies, for the sake of shortening the list of names. - In v. 6 Ezra, for the sake of at once alluding to the nature of his office, is designated בת מהיר סוף ר, a scribe skilful in the law of Moses. The word סופר means in older works writer or secretary; but even so early as Jer 8:8 the lying pen of the ספרים is spoken of, and here therefore סופר has already attained the meaning of one learned in the Scripture, one who has made the written law a subject of investigation. Ezra is, however, the first of whom the predicate הסּופר, ὁ γραμματεύς, is used as a title. He is so called also in the letter of Artaxerxes (Ezr 7:11), because he is said (Ezr 7:9) to have applied his heart to seek out and to do the law of the Lord, and to teach in Israel statutes and judgment, i.e., because he had made the investigation of the law, for the sake of introducing the practice of the same among the congregation, his life-task; and the king granted him all his desire, according to the hand of the Lord his God upon him. The peculiar expression עליו אלהיו יהוה כּיד which is found only here and in Ezr 7:9, Ezr 7:28, Ezr 8:18; Neh 2:8, Neh 2:18, and in a slightly altered guise in Ezr 8:22, Ezr 8:31, "according to the good hand of his God, which was over him," means: according to the divine favour or divine care arranging for him; for the hand of God is הטּובה, the good (Ezr 7:9, and Ezr 8:18), or לטובה, Ezr 8:22. בּקּשׁה, the desire, request, demand, occurs only here and in the book of Esther. Ezr 7:7-10 With Ezra went up a number of Israelites, priests, and Levites. מן partitive: a part of the whole. That they went up with Ezra appears from the context, and is expressly stated both in the royal edict (Ezr 7:13) and in the further description of the expedition (Ezr 7:28, Ezr 8:1). They went up in the seventh year of Artaxerxes, and reached Jerusalem in the fifth month of that year. - In Ezr 7:8 Ezra is again, as in Ezr 7:6, the subject of the sentence; the intervening seventh verse being really only in apposition with Ezr 7:6. - In Ezr 7:9 the time occupied by the journey is more precisely defined; כּי is explanatory. Namely, on the first day of the first month, he had appointed the journey from Babylon, etc. The Keri יסד הוּא can only mean, ipsum erat fundamentum profectionis, as J. H. Mich. after R. Sal. explains it, for יסד is pointed as the construct state. The departure of the expedition from the place of meeting occurred, according to Ezr 8:31, on the twelfth day of the first month. Since, however, they encamped three days there, making the final preparations for their journey, eleven days might easily elapse between the period when the whole caravan had assembled, and the day of actual departure. The Keri offers no appropriate signification; for since הוּא can only be taken for the subject, and הם יסד for the predicate, the sentence would contain an anacoluthon. To translate הוּא by ipsum cannot be justified by the usages of the language, for there is no such emphasis on יסד as to cause הוּא to be regarded as an emphatic reference to the following noun. יסד must be pointed יסד or יסּד, as the third pers. perf. Kal or Piel, meaning to arrange, to appoint, and הוּא referred to Ezra. On הטּובה אלהיו כּיד, comp. Ezr 7:6. The hand of his God graciously arranged for him, for he had prepared his heart to seek and to do the law of Jahve, i.e., to make the law of God his rule of action. לבבו הכין, like Ch2 12:14; Ch2 19:3; Ch2 30:19. To teach in Israel statutes and judgments, as both are prescribed in the law of God.
 
+## 7:1 :: poole
+Artaxerxes; the same of whom he speaks Ezr 6:14. The son of Seraiah, i.e. his grandson. Here are divers persons omitted for brevity sake, which may be supplied out of 1Ch 6; 1Ch 7; 1Ch 8; 1Ch 9.
+
+## 7:1 :: barnes
+After these things - The words mark an interval of 57 years; if, with most commentators, we take Artaxerxes to be Longimanus. See the introduction to the Book of Ezra. Three kings named Artaxerxes, the Greek rendering of the Hebrew Artakhshasta, and the Persian Artakhshatra, ruled over Persia, namely,: Longimanus, Mnemon, and Ochus. The evidence is in favor of the first being meant here: he was the grandson of Darius Hystaspis, Jeshua’s contemporary.
+
+The genealogy of Ezra here is incomplete. The time between the Exodus and Ezra must have exceeded one thousand years, and cannot have been covered by 16 generations. One gap may be filled up from 1Ch 6:7-10, which supplies six names between Meraioth and Azariah Ezr 7:3 : another gap probably occurs between Seraiah Ezr 7:1 and Ezra himself; since Seraiah appears to be the high priest of Zedekiah’s time (marginal reference), who lived at least 130 years before Ezra. Three or four names are probably missing in this place. Another name (Meraioth) may be supplied from 1Ch 9:11, between Zadok and Ahitub Ezr 7:2. These additions would produce 27 generations - a number nearly sufficient - instead of 16 generations.
+
+## 7:1 :: clarke
+CHAPTER VII
+
+In the seventh year of Artaxerxes, king of Persia, Ezra goes up
+
+to Jerusalem; and with him certain of the priests, Levites,
+
+porters, and Nethinim: his character, 1-10.
+
+The letter and decree of Artaxerxes in behalf of the Jews,
+
+11-26.
+
+Ezra's thanksgiving to God for these mercies, 27, 28.
+
+NOTES ON CHAP. VII
+
+Verse 1. In the reign of Artaxerxes] This was Artaxerxes Longimanus, the seventh of whose reign chronologers place A.M. 3547, sixty-eight years after Cyrus had sent back Zerubbabel. - Calmet. See the introduction.
+
+Son of Seraiah] Either this could not have been Seraiah the high priest, who had been put to death by Nebuchadnezzar one hundred and twenty-one years before this time, or the term son here must signify only his descendants, or one of his descendants. Were it otherwise, Ezra must now be at least one hundred and twenty-two years of age, supposing him to have been born in the year of his father's death; if, indeed Seraiah the high priest was his father; but this is evidently impossible. In this place there are only sixteen generations reckoned between Ezra and Aaron, but in 1Ch 6:3; Ezra 6:4, c., there are not less than twenty-two. We must therefore supply the deficient generations from the above place, between Amariah son of Meraioth, 1Ch 6:7, and Azariah the son of Johanan, 1Ch 6:10. There are other discrepancies relative to genealogies in these historical books which it would be useless to investigate. On these differences much has been already said in different parts of this comment.
+
+## 7:1 :: trapp
+Ezra 7:1 Now after these things, in the reign of Artaxerxes king of Persia, Ezra the son of Seraiah, the son of Azariah, the son of Hilkiah,
+
+Ver. 1. Now after these things] After that Zerubbabel had done his part in building the altar and temple, Ezra (according to the notation of his name) began his, and became a singular helper of the afflicted Church of God, as appeareth in this chapter, and those that follow.
+
+In the reign of Arlaxerxes] sc. Longimanus, Esther’s son, and the same that thirteen years after sent Nehemiah to Jerusalem, Nehemiah 2:1; Nehemiah 2:11, while Ezra was yet alive, Nehemiah 8:1.
+
+Ezra the son of Seraiah] That is, the grandson: for Seraiah was slain when Jerusalem was last taken, 2 Kings 25:18; 2 Kings 25:21.
+
+## 7:1 :: wesley
+Artaxerxes - The same of whom he speaks, chap.6:14. The son - His grand - son. Here are divers persons omitted for brevity sake, which may be supplied out of 1 Chron. 6, 7, 8, 9, 10, 11. Ezra was not himself the high priest; but he was nearly related to him.
+
+Editorial note: The 1765 edition gives the numbers above. Poole’s 1683 and 1688 editions distinguish chapter 6 from verses 7–11. For the missing generations, see 1 Chronicles 6:7–11.
+
+## 7:2 :: trapp
+Ezra 7:2 The son of Shallum, the son of Zadok, the son of Ahitub,
+
+Ver. 2. The son of Shallum] See 1 Chronicles 6:7-10. Of those two Books of Chronicles this same Ezra is held to be the penman: and it is not improbable.
+
+## 7:3 :: trapp
+Ezra 7:3 The son of Amariah, the son of Azariah, the son of Meraioth,
+
+Ver. 3. The son of Meraioth] Here is a great leap: six of Ezra’s ancestors (likely for brevity sake) being overskipped.
+
+## 7:4 :: trapp
+Ezra 7:4 The son of Zerahiah, the son of Uzzi, the son of Bukki,
+
+Ver. 4. The son of Zerahiah, &c.] These might be (as one saith of Jesse the father of David) Viri boni et honesti, minus tamen clari, good men, but obscure.
+
 ## 7:5 :: geneva
 (b) Ezra traces his family till he comes to Aaron, to prove that he came from him.
+
+## 7:5 :: trapp
+Ezra 7:5 The son of Abishua, the son of Phinehas, the son of Eleazar, the son of Aaron the chief priest:
+
+Ver. 5. The son of Aaron the chief priest] Ezra then was ex genere pontificio (as those, Acts 4:5) non tamen pontifex. The title of chief priest is never given unto him.
 
 ## 7:6 :: geneva
 (c) He shows here what a scribe is, who had charge to write the law and to expound it. Whom Mark calls a scribe, Mr 12:28, Matthew and Luke called a lawyer or doctor of the law, Mt 22:35, Lu 10:25.
@@ -1299,12 +3453,57 @@ This Ezra . . . was a ready scribe in the law of Moses--The term "scribe" does n
 
 the king granted him all his request--left Babylon entrusted with an important commission to be executed in Jerusalem. The manner in which he obtained this office is minutely related in a subsequent passage. Here it is noticed, but with a pious acknowledgment of the divine grace and goodness which disposed the royal mind in favor of Ezra's patriotic objects. The Levites, &c., did not go at that time, but are mentioned here by anticipation.
 
+## 7:6 :: poole
+Ezra went up from Babylon, with the king’s consent and commission.
+
+A ready scribe, i.e. a learned and expert doctor; for in that sense the word scribe is oft used, as Jer 8:8; Mat 7:29; Mat 17:10; 23:2,13; Mr 12:28, compared with Mat 22:35,36.
+
+According to the hand of the Lord his God upon him, i.e. by the grace and favour of God so disposing the heart of the king.
+
+## 7:6 :: barnes
+A ready scribe - Or, “a ready writer” Psa 45:1. The professional scribe was well known in Egypt from an early date (see Gen 39:4 note); and under David and his successors “scribes” were attached to the court as the king’s secretaries (2Sa 8:17; 2Sa 20:25; 2Ki 12:10, etc.). It was scarcely, however, until the time of the captivity that the class to which Ezra belonged arose. The “scribes” of this time, and of later Jewish history, were students, interpreters, and copiers of the Law (see the marginal references and Jer 8:8). They retained the knowledge of the old dialect, which was being rapidly superseded by a new one. The emphatic application of the title “the scribe” to Ezra marks the high honor in which the office was now held. Its glories eclipsed those of the priesthood.
+
+The hand of the Lord ... upon him - The use of this phrase in a good sense is rare elsewhere (compare 1Ki 18:46), but is a favorite one with both Ezra and Nehemiah (see the marginal references; Neh 2:8, Neh 2:18).
+
+## 7:6 :: clarke
+Verse 6. A ready scribe] סופר מחיר sopher machir does not merely signify a speedy writer or an excellent penman, but one who was eminently skilful in expounding the law. In this sense the word γραμματευς, scribe, is repeatedly used in the New Testament, and we find that both in the Old and New Testament it had the same signification. The Syriac gives the sense of the word by translating [Persian] sophro chocimo, a wise scribe, or expounder.
+
+## 7:6 :: trapp
+Ezra 7:6 This Ezra went up from Babylon; and he [was] a ready scribe in the law of Moses, which the LORD God of Israel had given: and the king granted him all his request, according to the hand of the LORD his God upon him.
+
+Ver. 6. This Ezra went up from Babylon] Together with many others, who were moved thereunto by his example and authority. He was (as one saith of Tiberius) imperio magnus, exemplo maior. Great men are looking glasses, according to which most men dress themselves; let them look to it, therefore, and shine as lamps.
+
+And he was a ready scribe] Or a nimble textman: his office was to write out copies of the law, and to interpret it. He wrote (say some) the Hebrew Bible out in Chaldee letters (the same that we now call Hebrew, the ancient Hebrew characters remained with the Samaritans) for the use of his countrymen returned out of Chaldea. He first ordained (say others) the vowels, accents, and Masoreth. A great scholar he was, and excellently well seen in the learning of Scripture: to which all other skill is but straminea candela, a rush candle, a small light, that serveth but to light men into utter darkness. Be wise be learned, saith the Psalmist; but in addition serve the Lord with fear, kiss the Son, &c., Psalms 2:12 otherwise ye may be as learned as Varro, that general scholar; as Albertus Magnus, quem nihil penitus fugit, omnia perfecte novit, who knew whatsoever was knowable, as one saith of him or as Tostatus (otherwise called Abulensis), qui omnium scientiarum doctrinarumque arca fuit et emporium, saith Bonosius, that writes his life who was a living library; and yet ye may perish everlastingly. The Jews called their learned men Scribes, as the Persians did theirs Magi the French, Druids; the Indians, Brahmans &c. But he that is not a scribe instructed, and instructing others, to the kingdom of heaven Matthew 13:52, shall hear, "Where is the wise? where is the scribe? where is the disputer of this world?" 1 Corinthians 1:20, Sapientes sapienter in infernum descendent The wise, wisely descend into hell. (Aug.).
+
+Which the Lord God of Israel had given] The moral law, with his own immediate mouth (so that he might say with Joseph, Genesis 45:12, "Behold, your eyes see, that it is my mouth that speaketh unto you"), the other laws he ordained by angels in the hand of a Mediator, i.e. of Moses, Galatians 3:19. Hence Josephus calleth the Jewish polity a theocracy; and Prosper thinketh that they were called Judaei, because they received ius Dei, the Law from God. But we can give a better derivation from the Hebrew, viz. Jews, i.e. confessors, such as were those above, Ezra 5:11.
+
+And the king granted him all his request] Giving him more and greater things than he dared desire. So great facility and flexibleness found he in this king, that he needed only to ask, and give thanks; as it is said of Tiberius, that he never denied his favourite Sejanus anything; but often prevented his request, and avowed that be deserved much more.
+
+According to the hand of the Lord his God upon him] i.e. His sweet and singular providence, ever watching over, and working for those that are good, 2 Chronicles 19:11. Such may well sit and sing as one did once,
+
+Una est in trepida mihi re medicina, Iehovae
+
+Cor patrium, Os verax, omnipotensque Manus.
+
+## 7:6 :: wesley
+Went - With the king's consent and commission. Scribe - A learned and expert doctor. The Jews say, he collected and collated all the copies of the law, and published an accurate edition of it, with all the books that were given by Divine inspiration, and so made up the canon of the Old Testament. Moses in Egypt, and Ezra in Babylon, were wonderfully fitted for eminent service to the church. According, &c. - By the favour of God so disposing the heart of the king.
+
 ## 7:7 :: gill
 And there went up some of the children of Israel,.... Perhaps some of the ten tribes, as well as others of the tribes of Judah and Benjamin; who, notwithstanding the edict of Cyrus, chose to remain in Babylon, and in the countries of it, until they saw how things would go in Judea; and hearing that the temple was finished, and that those that had returned had built them houses in their several cities, and prospered, thought fit to return also:
 
 and of the priests, and the Levites, and the singers, and the porters, and the Nethinims, unto Jerusalem; to take their places, and execute their offices in the temple now built; for of the Levites especially, some of which were singers, and others porters, and of the Nethinims, there were but few that went up with Zerubbabel: now this journey of theirs was taken
 
 in the seventh year of Artaxerxes the king; that is, of Darius Artaxerxes, and this was the year after the temple was finished: though it is thought by many learned men, and not without some show of reason, that Artaxerxes Longimanus is meant.
+
+## 7:7 :: poole
+This is here related in the general, but how he procured this is particularly related hereafter.
+
+## 7:7 :: trapp
+Ezra 7:7 And there went up [some] of the children of Israel, and of the priests, and the Levites, and the singers, and the porters, and the Nethinims, unto Jerusalem, in the seventh year of Artaxerxes the king.
+
+Ver. 7. And there went up some of the children of Israel] And but some; for many chose rather to continue in the land of their captivity, though God by his prophets, and the king by his proclamation, had cried out, "Ho, ho, come forth," &c. "Deliver thyself, O Zion, that dwellest with the daughter of Babylon," Zechariah 2:6-7; {See Trapp on "Zechariah 2:6"}{see Trapp on "Zechariah 2:7"}
+
+And the Nethininms] {See Trapp on "Ezra 2:43"}
 
 ## 7:8 :: geneva
 (d) That contained part of July and part of August. (e) Of king Darius.
@@ -1315,12 +3514,28 @@ And he came to Jerusalem in the fifth month,.... With the above company; this wa
 ## 7:8 :: jfb
 he came to Jerusalem in the fifth month--that is, corresponding to the end of our July or beginning of our August. As he left Babylon on the Jewish New Year's Day (Ezr 7:9), the journey must have occupied not less than four months (a long period), but it was necessary to move at a slow pace and by short, easy stages, as he had to conduct a large caravan of poor people, including women, children, and all their household gear (see on Ezr 8:24).
 
+## 7:8 :: clarke
+Verse 8. He came to Jerusalem in the fifth month] From the following verse we learn that Ezra and his company set off from Babylon on the first day of the first month, and thus we find they were upwards of four months on their journey. They could not travel fast, as they were a great company, composed in part of the aged and infirm, besides multitudes of women and children. They appear also to have taken a circuitous route. See on Ezr 8:24-32,
+
+## 7:8 :: trapp
+Ezra 7:8 And he came to Jerusalem in the fifth month, which [was] in the seventh year of the king.
+
+Ver. 8. And he came to Jerusalem in the fifth month] So that they were four months in coming; and that which upheld them was, that they should shortly see the face of God in Zion, Psalms 84:7. Popish pilgrims, though they have many a weary step, and meet with much hardship, besides loss of their estates, yet satisfy themselves in this, We have what we came for, viz. the sight of some dumb idol. What then should not we do or suffer to see God in his ordinances, in holy assemblies!
+
 ## 7:9 :: gill
 For upon the first day of the first month began he to go up from Babylon,.... The month Nisan, answering to part of March and part of April; this was New Year's day:
 
 and on the first day of the fifth month came he to Jerusalem; the first of the month Ab, as in the preceding verse; so that he was just four months on his journey:
 
 according to the good hand of his God upon him; his power and providence, which gave him and his company health and strength, supplied them with everything necessary, directed, protected, and defended them, and brought them in safety to their journey's end.
+
+## 7:9 :: barnes
+The direct distance of Babylon from Jerusalem is about 520 miles; and the circuitous route by Carchemish and the Orontes valley, which was ordinarily taken by armies or large bodies of men, is about 900 miles. The time occupied in the journey is long, and is perhaps to be accounted for by the dangers alluded to in Ezr 8:22, Ezr 8:31.
+
+## 7:9 :: trapp
+Ezra 7:9 For upon the first [day] of the first month began he to go up from Babylon, and on the first [day] of the fifth month came he to Jerusalem, according to the good hand of his God upon him.
+
+Ver. 9. According to the good hand of his God upon him] {See Trapp on "Ezra 7:6"} In all thy ways acknowledge God, and he shall direct thy paths, Proverbs 3:6. Commit thy way unto the Lord, trust also upon him, and he shall bring it to pass, Psalms 37:5. Holy Ezra had experimented all this (as also had Eliezer, Genesis 24:56), and therefore ascribeth his good success to God’s good providence.
 
 ## 7:10 :: gill
 For Ezra had prepared his heart to seek the law of the Lord,.... To attain to the knowledge of it, that he might be master of it, and expert in it, and know what was not to be done, and what to be done; he had set his heart upon this, bent his studies this way, and taken a great deal of pains in searching into it, in reading of it, and meditating on it:
@@ -1331,6 +3546,30 @@ to teach in Israel statutes and judgments: and therefore it was not only necessa
 
 ## 7:10 :: jfb
 Ezra had prepared his heart to seek the law of the Lord, &c.--His reigning desire had been to study the divine law--its principles, institutions, privileges, and requirements; and now from love and zeal, he devoted himself, as the business of his life, to the work of instructing, reforming, and edifying others.
+
+## 7:10 :: poole
+Ezra had prepared his heart, or, directed, &c., i.e. he had set his mind and affections upon it, and made it his chief design and business.
+
+To seek the law, i.e. to search and find out the true sense and meaning of it, and thence to learn what sins or errors were to be reformed, and what duties were to be performed.
+
+And to teach in Israel. The order of things in this verse is very observable; first he endeavours to understand God’s law and word, and that not for curiosity or ostentation, but in order to practice; next he conscientiously practiseth what he did understand, which made his doctrine much more effectual; and then he earnestly desires and labours to instruct and edify others, that they also might know and do it.
+
+## 7:10 :: clarke
+Verse 10. Ezra had prepared his heart] Here is a fine character of a minister of God: He prepares, הכין hechin, he fixes, purposes, and determines, לבבו lebabo, with his heart - with all his powers and affections, to seek the law of God, and to do it himself, that he may be properly qualified to teach its statutes and judgments to Israel.
+
+## 7:10 :: trapp
+Ezra 7:10 For Ezra had prepared his heart to seek the law of the LORD, and to do [it], and to teach in Israel statutes and judgments.
+
+Ver. 10. For Ezra had prepared his heart] Which, without due preparation, would not have been drawn to any good. See 1 Samuel 7:3 Job 11:13 Amos 4:12. An instrument must be tuned ere it can be played upon; sour wines need good sweetening.
+
+To seek the law of the Lord] To dive into the very bosom and bottom of it. Qui nucleum vult, nucem frangat. The Rabbis have a saying, that there is a mountain of sense hanging upon every tittle of God’s law.
+
+And to do it] His knowledge and practice ran parallel, and mutually transfused warmth into one another. He was not of those orators blamed by Diogenes, for that they studied bene dicere, non bene facere, to speak commendably, but not to live accordingly. He knew well that his forefathers (the high priests) had pomegranates for savour as well as bells for sound.
+
+And to teach in Israel] He knew the truth of that Hebrew proverb, Lilmod Lelammed, Men must therefore learn, that they may teach others, and not bury their talents, lest the canker of their great skill prove a swift witness one day against them.
+
+## 7:10 :: wesley
+To teach - The order of things in this verse is very observable; first he endeavours to understand God's law and word, and that not for curiosity or ostentation, but in order to practice: next he consciously practises what he did understand, which made his doctrine much more effectual: and then he earnestly desires and labours to instruct others, that they also might know and do it.
 
 ## 7:11 :: henry
 We have here the commission which the Persian emperor granted to Ezra, giving him authority to act for the good of the Jews; and it is very ample and full, and beyond what could have been expected. The commission runs, we suppose, in the usual form: Artaxerxes, King of kings. This however is too high a title for any mortal man to assume; he was indeed king of some kings, but to speak as if he were king of all kings was to usurp his prerogative who hath all power both in heaven and in earth. He sends greeting to his trusty and well-beloved Ezra, whom he calls a scribe of the law of the God of heaven (Ezr 7:12), a title which (it seems by this) Ezra valued himself by, and desired no other, no, not when he was advanced to the proconsular dignity. He reckoned it more his honour to be a scribe of God's law than to be a peer or prince of the empire. Let us observe the articles of this commission. I. He gives Ezra leave to go up to Jerusalem, and as many of his countrymen as pleased to go up with him, Ezr 7:13. He and they were captives, and therefore they would not quit his dominions without his royal license. II. He gives him authority to enquire into the affairs of Judah and Jerusalem, Ezr 7:14. The rule of his enquiry was to be the law of his God, which was in his hand. He must enquire whether the Jews, in their religion, had and did according to that law - whether the temple was built, the priesthood was settled, and the sacrifices were offered conformably to the divine appointment. If, upon enquiry, he found any thing amiss, he must see to get it amended, and, like Titus in Crete, must set in order the things that were wanting, Tit 1:5. Thus is God's law magnified and made honourable, and thus are the Jews restored to their ancient privilege of governing themselves by that law, and are no longer under the statutes that were not good, the statutes of their oppressors, Eze 20:25. III. He entrusts him with the money that was freely given by the king himself and his counsellors, and collected among his subjects, for the service of the house of God, Ezr 7:15, Ezr 7:16. 1. Let this be taken notice of, (1.) To the honour of God, as the one only living and true God;' for even those that worshipped other gods were so convinced of the sovereignty of the God of Israel that they were willing to incur expenses in order to recommend themselves to his favour. See Psa 45:12; Psa 68:26. (2.) To the praise of this heathen king, that he honoured the God of Israel though his worshippers were a despicable handful of poor men, who were not able to bear the charges of their own religion and were now his vassals, and that, though he was not wrought upon to quit his own superstitions, yet he protected and encouraged the Jews in their religion, and did not only say, Be you warmed, and be you filled, but gave them such things as they needed. (3.) To the reproach of the memory of the wicked kings of Judah. Those that had been trained up in the knowledge and worship of the God of Israel, and had his law and his prophets, often plundered and impoverished the temple; but here a heathen prince enriched it. Thus afterwards the gospel was rejected by the Jews, but welcomed by the Gentiles. See Rom 11:11, Through their fall salvation has come to the Gentiles. Act 13:46. 2. We are here told that Ezra was entrusted, (1.) To receive this money and to carry it to Jerusalem; for he was a man of known integrity, whom they could confide in, that he would not convert to his own use the least part of that which was given to the public. We find Paul going to Jerusalem upon such an errand, to bring alms to his nation and offerings, Act 24:17. (2.) To lay out this money in the best manner, in sacrifices to be offered upon the altar of God (Ezr 7:17), and in whatever else he or his brethren thought fit (Ezr 7:18), with this limitation only that it should be after the will of their God, which they were better acquainted with than the king was. Let the will of our God be always our rule in our expenses, and particularly in what we lay out for his service. God's work must always be done according to his will. Besides money, he had vessels also given him for the service of the temple, Ezr 7:19. Cyrus restored what of right belonged to the temple, but these were given over and above: thus it receiveth its own with usury. These he must deliver before the God of Jerusalem, as intended for his honour, there where he had put his name. IV. He draws him a bill, or warrant rather, upon the treasurers on that side the river, requiring them to furnish him with what he had occasion for out of the king's revenues, and to place it to the king's account, Ezr 7:20, Ezr 7:22. This was considerately done; for Ezra, having yet to enquire into the sate of things, knew not what he should have occasion for and was modest in his demand. It was also kindly done, and evinced a great affection to the temple and a great confidence in Ezra. It is the interest of princes and great men to use their wealth and power for the support and encouragement of religion. What else are great revenues good for but that they enable men to do much good of this kind if they have but hearts to do it? V. He charges him to let nothing be wanting that was requisite to be done in or about the temple for the honour of the God of Israel. Observe, in this charge (Ezr 7:23), 1. How honourably he speaks of God. He had called him before the God of Jerusalem; but here, lest it should be thought that he looked upon him as a local deity, he calls him twice, with great veneration, the God of heaven. 2. How strictly he eyes the word and law of God, which, it is likely, he had read and admired: "Whatsoever is commanded by your God" (whose institutions, though he wrote himself King of kings, he would not presume in the least iota or tittle to alter or add to) "let it be done, let it be diligently done, with care and speed." And, 3. How solicitously he deprecates the wrath of God: Why should there be wrath against the realm? The neglect and contempt of religion bring the judgments of God upon kings and kingdoms; and the likeliest expedient to turn away his wrath, when it is ready to break out against a people, is to support and encourage religion. Would we secure our peace and prosperity? Let us take care that the cause of God be not starved. VI. He exempts all the ministers of the temple from paying taxes to the government. From the greatest of the priests to the least of the Nethinim, it shall not be lawful for the king's officers to impose that toll, tribute, or custom upon them, which the rest of the king's subjects paid, Ezr 7:24. This put a great honour upon them as free denizens of the empire, and would gain them respect as favourites of the crown; and it gave them liberty to attend their ministry with more cheerfulness and freedom. We suppose it was only what they needed for themselves and their families, and the maintenance of their ministry, that was hereby allowed to come to them custom-free. If any of them should take occasion from this privilege to meddle in trade and merchandise, they justly lost the benefit of it. VII. He empowers Ezra to nominate and appoint judges and magistrates for all the Jews on that side the river, Ezr 7:25, Ezr 7:26. It was a great favour to the Jews to have such nobles of themselves, and especially to have them of Ezra's nomination. 1. All that knew the laws of Ezra's God (that is, all that professed the Jewish religion) were to be under the jurisdiction of these judges, which intimates that they were exempted from the jurisdiction of the heathen magistrates. 2. These judges were allowed and encouraged to make proselytes: Let them teach the laws of God to those that do not know them. Though he would not turn Jew himself, he cared not how many of his subjects did. 3. They were authorized to enforce the judgments they gave, and the orders they made, conformable to the law of God (which was hereby made the law of the king), with severe penalties - imprisonment, banishment, fine, or death, according as their law directed. They were not allowed to make new laws, but must see the laws of God duly executed; and they were entrusted with the sword in order that they might be a terror to evil doers. What could Jehoshaphat, or Hezekiah, or David himself, as king, have done more for the honour of God and the furtherance of religion?
@@ -1347,6 +3586,17 @@ this is the copy of the letter that the king Artaxerxes gave--The measure which 
 
 ## 7:11 :: keil_delitzsch
 The commission given by Artachshasta to Ezra (Ezr 7:11), with a short postscript by Ezra (Ezr 7:27 and Ezr 7:28). - Ezr 7:11 The introductory title, "This is the copy of the letter," On פּרשׁגן, comp. Ezr 4:11, and on נשׁתּון, Ezr 4:7. Ezra is here, as also in the letter itself, Ezr 7:12, Ezr 7:21, and in Neh 8:9; Neh 12:26, called only הסּופר הכּהן, the priest, the scribe; in other places we find merely one title or the other: either the priest, Neh 10:10, Neh 10:16, Neh 8:2; or the scribe, Neh 8:4, Neh 8:13; Neh 12:36. To designate him according to his rank, as the priest, seems to have subsequently become more customary; hence in the first book of Esdras he is constantly called ὁ Ἱιερεύς. הסּופר is explained by the addition וגו דּברי ספר, scribe of the words of the law of Jahve and of His statutes to Israel, i.e., the scribe, whose investigations referred to the law of God. More briefly in Ezr 7:12 and Ezr 7:21 : scribe of the law. Ezr 7:12-13 The letter containing the royal commission is given in the Chaldee original. It is questionable what explanation must be given to גּמיר in the title. If it were the adjective belonging to דּתא ספר, we should expect the emphatic state גּמירא. Hence Bertheau combines it with the following וּכענת as an abbreviation, "completeness, etc.," which would signify that in the royal commission itself this introductory formula would be found fully given, and that all the words here missing are represented by וּכענת. This would be, at all events, an extremely strange expression. We incline to regard גּמיר as an adverb used adjectively: To the scribe in the law of God perfectly, for the perfect scribe, etc., corresponding with the translation of the Vulgate, doctissimo. The commission begins with an order that those Israelites who desire to go to Jerusalem should depart with Ezra, because the king and his seven counsellors send him to order matters in Judah and Jerusalem according to the law of God, and to carry thither presents and free-will offerings as a contribution towards the sacrifices, and other matters necessary for the worship of God, Ezr 7:13. "By me is commandment given," as in Ezr 6:8. למהך...כּל־מתנדּב: Every one of the people of Israel in my kingdom, who shows himself willing to go up to Jerusalem, let him go up with thee. On יהך and the infin. מהך, comp. Ezr 5:5. Ezr 7:14 "Forasmuch as thou (art) sent by the king and his seven counsellors to inquire (to institute an inquiry) concerning Judah and Jerusalem, according to the law of thy God, which is in thy hand," i.e., which thou handlest or possessest and understandest. The seven counsellors of the king formed the supreme court of the realm; see remarks on Est 1:14. It is obvious from the context that שׁליח must be completed by אנתּ, for it is evidently Ezra who is addressed both in what precedes and follows. על בּקּרה, to inquire concerning (the condition of) Judah, i.e., concerning the religious and civil relations of the Jewish community, to arrange them in conformity with the divine law. Ezr 7:15-16 "To carry the silver and gold which the king and his counsellors have freely offered to the God of Israel, whose habitation is at Jerusalem, and all the silver and gold which thou shalt obtain in all the province of Babylon, with the free-will offering of the people and the priests, willingly offering for the house of their God at Jerusalem." Three kinds of offerings for the temple are here spoken of: 1st, the gifts of the king and his counsellors for the service of the God of Israel; 2nd, the gold and the silver that Ezra should obtain in the province of Babylon, i.e., by the collection which he was consequently empowered to make among the non-Israelite population of Babylon; 3rd, the free-will offerings of his fellow-countrymen. התנדּבוּת is an abstract formed from the infin. Hithpael: the freely given. The participle מתנדּבין (not in the stat. emph. i.e., without an article) is but slightly connected, in the sense of, if they, or what they, may freely offer. Ezr 7:17-18 The application of these contributions. דּנה כּל־קבל, for this very reason, sc. because furnished by the king and his counsellors, and by the heathen and Israelite inhabitants of Babylon, thou shalt diligently buy with this money bullocks, rams, lambs, with their meat-offerings and their drink-offerings (the meat and drink offerings pertaining by the law, Num 15:1, etc., to the sacrifices), and offer them upon the altar ... The Pael תּקרב instead of the Aphel, Ezr 6:10, Ezr 6:17. The distribution and collection were thus chiefly destined for the support of public worship, but were larger and more abundant than was necessary for this purpose. Hence the further injunction, Ezr 7:18 : "And whatsoever shall seem good to thee and to thy brethren to do with the rest of the gold and the silver, that do after the will of your God," i.e., according to the precept of the law in which the will of God is expressed. "Thy brethren" are the priests, to whom was committed the care of the temple and its worship. Ezr 7:19 The gold and silver vessels, moreover, which, according to Ezr 8:25-27, the king and his counsellors, and the princes and all Israel, presented for the service of the house of God, he is to deliver before the God at Jerusalem (an abbreviated expression for the God whose dwelling is at Jerusalem). The noun פּלחן, only here and in the Targums, in the Syriac פּוּלחן, the service, corresponds with the Hebrew עבורה. שׁלם in the Aphel, to complete, to make full, then to deliver entirely, to consign. Ezr 7:20-21 Ezra is to defray the expenses of all other things necessary for the temple from the royal treasury, on which account a royal order is despatched to the treasurer on this side the river. "And whatsoever more shall be needful for the house of thy God, which thou shalt have occasion to give" (i.e., whatever necessary expenses shall be incurred which cannot be determined beforehand), and for which the gifts and contributions already furnished to Ezra shall not suffice, he is to give, i.e., to defray, out of the house of the king's treasures, i.e., the royal treasury. For this purpose Artaxerxes commands all the treasures on this side the river, that whatsoever Ezra shall require of them shall be immediately done. אנה is an emphatic repetition of the pronoun, as in Dan 7:15, and frequently in Hebrew. Ezr 7:22-23 Unto one hundred talents of silver, one hundred cors of wheat, one hundred baths of wine, one hundred baths of oil, and salt without prescription, i.e., as much as is needed. Cor had already become, even in Hebrew, the later word for chomer, e.g., Kg1 5:2; Eze 45:14. It was equal to ten ephahs or baths, almost two sheffels; see by bibl. Archol. ii. 126. The command closes with the injunction, Ezr 7:23 : Whatsoever is commanded by the God of heaven, i.e., whatever is needful according to the law for the service of God, let it be completely done for the house of the God of heaven; for why should the wrath of heaven come upon the realm of the king and of his sons? The ἁπ. λεγ. אדרזדּא is derived from the Aryan, but is not to be regarded (as by Hitzig and Bertheau) as compounded of אדר and אזדּא; but probably (as by Haug in Ewald's bibl. Jahrb. v. p. 152) as formed of the Persian drsh, dorest, with א prosthetic, from the Zend root dore, to grow, to flourish, to become firm, in the meaning of perfect in all parts, exact. The motive of the royal order, that the priests may offer acceptable offerings to the God of heaven, and pray for the life of the king and of his sons, recalls Ezr 6:10. On the formula למה דּי, for why should wrath come, comp. Ezr 4:22. Ezr 7:24 The priests, the Levites, and all the servants of the temple, are also to be free from all customs and taxes. מהודעין וּלכם, we also make known to you (it is made known to you). These words also are addressed to the treasures, as levyers of taxes on this side the river. That, with regard to all priests, ... and (other) ministers of this house of God, it shall not be lawful to impose upon them toll, tribute, or custom. The אלהא בּית פּלחי are not worshippers in the house of God, but they who do service in the house of God. The expression comprises any servants of the temple who might have been omitted in the classes enumerated. On וגו בּלו מנדּה, comp. Ezr 4:13. שׁלּיט לא, (any one) has no right, with an infinitive following: it is allowed to no one to do. מרמא from רמא, Targ. for שׂים. On this matter, compare Josephus, Ant. xii. 3. 3, according to which Antiochus the Great freed the priests and Levites from taxation. Ezr 7:25 Finally, Ezra is empowered to appoint over his whole people (all the Jews) on this side the river, judges who know the law of God, and to inflict severe penalties upon those who transgress it. "Thou, Ezra, after the wisdom of thy God which is in thy hand (בידך דּי like Ezr 7:14), set magistrates and judges, which may judge all the people that are on this side the river, namely all such as know the laws of thy God, and teach ye them that know them not." The form מנּי is imper. Pael for מנּי, the A sound probably passing in rapid speech into the flatter E sound. "All the people on this side the river" is limited to Israelites or Jews by the further particulars, "who know the law of thy God," etc. These are to receive from Ezra judges, viz., such as are acquainted with the law, i.e., Israelite judges, and thus to be placed under the jurisdiction established at Jerusalem. The sentence, "and they who know it (the law) not, them teach ye, make them acquainted with it," does not refer to the heathen, but to born Israelites or Jews, who, living among the heathen, had not hitherto made the Mosaic law the rule of their lives. Such were the judges to constrain to the observance and obedience of the law. Ezr 7:26 But whosoever will not do the law of thy God, and the law of the king, let a court be speedily (מנּהּ) held on his account (i.e., let him be brought to justice, and punished). This, too, applies chiefly to such as were Israelites born. The law of the king is the present edict, the commission therein entrusted to Ezra: whoever opposes, neglects, or transgresses it, shall be condemned, whether to death, or to banishment, or to confiscation of goods, or to imprisonment. הן ... הן = the Hebrew אם ... אם = sive ... sive. שׁרשׁוּ (Keri שׁרשׁי), rooting our (from שׁרשׁ, to root out), i.e., banishment, exilium (Vulg.), not παιδεία (lxx). Ezr 7:27-28 This royal commission granted to the Jews all they could possibly desire from the heathen governors of the country, for the establishment and furtherance of their civil and religious polity. By granting these privileges, Artaxerxes was not only treading in the footsteps of Cyrus and Darius Hystaspes, but even going beyond these princes in granting to the Jews a jurisdiction of their own. Without a magistrate who was one of themselves, the Jewish community could not well prosper in their own land; for the social and religious life of Israel were so closely connected, that heathen magistrates, however well-intentioned, were incapable of exercising a beneficial influence upon the welfare of the Jews. Hence Ezra, having thus reported the royal commission, adds a thanksgiving to God for having put such a thing into the king's heart, namely, to beautify the house of the Lord, and for having granted him favour before the king and his counsellors. The sentence הטּה ועלי הטּה e is a continuation of the preceding infinitive sentence in the tempus finit. ל before כּל־שׂרי is the ל comprehensive. Ezra names the beautifying of the house of God as the occasion of his thanksgiving, not only because this formed the chief matter of the royal favour, but also because the re-establishment of divine worship was the re-establishment of the moral and religious life of the community. "And I felt myself strengthened, and gathered together (so that I gathered together) the heads of Israel to go up with me (to Jerusalem)." Ezra assembled the heads, i.e., of houses, as fellow-travellers, because their decision would be a rule for the families at the head of which they stood. With their heads, the several races and families determined to return to the land of their fathers.
+
+## 7:11 :: poole
+A scribe of the words of the commandments, the phrase seems emphatical, noting that he explained both the words and the things; for the Jews in the land of their captivity had in a great measure lost both their language, and the knowledge of God’s commands, and therefore Ezra and his companions instruct them in both; of which see more on Neh 8:8.
+
+## 7:11 :: trapp
+Ezra 7:11 Now this [is] the copy of the letter that the king Artaxerxes gave unto Ezra the priest, the scribe, [even] a scribe of the words of the commandments of the LORD, and of his statutes to Israel.
+
+Ver. 11. Even a scribe of the words of the commandments] This showeth Ezra was not an ordinary scribe (called a scribe of the people), nor a public notary, or king’s secretary, such as were called for, Esther 3:13, but Scriba sacer, legis peritus, et interpres, a teacher of the words of the commandments of the Lord and his statutes to Israel. This is a high and honourable employment.
+
+## 7:11 :: wesley
+Words - The phrase seems emphatical, noting that he explained both the words and the things: for the Jews in the land of their captivity had in a great measure lost both the language, and the knowledge of God's commands, and therefore Ezra and his companions instructed them in both.
 
 ## 7:12 :: geneva
 (f) Some take this for the name of a people, some for time or continuance, meaning that the king wished him long life.
@@ -1365,6 +3615,23 @@ Artaxerxes, king of kings--That title might have been assumed as, with literal t
 
 unto Ezra the priest, a scribe of the law of the God of heaven--The appointment of Ezra to this influential mission was of the highest importance to the Hebrew people, as a large proportion of them were become, in a great measure, strangers both to the language and the institutions of their forefathers.
 
+## 7:12 :: barnes
+The title, “king of kings,” is assumed by almost all the persian monarchs in their inscriptions.
+
+Perfect peace - “Peace” is not in the original, and the word translated “perfect” occurs only in this place. Some prefer to take it as an adjective descriptive of Ezra (see margin); others (Septuagint) as the opening word of the first paragraph of the letter, and give it the meaning, “it is completed.”
+
+## 7:12 :: clarke
+Verse 12. Artaxerxes, king of kings] This letter, from the beginning of this verse to the end of Ezr 7:12-26, is in the Aramitic or Chaldee language.
+
+This title of the king would, in Persian, run thus: [Persian] Ardsheer shahinshah, or [Persian] padshah, "Ardsheer, king of kings;" "great or supreme king, or emperor."
+
+## 7:12 :: trapp
+Ezra 7:12 Artaxerxes, king of kings, unto Ezra the priest, a scribe of the law of the God of heaven, perfect [peace], and at such a time.
+
+Ver. 12. Artaxerxes, king of kings] This is a very high style for any mortal wight; yet ambitiously assumed by monarchs and emperors. It is indeed the proper title of Jesus Christ, who hath upon his vesture and upon his thigh a name written, King of kings, and Lord of lords; kings and captives, lords and lowlies, are all his underlings and vassals, as those good emperors, Constantine, Theodosius, and Valentinian usually called themselves (Socrates). This name of the Lord Christ is said to be written, 1. On his vesture, that all may see it and submit to it. 2. On his thigh, where hangs his sword, to show his absolute and unlimited empire, got out of the hands of his enemies with his sword and with his bow, Psalms 45:5. "By me king’s reign," saith he, Proverbs 8:15. And Nebuchadnezzar is made to know as much, Daniel 4:35, who once vain gloriously vaunted that his princes were altogether kings, Isaiah 10:8. Maximilian, emperor of Germany, also said of himself, that he was a king of kings, but in another sense; for every one of my subjects (quoth he) will be a king; and say I what I can, they will do what they wish (Johan. Manl. loc. com. p. 586).
+
+Of the God of heaven {See Trapp on "Ezra 5:11"}
+
 ## 7:13 :: geneva
 (g) Who still remained in Babylon and had not returned with Zerubbabel.
 
@@ -1374,6 +3641,16 @@ I make a decree,.... Which, according to the laws of the Medes and Persians, whe
 that all they of the people of Israel, and of his priests and Levites, in my realm; who remained there, and took not the benefit of the edict of Cyrus, which gave them leave to go; but neglecting the opportunity, it seems as if they could not now go out of the realm without a fresh grant, which is hereby given:
 
 which are minded of their own freewill to go up to Jerusalem, go with thee; this decree did not oblige them to go whether they would or not; for they might, notwithstanding this, continue if they pleased; it only gave them leave to make use of the present opportunity of going along with Ezra, if they chose it.
+
+## 7:13 :: clarke
+Verse 13. Their own free-will] None shall be forced either to go or to stay. He who loves his God will avail himself of this favourable opportunity.
+
+## 7:13 :: trapp
+Ezra 7:13 I make a decree, that all they of the people of Israel, and [of] his priests and Levites, in my realm, which are minded of their own freewill to go up to Jerusalem, go with thee.
+
+Ver. 13. And of his priests] sc. The God of heaven’s priests, Ezra 7:12, and therefore honoured and respected by this great monarch; so was Samuel by Saul, Jaddus by Alexander the Great; the Bards (anciently) here in Albion by the greatest commanders.
+
+Which are minded of their own freewill] He would compel none; neither doth Almighty God. His people are all volunteers, Psalms 110:3 Isaiah 56:6; he finds them not so, but makes them so; and accounts that Virtus nolentium nulla est. Lex voluntaries quaerit The courage of the unwilling is nothing. The law seeks volunteers. (Ambrose in Psalms 1:1-6). God accepts a freewill offering, and commands us to come off roundly and readily in his service.
 
 ## 7:14 :: geneva
 (h) To examine who lived according to the law. (i) Of which you are an expert.
@@ -1388,8 +3665,40 @@ according to the law of thy God which is in thine hand; a copy of which he had w
 ## 7:14 :: jfb
 sent of the king, and of his seven counsellors--This was the fixed number of the privy council of the kings of Persia (Est 1:10, Est 1:14). The document describes, with great clearness and precision, the nature of Ezra's commission and the extent of power and prerogatives with which he was invested. It gave him authority, in the first place, to organize the colony in Judea and institute a regular government, according to the laws of the Hebrew people, and by magistrates and rulers of their own nation (Ezr 7:25-26), with power to punish offenders by fines, imprisonment, exile, or death, according to the degree of their criminality. Secondly, he was empowered to carry a large donation in money, partly from the royal treasury and partly raised by voluntary contributions among his countrymen, to create a fund out of which to make suitable provision for maintaining the regular worship of God in Jerusalem (Ezr 7:16-17). Thirdly, the Persian officers in Syria were commanded to afford him every assistance by gifts of money within a certain specified limit, in carrying out the objects of his patriotic mission (Ezr 7:21).
 
+## 7:14 :: poole
+His seven counsellors; his chief nobles and officers of state, of whom see also Est 1:10,14.
+
+To inquire concerning Judah and Jerusalem, i.e. to make inquiry into all abuses and deviations from your law, and to redress them.
+
+Which is in thine hand; which is now and always in thy hand, being the matter of thy daily study and exercise; which thou now carriest along with thee, the interpretation whereof belongeth unto thee.
+
+## 7:14 :: barnes
+Seven counselors - Herodotus relates that there were seven families pre-eminent in Persia, those of the seven conspirators against the Pseudo-Smerdis (Ezr 4:7 note); and it is reasonable to suppose that the heads of these families formed the special council of the king; the “Achaemenidae,” or royal family, being represented by the head of the branch next in succession to that of the reigning monarch (see the marginal reference).
+
+## 7:14 :: clarke
+Verse 14. His seven counsellors] It is very likely that the privy counsel of the king consisted of seven persons simply. The names of these seven counsellors or chamberlains may be found in the book of Esther, Es 1:10.
+
+## 7:14 :: trapp
+Ezra 7:14 Forasmuch as thou art sent of the king, and of his seven counsellors, to enquire concerning Judah and Jerusalem, according to the law of thy God which [is] in thine hand;
+
+Ver. 14. And of his seven counsellors] Without whom the king did nothing of moment. This king was better affected to his council than his father Xerxes had been, of whom it is storied, that in his expedition against Greece he called his princes together, as if he would have been advised by them, but spoke to them to this purpose: Lest, saith he, I should seem to follow mine own counsel, I have assembled you. And now do you remember, that it becomes you rather to obey than advise. {Valerius Maximus, l. 9. c. 5. ext. 2. 2:339}
+
+To inquire concerniny Judah] So St Paul sent to inquire what was yet lacking in the faith of the Churches.
+
+According to the law of thy God] Which is not only recta, but regula, the rule and rudder. Those that walked by this rule Ezra was to cherish, and to punish such as did otherwise, being custos utriusque tabulae
+
+Which is in thine hand] Which thou art singularly skilled in, and much exercised about it; that thou mayest both observe it thyself, and also preserve it from other men’s violations.
+
+## 7:14 :: wesley
+According, &c. - To make inquiry into all abuses and deviations from your law, and to redress them. Which - Which is now and always in thine hand, being the matter of thy daily study.
+
 ## 7:15 :: gill
 And to carry the silver and gold, which the king and his counsellors have freely offered unto the God of Israel, whose habitation is in Jerusalem. In the temple built there; for the service of which, either for purchasing and procuring vessels that were wanting in it, or for sacrifices to be offered in it, the king and his nobles had made a voluntary contribution, and intrusted and sent Ezra with it.
+
+## 7:15 :: trapp
+Ezra 7:15 And to carry the silver and gold, which the king and his counsellors have freely offered unto the God of Israel, whose habitation [is] in Jerusalem,
+
+Ver. 15. Which the king and his counsellors have freely offered] This king, as he had been well bred by his mother, Queen Esther, so he had likely been well instructed by Ezra in the knowledge of the God of heaven (as he calleth him), whose service he thus promoteth. So Origen wrought much upon Alexander Severus the emperor, by his sound doctrine and holy conversation; but especially upon his mother, Mammaea, who became a great friend to the persecuted Christians.
 
 ## 7:16 :: gill
 And all the silver and gold that thou canst find in all the province of Babylon,.... Not that he might take it wherever he found it, whether the owners of it were willing he should have it or not; but whatever was freely offered by them, as Jarchi, that he was allowed to take, whatever he could get in that way:
@@ -1397,6 +3706,24 @@ And all the silver and gold that thou canst find in all the province of Babylon,
 with the freewill offering of the people; of the people of the Jews, who thought fit to continue in the province:
 
 and of the priests, offering willingly for the house of their God which is in Jerusalem; those freewill offerings, whether of the natives of Babylon, or of any of the Jewish nation, for the service of the temple at Jerusalem, he had leave and a commission to carry with him.
+
+## 7:16 :: poole
+That thou canst find, i.e. procure, as that word is used, Gen 6:8; 26:12; Psa 84:3; 119:162; Pro 1:13; 2:5; 3:13. Whatsoever thou canst get of my subjects by way of free gift.
+
+The free-will-offering of the people, to wit, of Israel.
+
+## 7:16 :: clarke
+Verse 16. And all the silver and gold] The king and his counsellors had already made a present to the house of the God of Israel; and Ezra is now empowered to receive any contribution which any of the inhabitants of the province of Babylon may think proper to give.
+
+## 7:16 :: trapp
+Ezra 7:16 And all the silver and gold that thou canst find in all the province of Babylon, with the freewill offering of the people, and of the priests, offering willingly for the house of their God which [is] in Jerusalem:
+
+Ver. 16. And all the silver and gold that thou canst find] And gold thirsty Babylon was not without great store of both, could the owners but find in their hearts to part with it to so pious a use: some did, and the rather because the king and his council began to them.
+
+With the freewill offering of the people] God’s select people, of whom Moses singeth, "Happy art thou, O Israel: who is like unto thee, O people!" Deuteronomy 33:29.
+
+## 7:16 :: wesley
+Find - Procure, as that word is used, Gen 6:8 26:12 Psal 84:3. Whatsoever thou canst get of my subjects by way of free gift. The people - Of Israel.
 
 ## 7:17 :: gill
 That thou mayest buy speedily with this money,.... Thus freely contributed by one and another:
@@ -1406,6 +3733,11 @@ bullocks, rams, lambs; which were for burnt offerings:
 with their meat offerings, and their drink offerings; which always went along with the burnt offerings, according to the law of Moses; and which the king seemed to have a right knowledge of, being, no doubt, instructed by Ezra, or some other Jew in his court:
 
 and offer them upon the altar of the house of your God which is in Jerusalem; the altar of burnt offering in the temple there.
+
+## 7:17 :: trapp
+Ezra 7:17 That thou mayest buy speedily with this money bullocks, rams, lambs, with their meat offerings and their drink offerings, and offer them upon the altar of the house of your God which [is] in Jerusalem.
+
+Ver. 17. That thou mayest buy speedily] Illico. immediately, God is himself a pure act, and hateth dulness in duty. What thou doest, do quickly, said Christ, even to the very traitor that did seek and suck his blood.
 
 ## 7:18 :: geneva
 (k) As you know best may serve to God's glory.
@@ -1417,6 +3749,14 @@ to do with the rest of the silver and gold; which should be left after the sacri
 
 that do after the will of your God; as they should be directed by him, or was prescribed by him in the law.
 
+## 7:18 :: clarke
+Verse 18. After the will of your God] He gave them the fullest liberty to order every thing according to their own institutions, binding them to no form or mode of worship.
+
+## 7:18 :: trapp
+Ezra 7:18 And whatsoever shall seem good to thee, and to thy brethren, to do with the rest of the silver and the gold, that do after the will of your God.
+
+Ver. 18. And whatsoever shall seem good to thee, &c.] The king knew them to be faithful and wise stewards (such as Hanani was, Nehemiah 7:2), and, therefore, leaveth much of the money to be bestowed as they pleased.
+
 ## 7:19 :: gill
 The vessels also that were given thee for the service of the house of thy God,.... These were vessels of silver, basins of gold, and vessels of fine copper; not what formerly belonged to the temple, they were delivered by Cyrus to Sheshbazzar; but what the present king and his counsellors freely offered at this time, see Ezra 8:25, those
 
@@ -1424,10 +3764,23 @@ deliver thou before the God of Jerusalem; perfect and complete, the full number 
 
 (t) "integra et pleno numero redde", Michaelis.
 
+## 7:19 :: trapp
+Ezra 7:19 The vessels also that are given thee for the service of the house of thy God, [those] deliver thou before the God of Jerusalem.
+
+Ver. 19. The vessels also, &c.] How naturally seemeth this king to care for the service of God! and what pity is it that he should so oft call him your God, and thy God, and not own him for his! So hard a thing it is to relinquish that vain conversation that people have received by tradition from their fathers. I will never forsake the religion that I have received from my forefathers, said Cicero. And the monarch of Morocco told the English ambassador that he had lately read St Paul’s Epistles, and liked them so well, that were he now to choose his religion, he would, before any other, embrace Christianity. But every one ought, said he, to die in his own religion; and the leaving of the faith wherein he was born was the only thing that he disliked in that apostle.
+
 ## 7:20 :: gill
 And whatsoever more shall be needful for the house of thy God, which thou shall have occasion to bestow,.... For the beautifying and ornamenting the temple, Ezra 7:27,
 
 bestow it out of the king's treasure house; where the money collected by tribute, tax, and custom, was deposited; his exchequer, as it may be called, see Ezra 6:8.
+
+## 7:20 :: poole
+For the house of thy God; towards the reparation, or adorning, or completing of it. See Poole "Ezr 6:14".
+
+## 7:20 :: trapp
+Ezra 7:20 And whatsoever more shall be needful for the house of thy God, which thou shalt have occasion to bestow, bestow [it] out of the king’s treasure house.
+
+Ver. 20. And whatsoever more, &c.] What could this king say more to seal up his good affection to the work in hand? Shall not this liberal heathen rise up in judgment and condemn such hold fasts among us, such miserly money hoarders, as have no quick silver, no current money for God or any good uses; but are, the richer the harder, as Dives?
 
 ## 7:21 :: geneva
 (l) Which was the Euphrates river and they were beyond it in respect to Babylon.
@@ -1438,6 +3791,14 @@ And I, even I Artaxerxes the king, do make a decree to all the treasurers which 
 that whatsoever Ezra the priest, the scribe of the law of the God of heaven; see Ezra 7:12,
 
 shall require of you, it be done speedily; which seems at first a grant at large for whatsoever he should want or demand, but is limited and restrained by what follows.
+
+## 7:21 :: barnes
+All the treasurers - The Persian system of taxing the provinces through the satraps involved the establishment in each province of at least one local treasury.
+
+## 7:21 :: trapp
+Ezra 7:21 And I, [even] I Artaxerxes the king, do make a decree to all the treasurers which [are] beyond the river, that whatsoever Ezra the priest, the scribe of the law of the God of heaven, shall require of you, it be done speedily,
+
+Ver. 21. Let it be done speedily] Without shucking and bucking, without delays and consults: I, even I will have it so, saith the great king; dispute not, therefore, but despatch: Quod ego volo, pro canone sit, because I wish, let him be for the writing, as Constantius the emperor said to Paulinus, Lucifer, and other dissenting bishops.
 
 ## 7:22 :: geneva
 (m) Read 1Ki 7:26, 2Ch 2:10.
@@ -1458,6 +3819,24 @@ and salt without prescribing how much; because it was used in all offerings, and
 ## 7:22 :: jfb
 an hundred talents of silver--Â£22,000 according to the rate of the silver talent of Babylon. Fourthly, Artaxerxes gave his royal sanction in the establishment of the divine law, which exempted priests and Levites from taxation or tribute and confirmed to them the exclusive right to officiate in the sacred services of the sanctuary. And, finally, in the expression of the king's desire for the divine blessing upon the king and his government (Ezr 7:23), we see the strong persuasion which pervaded the Persian court, and had been produced by the captivity of the Hebrew people, as to the being and directing providence of the God they worshipped. It will be observed, however, that the commission related exclusively to the rebuilding of the temple--not of the walls. The Samaritans (Ezr 4:20-22) had succeeded in alarming the Persian court by their representations of the danger to the empire of fortifying a city notorious for the turbulent character of its inhabitants and the prowess of its kings.
 
+## 7:22 :: poole
+Because it was but of mean price, and of very common and necessary use in all their sacrifices, Lev 2:13; Mar 9:49.
+
+## 7:22 :: barnes
+This verse assigns limits to the permission of Ezr 7:20. As the Persian tribute was paid partly in money and partly in kind (see Ezr 4:13 note), the treasuries would be able to supply them as readily as they could furnish money.
+
+## 7:22 :: clarke
+Verse 22. A hundred talents of silver] The talent of silver was 450£.
+
+A hundred measures of wheat] A hundred cors; each cor was a little more than seventy-five gallons, one quart, and a pint, wine measure.
+
+A hundred baths of wine] Each bath was seven gallons and five pints.
+
+## 7:22 :: trapp
+Ezra 7:22 Unto an hundred talents of silver, and to an hundred measures of wheat, and to an hundred baths of wine, and to an hundred baths of oil, and salt without prescribing [how much].
+
+Ver. 22. Unto an hundred talents of silver] This was no small sum. How chargeable was the service of God heretofore to what it is now! and yet how heavily do men come off when to expend though but a very small sum that way! Ad quid perditio haec? To what end is this waste? is the common cry in this case. Surely Pagans and Papagans who lavish money out of the bag without measure, dotantque Deos alienos (as some read that text, Psalms 16:3), shall have an easier judgment than such pinch penny professors.
+
 ## 7:23 :: geneva
 (n) This declares that the fear of God's judgment causes him to use this liberality, and not the love that he bore for God's glory or affection for his people.
 
@@ -1468,12 +3847,41 @@ let it be diligently done for the house of the God of heaven; for the service of
 
 for why should there be wrath against the realm of the king and his sons? through the neglect of the service of God in the temple, and by reason of the default of the king's treasurers.
 
+## 7:23 :: poole
+For the omission of any part of his worship occasioned by my neglect. This danger and duty he discerned, partly by natural light, and principally by the information of Ezra, Ezr 8:22, who had the king’s ear and heart.
+
+## 7:23 :: barnes
+Literally, as in the margin, i. e., Whatsoever is commanded in the Law with respect to the temple service.
+
+## 7:23 :: clarke
+Verse 23. Why should there be wrath] As he believed he was appointed by the Almighty to do this work, he therefore wished to do it heartily, knowing that if he did not, God would be displeased, and that the kingdom would be cut off from him or his posterity.
+
+## 7:23 :: trapp
+Ezra 7:23 Whatsoever is commanded by the God of heaven, let it be diligently done for the house of the God of heaven: for why should there be wrath against the realm of the king and his sons?
+
+Ver. 23. For why should there be wrath] Heb. Boiling or foaming anger, great indignation, as it is rendered, and made the utmost degree of the Divine displeasure, Deuteronomy 29:28. Of all things God cannot endure to be slighted, and to have his service neglected; this blind nature saw, and was, therefore, sedulous herein to prevent wrath. Aristotle hath this divine precept, Pρωτα περι θειων επιμελει, Make religion thy first and chief care, that thou mayest prosper, &c. (Arist. Polit. l. 7. c. 8). Let our worship scorners look to it: Do they provoke the Lord to wrath? Are they stronger than he? Will they bring God’s vengeance upon us all?
+
+Against the realm of the king and his sons] For God is higher than the highest, and will rain down indignation and wrath, tribulation and anguish, upon every soul of man that doth evil, or that neglecteth to do good, Romans 2:8-9; for not serving of God, not sacrificing, is a sin, Malachi 3:18 Ecclesiastes 9:2. And sin doth as naturally draw and suck judgments to it, both personal and public, as the lodestone doth iron, or turpentine fire.
+
 ## 7:24 :: gill
 Also we certify you, that touching any of the priests and Levites, singers, porters, Nethinims, or ministers of this house of God,.... The king had a right and perfect knowledge of the distinct offices and services of those persons, see Ezra 7:7,
 
 it shall not be lawful to impose toll, tribute, or custom, upon them; that they might be the less encumbered with the affairs of life, and be more at leisure to attend divine service, and do it the more readily and freely; it was usual with the Heathens to except ecclesiastics from taxes, tributes, and imposts; so the priests in Egypt (w), and the Druids here in Britain (x).
 
 (w) Diodor. Sicul. l. 1. p. 66. (x) Caesar. Comment. de Bello Gall. l. 6. c. 13.
+
+## 7:24 :: barnes
+The decree of Artaxerxes was more favorable to the Jews than those of all previous Persian monarchs. We hear of a similar exemption of ecclesiastics from tribute, only to a less extent, under the Seleucidae.
+
+Ministers - The rare word here used, which in Daniel has the sense of “worshippers,” appears to designate in this place the lowest class of persons employed in the service of the temple.
+
+## 7:24 :: clarke
+Verse 24. It shall not be lawful to impose toll] As these persons had no private revenues, it would have been unreasonable to have laid them under taxation.
+
+## 7:24 :: trapp
+Ezra 7:24 Also we certify you, that touching any of the priests and Levites, singers, porters, Nethinims, or ministers of this house of God, it shall not be lawful to impose toll, tribute, or custom, upon them.
+
+Ver. 24. And also we certify you, that touching any of the priests] These he taketh special order for, that they be freed from public payments; and the like care was taken by our ancestors for the ministers of the Church of England, as appeareth by Magna Charta, chpat. 14. Their maintenance is of the law of nature, Genesis 47:22. Jezebel provided for her priests; idolatrous Micah for his Levite; the Papists for their shavelings, granting them many and great immunities, and being so free to them, that there was need of a statute of Mortmain providing that men should give no more to the Church. But tempera mutantur, &c. Seasons be changed.
 
 ## 7:25 :: geneva
 (o) He gave Ezra full authority to restore all things according to the word of God, and to punish them who resisted and would not obey.
@@ -1484,6 +3892,21 @@ And thou, Ezra, after the wisdom of thy God, that is in thine hand,.... Which he
 set magistrates and judges, which may judge all the people that are beyond the river, all such as know the laws of thy God; such as God, in his great wisdom, directed to in his wise law to be appointed over the people, to judge righteous judgment; to inform them in all matters of controversy that might arise among them, and decide them according to it; and lead them into a greater and better knowledge of it, Deuteronomy 16:18. Jarchi takes the word for "set" to be a comparative, and the sense to be, that the wisdom of Ezra was greater than the judges that judged the people, than them that knew the law:
 
 and teach ye them that know them not; such people that were ignorant thereof; though the above writer interprets this of ignorant judges,"the judge that knows not to judge, make him know judgment to do it.''
+
+## 7:25 :: poole
+The wisdom of thy God that is in thine hand, i.e. which God hath put into thy heart, and which appears in the works of thy hand. Wisdom is sometimes ascribed to the hands, as Psa 78:72. See my Latin Synopsis on Gen 48:14. Or, by the wisdom of God, he means the law of God, which was said to be in his hand, Ezr 7:14.
+
+## 7:25 :: trapp
+Ezra 7:25 And thou, Ezra, after the wisdom of thy God, that [is] in thine hand, set magistrates and judges, which may judge all the people that [are] beyond the river, all such as know the laws of thy God; and teach ye them that know [them] not.
+
+Ver. 25. And thou, Ezra] Qui monet ut facias, who warned you to do this, &c.
+
+After the wisdom of thy God, that is in thine hand] That is, in thine heart and life, Sapientia est vel codicibus vel cordibus. Wisdom is either from the books or the heart. Ezra had both these, being a thorough wise man.
+
+All such as know the laws of thy God] Else how shall they see them duly executed? How shall they be as so many living laws, walking statuted? How shall they teach in the cities of Judah, as Jehoshaphat’s judges did, 2 Chronicles 17:7; 2 Chronicles 17:9, and as it followeth here, "And teach ye them that know them not"; how can the people perform their duty, which they are ignorant of?
+
+## 7:25 :: wesley
+The wisdom - Which God hath put into thy heart, and which appears in the works of thy hand. All that professed the Jewish religion, were to be under the jurisdiction of these judges.
 
 ## 7:26 :: gill
 And whosoever will not do the law of thy God, and the law of the king,.... Either the judge who delays judgment, or does not execute it according to the law of God, and of the king; or the people, that do not obey the law of God in matters of religion, and the law of the king in civil things, Judea being now a province of the Persian empire; though some think the law of the king only refers to this law or decree of the king, which gave the Jews power to execute their own laws:
@@ -1501,6 +3924,25 @@ or to confiscation of goods; to payment of mulcts and fines:
 or to imprisonment; for such a term of time; all according to the breach of what law he may be guilty of; thus far the king's decree.
 
 (y) "ad eradicationem ejus", Pagninus, Montanus; "ad eradicationem", Tigurine version, Vatablus, De Dieu, Michaelis.
+
+## 7:26 :: poole
+The law of thy God, and the law of the king, to wit, concerning these matters. Or, which law of God is by this my sanction now become my law also, to which I expect their punctual and ready obedience. For as far the civil laws of the empire, Ezra neither was skilful in them, nor was intrusted with the execution of them, which was committed to other hands.
+
+## 7:26 :: barnes
+Banishment - literally, as in the margin. Separation from the congregation is probably intended (compare Ezr 10:8).
+
+## 7:26 :: clarke
+Verse 26. Whether it be unto death] These include almost every species of punishment which should be inflicted on culprits in any civilized state. With this verse the Chaldee part of this chapter ends.
+
+## 7:26 :: trapp
+Ezra 7:26 And whosoever will not do the law of thy God, and the law of the king, let judgment be executed speedily upon him, whether [it be] unto death, or to banishment, or to confiscation of goods, or to imprisonment.
+
+Ver. 26. And whosoever will not do the law of thy God] In the first place, and then the king’s law, as it is subordinate and subservient to God’s. Obediemus Atridis honesta mandantibus, non aliter, saith he in Euripides (in Iphigenia), If the king command honest things, we will obey him; otherwise not.
+
+Let judgment be executed speedily upon him] Let this be noted against those that hold that magistrates have nothing to do with men in matters of religion. Artaxerxes here interposed, and Ezra blesseth God for it. See Daniel 3:29 Deuteronomy 13:6 Romans 13:4 1 Peter 2:13-14.
+
+## 7:26 :: wesley
+Let judgment - What could David himself, as king, have done more, for the honour of God, and the furtherance of religion?
 
 ## 7:27 :: geneva
 (p) Thus Ezra gave thanks to God for giving him success in his business with the king.
@@ -1522,12 +3964,34 @@ Blessed be the Lord God of our fathers--This devout thanksgiving is in unison wi
 
 Next: Ezra Chapter 8
 
+## 7:27 :: barnes
+An abrupt transition from the words of Artaxerxes to those of Ezra. Compare a similar abrupt change in Ezr 6:6. The language alters at the same time from Chaldee to Hebrew, continuing henceforth to be Hebrew until the close of the book.
+
+## 7:27 :: trapp
+Ezra 7:27 Blessed [be] the LORD God of our fathers, which hath put [such a thing] as this in the king’s heart, to beautify the house of the LORD which [is] in Jerusalem:
+
+Ver. 27. Blessed be the Lord God] Deo gratias to the God of graces, is ever in a good man’s mouth. The Jews at this day are bound to say a hundred benedictions every day; and more as occasion requires (Leo Modena).
+
+## 7:27 :: wesley
+Blessed, &c. - Ezra cannot proceed in his story, without inserting this thankful acknowledgment of God's goodness to him and the people.
+
 ## 7:28 :: gill
 And hath extended mercy unto me, before the king and his counsellors, and before all the king's mighty princes,.... Before Artaxerxes, his seven counsellors, Ezra 7:14 and the nobles of his realm, in being appointed by them to carry their freewill offerings to Jerusalem, and the king's commands to his treasurers, with leave to take as many of the Jews with him as were willing to go:
 
 and I was strengthened as the hand of the Lord my God was upon me; animated to undertake this work, and execute this commission, being under the influence of divine favour and protection:
 
 and I gathered together out of Israel chief men to go up with me; he went about in the several parts where Israelites dwelt, and persuaded some of the principal men among them to go along with him to Jerusalem, showing them the king's decree, which gave them leave; and their names and numbers are described in the next chapter.
+
+## 7:28 :: clarke
+Verse 28. And I was strengthened] In what the king decreed he saw the hand of God; he therefore gave him the praise, and took courage. There is a most amiable spirit of piety in these reflections. Ezra simply states the case; shows what the king had determined, and tells what he said; and then points out the grand agent in the whole business-it was the Lord God of his fathers. Thus God had put it into the king's heart to beautify the house of Jehovah; and, as that house was built for the salvation of the souls of men, he gives God praise for putting it into the king's heart to repair it: he who loves God and man will rejoice in the establishment of the Divine worship, because this is the readiest way to promote the best interests of man.
+
+## 7:28 :: trapp
+Ezra 7:28 And hath extended mercy unto me before the king, and his counsellors, and before all the king’s mighty princes. And I was strengthened as the hand of the LORD my God [was] upon me, and I gathered together out of Israel chief men to go up with me.
+
+Ver. 28. And hath extended mercy unto me] sc. By making use of my service for the promoting of his. Any employment about God is a high preferment, and so to be esteemed; yea, it is a mercy, and sealeth up further mercy.
+
+## 7:28 :: wesley
+As the hand, &c. - If God gives us his hand, we are bold and chearful: if he withdraws it, we are weak as water. Whatever service we are enabled to do for God and our generation, God must have all the glory of it.
 
 ## 8:1 :: geneva
 (a) Read Ezr 7:1-28.
@@ -1545,18 +4009,162 @@ in the reign of Artaxerxes the king; that is, Darius Hystaspis, in the seventh y
 ## 8:1 :: keil_delitzsch
 A list of those heads of houses who returned with Ezra from Babylon to Jerusalem. Compare the parallel list, 1 Esdr. 8:28-40. - Ezr 8:1 The tithe: "These are the heads of the houses, and (this is) their genealogy, who went up with me." אבתיהם ראשׁי for בּית־אבתיהם ראשׁי, as frequently. והתיחשׂם, "and their genealogy," is added, because in the list following the heads of the different houses are not merely enumerated according to their own names, but the names of the races to which they belonged are also stated. Ezr 8:2 Priests and descendants of David. Of priests, Gershom of the sons of Phinehas, and Daniel of the sons of Ithamar. Gershom and Daniel are the names of heads of priestly houses, and "sons of Phinehas and sons of Ithamar" designations of races. Phinehas was the son of the high priest Eleazar, the son of Aaron, and Ithamar a younger son of Aaron, Ch1 6:4 and Ch1 6:3. This does not signify that only the two priests Gershom and Daniel went up with Ezra; for in Ezr 8:24 he chose twelve from among the chief of the priests, who went up with him, to have charge of the gifts (Bertheau). The meaning is, that Gershom and Daniel, two heads of priestly houses, went up, and that the house of Gershom belonged to the race of Phinehas, and that of Daniel to the race of Ithamar. A Daniel is named among the priests in Neh 10:7, but whether he is identical with the Daniel in question does not appear. Of the sons (descendants) of David (the king), Hattush, as head of a house. A Hattush, son of Hashabniah, occurs Neh 3:10, and a priest of this name Neh 10:5 and Neh 12:2. Hattush also holds the first place among the sons of Shemaiah enumerated Ch1 3:22, who probably were among the descendants of David. It seems strange that the numbers neither of the priests nor of the sons of David who went up with Ezra should be given, since from v. 3 onwards, in the case of the houses of lay races, the numbers of those who returned to the home of their ancestors is regularly stated. Ezr 8:3-12 Twelve lay houses are named both in the present text and in 1 Esdr. 8:30-40. In ten cases the names of the races, which are uniformly introduced with מבּני, are identical in both texts, viz., Parosh, Pahath-Moab, Adin, Elam, Shephatiah, Joab, Bebai, Azgad, Adonikam, and Bigvai. On the other hand, it appears surprising, 1st, that in the first house mentioned, before the name זכריה, besides "of the sons of Parosh," we have also שׁכניה מבּני (Ezr 8:3), while before all the other names we find only "of the sons of" one individual; 2ndly, that in Ezr 8:5, after שׁכניה בּני, instead of a name of the head of a house, only Ben Jahaziel follows; 3rdly, that in Ezr 8:10 also, after שׁלומית וּמבּני, we have merely Ben Josiphiah, the names themselves being apparently omitted in these two last cases. This conjecture is corroborated by a comparison with the lxx and 1 Esdr. 8, which shows, moreover, that it is not the personal name of the head of the house, but the name of the race, which has been lost. For מבני שׁכניה בן יחזיאל, Ezr 8:5, we find in the lxx ἀπὸ τῶν υἱῶν Ζαθόης Ζεχενίας υἱὸς Ἀζιήλ, and in 1 Esdr. 8:32, ἐκ τῶν υἱῶν Ζαθόης Σεχενίας Ἰεζήλου; and for ומבני שׁלומית בן יוספיה, Ezr 8:10, in the lxx καὶ ἀπὸ τῶν υἱῶν Βαανί Σελιμοὺθ υἱὸς Ἰωσεφία, and in 1 Esdr. 8:36, ἐκ τῶν υἱῶν Βανίας Σαλιμὼθ Ἰωσαφίου. In Ζαθόης and Βαανί (Βανίας) we recognise זתּוּא and בּני of Ezr 2:8 and Ezr 2:10. Hence the text of Ezr 8:5 needs emendation, and should run שׁכניה זתּוּא מבּני, and that of Ezr 8:10, שׁלומית בני וּמבּני. It is more difficult to decide concerning שׁכניה מבּני of Ezr 8:3, though undoubtedly we have here too a corruption of the text. For, first, there is no other instance in the whole list of the sons of two men being cited before the proper name of the house; and then, too, the absence of the ו copulative before מבּני פ is opposed to the notion that the house of Zechariah was formed by a union of the sons of Shecaniah and Parosh, since in this case the and could not be omitted. It is true that we have in the lxx ἀπὸ υἱῶν Σαχανία καὶ ἀπὸ υἱῶν Φόρος; but in this case the καὶ is certainly derived from the translator, who was thus seeking to make sense of the words. In 1 Esdr. 8 we read Δαττοὺς τοῦ Σεχευίου; and Δαττοὺς corresponding with חטּוּשׁ, the words בני שׁכניה (or בן) are taken into the preceding verse. This treatment of the words Bertheau considers correct, because Hattush in Ch1 3:22 is reckoned among the descendants of Shecaniah. This conjecture is, however, a very doubtful one. For, first, in Ch1 3:22 Hattush is said to be of the sons of Shemaiah, and Shemaiah of the sons of Shecaniah; then we should as little expect any further statement in the case of Hattush as in the cases of Daniel and Gershom; and further, if he had been thus more precisely designated by naming his father, we should undoubtedly read שׁכניה בּן, not שׁ מבּני, and thus the Masoretic text would at any rate be incorrect; and finally, 1 Esdras, where it differs from the lxx, is, generally speaking, no critical authority upon which to base safe conclusions. Under these circumstances, we must give up the hope of restoring the original text, and explaining the words מבני שׁבניה. התיחשׂ עמּו, "and with Zechariah, his genealogy of 150 males," i.e., with him his race, consisting of 150 males, registered in the genealogy of the race. In the case of the names which follow, the number only is given after the briefer expression עמּו. A review, then, of the twelve races, according to the restoration of the original text in Ezr 8:5 and Ezr 8:10, presents us with names already occurring in the list of the races who came from Babylon with Zerubbabel, Ezr 2:3-15, with the exception of the sons of Joab, Ezr 8:9, who are wanting in Ezra 2, where, on the other hand, several other races are enumerated. Bertheau seeks to identify the sons of Joab, Ezr 8:9, with the sons of Joab who in Ezr 2:6 are reckoned with the sons of Pahath-Moab, and to explain their special enumeration in the present list, by the conjecture that the one house subsequently separated into the two houses of Pahath-Moab and Joab, This is, indeed, possible; but it is quite a probable that only one portion or branch of the sons (descendants) of Joab was combined with the race of the sons of Pahath-Moab, and that the rest of the bne Joab formed a separate house, no family of which returned with Zerubbabel. The occurrence of the other races in both lists is to be explained by the circumstance that portions of them returned with Zerubbabel, and that the rest did not follow till Ezra's departure. Ezr 8:13 The addition אחרנים, last (comp. Sa2 19:12), is thus explained by J. H. Mich.: respectu eorum qui primum cum Zorobabele sub Cyro in patriam redierunt c. ii. 13. Bertheau, however, considers this explanation untenable, because אחרנים stands in the present series only with the sons of Adonikam, while it is nevertheless certain, that many families belonging also to other races than this had returned with Zerubbabel, in comparison with whom all who returned with Ezra might be called last. This reason, however, is not conclusive; for in Ezr 8:13 the further statement also differs, both in form and matter, from those in the former verses. Here, instead of the name of the head of the house, we read the words "last, and these their names;" whereupon three names are given, and not till then וגו ועמּהם, "and with them sixty males." Here, then, it is not the head of the house who is named, but in his place three heads of families, amounting together to sixty males. Now, as these three families did not form a house, these sixty sons of Adonikam who returned with Ezra are, with regard to the six hundred and sixty-six sons of Adonikam who returned with Zerubbabel, designated the last, or last arrived, and thus comprised with them as one house. Ezr 8:14 Of the sons of Bigvai also two heads are named, Uthai and Zabbud, and with them seventy males. In 1 Esdr. 8:40, the names Uthai and Zabbud are corrupted into Οὐθὶ ὁ τοῦ Ἰσταλκούρου. The total number of individuals belonging to these twelve races, who returned with Ezra, amounts, according to the Hebrew text, to 1496 males and fifteen heads; according to 1 Esdras, to 1690 males, and the thirteen heads of the twelve races, without reckoning the priests and sons of David, whose numbers are not stated.
 
+## 8:1 :: clarke
+CHAPTER VIII
+
+The genealogy of the chief persons who went with Ezra from
+
+Babylon, 1-14.
+
+He gathers them together at Ahava; and finding among them no
+
+Levites, he sends confidential persons to the river of Ahava,
+
+who return with many Levites and Nethinim, 15-20.
+
+He proclaims a fast at Ahava for Divine protection on their
+
+journey, 21-23.
+
+He delivers to the care of the priests c., the silver, gold,
+
+and sacred vessels, that they might carry them to Jerusalem,
+
+and deliver them to the high priest, 24-30.
+
+They depart from Ahava, and come to Jerusalem, 31, 32.
+
+The vessels are weighed and the weight registered, 33, 34.
+
+They offer burnt-offerings to God, 35
+
+deliver the king's commissions to his lieutenants, by whom they
+
+are furthered in their work, 36.
+
+NOTES ON CHAP. VIII
+
+## 8:1 :: trapp
+Ezra 8:1 These [are] now the chief of their fathers, and [this is] the genealogy of them that went up with me from Babylon, in the reign of Artaxerxes the king.
+
+Ver. 1. These are now the chief of their fathers] The chieftains of those that went up with Ezra, beside those that went up at first with Zerubbabel.
+
 ## 8:2 :: gill
 Of the sons of Phinehas; Gershom: of the sons of Ithamar; Daniel,.... Not Daniel the prophet, he was of the royal blood, and of the tribe of Judah; this was a priest, a descendant of Ithamar, as Gershom was of Eleazar in the line of Phinehas:
 
 of the sons of David; Hattush; perhaps the same with him in 1 Chronicles 3:22, who was a descendant of David the king; these three men seem to have come alone without any of their families, at least they are not mentioned, nor their numbers given, as the rest that follow be.
+
+## 8:2 :: barnes
+Punctuate as follows:
+
+Ezr 8:2. ... of the sons of David, Hattush of the sons of Shechaniah.
+
+Ezr 8:3. Of the sons of Pharosh, Zechariah ....
+
+Hattush, the descendant of David, was the grandson of Shechaniah (see marginal reference).
+
+Most of these names Ezr 8:2-14 occur also as those of heads of families in the list of the Jews who returned with Zerubbabel Ezr 2:3-15. The Septuagint and Syriac versions supply omissions in Ezr 8:5, Ezr 8:10.
+
+## 8:2 :: clarke
+Verse 2. Gershom] One of the descendants of Phinehas, son of Eliazar.
+
+## 8:2 :: trapp
+Ezra 8:2 Of the sons of Phinehas; Gershom: of the sons of Ithamar; Daniel: of the sons of David; Hattush.
+
+Ver. 2. Of the sons of Phinehas] The son of Eleazar, the son of Aaron, that renowned zealot, with whom, and his seed after him, God gave a covenant of peace, even the covenant of an everlasting priesthood, Numbers 25:12-13.
+
+Daniel] Not the prophet Daniel, God’s darling, Daniel 9:23, but another of the same name, which might be some help to him.
+
+Of the sons of David] sc. Of David the king. See 1 Chronicles 3:22.
 
 ## 8:3 :: gill
 Of the sons of Shechaniah, of the sons of Pharosh,.... Who is so described, to distinguish him from another Shechaniah, Ezra 8:5,
 
 Zechariah: and with him were reckoned by genealogy, of the males an hundred and fifty; males only were reckoned, not women and children; though that there were such that went up is clear from Ezra 8:21, from hence to the end of Ezra 8:14 an account is given of the number of the males that went up with Ezra, who were chiefly, if not altogether, sons of those that went up with Zerubbabel; such of them as were left there behind, and now returned, at least a great number of them, see Ezra 2:1, it is particularly remarked of the sons of Adonikam, Ezra 8:13, that they were the last of them; not that they were the last that came in to go with Ezra, or were backward and dilatory, but the last with respect to the first of his sons that were gone before, and seem with them to be the whole of his family; the number of all that went up under their respective heads amounts to 1496.
 
+## 8:3 :: poole
+Of the sons of Pharosh, i.e. one of the sons of Pharosh; whereby he is differenced from the other Shechaniah, Ezr 8:5.
+
+By genealogy of the males: though the males only be expressed here, and in the succeeding verses, yet it is more than probable they carried the women along with them, as they did carry little ones as it is expressed here, Ezr 8:21.
+
+## 8:3 :: clarke
+Verse 3. Of the sons of Shechaniah] There were three of this name; the second is mentioned Ezr 8:6, and the third Ezr 10:2. They were all different persons, as may be seen from their fathers' houses.
+
+## 8:3 :: trapp
+Ezra 8:3 Of the sons of Shechaniah, of the sons of Pharosh; Zechariah: and with him were reckoned by genealogy of the males an hundred and fifty.
+
+Ver. 3. Of the males an hundred and fifty] Great account was made of males under the law, more than of the females; and so there is to this day among the Jews, who hold women to be of a lower creation, made only for the propagation and pleasure of man, &c. (Blount’s Voyage). This their conceit is their folly, yet their posterity approve their sayings. He did better who styled woman the second edition of the epitome of the whole world. Sure it is, that souls have no sexes; and in Christ there is no respect had more to the male than female, Galatians 3:28.
+
+## 8:3 :: wesley
+Males - Though the males only be expressed yet doubtless they carried the women along with them, as they did the little ones.
+
+## 8:4 :: trapp
+Ezra 8:4 Of the sons of Pahathmoab; Elihoenai the son of Zerahiah, and with him two hundred males.
+
+Ver. 4. Of the sons of Pahathmoab] Haply so called, because some of his progenitors had dwelt in Moab. He was a covenanter, Nehemiah 10:14.
+
+## 8:5 :: poole
+The son of Jahaziel; either his only son, or the most eminent of his sons, and therefore so called here.
+
+## 8:5 :: trapp
+Ezra 8:5 Of the sons of Shechaniah; the son of Jahaziel, and with him three hundred males.
+
+Ver. 5. The son of Jahaziel] The father is named, but not the son: but why, who can tell? Et patet et lucet pagina sacra. He is both well know and conspicuous by the sacred page.
+
+## 8:6 :: trapp
+Ezra 8:6 Of the sons also of Adin; Ebed the son of Jonathan, and with him fifty males.
+
+Ver. 6. Of the sons also of Adin] A covenanter too, Nehemiah 10:6.
+
+## 8:7 :: trapp
+Ezra 8:7 And of the sons of Elam; Jeshaiah the son of Athaliah, and with him seventy males.
+
+Ver. 7. Jeshaiah] Of the same name, but not the same man that is mentioned, Ezra 8:19.
+
+## 8:8 :: trapp
+Ezra 8:8 And of the sons of Shephatiah; Zebadiah the son of Michael, and with him fourscore males.
+
+Ver. 8. The son of Michael] A name afterwards given to Jesus Christ, Daniel 10:13 Revelation 12:7, signifying, Who is as God. Hence some conceive that it is not so fit to call a child Michael, Emmanuel, &c.
+
+## 8:9 :: trapp
+Ezra 8:9 Of the sons of Joab; Obadiah the son of Jehiel, and with him two hundred and eighteen males.
+
+Ver. 9. Obadiah the son of Jehiel] This Obadiah (as also Zechariah, Ezra 8:11, and Azgad, Ezra 8:12) sealed the covenant, Nehemiah 10:1; Nehemiah 10:5, not without oath and execration. It is both lawful, and in some cases needful, for good people solemnly to bind themselves to bounden duties. Hereby, saith a grave divine, as true intention, earnest desire, prudent jealousy, and holy zeal are manifested, so is a dull spirit much quickened, and the weak, wayward, revolting flesh bridled and curbed; yea, and bound to her good behaviour.
+
+## 8:10 :: trapp
+Ezra 8:10 And of the sons of Shelomith; the son of Josiphiah, and with him an hundred and threescore males.
+
+Ver. 10. The son of Josiphiah] See Ezra 8:5.
+
+## 8:11 :: trapp
+Ezra 8:11 And of the sons of Bebai; Zechariah the son of Bebai, and with him twenty and eight males.
+
+Ver. 11. Zechariah the son of Bebai] See Ezra 8:9.
+
+## 8:12 :: trapp
+Ezra 8:12 And of the sons of Azgad; Johanan the son of Hakkatan, and with him an hundred and ten males.
+
+Ver. 12. And the sons of Azgad] See Ezra 8:9.
+
 ## 8:13 :: geneva
 (b) That came to go with Ezra.
+
+## 8:13 :: trapp
+Ezra 8:13 And of the last sons of Adonikam, whose names [are] these, Eliphelet, Jeiel, and Shemaiah, and with them threescore males.
+
+Ver. 13. And of the sons of Adonikam] Some of his sons went up before with Zerubbabel, Ezra 2:13. These not till now, together with Ezra. They might want either age or hearts to go at first with their brethren, E posteris posterioribus (Tremell.). Second thoughts are best many times; and Nunquam sero, si serio. Never sorry if cultivated. That son, in the Gospel, who, being bidden go work to-day in the vineyard, answered and said, I will not, but afterwards repented and went, wanted not his commendation, Matthew 21:29. A learned man notes thus upon this text: The lot of Adonikam was below his brethren, because he was the last that set foot forward toward their return.
+
+## 8:13 :: wesley
+Whose names are, &c. - It seems the rest came before; so that now all the sons of that family returned.
+
+## 8:14 :: trapp
+Ezra 8:14 Of the sons also of Bigvai; Uthai, and Zabbud, and with them seventy males.
+
+Ver. 14. And with them seventy males] The whole company consisted of one thousand four hundred ninety and six males: a good addition to those that went up before with Zerubbabel; yet nothing so many as might have been, but that they wanted hearts.
+
+Rari quippe boni, numero vix sunt totidem, quot
+
+Thebarum portae, vel divitis ostia Nili (Juvenal, Sat. 13).
 
 ## 8:15 :: geneva
 (c) To that place of Euphrates, where the Ahava river enters it.
@@ -1580,11 +4188,48 @@ I . . . found there none of the sons of Levi--that is, the ordinary Levites. Not
 ## 8:15 :: keil_delitzsch
 Account of the journey. - Ezr 8:15 The assembling of the expedition. When the Israelites who were about to return to Jerusalem had assembled, and were ready for starting, Ezra perceived that there were no Levites among them. He then sent for certain chief men among them, and by means of the influence of Iddo, the chief at the place Casiphia, induced a number of Levites and Nethinim to determine on joining the expedition (Ezr 8:15). He then proclaimed a fast at the place of meeting, for the purpose of supplicating God to grant them a prosperous journey (Ezr 8:21). Ezr 8:15-17 The travellers assembled at the river Ahava, where they encamped three days. In Ezr 8:15 the river is designated אל־אהוא הבּא, i.e., either which comes (flows) towards Ahava, or flows into Ahava; in Ezr 8:21 it is more briefly called אהוא נהר, and in Ezr 8:31 אהוא נהר, which may mean the river of Ahava, of the region or district called Ahava, or, after the analogy of פּרת נהר, merely the river of the name of Ahava. It is doubtful which of these meanings is correct, the name Ahava being still unexplained. Comp. the various conjectures in A. G. F. Schirmer, observationes exeg. crit. in libr. Esdrae, Vratisl. 1820, p. 28ff. The connection points to a place or district in the neighbourhood of Babylon; hence Bertheau is inclined to regard Ahava as a tributary or canal of the Euphrates, flowing through a place, perhaps only a field or open space, of the same name, in the immediate neighbourhood of Babylon; while Ewald supposes it may be the river somewhat to the west or south of Euphrates, called by the Greeks Pallacopas, whose situation would suit the context, and whose name might arise from אהוא פלג, the river Ahwa or Aba. The lxx gives the name Εὐί; in 1 Esdr. 8:40 and 61 we find Θερά, evidently a false reading. Josephus says quite generally, εἰς τὸ πέραν τοῦ Εύφράτου. - When Ezra, during the three days' encampment at this place, directed his attention to the people and the priests (ב הבין, to give heed, Neh 13:7; Dan 9:23, and elsewhere), he found no Levites among those who had assembled. Ezr 8:16 He then sent several chief men to Iddo, the chief man in the place Casiphia, to beg him and his brethren to bring him servants for the house of God. The lxx translates ל אשׁלחה, "I sent to (or for) Eliezer," etc., which would mean to fetch them: "that I might then send them to Iddo." The Vulgate, on the other hand, and many expositors, understand ל as nota accus., like Ch2 17:7, which is simpler. Of the nine men here designated as ראשׁים, the names of Eliezer, Shemaiah, Jarib, Nathan, Zechariah, and Meshullam occur again in Ezr 10:15, Ezr 10:18-31, though we cannot certainly infer the identify of those who bear them. The appellation ראשׁים does not determine whether they belonged to the priesthood or laity. The two remaining are called מבינים, teachers; comp. Neh 8:7, Neh 8:9; Ch1 15:22; Ch1 25:8, and elsewhere. Although this word is, in the passages cited, used of Levites, yet we cannot suppose those here named to have been teaching Levites, because, according to Ezr 8:16, there were as yet no Levites amongst the assemblage; hence, too, they could not be teachers properly so called, but only men of wisdom and understanding. The Chethiv ואוצאה must be read ואוצאה: I sent them to (על, according to later usage, for אל); the Keri is ואצוּה, I despatched, sent them. Both readings suit the sense. The place Casiphia is entirely unknown, but cannot have been far from the river Ahava. Caspia, the region of the Caspian Sea, is out of the question, being far too remote. "I put words in their mouth to speak to Iddo," i.e., I told them exactly what they should say to Iddo; comp. Sa2 14:3, Sa2 14:19. The words אדּו אחיו הנּתוּנים give no intelligible meaning; for אהיו we must, with the Vulgate, 1 Esdras, and others, read ואחיו: to Iddo and his brethren, the Nethinim, at the place Casiphia. This would seem to say that Iddo was one of the Nethinim. Such an inference is not, however, a necessary one; for the expression may also, like "Zadok the (high) priest and his brethren, the (ordinary) priests," Ch1 16:39, be understood to mean that Iddo, the chief man of that place, was a Levite, and that the Nethinim were, as a lower order of temple servants, called brethren of Iddo the Levite. The circumstance that not only Nethinim, but also Levites, were induced by Iddo to join the expedition (Ezr 8:8), requires us thus to understand the words. אל לבית משׁרתים, servants for the house of God, are Levites and Nethinim, the upper and lower orders of the temple ministers. From Ezr 8:17 it appears that both Levites and Nethinim had settled in the place Casiphia, and that Iddo, as the chief man of the place, held an influential position among them. No further inferences, however, concerning their settlement and employment can be drawn from this circumstance. Ezr 8:18-19 The delegates sent to Iddo succeeded, through the gracious assistance of God (אל בּיד, see Ezr 7:6), in inducing forty Levites, and two hundred and twenty Nethinim, by means of Iddo's influence, to join their fellow-countrymen in their journey to Jerusalem. They brought to us ... לנוּ and עלינוּ refer to Ezra and his fellow-travellers. שׂכל אישׁ, a man of understanding, seems to be a proper name, being joined to Sherebiah, the name following, by a ו copulative. He was one of the descendants of Mahli, the son, i.e., grandson, of Levi the son of Israel, i.e., Jacob: comp. Exo 6:16, Exo 6:19; Ch1 6:4. Sherebiah occurs again in Ezr 8:24, and Neh 8:7; Neh 9:4, etc., Ezr 10:13; 12:24. The Levite Hashabiah, Ezr 10:19, is also named again, Ezr 8:24, Neh 10:2, and Neh 12:24, while the name of the Levite Jeshaiah, on the contrary, is not again met with in the books of either Ezra or Nehemiah. Ezr 8:20 With respect to the Nethinim, whom David and the princes (of Israel) had given for the service of the Levites (i.e., made servants of the temple, to perform the lowest offices for the Levites), comp. Jos 9:21 and Ezr 2:43. "They all were distinguished by name," i.e., were men of note; comp. remarks on Ch1 12:31. Ezr 8:21-30 The last preparations for the journey. - Ezr 8:21 Then the company of fellow-travellers was thus completed, Ezra proclaimed a fast at the place of meeting at the river Ahava, "that we might humble ourselves before our God, to seek of Him a prosperous journey for ourselves, our families, and our goods," Fasting, as a means of humbling themselves before God, for the purpose of obtaining an answer to their petitions, was an ancient custom with the Israelites: Jdg 20:26; Sa1 7:6; Joe 1:14; Ch2 20:3. ישׁרה דּרך, a straight way, a way made level by the removal of obstructions, i.e., a prosperous journey; comp. Psa 112:7. טף, a noun collective, properly the little children, more frequently denoted the entire family, a man's wives and children; see remarks on Exo 12:37. רכוּשׁ, possessions in cattle and other goods. Ezr 8:22-23 For I was ashamed to request of the king a band of soldiers and horsemen to help us against enemies in the way (i.e., to protect us from hostile attacks during our journey); for we had said to the king: The hand of our God is over all them that seek him for good (i.e., for their good), and His power and His wrath against all them that forsake Him. עזּו in connection with אפּו is not His powerful wrath, but His power and might to conquer all enemies, evidencing itself in wrath against the wicked. This confession, which they had uttered before the king, they desired to make good by earnest humble supplication, that God would prove Himself their help and defence against all their enemies. And for this - adds Ezra, looking back on their prosperous journey after it was accomplished - He was entreated of us. Because they had supplicated His assistance by prayer and fasting, God granted them His protection by the way. Ezr 8:24-30 Then Ezra delivered the gold, the silver, and the vessels, which he had received as gifts for the temple, to twelve of the chiefs of the priests, and twelve Levites, that they might take charge of them during the journey, and bring them to Jerusalem. "I separated twelve of the chief of the priests," i.e., from the whole company of priests who were journeying with us. The following לשׁרביה does not suit the sense, whether we take the ל as a sign of the dative (lxx) or of the accusative (Vulgate, and several expositors). For Sherebiah and Hashabiah were neither priests nor chiefs of priests, but Levites of the race of Merari (v. 18), and cannot therefore be reckoned among the twelve chiefs of priests. If we take לשׁרביה for a dative, and translate, "I separated twelve of the chiefs of the priests for Sherebiah and Hashabiah," this would place the priests in a servile relation to the Levites, contrary to their true position. For לשׁרביה we must read ושׁרביה, and accept the reading of 1 Esdras, καὶ Ἐσερεβίαν, as correct. Ezra separated twelve chiefs of the priests and twelve Levites, for the purpose of delivering to their custody the gifts of gold, silver, and implements for the temple. Of the chiefs of the priests no names are mentioned; of the Levites, the two names Sherebiah and Hashabiah are given as those of heads of houses, with whom ten other Levites were associated. Ezr 8:25-27 To these chief priests and Levites Ezra weighed the silver and the gold and the vessels; שׁקל, to weigh, i.e., to deliver by weight. In the Chethiv אשׁקולה the O sound is maintained, and consequently the Keri is pointed -. On the other hand, in Ezr 8:26 the וּ is dropped, and the form pointed with -, though many MSS, followed by J. H. Michaelis, have ו- here also. אל בּית תּרוּמת is in apposition with the before-named objects: the gold, the silver, and the vessels, the offering for the house of our God, which the king, his councillors ... had offered; comp. Ezr 7:15-16, Ezr 7:19. In ההרימוּ the article represents the relative pronoun; see on Ch1 26:28. הנּמצאים, all Israelites who were found, met with, in Babylon, and were not going with them to Jerusalem; comp. Ch1 29:17; Ch2 5:11. ידם על, like יד על, Ezr 1:8, to their hand, i.e., handed over to their keeping. The gifts amounted to: six hundred and fifty talents of silver, and silver vessels one hundred in talents, i.e., one hundred talents in value, one hundred talents of gold, and twenty covered basins of gold (comp. Ezr 1:10) one thousand dariks in value, and two brazen vessels of fine golden brilliancy, precious as gold. מצהב is an abstract noun, formed from the participle Hophal of צהב, to glitter like gold, and constructed as a feminine. The word, with its adjective, either depends upon נחשׁט, in the stat. construct., or stands in apposition thereto, and is not, as a participle Hophal, used adjectively and combined with נחשׁט, for then the two adjectives מצהב and טובה would not be in different genders. חמוּדות, like חמוּדות כּלי, Ch2 20:25. Ezr 8:28-29 On delivering these treasures, Ezra adds the admonition: Ye are holy to the Lord, and the vessels are holy, and the gold and the silver are a free-will offering unto the Lord God of your fathers; watch and keep (that which is committed to you). Since they were themselves, as priests and Levites, holy to the Lord, they were also to treat and keep the gifts committed to their charge as holy gifts, until, on their arrival at Jerusalem, they should weigh them (i.e., deliver them by weight) before the priests, the Levites, and the princes of Israel, in the chambers of the house of the Lord. The article to הלּשׁכוה (stat. construct.) is among the incorrectnesses of the later Hebrew. Ezr 8:30 Then they took the weight of the silver, ... i.e., received the silver, etc., delivered to them by weight. Ezr 8:31-36 The start, the journey, and the arrival at Jerusalem. - Ezr 8:31 The start from the river Ahava (comp. Ezr 8:15) did not take place till the twelfth day of the first month; while according to Ezr 7:9, the journey from Babylon was appointed for the first day of the month, and according to Ezr 8:15, the bands of travellers who assembled at the river Ahava encamped there three days. These statements may be reconciled as follows: On the first day the company of travellers began to assemble, and during the three days' encampment at the place of meeting Ezra became aware that no Levites were found among the travellers; upon which he took the measures mentioned, Ezr 8:16, etc., to induce certain Levites and Nethinim to accompany them. When these were afterwards present, Ezra ordained a fast, to supplicate the divine protection for the journey, and committed the sacred gifts to the care of the priests and Levites. Eight days elapsed while these preparations for departure were being made, so that the start from the river Ahava did not take place till the twelfth day. The journey was successfully accomplished, God's gracious protection delivering them from the hands of enemies and marauders; comp. Ezr 8:22. Ezr 8:32-33 They arrived at Jerusalem, as stated Ezr 7:9, on the first day of the fifth month, the journey consequently occupying three months and a half. The particulars of the journey are not communicated; and as we do not even know the locality of the place of meeting at the river Ahava, the length of road to be traversed cannot be determined. After their arrival at Jerusalem, they abode, i.e., remained, as Nehemiah subsequently did, quiet and inactive three days, to recover from the fatigues and hardships of the journey, Neh 2:11, before they undertook the arrangement of their affairs. On the fourth day, the gifts they had brought with them were delivered in the house of God (נשׁקל, like אשׁקלה, Ezr 8:16) into the hand of Meremoth and Eleazar the priests, and Jozabad and Noadiah, two Levites, who took charge of them, the chiefs of the priests and Levites being, according to Ezr 8:29, also present. Meremoth Ben Uriah reappears in Neh 3:4, Neh 3:21, and is also intended Neh 12:3. Eleazar the son of Phinehas, and the Levite Noadiah, are not again met with. Jozabad, of the sons of Jeshua (Ezr 2:40), may be the Levite Jozabad mentioned Neh 10:23. Binnui is named among the Levites, Neh 10:10 and Neh 12:8. Ezr 8:34 "By number, by weight, as to all," i.e., all was delivered by number and weight; and the whole weight was written at that time, i.e., an authentic list was made at the delivery which then took place. Ezr 8:35 After the delivery of the dedicated gifts, those who had come up out of captivity (with Ezra), the sons of the captivity, offered burnt-offerings and sin-offerings, out of gratitude for the favour shown by God in the gracious restoration of His people Israel. This is implied in the words: "burnt-offerings to the God of Israel, twelve bullocks for all Israel" (the twelve tribes), and twelve he-goats for a sin-offering, as in Ezr 6:17. Ninety-six (8 x 12) lambs and seventy-seven lambs (77, the intensified seven) were likewise brought as a burnt-offering. "All this was a burnt-offering for the Lord," of which, therefore, nothing could be eaten by the offerers. The sin-offering preceded the burnt-offering, as the necessary basis of an acceptable burnt-offering. The sin-offerings availed as an atonement for the sins of all Israel, and the burnt-offerings typified the surrender of the entire nation to the service of the Lord. Thus the fact that these were offered for all Israel was an actual declaration that they who had now returned were henceforth resolved, together with all Israel, to dedicate their lives to the service of the Lord their God. Ezr 8:36 Hereupon the royal decrees (the commission, Ezr 7:12-26) were delivered to the satraps of the king, and to the governors on this side the river; and they furthered the people and the house of God, as Artaxerxes had commanded in his edict, Ezr 7:20-24. On אחשׁדּרפּנים and פּחוות, see rem. on Dan 3:2. The satraps were the military chiefs of the province, the פּחוות, the heads of the civil government. נשּׂא, to lift up, to support, like Ezr 1:4.
 
+## 8:15 :: poole
+The river that runneth to Ahava; or,
+
+the river of Ahava, as it is called, Ezr 8:21,31. By comparing of these places, it seems that Ahava was the name both of the river, and of the town or place by which it ran. Either this was that river which other writers call Adiava, which runs to Assyria, which thence is called Adiabene; or some other river running into Euphrates.
+
+None of the sons of Levi, to wit, who were simple Levites, and not priests. And therefore the Levites, mentioned Ezr 7:7, by anticipation, were not yet come to him.
+
+## 8:15 :: barnes
+Ahava was both a town and a river Ezr 8:21. The modern name of the place is Hit. It is famous for its bitumen springs, and is situated on the Euphrates, at a distance of about 80 miles from Babylon, toward the northwest.
+
+None of the sons of Levi - The Levites appear to have been disinclined to return to Jerusalem (see Ezr 3:8 note).
+
+## 8:15 :: clarke
+Verse 15. The river that runneth to Ahava] Ahava was a river itself, which is supposed to be the same that is called Diava or Adiava, in the province of Adiabene; and perhaps the place whence the people of Ava came who were brought by the king of Assyria to Palestine, 2Kg 17:24.
+
+None of the sons of Levi.] None that were simply Levites. He found priests, and they were sons of Levi; but no Levites that were not priests.
+
+## 8:15 :: trapp
+Ezra 8:15 And I gathered them together to the river that runneth to Ahava; and there abode we in tents three days: and I viewed the people, and the priests, and found there none of the sons of Levi.
+
+Ver. 15. And I gathered them together to the river] There was their first rendezvous, at the meeting of two rivers; whereof that country was full, Psalms 137:1, and therefore fertile as the garden of the Lord, whereof it was a part, as most geographers are of opinion.
+
+And there abode we in tents] Glad we had our faces set toward Zion (going weeping, &c., Jeremiah 50:4-5), and our backs upon Babylon; of which we might well say, as the philosopher afterwards did of Athens, that it was a pleasant place to travel through, but not safe to dwell in.
+
+And found there none of the sons of Levi] None but what he afterwards sent for, no volunteers; this was lamentable, that Levites should be so backward to so good a business. Here was nomen inane, crimen immane. missing name, enormous crime.
+
+## 8:15 :: wesley
+Of Levi - None who were simple Levites, and not the priests. And therefore the Levites mentioned, chap.7:7, by anticipation were not yet come to him.
+
 ## 8:16 :: gill
 Then sent I for Eliezer, for Ariel, for Shemaiah, and for Elnathan, and for Jarib, and for Elnathan, and for Nathan, and for Zechariah, and for Meshullam, chief men; also for Joiarib, and for Elnathan, men of understanding. These were all in the camp, in some part of it, to whom Ezra sent messengers to come unto him; three of them are of the same name; the first nine were men of chief note, rank, and dignity in their family, and the other two were noted for men of good sense, and that could speak to a case well, and so fit to be sent on such an affair as they were.
 
 ## 8:16 :: jfb
 then sent I for Eliezer . . . with commandment unto Iddo the chief--Ezra sent this deputation, either by virtue of authority which by his priestly character he had over the Levites, or of the royal commission with which he was invested. The deputation was despatched to Iddo, who was a prince or chief of the Nethinims--for the Persian government allowed the Hebrews during their exile to retain their ecclesiastical government by their own chiefs, as well as to enjoy the privilege of free worship. Iddo's influence procured and brought to the camp at Ahava thirty-eight Levites, and two hundred twenty Nethinims, the descendants of the Gibeonites, who performed the servile duties of the temple.
+
+## 8:16 :: poole
+Then sent I for Eliezer to come to me, and go along with me to Jerusalem. Men of understanding; who seem to have had more knowledge than pious zeal for God and his house and solemn worship, which was confined to Jerusalem.
+
+## 8:16 :: trapp
+Ezra 8:16 Then sent I for Eliezer, for Ariel, for Shemaiah, and for Elnathan, and for Jarib, and for Elnathan, and for Nathan, and for Zechariah, and for Meshullam, chief men; also for Joiarib, and for Elnathan, men of understanding.
+
+Ver. 16. Men of understanding] Of special note for their wisdom and eloquence; such as could present to the people good matter well habited, and could well express their expositions of the law, being themselves wise, and willing to wise others, as the Hebrew word signifieth, Daniel 12:3. Men of understanding, and ready to instruct many, Daniel 11:33. Such a man as this is worth his weight in gold,
 
 ## 8:17 :: geneva
 (d) He was the chief teacher of the law to the Levites.
@@ -1600,6 +4245,26 @@ who were appointed, or settled, in the place Casiphia; and with him De Dieu agre
 
 who dwelt in Casiphia: that they should bring unto us ministers for the house of our God; both Levites to be singers and porters there, and the Nethinims to wait on them.
 
+## 8:17 :: poole
+I sent them with commandment; which he might do, partly by virtue of that authority which he had over them by his priesthood; and partly by that authority which he either had received or could easily procure from the king to that purpose.
+
+Iddo the chief; the head of the rest, either by ecclesiastical order or government, which the Persian kings allowed to the Jews; or by some grant or commission from the king.
+
+At the place Casiphia; not a place near the Caspian Lake, as some guess from the likeness of the names; for that was at too great a distance for his present purpose; but some other place not far from Ahava, where he knew that there was a college or considerable company of Levites together.
+
+## 8:17 :: barnes
+Casiphia - Its situation is wholly unknown; but it cannot have been far from Ahava.
+
+## 8:17 :: clarke
+Verse 17. At the place Casiphia] The most judicious commentators are agreed that by Casiphia, the Caspian mountains, between Media and Hyrcania, are intended; where, probably, the Nethinim were employed in working silver mines: כסף keseph, from which the word comes, signifies silver.
+
+## 8:17 :: trapp
+Ezra 8:17 And I sent them with commandment unto Iddo the chief at the place Casiphia, and I told them what they should say unto Iddo, [and] to his brethren the Nethinims, at the place Casiphia, that they should bring unto us ministers for the house of our God.
+
+Ver. 17. At the place Casiphia] Where it may seem that there was a college of Levites, and Iddo was their president.
+
+And to his brethren the Nethinims] Who were now become men of mark, brethren to Iddo, and much sought for by Ezra, Ezra 2:43, for the service they did about God’s house.
+
 ## 8:18 :: gill
 And by the good hand of our God upon us,.... Favouring their designs and orders, protecting those that were sent, and inclining those they were sent to use their interest and authority with those that were under them, and making them willing also to agree to what was proposed to them:
 
@@ -1609,15 +4274,43 @@ and Sherebiah; or rather "even Sherebiah"; so Aben Ezra; for he is the understan
 
 with his sons and his brethren, eighteen; all together made this number.
 
+## 8:18 :: barnes
+And Sherebiah - Either a name has fallen out before the words “a man of understanding,” or the “and” here has crept into the text by accident. Sherebiah appears among the most earnest of the Levites under Nehemiah (see the marginal references).
+
+## 8:18 :: trapp
+Ezra 8:18 And by the good hand of our God upon us they brought us a man of understanding, of the sons of Mahli, the son of Levi, the son of Israel; and Sherebiah, with his sons and his brethren, eighteen;
+
+Ver. 18. And by the good hand of God upon us] God was in all this good man’s thoughts: he set upon every passage, as the ancients upon every special piece of work they did, Yεος, Yεος (Pausanias). This was the only way to make his journey comfortable, thus to converse with God all along, et Paradisum mente deambulare, and let your mind walk in paradise, as Jerome counselled the young hermit, assuring him that so long as he had paradise in his mind, and God in his apprehensions, tamdiu in eremo non esset, so long he should not be in a desert.
+
+They brought us a man of understanding] The Hebrew word Shacal signifieth three things: 1. To understand. 2. To instruct. 3. To prosper. Those that understand themselves, and teach others, shall do much good to themselves and others; see the note on Ezra 8:16. This egregie cordatus homo exceptional sweet hearted man, was Sherebiah, as it followeth here, and Sherebiah, or, even Sherebiah; confer Nehemiah 8:7; Nehemiah 9:4-5.
+
+## 8:18 :: wesley
+By the good hand - If where ministers have been wanting, the vacancies are well supplied, let us ascribe it to the good hand of God, qualifying them for the service, inclining them to it, and opening a door for them.
+
 ## 8:19 :: gill
 And Hashabiah, and with him Jeshaiah of the sons of Merari,.... These were of the same division of Levites as Sherebiah:
 
 his brethren and their sons, twenty; these thirty eight, with those they came with, were all Levites; the Nethinims follow.
 
+## 8:19 :: trapp
+Ezra 8:19 And Hashabiah, and with him Jeshaiah of the sons of Merari, his brethren and their sons, twenty;
+
+Ver. 19. And Hashabiah] A man ready to every good work, Nehemiah 3:17; Nehemiah 10:11; and that is no small commendation.
+
 ## 8:20 :: gill
 Also of the Nethinims, whom David and the princes had appointed for the service of the Levites,.... To wait upon them, and minister to them, as they did to the priests; some think those were the same with the Gibeonites, whom Joshua gave to the service of the sanctuary, and David confirmed; but others are of opinion these were different from them, and an addition to them:
 
 two hundred and twenty Nethinims: all of them were expressed by name; in the history that Iddo sent of them to Ezra; and so the names of the Levites, though not here expressed, only the names of those they came with.
+
+## 8:20 :: poole
+The Gibeonites, who were devoted to this service by Joshua and the princes of his time, Jos 9:21, and are said to be appointed by David and his princes, because they were confirmed by them in their former office, and more particularly applied to the several services of the temple; though this be not distinctly related in 1Ch 24; 1Ch 25; 1Ch 26, because his business there was to give an account only of the new constitutions and alterations made by David in those matters.
+
+## 8:20 :: trapp
+Ezra 8:20 Also of the Nethinims, whom David and the princes had appointed for the service of the Levites, two hundred and twenty Nethinims: all of them were expressed by name.
+
+Ver. 20. Whom David and the princes had appointed] i.e. Continued, confirmed, and ordered them; for they were first appointed and designed to that service by Joshua; and thence called Nethinims.
+
+All of them were expressed by name] Verbis non solum disertis, sed et exsertis. Words not only skilfully expressed, but even uncovered.
 
 ## 8:21 :: geneva
 (f) He shows that the purpose of fasting is to humble the body to the spirit, which must proceed from the heart that is touched, or else it is hypocrisy.
@@ -1640,6 +4333,25 @@ and for our little ones and for all our substance; for the safe conveyance of th
 A FAST PROCLAIMED. (Ezra 8:21-36)
 
 Then I proclaimed a fast there--The dangers to travelling caravans from the Bedouin Arabs that prowl through the desert were in ancient times as great as they still are; and it seems that travellers usually sought the protection of a military escort. But Ezra had spoken so much to the king of the sufficiency of the divine care of His people that he would have blushed to apply for a guard of soldiers. Therefore he resolved that his followers should, by a solemn act of fasting and prayer, commit themselves to the Keeper of Israel. Their faith, considering the many and constant perils of a journey across the Bedouin regions, must have been great, and it was rewarded by the enjoyment of perfect safety during the whole way.
+
+## 8:21 :: poole
+A right way, i.e. a safe and prosperous journey; or such a way and course as might be best for us.
+
+## 8:21 :: trapp
+Ezra 8:21 Then I proclaimed a fast there, at the river of Ahava, that we might afflict ourselves before our God, to seek of him a right way for us, and for our little ones, and for all our substance.
+
+Ver. 21. Then I proclaimed a fast there] A day of restraint from food, fine clothes, and other delights of life. There is a threefold fast, saith one, from meat, from mirth, and from sin; this last crowns all. Unless God sees turning, he sees no work in a fast, saith another, explaining that text, Jonah 3:10, "God saw their works, that they turned." Of a fast, See Trapp on "Joel 2:12".
+
+That we might afflict ourselves before our God] Not outwardly only (that is but the shell, Isaiah 58:3), but inwardly also, for that is the kernel of this exercise, Jeremiah 16:19, which else is but bodily, and profiteth little; something it may, as it did Ahab; but if rightly performed, though it weakeneth the body, yet it strengtheneth the spirit, making it vigorous and victorious.
+
+To seek of him a right way for us] To edge our prayers and give wings to them; for fasting inflameth prayer, and prayer sanctifieth fasting; hence they go coupled for the most part, Luke 2:37 Matthew 17:21 1 Corinthians 7:5. And surely, if with fasting and prayer we can seek of God direction and protection, as here, we shall speed of both.
+
+And for our little ones] These should be a main part of our care, to lay up prayers for them, to commend them to God’s safe keeping, forasmuch as puerilitas est periculorum pelagus, Little ones are liable to a thousand deaths and dangers.
+
+And for all our substance] Our stock and our store, all the goods that we have got and gathered together. Our English word Riches answereth to the Hebrew Recush.
+
+## 8:21 :: wesley
+A fast - For public mercies. Publick prayers must be made, that all who are to share in the comfort, may share in the requests for it. Afflict ourselves - For our sins; and so be qualified for the pardon of them. When we are entering on any new condition of life, our care should be to bring into it none of the guilt of the sins of our former condition. When we are in any imminent danger, let us make our peace with God, and then nothing can hurt us. Right way - A safe and prosperous journey; such a way and course as might be best for us.
 
 ## 8:22 :: geneva
 (g) He thought it better to commit himself to the protection of God, than by seeking these ordinary means to give others a reason to think that he doubted God's power.
@@ -1664,10 +4376,42 @@ The memory of Ezra the scribe has scarcely had fairplay among Bible-reading peop
 
 This scrap from the account of his preparations for the march from Babylon to Jerusalem gives us a glimpse of a high-toned faith, and a noble strain of feeling. He and his company had a long weary journey of four months before them. They had had little experience of arms and warfare, or of hardships and desert marches, in their Babylonian homes. Their caravan was made unwieldy and feeble by the presence of a large proportion of women and children. They had much valuable property with them. The stony desert, which stretches unbroken from the Euphrates to the uplands on the east of Jordan, was infested then as now by wild bands of marauders, who might easily swoop down on the encumbered march of Ezra and his men, and make a clean sweep of all which they had. And he knew that he had but to ask and have an escort from the king that would ensure their safety till they saw Jerusalem. Artaxerxes’ surname, ‘the long-handed,’ may have described a physical peculiarity, but it also expressed the reach of his power; his arm could reach these wandering plunderers, and if Ezra and his troop were visibly under his protection, they could march secure. So it was not a small exercise of trust in a higher Hand that is told us here so simply. It took some strength of principle to abstain from asking what it would have been so natural to ask, so easy to get, so comfortable to have. But, as he says, he remembered how confidently he has spoken of God’s defence, and he feels that he must be true to his professed creed, even if it deprives him of the king’s guards. He halts his followers for three days at the last station before the desert, and there, with fasting and prayer, they put themselves in God’s hand; and then the band, with their wives and little ones, and their substance,—a heavily-loaded and feeble caravan,—fling themselves into the dangers of the long, dreary, robber-haunted march. Did not the scribe’s robe cover as brave a heart as ever beat beneath a breastplate?
 
+## 8:22 :: barnes
+What “enemy” menaced Ezra, and on what account, is wholly uncertain (compare Ezr 8:31). Perhaps robber-tribes, Arab or Syrian, were his opponents.
+
+## 8:22 :: clarke
+Verse 22. I was ashamed to require - a band] He had represented God, the object of his worship, as supremely powerful, and as having the strongest affection for his true followers: he could not, therefore, consistently with his declarations, ask a band of soldiers from the king to protect them on the way, when they were going expressly to rebuild the temple of Jehovah, and restore his worship. He therefore found it necessary to seek the Lord by fasting and prayer, that they might have from Him those succours without which they might become a prey to their enemies; and then the religion which they professed would be considered by the heathen as false and vain. Thus we see that this good man had more anxiety for the glory of God than for his own personal safety.
+
+## 8:22 :: trapp
+Ezra 8:22 For I was ashamed to require of the king a band of soldiers and horsemen to help us against the enemy in the way: because we had spoken unto the king, saying, The hand of our God [is] upon all them for good that seek him; but his power and his wrath [is] against all them that forsake him.
+
+Ver. 22. For I was ashamed] Heb. I blushed and was abashed, I knew not how to put on the face to do it, neither could I bring my mind to crave a convoy, though it might have been of great use to us; lest the name of God should thereby be dishonoured, and his excellencies questioned. It is the ingenuity of saints to study God’s ends more than their own, and to be far more troubled when anything crosseth him than when themselves are crossed or disappointed. Propter te, Domine, propter te, Because of you, God, becuase of you, is the good man’s motto. Choice and excellent spirits are all for God, whatever becometh of themselves.
+
+Because we had spoken unto the king, saying] They had spoken good of God’s name, and amply set forth his power, providence, goodness, and other attributes, being no whit ashamed so to do before kings, as Psalms 119:46 : so did Chrysostom, Basil, Latimer, Lambert, John Colet, Dean of Paul’s, and founder of the free school there. He, for the bold and faithful discharge of his duty, in a sermon before Henry VIII, at the siege of Tournay, was called to his trial by the king’s counsellors; but the issue proved happy; for he gave so great content to the king, that he, taking a cup of wine, said, Dean, I drink to you; let every one take whom he will for his confessor, you shall be my doctor (Mr Clark in his Life). Holy Ezra found no less favour with this mighty monarch, whom he had well informed in the manifold excellencies of God, as appeareth by this and sundry other preceding passages.
+
+The hand of our God is upon all them, &c.] To hide them in the hollow of it till the indignation be overpast; to hold them by their right hand, and so to guide them by his counsel, that he may afterwards take them to his glory, Psalms 73:23-24.
+
+But his power and his wrath] Id est, His powerful wrath, his anger armed with power, for vanae sine viribus irae; but who knoweth the power of thine anger, saith Moses? even according to thy fear, so is thy wrath, Psalms 90:11. Let him fear thee never so much, he is sure to feel thee more, if once he fall into thy fingers, into that mighty hand of thine (as St James styleth it, James 4:10), before which ten thousand kings cannot stand. Let God forsakers therefore do as those elders of Israel did, 2 Kings 10:3-5.
+
+Is against all them that forsake him] Such are all they, 1. That forsake not their sins, Job 20:17 Isa 55:7. 2. That know not God, Isaiah 1:3-4 Eph 4:18. 3. That trust to idols, or creature comforts, arm of flesh, 1 Kings 9:9 Joshua 24:20 Jer 2:13. 4. Church-forsakers, and apostates, Hebrews 10:25; Hebrews 10:38. God is against all these, and will consume them, after that he hath done them good, Joshua 24:20 Psalms 73:27 1 Chronicles 28:9 Jonah 2:8 Jeremiah 17:13 Deuteronomy 31:16 2 Chronicles 12:5; 2 Chronicles 15:2; 2 Chronicles 24:20.
+
 ## 8:23 :: gill
 So we fasted, and besought our God for this,.... Sought the Lord by fasting and prayer for a good journey, and preservation in it:
 
 and he was entreated of us; accepted their prayer, as Jarchi, so that they came safe to Jerusalem.
+
+## 8:23 :: poole
+He gave us some assurance of his gracious answer to our request.
+
+## 8:23 :: trapp
+Ezra 8:23 So we fasted and besought our God for this: and he was intreated of us.
+
+Ver. 23. So we fasted] They put their holy resolution into execution: purpose without practice is like Rachel, beautiful, but barren.
+
+And besought our God for this] And they had it, Ezra 8:31. For fasting and prayer are like Jonathan’s bow and Saul’s sword, that never turned back or returned empty, 2 Samuel 1:22. God is a liberal rewarder of all such as in this sort diligently seek him, Hebrews 11:6 2 Chronicles 15:2. he will turn their fasting into feasting, their prayers into praises, Ezekiel 36:37 Zechariah 8:19. They shall have out their prayers either in money or money’s worth; either in the very thing they desired, or at least strength to stay themselves upon God, with good assurance that his grace shall be sufficient for them, and that he will be their shield, and their exceeding great reward.
+
+## 8:23 :: wesley
+Intreated - He gave us an assurance of his gracious answer to our request.
 
 ## 8:24 :: henry
 We have here an account of the particular care which Ezra took of the treasure he had with him, that belonged to God's sanctuary, Observe, 1. Having committed the keeping of it to God, he committed the keeping of it to proper men, whose business it was to watch it, though without God they would have waked in vain. Note, Our prayers must always be seconded with our endeavours; the care of Christ's gospel, his church, and ordinances, must not be so left with him but that it must also be committed to faithful men, Ti2 2:2. 2. Having prayed to God to preserve all the substance they had with them, he shows himself especially solicitous for that part of it which belonged to the house of God and was an offering to him. Do we expect that God should, by his providence, keep that which belongs to us? Let us, by his grace, keep that which belongs to him. Let God's honour and interest be our care; and then we may expect that our lives and comforts will be his. Observe, (1.) The persons to whom he delivered the offerings of the house of God. Twelve chief priests, and as many Levites, he appointed to this trust (Ezr 8:24, Ezr 8:30), who were bound by their office to take care of the things of God, and were in a particular manner to have the benefit of these sacred treasures. Ezra tells them why he put those things into their hands (Ezr 8:28): You are holy unto the Lord, the vessels are holy also; and who so fit to take care of holy things as holy persons? Those that have the dignity and honour of the priesthood must take along with them the trust and duty of it. The prophet is foretelling the return of God's people and ministers out of Babylon, when he gives the solemn charge (Isa 52:11), Be you clean that bear the vessels of the Lord. (2.) The great exactness with which he lodged this trust in their hands: He weighed to them the silver, the gold, and the vessels (Ezr 8:25), because he expected to have it from them again by weight. In all trust, but especially sacred ones, we ought to be punctual, and preserve a right understanding on both sides. In Zerubbabel's time the vessels were delivered by number, here by weight, that all might be forth-coming and it might easily appear if any were missing, to intimate that such as are entrusted with holy things (as all the stewards of the mysteries of God are) are concerned to remember, both in receiving their trust and in discharging it, that they must shortly give a very particular account of it, that they may be faithful to it and so give up their account with joy. (3.) The charge he have them with these treasures (Ezr 8:29): "Watch you, and keep them, that they be not lost, nor embezzled, nor mingled with the other articles. Keep them together; keep them by themselves; keep them safely, till you weigh them in the temple, before the great men there," hereby intimating how much it was their concern to be careful and faithful and how much it would be their honour to be found so. Thus when Paul charges Timothy with the gospel treasure he bids him keep it until the appearing of Jesus Christ, and his appearing before him to give account of his trust, when his fidelity would be his crown.
@@ -1682,12 +4426,35 @@ and Sherebiah, &c. or with the twelve priests, Sherebiah, &c. and ten Levites mo
 ## 8:24 :: jfb
 Then I separated twelve of the chief of the priests . . . and weighed unto them the silver, &c.--The custody of the contributions and of the sacred vessels was, during the journey, committed to twelve of the chief priests, who, with the assistance of ten of their brethren, were to watch closely over them by the way, and deliver them into the house of the Lord in Jerusalem. The treasures in silver and gold, according to the value of the Babylonian talent, amounted to about Â£515,000 sterling.
 
+## 8:24 :: poole
+Or, and
+
+Sherebiah, & c., who were the Levites mentioned Ezr 8:18, who were jointly intrusted together with the priests with the charge of carrying these things carefully and safely. The particle and is oft understood.
+
+## 8:24 :: trapp
+Ezra 8:24 Then I separated twelve of the chief of the priests, Sherebiah, Hashabiah, and ten of their brethren with them,
+
+Ver. 24. Then I separated twelve] I singled them and set them apart for this great trust, vide cui fidas. See the faith of these.
+
+Sherebiah, Hashabiah] Heb. With Sherebiah, Hashabiah (men of known integrity, Ezra 8:18-19),
+
+and ten of their brethren with them] twenty-four in all, a complete company of faithful trustees.
+
 ## 8:25 :: gill
 And I weighed unto them the silver, and the gold, and the vessels,.... When he delivered them to them; this he did as a proof of his own integrity and faithfulness, and as a security against any charge or accusation of embezzling any part of them, and to set them an example, and also that they might be under no temptation of acting such a part, and might be vindicated should they be charged with it: even
 
 the offering of the house of our God; what was freely offered for the service of it:
 
 which the king and his counsellors, and his lords, and all Israel there present, had offered; as freewill offerings, see Ezra 7:15.
+
+## 8:25 :: trapp
+Ezra 8:25 And weighed unto them the silver, and the gold, and the vessels, [even] the offering of the house of our God, which the king, and his counsellors, and his lords, and all Israel [there] present, had offered:
+
+Ver. 25. And weighed unto them] Heb. I scaled it out unto them; Cyrus counted it out to Zerubbabel, Ezra 1:1; Ezra 1:9, &c.
+
+And his lords] Called mighty princes, Ezra 7:28; see Isaiah 10:8.
+
+And all Israel there present] Heb. There found at that time, or that had found in their purses, found in their hearts.
 
 ## 8:26 :: geneva
 (h) Read 1Ki 9:14.
@@ -1698,6 +4465,20 @@ I even weighed unto their hand six hundred fifty talents of silver,.... Which, a
 and of gold one hundred talents; which, according to Scheuchzer (c), were equal to 1,222,000 ducats of gold; the value of gold now is above 14 and a 3d to the value of silver, by which may be judged the difference between one hundred talents of gold and one hundred talents of silver; according to David de Pomis (d), there were two sorts of talents; common talents, which weighed sixty pounds, and the talent of the sanctuary, which weighed double to that.
 
 (a) Physica Sacra, vol. 4. p. 651. (b) De Pond. & Pret. Vet. Num. c. 4. (c) Ut supra. (Physica Sacra, vol. 4. p. 651.) (d) Tzemach David, fol. 57. 3.
+
+## 8:26 :: clarke
+Verse 26. Silver vessels a hundred talents] That is, The weight of all the silver vessels amounted to one hundred talents; not that there were one hundred vessels of silver, each a talent in weight.
+
+Reckoning in round sums, 650 talents of silver at £450 the talent, amount to £292,500 sterling. Silver vessels, 100 talents, amount to £45,000; gold, 100 talents, at £7,000 per talent, amount to £700,000 independently of the 20 basons of gold, amounting to 1000 drachms. Now the golden drachm or daric was worth about 1£. 2s., therefore these basons were worth £1100; the whole amounting to £1,038,600 sterling. But these different weights and coins are variously computed; some making the silver talent only £353 11s. 10 ½d., and the talent of gold £5057 15s. 1 ½d., calculations which I have elsewhere introduced.
+
+Two vessels of fine copper, precious as gold] What these were we cannot tell. The Syriac translates [Persian] nechoso corinthio toba, to be vessels of the best Corinthian brass; so called from the brass found after the burning of Corinth by Lucius Mummius, which was brass, copper, gold, and silver, all melted together, as is generally supposed. But it was probably some factitious metal made there, that took the polish and assumed the brightness of gold, and because of its hardness was more durable. There is still a certain factitious metal of this kind, made among the Asiatics. I have seen this metal often made; it is as bright and fine as gold, takes a most exquisite polish, and will scarcely tarnish. I have kept this exposed to every variation of the air, even among old iron, brass, copper, c., for twenty years together, without being scarcely at all oxidized. It requires much art in the making, but the constituent materials are of small value. Vessels of this metal, because of their lustre and durability for ornamental and domestic uses, are in many respects more valuable than gold itself. The only difficulty is to get at first the true colour, which depends on the degree of heat, and the time employed in fusion but there are, however, proper rules to ascertain them. This metal is widely different from the or molu of France and England, is less expensive, and much more valuable.
+
+## 8:26 :: trapp
+Ezra 8:26 I even weighed unto their hand six hundred and fifty talents of silver, and silver vessels an hundred talents, [and] of gold an hundred talents;
+
+Ver. 26. Six hundred and fifty talents of silver] That is, 243,750 pounds sterling.
+
+An hundred talents] That is, 37,500 pounds sterling.
 
 ## 8:27 :: geneva
 (i) Read Ezr 2:69.
@@ -1712,10 +4493,32 @@ and two vessels of fine copper, precious as gold; which perhaps is the same with
 ## 8:27 :: jfb
 two vessels of fine copper, precious as gold--Almost all commentators agree in maintaining that the vessels referred to were not made of copper, but of an alloy capable of taking on a bright polish, which we think highly probable, as copper was then in common use among the Babylonians, and would not be as precious as gold. This alloy, much esteemed among the Jews, was composed of gold and other metals, which took on a high polish and was not subject to tarnish [NOYES].
 
+## 8:27 :: poole
+Heb. desirable as gold; not that it was of equal price and worth with it, but for its incomparable excellency in its kind, and for its great rarity, for which cause there were only two vessels of that sort.
+
+## 8:27 :: barnes
+Twenty basons of gold, of a thousand drams - Not of a thousand drams (i. e., darics) each, but worth altogether a thousand darics. As the value of the daric was about 22 shillings of British money, each basin, or saucer, would have been worth (apart from the fashioning) 55 British pounds.
+
+Of fine copper - The word translated “fine,” which occurs here only, is thought to mean either “yellow” or “glittering” (see the margin). Probably the vessels were of orichalcum, an amalgam which was either brass or something nearly approaching to brass, but which was very rarely produced in the ancient world, and, when produced, was regarded as highly valuable.
+
+## 8:27 :: trapp
+Ezra 8:27 Also twenty basons of gold, of a thousand drams; and two vessels of fine copper, precious as gold.
+
+Ver. 27. Of a thousand drachms] 312 pounds 10 shillings. The Hebrew (or rather Chaldee) word here rendered a drachm seems to be taken from the Greek word Dραχμη.
+
+And two vessels of fine copper] Ex orichalco praestante, Of some choice mixed metal, Auro contra non caro. Overlaid with gold without no dross.
+
 ## 8:28 :: gill
 And I said unto them, ye are holy unto the Lord, the vessels are holy also,.... As they were dedicated and set apart to holy service, so the vessels were sacred to holy uses, and therefore not to be converted to any other:
 
 and the silver and the gold are a freewill offering unto the Lord God of your fathers: and therefore not to be made use of but in his service.
+
+## 8:28 :: trapp
+Ezra 8:28 And I said unto them, Ye [are] holy unto the LORD; the vessels [are] holy also; and the silver and the gold [are] a freewill offering unto the LORD God of your fathers.
+
+Ver. 28. We are holy unto the Lord] Heb. Ye are holiness unto the Lord; and must sanctify the holy God in righteousness, Isaiah 5:16.
+
+The vessels are holy also] Id est, That is, Set apart to sacred uses, and therefore to be kept carefully, used respectfully. The Turks spare and keep better than ordinary those very asses of theirs that have been used for carriage to Mecca, where their Mahomet lieth buried; neither will they put paper to any base use, because that both the name of God and the Mahometan law are written upon the like.
 
 ## 8:29 :: gill
 Watch ye, and keep them,.... The vessels, the gold, and the silver, that they be not hurt and diminished:
@@ -1735,10 +4538,22 @@ And to begin with, let me remind you, for a moment or two, what the precious tre
 
 Nor can we forget either the other phase of the same figure which the Apostle employs when he says to his ‘own son’ and substitute, Timothy: ‘That good thing which was committed unto thee, keep by the Holy Ghost which dwelleth in us,’ nor that other word to the same Timothy, which says: ‘O Timothy! keep that which was committed to thy trust, and avoid profane and vain babblings, and oppositions of science, falsely so called.’ In these quotations, the treasure, and the rich deposit, is the faith once delivered to the saints; the solemn message of love and peace in Jesus Christ, which was entrusted, first of all to those preachers, but as truly to every one of Christ’s disciples.
 
+## 8:29 :: trapp
+Ezra 8:29 Watch ye, and keep [them], until ye weigh [them] before the chief of the priests and the Levites, and chief of the fathers of Israel, at Jerusalem, in the chambers of the house of the LORD.
+
+Ver. 29. Watch ye] With utmost care and solicitude, as the word signifieth. How much more should we watch and treble watch, {as Luke 12:37-38; Luke 12:43} to keep our vessels (bodies) in sanctification and honour, not in the lust of concupiscence, &c.! especially since Adversus maiora vigilantibus quaedam incautis minutiora surrepant, and Satan worketh strongest on the fancy when the soul is sleepy, or a little drowsy (Aug.). Watch ye therefore and keep. This lesson had need to be often rung in our ears.
+
 ## 8:30 :: gill
 So took the priests and the Levites,.... The twelve priests and twelve Levites, mentioned in Ezra 8:24,
 
 the weight of the silver and the gold, and the vessels, to bring them to Jerusalem unto the house of our God; this they undertook to do, and did.
+
+## 8:30 :: trapp
+Ezra 8:30 So took the priests and the Levites the weight of the silver, and the gold, and the vessels, to bring [them] to Jerusalem unto the house of our God.
+
+Ver. 30. So took the priests and the Levites] The great charge committed to them, and laid upon them, did not weaken, but waken, their heroic spirits.
+
+Tu ne crede malis, sed contra audentior ito.
 
 ## 8:31 :: geneva
 (k) This declared that their journey was full of danger and yet God delivered them according to their prayer.
@@ -1756,8 +4571,24 @@ and he delivered us from the hand of the enemy, and of such as lay in wait by th
 ## 8:31 :: jfb
 we departed from the river of Ahava on the twelfth day of the first month--Computing from the time of their setting out to the period of their arrival, they occupied about four months on the way. Their health and security were marvellous during so long a journey. The pilgrim-caravans of the present day perform long journeys through the wildest deserts of the East under the protection of a firman from the Porte, and an escort of soldiers. But for a large body, composed as that of Ezra--of some thousands of men, women, and children, unaccustomed to travel, undisciplined to order, and without military strength, and with so large an amount of treasure tempting the cupidity of the marauding, plundering tribes of the desert--to accomplish a journey so long and so arduous in perfect safety, is one of the most astonishing events recorded in history. Nothing but the vigilant care of a superintending Providence could have brought them securely to their destination.
 
+## 8:31 :: poole
+To wit, in the direct way; whereby it may be conjectured, that God directed them to fetch a little compass, and to go a more uncouth and unsuspected way, as they had begged of God, Ezr 8:21.
+
+## 8:31 :: barnes
+The Jews with Ezra left Babylon on the first day of the first month Ezr 7:9. They reached Ahava in nine days, and, having remained there three Ezr 8:15, quitted it, and resumed their journey on the twelfth. They reached Jerusalem on the first day of the fifth month Ezr 7:9, four months after the departure from Babylon.
+
+## 8:31 :: trapp
+Ezra 8:31 Then we departed from the river of Ahava on the twelfth [day] of the first month, to go unto Jerusalem: and the hand of our God was upon us, and he delivered us from the hand of the enemy, and of such as lay in wait by the way.
+
+Ver. 31. And of such as lay in wait by the way] Enemies they had not a few, (when was it otherwise?) but some that purposely waylaid them; but were defeated by a gracious providence. So were the Manichees, who lay in wait for Austin; and those that pursued Jewel, about the beginning of Queen Mary’s reign, as he was going from Oxford to London. Both these had been caught, and made a prey to their enemies, but that they lost their way. What saith the prophet? As birds flying, so will the Lord of hosts defend Jerusalem (like as when the young are in danger of the kite, the bird flies to save them); defending also, he will deliver it, and passing over, he will preserve it.
+
 ## 8:32 :: gill
 And we came to Jerusalem, and abode there three days. Before they went about any business, delivered what was committed to them for the use of the temple, and the commissions to the king's officers; as it was but proper they should have some rest after such a fatiguing journey.
+
+## 8:32 :: trapp
+Ezra 8:32 And we came to Jerusalem, and abode there three days.
+
+Ver. 32. And abode there three days] For necessary refreshment, after so long a journey. The body is the soul’s servant, and must therefore be kindly and fairly dealt with, ut sit par negotio, that it may be neither above nor below its business; but even with it, meet for it, Corpus sive corpor, quasi cordis por, id est, puer, sive famulus.
 
 ## 8:33 :: geneva
 (l) This was a token of a good conscience and of his integrity that he would have witnesses of his fidelity.
@@ -1776,10 +4607,20 @@ Now on the fourth day was the silver . . . weighed in the house of our God--The 
 
 Next: Ezra Chapter 9
 
+## 8:33 :: trapp
+Ezra 8:33 Now on the fourth day was the silver and the gold and the vessels weighed in the house of our God by the hand of Meremoth the son of Uriah the priest; and with him [was] Eleazar the son of Phinehas; and with them [was] Jozabad the son of Jeshua, and Noadiah the son of Binnui, Levites;
+
+Ver. 33. Now on the fourth day] viz. Of their fifth month. After a short repose, they set close to work. To recreations God allows men to stoop for their bodies’ sake, as the eagle to the prey; or as Gideon’s soldiers to sup their handful, not to swill their belly full.
+
 ## 8:34 :: gill
 By number and by weight of everyone,.... They were delivered in by tale and weight, which exactly agreed to the number and weight in which they received them:
 
 and all the weight was written at that time; an account was taken in writing, and laid up, that it might not only be known hereafter what freewill offerings had been made in Babylon, but that it might be a voucher for the fidelity and integrity of those that brought them, should it ever be called in question.
+
+## 8:34 :: trapp
+Ezra 8:34 By number [and] by weight of every one: and all the weight was written at that time.
+
+Ver. 34. By number and by weight, &c.] In reference to this text, let thy confession be full, saith a reverend man; bring out thy sins as those in Ezra did the vessels of the temple, by number and by weight. 1. By number, Leviticus 16:21. Aaron was to confess over the scape-goat all the iniquities of the children of Israel 2. By weight he was to confess all their transgressions in all their sins; that is, laying open how many transgressions were wrapped up in their various sins and their circumstances.
 
 ## 8:35 :: gill
 Also the children of those that had been carried away, which were come out of the captivity,.... Namely, those that now came along with Ezra:
@@ -1794,12 +4635,45 @@ twelve he goats for a sin offering; according to the number of the twelve tribes
 
 all this was a burnt offering unto the Lord; excepting the twelve he goats, which were a sin offering.
 
+## 8:35 :: poole
+Which were come out of the captivity, to wit, these new comers, whom God had safely conducted hither.
+
+## 8:35 :: barnes
+Compare the marginal reference. The idea of offerings for all Israel pervades in this case the entire sacrifice, with the exception of the lambs, whose number (77) is unique, and has not been accounted for.
+
+## 8:35 :: clarke
+Verse 35. Twelve bullocks for all Israel] Though of tribes there were only Judah and Benjamin, yet they offered a bullock for every tribe, as if present. There can be little doubt that there were individuals there from all the twelve tribes, possibly some families of each; but no complete tribe but those mentioned above.
+
+## 8:35 :: trapp
+Ezra 8:35 [Also] the children of those that had been carried away, which were come out of the captivity, offered burnt offerings unto the God of Israel, twelve bullocks for all Israel, ninety and six rams, seventy and seven lambs, twelve he goats [for] a sin offering: all [this was] a burnt offering unto the LORD.
+
+Ver. 35. Also the children of those that had been] In token of presenting their bodies a living sacrifice, holy and acceptable to God their deliverer, Romans 12:1. Let us that are freed from sin’s slavery become the servants of righteousness, Romans 6:18; and being delivered from the hands of our enemies, serve God without fear in holiness and righteousness all the days of our lives, Luke 1:74-75.
+
+## 8:35 :: wesley
+Sin offering - For it is the atonement that secures every mercy to us, which will not be truly comfortable, unless iniquity be taken away, and our peace made with God. They offer twelve bullocks, twelve he - goats, and ninety six rams, (eight times twelve) signifying the union of the two kingdoms. They did not any longer go two tribes one way, and ten tribes another; but all the twelve met by their representatives at the same altar.
+
 ## 8:36 :: gill
 And they delivered the king's commissions unto the king's lieutenants, and to the governors on this side the river,.... The governors of the provinces of Syria, Palestine, and Judea, which were on that side of Euphrates the land of Israel was:
 
 and they furthered the people, and the house of God; or "lifted them up" (i), eased them of all burdens, and freed them from all impediments, and assisted them and furnished them with everything, as the decree of Artaxerxes enjoined them; and provided everything as they required for ornamenting the temple, and for the sacrifices of it; all which is to be understood of the king's lieutenants and governors, who obeyed his commands.
 
 (i) "elevaverunt", V. L. Piscator; "exaltaverunt", Pagninus, Montanus, Vatablus; "sublevarunt", Junius & Tremellius.
+
+## 8:36 :: poole
+In the adorning and furnishing of it with these vessels and other conveniences; and in promoting God’s worship and service therein.
+
+## 8:36 :: barnes
+The kings commissions - i. e., the orders issued to all governors of provinces near Judaea by Artaxerxes, given in Ezr 7:21-24.
+
+The kings lieutenants - literally, “the king’s satraps.” The word is used in its strict sense, referring to the chief rulers of Persian provinces, from which the “governors” or rulers of smaller districts are distinguished.
+
+## 8:36 :: clarke
+Verse 36. The king's lieutenants] אחשדרפני achashdarpeney: this is generally understood to mean lieutenant or deputy, and is probably of Persian origin, though here greatly corrupted. The Vulgate renders it regis satrapis, to the satraps of the king, which is the Persian [Persian] satrab. A viceroy in Persian is [Persian] soubah-dar; viceroys, [Persian] soubahdaran. [Persian] darafreen signifies a person in whom one has confidence; and [Persian] achi is an epithet of a vizir. These two words conjoined will make nearly that of the text. But I do not give any of these etymologies with confidence. Other words might be proposed as candidates, but where there is so little certainty, conjecture is useless. Were it necessary a dissertation might be written on the Persian words, and Persian forms of speech, in this and the two following books; but probably after my toil few of my readers would thank me for my pains.
+
+## 8:36 :: trapp
+Ezra 8:36 And they delivered the king’s commissions unto the king’s lieutenants, and to the governors on this side the river: and they furthered the people, and the house of God.
+
+Ver. 36. And they furthered the people] Heb. They gave them a lift, lent them a helping hand; not out of love to the work, but for fear of the king, and in pursuance of his commands and commissions. Thus the devil and his imps sometimes do God’s will, though with an ill will, Psalms 109:31. They continue this day according to thine ordinances; for all are thy servants. How much better were it to work from a right principle, not by constraint, but willingly; not for fear of wrath, but of a ready mind, 1 Peter 5:2; to love to be God’s servants, taking hold of his covenant, Isaiah 56:6, and saying to him, as the people did to Joshua, Joshua 1:16, or as the rulers and elders to Jehu, 2 Kings 10:5, "We are thy servants, and will do all that thou shalt bid us."
 
 ## 9:1 :: geneva
 (a) From the time they came home under Zerubbabel until the coming of Ezra, they had degenerated contrary to the law of God, and married where it was not lawful, De 7:3.
@@ -1821,6 +4695,48 @@ of the Canaanites, the Perizzites, the Jebusites, the Ammonites, the Moabites, t
 ## 9:1 :: keil_delitzsch
 Information given of the intermingling of Israel with the heathen nations of the land by marriage (Ezr 9:1-4), and Ezra's prayer and confession (Ezr 9:5-15). - Ezr 9:1, Ezr 9:2. "When this was done, the princes came to me, and said, The people of Israel, and the priests, and the Levites, do not separate themselves from the people of the lands, according to their abominations, (even) of the Canaanites; ... for they have taken (wives) of their daughters for themselves and for their sons, and the holy seed have mingled themselves with the people of the lands." What now follows is placed in close chronological sequence with what precedes by the formula אלּה וּככלּות, at the time of the completion of these things; comp. Ch2 31:1; Ch2 29:29; Ch2 7:1. אלּה are the things related Ezr 8:33-36. Of these the delivery of the gifts took place on the fourth day after Ezra's arrival at Jerusalem, i.e., on the fourth or fifth day of the first month (comp. Ezr 8:32, etc., with Ezr 7:9). The sacrifices (Ezr 8:35) would undoubtedly be offered immediately; and the royal orders would be transmitted to the satraps and governors (Ezr 8:36) very soon after. As soon, then, as Ezra received intelligence concerning the illegal marriages, he took the matter in hand, so that all related (Ezr 9:3-10) occurred on one day. The first assemblage of the people with relation to this business was not, however, held till the twentieth day of the ninth month (Ezr 10:9); while on the calling of this meeting, appearance thereat was prescribed within three days, thus leaving apparently an interval of nine whole months between Ezra 8 and Ezr 9:1-15. Hence Bertheau conjectures that the first proclamation of this assembly encountered opposition, because certain influential personages were averse to the further prosecution of this matter (Ezr 10:15). But though Ezr 10:4-7 does not inform us what period elapsed between the adoption of Shecaniah's proposal to Ezra, and the proclamation for assembling the people at Jerusalem, the narrative does not give the impression that this proclamation was delayed for months through the opposition it met with. Besides, Ezra may have received the information concerning the unlawful marriages, not during the month of his arrival at Jerusalem, but some months later. We are not told whether it was given immediately, or soon after the completion of the matters mentioned Ezr 8:33-36. The delivery of the royal commands to the satraps and governors (Ezr 8:36) may have occupied weeks or months, the question being not merely to transmit the king's decrees to the said officials, but to come to such an understanding with them as might secure their favour and goodwill in assisting the newly established community, and supporting the house of God. The last sentence (Ezr 8:36), "And they furthered the people and the house of God," plainly shows that such an understanding with the royal functionaries was effected, by transactions which must have preceded what is related Ezr 9:1-15. This matter having been arranged, and Ezra being now about to enter upon the execution of his commission to inquire concerning Judah and Jerusalem according to the law of his God (Ezr 7:12), he received information of the illegal marriages. While he was in the temple, the princes (השּׂרים, the princes, are those who give the information, the article being used e.g., like that in הפּליט, Gen 14:13) came to him, saying: The people (viz., Israel, the priests, and the Levites; the three classes of the Israelite community) do not separate themselves from the people of the lands; comp. Ezr 6:21. כּתעבתיהם, with respect to their abominations, i.e., as Israel should have done with respect to the abominations of these people. The ל to לכּנעני might be regarded as introducing the enumeration of the different nations, and corresponding with מעמּי; it is, however, more likely that it is used merely as a periphrasis for the genitive, and subordinates the names to תּעבתיהם: their, i.e., the Canaanites', etc., abominations, the suffix relating, as e.g., at Ezr 3:12 and elsewhere, to the names following. Give Canaanitish races are here named, as in Exo 13:5, with this difference, that the Perizzites are here substituted for the Hivites, while in Exo 3:8; Exo 23:23, both are enumerated, making six; to these are added in Deu 7:1 the Girgashites, making, generally speaking, seven nations. Ammonites, Moabites, and Egyptians are here cited besides the Canaanitish races. The non-severance of the Israelites from these nations consisted, according to Ezr 9:2, in the fact of their having contracted marriages with them. In the law, indeed (Exo 34:16; Deu 7:3), only marriages with Canaanitish women were forbidden; but the reason of this prohibition, viz., that Israel might not be seduced by them to idolatry, made its extension to Moabites, Ammonites, and Egyptians necessary under existing circumstances, if an effectual check was to be put to the relapse into heathenism of the Israelitish community, now but just gathered out again from among the Gentiles. For during the captivity idolaters of all nations had settled in the depopulated country, and mingled with the remnant of the Israelites left there. By "the people of the lands," however, we are not to understand, with J. H. Michaelis, remnants of the races subjugated by Nebuchadnezzar and carried to Babylon, - who were now, after seventy years, returning, as well as the Jews, to their native lands under Cyrus; in support of which view Mich. incorrectly refers to Jer 25:9, etc. - but those portions, both of the ancient Canaanitish races and of the Moabites and Ammonites, who, escaping the sentence of captivity, remained in the land. נשׂאוּ is naturally completed by נשׁים from the context; comp. Ezr 10:44; Ch2 11:21, and other passages. The subject of התערבוּ is the collective הקּדשׁ זרע, the holy seed, i.e., the members of the nation called to holiness (Exo 19:5). The appellation is taken from Isa 6:13, where the remnant of the covenant people, preserved in the midst of judgments, and purified thereby, is called a holy seed. The second part of Ezr 9:2 contains an explanatory accessory clause: and the hand of the princes and rulers hath been first in this unfaithfulness (מעל, comp. Lev 5:15), i.e., the princes were the first to transgress; on the figurative expression, comp. Deu 13:10. סגנים is an Old-Persian word naturalized in Hebrew, signifying commander, prefect; but its etymology is not as yet satisfactorily ascertained: see Delitzsch on Isa 41:25.
 
+## 9:1 :: poole
+The princes; who feared God, and understood that Ezra was come with large commission from the king, and with this design, to reform all disorders, whereof this was not the least. From the people of the lands, i.e. from the heathen nations round about them, which God had expressly commanded them to do, Deu 7:2,3. Doing according to their abominations, to wit, either,
+
+1. Marrying promiscuously whomsoever they liked, as the heathens used to do; or,
+
+2. Imitating them in their idolatrous or other wicked practices, into which they were drawn by their heathenish affinities; although they are not charged with any other crime besides their marriage in the following account of it.
+
+## 9:1 :: barnes
+Abominations - The mixed marriages had prevented that complete separation of the people of God from the idolatrous rites, or “abominations,” which the Law required, and which was necessary for purity of religion. See 1Ki 11:2 note.
+
+## 9:1 :: clarke
+CHAPTER IX
+
+The princes inform Ezra that many of the people now settled
+
+in the had married heathen wives; and several of the rulers
+
+were principal offenders in this thing, 1, 2.
+
+He is greatly afflicted, 3, 4.
+
+His prayer to God on thus account, 5-15.
+
+NOTES ON CHAP. IX
+
+Verse 1. The people of Israel] These were they who had returned at first with Zerubbabel, and were settled in the land of Judea and whom Ezra found on his arrival to be little better than the Canaanitish nations from whom God had commanded them ever to keep separate.
+
+## 9:1 :: trapp
+Ezra 9:1 Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, [doing] according to their abominations, [even] of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
+
+Ver. 1. Now when these things were done] Here are post maxima gaudia luctus, Heaven’s joys are without measure or mixture; but this present life is overspread with sins and miseries, as with a filthy morphew. Of good Ezra, we may say as Pliny doth of Metellus, Metellus infelix dici non debet, felix non potest, Unhappy we may not call him, happy we cannot; witness the doleful discourse of this chapter.
+
+The princes came to me] The better sort of them, that were sensible of the abuses, crept in, and desired a reformation. For some of the princes also and rulers had their hands elbow deep in the wickedness complained of, Ezra 9:2.
+
+The people of Israel] The many, the common sort, that shallow-brained but many headed beast, that loves to follow the herd and do as the most do, though thereby they be utterly undone for ever.
+
+And the priests, and the Levites] This was much; for these knew the law, and made their boast of it, Romans 2:18; Romans 2:23. They could not be ignorant of the unlawfulness of this mixing themselves in marriage with heathens not proselyted. Now sins against knowledge and conscience are of a double dye, of a crimson colour; and make a great breach, a deep gash in a man’s spirit, Isaiah 59:11-12. What was it that brought such roarings and troubles on them, and that when salvation was looked for? Our iniquities testify to our faces, and we know them.
+
+Have not separated themselves] The separation of the saints from the wicked is a wonderful separation, Exodus 33:16, such as was that of light from darkness in the creation. God hath brought them out of darkness into his marvellous light, 1 Peter 2:9. Why then should they be unequally yoked together with unbelievers? what communion hath light with darkness? &c., 2 Corinthians 6:14.
+
+Doing according to their abominations] How should they choose but do so when so matched and married? What is the reason the pope will not dispense in Spain or Italy, if a Papist marry a Protestant? yet here they will, but in hope thereby to draw more to them. The brown bread in the oven will be sure to fleece from the white; not that from it. So in married couples: seldom is the worse bettered by the good, but the contrary. See Nehemiah 13:26.
+
 ## 9:2 :: geneva
 (b) That is, the governors are the chief beginners of it.
 
@@ -1836,6 +4752,47 @@ yea, the hand of the princes and rulers hath been chief in this trespass; they w
 in this first trespass (i); which was the first gross and capital one the people fell into after their return from the captivity.
 
 (i)   "in praevaricatione ista prima", Pagninus, Montanus.
+
+## 9:2 :: poole
+This they had done, either,
+
+1. In the land of their captivity, into which these people were carried as well as others, as appears from Jer 25:9, &c. Or rather,
+
+2. Since their return, as may be gathered from Ezr 9:8,9,10,14.
+
+The princes and rulers; who should have restrained the people from this sin by their authority and example; and, by doing otherwise, made the sin more general, and involved themselves and the nation in the guilt of it.
+
+## 9:2 :: clarke
+Verse 2. Hath been chief in this trespass.] They who are the first men have been the most capital offenders; so VIRGIL, AEn. ix. 783: -
+
+Unus homo, vestris, o cives, undique septus
+
+Aggeribus, tantas strages impune per urbem
+
+Ediderit? Juvenum primos tot miserit orco?
+
+"Shall one, and he enclosed within your walls,
+
+One rash imprisoned warrior, vanquish all?
+
+Calm you look on, and see the furious foe
+
+Plunge crowds of heroes to the shades below!"
+
+PITT.
+
+The first of the Trojan youth were the chief, the most illustrious; so we say the first men of the kingdom for the nobles, &c.
+
+## 9:2 :: trapp
+Ezra 9:2 For they have taken of their daughters for themselves, and for their sons: so that the holy seed have mingled themselves with the people of [those] lands: yea, the hand of the princes and rulers hath been chief in this trespass.
+
+Ver. 2. For they have taken of their daughters] Taken them for wives: which was flatly forbidden, Deuteronomy 7:3, and a reason given, Ezra 9:4, from the evil effect of such unblest marriages. This abuse Malachi complaineth of, Malachi 2:11; Malachi 2:13, whom some make to be the same man with Ezra.
+
+For themselves, and for their sons] Whom they herein helped to a cold armful (as Lycephron calleth a bad wife, ψυχρον παραγκαλισμα), or rather to an unnatural heat, worse than that of a quartan ague, as said Simonides; as bad as that of an evil spirit, said another heathen.
+
+So that the holy seed] i.e. The children of Israel, who were all federally holy at least, Deuteronomy 7:6, as are also all the children of Christian parents, 1 Corinthians 7:14.
+
+Hath been chief in this trespass] Which they think audaciously to bear out with their big looks, to obtrude and justify to the world this most malapert misdemeanour, because it is facinus maioris abollae, the fact of a great one (Juvenal).
 
 ## 9:3 :: geneva
 (c) As one doubting whether God would continue his benefits toward us, or else destroy what he had begun.
@@ -1857,6 +4814,33 @@ plucked off the hair of my head and of my beard--which was a still more signific
 ## 9:3 :: keil_delitzsch
 This information threw Ezra into deep grief and moral consternation. The tearing of the upper and under garments was a sign of heartfelt and grievous affliction (Jos 8:6); see remarks on Lev 10:6. The plucking out of (a portion of) the hair was the expression of violent wrath or moral indignation, comp. Neh 13:25, and is not to be identified with the cutting off of the hair in mourning Job 1:20). "And sat down stunned;" משׁומם, desolate, rigid, stunned, without motion. While he was sitting thus, there were gathered unto him all who feared the word of God concerning the transgression of those that had been carried away. חרד, trembling, being terrified, generally construed with על or אל (e.g., Isa 66:2, Isa 66:5), but here with ב (like verbs of embracing, believing), and meaning to believe with trembling in the word which God had spoken concerning this מעל, i.e., thinking with terror of the punishments which such faithless conduct towards a covenant God involved.
 
+## 9:3 :: poole
+My garment and my mantle; both my inner and my upper garment.
+
+Plucked off the hair of my head, and of my beard, in testimony of my great grief and indignation; which was usual among all these eastern and ancient people, wherein he did not transgress that law, Lev 19:27; Deu 14:1, because he did not shave off all the hair, but only plucked off some hairs.
+
+Sat down astonied; partly for grief and shame at the sin; and partly for fear of some great and dreadful judgment which he expected and feared for it.
+
+## 9:3 :: barnes
+Plucking out the hair with the hands, so common among the Classical nations, is, comparatively speaking, rarely mentioned as practiced by Asiatics.
+
+## 9:3 :: clarke
+Verse 3. I rent my garment and my mantle] The outer and inner garment, in sign of great grief. This significant act is frequently mentioned in the sacred writings, and was common among all ancient nations.
+
+Plucked off the hair] Shaving the head and beard were signs of excessive grief; much more so the plucking off the hair, which must produce exquisite pain. All this testified his abhorrence, not merely of the act of having taken strange wives, but their having also joined them in their idolatrous abominations.
+
+## 9:3 :: trapp
+Ezra 9:3 And when I heard this thing, I rent my garment and my mantle, and plucked off the hair of my head and of my beard, and sat down astonied.
+
+Ver. 3. I rent my garment and my mantle] In token of his deep and downright humiliation, indignation, detestation of their dealing therein.
+
+And plucked off the hair of my head and of my beard] To show how passionately grieved and offended he was. The raging Turk did the like at the last assault of Scodra; being extremely vexed at the dishonour and loss he had received there. But what followed? In his choler and frantic rage he most horribly blasphemed God; whereas holy Ezra, though he sat astonied till the evening sacrifice, yet then he poureth forth his soul in a heavenly prayer, Ezra 9:5-6.
+
+And sat down astonied] As one that hath neither life nor soul (as we say), that can neither say nor do for himself, being wonderfully amazed, astonished, or desolate, as David had been, Psalms 143:4. The true zealot, as his love is fervent, his desires eager, his delights ravishing, his hopes longing; so his hatred is deadly, his anger fierce, his grief deep, his fear terrible, &c. Zeal is an extreme heat of all the affections, Romans 12:11, boiling hot, hissing hot, as the Greek importeth (ζεοντες).
+
+## 9:3 :: wesley
+I rent - Both mine inner and my upper garment.
+
 ## 9:4 :: gill
 There were assembled unto me everyone that trembled at the words of the God of Israel,.... That had a reverence for the word of God, and the things contained in it; feared to break the laws of God, and trembled at his judgments, which they might apprehend would come upon transgressors, see Isaiah 46:2,
 
@@ -1868,6 +4852,34 @@ and I sat astonished until the evening sacrifice: or until the ninth hour, as th
 Then were assembled unto me every one that trembled at the words of the God of Israel, &c.--All the pious people who reverenced God's word and dreaded its threatenings and judgments joined with Ezra in bewailing the public sin, and devising the means of redressing it.
 
 I sat astonied until the evening sacrifice--The intelligence of so gross a violation of God's law by those who had been carried into captivity on account of their sins, and who, though restored, were yet unreformed, produced such a stunning effect on the mind of Ezra that he remained for a while incapable either of speech or of action. The hour of the evening sacrifice was the usual time of the people assembling; and at that season, having again rent his hair and garments, he made public prayer and confession of sin.
+
+## 9:4 :: poole
+Then were assembled unto me; to join with me both in lamenting the sin, and in endeavouring the redress of it.
+
+Every one that trembled at the words of the God of Israel, i.e. who stood in awe of God, and of his word, and durst not violate his commands; or who feared his threatenings against those that did so, and trembled for fear of God’s judgments upon them, and upon the whole land for their sakes, as the following words imply. Compare Isa 66:2,5.
+
+Those that had been carried away, to wit, into captivity, and were safely returned from it, and yet were not reformed either by their former affliction, or by their latter deliverance.
+
+Until the evening sacrifice, when the people used to assemble together. See Psa 141:2; Act 3:1.
+
+## 9:4 :: clarke
+Verse 4. Those that had been carried away] Those that had returned long before with Zerubbabel; see Ezr 9:1.
+
+Until the evening sacrifice.] The morning sacrifice was the first of all the offerings of the day, the evening sacrifice the last. As the latter was offered between the two evenings, i.e., between sunset and the end of twilight, so the former was offered between break of day and sunrise. Ezra sat astonied-confounded in his mind, distressed in his soul, and scarcely knowing what to do. He probably had withdrawn himself into some sequestered place, or into some secret part of the temple, spending the time in meditation and reflection.
+
+## 9:4 :: trapp
+Ezra 9:4 Then were assembled unto me every one that trembled at the words of the God of Israel, because of the transgression of those that had been carried away; and I sat astonied until the evening sacrifice.
+
+Ver. 4. Then were assembled unto me] It was soon noised and noticed among the godly party how exceedingly Ezra was troubled; they therefore trouble themselves, as our Saviour is said to have done, John 11:33, and as Paul felt twinges when others were hurt. "Who is offended," saith he, "and I burn not?" 2 Corinthians 11:29. Sheep, when frighted, will get together; swine, when lugged, will grunt together. What should saints do (in case of national sins or judgments) but assemble and tremble together, as here; but vow and perform reformation to the Lord their God, as in the next chapter.
+
+Every one that trembled at the words] At the judgments of God whilst they yet hang in the threatenings. To such looketh the Lord with special intimations of his love, Isaiah 66:2. When as those that tremble not in hearing shall be crushed to pieces in feeling, said Mr Bradford the martyr.
+
+That had been carried away] But had not learned by the things that they had suffered, were as bad as before, if not worse, having lost the fruit of their afflictions, παθηματα μαθηματα. This is fearful; a bad sign of an incorrigible castaway, Jeremiah 6:30.
+
+Until the evening sacrifice] This time of the day good people usually took to pray at; that, together with the sacrifice, their prayers might come up for a memorial before God in those pillars of smoke, Song of Solomon 3:6 Acts 10:4. See Luke 1:10 Acts 3:11.
+
+## 9:4 :: wesley
+Evening sacrifice - When the people used to assemble together. All good people ought to own those that appear and act for God against vice and profaneness. Every one that fears God, ought to stand by them, and do what he can to strengthen their hands.
 
 ## 9:5 :: henry
 What the meditations of Ezra's heart were, while for some hours he sat down astonished, we may guess by the words of his mouth when at length he spoke with his tongue; and a most pathetic address he here makes to Heaven upon this occasion. Observe, I. The time when he made this address - at the evening sacrifice, Ezr 9:5. Then (it is likely) devout people used to come into the courts of the temple, to grace the solemnity of the sacrifice and to offer up their own prayers to God in concurrence with it. In their hearing Ezra chose to make this confession, that they might be made duly sensible of the sins of their people, which hitherto they had either not taken notice of or had made light of. Prayer may preach. The sacrifice, and especially the evening sacrifice, was a type of the great propitiation, that blessed Lamb of God which in the evening of the world was to take away sin by the sacrifice of himself, to which we may suppose Ezra had an eye of faith in this penitential address to God; he makes confession with his hand, as it were, upon the head of that great sacrifice, through which we receive the atonement. Certainly Ezra was no stranger to the message which the angel Gabriel had some years ago delivered to Daniel, at the time of the evening sacrifice, and as it were in explication of it, concerning Messiah the Prince (Dan 9:21, Dan 9:24); and perhaps he had regard to that in choosing this time. II. His preparation for this address. 1. He rose up from his heaviness, and so far shook off the burden of his grief as was necessary to the lifting up of his heart to God. He recovered from his astonishment, got the tumult of his troubled spirits somewhat stilled and his spirit composed for communion with God. 2. He fell upon his knees, put himself into the posture of a penitent humbling himself and a petitioner suing for mercy, in both representing the people for whom he was now an intercessor. 3. He spread out his hands, as one affected with what he was going to say, offering it up unto God, waiting, and reaching out, as it were, with an earnest expectation, to receive a gracious answer. In this he had an eye to God as the Lord, and as his God, a God of power, but a God of grace. III. The address itself. It is not properly to be called a prayer, for there is not a word of petition in it; but, if we give prayer its full latitude, it is the offering up of pious and devout affections to God, and very devout, very pious, are the affections which Ezra here expresses. His address is a penitent confession of sin, not his own (from a conscience burdened with its own guilt and apprehensive of his own danger), but the sin of his people, from a gracious concern for the honour of God and the welfare of Israel. Here is a lively picture of ingenuous repentance. Observe in this address, 1. The confession he makes of the sin and the aggravations of it, which he insists upon, to affect his own heart and theirs that joined with him with holy sorrow and shame and fear, in the consideration of it, that they might be deeply humbled for it. And it is observable that, though he himself was wholly clear from this guilt, yet he puts himself into the number of the sinners, because he was a member of the same community - our sins and our trespass. Perhaps he now remembered it against himself, as his fault, that he had staid so long after his brethren in Babylon, and had not separated himself so soon as he might have done from the people of those lands. When we are lamenting the wickedness of the wicked, it may be, if we duly reflect upon ourselves and give our own hearts leave to deal faithfully with us, we may find something of the same nature, though in a lower degree, that we also have been guilty of. However, he speaks that which was, or should have been, the general complaint. (1.) He owns their sins to have been very great: "Our iniquities are increased over our heads (Ezr 9:6); we are ready to perish in them as in keep waters;" so general was the prevalency of them, so violent the power of them, and so threatening were they of the most pernicious consequences. "Iniquity has grown up to such a height among us that it reaches to the heavens, so very impudent that it dares heaven, so very provoking that, like the sin of Sodom, it cries to heaven for vengeance." But let this be the comfort of true penitents that though their sins reach to the heavens God's mercy is in the heavens, Psa 36:5. Where sin abounds grace will much more abound. (2.) Their sin had been long persisted in (Ezr 9:7): Since the days of our fathers have we been in a great trespass. The example of those that had gone before them he thought so far from excusing their fault that it aggravated it. "We should have taken warning not to stumble at the same stone. The corruption is so much the worse that it has taken deep root and begins to plead prescription, but by this means we have reason to fear that the measure of the iniquity is nearly full." (3.) The great and sore judgments which God had brought upon them for their sins did very much aggravate them: "For our iniquities we have been delivered to the sword and to captivity (Ezr 9:7), and yet not reformed, yet not reclaimed - brayed in the mortar, and yet the folly not gone (Pro 27:22) - corrected, but not reclaimed." (4.) The late mercies God had bestowed upon them did likewise very much aggravate their sins. This he insists largely upon, Ezr 9:8, Ezr 9:9. Observe, [1.] The time of mercy: Now for a little space, that is, "It is but a little while since we had our liberty, and it is not likely to continue long." This greatly aggravated their sin, that they were so lately in the furnace and that they knew not how soon they might return to it again; and could they yet be secure? [2.] The fountain of mercy: Grace has been shown us from the Lord. The kings of Persia were the instruments of their enlargement; but he ascribes it to God and to his grace, his free grace, without any merit of theirs. [3.] The streams of mercy, - that they were not forsaken in their bondage, but even in Babylon had the tokens of God's presence, - that they were a remnant of Israelites left, a few out of many, and those narrowly escaped out of the hands of their enemies, by the favour of the kings of Persia, - and especially that they had a nail in his holy place, that is (as it is explained, Ezr 9:9), that they had set up the house of God. They had their religion settled and the service of the temple in a constant method. We are to reckon it a great comfort and advantage to have stated opportunities of worshipping God. Blessed are those that dwell in God's house, like Anna that departed not from the temple. This is my rest for ever, says the gracious soul. [4.] The effects of all this. It enlightened their eyes, and it revived their hearts; that is, it was very comfortable to them, and the more sensibly so because it was in their bondage: it was life from the dead to them. Though but a little reviving, it was a great favour, considering that they deserved none and the day of small things was an earnest of greater. "Now," says Ezra, "how ungrateful are we to offend a God that has been so kind to us! how disingenuous to mingle in sin with those nations from whom we have been, in wonderful mercy, delivered! how unwise to expose ourselves to God's displeasure when we are tried with the returns of his favour and are upon our good behaviour for the continuance of it!" (5.) It was a great aggravation of the sin that it was against an express command: We have forsaken thy commandments, Ezr 9:10. It seems to have been an ancient law of the house of Jacob not to match with the families of the uncircumcised, Gen 34:14. But, besides that, God had strictly forbidden it. He recites the command, Ezr 9:11, Ezr 9:12. For sin appears sin, appears exceedingly sinful, when we compare it with the law which is broken by it. Nothing could be more express: Give not your daughters to their sons, nor take their daughters to your sons. The reason given is because, if they mingled with those nations, they would pollute themselves. It was an unclean land, and they were a holy people; but if they kept themselves distinct from them it would be their honour and safety, and the perpetuating of their prosperity. Now to violate a command so express, backed with such reasons, and a fundamental law of their constitution, was very provoking to the God of heaven. (6.) That in the judgments by which they had already smarted for their sins God had punished them less than their iniquities deserved, so that he looked upon them to be still in debt upon the old account. "What! and yet shall we run up a new score? Has God dealt so gently with us in correcting us, and shall we thus abuse his favour and turn his grace into wantonness?" God, in his grace and mercy, had said concerning Sion's captivity, She hath received of the Lord's hand double for all her sins (Isa 40:2); but Ezra, in a penitential sense of the great malignity that was in their sin, acknowledged that, though the punishment was very great, it was less than they deserved. 2. The devout affections that were working in him, in making this confession. Speaking of sin, (1.) He speaks as one much ashamed. With this he begins (Ezr 9:6), O my God! I am ashamed and blush, O my God! (so the words are placed) to lift up my face unto thee. Note, [1.] Sin is a shameful thing; as soon as ever our first parents had eaten forbidden fruit they were ashamed of themselves. [2.] Holy shame is as necessary an ingredient in true and ingenuous repentance as holy sorrow. [3.] The sins of others should be our shame, and we should blush for those who do not blush for themselves. We may well be ashamed that we are any thing akin to those who are so ungrateful to God and unwise for themselves. This is clearing ourselves, Co2 7:11. [4.] Penitent sinners never see so much reason to blush and be ashamed as when they come to lift up their faces before God. A natural sense of our own honour which we have injured will make us ashamed, when we have done a wrong thing, to look men in the face; but a gracious concern for God's honour will make us much more ashamed to look him in the face. The publican, when he went to the temple to pray, hung down his head more than ever, as one ashamed, Luk 18:13. [5.] An eye to God as our God will be of great use to us in the exercise of repentance. Ezra begins, O my God! and again in the same breath, My God. The consideration of our covenant-relation to God as ours will help to humble us, and break our hearts for sin, that we should violate both his precepts to us and our promises to him; it will also encourage us to hope for pardon upon repentance. "He is my God, notwithstanding this;" and every transgression in the covenant does not throw us out of covenant. (2.) He speaks as one much amazed (Ezr 9:10) "What shall we say after this? For my part I know not what to say: if God do not help us, we are undone." The discoveries of guilt excite amazement: the more we think of sin the worse it looks. The difficulty of the case excites amazement. How shall we recover ourselves? Which way shall we make our peace with God? [1.] True penitents are at a loss what to say. Shall we say, We have not sinned, or, God will not require it? If we do, we deceive ourselves, and the truth is not in us. Shall we say, Have patience with us and we will pay thee all, with thousands of rams, or our first-born for our transgression? God will not thus be mocked: he knows we are insolvent. Shall we say, There is no hope, and let come on us what will? That is but to make bad worse. [2.] True penitents will consider what to say, and should, as Ezra, beg of God to teach them. What shall we say? Say, "I have sinned; I have done foolishly; God be merciful to me a sinner;" and the like. See Hos 14:2. (3.) He speaks as one much afraid, Ezr 9:13, Ezr 9:14. "After all the judgments that have come upon us to reclaim us from sin, and all the deliverances that have been wrought for us to engage us to God and duty, if we should again break God's commandments, by joining in affinity with the children of disobedience and learning their ways, what else could we expect but that God should be angry with us till he had consumed us, and there should not be so much as a remnant left, nor any to escape the destruction?" There is not a surer nor sadder presage of ruin to any people than revolting to sin, to the same sins again, after great judgments and great deliverances. Those that will be wrought upon neither by the one nor by the other are fit to be rejected, as reprobate silver, for the founder melteth in vain. (4.) He speaks as one much assured of the righteousness of God, and resolved to acquiesce in that and to leave the matter with him whose judgment is according to truth (Ezr 9:15): "Thou art righteous, wise, just, and good; thou wilt neither do us wrong nor be hard upon us; and therefore behold we are before thee, we lie at thy feet, waiting our doom; we cannot stand before thee, insisting upon any righteousness of our own, having no plea to support us or bring us off, and therefore we fall down before thee, in our trespass, and cast ourselves on thy mercy. Do unto us whatsoever seemeth good unto thee, Jdg 10:15. We have nothing to say, nothing to do, but to make supplication to our Judge," Job 9:15. Thus does this good man lay his grief before God and then leave it with him.
@@ -1891,6 +4903,28 @@ Next: Ezra Chapter 10
 ## 9:5 :: keil_delitzsch
 Ezra's prayer and confession for the congregation. - Ezr 9:5 And at the time of the evening sacrifice, I rose up from my mortification (תּענית, humiliation, generally through fasting, here through sitting motionless in deep affliction of soul), and rending my garment and my mantle. These words contribute a second particular to קמתּי, and do not mean that Ezra arose with his garments torn, but state that, on arising, he rent his clothing, and therefore again manifested his sorrow in this manner. He then fell on his knees, and spread out his hands to God (comp. Kg1 8:22), to make a confession of the heavy guilt of the congregation before God, and thus impressively to set their sins before all who heard his prayer. Ezr 9:6 9:6, etc. The train of thought in this prayer is as follows: I scarcely dare to lift up my fact to God, through shame for the greatness of our misdeeds (Ezr 9:6). From the days of our fathers, God has sorely punished us for our sins by delivering us into the power of our enemies; but has now again turned His pity towards us, and revived us in the place of His sanctuary, through the favour of the king of Persia (Ezr 9:7). But we have again transgressed His commands, with the keeping of which God has connected our possession of the good land given unto us (Ezr 9:10). Should we then, after God has spared us more than we through our trespasses have deserved, bring His wrath upon us, till we are wholly consumed? God is just; He has preserved us; but we stand before Him with heavy guilt upon us, such guilt that we cannot endure God's presence (Ezr 9:13). Ezra does not pray for the pardon of their sin, for he desires only to bring the congregation to the knowledge of the greatness of their transgression, and so to invite them to do all that in them lies to atone for their guilt, and to appease God's wrath. "I am ashamed, and am covered with shame, to lift up my face to Thee, my God." ונכלמתּי בּשׁתּי united, as in Jer 31:19, comp. Isa 45:16, and other passages. נכלם, to be covered with shame, is stronger than בּושׁ. "For our iniquities are increased over our head," i.e., have grown above our head. ראשׁ למעלה, to or over the head. למעלה serves to enhance the meaning of רבוּ, like Ch1 23:17. "And our guiltiness is great, (reaching) unto the heavens;" comp. Ch2 28:9. Ezr 9:7 "Since the days of our fathers, have we, our kings, our priests, been delivered into the hands of the kings of the lands, to the sword, to captivity, to plunder, and to shame of face." The words from בּחרב onwards serve to explain what is meant by being delivered into the hand of strange kings. On the expression פּנים בּשׁת, comp. Dan 9:7, etc., Ch2 32:21. הזּה כּהיּום, as it is this day, as is to-day the case; see remarks on Dan 9:7. The thought is: We are still sorely suffering for our sins, by being yet under the yoke of foreign sovereigns. Ezr 9:8-9 "And now for a little moment there has been mercy from the Lord our God, to leave us a rescued remnant, and to give us a nail in His holy place, that our God may lighten our eyes, and give us a little reviving in our bondage." He calls the short interval between their release from captivity by Cyrus, and the time when he is speaking, רגע כּמעט, a little moment (comp. Isa 26:20), in comparison with the long period of suffering from the times of the Assyrians (comp. Neh 9:32) till the reign of Cyrus. פּליטה, a rescued remnant, is the new community delivered from Babylon, and returned to the land of their fathers. In proportion to the numerous population of former days, it was but a remnant that escaped destruction; but a remnant which, according to the predictions of the prophets, was again to grow into a large nation. A foundation for this hope was given by the fact that God had given them "a nail in the place of His sanctuary." The expression is figurative. יתד is a nail or peg struck into the wall, to hang any kind of domestic utensils upon; comp. Isa 22:23, etc. Such a nail was the place of God's sanctuary, the temple, to the rescued community. This was to them a firm nail, by which they were borne and upheld; and this nail God had given them as a support to which they might cling, and gain new life and vigour. The infinitive clauses following, להאיר and לתתּנוּ, are dependent upon the preceding infinitives להשׁאיר and ולתת, and state the purpose for which God has given a nail in His house to this remnant. That our God may enlighten our eyes, i.e., may bestow upon us new vitality; comp. Psa 13:4. Suffering and misfortune make the eyes dim, and their light is quenched in death: the enlightened or beaming eye is an image of vital power; comp. Sa1 14:27, Sa1 14:29. מחיה לתתּנוּ is not to be translated, ut daret nobis vivificationem, the suffix to לתתּנוּ being not dative, but accusative. The literal rendering is: that He may make us a slight reviving. מחיה, the means of supporting life, restoration to life; see on Ch2 14:13. Ezra adds מעט; for the life to which the community had attained was but feeble, in comparison with a vigorous social life. Their deliverance from Babylon and return to the land of their fathers was, so to speak, a revival from death; compare the embodiment of this figure in Ezekiel's vision, Eze 37:1-14 : they were, however, still in a state of vassalage, and had not yet regained their independence. This thought is further carried out in Ezr 9:9 : "For we are bondmen, yet our God hath not forsaken us in our bondage, but hath extended mercy to us before the kings of Persia; so that they have given us a reviving to build up the house of our God, and to repair its ruins, and have given us a wall about us in Judah and Jerusalem." They who have returned to Jerusalem and Judah are still bondmen, for they are yet under the Persian yoke; but God has disposed the kings of Persia so to favour them as to give them a reviving, to enable them to rebuild the house of God. Cyrus and Darius had not merely permitted and commanded the building of the temple, but had also furnished them with considerable assistance towards the carrying out of this work; comp. Ezr 1:3, etc. Ezr 6:7-9. The suffix in חרבתיו alludes to אלהים בּית. The words of the last sentence are figurative. גּדר means the wall of a vineyard, the wall or fence built for its protection (Isa 5:2, Isa 5:5). Hence the wall, or enclosure, is an image of protection from the incursions and attacks of enemies. Such a wall has been given them in Judah and Jerusalem by the kings of Persia. "The meaning is not that they possess a place defended by walls (perhaps, therefore, the temple) in Jerusalem and Judah, but that the Persian kings have given to the new community a safe dwelling-place (or the means of existence), because the power of the Persian empire secures to the returned Israelites continued and undisturbed possession of the city and the land." (Bertheau.) After this statement concerning the divine favour, Ezra next sets himself to describe the conduct of his countrymen with respect to the mercy extended to them. Ezr 9:10 "And now, O our God, what can we say after this? That we have forsaken Thy commandments," זאת, i.e., such proofs of the divine compassion as have just been mentioned. The answer which follows commences with כּי, before which נאמר is mentally repeated: "we can only say that we have forsaken Thy commandments, requited Thy kindness with sins." Ezr 9:11-12 Namely, the commandments "which Thou hast commanded by Thy servants the prophets, saying, The land unto which ye go to possess it is an unclean land through the uncleanness of the people of the lands, through their abominations, wherewith they have filled it from one end to another through their impurity. And now give not your daughters unto their sons, neither take their daughters unto your sons (for wives), nor seek their peace nor their wealth for ever; that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever." The words of the prophets introduced by לאמר are found in these terms neither in the prophetical books nor the Pentateuch. They are not, therefore, to be regarded as a verbal quotation, but only as a declaration that the prohibition of intermarriage with the heathen had been inculcated by the prophets. The introduction of this prohibition by the words: the land unto which ye go to possess it, refers to the Mosaic age, and in using it Ezra had chiefly in view Deu 7:1-3. He interweaves, however, with this passage other sayings from the Pentateuch, e.g., Deu 23:7, and from the prophetic writings, without designing to make a verbal quotation. He says quite generally, by His servants the prophets, as the author of the books of Kings does in similar cases, e.g., Kg2 17:23; Kg2 21:10; Kg2 24:2, where the leading idea is, not to give the saying of some one prophet, but to represent the truth in question as one frequently reiterated. The sayings of Moses in Deuteronomy also bear a prophetical character; for in this book he, after the manner of the prophets, seeks to make the people lay to heart the duty of obeying the law. It is true that we do not meet in the other books of Scripture a special prohibition of marriages with Canaanites, though in the prophetical remarks, Jdg 3:6, such marriages are reproved as occasions of seducing the Israelites to idolatry, and in the prophetic descriptions of the whoredoms of Israel with Baalim, and the general animadversions upon apostasy from the Lord, the transgression of this prohibition is implicitly included; thus justifying the general expression, that God had forbidden the Israelites to contract such marriages, by His servants the prophets. Besides, we must here take into consideration the threatening of the prophets, that the Lord would thrust Israel out of the land for their sins, among which intermarriage with the Canaanites was by no means the least. Ezra, moreover, makes use of the general expression, "by the prophets," because he desired to say that God had not merely forbidden these marriages one or twice in the law, but had also repeatedly inculcated this prohibition by the prophets. The law was preached by the prophets when they reiterated what was the will of God as revealed in the law of Moses. In this respect Ezra might well designate the prohibition of the law as the saying of the prophets, and cite it as pronounced according to the circumstances of the Mosaic period. (Note: It is hence evident that these words of Ezra afford no evidence against the single authorship of the Pentateuch. The inference that a saying of the law, uttered during the wanderings in the wilderness, is here cited as a saying of the prophets the servants of Jahve, is, according to the just remark of Bertheau, entirely refuted even by the fact that the words cited are nowhere found in the Pentateuch in this exact form, and that hence Ezra did not intend to make a verbal quotation.) The words: the land into which ye go, etc., recall the introduction of the law in Deu 7:1, etc.; but the description of the land as a land of uncleanness through the uncleanness of the people, etc., does not read thus either in the Pentateuch or in the prophets. נדּה, the uncleanness of women, is first applied to moral impurity by the prophets: comp. Lam 1:17; Eze 7:20; Eze 36:17, comp. Isa 64:5. The expression מפּה אל־פּה, from edge to edge, i.e., from one end to the other, like לפה פּה, Kg2 10:21; Kg2 21:16, is taken from vessels filled to their upper rim. ועתּה introduces the consequence: and now, this being the case. The prohibition וגו תּתּנוּ אל is worded after Deu 7:3. The addition: nor seek their peace, etc., is taken almost verbally from Deu 23:7, where this is said in respect of the Ammonites and Moabites. תּחזקוּ למאן recalls Deu 11:8, and the promise: that ye may eat the good of the land for ever, Isa 1:19. לבניכם והורשׁתּם, and leave it for an inheritance to your children, does not occur in this form in the Pentateuch, but only the promise: that they and their children should possess the land for ever. On הורישׁ in this sense comp. Jdg 11:24; Ch2 20:11. Ezr 9:13-14 And after all, continues Ezra, taking up again the אחרי־זאת of Ezr 9:10, - "after all that is come upon us for our evil deeds, and for our great trespass - yea, Thou our God has spared us more than our iniquity deserved, and hast given us this escaped remnant - can we again break Thy commandments, and join in affinity with the people of these abominations? Wilt Thou not be angry with us even to extirpation, so that no residue and no escaped remnant should be left?" The premiss in Ezr 9:13 is followed in Ezr 9:14 by the conclusion in the form of a question, while the second clause of Ezr 9:13 is an explanatory parenthesis. Bertheau construes the passage otherwise. He finds the continuation of the sentence: and after all this ... in the words וגו אתּה כּי, which, calmly spoken, would read: Thou, O God, hast not wholly destroyed us, but hast preserved to us an escaped remnant; while instead of such a continuation we have an exclamation of grateful wonder, emphatically introduced by כּי in the sense of כּי אמנם. With this construction of the clauses, however, no advance is made, and Ezra, in this prayer, does but repeat what he had already said, Ezr 9:8 and Ezr 9:9; although the introductory אהרי leads us to expect a new thought to close the confession. Then, too, the logical connection between the question Ezr 9:14 and what precedes it would be wanting, i.e., a foundation of fact for the question Ezr 9:14. Bertheau remarks on Ezr 9:14, that the question: should we return to break (i.e., break again) the commands of God? is an antithesis to the exclamation. But neither does this question, to judge by its matter, stand in contrast to the exclamation, nor is any such contrast indicated by its form. The discourse advances in regular progression only when Ezr 9:14 forms the conclusion arrived at from Ezr 9:13, and the thought in the premiss (13a) is limited by the thoughts introduced with כּי. What had come upon Israel for their sins was, according to Ezr 9:7, deliverance into the hand of heathen kings, to the sword, to captivity, etc. God had not, however, merely chastened and punished His people for their sins, He had also extended mercy to them, Ezr 9:8, etc. This, therefore, is also mentioned by Ezra in Ezr 9:13, to justify, or rather to limit, the כּל in כּל־הבּא. The כּי is properly confirmatory: for Thou, our God, hast indeed punished us, but not in such measure as our sins had deserved; and receives through the tenor of the clause the adversative meaning of imo, yea (comp. Ewald, 330, b). למטּה מ חשׂכתּ, Thou hast checked, hast stopped, beneath our iniquities. חשׂך is not used intransitively, but actively; the missing object must be supplied from the context: Thou hast withheld that, all of which should have come upon us, i.e., the punishment we deserved, or, as older expositors completed the sense, iram tuam. מעוננוּ למטּה, infra delicta nostra, i.e., Thou hast punished us less than our iniquities deserved. For their iniquities they had merited extirpation; but God had given them a rescued remnant. כּזאת, as this, viz., this which exists in the community now returned from Babylon to Judaea. This is the circumstance which justifies the question: should we, or can we, again (נשׁוּב is used adverbially) break Thy commandments, and become related by marriage? (חתחתּן like Deu 7:3.) התּעבות עמּי, people who live in abominations. The answer to this question is found in the subsequent question: will He not - if, after the sparing mercy we have experienced, we again transgress the commands of God - by angry with us till He have consumed us? כּלּה עד (comp. Kg2 13:17, Kg2 13:19) is strengthened by the addition: so that there will be no remnant and no escaping. The question introduced by הלוא is an expression of certain assurance: He will most certainly consume us. Ezr 9:15 "Jahve, God of Israel, Thou art righteous; for we remain an escaped remnant, as (it is) this day. Behold, we are before Thee in our trespass; for no one can stand before Thy face, because of this." Ezra appeals to the righteousness of God, not to supplicate pardon, as Neh 9:33, for the righteousness of God would impel Him to extirpate the sinful nation, but to rouse the conscience of the community, to point out to them what, after this relapse into their old abominations, they had to expect from the justice of God. נשׁארנוּ כּי is confirmatory. God has shown Himself to be just by so sorely punishing this once numerous nation, that only a small remnant which has escaped destruction now exists. And this remnant has again most grievously offended: we lie before Thee in our trespass; what can we expect from Thy justice? Nothing but destruction; for there is no standing before Thee, i.e., no one can stand before Thee, על־זאת, because of this (comp. Ezr 8:23; Ezr 10:2), i.e., because of the fresh guilt which we have incurred.
 
+## 9:5 :: poole
+From my heaviness, i.e. from that mournful posture, Ezr 8:4, and put myself into the posture of a petitioner. Or,
+
+by reason of my heaviness, or affliction. Having mourned for the sin, I considered that was not sufficient, and that God expected the confession and amendment of it, and therefore I fell to prayer.
+
+## 9:5 :: clarke
+Verse 5. Fell upon my knees] In token of the deepest humility. Spread out my hands, as if to lay hold on the mercy of God. We have already had occasion to explain these significant acts.
+
+## 9:5 :: trapp
+Ezra 9:5 And at the evening sacrifice I arose up from my heaviness; and having rent my garment and my mantle, I fell upon my knees, and spread out my hands unto the LORD my God,
+
+Ver. 5. I arose up from my heaviness] In affliction, sc. of spirit, wherewith his heart was leavened and soured, as David’s was, Psalms 73:21; embittered, as Peter’s, Matthew 26:75; poured out upon him, as Job’s, Job 30:16. He did really afflict himself with voluntary sorrows for the transgressions of his people.
+
+And having rent, &c.] See Ezra 9:3.
+
+I fell upon my knees] This gesture did both evidence and increase the ardency of his affection.
+
+And spread out my hands] With the palms open toward heaven, in a having, craving way, as beggars. This was the Jewish manner of praying, and it was very becoming.
+
+## 9:5 :: wesley
+Heaviness - From that mournful posture, and put myself into the posture of a petitioner. He did this at the time of the evening sacrifice, because then devout people used to come into the courts of the temple, that hearing his confession, they likewise might be made sensible of the sins of the people. And he had an eye to that great propitiation, of which that sacrifice was a peculiar type.
+
 ## 9:6 :: geneva
 (d) That is, we are drowned in sin. (e) They so exceed that they cannot grow greater.
 
@@ -1903,6 +4937,30 @@ for our iniquities are increased over our head; arisen and swelled like mighty w
 
 and our trespass is grown up unto the heavens; being done in an open, public, and insolent manner, and in such numbers, that they were, as it were, piled up in heaps, reaching to heaven, and calling down vengeance from thence. Ezra includes himself as being one of the same nation; and these sins being so common were become national ones, which involved all the individuals, and exposed them to the divine resentment.
 
+## 9:6 :: poole
+He includes himself in the number of the transgressors, not only by a rhetorical figure called communication, but partly because he himself was guilty of many sins; and partly because the princes and priests, and so many of the people, having done this, the guilt was now become national.
+
+Increased over our head; like deep waters, in which we are as it were drowned, and ready to perish. Compare Psa 38:4.
+
+## 9:6 :: clarke
+Verse 6. I am ashamed and blush] God had been so often provoked, and had so often pardoned them, and they had continued to transgress, that he was ashamed to go back again to the throne of grace to ask for mercy in their behalf. This is the genuine feeling of every reawakened backslider.
+
+## 9:6 :: trapp
+Ezra 9:6 And said, O my God, I am ashamed and blush to lift up my face to thee, my God: for our iniquities are increased over [our] head, and our trespass is grown up unto the heavens.
+
+Ver. 6. And said, O my God] This was a prayer of faith, and founded upon the covenant, that beehive of heavenly honey, as one well calleth it.
+
+I am ashamed and blush] Sin is a blushful thing, and hales shame at the heels of it, Revelation 3:17. Therefore when a man hath committed a sin, he blusheth; the blood, as it were, would cover the sin. But he is past grace that is past shame, and can blush no more than a sackbut, Illum ego periisse dico cui periit pudor (Sallust).
+
+For our iniquities] He maketh himself a party, because he was one of the same community with them that had done that evil. He also knew himself to have a hand, if not upon the great cart ropes, set upon the lesser cords that might draw down divine vengeance upon the land. Hence he includeth himself after the example of Daniel, Daniel 9:5.
+
+Are increased over our head] As an overwhelming flood, Psalms 38:4. That threateneth to go over our souls too, Psalms 124:4, and to sink them in the bottomless lake, that lower most part of hell imported by that ה locale (as Hebricians note), Psalms 9:17. {Hebrew Text Note}
+
+And our trespass is grown up unto the heavens] So great is our guilt, that it is gotten as high as heaven, that is, as high as may be. For beyond the moveable heavens, Aristotle (nature’s best secretary) saith there is neither body, nor time, nor place, nor vacuum. See Revelation 18:5. {See Trapp on "Revelation 18:5"} Man’s sin defileth even the very visible heavens; which must therefore be purged with the fire of the last day. Yea, it pierceth into the heaven of heavens, and maketh a loud outcry in God’s ears for vengeance, Genesis 4:10; Genesis 18:20.
+
+## 9:6 :: wesley
+Our - He includes himself in the number of the transgressors, because he himself was guilty of many sins; and because the princes and priests, and so many of the people having done this, the guilt was now become national.
+
 ## 9:7 :: gill
 Since the days of our fathers have we been in a great trespass unto this day,.... The sins they were guilty of had been long continued in, which was an aggravation of them:
 
@@ -1911,6 +4969,26 @@ and for our iniquities have we, our kings, and our priests, been delivered into 
 to the sword, to captivity, and to a spoil; some were slain with the sword, others carried captive, and the houses of them all plundered and spoiled:
 
 and to confusion of face, as it is this day; being filled with shame when they reflected on their sins, the cause of those evils; and besides, the captivity of the ten tribes continued, and of many others, which exposed them to shame among their neighbours.
+
+## 9:7 :: poole
+We have been in a great trespass unto this day: we are not purged from the guilt and filth of our fathers’ sins, but we are still feeling the sad effects of their sins in the continuing captivity of a great number of our brethren; and we are still repeating the same sins.
+
+## 9:7 :: barnes
+Very similar in tone to this are the confessions of Nehemiah Neh 9:29-35 and of Daniel (see the marginal references). The captivity had done its work by deeply convincing of sin the Jewish nation that had previously been so proud and self-righteous.
+
+## 9:7 :: trapp
+Ezra 9:7 Since the days of our fathers [have] we [been] in a great trespass unto this day; and for our iniquities have we, our kings, [and] our priests, been delivered into the hand of the kings of the lands, to the sword, to captivity, and to a spoil, and to confusion of face, as [it is] this day.
+
+Ver. 7. Since the days of our fathers] Confession with aggravation is that happy spunge that wipeth out all the blots and blurs of our lives; for, if we confess our sins, and therein lay load enough upon ourselves, as Ezra here, and Daniel doth, Daniel 9:5 (mark how full in the mouth these good men are, out of the abundant hatred of sin in their hearts), "God is faithful and just to forgive us our sins," &c., 1 John 1:9. But in confession we must not extenuate or excuse; every sin must swell as a toad in our eyes, and we must spit it out of our mouths with utmost indignation; showing the Lord the iniquity of our sin, the filthiness of our lewdness, the abomination of our provocations, Romans 7:13. Thus if we weigh our sins in a true balance, and put in so many weights as to bring to a just humiliation, to a godly sorrow; then it will prove a right apology, the same that the apostle maketh a fruit and sign of sound repentance, 2 Corinthians 7:11, quae magis deprecatione constat, quam depulsione criminum, such an apology as consisteth rather in deprecating than defending (Chemnit. Exam.).
+
+Have we been in a great trespass unto this day] And so there hath been a concatenation, a continued series of our sins from one generation to another. We are a race of rebels, a seed of serpents, &c.
+
+And for our iniquities have we, our kings, and our priests] Our national sins have produced national plagues; which yet we have not improved to a public or personal reformation. Many hands have drawn the cable with greatest violence; the leprosy hath overrun the whole body; there is (as physicians say of some diseases) corruptio totius substantiae, a general defection, a conjuncture of all persons, in all sins and miseries, which, like clouds, cluster together, and no clearing up by repentance.
+
+And to confusion of face] So that we are a scorn to our enemies and a terror to ourselves; in a low and lamentable condition.
+
+## 9:7 :: wesley
+Have we been - We are not purged from the guilt of our fathers sins, but we are still feeling the sad effects of them; yea, and are repeating the same sins.
 
 ## 9:8 :: geneva
 (f) In giving us a resting place it is a comparison taken from them that still remain in a place who strike nails to hang things on, Isa 22:23.
@@ -1926,6 +5004,55 @@ that our God may lighten our eyes; refresh our spirits, cheer our souls, and giv
 
 and give us a little reviving in our bondage; for they were still in some degree of bondage, being in subjection, and tributaries to the kings of Persia; but yet being returned to their own land, it was as life from the dead unto them, at least it was giving them a little life, liberty, and joy.
 
+## 9:8 :: poole
+Now for a little space: it is but a little while since God hath delivered and restored us, and yet we are already returned to our former sin and folly. Or thus, We have enjoyed this favour but a little while, and now we are sinning it away, and shortening our own happiness.
+
+To leave us a remnant to escape; that by his favour many of us should escape out of captivity; whom he calls but a remnant, because the far greatest part of the Israelitish nation were yet in captivity.
+
+To give us a nail, i.e. either,
+
+1. A just and merciful prince of our own nation and religion; such being compared to nails or pins, as Isa 22:23. Or rather,
+
+2. Some kind of settlement; whereas before we were tossed and removed from place to place as our masters pleased. It is a metaphor from tents, which are fastened by cords and nails, or pins. In his holy place, i.e. in this holy land, as the land of Judah is called, Zec 2:12. Or, in Jerusalem, which is called the holy city, Neh 11:1,18; Da 9:24; which is peculiarly mentioned, because of the temple, which was the nail which fastened their tents, and gave them some ground of hopes to continue in their land.
+
+That our God may lighten our eyes, i.e. that he might revive and comfort our hearts. For as darkness is oft put for a state of sorrow and affliction, so light is put for joy and comfort.
+
+Give us a little reviving in our bondage; for we are not quite delivered, but still wear our fetters upon us, being even here in subjection to our former lords.
+
+## 9:8 :: barnes
+The “little space” was above 60 years, counting from the second year of Darius Ezr 4:24, or about 80 years, counting from the first year of Cyrus Ezr 1:1. This does not seem to Ezra much in the “lifetime” of a nation.
+
+A remnant to escape - Rather, “a remnant that has escaped.” The “remnant” is the new community that has returned from the captivity.
+
+A nail - Compare the marginal note and reference. The metaphor is probably drawn from a tent-pin, which is driven into the earth to make the tent firm and secure.
+
+## 9:8 :: clarke
+Verse 8. And now for a little space] This interval in which they were returning from servitude to their own land.
+
+Grace hath been showed] God has disposed the hearts of the Persian kings to publish edicts in our favour.
+
+To leave us a remnant to escape] The ten tribes are gone irrecoverably into captivity; a great part even of Judah and Benjamin had continued beyond the Euphrates: so that Ezra might well say, there was but a remnant which had escaped.
+
+A nail in his holy place] Even so much ground as to fix our tent-poles in.
+
+May lighten our eyes] To give us a thorough knowledge of ourselves and of our highest interest, and to enable us to re-establish his worship, is the reason why God has brought us back to this place.
+
+A little reviving] We were perishing, and our hopes were almost dead; and, because of our sins, we were sentenced to death: but God in his great mercy has given us a new trial; and he begins with little, to see if we will make a wise and faithful use of it.
+
+## 9:8 :: trapp
+Ezra 9:8 And now for a little space grace hath been [shewed] from the LORD our God, to leave us a remnant to escape, and to give us a nail in his holy place, that our God may lighten our eyes, and give us a little reviving in our bondage.
+
+Ver. 8. And now for a little space] Heb. point, or moment of time. God let loose his hand for a while, and gave them some little liberty, to make them instances of his mercy who had been objects of his wrath; but nothing would mend them and make them better.
+
+And to give us a nail] That is, some settlement, some subject of hope, and support of faith. He seemeth to allude to such nails as wherewith they fastened their tents to the ground (Jael drove one of those tent nails through Sisera’s temples, and laid him safe enough), or else to those nails that, driven into pales, do fasten them to their rails.
+
+That our God may lighten our eyes] i.e. cheer up our hearts, and so clear up our eyesight; which, when the spirit is dejected, grows dim, for want of spirits. Profecto oculis animus inhabitat, saith Pliny (lib. ii. cap. 32); truly so it is, that the heart dwelleth in the eye; there it sitteth and showeth itself pleased or displeased with whatsoever occurrences. And as a looking-glass is the eye of art; so is the eye the looking-glass of nature.
+
+And give us a little reviving in our bondage] Not light only, but heat also, by the beams of his pleased countenance, which is better than life. The life of some kind of creatures is merely in the sun; in winter they lie for dead; in summer they revive. So it is with the saints; all their comfort consists in God’s grace and favour. They look unto him and are lightened, Psalms 34:5; he hideth his face, and they are troubled; their breath is taken away, they die and return to their dust, Psalms 104:29. These captives in Babylon lay for that time as dead and buried, Isaiah 26:19. God opened their graves, and caused them to come up out of their graves, and brought them to the land of Israel, Ezekiel 37:13. For his favour is no empty favour; it is not like the winter sun, that casts a goodly countenance when it shineth, but gives little comfort and heat. He is the Father of lights, and the God of all grace and consolation, &c., he gives all things needful to life and godliness, so that to have sinned against so good a God, to kick against such tender bowels, was a further aggravation of their sin; and so it is here used and urged.
+
+## 9:8 :: wesley
+A little space - It is but a little while since God hath delivered us, and yet we are already returned to our sin. A remnant - The far greatest part of the Israelitish nation were yet in captivity. A nail - Some kind of settlement; whereas before we were tossed and removed from place to place as our masters pleased. It is a metaphor from tents, which are fastened by cords and nails, or pins. Holy place - In Jerusalem, called the holy city, Neh 11:1,18 Dan 9:24, which is peculiarly mentioned, because of the temple, which was the nail that fastened their tents and gave them some hopes of continuing in their land. To lighten - That he might revive and comfort our hearts. For as darkness is often put for a state of sorrow and affliction, so light is put for joy and comfort. In bondage - For we are not quite delivered, being even here in subjection to our former lords.
+
 ## 9:9 :: gill
 For we were bondmen,.... To the Chaldeans when in Babylon, which was more than the Jews in the times of Christ would own, John 8:33,
 
@@ -1939,10 +5066,63 @@ to set up the house of our God, and repair the desolations thereof; both to rebu
 
 and to give us a wall in Judah and in Jerusalem; not to set up the walls of Jerusalem, and of other cities, which as yet was not done; but rather the walls of their houses, which they had rebuilt; they had walled houses given them in Judah and Jerusalem; though the word signifies an hedge or fence, such as is about gardens and vineyards, and may denote the protection of the kings of Persia, which was a fence to them against the Samaritans and others; and especially the hedge of divine Providence about them, which guarded and defended them, see Job 1:10.
 
+## 9:9 :: poole
+We were bondmen, i.e. in greater bondage than that in which we now are.
+
+Hath extended mercy unto us in the sight of the kings of Persia, i.e. hath given us to find favour in their eyes.
+
+To give us a reviving; to recover us from the grave of dreadful calamities, in which we lay like dead men and dry bones, Eze 37:1, &c.
+
+To repair the desolations thereof, to wit, of the temple; either,
+
+1. To build the house, where there was only a heap of the ruins of the old temple. Or rather,
+
+2. To frequent and celebrate the worship of God in that place, which hath long lain like a desolate and neglected place. For the building of the house was mentioned in the next foregoing words.
+
+To give us a wall, Heb. a hedge, or a fence; either,
+
+1. The wall built about Jerusalem. But it is probable that was not yet built, as we shall see by the following history. Besides, this fence is intimated to be as much a fence to the rest of Judah as to Jerusalem. Or,
+
+2. The favour and protection of the kings of Persia, whose edicts on their behalf were under God their security against all those enemies wherewith they were encompassed. Or,
+
+3. The powerful and gracious providence of God, which had brought them together, and planted them in their own land, and watched over them from time to time.
+
+## 9:9 :: barnes
+We were bondmen - Rather, “we are bondmen” (compare the marginal reference). The Israelites, though returned from the captivity, were still “bondmen.” The Persian monarch was their absolute lord and master.
+
+## 9:9 :: trapp
+Ezra 9:9 For we [were] bondmen; yet our God hath not forsaken us in our bondage, but hath extended mercy unto us in the sight of the kings of Persia, to give us a reviving, to set up the house of our God, and to repair the desolations thereof, and to give us a wall in Judah and in Jerusalem.
+
+Ver. 9. For we were bondmen] Heb. servants; and so wholly and only at the pleasure of another; for a servant is not αυτοματος, saith Aristotle, one that moveth absolutely of himself; but he is the master’s underling and instrument, και ολως εκεινου, wholly at his disposal. The saints may say all as much, We were bondmen, slaves to sin, drudges to the devil, driven about by him at his pleasure, having as many lords as lusts, Titus 3:3, and thereby exposed to a thousand mischiefs and miseries; the heathens’ Pistrinum, the Turk’s galleys, Bajazet’s iron cage, the Indian mines, are nothing to it. This we should frequently recognize; and remembering that our God hath not forsaken us in our bondage, but brought us from darkness to light, "and from the power of Satan unto God, that we might receive forgiveness of sins, and inheritance among them which are sanctified," Acts 26:18; we should blush and bleed in the sense of our unthankfulness, saying, as Ezra 9:14, Should we again break thy commandments, &c.
+
+Yet our God hath not forsaken us in our bondage] As he may seem to do his prisoners of hope, when he leaves them in the enemy’s hand, or under some pressing affliction, and seems to forget them, that they may the better remember themselves. But God had remembered these returned captives "in their low estate: for his mercy endureth for ever." And had "redeemed them from their enemies: for his mercy endureth for ever," Psalms 136:23-24. Their sin therefore was the greater, since against so much mercy; and God might justly have said unto them, as Ezekiel 22:20, "I will gather you in my anger and in my fury, and will leave you there." A grievous judgment indeed! for woe be unto you when I forsake you, Hosea 9:12. Lord, leave us not, Jeremiah 17:17. Forsake us not utterly, Psalms 119:8.
+
+To give us a reviving] See Ezra 9:8.
+
+To set up the house of our God, and to repair, &c.] He reciteth and celebrateth God’s favours to that people, not in the lump only and by wholesale, as we say; but entereth into particulars, and reckoneth them up one by one. So doth Moses, Exodus 18:8. So doth David, Psalms 136:1-26 So must we, that we may shame and shent ourselves, as here, for our unthankfulness: and be inrited and incited thereby to better obedience. God, for this cause, crumbleth his mercies unto us (saith one): we have his blessings by retail, that we may make our utmost of them.
+
+And to give us a wall] Protection and safeguard, as the walls of Sparta was their militia, and the walls of England is our navy. They had the fence of the king of Persia’s favour. They had also God’s providence, as a hedge or wall of fire round about them, Zechariah 2:5. {See Trapp on "Zechariah 2:5"}
+
+## 9:9 :: wesley
+A wall - The favour of the kings of Persia whose edicts were their security against all those enemies wherewith they were encompassed: and the gracious providence of God, which had planted them in their own land, and watched over them from time to time.
+
 ## 9:10 :: gill
 And now, O our God, what shall we say after this?.... What apology or excuse can be made for such ingratitude? what can be said in favour of such a people? what kindness can be expected to be shown to a people who had behaved in so base a manner?
 
 for we have forsaken thy commandments: particularly those which related to marriages with people of other nations.
+
+## 9:10 :: poole
+What apology can we make for ourselves, after thou hast conferred such great and high favours upon us, and we have so grossly abused them?
+
+## 9:10 :: clarke
+Verse 10. What shall we say after this?] Even in the midst of these beginnings of respite and mercy we have begun to provoke thee anew!
+
+## 9:10 :: trapp
+Ezra 9:10 And now, O our God, what shall we say after this? for we have forsaken thy commandments,
+
+Ver. 10. And now, O our God, what shall we say after this?] q.d. We have nothing to say for ourselves, wherever thou shouldst not presently pronounce against us, and execute upon us the sentence of utter rejection. We are even speechless, excuseless, and must needs conclude, It is the Lord’s mercy that we are not consumed, that we are at all on this side of hell it is because his compassions fail not, Lamentations 3:32.
+
+For we have forsaken thy commandments] Better than this Ezra could not have said for himself and his people, whilst he thus confesseth sin, and putteth himself into the hands of justice, in hope of mercy. In the courts of men it is safest to say, Non feci, I did it not (saith Quintilian). But in our addresses unto God it is best to say, Ego feci, miserere, I did it, Oh be merciful unto me, O God, be merciful unto me. Per miserere mei, tollitur ira Dei.
 
 ## 9:11 :: gill
 Which thou hast commanded by thy servants the prophets,.... Moses, and Joshua, and others, see Deuteronomy 7:3
@@ -1951,12 +5131,66 @@ saying, the land, unto which ye go to possess it; meaning the land of Canaan:
 
 is an unclean land with the filthiness of the people of the lands, with their abominations, which have filled it from one end to another with their uncleanness; which is to be understood not of their idolatries only, but of their incestuous marriages, and impure copulations, on which account the Lord spewed out the old inhabitants of it; for which reason the Jews ought to have been careful not to have defiled it again by similar practices; see Leviticus 18:1.
 
+## 9:11 :: poole
+An unclean land with the filthiness of the people: this notes the cause or matter of this uncleanness. The land was not unclean in itself, but only polluted by the filthiness of its inhabitants.
+
+Of the lands; or, of these lands which are round about it. This land is as corrupt as any of the rest of the heathen nations.
+
+## 9:11 :: barnes
+Saying - The words which follow in this verse are not quoted from any previous book of Scripture, but merely give the general sense of numerous passages. Compare the marginal references.
+
+## 9:11 :: clarke
+Verse 11. Have filled it from one end to another] The abominations have been like a sweeping mighty torrent, that has increased till it filled the whole land, and carried every thing before it.
+
+## 9:11 :: trapp
+Ezra 9:11 Which thou hast commanded by thy servants the prophets, saying, The land, unto which ye go to possess it, is an unclean land with the filthiness of the people of the lands, with their abominations, which have filled it from one end to another with their uncleanness.
+
+Ver. 11. Which thou hast commanded by thy servants the prophets] Whose office it was to expound the law to us, and to apply it to our consciences. This, although they have done daily and duly, yet we have not been kept within the bounds of obedience, but have flown against the lights (as bats use to do), and sinned presumptuously. Thus he aggravateth their sin by every circumstance. And this is right confession, such as the schoolmen have set forth in this tetrastic.
+
+Sit simplex, humilis confessio, pura, fidelis,
+
+Atque frequens, nuda et discreta, lubens, verecunda,
+
+Integra, cordata, et lachrymabilis, accelerata,
+
+Fortis et accusans, et se punire parata.
+
+Is an unclean land] Because inhabited by an unclean people, who are acted and agitated by an unclean spirit, and do miserably moil themselves in the filthiness of lewdness, which defileth a man worse than any leprosy, than any out-house, Mark 7:23. Mr Aseham (schoolmaster to Queen Elizabeth) did thank God that he was but nine days in Italy, wherein he saw, in that one city of Venice, more uncleanness and licentiousness than in London he ever heard of in nine years.
+
+With the filthiness of the people of the lands] Those Canaanites were very Borborites, shameless sinners before the Lord; who therefore rooted them out, and caused their land, when it could bear them no longer, to spue them out. Sin is filthiness (ρυπαρια) in the abstract. St James calleth it the stinking filth of a pestilent ulcer, and the superfluity or garbage of naughtiness, James 1:21. It is no better than the devil’s excrement; it sets his limbs in us, and draws his picture upon us; for malice is the devil’s eye, oppression is his hand, hypocrisy is his cloven foot, &c. Great sins do greatly pollute.
+
+Which have filled it from one end to another] Hath overspread it as a deluge, overrun it, as the Jerusalem artichoke doth the ground wherein it is planted; turned it into the same nature with itself, as copperas, which will turn milk into ink; or leaven, which turneth a very passover into pollution. See Micah 1:5, {See Trapp on "Micah 1:5"}
+
+## 9:11 :: wesley
+It is unclean - This land is as corrupt as any of the rest of the heathen nations.
+
 ## 9:12 :: gill
 Now therefore give not your daughters unto their sons, nor take their daughters unto your sons,.... That is, in marriage, see Deuteronomy 7:3, where the prohibition is expressed in the same language:
 
 nor seek their peace or their wealth for ever; that is, as long as they continue in their idolatries and impurities, see Deuteronomy 23:6,
 
 that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever; that they might be strengthened and established in the land into which they were brought, and enjoy all the good things it produced, and leave their children in the possession of it, to hold at least until the Messiah came, see Isaiah 1:19.
+
+## 9:12 :: poole
+Nor seek their peace; but root them out, as I have commanded you to do; which also they have abundantly deserved, both of mine and of your hands. See Deu 7:2.
+
+That ye may be strong: although you may fancy that this way of making leagues and marriages with them is the only way to establish and settle you, yet I assure you it will weaken and ruin you, and the contrary course will make you stronger.
+
+## 9:12 :: trapp
+Ezra 9:12 Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave [it] for an inheritance to your children for ever.
+
+Ver. 12. Now therefore give not your daughters] Unless ye have a mind to pitch them into the mouth of hell. See Ezra 9:2. {See Trapp on "Ezra 9:2"}
+
+Nor seek their peace or their wealth for ever] For they were devoted by God to utter destruction; and therefore Israel might have no intercourse with them. The Jews at this day count and call us Canaanites, Edomites, &c., and hold it an almsdeed to knock us on the head. The best among the Gentiles, say they, is worthy cui caput conteratur tanquam serpenti, to be killed up as a serpent. Tacitus long since observed of them, that as they were very kind to their own, so to all others they bare a deadly hatred. Thrice a day in their prayers they curse us Christians, and in Polony (where they have a toleration) they print base and blasphemous things against Christ and religion (Buxtorf. Synag. Jud. cap. 5).
+
+That ye may be strong] viz. By my presence amongst you and providence over you; for cui adhaereo, praeest, as Queen Elizabeth could write; how much more may God Almighty, he whom I favour is sure to prevail.
+
+And eat the good of the land] The best of the best, the finest wheat, the choicest fruit, and those a pledge and foretaste of the happiness of heaven, where there is nec fames, nec fastidium (as one saith), neither lack nor loathing, neither measure nor mixture, but sweetest varieties, felicities, eternities.
+
+And leave it for an inheritance] Personal goodness is profitable to posterity: the righteous shall leave inheritance to his children’s children, Proverbs 13:22. God never casteth out his good tenants, nor leaveth his servants unprovided for. See Psalms 103:17; Psalms 112:1-2.
+
+## 9:12 :: wesley
+Strong - Although you may fancy making leagues and marriages with them, as the only way to establish you, yet I assure you, it will weaken and ruin you, and the contrary course will make you strong.
 
 ## 9:13 :: geneva
 (g) Has not utterly cast us down and destroyed us for our sins, De 28:13.
@@ -1968,12 +5202,52 @@ seeing that our God hast punished us less than our iniquities deserve; for they 
 
 and hast given us such deliverance as this; from captivity, which they now enjoyed.
 
+## 9:13 :: poole
+After all our sore sufferings for our sins, and after all thy favour showed to us in the mitigation of thy judgments.
+
+Such deliverance as this; so full, so sudden, and unexpected, and amazing, not only to our enemies, but also to ourselves.
+
+## 9:13 :: barnes
+Deliverance - Or, “remnant,” as in Ezr 9:8.
+
+## 9:13 :: clarke
+Verse 13. Hast punished us less than our iniquities] Great, numerous, and oppressive as our calamities have been, yet merely as temporal punishments, they have been much less than our provocations have deserved.
+
+## 9:13 :: trapp
+Ezra 9:13 And after all that is come upon us for our evil deeds, and for our great trespass, seeing that thou our God hast punished us less than our iniquities [deserve], and hast given us [such] deliverance as this;
+
+Ver. 13. And after all that is come upon us] Affliction, like foul weather, cometh before it is sent for; yet not but of God’s sending; and then it is ever either probational, as Job’s; or cautional, as Paul’s prick in the flesh; or penal, for chastisement of some way of wickedness, as here.
+
+For our evil deeds] These he thanketh (as well be might) for all their sufferings: sin is the mother of misery, and hales hell at the heels of it.
+
+Seeing that thou our God] Our God still, and this is the sixth time that he hath so styled him in this holy prayer, besides three times My God. These are speeches of faith, and refer to the covenant, that pabulum fidei, food of faith. When ye stand and pray, believe; when ye humble and tremble before God, keep up your faith still. Nihil retinet qui fidem amisit, lose that and lose all (Seneca). Take away the iniquity of thy servants, saith David, 2 Samuel 24:10. It is as if he should say, I am thy servant, Lord, still, though an unworthy one. And to prove himself so, he addeth, for I have done very foolishly. I confess it, Lord, that thou mayest cover it. Homo agnoscit, Deus ignoscit. This he believes, and speeds: when Judas confessing (but in addition despairing) misses of mercy.
+
+Hast punished us less than our iniquities deserve] Heb. Hast withheld beneath our iniquities. The just hire of the least sin is death in the largest sense, Romans 6:23. What then might God do to us for our many and mighty sins, or rather, what might he not do, and that most justly! How great is his mercy which maketh him say, Jerusalem hath received at God’s hand double for all her sins, Isaiah 40:1-2. Too much, saith God there; too little, saith Ezra here; and yet how sweetly and beautifully doth this kind of contradiction become both!
+
+And hast given us such deliverance as this] A fruit of free mercy, and calls hard for duty. God’s blessings are binders; and every new deliverance calls for new obedience, Servati sumus ut serviamus. We have been served so that we may serve.
+
 ## 9:14 :: gill
 Should we again break thy commandments, and join in affinity with the people of these abominations?.... That are guilty of abominable idolatries, and of all uncleanness:
 
 wouldest thou not be angry with us till thou hadst consumed us; it might be justly expected:
 
 so that there should be no remnant nor escaping? any left or suffered to escape the wrath of but all consumed by it.
+
+## 9:14 :: poole
+Should we again break thy commandments? was this a fit and just requital of all thy kindnesses? or was this thy end and design in these actions? or wilt thou take this well from our hands?
+
+There should be no remnant nor escaping: can we reasonably expect any thing from thee less than utter ruin?
+
+## 9:14 :: trapp
+Ezra 9:14 Should we again break thy commandments, and join in affinity with the people of these abominations? wouldest not thou be angry with us till thou hadst consumed [us], so that [there should be] no remnant nor escaping?
+
+Ver. 14. Should we again break thy commandments] There is so much unthankfulness and disingenuity in such an entertainment of mercy, that holy Ezra here thinks that heaven and earth would be ashamed of it.
+
+And join in affinity with the people of these abominations?] Especially when we may hear God himself screeching out as it were those words of his, Oh, do not this abominable thing! Save yourselves from this untoward generation, &c.
+
+Wouldest thou not be angry with us?] i.e. Chide us, smite us, and so set it on, as no creature should be able to take it off? Sin may move God, when we ask bread and fish to feed us, to answer us with a stone to bruise us or a serpent to bite us. Shun it therefore as a serpent in your way, or as poison in your meats. "Kiss the Son, lest he be angry, and ye perish from the way," Psalms 2:12.
+
+So that there should be no remnant] So that our late preservation should prove but a reservation to further mischief; as was Sodom’s, Sennacberib’s, Pharaoh’s.
 
 ## 9:15 :: geneva
 (h) He shows that God is just in punishing his people, and yet merciful in preserving a residue in whom he shows favour.
@@ -1986,6 +5260,41 @@ for we remain yet escaped, as it is this day; that they remained yet escaped out
 behold, we are before thee in our trespasses; to do with us as seems good in thy sight; we have nothing to plead on our behalf, but cast ourselves at thy feet, if so be unmerited favour may be shown us:
 
 for we cannot stand before thee because of this; this evil of contracting affinity with the nations; we cannot defend ourselves; we cannot plead ignorance of the divine commands; we have nothing to say for ourselves why judgment should not be passed upon us; we leave ourselves in thine hands, and at thy mercy.
+
+## 9:15 :: poole
+Thou art righteous; a just and holy God, who dost hate, and wilt infallibly punish, sin and sinners. Or, thou art merciful, as appears from hence, that notwithstanding all our sins, thou hast not utterly destroyed us, but left a remnant of us. The Hebrew word here rendered righteous, is oft used for merciful; as is well known to all the learned.
+
+For we remain yet escaped; or, though we remain, &c., i.e. though thou hast yet spared us in part, yet thou art righteous, and therefore wilt certainly punish and destroy us according to our deserts, if we do not repent us, and reform this great wickedness.
+
+We are before thee in our trespasses; we are here in thy presence, and so are all our sins; we are arraigning ourselves before thy tribunal, acknowledging ourselves to be vile offenders, and thee to be just, if thou destroy us.
+
+We cannot stand before thee, to wit, in judgment, as that word is oft used, as Psa 130:3; compare Psa 1:5; we must needs fall and perish at thy presence, as the phrase is, Psa 9:3. Because of this; because of this our great guilt, and the aggravations of it.
+
+## 9:15 :: barnes
+Some take “righteous” to mean here “kind” or “merciful.” Others give it the more usual sense of “just,” and understand the full meaning of the passage to be, “Thou art righteous, and hast punished us, because of our sin, the contraction of forbidden marriages, so that we are a mere remnant of what was once a great people.”
+
+## 9:15 :: clarke
+Verse 15. Thou art righteous] Thou art merciful; this is one of the many meanings of the word צדק tsedek; and to this meaning St. Paul refers, when he says, God declares his righteousness for the remission of sins that are past, Ro 3:25. See the note there.
+
+We remain yet escaped] Because of this righteousness or mercy.
+
+In our trespasses] We have no righteousness; we are clothed and covered with our trespasses.
+
+We cannot stand before thee because of this.] The parallel place, as noted in the margin, is Ps 130:3: If thou, Lord, shouldest mark iniquities, O Lord, who shall stand? Every man must stand before the judgment-seat of Christ: but who shall stand there with joy? No man against whom the Lord marks iniquities. There is a reference here to the temple service: the priests and Levites stood and ministered before the Lord, but they were not permitted to do so unless pure from all legal pollution; so no man shall stand before the judgment-seat of Christ who is not washed and made white in the blood of the Lamb. Reader, how dost thou expect to stand there?
+
+## 9:15 :: trapp
+Ezra 9:15 O LORD God of Israel, thou [art] righteous: for we remain yet escaped, as [it is] this day: behold, we [are] before thee in our trespasses: for we cannot stand before thee because of this.
+
+Ver. 15. O Lord God of Israel] So called, because he is their portion, they his, Deuteronomy 32:9. He had avouched them for his; and they him interchangeably, Deuteronomy 26:17-18. Seneca could say that the basest people (meaning the Jews) gave laws unto all the world; that is, had the true God, creator of all, for their God.
+
+Thou art righteous] In all thy judgments inflicted upon us; or, thou art faithful and true in thy promises: but we have forfeited thy favour, and deserved destruction.
+
+Behold, we are before thee in our trespasses] Or guiltiness, which is that iniquity of sin (as David calleth it, Psalms 32:5) whereby the sinner is bound over to condign punishment.
+
+For we cannot stand before thee] But must needs causa cadere, drop our case, being self-condemned; and such as must needs subscribe to thy perfect justice in our own utter destruction.
+
+## 9:15 :: wesley
+We are - We are here in thy presence, and so are all our sins; we are arraigning ourselves before thy tribunal, acknowledging thee to be just, if thou destroy us. Before thee - In judgment, as that word is often used, we must needs fall and perish at thy presence.
 
 ## 10:1 :: geneva
 (a) He confessed his sins, and the sins of the people.
@@ -2001,6 +5310,63 @@ and casting himself down before the house of God; in the outward court before th
 there assembled to him out of Israel a very great congregation of men, and women, and children; it was quickly spread abroad, both in Jerusalem and places adjacent, that such a great man, a commissioner from the king of Persia, and a priest of the Jews, was in the utmost distress, rending his garments, and plucking off his hair, and was crying and praying in a vehement manner; which brought a great concourse of people, who concluded some great sins were committed, and sore judgments were coming upon them:
 
 for the people wept very sore; being affected with his confessions, cries, and tears, and fearing wrath would come upon them for their sins.
+
+## 10:1 :: poole
+Awakened by the words and example of this holy priest and great potentate. So inexpressible is the good which is done by the good example, and the evil which is done by the bad example, of a great person, or of a minister. The fame of his great passion of grief, and of his many and public expressions thereof in the court before the temple, being in an instant dispersed over all the city, brought a great company together. The people wept very sore, being greatly affected with Ezra’s prayer, and with the common sin.
+
+## 10:1 :: barnes
+Before the house of God - i. e., in front of the temple, praying toward it 1Ki 8:30, 1Ki 8:35; Dan 6:10, and thus in the sight of all the people who happened at the time to be in the great court.
+
+## 10:1 :: clarke
+CHAPTER X
+
+The people are greatly afflicted by Ezra's prayer, 1.
+
+Shechaniah proposes that all who have taken strange wives
+
+should put them away, and the children they had by them; and
+
+make a covenant to serve God, 2-4.
+
+Ezra is encouraged; and make a proclamation to collect the
+
+people, to find who had transgressed, 5-8.
+
+They come together on the twentieth day of the ninth month, 9.
+
+Ezra exhorts them to put away their strange wives, 10.
+
+The people agree to it, and require time, 11-14.
+
+This being granted, the business is completed by the first of
+
+the first month, 15-17.
+
+Some of the priests had taken strange wives; their names, and
+
+the names of all who were in the same trespass, 18-44.
+
+NOTES ON CHAP. X
+
+Verse 1. The people wept very sore.] They were deeply affected at the thought of God's displeasure, which they justly feared was about to light upon them, because of their transgressions.
+
+## 10:1 :: trapp
+Ezra 10:1 Now when Ezra had prayed, and when he had confessed, weeping and casting himself down before the house of God, there assembled unto him out of Israel a very great congregation of men and women and children: for the people wept very sore.
+
+Ver. 1. Now when Ezra had prayed] Had presented himself as a suppliant (Hithpallel), and opened his cause to God the Judge, appealing to him, that he might determine.
+
+And when he had confessed] And begged pardon; deprecating the Divine displeasure, as the word signifieth.
+
+Weeping] Of this we read not in the former chapter, but of other effects of his passion, as rending his garments, tearing off the hair of his head and beard, &c. His sorrow at first might be above tears, which afterwards came gushing out amain, as the blood doth out of a wound, but not till it hath first run back to the heart, to bear the news to it, as I may so say. It is said of Athanasius, that, by his tears, as by the bleeding of a chaste vine, he cured the leprosy of that tainted age. May we not say the same of this good man?
+
+And casting himself down before the house of God] Where all might see him, that their eyes might affect their hearts, and contribute some tears of compunction and compassion towards the filling of God’s bottle, as they had done sins toward the filling of his bag.
+
+Of men, women, and children] Anashim, Venashim, &c. A woman is a man, cut short by the head, 1 Corinthians 11:3. Here was a general meeting of all sexes and sizes joined together, to cut sin’s cart ropes.
+
+For the people wept very sore] They could not wash their hands in innocency, they, therefore, washed them in tears; they knew that as the sins of the old world, so of this little world, needeth a deluge. Their sins, therefore, are as so many Hazaels to them; their hearts as so many Hadadrimmons, the place they made to become a very Bochim; they wept with a great weeping, and so vented their sins at their eyes, as sick people do their ill-humours at the pores of their bodies.
+
+## 10:1 :: wesley
+There assembled - The account of his grief, and publick expressions thereof in the court before the temple, being in an instant dispersed over all the city, brought a great company together. See what an happy influence the example of great ones may have upon their inferiors!
 
 ## 10:2 :: geneva
 (b) Meaning, that God would receive them in mercy.
@@ -2020,6 +5386,43 @@ yet now there is hope in Israel concerning this thing--This hope, however, depen
 ## 10:2 :: keil_delitzsch
 Then one of the sons of Elam, Shecaniah, the son of Jehiel, stood forth from amidst the assembly, and uttered the confession: "We have been unfaithful towards our God by marrying strange wives, but there is yet hope for Israel concerning this thing. We will now make a covenant with God to put away all the strange wives and their children from the congregation, according to the counsel of the Lord, and of those who fear the commandment of our God, that it may be done according to the law." Shecaniah, of the sons of Elam (comp. Ezr 2:7; Ezr 8:7), is a different person from the descendant of Zattu, mentioned Ezr 8:5; nor is Jehiel identical with the individual whose name occurs in Ezr 10:26. ונּשׁב, and have brought home strange wives. הושׁיב, to cause to dwell (in one's house), said in Ezr 10:10, Ezr 10:14, Ezr 10:17, Ezr 10:18, and Neh 13:23, Neh 13:27, of bringing a wife home. Shecaniah founds his hope for Israel in this trespass upon the circumstance, that they bind themselves by a solemn covenant before God to put away this scandal from the congregation, and to act in conformity with the law. To make a covenant with our God, i.e., to bind themselves by an oath with respect to God, comp. Ch2 29:10. הוציא, to put away - the opposite of הושׁיב. All the wives are, according to the context, all the strange women (Ezr 10:2), and that which is born of them, their children. Instead of אדני בּעצת, according to the counsel of the Lord, De Wette, Bertheau, and others, following the paraphrase in the lxx and 1 Esdras, read אדני, according to the counsel of my lord, i.e., of Ezra. But this paraphrase being of no critical authority, there is no sufficient reason for the alteration. For Shecaniah to call Ezra my lord sounds strange, since usually this title was only given by servants to their master, or subjects to their sovereign, and Shecaniah afterwards addresses him simply as thou. Besides, Ezra had given no advice at all in this matter, and still less had he come to any resolution about it with the God-fearing members of the community. יעשׂה after the preceding נכרת־בּרית, we will make a covenant, must be taken as hortative: and let it be done according to the law. בּ חרד, caring for with trembling.
 
+## 10:2 :: poole
+He saith
+
+we, either,
+
+1. Because he was guilty in this matter. Or rather,
+
+2. In the name of the people, and their several families, and his own amongst the rest. For this man’s name is not in the following catalogue, but there we have his father, Jehiel, and his father’s brethren, five other sons of his grandfather Elam, Ezr 10:26. It was therefore an evidence of his great courage, and good conscience, that he durst so freely and fully discharge his duty, whereby he showed that he honored God more than his nearest and dearest relations.
+
+There is hope concerning this thing, in case of our repentance and reformation. Therefore let us not sorrow like persons without hope, nor sit down in despair, but let us fall upon action, and amend our errors, and then trust to God’s mercy.
+
+## 10:2 :: barnes
+Jehiel was one of those who had taken an idolatrous wife Ezr 10:26; and Shechaniah had therefore had the evil brought home to him.
+
+## 10:2 :: clarke
+Verse 2. Shechaniah the son of Jehiel] He speaks here in the name of the people, not acknowledging himself culpable, for he is not in the following list. It is in the same form of speech with that in James, Jas 3:9. With the tongue curse we men. He seems to have been a chief man among the people; and Ezra, at present, stood in need of his influence and support.
+
+Yet now there is hope in Israel] מקוה mikveh, expectation, of pardon; for the people were convinced of the evil, and were deeply penitent: hence it is said, Ezr 10:1, that they wept sore.
+
+## 10:2 :: trapp
+Ezra 10:2 And Shechaniah the son of Jehiel, [one] of the sons of Elam, answered and said unto Ezra, We have trespassed against our God, and have taken strange wives of the people of the land: yet now there is hope in Israel concerning this thing.
+
+Ver. 2. And Shechaniah the son of Jehiel] Egregie cordatus homo A prudent and a pious man, one that had feeding lips, and a healing tongue, one that knew how to time a word, and to set it upon the wheels, Isaiah 50:4 Proverbs 25:11.
+
+Answered and said unto Ezra] Such words as were uttered more from the bowels than the brain, and thereby proved so effectual.
+
+We have trespassed against our God] His father Jehiel had taken a strange wife, Ezra 10:18; Ezra 10:26, so perhaps had he himself; or if not, yet he might fear wrath, because of the same body politic with those sinners against their own souls. God, he knew, might well draw blood of the arm for the cure of the head; as Theodoret saith he did when he slew Pharaoh’s first-born.
+
+Yet now there is hope in Israel, &c.] Hope that the people will repent, and hope that God will have mercy, upon their repentance. Superest sperare salutem, He survives to hope for health. If it were not for hope the heart would break. God, having opened a door of hope, let us go boldly to the throne of grace; what should hinder?
+
+“ Qui nil sperare potest, desperet nihil. ”
+
+Who is able to hope for nothing, gives up hope for nothing. Cast not away your confidence, which hath so great recompence of reward; but cast anchor within the veil, and wait for day, as Paul did in the shipwreck. See Isaiah 50:10.
+
+## 10:2 :: wesley
+We - He saith, we, in the name of the people, and their several families, and his own amongst the rest. For this man's name is not in the following catalogue, but there we have his father, Jehiel, and his father's brethren, five other sons of his grandfather, Elam, ver.26. It was therefore an evidence of his great courage, and good conscience, that he durst so freely discharge his duty, whereby he shewed, that he honoured God more than his nearest and dearest relations. Hope - In case of our repentance, and reformation.
+
 ## 10:3 :: geneva
 (c) Who are strangers and married contrary to the law of God.
 
@@ -2033,6 +5436,63 @@ according to the counsel of my Lord; either of Ezra, whom he honours with this t
 and of those that tremble at the commandment of our God; feared to break it, and dreaded the effect of such a breach; and who no doubt would follow the counsel of the Lord, and join in their advice to act according to the proposal made:
 
 and let it be done according to the law; as that directs in such cases.
+
+## 10:3 :: poole
+To put away all the wives; which though it may seem harsh, yet is not unjust, if it be considered,
+
+1. That marriages made between some prohibited persons; as suppose, between a father and his daughter, a brother and a sister, are not only unlawful, but void marriages, and ipso facto null, by the political laws of civil nations. And therefore these marriages with idolatrous and heathen women, being expressly and severely forbidden by God, might well be disannulled. And it was one of good Theodosius’s laws, that those actions which were done against law, should be accounted not only unlawful, but null.
+
+2. That there were many peculiar laws given to the Jews concerning the marrying and putting away of wives, as hath been observed before in their proper places, and therefore it is not strange if there be something more in this case that is now usual with us.
+
+3. Supposing the matrimonial tie had continued, yet they might be excluded from cohabitation with them, as a just punishment upon them for the wilful breach of a known and positive law of God.
+
+And such as are born of them: this may seem harder than the former, but many things may be said.
+
+1. Whatsoever evil befell either them or their children, they had all reason to accept it as the just and deserved fruit of their own sin.
+
+2. That children may and sometimes do suffer, at least temporal evils, for their parents’ sins, or upon occasion of them, is most evident, both by the Scripture instances, and by the laws and usages of nations in some cases.
+
+3. This may seem to have been a necessary part of severity, partly, as a proper punishment of the parents’ sin herein, and to deter others more effectually from the like practices; partly, to prevent the corruption of their other children by the conversation and society of this ungodly and idolatrous brood; and partly, lest such children, being continually present with them, and stealing into their affections, might at last prevail with them to take their ejected wives again.
+
+4. These children were only cast out of the families and commonwealth of Israel, but were not utterly forsaken and ruined; but due care was probably taken by authority that they should have some provision made for them, and some care taken about their education in the Jewish religion, &c.
+
+According to the counsel of my lord; either,
+
+1. As thou counsellest and desirest us to do. Or,
+
+2. Let us do it in such manner as thou shalt think fit and agreeable to the law, as it follows; for it requires great caution, as being a matter of no small difficulty.
+
+And of those that tremble at the commandment of our God: and of other serious and religious persons who may with thee consider and regulate the business.
+
+Let it be done according to the law: this is meant, either,
+
+1. Of the matter of the business, let that be done which the law requires; let them be put away. Or,
+
+2. Of the manner of it, which must be according to the rules of God’s law.
+
+## 10:3 :: barnes
+Let it be done according to the law - i. e., let a formal “bill of divorcement” be given to each foreign wife, whereby she will be restored to the condition of an unmarried woman, and be free to marry another husband (see Deu 24:1-2). The facility of divorce among the Jews is well-known. According to many of the rabbis, a bill of divorcement might he given by the husband for the most trivial cause. Thus, no legal difficulty stood in the way of Shechaniah’s proposition; and Ezra regarded it as necessary for the moral and religious welfare of the people.
+
+## 10:3 :: clarke
+Verse 3. Let us make a covenant] נכרת ברית nichrath berith, let us cut or divide the covenant sacrifice. See Clarke on Ge 15:10.
+
+## 10:3 :: trapp
+Ezra 10:3 Now therefore let us make a covenant with our God to put away all the wives, and such as are born of them, according to the counsel of my lord, and of those that tremble at the commandment of our God; and let it be done according to the law.
+
+Ver. 3. Now therefore let us make a covenant] And so tie ourselves thereby to the better abearance; that we slip not collar, that we detract not the yoke of God’s obedience, Deuteronomy 10:20. Cleaving to God with full purpose of heart will require swearing. Broken bones must have strong bands to close them. Tottering houses must be cramped with iron bars, or they will soon fall down. If the vows of God be upon us, if we are covenanters, it will help against the fickleness of our false hearts; which cannot but know that if God shall be all-sufficient to us, we must be altogether his, Song of Solomon 2:16. His is a covenant of mercy, even the sure mercies of David; ours is a covenant of obedience to him, in every part and point of duty.
+
+To put away all the wives] This Jews might do in this, and some other cases. So did Romans also with this only bill of divorce, Res tuas tibi habeto, Take what is thine own, and be packing. But Christians may not do thus because of difference in religion, 1 Corinthians 7:12, whatever some late upstarts have printed and practised to the contrary.
+
+And such as are born of them] The children of those strange wives, persisting in their Paganism. These children, though disinherited, yet were not to be altogether deserted; but nourished and nurtured also in the fear and admonition of the Lord, Ephesians 6:4. Proving if, peradventure, God will give them repentance to the acknowledging of the truth, &c., 2 Timothy 2:25.
+
+According to the counsel of my lord] Terms full of hearty respect and humble submission. He calls Ezra My lord, as Hannah did Eli, with an eye to his dignity, and authority, both as a priest and as a commissioner from the king of Persia. At Venice every ordinary mechanic is called Magnifico. At Vicenza, in Italy, the common title to a common gentleman is Signor Conte, as much as my lord earl. But Ezra was every way honourable and deserving; titles of honour were not worthy of him.
+
+And of those that tremble at the commandment of our God] A periphrasis of a truly pious person, sc. such a one as feareth God and keepeth his commandments. And this is the man alone that is fit to judge the cases of conscience, and to comfort the feeble-minded. Now, although the comfort given by God’s ministers, such as Ezra was, be ordinarily most effectual (as is the blessing of parents, who are in God’s room), yet others also, that are conscientious and experienced persons, that tremble at the commandment of God, as here, may give excellent counsel and comfort in such a case. But how like the motion of a puppet, the language of a parrot, is the best discourse, in this subject of conscience, of the uninterested man.
+
+And let it be done accordiny to the law] Which, though it take no direct and express order in this case, yet by due deduction and just inference it was determined both here and in Nehemiah 9:2, that those strange wives should be put away.
+
+## 10:3 :: wesley
+Such as are born - These children were only cast out of the common - wealth of Israel, but were not utterly forsaken; probably care was taken by authority, that they should have provision made for them.
 
 ## 10:4 :: geneva
 (d) Because God has given you authority and learning to persuade the people in this and to command them.
@@ -2049,6 +5509,23 @@ be of good courage, and do it; do not despair of going through it, though there 
 ## 10:4 :: keil_delitzsch
 "Up! for this matter concerns thee (thou art called to carry it out), and we are with thee (will assist thee therein); be strong (courageous) and do it."
 
+## 10:4 :: poole
+This matter belongeth unto thee; because thou hast both skill to manage it, and authority both from God and from the Persian king to do it.
+
+## 10:4 :: clarke
+Verse 4. Arise; for this matter belongeth unto thee] By the decree of Artaxerxes, he was authorized to do everything that the law of God required: see Ezr 7:23-28. And all officers were commanded to be aiding and assisting; hence Shechaniah says, We are with you.
+
+## 10:4 :: trapp
+Ezra 10:4 Arise; for [this] matter [belongeth] unto thee: we also [will be] with thee: be of good courage, and do [it].
+
+Ver. 4. Arise] Surge, age, Summe Pater, Arise, act, most high father, said Mantuan to the pope, exciting him to take arms against the Turk: to the same sense Shechaniah here to Ezra; or rather as Jehovah to Joshua, Joshua 7:10, Get thee up: why liest thou here on thy face?
+
+For this matter belongeth unto thee] Who hast both a heart to do it, as appears by thine humiliation, and also power in thine hand, as witnesseth thy commission.
+
+We also will be with thee] Every man must show himself forward to further the work of reformation, moving regularly within his own sphere, and trading every talent for that end and purpose.
+
+Be of good courage, and do it] These were verba non inflantia, sed inflammantia. Not words, spoken but inflammed. And thus may one, by his hearty good counsel, become an angel, nay, a god, to another. Senarclaeus, in an epistle to Bucer, telling how John Diazius, the martyr, discoursed unto him the night before he was butchered by the appointment of his own brother Alphonsus, hath this notable expression, Ego vero illius oratione sic incendebar, &c., I was so inflamed with his words, as if I had heard the Holy Ghost himself speaking unto me.
+
 ## 10:5 :: gill
 Then arose Ezra,.... From the ground where he lay:
 
@@ -2061,6 +5538,16 @@ Then Ezra . . . went into the chamber of Johanan--At a private council of the pr
 
 ## 10:5 :: keil_delitzsch
 Then Ezra (who during this speech had continued upon his knees) arose, and made the chiefs of the priests, of the Levites, and of all Israel swear to do according to this word; and they swore. הזּה הדּבר is Shecaniah's proposal to put away the strange wives.
+
+## 10:5 :: clarke
+Verse 5. And they sware.] The thing was evidently contrary to the law of God; and now he bound them by an oath to rectify the abuse.
+
+## 10:5 :: trapp
+Ezra 10:5 Then arose Ezra, and made the chief priests, the Levites, and all Israel, to swear that they should do according to this word. And they sware.
+
+Ver. 5. Then arose Ezra] According to the counsel of Shechaniah, Ezra 10:4. "How forcible are right words!" Job 6:25. One seasonable speech, falling upon a prepared heart, hath oft a strong and sweet operation; as that similitude used by Peter Martyr, reading upon the First to the Corinthians, had upon Galeacius Caracciolus, that noble Italian convert; and as some speeches of Staupicius had upon Luther, who was likewise much confirmed and cheered up by conference with an old priest at Erfurt, who largely discoursed about justification by faith, and explained the articles of the Creed to him (Life of Luther, by Mr Clark).
+
+And made the chief priests, the Levites, and all Israel] Oρκος, ερκος. An oath is a fence; and, added to a vow or covenant, it doth notably conduce (as a holy exorcism) to conjure down our rebellious wills, and, as cords or chains, to hamper our treacherous hearts, that they backslide not, like backsliding heifers. Moist bodies, as water, must be put into close vessels; so must man’s heart be bound together by strongest helps and resolutions. Neither cast we any new snare hereby upon ourselves, 1 Corinthians 7:35, but rather a new provocation to the payment of an old debt we owe to God. Such was that of Jacob, Genesis 28:20; Genesis 31:13; of David Psalms 119:106; of the Nazarites, Numbers 6:2-3 Rechabites, Jeremiah 35:6. This shows a very earnest desire to obey; it sharpeneth also our prayers, and disheartens the devil; who, seeing us thus peremptory and resolute, will despair, and depart.
 
 ## 10:6 :: henry
 We have here an account of the proceedings upon the resolutions lately taken up concerning the strange wives; no time was lost; they struck when the iron was hot, and soon set the wheels of reformation a-going. 1. Ezra went to the council-chamber where, it is probable, the priests used to meet upon public business; and till he came thither (so bishop Patrick thinks it should be read), till he saw something done, and more likely to be done, for the redress of this grievance, he did neither eat nor drink, but continued mourning. Sorrow for sin should be abiding sorrow; be sure to let it continue till the sin be put away. 2. He sent orders to all the children of the captivity to attend him at Jerusalem within three days (Ezr 10:7, Ezr 10:8); and, being authorized by the king to enforce his orders with penalties annexed (Ezr 7:26), he threatened that whosoever refused to obey the summons should forfeit his estate and be outlawed. The doom of him that would not attend on this religious occasion should be that his substance should, in his stead, be for ever after appropriated to the service of their religion, and he himself, for his contempt, should for ever after be excluded from the honours and privileges of their religion; he should be excommunicated. 3. Within the time limited the generality of the people met at Jerusalem and made their appearance in the street of the house of God, Ezr 10:9. Those that had no zeal for the work they were called to, nay, perhaps had a dislike to it, being themselves delinquents, yet paid such a deference to Ezra's authority, and were so awed by the penalty, that they durst not stay away. 4. God gave them a token of his displeasure in the great rain that happened at that time (Ezr 10:9 and again Ezr 10:13), which perhaps kept some away, and was very grievous to those that met in the open street. When they wept the heavens wept too, signifying that, though God was angry with them for their sin, yet he was well pleased with their repentance, and (as it is said, Jdg 10:16) his soul was grieved for the misery of Israel; it was also an indication of the good fruits of their repentance, for the rain makes the earth fruitful. 5. Ezra gave the charge at this great assize. He told them upon what account he called them together now, that it was because he found that since their return out of captivity they had increased the trespass of Israel by marrying strange wives, had added to their former sins this new transgression, which would certainly be a means of again introducing idolatry, the very sin they had smarted for and which he hoped they had been cured of in their captivity; and he called them together that they might confess their sin to God, and, having done that, might declare themselves ready and willing to do his pleasure, as it should be made known to them (which all those will do that truly repent of what they have done to incur his displeasure), and particularly that they might separate themselves from all idolaters, especially idolatrous wives, Ezr 10:10, Ezr 10:11. On these heads, we may suppose, he enlarged, and probably made such another confession of the sin now as he made Ezr 9:1-15, to which he required them to say Amen. 6. The people submitted not only to Ezra's jurisdiction in general, but to his inquisition and determination in this matter: "As thou hast said, so must we do, Ezr 10:12. We have sinned in mingling with the heathen, and have thereby been in danger, not only of being corrupted by them, for we are frail, but of being lost among them, for we are few; we are therefore convinced that there is an absolute necessity of our separating from them again." There is hope concerning people when they are convinced, not only that it is good to part with their sins, but that it is indispensably necessary: we must do it, or we are undone. 7. It was agreed that this affair should be carried on, not in a popular assembly, nor that they should think to go through with it all on a sudden, but that a court of delegates should be appointed to receive complaints and to hear and determine upon them. It could not be done at this time, for it was not put into a method, nor could the people stand out because of the rain. The delinquents were many, and it would require time to discover and examine them. Nice cases would arise, which could not be adjudged without debate and deliberation, Ezr 10:13. "And therefore let the crowd be dismissed, and the rulers stand to receive informations; let them proceed city by city, and let the offenders be convicted before them in the presence of the judges and elders of their own city; and let them be entrusted to see the orders executed. Thus take time and we shall have done the sooner; whereas, if we do it in a hurry, we shall do it by halves, Ezr 10:14. If, in this method, a thorough reformation be made, the fierce wrath of God will be turned from us, which, we are sensible, is ready to break forth against us for this transgression." Ezra was willing that his zeal should be guided by the people's prudence, and put the matter into this method; he was not ashamed to own that the advice came from them, any more than he was to comply with it.
@@ -2079,6 +5566,35 @@ for he mourned for the transgression of them that had been carried away; into ca
 ## 10:6 :: keil_delitzsch
 Hereupon Ezra left the place before the house of God, and went into the chamber of Johanan the son of Eliashib, to fast and mourn there for the unfaithfulness (transgression) of them that had been carried away (הגּולה מעל like Ezr 9:4). Johanan the son of Eliashib cannot actually be Johanan ben Eliashib (Neh 12:23) the high priest, however natural it may be to understand by the chamber of Johanan one of the chambers in the out-buildings of the temple, called after the name of some well-known individual. For the high priest Eliashib was a contemporary of Nehemiah, and the high priest Johanan was not the son, but, according to the definite statement, Neh 12:10, the grandson, of Eliashib, and the son of Joiada (the correct reading of Neh 12:11 being: Joiada begat Johanan and Jonathan). Now a chamber of the temple could not in Ezra's time have been as yet called after a grandson of Eliashib the contemporary of Nehemiah; (Note: This would not, indeed, be impossible, because, as we shall subsequently show (in our Introduction to the book of Nehemiah, 2), Eliashib's grandson Johanan might be already ten years of age at the time of the transaction in question; so that his grandfather, the high priest Eliashib, might have called a chamber of the temple after the name of his grandson. This view is not, however, a very probable one.) and both Johanan and Eliashib being names which frequently occur (comp. Ezr 10:24, Ezr 10:27, Ezr 10:36), and one of the twenty-four orders of priests being called after the latter (Ch1 24:12), we, with Ewald (Gesch. iv. p. 228), regard the Johanan ben Eliashib here mentioned as an individual of whom nothing further is known-perhaps a priest descended from the Eliashib of Ch1 24:12, and who possessed in the new temple a chamber called by his name. For there is not the slightest reason to suppose, with Bertheau, that a subsequent name of this chamber is used in this narrative, because the narrator desired to state the locality in a manner which should be intelligible to his contemporaries. Cler. and Berth. desire, after 1 Esdr. 9:1 (καὶ αὐλισθεὶς ἐκεῖ), to change שׁם ויּלך into שׁם ויּלן: and he passed the night there without eating bread or drinking water. But the lxx having καὶ ἐπορεύθη ἐκεῖ, and the repetition of the same word being, moreover, by no means infrequent, comp. e.g., ויּקם in Ezr 10:5, Ezr 10:6, and finally שׁם repeatedly standing for thither, e.g., Sa1 2:14 (שׁם הבּאים), there are no adequate grounds for an alteration of the text. The paraphrase of 1 Esdr. arises merely from the connection, and is devoid of critical value. To eat no bread, etc., means to fast: comp. Exo 34:28; Deu 9:9.
 
+## 10:6 :: poole
+Went into the chamber, that he with the princes and elders, as it follows, Ezr 10:8, might consult about the execution of their resolution.
+
+## 10:6 :: barnes
+The “chamber of Johanan” was probably one of those attached externally to the temple (see 1Ki 6:5-6). Eliashib was the grandson of Jeshua Ezr 3:2, and was high priest under Nehemiah Neh 3:1. He could assign chambers in the temple to whomever he pleased (see Neh 13:4-5).
+
+## 10:6 :: clarke
+Verse 6. Johanan the son of Eliashib] Eliashib was high priest, and was succeeded in that office by his son Joiada, Ne 12:10. Probably Johanan here is the same as Jonathan in Nehemiah, who was the son of Joiada, and grandson of Eliashib. Some suppose that Johanan and Joiada were two names for the same person.
+
+## 10:6 :: trapp
+Ezra 10:6 Then Ezra rose up from before the house of God, and went into the chamber of Johanan the son of Eliashib: and [when] he came thither, he did eat no bread, nor drink water: for he mourned because of the transgression of them that had been carried away.
+
+Ver. 6. Then Ezra rose up from before the house of God] Where God had promised to hear prayers for Christ’s sake, whereof that house was a type. See Ezra 10:1.
+
+And went into the chamber of Johanan] As a fit meeting place, where they might consider, consult, and give counsel. Over the council chamber at Venice is written, Let nothing be done here against the public welfare. A professor of the Turks’ law proclaimeth before they advise or attempt aught, That nothing be done against religion. Over the townhall in Zant are set these two verses in letters of gold:
+
+“ Hic locus odit, amat, punit, conservat, honorat,
+
+Nequitiam, pacem, crimina, iura, bonos. ”
+
+Think the same we must needs of this holy conclave or council chamber, where the Sanhedrim was present, and Ezra president.
+
+He did eat no bread, nor drink water] Though fasting and faint with much mourning, yet no food would down with him till he had gone thorough stitch with the work. It was his food and drink to do the will of his heavenly Father. So it was good Job’s, Job 23:12, and our Saviour’s, Matthew 21:17; Matthew 21:23. It was then, when disappointed of a breakfast at the barren fig tree, and coming hungry into the city, he went not into an eating house nor into a friend’s house to refresh himself; but into God’s house, where he continued teaching the people all that day.
+
+For he mourned because of the transgression] It was not then a natural abstinence, arising from sickness, nor a civil, for health’s sake, or for some other worldly respect; but a religious fast, which is usually to be held out a whole day, usque dum stellae in caelo appareant (as an old canon hath it), till the stars appear in the sky; yet so as that nature be chastised, not disabled for duty.
+
+## 10:6 :: wesley
+Went - That with the princes and elders, he might consult about the execution of their resolution. Thither - 'Till he saw something done.
+
 ## 10:7 :: gill
 And they made proclamation,.... By the voice of an herald:
 
@@ -2088,6 +5604,13 @@ that they should gather themselves together unto Jerusalem; within a time after 
 
 ## 10:7 :: keil_delitzsch
 The resolution carried into execution. - Ezr 10:7, Ezr 10:8. A proclamation was sent forth throughout Judah and Jerusalem (קול העביר, comp. Ezr 1:1) to all the children of the captivity to assemble at Jerusalem under pain of the punishment, that whoever should not come within three days, all his substance should be forfeited and himself excluded from the congregation, according to the decision of the princes and elders, who, as the heads of the community, had taken the matter in hand, and made this announcement. The forfeiture of substance is not its destruction, as prescribed Deu 13:13-17 in the case of a city fallen into idolatry, but its appropriation to the benefit of the temple, after the analogy of Lev 27:28.
+
+## 10:7 :: trapp
+Ezra 10:7 And they made proclamation throughout Judah and Jerusalem unto all the children of the captivity, that they should gather themselves together unto Jerusalem;
+
+Ver. 7. And they made proclamation] Heb. They caused a voice to pass, viz. by a herald or crier.
+
+That they should gather themselves together] And so the guilty might be brought to their answer, in that general assembly.
 
 ## 10:8 :: gill
 And that whosoever would not come within three days,.... Or at the end of three days, as Jarchi, this was the space of time allowed, and which was decided upon for the quick dispatch of this affair, to prevent any schemes that might be formed to obstruct it, and lest those who had agreed to it, and promised to assist in it, should repent and go from their word:
@@ -2099,6 +5622,26 @@ his substance should be forfeited; or "devoted" (p) to sacred uses, to be put in
 and himself separated from the congregation of those that had been carried away; into captivity, but now returned from it; that is, should be excommunicated from them as a church, and be no more reckoned of the body politic, or a freeman of Israel, and so deprived of all privileges both in church and state.
 
 (p) "anathema erit vel fore", Montanus, Junius & Tremellius, Piscator; "devoveretur", Michaelis.
+
+## 10:8 :: poole
+Either by banishment; or rather, by excommunication from the church, and people, and house, and public worship of God.
+
+## 10:8 :: barnes
+Separated from the congregation - i. e., “excommunicated” (compare Exo 12:19; Num 19:20, etc.). The power assigned to Ezra is stated in Ezr 7:25-26.
+
+## 10:8 :: clarke
+Verse 8. All his substance should be forfeited] To the use of the temple. So the Septuagint understood the place: Αναθεματισθησεται πασα ἡ ὑπαρξις αυτου, "All his substance shall be devoted to a holy use."
+
+Himself separated] Excommunicated from the Church of God, and exiled from Israel.
+
+## 10:8 :: trapp
+Ezra 10:8 And that whosoever would not come within three days, according to the counsel of the princes and the elders, all his substance should be forfeited, and himself separated from the congregation of those that had been carried away.
+
+Ver. 8. And that whosoever would not come, &c.] Laws, if they be not penal and compulsory, will soon be slighted by lawless, aweless persons. Howbeit, flies must not be killed upon men’s brows with beetles; peccadillos must not be punished as heinous crimes. Draco made it a capital offence to be idle, to steal pot herbs, &c. Of his laws Aristotle saith that they were not worthy of remembrance, but only for their too great severity; Ezra’s laws were more mild.
+
+All his substance shall be forfeited] This, to men of their metal, was a forcible motive. When some have a loss in their riches, it is, as it were, raked out of their bellies; a piece of their very heart goes with it, Job 20:15, and they are filled with unmedicinable sorrows, Ecclesiastes 5:12.
+
+And himself separated from the congregation] Banished the land, or at least cast out of the Church. Woe be to those that separate themselves, Judges 1:19, Cainites you may call them, Genesis 4:16; our church forsakers, worship scorners, that last brood of Beelzebub.
 
 ## 10:9 :: geneva
 (e) Which contained part of November and part of December. (f) For the season was given to rain and so the weather was more sharp and cold and also their conscience touched them.
@@ -2128,6 +5671,33 @@ all the people sat in the street--that is, the court.
 ## 10:9 :: keil_delitzsch
 After three days all the men of Judah and Benjamin assembled at Jerusalem. This took place on the twentieth day of the ninth month. On this statement of time, see the remark in Ezr 9:1. The assembled multitude sat there on the open space of the house of God, i.e., probably the open space (הרחוב) in front of the water-gate, Neh 8:1, Neh 8:3, Neh 8:16, at the eastern or south-eastern side, before the temple court; see remarks on Neh 8:1. "Trembling" because of this matter, the seriousness of which they might perceive from the heavy penalty attached to their non-appearance within three days, and "because of the rain." The ninth month, corresponding with our December, is in the cold rainy time of the year (comp. Ezr 10:13), "when the rain usually falls in torrents" (Robinson, Phys. Geog. p. 287).
 
+## 10:9 :: poole
+All the men of Judah and Benjamin not only of these two tribes, as appears from the following catalogue, where there are priests and Levites; but all the Israelites, Ezr 10:25, who are thus described, partly because the greatest part of them were of these tribes, though others were mixed with them; and partly because they all now dwelt in that land which formerly was appropriated to those tribes.
+
+In the street of the house of God; in that street of the city which was next to the temple, and within the view of it, that so they might be as in God’s presence, whereby they might be awed to a more faithful and vigorous prosecution of their work. And this place they might choose rather than the court of the people, because they thought it might be polluted by the delinquents, who were all to come thither.
+
+For the great rain, which they took for a token of God’s displeasure against them.
+
+## 10:9 :: barnes
+It was the ninth month - Or, our December, a time when rain fails heavily in Palestine: four months, therefore, after Ezra’s arrival in Jerusalem (compare Ezr 7:9).
+
+The street - Rather, “the court,” the “broad,” “spacious, place” (compare the 2Ch 29:4 note).
+
+## 10:9 :: clarke
+Verse 9. Ninth month] Answering to a part of our December.
+
+Trembling because of - the great rain.] Απο του χειμωνος, Because of the winter, Septuagint; it was now December, the coldest and most rainy part of the year in Palestine.
+
+## 10:9 :: trapp
+Ezra 10:9 Then all the men of Judah and Benjamin gathered themselves together unto Jerusalem within three days. It [was] the ninth month, on the twentieth [day] of the month; and all the people sat in the street of the house of God, trembling because of [this] matter, and for the great rain.
+
+Ver. 9. Within three days] They durst not outstand their time, because their estates were at stake. Why is there not the like care taken and speed used to make peace with God, since for aught we know it is now or never, today or not at all? Is it nothing to lose an immortal soul? why, then, cry we, Cras, Domine? Tomorrow, Lord? why stand we trifling and baffling from day to day, till it be all too late? Remember the foolish virgins, and be wiser.
+
+It was the ninth month] Which was the month of May, saith Diodati; counting September for the first, after the manner of the Persians, Esther 2:16; and this great rain, being out of the accustomed season, was somewhat prodigious, and seemed to portend God’s wrath, as 1 Samuel 12:17. Others make it to be in December, the deep of winter; which, though it be an ordinary time of rain (whence in Greek also it hath its name χειμα, and in Latin hyems), yet these showers were extraordinary, more like spouts than showers; and thence the people’s fear much increased by their guilt; for as no body is without its shadow, so is no sin without its fear, quia nec sine conscientia sui, because it cannot shake off conscience (Tertul.).
+
+## 10:9 :: wesley
+Of Judah - Not only of these two tribes, as appears from the following catalogue, where there are priests and Levites; but all the Israelites, ver.25, who are thus described, because the greatest part of them were of these tribes, though others were mixed with them: and because they all now dwelt in that land, which formerly was appropriated to those tribes. The street - In that street of the city, which was next the temple, and within the view of it, that so they might be as in God's presence, whereby they might be awed to a more faithful and vigorous prosecution of their work. And this place they might chuse rather than the court of the people, because they thought it might be polluted by the delinquents, who were all to come thither. Great rain - Which they took for a token of God's displeasure against them.
+
 ## 10:10 :: geneva
 (g) You have laid one sin on another.
 
@@ -2146,6 +5716,13 @@ Ezra the priest stood up, and said--Having fully represented the enormity of the
 ## 10:10 :: keil_delitzsch
 Ezra then stood up and reproved the assembled multitude, saying: You have brought home (הושׁיב, comp. Ezr 10:2) strange wives to increase the trespass of Israel (comp. Ezra's confession, Ezr 9:6-15), and exhorted them to give glory to God and to do His pleasure, (viz.) to separate themselves from the people of the land, and from the strange wives. On תודה תּנוּ, comp. Jos 7:19. Separation from the people of the land consisted, under the circumstances, in the dismissal of the strange wives.
 
+## 10:10 :: trapp
+Ezra 10:10 And Ezra the priest stood up, and said unto them, Ye have transgressed, and have taken strange wives, to increase the trespass of Israel.
+
+Ver. 10. We have transgressed] We have disloyally, or rather sacrilegiously, trespassed, by transgressing the covenant. Other men’s sins are rebellious against God, but the saints’ sins are treacheries. Let the Philistines bind Samson, it wilt be nothing so grievous to him as that his brethren should do it. Men’s offences are much increased by their obligations.
+
+To increase the trespass of Israel] To add to the heap which thereby is grown as high as heaven, Ezra 9:6, and calls hard for fire from thence, Psalms 11:6, to revenge the quarrel of the covenant. Draw water, therefore, before the Lord, as those did, 1 Samuel 7:6. Yea, pour out your hearts before him. God is a refuge for us, Psalms 62:7.
+
 ## 10:11 :: geneva
 (h) Read Jos 7:19.
 
@@ -2158,6 +5735,19 @@ and separate yourselves from the people of the land; the Canaanites, &c. have no
 
 and from the strange wives; they had taken; put them away.
 
+## 10:11 :: poole
+Do his pleasure; you have sinfully pleased yourselves, now please God by your obedience to his command.
+
+## 10:11 :: clarke
+Verse 11. Make confession] Acknowledge your sins before God, with deep compunction of heart, and the fullest resolution to forsake them.
+
+## 10:11 :: trapp
+Ezra 10:11 Now therefore make confession unto the LORD God of your fathers, and do his pleasure: and separate yourselves from the people of the land, and from the strange wives.
+
+Ver. 11. Now therefore make confession] This is the soul’s vomit, Vomitus sordium animae (Naz.) which is the hardest kind of medicine, but most healthy. This the devil knows, viz. that there is no way to purge the sick soul but upwards, by casting out the vicious humour wherewith it is clogged; and, therefore, he holds the lips close, that the heart may not disburden itself by so wholesome evacuation. Confession must follow upon conviction, as here; and be followed by reformation.
+
+And do his pleasure: and separate, &c.] For they that confess and forsake not their sins are only dog sick. When they have disgorged their stomachs, and got a little ease, they will be as bad as before. Wicked people make account of confession as drunkards do of vomiting; that they may add drunkenness to thirst. But the man that shall have mercy must both confess and forsake, Proverbs 28:13. Open a vein, and let out his bad blood.
+
 ## 10:12 :: gill
 Then all the congregation answered and said with a loud voice,.... That they might be heard, and to show that they were willing and ready to comply with what was proposed:
 
@@ -2165,6 +5755,20 @@ as thou host said, so must we do; being convinced of their sin, they saw it was 
 
 ## 10:12 :: keil_delitzsch
 The whole assembly replied with a loud voice, and therefore with firm resolve: According to thy word it is our duty to do. עלינוּ must not be drawn to what precedes, as in the Vulgate, juxta verbum tuum ad nos, sic fiat, but to what follows, as in Ezr 10:4, Neh 13:13; Sa2 18:11. But - they further remark, Ezr 10:13 - the people are many, - i.e., the assemblage is very large to be able to deal immediately with the several cases; and it is (now) the time of the heavy rains, and there is no power to stand without, - i.e., at the present season we are not able to remain in the open air until the business is discharged; neither is this the work of one day, or of two, for we have transgressed much in this matter, - i.e., one or two days will not suffice to investigate and decide upon all cases, because very many have broken the law in this respect.
+
+## 10:12 :: clarke
+Verse 12. As thou hast said, so must we do.] They all resolved to do what Ezra then commanded, they did put away their wives, even those by whom they had children; Ezr 10:44: this was a great hardship on the women and children. Though by the Jewish laws such marriages were null and void, yet as the women they had taken did not know these laws, their case was deplorable. However, we may take it for granted that each of them received a portion according to the circumstances of their husbands, and that they and their children were not turned away desolate, but had such a provision as their necessities required. Humanity must have dictated this, and no law of God is contrary to humanity. After all, there is some room to doubt whether they did put them finally away, for several years after Nehemiah found Jews that had married wives of Ashdod, Ammon, and Moab; Ne 13:23. And if these were not the same women, we find that the same offense was continued.
+
+## 10:12 :: trapp
+Ezra 10:12 Then all the congregation answered and said with a loud voice, As thou hast said, so must we do.
+
+Ver. 12. Then all the congregation answered and said with a loud voice] But not with a true heart, Hebrews 10:22. For within a few years they returned to their vomit again.
+
+As thou hast said, so must we do] These were good words, and not unlike those of Laelius, in Lucan, spoken to Caesar:
+
+Iussa sequi tam velle mihi, quam posse, necesse est.
+
+But many of these fair promisers turned back, and dealt unfaithfully, like their fathers; they were turned aside like a deceitful bow, Psalms 78:57. Look how a rotten bow, though otherwise fair, when an arrow is drawn to the head, and both eye and arrow is levelled to the mark, yet it miscarrieth; so do the desires, purposes, and promises that unsound hearts conceive in their afflictions, and under just convictions.
 
 ## 10:13 :: gill
 But the people are many,.... Who have been guilty of this evil:
@@ -2174,6 +5778,13 @@ and it is a time of much rain, and we are not able to stand without: in the stre
 neither is this a work of one day or two; to inquire into this affair, who they are that have taken strange wives, and to persuade or oblige them to put them away:
 
 for we are many that have transgressed in this thing; in marrying strange wives.
+
+## 10:13 :: trapp
+Ezra 10:13 But the people [are] many, and [it is] a time of much rain, and we are not able to stand without, neither [is this] a work of one day or two: for we are many that have transgressed in this thing.
+
+Ver. 13. Neither is this work of one day or two] No more is repentance, that first and continual work of every Christian. This made Tertullian say, that he was born for nothing else but for repentance, Nulli rei natus nisi poenitentiae. Surely, as in a ship there is continual pumping; and as in a beggar’s coat continual piecing; so in the best soul there wants not matter of daily repenting: this house must be every day swept; this candlestick every day scoured. Besides, some sins are past in time that are not past in deed, if we dwell not in the undoing and reversing of them. The best of these hereafter mentioned were to begin anew their repentance, because they had not considered their marrying strange wives.
+
+For we are many that have transgressed] Heb. We have multiplied to transgress. The comfort is, that God will in like sort multiply to pardon, if we return unto him; that is the expression, Isaiah 55:7.
 
 ## 10:14 :: geneva
 (i) Let them be appointed to examine this matter.
@@ -2190,6 +5801,25 @@ until the fierce wrath of our God for this matter be turned from us: which it se
 ## 10:14 :: keil_delitzsch
 "Let then our rulers stand for the whole congregation, and let all who in all our cities have brought home strange wives come at appointed times, and with them the elders of each city, and the judges thereof, until the fierce wrath of our God be turned away from us, as long as this matter lasts." There were so many cases to deal with, that the rulers, as the judicial authorities, must decide in this matter; and those who in all the cities of the land had transgressed, were to appear before these authorities, and submit their individual cases to their jurisdiction. The choice of the verb יעמדוּ, to stand or set oneself to discharge some business, here therefore to give judgment, is occasioned by the preceding לעמוד. The whole community had assembled according to the proclamation, and was standing there for the purpose of bringing the matter to a close. This they were not, however, able to do, for the reasons stated Ezr 10:13; hence the princes, as rulers of the community, are to remain for the discharge of the business. לכל־הקּהל is not a genitive dependent on שׂרינוּ, and explanatory of the suffix of this word-our, viz., the whole congregation's, princes (Bertheau) - an unnatural and superfluous elucidation; for if the whole congregation say: our princes, it is self-evident that not the princes of a section or portion of the people, but of the whole congregation, must be intended. לכל־הקּהל is the object of יעמדוּ: let them stand for the whole congregation (ל עמד like ל קוּם, Psa 94:16), not instead of, but for the good of the congregation, and transact its business. In our cities, i.e., including the capital, for there is here no contrast between Jerusalem and the other cities. The article to ההשׁיב stands, as is often the case, for the relative אשׁר, e.g., Ezr 10:17, Ezr 8:25. מזמּנים עתּים, appointed times, stated terms, used only here and in Neh 10:35; Neh 13:31. זמּן is a Chaldaistic expression. With the accused were to come the elders and judges of every city, to furnish the necessary explanations and evidence. להשׁיב עד, until the turning away of the fierceness of the wrath (ל עד according to the later usage of the language instead of עד only, comp. Ewald, 315, a, not instead of ל only, as Bertheau seeks, by incorrectly interpreted passages, to prove). The meaning is: until the fierce wrath of God concerning these marriages shall be turned away, by their dissolution and the dismissal of the strange women from the congregation. The last words, הזּה לדּבר עד, offer some difficulty. De Wette and Bertheau translate them: on account of this matter, which ל עד can by no means signify. We regard ל עד = עד of the older language, in the sense of during, like Kg2 9:22, according to which the meaning is: as long as this thing lasts; but we connect these words, not, as J. H. Michaelis, with the immediately preceding clause: the wrath which is fierce during this matter (quae usque, i.e., constanter ardet), but take them as more exactly defining the leading idea of the verse: the princes are to stand and judge the guilty as long as this matter lasts, so that הזּה לדּבר עד is co-ordinate with וגו להשׁיב עד.
 
+## 10:14 :: poole
+Let our rulers of all the congregation stand; let the great council, called the Sanhedrim, be settled, and meet to judge and determine of all particular causes.
+
+Them which have taken strange wives, to wit, of these heathen nations, such as were not proselyted to the Jewish religion before their marriage, or since revolted from it.
+
+The elders of every city, and the judges thereof; who are best able to inform the great council of the quality of the persons, and of all matters of fact and circumstances.
+
+Until the fierce wrath of our God be turned from us, i.e. until the thing be done, and God’s wrath thereby removed.
+
+## 10:14 :: trapp
+Ezra 10:14 Let now our rulers of all the congregation stand, and let all them which have taken strange wives in our cities come at appointed times, and with them the elders of every city, and the judges thereof, until the fierce wrath of our God for this matter be turned from us.
+
+Ver. 14. Let now our rulers of all the congregation] Our sanhedrim or seventy seniors, see Deuteronomy 17:9. Let there be a matrimonial consistory erected, and matters in question orderly heard and determined.
+
+Until the fierce wrath of God] We must not think that he will cease pursuing us till the traitor’s head be thrown over the wall, till there be a thorough reformation. One Abimelech, left alive, may be the death of Gideon’s 70 sons; so may one sin favoured be thine utter undoing.
+
+## 10:14 :: wesley
+Our rulers - Let the great council, called the Sanhedrim, be settled, and meet to determine of all particular causes. Judges - Who are best able to inform the great council of the quality of the persons, and all matters of fact and circumstances. Until - Until the thing be done, and God's wrath thereby removed.
+
 ## 10:15 :: henry
 The method of proceeding in this matter being concluded on, and the congregation dismissed, that each in his respective place might gain and give intelligence to facilitate the matter, we are here told, 1. Who were the persons that undertook to manage the matter and bring the causes regularly before the commissioners - Jonathan and Jahaziah, two active men, whether of the priests or of the people does not appear; probably they were the men that made that proposal (Ezr 10:13, Ezr 10:14) and were therefore the fittest to see it pursued; two honest Levites were joined with them, and helped them, Ezr 10:15. Dr. Lightfoot gives a contrary sense of this: only (or nevertheless) Jonathan and Jahaziah stood against this matter (which reading the original will very well bear), and these two Levites helped them in opposing it, either the thing itself or this method of proceeding. It was strange if a work of this kind was carried on and met with no opposition. 2. Who were the commissioners that sat upon this matter. Ezra was president, and with him certain chief men of the fathers who were qualified with wisdom and zeal above others for this service, Ezr 10:16. It was happy for them that they had such a man as Ezra to head them; they could not have done it well without his direction, yet he would not do it without their concurrence. 3. How long they were about it. They began the first day of the tenth month to examine the matter (Ezr 10:16), which was but ten days after this method was proposed (Ezr 10:9), and they finished in three months, Ezr 10:17. They sat closely and minded their business, otherwise they could not have despatched so many causes as they had before them in so little time; for we may suppose that all who were impeached were fairly asked what cause they could show why they should not be parted, and, if we may judge by other cases, provided the wife were proselyted to the Jewish religion she was not to be put away, the trial of which would require great care. 4. Who the persons were that were found guilty of this crime. Their names are here recorded to their perpetual reproach; many of the priests, nay, of the family of Jeshua, the high priest, were found guilty (Ezr 10:18), though the law had particularly provided, for the preserving of their honour in their marriages, that being holy themselves they should not marry such as were profane, Lev 21:7. Those that should have taught others the law broke it themselves and by their example emboldened others to do likewise. But, having lost their innocency in this matter, they did well to recant and give an example of repentance; for they promised under their hand to put away their strange wives (some think that they made oath to do so with their hands lifted up), and they took the appointed way of obtaining pardon, bringing the ram which was appointed by the law for a trespass offering (Lev 6:6), so owning their guilt and the desert of it, and humbly suing for forgiveness. About 113 in all are here named who had married strange wives, and some of them, it is said (Ezr 10:44), had children by them, which implies that not many of them had, God not crowning those marriages with the blessing of increase. Whether the children were turned off with the mothers, as Shechaniah proposed, does not appear; it should seem not: however it is probable that the wives which were put away were well provided for, according to their rank. One would think this grievance was now thoroughly redressed, yet we meet with it again (Neh 13:23 and Mal 2:11), for such corruptions are easily and insensibly brought in, but not without great difficulty purged out again. The best reformers can but do their endeavour, but, when the Redeemer himself shall come to Sion, he shall effectually turn away ungodliness from Jacob.
 
@@ -2203,6 +5833,20 @@ and Meshullam and Shabbethai the Levite helped them; assisted them in this work;
 ## 10:15 :: keil_delitzsch
 Jonathan the son of Asahel, and Jahaziah the son of Tikvah, indeed opposed this proposal on the part of the community, and were supported in their opposition by two Levites, but without being able to carry it out. This statement is introduced by אך, only, in the form of a qualification to the remark that the whole assembly (Ezr 10:12) made this resolution: nevertheless Jonathan ... stood up against this. For על עמד, to stand up against, or as elsewhere על קוּם, comp. Ch1 21:1; Ch2 20:23; Dan 8:25; Dan 11:14. Such also is the view of R. Sal. and Lightf., while older expositors understand it as meaning: only Jonathan ... stood up for this matter, like the steterunt super hoc of the Vulgate, or as the decidedly incorrect explanation of J. H. Mich.: praefecti sunt huic negotio. - Nothing further is known of the four opponents here named. That they did not succeed in this opposition appears from what follows. Ezr 10:16 The children of the captivity, i.e., the returned exiles, did so; i.e., the congregation carried their resolve into execution. And Ezra the priest, and men, heads of houses according to their houses, - i.e., so that each house was represented by its head, - were separated, i.e., chosen to conduct the investigation. The ו copulative before אנשׁים has been lost, as asyndeton seeming in this case inadmissible. Bertheau, on the contrary, unnecessarily changes ויבּרלוּ into לו ויּבדל after 1 Esdras 9:16. "And they all by names," comp. Ezr 8:20. ויּשׁבוּ, and they held a sitting (i.e., their first sitting) on the first day of the tenth month, and therefore only ten days after the assembly just spoken of. הדּבר לדריושׁ, to inquire into the matter. It is impossible in Hebrew to form דּריושׁ from דּרשׁ, and this word can only arise from דּרושׁ, as Ewald, 239, a, note, Olshausen, Lehrb. d. hebr. Spr. p. 150, and Bttcher, ausf. Lehrb. der hebr. Spr. i. 1, p. 162, note, unanimously agree.
 
+## 10:15 :: poole
+To wit, to take due care that the business should be executed in the manner proposed, that the officers and delinquents of every city should come successively in convenient time and order, as these should appoint, and to take and keep an exact account of the whole transaction, and of the names of the cities and persons whose causes were despatched, and to give notice to others to come in their turns, and to prepare the business for the hearing of the judges. And these two were priests, as their coadjutors or helpers were Levites; that so they might inform the persons concerned, if any matter of doubt did arise.
+
+## 10:15 :: barnes
+Some translate it: “Nevertheless, Jonathan the son of Asahel and Jahaziah the son of Tikvah opposed this.” The opposition was useless Ezr 10:16.
+
+## 10:15 :: trapp
+Ezra 10:15 Only Jonathan the son of Asahel and Jahaziah the son of Tikvah were employed about this [matter]: and Meshullam and Shabbethai the Levite helped them.
+
+Ver. 15. Only Jonathan the son of Asahel and Jahaziah] These two priests only, of all the company, had kept themselves unspotted, and so were fit to be employed in the work in hand. Diaconos paucitas honorabiles fecit, saith Jerome, of his times. The paucity of good deacons hath rendered them honourable. And I do not think, saith Chrysostom, that among the clergy there are many that shall be saved. Clerus Britannicus stupor mahdi (Dr Hall); and yet there never wanted among us those dehonestamenta Cleri, that might give some occasion to black-mouthed Campian to tell the world, Ministris eorum nihil vilius, Many of their ministers are most base.
+
+## 10:15 :: wesley
+Employed - To take care that the business should be executed in the manner proposed, that the officers and delinquents of every city should come successively in convenient time and order, as these should appoint, to keep an exact account of the whole transaction, and of the names of the cities and persons whose causes were dispatched, to give notice to others to come in their turns, and to prepare the business for the hearing of the judges. These two were priests, as their helpers were Levites; that so they might inform the persons concerned, in any matter of doubt.
+
 ## 10:16 :: geneva
 (k) They went to the chief cities to sit on this matter which took three months to finish.
 
@@ -2215,6 +5859,17 @@ and sat down in the first day of the tenth month; the month Tebeth, which answer
 
 to examine the matter; the accounts brought in from the several cities by the magistrates thereof, and recorded them.
 
+## 10:16 :: poole
+Were separated, i.e. sequestered themselves from all other business, and gave themselves wholly to this.
+
+## 10:16 :: trapp
+Ezra 10:16 And the children of the captivity did so. And Ezra the priest, [with] certain chief of the fathers, after the house of their fathers, and all of them by [their] names, were separated, and sat down in the first day of the tenth month to examine the matter.
+
+Ver. 16. And the children of the captivity did so] Appointed such a course should be taken. And so it was a plain Plebiscitum, resolution of the people, and accordingly executed.
+
+## 10:16 :: wesley
+Separated - Sequestered themselves from all other business, and gave themselves wholly to this.
+
 ## 10:17 :: gill
 And they made an end with all the men that had taken strange wives,.... Finished their inquiry and examination of them:
 
@@ -2222,6 +5877,17 @@ by the first day of the first month; the month Nisan, answering to part of March
 
 ## 10:17 :: keil_delitzsch
 And they made an end with all, with respect to the men who had brought home strange wives. בּכּל (with the article) cannot be so connected with אנשׁים, from which it is separated by the accentuation of the latter, as to admit of the repetition, as by older expositors, of the preposition בּ before אנשׁים: with all, namely, with the men. Still less can בּכּל, as Bertheau thinks, be taken in the sense of "in every place," and אנשׁים connected as an accusative with ויכלּוּ: they finished in every place the men (!); for כּלּה with an accusative of the person signifies to annihilate, to make an end of, while ב כּלּה means to finish, to make an end with, comp. Gen 44:12. If, as the accentuation requires, we take בּכּל independently, אנשׁים can only be an accusative of more exact definition: in respect of the men (אנשׁים being without the article, because words which define it follow). As this gives a suitable meaning, it seems unnecessary to alter the punctuation and read בּכל־אנשׁים, or with Ewald, 290, c, note 1, to regard אנשׁים בּכּל as a singular combination. - Till the first day of the first month (of the next year), therefore in three months, their sittings having begun, according to Ezr 10:13, on the first day of the tenth month. - The account of this transaction closes with - The list of the men who had taken strange wives, vv. 18-44; among whom were priests (Ezr 10:18-22), Levites (Ezr 10:23, Ezr 10:24), and Israelites, i.e., laymen (vv. 25-43).
+
+## 10:17 :: barnes
+The business occupied the commission full two months. In some cases, it may be presumed, they had to summon persons before them who did not wish to part with their foreign wives; in all, they had to assure themselves that the wives were foreign; finally, they had in every case where they decreed a divorce to make out the “writing of divorcement” Ezr 10:3.
+
+## 10:17 :: clarke
+Verse 17. The first day of the first month] So they were three whole months in examining into this affair, and making those separations which the law required.
+
+## 10:17 :: trapp
+Ezra 10:17 And they made an end with all the men that had taken strange wives by the first day of the first month.
+
+Ver. 17. By the first day of the first month] So that it was not the work of one day or two, as Ezra 10:13, but of full three months; and yet they were not slothful in that business, but fervent in spirit, serving the Lord. In the work of repentance take time enough, dig deep enough by thorough humiliation; lest the fall of the house be great. The English are not sick soon enough, saith one, and they are well too soon; this is true of their minds, as well as of their bodies.
 
 ## 10:18 :: gill
 And among the sons of the priests there were found that had taken strange wives,.... So that it need not be wondered at that this evil should spread among the people, when those who understood the law, and should have instructed the people in it, set such an example: namely:
@@ -2238,6 +5904,24 @@ among the sons of the priests--From the names of so many men of rank appearing i
 ## 10:18 :: keil_delitzsch
 Among the priests there stand first, four names of sons and brethren of the high priest Jeshua, the son of Jozadak, who returned to Jerusalem with Zerubbabel. אחיו, his (Jeshua's) brethren. Judging by Ezr 2:36, these were among the descendants of Jedaiah, a section of the house of the high-priestly family (see rem. on Ezr 2:36), and were therefore distant cousins of the high priest. They gave their hands, i.e., bound themselves by shaking hands, to put away their wives, i.e., to dismiss them, and to sever them from the congregation of Israel, ואשׁמים, "and guilty a ram for their trespass," i.e., condemned to bring a ram as a trespass-offering. ואשׁמים is to be regarded as the continuation of the infinitive clause להוציא. As elsewhere, infinitive clauses are continued without anything further in the verb. finit. (comp. Ewald, 350); so here also does the adjective אשׁמים follow, requiring that להיות should be mentally supplied. איל־צאן, a ram of the flock, is, as an accusative of more exact definition, dependent on אשׁמים. This trespass-offering was imposed upon them according to the principle of the law, Lev 5:14, etc., because they had committed a מעל against the Lord, which needed expiation; see on Lev 5:14. - In what follows, only the names of the individuals, and a statement of the families they belonged to, are given, without repeating that the same obligations, namely, the dismissal of their strange wives, and the bringing of a trespass-offering, were imposed on them also, this being self-evident from the context. - Among the sons of Immer were three, among the sons of Harim five, among the sons of Pashur six offenders; in all, eighteen priests. By comparing Ezr 2:36-39, we perceive that not one of the orders of priests who returned with Zerubbabel was free from participation in this transgression. Some of the names given, Ezr 10:20-22, reappear in the lists in Neh 8:4 and Neh 10:2-9, and may belong to the same individuals.
 
+## 10:18 :: barnes
+Compare with the list in Ezra 2.
+
+Ezr 10:19
+
+They gave their hands - i. e., “solemnly pledged themselves” (compare the marginal references).
+
+Ezr 10:44
+
+The guilty persons, it would seem, were 113 in number. They comprised 4 members of the high priest’s family, 13 other priests, 10 Levites, and 86 lay Israelites belonging to at least 10 distinct families. The fact noted in the second clause of the verse must have increased the difficulity of Ezra’s task.
+
+## 10:18 :: trapp
+Ezra 10:18 And among the sons of the priests there were found that had taken strange wives: [namely], of the sons of Jeshua the son of Jozadak, and his brethren; Maaseiah, and Eliezer, and Jarib, and Gedaliah.
+
+Ver. 18. And among the sons of the priests, &c.] What a shame was this, and a stain to their cloth! These men’s white ephods covered foul sins; whereas they should have been careful to have kept all clean; as that Eleazar was of whom it is told, that he would not do anything that might seem to be sinful, because he would not spot his white head.
+
+Of the sons of Jeshua the son of Jozadak] This good high priest had sons none of the best. White halcyons hatch black young ones. Caligula fuit optimi viri Germanici filius. Caligula will be the son of the best man, Germanicus. Eli’s sons were sons of Belial. Samuel’s were little better; and yet it is not likely that he was faulty in that indulgence for which his own mouth had denounced God’s judgments against Eli. When Caesar Borgia, duke of Valence, invited his nobility to a feast, and after dinner cut off their heads, Pope Alexander (who was his father) hearing of it, smiled and said, his son had served them a Spanish trick. When Petro Alingi Farnesis had committed an unspeakable violence on the person of Cosmus Cherius, bishop of Fanum, and then poisoned him, he received no other chastisement of his father, Pope Paul III, than Haec vitia me non commonstratore didicit, he never learned these faults of his father. Good Jeshua had better bred his children than thus to break out into an open violation of that law, which they could not but know, and should have observed. But God will show, that grace is by gift, not inheritance; and men will show that though nurture may somewhat amend nature, yet it is grace alone that can keep us within the bounds of obedience.
+
 ## 10:19 :: geneva
 (l) As a token that they would keep their promise and do it.
 
@@ -2253,6 +5937,21 @@ they gave their hands--that is, came under a solemn engagement, which was usuall
 
 Next: Nehemiah Introduction
 
+## 10:19 :: poole
+They gave their hand, i.e. they covenanted or swore by giving their hand; which was the usual gesture in those cases; of which see Lev 6:2; Eze 17:18.
+
+## 10:19 :: clarke
+Verse 19. They gave their hands] They bound themselves in the most solemn manner to do as the rest of the delinquents had done; and they made all acknowledgment of their iniquity to God by offering each a ram for a trespass-offering.
+
+## 10:19 :: trapp
+Ezra 10:19 And they gave their hands that they would put away their wives; and [being] guilty, [they offered] a ram of the flock for their trespass.
+
+Ver. 19. And they gave their hands] i.e. They plighted their troth, and assured the assent of their hearts, 2 Kings 10:15.
+
+That they would put away their wives] Though as dear to them, haply, as was George Carpenter’s (martyr), burnt at Munchen, in Bavaria; My wife and children, said he, are so dear unto me, that they cannot be bought from me for all the riches and possessions of the duke of Bavaria: but for the love of my Lord God I will willingly forsake them. Let us do so by our dilecta delicta, our dearest and most delicious sins.
+
+They offered a ram of the flock] This shows that they sinned against knowledge; for a sin of ignorance the oblation was not a ram, but a goat.
+
 ## 10:23 :: keil_delitzsch
 Of Levites, only six names are given, and that without stated the houses to which they belonged. From Ezr 2:40, however, it appears that they were of the sons of Jeshua and Kadmiel there mentioned. "Kelaiah, the same is Kelita;" the latter is the usual name of the person in question, and that which he bears in Neh 8:7 and Neh 10:11. Jozabad also reappears in Neh 8:7.
 
@@ -2265,6 +5964,15 @@ Of singers one, and of porters three names are given; comp. Ezr 2:41-42. In all,
 ## 10:25 :: keil_delitzsch
 Of Israel, as distinguished from priests and Levites, i.e., of the laity. Of these latter are given in all eighty-six names, belonging to ten races, vv. 25-43, who returned with Zerubbabel. See Nos. 1, 5, 6, 9, 8, 4, 30, 17, and 27 of the survey of these races. ירמות in Ezr 10:29 should, according to the Chethiv, be read ירמות. - The twofold naming of sons of Bani in this list (Ezr 10:29 and Ezr 10:34) is strange, and Bani is evidently in one of these places a mistake for some other name. Bertheau supposes that Bigvai may have stood in the text in one of these places. The error undoubtedly lies in the second mention of Bani (Ezr 10:34), and consists not merely in the wrong transcription of this one name. For, while of every other race four, six, seven, or eight individuals are named, no less than seven and twenty names follow בּני מבּני, though all these persons could hardly have belonged to one race, unless the greater number of males therein had married strange wives. Besides, no names of inhabitants of cities of Judah and Benjamin are given in this list (as in Ezr 2:21-28, and Ezr 2:33-35), although it is stated in Ezr 10:7 and Ezr 10:14 that not only the men of Jerusalem, but also dwellers in other cities, had contracted these prohibited marriages, and been summoned to Jerusalem, that judgment might be pronounced in their several cases. These reasons make it probable that the twenty-seven persons enumerated in Ezr 10:34-42 were inhabitants of various localities in Judah, and not merely individuals belonging to a single house. This supposition cannot, however, be further corroborated, since even the lxx and 1 Esdr. read the name Bani in Ezr 10:27 and Ezr 10:34, nor can any conjecture respecting the correct reading laying claim to probability be ventured on. In the single names, the Greek texts of the Septuagint and 1 Esdras frequently differ from the Hebrew text, but the differences are almost all of a kind to furnish no material for criticism. A considerable number of these names reappear in the lists of names in the book of Nehemiah, but under circumstances which nowhere make the identity of the persons bearing them certain.
 
+## 10:25 :: poole
+Of Israel, i.e. of the people of Israel, distinguished from the priests and the Levites hitherto named, who before were called Judah and Benjamin, Ezr 10:9, See Poole "Ezr 10:9".
+
+## 10:25 :: clarke
+Verse 25. Moreover of Israel] That is, as Calmet observes, simple Israelites, to distinguish them from the priests, Levites, and singers, mentioned in Ezr 10:18; Ezr 10:23; Ezr 10:24.
+
+## 10:25 :: wesley
+Of Israel - Of the people of Israel, distinguished from the priests and Levites hitherto named.
+
 ## 10:44 :: geneva
 (n) Who also were made illegitimate because the marriage was unlawful.
 
@@ -2275,3 +5983,25 @@ and some of them had wives by whom they had children; and yet they put them away
 
 ## 10:44 :: keil_delitzsch
 Ezr 10:44 contains the statement with which the account of this transaction closes. The Chethiv נשׂאיּ seems to be an error of transcription for נשׂאוּ (the Keri), which the sense requires. וגו מהם וישׁ, "and there were among them women who had brought forth sons." מהם must be referred to women, notwithstanding the masculine suffix. ישׂימוּ, too, can only be referred to נשׁים, and cannot be explained, as by J. H. Mich.: unde etiam filios susceperant seu procreaverant. The gender of the verb is adapted to the form of the word נשׁים, an incorrectness which must be attributed to the increasing tendency of the language to use the masculine instead of the feminine, or to renounce a distinction of form between the genders. There are no adequate reasons for such an alteration of the text as Bertheau proposes; for the lxx already had our text before them, and the καὶ ἀπέλυσαν αὐτὰς σὺν τέκνοις of 1 Esdr. 9:36 is a mere conjecture from the context. The remark itself, that among the women who were sent away were some who had already brought children into the world, is not superfluous, but added for the purpose of showing how thoroughly this matter was carried out. Separation from women who already have children is far more grievous, ob communium liberorum caritatem, than parting with childless wives. Strictly as this separation was carried out, this evil was not thereby done away with for ever, nor even for very long. After the arrival of Nehemiah at Jerusalem, when the building of the wall was concluded, the congregation again bound themselves by an oath, on the occasion of a day of prayer and fasting, to contract no more such illegal marriages (Neh 10:31). Nevertheless, Nehemiah, on his second return to Jerusalem, some five and twenty to thirty years after the dissolution of these marriages by Ezra, again found Jews who had married women of Ashdod, Moab, and Ammon, and children of these marriages who spoke the tongue of Ashdod, and could not speak the Jews' language, and even one of the sons of the high priest Jehoiada allied to a daughter of Sanballat the Horonite (Neh 13:28, etc.). Such a phenomenon, however strange it may appear on a superficial view of the matter, becomes comprehensible when we consider more closely the circumstances of the times. The nucleus of the Israelite community in Jerusalem and Judah was formed by those exiles who returned from Babylon with Zerubbabel and Ezra; and to this nucleus the remnant of Jewish and Israelite descent which had been left in the land was gradually united, after the rebuilding of the temple and the restoration of the worship of Jahve. Those who returned from Babylon, as well as those who remained in the land, had now, however, lived seventy, and some of them one hundred and fifty, years (from the captivity of Jehoiachin in 599, to the return of Ezra in 457) among the heathen, and in the midst of heathen surroundings, and had thus become so accustomed to intercourse with them in civil and social transactions, that the consciousness of the barriers placed by the Mosaic law between Israel, the people of Jahve, and the Gentiles, was more and more obliterated. And this would specially be the case when the Gentiles who entered into matrimonial alliance with Israelites did not flagrantly practise idolatrous worship, i.e., did not offer sacrifice to heathen deities. Under such circumstances, it must have been extremely difficult to do away entirely with these unlawful unions; although, without a thorough reform in this respect, the successful development of the new community in the land of their fathers was not to be obtained. Ezra's narrative of his agency in Jerusalem closes with the account of the dissolution of the unlawful marriages then existing. What he subsequently effected for the revival of religion and morality in the re-established community, in conformity with the law of God, was more of an inward and spiritual kind; and was either of such a nature that no striking results ensued, which could furnish matter for historical narrative, or was performed during the period of his joint agency with Nehemiah, of which an account is furnished by the latter in the record he has handed down to us (Neh 8:10).
+
+## 10:44 :: poole
+Whereby he implies that most of their wives were barren; which came to pass by God’s special providence, partly to manifest his displeasure against such matches, and partly that the practice of this great and necessary duty might not be encumbered with too many difficulties.
+
+## 10:44 :: clarke
+Verse 44. Some of them had wives by whom they had children.] This observation was probably intended to show that only a few of them had children; but it shows also how rigorously the law was put in execution.
+
+According to a passage in Justin Martyr's dialogue with Trypho, a Jew, Ezra offered a paschal lamb on this occasion, and addressed the people thus: "And Ezra said to the people, This passover is our Saviour and our Refuge; and if ye will be persuaded of it, and let it enter into your hearts, that we are to humble ourselves to him in a sign, and afterwards shall believe in him, this place shall not be destroyed for ever, saith the Lord of Hosts: but if ye will not believe in him, nor hearken to his preaching, ye shall be a laughing-stock to the Gentiles." - Dial. cum Tryphone, sec. 72.
+
+This passage, Justin says, the Jews, through their enmity to Christ, blotted out of the book of Ezra. He charges them with cancelling several other places through the same spirit of enmity and opposition.
+
+In the Hebrew text this and the following book make but one, though sometimes Nehemiah is distinguished as the second book of Esdras. In the Masoretic enumeration of sections, &c., both books are conjoined. This may be seen at the end of Nehemiah. I can add nothing of importance to the character of Ezra, which has already been given so much in detail in the introduction to this book.
+
+Corrected, March, 1828. - A. CLARKE.
+
+## 10:44 :: trapp
+Ezra 10:44 All these had taken strange wives: and [some] of them had wives by whom they had children.
+
+Ver. 44. And some of them had wives by whom they had children] Who yet for all that were put away together with their children, Ezra 10:3. The Hebrew hath it thus, and there were of them women, and they had put forth sons, or exposed their sons to do as they might, or to be disposed of by the judges; as that good woman who told Bonner, that if he burnt her, she hoped he would keep Faith, Hope, and Charity (those were the names of her three daughters). No, by my truth will not I, quoth the bishop; I will meddle with none of them (Acts and Mon.).
+
+## 10:44 :: wesley
+Had children - This implies that most of their wives were barren. Which came to pass by God's special providence, to manifest his displeasure against such matches, and that the putting them away might not be encumbered with too many difficulties. One would think this grievance altogether removed. Yet we meet with it again, Neh 13:22. Such corruptions are easily and insensibly brought in, tho' not easily purged out. The best reformers can but do their endeavour. It is only the Redeemer himself, who when he cometh to Sion, will effectually turn away ungodliness from Jacob.

@@ -59,6 +59,23 @@ if 'id="v16"' not in john3:
 if "Jesus and Nicodemus" not in john3:
     raise SystemExit("John 3 is missing Berean editorial passage heading")
 
+# Verify that the reader and commentary search agree on author identities.
+historic = {a["id"]: a["name"] for a in json.loads((root / "data/authors.json").read_bytes())
+            if a["license"] == "public_domain"}
+for slug, expected in {
+    "romans": ("poole", "barnes", "clarke", "wesley", "trapp", "hodge", "haldane"),
+    "john": ("ryle",),
+    "2-corinthians": ("hodge",),
+}.items():
+    page = (root / slug / "1/index.html").read_text(encoding="utf-8")
+    notes = json.loads((root / "data" / f"{slug}-notes.json").read_bytes())
+    opening = {author for ref, author, text in notes if ref == "1:1" and text.strip()}
+    for author in expected:
+        if author not in opening or author not in historic:
+            raise SystemExit(f"Missing {author} in commentary search for {slug} 1:1")
+        if f'data-author="{author}" data-author-name="{historic[author]}"' not in page:
+            raise SystemExit(f"Missing commentator name for {author} in {slug} 1")
+
 # 3. Search index budget & completeness
 search_index_path = root / "data/search-index.json"
 search_size = search_index_path.stat().st_size
