@@ -2,7 +2,7 @@
 
 **Live Site:** https://www.biblemarrow.org
 
-A verse-by-verse Reformed Bible study website—inspired by the expository depth of [Precept Austin](https://www.preceptaustin.org/) with a calm, modern, typography-first UI/UX—built in the [Blood](https://blood-lang.org/) programming language.
+A verse-by-verse Reformed Bible study website with a calm, modern, typography-first UI/UX—built in the [Blood](https://blood-lang.org/) programming language.
 
 The library covers all 66 books of the Protestant Bible. Choose a testament and book, or search for a passage such as `Gen 1:1`, `Psalm 23`, `Song of Songs 2:1`, or `Obad 15`. Multi-chapter books use `/<book>/<chapter>/#v<number>`. Single-chapter books use `/<book>/#v<number>`.
 
