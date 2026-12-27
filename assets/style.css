@@ -523,7 +523,7 @@ a:hover { text-decoration: underline; }
 .lex-drawer-lang { font-size: var(--step--2); font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); margin-right: 0.5rem; }
 .lex-drawer-code { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: var(--step--1); color: var(--text-muted); }
 .lex-drawer-body {
-  --flow-space: var(--space-xs);
+  --flow-space: var(--space-2xs);
   padding: 1.35rem;
   overflow-y: auto;
   flex: 1;
@@ -533,18 +533,27 @@ a:hover { text-decoration: underline; }
 .ld-translit { --flow-space: 0.2rem; font-style: italic; color: var(--text-muted); font-size: 1.05rem; }
 .ld-gloss { font-weight: 600; font-size: 1.05rem; color: var(--accent); }
 .ld-facts {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.35rem 0.9rem;
+  --flow-space: var(--space-s);
+  margin-inline: 0;
+  margin-block-end: 0;
+  padding: var(--space-xs) var(--space-s);
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 9px;
-  padding: 0.75rem 0.95rem;
-  font-size: var(--step--1);
-  margin: 0;
 }
-.ld-facts dt { color: var(--text-muted); font-weight: 600; }
-.ld-facts dd { margin: 0; font-family: var(--font-mono); font-size: var(--step--2); }
+.ld-facts dt {
+  color: var(--text-muted);
+  font-size: var(--step--2);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.ld-facts dd { font-size: 0.94rem; line-height: 1.45; text-align: start; }
+.ld-facts dd + dt {
+  margin-block-start: var(--space-2xs);
+  padding-block-start: var(--space-2xs);
+  border-block-start: 1px solid var(--border);
+}
 .lex-drawer-body h3,
 .lex-drawer-body h4 {
   --flow-space: var(--space-m);
@@ -555,6 +564,7 @@ a:hover { text-decoration: underline; }
   color: var(--text-muted);
 }
 .lex-drawer-body p { font-size: 0.94rem; line-height: 1.65; }
+.ld-refs .concordance { margin-block: 0; }
 .ld-refs { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .ld-full-link { --flow-space: var(--space-m); width: 100%; justify-content: center; }
 
@@ -2354,6 +2364,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 [data-tint]:not([data-tint=none]) {background:color-mix(in srgb,var(--tint) 32%,transparent)}
 .omitted::after {content:"[No separate verse in this edition]";font-size:.8em;color:var(--text-muted);font-style:italic}
 .journal {
+  --flow-space: var(--space-xs);
   color:var(--text); background:var(--surface); border:1px solid var(--border); border-radius:16px;
   width:min(520px,94vw); max-height:88dvh; padding:clamp(16px,4vw,28px); box-shadow:var(--shadow-md);
   font:400 15px/1.55 var(--font-sans); overflow-wrap:anywhere; overscroll-behavior:contain;
@@ -2362,8 +2373,9 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .journal header,.journal label {display:flex;align-items:center;justify-content:space-between;gap:12px}
 .journal header {padding-bottom:14px;border-bottom:1px solid var(--border)}
 .journal h2 {font:500 1.75rem var(--font-serif);margin:0}
-.journal :is(h3,p,blockquote) {margin:0}
-.journal > * + *,.journal-list article + article {margin-top:14px}
+.journal blockquote {margin-inline:0;margin-block-end:0}
+.journal > h3 {--flow-space:var(--space-m);font-size:var(--step-1)}
+.journal > :is(details,a) {--flow-space:var(--space-2xs)}
 .journal :is(label,summary,button) {cursor:pointer}
 .journal :is(select,input[type=range]) {width:50%}
 .journal input[type=checkbox] {width:18px;height:18px;margin:0;flex-shrink:0}
@@ -2395,7 +2407,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .journal blockquote,.ref-preview {padding:16px;border-radius:8px;background:var(--surface-alt);font:1.15rem/1.5 var(--font-serif);max-height:25dvh;overflow:auto}
 .journal-list article {padding:10px 14px;border-left:2px solid var(--accent);white-space:pre-wrap}
 .journal > a,.journal small {display:block}
-.journal .reader-row {margin-block:8px}
+.journal details .reader-row {margin-block-start:var(--space-2xs)}
 .journal summary,.concordance summary {color:var(--accent);font-weight:600;cursor:pointer}
 .concordance {width:100%;margin-block:12px}
 .concordance a {margin:4px}

@@ -1283,7 +1283,10 @@
       lemmaEl.dir = entry.language === "Greek" ? "ltr" : "rtl";
       document.getElementById("ld-translit").textContent = entry.translit || "";
       document.getElementById("ld-gloss").textContent = entry.gloss;
-      document.getElementById("ld-pos").textContent = entry.pos || "Koine Greek Token";
+      const pos = document.getElementById("ld-pos");
+      pos.previousElementSibling.textContent = entry.surface ? "Word form" : "Part of speech";
+      pos.textContent = entry.surface || entry.pos || "—";
+      pos.dir = "auto";
       document.getElementById("ld-morph").textContent = entry.morphology || "—";
       document.getElementById("ld-def").textContent = entry.definition;
       document.getElementById("ld-notes").textContent = entry.notes;
@@ -1330,7 +1333,7 @@
         openDrawer({
           language: trigger.dataset.lang, strongs:code, lemma:item?.lemma || trigger.dataset.surface,
           translit:trigger.dataset.translit, gloss:trigger.dataset.gloss,
-          pos:trigger.dataset.surface, morphology:trigger.dataset.morph,
+          surface:trigger.dataset.surface, morphology:trigger.dataset.morph,
           definition:item?.def || "No matching Strong’s entry.",
           notes:[item?.derivation, map.get(code)?.notes].filter(Boolean).join(" ")
         });
@@ -1348,7 +1351,7 @@
           lemma: trigger.dataset.lemma || trigger.dataset.surface || "",
           translit: trigger.dataset.surface || "",
           gloss: trigger.dataset.gloss || "",
-          pos: "Interlinear Token",
+          surface: trigger.dataset.surface,
           morphology: trigger.dataset.morph || "—",
           definition: `Contextual rendering in this verse: "${trigger.dataset.gloss || ""}".`,
           notes: "Part of the word-by-word Koine Greek interlinear ribbon. Full lexical entries are linked wherever a Strong's number is assigned.",

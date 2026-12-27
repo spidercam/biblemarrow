@@ -14,7 +14,7 @@
     return node;
   }
   function modal(title) {
-    const dialog = el('dialog',null,'journal');
+    const dialog = el('dialog',null,'journal flow');
     dialog.setAttribute('aria-label',title);
     const head = el('header');
     const closeBtn = button('×', () => dialog.close(), 'icon-btn close-btn');
@@ -156,7 +156,7 @@
     const notes = bm.get('notes',{});
     const entries = Object.values(notes).sort((a,b) => b.time-a.time);
     d.append(el('p','Saved in this browser. Export a backup before clearing site data.'));
-    const summary = el('div',null,'journal-list');
+    const summary = el('div',null,'journal-list flow');
     const filter = field(d,'Collection',select(Object.fromEntries(['',...new Set(entries.map(n=>n.collection).filter(Boolean))].map(k=>[k,k || 'All saved passages'])),''));
     filter.onchange = () => {
       summary.replaceChildren();
@@ -408,7 +408,7 @@
         url.searchParams.set('version',version);go.href=url.href;
         preview.replaceChildren(el('strong',anchor.textContent+' · '+version),el('p',row[1]),go);
         const strip=anchor.closest('.xref-strip');
-        if (strip) strip.before(preview);
+        if (strip) strip.after(preview);
         else (anchor.closest('p,li,blockquote') || anchor.parentElement)?.after(preview);
       } catch { /* The original reference remains navigable. */ }
     }
