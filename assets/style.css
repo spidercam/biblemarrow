@@ -2410,7 +2410,28 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .journal details .reader-row {margin-block-start:var(--space-2xs)}
 .journal summary,.concordance summary {color:var(--accent);font-weight:600;cursor:pointer}
 .concordance {width:100%;margin-block:12px}
-.concordance a {margin:4px}
+.concordance-books {
+  margin: var(--space-2xs) 0 0;
+  font-size: var(--step--1);
+  line-height: 1.4;
+}
+.concordance-books > div {
+  display: grid;
+  grid-template-columns: min(40%, 8rem) 1fr;
+  gap: var(--space-2xs);
+  align-items: baseline;
+  padding-block: 0.45rem;
+  border-block-start: 1px solid var(--border);
+}
+.concordance-books dt { font-weight: 600; }
+.concordance-books dd { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.concordance-books a {
+  padding: 0.32rem 0.55rem;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+.concordance-books a:hover { border-color: var(--accent); }
+.concordance-books + button { margin-block-start: var(--space-2xs); }
 .aligned-words {display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .aligned-words .il-token {max-width:100%;white-space:normal;flex:0 1 auto;min-width:72px;align-items:center}
 .aligned-words .il-surface {white-space:nowrap}

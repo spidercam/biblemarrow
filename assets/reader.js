@@ -629,18 +629,32 @@
         const key=code[0]+Math.floor(Number(code.slice(1))/100);
         const [index,books]=await Promise.all([bm.data('refs-'+key+'.gz'),bm.books()]);
         const refs=index[code]||[];
-        title.textContent=refs.length+' verses in the Berean tables · '+code;
-        let offset=0;
+        title.textContent=refs.length+(refs.length===1?' verse':' verses')+' in the Berean tables · '+code;
+        const groups=el('dl',null,'concordance-books');
+        const linksByBook=new Map();
         const more=el('button','Show more','reader-nav-btn');
-        details.append(more);
+        more.type='button';
+        details.append(groups,more);
+        let offset=0;
         more.onclick=()=>{
           for (const ref of refs.slice(offset,offset+40)) {
             const split=ref.lastIndexOf(' ');
-            const book=books.find(b=>b.title===ref.slice(0,split));
+            const name=ref.slice(0,split);
+            const verse=ref.slice(split+1);
+            const book=books.find(b=>b.title===name);
             if (!book) continue;
-            const a=el('a',ref,'xref-chip xref-local');
-            a.href=root+bm.href(book,ref.slice(split+1));
-            more.before(a);
+            let links=linksByBook.get(name);
+            if (!links) {
+              const row=el('div');
+              links=el('dd');
+              row.append(el('dt',name),links);
+              groups.append(row);
+              linksByBook.set(name,links);
+            }
+            const a=el('a',verse,'xref-chip xref-local');
+            a.setAttribute('aria-label',ref);
+            a.href=root+bm.href(book,verse);
+            links.append(a);
           }
           offset+=40; more.hidden=offset>=refs.length;
         };
