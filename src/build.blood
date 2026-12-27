@@ -48,9 +48,99 @@ priv fn sort_books_canonically(mut books: Vec<Book>) {
     }
 }
 
+priv enum LoadBookResult {
+    Found(Book)
+    Missing
+    Io(std.sys.IoError)
+    BadUtf8(std.Malformed)
+    BadJson(std.json.Bad)
+}
+
+priv fn load_one_book_result(books_dir: str, name: str) -> LoadBookResult needs { std.sys.Fs } {
+    let full = std.path.join(books_dir, name)
+    if name.ends_with(".json") {
+        let raw_bytes = match (try std.sys.Fs.read(full)) {
+            .Ok(v) => v
+            .Err(e) => { return LoadBookResult.Io(e) }
+        }
+        let raw = match (try std.text.from_utf8(raw_bytes)) {
+            .Ok(s) => s
+            .Err(e) => { return LoadBookResult.BadUtf8(e) }
+        }
+        return match (try std.json.decode<Book>(raw)) {
+            .Ok(b) => LoadBookResult.Found(b)
+            .Err(e) => LoadBookResult.BadJson(e)
+        }
+    }
+    let book_json_path = std.path.join(full, "book.json")
+    let has_book = match (try std.sys.Fs.exists(book_json_path)) {
+        .Ok(v) => v
+        .Err(e) => { return LoadBookResult.Io(e) }
+    }
+    if !has_book {
+        return LoadBookResult.Missing
+    }
+    let raw_bytes = match (try std.sys.Fs.read(book_json_path)) {
+        .Ok(v) => v
+        .Err(e) => { return LoadBookResult.Io(e) }
+    }
+    let raw = match (try std.text.from_utf8(raw_bytes)) {
+        .Ok(s) => s
+        .Err(e) => { return LoadBookResult.BadUtf8(e) }
+    }
+    let b = match (try std.json.decode<Book>(raw)) {
+        .Ok(v) => v
+        .Err(e) => { return LoadBookResult.BadJson(e) }
+    }
+    let headings = std.path.join(full, "headings.json")
+    let has_headings = match (try std.sys.Fs.exists(headings)) {
+        .Ok(v) => v
+        .Err(e) => { return LoadBookResult.Io(e) }
+    }
+    if has_headings {
+        let h_bytes = match (try std.sys.Fs.read(headings)) {
+            .Ok(v) => v
+            .Err(e) => { return LoadBookResult.Io(e) }
+        }
+        let h_raw = match (try std.text.from_utf8(h_bytes)) {
+            .Ok(s) => s
+            .Err(e) => { return LoadBookResult.BadUtf8(e) }
+        }
+        b.outline = match (try std.json.decode<Vec<OutlineItem>>(h_raw)) {
+            .Ok(v) => v
+            .Err(e) => { return LoadBookResult.BadJson(e) }
+        }
+        let cursor: u64 = 0
+        for i in 0..b.verses.len() {
+            if cursor + 1 < b.outline.len() && b.outline[cursor + 1].chapter == b.verses[i].chapter && b.outline[cursor + 1].start == b.verses[i].verse {
+                cursor += 1
+            }
+            b.verses[i].section = b.outline[cursor].title.clone()
+        }
+    }
+    let md_path = std.path.join(full, "commentary.md")
+    let has_md = match (try std.sys.Fs.exists(md_path)) {
+        .Ok(v) => v
+        .Err(e) => { return LoadBookResult.Io(e) }
+    }
+    if has_md {
+        let md_bytes = match (try std.sys.Fs.read(md_path)) {
+            .Ok(v) => v
+            .Err(e) => { return LoadBookResult.Io(e) }
+        }
+        let md_raw = match (try std.text.from_utf8(md_bytes)) {
+            .Ok(s) => s
+            .Err(e) => { return LoadBookResult.BadUtf8(e) }
+        }
+        let md_entries = parse_commentary_md(md_raw)
+        merge_markdown_commentaries(mut b, md_entries)
+    }
+    LoadBookResult.Found(b)
+}
+
 /// Discover and load every book under `content/books/` (either `<slug>/book.json` + optional
 /// `<slug>/commentary.md`, or standalone `<slug>.json`).
-pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs, std.tasks.Tasks } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
     let books_dir = std.path.join(content_dir, "books")
     let entries = std.sys.Fs.list(books_dir)?
     let names: Vec<str> = []
@@ -59,37 +149,24 @@ pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs } fails { st
     }
     names.sort()
 
+    let results: Vec<LoadBookResult> = []
+    scope(max_concurrency = 16) {
+        let tasks: Vec<std.tasks.Task<LoadBookResult, std.tasks.NoError>> = []
+        for i in 0..names.len() {
+            tasks.push(fork { load_one_book_result(books_dir, names[i]) })
+        }
+        for t in move tasks {
+            results.push(std.tasks.Task.join_ok(move t))
+        }
+    }
     let books: Vec<Book> = []
-    for name in names {
-        let full = std.path.join(books_dir, name)
-        if name.ends_with(".json") {
-            let raw = std.sys.Fs.read_text(full)?
-            let b = std.json.decode<Book>(raw)?
-            books.push(b)
-        } else {
-            let book_json_path = std.path.join(full, "book.json")
-            if std.sys.Fs.exists(book_json_path)? {
-                let raw = std.sys.Fs.read_text(book_json_path)?
-                let b = std.json.decode<Book>(raw)?
-                let headings = std.path.join(full, "headings.json")
-                if std.sys.Fs.exists(headings)? {
-                    b.outline = std.json.decode<Vec<OutlineItem>>(std.sys.Fs.read_text(headings)?)?
-                    let cursor: u64 = 0
-                    for i in 0..b.verses.len() {
-                        if cursor + 1 < b.outline.len() && b.outline[cursor + 1].chapter == b.verses[i].chapter && b.outline[cursor + 1].start == b.verses[i].verse {
-                            cursor += 1
-                        }
-                        b.verses[i].section = b.outline[cursor].title.clone()
-                    }
-                }
-                let md_path = std.path.join(full, "commentary.md")
-                if std.sys.Fs.exists(md_path)? {
-                    let md_raw = std.sys.Fs.read_text(md_path)?
-                    let md_entries = parse_commentary_md(md_raw)
-                    merge_markdown_commentaries(mut b, md_entries)
-                }
-                books.push(b)
-            }
+    for r in move results {
+        match r {
+            .Found(b) => { books.push(b) }
+            .Missing => {}
+            .Io(e) => { fail e }
+            .BadUtf8(e) => { fail e }
+            .BadJson(e) => { fail e }
         }
     }
     sort_books_canonically(mut books)
@@ -131,6 +208,13 @@ priv fn build_search_index(books: Vec<Book>, lexicon: Vec<LexiconEntry>) -> Vec<
     entries
 }
 
+@derive(Copy)
+priv struct PageJob {
+    book_idx: u64
+    chapter: u64
+    is_book_index: bool
+}
+
 /// Generate the entire static website from portable JSON + Markdown content into `out_dir`.
 /// Uses Blood's typed `std.sys.Fs` capability so tests can run against `std.sys.MemFs`.
 pub fn build_site(
@@ -156,53 +240,29 @@ pub fn build_site(
     }
 
     // Prepare output directories
+    let data_dir = std.path.join(out_dir, "data")
     std.sys.Fs.make_dir_all(out_dir)?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "lexicon"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "authors"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "support"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
-    std.sys.Fs.make_dir_all(std.path.join(out_dir, "data"))?
-
-    // Generated files are reproducible. Keep atomic replacement without syncing
-    // every file and its parent directory to stable storage.
-    // Render global HTML pages + 404 + sitemap/robots
-    let home_html = render_home(books, authors, lexicon)
-    let lexicon_html = render_lexicon(books, local_books, lexicon)
-    let authors_html = render_authors(books, authors)
-    let support_html = render_support(books)
-    let not_found_html = render_404(books)
-    let sitemap_xml = render_sitemap(books)
-    let robots_txt = render_robots()
-
-    std.sys.Fs.write_atomic(std.path.join(out_dir, "index.html"), home_html)?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
-    std.sys.Fs.write_atomic(std.path.join(out_dir, "404.html"), not_found_html)?
-    std.sys.Fs.write_atomic(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
-    std.sys.Fs.write_atomic(std.path.join(out_dir, "robots.txt"), robots_txt)?
+    std.sys.Fs.make_dir_all(data_dir)?
 
     let pages_written: u64 = 5
     let verses_total: u64 = 0
     let comm_total: u64 = 0
+    let page_jobs: Vec<PageJob> = []
 
-    for book in books {
+    for bi in 0..books.len() {
+        let book = books[bi]
         let book_out = std.path.join(out_dir, book.slug)
         std.sys.Fs.make_dir_all(book_out)?
-        let book_html = render_book(book, books, local_books, authors, lexicon)
-        std.sys.Fs.write_atomic(std.path.join(book_out, "index.html"), book_html)?
+        page_jobs.push(PageJob { book_idx: bi, chapter: 1, is_book_index: true })
         pages_written += 1
 
         if book.chapters > 1 {
-            let chapters: Vec<u64> = []
-            for c in 1..(book.chapters + 1) { chapters.push(c) }
-            let pages = std.tasks.par_map_dynamic<u64, str>(chapters, 1) { c =>
-                render_book_chapter(book, c, "../../", "/${book.slug}/${c}/", books, local_books, authors, lexicon)
-            }
             for c in 1..(book.chapters + 1) {
-                let ch_dir = std.path.join(book_out, "${c}")
-                std.sys.Fs.make_dir_all(ch_dir)?
-                std.sys.Fs.write_atomic(std.path.join(ch_dir, "index.html"), pages[c - 1])?
+                page_jobs.push(PageJob { book_idx: bi, chapter: c, is_book_index: false })
                 pages_written += 1
             }
         }
@@ -213,58 +273,121 @@ pub fn build_site(
         }
     }
 
-    // Emit JSON data bundles for client-side Verse Finder & Lexicon Drawer
-    let search_entries = build_search_index(books, lexicon)
-    let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
-    let lex_json = std.json.encode<Vec<LexiconEntry>>(lexicon)
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "data"), "search-index.json"), search_json)?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "data"), "lexicon.json"), lex_json)?
-
-    // Compact rows keep passage lookup independent of full-text commentary search.
-    let data_dir = std.path.join(out_dir, "data")
-    std.sys.Fs.write_atomic(std.path.join(data_dir, "authors.json"), authors_raw)?
-    let book_indices: Vec<u64> = []
-    for i in 0..books.len() { book_indices.push(i) }
-    let compressed_notes = std.tasks.par_map_dynamic<u64, Vec<u8>>(book_indices, 1) { idx =>
-        let book = books[idx]
-        let notes: Vec<Vec<str>> = []
-        for v in book.verses {
-            for c in v.commentaries {
-                notes.push(["${v.chapter}:${v.verse}", c.author_id.clone(), strip_markdown(c.text)])
-            }
-        }
-        let raw_json = std.json.encode<Vec<Vec<str>>>(notes)
-        let raw_bytes: [u8] = raw_json
-        std.compress.gzip.compress_level(raw_bytes, 6u8)
-    }
-    for i in 0..books.len() {
-        let book = books[i]
-        for version in english_versions() {
-            let rows: Vec<Vec<str>> = []
-            for v in book.verses {
-                rows.push(["${v.chapter}:${v.verse}", verse_text(v, version)])
-            }
-            std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-${version}.json"), std.json.encode<Vec<Vec<str>>>(rows))?
-        }
-        let originals: Vec<Vec<str>> = []
-        for v in book.verses {
-            let orig_text = if !v.greek.is_empty() && !v.hebrew.is_empty() {
-                "${v.hebrew} ${v.greek}"
-            } else {
-                "${v.greek}${v.hebrew}"
-            }
-            originals.push(["${v.chapter}:${v.verse}", orig_text])
-        }
-        std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-original.json"), std.json.encode<Vec<Vec<str>>>(originals))?
-        std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), compressed_notes[i])?
-    }
     let study_dir = std.path.join(assets_dir, "study")
+    let study_files: Vec<str> = []
     if std.sys.Fs.exists(study_dir)? {
         for file in std.sys.Fs.list(study_dir)? {
             if file.name.ends_with(".gz") {
-                let blob = std.sys.Fs.read(std.path.join(study_dir, file.name))?
-                std.sys.Fs.write_atomic(std.path.join(data_dir, file.name), blob)?
+                study_files.push(file.name.clone())
             }
+        }
+    }
+
+    let render_ctx = make_render_ctx(books, local_books, authors, lexicon)
+
+    // Generated files are reproducible. Keep atomic replacement without syncing
+    // every file and its parent directory to stable storage.
+    // Overlap global pages, all book/chapter HTML renders, data bundles, and asset copies.
+    scope(max_concurrency = 16) {
+        let io_tasks: Vec<std.tasks.Task<(), std.sys.IoError>> = []
+
+        // Global HTML pages + 404 + sitemap/robots + search/lexicon/authors JSON
+        io_tasks.push(fork {
+            let home_html = render_home(books, authors, lexicon)
+            std.sys.Fs.write_atomic(std.path.join(out_dir, "index.html"), home_html)?
+            let lexicon_html = render_lexicon(books, local_books, lexicon)
+            std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
+            let authors_html = render_authors(books, authors)
+            std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
+            let support_html = render_support(books)
+            std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
+            let not_found_html = render_404(books)
+            std.sys.Fs.write_atomic(std.path.join(out_dir, "404.html"), not_found_html)?
+            let sitemap_xml = render_sitemap(books)
+            std.sys.Fs.write_atomic(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
+            let robots_txt = render_robots()
+            std.sys.Fs.write_atomic(std.path.join(out_dir, "robots.txt"), robots_txt)?
+
+            let search_entries = build_search_index(books, lexicon)
+            let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
+            let lex_json = std.json.encode<Vec<LexiconEntry>>(lexicon)
+            std.sys.Fs.write_atomic(std.path.join(data_dir, "search-index.json"), search_json)?
+            std.sys.Fs.write_atomic(std.path.join(data_dir, "lexicon.json"), lex_json)?
+            std.sys.Fs.write_atomic(std.path.join(data_dir, "authors.json"), authors_raw)?
+        })
+
+        // Per-book compact JSON data bundles + compressed commentary search notes
+        for bi in 0..books.len() {
+            io_tasks.push(fork {
+                let book = books[bi]
+                let notes: Vec<Vec<str>> = []
+                for v in book.verses {
+                    for c in v.commentaries {
+                        notes.push(["${v.chapter}:${v.verse}", c.author_id.clone(), strip_markdown(c.text)])
+                    }
+                }
+                let raw_json = std.json.encode<Vec<Vec<str>>>(notes)
+                let raw_bytes: [u8] = raw_json
+                let gz = std.compress.gzip.compress_level(raw_bytes, 3u8)
+                std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), gz)?
+
+                for version in english_versions() {
+                    let rows: Vec<Vec<str>> = []
+                    for v in book.verses {
+                        rows.push(["${v.chapter}:${v.verse}", verse_text(v, version)])
+                    }
+                    std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-${version}.json"), std.json.encode<Vec<Vec<str>>>(rows))?
+                }
+                let originals: Vec<Vec<str>> = []
+                for v in book.verses {
+                    let orig_text = if !v.greek.is_empty() && !v.hebrew.is_empty() {
+                        "${v.hebrew} ${v.greek}"
+                    } else {
+                        "${v.greek}${v.hebrew}"
+                    }
+                    originals.push(["${v.chapter}:${v.verse}", orig_text])
+                }
+                std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-original.json"), std.json.encode<Vec<Vec<str>>>(originals))?
+            })
+        }
+
+        // All book index and chapter pages flattened across books
+        for ji in 0..page_jobs.len() {
+            io_tasks.push(fork {
+                let job = page_jobs[ji]
+                let book = books[job.book_idx]
+                let book_out = std.path.join(out_dir, book.slug)
+                if job.is_book_index {
+                    let html = render_book_ctx(book, books, local_books, authors, lexicon, render_ctx)
+                    std.sys.Fs.write_atomic(std.path.join(book_out, "index.html"), html)?
+                } else {
+                    let html = render_book_chapter_ctx(book, job.chapter, "../../", "/${book.slug}/${job.chapter}/", books, local_books, authors, lexicon, render_ctx)
+                    let ch_dir = std.path.join(book_out, "${job.chapter}")
+                    std.sys.Fs.make_dir_all(ch_dir)?
+                    std.sys.Fs.write_atomic(std.path.join(ch_dir, "index.html"), html)?
+                }
+            })
+        }
+
+        // Copy compressed study assets in parallel
+        for si in 0..study_files.len() {
+            io_tasks.push(fork {
+                let fname = study_files[si]
+                let blob = std.sys.Fs.read(std.path.join(study_dir, fname))?
+                std.sys.Fs.write_atomic(std.path.join(data_dir, fname), blob)?
+            })
+        }
+
+        let first_err: Option<std.sys.IoError> = .None
+        for t in move io_tasks {
+            if std.tasks.Task.join(move t) is .Err(e) {
+                if first_err is .None {
+                    first_err = .Some(e)
+                }
+            }
+        }
+        if first_err is .Some(e) {
+            fail e
         }
     }
     for name in ["reader.js", "search.js", "sw.js"] {

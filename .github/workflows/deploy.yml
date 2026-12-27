@@ -122,7 +122,7 @@ jobs:
 
       - name: Compile release generator
         if: steps.generator.outputs.cache-hit != 'true'
-        run: blood build --release -o "$RUNNER_TEMP/generator"
+        run: blood build --release --opt 3 -o "$RUNNER_TEMP/generator"
 
       - name: Generate static site
         run: |

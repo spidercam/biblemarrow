@@ -8,74 +8,102 @@ pub struct MdCommentary {
     pub body: str
 }
 
+priv fn trim_slice_bounds(bytes: [u8], start: u64, end: u64) -> (u64, u64) {
+    let s = start
+    let e = end
+    while s < e {
+        let b = bytes[s]
+        if b == ' ' || b == '\t' || b == '\r' || b == '\n' { s += 1 } else { break }
+    }
+    while e > s {
+        let b = bytes[e - 1]
+        if b == ' ' || b == '\t' || b == '\r' || b == '\n' { e -= 1 } else { break }
+    }
+    (s, e)
+}
+
+priv fn push_trimmed_body(mut entries: Vec<MdCommentary>, chapter: u64, verse: u64, author: str, body_buf: std.bytes.Bytes) {
+    let bytes = body_buf.view_of()
+    let (s, e) = trim_slice_bounds(bytes, 0, bytes.len())
+    if s < e {
+        let body = std.text.from_utf8_lossy(bytes[s..e])
+        entries.push(MdCommentary {
+            chapter: chapter
+            verse: verse
+            author_id: author.clone()
+            body: body
+        })
+    }
+}
+
 /// Parse a `commentary.md` file with `## v<N> :: <author_id>` or `## <C>:<V> :: <author_id>` headings.
 pub fn parse_commentary_md(src: str) -> Vec<MdCommentary> {
     let entries: Vec<MdCommentary> = []
-    let lines = src.lines()
+    let bytes: [u8] = src
+    let n = bytes.len()
     let cur_chapter: u64 = 0
     let cur_verse: u64 = 0
     let cur_author = ""
-    let cur_lines: Vec<str> = []
+    let body_buf = std.bytes.Bytes.with_capacity(512)
+    let has_body_line = false
 
-    for line in lines {
-        let trimmed = line.trim()
-        if trimmed.starts_with("## ") && trimmed.contains("::") {
-            if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() {
-                let body = std.text.join(cur_lines, "\n").trim()
-                if !body.is_empty() {
-                    entries.push(MdCommentary {
-                        chapter: cur_chapter
-                        verse: cur_verse
-                        author_id: cur_author.clone()
-                        body: body
-                    })
+    let at: u64 = 0
+    while at < n {
+        let line_start = at
+        let line_end = std.bytes.next_line(bytes, mut at)
+        let (ts, te) = trim_slice_bounds(bytes, line_start, line_end)
+        let is_heading = te - ts >= 5 && bytes[ts] == '#' && bytes[ts + 1] == '#' && bytes[ts + 2] == ' '
+        if is_heading {
+            let trimmed = src[ts..te]
+            if trimmed.contains("::") {
+                if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() && body_buf.len() > 0 {
+                    push_trimmed_body(mut entries, cur_chapter, cur_verse, cur_author, body_buf)
                 }
-            }
-            cur_lines.clear()
-            cur_chapter = 0
-            cur_verse = 0
-            cur_author = ""
+                body_buf.clear()
+                has_body_line = false
+                cur_chapter = 0
+                cur_verse = 0
+                cur_author = ""
 
-            let after_h = trimmed[3..trimmed.len()].trim()
-            if (try after_h.find("::")).ok() is .Some(sep) {
-                let ref_str = after_h[0..sep].trim()
-                let a_str = after_h[(sep + 2)..after_h.len()].trim()
-                if !a_str.is_empty() {
-                    if ref_str.starts_with("v") {
-                        let v_str = ref_str[1..ref_str.len()].trim()
-                        if (try std.num.parse_u64(v_str)).ok() is .Some(vnum) && vnum > 0 {
-                            cur_chapter = 1
-                            cur_verse = vnum
-                            cur_author = a_str
-                        }
-                    } else if (try ref_str.find(":")).ok() is .Some(colon) {
-                        let c_str = ref_str[0..colon].trim()
-                        let v_str = ref_str[(colon + 1)..ref_str.len()].trim()
-                        if (try std.num.parse_u64(c_str)).ok() is .Some(cnum)
-                            && (try std.num.parse_u64(v_str)).ok() is .Some(vnum)
-                            && cnum > 0 && vnum > 0 {
-                            cur_chapter = cnum
-                            cur_verse = vnum
-                            cur_author = a_str
+                let after_h = trimmed[3..trimmed.len()].trim()
+                if (try after_h.find("::")).ok() is .Some(sep) {
+                    let ref_str = after_h[0..sep].trim()
+                    let a_str = after_h[(sep + 2)..after_h.len()].trim()
+                    if !a_str.is_empty() {
+                        if ref_str.starts_with("v") {
+                            let v_str = ref_str[1..ref_str.len()].trim()
+                            if (try std.num.parse_u64(v_str)).ok() is .Some(vnum) && vnum > 0 {
+                                cur_chapter = 1
+                                cur_verse = vnum
+                                cur_author = a_str
+                            }
+                        } else if (try ref_str.find(":")).ok() is .Some(colon) {
+                            let c_str = ref_str[0..colon].trim()
+                            let v_str = ref_str[(colon + 1)..ref_str.len()].trim()
+                            if (try std.num.parse_u64(c_str)).ok() is .Some(cnum)
+                                && (try std.num.parse_u64(v_str)).ok() is .Some(vnum)
+                                && cnum > 0 && vnum > 0 {
+                                cur_chapter = cnum
+                                cur_verse = vnum
+                                cur_author = a_str
+                            }
                         }
                     }
                 }
+                continue
             }
-        } else if cur_verse > 0 {
-            cur_lines.push(line.clone())
+        }
+        if cur_verse > 0 {
+            if has_body_line {
+                body_buf.push_byte('\n')
+            }
+            body_buf.push_bytes(bytes[line_start..line_end])
+            has_body_line = true
         }
     }
 
-    if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() {
-        let body = std.text.join(cur_lines, "\n").trim()
-        if !body.is_empty() {
-            entries.push(MdCommentary {
-                chapter: cur_chapter
-                verse: cur_verse
-                author_id: cur_author.clone()
-                body: body
-            })
-        }
+    if cur_chapter > 0 && cur_verse > 0 && !cur_author.is_empty() && body_buf.len() > 0 {
+        push_trimmed_body(mut entries, cur_chapter, cur_verse, cur_author, body_buf)
     }
 
     entries
@@ -89,9 +117,11 @@ priv struct DelimRule {
 
 priv fn replace_delimited(s: str, rule: DelimRule) -> str {
     let dlen = rule.delim.len()
-    let out = ""
+    let bytes: [u8] = s
+    let n = bytes.len()
     let start: u64 = 0
     let scan: u64 = 0
+    let out = std.bytes.Bytes.with_capacity(0)
     while (try s.find_from(rule.delim, scan)).ok() is .Some(i) {
         let content = i + dlen
         let .Some(end) = (try s.find_from(rule.delim, content)).ok() else { break }
@@ -100,20 +130,36 @@ priv fn replace_delimited(s: str, rule: DelimRule) -> str {
             scan = i + 1
             continue
         }
-        out.push(s[start..i])
-        out.push(rule.open_tag)
-        out.push(s[content..end])
-        out.push(rule.close_tag)
+        if start == 0 {
+            out.reserve(n + 32)
+        }
+        out.push_bytes(bytes[start..i])
+        out.push_str(rule.open_tag)
+        out.push_bytes(bytes[content..end])
+        out.push_str(rule.close_tag)
         start = end + dlen
         scan = start
     }
     if start == 0 { return s.clone() }
-    out.push(s[start..s.len()])
-    out
+    out.push_bytes(bytes[start..n])
+    std.bytes.Bytes.into_str_lossy(move out)
 }
 
-priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
-    let linked = link_inline_refs(plain, local_book_slug, local_chapter, local_books, depth_prefix)
+priv fn push_formatted_inline_md(
+    mut out: std.bytes.Bytes,
+    plain: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
+    depth_prefix: str,
+) {
+    let linked = if use_map {
+        link_inline_refs_indexed(plain, local_book_slug, local_chapter, local_books, slug_to_local, depth_prefix)
+    } else {
+        link_inline_refs(plain, local_book_slug, local_chapter, local_books, depth_prefix)
+    }
     let formatted = if !linked.contains("*") && !linked.contains("`") {
         linked
     } else {
@@ -121,132 +167,170 @@ priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, l
         let with_bold = replace_delimited(with_code, DelimRule { delim: "**", open_tag: "<strong>", close_tag: "</strong>" })
         replace_delimited(with_bold, DelimRule { delim: "*", open_tag: "<em>", close_tag: "</em>" })
     }
-    wrap_script_spans(formatted)
+    push_wrapped_script_spans(mut out, formatted)
 }
 
-priv fn flush_para(
-    mut out: str,
-    mut para_lines: Vec<str>,
+priv fn flush_block_buf(
+    mut out: std.bytes.Bytes,
+    mut buf: std.bytes.Bytes,
+    open_tag: str,
+    close_tag: str,
     local_book_slug: str,
     local_chapter: u64,
     local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
     depth_prefix: str,
 ) {
-    if !para_lines.is_empty() {
-        let joined = std.text.join(para_lines, " ")
-        out.push("<p class=\"commentary-body\">")
-        out.push(format_inline_md(joined, local_book_slug, local_chapter, local_books, depth_prefix))
-        out.push("</p>")
-        para_lines.clear()
+    if !buf.is_empty() {
+        let joined = std.text.from_utf8_lossy(buf.view_of())
+        out.push_str(open_tag)
+        push_formatted_inline_md(mut out, joined, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+        out.push_str(close_tag)
+        buf.clear()
     }
 }
 
-priv fn flush_quote(
-    mut out: str,
-    mut quote_lines: Vec<str>,
-    local_book_slug: str,
-    local_chapter: u64,
-    local_books: Vec<LocalBook>,
-    depth_prefix: str,
-) {
-    if !quote_lines.is_empty() {
-        let joined = std.text.join(quote_lines, " ")
-        out.push("<blockquote class=\"commentary-quote\"><p>")
-        out.push(format_inline_md(joined, local_book_slug, local_chapter, local_books, depth_prefix))
-        out.push("</p></blockquote>")
-        quote_lines.clear()
-    }
-}
-
-priv fn flush_list(
-    mut out: str,
+priv fn flush_list_bytes(
+    mut out: std.bytes.Bytes,
     mut list_items: Vec<str>,
     local_book_slug: str,
     local_chapter: u64,
     local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
     depth_prefix: str,
 ) {
     if !list_items.is_empty() {
-        out.push("<ul class=\"commentary-ul\">")
+        out.push_str("<ul class=\"commentary-ul\">")
         for item in list_items {
-            out.push("<li>")
-            out.push(format_inline_md(item, local_book_slug, local_chapter, local_books, depth_prefix))
-            out.push("</li>")
+            out.push_str("<li>")
+            push_formatted_inline_md(mut out, item, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            out.push_str("</li>")
         }
-        out.push("</ul>")
+        out.push_str("</ul>")
         list_items.clear()
     }
 }
 
-/// Render Markdown commentary text into semantic HTML paragraphs, blockquotes, and lists.
-pub fn render_markdown(md: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
-    let lines = md.lines()
-    let out = ""
-    let para_lines: Vec<str> = []
-    let quote_lines: Vec<str> = []
+priv fn render_markdown_into_core(
+    mut out: std.bytes.Bytes,
+    md: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
+    depth_prefix: str,
+) {
+    let bytes: [u8] = md
+    let n = bytes.len()
+    let para_buf = std.bytes.Bytes.with_capacity(256)
+    let quote_buf = std.bytes.Bytes.with_capacity(0)
     let list_items: Vec<str> = []
 
-    for line in lines {
-        let trimmed = line.trim()
-        if trimmed.is_empty() {
-            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
-        } else if trimmed.starts_with("> ") {
-            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
-            quote_lines.push(trimmed[2..trimmed.len()].clone())
-        } else if trimmed.starts_with("- ") {
-            flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            list_items.push(trimmed[2..trimmed.len()].clone())
+    let at: u64 = 0
+    while at < n {
+        let line_start = at
+        let line_end = std.bytes.next_line(bytes, mut at)
+        let (ts, te) = trim_slice_bounds(bytes, line_start, line_end)
+        if ts == te {
+            flush_block_buf(mut out, mut para_buf, "<p class=\"commentary-body\">", "</p>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            flush_block_buf(mut out, mut quote_buf, "<blockquote class=\"commentary-quote\"><p>", "</p></blockquote>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            flush_list_bytes(mut out, mut list_items, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+        } else if te - ts >= 2 && bytes[ts] == '>' && bytes[ts + 1] == ' ' {
+            flush_block_buf(mut out, mut para_buf, "<p class=\"commentary-body\">", "</p>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            flush_list_bytes(mut out, mut list_items, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            if !quote_buf.is_empty() { quote_buf.push_byte(' ') }
+            quote_buf.push_bytes(bytes[(ts + 2)..te])
+        } else if te - ts >= 2 && bytes[ts] == '-' && bytes[ts + 1] == ' ' {
+            flush_block_buf(mut out, mut para_buf, "<p class=\"commentary-body\">", "</p>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            flush_block_buf(mut out, mut quote_buf, "<blockquote class=\"commentary-quote\"><p>", "</p></blockquote>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            list_items.push(md[(ts + 2)..te].clone())
         } else {
-            flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-            flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
-            para_lines.push(trimmed)
+            flush_block_buf(mut out, mut quote_buf, "<blockquote class=\"commentary-quote\"><p>", "</p></blockquote>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            flush_list_bytes(mut out, mut list_items, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+            if !para_buf.is_empty() { para_buf.push_byte(' ') }
+            para_buf.push_bytes(bytes[ts..te])
         }
     }
 
-    flush_para(mut out, mut para_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-    flush_quote(mut out, mut quote_lines, local_book_slug, local_chapter, local_books, depth_prefix)
-    flush_list(mut out, mut list_items, local_book_slug, local_chapter, local_books, depth_prefix)
-    out
+    flush_block_buf(mut out, mut para_buf, "<p class=\"commentary-body\">", "</p>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+    flush_block_buf(mut out, mut quote_buf, "<blockquote class=\"commentary-quote\"><p>", "</p></blockquote>", local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+    flush_list_bytes(mut out, mut list_items, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
+}
+
+pub fn render_markdown_into_indexed(
+    mut out: std.bytes.Bytes,
+    md: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    depth_prefix: str,
+) {
+    render_markdown_into_core(mut out, md, local_book_slug, local_chapter, local_books, slug_to_local, true, depth_prefix)
+}
+
+/// Render Markdown commentary text into semantic HTML paragraphs, blockquotes, and lists.
+priv fn render_markdown(md: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
+    let out = std.bytes.Bytes.with_capacity(md.len() + 64)
+    let empty: Map<str, u64> = Map.new<str, u64>()
+    render_markdown_into_core(mut out, md, local_book_slug, local_chapter, local_books, empty, false, depth_prefix)
+    std.bytes.Bytes.into_str_lossy(move out)
 }
 
 /// Strip Markdown formatting into clean single-line plain text for search indexing and snippets.
 pub fn strip_markdown(md: str) -> str {
-    let parts: Vec<str> = []
-    for line in md.lines() {
-        let t = line.trim()
-        if t.is_empty() {
-            continue
+    let bytes: [u8] = md
+    let n = bytes.len()
+    let out = std.bytes.Bytes.with_capacity(n)
+    let at: u64 = 0
+    while at < n {
+        let line_start = at
+        let line_end = std.bytes.next_line(bytes, mut at)
+        let (ts, te) = trim_slice_bounds(bytes, line_start, line_end)
+        if ts == te { continue }
+        let cs = ts
+        if te - cs >= 2 && (bytes[cs] == '>' || bytes[cs] == '-') && bytes[cs + 1] == ' ' {
+            let (ns, ne) = trim_slice_bounds(bytes, cs + 2, te)
+            cs = ns
+            te = ne
         }
-        let cleaned = if t.starts_with("> ") {
-            t[2..t.len()].trim()
-        } else if t.starts_with("- ") {
-            t[2..t.len()].trim()
-        } else {
-            t
+        if cs >= te { continue }
+        let before = out.len()
+        if before > 0 { out.push_byte(' ') }
+        let seg = cs
+        let i = cs
+        while i < te {
+            let b = bytes[i]
+            if b == '*' || b == '`' {
+                if i > seg { out.push_bytes(bytes[seg..i]) }
+                seg = i + 1
+            }
+            i += 1
         }
-        let plain = if cleaned.contains("*") || cleaned.contains("`") {
-            cleaned.replace("*", "").replace("`", "")
-        } else { cleaned }
-        if !plain.is_empty() {
-            parts.push(plain)
+        if te > seg { out.push_bytes(bytes[seg..te]) }
+        if out.len() == before + 1 && before > 0 {
+            out.truncate(before)
         }
     }
-    std.text.join(parts, " ")
+    std.bytes.Bytes.into_str_lossy(move out)
 }
 
-/// Strip Markdown and truncate text to at most `max_len` bytes on a UTF-8 char boundary.
-pub fn truncate_snippet(s: str, max_len: u64) -> str {
-    let plain = strip_markdown(s)
+/// Truncate already-plain text to at most `max_len` bytes on a UTF-8 char boundary.
+pub fn truncate_plain(plain: str, max_len: u64) -> str {
     if plain.len() <= max_len {
-        return plain
+        return plain.clone()
     }
     let cut = plain.floor_char_boundary(max_len)
     let prefix = plain[0..cut].trim()
     "${prefix}…"
+}
+
+/// Strip Markdown and truncate text to at most `max_len` bytes on a UTF-8 char boundary.
+priv fn truncate_snippet(s: str, max_len: u64) -> str {
+    truncate_plain(strip_markdown(s), max_len)
 }
 
 test "strip_markdown and truncate_snippet clean Markdown syntax" {

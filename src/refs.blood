@@ -17,72 +17,136 @@ priv fn is_word_byte(b: u8) -> bool {
 }
 
 priv fn book_to_slug(book: str) -> Option<str> {
-    if book == "Genesis" || book == "Gen" { return .Some("genesis") }
-    if book == "Exodus" || book == "Exod" || book == "Ex" { return .Some("exodus") }
-    if book == "Leviticus" || book == "Lev" { return .Some("leviticus") }
-    if book == "Numbers" || book == "Num" { return .Some("numbers") }
-    if book == "Deuteronomy" || book == "Deut" { return .Some("deuteronomy") }
-    if book == "Joshua" || book == "Josh" { return .Some("joshua") }
-    if book == "Judges" || book == "Judg" || book == "Jdg" { return .Some("judges") }
-    if book == "Ruth" { return .Some("ruth") }
-    if book == "1 Samuel" || book == "1 Sam" { return .Some("1-samuel") }
-    if book == "2 Samuel" || book == "2 Sam" { return .Some("2-samuel") }
-    if book == "1 Kings" || book == "1 Kgs" || book == "1 Ki" { return .Some("1-kings") }
-    if book == "2 Kings" || book == "2 Kgs" || book == "2 Ki" { return .Some("2-kings") }
-    if book == "1 Chronicles" || book == "1 Chr" { return .Some("1-chronicles") }
-    if book == "2 Chronicles" || book == "2 Chr" { return .Some("2-chronicles") }
-    if book == "Ezra" { return .Some("ezra") }
-    if book == "Nehemiah" || book == "Neh" { return .Some("nehemiah") }
-    if book == "Esther" || book == "Esth" { return .Some("esther") }
-    if book == "Job" { return .Some("job") }
-    if book == "Psalms" || book == "Ps" || book == "Psalm" || book == "Psa" { return .Some("psalms") }
-    if book == "Proverbs" || book == "Prov" { return .Some("proverbs") }
-    if book == "Ecclesiastes" || book == "Eccl" || book == "Ecc" { return .Some("ecclesiastes") }
-    if book == "Song of Solomon" || book == "Song" || book == "Song of Songs" || book == "Canticles" { return .Some("song-of-solomon") }
-    if book == "Isaiah" || book == "Isa" { return .Some("isaiah") }
-    if book == "Jeremiah" || book == "Jer" { return .Some("jeremiah") }
-    if book == "Lamentations" || book == "Lam" { return .Some("lamentations") }
-    if book == "Ezekiel" || book == "Ezek" || book == "Eze" { return .Some("ezekiel") }
-    if book == "Daniel" || book == "Dan" { return .Some("daniel") }
-    if book == "Hosea" || book == "Hos" { return .Some("hosea") }
-    if book == "Joel" { return .Some("joel") }
-    if book == "Amos" { return .Some("amos") }
-    if book == "Obadiah" || book == "Obad" || book == "Ob" { return .Some("obadiah") }
-    if book == "Jonah" { return .Some("jonah") }
-    if book == "Micah" || book == "Mic" { return .Some("micah") }
-    if book == "Nahum" || book == "Nah" { return .Some("nahum") }
-    if book == "Habakkuk" || book == "Hab" { return .Some("habakkuk") }
-    if book == "Zephaniah" || book == "Zeph" || book == "Zep" { return .Some("zephaniah") }
-    if book == "Haggai" || book == "Hag" { return .Some("haggai") }
-    if book == "Zechariah" || book == "Zech" { return .Some("zechariah") }
-    if book == "Malachi" || book == "Mal" { return .Some("malachi") }
-    if book == "Matthew" || book == "Matt" || book == "Mt" { return .Some("matthew") }
-    if book == "Mark" || book == "Mk" { return .Some("mark") }
-    if book == "Luke" || book == "Lk" { return .Some("luke") }
-    if book == "John" || book == "Jn" { return .Some("john") }
-    if book == "Acts" || book == "Ac" { return .Some("acts") }
-    if book == "Romans" || book == "Rom" { return .Some("romans") }
-    if book == "1 Corinthians" || book == "1 Cor" { return .Some("1-corinthians") }
-    if book == "2 Corinthians" || book == "2 Cor" { return .Some("2-corinthians") }
-    if book == "Galatians" || book == "Gal" { return .Some("galatians") }
-    if book == "Ephesians" || book == "Eph" { return .Some("ephesians") }
-    if book == "Philippians" || book == "Phil" || book == "Php" { return .Some("philippians") }
-    if book == "Colossians" || book == "Col" { return .Some("colossians") }
-    if book == "1 Thessalonians" || book == "1 Thess" || book == "1 Th" { return .Some("1-thessalonians") }
-    if book == "2 Thessalonians" || book == "2 Thess" || book == "2 Th" { return .Some("2-thessalonians") }
-    if book == "1 Timothy" || book == "1 Tim" { return .Some("1-timothy") }
-    if book == "2 Timothy" || book == "2 Tim" { return .Some("2-timothy") }
-    if book == "Titus" || book == "Tit" { return .Some("titus") }
-    if book == "Philemon" || book == "Phlm" { return .Some("philemon") }
-    if book == "Hebrews" || book == "Heb" { return .Some("hebrews") }
-    if book == "James" || book == "Jas" { return .Some("james") }
-    if book == "1 Peter" || book == "1 Pet" { return .Some("1-peter") }
-    if book == "2 Peter" || book == "2 Pet" { return .Some("2-peter") }
-    if book == "1 John" || book == "1 Jn" { return .Some("1-john") }
-    if book == "2 John" || book == "2 Jn" { return .Some("2-john") }
-    if book == "3 John" || book == "3 Jn" { return .Some("3-john") }
-    if book == "Jude" { return .Some("jude") }
-    if book == "Revelation" || book == "Rev" { return .Some("revelation") }
+    let bytes: [u8] = book
+    if bytes.len() == 0 { return .None }
+    let c0 = bytes[0]
+    if c0 == '1' {
+        if book == "1 Samuel" || book == "1 Sam" { return .Some("1-samuel") }
+        if book == "1 Kings" || book == "1 Kgs" || book == "1 Ki" { return .Some("1-kings") }
+        if book == "1 Chronicles" || book == "1 Chr" { return .Some("1-chronicles") }
+        if book == "1 Corinthians" || book == "1 Cor" { return .Some("1-corinthians") }
+        if book == "1 Thessalonians" || book == "1 Thess" || book == "1 Th" { return .Some("1-thessalonians") }
+        if book == "1 Timothy" || book == "1 Tim" { return .Some("1-timothy") }
+        if book == "1 Peter" || book == "1 Pet" { return .Some("1-peter") }
+        if book == "1 John" || book == "1 Jn" { return .Some("1-john") }
+        return .None
+    }
+    if c0 == '2' {
+        if book == "2 Samuel" || book == "2 Sam" { return .Some("2-samuel") }
+        if book == "2 Kings" || book == "2 Kgs" || book == "2 Ki" { return .Some("2-kings") }
+        if book == "2 Chronicles" || book == "2 Chr" { return .Some("2-chronicles") }
+        if book == "2 Corinthians" || book == "2 Cor" { return .Some("2-corinthians") }
+        if book == "2 Thessalonians" || book == "2 Thess" || book == "2 Th" { return .Some("2-thessalonians") }
+        if book == "2 Timothy" || book == "2 Tim" { return .Some("2-timothy") }
+        if book == "2 Peter" || book == "2 Pet" { return .Some("2-peter") }
+        if book == "2 John" || book == "2 Jn" { return .Some("2-john") }
+        return .None
+    }
+    if c0 == '3' {
+        if book == "3 John" || book == "3 Jn" { return .Some("3-john") }
+        return .None
+    }
+    if c0 == 'A' {
+        if book == "Acts" || book == "Ac" { return .Some("acts") }
+        if book == "Amos" { return .Some("amos") }
+        return .None
+    }
+    if c0 == 'C' {
+        if book == "Colossians" || book == "Col" { return .Some("colossians") }
+        if book == "Canticles" { return .Some("song-of-solomon") }
+        return .None
+    }
+    if c0 == 'D' {
+        if book == "Deuteronomy" || book == "Deut" { return .Some("deuteronomy") }
+        if book == "Daniel" || book == "Dan" { return .Some("daniel") }
+        return .None
+    }
+    if c0 == 'E' {
+        if book == "Exodus" || book == "Exod" || book == "Ex" { return .Some("exodus") }
+        if book == "Ephesians" || book == "Eph" { return .Some("ephesians") }
+        if book == "Ezekiel" || book == "Ezek" || book == "Eze" { return .Some("ezekiel") }
+        if book == "Ecclesiastes" || book == "Eccl" || book == "Ecc" { return .Some("ecclesiastes") }
+        if book == "Ezra" { return .Some("ezra") }
+        if book == "Esther" || book == "Esth" { return .Some("esther") }
+        return .None
+    }
+    if c0 == 'G' {
+        if book == "Genesis" || book == "Gen" { return .Some("genesis") }
+        if book == "Galatians" || book == "Gal" { return .Some("galatians") }
+        return .None
+    }
+    if c0 == 'H' {
+        if book == "Hebrews" || book == "Heb" { return .Some("hebrews") }
+        if book == "Hosea" || book == "Hos" { return .Some("hosea") }
+        if book == "Habakkuk" || book == "Hab" { return .Some("habakkuk") }
+        if book == "Haggai" || book == "Hag" { return .Some("haggai") }
+        return .None
+    }
+    if c0 == 'I' {
+        if book == "Isaiah" || book == "Isa" { return .Some("isaiah") }
+        return .None
+    }
+    if c0 == 'J' {
+        if book == "John" || book == "Jn" { return .Some("john") }
+        if book == "Job" { return .Some("job") }
+        if book == "Jeremiah" || book == "Jer" { return .Some("jeremiah") }
+        if book == "James" || book == "Jas" { return .Some("james") }
+        if book == "Joshua" || book == "Josh" { return .Some("joshua") }
+        if book == "Judges" || book == "Judg" || book == "Jdg" { return .Some("judges") }
+        if book == "Jude" { return .Some("jude") }
+        if book == "Joel" { return .Some("joel") }
+        if book == "Jonah" { return .Some("jonah") }
+        return .None
+    }
+    if c0 == 'L' {
+        if book == "Luke" || book == "Lk" { return .Some("luke") }
+        if book == "Leviticus" || book == "Lev" { return .Some("leviticus") }
+        if book == "Lamentations" || book == "Lam" { return .Some("lamentations") }
+        return .None
+    }
+    if c0 == 'M' {
+        if book == "Matthew" || book == "Matt" || book == "Mt" { return .Some("matthew") }
+        if book == "Mark" || book == "Mk" { return .Some("mark") }
+        if book == "Micah" || book == "Mic" { return .Some("micah") }
+        if book == "Malachi" || book == "Mal" { return .Some("malachi") }
+        return .None
+    }
+    if c0 == 'N' {
+        if book == "Numbers" || book == "Num" { return .Some("numbers") }
+        if book == "Nehemiah" || book == "Neh" { return .Some("nehemiah") }
+        if book == "Nahum" || book == "Nah" { return .Some("nahum") }
+        return .None
+    }
+    if c0 == 'O' {
+        if book == "Obadiah" || book == "Obad" || book == "Ob" { return .Some("obadiah") }
+        return .None
+    }
+    if c0 == 'P' {
+        if book == "Psalms" || book == "Ps" || book == "Psalm" || book == "Psa" { return .Some("psalms") }
+        if book == "Proverbs" || book == "Prov" { return .Some("proverbs") }
+        if book == "Philippians" || book == "Phil" || book == "Php" { return .Some("philippians") }
+        if book == "Philemon" || book == "Phlm" { return .Some("philemon") }
+        return .None
+    }
+    if c0 == 'R' {
+        if book == "Romans" || book == "Rom" { return .Some("romans") }
+        if book == "Revelation" || book == "Rev" { return .Some("revelation") }
+        if book == "Ruth" { return .Some("ruth") }
+        return .None
+    }
+    if c0 == 'S' {
+        if book == "Song of Solomon" || book == "Song" || book == "Song of Songs" { return .Some("song-of-solomon") }
+        return .None
+    }
+    if c0 == 'T' {
+        if book == "Titus" || book == "Tit" { return .Some("titus") }
+        return .None
+    }
+    if c0 == 'Z' {
+        if book == "Zechariah" || book == "Zech" { return .Some("zechariah") }
+        if book == "Zephaniah" || book == "Zeph" || book == "Zep" { return .Some("zephaniah") }
+        return .None
+    }
     .None
 }
 
@@ -121,12 +185,24 @@ pub struct LocalBook {
     pub chapters: Vec<Vec<u64>>
 }
 
+priv fn has_verse(verses: [u64], v: u64) -> bool {
+    let lo: u64 = 0
+    let hi = verses.len()
+    while lo < hi {
+        let mid = lo + (hi - lo) / 2
+        let cur = verses[mid]
+        if cur == v { return true }
+        if cur < v { lo = mid + 1 } else { hi = mid }
+    }
+    false
+}
+
 /// Preserve printed citations outside a local book's versification as plain text.
 pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     if book_to_slug(r.book) is .Some(slug) {
         for b in local_books {
             if b.slug != slug { continue }
-            if r.chapter == 0 || r.chapter > b.chapters.len() || !b.chapters[r.chapter - 1].contains(r.verse) {
+            if r.chapter == 0 || r.chapter > b.chapters.len() || !has_verse(b.chapters[r.chapter - 1], r.verse) {
                 return ""
             }
             if slug == local_book_slug && r.chapter == local_chapter {
@@ -137,6 +213,34 @@ pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_boo
         }
     }
     let query = r.raw.replace(" ", "+").replace(":", "%3A")
+    "https://www.biblegateway.com/passage/?search=${query}&amp;version=WEB"
+}
+
+pub fn ref_url_indexed(
+    book_name: str,
+    chapter: u64,
+    verse: u64,
+    raw: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    depth_prefix: str,
+) -> str {
+    if book_to_slug(book_name) is .Some(slug) {
+        if slug_to_local.get_view(slug) is .Some(idx) {
+            let b = local_books[idx]
+            if chapter == 0 || chapter > b.chapters.len() || !has_verse(b.chapters[chapter - 1], verse) {
+                return ""
+            }
+            if slug == local_book_slug && chapter == local_chapter {
+                return "#v${verse}"
+            }
+            let path = book_chapter_href(slug, b.chapters.len(), chapter, depth_prefix)
+            return "${path}#v${verse}"
+        }
+    }
+    let query = raw.replace(" ", "+").replace(":", "%3A")
     "https://www.biblegateway.com/passage/?search=${query}&amp;version=WEB"
 }
 
@@ -152,6 +256,43 @@ pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local
         return "<a class=\"xref-chip\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${safe_label}</a>"
     }
     "<span class=\"xref-chip\">${safe_label}</span>"
+}
+
+pub fn push_ref_chip_indexed(
+    mut out: std.bytes.Bytes,
+    raw: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    depth_prefix: str,
+) {
+    if parse_ref(raw) is .Some(parsed) {
+        let href = ref_url_indexed(parsed.book, parsed.chapter, parsed.verse, parsed.raw, local_book_slug, local_chapter, local_books, slug_to_local, depth_prefix)
+        if !href.is_empty() && !href.starts_with("https://") {
+            out.push_str("<a class=\"xref-chip xref-local\" href=\"")
+            out.push_str(href)
+            out.push_str("\">")
+            push_escaped(mut out, raw)
+            out.push_str("</a>")
+            return
+        }
+        if href.is_empty() {
+            out.push_str("<span class=\"xref-chip\">")
+            push_escaped(mut out, raw)
+            out.push_str("</span>")
+            return
+        }
+        out.push_str("<a class=\"xref-chip\" href=\"")
+        out.push_str(href)
+        out.push_str("\" target=\"_blank\" rel=\"noopener\">")
+        push_escaped(mut out, raw)
+        out.push_str("</a>")
+        return
+    }
+    out.push_str("<span class=\"xref-chip\">")
+    push_escaped(mut out, raw)
+    out.push_str("</span>")
 }
 
 // Only look up a name when it is followed by a chapter and colon.
@@ -189,13 +330,20 @@ priv fn match_book_at(s: str, pos: u64) -> Option<str> {
     match_book_at_bytes(s, bytes, pos)
 }
 
-/// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
-pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
+priv fn link_inline_refs_core(
+    plain_text: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
+    depth_prefix: str,
+) -> str {
     let escaped = escape_html(plain_text)
     if !escaped.contains(":") { return escaped }
-    let out = ""
     let bytes: [u8] = escaped
     let n = bytes.len()
+    let out = std.bytes.Bytes.with_capacity(n + 64)
     let chunk_start: u64 = 0
     let i: u64 = 0
     while i < n {
@@ -205,17 +353,22 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
             if match_book_at_bytes(escaped, bytes, i) is .Some(book_name) {
                 let scan = i + book_name.len() + 1
                 let ch_start = scan
+                let ch: u64 = 0
+                let ch_ok = true
                 while scan < n && is_ascii_digit(bytes[scan]) {
+                    if ch > 1000000 { ch_ok = false } else { ch = ch * 10 + (bytes[scan] - '0').to_u64() }
                     scan += 1
                 }
-                if scan > ch_start && scan < n && bytes[scan] == ':' {
-                    let colon_idx = scan
+                if ch_ok && scan > ch_start && ch > 0 && scan < n && bytes[scan] == ':' {
                     scan += 1
                     let v_start = scan
+                    let vs: u64 = 0
+                    let v_ok = true
                     while scan < n && is_ascii_digit(bytes[scan]) {
+                        if vs > 1000000 { v_ok = false } else { vs = vs * 10 + (bytes[scan] - '0').to_u64() }
                         scan += 1
                     }
-                    if scan > v_start {
+                    if v_ok && scan > v_start && vs > 0 {
                         let end_idx = scan
                         if end_idx + 1 < n && (bytes[end_idx] == '-' || bytes[end_idx] == ',') {
                             let probe = end_idx + 1
@@ -227,30 +380,36 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
                             }
                         }
                         let ref_text = escaped[i..end_idx]
-                        let ch_str = escaped[ch_start..colon_idx]
-                        let v_str = escaped[v_start..scan]
-                        let ch_opt = (try std.num.parse_u64(ch_str)).ok()
-                        let v_opt = (try std.num.parse_u64(v_str)).ok()
-                        if ch_opt is .Some(ch) && v_opt is .Some(vs) && ch > 0 && vs > 0 {
+                        let href = if use_map {
+                            ref_url_indexed(book_name, ch, vs, ref_text, local_book_slug, local_chapter, local_books, slug_to_local, depth_prefix)
+                        } else {
                             let parsed = ParsedRef {
                                 book: book_name
                                 chapter: ch
                                 verse: vs
                                 raw: ref_text.clone()
                             }
-                            let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
-                            out.push(escaped[chunk_start..i])
-                            chunk_start = end_idx
-                            if href.is_empty() {
-                                out.push(ref_text)
-                            } else if !href.starts_with("https://") {
-                                out.push("<a class=\"inline-ref inline-ref-local\" href=\"${href}\">${ref_text}</a>")
-                            } else {
-                                out.push("<a class=\"inline-ref\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${ref_text}</a>")
-                            }
-                            i = end_idx
-                            continue
+                            ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
                         }
+                        out.push_bytes(bytes[chunk_start..i])
+                        chunk_start = end_idx
+                        if href.is_empty() {
+                            out.push_bytes(bytes[i..end_idx])
+                        } else if !href.starts_with("https://") {
+                            out.push_str("<a class=\"inline-ref inline-ref-local\" href=\"")
+                            out.push_str(href)
+                            out.push_str("\">")
+                            out.push_bytes(bytes[i..end_idx])
+                            out.push_str("</a>")
+                        } else {
+                            out.push_str("<a class=\"inline-ref\" href=\"")
+                            out.push_str(href)
+                            out.push_str("\" target=\"_blank\" rel=\"noopener\">")
+                            out.push_bytes(bytes[i..end_idx])
+                            out.push_str("</a>")
+                        }
+                        i = end_idx
+                        continue
                     }
                 }
             }
@@ -258,8 +417,25 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
         i += 1
     }
     if chunk_start == 0 { return escaped }
-    out.push(escaped[chunk_start..n])
-    out
+    out.push_bytes(bytes[chunk_start..n])
+    std.bytes.Bytes.into_str_lossy(move out)
+}
+
+/// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
+pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
+    let empty: Map<str, u64> = Map.new<str, u64>()
+    link_inline_refs_core(plain_text, local_book_slug, local_chapter, local_books, empty, false, depth_prefix)
+}
+
+pub fn link_inline_refs_indexed(
+    plain_text: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    depth_prefix: str,
+) -> str {
+    link_inline_refs_core(plain_text, local_book_slug, local_chapter, local_books, slug_to_local, true, depth_prefix)
 }
 
 test "parse_ref parses standard references including Philemon" {
