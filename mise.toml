@@ -13,6 +13,10 @@ run = "blood test"
 description = "Type-check and lint all Blood source files"
 run = "blood check && blood lint"
 
+[tasks.check-links]
+description = "Verify external commentator links are live and show expected content"
+run = "python3 scripts/check-external-links.py"
+
 [tasks.ci]
 description = "Run full verification suite (test, check, lint, build)"
 run = "blood test && blood check && blood lint && blood run"

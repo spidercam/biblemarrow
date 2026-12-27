@@ -30,7 +30,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
     "bio": "The marginal expository notes of the Reformation study Bible produced by English exiles in Geneva, prized by the Puritans.",
-    "url": "https://www.studylight.org/commentaries/eng/gsb/jude-1.html"
+    "url": "https://www.biblestudytools.com/commentaries/geneva-study-bible/"
   },
   {
     "id": "flavel",
@@ -52,7 +52,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
     "bio": "Nonconformist minister in Chester celebrated for warm, Christ-centered, practical verse-by-verse exposition.",
-    "url": "https://ccel.org/ccel/henry/mhc6/mhc6.Jude.html"
+    "url": "https://ccel.org/ccel/henry"
   },
   {
     "id": "burkitt",
@@ -74,7 +74,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
     "bio": "London Baptist theologian and renowned rabbinic, Hebrew, and Aramaic scholar who brings rich Second Temple and Old Testament background to every verse of Scripture.",
-    "url": "https://www.studylight.org/commentaries/eng/geb/jude-1.html"
+    "url": "https://ccel.org/ccel/gill"
   },
   {
     "id": "spurgeon",
@@ -85,7 +85,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Full Text",
     "bio": "Pastor of the Metropolitan Tabernacle in London whose magnum opus The Treasury of David—a verse-by-verse exposition of all 150 Psalms—combines doctrinal rigor with pastoral warmth.",
-    "url": "https://www.spurgeon.org/resource-library/scripture-index/"
+    "url": "https://www.spurgeon.org/sermons/scripture"
   },
   {
     "id": "maclaren",
@@ -129,7 +129,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Greek Notes",
     "bio": "Professor of New Testament Interpretation at Southern Seminary and author of A Grammar of the Greek New Testament.",
-    "url": "https://www.studylight.org/commentaries/eng/rwp/jude-1.html"
+    "url": "https://ccel.org/ccel/robertson_at"
   },
   {
     "id": "trapp",
@@ -151,7 +151,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Commentary",
     "bio": "Poole explains difficult phrases and weighs competing interpretations. Fellow ministers completed the English annotations after his death.",
-    "url": "https://mysword.info/download-mysword/commentaries"
+    "url": "https://biblehub.com/commentaries/poole/"
   },
   {
     "id": "wesley",
@@ -162,7 +162,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Commentary",
     "bio": "The Methodist preacher wrote brief notes for ordinary readers, often explaining a single phrase and its bearing on Christian conduct.",
-    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Wesley"
+    "url": "https://ccel.org/ccel/wesley"
   },
   {
     "id": "clarke",
@@ -173,7 +173,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Commentary",
     "bio": "An Irish Methodist minister and biblical scholar, Clarke explores ancient customs, manuscript readings and the meanings of Hebrew and Greek words.",
-    "url": "https://mysword.info/download-mysword/commentaries"
+    "url": "https://ccel.org/ccel/clarke"
   },
   {
     "id": "haldane",
@@ -195,7 +195,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Commentary",
     "bio": "A professor at Princeton Theological Seminary, Hodge traces Paul’s arguments and their doctrinal implications. His notes on 2 Corinthians cover whole chapters.",
-    "url": "https://www.theword-commentary-modules.com/hodge-commentary-on-on-romans-ephesians-and-first-corinthians/"
+    "url": "https://ccel.org/ccel/hodge"
   },
   {
     "id": "barnes",
@@ -206,7 +206,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Commentary",
     "bio": "An American Presbyterian pastor, Barnes wrote accessible New Testament notes for teachers and families. The collected Old Testament notes include work by other commentators.",
-    "url": "https://mysword.info/download-mysword/commentaries"
+    "url": "https://ccel.org/ccel/barnes"
   },
   {
     "id": "ryle",
@@ -217,7 +217,7 @@
     "license": "public_domain",
     "badge": "Public Domain · Passage Notes",
     "bio": "The first bishop of Liverpool wrote these reflections on Gospel passages for family reading and private devotion.",
-    "url": "https://www.gracegems.org/Ryle/Matthew.htm"
+    "url": "https://ccel.org/ccel/ryle"
   },
   {
     "id": "carson",
@@ -228,7 +228,7 @@
     "license": "external_link",
     "badge": "Curated External Resource",
     "bio": "Emeritus Professor of New Testament at Trinity Evangelical Divinity School and co-founder of The Gospel Coalition. Linked externally to respect copyright.",
-    "url": "https://www.thegospelcoalition.org/scripture/jude/"
+    "url": "https://www.thegospelcoalition.org/commentary/"
   },
   {
     "id": "sproul",
@@ -239,7 +239,7 @@
     "license": "external_link",
     "badge": "Curated External Resource",
     "bio": "Founder of Ligonier Ministries and longtime champion of Reformed theology and the holiness of God. Linked externally to respect copyright.",
-    "url": "https://www.ligonier.org/learn/scripture/jude"
+    "url": "https://learn.ligonier.org/scripture"
   },
   {
     "id": "mcgee",
@@ -250,7 +250,7 @@
     "license": "external_link",
     "badge": "Curated External Resource",
     "bio": "Beloved Presbyterian pastor and founder of Thru the Bible, known for plain-spoken, verse-by-verse exposition of the entire Bible. Linked externally to respect copyright.",
-    "url": "https://ttb.org/programs/the-5-year-study/study-contents/jude"
+    "url": "https://ttb.org/"
   },
   {
     "id": "schaeffer",
@@ -260,7 +260,7 @@
     "work": "L'Abri Fellowship · The Great Evangelical Disaster",
     "license": "external_link",
     "badge": "Curated External Resource",
-    "bio": "Co-founder of L'Abri Fellowship whose writings on contending for historic biblical truth in an age of doctrinal compromise resonate deeply with Jude. Linked externally to respect copyright.",
-    "url": "https://www.labri.org/"
+    "bio": "Co-founder of L'Abri Fellowship whose writings on contending for historic biblical truth in an age of doctrinal compromise resonate across Scripture. Linked externally to respect copyright.",
+    "url": "https://labri.org/"
   }
 ]
