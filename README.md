@@ -8,7 +8,7 @@ Includes complete verse-by-verse studies for **The Epistle of Jude (vv. 1–25)*
 
 ## English translations
 
-Choose WEB, BSB, or KJV in the library or above a passage. The reader remembers the choice locally. Shared links such as [Jude 5 in the BSB](https://www.biblemarrow.org/jude/?version=BSB#v5) open in the specified translation. The default is WEB. Notes and original-language tools are shared across translations. External Bible Gateway references use WEB.
+Choose BSB, KJV, or WEB in the library or above a passage. The reader remembers the choice locally. Shared links such as [Jude 5 in the BSB](https://www.biblemarrow.org/jude/?version=BSB#v5) open in the specified translation. The default is BSB. Notes and original-language tools are shared across translations. External Bible Gateway references use WEB.
 
 Each verse stores three required fields, keyed by book and verse number.
 
@@ -22,8 +22,9 @@ Each verse stores three required fields, keyed by book and verse number.
 - **Markdown Commentary Authoring:** Write verse-by-verse exposition in clean `commentary.md` files (`## v18 :: spurgeon`) supporting paragraphs, blockquotes, lists, bold/italic/code, and auto-linked Scripture references.
 - **Word-by-Word Interactive Greek Interlinear:** Stacked Koine Greek tokens (`surface`, `gloss`, `morph`) that open the slide-over **Original-Language Lexicon Drawer** on click, alongside clickable Greek (`G...`), Hebrew (`H...`), and Biblical Aramaic (`H...`) Strong's pills.
 - **Reading and study**
-  - Press `/` in the library to search verses, commentary, or words. Use the arrow keys and Enter to open a result.
-  - Select **Study verse** to reveal the Greek, word studies, references, and commentary. **Study settings** lets you expand all notes or hide individual study tools.
+  - Continuous chapter reading with inline verse numbers; select any verse to open the slide-over Verse Study drawer with Greek, interlinear, word studies, cross-references, and commentary.
+  - Press `/` to search verses, commentary, or words. Use the arrow keys and Enter to open a result.
+  - **Study settings** lets you toggle individual study tools (Greek text, interlinear, word studies, and cross-references) inside the drawer.
   - Piccalilli `.flow` vertical rhythm, fluid `clamp()` type scale, `Newsreader` + `Gentium Plus` (Greek) + `Frank Ruhl Libre` (Hebrew/Aramaic) + `Inter` + `JetBrains Mono`.
   - Reading progress bar, sidebar outline & verse-grid scrollspy, `j` / `k` keyboard navigation, per-verse **Copy** & **Link** buttons, light/dark themes, and print-friendly study-sheet CSS.
 - **Copyright-Respectful Commentator Model:**

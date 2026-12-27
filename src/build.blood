@@ -242,12 +242,21 @@ See **Phlm 1:1** and *Rom 8:28*.
 
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
         assert jude_page.contains("il-token il-linked")
-        assert jude_page.contains("Study verse 3")
+        assert !jude_page.contains("Study verse 3")
+        assert !jude_page.contains("data-view=\"verse\"")
+        assert jude_page.contains("class=\"chapter-vnum\"")
+        assert jude_page.contains("id=\"study-drawer\"")
+        assert jude_page.contains("class=\"pericope-group flow\"")
         assert jude_page.contains("Sample Berean text")
         assert jude_page.contains("Sample King James text")
+        assert jude_page.contains("data-web=\"Contend earnestly for the faith.\"")
         assert jude_page.contains("Jude Commentary — Bible Marrow")
         assert jude_page.contains("ScholarlyArticle")
         assert jude_page.contains("og:image")
+        let lex_page = std.sys.Fs.read_text("dist/lexicon/index.html")?
+        assert lex_page.contains("id=\"G1864\"")
+        assert lex_page.contains("class=\"lex-card flow lang-greek\" id=\"G1864\"")
+        assert lex_page.contains("hidden>")
         let index = std.sys.Fs.read_text("dist/data/search-index.json")?
         assert index.contains("Sample Berean text")
         assert index.contains("Sample King James text")

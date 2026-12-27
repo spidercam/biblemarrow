@@ -107,7 +107,7 @@ priv fn render_head(meta: PageMeta) -> str {
     if !meta.json_ld.is_empty() {
         out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
     }
-    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') === 'dark' ? 'dark' : 'light' } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
+    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') === 'dark' ? 'dark' : 'light'; } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
     out
 }
 
@@ -131,7 +131,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
     out.push("        <svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"7\"/><path d=\"m16 16 5 5\"/></svg>\n")
     out.push("      </button>\n")
     out.push("      <button class=\"icon-btn\" id=\"theme-toggle\" type=\"button\" title=\"Toggle light/dark reading theme\" aria-label=\"Toggle theme\">\n")
-    out.push("        <span class=\"theme-icon\"><svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z\"/></svg></span>\n")
+    out.push("        <span class=\"theme-icon\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path class=\"theme-light-only\" d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/><g class=\"theme-dark-only\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4\"/></g></svg></span>\n")
     out.push("      </button>\n")
     out.push("    </div>\n")
     out.push("  </div>\n")
@@ -140,12 +140,12 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
 }
 
 priv fn render_footer(root: str) -> str {
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://ebible.org/eng-web/\">World English Bible</a>, <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, and <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply).\n    </div>\n  </div>\n</footer>\n<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses, commentaries, Greek/Hebrew, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
+    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>.\n    </div>\n  </div>\n</footer>\n<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses, commentaries, Greek/Hebrew, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}assets/app.js\" defer></script>\n</body>\n</html>\n"
 }
 
 priv fn translation_picker() -> str {
     let out = "<div class=\"translation\" hidden>\n"
-    out.push("  <span id=\"version-name\" aria-live=\"polite\">World English Bible</span>\n")
+    out.push("  <span id=\"version-name\" aria-live=\"polite\">Berean Standard Bible</span>\n")
     out.push("  <div role=\"group\" aria-label=\"English translation\">\n")
     for code in english_versions() {
         out.push("    <button type=\"button\" data-version=\"${code}\">${code}</button>\n")
@@ -157,7 +157,7 @@ priv fn translation_picker() -> str {
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
     let book_list = format_book_list(books)
-    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Koine Greek interlinear, Greek, Hebrew, and Aramaic lexicon, and WEB, BSB, and KJV Scripture."
+    let home_desc = "Verse-by-verse Reformed Bible commentary on ${book_list} with Koine Greek interlinear, Greek, Hebrew, and Aramaic lexicon, and BSB, KJV, and WEB Scripture."
     let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
     let out = render_head(PageMeta {
         title: "Bible Marrow — Reformed Verse-by-Verse Bible Commentary"
@@ -212,7 +212,7 @@ pub fn render_book(
     lexicon: Vec<LexiconEntry>,
 ) -> str {
     let book_title = "${book.short_title} Commentary — Bible Marrow"
-    let book_desc = "${book.theme} Verse-by-verse Reformed commentary on ${book.title} with Koine Greek interlinear, word studies, and WEB, BSB, and KJV text."
+    let book_desc = "${book.theme} Verse-by-verse Reformed commentary on ${book.title} with Koine Greek interlinear, word studies, and BSB, KJV, and WEB text."
     let book_url = "${SITE_ORIGIN}/${book.slug}/"
     let book_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ScholarlyArticle\",\"headline\":${json_quote(book_title)},\"description\":${json_quote(book_desc)},\"url\":${json_quote(book_url)},\"image\":\"${SITE_ORIGIN}/og-image.png\",\"inLanguage\":[\"en\",\"grc\"],\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":${json_quote(book.short_title)},\"item\":${json_quote(book_url)}}]}]}"
     let out = render_head(PageMeta {
@@ -246,7 +246,6 @@ pub fn render_book(
     out.push("      </ol>\n")
     out.push("</details>\n")
     out.push("<details open class=\"sidebar-section\"><summary>Study settings</summary>\n")
-    out.push("      <button type=\"button\" id=\"expand-notes\">Expand all verse notes</button>\n")
     out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-greek\" checked> <span>Greek text</span></label>\n")
     out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-interlinear\" checked> <span>Interlinear</span></label>\n")
     out.push("      <label class=\"toggle-row\"><input type=\"checkbox\" id=\"toggle-strongs\" checked> <span>Word studies</span></label>\n")
@@ -264,13 +263,15 @@ pub fn render_book(
     out.push("</details>\n")
     out.push("<details class=\"sidebar-section\"><summary>Find in book</summary>\n")
     out.push("      <input aria-label=\"Filter verses\" id=\"verse-quick-jump\" class=\"sidebar-input\" type=\"search\" placeholder=\"Filter by verse or phrase\" autocomplete=\"off\">\n")
-    out.push("      <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> next/prev verse · <kbd>Esc</kbd> close</div>\n")
+    out.push("      <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> next/prev verse · <kbd>Enter</kbd> study · <kbd>Esc</kbd> close</div>\n")
     out.push("</details>\n")
     out.push("  </aside>\n")
 
-    // Main verse-by-verse study column
+    // Main chapter study column
     out.push("  <main id=\"main-content\" class=\"study-main flow\">\n")
+    out.push("    <div class=\"reader-bar\">\n")
     out.push(translation_picker())
+    out.push("    </div>\n")
     out.push("    <header class=\"book-header flow\">\n")
     out.push("      <div class=\"book-kicker\">${escape_html(book.testament)} · ${book.verse_count} verses</div>\n")
     out.push("      <h1>${escape_html(book.title)}</h1>\n")
@@ -284,26 +285,23 @@ pub fn render_book(
     out.push("      </div></details>\n")
     out.push("    </header>\n")
 
+    out.push("    <p class=\"chapter-hint\">Select any verse to open Greek, word studies, and commentary.</p>\n")
     out.push("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
     for v in book.verses {
         if v.section != last_section {
-            out.push("    <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
+            if !last_section.is_empty() {
+                out.push("      </div>\n    </section>\n")
+            }
+            out.push("    <section class=\"pericope-group flow\" data-section=\"${escape_html(v.section)}\">\n")
+            out.push("      <h2 class=\"pericope-heading\">${escape_html(v.section)}</h2>\n")
+            out.push("      <div class=\"pericope-verses flow\">\n")
             last_section = v.section.clone()
         }
         let ref_label = "${book.short_title} 1:${v.verse}"
-        out.push("    <article class=\"verse-card flow\" id=\"v${v.verse}\" data-verse=\"${v.verse}\" data-section=\"${escape_html(v.section)}\" data-ref=\"${escape_html(ref_label)}\">\n")
-        out.push("      <div class=\"verse-top\">\n")
-        out.push("        <div class=\"verse-badge-col\">\n")
-        out.push("          <a class=\"verse-ref-badge\" href=\"#v${v.verse}\">${escape_html(ref_label)}</a>\n")
-        out.push("          <div class=\"verse-actions\">\n")
-        out.push("            <button type=\"button\" class=\"verse-act-btn\" data-copy-verse=\"${v.verse}\" title=\"Copy verse text\">Copy</button>\n")
-        out.push("            <button type=\"button\" class=\"verse-act-btn\" data-copy-link=\"v${v.verse}\" title=\"Copy permalink\">Link</button>\n")
-        out.push("          </div>\n")
-        out.push("        </div>\n")
-        out.push("        <div class=\"verse-text-col flow\">\n")
-        out.push("          <p class=\"scripture-text\" data-bsb=\"${escape_html(v.bsb)}\" data-kjv=\"${escape_html(v.kjv)}\">${escape_html(v.text)}</p>\n")
-        out.push("</div></div>\n<details class=\"notes flow\"><summary>Study verse ${v.verse}</summary>\n<p class=\"greek-line\" lang=\"grc\">${escape_html(v.greek)}</p>\n")
+        out.push("    <article class=\"verse-card\" id=\"v${v.verse}\" data-verse=\"${v.verse}\" data-section=\"${escape_html(v.section)}\" data-ref=\"${escape_html(ref_label)}\">\n")
+        out.push("      <button type=\"button\" class=\"chapter-vnum\" data-study-verse=\"${v.verse}\" aria-label=\"Study ${escape_html(ref_label)}\">${v.verse}</button><p class=\"scripture-text\" data-kjv=\"${escape_html(v.kjv)}\" data-web=\"${escape_html(v.text)}\">${escape_html(v.bsb)}</p>\n")
+        out.push("      <div class=\"notes flow\" hidden>\n<p class=\"greek-line\" lang=\"grc\">${escape_html(v.greek)}</p>\n")
         // Word-by-Word Interactive Interlinear Ribbon
         if !v.interlinear.is_empty() {
             out.push("      <div class=\"interlinear-strip\" aria-label=\"Word-by-word Greek interlinear\">\n")
@@ -380,11 +378,32 @@ pub fn render_book(
             out.push("      </div>\n")
         }
 
-        out.push("    </details></article>\n")
+        out.push("      </div>\n    </article>\n")
+    }
+    if !last_section.is_empty() {
+        out.push("      </div>\n    </section>\n")
     }
 
     out.push("  </main>\n")
     out.push("</div>\n")
+
+    // Interactive Verse Study Drawer (used in Chapter View)
+    out.push("<dialog aria-label=\"Verse study\" class=\"study-drawer\" id=\"study-drawer\">\n")
+    out.push("  <div class=\"study-drawer-header\">\n")
+    out.push("    <div class=\"study-drawer-title\">\n")
+    out.push("      <strong id=\"sd-ref\"></strong>\n")
+    out.push("      <span id=\"sd-section\"></span>\n")
+    out.push("    </div>\n")
+    out.push("    <div class=\"study-drawer-controls\">\n")
+    out.push("      <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\">&lsaquo;</button>\n")
+    out.push("      <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\">&rsaquo;</button>\n")
+    out.push("      <button type=\"button\" class=\"verse-act-btn\" id=\"sd-copy\" title=\"Copy verse text\">Copy</button>\n")
+    out.push("      <button type=\"button\" class=\"verse-act-btn\" id=\"sd-link\" title=\"Copy permalink\">Link</button>\n")
+    out.push("      <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" aria-label=\"Close verse study\">&times;</button>\n")
+    out.push("    </div>\n")
+    out.push("  </div>\n")
+    out.push("  <div class=\"study-drawer-body flow\" id=\"sd-body\"></div>\n")
+    out.push("</dialog>\n")
 
     // Interactive Lexicon Drawer
     out.push("<dialog aria-label=\"Word study\" class=\"lex-drawer\" id=\"lex-drawer\">\n")
@@ -435,24 +454,28 @@ pub fn render_lexicon(books: Vec<Book>, local_slugs: Vec<str>, lexicon: Vec<Lexi
     out.push("  <header class=\"page-header flow\">\n")
     out.push("    <div class=\"hero-eyebrow\">Original-Language Study Tools</div>\n")
     out.push("    <h1>Greek, Hebrew &amp; Aramaic Lexicon</h1>\n")
-    out.push("    <p class=\"hero-lead\">Look up a word, its meaning, or its Strong’s number.</p>\n")
+    out.push("    <p class=\"hero-lead\">Search by word, English gloss, transliteration, or Strong’s number.</p>\n")
     out.push("    <div class=\"workbench-controls\">\n")
+    out.push("      <div class=\"lex-search-wrap\">\n")
+    out.push("        <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
+    out.push("        <input aria-label=\"Search lexicon\" id=\"lex-search\" class=\"finder-input lex-search-input\" type=\"search\" placeholder=\"Search Strong’s (G1677, H4317), Greek/Hebrew word, transliteration, or gloss…\" autocomplete=\"off\" autofocus>\n")
+    out.push("      </div>\n")
     out.push("      <div class=\"filter-pills\" id=\"lang-filters\">\n")
     out.push("        <button type=\"button\" class=\"filter-pill active\" data-lang=\"all\">All Languages</button>\n")
     out.push("        <button type=\"button\" class=\"filter-pill\" data-lang=\"Greek\">Koine Greek</button>\n")
     out.push("        <button type=\"button\" class=\"filter-pill\" data-lang=\"Hebrew\">Biblical Hebrew</button>\n")
     out.push("        <button type=\"button\" class=\"filter-pill\" data-lang=\"Aramaic\">Biblical Aramaic</button>\n")
     out.push("      </div>\n")
-    out.push("      <input aria-label=\"Filter lexicon\" id=\"lex-search\" class=\"sidebar-input lex-search-input\" type=\"search\" placeholder=\"Filter by Strong's (G1677, H4317), transliteration, or gloss...\" autocomplete=\"off\">\n")
     out.push("    </div>\n")
     out.push("  </header>\n")
 
+    out.push("<p id=\"lex-hint\" class=\"lex-hint\">Enter a Strong’s number (such as <a href=\"#G2842\">G2842</a> or <a href=\"#H4317\">H4317</a>), transliteration, or English meaning to look up an entry.</p>\n")
     out.push("<p id=\"lex-status\" role=\"status\" hidden>No matching entries. Try another language or search term.</p>\n")
     out.push("  <section class=\"lex-grid\" id=\"lex-grid\">\n")
     for entry in lexicon {
         let cls = lang_class(entry.language)
         let dir_attr = if entry.language == "Greek" { "ltr" } else { "rtl" }
-        out.push("    <article class=\"lex-card flow ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\">\n")
+        out.push("    <article class=\"lex-card flow ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\" hidden>\n")
         out.push("      <div class=\"lex-card-head\">\n")
         out.push("        <span class=\"lex-badge ${cls}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</span>\n")
         out.push("        <span class=\"lex-pos\">${escape_html(entry.pos)}</span>\n")

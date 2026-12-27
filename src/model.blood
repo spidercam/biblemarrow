@@ -119,7 +119,7 @@ pub struct BuildStats {
 }
 
 pub fn english_versions() -> Vec<str> {
-    ["WEB", "BSB", "KJV"]
+    ["BSB", "KJV", "WEB"]
 }
 
 pub fn verse_text(v: Verse, version: str) -> str {

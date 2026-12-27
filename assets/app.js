@@ -1,20 +1,23 @@
 (function () {
   const ROOT = window.BIBLEMARROW_ROOT || "";
 
+  const html = document.documentElement;
   const translations = new Map([
-    ["WEB", "World English Bible"],
     ["BSB", "Berean Standard Bible"],
     ["KJV", "King James Version"],
+    ["WEB", "World English Bible"],
   ]);
   const picker = document.querySelector(".translation");
-  const requested = new URLSearchParams(location.search).get("version")?.toUpperCase();
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("version")?.toUpperCase();
   let saved;
   try { saved = localStorage.getItem("biblemarrow-version"); } catch { /* Storage disabled */ }
-  let version = translations.has(requested) ? requested : translations.has(saved) ? saved : "WEB";
+  let version = translations.has(requested) ? requested : translations.has(saved) ? saved : "BSB";
 
+  let onVersionChange = null;
   if (picker) {
     const passages = Array.from(document.querySelectorAll(".scripture-text"));
-    for (const passage of passages) passage.dataset.web = passage.textContent;
+    for (const passage of passages) passage.dataset.bsb = passage.textContent;
 
     function showVersion() {
       document.getElementById("version-name").textContent = translations.get(version);
@@ -25,6 +28,7 @@
         button.setAttribute("aria-pressed", String(code === version));
       }
       for (const passage of passages) passage.textContent = passage.dataset[version.toLowerCase()];
+      if (onVersionChange) onVersionChange();
     }
 
     showVersion();
@@ -32,7 +36,8 @@
     picker.addEventListener("click", event => {
       const selected = event.target.closest("button[data-version]");
       if (!selected) return;
-      const bottom = picker.getBoundingClientRect().bottom;
+      const bar = picker.closest(".reader-bar") || picker;
+      const bottom = bar.getBoundingClientRect().bottom;
       const anchor = passages.find(p => p.getBoundingClientRect().bottom > bottom);
       const top = anchor?.getBoundingClientRect().top;
       version = selected.dataset.version;
@@ -49,7 +54,6 @@
   }
 
   // Theme toggle
-  const html = document.documentElement;
   document.querySelector(".nav-link.active")?.setAttribute("aria-current", "page");
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
@@ -442,18 +446,6 @@
   if (verseCards.length) {
     const tools = document.getElementById("tools");
     const status = document.getElementById("verse-status");
-    const expand = document.getElementById("expand-notes");
-    const notes = Array.from(document.querySelectorAll(".notes"));
-    function updateExpandLabel() {
-      expand.textContent = notes.every(n => n.open) ? "Collapse all verse notes" : "Expand all verse notes";
-    }
-    notes.forEach(n => n.addEventListener("toggle", updateExpandLabel));
-    expand.addEventListener("click", () => {
-      const open = !notes.every(n => n.open);
-      const top = activeCard?.getBoundingClientRect().top;
-      notes.forEach(n => { n.open = open; });
-      if (activeCard && scrollY > 0) scrollBy(0, activeCard.getBoundingClientRect().top - top);
-    });
     let activeCard;
     let visible = verseCards;
     const closeTools = () => tools.setAttribute("aria-expanded", "false");
@@ -476,51 +468,165 @@
       const numMatch = q.match(/^(?:[a-z]+\s+)?(?:(?:v\.?\s*)|(?:1:))?(\d+)(?:\s*-\s*(\d+))?$/);
       const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
       visible = verseCards.filter(card => {
-        const details = card.querySelector(".notes");
         if (!q) {
           card.hidden = false;
-          if (details && details.dataset.searchOpened === "true") {
-            details.open = false;
-            delete details.dataset.searchOpened;
-          }
           return true;
         }
         let match = false;
-        let notesOnly = false;
         if (numMatch) {
           const v = Number(card.dataset.verse);
           const start = Number(numMatch[1]);
           const end = numMatch[2] ? Math.max(start, Number(numMatch[2])) : start;
           match = v >= start && v <= end;
         } else {
-          const { scripture, combined } = getCardSearchParts(card);
+          const { combined } = getCardSearchParts(card);
           match = tokens.every((t) => combined.includes(t));
-          if (match) {
-            const inScripture = tokens.every((t) => scripture.includes(t));
-            notesOnly = !inScripture;
-          }
         }
         card.hidden = !match;
-        if (details) {
-          if (match && notesOnly) {
-            if (!details.open) {
-              details.open = true;
-              details.dataset.searchOpened = "true";
-            }
-          } else if (details.dataset.searchOpened === "true") {
-            details.open = false;
-            delete details.dataset.searchOpened;
-          }
-        }
         return match;
       });
       const sections = new Set(visible.map(card => card.dataset.section));
-      document.querySelectorAll(".pericope-heading").forEach(heading => {
-        heading.hidden = !sections.has(heading.textContent);
+      document.querySelectorAll(".pericope-group").forEach(group => {
+        group.hidden = !sections.has(group.dataset.section);
       });
       status.hidden = !q;
       status.textContent = visible.length ? `${visible.length} matching ${visible.length === 1 ? "verse" : "verses"}` : "No matching verses. Try another word or verse number.";
       updatePosition();
+    }
+
+    // Chapter View & Verse Study Drawer
+    const studyMain = document.querySelector(".study-main");
+    const studyDrawer = document.getElementById("study-drawer");
+    const sdRef = document.getElementById("sd-ref");
+    const sdSection = document.getElementById("sd-section");
+    const sdBody = document.getElementById("sd-body");
+    const sdPrev = document.getElementById("sd-prev");
+    const sdNext = document.getElementById("sd-next");
+    const sdCopy = document.getElementById("sd-copy");
+    const sdLink = document.getElementById("sd-link");
+    const sdClose = document.getElementById("sd-close");
+    let drawerCard = null;
+
+    function setChapterActive(card) {
+      verseCards.forEach(c => c.classList.toggle("chapter-active", c === card));
+    }
+
+    function openStudyDrawer(card, { focusId = null, updateHash = true } = {}) {
+      if (!studyDrawer || !card) return;
+      drawerCard = card;
+      activeCard = card;
+      setChapterActive(card);
+      setActiveVerse(card.dataset.verse || "", card.dataset.section || "");
+      if (updateHash && card.id) {
+        history.replaceState(null, "", "#" + card.id);
+      }
+
+      sdRef.textContent = card.dataset.ref || "";
+      sdSection.textContent = card.dataset.section || "";
+      const idx = visible.indexOf(card);
+      sdPrev.disabled = idx <= 0;
+      sdNext.disabled = idx < 0 || idx >= visible.length - 1;
+
+      sdBody.innerHTML = "";
+      const scriptureP = document.createElement("p");
+      scriptureP.className = "sd-scripture";
+      scriptureP.textContent = (card.querySelector(".scripture-text")?.textContent || "").trim();
+      sdBody.appendChild(scriptureP);
+
+      const notesEl = card.querySelector(".notes");
+      if (notesEl) {
+        for (const child of notesEl.children) {
+          const clone = child.cloneNode(true);
+          clone.querySelectorAll?.("[id]").forEach((el) => {
+            el.dataset.commentaryId = el.id;
+            el.removeAttribute("id");
+          });
+          if (clone.id) {
+            clone.dataset.commentaryId = clone.id;
+            clone.removeAttribute("id");
+          }
+          sdBody.appendChild(clone);
+        }
+      }
+
+      if (!studyDrawer.open) studyDrawer.showModal();
+      if (focusId) {
+        const targetNote = sdBody.querySelector(`[data-commentary-id="${CSS.escape(focusId)}"]`);
+        if (targetNote) {
+          targetNote.scrollIntoView({ block: "start" });
+        } else {
+          sdBody.scrollTop = 0;
+        }
+      } else {
+        sdBody.scrollTop = 0;
+      }
+    }
+
+    onVersionChange = () => {
+      if (studyDrawer?.open && drawerCard) {
+        const p = sdBody.querySelector(".sd-scripture");
+        if (p) p.textContent = (drawerCard.querySelector(".scripture-text")?.textContent || "").trim();
+      }
+    };
+
+    function stepStudyDrawer(delta) {
+      if (!drawerCard) return;
+      const next = visible[visible.indexOf(drawerCard) + delta];
+      if (!next) return;
+      next.scrollIntoView({ block: "nearest" });
+      openStudyDrawer(next);
+    }
+
+    if (studyDrawer) {
+      sdPrev.addEventListener("click", () => stepStudyDrawer(-1));
+      sdNext.addEventListener("click", () => stepStudyDrawer(1));
+      sdClose.addEventListener("click", () => studyDrawer.close());
+      sdCopy.addEventListener("click", async () => {
+        if (!drawerCard) return;
+        const ref = drawerCard.dataset.ref || "";
+        const text = (drawerCard.querySelector(".scripture-text")?.textContent || "").trim();
+        await copyText(`${ref} — "${text}" (${version})`, sdCopy);
+      });
+      sdLink.addEventListener("click", async () => {
+        if (!drawerCard) return;
+        const url = new URL(`${window.location.origin}${window.location.pathname}`);
+        url.searchParams.set("version", version);
+        url.hash = drawerCard.id;
+        await copyText(url.href, sdLink);
+      });
+      studyDrawer.addEventListener("click", (e) => {
+        if (e.clientX < studyDrawer.getBoundingClientRect().left && e.target === studyDrawer) {
+          studyDrawer.close();
+          return;
+        }
+        const link = e.target.closest("a");
+        if (!link) return;
+        const href = link.getAttribute("href") || "";
+        if (href.startsWith("#v")) {
+          const target = document.getElementById(href.slice(1));
+          if (target?.classList.contains("verse-card")) {
+            e.preventDefault();
+            if (target.hidden) {
+              quickJump.value = "";
+              filterBook();
+            }
+            target.scrollIntoView({ block: "nearest" });
+            openStudyDrawer(target);
+            return;
+          }
+        }
+        studyDrawer.close();
+      });
+    }
+
+    if (studyMain) {
+      studyMain.addEventListener("click", (e) => {
+        const sel = window.getSelection();
+        if (sel && !sel.isCollapsed && sel.toString().trim()) return;
+        const card = e.target.closest(".verse-card");
+        if (!card) return;
+        openStudyDrawer(card);
+      });
     }
 
     quickJump.addEventListener("input", filterBook);
@@ -543,6 +649,9 @@
         quickJump.value = "";
         filterBook();
         target.scrollIntoView();
+      }
+      if (target?.classList.contains("verse-card")) {
+        setChapterActive(target);
       }
     });
 
@@ -574,11 +683,27 @@
     filterBook();
     const note = document.querySelector(".commentary-item:target");
     if (note) {
-      note.closest("details").open = true;
-      note.scrollIntoView();
+      const card = note.closest(".verse-card");
+      if (card) {
+        card.scrollIntoView({ block: "center" });
+        openStudyDrawer(card, { focusId: note.id, updateHash: false });
+      }
     }
 
     document.addEventListener("keydown", e => {
+      const lexOpen = document.getElementById("lex-drawer")?.open;
+      const searchOpen = document.getElementById("search-modal")?.open;
+      if (studyDrawer?.open && !lexOpen && !searchOpen) {
+        if (e.target.matches("input,textarea,select") || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === "j" || e.key === "ArrowRight") {
+          e.preventDefault();
+          stepStudyDrawer(1);
+        } else if (e.key === "k" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          stepStudyDrawer(-1);
+        }
+        return;
+      }
       if (document.querySelector("dialog[open]")) return;
       if (e.key === "Escape" && tools.getAttribute("aria-expanded") === "true") {
         closeTools();
@@ -591,29 +716,14 @@
         if (next) {
           closeTools();
           history.replaceState(null, "", "#" + next.id);
-          next.scrollIntoView();
+          next.scrollIntoView({ block: "center" });
           activeCard = next;
           setActiveVerse(next.dataset.verse, next.dataset.section);
+          setChapterActive(next);
         }
-      }
-    });
-
-    // Copy Verse & Copy Permalink buttons
-    document.addEventListener("click", async (e) => {
-      const copyVerseBtn = e.target.closest("[data-copy-verse]");
-      if (copyVerseBtn) {
-        const card = copyVerseBtn.closest(".verse-card");
-        if (!card) return;
-        const ref = card.dataset.ref || "";
-        const text = (card.querySelector(".scripture-text")?.textContent || "").trim();
-        await copyText(`${ref} — "${text}" (${version})`, copyVerseBtn);
-        return;
-      }
-      const copyLinkBtn = e.target.closest("[data-copy-link]");
-      if (copyLinkBtn) {
-        const anchor = copyLinkBtn.dataset.copyLink;
-        const url = `${window.location.origin}${window.location.pathname}?version=${version}#${anchor}`;
-        await copyText(url, copyLinkBtn);
+      } else if (e.key === "Enter" && activeCard && !e.target.closest("a,button,summary")) {
+        e.preventDefault();
+        openStudyDrawer(activeCard);
       }
     });
   }
@@ -714,30 +824,62 @@
     });
   }
 
-  // Lexicon Workbench filtering
+  // Lexicon search-only lookup
   const langFilters = document.getElementById("lang-filters");
   const lexSearch = document.getElementById("lex-search");
+  const lexHint = document.getElementById("lex-hint");
+  const lexStatus = document.getElementById("lex-status");
   if (langFilters && lexSearch) {
+    const lexCards = Array.from(document.querySelectorAll(".lex-card"));
     let activeLang = "all";
-    function applyLexFilter() {
+
+    function applyLexSearch() {
       const q = lexSearch.value.trim().toLowerCase();
-      document.querySelectorAll(".lex-card").forEach((card) => {
+      const hashId = decodeURIComponent(location.hash.replace(/^#/, "")).trim();
+      let shown = 0;
+
+      if (!q) {
+        const targetId = hashId.toLowerCase();
+        lexCards.forEach((card) => {
+          const match = Boolean(targetId) && card.id.toLowerCase() === targetId;
+          card.hidden = !match;
+          if (match) shown++;
+        });
+        if (lexHint) lexHint.hidden = shown > 0;
+        if (lexStatus) lexStatus.hidden = true;
+        return;
+      }
+
+      const tokens = q.split(/\s+/).filter(Boolean);
+      lexCards.forEach((card) => {
         const langOk = activeLang === "all" || card.dataset.lang === activeLang;
-        const textOk = !q || (card.dataset.search || "").toLowerCase().includes(q) || card.textContent.toLowerCase().includes(q);
-        card.hidden = !(langOk && textOk);
+        const hay = `${card.dataset.search || ""} ${card.textContent || ""}`.toLowerCase();
+        const textOk = tokens.every((t) => hay.includes(t));
+        const match = langOk && textOk;
+        card.hidden = !match;
+        if (match) shown++;
       });
-      document.getElementById("lex-status").hidden = !!document.querySelector(".lex-card:not([hidden])");
+      if (lexHint) lexHint.hidden = true;
+      if (lexStatus) lexStatus.hidden = shown > 0;
     }
+
     langFilters.addEventListener("click", (e) => {
       const btn = e.target.closest(".filter-pill");
       if (!btn) return;
       langFilters.querySelectorAll(".filter-pill").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       activeLang = btn.dataset.lang;
-      applyLexFilter();
+      applyLexSearch();
+      if (!lexSearch.value.trim()) lexSearch.focus();
     });
-    lexSearch.addEventListener("input", applyLexFilter);
-    applyLexFilter();
+    lexSearch.addEventListener("input", applyLexSearch);
+    window.addEventListener("hashchange", () => {
+      if (location.hash) {
+        lexSearch.value = "";
+        applyLexSearch();
+      }
+    });
+    applyLexSearch();
   }
 
   function escapeHtml(str) {

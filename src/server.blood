@@ -62,7 +62,7 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
         if rid == 1 {
             let q = query_param(req.query(), "q=")
             let requested = query_param(req.query(), "version=")
-            let version = if biblemarrow.english_versions().contains(requested) { requested } else { "WEB" }
+            let version = if biblemarrow.english_versions().contains(requested) { requested } else { "BSB" }
             let .Some(results) = (try {
                 let db = bsqlite.Database.open("dist/data/search.db")?
                 defer bsqlite.Database.close(move db)
