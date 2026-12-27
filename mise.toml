@@ -18,7 +18,7 @@ description = "Verify external commentator links are live and show expected cont
 run = "python3 scripts/check-external-links.py"
 
 [tasks.ci]
-description = "Run full verification suite (test, check, lint, build)"
+description = "Run Blood tests, checks and the release build"
 run = "blood test && blood check && blood lint && blood run --release"
 
 [tasks.clean]
@@ -41,3 +41,10 @@ run = "blood run biblemarrow.server.main"
 [tasks.install-blood]
 description = "Install the Blood compiler toolchain into ~/.blood"
 run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/install/install.sh | sh"
+
+[tasks.verify]
+description = "Run Blood checks, build the site and validate the export"
+run = [
+  "mise run ci",
+  "python3 scripts/check-export.py",
+]
