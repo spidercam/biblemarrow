@@ -2103,3 +2103,26 @@ body.study-sheet-open { overflow: hidden; }
   padding-top: 1.25rem;
   border-top: 1px solid var(--border);
 }
+
+/* Testament navigation and original-language study */
+.testament-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.library-heading { justify-content: space-between; }
+.testament-nav :is(a, button) {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--accent);
+  font: 600 0.875rem var(--font-sans);
+  cursor: pointer;
+}
+.testament-nav :is(a, button):hover { background: var(--accent-soft); text-decoration: none; }
+.library h2[id] { scroll-margin-top: 90px; }
+.books-modal-body h2 { font-size: 1.35rem; scroll-margin-top: 16px; }
+.books-modal-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 194px), 1fr)); }
+.study-panel .original-line[dir="rtl"] {
+  font: 1.5rem/1.9 "Frank Ruhl Libre", serif;
+  text-align: start;
+}
+.study-tools-panel :is(.verse-grid, .sidebar-outline) { max-height: 32vh; overflow-y: auto; }

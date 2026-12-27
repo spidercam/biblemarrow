@@ -130,7 +130,7 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
                         snippet: text.clone()
                         url: "${ch_url}#v${v.verse}"
                         lang: version.clone()
-                        search: "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
+                        search: "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}${v.hebrew}"
                     })
                 }
             } else {
@@ -142,7 +142,6 @@ priv fn build_search_index(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<
                     snippet: v.bsb.clone()
                     url: "${ch_url}#v${v.verse}"
                     lang: "BSB"
-                    search: "${book.short_title} ${v.chapter}:${v.verse} ${v.bsb}"
                 })
             }
         }
@@ -202,9 +201,14 @@ pub fn build_site(
     let lexicon = std.json.decode<Vec<LexiconEntry>>(lexicon_raw)?
     let books = load_books(content_dir)?
 
-    let local_slugs: Vec<str> = []
+    let local_books: Vec<LocalBook> = []
     for b in books {
-        local_slugs.push(b.slug.clone())
+        let chapters: Vec<Vec<u64>> = []
+        for _ in 0..b.chapters { chapters.push([]) }
+        for verse in b.verses {
+            chapters[verse.chapter - 1].push(verse.verse)
+        }
+        local_books.push(LocalBook { slug: b.slug.clone(), chapters: chapters })
     }
 
     // Prepare output directories
@@ -217,7 +221,7 @@ pub fn build_site(
 
     // Render global HTML pages + 404 + sitemap/robots
     let home_html = render_home(books, authors, lexicon)
-    let lexicon_html = render_lexicon(books, local_slugs, lexicon)
+    let lexicon_html = render_lexicon(books, local_books, lexicon)
     let authors_html = render_authors(books, authors)
     let support_html = render_support(books)
     let not_found_html = render_404(books)
@@ -239,7 +243,7 @@ pub fn build_site(
     for book in books {
         let book_out = std.path.join(out_dir, book.slug)
         std.sys.Fs.make_dir_all(book_out)?
-        let book_html = render_book(book, books, local_slugs, authors, lexicon)
+        let book_html = render_book(book, books, local_books, authors, lexicon)
         std.sys.write_text(std.path.join(book_out, "index.html"), book_html)?
         pages_written += 1
 
@@ -253,7 +257,7 @@ pub fn build_site(
                     "../../",
                     "/${book.slug}/${c}/",
                     books,
-                    local_slugs,
+                    local_books,
                     authors,
                     lexicon,
                 )

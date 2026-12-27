@@ -46,7 +46,7 @@ CREATE TABLE search_docs (
             let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
             for version in english_versions() {
                 let text = verse_text(v, version)
-                let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}"
+                let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}${v.hebrew}"
                 let params: Vec<bsqlite.OwnedVal> = [
                     bsqlite.OwnedVal.text("verse"),
                     bsqlite.OwnedVal.text("${book.slug}-${v.chapter}-${v.verse}-${version}"),

@@ -111,7 +111,7 @@ priv fn replace_delimited(s: str, rule: DelimRule) -> str {
     out
 }
 
-priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+priv fn format_inline_md(plain: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let linked = link_inline_refs(plain, local_book_slug, local_chapter, local_books, depth_prefix)
     let with_code = replace_delimited(linked, DelimRule { delim: "`", open_tag: "<code>", close_tag: "</code>" })
     let with_bold = replace_delimited(with_code, DelimRule { delim: "**", open_tag: "<strong>", close_tag: "</strong>" })
@@ -123,7 +123,7 @@ priv fn flush_para(
     mut para_lines: Vec<str>,
     local_book_slug: str,
     local_chapter: u64,
-    local_books: Vec<str>,
+    local_books: Vec<LocalBook>,
     depth_prefix: str,
 ) {
     if !para_lines.is_empty() {
@@ -140,7 +140,7 @@ priv fn flush_quote(
     mut quote_lines: Vec<str>,
     local_book_slug: str,
     local_chapter: u64,
-    local_books: Vec<str>,
+    local_books: Vec<LocalBook>,
     depth_prefix: str,
 ) {
     if !quote_lines.is_empty() {
@@ -157,7 +157,7 @@ priv fn flush_list(
     mut list_items: Vec<str>,
     local_book_slug: str,
     local_chapter: u64,
-    local_books: Vec<str>,
+    local_books: Vec<LocalBook>,
     depth_prefix: str,
 ) {
     if !list_items.is_empty() {
@@ -173,7 +173,7 @@ priv fn flush_list(
 }
 
 /// Render Markdown commentary text into semantic HTML paragraphs, blockquotes, and lists.
-pub fn render_markdown(md: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn render_markdown(md: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let lines = md.lines()
     let out = ""
     let para_lines: Vec<str> = []
@@ -282,7 +282,7 @@ See **Jude 1:24** and *Rom 8:28*.
 
 > Kept by `grace`.
 """
-    let html = render_markdown(md, "jude", 1, ["jude", "philemon"], "../")
+    let html = render_markdown(md, "jude", 1, [LocalBook { slug: "jude", chapters: [[24]] }], "../")
     assert html.contains("<strong><a class=\"inline-ref inline-ref-local\" href=\"#v24\">Jude 1:24</a></strong>")
     assert html.contains("<em><a class=\"inline-ref\"")
     assert html.contains("<blockquote class=\"commentary-quote\">")

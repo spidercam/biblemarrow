@@ -73,7 +73,9 @@ pub struct Verse {
     pub text: str
     pub bsb: str
     pub kjv: str
-    pub greek: str
+    pub greek: str = ""
+    pub hebrew: str = ""
+    pub original_lang: str = "grc"
     pub interlinear: Vec<InterlinearToken> = []
     pub strongs: Vec<str> = []
     pub cross_refs: Vec<str> = []
@@ -131,49 +133,95 @@ pub fn verse_text(v: Verse, version: str) -> str {
 }
 
 pub fn canonical_book_order(slug: str) -> u64 {
-    if slug == "matthew" { return 1 }
-    if slug == "mark" { return 2 }
-    if slug == "luke" { return 3 }
-    if slug == "john" { return 4 }
-    if slug == "acts" { return 5 }
-    if slug == "romans" { return 6 }
-    if slug == "1-corinthians" { return 7 }
-    if slug == "2-corinthians" { return 8 }
-    if slug == "galatians" { return 9 }
-    if slug == "ephesians" { return 10 }
-    if slug == "philippians" { return 11 }
-    if slug == "colossians" { return 12 }
-    if slug == "1-thessalonians" { return 13 }
-    if slug == "2-thessalonians" { return 14 }
-    if slug == "1-timothy" { return 15 }
-    if slug == "2-timothy" { return 16 }
-    if slug == "titus" { return 17 }
-    if slug == "philemon" { return 18 }
-    if slug == "hebrews" { return 19 }
-    if slug == "james" { return 20 }
-    if slug == "1-peter" { return 21 }
-    if slug == "2-peter" { return 22 }
-    if slug == "1-john" { return 23 }
-    if slug == "2-john" { return 24 }
-    if slug == "3-john" { return 25 }
-    if slug == "jude" { return 26 }
-    if slug == "revelation" { return 27 }
+    if slug == "genesis" { return 1 }
+    if slug == "exodus" { return 2 }
+    if slug == "leviticus" { return 3 }
+    if slug == "numbers" { return 4 }
+    if slug == "deuteronomy" { return 5 }
+    if slug == "joshua" { return 6 }
+    if slug == "judges" { return 7 }
+    if slug == "ruth" { return 8 }
+    if slug == "1-samuel" { return 9 }
+    if slug == "2-samuel" { return 10 }
+    if slug == "1-kings" { return 11 }
+    if slug == "2-kings" { return 12 }
+    if slug == "1-chronicles" { return 13 }
+    if slug == "2-chronicles" { return 14 }
+    if slug == "ezra" { return 15 }
+    if slug == "nehemiah" { return 16 }
+    if slug == "esther" { return 17 }
+    if slug == "job" { return 18 }
+    if slug == "psalms" { return 19 }
+    if slug == "proverbs" { return 20 }
+    if slug == "ecclesiastes" { return 21 }
+    if slug == "song-of-solomon" { return 22 }
+    if slug == "isaiah" { return 23 }
+    if slug == "jeremiah" { return 24 }
+    if slug == "lamentations" { return 25 }
+    if slug == "ezekiel" { return 26 }
+    if slug == "daniel" { return 27 }
+    if slug == "hosea" { return 28 }
+    if slug == "joel" { return 29 }
+    if slug == "amos" { return 30 }
+    if slug == "obadiah" { return 31 }
+    if slug == "jonah" { return 32 }
+    if slug == "micah" { return 33 }
+    if slug == "nahum" { return 34 }
+    if slug == "habakkuk" { return 35 }
+    if slug == "zephaniah" { return 36 }
+    if slug == "haggai" { return 37 }
+    if slug == "zechariah" { return 38 }
+    if slug == "malachi" { return 39 }
+    if slug == "matthew" { return 40 }
+    if slug == "mark" { return 41 }
+    if slug == "luke" { return 42 }
+    if slug == "john" { return 43 }
+    if slug == "acts" { return 44 }
+    if slug == "romans" { return 45 }
+    if slug == "1-corinthians" { return 46 }
+    if slug == "2-corinthians" { return 47 }
+    if slug == "galatians" { return 48 }
+    if slug == "ephesians" { return 49 }
+    if slug == "philippians" { return 50 }
+    if slug == "colossians" { return 51 }
+    if slug == "1-thessalonians" { return 52 }
+    if slug == "2-thessalonians" { return 53 }
+    if slug == "1-timothy" { return 54 }
+    if slug == "2-timothy" { return 55 }
+    if slug == "titus" { return 56 }
+    if slug == "philemon" { return 57 }
+    if slug == "hebrews" { return 58 }
+    if slug == "james" { return 59 }
+    if slug == "1-peter" { return 60 }
+    if slug == "2-peter" { return 61 }
+    if slug == "1-john" { return 62 }
+    if slug == "2-john" { return 63 }
+    if slug == "3-john" { return 64 }
+    if slug == "jude" { return 65 }
+    if slug == "revelation" { return 66 }
     999
+}
+
+pub fn book_categories() -> Vec<str> {
+    ["Law", "Historical Books", "Poetry & Wisdom", "Major Prophets", "Minor Prophets",
+     "Gospels", "History", "Pauline Epistles", "General Epistles", "Prophecy"]
 }
 
 pub fn book_category(slug: str) -> str {
     let ord = canonical_book_order(slug)
-    if ord >= 1 && ord <= 4 { return "Gospels" }
-    if ord == 5 { return "History" }
-    if ord >= 6 && ord <= 18 { return "Pauline Epistles" }
-    if ord >= 19 && ord <= 26 { return "General Epistles" }
-    if ord == 27 { return "Prophecy" }
+    if ord <= 5 { return "Law" }
+    if ord <= 17 { return "Historical Books" }
+    if ord <= 22 { return "Poetry & Wisdom" }
+    if ord <= 27 { return "Major Prophets" }
+    if ord <= 39 { return "Minor Prophets" }
+    if ord <= 43 { return "Gospels" }
+    if ord <= 44 { return "History" }
+    if ord <= 57 { return "Pauline Epistles" }
+    if ord <= 65 { return "General Epistles" }
+    if ord <= 66 { return "Prophecy" }
     "Scripture"
 }
 
-pub fn is_single_chapter_slug(slug: str) -> bool {
-    slug == "philemon" || slug == "2-john" || slug == "3-john" || slug == "jude"
-}
 
 pub fn book_chapter_href(slug: str, chapters: u64, chapter: u64, root: str) -> str {
     if chapters <= 1 {

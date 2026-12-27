@@ -4,7 +4,13 @@
 
 A verse-by-verse Reformed Bible study website—inspired by the expository depth of [Precept Austin](https://www.preceptaustin.org/) with a calm, modern, typography-first UI/UX—built in the [Blood](https://blood-lang.org/) programming language.
 
-Includes complete verse-by-verse studies for **The Epistle of Jude (vv. 1–25)** and **The Epistle to Philemon (vv. 1–25)**, with Koine Greek, Biblical Hebrew, and Biblical Aramaic study tools.
+The library covers all 66 books of the Protestant Bible. Choose a testament and book, or search for a passage such as `Gen 1:1`, `Psalm 23`, `Song of Songs 2:1`, or `Obad 15`. Multi-chapter books use `/<book>/<chapter>/#v<number>`. Single-chapter books use `/<book>/#v<number>`.
+
+## Old Testament sources
+
+The 39 Old Testament books contain 929 chapters and 23,145 verses. The reader follows English verse numbering. Hebrew and Aramaic text comes from the [Westminster Leningrad Codex](https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json), aligned using [SIL’s English versification](https://github.com/sillsdev/libpalaso/blob/master/SIL.Scripture/Resources/eng.vrs.txt). Psalm headings appear with the first verse. Nehemiah 7:68 has no separate verse in this edition. The Original Text tab shows right-to-left text and links to selected entries in the local lexicon.
+
+The Old Testament uses the same commentary collections as the New Testament. John Gill, the Geneva Bible notes, Matthew Henry and John Calvin are indexed at the verse where each note starts. Some notes discuss a passage. Verses without a dedicated note link to nearby commentary where available. Cross-reference chips draw on the [Treasury of Scripture Knowledge](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK).
 
 ## English translations
 

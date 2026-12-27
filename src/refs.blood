@@ -16,24 +16,46 @@ priv fn is_word_byte(b: u8) -> bool {
     (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || is_ascii_digit(b)
 }
 
-priv fn known_books() -> Vec<str> {
-    [
-        "1 Cor", "2 Cor", "1 Thess", "2 Thess", "1 Th", "2 Th", "1 Tim", "2 Tim",
-        "1 Pet", "2 Pet", "1 John", "2 John", "3 John", "1 Jn", "2 Jn", "3 Jn",
-        "1 Corinthians", "2 Corinthians", "1 Thessalonians", "2 Thessalonians",
-        "1 Timothy", "2 Timothy", "1 Peter", "2 Peter",
-        "Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Psalms", "Proverbs",
-        "Isaiah", "Jeremiah", "Ezekiel", "Daniel", "Zechariah", "Malachi", "Matthew",
-        "Romans", "Galatians", "Ephesians", "Philippians", "Colossians", "Philemon",
-        "Hebrews", "James", "Revelation",
-        "Gen", "Exod", "Lev", "Num", "Deut", "Ps", "Prov", "Isa", "Jer", "Ezek",
-        "Dan", "Amos", "Zech", "Mal", "Matt", "Mt", "Mark", "Mk", "Luke", "Lk",
-        "John", "Jn", "Acts", "Ac", "Rom", "Gal", "Eph", "Phil", "Php", "Col",
-        "Phlm", "Titus", "Tit", "Heb", "Jas", "Jude", "Rev"
-    ]
-}
-
 priv fn book_to_slug(book: str) -> Option<str> {
+    if book == "Genesis" || book == "Gen" { return .Some("genesis") }
+    if book == "Exodus" || book == "Exod" || book == "Ex" { return .Some("exodus") }
+    if book == "Leviticus" || book == "Lev" { return .Some("leviticus") }
+    if book == "Numbers" || book == "Num" { return .Some("numbers") }
+    if book == "Deuteronomy" || book == "Deut" { return .Some("deuteronomy") }
+    if book == "Joshua" || book == "Josh" { return .Some("joshua") }
+    if book == "Judges" || book == "Judg" || book == "Jdg" { return .Some("judges") }
+    if book == "Ruth" { return .Some("ruth") }
+    if book == "1 Samuel" || book == "1 Sam" { return .Some("1-samuel") }
+    if book == "2 Samuel" || book == "2 Sam" { return .Some("2-samuel") }
+    if book == "1 Kings" || book == "1 Kgs" || book == "1 Ki" { return .Some("1-kings") }
+    if book == "2 Kings" || book == "2 Kgs" || book == "2 Ki" { return .Some("2-kings") }
+    if book == "1 Chronicles" || book == "1 Chr" { return .Some("1-chronicles") }
+    if book == "2 Chronicles" || book == "2 Chr" { return .Some("2-chronicles") }
+    if book == "Ezra" { return .Some("ezra") }
+    if book == "Nehemiah" || book == "Neh" { return .Some("nehemiah") }
+    if book == "Esther" || book == "Esth" { return .Some("esther") }
+    if book == "Job" { return .Some("job") }
+    if book == "Psalms" || book == "Ps" || book == "Psalm" || book == "Psa" { return .Some("psalms") }
+    if book == "Proverbs" || book == "Prov" { return .Some("proverbs") }
+    if book == "Ecclesiastes" || book == "Eccl" || book == "Ecc" { return .Some("ecclesiastes") }
+    if book == "Song of Solomon" || book == "Song" || book == "Song of Songs" || book == "Canticles" { return .Some("song-of-solomon") }
+    if book == "Isaiah" || book == "Isa" { return .Some("isaiah") }
+    if book == "Jeremiah" || book == "Jer" { return .Some("jeremiah") }
+    if book == "Lamentations" || book == "Lam" { return .Some("lamentations") }
+    if book == "Ezekiel" || book == "Ezek" || book == "Eze" { return .Some("ezekiel") }
+    if book == "Daniel" || book == "Dan" { return .Some("daniel") }
+    if book == "Hosea" || book == "Hos" { return .Some("hosea") }
+    if book == "Joel" { return .Some("joel") }
+    if book == "Amos" { return .Some("amos") }
+    if book == "Obadiah" || book == "Obad" || book == "Ob" { return .Some("obadiah") }
+    if book == "Jonah" { return .Some("jonah") }
+    if book == "Micah" || book == "Mic" { return .Some("micah") }
+    if book == "Nahum" || book == "Nah" { return .Some("nahum") }
+    if book == "Habakkuk" || book == "Hab" { return .Some("habakkuk") }
+    if book == "Zephaniah" || book == "Zeph" || book == "Zep" { return .Some("zephaniah") }
+    if book == "Haggai" || book == "Hag" { return .Some("haggai") }
+    if book == "Zechariah" || book == "Zech" { return .Some("zechariah") }
+    if book == "Malachi" || book == "Mal" { return .Some("malachi") }
     if book == "Matthew" || book == "Matt" || book == "Mt" { return .Some("matthew") }
     if book == "Mark" || book == "Mk" { return .Some("mark") }
     if book == "Luke" || book == "Lk" { return .Some("luke") }
@@ -67,69 +89,51 @@ priv fn book_to_slug(book: str) -> Option<str> {
 /// Parse a standalone Scripture reference like "Jude 1:3", "Phlm 1:15", or "Rom 8:28".
 pub fn parse_ref(raw: str) -> Option<ParsedRef> {
     let trimmed = raw.trim()
-    let books = known_books()
-    for b in books {
-        let prefix = "$b "
-        if trimmed.starts_with(prefix) {
-            let rest = trimmed[prefix.len()..trimmed.len()]
-            let colon_pos = rest.find(":") catch { NotFound { .. } => { return .None } }
-            let ch_str = rest[0..colon_pos]
-            let after_colon = rest[(colon_pos + 1)..rest.len()]
-            let v_end: u64 = 0
-            while v_end < after_colon.len() && is_ascii_digit(after_colon.byte(v_end)) {
-                v_end += 1
-            }
-            if v_end == 0 {
-                return .None
-            }
-            let v_str = after_colon[0..v_end]
-            let .Some(ch) = (try std.num.parse_u64(ch_str)).ok() else { return .None }
-            let .Some(vs) = (try std.num.parse_u64(v_str)).ok() else { return .None }
-            if ch == 0 || vs == 0 {
-                return .None
-            }
-            return .Some(ParsedRef {
-                book: b.clone()
-                chapter: ch
-                verse: vs
-                raw: trimmed.clone()
-            })
-        }
+    let .Some(b) = match_book_at(trimmed, 0) else { return .None }
+    let rest = trimmed[(b.len() + 1)..trimmed.len()]
+    let colon_pos = rest.find(":") catch { NotFound { .. } => { return .None } }
+    let ch_str = rest[0..colon_pos]
+    let after_colon = rest[(colon_pos + 1)..rest.len()]
+    let v_end: u64 = 0
+    while v_end < after_colon.len() && is_ascii_digit(after_colon.byte(v_end)) {
+        v_end += 1
     }
-    .None
+    if v_end == 0 {
+        return .None
+    }
+    let v_str = after_colon[0..v_end]
+    let .Some(ch) = (try std.num.parse_u64(ch_str)).ok() else { return .None }
+    let .Some(vs) = (try std.num.parse_u64(v_str)).ok() else { return .None }
+    if ch == 0 || vs == 0 {
+        return .None
+    }
+    return .Some(ParsedRef {
+        book: b.clone()
+        chapter: ch
+        verse: vs
+        raw: trimmed.clone()
+    })
 }
 
-/// Return true if a parsed reference targets a book built locally in this site.
-pub fn is_local_ref(r: ParsedRef, local_books: Vec<str>) -> bool {
-    if book_to_slug(r.book) is .Some(slug) {
-        if !local_books.contains(slug) {
-            return false
-        }
-        if is_single_chapter_slug(slug) {
-            return r.chapter == 1
-        }
-        return r.chapter >= 1
-    }
-    false
+/// Chapter and verse numbers actually present in the generated site.
+pub struct LocalBook {
+    pub slug: str
+    pub chapters: Vec<Vec<u64>>
 }
 
-/// Build an external or local link URL for a parsed Scripture reference.
-pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+/// Preserve printed citations outside a local book's versification as plain text.
+pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     if book_to_slug(r.book) is .Some(slug) {
-        if local_books.contains(slug) {
-            if is_single_chapter_slug(slug) {
-                if r.chapter == 1 {
-                    if slug == local_book_slug && local_chapter == 1 {
-                        return "#v${r.verse}"
-                    }
-                    return "${depth_prefix}${slug}/#v${r.verse}"
-                }
-            } else if r.chapter >= 1 {
-                if slug == local_book_slug && r.chapter == local_chapter {
-                    return "#v${r.verse}"
-                }
-                return "${depth_prefix}${slug}/${r.chapter}/#v${r.verse}"
+        for b in local_books {
+            if b.slug != slug { continue }
+            if r.chapter == 0 || r.chapter > b.chapters.len() || !b.chapters[r.chapter - 1].contains(r.verse) {
+                return ""
             }
+            if slug == local_book_slug && r.chapter == local_chapter {
+                return "#v${r.verse}"
+            }
+            let path = book_chapter_href(slug, b.chapters.len(), r.chapter, depth_prefix)
+            return "${path}#v${r.verse}"
         }
     }
     let query = r.raw.replace(" ", "+").replace(":", "%3A")
@@ -137,45 +141,58 @@ pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_boo
 }
 
 /// Format a standalone reference as an HTML anchor tag.
-pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let safe_label = escape_html(raw)
     if parse_ref(raw) is .Some(parsed) {
         let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
-        if is_local_ref(parsed, local_books) {
+        if !href.is_empty() && !href.starts_with("https://") {
             return "<a class=\"xref-chip xref-local\" href=\"${href}\">${safe_label}</a>"
         }
+        if href.is_empty() { return "<span class=\"xref-chip\">${safe_label}</span>" }
         return "<a class=\"xref-chip\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${safe_label}</a>"
     }
     "<span class=\"xref-chip\">${safe_label}</span>"
 }
 
-priv fn match_book_at(s: str, pos: u64, books: Vec<str>) -> Option<str> {
+// Only look up a name when it is followed by a chapter and colon.
+// This avoids testing every alias at every word in a commentary.
+priv fn match_book_at(s: str, pos: u64) -> Option<str> {
     let n = s.len()
-    for b in books {
-        let blen = b.len()
-        if pos + blen + 2 <= n && s.is_char_boundary(pos + blen) {
-            if s[pos..(pos + blen)] == b && s.byte(pos + blen) == ' ' {
-                let next_b = s.byte(pos + blen + 1)
-                if is_ascii_digit(next_b) {
-                    return .Some(b.clone())
-                }
+    if pos >= n { return .None }
+    let i = pos
+    if is_ascii_digit(s.byte(i)) {
+        if i + 2 >= n || s.byte(i + 1) != ' ' { return .None }
+        i += 2
+    }
+    if s.byte(i) < 'A' || s.byte(i) > 'Z' { return .None }
+    while i < n && i - pos <= 20 {
+        let b = s.byte(i)
+        if b == ' ' && i + 1 < n && is_ascii_digit(s.byte(i + 1)) {
+            let j = i + 1
+            while j < n && is_ascii_digit(s.byte(j)) { j += 1 }
+            if j < n && s.byte(j) == ':' {
+                let name = s[pos..i]
+                if book_to_slug(name) is .Some(_) { return .Some(name.clone()) }
             }
+            return .None
         }
+        if b != ' ' && !is_word_byte(b) { break }
+        i += 1
     }
     .None
 }
 
 /// Escape HTML and auto-link inline Scripture references like "Rom 8:28", "Phlm 1:15", or "Jude 1:24".
-pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<str>, depth_prefix: str) -> str {
+pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     let escaped = escape_html(plain_text)
-    let books = known_books()
+    if !escaped.contains(":") { return escaped }
     let out = ""
     let n = escaped.len()
     let i: u64 = 0
     while i < n {
         let at_boundary = i == 0 || !is_word_byte(escaped.byte(i - 1))
         if at_boundary {
-            if match_book_at(escaped, i, books) is .Some(book_name) {
+            if match_book_at(escaped, i) is .Some(book_name) {
                 let scan = i + book_name.len() + 1
                 let ch_start = scan
                 while scan < n && is_ascii_digit(escaped.byte(scan)) {
@@ -212,7 +229,9 @@ pub fn link_inline_refs(plain_text: str, local_book_slug: str, local_chapter: u6
                                 raw: ref_text.clone()
                             }
                             let href = ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
-                            if is_local_ref(parsed, local_books) {
+                            if href.is_empty() {
+                                out.push(ref_text)
+                            } else if !href.starts_with("https://") {
                                 out.push("<a class=\"inline-ref inline-ref-local\" href=\"${href}\">${ref_text}</a>")
                             } else {
                                 out.push("<a class=\"inline-ref\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${ref_text}</a>")
@@ -244,7 +263,11 @@ test "parse_ref parses standard references including Philemon" {
 }
 
 test "link_inline_refs handles Greek, Hebrew, Aramaic, and cross-book local links" {
-    let local: Vec<str> = ["jude", "philemon", "romans"]
+    let local: Vec<LocalBook> = [
+        LocalBook { slug: "jude", chapters: [[24]] },
+        LocalBook { slug: "philemon", chapters: [[15]] },
+        LocalBook { slug: "romans", chapters: [[], [], [], [], [], [], [], [28]] }
+    ]
     let linked = link_inline_refs("Echoes ἠγαπημένοις and מָרֵא (Dan 2:47), Jude 1:24, Rom 8:28, and Phlm 1:15.", "jude", 1, local, "../")
     assert linked.contains("ἠγαπημένοις")
     assert linked.contains("מָרֵא")
@@ -252,4 +275,21 @@ test "link_inline_refs handles Greek, Hebrew, Aramaic, and cross-book local link
     assert linked.contains("href=\"#v24\"")
     assert linked.contains("href=\"../romans/8/#v28\"")
     assert linked.contains("href=\"../philemon/#v15\"")
+}
+
+test "Old Testament references include numbered books, multiword titles and Obadiah" {
+    let local: Vec<LocalBook> = [
+        LocalBook { slug: "1-kings", chapters: [[], [], [9]] },
+        LocalBook { slug: "song-of-solomon", chapters: [[], [1]] },
+        LocalBook { slug: "obadiah", chapters: [[3]] },
+        LocalBook { slug: "psalms", chapters: [[1], []] }
+    ]
+    let html = link_inline_refs("1 Kgs 3:9, Song of Solomon 2:1, Obad 1:3, Psalm 1:1, Obad 1:99", "psalms", 1, local, "../../")
+    assert html.contains("../../1-kings/3/#v9")
+    assert html.contains("../../song-of-solomon/2/#v1")
+    assert html.contains("../../obadiah/#v3")
+    assert html.contains("href=\"#v1\"")
+    assert html.ends_with(", Obad 1:99")
+    assert canonical_book_order("malachi") == 39
+    assert canonical_book_order("matthew") == 40
 }

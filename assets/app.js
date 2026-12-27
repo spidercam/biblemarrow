@@ -66,6 +66,39 @@
 
   // Shared Global Search Engine (used by Home #global-finder and global #search-modal)
   const EXTRA_BOOK_ALIASES = {
+    "gen": "genesis",
+    "exod": "exodus", "ex": "exodus",
+    "lev": "leviticus",
+    "num": "numbers",
+    "deut": "deuteronomy",
+    "josh": "joshua",
+    "judg": "judges", "jdg": "judges",
+    "1sam": "1 samuel",
+    "2sam": "2 samuel",
+    "1kgs": "1 kings", "1ki": "1 kings",
+    "2kgs": "2 kings", "2ki": "2 kings",
+    "1chr": "1 chronicles",
+    "2chr": "2 chronicles",
+    "neh": "nehemiah",
+    "esth": "esther",
+    "ps": "psalms", "psalm": "psalms", "psa": "psalms",
+    "prov": "proverbs",
+    "eccl": "ecclesiastes", "ecc": "ecclesiastes",
+    "song": "song of solomon", "song of songs": "song of solomon", "canticles": "song of solomon",
+    "isa": "isaiah",
+    "jer": "jeremiah",
+    "lam": "lamentations",
+    "ezek": "ezekiel", "eze": "ezekiel",
+    "dan": "daniel",
+    "hos": "hosea",
+    "obad": "obadiah", "ob": "obadiah",
+    "mic": "micah",
+    "nah": "nahum",
+    "hab": "habakkuk",
+    "zeph": "zephaniah", "zep": "zephaniah",
+    "hag": "haggai",
+    "zech": "zechariah",
+    "mal": "malachi",
     mt: "matthew", matt: "matthew",
     mk: "mark", mrk: "mark",
     lk: "luke", luk: "luke",
@@ -107,6 +140,7 @@
       if (!titleMatch) continue;
       const canonical = titleMatch[1].toLowerCase();
       map.set(canonical, canonical);
+      map.set(canonical.replace(/\s+/g, ""), canonical);
       const slug = (it.url || "").split("/")[0].toLowerCase();
       if (slug) map.set(slug, canonical);
     }
@@ -130,12 +164,12 @@
 
   function parsePassageQuery(q, aliases) {
     // Supports "Rom 8:28", "Rom 8:28-30", "John 3", "Jude 3", "1 Cor 13:4-7"
-    const m = q.match(/^([1-3]?\s*[a-z]+)\s+(?:v\.?\s*)?(\d+)(?::(\d+)(?:\s*-\s*(\d+))?|\s*-\s*(\d+))?$/);
+    const m = q.match(/^([1-3]?\s*[a-z]+(?:[ -]+[a-z]+)*)\s+(?:v\.?\s*)?(\d+)(?::(\d+)(?:\s*-\s*(\d+))?|\s*-\s*(\d+))?$/);
     if (!m) return null;
     const rawBook = m[1].replace(/\s+/g, " ").trim();
     const book = aliases.get(rawBook) || aliases.get(rawBook.replace(/\s+/g, ""));
     if (!book) return null;
-    const singleChapter = book === "jude" || book === "philemon" || book === "2 john" || book === "3 john";
+    const singleChapter = book === "obadiah" || book === "jude" || book === "philemon" || book === "2 john" || book === "3 john";
     if (m[3]) {
       const chapter = Number(m[2]);
       const start = Number(m[3]);
@@ -233,8 +267,8 @@
     const trimmed = rawQuery.trim();
     if (!trimmed) return [];
     const q = trimmed.toLowerCase();
-    const isRange = /\d+\s*-\s*\d+$/.test(q);
-    if (isLocalHost && !isRange) {
+    const isPassage = /\d+$/.test(q) && /[a-z]\s+\d/.test(q);
+    if (isLocalHost && !isPassage) {
       try {
         const apiRes = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}&version=${version}`);
         if (apiRes.ok) {
@@ -420,7 +454,7 @@
       modalFinder.dismiss();
     });
 
-    // New Testament Books Modal
+    // Books modal
     const booksModal = document.getElementById("books-modal");
     const booksTrigger = document.getElementById("books-trigger");
     const booksClose = document.getElementById("books-modal-close");
@@ -428,6 +462,13 @@
       booksTrigger.addEventListener("click", () => {
         if (!booksModal.open) booksModal.showModal();
       });
+      for (const button of booksModal.querySelectorAll("[data-jump]")) {
+        button.addEventListener("click", () => {
+          const heading = booksModal.querySelector("#books-" + button.dataset.jump);
+          heading?.focus({ preventScroll: true });
+          heading?.scrollIntoView({ block: "start" });
+        });
+      }
       booksClose?.addEventListener("click", () => booksModal.close());
       booksModal.addEventListener("click", (e) => {
         if (e.target === booksModal) booksModal.close();
@@ -524,7 +565,7 @@
     function getCardSearchParts(card) {
       const scripture = (card.querySelector(".scripture-text")?.textContent || "").toLowerCase();
       const notesChunks = [];
-      for (const el of card.querySelectorAll(".greek-line, .il-token, .lex-pill, .commentary-item")) {
+      for (const el of card.querySelectorAll(".original-line, .il-token, .lex-pill, .commentary-item")) {
         notesChunks.push(el.textContent || "");
       }
       const notesText = notesChunks.join(" ").toLowerCase();
@@ -724,7 +765,16 @@
       sdAuthorPills.innerHTML = "";
 
       if (items.length === 0) {
-        sdCommList.innerHTML = `<p class="sd-empty-note">No historic commentary entries are attached to this verse yet.</p>`;
+        const index = verseCards.indexOf(notesEl?.closest(".verse-card"));
+        const nearby = verseCards.slice(0, index).reverse().find(card => card.querySelector(".commentary-item"))
+          || verseCards.slice(index + 1).find(card => card.querySelector(".commentary-item"));
+        sdCommList.innerHTML = `<p class="sd-empty-note">No commentary starts at this verse.</p>`;
+        if (nearby) {
+          const link = document.createElement("a");
+          link.href = "#" + nearby.id;
+          link.textContent = "Read nearby commentary at " + nearby.dataset.ref;
+          sdCommList.appendChild(link);
+        }
         if (sdCollapseAll) sdCollapseAll.hidden = true;
       } else {
         const authorsInVerse = [];
@@ -826,18 +876,21 @@
       if (!panel) return 0;
       panel.innerHTML = "";
 
-      const greekEl = notesEl?.querySelector(".greek-line");
+      const originalEl = notesEl?.querySelector(".original-line");
       const interlinearEl = notesEl?.querySelector(".interlinear-strip");
       const lexEl = notesEl?.querySelector(".lex-strip");
       const wordCount = lexEl ? lexEl.querySelectorAll(".lex-pill").length : 0;
 
-      if (greekEl && greekEl.textContent.trim()) {
+      const unavailable = notesEl?.querySelector(".original-unavailable");
+      if (unavailable) panel.appendChild(unavailable.cloneNode(true));
+      if (originalEl && originalEl.textContent.trim()) {
+        const languages = { he: "Biblical Hebrew", arc: "Biblical Aramaic", grc: "Koine Greek" };
         const sec = document.createElement("div");
         sec.className = "sd-section flow";
-        sec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">Koine Greek</h3></div>`;
+        sec.innerHTML = `<div class="sd-section-head"><h3 class="sd-section-title">${languages[originalEl.lang] || "Original Text"}</h3></div>`;
         const box = document.createElement("div");
         box.className = "sd-greek-box";
-        box.appendChild(greekEl.cloneNode(true));
+        box.appendChild(originalEl.cloneNode(true));
         sec.appendChild(box);
         panel.appendChild(sec);
       }
@@ -1063,7 +1116,7 @@
     });
 
     function setActiveVerse(vNum, sectionTitle) {
-      document.querySelectorAll(".verse-num-btn.active-verse").forEach((el) => el.classList.remove("active-verse"));
+      document.querySelectorAll("[data-grid-verse].active-verse").forEach((el) => el.classList.remove("active-verse"));
       const gridBtn = document.querySelector(`.verse-num-btn[data-grid-verse="${vNum}"]`);
       if (gridBtn) gridBtn.classList.add("active-verse");
 
@@ -1094,8 +1147,10 @@
     filterBook();
 
     // Initial verse selection: handle commentary hash, verse hash, or default to verse 1 on desktop
-    const note = document.querySelector(".commentary-item:target");
-    const targetedVerse = document.querySelector(".verse-card:target");
+    // Deferred scripts can run before the browser applies :target.
+    const initialTarget = document.getElementById(location.hash.slice(1));
+    const note = initialTarget?.matches(".commentary-item") ? initialTarget : null;
+    const targetedVerse = initialTarget?.matches(".verse-card") ? initialTarget : null;
     if (note) {
       const card = note.closest(".verse-card");
       if (card) {
@@ -1196,10 +1251,17 @@
 
       const refsBox = document.getElementById("ld-refs");
       refsBox.innerHTML = (entry.refs || []).map((r) => {
-        const jm = r.match(/^Jude 1:(\d+)$/);
-        if (jm) return `<a class="xref-chip xref-local" href="${ROOT}jude/#v${jm[1]}">${escapeHtml(r)}</a>`;
-        const pm = r.match(/^(?:Phlm|Philemon) 1:(\d+)$/);
-        if (pm) return `<a class="xref-chip xref-local" href="${ROOT}philemon/#v${pm[1]}">${escapeHtml(r)}</a>`;
+        const ref = r.toLowerCase().match(/^(.+) (\d+):(\d+)$/);
+        if (ref) {
+          const name = EXTRA_BOOK_ALIASES[ref[1]] || EXTRA_BOOK_ALIASES[ref[1].replace(/\s+/g, "")] || ref[1];
+          const bookLink = Array.from(document.querySelectorAll(".books-modal-item")).find(
+            link => link.querySelector("span").textContent.toLowerCase() === name
+          );
+          if (bookLink) {
+            const path = bookLink.getAttribute("href").replace(/\/1\/$/, "/" + ref[2] + "/");
+            return `<a class="xref-chip xref-local" href="${escapeHtml(path)}#v${ref[3]}">${escapeHtml(r)}</a>`;
+          }
+        }
         const q = encodeURIComponent(r);
         return `<a class="xref-chip" href="https://www.biblegateway.com/passage/?search=${q}&version=WEB" target="_blank" rel="noopener">${escapeHtml(r)}</a>`;
       }).join("");
