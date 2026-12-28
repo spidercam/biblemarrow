@@ -62,8 +62,8 @@
     document.body.classList.toggle('verse-lines',!!settings.lines);
   }
   apply();
-  function preferences() {
-    const d = modal('Reading preferences');
+  function preferences(help=false) {
+    const d = modal(help?'Keyboard shortcuts':'Reading preferences');
     d.classList.add('prefs-modal');
     const change = (key,value) => { settings[key] = value; apply(); bm.put('type',settings); };
 
@@ -123,7 +123,7 @@
       [['[',']'],'Prev / next chapter'],
       [['1–3'],'Study tabs'],
       [['F'],'Focus mode'],
-      [['?'],'Preferences'],
+      [['?'],'Keyboard shortcuts'],
       [['Esc'],'Close panel']
     ]) {
       const row = el('div',null,'kbd-row');
@@ -134,11 +134,21 @@
     }
     shortcuts.append(grid);
 
-    d.append(appearance,sizing,layout,shortcuts);
+    if (help) d.append(shortcuts);
+    else d.append(appearance,sizing,layout,shortcuts);
     d.showModal();
   }
 
+  document.addEventListener('keydown',e=>{
+    if (e.key==='?' && !e.ctrlKey && !e.metaKey && !e.altKey &&
+        !e.target.matches('input,textarea,select') && !document.querySelector('dialog[open]')) preferences(true);
+  });
   const plans = {
+    'Romans in sixteen days':Array.from({length:16},(_,i)=>'romans/'+(i+1)+'/'),
+    'A month in the Gospels':['matthew/1/','luke/2/','mark/1/','john/2/','john/3/','john/4/',
+      'matthew/5/','matthew/6/','matthew/7/','mark/4/','mark/5/','john/6/','luke/9/','luke/10/',
+      'luke/11/','luke/12/','luke/15/','john/10/','john/11/','mark/10/','mark/11/','mark/12/',
+      'john/13/','john/14/','john/15/','john/17/','mark/14/','mark/15/','john/20/','john/21/'],
     'Seven days in John':['john/1/','john/3/','john/6/','john/10/','john/15/','john/19/','john/20/'],
     'A week in the Psalms':[1,8,23,46,51,103,139].map(n => 'psalms/'+n+'/')
   };
@@ -193,20 +203,31 @@
       } catch { d.append(el('p','Could not import this backup. Check the file and available storage.')); }
     };
     d.append(summary,actions,el('h3','Reading plans'));
+    const saved=bm.get('plan',{});
+    for (const name of ['Seven days in John','A week in the Psalms']) {
+      const chapters=plans[name];
+      for (const c of chapters) if (saved[c] && !(name+'|'+c in saved)) saved[name+'|'+c]=true;
+    }
+    bm.put('plan',saved);
     for (const [name,chapters] of Object.entries(plans)) {
       const details = el('details'), progress = el('summary');
-      const update = () => { progress.textContent = name+' · '+chapters.filter(c=>bm.get('plan',{})[c]).length+' / '+chapters.length; };
-      update(); details.append(progress);
+      const next = el('p');
+      const update = () => {
+        const done=bm.get('plan',{}), index=chapters.findIndex(c=>!done[name+'|'+c]);
+        progress.textContent = name+' · '+chapters.filter(c=>done[name+'|'+c]).length+' / '+chapters.length;
+        next.replaceChildren(index<0?'Plan complete':link(chapters[index],'Read day '+(index+1)+' →'));
+      };
+      update(); details.append(progress,next);
       chapters.forEach((c,i) => {
         const row = el('div',null,'reader-row'), check = el('input');
-        check.type='checkbox'; check.checked=!!bm.get('plan',{})[c]; check.setAttribute('aria-label','Complete day '+(i+1));
-        check.onchange = () => { bm.put('plan',{...bm.get('plan',{}),[c]:check.checked}); update(); };
+        check.type='checkbox'; check.checked=!!bm.get('plan',{})[name+'|'+c]; check.setAttribute('aria-label','Complete day '+(i+1));
+        check.onchange = () => { bm.put('plan',{...bm.get('plan',{}),[name+'|'+c]:check.checked}); update(); };
         row.append(check,link(c,'Day '+(i+1)+' · '+c.replaceAll('/',' ').trim().replace(/^./,x=>x.toUpperCase())));
         details.append(row);
       });
       d.append(details);
     }
-    d.append(el('h3','Recently read'));
+    d.append(link('offline/','Manage offline reading'),el('h3','Recently read'));
     for (const h of bm.get('history',[])) d.append(link(h.url,h.label));
     d.append(button('Clear history and searches',()=>{ bm.put('history',[]); bm.put('recent',[]); d.close(); }));
     d.showModal();
@@ -307,15 +328,40 @@
   }
   const save = button('Save or note',edit,'verse-act-btn');
   $('sd-copy').before(save);
+  const intro=button('Introduction',async()=>{
+    const d=modal('Book introduction');
+    d.showModal();
+    try {
+      const response=await fetch(root+'introductions.json');
+      const [author,overview,refs]=(await response.json())[toolbar.dataset.book];
+      d.querySelector('h2').textContent=cards[0].dataset.ref.replace(/ \d+:\d+$/,'');
+      d.append(el('small',author),el('p',overview),el('h3','Outline & key passages'));
+      const book=(await bm.books()).find(b=>bm.slug(b)===toolbar.dataset.book);
+      for (const item of refs) {
+        const [address,...title]=item.split(' ');
+        const a=link(bm.href(book,address).replace('#','?version='+version()+'#'),address+' · '+title.join(' '));
+        a.className='inline-ref-local';
+        d.append(a);
+      }
+    } catch { d.append(el('p','Introduction unavailable. Check your connection.')); }
+  });
+  toolbar.before(el('small',Math.max(1,Math.round(quoteChapter()/220))+' min read','chapter-time'));
+  function quoteChapter() {
+    return cards.reduce((total,c)=>total+c.querySelector('.scripture-text').textContent.trim().split(/\s+/).length,0);
+  }
   const focus = button('Focus',()=> {
+    if (document.body.classList.contains('study-sheet-open')) $('sd-close').click();
+    const top=cards.find(c=>c.getBoundingClientRect().bottom>90);
+    const y=top?.getBoundingClientRect().top;
     const active = document.body.classList.toggle('reading-only');
+    if (top && scrollY) scrollBy(0,top.getBoundingClientRect().top-y);
     focus.textContent = active?'Exit focus':'Focus';
     focus.setAttribute('aria-pressed',String(active));
   });
-  toolbar.append(button('Aa · Appearance',preferences),focus,button('Print',()=>window.print()));
+  toolbar.append(intro,button('Aa · Appearance',()=>preferences()),focus,button('Print',()=>window.print()));
   document.addEventListener('keydown',e=>{
     if (document.querySelector('dialog[open]') || e.target.matches('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.key==='?') preferences();
+
     if (e.key==='f' || (e.key==='Escape' && document.body.classList.contains('reading-only'))) focus.click();
     if (e.key==='[') document.querySelector('.chapter-pager a[rel="prev"]')?.click();
     if (e.key===']') document.querySelector('.chapter-pager a[rel="next"]')?.click();
@@ -339,7 +385,8 @@
   let timer;
   function remember() {
     const c = cards.findLast(c=>c.getBoundingClientRect().top<145) || cards[0];
-    const entry = {url:path+'?version='+version()+'#'+c.id,label:c.dataset.ref};
+    const study=bm.studyState?.();
+    const entry = {url:path+'?version='+version()+'&resume=1#'+c.id,label:c.dataset.ref,study};
     bm.put('history',[entry,...bm.get('history',[]).filter(h=>h.url.split('?')[0]!==path)].slice(0,24));
     bm.put('position:'+path,{id:c.id,offset:c.getBoundingClientRect().top});
   }
@@ -392,6 +439,8 @@
     toggle.onchange();
     const label=el('label',' Highlight words absent from selected translation');
     label.prepend(toggle); $('sd-compare').querySelector('summary').after(label);
+  }
+  {
     const preview=el('aside',null,'ref-preview');
     let current;
     async function show(anchor) {
@@ -400,27 +449,34 @@
       const chapter=/^\d+$/.test(parts.at(-1)) ? parts.pop() : '1';
       const slug=parts.at(-1);
       current=anchor;
-      const version=document.querySelector('[data-version][aria-pressed="true"]')?.dataset.version || 'BSB';
+      const version=url.searchParams.get('version') || bm.version();
       try {
         const rows=await bm.data(slug+'-'+version+'.json');
         if (current!==anchor || !anchor.isConnected) return;
-        const row=rows.find(([ref])=>ref===chapter+':'+url.hash.slice(2));
-        if (!row) return;
+        const [first,last]=url.hash.slice(2).split('-').map(Number);
+        const excerpt=rows.filter(([ref])=>{
+          const [c,v]=ref.split(':').map(Number);
+          return c===Number(chapter) && v>=first && v<=(last||first);
+        }).map(row=>row[1]).join(' ');
+        if (!excerpt) return;
         const go=el('a','Open '+anchor.textContent+' →');
         url.searchParams.set('version',version);go.href=url.href;
-        preview.replaceChildren(el('strong',anchor.textContent+' · '+version),el('p',row[1]),go);
+        const dismiss=el('button','Close','reader-nav-btn');
+        dismiss.onclick=()=>{preview.remove();current=null;};
+        preview.replaceChildren(el('strong',(anchor.getAttribute('aria-label')||anchor.textContent)+' · '+version),el('p',excerpt),go,' ',dismiss);
         const strip=anchor.closest('.xref-strip');
-        if (strip) strip.after(preview);
+        if (anchor.parentElement.matches('dialog,article')) anchor.parentElement.append(preview);
+        else if (strip) strip.after(preview);
         else (anchor.closest('p,li,blockquote') || anchor.parentElement)?.after(preview);
       } catch { /* The original reference remains navigable. */ }
     }
-    for (const event of ['pointerover','focusin','click']) panel.addEventListener(event,e=>{
-      const a=e.target.closest('#panel-xrefs .xref-local, #panel-commentaries .inline-ref-local');
+    for (const event of ['pointerover','focusin','click']) document.addEventListener(event,e=>{
+      const a=e.target.closest('.xref-local, .inline-ref-local, .examples a[href*="#v"]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
       if (event==='click' && matchMedia('(hover:none)').matches && current!==a) {
         e.preventDefault(); e.stopImmediatePropagation();
       }
-      if (event==='pointerover' && e.pointerType==='touch') return;
+      if ((event==='pointerover' && e.pointerType==='touch') || (event==='focusin' && matchMedia('(hover:none)').matches)) return;
       show(a);
     },true);
   }

@@ -2777,3 +2777,26 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
   .pericope-verses {font:12pt/1.55 Georgia,serif;max-inline-size:none;widows:3;orphans:3}
   .verse-card,.commentary-item {break-inside:avoid;box-shadow:none!important;background:none!important;border-color:#ccc}
 }
+
+/* Study library and full-page tools */
+.resource {max-width: 58rem; margin:clamp(2rem,6vw,5rem) auto; padding-inline:clamp(1rem,4vw,3rem); overflow-wrap:anywhere}
+.resource h1 {font:500 clamp(2.4rem,6vw,4rem)/1.1 var(--font-serif)}
+.resource h2 {font:500 1.75rem/1.2 var(--font-serif)}
+.resource :is(p,article) {font:1.18rem/1.65 var(--font-serif)}
+.resource :is(article,details) {padding-block:1rem;border-top:1px solid var(--border)}
+.resource :is(input:not([type=checkbox]),select) {min-width:0;max-width:100%;padding:.65rem;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font:1rem var(--font-sans)}
+.resource input:not([type=checkbox]) {flex:1 1 10rem}
+.resource :is(summary,label,[role=status],sup),.chapter-time {font:500 .9rem/1.5 var(--font-sans);color:var(--text-muted)}
+.resource summary {cursor:pointer;color:var(--accent);font-size:1rem}
+.resource article section {margin-top:1rem;font:var(--reader-size,1.4rem)/var(--reader-spacing,1.85) var(--reader-font,var(--font-serif))}
+.resource .parallel {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.25rem}
+.parallel button {grid-column:1/-1;justify-self:start}
+.resource mark {background:#ffe49c;color:#31250a}
+.all-results {position:sticky;bottom:0;background:var(--surface);color:var(--accent);border-top:1px solid var(--border)}
+.sd-comm-footer,.study-extras {flex-wrap:wrap;gap:.4rem}
+.study-extras {margin-bottom:1rem}
+.resumed-word {outline:2px solid var(--accent)}
+.reading-only :is(.chapter-vnum,.reading-progress,.book-header,.chapter-time,.study-panel-toggle,.chapter-pager) {display:none!important}
+.reading-only .verse-card {background:none!important;box-shadow:none!important;cursor:text}
+.reading-only .study-main {margin-inline:auto;max-width:var(--reader-width,62ch)}
+.reading-only #reader-actions {position:fixed;right:1rem;top:1rem}

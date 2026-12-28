@@ -77,6 +77,7 @@
   }
 
   const bm = window.Marrow;
+  bm.version = () => version;
   function resultHref(item) {
     const url = new URL(ROOT + item.url, location.href);
     if (item.kind === "verse") url.searchParams.set("version", item.lang || version);
@@ -168,6 +169,15 @@
           `;
         }).join("");
       }
+      const all = document.createElement("a");
+      all.href = ROOT+"search/?"+new URLSearchParams({q,version,scope:controls.scope.value,
+        book:controls.book.value,author:controls.author.value});
+      all.className = "finder-item all-results";
+      all.textContent = "View all results and filters →";
+      all.id = prefix+"-opt-"+matches.length;
+      all.setAttribute("role","option");
+      all.setAttribute("aria-selected","false");
+      resultsEl.append(all);
       const needles = (q.replace(/[“”]/g, '"').match(/"[^"]+"|[^\s"]+/g) || [])
         .map(t => t.replaceAll('"', "").trim())
         .filter(t => t.length >= 2);
@@ -503,6 +513,12 @@
     const sdCommList = document.getElementById("sd-comm-list");
     const sdModernWrap = document.getElementById("sd-modern-wrap");
 
+    const favorites = new Set(bm.get("favorites",[]));
+    const chapterPath = document.getElementById("reader-actions").dataset.path;
+    const resume = params.has("resume") && bm.get("history",[]).find(h =>
+      h.url === chapterPath + location.search + location.hash)?.study;
+    let word = null;
+    let pendingWords;
     let drawerCard = null;
     let activeTab = bm.get("tab","commentaries");
     let preferredAuthor = bm.get("author","all");
@@ -579,7 +595,7 @@
       if (!tabPanels[name]) return;
       activeTab = name;
       bm.put("tab",name);
-      if (name === "language" && drawerCard) bm.interlinear(drawerCard);
+      if (name === "language" && drawerCard) pendingWords = bm.interlinear(drawerCard);
       for (const btn of tabButtons) {
         const selected = btn.dataset.tab === name;
         btn.tabIndex = selected ? 0 : -1;
@@ -675,6 +691,7 @@
     function renderCommentariesTab(notesEl, focusId) {
       if (!sdCommList || !sdAuthorPills) return 0;
       const items = notesEl ? Array.from(notesEl.querySelectorAll(".commentary-item")) : [];
+      items.sort((a,b)=>Number(favorites.has(b.dataset.author))-Number(favorites.has(a.dataset.author)));
       sdCommList.innerHTML = "";
       sdAuthorPills.innerHTML = "";
       if (sdCommToolbar) sdCommToolbar.hidden = items.length === 0;
@@ -755,7 +772,25 @@
           cite.textContent = "Copy with citation";
           const ref = drawerCard.dataset.ref;
           cite.onclick = () => copyText(bodyWrap.innerText + "\n\n— " + [authorName, work, ref].filter(Boolean).join(", ") + "\n" + location.origin + location.pathname + "#" + item.id, cite);
-          footer.appendChild(cite);
+          const pin = document.createElement("button");
+          pin.className = "verse-act-btn";
+          const syncPin = () => {
+            pin.textContent = favorites.has(authorId) ? "★ Favorite" : "☆ Favorite";
+            pin.setAttribute("aria-pressed", String(favorites.has(authorId)));
+            pin.setAttribute("aria-label", "Favorite " + authorName);
+          };
+          syncPin();
+          pin.onclick = () => {
+            if (favorites.has(authorId)) favorites.delete(authorId);
+            else favorites.add(authorId);
+            bm.put("favorites",[...favorites]);
+            syncPin();
+            const ordered = [...sdCommList.children].sort((a,b)=>
+              Number(favorites.has(b.dataset.author))-Number(favorites.has(a.dataset.author)));
+            sdCommList.append(...ordered);
+            pin.focus({preventScroll:true});
+          };
+          footer.append(pin,cite,report(ref,authorName,item.id));
 
           details.append(bodyWrap, footer);
           details.addEventListener("toggle", updateCollapseButton);
@@ -772,7 +807,7 @@
         for (const a of authorsInVerse) {
           if (seen.has(a.id)) continue;
           seen.add(a.id);
-          select.add(new Option(a.name, a.id));
+          select.add(new Option((favorites.has(a.id)?"★ ":"")+a.name, a.id));
         }
         select.addEventListener("change", () => {
           preferredAuthor = select.value || "all";
@@ -889,6 +924,7 @@
       if (!studyPanel || !card) return;
       bm.clearWordHighlight?.();
       bm.select(card,extend);
+      if (drawerCard!==card) word=null;
       drawerCard = card;
       activeCard = card;
       setChapterActive(card);
@@ -975,6 +1011,26 @@
       }
     };
 
+    function report(ref,source,id) {
+      const a=document.createElement("a");
+      a.textContent="Report a text error";
+      a.className="verse-act-btn";
+      a.target="_blank";
+      a.rel="noopener noreferrer";
+      const refresh=()=>{
+        const passage=ref || bm.selection().label;
+        const url=location.origin+location.pathname+"?version="+version+"#"+(id||bm.selection().hash);
+        a.href="https://github.com/spidercam/biblemarrow/issues/new?"+new URLSearchParams({
+          title:"Text correction · "+passage+" · "+(source||version),
+          body:url+"\n\nCurrent wording\n\nSuggested correction and source\n"
+        });
+      };
+      a.addEventListener("click",refresh);
+      a.addEventListener("focus",refresh);
+      a.addEventListener("pointerenter",refresh);
+      a.href="https://github.com/spidercam/biblemarrow/issues/new";
+      return a;
+    }
     function stepStudyDrawer(delta) {
       const current = drawerCard || activeCard || visible[0];
       if (!current) return;
@@ -985,6 +1041,25 @@
     }
 
     if (studyPanel) {
+      const actions=document.createElement("div");
+      actions.className="reader-row study-extras";
+      const markdown=document.createElement("button");
+      markdown.className="verse-act-btn";
+      markdown.textContent="Copy Markdown";
+      markdown.onclick=()=>{
+        const {label,quote,hash}=bm.selection();
+        const url=location.origin+location.pathname+"?version="+version+"#"+hash;
+        copyText("> "+quote+"\n>\n> — ["+label+" ("+version+")]("+url+")",markdown);
+      };
+      const parallel=document.createElement("a");
+      parallel.textContent="Parallel passages";
+      parallel.className="verse-act-btn";
+      parallel.href=ROOT+"compare/";
+      parallel.onclick=()=>parallel.href=ROOT+"compare/?"+new URLSearchParams({
+        left:bm.selection().label,leftVersion:version,right:bm.selection().label,rightVersion:version==="BSB"?"KJV":"BSB"
+      });
+      actions.append(markdown,parallel,report());
+      sdBody.prepend(actions);
       sdPrev?.addEventListener("click", () => stepStudyDrawer(-1));
       sdNext?.addEventListener("click", () => stepStudyDrawer(1));
       sdClose?.addEventListener("click", hideStudyPanel);
@@ -1027,6 +1102,7 @@
 
     if (studyMain) {
       studyMain.addEventListener("click", (e) => {
+        if (document.body.classList.contains("reading-only")) return;
         const sel = window.getSelection();
         if (sel && !sel.isCollapsed && sel.toString().trim()) return;
         const card = e.target.closest(".verse-card");
@@ -1105,13 +1181,41 @@
     new ResizeObserver(updatePosition).observe(document.body);
     filterBook();
 
+    studyPanel.addEventListener("click",e=>{
+      const token=e.target.closest("[data-align-idx],.il-token,.lex-pill");
+      if (token) word={index:token.dataset.alignIdx,code:token.dataset.strongs};
+    });
+    bm.studyState=()=>({
+      verse:drawerCard?.id,tab:activeTab,author:currentAuthorFilter,top:sdBody.scrollTop,
+      visible:isPanelVisible(),word,lex:!!document.getElementById("lex-drawer")?.open,
+      open:[...sdCommList.querySelectorAll("details[open]")].map(d=>d.dataset.commentaryId)
+    });
+
     // Initial verse selection: handle commentary hash, verse hash, or default to verse 1 on desktop
     // Deferred scripts can run before the browser applies :target.
     const [initialId, lastVerse] = location.hash.slice(1).split(/-(?=\d+$)/);
     const initialTarget = document.getElementById(initialId);
     const note = initialTarget?.matches(".commentary-item") ? initialTarget : null;
     const targetedVerse = initialTarget?.matches(".verse-card") ? initialTarget : null;
-    if (note) {
+    if (resume && verseCards.includes(document.getElementById(resume.verse))) {
+      activeTab=resume.tab;
+      openStudyDrawer(document.getElementById(resume.verse),{updateHash:false,reveal:resume.visible});
+      if (!resume.visible) hideStudyPanel();
+      applyAuthorFilter(resume.author);
+      for (const d of sdCommList.querySelectorAll(".sd-comm-card")) d.open=resume.open.includes(d.dataset.commentaryId);
+      const restored=drawerCard;
+      window.addEventListener("load",async()=>{
+        await pendingWords;
+        if (restored!==drawerCard || activeTab!==resume.tab) return;
+        sdBody.scrollTop=resume.top;
+        word=resume.word;
+        if (!word) return;
+        const token=[...studyPanel.querySelectorAll("[data-align-idx],.il-token,.lex-pill")].find(t=>
+          word.index ? t.dataset.alignIdx===word.index : t.dataset.strongs===word.code);
+        token?.classList.add("resumed-word");
+        if (resume.lex && resume.visible) token?.click();
+      },{once:true});
+    } else if (note) {
       const card = note.closest(".verse-card");
       if (card) {
         card.scrollIntoView({ block: "center" });
@@ -1131,7 +1235,7 @@
     document.addEventListener("keydown", e => {
       const lexOpen = document.getElementById("lex-drawer")?.open;
       const searchOpen = document.getElementById("search-modal")?.open;
-      if (lexOpen || searchOpen || document.querySelector("dialog[open]")) return;
+      if (document.body.classList.contains("reading-only") || lexOpen || searchOpen || document.querySelector("dialog[open]")) return;
 
       if (e.key === "Escape") {
         if (toolsPanel && !toolsPanel.hidden) {

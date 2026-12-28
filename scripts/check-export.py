@@ -9,7 +9,7 @@ import re
 root = Path("dist")
 
 # 1. Core assets
-for asset in ("assets/app.js", "assets/style.css", "reader.js", "search.js", "sw.js"):
+for asset in ("assets/app.js", "assets/style.css", "reader.js", "search.js", "resources.js", "introductions.json", "sw.js"):
     p = root / asset
     if not p.exists() or not p.stat().st_size:
         raise SystemExit(f"Missing or empty asset: {asset}")
@@ -92,9 +92,20 @@ if not isinstance(lexicon_rows, list) or not all(r.get("strongs") for r in lexic
     raise SystemExit("Invalid lexicon.json data")
 
 # 4. Per-book translation integrity, notes, original text, and interlinear data
+introductions = json.loads((root / "introductions.json").read_bytes())
+if len(introductions) != len(books):
+    raise SystemExit("Expected one introduction per book")
 for book in books:
     slug = book["url"].split("/")[0]
     source = json.loads((Path("content/books") / slug / "book.json").read_bytes())
+    author, overview, outline = introductions[slug]
+    addresses = {f"{v.get('chapter', 1)}:{v['verse']}" for v in source["verses"]}
+    if not author or not overview or len(outline) < 3:
+        raise SystemExit(f"Incomplete introduction for {slug}")
+    for item in outline:
+        ref, label = item.split(" ", 1)
+        if ref not in addresses or not label.strip():
+            raise SystemExit(f"Invalid introduction link for {slug}: {item}")
     versions = {}
     for ver in ("BSB", "KJV", "WEB"):
         p = root / "data" / f"{slug}-{ver}.json"

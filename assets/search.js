@@ -36,16 +36,17 @@ window.Marrow = (() => {
   };
   const books = async () => (await data('search-index.json')).filter(x => x.kind === 'book');
   const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-  async function dictionary(query, lang = 'all', limit = 24) {
+  async function dictionary(query, lang = 'all', limit = 24, whole = false) {
     const dict = await data('dictionary.gz');
     const q = fold(query);
+    const test = matcher(q,whole);
     const found = [];
     for (const [code, [language, lemma, translit, def, gloss, derivation]] of Object.entries(dict)) {
       if (lang !== 'all' && lang !== language) continue;
       const exact = code === q.toUpperCase();
       if (/^[gh]\d+$/.test(q) && !exact) continue;
       const word = fold(lemma + ' ' + translit);
-      if (!exact && !word.includes(q) && !fold(def + ' ' + gloss).includes(q)) continue;
+      if (!exact && !test.test(word) && !test.test(fold(def + ' ' + gloss))) continue;
       found.push({ code, language, lemma, translit, def, gloss, derivation,
         rank: exact || [fold(lemma), fold(translit)].includes(q) ? 0 : word.includes(q) ? 1 : 2 });
       if (exact) break;
@@ -69,7 +70,7 @@ window.Marrow = (() => {
         scope.value === 'original' ? 'Greek, Hebrew or Aramaic' : 'Passage, word or “exact phrase”';
       refresh();
     };
-    Promise.all([books(),data('authors.json')]).then(([library,authors]) => {
+    const ready = Promise.all([books(),data('authors.json')]).then(([library,authors]) => {
       for (const b of library) book.add(new Option(b.title,slug(b)));
       for (const a of authors.filter(a => a.license === 'public_domain')) author.add(new Option(a.name,a.id));
     }).catch(() => {});
@@ -85,7 +86,7 @@ window.Marrow = (() => {
       const q = input.value.trim();
       put('recent', [q,...get('recent',[]).filter(s => s !== q)].slice(0,8));
     });
-    return {scope,book,author};
+    return {scope,book,author,ready};
   }
 
   // Shared Global Search Engine (used by Home #global-finder and global #search-modal)
@@ -184,28 +185,36 @@ window.Marrow = (() => {
     // Multi-chapter book + single number -> chapter jump (e.g. "Romans 8" -> Rom 8:1..8)
     const chapter = Number(m[2]);
     if (!chapter) return null;
-    return { book, chapter, start: 1, end: 8 };
+    return { book, chapter, start: 1, end: 8, chapterOnly:true };
   }
 
-  async function search(query, version, controls, current) {
+  function matcher(term,whole) {
+    const literal = term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    return new RegExp(whole ? '(?<![\\p{L}\\p{M}\\p{N}])'+literal+'(?![\\p{L}\\p{M}\\p{N}])' : literal,'iu');
+  }
+  function searchTerms(q) {
+    return (q.replace(/[“”]/g,'"').match(/"[^"]+"|[^\s"]+/g) || []).map(t => t.replaceAll('"','')).filter(Boolean);
+  }
+  async function search(query, version, controls, current, {limit=24,whole=false,progress}={}) {
     const scope = controls.scope.value;
     const q = query.toLowerCase().replace(/[“”]/g,'"');
-    const terms = (q.match(/"[^"]+"|[^\s"]+/g) || []).map(t => t.replaceAll('"',''));
+    const terms = searchTerms(q).map(t=>matcher(t,whole));
     if (!terms.length) return [];
     const catalog = await books();
     const passage = parsePassageQuery(q, bookAliases(catalog));
     if (scope === 'lexicon' || /^[gh]\d+$/.test(q)) {
-      return (await dictionary(q)).map(x => ({kind:'lexicon',title:x.lemma + ' · ' + x.code,
+      return (await dictionary(q.replaceAll('"',''),'all',limit,whole)).map(x => ({kind:'lexicon',title:x.lemma + ' · ' + x.code,
         subtitle:x.language + ' · ' + x.translit, snippet:x.def || x.gloss,url:'lexicon/#'+x.code}));
     }
     const library = catalog.filter(b => (!controls.book.value || slug(b) === controls.book.value)
       && (!passage || b.title.toLowerCase() === passage.book));
     const notes = scope === 'notes';
     const authors = notes ? await data('authors.json') : [];
-    const matches = !passage && scope === 'verse' ? library.filter(b => b.title.toLowerCase().startsWith(q)).slice(0,3) : [];
+    const matches = limit===24 && !passage && scope === 'verse' ? library.filter(b => b.title.toLowerCase().startsWith(q)).slice(0,3) : [];
     const suffix = scope === 'verse' ? version + '.json' : scope === 'notes' ? 'notes.gz' : scope + '.json';
-    for (let i=0; i<library.length && matches.length<24; i+=4) {
+    for (let i=0; i<library.length && matches.length<limit; i+=4) {
       if (!current()) return [];
+      progress?.(i,library.length);
       const group = library.slice(i,i+4);
       const batches = await Promise.all(group.map(b => data(slug(b)+'-'+suffix)));
       for (const [j,rows] of batches.entries()) {
@@ -216,19 +225,19 @@ window.Marrow = (() => {
           let offset = 0;
           if (passage) {
             const [chapter,verse] = address.split(':').map(Number);
-            if (chapter !== passage.chapter || verse < passage.start || verse > passage.end) continue;
+            if (chapter !== passage.chapter || verse < passage.start || verse > (limit===Infinity && passage.chapterOnly ? Infinity : passage.end)) continue;
           } else {
-            const hay = text.toLowerCase();
-            if (!terms.every(t => hay.includes(t))) continue;
-            offset = Math.max(0,hay.indexOf(terms[0])-52);
+            const hay = text;
+            if (!terms.every(t => t.test(hay))) continue;
+            offset = Math.max(0,hay.search(terms[0])-52);
           }
           let url = href(b,address);
           if (notes) url = url.split('#')[0]+'#'+slug(b)+'-'+address.replace(':','-')+'-'+row[1];
-          matches.push({kind:notes?'commentary':'verse', title:b.title+' '+address,
+          matches.push({book:b.title,kind:notes?'commentary':'verse', title:b.title+' '+address,
             subtitle:notes ? authors.find(a => a.id === row[1])?.name || row[1] : scope === 'original' ? 'Original text' : 'Scripture',
             snippet:(offset?'…':'') + text.slice(offset,offset+220) + (text.length>offset+220?'…':''),
             url,lang:version});
-          if (matches.length >= 24) return matches;
+          if (matches.length >= limit) return matches;
         }
       }
     }
@@ -269,5 +278,5 @@ window.Marrow = (() => {
     return frag;
   }
 
-  return {bookAliases,parsePassageQuery,EXTRA_BOOK_ALIASES,data,get,put,books,slug,href,dictionary,filters,search,scriptNodes};
+  return {matcher,searchTerms,bookAliases,parsePassageQuery,EXTRA_BOOK_ALIASES,data,get,put,books,slug,href,dictionary,filters,search,scriptNodes};
 })();

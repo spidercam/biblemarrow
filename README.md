@@ -24,6 +24,14 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified by `scripts/check-export.py` and auto-deployed to GitHub Pages via `.github/workflows/deploy.yml`.
   - **Native Blood HTTP + SQLite Server (`mise run server`):** Powered by Blood's first-party `pkg/http` and `pkg/bsqlite`, indexing verses, commentary, and lexicon entries into `dist/data/search.db` and exposing `/api/search?q=...`.
 
+## Study tools
+
+- Use **View all results** or `/search/` for shareable searches grouped by testament and book. Quotation marks match phrases. Whole words excludes partial matches. Searching every historic commentary can transfer a large amount of data, so choose a book first on a limited connection.
+- Open **Introduction** on any chapter, browse `/topics/`, or compare references and translations at `/compare/`. See `/about/` for the editorial approach.
+- Press **F** to read without controls or verse numbers, **Esc** to exit, and **?** for shortcuts. Appearance controls editorial headings. Reading times assume 220 words per minute.
+- Use **My study** for daily plans, notes and recent sessions. Continue reading restores the study panel from local browser history. Favorite commentators appear first. Verse Study includes Markdown copying and a link to draft a correction on GitHub.
+- Download individual books or a whole translation at `/offline/` over HTTPS or localhost. Return to that page to read or remove downloaded Scripture. Browser storage can be cleared or evicted. Commentary and language tools are outside these downloads.
+
 ## Quick Start
 
 This repository uses [mise](https://mise.jdx.dev/) for task management and automatically adds `~/.blood/bin` to `PATH`.
@@ -65,7 +73,7 @@ content/
   lexicon.json       Featured lexicon entries
   books/<slug>/      Per-book data (book.json, headings.json, commentary.md) discovered automatically
 assets/
-  app.js, reader.js, search.js, sw.js, style.css
+  app.js, reader.js, search.js, resources.js, introductions.json, sw.js, style.css
   study/             Compressed Strong's dictionary, concordance buckets, and Hebrew/Greek/LXX interlinears
 scripts/
   dev.py                  Local watch + dev server

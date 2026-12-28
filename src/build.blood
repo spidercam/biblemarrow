@@ -248,7 +248,7 @@ pub fn build_site(
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
     std.sys.Fs.make_dir_all(data_dir)?
 
-    let pages_written: u64 = 5
+    let pages_written: u64 = 5 + resource_pages().len()
     let verses_total: u64 = 0
     let comm_total: u64 = 0
     let page_jobs: Vec<PageJob> = []
@@ -299,6 +299,11 @@ pub fn build_site(
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
             let authors_html = render_authors(books, authors)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
+            for page in resource_pages() {
+                let dir = std.path.join(out_dir, page)
+                std.sys.Fs.make_dir_all(dir)?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_resource(books, page))?
+            }
             let support_html = render_support(books)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
             let not_found_html = render_404(books)
@@ -390,7 +395,7 @@ pub fn build_site(
             fail e
         }
     }
-    for name in ["reader.js", "search.js", "sw.js"] {
+    for name in ["reader.js", "search.js", "sw.js", "resources.js", "introductions.json"] {
         let path = std.path.join(assets_dir, name)
         if std.sys.Fs.exists(path)? {
             std.sys.Fs.write_atomic(std.path.join(out_dir, name), std.sys.Fs.read_text(path)?)?
@@ -462,7 +467,10 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert stats.books_rendered == 2
         assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.pages_written == 7
+        assert stats.pages_written == 12
+        for page in resource_pages() {
+            assert std.sys.Fs.exists("dist/${page}/index.html")?
+        }
 
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
         assert jude_page.contains("il-token il-linked")

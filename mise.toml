@@ -49,6 +49,7 @@ run = [
   "mise run ci",
   "python3 scripts/check-export.py",
   "node .github/scripts/site-check.mjs",
+  "node scripts/check-study.mjs",
 ]
 
 [tasks."test:site"]
