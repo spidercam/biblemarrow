@@ -854,6 +854,9 @@ a:hover { text-decoration: underline; }
 
 /* Copy/Link action buttons */
 .verse-act-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text-muted);
@@ -863,8 +866,9 @@ a:hover { text-decoration: underline; }
   padding: 0.16rem 0.42rem;
   border-radius: 5px;
   cursor: pointer;
+  text-decoration: none;
 }
-.verse-act-btn:hover { border-color: var(--accent); color: var(--accent); }
+.verse-act-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .verse-act-btn.copied { background: var(--pd-bg); color: var(--pd-fg); border-color: var(--pd-fg); }
 
 /* Word-by-Word Interactive Interlinear Ribbon */
@@ -1181,8 +1185,8 @@ a:hover { text-decoration: underline; }
 .verse-num-btn { height: 34px; font: 500 13px var(--font-sans); }
 .book-header h1 { font-size: clamp(36px, 4.4vw, 54px); font-weight: 500; letter-spacing: -.04em; }
 .book-kicker { line-height: 1.6; font-size: 11px; }
-.verse-act-btn { font-size: 12px; font-weight: 600; border: 1px solid var(--border); min-height: 32px; padding: 0 0.6rem; border-radius: 7px; background: var(--bg); color: var(--text-muted); }
-.verse-act-btn:hover { border-color: var(--accent); color: var(--accent); }
+.verse-act-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; line-height: 1; border: 1px solid var(--border); min-height: 32px; padding: 0 0.6rem; border-radius: 7px; background: var(--bg); color: var(--text-muted); text-decoration: none; }
+.verse-act-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .notes { display: none; }
 .commentary-author { color: var(--accent); }
 .study-main, .lex-card, .author-card { overflow-wrap: anywhere; min-width: 0; }
@@ -2545,11 +2549,6 @@ body.verse-lines .chapter-vnum {
   font-size: 0.82rem;
   color: var(--text-muted);
 }
-.sd-comm-body .ref-preview {
-  margin-block: 0.65rem;
-  border: 1px solid var(--border);
-  font-size: 0.96rem;
-}
 .lex-quick-picks {
   display: flex;
   flex-wrap: wrap;
@@ -2658,7 +2657,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 @media (max-width:440px) { .kbd-grid {grid-template-columns:1fr} }
 .journal label:has(textarea) {display:grid;grid-template-columns:1fr}
 .journal textarea {width:100%;resize:vertical}
-.journal blockquote,.ref-preview {padding:16px;border-radius:8px;background:var(--surface-alt);font:1.15rem/1.5 var(--font-serif);max-height:25dvh;overflow:auto}
+.journal blockquote {padding:16px;border-radius:8px;background:var(--surface-alt);font:1.15rem/1.5 var(--font-serif);max-height:25dvh;overflow:auto}
 .journal-list article {padding:10px 14px;border-left:2px solid var(--accent);white-space:pre-wrap}
 .journal > a,.journal small {display:block}
 .journal details .reader-row {margin-block-start:var(--space-2xs)}

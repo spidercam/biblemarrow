@@ -48,7 +48,7 @@ try {
   await go('/topics/');
   await visible('#wisdom');
   await page.locator('#grace a').first().hover();
-  await visible('.ref-preview');
+  assert.equal(await page.locator('.ref-preview').count(),0);
   await go('/john/3/#v16');
   await page.keyboard.press('?');
   await visible('.journal .kbd-grid');

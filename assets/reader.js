@@ -440,46 +440,6 @@
     const label=el('label',' Highlight words absent from selected translation');
     label.prepend(toggle); $('sd-compare').querySelector('summary').after(label);
   }
-  {
-    const preview=el('aside',null,'ref-preview');
-    let current;
-    async function show(anchor) {
-      const url=new URL(anchor.href);
-      const parts=url.pathname.split('/').filter(Boolean);
-      const chapter=/^\d+$/.test(parts.at(-1)) ? parts.pop() : '1';
-      const slug=parts.at(-1);
-      current=anchor;
-      const version=url.searchParams.get('version') || bm.version();
-      try {
-        const rows=await bm.data(slug+'-'+version+'.json');
-        if (current!==anchor || !anchor.isConnected) return;
-        const [first,last]=url.hash.slice(2).split('-').map(Number);
-        const excerpt=rows.filter(([ref])=>{
-          const [c,v]=ref.split(':').map(Number);
-          return c===Number(chapter) && v>=first && v<=(last||first);
-        }).map(row=>row[1]).join(' ');
-        if (!excerpt) return;
-        const go=el('a','Open '+anchor.textContent+' →');
-        url.searchParams.set('version',version);go.href=url.href;
-        const dismiss=el('button','Close','reader-nav-btn');
-        dismiss.onclick=()=>{preview.remove();current=null;};
-        preview.replaceChildren(el('strong',(anchor.getAttribute('aria-label')||anchor.textContent)+' · '+version),el('p',excerpt),go,' ',dismiss);
-        const strip=anchor.closest('.xref-strip');
-        if (anchor.parentElement.matches('dialog,article')) anchor.parentElement.append(preview);
-        else if (strip) strip.after(preview);
-        else (anchor.closest('p,li,blockquote') || anchor.parentElement)?.after(preview);
-      } catch { /* The original reference remains navigable. */ }
-    }
-    for (const event of ['pointerover','focusin','click']) document.addEventListener(event,e=>{
-      const a=e.target.closest('.xref-local, .inline-ref-local, .examples a[href*="#v"]');
-      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
-      if (event==='click' && matchMedia('(hover:none)').matches && current!==a) {
-        e.preventDefault(); e.stopImmediatePropagation();
-      }
-      if ((event==='pointerover' && e.pointerType==='touch') || (event==='focusin' && matchMedia('(hover:none)').matches)) return;
-      show(a);
-    },true);
-  }
 
   let activeHighlightCard = null;
   let activeHighlightRaw = null;
