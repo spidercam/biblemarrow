@@ -9,6 +9,9 @@ on:
 permissions:
   contents: read
 
+env:
+  BLOOD_VERSION: "0.0.24"
+
 jobs:
   check-links:
     runs-on: ubuntu-latest
@@ -18,5 +21,72 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Use installed Clang or install it if missing
+        run: |
+          if command -v clang; then
+            clang --version
+            exit 0
+          fi
+          for compiler in /usr/bin/clang-[0-9]*; do
+            if [[ "$compiler" =~ /clang-[0-9]+$ ]] && "$compiler" --version; then
+              mkdir -p "$RUNNER_TEMP/clang-bin"
+              ln -s "$compiler" "$RUNNER_TEMP/clang-bin/clang"
+              echo "$RUNNER_TEMP/clang-bin" >> "$GITHUB_PATH"
+              exit 0
+            fi
+          done
+          sudo apt-get update
+          sudo apt-get install -y clang
+
+      - name: Cache Blood toolchain
+        id: cache-blood-toolchain
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.blood
+          key: blood-toolchain-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}
+
+      - name: Install Blood ${{ env.BLOOD_VERSION }}
+        if: steps.cache-blood-toolchain.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          ver="${BLOOD_VERSION}"
+          archive="blood-${ver}-linux-x86_64.tar.gz"
+          base="https://github.com/anomalyco/blood/releases/download/v${ver}"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/${archive}" -o "${tmp}/${archive}"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/SHA256SUMS.txt" -o "${tmp}/SHA256SUMS.txt"
+
+          (cd "$tmp" && grep "  ${archive}\$" SHA256SUMS.txt | sha256sum -c -)
+
+          dest="$HOME/.blood/toolchains/v${ver}"
+          mkdir -p "$dest" "$HOME/.blood/bin"
+          tar -xzf "${tmp}/${archive}" -C "$dest"
+          ln -sfn "$dest" "$HOME/.blood/default"
+          ln -sfn "../default/blood" "$HOME/.blood/bin/blood"
+
+      - name: Add Blood to PATH
+        run: echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
+
+      - name: Cache locked Blood packages
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/blood/v1/pkgs
+          key: blood-pkgs-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.lock') }}
+
+      - name: Fetch locked Blood dependencies
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            if blood pkg fetch; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
+
       - name: Verify external commentator links and page content
-        run: python3 scripts/check-external-links.py
+        run: blood run --release biblemarrow.check_links.main

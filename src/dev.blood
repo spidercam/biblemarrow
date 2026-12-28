@@ -1,0 +1,177 @@
+namespace biblemarrow.dev
+
+priv layer DevApp(
+    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+): http.App needs { std.sys.Fs } {
+    fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
+        b.add(http.Method.Get, "/api/search", 1)?
+        b.add(http.Method.Get, "/", 2)?
+        b.add(http.Method.Get, "/*path", 3)?
+    }
+
+    fn handle(mut req: http.Request) -> http.Response {
+        let rid = req.route_id()
+        if rid == 1 {
+            let q = biblemarrow.server.query_param(req.query(), "q=")
+            let requested = biblemarrow.server.query_param(req.query(), "version=")
+            let version = if biblemarrow.english_versions().contains(requested) { requested } else { "BSB" }
+            let cache_key = "${version}\u{1f}${q}"
+            let cached = search_cache.with_mutex() { mut c => c.get(cache_key) }
+            if cached is .Some(results) {
+                return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
+            }
+            let .Some(results) = (try {
+                let db = bsqlite.Database.open("dist/data/search.db")?
+                defer bsqlite.Database.close(move db)
+                biblemarrow.query_search_db(mut db, q, version)?
+            }).ok() else {
+                return http.Response.error_json(500, "db_error", "Failed to query search database")
+            }
+            let to_cache = results.clone()
+            let _ = search_cache.with_mutex() { mut c => c.put(move cache_key, move to_cache) }
+            return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
+        }
+
+        let raw_path = if rid == 2 {
+            "index.html"
+        } else {
+            let p = req.param(0) ?? "index.html"
+            if p.is_empty() || p.ends_with("/") {
+                "${p}index.html"
+            } else {
+                p
+            }
+        }
+        let root = std.path.OsPath.from_str("dist")
+        http.serve_file(root, raw_path, req, http.FileOptions {})
+    }
+}
+
+priv fn rebuild_in_process(
+    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+    port: u16,
+) needs { std.sys.Fs, std.sys.Stdio, std.tasks.Tasks } fails { std.sys.IoError } {
+    let built: Option<biblemarrow.BuildStats> = try {
+        let loaded = biblemarrow.build_site_loaded("content", "assets", "dist")?
+        let _ = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+        loaded.stats
+    }
+    match built {
+        .Some(stats) => {
+            search_cache.with_mutex() { mut c => c.clear() }
+            std.sys.Stdio.write_out("[dev] Rebuilt ${stats.pages_written} pages -> http://127.0.0.1:${port}/\n")?
+        }
+        .None => {
+            std.sys.Stdio.write_err_bytes("[dev] In-process rebuild failed; waiting for next edit...\n")?
+        }
+    }
+}
+
+priv fn rebuild_via_blood(
+    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+    port: u16,
+) needs { std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
+    let cmd = std.sys.Command {
+        program: "blood"
+        args: ["run"]
+        cwd: ""
+        stdout: std.sys.Stream.Inherit
+        stderr: std.sys.Stream.Inherit
+        timeout_ns: 0
+    }
+    let ran: Option<std.sys.Output> = try std.sys.Process.run(cmd)
+    match ran {
+        .Some(_) => {
+            search_cache.with_mutex() { mut c => c.clear() }
+            std.sys.Stdio.write_out("[dev] Rebuilt via blood run -> http://127.0.0.1:${port}/\n")?
+        }
+        .None => {
+            std.sys.Stdio.write_err_bytes("[dev] Build failed; waiting for next edit...\n")?
+        }
+    }
+}
+
+priv fn watch_loop(
+    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+    stop: std.sync.Shared<std.sync.Atomic<bool>>,
+    port: u16,
+) needs { std.os.Libc, std.sys.Fs, std.sys.Clock, std.sys.Process, std.sys.Stdio, std.tasks.Tasks } fails { std.sys.IoError } {
+    let cfg = watch.Config {
+        ignore: [".git", "dist", "node_modules", ".blood", "*.tmp"]
+        coalesce_ms: 150
+        gitignore: true
+    }
+    let .Some(w) = (try watch.Watch.open(move cfg)).ok() else {
+        std.sys.Stdio.write_err_bytes("[dev] Failed to open native file watcher\n")?
+        return
+    }
+    defer watch.Watch.close(move w)
+
+    let _ = w.attach("src")
+    let _ = w.attach("content")
+    let _ = w.attach("assets")
+
+    let events: Vec<watch.Event> = []
+    while !(stop.with() { a => a.load(std.sync.Ordering.Acquire) }) {
+        events.clear()
+        let count = (try w.next_batch(mut events, 500)).ok() ?? 0
+        if count == 0 {
+            continue
+        }
+        let src_changed = false
+        let names: Vec<str> = []
+        for ev in events {
+            if ev.path.contains("/src/") || ev.path.ends_with(".blood") {
+                src_changed = true
+            }
+            if names.len() < 5 {
+                names.push(ev.path.clone())
+            }
+        }
+        let summary = std.text.join(names, ", ")
+        std.sys.Stdio.write_out("[dev] Changed: ${summary}\n")?
+        if src_changed {
+            rebuild_via_blood(search_cache, port)?
+        } else {
+            rebuild_in_process(search_cache, port)?
+        }
+    }
+}
+
+pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock, std.sys.Process } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict, cache.Error } {
+    let port_str = std.sys.Env.var("PORT") ?? "8080"
+    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 8080
+    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 8080u16 }
+
+    let loaded = provide { std.tasks.PoolTasks } {
+        biblemarrow.build_site_loaded("content", "assets", "dist")?
+    }
+    let stats = loaded.stats
+    let docs = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+    let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
+    let search_cache = std.sync.Shared.new_mutex(move lru)
+    defer std.sync.Shared.release_mutex(move search_cache)
+
+    std.sys.Stdio.write_out("[dev] Bible Marrow Blood dev server\n")?
+    std.sys.Stdio.write_out("[dev] Built ${stats.books_rendered} books (${stats.pages_written} pages, ${docs} SQLite search docs)\n")?
+    std.sys.Stdio.write_out("[dev] Watching src/, content/, assets/ -> http://127.0.0.1:${port}/ (Ctrl+C to stop)\n")?
+
+    let stop = std.sync.Shared.new_atomic(false)
+    defer std.sync.Shared.release_atomic(move stop)
+
+    provide { std.tasks.PoolTasks } {
+        scope {
+            let watcher = fork {
+                watch_loop(search_cache, stop, port)?
+            }
+            defer {
+                stop.with() { a => a.store(true, std.sync.Ordering.Release) }
+                let _ = std.tasks.Task.join(move watcher)
+            }
+            provide { DevApp(search_cache) } {
+                http.serve(port)?
+            }
+        }
+    }
+    0
+}

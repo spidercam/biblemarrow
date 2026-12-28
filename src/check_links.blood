@@ -1,0 +1,152 @@
+namespace biblemarrow.check_links
+
+priv fn expected_terms(author: biblemarrow.Author) -> Vec<str> {
+    if author.id == "geneva" { return ["geneva"] }
+    if author.id == "jfb" { return ["jamieson", "fausset"] }
+    if author.id == "keil_delitzsch" { return ["keil", "delitzsch"] }
+    if author.id == "carson" { return ["gospel coalition", "commentary"] }
+    if author.id == "sproul" { return ["ligonier", "scripture"] }
+    if author.id == "mcgee" { return ["radio-base-favicon", "ttb"] }
+    if author.id == "schaeffer" { return ["l'abri"] }
+    let parts = author.name.split(" ")
+    if parts.is_empty() { return [std.text.ascii_lower_str(author.id)] }
+    [std.text.ascii_lower_str(parts[parts.len() - 1])]
+}
+
+priv fn extract_title_lower(body_lower: str) -> str {
+    let .Some(open) = (try body_lower.find("<title")).ok() else { return "" }
+    let .Some(gt) = (try body_lower.find_from(">", open)).ok() else { return "" }
+    let .Some(close) = (try body_lower.find_from("</title>", gt + 1)).ok() else { return "" }
+    body_lower[(gt + 1)..close].trim()
+}
+
+priv fn has_bad_title(title_lower: str) -> bool {
+    title_lower.contains("page not found")
+        || title_lower.contains("404 not found")
+        || title_lower.contains("not acceptable")
+        || title_lower.contains("access denied")
+        || title_lower.contains("just a moment")
+}
+
+priv fn unescape_common_entities(s: str) -> str {
+    s.replace("&#39;", "'")
+        .replace("&#x27;", "'")
+        .replace("&apos;", "'")
+        .replace("&amp;", "&")
+        .replace("&quot;", "\"")
+}
+
+priv struct LinkResult {
+    id: str
+    ok: bool
+    message: str
+}
+
+priv fn check_one_author(author: biblemarrow.Author) -> LinkResult needs { http.Client } {
+    let opts = http.RequestOptions {
+        headers: [
+            ("User-Agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"),
+            ("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"),
+            ("Accept-Language", "en-US,en;q=0.9"),
+        ]
+        timeout: .Some(http.ClientTimeout { connect_ms: 10_000, headers_ms: 15_000, total_ms: 20_000, idle_ms: 15_000 })
+        max_response_bytes: .Some(250_000)
+    }
+
+    let resp = match (try http.Client.get(author.url, opts)) {
+        .Ok(r) => r
+        .Err(e) => {
+            return LinkResult {
+                id: author.id.clone()
+                ok: false
+                message: "${author.url} -> ERROR: ${http.ClientError.describe(e)}"
+            }
+        }
+    }
+
+    if resp.status != 200u16 {
+        return LinkResult {
+            id: author.id.clone()
+            ok: false
+            message: "${author.url} -> HTTP ${resp.status}"
+        }
+    }
+
+    let body = std.text.from_utf8_lossy(resp.body.view_of())
+    let body_lower = std.text.ascii_lower_str(unescape_common_entities(body))
+    let title_lower = extract_title_lower(body_lower)
+
+    if has_bad_title(title_lower) {
+        return LinkResult {
+            id: author.id.clone()
+            ok: false
+            message: "${author.url} -> suspicious title '${title_lower}'"
+        }
+    }
+
+    let terms = expected_terms(author)
+    let matched = for term in terms {
+        if body_lower.contains(term) {
+            break true
+        }
+    } else {
+        false
+    }
+    if !matched {
+        return LinkResult {
+            id: author.id.clone()
+            ok: false
+            message: "${author.url} -> content mismatch (title='${title_lower}', final='${resp.url}')"
+        }
+    }
+
+    let final_note = if strip_trailing_slash(resp.url) != strip_trailing_slash(author.url) {
+        " (redirected -> ${resp.url})"
+    } else {
+        ""
+    }
+    LinkResult {
+        id: author.id.clone()
+        ok: true
+        message: "ok: ${author.url}${final_note}"
+    }
+}
+
+priv fn strip_trailing_slash(s: str) -> str {
+    let bytes: [u8] = s
+    let end = bytes.len()
+    while end > 0 && bytes[end - 1] == '/' { end -= 1 }
+    s[0..end].clone()
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Net, std.sys.Dns, std.sys.Poll, std.sys.Clock, std.sys.Random, std.sys.TlsRoots } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let raw = std.sys.Fs.read_text("content/authors.json")?
+    let authors = std.json.decode<Vec<biblemarrow.Author>>(raw)?
+
+    let results: Vec<LinkResult> = []
+    provide { std.tasks.PoolTasks, http.DnsLookup, http.tls.Live, http.Client.Live } {
+        provide { http.Client.Redirects(http.RedirectConfig {}), http.Client.Decompress(512_000) } {
+            scope(max_concurrency = 8) {
+                let tasks: Vec<std.tasks.Task<LinkResult, std.tasks.NoError>> = []
+                for i in 0..authors.len() {
+                    tasks.push(fork { check_one_author(authors[i]) })
+                }
+                for t in move tasks {
+                    results.push(std.tasks.Task.join_ok(move t))
+                }
+            }
+        }
+    }
+
+    let failures: u64 = 0
+    for r in results {
+        let prefix = if r.ok { "PASS" } else { "FAIL" }
+        std.sys.Stdio.write_out("[${prefix}] ${r.id}: ${r.message}\n")?
+        if !r.ok {
+            failures += 1
+        }
+    }
+    let passed = results.len() - failures
+    std.sys.Stdio.write_out("\nChecked ${results.len()} author links: ${passed} passed, ${failures} failed.\n")?
+    if failures > 0 { 1 } else { 0 }
+}

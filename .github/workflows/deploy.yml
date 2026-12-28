@@ -29,12 +29,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Cache release generator
+      - name: Cache release Blood binaries
         id: generator
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: ${{ runner.temp }}/generator
-          key: generator-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
+          path: ${{ runner.temp }}/bin
+          key: blood-bin-v2-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
 
       - name: Cache Blood verification result
         id: blood-verified
@@ -120,14 +120,21 @@ jobs:
         if: steps.blood-verified.outputs.cache-hit != 'true'
         run: bash scripts/pages-checks.sh blood
 
-      - name: Compile release generator
+      - name: Compile release Blood binaries
         if: steps.generator.outputs.cache-hit != 'true'
-        run: blood build --release --opt 3 -o "$RUNNER_TEMP/generator"
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          blood build --release --opt 3 biblemarrow.main -o "$RUNNER_TEMP/bin/generator"
+          blood build --release --opt 3 biblemarrow.check_export.main -o "$RUNNER_TEMP/bin/check-export"
+          blood build --release --opt 3 biblemarrow.check_content.main -o "$RUNNER_TEMP/bin/check-content"
+
+      - name: Check source content
+        run: "$RUNNER_TEMP/bin/check-content"
 
       - name: Generate static site
         run: |
           SECONDS=0
-          "$RUNNER_TEMP/generator"
+          "$RUNNER_TEMP/bin/generator"
           echo "SITE_BUILD_SECONDS=$SECONDS" >> "$GITHUB_ENV"
 
       - name: Start export smoke test
@@ -138,9 +145,6 @@ jobs:
         with:
           node-version: 24
           cache: npm
-
-      - name: Check source content
-        run: node scripts/check-content.mjs
 
       - name: Install Cloudflare CLI
         run: npm ci --no-audit --no-fund

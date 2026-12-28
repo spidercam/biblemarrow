@@ -38,7 +38,7 @@ priv fn decode_query_value(raw: str) -> str {
     std.text.from_utf8(bytes) catch { std.Malformed { .. } => { raw.clone() } }
 }
 
-priv fn query_param(query_bytes: [u8], prefix: str) -> str {
+pub fn query_param(query_bytes: [u8], prefix: str) -> str {
     let qstr = std.text.from_utf8_slice(query_bytes) catch { std.Malformed { .. } => { return "" } }
     let parts = qstr.split("&")
     for part in parts {
@@ -50,7 +50,9 @@ priv fn query_param(query_bytes: [u8], prefix: str) -> str {
     ""
 }
 
-priv layer MarrowApp: http.App needs { std.sys.Fs } {
+priv layer MarrowApp(
+    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+): http.App needs { std.sys.Fs } {
     fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
         b.add(http.Method.Get, "/api/search", 1)?
         b.add(http.Method.Get, "/", 2)?
@@ -63,6 +65,11 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
             let q = query_param(req.query(), "q=")
             let requested = query_param(req.query(), "version=")
             let version = if biblemarrow.english_versions().contains(requested) { requested } else { "BSB" }
+            let cache_key = "${version}\u{1f}${q}"
+            let cached = search_cache.with_mutex() { mut c => c.get(cache_key) }
+            if cached is .Some(results) {
+                return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
+            }
             let .Some(results) = (try {
                 let db = bsqlite.Database.open("dist/data/search.db")?
                 defer bsqlite.Database.close(move db)
@@ -70,6 +77,8 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
             }).ok() else {
                 return http.Response.error_json(500, "db_error", "Failed to query search database")
             }
+            let to_cache = results.clone()
+            let _ = search_cache.with_mutex() { mut c => c.put(move cache_key, move to_cache) }
             return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
         }
 
@@ -88,17 +97,15 @@ priv layer MarrowApp: http.App needs { std.sys.Fs } {
     }
 }
 
-pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict } {
-    let (stats, books) = provide { std.tasks.PoolTasks } {
-        let s = biblemarrow.build_site("content", "assets", "dist")?
-        let b = biblemarrow.load_books("content")?
-        (s, b)
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict, cache.Error } {
+    let loaded = provide { std.tasks.PoolTasks } {
+        biblemarrow.build_site_loaded("content", "assets", "dist")?
     }
-    let authors_raw = std.sys.Fs.read_text("content/authors.json")?
-    let lexicon_raw = std.sys.Fs.read_text("content/lexicon.json")?
-    let authors = std.json.decode<Vec<biblemarrow.Author>>(authors_raw)?
-    let lexicon = std.json.decode<Vec<biblemarrow.LexiconEntry>>(lexicon_raw)?
-    let docs = biblemarrow.build_search_db("dist/data/search.db", books, authors, lexicon)?
+    let stats = loaded.stats
+    let docs = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+    let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
+    let search_cache = std.sync.Shared.new_mutex(move lru)
+    defer std.sync.Shared.release_mutex(move search_cache)
 
     let port_str = std.sys.Env.var("PORT") ?? "8080"
     let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 8080
@@ -107,10 +114,11 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
     std.sys.Stdio.write_out("Bible Marrow Blood HTTP + SQLite server\n")?
     std.sys.Stdio.write_out("  Books built:   ${stats.books_rendered} (${stats.verses_rendered} verses, ${stats.commentaries_rendered} commentaries)\n")?
     std.sys.Stdio.write_out("  SQLite docs:   ${docs} indexed in dist/data/search.db\n")?
+    std.sys.Stdio.write_out("  Query cache:   LRU (512 entries)\n")?
     std.sys.Stdio.write_out("  Listening on:  http://127.0.0.1:${port}/\n")?
     std.sys.Stdio.write_out("  Search API:    http://127.0.0.1:${port}/api/search?q=imputation\n")?
 
-    provide { MarrowApp } {
+    provide { MarrowApp(search_cache) } {
         http.serve(port)?
     }
     0

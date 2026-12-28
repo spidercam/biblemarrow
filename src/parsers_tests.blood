@@ -1,0 +1,66 @@
+namespace biblemarrow
+
+test "property: parse_ref round-trips generated Scripture references" {
+    let book_names: Vec<str> = [
+        "Genesis", "Gen", "Exodus", "Psalms", "Ps", "Isaiah", "Isa",
+        "Matthew", "Matt", "John", "Jn", "Romans", "Rom", "1 Corinthians", "1 Cor",
+        "2 Corinthians", "2 Cor", "Ephesians", "Eph", "Hebrews", "Heb",
+        "Philemon", "Phlm", "Jude", "Revelation", "Rev", "Song of Solomon", "1 John", "3 John",
+    ]
+    verify.property(verify.TrialOptions { seed: 42, trials: 200, name: "parse_ref_roundtrip" }) { mut t =>
+        let name = book_names[t.pick(book_names.len())]
+        let ch = t.pick(150) + 1
+        let vs = t.pick(176) + 1
+        let raw = "${name} ${ch}:${vs}"
+        let .Some(parsed) = parse_ref(raw) else { return false }
+        parsed.chapter == ch && parsed.verse == vs && book_to_slug(parsed.book) is .Some(_)
+    }
+}
+
+test "property: parse_ref never traps on arbitrary UTF-8 input" {
+    verify.property(verify.TrialOptions { seed: 101, trials: 200, name: "parse_ref_fuzz" }) { mut t =>
+        let s = t.utf8(64)
+        match parse_ref(s) {
+            .Some(r) => r.chapter > 0 && r.verse > 0
+            .None => true
+        }
+    }
+}
+
+test "property: parse_commentary_md and strip_markdown handle arbitrary UTF-8 safely" {
+    verify.property(verify.TrialOptions { seed: 202, trials: 150, name: "markdown_fuzz" }) { mut t =>
+        let s = t.utf8(96)
+        let entries = parse_commentary_md(s)
+        let stripped = strip_markdown(s)
+        // Stripping markdown never grows the text unexpectedly or traps on UTF-8 boundaries.
+        stripped.len() <= s.len() && entries.len() <= s.len() + 1
+    }
+}
+
+test "property: parse_commentary_md round-trips generated commentary sections" {
+    let authors: Vec<str> = ["calvin", "henry", "gill", "spurgeon", "hodge", "ryle"]
+    verify.property(verify.TrialOptions { seed: 303, trials: 150, name: "commentary_md_roundtrip" }) { mut t =>
+        let ch = t.pick(50) + 1
+        let vs = t.pick(50) + 1
+        let author = authors[t.pick(authors.len())]
+        let body_a = t.ascii(24).trim()
+        let body = if body_a.is_empty() { "Exposition note." } else { body_a }
+        let doc = "## ${ch}:${vs} :: ${author}\n${body}\n"
+        let entries = parse_commentary_md(doc)
+        entries.len() == 1
+            && entries[0].chapter == ch
+            && entries[0].verse == vs
+            && entries[0].author_id == author
+            && entries[0].body == body
+    }
+}
+
+test "property: query_param never traps on arbitrary query bytes" {
+    verify.property(verify.TrialOptions { seed: 404, trials: 200, name: "query_param_fuzz" }) { mut t =>
+        let raw = t.utf8(64)
+        let bytes: [u8] = raw
+        let _ = biblemarrow.server.query_param(bytes, "q=")
+        let _ = biblemarrow.server.query_param(bytes, "version=")
+        true
+    }
+}

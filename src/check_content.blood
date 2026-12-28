@@ -1,0 +1,367 @@
+namespace biblemarrow.check_content
+
+priv fn is_omitted_bsb(where_ref: str) -> bool {
+    where_ref == "matthew 17:21"
+        || where_ref == "matthew 18:11"
+        || where_ref == "matthew 23:14"
+        || where_ref == "mark 7:16"
+        || where_ref == "mark 9:44"
+        || where_ref == "mark 9:46"
+        || where_ref == "mark 11:26"
+        || where_ref == "mark 15:28"
+        || where_ref == "luke 17:36"
+        || where_ref == "luke 23:17"
+        || where_ref == "john 5:4"
+        || where_ref == "acts 8:37"
+        || where_ref == "acts 15:34"
+        || where_ref == "acts 24:7"
+        || where_ref == "acts 28:29"
+        || where_ref == "romans 16:24"
+}
+
+priv fn is_omitted_web(where_ref: str) -> bool {
+    where_ref == "acts 8:37"
+        || where_ref == "acts 15:34"
+        || where_ref == "acts 24:7"
+        || where_ref == "luke 17:36"
+}
+
+priv struct BookCheckResult {
+    slug: str
+    chapters: u64
+    verses: u64
+    notes: u64
+    refs: Set<str>
+    cross_refs: Vec<(str, str)>
+    errors: Vec<str>
+}
+
+priv fn check_one_book(
+    books_dir: str,
+    slug: str,
+    author_licenses: Map<str, str>,
+) -> BookCheckResult needs { std.sys.Fs } {
+    let errors: Vec<str> = []
+    let refs: Set<str> = Set.new<str>()
+    let cross_refs: Vec<(str, str)> = []
+    let dir = std.path.join(books_dir, slug)
+    let book_path = std.path.join(dir, "book.json")
+
+    let has_book = (try std.sys.Fs.exists(book_path)).ok() ?? false
+    if !has_book {
+        return BookCheckResult {
+            slug: slug.clone()
+            chapters: 0
+            verses: 0
+            notes: 0
+            refs: refs
+            cross_refs: cross_refs
+            errors: errors
+        }
+    }
+
+    let .Some(raw) = (try std.sys.Fs.read_text(book_path)).ok() else {
+        errors.push("${slug}: failed to read book.json")
+        return BookCheckResult { slug: slug.clone(), chapters: 0, verses: 0, notes: 0, refs: refs, cross_refs: cross_refs, errors: errors }
+    }
+    let .Some(book) = (try std.json.decode<biblemarrow.Book>(raw)).ok() else {
+        errors.push("${slug}: failed to decode book.json")
+        return BookCheckResult { slug: slug.clone(), chapters: 0, verses: 0, notes: 0, refs: refs, cross_refs: cross_refs, errors: errors }
+    }
+
+    if book.slug != slug {
+        errors.push("${slug}: book.slug '${book.slug}' does not match directory")
+    }
+    if book.short_title.trim().is_empty() {
+        errors.push("${slug}: empty short_title")
+    }
+
+    let chapter: u64 = 0
+    let verse: u64 = 0
+    for row in book.verses {
+        let number = row.chapter
+        if chapter != number {
+            if number != chapter + 1 {
+                errors.push("${slug}: chapter sequence jump ${chapter} -> ${number}")
+            }
+            chapter += 1
+            verse = 0
+        }
+        verse += 1
+        let ref_key = "${chapter}:${row.verse}"
+        let where_ref = "${slug} ${ref_key}"
+        if row.verse != verse {
+            errors.push("${where_ref}: expected verse ${verse}, got ${row.verse}")
+        }
+        if row.kjv.trim().is_empty() {
+            errors.push("${where_ref}: missing KJV text")
+        }
+        let bsb_empty = row.bsb.trim().is_empty()
+        if bsb_empty != is_omitted_bsb(where_ref) {
+            errors.push("${where_ref}: unexpected BSB empty=${bsb_empty}")
+        }
+        let web_empty = row.text.trim().is_empty()
+        if web_empty != is_omitted_web(where_ref) {
+            errors.push("${where_ref}: unexpected WEB empty=${web_empty}")
+        }
+        refs.insert(ref_key)
+        for link in row.cross_refs {
+            cross_refs.push((link.clone(), where_ref.clone()))
+        }
+    }
+
+    if chapter != book.chapters {
+        errors.push("${slug}: chapter count ${chapter} != ${book.chapters}")
+    }
+    if refs.len() != book.verse_count {
+        errors.push("${slug}: verse count ${refs.len()} != ${book.verse_count}")
+    }
+
+    for h in book.outline {
+        let h_ref = "${h.chapter}:${h.start}"
+        if h.title.trim().is_empty() || !refs.contains(h_ref) {
+            errors.push("${slug}: invalid outline heading at ${h_ref}")
+        }
+    }
+
+    let headings_path = std.path.join(dir, "headings.json")
+    if ((try std.sys.Fs.exists(headings_path)).ok() ?? false) {
+        if (try std.sys.Fs.read_text(headings_path)).ok() is .Some(h_raw) {
+            if (try std.json.decode<Vec<biblemarrow.OutlineItem>>(h_raw)).ok() is .Some(extra_headings) {
+                for h in extra_headings {
+                    let h_ref = "${h.chapter}:${h.start}"
+                    if h.title.trim().is_empty() || !refs.contains(h_ref) {
+                        errors.push("${slug}: invalid headings.json entry at ${h_ref}")
+                    }
+                }
+            } else {
+                errors.push("${slug}: failed to decode headings.json")
+            }
+        }
+    }
+
+    for r in book.book_modern_resources {
+        if !author_licenses.contains(r.author_id) || r.title.trim().is_empty() {
+            errors.push("${slug}: invalid book_modern_resource '${r.author_id}'")
+        }
+        if !r.url.starts_with("https://") {
+            errors.push("${slug}: resource URL must use https: '${r.url}'")
+        }
+    }
+
+    let md_path = std.path.join(dir, "commentary.md")
+    let notes_count: u64 = 0
+    if (try std.sys.Fs.read_text(md_path)).ok() is .Some(md_raw) {
+        let seen = Set.new<str>()
+        let bytes: [u8] = md_raw
+        let n = bytes.len()
+        let at: u64 = 0
+        let cur_header = ""
+        let cur_ref = ""
+        let cur_body_nonempty = false
+        let saw_any = false
+
+        while at < n {
+            let line_start = at
+            let line_end = std.bytes.next_line(bytes, mut at)
+            let line = md_raw[line_start..line_end]
+            if line.starts_with("## ") {
+                if saw_any && !cur_body_nonempty {
+                    errors.push("${slug} ${cur_header}: empty commentary body")
+                }
+                saw_any = true
+                cur_body_nonempty = false
+                cur_header = line[3..line.len()].trim()
+                cur_ref = ""
+                let .Some(sep) = (try cur_header.find(" :: ")).ok() else {
+                    errors.push("${slug} ${cur_header}: malformed commentary heading")
+                    continue
+                }
+                let lhs = cur_header[0..sep].trim()
+                let rhs = cur_header[(sep + 4)..cur_header.len()].trim()
+                let parsed_ref = if lhs.starts_with("v") {
+                    if chapter != 1 {
+                        errors.push("${slug} ${cur_header}: v<N> heading only allowed in single-chapter book")
+                    }
+                    let v_str = lhs[1..lhs.len()]
+                    if (try std.num.parse_u64(v_str)).ok() is .Some(v) && v > 0 {
+                        "1:${v}"
+                    } else {
+                        ""
+                    }
+                } else if (try lhs.find(":")).ok() is .Some(colon) {
+                    let c_str = lhs[0..colon]
+                    let v_str = lhs[(colon + 1)..lhs.len()]
+                    if (try std.num.parse_u64(c_str)).ok() is .Some(c)
+                        && (try std.num.parse_u64(v_str)).ok() is .Some(v)
+                        && c > 0 && v > 0 {
+                        "${c}:${v}"
+                    } else {
+                        ""
+                    }
+                } else {
+                    ""
+                }
+                if parsed_ref.is_empty() || !refs.contains(parsed_ref) {
+                    errors.push("${slug} ${cur_header}: invalid verse target '${parsed_ref}'")
+                }
+                cur_ref = parsed_ref
+                let lic = author_licenses.get_view(rhs)
+                if lic is .Some(l) {
+                    if l != "public_domain" {
+                        errors.push("${slug} ${cur_header}: author '${rhs}' is not public_domain")
+                    }
+                } else {
+                    errors.push("${slug} ${cur_header}: unknown author '${rhs}'")
+                }
+                let dup_key = "${cur_ref}:${rhs}"
+                if seen.contains(dup_key) {
+                    errors.push("Duplicate commentary: ${slug} ${cur_header}")
+                } else {
+                    seen.insert(dup_key)
+                }
+            } else if saw_any && !line.trim().is_empty() {
+                cur_body_nonempty = true
+            }
+        }
+        if saw_any && !cur_body_nonempty {
+            errors.push("${slug} ${cur_header}: empty commentary body")
+        }
+        notes_count = seen.len()
+        if notes_count == 0 {
+            errors.push("${slug}: has no commentary")
+        }
+    } else {
+        errors.push("${slug}: missing commentary.md")
+    }
+
+    BookCheckResult {
+        slug: slug.clone()
+        chapters: chapter
+        verses: refs.len()
+        notes: notes_count
+        refs: refs
+        cross_refs: cross_refs
+        errors: errors
+    }
+}
+
+pub fn check_content(content_dir: str) -> Result<str, str> needs { std.sys.Fs, std.tasks.Tasks } {
+    let authors_path = std.path.join(content_dir, "authors.json")
+    let .Some(authors_raw) = (try std.sys.Fs.read_text(authors_path)).ok() else {
+        return .Err("Failed to read ${authors_path}")
+    }
+    let .Some(authors) = (try std.json.decode<Vec<biblemarrow.Author>>(authors_raw)).ok() else {
+        return .Err("Failed to decode ${authors_path}")
+    }
+
+    let author_licenses: Map<str, str> = Map.new<str, str>()
+    for a in authors {
+        if a.id.trim().is_empty() || author_licenses.contains(a.id) || a.name.trim().is_empty() || a.work.trim().is_empty() {
+            return .Err("Invalid or duplicate author: ${a.id}")
+        }
+        if a.license != "public_domain" && a.license != "external_link" {
+            return .Err("${a.id}: invalid license '${a.license}'")
+        }
+        if !a.url.starts_with("https://") {
+            return .Err("${a.id}: author URL must use https: '${a.url}'")
+        }
+        author_licenses.insert(a.id.clone(), a.license.clone())
+    }
+
+    let books_dir = std.path.join(content_dir, "books")
+    let .Some(entries) = (try std.sys.Fs.list(books_dir)).ok() else {
+        return .Err("Failed to list ${books_dir}")
+    }
+    let slugs: Vec<str> = []
+    for e in entries {
+        slugs.push(e.name.clone())
+    }
+    slugs.sort()
+
+    let results: Vec<BookCheckResult> = []
+    scope(max_concurrency = 16) {
+        let tasks: Vec<std.tasks.Task<BookCheckResult, std.tasks.NoError>> = []
+        for i in 0..slugs.len() {
+            tasks.push(fork { check_one_book(books_dir, slugs[i], author_licenses) })
+        }
+        for t in move tasks {
+            results.push(std.tasks.Task.join_ok(move t))
+        }
+    }
+
+    let book_refs: Map<str, Set<str>> = Map.new<str, Set<str>>()
+    let all_cross_refs: Map<str, str> = Map.new<str, str>()
+    let total_books: u64 = 0
+    let total_chapters: u64 = 0
+    let total_verses: u64 = 0
+    let total_notes: u64 = 0
+
+    for res in move results {
+        if !res.errors.is_empty() {
+            return .Err(res.errors[0].clone())
+        }
+        if res.verses == 0 {
+            continue
+        }
+        total_books += 1
+        total_chapters += res.chapters
+        total_verses += res.verses
+        total_notes += res.notes
+        for pair in res.cross_refs {
+            all_cross_refs.insert(pair.0.clone(), pair.1.clone())
+        }
+        book_refs.insert(res.slug.clone(), move res.refs)
+    }
+
+    if total_books != 66 || total_chapters != 1189 || total_verses != 31102 {
+        return .Err("Expected 66 books, 1189 chapters, 31102 verses; got ${total_books}, ${total_chapters}, ${total_verses}")
+    }
+
+    let broken: Vec<str> = []
+    for (link, source) in all_cross_refs.into_entries() {
+        let ok = if biblemarrow.parse_ref(link) is .Some(parsed) {
+            if biblemarrow.book_to_slug(parsed.book) is .Some(target_slug) {
+                if book_refs.get_view(target_slug) is .Some(target_set) {
+                    target_set.contains("${parsed.chapter}:${parsed.verse}")
+                } else {
+                    false
+                }
+            } else {
+                false
+            }
+        } else {
+            false
+        }
+        if !ok {
+            broken.push("${source} -> ${link}")
+        }
+    }
+
+    if !broken.is_empty() {
+        let preview_len = if broken.len() < 10 { broken.len() } else { 10 }
+        let sample: Vec<str> = []
+        for i in 0..preview_len {
+            sample.push(broken[i].clone())
+        }
+        return .Err("${broken.len()} unresolved cross-reference targets: ${std.text.join(sample, ", ")}")
+    }
+
+    .Ok("${total_verses} verses, ${total_chapters} chapters, ${total_notes} commentaries and ${authors.len()} authors verified")
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let res = provide { std.tasks.PoolTasks } {
+        check_content("content")
+    }
+    match res {
+        .Ok(summary) => {
+            std.sys.Stdio.write_out("${summary}\n")?
+            0
+        }
+        .Err(msg) => {
+            std.sys.Stdio.write_err_bytes("check-content failed: ${msg}\n")?
+            1
+        }
+    }
+}

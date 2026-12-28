@@ -29,7 +29,11 @@ case "${1:?}" in
     ;;
   export)
     mkdir -p "$checks"
-    start_check export python3 scripts/check-export.py
+    if [[ -x "${RUNNER_TEMP}/bin/check-export" ]]; then
+      start_check export "${RUNNER_TEMP}/bin/check-export"
+    else
+      start_check export blood run --release biblemarrow.check_export.main
+    fi
     ;;
   wait)
     failed=0

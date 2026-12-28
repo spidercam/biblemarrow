@@ -215,6 +215,15 @@ priv struct PageJob {
     is_book_index: bool
 }
 
+/// Result of building the static site together with the already-loaded content,
+/// so callers like the HTTP + SQLite server do not parse all 66 books twice.
+pub struct LoadedSite {
+    pub stats: BuildStats
+    pub books: Vec<Book>
+    pub authors: Vec<Author>
+    pub lexicon: Vec<LexiconEntry>
+}
+
 /// Generate the entire static website from portable JSON + Markdown content into `out_dir`.
 /// Uses Blood's typed `std.sys.Fs` capability so tests can run against `std.sys.MemFs`.
 pub fn build_site(
@@ -222,6 +231,15 @@ pub fn build_site(
     assets_dir: str,
     out_dir: str,
 ) -> BuildStats needs { std.sys.Fs, std.tasks.Tasks } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    build_site_loaded(content_dir, assets_dir, out_dir)?.stats
+}
+
+/// Same as `build_site`, also returning the loaded books, authors, and lexicon.
+pub fn build_site_loaded(
+    content_dir: str,
+    assets_dir: str,
+    out_dir: str,
+) -> LoadedSite needs { std.sys.Fs, std.tasks.Tasks } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
     let authors_raw = std.sys.Fs.read_text(std.path.join(content_dir, "authors.json"))?
     let lexicon_raw = std.sys.Fs.read_text(std.path.join(content_dir, "lexicon.json"))?
 
@@ -422,13 +440,19 @@ pub fn build_site(
         std.sys.Fs.write_atomic(std.path.join(out_dir, "CNAME"), cname)?
     }
 
-    BuildStats {
+    let stats = BuildStats {
         books_rendered: books.len()
         verses_rendered: verses_total
         commentaries_rendered: comm_total
         lexicon_entries: lexicon.len()
         authors_count: authors.len()
         pages_written: pages_written
+    }
+    LoadedSite {
+        stats: stats
+        books: books
+        authors: authors
+        lexicon: lexicon
     }
 }
 

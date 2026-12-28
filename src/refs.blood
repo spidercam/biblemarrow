@@ -16,7 +16,7 @@ priv fn is_word_byte(b: u8) -> bool {
     (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || is_ascii_digit(b)
 }
 
-priv fn book_to_slug(book: str) -> Option<str> {
+pub fn book_to_slug(book: str) -> Option<str> {
     let bytes: [u8] = book
     if bytes.len() == 0 { return .None }
     let c0 = bytes[0]

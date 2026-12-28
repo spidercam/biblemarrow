@@ -21,8 +21,8 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - Study settings to toggle individual tools, light/dark themes, reading progress bar, sidebar outline & verse-grid scrollspy, per-verse **Copy** & **Link** buttons, offline caching via service worker (`sw.js`), and print-friendly study-sheet CSS.
   - Typography built on fluid `clamp()` sizing with `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
 - **Dual Mode in Blood (`v0.0.24`):**
-  - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified by `scripts/check-export.py` and auto-deployed to GitHub Pages via `.github/workflows/deploy.yml`.
-  - **Native Blood HTTP + SQLite Server (`mise run server`):** Powered by Blood's first-party `pkg/http` and `pkg/bsqlite`, indexing verses, commentary, and lexicon entries into `dist/data/search.db` and exposing `/api/search?q=...`.
+  - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified in parallel by Blood (`src/check_export.blood`, `src/check_content.blood`) and deployed via `.github/workflows/deploy.yml`.
+  - **Native Blood HTTP + SQLite Server (`mise run server` / `mise run dev`):** Powered by Blood's first-party `http`, `bsqlite`, `fuzzy`, `cache`, and `watch`, indexing verses, commentary, and lexicon entries into `dist/data/search.db` and exposing `/api/search?q=...` with an LRU query cache and fuzzy fallback.
 
 ## Study tools
 
@@ -67,7 +67,8 @@ Open [http://localhost:8080](http://localhost:8080), [http://localhost:8080/gene
 ## Project Structure
 
 ```text
-src/                 Blood source (SSG, HTML templates, Markdown parser, Scripture refs, SQLite search, HTTP server)
+src/                 Blood source (SSG, HTML templates, Markdown parser, Scripture refs, SQLite + fuzzy search,
+                     HTTP server, native `watch` dev server, parallel export/content/link checkers, `verify` property tests)
 content/
   authors.json       Metadata for all 20 public-domain commentators and 4 external resources
   lexicon.json       Featured lexicon entries
@@ -76,11 +77,10 @@ assets/
   app.js, reader.js, search.js, resources.js, introductions.json, sw.js, style.css
   study/             Compressed Strong's dictionary, concordance buckets, and Hebrew/Greek/LXX interlinears
 scripts/
-  dev.py                  Local watch + dev server
-  check-export.py         Export verifier (HTML completeness, zero broken internal links, translations, study data)
-  check-external-links.py External commentator link health check
+  check-study.mjs         Playwright end-to-end study tools & offline reading check
   import-commentaries.py  Refresh historic public-domain commentary Markdown from source archives
   import-study.py         Rebuild checked-in headings, Strong's dictionary, concordance, and interlinears
+  pages-checks.sh         Parallel CI check runner
 .github/workflows/
   deploy.yml              Build, verify, and deploy dist/ to GitHub Pages
   check-links.yml         Weekly external link verification
@@ -117,7 +117,7 @@ To refresh the eight imported collections below, save the source files in a loca
 
 ## Local verification
 
-Run Blood checks, build the site and validate the export with `mise run verify`. Install Blood and Python 3 first. Install Node 24, run `npm ci`, then `npx playwright install chromium`.
+Run Blood checks, build the site and validate the export with `mise run verify`. Install Blood first. Install Node 24, run `npm ci`, then `npx playwright install chromium`.
 
 ### Performance and accessibility
 
@@ -127,4 +127,4 @@ Run `mise run test:site` after building to check the current export at 390 and 1
 
 ### Editorial checks
 
-Run `mise run check:content` with Node 24 to check the source books without a build. It checks chapter and verse order, the known BSB and WEB omissions, heading targets, commentary attribution and license, resource URLs and Scripture cross-references using the reader's passage parser. A broken reference reports its source and target. The full `mise run verify` also compares every exported translation search row against the source verse.
+Run `mise run check:content` to check the source books in Blood without a build. It checks chapter and verse order, the known BSB and WEB omissions, heading targets, commentary attribution and license, resource URLs and Scripture cross-references using `src/refs.blood`. A broken reference reports its source and target. The full `mise run verify` also compares every exported translation search row against the source verse.

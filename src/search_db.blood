@@ -186,8 +186,47 @@ priv fn run_search_sql(
     results
 }
 
+priv fn fuzzy_fallback_search(
+    mut db: bsqlite.Database,
+    query: str,
+    version: str,
+    limit: u64,
+) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+    let params: Vec<bsqlite.OwnedVal> = [bsqlite.OwnedVal.text(version)]
+    let sql = "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE kind = 'lexicon' OR (kind = 'verse' AND lang = ?1)"
+    let rs = db.query_params(sql, params.view_of())?
+    let n = rs.len()
+    if n == 0 { return [] }
+
+    let lines: Vec<str> = []
+    for i in 0..n {
+        let title = cell_str(rs, i, 2)
+        let subtitle = cell_str(rs, i, 3)
+        let snippet = cell_str(rs, i, 4)
+        lines.push("${title} ${subtitle} ${snippet}")
+    }
+
+    let matcher = fuzzy.Matcher.new(fuzzy.CaseMode.Insensitive)
+    let ranked = matcher.rank_lines(query, lines.view_of(), limit, fuzzy.QueryMode.Fuzzy)
+    let results: Vec<SearchEntry> = []
+    for hit in ranked {
+        let i = hit.index
+        results.push(SearchEntry {
+            kind: cell_str(rs, i, 0)
+            id: cell_str(rs, i, 1)
+            title: cell_str(rs, i, 2)
+            subtitle: cell_str(rs, i, 3)
+            snippet: cell_str(rs, i, 4)
+            url: cell_str(rs, i, 5)
+            lang: cell_str(rs, i, 6)
+        })
+    }
+    results
+}
+
 /// Query a `bsqlite.Database` for matching verses, commentaries, and lexicon entries.
-/// Supports multi-word AND matching, LIKE wildcard escaping, relevance ranking, and cross-translation fallback.
+/// Supports multi-word AND matching, LIKE wildcard escaping, relevance ranking,
+/// cross-translation fallback, and fuzzy typo-tolerant fallback via `pkg/fuzzy`.
 pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
     let trimmed = query.trim()
     if trimmed.is_empty() {
@@ -211,6 +250,9 @@ pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Ve
         for fb in fallback {
             primary.push(fb.clone())
         }
+    }
+    if primary.is_empty() {
+        return fuzzy_fallback_search(mut db, trimmed, version, 8)?
     }
     primary
 }
@@ -290,5 +332,9 @@ test "bsqlite search index indexes and queries verses, commentaries, and lexicon
         let passage_v = query_search_db(mut db, "Philemon v18", "WEB")?
         assert !passage_v.is_empty()
         assert passage_v[0].title == "Philemon 1:18"
+        // Fuzzy fallback matches subsequence / shorthand queries when exact LIKE misses
+        let fuzzy_hit = query_search_db(mut db, "phlmn", "WEB")?
+        assert !fuzzy_hit.is_empty()
+        assert fuzzy_hit[0].title == "Philemon 1:18"
     }
 }

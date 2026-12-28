@@ -15,7 +15,7 @@ run = "blood check && blood lint"
 
 [tasks.check-links]
 description = "Verify external commentator links are live and show expected content"
-run = "python3 scripts/check-external-links.py"
+run = "blood run --release biblemarrow.check_links.main"
 
 [tasks.ci]
 description = "Run Blood tests, checks and the release build"
@@ -31,8 +31,8 @@ depends = ["build"]
 run = 'python3 -m http.server -d dist "${PORT:-8080}"'
 
 [tasks.dev]
-description = "Build, watch src/content/assets for changes, and serve on http://localhost:${PORT:-8080}"
-run = "python3 scripts/dev.py"
+description = "Build, watch src/content/assets with native Blood watcher, and serve on http://127.0.0.1:${PORT:-8080}"
+run = "blood run --release biblemarrow.dev.main"
 
 [tasks.server]
 description = "Run native Blood HTTP + bsqlite search server on http://127.0.0.1:${PORT:-8080}"
@@ -45,9 +45,9 @@ run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/i
 [tasks.verify]
 description = "Run Blood checks, build the site and validate the export"
 run = [
-  "node scripts/check-content.mjs",
+  "blood run --release biblemarrow.check_content.main",
   "mise run ci",
-  "python3 scripts/check-export.py",
+  "blood run --release biblemarrow.check_export.main",
   "node .github/scripts/site-check.mjs",
   "node scripts/check-study.mjs",
 ]
@@ -58,4 +58,4 @@ run = "node .github/scripts/site-check.mjs"
 
 [tasks."check:content"]
 description = "Check verse numbering, translations, commentary attribution and cross-references"
-run = "node scripts/check-content.mjs"
+run = "blood run --release biblemarrow.check_content.main"

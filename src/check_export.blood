@@ -1,0 +1,575 @@
+namespace biblemarrow.check_export
+
+priv const MAX_ASSET_BYTES: u64 = 25 * 1024 * 1024
+priv const MAX_SEARCH_INDEX_BYTES: u64 = 512_000
+
+priv struct HtmlPageScan {
+    key: str
+    ids: Set<str>
+    links: Vec<(str, str)>
+    err: Option<str>
+}
+
+priv fn walk_files(root: str, rel: str, mut html_keys: Vec<str>, mut oversized: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let dir = if rel.is_empty() { root } else { std.path.join(root, rel) }
+    for entry in std.sys.Fs.list(dir)? {
+        let child_rel = if rel.is_empty() { entry.name.clone() } else { "${rel}/${entry.name}" }
+        let full = std.path.join(root, child_rel)
+        match entry.kind {
+            .Dir => {
+                walk_files(root, child_rel, mut html_keys, mut oversized)?
+            }
+            .File => {
+                let st = std.sys.Fs.lstat(full)?
+                if st.len > MAX_ASSET_BYTES {
+                    oversized.push("${child_rel} (${st.len} bytes)")
+                }
+                if child_rel.ends_with(".html") {
+                    html_keys.push(child_rel)
+                }
+            }
+            _ => {}
+        }
+    }
+}
+
+priv fn is_space_byte(b: u8) -> bool {
+    b == ' ' || b == '\t' || b == '\r' || b == '\n'
+}
+
+priv fn normalize_rel_path(base_dir: str, rel: str) -> str {
+    let combined = if base_dir.is_empty() { rel } else { "${base_dir}/${rel}" }
+    let stack: Vec<str> = []
+    for part in combined.split("/") {
+        if part.is_empty() || part == "." {
+            continue
+        }
+        if part == ".." {
+            if !stack.is_empty() {
+                stack.truncate(stack.len() - 1)
+            }
+        } else {
+            stack.push(part.clone())
+        }
+    }
+    std.text.join(stack, "/")
+}
+
+priv fn dirname_of(key: str) -> str {
+    let bytes: [u8] = key
+    let i = bytes.len()
+    while i > 0 {
+        i -= 1
+        if bytes[i] == '/' {
+            return key[0..i].clone()
+        }
+    }
+    ""
+}
+
+priv fn trim_slashes(s: str) -> str {
+    let bytes: [u8] = s
+    let start: u64 = 0
+    let end = bytes.len()
+    while start < end && bytes[start] == '/' { start += 1 }
+    while end > start && bytes[end - 1] == '/' { end -= 1 }
+    s[start..end].clone()
+}
+
+priv fn resolve_href(key: str, url: str) -> Option<(str, str)> {
+    // Skip external schemes (http:, https:, mailto:, tel:, javascript:) and protocol-relative URLs.
+    if url.starts_with("//") {
+        return .None
+    }
+    let first_seg = if (try url.find("/")).ok() is .Some(slash) {
+        url[0..slash]
+    } else {
+        url
+    }
+    if first_seg.contains(":") {
+        return .None
+    }
+
+    let (path, hashid) = if (try url.find("#")).ok() is .Some(h) {
+        (url[0..h].clone(), url[(h + 1)..url.len()].clone())
+    } else {
+        (url.clone(), "")
+    }
+
+    let page = if path.starts_with("/") {
+        let trimmed = trim_slashes(path)
+        if trimmed.is_empty() {
+            "index.html"
+        } else if trimmed.ends_with(".html") {
+            trimmed
+        } else {
+            "${trimmed}/index.html"
+        }
+    } else if !path.is_empty() {
+        let norm = normalize_rel_path(dirname_of(key), path)
+        if norm.is_empty() {
+            "index.html"
+        } else if norm.ends_with(".html") {
+            norm
+        } else {
+            "${norm}/index.html"
+        }
+    } else {
+        key.clone()
+    }
+    .Some((page, hashid))
+}
+
+priv fn scan_html_page(root: str, key: str) -> HtmlPageScan needs { std.sys.Fs } {
+    let ids = Set.new<str>()
+    let links: Vec<(str, str)> = []
+    let full = std.path.join(root, key)
+    let .Some(html) = (try std.sys.Fs.read_text(full)).ok() else {
+        return HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .Some("Failed to read ${key}") }
+    }
+    if !html.contains("<title>") || !html.contains("</html>") {
+        return HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .Some("Incomplete HTML document: ${key}") }
+    }
+
+    let bytes: [u8] = html
+
+    // Extract all `\sid="([^"]+)"` and verify uniqueness within this page.
+    let pos: u64 = 0
+    while (try html.find_from("id=\"", pos)).ok() is .Some(idx) {
+        let valid_prefix = idx > 0 && is_space_byte(bytes[idx - 1])
+        let val_start = idx + 4
+        if valid_prefix && (try html.find_from("\"", val_start)).ok() is .Some(val_end) {
+            if val_end > val_start {
+                let id_val = html[val_start..val_end].clone()
+                if ids.contains(id_val) {
+                    return HtmlPageScan {
+                        key: key.clone()
+                        ids: ids
+                        links: links
+                        err: .Some("Duplicate element ID '${id_val}' in ${key}")
+                    }
+                }
+                ids.insert(id_val)
+            }
+            pos = val_end + 1
+        } else {
+            pos = val_start
+        }
+    }
+
+    // Extract all `<a ... href="...">` links.
+    let apos: u64 = 0
+    while (try html.find_from("<a ", apos)).ok() is .Some(a_start) {
+        let .Some(tag_end) = (try html.find_from(">", a_start + 3)).ok() else { break }
+        if (try html.find_from("href=\"", a_start + 3)).ok() is .Some(h_start) && h_start < tag_end {
+            let url_start = h_start + 6
+            if (try html.find_from("\"", url_start)).ok() is .Some(url_end) && url_end < tag_end {
+                let url = html[url_start..url_end].clone()
+                if resolve_href(key, url) is .Some(target) {
+                    links.push(target)
+                }
+            }
+        }
+        apos = tag_end + 1
+    }
+
+    HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .None }
+}
+
+priv fn read_gzip_text(path: str, max_bytes: u64) -> Result<str, str> needs { std.sys.Fs } {
+    let .Some(gz) = (try std.sys.Fs.read(path)).ok() else {
+        return .Err("Failed to read ${path}")
+    }
+    let .Some(raw) = (try std.compress.gzip.decompress(gz, max_bytes)).ok() else {
+        return .Err("Failed to decompress ${path}")
+    }
+    let .Some(text) = (try std.text.from_utf8(raw)).ok() else {
+        return .Err("Invalid UTF-8 in ${path}")
+    }
+    .Ok(text)
+}
+
+priv fn check_one_book_export(
+    root: str,
+    content_dir: str,
+    slug: str,
+    intros_map: Map<str, std.json.Value>,
+) -> Option<str> needs { std.sys.Fs } {
+    let .Some(intro_val) = intros_map.get_view(slug) else {
+        return .Some("Missing introduction for ${slug}")
+    }
+    let src_path = std.path.join(std.path.join(std.path.join(content_dir, "books"), slug), "book.json")
+    let .Some(src_raw) = (try std.sys.Fs.read_text(src_path)).ok() else {
+        return .Some("Missing source book.json for ${slug}")
+    }
+    let .Some(source) = (try std.json.decode<biblemarrow.Book>(src_raw)).ok() else {
+        return .Some("Failed to decode source book.json for ${slug}")
+    }
+
+    // Check introduction entry: [author, overview, outline[]]
+    let addresses = Set.new<str>()
+    for v in source.verses {
+        addresses.insert("${v.chapter}:${v.verse}")
+    }
+    if !intro_val.is_array() || intro_val.len() < 3 {
+        return .Some("Incomplete introduction for ${slug}")
+    }
+    let author_ok = if intro_val.at_view(0) is .Some(av) {
+        if av.as_str() is .Some(s) { !s.is_empty() } else { false }
+    } else { false }
+    let overview_ok = if intro_val.at_view(1) is .Some(ov) {
+        if ov.as_str() is .Some(s) { !s.is_empty() } else { false }
+    } else { false }
+    if !author_ok || !overview_ok {
+        return .Some("Empty author or overview in introduction for ${slug}")
+    }
+    let .Some(outline_val) = intro_val.at_view(2) else {
+        return .Some("Invalid introduction outline for ${slug}")
+    }
+    if !outline_val.is_array() || outline_val.len() < 3 {
+        return .Some("Incomplete introduction outline for ${slug}")
+    }
+    for oi in 0..outline_val.len() {
+        let .Some(item_v) = outline_val.at_view(oi) else {
+            return .Some("Invalid introduction outline entry for ${slug}")
+        }
+        let .Some(item) = item_v.as_str() else {
+            return .Some("Non-string introduction outline entry for ${slug}")
+        }
+        let .Some(sp) = (try item.find(" ")).ok() else {
+            return .Some("Invalid introduction link for ${slug}: ${item}")
+        }
+        let ref_part = item[0..sp]
+        let label_part = item[(sp + 1)..item.len()].trim()
+        if !addresses.contains(ref_part) || label_part.is_empty() {
+            return .Some("Invalid introduction link for ${slug}: ${item}")
+        }
+    }
+
+    // Check BSB, KJV, WEB search JSON bundles against source verses.
+    let data_dir = std.path.join(root, "data")
+    let bsb_texts: Vec<str> = []
+    let kjv_texts: Vec<str> = []
+    let web_texts: Vec<str> = []
+
+    for ver in biblemarrow.english_versions() {
+        let p = std.path.join(data_dir, "${slug}-${ver}.json")
+        let .Some(raw) = (try std.sys.Fs.read_text(p)).ok() else {
+            return .Some("Missing translation search data: ${p}")
+        }
+        let .Some(rows) = (try std.json.decode<Vec<Vec<str>>>(raw)).ok() else {
+            return .Some("Invalid translation search JSON: ${p}")
+        }
+        if rows.len() != source.verses.len() {
+            return .Some("${p}: expected ${source.verses.len()} verses, got ${rows.len()}")
+        }
+        for i in 0..rows.len() {
+            let v = source.verses[i]
+            let want_ref = "${v.chapter}:${v.verse}"
+            let want_text = biblemarrow.verse_text(v, ver)
+            if rows[i].len() != 2 || rows[i][0] != want_ref || rows[i][1] != want_text {
+                return .Some("${p}: search record differs from source at ${want_ref}")
+            }
+            if ver == "BSB" {
+                bsb_texts.push(rows[i][1].clone())
+            } else if ver == "KJV" {
+                kjv_texts.push(rows[i][1].clone())
+            } else {
+                web_texts.push(rows[i][1].clone())
+            }
+        }
+    }
+    if bsb_texts == kjv_texts || bsb_texts == web_texts {
+        return .Some("Translation data for ${slug} is identical to BSB")
+    }
+
+    // Check compressed commentary notes, original text JSON, and interlinear gz.
+    let notes_path = std.path.join(data_dir, "${slug}-notes.gz")
+    let notes_text = match read_gzip_text(notes_path, 32 * 1024 * 1024) {
+        .Ok(t) => t
+        .Err(e) => { return .Some(e) }
+    }
+    let .Some(notes_rows) = (try std.json.decode<Vec<Vec<str>>>(notes_text)).ok() else {
+        return .Some("Invalid JSON in ${notes_path}")
+    }
+    if notes_rows.is_empty() {
+        return .Some("Empty commentary search data: ${notes_path}")
+    }
+
+    let orig_path = std.path.join(data_dir, "${slug}-original.json")
+    if !((try std.sys.Fs.exists(orig_path)).ok() ?? false) {
+        return .Some("Missing study data: ${orig_path}")
+    }
+
+    let il_path = std.path.join(data_dir, "${slug}.gz")
+    let il_text = match read_gzip_text(il_path, 32 * 1024 * 1024) {
+        .Ok(t) => t
+        .Err(e) => { return .Some(e) }
+    }
+    if il_text.trim().len() <= 2 {
+        return .Some("Empty interlinear data: ${il_path}")
+    }
+
+    .None
+}
+
+priv fn check_one_ref_file(data_dir: str, fname: str, dict_keys: Set<str>) -> Option<str> needs { std.sys.Fs } {
+    let txt = match read_gzip_text(std.path.join(data_dir, fname), 16 * 1024 * 1024) {
+        .Ok(t) => t
+        .Err(e) => { return .Some(e) }
+    }
+    let .Some(ref_map) = (try std.json.decode<Map<str, Vec<str>>>(txt)).ok() else {
+        return .Some("Invalid JSON in ${fname}")
+    }
+    for k in ref_map.keys_view() {
+        if !dict_keys.contains(k) {
+            return .Some("Concordance ${fname} references missing dictionary key '${k}'")
+        }
+    }
+    .None
+}
+
+pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std.sys.Fs, std.tasks.Tasks } {
+    // 1. Core assets
+    for asset in ["assets/app.js", "assets/style.css", "reader.js", "search.js", "resources.js", "introductions.json", "sw.js"] {
+        let p = std.path.join(root, asset)
+        let .Some(st) = (try std.sys.Fs.lstat(p)).ok() else {
+            return .Err("Missing asset: ${asset}")
+        }
+        if st.len == 0 {
+            return .Err("Empty asset: ${asset}")
+        }
+    }
+
+    // 2. Walk dist/ for HTML pages and Cloudflare 25 MiB asset limit
+    let html_keys: Vec<str> = []
+    let oversized: Vec<str> = []
+    let walk_res = try walk_files(root, "", mut html_keys, mut oversized)
+    if walk_res is .Err(_) {
+        return .Err("Failed to walk export directory '${root}'")
+    }
+    if !oversized.is_empty() {
+        return .Err("Exported files exceed Cloudflare 25 MiB asset limit: ${oversized[0]}")
+    }
+    if html_keys.len() < 1100 {
+        return .Err("Expected full Bible export, found only ${html_keys.len()} HTML pages")
+    }
+    html_keys.sort()
+
+    // Parallel HTML scan
+    let scans: Vec<HtmlPageScan> = []
+    scope(max_concurrency = 16) {
+        let tasks: Vec<std.tasks.Task<HtmlPageScan, std.tasks.NoError>> = []
+        for i in 0..html_keys.len() {
+            tasks.push(fork { scan_html_page(root, html_keys[i]) })
+        }
+        for t in move tasks {
+            scans.push(std.tasks.Task.join_ok(move t))
+        }
+    }
+
+    let page_ids: Map<str, Set<str>> = Map.new<str, Set<str>>()
+    let all_links: Vec<(str, str, str)> = []
+    for s in move scans {
+        if s.err is .Some(msg) {
+            return .Err(msg)
+        }
+        for link in s.links {
+            all_links.push((s.key.clone(), link.0.clone(), link.1.clone()))
+        }
+        page_ids.insert(s.key.clone(), move s.ids)
+    }
+
+    for link in all_links {
+        let (src, target_page, hashid) = link
+        let .Some(target_ids) = page_ids.get_view(target_page) else {
+            return .Err("Broken internal link in ${src}: missing page '${target_page}'")
+        }
+        if !hashid.is_empty() && !target_ids.contains(hashid) {
+            return .Err("Broken internal anchor in ${src}: '${target_page}#${hashid}'")
+        }
+    }
+
+    // Representative route checks
+    let .Some(john3) = (try std.sys.Fs.read_text(std.path.join(root, "john/3/index.html"))).ok() else {
+        return .Err("Missing john/3/index.html")
+    }
+    if !john3.contains("id=\"v16\"") {
+        return .Err("John 3:16 is missing its anchor")
+    }
+    if !john3.contains("Jesus and Nicodemus") {
+        return .Err("John 3 is missing Berean editorial passage heading")
+    }
+
+    // Verify commentator identities agree between reader HTML and commentary search notes
+    let .Some(authors_raw) = (try std.sys.Fs.read_text(std.path.join(root, "data/authors.json"))).ok() else {
+        return .Err("Missing data/authors.json")
+    }
+    let .Some(authors) = (try std.json.decode<Vec<biblemarrow.Author>>(authors_raw)).ok() else {
+        return .Err("Invalid data/authors.json")
+    }
+    let historic: Map<str, str> = Map.new<str, str>()
+    for a in authors {
+        if a.license == "public_domain" {
+            historic.insert(a.id.clone(), a.name.clone())
+        }
+    }
+    let author_checks: Vec<(str, Vec<str>)> = [
+        ("romans", ["poole", "barnes", "clarke", "wesley", "trapp", "hodge", "haldane"]),
+        ("john", ["ryle"]),
+        ("2-corinthians", ["hodge"]),
+    ]
+    for ac in author_checks {
+        let (slug, expected_authors) = ac
+        let .Some(page) = (try std.sys.Fs.read_text(std.path.join(root, "${slug}/1/index.html"))).ok() else {
+            return .Err("Missing ${slug}/1/index.html")
+        }
+        let notes_txt = match read_gzip_text(std.path.join(root, "data/${slug}-notes.gz"), 32 * 1024 * 1024) {
+            .Ok(t) => t
+            .Err(e) => { return .Err(e) }
+        }
+        let .Some(notes) = (try std.json.decode<Vec<Vec<str>>>(notes_txt)).ok() else {
+            return .Err("Invalid notes JSON for ${slug}")
+        }
+        let opening = Set.new<str>()
+        for row in notes {
+            if row.len() >= 3 && row[0] == "1:1" && !row[2].trim().is_empty() {
+                opening.insert(row[1].clone())
+            }
+        }
+        for aid in expected_authors {
+            let .Some(aname) = historic.get_view(aid) else {
+                return .Err("Missing historic author '${aid}'")
+            }
+            if !opening.contains(aid) {
+                return .Err("Missing ${aid} in commentary search for ${slug} 1:1")
+            }
+            if !page.contains("data-author=\"${aid}\" data-author-name=\"${aname}\"") {
+                return .Err("Missing commentator name for ${aid} in ${slug} 1")
+            }
+        }
+    }
+
+    // 3. Search index budget & completeness
+    let search_path = std.path.join(root, "data/search-index.json")
+    let .Some(search_st) = (try std.sys.Fs.lstat(search_path)).ok() else {
+        return .Err("Missing data/search-index.json")
+    }
+    if search_st.len > MAX_SEARCH_INDEX_BYTES {
+        return .Err("search-index.json exceeds 500 KB budget: ${search_st.len} bytes")
+    }
+    let .Some(search_raw) = (try std.sys.Fs.read_text(search_path)).ok() else {
+        return .Err("Failed to read data/search-index.json")
+    }
+    let .Some(search_rows) = (try std.json.decode<Vec<biblemarrow.SearchEntry>>(search_raw)).ok() else {
+        return .Err("Invalid data/search-index.json")
+    }
+    let book_slugs: Vec<str> = []
+    for r in search_rows {
+        if r.kind == "book" {
+            let slug = if (try r.url.find("/")).ok() is .Some(s) { r.url[0..s].clone() } else { r.url.clone() }
+            book_slugs.push(slug)
+        }
+    }
+    if book_slugs.len() != 66 {
+        return .Err("Expected 66 books in search-index.json, found ${book_slugs.len()}")
+    }
+
+    let .Some(lex_raw) = (try std.sys.Fs.read_text(std.path.join(root, "data/lexicon.json"))).ok() else {
+        return .Err("Missing data/lexicon.json")
+    }
+    let .Some(lex_rows) = (try std.json.decode<Vec<biblemarrow.LexiconEntry>>(lex_raw)).ok() else {
+        return .Err("Invalid data/lexicon.json")
+    }
+    for l in lex_rows {
+        if l.strongs.is_empty() {
+            return .Err("Empty strongs code in data/lexicon.json")
+        }
+    }
+
+    // 4. Per-book integrity checks in parallel
+    let .Some(intros_raw) = (try std.sys.Fs.read_text(std.path.join(root, "introductions.json"))).ok() else {
+        return .Err("Missing introductions.json")
+    }
+    let .Some(intros_map) = (try std.json.decode<Map<str, std.json.Value>>(intros_raw)).ok() else {
+        return .Err("Invalid introductions.json")
+    }
+    if intros_map.len() != book_slugs.len() {
+        return .Err("Expected one introduction per book, got ${intros_map.len()}")
+    }
+
+    let book_errs: Vec<Option<str>> = []
+    scope(max_concurrency = 16) {
+        let tasks: Vec<std.tasks.Task<Option<str>, std.tasks.NoError>> = []
+        for i in 0..book_slugs.len() {
+            let slug = book_slugs[i]
+            tasks.push(fork { check_one_book_export(root, content_dir, slug, intros_map) })
+        }
+        for t in move tasks {
+            book_errs.push(std.tasks.Task.join_ok(move t))
+        }
+    }
+    for err in move book_errs {
+        if err is .Some(msg) {
+            return .Err(msg)
+        }
+    }
+
+    // 5. Dictionary and concordance integrity
+    let dict_txt = match read_gzip_text(std.path.join(root, "data/dictionary.gz"), 32 * 1024 * 1024) {
+        .Ok(t) => t
+        .Err(e) => { return .Err(e) }
+    }
+    let .Some(dict_map) = (try std.json.decode<Map<str, Vec<str>>>(dict_txt)).ok() else {
+        return .Err("Invalid JSON in data/dictionary.gz")
+    }
+    let dict_keys = Set.new<str>()
+    for k in dict_map.keys_view() {
+        dict_keys.insert(k.clone())
+    }
+
+    let data_dir = std.path.join(root, "data")
+    let .Some(data_entries) = (try std.sys.Fs.list(data_dir)).ok() else {
+        return .Err("Failed to list ${data_dir}")
+    }
+    let ref_files: Vec<str> = []
+    for e in data_entries {
+        if e.name.starts_with("refs-") && e.name.ends_with(".gz") {
+            ref_files.push(e.name.clone())
+        }
+    }
+    let ref_errs: Vec<Option<str>> = []
+    scope(max_concurrency = 16) {
+        let tasks: Vec<std.tasks.Task<Option<str>, std.tasks.NoError>> = []
+        for i in 0..ref_files.len() {
+            let fname = ref_files[i]
+            tasks.push(fork { check_one_ref_file(data_dir, fname, dict_keys) })
+        }
+        for t in move tasks {
+            ref_errs.push(std.tasks.Task.join_ok(move t))
+        }
+    }
+    for err in move ref_errs {
+        if err is .Some(msg) {
+            return .Err(msg)
+        }
+    }
+
+    .Ok("ok: ${html_keys.len()} pages, ${all_links.len()} internal links (0 broken, 0 duplicate IDs), ${book_slugs.len()} books x 3 distinct translations, ${dict_keys.len()} dictionary entries, search-index.json=${search_st.len / 1024} KB")
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let res = provide { std.tasks.PoolTasks } {
+        check_export("dist", "content")
+    }
+    match res {
+        .Ok(summary) => {
+            std.sys.Stdio.write_out("${summary}\n")?
+            0
+        }
+        .Err(msg) => {
+            std.sys.Stdio.write_err_bytes("check-export failed: ${msg}\n")?
+            1
+        }
+    }
+}
