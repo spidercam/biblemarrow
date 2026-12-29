@@ -108,7 +108,7 @@ Old Testament books also include Greek Septuagint (LXX) interlinear data alongsi
 
 ### Historic commentary sources
 
-Verse-by-verse exposition lives in `content/books/<slug>/commentary.md` using `## v<num> :: <author>` headings. John Gill, the Geneva Bible notes, Matthew Henry, and John Calvin are indexed at the verse where each note starts, with nearby-commentary links when a note covers a wider passage.
+Verse-by-verse exposition lives in `content/books/<slug>/commentary.md` using `## <chapter>:<verse> :: <author>` headings (`## v<num> :: <author>` for single-chapter books). Search indexes each note at its starting verse. When no note starts at the selected verse, Verse Study shows passage commentary with the source range and original citation. Matthew Henry’s sections run to the next entry in the chapter or chapter end. Explicit ranges in `passageNotes` in `assets/app.js` cover additional notes by John Gill and Matthew Poole, including the genealogy in Luke 3 where Henry’s last note concerns the baptism.
 
 To refresh the eight imported collections below, save the source files in a local directory under the indicated names and run `python3 scripts/import-commentaries.py /path/to/sources` from the repository root. The importer validates entry counts before replacing those authors’ notes and preserves all other authors.
 

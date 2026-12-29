@@ -688,9 +688,50 @@
       updateCollapseButton();
     });
 
+    // Henry's entries are passage expositions. Other authors often skip verses,
+    // so only reuse their notes for passages they explicitly discuss.
+    function passageNotes(card) {
+      const verse = Number(card.dataset.verse);
+      const notes = new Map();
+      function include(author, start, end) {
+        if (verse < start || verse > end) return;
+        const source = verseCards.find(v => Number(v.dataset.verse) === start);
+        const item = source?.querySelector(`.commentary-item[data-author="${author}"]`);
+        if (item) notes.set(item, source.dataset.ref + "–" + end);
+      }
+
+      if (chapterPath === "luke/3/") {
+        // Henry's last entry here covers the baptism, not the genealogy.
+        include("poole", 24, 38);
+        include("gill", 28, 31);
+        include("gill", 32, 34);
+        return notes;
+      }
+
+      const sections = verseCards.filter(v => v.querySelector('.commentary-item[data-author="henry"]'));
+      const next = sections.findIndex(v => Number(v.dataset.verse) > verse);
+      const previous = sections[(next < 0 ? sections.length : next) - 1];
+      if (previous) {
+        const end = next < 0 ? Number(verseCards.at(-1).dataset.verse) : Number(sections[next].dataset.verse) - 1;
+        include("henry", Number(previous.dataset.verse), end);
+      }
+      if (chapterPath === "numbers/31/") include("gill", 32, 47);
+      if (chapterPath === "numbers/34/") {
+        include("gill", 19, 28);
+        include("poole", 19, 28);
+      }
+      if (chapterPath === "1-chronicles/16/") {
+        include("gill", 7, 34);
+        include("poole", 7, 36);
+      }
+      return notes;
+    }
+
     function renderCommentariesTab(notesEl, focusId) {
       if (!sdCommList || !sdAuthorPills) return 0;
       const items = notesEl ? Array.from(notesEl.querySelectorAll(".commentary-item")) : [];
+      const passages = items.length ? new Map() : passageNotes(drawerCard);
+      items.push(...passages.keys());
       items.sort((a,b)=>Number(favorites.has(b.dataset.author))-Number(favorites.has(a.dataset.author)));
       sdCommList.innerHTML = "";
       sdAuthorPills.innerHTML = "";
@@ -751,6 +792,7 @@
                 ${dates ? `<span class="sd-comm-dates">${escapeHtml(dates)}</span>` : ""}
                 <span class="sd-comm-len">${escapeHtml(readLabel)}</span>
               </span>
+              ${passages.has(item) ? `<strong>Passage commentary · ${escapeHtml(passages.get(item))}</strong>` : ""}
               ${work ? `<span class="sd-comm-work">${escapeHtml(work)}</span>` : ""}
               ${previewText ? `<span class="sd-comm-preview">${escapeHtml(previewText)}</span>` : ""}
             </span>
@@ -770,7 +812,7 @@
           cite.type = "button";
           cite.className = "verse-act-btn";
           cite.textContent = "Copy with citation";
-          const ref = drawerCard.dataset.ref;
+          const ref = passages.get(item) || drawerCard.dataset.ref;
           cite.onclick = () => copyText(bodyWrap.innerText + "\n\n— " + [authorName, work, ref].filter(Boolean).join(", ") + "\n" + location.origin + location.pathname + "#" + item.id, cite);
           const pin = document.createElement("button");
           pin.className = "verse-act-btn";
