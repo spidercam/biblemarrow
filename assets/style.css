@@ -2881,7 +2881,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .reader-bar #version-name, .compact-version, #tools > svg:first-child { display: none; }
 .reader-bar-left { flex: 1; flex-wrap: nowrap; min-width: 0; }
 .reader-book-btn { min-width: 0; }
-.reader-book-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reader-book-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-top: 4px; }
 .reader-nav-caret, .chapter-switcher, #tools { flex-shrink: 0; }
 #tools { white-space: nowrap; }
 .book-kicker .chapter-time { font: inherit; white-space: nowrap; }
@@ -2896,7 +2896,11 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
   margin-right: auto;
 }
 #reader-actions .further-reading-btn:hover { text-decoration: underline; }
-#reader-actions button[aria-label="Appearance"] { font: 600 17px var(--font-serif); }
+#reader-actions button[aria-label="Appearance"] {
+  justify-content: center;
+  padding-block: 4px 0;
+  font: 600 17px/1 var(--font-serif);
+}
 .chapter-hint { --flow-space: 10px; }
 @container (max-width: 27rem) {
   .study-tab .tab-count { display: none; }
