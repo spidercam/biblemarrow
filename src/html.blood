@@ -528,10 +528,10 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<div class=\"shelf resources\">\n")
     out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>${lexicon.len()} Greek, Hebrew, and Aramaic entries</small></span></a>\n")
     out.push("<a href=\"authors/\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
-    out.push("<a href=\"search/\"><i aria-hidden=\"true\">⌕</i><span>Search<small>Explore all matches by book</small></span></a>\n")
+    out.push("<a href=\"search/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"m20.5 20.5-4.35-4.35\"/></svg></i><span>Search<small>Explore all matches by book</small></span></a>\n")
     out.push("<a href=\"compare/\"><i aria-hidden=\"true\">Ⅱ</i><span>Parallel passages<small>Read two passages side by side</small></span></a>\n")
     out.push("<a href=\"topics/\"><i aria-hidden=\"true\">§</i><span>Topics<small>Follow a theme through Scripture</small></span></a>\n")
-    out.push("<a href=\"offline/\"><i aria-hidden=\"true\">↓</i><span>Offline reading<small>Download books and translations</small></span></a>\n")
+    out.push("<a href=\"offline/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg></i><span>Offline reading<small>Download books and translations</small></span></a>\n")
     out.push("</div></div></main>\n")
     out.push(render_footer("", books))
     out
