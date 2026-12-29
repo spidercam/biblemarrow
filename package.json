@@ -2,8 +2,12 @@
   "name": "biblemarrow",
   "private": true,
   "type": "module",
+  "scripts": {
+    "lint": "biome check assets scripts"
+  },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "^2.6.12",
     "cf": "^1.4.0",
     "playwright": "1.66.1"
   }

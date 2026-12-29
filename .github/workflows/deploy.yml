@@ -150,6 +150,9 @@ jobs:
       - name: Install Cloudflare CLI
         run: npm ci --no-audit --no-fund
 
+      - name: Lint JS assets and scripts
+        run: npm run lint
+
       - run: npx playwright install --with-deps --only-shell chromium
 
       - name: Check page budgets and accessibility
@@ -168,9 +171,7 @@ jobs:
           fi
 
       - name: Deploy to Cloudflare Workers Static Assets
-        run: |
-          rm -f dist/CNAME
-          npx cf deploy dist
+        run: npx cf deploy dist
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

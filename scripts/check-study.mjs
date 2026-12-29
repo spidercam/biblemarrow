@@ -1,146 +1,169 @@
-import assert from 'node:assert/strict';
-import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
-import { extname, resolve, sep } from 'node:path';
-import AxeBuilder from '@axe-core/playwright';
-import { chromium } from 'playwright';
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { createServer } from "node:http";
+import { extname, resolve, sep } from "node:path";
+import AxeBuilder from "@axe-core/playwright";
+import { chromium } from "playwright";
 
 // Use a temporary loopback origin so Chromium exercises the real service worker.
-const root=resolve('dist');
-const server=createServer(async(req,res)=>{
-  const path=new URL(req.url,'http://localhost').pathname;
-  const file=resolve(root,'.'+path+(path.endsWith('/')?'index.html':''));
+const root = resolve("dist");
+const server = createServer(async (req, res) => {
+  const path = new URL(req.url, "http://localhost").pathname;
+  const file = resolve(root, "." + path + (path.endsWith("/") ? "index.html" : ""));
   try {
-    assert(file.startsWith(root+sep));
-    const bytes=await readFile(file);
-    const type={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json'};
-    res.writeHead(200,{'Content-Type':type[extname(file)]||'application/octet-stream'});
+    assert(file.startsWith(root + sep));
+    const bytes = await readFile(file);
+    const type = { ".js": "text/javascript", ".css": "text/css", ".html": "text/html", ".json": "application/json" };
+    res.writeHead(200, { "Content-Type": type[extname(file)] || "application/octet-stream" });
     res.end(bytes);
-  } catch {res.writeHead(404).end();}
-});
-const browser=await chromium.launch();
-try {
-  await new Promise(done=>server.listen(0,'127.0.0.1',done));
-  const origin='http://127.0.0.1:'+server.address().port;
-  const context=await browser.newContext({viewport:{width:1440,height:900},permissions:['clipboard-read','clipboard-write']});
-  const page=await context.newPage();
-  page.setDefaultTimeout(6000);
-  const errors=[];
-  page.on('pageerror',e=>{console.error(e);errors.push(e.message);});
-  const go=path=>page.goto(origin+path);
-  const click=text=>page.getByText(text,{exact:true}).first().click();
-  const visible=selector=>page.locator(selector).first().waitFor();
-  await go('/');
-  await page.locator('#global-finder').fill('love');
-  await page.locator('#finder-results .all-results').click();
-  await page.locator('input[name=whole]').check();
-  await page.locator('#resource button[type=submit]').click();
-  await page.waitForURL(/whole=on/);
-  await visible('#resource mark');
-  assert(await page.locator('#resource details').count()>24);
-  assert.equal(await page.locator('#resource mark').first().innerText().then(s=>s.toLowerCase()),'love');
-  await go('/search/?q=John+3');
-  await visible('#resource summary');
-  assert.equal(await page.locator('#resource summary').innerText(),'John · 36');
-  await go('/compare/?left=Jude+3&right=John+3:16-18');
-  await visible('#resource article sup');
-  assert.equal(await page.locator('#resource article sup').count(),4);
-  await go('/topics/');
-  await visible('#wisdom');
-  await page.locator('#grace a').first().hover();
-  assert.equal(await page.locator('.ref-preview').count(),0);
-  await go('/1-chronicles/16/#v29');
-  const henry = page.locator('.sd-comm-card[data-author="henry"]');
-  await visible('#sd-comm-list .sd-comm-card');
-  assert.equal(await page.locator('.sd-comm-card').count(),3);
-  assert.match(await henry.innerText(),/1 Chronicles 16:7–36/);
-  assert.match(await henry.innerText(),/worship him in the beauty of holiness/);
-  await henry.getByText('Copy with citation').click();
-  assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/1 Chronicles 16:7–36\n.*#1-chronicles-16-7-henry$/);
-  await go('/1-chronicles/16/#v30');
-  await visible('.sd-comm-card[data-author="geneva"]');
-  assert.equal(await henry.count(),0);
-  await go('/numbers/31/#v33');
-  await visible('.sd-comm-card[data-author="gill"]');
-  assert.match(await page.locator('.sd-comm-card').innerText(),/Numbers 31:32–47/);
-  await go('/john/3/#v16');
-  await page.keyboard.press('?');
-  await visible('.journal .kbd-grid');
-  await page.keyboard.press('Escape');
-  await click('My study');
-  await page.locator('.journal summary').filter({hasText:'Romans in sixteen days'}).click();
-  await page.locator('.journal details[open] input').first().check();
-  await visible('.journal details[open] a:has-text("Read day 2")');
-  await page.keyboard.press('Escape');
-  await click('Introduction');
-  await visible('.journal .inline-ref-local');
-  await page.keyboard.press('Escape');
-  await page.keyboard.press('f');
-  assert(!await page.locator('#v16 .chapter-vnum').isVisible());
-  await page.keyboard.press('Escape');
-  await click('Copy Markdown');
-  assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/John 3:16.*#v16/);
-  await page.locator('.sd-comm-card').first().evaluate(d=>d.open=true);
-  await page.locator('.sd-comm-footer button').first().click();
-  await visible('.sd-comm-footer [aria-pressed=true]');
-  await page.locator('#tab-language').click();
-  await page.locator('.aligned-words .il-token').first().click();
-  await visible('#lex-drawer[open]');
-  await go('/');
-  await page.locator('.resume').click();
-  await visible('#lex-drawer[open]');
-  await page.keyboard.press('Escape');
-  await page.setViewportSize({width:390,height:850});
-  for (const path of ['/search/?q=John+3:16','/topics/','/compare/','/about/','/daily/','/offline/']) {
-    await go(path);
-    await page.waitForLoadState('networkidle');
-    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path);
-    const {violations}=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
-    for (const v of violations) errors.push([path,v.id,v.nodes[0].failureSummary,v.nodes[0].target]);
+  } catch {
+    res.writeHead(404).end();
   }
-  await page.locator('select[name=Book]').selectOption({label:'Jude'});
-  await click('Download');
+});
+const browser = await chromium.launch();
+try {
+  await new Promise((done) => server.listen(0, "127.0.0.1", done));
+  const origin = "http://127.0.0.1:" + server.address().port;
+  const context = await browser.newContext({
+    viewport: { width: 1440, height: 900 },
+    permissions: ["clipboard-read", "clipboard-write"],
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(6000);
+  const errors = [];
+  page.on("pageerror", (e) => {
+    console.error(e);
+    errors.push(e.message);
+  });
+  const go = (path) => page.goto(origin + path);
+  const click = (text) => page.getByText(text, { exact: true }).first().click();
+  const visible = (selector) => page.locator(selector).first().waitFor();
+  await go("/");
+  await page.locator("#global-finder").fill("love");
+  await page.locator("#finder-results .all-results").click();
+  await page.locator("input[name=whole]").check();
+  await page.locator("#resource button[type=submit]").click();
+  await page.waitForURL(/whole=on/);
+  await visible("#resource mark");
+  assert((await page.locator("#resource details").count()) > 24);
+  assert.equal(
+    await page
+      .locator("#resource mark")
+      .first()
+      .innerText()
+      .then((s) => s.toLowerCase()),
+    "love",
+  );
+  await go("/search/?q=John+3");
+  await visible("#resource summary");
+  assert.equal(await page.locator("#resource summary").innerText(), "John · 36");
+  await go("/compare/?left=Jude+3&right=John+3:16-18");
+  await visible("#resource article sup");
+  assert.equal(await page.locator("#resource article sup").count(), 4);
+  await go("/topics/");
+  await visible("#wisdom");
+  await page.locator("#grace a").first().hover();
+  assert.equal(await page.locator(".ref-preview").count(), 0);
+  await go("/1-chronicles/16/#v29");
+  const henry = page.locator('.sd-comm-card[data-author="henry"]');
+  await visible("#sd-comm-list .sd-comm-card");
+  assert.equal(await page.locator(".sd-comm-card").count(), 3);
+  assert.match(await henry.innerText(), /1 Chronicles 16:7–36/);
+  assert.match(await henry.innerText(), /worship him in the beauty of holiness/);
+  await henry.getByText("Copy with citation").click();
+  assert.match(
+    await page.evaluate(() => navigator.clipboard.readText()),
+    /1 Chronicles 16:7–36\n.*#1-chronicles-16-7-henry$/,
+  );
+  await go("/1-chronicles/16/#v30");
+  await visible('.sd-comm-card[data-author="geneva"]');
+  assert.equal(await henry.count(), 0);
+  await go("/numbers/31/#v33");
+  await visible('.sd-comm-card[data-author="gill"]');
+  assert.match(await page.locator(".sd-comm-card").innerText(), /Numbers 31:32–47/);
+  await go("/john/3/#v16");
+  await page.keyboard.press("?");
+  await visible(".journal .kbd-grid");
+  await page.keyboard.press("Escape");
+  await click("My study");
+  await page.locator(".journal summary").filter({ hasText: "Romans in sixteen days" }).click();
+  await page.locator(".journal details[open] input").first().check();
+  await visible('.journal details[open] a:has-text("Read day 2")');
+  await page.keyboard.press("Escape");
+  await click("Introduction");
+  await visible(".journal .inline-ref-local");
+  await page.keyboard.press("Escape");
+  await page.keyboard.press("f");
+  assert(!(await page.locator("#v16 .chapter-vnum").isVisible()));
+  await page.keyboard.press("Escape");
+  await click("Copy Markdown");
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /John 3:16.*#v16/);
+  await page
+    .locator(".sd-comm-card")
+    .first()
+    .evaluate((d) => (d.open = true));
+  await page.locator(".sd-comm-footer button").first().click();
+  await visible(".sd-comm-footer [aria-pressed=true]");
+  await page.locator("#tab-language").click();
+  await page.locator(".aligned-words .il-token").first().click();
+  await visible("#lex-drawer[open]");
+  await go("/");
+  await page.locator(".resume").click();
+  await visible("#lex-drawer[open]");
+  await page.keyboard.press("Escape");
+  await page.setViewportSize({ width: 390, height: 850 });
+  for (const path of ["/search/?q=John+3:16", "/topics/", "/compare/", "/about/", "/daily/", "/offline/"]) {
+    await go(path);
+    await page.waitForLoadState("networkidle");
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), path);
+    const { violations } = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+      .analyze();
+    for (const v of violations) errors.push([path, v.id, v.nodes[0].failureSummary, v.nodes[0].target]);
+  }
+  await page.locator("select[name=Book]").selectOption({ label: "Jude" });
+  await click("Download");
   await visible('button:has-text("Read Jude")');
   await context.setOffline(true);
   await page.reload();
-  await click('Read Jude · BSB');
-  await visible('#resource article sup');
-  await click('Remove');
-  await visible('text=0 books downloaded');
+  await click("Read Jude · BSB");
+  await visible("#resource article sup");
+  await click("Remove");
+  await visible("text=0 books downloaded");
   await context.setOffline(false);
-  await page.clock.setFixedTime(new Date(2026,11,28,12));
-  await go('/');
-  await page.locator('.daily-invite').click();
-  await page.locator('.daily-hint').click();
+  await page.clock.setFixedTime(new Date(2026, 11, 28, 12));
+  await go("/");
+  await page.locator(".daily-invite").click();
+  await page.locator(".daily-hint").click();
   await page.reload();
-  const options=page.locator('.daily-choices button');
-  await visible('.daily-choices');
-  assert.equal(await options.count(),3);
-  assert.equal(await page.locator('.daily-choices button:disabled').count(),1);
-  for (const answer of ['king','send','know','evil','people']) {
-    await page.getByRole('button',{name:answer,exact:true}).click();
-    assert.equal(await page.locator('#daily blockquote strong').textContent(),answer);
-    assert.equal(await page.locator('.daily-choices button:enabled').count(),0);
-    if (answer==='king') {
+  const options = page.locator(".daily-choices button");
+  await visible(".daily-choices");
+  assert.equal(await options.count(), 3);
+  assert.equal(await page.locator(".daily-choices button:disabled").count(), 1);
+  for (const answer of ["king", "send", "know", "evil", "people"]) {
+    await page.getByRole("button", { name: answer, exact: true }).click();
+    assert.equal(await page.locator("#daily blockquote strong").textContent(), answer);
+    assert.equal(await page.locator(".daily-choices button:enabled").count(), 0);
+    if (answer === "king") {
       await page.reload();
-      await visible('#daily .daily-primary');
-      assert.match(await page.locator('#daily section a').getAttribute('href'),/job.*version=BSB#v/);
+      await visible("#daily .daily-primary");
+      assert.match(await page.locator("#daily section a").getAttribute("href"), /job.*version=BSB#v/);
     }
-    await page.locator('#daily .daily-primary').click();
+    await page.locator("#daily .daily-primary").click();
   }
-  await click('Copy results');
-  await visible('text=Results copied without answers.');
-  assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/🟨🟩🟩🟩🟩 9\/10/);
+  await click("Copy results");
+  await visible("text=Results copied without answers.");
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /🟨🟩🟩🟩🟩 9\/10/);
   await page.reload();
-  await visible('.daily-score');
-  await page.clock.setFixedTime(new Date(2026,11,29,12));
+  await visible(".daily-score");
+  await page.clock.setFixedTime(new Date(2026, 11, 29, 12));
   await page.reload();
-  await visible('.daily-hint');
-  await visible('text=1 day streak');
-  assert.equal(await page.locator('.daily-week b').nth(5).textContent(),'9');
-  await visible('text=Verse 1 of 5');
-  assert.deepEqual(errors,[]);
-  console.log('Study tools, session restoration and offline reading passed');
+  await visible(".daily-hint");
+  await visible("text=1 day streak");
+  assert.equal(await page.locator(".daily-week b").nth(5).textContent(), "9");
+  await visible("text=Verse 1 of 5");
+  assert.deepEqual(errors, []);
+  console.log("Study tools, session restoration and offline reading passed");
 } finally {
   await browser.close();
   server.close();

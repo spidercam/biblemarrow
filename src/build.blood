@@ -432,12 +432,11 @@ pub fn build_site_loaded(
     let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
     std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
     std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
-
-    // Copy optional custom domain CNAME file to dist root for GitHub Pages
-    let cname_src = std.path.join(assets_dir, "CNAME")
-    if std.sys.Fs.exists(cname_src)? {
-        let cname = std.sys.Fs.read_text(cname_src)?
-        std.sys.Fs.write_atomic(std.path.join(out_dir, "CNAME"), cname)?
+    for name in ["study-panel.js", "lexicon.js"] {
+        let src_path = std.path.join(assets_dir, name)
+        if std.sys.Fs.exists(src_path)? {
+            std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), name), std.sys.Fs.read_text(src_path)?)?
+        }
     }
 
     let stats = BuildStats {

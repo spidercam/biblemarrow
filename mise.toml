@@ -42,6 +42,10 @@ run = "blood run biblemarrow.server.main"
 description = "Install the Blood compiler toolchain into ~/.blood"
 run = "curl -fsSL https://raw.githubusercontent.com/anomalyco/blood/HEAD/tools/install/install.sh | sh"
 
+[tasks.lint]
+description = "Lint and format-check client JS assets and Node scripts with Biome"
+run = "npm run lint"
+
 [tasks."lint:js"]
 description = "Syntax-check client JS assets and Node scripts"
 run = 'for f in assets/*.js scripts/*.mjs; do node --check "$f" || exit 1; done'
@@ -49,6 +53,7 @@ run = 'for f in assets/*.js scripts/*.mjs; do node --check "$f" || exit 1; done'
 [tasks.verify]
 description = "Run Blood checks, build the site and validate the export"
 run = [
+  "mise run lint",
   "mise run lint:js",
   "blood run --release biblemarrow.check_content.main",
   "mise run ci",
