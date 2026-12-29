@@ -92,6 +92,14 @@ try {
   await visible('.sd-comm-card[data-author="gill"]');
   assert.match(await page.locator(".sd-comm-card").innerText(), /Numbers 31:32–47/);
   await page.setViewportSize({ width: 320, height: 720 });
+  await go("/1-chronicles/16/#v29");
+  await page.locator("#v29 .chapter-vnum").click();
+  await page.locator("#sd-compare summary").click();
+  await visible("#sd-compare-list");
+  assert(await page.locator("#sd-body").evaluate((body) => body.scrollWidth <= body.clientWidth));
+  await page.locator("#sd-next").click();
+  assert.equal(await page.locator("#sd-ref").textContent(), "1 Chronicles 16:30");
+  await page.locator("#sd-close").click();
   await go("/psalms/119/");
   assert.equal(await page.locator(".chapter-label").textContent(), "Chapter 119");
   assert(
@@ -117,6 +125,18 @@ try {
   await page.keyboard.press("f");
   assert(!(await page.locator("#v16 .chapter-vnum").isVisible()));
   await page.keyboard.press("Escape");
+  const studyBody = page.locator("#sd-body");
+  await studyBody.evaluate((body) => (body.scrollTop = 850));
+  await page.keyboard.press("3");
+  await visible("#panel-xrefs");
+  await page.keyboard.press("1");
+  assert.equal(await studyBody.evaluate((body) => body.scrollTop), 850);
+  await page.locator("#sd-tabs-ref").click();
+  await page.waitForFunction(() => document.getElementById("sd-body").scrollTop === 0);
+  await page.locator("#sd-more summary").click();
+  await page.keyboard.press("Escape");
+  assert(await page.locator("#sd-more summary").evaluate((el) => el === document.activeElement));
+  await page.locator("#sd-more summary").click();
   await click("Copy Markdown");
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /John 3:16.*#v16/);
   await page

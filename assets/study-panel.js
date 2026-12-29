@@ -97,6 +97,10 @@
   const sdLink = document.getElementById("sd-link");
   const sdClose = document.getElementById("sd-close");
   const sdTabsRef = document.getElementById("sd-tabs-ref");
+  const sdVersion = document.getElementById("sd-version");
+  const more = document.getElementById("sd-more");
+  const context = studyPanel.querySelector(".sd-verse-context");
+  const tabPositions = new Map();
   const panelToggle = document.getElementById("study-panel-toggle");
 
   const tabButtons = Array.from(document.querySelectorAll(".study-tab"));
@@ -162,7 +166,9 @@
 
   function hideStudyPanel() {
     if (!studyPanel) return;
+    more.open = false;
     if (desktopMQ.matches) {
+      if (studyPanel.contains(document.activeElement)) panelToggle?.focus();
       studyLayout?.classList.add("panel-collapsed");
     } else {
       bm.modalStudy(false);
@@ -193,8 +199,14 @@
     syncPanelToggle();
   });
 
-  function setActiveTab(name) {
+  function setActiveTab(name, reset = false) {
     if (!tabPanels[name]) return;
+    if (reset) tabPositions.clear();
+    else {
+      if (activeTab === name) return;
+      tabPositions.set(activeTab, sdBody.scrollTop);
+    }
+    const position = reset ? 0 : (tabPositions.get(name) ?? Math.min(sdBody.scrollTop, context.offsetHeight));
     activeTab = name;
     bm.put("tab", name);
     if (name === "language" && drawerCard) pendingWords = bm.interlinear(drawerCard);
@@ -206,8 +218,7 @@
     for (const [key, panel] of Object.entries(tabPanels)) {
       if (panel) panel.hidden = key !== name;
     }
-    if (sdBody) sdBody.scrollTop = 0;
-    studyPanel?.classList.remove("is-scrolled");
+    sdBody.scrollTop = position;
   }
 
   for (const btn of tabButtons) {
@@ -299,6 +310,7 @@
     bm.put("commAuthorOpen", commAuthorOpen);
     for (const d of cards) d.open = nextOpen;
     updateCollapseButton();
+    sdBody.scrollTop = Math.min(sdBody.scrollTop, context.offsetHeight);
   });
 
   // Henry's entries are passage expositions. Other authors often skip verses,
@@ -479,6 +491,7 @@
         preferredAuthor = select.value || "all";
         bm.put("author", preferredAuthor);
         applyAuthorFilter(preferredAuthor);
+        sdBody.scrollTop = Math.min(sdBody.scrollTop, context.offsetHeight);
       });
       sdAuthorPills.appendChild(select);
 
@@ -601,7 +614,7 @@
 
     if (sdRef) sdRef.textContent = card.dataset.ref || "";
     if (sdTabsRef) {
-      sdTabsRef.textContent = card.dataset.ref || "";
+      sdVersion.textContent = bm.version();
       sdTabsRef.setAttribute("aria-label", `${card.dataset.ref || ""} Back to top of study panel`);
     }
     if (sdSection) sdSection.textContent = card.dataset.section || "";
@@ -638,11 +651,8 @@
     if (countLanguage) countLanguage.textContent = langCount ? String(langCount) : "";
     if (countXrefs) countXrefs.textContent = xrefCount ? String(xrefCount) : "";
 
-    if (focusId) {
-      setActiveTab("commentaries");
-    } else {
-      setActiveTab(activeTab);
-    }
+    more.open = false;
+    setActiveTab(focusId ? "commentaries" : activeTab, true);
 
     if (reveal) {
       showStudyPanel({ focusPanel: !desktopMQ.matches });
@@ -664,6 +674,7 @@
   bm.onVersionChange(() => {
     bm.clearWordHighlight?.();
     if (drawerCard) {
+      sdVersion.textContent = bm.version();
       if (sdScripture) {
         sdScripture.textContent = (drawerCard.querySelector(".scripture-text")?.textContent || "").trim();
       }
@@ -740,7 +751,12 @@
     const correction = report();
     correction.textContent = "Report error";
     actions.append(markdown, parallel, correction);
-    sdBody.prepend(actions);
+    more.append(actions);
+    const dismissMore = (event) => {
+      if (more.open && !more.contains(event.target)) more.open = false;
+    };
+    document.addEventListener("click", dismissMore);
+    document.addEventListener("focusin", dismissMore);
     sdPrev?.addEventListener("click", () => stepStudyDrawer(-1));
     sdNext?.addEventListener("click", () => stepStudyDrawer(1));
     sdClose?.addEventListener("click", hideStudyPanel);
@@ -946,6 +962,11 @@
     }
 
     if (e.key === "Escape") {
+      if (more.open) {
+        more.open = false;
+        more.querySelector("summary").focus();
+        return;
+      }
       if (toolsPanel && !toolsPanel.hidden) {
         closeTools();
         tools?.focus();
