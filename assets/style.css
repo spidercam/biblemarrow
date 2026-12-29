@@ -1366,6 +1366,7 @@ body.verse-lines .chapter-vnum {
   container-type: inline-size;
   display: flex;
   flex-direction: column;
+  height: min(54dvh, 540px);
   max-height: min(54dvh, 540px);
   min-height: min(300px, 80dvh);
   margin-block: 1rem 1.4rem;
@@ -1410,7 +1411,7 @@ body.verse-lines .chapter-vnum {
   .study-panel .study-tab { font-size: .72rem; padding-inline: .12rem; }
 }
 @media (max-width: 540px) {
-  .study-panel { max-height: 68dvh; margin-inline: -6px; }
+  .study-panel { height: 68dvh; max-height: 68dvh; margin-inline: -6px; }
 }
 
 .study-drawer-header {
@@ -1659,12 +1660,12 @@ body.verse-lines .chapter-vnum {
   border-radius: 4px;
   flex: none;
 }
-.study-panel.is-scrolled #sd-version::after { content: " ↑"; }
 
 /* Study Panel Body & Tab Panels */
 .study-drawer-body {
   scroll-padding-top: calc(var(--tabs-height) + 8px);
   overflow-y: auto;
+  scrollbar-gutter: stable;
   flex: 1;
   min-height: 0;
   scrollbar-width: thin;
@@ -1746,7 +1747,6 @@ body.verse-lines .chapter-vnum {
 }
 .sd-comm-card {
   scroll-margin-top: 4rem;
-  border-bottom: 1px solid var(--border);
 }
 .sd-comm-card > small {
   display: block;
