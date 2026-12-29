@@ -444,6 +444,43 @@ priv fn translation_picker() -> str {
     out
 }
 
+/// Gold tooling for the library covers: (viewBox, SVG path) with tight vertical bounds.
+priv fn cover_motif(order: u64) -> (str, str) {
+    // Creation, the sea crossing, sacrifice, the wilderness and the covenant.
+    if order == 1 {
+        return ("0 4 80 61", "M7 53Q22 42 39 51T73 51M10 58Q24 48 39 56T70 56M18 61Q28 56 39 61T62 62M23 47a17 17 0 1 1 33 6M27 44a13 13 0 1 1 25 7M40 21V5M34 22l-3-11M28 24l-7-12M23 28l-8-8M20 33L7 26M18 39L7 36M46 22l3-11M52 24l7-12M57 28l8-8M60 33l13-7M62 39l11-3M62 44h8")
+    }
+    if order == 2 {
+        return ("0 8 80 61", "M40 9v30m-5-25 5-5 5 5M29 68l10-24M51 68 41 44M8 58Q26 53 17 33Q10 16 29 22Q17 26 27 39Q34 50 18 63M8 48q9-5 4-16M9 53q14-6 7-18M13 61q18-10 8-26Q16 23 24 22M72 58Q54 53 63 33Q70 16 51 22Q63 26 53 39Q46 50 62 63M72 48q-9-5-4-16M71 53q-14-6-7-18M67 61Q49 51 59 35Q64 23 56 22")
+    }
+    if order == 3 {
+        return ("0 6 80 62", "M40 48Q18 45 27 23Q27 32 33 33Q30 22 42 7Q39 18 49 26Q54 31 51 36L57 27Q60 44 40 48ZM40 48Q30 42 41 29Q51 42 40 48ZM18 49H62L58 54H22ZM25 54V63H55V54M21 63H59V67H21ZM15 24l5 5M11 37l8 2M65 24l-5 5M69 37l-8 2")
+    }
+    if order == 4 {
+        return ("0 5 80 61", "M40 6l2 10 9 2-9 2-2 10-2-10-9-2 9-2ZM18 19v8m-4-4h8M61 27v8m-4-4h8M53 10v5m-2.5-2.5h5M7 57l17-20 8 9M19 61l21-25 21 25ZM40 36v25l-7-1 7-15 7 15M40 36l4-5m-4 5-4-5M48 46l8-8 17 19M12 65h56")
+    }
+    if order == 5 {
+        return ("0 4 80 62", "M40 65H13V30a13.5 13.5 0 0 1 27 0v35h27V30a13.5 13.5 0 0 0-27 0M20 32h13m-13 6h13m-13 6h13m-13 6h13m-13 6h9M47 32h13m-13 6h13m-13 6h13m-13 6h13m-13 6h9M40 17V5M34 13l-4-6M46 13l4-6")
+    }
+    // Crown, lyre, mountains, cross, ship and sealed letters.
+    if order <= 17 || order == 66 {
+        return ("0 7 80 55", "M12 27l9 28h38l9-28-16 12-12-21-12 21ZM21 55v6h38v-6M20 50h40M40 33l4 6-4 6-4-6ZM40 8v7m-3-4h6M10 23h4m52 0h4M25 28v-8m-4 4h8M55 28v-8m-4 4h8")
+    }
+    if order <= 22 {
+        return ("0 6 80 62", "M23 14C6 27 39 43 19 58Q40 75 61 58C41 43 74 27 57 14L52 20C61 29 36 48 54 57Q40 64 26 57C44 48 19 29 28 20ZM24 26Q40 33 56 26M32 29v29M37 30v30M43 30v30M48 29v29M40 7v15m-6-8h12")
+    }
+    if order <= 39 {
+        return ("0 3 80 64", "M6 57l22-28 9 12M20 61l30-38 24 38ZM50 23l-4 19 8-6 7 12M28 29l-2 13 5-5M12 66h56M21 29a11 11 0 1 1 20-2M30 9V4M16 15l-5-5M44 15l5-5M15 24H7")
+    }
+    if order <= 43 {
+        return ("0 8 80 59", "M36 9h8v16h15v8H44v33h-8V33H21v-8h15ZM30 19l-7-8M50 19l7-8M30 39 17 52M50 39l13 13M28 36l-16 6M52 36l16 6M16 29H7m57 0h9M29 48l-5 12M51 48l5 12")
+    }
+    if order == 44 {
+        return ("1 7 80 61", "M10 48h60L58 59H22ZM40 48V8l15 5-15 5M36 17 14 44h22ZM45 21q17 9 18 23H45ZM9 64q8-6 16 0t16 0 16 0 16 0")
+    }
+    return ("0 6 80 54", "M11 25h58v34H11ZM11 25l24 18m10 0 24-18M11 59l20-19M69 59 49 40M35 45a5 5 0 1 0 10 0 5 5 0 1 0-10 0M40 18V7m-6 12-5-8m17 8 5-8M27 20l-8-5M53 20l8-5")
+}
+
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
     let book_list = if books.len() > 6 { "the Old and New Testaments" } else { format_book_list(books) }
@@ -518,9 +555,14 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
             for book in books {
                 if book_category(book.slug) != cat { continue }
                 let href = book_chapter_href(book.slug, book.chapters, 1, "")
-                let meta_str = if book.chapters == 1 { "1 chapter · ${book.verse_count} verses" } else { "${book.chapters} chapters · ${book.verse_count} verses" }
+                let order = canonical_book_order(book.slug)
+                let chapters = if book.chapters == 1 { "1 chapter" } else { "${book.chapters} chapters" }
+                let (motif_box, motif_path) = cover_motif(order)
                 out.push("<a class=\"nt-book-card\" href=\"${escape_html(href)}\">\n")
-                out.push("  <span class=\"nt-book-top\"><strong>${escape_html(book.short_title)}</strong><small>${meta_str}</small></span>\n")
+                out.push("<span class=\"nt-book-top\">\n")
+                out.push("<svg aria-hidden=\"true\" viewBox=\"${motif_box}\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"${motif_path}\"/></svg>\n")
+                out.push("<strong>${escape_html(book.short_title)}</strong>\n")
+                out.push("<small>${chapters}<br>${book.verse_count} verses</small></span>\n")
                 out.push("  <span class=\"nt-book-theme\">${escape_html(book.theme)}</span>\n")
                 out.push("</a>\n")
             }
