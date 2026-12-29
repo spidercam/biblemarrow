@@ -461,11 +461,11 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<main id=\"main-content\">\n")
     out.push("<section class=\"panorama\">\n")
     out.push("<h1>Study the <em>Scriptures</em></h1>\n")
-    out.push("<p>Verse-by-verse commentary and original-language tools across both Testaments.</p>\n")
+    out.push("<p>Verse-by-verse commentary with tools for studying Hebrew, Aramaic, and Greek.</p>\n")
     out.push("<div class=\"finder-wrap\">\n")
     out.push("<div class=\"finder-box\">\n")
     out.push("<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
-    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search passages (Rom 8:28), words, or Strong’s IDs\" autocomplete=\"off\">\n")
+    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search a passage or keyword\" autocomplete=\"off\">\n")
     out.push("<kbd class=\"finder-kbd\">/</kbd>\n")
     out.push("</div>\n")
     out.push("<div id=\"finder-results\" class=\"finder-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n")
@@ -508,7 +508,10 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
                 false
             }
             if !has_any { continue }
-            if cat == "Law" { out.push("<h2 id=\"old-testament\">Old Testament</h2>\n") }
+            if cat == "Law" {
+                out.push("<div class=\"library-section-head\"><h2 id=\"old-testament\">Old Testament</h2>\n")
+                out.push("<label class=\"compact-toggle\" hidden><input type=\"checkbox\"> Compact view</label></div>\n")
+            }
             if cat == "Gospels" { out.push("<h2 id=\"new-testament\">New Testament</h2>\n") }
             out.push("<h3 class=\"library-category\">${escape_html(cat)}</h3>\n")
             out.push("<div class=\"nt-shelf\">\n")
@@ -615,9 +618,9 @@ pub fn render_book_chapter_ctx(
     out.push_str("        <button type=\"button\" id=\"tools\" class=\"reader-nav-btn\" aria-expanded=\"false\" aria-controls=\"study-tools\">\n")
     out.push_str("          <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>\n")
     if is_multi {
-        out.push_str("          <span>Chapters &amp; verses</span>\n")
+        out.push_str("          <span class=\"chapter-label\"><span>Chapter </span>${chapter_num}</span><span class=\"sr-only\"> · Chapters &amp; verses</span>\n")
     } else {
-        out.push_str("          <span>Verses &amp; outline</span>\n")
+        out.push_str("          <span>Verses</span><span class=\"sr-only\"> &amp; outline</span>\n")
     }
     out.push_str("          <svg class=\"reader-nav-caret\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg>\n")
     out.push_str("        </button>\n")
@@ -789,7 +792,7 @@ pub fn render_book_chapter_ctx(
     out.push_str("\" data-chapter=\"")
     out.push_u64(chapter_num)
     out.push_str("\"></div>\n")
-    out.push_str("    <p class=\"chapter-hint\">Select a verse to study it. Shift-click another verse to extend the selection.</p>\n")
+    out.push_str("    <p class=\"chapter-hint\">Select a verse to study it.<span> Shift-click another to select a range.</span></p>\n")
     out.push_str("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
     let default_sec = "${book.short_title} ${chapter_num}"
@@ -1102,11 +1105,11 @@ pub fn render_book_chapter_ctx(
     out.push_str("      </details>\n")
     out.push_str("    </div>\n")
     out.push_str("    <div class=\"study-tabs\">\n      <div role=\"tablist\" aria-label=\"Verse study sections\">\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Comms <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
+    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Commentary <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
     out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">")
     out.push_str(language_tab)
     out.push_str(" <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Cross-Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
+    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Cross-refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
     out.push_str("      </div>\n      <button type=\"button\" class=\"sd-tabs-ref\" id=\"sd-tabs-ref\" title=\"Back to top of study panel\" aria-label=\"Back to top of study panel\"></button>\n")
     out.push_str("    </div>\n")
     out.push_str("    <div class=\"study-drawer-body\" id=\"sd-body\">\n")

@@ -39,6 +39,16 @@ try {
   const click = (text) => page.getByText(text, { exact: true }).first().click();
   const visible = (selector) => page.locator(selector).first().waitFor();
   await go("/");
+  const compact = page.getByRole("checkbox", { name: "Compact view" });
+  const summaries = page.locator(".nt-book-theme:visible");
+  assert.equal(await summaries.count(), 66);
+  await compact.check();
+  await page.reload();
+  assert(await compact.isChecked());
+  assert.equal(await summaries.count(), 0);
+  assert.equal(await page.locator(".nt-book-card:visible").count(), 66);
+  await compact.uncheck();
+  assert.equal(await summaries.count(), 66);
   await page.locator("#global-finder").fill("love");
   await page.locator("#finder-results .all-results").click();
   await page.locator("input[name=whole]").check();
@@ -81,6 +91,17 @@ try {
   await go("/numbers/31/#v33");
   await visible('.sd-comm-card[data-author="gill"]');
   assert.match(await page.locator(".sd-comm-card").innerText(), /Numbers 31:32–47/);
+  await page.setViewportSize({ width: 320, height: 720 });
+  await go("/psalms/119/");
+  assert.equal(await page.locator(".chapter-label").textContent(), "Chapter 119");
+  assert(
+    await page.locator(".reader-bar").evaluate((bar) => bar.scrollWidth <= bar.clientWidth && bar.offsetHeight < 75),
+  );
+  await page.locator(".compact-version").selectOption("KJV");
+  assert.equal(new URL(page.url()).searchParams.get("version"), "KJV");
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await visible('.translation [data-version="KJV"][aria-pressed=true]');
+  await page.locator('.translation [data-version="BSB"]').click();
   await go("/john/3/#v16");
   await page.keyboard.press("?");
   await visible(".journal .kbd-grid");

@@ -538,7 +538,9 @@
       d.append(el("p", "Introduction unavailable. Check your connection."));
     }
   });
-  toolbar.before(el("small", Math.max(1, Math.round(quoteChapter() / 220)) + " min read", "chapter-time"));
+  document
+    .querySelector(".book-kicker")
+    .append(el("span", " · " + Math.max(1, Math.round(quoteChapter() / 220)) + " min read", "chapter-time"));
   function quoteChapter() {
     return cards.reduce(
       (total, c) => total + c.querySelector(".scripture-text").textContent.trim().split(/\s+/).length,
@@ -554,9 +556,17 @@
     focus.textContent = active ? "Exit focus" : "Focus";
     focus.setAttribute("aria-pressed", String(active));
   });
+  const appearance = button("Aa", () => preferences());
+  appearance.title = "Appearance";
+  appearance.setAttribute("aria-label", "Appearance");
+  toolbar.append(intro);
+  const further = $("further-reading-trigger");
+  if (further) {
+    further.parentElement.hidden = true;
+    toolbar.append(further);
+  }
   toolbar.append(
-    intro,
-    button("Aa · Appearance", () => preferences()),
+    appearance,
     focus,
     button("Print", () => window.print()),
   );

@@ -723,7 +723,7 @@
       copyText(`> ${quote}\n>\n> — [${label} (${version})](${url})`, markdown);
     };
     const parallel = document.createElement("a");
-    parallel.textContent = "Parallel passages";
+    parallel.textContent = "Compare passages";
     parallel.className = "verse-act-btn";
     parallel.href = `${ROOT}compare/`;
     parallel.onclick = () => {
@@ -737,7 +737,9 @@
           rightVersion: version === "BSB" ? "KJV" : "BSB",
         });
     };
-    actions.append(markdown, parallel, report());
+    const correction = report();
+    correction.textContent = "Report error";
+    actions.append(markdown, parallel, correction);
     sdBody.prepend(actions);
     sdPrev?.addEventListener("click", () => stepStudyDrawer(-1));
     sdNext?.addEventListener("click", () => stepStudyDrawer(1));

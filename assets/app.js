@@ -23,7 +23,22 @@
     const passages = Array.from(document.querySelectorAll(".scripture-text"));
     for (const passage of passages) passage.dataset.bsb = passage.textContent;
 
+    const compactVersion = document.createElement("select");
+    if (picker.closest(".reader-bar")) {
+      compactVersion.className = "compact-version";
+      compactVersion.setAttribute("aria-label", "English translation");
+      for (const [code, name] of translations) {
+        const option = new Option(code, code);
+        option.setAttribute("aria-label", code + " — " + name);
+        compactVersion.add(option);
+      }
+      compactVersion.addEventListener("change", () => {
+        changeVersion(compactVersion.value);
+      });
+      picker.append(compactVersion);
+    }
     function showVersion() {
+      compactVersion.value = version;
       document.getElementById("version-name").textContent = translations.get(version);
       for (const button of picker.querySelectorAll("button")) {
         const code = button.dataset.version;
@@ -43,12 +58,14 @@
     picker.hidden = false;
     picker.addEventListener("click", (event) => {
       const selected = event.target.closest("button[data-version]");
-      if (!selected) return;
+      if (selected) changeVersion(selected.dataset.version);
+    });
+    function changeVersion(code) {
       const bar = picker.closest(".reader-bar") || picker;
       const bottom = bar.getBoundingClientRect().bottom;
       const anchor = passages.find((p) => p.getBoundingClientRect().bottom > bottom);
       const top = anchor?.getBoundingClientRect().top;
-      version = selected.dataset.version;
+      version = code;
       try {
         localStorage.setItem("biblemarrow-version", version);
       } catch {
@@ -63,7 +80,7 @@
       for (const input of document.querySelectorAll("#global-finder, #modal-finder, #verse-quick-jump")) {
         if (input.value) input.dispatchEvent(new Event("input"));
       }
-    });
+    }
   }
 
   // Theme toggle (preserves user's preferred light/paper theme when returning from dark)
@@ -96,6 +113,15 @@
   };
   bm.escapeHtml = escapeHtml;
   bm.copyText = copyText;
+
+  const compactToggle = document.querySelector(".compact-toggle");
+  if (compactToggle) {
+    const checkbox = compactToggle.querySelector("input");
+    checkbox.checked = bm.get("compactLibrary", false);
+    checkbox.addEventListener("change", () => bm.put("compactLibrary", checkbox.checked));
+    compactToggle.hidden = false;
+  }
+
   function resultHref(item) {
     const url = new URL(ROOT + item.url, location.href);
     if (item.kind === "verse") url.searchParams.set("version", item.lang || version);

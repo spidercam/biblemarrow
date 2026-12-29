@@ -91,12 +91,12 @@ window.Marrow = (() => {
       author.hidden = scope.value !== "notes";
       input.placeholder =
         scope.value === "notes"
-          ? "Search commentary · use quotes for a phrase"
+          ? "Search commentary"
           : scope.value === "lexicon"
-            ? "Word, gloss or Strong’s number"
+            ? "Word or Strong’s number"
             : scope.value === "original"
               ? "Greek, Hebrew or Aramaic"
-              : "Passage, word or “exact phrase”";
+              : "Search a passage or keyword";
       refresh();
     };
     const ready = Promise.all([books(), data("authors.json")])
