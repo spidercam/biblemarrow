@@ -2661,6 +2661,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .journal blockquote {padding:16px;border-radius:8px;background:var(--surface-alt);font:1.15rem/1.5 var(--font-serif);max-height:25dvh;overflow:auto}
 .journal-list article {padding:10px 14px;border-left:2px solid var(--accent);white-space:pre-wrap}
 .journal > a,.journal small {display:block}
+.journal > a.inline-ref-local {padding:9px 12px;border-radius:8px}
 .journal details .reader-row {margin-block-start:var(--space-2xs)}
 .journal summary,.concordance summary {color:var(--accent);font-weight:600;cursor:pointer}
 .concordance {width:100%;margin-block:12px}
