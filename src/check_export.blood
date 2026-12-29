@@ -120,6 +120,52 @@ priv fn resolve_href(key: str, url: str) -> Option<(str, str)> {
     .Some((page, hashid))
 }
 
+priv fn collect_links(html: str, key: str, mut links: Vec<(str, str)>) {
+    // Extract all `<a ... href="...">` links.
+    let apos: u64 = 0
+    while (try html.find_from("<a ", apos)).ok() is .Some(a_start) {
+        let .Some(tag_end) = (try html.find_from(">", a_start + 3)).ok() else { break }
+        if (try html.find_from("href=\"", a_start + 3)).ok() is .Some(h_start) && h_start < tag_end {
+            let url_start = h_start + 6
+            if (try html.find_from("\"", url_start)).ok() is .Some(url_end) && url_end < tag_end {
+                let url = html[url_start..url_end].clone()
+                if resolve_href(key, url) is .Some(target) {
+                    links.push(target)
+                }
+            }
+        }
+        apos = tag_end + 1
+    }
+
+}
+
+// The chapter HTML retains an anchor per note. Check that each has a body
+// and include links inside the compressed Markdown output in the normal audit.
+priv fn check_chapter_notes(file: str, key: str, html: str, mut links: Vec<(str, str)>) -> Option<str> needs { std.sys.Fs } {
+    let raw = match read_gzip_text(file, 32 * 1024 * 1024) {
+        .Ok(t) => t
+        .Err(e) => { return .Some(e) }
+    }
+    let .Some(notes) = (try std.json.decode<Map<str, Vec<str>>>(raw)).ok() else {
+        return .Some("Invalid commentary JSON in ${file}")
+    }
+    let pos: u64 = 0
+    let count: u64 = 0
+    while (try html.find_from("<div id=\"", pos)).ok() is .Some(idx) {
+        let start = idx + 9
+        let .Some(end) = (try html.find_from("\"", start)).ok() else { break }
+        pos = end + 1
+        if !html[pos..html.len()].starts_with(" class=\"commentary-item\"") { continue }
+        let id = html[start..end].clone()
+        let .Some(row) = notes.get_view(id) else { return .Some("Missing ${id} in ${file}") }
+        if row.len() != 3 || row[2].is_empty() { return .Some("Invalid commentary for ${id}") }
+        collect_links(row[2], key, mut links)
+        count += 1
+    }
+    if count != notes.len() { return .Some("Commentary count mismatch for ${key}") }
+    .None
+}
+
 priv fn scan_html_page(root: str, key: str) -> HtmlPageScan needs { std.sys.Fs } {
     let ids = Set.new<str>()
     let links: Vec<(str, str)> = []
@@ -157,20 +203,17 @@ priv fn scan_html_page(root: str, key: str) -> HtmlPageScan needs { std.sys.Fs }
         }
     }
 
-    // Extract all `<a ... href="...">` links.
-    let apos: u64 = 0
-    while (try html.find_from("<a ", apos)).ok() is .Some(a_start) {
-        let .Some(tag_end) = (try html.find_from(">", a_start + 3)).ok() else { break }
-        if (try html.find_from("href=\"", a_start + 3)).ok() is .Some(h_start) && h_start < tag_end {
-            let url_start = h_start + 6
-            if (try html.find_from("\"", url_start)).ok() is .Some(url_end) && url_end < tag_end {
-                let url = html[url_start..url_end].clone()
-                if resolve_href(key, url) is .Some(target) {
-                    links.push(target)
-                }
-            }
+    collect_links(html, key, mut links)
+    if ids.contains("reader-actions") {
+        if !html.contains("<template id=\"book-intro\">") {
+            return HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .Some("Missing introduction in ${key}") }
         }
-        apos = tag_end + 1
+        let path = key.split("/")
+        let chapter = if path.len() == 3 { path[1].clone() } else { "1" }
+        let file = std.path.join(root, "data/${path[0]}-${chapter}-study.gz")
+        if check_chapter_notes(file, key, html, mut links) is .Some(err) {
+            return HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .Some(err.clone()) }
+        }
     }
 
     HtmlPageScan { key: key.clone(), ids: ids, links: links, err: .None }
@@ -331,7 +374,7 @@ priv fn check_one_ref_file(data_dir: str, fname: str, dict_keys: Set<str>) -> Op
 
 pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std.sys.Fs, std.tasks.Tasks } {
     // 1. Core assets
-    for asset in ["assets/app.js", "assets/study-panel.js", "assets/lexicon.js", "assets/style.css", "reader.js", "search.js", "resources.js", "daily.js", "introductions.json", "sw.js"] {
+    for asset in ["assets/app.js", "assets/study-panel.js", "assets/lexicon.js", "assets/style.css", "reader.js", "search.js", "resources.js", "daily.js", "sw.js"] {
         let p = std.path.join(root, asset)
         let .Some(st) = (try std.sys.Fs.lstat(p)).ok() else {
             return .Err("Missing asset: ${asset}")
@@ -488,7 +531,7 @@ pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std
     }
 
     // 4. Per-book integrity checks in parallel
-    let .Some(intros_raw) = (try std.sys.Fs.read_text(std.path.join(root, "introductions.json"))).ok() else {
+    let .Some(intros_raw) = (try std.sys.Fs.read_text(std.path.join(content_dir, "introductions.json"))).ok() else {
         return .Err("Missing introductions.json")
     }
     let .Some(intros_map) = (try std.json.decode<Map<str, std.json.Value>>(intros_raw)).ok() else {

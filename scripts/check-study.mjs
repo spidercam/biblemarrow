@@ -36,6 +36,12 @@ try {
     errors.push(e.message);
   });
   const go = (path) => page.goto(origin + path);
+  async function checkAccessibility(label) {
+    const { violations } = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+      .analyze();
+    for (const v of violations) errors.push([label, v.id, v.nodes[0].failureSummary, v.nodes[0].target]);
+  }
   const click = (text) => page.getByText(text, { exact: true }).first().click();
   const visible = (selector) => page.locator(selector).first().waitFor();
   await go("/");
@@ -74,10 +80,26 @@ try {
   await visible("#wisdom");
   await page.locator("#grace a").first().hover();
   assert.equal(await page.locator(".ref-preview").count(), 0);
-  await go("/1-chronicles/16/#v29");
+  const bundles = [];
+  page.on("request", (req) => {
+    if (req.url().endsWith("-study.gz")) bundles.push(req.url());
+  });
+  await go("/1-chronicles/16/");
+  assert(await page.locator("#study-drawer").isHidden());
+  assert.equal(bundles.length, 0);
+  await page.locator("#v29 .chapter-vnum").click();
+  await visible("#v29 + #study-drawer");
+  assert.equal(await page.locator("#v29 .chapter-vnum").getAttribute("aria-expanded"), "true");
   const henry = page.locator('.sd-comm-card[data-author="henry"]');
   await visible("#sd-comm-list .sd-comm-card");
-  assert.equal(await page.locator(".sd-comm-card").count(), 3);
+  assert.equal(bundles.length, 1);
+  assert.equal(await page.locator(".sd-comm-card").count(), 1);
+  assert.equal(await page.locator(".sd-author-select option").count(), 3);
+  await page.locator(".sd-author-select").selectOption("1-chronicles-16-7-poole");
+  await visible('.sd-comm-card[data-author="poole"]');
+  await page.locator(".sd-author-select").selectOption("1-chronicles-16-7-henry");
+  await visible('.sd-comm-card[data-author="henry"]');
+  assert.equal(bundles.length, 1);
   assert.match(await henry.innerText(), /1 Chronicles 16:7–36/);
   assert.match(await henry.innerText(), /worship him in the beauty of holiness/);
   await henry.getByText("Copy with citation").click();
@@ -85,6 +107,8 @@ try {
     await page.evaluate(() => navigator.clipboard.readText()),
     /1 Chronicles 16:7–36\n.*#1-chronicles-16-7-henry$/,
   );
+  await go("/1-chronicles/16/#1-chronicles-16-7-poole");
+  await visible('.sd-comm-card[data-author="poole"]');
   await go("/1-chronicles/16/#v30");
   await visible('.sd-comm-card[data-author="geneva"]');
   assert.equal(await henry.count(), 0);
@@ -93,13 +117,53 @@ try {
   assert.match(await page.locator(".sd-comm-card").innerText(), /Numbers 31:32–47/);
   await page.setViewportSize({ width: 320, height: 720 });
   await go("/1-chronicles/16/#v29");
-  await page.locator("#v29 .chapter-vnum").click();
-  await page.locator("#sd-compare summary").click();
-  await visible("#sd-compare-list");
+  await visible("#v29 + #study-drawer");
+  const comparisons = page.locator("#sd-compare-list dd");
+  assert.equal(await comparisons.count(), 0);
+  await page.locator("#tab-compare").click();
+  await visible("#sd-compare-list dd");
+  assert.equal(await comparisons.count(), 3);
   assert(await page.locator("#sd-body").evaluate((body) => body.scrollWidth <= body.clientWidth));
   await page.locator("#sd-next").click();
   assert.equal(await page.locator("#sd-ref").textContent(), "1 Chronicles 16:30");
+  assert.equal(
+    await page.locator(".sd-compare-row.is-active dd").textContent(),
+    (await page.locator("#v30 .scripture-text").textContent()).trim(),
+  );
+  await page.locator("#sd-expand").click();
+  await visible("#study-workspace[open] #study-drawer");
+  await page.keyboard.press("Escape");
+  await visible("#v30 + #study-drawer");
+  await page.locator("#tab-commentaries").click();
   await page.locator("#sd-close").click();
+  assert(await page.locator("#study-drawer").isHidden());
+  assert.equal(await page.locator("#v30 .chapter-vnum").getAttribute("aria-expanded"), "false");
+  // The introduction ships with the page. An unvisited commentary can retry
+  // after reconnecting, and a subsequent offline visit uses the cached bundle.
+  await go("/john/3/");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await context.setOffline(true);
+  await click("Introduction");
+  await visible(".journal .inline-ref-local");
+  await page.keyboard.press("Escape");
+  await page.locator("#v16 .chapter-vnum").click();
+  await visible("#sd-comm-list button:has-text('Retry')");
+  await context.setOffline(false);
+  await click("Retry");
+  await visible(".sd-comm-body");
+  await page.locator("#tab-compare").click();
+  await page.locator(".compact-version").selectOption("KJV");
+  assert.equal(await page.locator(".sd-compare-row.is-active dt").textContent(), "KJV");
+  assert.equal(await page.locator(".sd-compare-row.is-active mark").count(), 0);
+  assert((await page.locator(".sd-compare-row:not(.is-active) mark").count()) > 0);
+  await page.locator("#tab-commentaries").click();
+  await checkAccessibility("Mobile commentary");
+  await context.setOffline(true);
+  await page.reload();
+  await visible(".sd-comm-body");
+  await context.setOffline(false);
+  await page.locator("#v16 .chapter-vnum").click();
+  assert(await page.locator("#study-drawer").isHidden());
   await go("/psalms/119/");
   assert.equal(await page.locator(".chapter-label").textContent(), "Chapter 119");
   assert(
@@ -125,12 +189,17 @@ try {
   await page.keyboard.press("f");
   assert(!(await page.locator("#v16 .chapter-vnum").isVisible()));
   await page.keyboard.press("Escape");
+  await visible("#v16 + #study-drawer .sd-comm-body");
   const studyBody = page.locator("#sd-body");
-  await studyBody.evaluate((body) => (body.scrollTop = 850));
-  await page.keyboard.press("3");
+  const scrollPosition = await studyBody.evaluate((body) => {
+    body.scrollTop = 850;
+    return body.scrollTop;
+  });
+  assert(scrollPosition > 0);
+  await page.keyboard.press("4");
   await visible("#panel-xrefs");
   await page.keyboard.press("1");
-  assert.equal(await studyBody.evaluate((body) => body.scrollTop), 850);
+  assert.equal(await studyBody.evaluate((body) => body.scrollTop), scrollPosition);
   await page.locator("#sd-tabs-ref").click();
   await page.waitForFunction(() => document.getElementById("sd-body").scrollTop === 0);
   await page.locator("#sd-more summary").click();
@@ -139,13 +208,11 @@ try {
   await page.locator("#sd-more summary").click();
   await click("Copy Markdown");
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /John 3:16.*#v16/);
-  await page
-    .locator(".sd-comm-card")
-    .first()
-    .evaluate((d) => (d.open = true));
   await page.locator(".sd-comm-footer button").first().click();
   await visible(".sd-comm-footer [aria-pressed=true]");
   await page.locator("#tab-language").click();
+  await visible(".aligned-words .il-token");
+  await checkAccessibility("Desktop word study");
   await page.locator(".aligned-words .il-token").first().click();
   await visible("#lex-drawer[open]");
   await go("/");
@@ -157,10 +224,7 @@ try {
     await go(path);
     await page.waitForLoadState("networkidle");
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), path);
-    const { violations } = await new AxeBuilder({ page })
-      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
-      .analyze();
-    for (const v of violations) errors.push([path, v.id, v.nodes[0].failureSummary, v.nodes[0].target]);
+    await checkAccessibility(path);
   }
   await page.locator("select[name=Book]").selectOption({ label: "Jude" });
   await click("Download");

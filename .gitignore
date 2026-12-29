@@ -5,3 +5,4 @@ node_modules/
 *.o
 *.out
 .DS_Store
+.biblemarrow-search.db*

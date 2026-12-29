@@ -15,7 +15,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env } fails { std
         let loaded = provide { std.tasks.PoolTasks } {
             build_site_loaded("content", "assets", out_dir)?
         }
-        let db_path = std.path.join(std.path.join(out_dir, "data"), "search.db")
+        let db_path = SEARCH_DB_PATH
         let docs = build_search_db(db_path, loaded.books, loaded.authors, loaded.lexicon)?
         std.sys.Stdio.write_out("  SQLite search docs:    ${docs} indexed in ${db_path}\n")?
         loaded.stats

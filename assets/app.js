@@ -37,7 +37,9 @@
       });
       picker.append(compactVersion);
     }
+    const readingTime = document.querySelector(".chapter-time");
     function showVersion() {
+      if (readingTime) readingTime.textContent = ` · ${readingTime.dataset[version.toLowerCase()]} min read`;
       compactVersion.value = version;
       document.getElementById("version-name").textContent = translations.get(version);
       for (const button of picker.querySelectorAll("button")) {

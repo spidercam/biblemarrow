@@ -16,15 +16,18 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - **Public-domain collections (full text, searchable by author):** John Calvin, Martin Luther, Geneva Bible Notes, John Flavel, Matthew Henry, William Burkitt, John Gill, Charles H. Spurgeon, Alexander Maclaren, Jamieson, Fausset & Brown, Keil & Delitzsch, A. T. Robertson, John Trapp, Matthew Poole, John Wesley, Adam Clarke, Robert Haldane, Charles Hodge, Albert Barnes, and J. C. Ryle.
   - **Curated external links (copyright-respectful):** D. A. Carson, R. C. Sproul, J. Vernon McGee, and Francis A. Schaeffer, checked weekly via GitHub Actions.
 - **Calm, Focused Reading & Study UX:**
-  - Continuous chapter reading with editorial passage headings, inline verse numbers, and a split-pane / slide-over **Verse Study** workbench (original text, interlinear, word studies, translation comparison, Treasury of Scripture Knowledge cross-references, and tabbed commentary).
+  - Continuous chapter reading with editorial passage headings, inline verse numbers, and an inline **Verse Study** workspace (original text, interlinear, word studies, translation comparison, Treasury of Scripture Knowledge cross-references, and an author selector).
   - Keyboard-friendly navigation: `/` to search verses, commentary, or lexicon entries; `j` / `k` to step between verses; arrow keys and `Enter` in search results.
   - Study settings to toggle individual tools, light/dark themes, reading progress bar, sidebar outline & verse-grid scrollspy, per-verse **Copy** & **Link** buttons, offline caching via service worker (`sw.js`), and print-friendly study-sheet CSS.
   - Typography built on fluid `clamp()` sizing with `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
 - **Dual Mode in Blood (`v0.0.24`):**
   - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified in parallel by Blood (`src/check_export.blood`, `src/check_content.blood`) and deployed via `.github/workflows/deploy.yml`.
-  - **Native Blood HTTP + SQLite Server (`mise run server` / `mise run dev`):** Powered by Blood's first-party `http`, `bsqlite`, `fuzzy`, `cache`, and `watch`, indexing verses, commentary, and lexicon entries into `dist/data/search.db` and exposing `/api/search?q=...` with an LRU query cache and fuzzy fallback.
+  - **Native Blood HTTP + SQLite Server (`mise run server` / `mise run dev`):** Powered by Blood's first-party `http`, `bsqlite`, `fuzzy`, `cache`, and `watch`, indexing verses, commentary, and lexicon entries into `.biblemarrow-search.db` and exposing `/api/search?q=...` with an LRU query cache and fuzzy fallback.
 
 ## Study tools
+
+- Select a verse to open Study directly below it. Select it again to close. **Expand** opens a larger workspace and **Esc** returns to the chapter. Keys **1–4** switch between commentary, comparison, original languages and cross-references. The active tool follows you between verses.
+- Blood embeds introductions, reading times and translation word matches in chapter HTML. Commentary bodies load from one compressed file per chapter when you open Commentary or search chapter text. Visited files can be cached offline. Direct commentary links select the cited author.
 
 - Play **Daily Verse at `/daily/`** to fill in one missing word in each of five BSB passages. Everyone gets the same five rounds for their local date. Hints remove one option and halve the points for a correct answer. Finish all five to extend your streak, copy a spoiler-free score, or open each passage in context. Scores and progress stay in this browser.
 
@@ -72,11 +75,12 @@ Open [http://localhost:8080](http://localhost:8080), [http://localhost:8080/gene
 src/                 Blood source (SSG, HTML templates, Markdown parser, Scripture refs, SQLite + fuzzy search,
                      HTTP server, native `watch` dev server, parallel export/content/link checkers, `verify` property tests)
 content/
+  introductions.json Book introductions and key passages rendered at build time
   authors.json       Metadata for all 20 public-domain commentators and 4 external resources
   lexicon.json       Featured lexicon entries
   books/<slug>/      Per-book data (book.json, headings.json, commentary.md) discovered automatically
 assets/
-  app.js, reader.js, search.js, resources.js, introductions.json, sw.js, style.css
+  app.js, reader.js, search.js, resources.js, study-panel.js, sw.js, style.css
   study/             Compressed Strong's dictionary, concordance buckets, and Hebrew/Greek/LXX interlinears
 scripts/
   check-study.mjs         Playwright end-to-end study tools & offline reading check

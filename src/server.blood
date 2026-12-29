@@ -71,7 +71,7 @@ pub layer MarrowApp(
                 return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
             }
             let .Some(results) = (try {
-                let db = bsqlite.Database.open("dist/data/search.db")?
+                let db = bsqlite.Database.open(biblemarrow.SEARCH_DB_PATH)?
                 defer bsqlite.Database.close(move db)
                 biblemarrow.query_search_db(mut db, q, version)?
             }).ok() else {
@@ -102,7 +102,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
         biblemarrow.build_site_loaded("content", "assets", "dist")?
     }
     let stats = loaded.stats
-    let docs = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+    let docs = biblemarrow.build_search_db(biblemarrow.SEARCH_DB_PATH, loaded.books, loaded.authors, loaded.lexicon)?
     let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
     let search_cache = std.sync.Shared.new_mutex(move lru)
     defer std.sync.Shared.release_mutex(move search_cache)
@@ -113,7 +113,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
 
     std.sys.Stdio.write_out("Bible Marrow Blood HTTP + SQLite server\n")?
     std.sys.Stdio.write_out("  Books built:   ${stats.books_rendered} (${stats.verses_rendered} verses, ${stats.commentaries_rendered} commentaries)\n")?
-    std.sys.Stdio.write_out("  SQLite docs:   ${docs} indexed in dist/data/search.db\n")?
+    std.sys.Stdio.write_out("  SQLite docs:   ${docs} indexed in ${biblemarrow.SEARCH_DB_PATH}\n")?
     std.sys.Stdio.write_out("  Query cache:   LRU (512 entries)\n")?
     std.sys.Stdio.write_out("  Listening on:  http://127.0.0.1:${port}/\n")?
     std.sys.Stdio.write_out("  Search API:    http://127.0.0.1:${port}/api/search?q=imputation\n")?

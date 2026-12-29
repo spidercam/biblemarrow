@@ -69,8 +69,6 @@
     else style.removeProperty("--reader-spacing");
     if (settings.width) style.setProperty("--reader-width", settings.width + "ch");
     else style.removeProperty("--reader-width");
-    if (settings.pane) style.setProperty("--study-width", settings.pane + "%");
-    else style.removeProperty("--study-width");
     document.body.classList.toggle("no-headings", !!settings.plain);
     document.body.classList.toggle("verse-lines", !!settings.lines);
   }
@@ -110,7 +108,7 @@
     const reset = button(
       "Reset defaults",
       () => {
-        for (const k of ["font", "size", "spacing", "width", "pane", "lines", "plain"]) delete settings[k];
+        for (const k of ["font", "size", "spacing", "width", "lines", "plain"]) delete settings[k];
         apply();
         bm.put("type", settings);
         d.close();
@@ -124,7 +122,6 @@
       ["size", "Type size", 16, 34, 1, 21, "px"],
       ["spacing", "Line spacing", 1.35, 2.35, 0.05, 1.85, ""],
       ["width", "Line width", 30, 75, 1, 60, "ch"],
-      ["pane", "Study panel", 34, 56, 1, 42, "%"],
     ]) {
       const cur = settings[key] ?? value;
       const wrap = el("label");
@@ -159,7 +156,7 @@
       [["/"], "Search"],
       [["J", "K"], "Next / prev verse"],
       [["[", "]"], "Prev / next chapter"],
-      [["1–3"], "Study tabs"],
+      [["1–4"], "Study tabs"],
       [["F"], "Focus mode"],
       [["?"], "Keyboard shortcuts"],
       [["Esc"], "Close panel"],
@@ -516,39 +513,13 @@
   }
   const save = button("Save or note", edit, "verse-act-btn");
   $("sd-copy").before(save);
-  const intro = button("Introduction", async () => {
-    const d = modal("Book introduction");
+  const intro = button("Introduction", () => {
+    const d = modal(cards[0].dataset.ref.replace(/ \d+:\d+$/, ""));
+    d.append($("book-intro").content.cloneNode(true));
+    for (const a of d.querySelectorAll("a")) a.search = "?version=" + version();
     d.showModal();
-    try {
-      const response = await fetch(root + "introductions.json");
-      const [author, overview, refs] = (await response.json())[toolbar.dataset.book];
-      d.querySelector("h2").textContent = cards[0].dataset.ref.replace(/ \d+:\d+$/, "");
-      d.append(el("small", author), el("p", overview), el("h3", "Outline & key passages"));
-      const book = (await bm.books()).find((b) => bm.slug(b) === toolbar.dataset.book);
-      for (const item of refs) {
-        const [address, ...title] = item.split(" ");
-        const a = link(
-          bm.href(book, address).replace("#", "?version=" + version() + "#"),
-          address + " · " + title.join(" "),
-        );
-        a.className = "inline-ref-local";
-        d.append(a);
-      }
-    } catch {
-      d.append(el("p", "Introduction unavailable. Check your connection."));
-    }
   });
-  document
-    .querySelector(".book-kicker")
-    .append(el("span", " · " + Math.max(1, Math.round(quoteChapter() / 220)) + " min read", "chapter-time"));
-  function quoteChapter() {
-    return cards.reduce(
-      (total, c) => total + c.querySelector(".scripture-text").textContent.trim().split(/\s+/).length,
-      0,
-    );
-  }
   const focus = button("Focus", () => {
-    if (document.body.classList.contains("study-sheet-open")) $("sd-close").click();
     const top = cards.find((c) => c.getBoundingClientRect().bottom > 90);
     const y = top?.getBoundingClientRect().top;
     const active = document.body.classList.toggle("reading-only");
@@ -559,7 +530,7 @@
   const appearance = button("Aa", () => preferences());
   appearance.title = "Appearance";
   appearance.setAttribute("aria-label", "Appearance");
-  toolbar.append(intro);
+  if ($("book-intro")) toolbar.append(intro);
   const further = $("further-reading-trigger");
   if (further) {
     further.parentElement.hidden = true;
@@ -580,34 +551,18 @@
     )
       return;
 
-    if (e.key === "f" || (e.key === "Escape" && document.body.classList.contains("reading-only"))) focus.click();
+    if (e.key === "f" || (e.key === "Escape" && document.body.classList.contains("reading-only"))) {
+      e.preventDefault();
+      focus.click();
+    }
     if (e.key === "[") document.querySelector('.chapter-pager a[rel="prev"]')?.click();
     if (e.key === "]") document.querySelector('.chapter-pager a[rel="next"]')?.click();
   });
-  const handle = button("", null, "pane-grip");
-  handle.setAttribute("aria-label", "Resize study panel");
-  handle.title = "Drag to resize or use left and right arrows";
-  $("study-drawer").prepend(handle);
-  const resize = (value) => {
-    settings.pane = Math.max(34, Math.min(56, value));
-    apply();
-    bm.put("type", settings);
-  };
-  handle.onpointerdown = (e) => handle.setPointerCapture(e.pointerId);
-  handle.onpointermove = (e) => {
-    if (!handle.hasPointerCapture(e.pointerId)) return;
-    const rect = document.querySelector(".study-layout").getBoundingClientRect();
-    resize(Math.round((100 * (rect.right - e.clientX)) / rect.width));
-  };
-  handle.onkeydown = (e) => {
-    if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
-    e.preventDefault();
-    resize((settings.pane || 42) + (e.key === "ArrowLeft" ? 2 : -2));
-  };
   let timer;
   function remember() {
-    const c = cards.findLast((c) => c.getBoundingClientRect().top < 145) || cards[0];
     const study = bm.studyState?.();
+    const c =
+      (study?.visible && $(study.verse)) || cards.findLast((c) => c.getBoundingClientRect().top < 145) || cards[0];
     const entry = { url: path + "?version=" + version() + "&resume=1#" + c.id, label: c.dataset.ref, study };
     bm.put("history", [entry, ...bm.get("history", []).filter((h) => h.url.split("?")[0] !== path)].slice(0, 24));
     bm.put("position:" + path, { id: c.id, offset: c.getBoundingClientRect().top });
@@ -642,50 +597,6 @@
     return node;
   }
   const panel = $("study-drawer");
-  bm.modalStudy = (open) => {
-    for (const target of document.querySelectorAll(".study-main,.site-header,.site-footer")) target.inert = open;
-    if (open) {
-      panel.setAttribute("role", "dialog");
-      panel.setAttribute("aria-modal", "true");
-    } else {
-      panel.removeAttribute("role");
-      panel.removeAttribute("aria-modal");
-    }
-  };
-  let start;
-  const header = panel?.querySelector(".study-drawer-header");
-  header?.addEventListener(
-    "touchstart",
-    (e) => {
-      start = e.touches[0];
-    },
-    { passive: true },
-  );
-  header?.addEventListener("touchend", (e) => {
-    const end = e.changedTouches[0];
-    if (
-      start &&
-      panel.classList.contains("is-open") &&
-      end.clientX - start.clientX > 80 &&
-      Math.abs(end.clientY - start.clientY) < 50
-    )
-      $("sd-close").click();
-  });
-  panel?.addEventListener("keydown", (e) => {
-    if (e.key !== "Tab" || !panel.classList.contains("is-open")) return;
-    const nodes = [...panel.querySelectorAll('button,summary,a[href],input,[tabindex="0"]')].filter(
-      (n) => n.tabIndex >= 0 && !n.disabled && n.getClientRects().length,
-    );
-    const first = nodes[0],
-      last = nodes.at(-1);
-    if (e.shiftKey && [first, panel].includes(e.target)) {
-      e.preventDefault();
-      last?.focus();
-    } else if (!e.shiftKey && e.target === last) {
-      e.preventDefault();
-      first?.focus();
-    }
-  });
   if (panel) {
     const toggle = el("input");
     toggle.type = "checkbox";
@@ -697,7 +608,7 @@
     toggle.onchange();
     const label = el("label", " Highlight words absent from selected translation");
     label.prepend(toggle);
-    $("sd-compare").querySelector("summary").after(label);
+    $("sd-compare").prepend(label);
   }
 
   let activeHighlightCard = null;
@@ -919,6 +830,7 @@
         bm.data(book + ".gz"),
         lxxLine ? bm.data("lxx-" + book + ".gz").catch(() => null) : Promise.resolve(null),
       ]);
+      if (!box.isConnected) return;
       const verseKey = chapter + ":" + card.dataset.verse;
       const words = rows[verseKey] || [];
       const origLine = target.querySelector(".original-line:not(.lxx-line)");

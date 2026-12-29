@@ -210,6 +210,7 @@ pub fn wrap_script_spans(html: str) -> str {
 }
 
 pub struct RenderCtx {
+    pub introductions: Map<str, std.json.Value>
     pub slug_to_local: Map<str, u64>
     pub author_idx: Map<str, u64>
     pub lexicon_idx: Map<str, u64>
@@ -231,6 +232,7 @@ pub fn make_render_ctx(books: Vec<Book>, local_books: Vec<LocalBook>, authors: V
         lexicon_idx.insert(lexicon[i].strongs.clone(), i)
     }
     RenderCtx {
+        introductions: Map.new<str, std.json.Value>()
         slug_to_local: slug_to_local
         author_idx: author_idx
         lexicon_idx: lexicon_idx
@@ -582,6 +584,68 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out
 }
 
+priv struct PassageNote {
+    author: str
+    start: u64
+    end: u64
+}
+
+// Henry's expositions run up to the next entry. In Luke 3 his last entry
+// covers the baptism, so use only explicit genealogy ranges there.
+priv fn passage_notes(book: Book, chapter: u64, indices: Vec<u64>) -> Vec<PassageNote> {
+    let notes: Vec<PassageNote> = []
+    if book.slug == "luke" && chapter == 3 {
+        notes.push(PassageNote { author: "poole", start: 24, end: 38 })
+        notes.push(PassageNote { author: "gill", start: 28, end: 31 })
+        notes.push(PassageNote { author: "gill", start: 32, end: 34 })
+        return notes
+    }
+    let start: u64 = 0
+    let last: u64 = 0
+    for i in indices {
+        let v = book.verses[i]
+        last = v.verse
+        for c in v.commentaries {
+            if c.author_id == "henry" {
+                if start > 0 { notes.push(PassageNote { author: "henry", start: start, end: last - 1 }) }
+                start = last
+                break
+            }
+        }
+    }
+    if start > 0 { notes.push(PassageNote { author: "henry", start: start, end: last }) }
+    if book.slug == "numbers" && chapter == 31 {
+        notes.push(PassageNote { author: "gill", start: 32, end: 47 })
+    }
+    if book.slug == "numbers" && chapter == 34 {
+        notes.push(PassageNote { author: "gill", start: 19, end: 28 })
+        notes.push(PassageNote { author: "poole", start: 19, end: 28 })
+    }
+    if book.slug == "1-chronicles" && chapter == 16 {
+        notes.push(PassageNote { author: "gill", start: 7, end: 34 })
+        notes.push(PassageNote { author: "poole", start: 7, end: 36 })
+    }
+    notes
+}
+
+priv fn word_count(text: str) -> u64 {
+    let bytes: [u8] = text
+    let count: u64 = 0
+    let in_word = false
+    for i in 0..bytes.len() {
+        if bytes[i] <= ' ' { in_word = false }
+        else if !in_word {
+            count += 1
+            in_word = true
+        }
+    }
+    count
+}
+
+priv fn reading_minutes(words: u64) -> u64 {
+    if words < 220 { 1 } else { (words + 110) / 220 }
+}
+
 /// Render a single chapter using precomputed lookup indices and cached footer HTML.
 pub fn render_book_chapter_ctx(
     book: Book,
@@ -604,7 +668,7 @@ pub fn render_book_chapter_ctx(
     let languages = if !is_old { "\"en\",\"grc\"" }
         else if book.slug == "daniel" || book.slug == "ezra" || book.slug == "jeremiah" { "\"en\",\"he\",\"arc\",\"grc\"" }
         else { "\"en\",\"he\",\"grc\"" }
-    let language_tab = if is_old { "Original Text" } else { "Greek &amp; Words" }
+    let language_tab = if is_old { "Original" } else { "Greek" }
     let book_desc = if is_multi {
         "Verse-by-verse Reformed commentary on ${book.short_title} chapter ${chapter_num} with original text, cross-references, and BSB, KJV, and WEB text."
     } else {
@@ -682,7 +746,6 @@ pub fn render_book_chapter_ctx(
     out.push_str("      </div>\n")
     out.push_str("      <div class=\"reader-bar-right\">\n")
     out.push_str(translation_picker())
-    out.push_str("        <button type=\"button\" id=\"study-panel-toggle\" class=\"reader-nav-btn study-panel-toggle\" aria-pressed=\"true\" title=\"Toggle study panel\">Study panel</button>\n")
     out.push_str("      </div>\n")
     out.push_str("    </div>\n")
 
@@ -709,7 +772,16 @@ pub fn render_book_chapter_ctx(
     }
     out.push_str("          <div class=\"tools-heading\">Jump to verse</div>\n")
     out.push_str("          <div class=\"verse-grid\" id=\"verse-grid\">\n")
+    let bsb_words: u64 = 0
+    let kjv_words: u64 = 0
+    let web_words: u64 = 0
+    let nearby: u64 = 0
     for vi in ch_indices {
+        let verse = book.verses[vi]
+        bsb_words += word_count(verse.bsb)
+        kjv_words += word_count(verse.kjv)
+        web_words += word_count(verse.text)
+        if nearby == 0 && !verse.commentaries.is_empty() { nearby = verse.verse }
         let vnum = book.verses[vi].verse
         out.push_str("            <a class=\"verse-num-btn\" href=\"#v")
         out.push_u64(vnum)
@@ -756,27 +828,32 @@ pub fn render_book_chapter_ctx(
     out.push_str("    </aside>\n")
 
     out.push_str("    <header class=\"book-header flow\">\n")
+    out.push_str("      <div class=\"book-kicker\">")
+    push_escaped(mut out, book.testament)
     if is_multi {
-        out.push_str("      <div class=\"book-kicker\">")
-        push_escaped(mut out, book.testament)
         out.push_str(" · Chapter ")
         out.push_u64(chapter_num)
         out.push_str(" of ")
         out.push_u64(book.chapters)
-        out.push_str(" · ")
-        out.push_u64(ch_indices.len())
-        out.push_str(" verses</div>\n")
+    }
+    out.push_str(" · ")
+    out.push_u64(ch_indices.len())
+    out.push_str(" verses<span class=\"chapter-time\" data-bsb=\"")
+    out.push_u64(reading_minutes(bsb_words))
+    out.push_str("\" data-kjv=\"")
+    out.push_u64(reading_minutes(kjv_words))
+    out.push_str("\" data-web=\"")
+    out.push_u64(reading_minutes(web_words))
+    out.push_str("\"> · ")
+    out.push_u64(reading_minutes(bsb_words))
+    out.push_str(" min read</span></div>\n")
+    if is_multi {
         out.push_str("      <h1>")
         push_escaped(mut out, book.short_title)
         out.push_str(" ")
         out.push_u64(chapter_num)
         out.push_str("</h1>\n")
     } else {
-        out.push_str("      <div class=\"book-kicker\">")
-        push_escaped(mut out, book.testament)
-        out.push_str(" · ")
-        out.push_u64(book.verse_count)
-        out.push_str(" verses</div>\n")
         out.push_str("      <h1>")
         push_escaped(mut out, book.title)
         out.push_str("</h1>\n")
@@ -826,6 +903,9 @@ pub fn render_book_chapter_ctx(
         out.push_str("    </dialog>\n")
     }
 
+    if ctx.introductions.get_view(book.slug) is .Some(intro) {
+        out.push_str(introduction_html(book, intro, root))
+    }
     let reader_path = book_chapter_href(book.slug, book.chapters, chapter_num, "")
     out.push_str("    <div id=\"reader-actions\" data-path=\"")
     push_escaped(mut out, reader_path)
@@ -837,6 +917,7 @@ pub fn render_book_chapter_ctx(
     out.push_str("    <p class=\"chapter-hint\">Select a verse to study it.<span> Shift-click another to select a range.</span></p>\n")
     out.push_str("<p id=\"verse-status\" role=\"status\" hidden></p>\n")
     let last_section = ""
+    let passages = passage_notes(book, chapter_num, ch_indices)
     let default_sec = "${book.short_title} ${chapter_num}"
     for vi in ch_indices {
         let v = book.verses[vi]
@@ -860,6 +941,24 @@ pub fn render_book_chapter_ctx(
         out.push_u64(v.verse)
         out.push_str("\" data-verse=\"")
         out.push_u64(v.verse)
+        if v.commentaries.is_empty() {
+            let sources: Vec<str> = []
+            for note in passages {
+                if v.verse >= note.start && v.verse <= note.end {
+                    sources.push("${book.slug}-${chapter_num}-${note.start}-${note.author}:${note.end}")
+                }
+            }
+            if !sources.is_empty() {
+                out.push_str("\" data-passages=\"")
+                push_escaped(mut out, std.text.join(sources, " "))
+            }
+            if nearby > 0 {
+                out.push_str("\" data-nearby=\"v")
+                out.push_u64(nearby)
+            }
+        } else {
+            nearby = v.verse
+        }
         out.push_str("\" data-section=\"")
         push_escaped(mut out, sec_label)
         out.push_str("\" data-ref=\"")
@@ -869,7 +968,7 @@ pub fn render_book_chapter_ctx(
         out.push_str(":")
         out.push_u64(v.verse)
         out.push_str("\">\n")
-        out.push_str("      <button type=\"button\" class=\"chapter-vnum\" data-study-verse=\"")
+        out.push_str("      <button type=\"button\" class=\"chapter-vnum\" aria-controls=\"study-drawer\" aria-expanded=\"false\" data-study-verse=\"")
         out.push_u64(v.verse)
         out.push_str("\" aria-label=\"Study ")
         push_escaped(mut out, book.short_title)
@@ -881,6 +980,8 @@ pub fn render_book_chapter_ctx(
         out.push_u64(v.verse)
         out.push_str("</button><p class=\"scripture-text\" data-kjv=\"")
         push_escaped(mut out, v.kjv)
+        out.push_str("\" data-masks=\"")
+        out.push_str(translation_masks(v.bsb, v.kjv, v.text))
         out.push_str("\" data-web=\"")
         push_escaped(mut out, v.text)
         out.push_str("\">")
@@ -996,8 +1097,7 @@ pub fn render_book_chapter_ctx(
             out.push_str("      </div>\n")
         }
 
-        // Verse-by-verse Markdown-rendered commentaries
-        out.push_str("      <div class=\"commentary-list\">\n")
+        // Keep stable deep-link targets without embedding commentary bodies.
         for c in v.commentaries {
             out.push_str("        <div id=\"")
             out.push_str(book.slug)
@@ -1007,35 +1107,16 @@ pub fn render_book_chapter_ctx(
             out.push_u64(v.verse)
             out.push_str("-")
             push_escaped(mut out, c.author_id)
-            out.push_str("\" class=\"commentary-item flow\" data-author=\"")
+            out.push_str("\" class=\"commentary-item\" data-author=\"")
             push_escaped(mut out, c.author_id)
             out.push_str("\" data-author-name=\"")
             if ctx.author_idx.get_view(c.author_id) is .Some(ai) {
-                let a = authors[ai]
-                push_escaped(mut out, a.name)
-                out.push_str("\">\n          <div class=\"commentary-meta\">\n            <strong class=\"commentary-author\">")
-                push_escaped(mut out, a.name)
-                out.push_str("</strong>\n            <span class=\"commentary-dates\">")
-                push_escaped(mut out, a.dates)
-                out.push_str(" · ")
-                push_escaped(mut out, a.tradition)
-                out.push_str("</span>\n")
-                if !a.work.is_empty() {
-                    out.push_str("            <span class=\"commentary-work\">")
-                    push_escaped(mut out, a.work)
-                    out.push_str("</span>\n")
-                }
+                push_escaped(mut out, authors[ai].name)
             } else {
                 push_escaped(mut out, c.author_id)
-                out.push_str("\">\n          <div class=\"commentary-meta\">\n            <strong class=\"commentary-author\">")
-                push_escaped(mut out, c.author_id)
-                out.push_str("</strong>\n            <span class=\"commentary-dates\"></span>\n")
             }
-            out.push_str("          </div>\n          <div class=\"commentary-content flow\">")
-            render_markdown_into_indexed(mut out, c.text, book.slug, chapter_num, local_books, ctx.slug_to_local, root)
-            out.push_str("</div>\n        </div>\n")
+            out.push_str("\"></div>\n")
         }
-        out.push_str("      </div>\n")
 
         // Curated modern links for this verse (if any)
         if !v.modern_links.is_empty() {
@@ -1121,17 +1202,21 @@ pub fn render_book_chapter_ctx(
 
     out.push_str("  </main>\n")
 
-    // Mobile/tablet backdrop for the Verse Study Panel
-    out.push_str("  <div class=\"study-backdrop\" id=\"study-backdrop\" hidden></div>\n")
-
-    // Docked Split-Pane Verse Study Workbench (desktop) / Slide-Over Sheet (mobile/tablet)
-    out.push_str("  <aside aria-label=\"Verse study\" class=\"study-panel\" id=\"study-drawer\" tabindex=\"-1\">\n")
+    // A single study region moves after the selected verse or into the expanded dialog.
+    out.push_str("  <dialog id=\"study-workspace\" aria-label=\"Expanded verse study\"></dialog>\n")
+    out.push_str("  <aside aria-label=\"Verse study\" class=\"study-panel\" id=\"study-drawer\" tabindex=\"-1\" hidden>\n")
     out.push_str("    <div class=\"study-drawer-header\">\n")
     out.push_str("      <div class=\"study-drawer-title\">\n")
     out.push_str("        <button type=\"button\" id=\"sd-tabs-ref\" title=\"Back to verse\"><strong id=\"sd-ref\" aria-live=\"polite\">Select a verse</strong></button><span id=\"sd-version\"></span>\n")
     out.push_str("        <span id=\"sd-section\"></span>\n")
     out.push_str("      </div>\n")
+    out.push_str("      <div class=\"sd-actions\">\n")
+    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-copy\" title=\"Copy verse text\" aria-label=\"Copy verse text\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg></button>\n")
+    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-link\" title=\"Copy permalink\" aria-label=\"Copy permalink\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/></svg></button>\n")
+    out.push_str("        <details id=\"sd-more\"><summary title=\"More verse actions\" aria-label=\"More verse actions\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\"><circle cx=\"4\" cy=\"10\" r=\"1.6\"/><circle cx=\"10\" cy=\"10\" r=\"1.6\"/><circle cx=\"16\" cy=\"10\" r=\"1.6\"/></svg></summary></details>\n")
+    out.push_str("      </div>\n")
     out.push_str("      <div class=\"study-drawer-controls\">\n")
+    out.push_str("        <button type=\"button\" class=\"verse-act-btn\" id=\"sd-expand\" aria-haspopup=\"dialog\">Expand</button>\n")
     out.push_str("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 6l-6 6 6 6\"/></svg></button>\n")
     out.push_str("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 6l6 6-6 6\"/></svg></button>\n")
     out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" title=\"Close study panel\" aria-label=\"Close verse study\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></button>\n")
@@ -1140,33 +1225,25 @@ pub fn render_book_chapter_ctx(
     out.push_str("    <div class=\"study-drawer-body\" id=\"sd-body\">\n")
     out.push_str("    <div class=\"sd-verse-context\">\n")
     out.push_str("      <p class=\"sd-scripture\" id=\"sd-scripture\"></p>\n")
-    out.push_str("      <div class=\"sd-actions\">\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-copy\" title=\"Copy verse text\" aria-label=\"Copy verse text\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg></button>\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-link\" title=\"Copy permalink\" aria-label=\"Copy permalink\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/></svg></button>\n")
-    out.push_str("        <details id=\"sd-more\"><summary title=\"More verse actions\" aria-label=\"More verse actions\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\"><circle cx=\"4\" cy=\"10\" r=\"1.6\"/><circle cx=\"10\" cy=\"10\" r=\"1.6\"/><circle cx=\"16\" cy=\"10\" r=\"1.6\"/></svg></summary></details>\n")
-    out.push_str("      </div>\n")
-    out.push_str("      <details class=\"sd-compare\" id=\"sd-compare\">\n")
-    out.push_str("        <summary>Compare versions</summary>\n")
-    out.push_str("        <dl class=\"sd-compare-list\" id=\"sd-compare-list\"></dl>\n")
-    out.push_str("      </details>\n")
     out.push_str("    </div>\n")
     out.push_str("    <div class=\"study-tabs\">\n      <div role=\"tablist\" aria-label=\"Verse study sections\">\n")
     out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Commentary <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
+    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-compare\" class=\"study-tab\" data-tab=\"compare\" aria-selected=\"false\" aria-controls=\"sd-compare\">Compare</button>\n")
     out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">")
     out.push_str(language_tab)
     out.push_str(" <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Cross-refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
+    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
     out.push_str("      </div>\n")
     out.push_str("    </div>\n")
     out.push_str("      <section role=\"tabpanel\" id=\"panel-commentaries\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-commentaries\">\n")
     out.push_str("        <div id=\"sd-user-note\" class=\"sd-user-note\" hidden></div>\n")
     out.push_str("        <div class=\"sd-comm-toolbar\" id=\"sd-comm-toolbar\">\n")
     out.push_str("          <div class=\"filter-pills sd-author-pills\" id=\"sd-author-pills\" aria-label=\"Filter commentaries by author\"></div>\n")
-    out.push_str("          <button type=\"button\" class=\"sd-collapse-btn\" id=\"sd-collapse-all\" hidden>Collapse all</button>\n")
     out.push_str("        </div>\n")
     out.push_str("        <div class=\"sd-comm-list flow\" id=\"sd-comm-list\"></div>\n")
     out.push_str("        <div class=\"sd-modern-wrap\" id=\"sd-modern-wrap\" hidden></div>\n")
     out.push_str("      </section>\n")
+    out.push_str("      <section role=\"tabpanel\" id=\"sd-compare\" class=\"study-tabpanel sd-compare flow\" aria-labelledby=\"tab-compare\" hidden><dl class=\"sd-compare-list\" id=\"sd-compare-list\"></dl></section>\n")
     out.push_str("      <section role=\"tabpanel\" id=\"panel-language\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-language\" hidden></section>\n")
     out.push_str("      <section role=\"tabpanel\" id=\"panel-xrefs\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-xrefs\" hidden></section>\n")
     out.push_str("    </div>\n")
@@ -1568,4 +1645,12 @@ test "wrap_script_spans wraps inline Hebrew and Greek while preserving HTML tags
     assert wrapped.contains("<span class=\"script-grc\" lang=\"grc\">δοῦλος</span>")
     assert wrapped.contains("<span class=\"script-grc\" lang=\"grc\">ἀγάπη</span>")
     assert wrap_script_spans("Plain ASCII text") == "Plain ASCII text"
+}
+
+test "reading estimates round to the nearest minute with a one minute minimum" {
+    assert word_count("  one  two\nthree ") == 3
+    assert word_count("") == 0
+    assert reading_minutes(0) == 1
+    assert reading_minutes(329) == 1
+    assert reading_minutes(330) == 2
 }

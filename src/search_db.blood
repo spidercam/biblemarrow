@@ -1,5 +1,7 @@
 namespace biblemarrow
 
+pub const SEARCH_DB_PATH: str = ".biblemarrow-search.db"
+
 /// Build a SQLite search database indexing all verses, Markdown commentaries, and
 /// Greek/Hebrew/Aramaic lexicon entries using Blood's `bsqlite` package.
 pub fn build_search_db(

@@ -1,0 +1,85 @@
+namespace biblemarrow
+
+// Each digit records which translations contain a word (BSB 1, KJV 2, WEB 4).
+// Use the same token boundaries as the comparison UI, including curly apostrophes.
+priv fn comparison_words(text: str) -> Vec<str> {
+    let lower = std.text.ascii_lower_str(text).replace("Æ", "æ")
+    let words: Vec<str> = []
+    let start: u64 = 0
+    let i: u64 = 0
+    for c in lower.chars() {
+        let next = i + if c < 128 { 1 } else if c < 2048 { 2 } else if c < 65536 { 3 } else { 4 }
+        if !((c >= 97 && c <= 122) || c == 230 || c == 8217) {
+            if i > start { words.push(lower[start..i].clone()) }
+            start = next
+        }
+        i = next
+    }
+    if i > start { words.push(lower[start..i].clone()) }
+    words
+}
+
+pub fn translation_masks(bsb: str, kjv: str, web: str) -> str {
+    let rows = [comparison_words(bsb), comparison_words(kjv), comparison_words(web)]
+    let masks = std.bytes.Bytes.with_capacity(96)
+    for row in rows {
+        for word in row {
+            let mask: u64 = 0
+            if rows[0].contains(word) { mask += 1 }
+            if rows[1].contains(word) { mask += 2 }
+            if rows[2].contains(word) { mask += 4 }
+            masks.push_u64(mask)
+        }
+    }
+    std.bytes.Bytes.into_str_lossy(move masks)
+}
+
+test "translation masks ignore case and punctuation and handle omitted verses" {
+    assert translation_masks("God’s word—word", "WORD", "God’s") == "53335"
+    assert translation_masks("", "Æneas", "æneas") == "66"
+}
+
+pub fn chapter_commentary(book: Book, chapter: u64, local_books: Vec<LocalBook>, authors: Vec<Author>, ctx: RenderCtx) -> str {
+    let entries = Map.new<str, Vec<str>>()
+    let root = if book.chapters > 1 { "../../" } else { "../" }
+    for v in book.verses {
+        if v.chapter != chapter { continue }
+        for c in v.commentaries {
+            let body = std.bytes.Bytes.with_capacity(c.text.len() + 128)
+            render_markdown_into_indexed(mut body, c.text, book.slug, chapter, local_books, ctx.slug_to_local, root)
+            let dates = ""
+            let work = ""
+            if ctx.author_idx.get_view(c.author_id) is .Some(ai) {
+                let a = authors[ai]
+                dates = "${a.dates} · ${a.tradition}"
+                work = a.work.clone()
+            }
+            entries.insert("${book.slug}-${chapter}-${v.verse}-${c.author_id}", [dates, work, std.bytes.Bytes.into_str_lossy(move body)])
+        }
+    }
+    std.json.encode<Map<str, Vec<str>>>(entries)
+}
+
+pub fn introduction_html(book: Book, intro: std.json.Value, root: str) -> str {
+    let .Some(author) = intro.at_view(0) else { return "" }
+    let .Some(overview) = intro.at_view(1) else { return "" }
+    let .Some(outline) = intro.at_view(2) else { return "" }
+    let .Some(name) = author.as_str() else { return "" }
+    let .Some(summary) = overview.as_str() else { return "" }
+    let out = "<template id=\"book-intro\"><small>${escape_html(name)}</small><p>${escape_html(summary)}</p><h3>Outline &amp; key passages</h3>"
+    for i in 0..outline.len() {
+        let .Some(entry) = outline.at_view(i) else { continue }
+        let .Some(item) = entry.as_str() else { continue }
+        let .Some(space) = (try item.find(" ")).ok() else { continue }
+        let address = item[0..space].clone()
+        let parts = address.split(":")
+        if parts.len() != 2 { continue }
+        let .Some(ch) = (try std.num.parse_u64(parts[0])).ok() else { continue }
+        let .Some(v) = (try std.num.parse_u64(parts[1])).ok() else { continue }
+        let url = book_chapter_href(book.slug, book.chapters, ch, root)
+        let label = escape_html(item[(space + 1)..item.len()].clone())
+        out.push("<a class=\"inline-ref-local\" href=\"${url}#v${v}\">${ch}:${v} · ${label}</a>")
+    }
+    out.push("</template>")
+    out
+}

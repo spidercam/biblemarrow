@@ -6,7 +6,7 @@ priv fn rebuild_in_process(
 ) needs { std.sys.Fs, std.sys.Stdio, std.tasks.Tasks } fails { std.sys.IoError } {
     let built: Option<biblemarrow.BuildStats> = try {
         let loaded = biblemarrow.build_site_loaded("content", "assets", "dist")?
-        let _ = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+        let _ = biblemarrow.build_search_db(biblemarrow.SEARCH_DB_PATH, loaded.books, loaded.authors, loaded.lexicon)?
         loaded.stats
     }
     match built {
@@ -100,7 +100,7 @@ pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env,
         biblemarrow.build_site_loaded("content", "assets", "dist")?
     }
     let stats = loaded.stats
-    let docs = biblemarrow.build_search_db("dist/data/search.db", loaded.books, loaded.authors, loaded.lexicon)?
+    let docs = biblemarrow.build_search_db(biblemarrow.SEARCH_DB_PATH, loaded.books, loaded.authors, loaded.lexicon)?
     let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
     let search_cache = std.sync.Shared.new_mutex(move lru)
     defer std.sync.Shared.release_mutex(move search_cache)
