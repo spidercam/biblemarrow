@@ -26,6 +26,8 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
 
 ## Study tools
 
+- Play **Daily Verse at `/daily/`** to fill in one missing word in each of five BSB passages. Everyone gets the same five rounds for their local date. Hints remove one option and halve the points for a correct answer. Finish all five to extend your streak, copy a spoiler-free score, or open each passage in context. Scores and progress stay in this browser.
+
 - Use **View all results** or `/search/` for shareable searches grouped by testament and book. Quotation marks match phrases. Whole words excludes partial matches. Searching every historic commentary can transfer a large amount of data, so choose a book first on a limited connection.
 - Open **Introduction** on any chapter, browse `/topics/`, or compare references and translations at `/compare/`. See `/about/` for the editorial approach.
 - Press **F** to read without controls or verse numbers, **Esc** to exit, and **?** for shortcuts. Appearance controls editorial headings. Reading times assume 220 words per minute.

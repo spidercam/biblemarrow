@@ -413,7 +413,7 @@ pub fn build_site_loaded(
             fail e
         }
     }
-    for name in ["reader.js", "search.js", "sw.js", "resources.js", "introductions.json"] {
+    for name in ["reader.js", "search.js", "sw.js", "resources.js", "daily.js", "introductions.json"] {
         let path = std.path.join(assets_dir, name)
         if std.sys.Fs.exists(path)? {
             std.sys.Fs.write_atomic(std.path.join(out_dir, name), std.sys.Fs.read_text(path)?)?
@@ -491,7 +491,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert stats.books_rendered == 2
         assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.pages_written == 12
+        assert stats.pages_written == 13
         for page in resource_pages() {
             assert std.sys.Fs.exists("dist/${page}/index.html")?
         }

@@ -77,7 +77,7 @@ try {
   await visible('#lex-drawer[open]');
   await page.keyboard.press('Escape');
   await page.setViewportSize({width:390,height:850});
-  for (const path of ['/search/?q=John+3:16','/topics/','/compare/','/about/','/offline/']) {
+  for (const path of ['/search/?q=John+3:16','/topics/','/compare/','/about/','/daily/','/offline/']) {
     await go(path);
     await page.waitForLoadState('networkidle');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path);
@@ -93,6 +93,38 @@ try {
   await visible('#resource article sup');
   await click('Remove');
   await visible('text=0 books downloaded');
+  await context.setOffline(false);
+  await page.clock.setFixedTime(new Date(2026,11,28,12));
+  await go('/');
+  await page.locator('.daily-invite').click();
+  await page.locator('.daily-hint').click();
+  await page.reload();
+  const options=page.locator('.daily-choices button');
+  await visible('.daily-choices');
+  assert.equal(await options.count(),3);
+  assert.equal(await page.locator('.daily-choices button:disabled').count(),1);
+  for (const answer of ['king','send','know','evil','people']) {
+    await page.getByRole('button',{name:answer,exact:true}).click();
+    assert.equal(await page.locator('#daily blockquote strong').textContent(),answer);
+    assert.equal(await page.locator('.daily-choices button:enabled').count(),0);
+    if (answer==='king') {
+      await page.reload();
+      await visible('#daily .daily-primary');
+      assert.match(await page.locator('#daily section a').getAttribute('href'),/job.*version=BSB#v/);
+    }
+    await page.locator('#daily .daily-primary').click();
+  }
+  await click('Copy results');
+  await visible('text=Results copied without answers.');
+  assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/🟨🟩🟩🟩🟩 9\/10/);
+  await page.reload();
+  await visible('.daily-score');
+  await page.clock.setFixedTime(new Date(2026,11,29,12));
+  await page.reload();
+  await visible('.daily-hint');
+  await visible('text=1 day streak');
+  assert.equal(await page.locator('.daily-week b').nth(5).textContent(),'9');
+  await visible('text=Verse 1 of 5');
   assert.deepEqual(errors,[]);
   console.log('Study tools, session restoration and offline reading passed');
 } finally {

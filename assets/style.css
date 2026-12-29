@@ -2799,3 +2799,35 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .reading-only .verse-card {background:none!important;box-shadow:none!important;cursor:text}
 .reading-only .study-main {margin-inline:auto;max-width:var(--reader-width,62ch)}
 .reading-only #reader-actions {position:fixed;right:1rem;top:1rem}
+
+/* Daily Verse */
+.daily-invite {display:block; text-align:center; padding:1rem; font:600 .95rem var(--font-sans); border-bottom:1px solid var(--border)}
+.daily-invite span {color:var(--text); font-weight:400; margin-inline:.5rem}
+.resource:has(#daily) {max-width:46rem; margin-block:2rem}
+.resource:has(#daily) h1, #daily {text-align:center}
+#daily {margin-top:.4rem}
+#daily section {margin:1.25rem auto; padding:clamp(1rem,4vw,2rem); border:1px solid var(--border); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow-sm)}
+#daily h2:focus {outline:none}
+.daily-date,.daily-meta,.daily-row {font:500 .875rem/1.5 var(--font-sans); color:var(--text-muted)}
+.daily-meta,.daily-row {display:flex; align-items:center; justify-content:space-between; gap:.5rem; flex-wrap:wrap; margin-top:1rem}
+.daily-week {display:grid; grid-template-columns:repeat(7,1fr); list-style:none; margin:1rem 0; padding:0; font:500 .8rem/1.6 var(--font-sans); color:var(--text-muted)}
+.daily-week b {display:block; font-size:1rem; color:var(--text)}
+.daily-week [aria-current] {background:var(--accent-soft); color:var(--accent); border-radius:8px}
+#daily section > a {display:block; margin-top:1rem; font:500 .9rem var(--font-sans)}
+.daily-row {border-top:1px solid var(--border); padding-top:.75rem}
+#daily blockquote {font:400 clamp(1.35rem,3vw,1.75rem)/1.55 var(--font-serif); margin:1.5rem 0; text-wrap:pretty}
+#daily strong,.daily-score {color:var(--accent)}
+.daily-score {font:500 3rem var(--font-serif); margin:1.5rem auto}
+.daily-choices {display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem}
+#daily button {min-height:46px; justify-content:center; padding:.6rem; font-size:1rem}
+#daily .daily-right {background:var(--greek-bg); color:var(--greek-fg); border-color:var(--greek-bd)}
+#daily .daily-out {text-decoration:line-through; color:var(--text-muted)}
+#daily button:disabled {cursor:default; pointer-events:none}
+#daily .daily-primary {background:var(--accent); color:var(--bg); border-color:var(--accent)}
+#daily .daily-hint {border:none; color:var(--accent); font-size:.9rem; margin-top:1rem}
+#daily p,#daily details,#daily [role=status]:not(:empty) {margin-block:1rem}
+#daily details p {text-align:left}
+@media(max-width:640px) {
+  .daily-choices {grid-template-columns:1fr}
+  #daily .daily-meta {font-size:.78rem}
+}
