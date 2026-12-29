@@ -1,52 +1,5 @@
 namespace biblemarrow.dev
 
-priv layer DevApp(
-    search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
-): http.App needs { std.sys.Fs } {
-    fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
-        b.add(http.Method.Get, "/api/search", 1)?
-        b.add(http.Method.Get, "/", 2)?
-        b.add(http.Method.Get, "/*path", 3)?
-    }
-
-    fn handle(mut req: http.Request) -> http.Response {
-        let rid = req.route_id()
-        if rid == 1 {
-            let q = biblemarrow.server.query_param(req.query(), "q=")
-            let requested = biblemarrow.server.query_param(req.query(), "version=")
-            let version = if biblemarrow.english_versions().contains(requested) { requested } else { "BSB" }
-            let cache_key = "${version}\u{1f}${q}"
-            let cached = search_cache.with_mutex() { mut c => c.get(cache_key) }
-            if cached is .Some(results) {
-                return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
-            }
-            let .Some(results) = (try {
-                let db = bsqlite.Database.open("dist/data/search.db")?
-                defer bsqlite.Database.close(move db)
-                biblemarrow.query_search_db(mut db, q, version)?
-            }).ok() else {
-                return http.Response.error_json(500, "db_error", "Failed to query search database")
-            }
-            let to_cache = results.clone()
-            let _ = search_cache.with_mutex() { mut c => c.put(move cache_key, move to_cache) }
-            return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, results)
-        }
-
-        let raw_path = if rid == 2 {
-            "index.html"
-        } else {
-            let p = req.param(0) ?? "index.html"
-            if p.is_empty() || p.ends_with("/") {
-                "${p}index.html"
-            } else {
-                p
-            }
-        }
-        let root = std.path.OsPath.from_str("dist")
-        http.serve_file(root, raw_path, req, http.FileOptions {})
-    }
-}
-
 priv fn rebuild_in_process(
     search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
     port: u16,
@@ -73,7 +26,7 @@ priv fn rebuild_via_blood(
 ) needs { std.sys.Process, std.sys.Stdio } fails { std.sys.IoError } {
     let cmd = std.sys.Command {
         program: "blood"
-        args: ["run"]
+        args: ["run", "--", "--search-db"]
         cwd: ""
         stdout: std.sys.Stream.Inherit
         stderr: std.sys.Stream.Inherit
@@ -168,7 +121,7 @@ pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env,
                 stop.with() { a => a.store(true, std.sync.Ordering.Release) }
                 let _ = std.tasks.Task.join(move watcher)
             }
-            provide { DevApp(search_cache) } {
+            provide { biblemarrow.server.MarrowApp(search_cache) } {
                 http.serve(port)?
             }
         }

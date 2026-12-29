@@ -184,18 +184,28 @@
       for (const titleEl of resultsEl.querySelectorAll(".finder-item-title")) {
         titleEl.replaceChildren(bm.scriptNodes(titleEl.textContent));
       }
+      const loose = controls.scope.value === "original";
       const re = needles.length
-        ? new RegExp("(" + needles.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi")
+        ? new RegExp(
+            "(" +
+              needles
+                .map(t => (loose ? bm.matcher(t, false, true).source : t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")))
+                .join("|") +
+              ")",
+            loose ? "giu" : "gi",
+          )
         : null;
       for (const el of resultsEl.querySelectorAll(".finder-item-snip")) {
         const text = el.textContent;
         if (re) {
-          const parts = text.split(re);
+          const source = loose ? text.normalize("NFD") : text;
+          const parts = source.split(re);
           if (parts.length >= 3) {
             el.replaceChildren(...parts.map((part, i) => {
-              if (i % 2 === 0) return bm.scriptNodes(part);
+              const out = loose ? part.normalize("NFC") : part;
+              if (i % 2 === 0) return bm.scriptNodes(out);
               const mark = document.createElement("mark");
-              mark.append(bm.scriptNodes(part));
+              mark.append(bm.scriptNodes(out));
               return mark;
             }));
             continue;

@@ -50,7 +50,7 @@ pub fn query_param(query_bytes: [u8], prefix: str) -> str {
     ""
 }
 
-priv layer MarrowApp(
+pub layer MarrowApp(
     search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
 ): http.App needs { std.sys.Fs } {
     fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {

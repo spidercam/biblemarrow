@@ -84,7 +84,7 @@ scripts/
   import-study.py         Rebuild checked-in headings, Strong's dictionary, concordance, and interlinears
   pages-checks.sh         Parallel CI check runner
 .github/workflows/
-  deploy.yml              Build, verify, and deploy dist/ to GitHub Pages
+  deploy.yml              Build, verify, and deploy dist/ to Cloudflare Workers Static Assets (`cf deploy dist`)
   check-links.yml         Weekly external link verification
 ```
 

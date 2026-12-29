@@ -188,17 +188,23 @@ window.Marrow = (() => {
     return { book, chapter, start: 1, end: 8, chapterOnly:true };
   }
 
-  function matcher(term,whole) {
-    const literal = term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-    return new RegExp(whole ? '(?<![\\p{L}\\p{M}\\p{N}])'+literal+'(?![\\p{L}\\p{M}\\p{N}])' : literal,'iu');
+  function matcher(term, whole, loose = false) {
+    const src = loose ? fold(term) : term;
+    const literal = loose && src
+      ? [...src].map(ch => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\p{M}*').join('')
+      : src.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(whole ? '(?<![\\p{L}\\p{M}\\p{N}])' + literal + '(?![\\p{L}\\p{M}\\p{N}])' : literal, 'iu');
   }
   function searchTerms(q) {
     return (q.replace(/[“”]/g,'"').match(/"[^"]+"|[^\s"]+/g) || []).map(t => t.replaceAll('"','')).filter(Boolean);
   }
   async function search(query, version, controls, current, {limit=24,whole=false,progress}={}) {
     const scope = controls.scope.value;
+    const isOriginal = scope === 'original';
     const q = query.toLowerCase().replace(/[“”]/g,'"');
-    const terms = searchTerms(q).map(t=>matcher(t,whole));
+    const rawTerms = searchTerms(q);
+    const terms = rawTerms.map(t => matcher(isOriginal ? fold(t) : t, whole));
+    const firstLoose = isOriginal && rawTerms.length ? matcher(rawTerms[0], whole, true) : null;
     if (!terms.length) return [];
     const catalog = await books();
     const passage = parsePassageQuery(q, bookAliases(catalog));
@@ -223,19 +229,32 @@ window.Marrow = (() => {
           const address = row[0], text = row.at(-1);
           if (notes && controls.author.value && row[1] !== controls.author.value) continue;
           let offset = 0;
+          let snippet;
           if (passage) {
             const [chapter,verse] = address.split(':').map(Number);
             if (chapter !== passage.chapter || verse < passage.start || verse > (limit===Infinity && passage.chapterOnly ? Infinity : passage.end)) continue;
+            snippet = text.slice(0, 220) + (text.length > 220 ? '…' : '');
           } else {
-            const hay = text;
+            const hay = isOriginal ? fold(text) : text;
             if (!terms.every(t => t.test(hay))) continue;
-            offset = Math.max(0,hay.search(terms[0])-52);
+            if (isOriginal) {
+              const nfd = text.normalize('NFD');
+              const hit = firstLoose ? nfd.search(firstLoose) : -1;
+              offset = Math.max(0, (hit >= 0 ? hit : 0) - 52);
+              while (offset > 0 && /\p{M}/u.test(nfd[offset])) offset++;
+              let end = offset + 220;
+              while (end < nfd.length && /\p{M}/u.test(nfd[end])) end++;
+              snippet = (offset ? '…' : '') + nfd.slice(offset, end).normalize('NFC') + (nfd.length > end ? '…' : '');
+            } else {
+              offset = Math.max(0, hay.search(terms[0]) - 52);
+              snippet = (offset ? '…' : '') + text.slice(offset, offset + 220) + (text.length > offset + 220 ? '…' : '');
+            }
           }
           let url = href(b,address);
           if (notes) url = url.split('#')[0]+'#'+slug(b)+'-'+address.replace(':','-')+'-'+row[1];
           matches.push({book:b.title,kind:notes?'commentary':'verse', title:b.title+' '+address,
             subtitle:notes ? authors.find(a => a.id === row[1])?.name || row[1] : scope === 'original' ? 'Original text' : 'Scripture',
-            snippet:(offset?'…':'') + text.slice(offset,offset+220) + (text.length>offset+220?'…':''),
+            snippet,
             url,lang:version});
           if (matches.length >= limit) return matches;
         }

@@ -81,7 +81,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const rows=await bm.search(q,submitted,filters,()=>true,{limit:Infinity,whole:words,
       progress:(n,total)=>status.textContent='Searching books · '+n+' of '+total});
     status.textContent=rows.length.toLocaleString()+' matches for “'+q+'”';
-    const patterns=bm.searchTerms(q).map(t=>bm.matcher(t,words).source);
+    const loose=filters.scope.value==='original';
+    const patterns=bm.searchTerms(q).map(t=>bm.matcher(t,words,loose).source);
     const match=patterns.length ? new RegExp(patterns.join('|'),'giu') : null;
     const groups=new Map();
     for (const row of rows) {
@@ -107,12 +108,16 @@ document.addEventListener('DOMContentLoaded', async () => {
           const article=node('article');
           const text=node('p');
           const snippet=item.snippet||'';
+          const source=loose ? snippet.normalize('NFD') : snippet;
           let offset=0;
-          if (match) for (const m of snippet.matchAll(match)) {
-            text.append(snippet.slice(offset,m.index),node('mark',m[0]));
-            offset=m.index+m[0].length;
+          if (match) for (const m of source.matchAll(match)) {
+            const before=source.slice(offset,m.index);
+            const hit=m[0];
+            text.append(loose ? before.normalize('NFC') : before,node('mark',loose ? hit.normalize('NFC') : hit));
+            offset=m.index+hit.length;
           }
-          text.append(snippet.slice(offset));
+          const rest=source.slice(offset);
+          text.append(loose ? rest.normalize('NFC') : rest);
           article.append(link(item.title,url),' · '+item.subtitle,text);
           group.append(article);
         }

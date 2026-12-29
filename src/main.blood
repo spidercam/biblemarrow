@@ -1,10 +1,28 @@
 namespace biblemarrow
 
-pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error } {
     let args = std.os.args()
-    let out_dir = if args.len() > 0 { args[0].clone() } else { "dist" }
-    let stats = provide { std.tasks.PoolTasks } {
-        build_site("content", "assets", out_dir)?
+    let with_search_db = false
+    let out_dir = "dist"
+    for arg in args {
+        if arg == "--search-db" {
+            with_search_db = true
+        } else {
+            out_dir = arg.clone()
+        }
+    }
+    let stats = if with_search_db {
+        let loaded = provide { std.tasks.PoolTasks } {
+            build_site_loaded("content", "assets", out_dir)?
+        }
+        let db_path = std.path.join(std.path.join(out_dir, "data"), "search.db")
+        let docs = build_search_db(db_path, loaded.books, loaded.authors, loaded.lexicon)?
+        std.sys.Stdio.write_out("  SQLite search docs:    ${docs} indexed in ${db_path}\n")?
+        loaded.stats
+    } else {
+        provide { std.tasks.PoolTasks } {
+            build_site("content", "assets", out_dir)?
+        }
     }
     std.sys.Stdio.write_out("Bible Marrow built successfully into '${out_dir}/'\n")?
     std.sys.Stdio.write_out("  Books rendered:        ${stats.books_rendered}\n")?
