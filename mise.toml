@@ -26,17 +26,20 @@ description = "Remove generated dist/ output"
 run = "rm -rf dist"
 
 [tasks.serve]
-description = "Build once and serve dist/ on http://localhost:${PORT:-8080}"
+description = "Build once and serve dist/ on http://localhost:${PORT:-4301}"
 depends = ["build"]
-run = 'python3 -m http.server -d dist "${PORT:-8080}"'
+run = 'python3 -m http.server -d dist "${PORT:-4301}"'
+raw = true
 
 [tasks.dev]
-description = "Build, watch src/content/assets with native Blood watcher, and serve on http://127.0.0.1:${PORT:-8080}"
-run = "blood run --release biblemarrow.dev.main"
+description = "Build, watch src/content/assets with native Blood watcher, and serve on http://127.0.0.1:${PORT:-4301}"
+run = 'PORT="${PORT:-4301}" blood run --release biblemarrow.dev.main'
+raw = true
 
 [tasks.server]
-description = "Run native Blood HTTP + bsqlite search server on http://127.0.0.1:${PORT:-8080}"
-run = "blood run biblemarrow.server.main"
+description = "Run native Blood HTTP + bsqlite search server on http://127.0.0.1:${PORT:-4301}"
+run = 'PORT="${PORT:-4301}" blood run biblemarrow.server.main'
+raw = true
 
 [tasks.install-blood]
 description = "Install the Blood compiler toolchain into ~/.blood"
