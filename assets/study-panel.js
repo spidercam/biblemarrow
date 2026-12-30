@@ -634,13 +634,14 @@
     sdNext?.addEventListener("click", () => stepStudy(1));
     sdClose?.addEventListener("click", hideStudyPanel);
     sdTabsRef?.addEventListener("click", () => sdBody?.scrollTo({ top: 0, behavior: "smooth" }));
-    sdBody?.addEventListener(
-      "scroll",
-      () => {
-        studyPanel.classList.toggle("is-scrolled", sdBody.scrollTop > 16);
-      },
-      { passive: true },
-    );
+    const updateScrollCues = () => {
+      studyPanel.classList.toggle("is-scrolled", sdBody.scrollTop > 16);
+      sdBody.classList.toggle("has-more-below", sdBody.scrollHeight - sdBody.clientHeight - sdBody.scrollTop > 1);
+    };
+    sdBody.addEventListener("scroll", updateScrollCues, { passive: true });
+    const scrollObserver = new ResizeObserver(updateScrollCues);
+    scrollObserver.observe(sdBody);
+    for (const child of sdBody.children) scrollObserver.observe(child);
     sdCopy?.addEventListener("click", async () => {
       if (!studyCard) return;
       const { label: ref, quote: text } = bm.selection();
