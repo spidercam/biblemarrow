@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 3,
   "verse_count": 56,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Habakkuk the prophet",
+  "date_approx": "c. 609–605 BC",
   "theme": "A prophet questions God about violence and learns to trust.",
   "outline": [
     {
@@ -29,7 +29,20 @@
       "range": "Ch. 3"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Habakkuk",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Habakkuk.",
+      "url": "https://www.thegospelcoalition.org/scripture/habakkuk/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Habakkuk",
+      "note": "R. C. Sproul and Ligonier teaching resources on Habakkuk.",
+      "url": "https://learn.ligonier.org/scripture/habakkuk"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

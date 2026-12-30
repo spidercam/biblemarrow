@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 34,
   "verse_count": 959,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Traditional attribution to Moses",
+  "date_approx": "c. 1406 BC",
   "theme": "Moses calls Israel to love God and remember his covenant.",
   "outline": [
     {
@@ -215,7 +215,20 @@
       "range": "Ch. 34"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Deuteronomy",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Deuteronomy.",
+      "url": "https://www.thegospelcoalition.org/scripture/deuteronomy/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Deuteronomy",
+      "note": "R. C. Sproul and Ligonier teaching resources on Deuteronomy.",
+      "url": "https://learn.ligonier.org/scripture/deuteronomy"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -7826,7 +7839,8 @@
       "hebrew": "וְאֵ֥ת כָּל־עֹרֵ֖ב לְמִינֽוֹ׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ πάντα κόρακα καὶ τὰ ὅμοια αὐτῷ"
     },
     {
       "chapter": 14,

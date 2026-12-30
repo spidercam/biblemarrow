@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 50,
   "verse_count": 1533,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Traditional attribution to Moses",
+  "date_approx": "c. 1450–1410 BC",
   "theme": "Creation, the fall, and God’s promises to Abraham and his family.",
   "outline": [
     {
@@ -311,7 +311,20 @@
       "range": "Ch. 50"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Genesis",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Genesis.",
+      "url": "https://www.thegospelcoalition.org/scripture/genesis/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Genesis",
+      "note": "R. C. Sproul and Ligonier teaching resources on Genesis.",
+      "url": "https://learn.ligonier.org/scripture/genesis"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

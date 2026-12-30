@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 12,
   "verse_count": 222,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "The Teacher, a royal voice in Jerusalem",
+  "date_approx": "c. 935 BC",
   "theme": "The search for meaning in a life that passes quickly.",
   "outline": [
     {
@@ -83,7 +83,20 @@
       "range": "Ch. 12"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Ecclesiastes",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Ecclesiastes.",
+      "url": "https://www.thegospelcoalition.org/scripture/ecclesiastes/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Ecclesiastes",
+      "note": "R. C. Sproul and Ligonier teaching resources on Ecclesiastes.",
+      "url": "https://learn.ligonier.org/scripture/ecclesiastes"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

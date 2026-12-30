@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 2,
   "verse_count": 38,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Haggai the prophet",
+  "date_approx": "520 BC",
   "theme": "A call to rebuild the temple after exile.",
   "outline": [
     {
@@ -23,7 +23,20 @@
       "range": "Ch. 2"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Haggai",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Haggai.",
+      "url": "https://www.thegospelcoalition.org/scripture/haggai/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Haggai",
+      "note": "R. C. Sproul and Ligonier teaching resources on Haggai.",
+      "url": "https://learn.ligonier.org/scripture/haggai"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

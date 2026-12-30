@@ -241,24 +241,6 @@ pub fn make_render_ctx(books: Vec<Book>, local_books: Vec<LocalBook>, authors: V
     }
 }
 
-priv fn find_author(authors: Vec<Author>, id: str) -> Option<Author> {
-    for a in authors {
-        if a.id == id {
-            return .Some(a.clone())
-        }
-    }
-    .None
-}
-
-priv fn find_lexicon(lexicon: Vec<LexiconEntry>, strongs: str) -> Option<LexiconEntry> {
-    for entry in lexicon {
-        if entry.strongs == strongs {
-            return .Some(entry.clone())
-        }
-    }
-    .None
-}
-
 priv fn lang_class(lang: str) -> str {
     if lang == "Greek" {
         return "lang-greek"
@@ -1003,6 +985,8 @@ pub fn render_book_chapter_ctx(
                 push_escaped(mut out, v.greek)
                 out.push_str("</p>\n")
             }
+        } else if v.greek.is_empty() {
+            out.push_str("<p class=\"original-unavailable\">Not present in the critical Greek New Testament text used here.</p>\n")
         } else {
             out.push_str("<p class=\"original-line greek-line\" lang=\"grc\">")
             push_escaped(mut out, v.greek)
@@ -1141,13 +1125,7 @@ pub fn render_book_chapter_ctx(
         out.push_str("      </div>\n    </section>\n")
     }
 
-    let book_idx: Option<u64> = .None
-    for i in 0..all_books.len() {
-        if all_books[i].slug == book.slug {
-            book_idx = .Some(i)
-            break
-        }
-    }
+    let book_idx = ctx.slug_to_local.get_view(book.slug)
     let has_prev = chapter_num > 1 || (book_idx is .Some(bi) && bi > 0)
     let has_next = chapter_num < book.chapters || (book_idx is .Some(bi) && bi + 1 < all_books.len())
     if has_prev || has_next {

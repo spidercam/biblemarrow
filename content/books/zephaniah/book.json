@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 3,
   "verse_count": 53,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Zephaniah in the reign of Josiah",
+  "date_approx": "c. 640–625 BC",
   "theme": "The day of the LORD and the joy of restoration.",
   "outline": [
     {
@@ -29,7 +29,20 @@
       "range": "Ch. 3"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Zephaniah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Zephaniah.",
+      "url": "https://www.thegospelcoalition.org/scripture/zephaniah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Zephaniah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Zephaniah.",
+      "url": "https://learn.ligonier.org/scripture/zephaniah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

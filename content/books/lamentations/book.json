@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 5,
   "verse_count": 154,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous poems traditionally associated with Jeremiah",
+  "date_approx": "c. 586 BC",
   "theme": "Five poems mourning the destruction of Jerusalem.",
   "outline": [
     {
@@ -41,7 +41,20 @@
       "range": "Ch. 5"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Lamentations",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Lamentations.",
+      "url": "https://www.thegospelcoalition.org/scripture/lamentations/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Lamentations",
+      "note": "R. C. Sproul and Ligonier teaching resources on Lamentations.",
+      "url": "https://learn.ligonier.org/scripture/lamentations"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

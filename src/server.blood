@@ -14,37 +14,35 @@ priv fn hex_val(b: u8) -> Option<u8> {
 }
 
 priv fn decode_query_value(raw: str) -> str {
-    let bytes: Vec<u8> = []
     let n = raw.len()
+    let bytes = std.bytes.Bytes.with_capacity(n)
     let i: u64 = 0
     while i < n {
         let b = raw.byte(i)
         if b == '+' {
-            bytes.push(' ')
+            bytes.push_byte(' ')
             i += 1
         } else if b == '%' && i + 2 < n {
             if hex_val(raw.byte(i + 1)) is .Some(hi) && hex_val(raw.byte(i + 2)) is .Some(lo) {
-                bytes.push(hi * 16 + lo)
+                bytes.push_byte(hi * 16 + lo)
                 i += 3
             } else {
-                bytes.push(b)
+                bytes.push_byte(b)
                 i += 1
             }
         } else {
-            bytes.push(b)
+            bytes.push_byte(b)
             i += 1
         }
     }
-    std.text.from_utf8(bytes) catch { std.Malformed { .. } => { raw.clone() } }
+    bytes.to_str() catch { std.Malformed { .. } => { raw.clone() } }
 }
 
 pub fn query_param(query_bytes: [u8], prefix: str) -> str {
     let qstr = std.text.from_utf8_slice(query_bytes) catch { std.Malformed { .. } => { return "" } }
-    let parts = qstr.split("&")
-    for part in parts {
+    for part in qstr.split("&") {
         if part.starts_with(prefix) {
-            let owned = part.clone()
-            return decode_query_value(owned[prefix.len()..owned.len()].clone())
+            return decode_query_value(part[prefix.len()..part.len()].clone())
         }
     }
     ""
@@ -63,6 +61,10 @@ pub layer MarrowApp(
         let rid = req.route_id()
         if rid == 1 {
             let q = query_param(req.query(), "q=")
+            if q.trim().is_empty() {
+                let empty: Vec<biblemarrow.SearchEntry> = []
+                return http.Response.json<Vec<biblemarrow.SearchEntry>>(200, empty)
+            }
             let requested = query_param(req.query(), "version=")
             let version = if biblemarrow.english_versions().contains(requested) { requested } else { "BSB" }
             let cache_key = "${version}\u{1f}${q}"

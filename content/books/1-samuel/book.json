@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 31,
   "verse_count": 810,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous history of Samuel, Saul and David",
+  "date_approx": "c. 930–722 BC",
   "theme": "Samuel, Saul, and the anointing of David.",
   "outline": [
     {
@@ -197,7 +197,20 @@
       "range": "Ch. 31"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 1 Samuel",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 1 Samuel.",
+      "url": "https://www.thegospelcoalition.org/scripture/1-samuel/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 1 Samuel",
+      "note": "R. C. Sproul and Ligonier teaching resources on 1 Samuel.",
+      "url": "https://learn.ligonier.org/scripture/1-samuel"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -8540,7 +8553,8 @@
         "Mark 7:22",
         "Eph 4:27",
         "Jas 5:9"
-      ]
+      ],
+      "greek": "καὶ ἦν Σαουλ ὑποβλεπόμενος τὸν Δαυιδ ἀπὸ τῆς ἡμέρας ἐκείνης καὶ ἐπέκεινα"
     },
     {
       "chapter": 18,

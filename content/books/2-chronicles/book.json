@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 36,
   "verse_count": 822,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous chronicler",
+  "date_approx": "c. 450–400 BC",
   "theme": "The kings of Judah from Solomon to the exile.",
   "outline": [
     {
@@ -227,7 +227,20 @@
       "range": "Ch. 36"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 2 Chronicles",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 2 Chronicles.",
+      "url": "https://www.thegospelcoalition.org/scripture/2-chronicles/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 2 Chronicles",
+      "note": "R. C. Sproul and Ligonier teaching resources on 2 Chronicles.",
+      "url": "https://learn.ligonier.org/scripture/2-chronicles"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -1039,7 +1052,8 @@
       "hebrew": "וּכְנַ֨ף הַכְּר֤וּב הָאֶחָד֙ אַמּ֣וֹת חָמֵ֔שׁ מַגִּ֖יעַ לְקִ֣יר הַבָּ֑יִת וְהַכָּנָ֤ף הָאַחֶ֙רֶת֙ אַמּ֣וֹת חָמֵ֔שׁ דְּבֵקָ֕ה לִכְנַ֖ף הַכְּר֥וּב הָאַחֵֽר׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ ἡ πτέρυξ τοῦ χερουβ τοῦ ἑνὸς πήχεων πέντε ἁπτομένη τοῦ τοίχου τοῦ οἴκου καὶ ἡ πτέρυξ ἡ ἑτέρα πήχεων πέντε ἁπτομένη τοῦ πτέρυγος τοῦ χερουβ τοῦ ἑτέρου"
     },
     {
       "chapter": 3,

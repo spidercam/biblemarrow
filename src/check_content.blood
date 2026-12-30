@@ -26,6 +26,28 @@ priv fn is_omitted_web(where_ref: str) -> bool {
         || where_ref == "luke 17:36"
 }
 
+priv fn is_omitted_nt_greek(where_ref: str) -> bool {
+    where_ref == "matthew 17:21"
+        || where_ref == "matthew 18:11"
+        || where_ref == "matthew 23:14"
+        || where_ref == "mark 7:16"
+        || where_ref == "mark 9:44"
+        || where_ref == "mark 9:46"
+        || where_ref == "mark 11:26"
+        || where_ref == "mark 15:28"
+        || where_ref == "luke 17:36"
+        || where_ref == "luke 23:17"
+        || where_ref == "john 5:4"
+        || where_ref == "acts 8:37"
+        || where_ref == "acts 15:34"
+        || where_ref == "acts 24:7"
+        || where_ref == "acts 28:29"
+}
+
+priv fn is_omitted_ot_hebrew(where_ref: str) -> bool {
+    where_ref == "nehemiah 7:68"
+}
+
 priv struct BookCheckResult {
     slug: str
     chapters: u64
@@ -40,6 +62,7 @@ priv fn check_one_book(
     books_dir: str,
     slug: str,
     author_licenses: Map<str, str>,
+    lexicon_codes: Set<str>,
 ) -> BookCheckResult needs { std.sys.Fs } {
     let errors: Vec<str> = []
     let refs: Set<str> = Set.new<str>()
@@ -75,7 +98,17 @@ priv fn check_one_book(
     if book.short_title.trim().is_empty() {
         errors.push("${slug}: empty short_title")
     }
+    if book.author_line.trim().is_empty() {
+        errors.push("${slug}: empty author_line")
+    }
+    if book.date_approx.trim().is_empty() {
+        errors.push("${slug}: empty date_approx")
+    }
+    if book.theme.trim().is_empty() {
+        errors.push("${slug}: empty theme")
+    }
 
+    let is_ot = book.testament == "Old Testament"
     let chapter: u64 = 0
     let verse: u64 = 0
     for row in book.verses {
@@ -103,6 +136,22 @@ priv fn check_one_book(
         let web_empty = row.text.trim().is_empty()
         if web_empty != is_omitted_web(where_ref) {
             errors.push("${where_ref}: unexpected WEB empty=${web_empty}")
+        }
+        if is_ot {
+            let heb_empty = row.hebrew.trim().is_empty()
+            if heb_empty != is_omitted_ot_hebrew(where_ref) {
+                errors.push("${where_ref}: unexpected Hebrew empty=${heb_empty}")
+            }
+        } else {
+            let grk_empty = row.greek.trim().is_empty()
+            if grk_empty != is_omitted_nt_greek(where_ref) {
+                errors.push("${where_ref}: unexpected NT Greek empty=${grk_empty}")
+            }
+        }
+        for code in row.strongs {
+            if !lexicon_codes.contains(code) {
+                errors.push("${where_ref}: inline strongs '${code}' not in lexicon.json")
+            }
         }
         refs.insert(ref_key)
         for link in row.cross_refs {
@@ -269,21 +318,36 @@ pub fn check_content(content_dir: str) -> Result<str, str> needs { std.sys.Fs, s
         author_licenses.insert(a.id.clone(), a.license.clone())
     }
 
+    let lexicon_path = std.path.join(content_dir, "lexicon.json")
+    let .Some(lexicon_raw) = (try std.sys.Fs.read_text(lexicon_path)).ok() else {
+        return .Err("Failed to read ${lexicon_path}")
+    }
+    let .Some(lexicon) = (try std.json.decode<Vec<biblemarrow.LexiconEntry>>(lexicon_raw)).ok() else {
+        return .Err("Failed to decode ${lexicon_path}")
+    }
+    let lexicon_codes = Set.new<str>()
+    for l in lexicon {
+        if l.strongs.trim().is_empty() || lexicon_codes.contains(l.strongs) {
+            return .Err("Invalid or duplicate lexicon entry: ${l.strongs}")
+        }
+        if l.lemma.trim().is_empty() || l.gloss.trim().is_empty() || l.definition.trim().is_empty() {
+            return .Err("Lexicon entry ${l.strongs} has empty lemma, gloss, or definition")
+        }
+        lexicon_codes.insert(l.strongs.clone())
+    }
+
     let books_dir = std.path.join(content_dir, "books")
     let .Some(entries) = (try std.sys.Fs.list(books_dir)).ok() else {
         return .Err("Failed to list ${books_dir}")
     }
-    let slugs: Vec<str> = []
-    for e in entries {
-        slugs.push(e.name.clone())
-    }
+    let slugs = [e.name.clone() for e in entries]
     slugs.sort()
 
     let results: Vec<BookCheckResult> = []
     scope(max_concurrency = 16) {
         let tasks: Vec<std.tasks.Task<BookCheckResult, std.tasks.NoError>> = []
         for i in 0..slugs.len() {
-            tasks.push(fork { check_one_book(books_dir, slugs[i], author_licenses) })
+            tasks.push(fork { check_one_book(books_dir, slugs[i], author_licenses, lexicon_codes) })
         }
         for t in move tasks {
             results.push(std.tasks.Task.join_ok(move t))
@@ -292,14 +356,15 @@ pub fn check_content(content_dir: str) -> Result<str, str> needs { std.sys.Fs, s
 
     let book_refs: Map<str, Set<str>> = Map.new<str, Set<str>>()
     let all_cross_refs: Map<str, str> = Map.new<str, str>()
+    let all_errors: Vec<str> = []
     let total_books: u64 = 0
     let total_chapters: u64 = 0
     let total_verses: u64 = 0
     let total_notes: u64 = 0
 
     for res in move results {
-        if !res.errors.is_empty() {
-            return .Err(res.errors[0].clone())
+        for err in res.errors {
+            all_errors.push(err.clone())
         }
         if res.verses == 0 {
             continue
@@ -314,8 +379,23 @@ pub fn check_content(content_dir: str) -> Result<str, str> needs { std.sys.Fs, s
         book_refs.insert(res.slug.clone(), move res.refs)
     }
 
+    if !all_errors.is_empty() {
+        let preview_len = if all_errors.len() < 10 { all_errors.len() } else { 10 }
+        let sample: Vec<str> = []
+        for i in 0..preview_len {
+            sample.push(all_errors[i].clone())
+        }
+        return .Err("${all_errors.len()} book content error(s): ${std.text.join(sample, "; ")}")
+    }
+
     if total_books != 66 || total_chapters != 1189 || total_verses != 31102 {
         return .Err("Expected 66 books, 1189 chapters, 31102 verses; got ${total_books}, ${total_chapters}, ${total_verses}")
+    }
+
+    for l in lexicon {
+        for r in l.refs {
+            all_cross_refs.insert(r.clone(), "lexicon ${l.strongs}")
+        }
     }
 
     let broken: Vec<str> = []
@@ -347,7 +427,7 @@ pub fn check_content(content_dir: str) -> Result<str, str> needs { std.sys.Fs, s
         return .Err("${broken.len()} unresolved cross-reference targets: ${std.text.join(sample, ", ")}")
     }
 
-    .Ok("${total_verses} verses, ${total_chapters} chapters, ${total_notes} commentaries and ${authors.len()} authors verified")
+    .Ok("${total_verses} verses, ${total_chapters} chapters, ${total_notes} commentaries, ${lexicon.len()} lexicon entries and ${authors.len()} authors verified")
 }
 
 pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {

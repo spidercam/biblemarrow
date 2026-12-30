@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 27,
   "verse_count": 859,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Traditional attribution to Moses",
+  "date_approx": "c. 1450–1410 BC",
   "theme": "Sacrifice, holiness, and life in God’s presence.",
   "outline": [
     {
@@ -173,7 +173,20 @@
       "range": "Ch. 27"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Leviticus",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Leviticus.",
+      "url": "https://www.thegospelcoalition.org/scripture/leviticus/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Leviticus",
+      "note": "R. C. Sproul and Ligonier teaching resources on Leviticus.",
+      "url": "https://learn.ligonier.org/scripture/leviticus"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

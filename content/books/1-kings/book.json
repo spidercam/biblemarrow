@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 22,
   "verse_count": 816,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous royal history",
+  "date_approx": "c. 560–540 BC",
   "theme": "Solomon’s temple and the division of the kingdom.",
   "outline": [
     {
@@ -143,7 +143,20 @@
       "range": "Ch. 22"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 1 Kings",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 1 Kings.",
+      "url": "https://www.thegospelcoalition.org/scripture/1-kings/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 1 Kings",
+      "note": "R. C. Sproul and Ligonier teaching resources on 1 Kings.",
+      "url": "https://learn.ligonier.org/scripture/1-kings"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -3883,7 +3896,8 @@
       "hebrew": "וּשְׁתֵּי֮ דַּלְת֣וֹת עֲצֵי־שֶׁמֶן֒ וְקָלַ֣ע עֲ֠לֵיהֶם מִקְלְע֨וֹת כְּרוּבִ֧ים וְתִמֹר֛וֹת וּפְטוּרֵ֥י צִצִּ֖ים וְצִפָּ֣ה זָהָ֑ב וַיָּ֛רֶד עַל־הַכְּרוּבִ֥ים וְעַל־הַתִּֽמֹר֖וֹת אֶת־הַזָּהָֽב׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ δύο θύρας ξύλων πευκίνων καὶ ἐγκολαπτὰ ἐπ᾿ αὐτῶν ἐγκεκολαμμένα χερουβιν καὶ φοίνικας καὶ πέταλα διαπεπετασμένα καὶ περιέσχεν χρυσίῳ καὶ κατέβαινεν ἐπὶ τὰ χερουβιν καὶ ἐπὶ τοὺς φοίνικας τὸ χρυσίον"
     },
     {
       "chapter": 6,
@@ -3895,7 +3909,8 @@
       "hebrew": "וְכֵ֥ן עָשָׂ֛ה לְפֶ֥תַח הַֽהֵיכָ֖ל מְזוּז֣וֹת עֲצֵי־שָׁ֑מֶן מֵאֵ֖ת רְבִעִֽית׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ οὕτως ἐποίησεν τῷ πυλῶνι τοῦ ναοῦ φλιαὶ ξύλων ἀρκευθίνων στοαὶ τετραπλῶς"
     },
     {
       "chapter": 6,

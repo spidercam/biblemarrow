@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 24,
   "verse_count": 695,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous history of David",
+  "date_approx": "c. 930–722 BC",
   "theme": "David’s reign, his failures, and God’s enduring promise.",
   "outline": [
     {
@@ -155,7 +155,20 @@
       "range": "Ch. 24"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 2 Samuel",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 2 Samuel.",
+      "url": "https://www.thegospelcoalition.org/scripture/2-samuel/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 2 Samuel",
+      "note": "R. C. Sproul and Ligonier teaching resources on 2 Samuel.",
+      "url": "https://learn.ligonier.org/scripture/2-samuel"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -11899,7 +11912,8 @@
         "1 Chr 11:32",
         "Deut 1:24",
         "Judg 2:9"
-      ]
+      ],
+      "greek": "Βαναιας ὁ Φαραθωνίτης Ουρι ἐκ Ναχαλιγαιας"
     },
     {
       "chapter": 23,
@@ -11914,7 +11928,8 @@
       "cross_refs": [
         "1 Chr 11:32",
         "1 Chr 11:33"
-      ]
+      ],
+      "greek": "Αβιηλ υἱὸς τοῦ Αραβωθίτου Αζμωθ ὁ Βαρσαμίτης"
     },
     {
       "chapter": 23,

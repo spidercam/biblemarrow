@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 52,
   "verse_count": 1364,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Jeremiah, with Baruch as scribe",
+  "date_approx": "c. 627–580 BC",
   "theme": "Jerusalem’s fall and the hope of a new covenant.",
   "outline": [
     {
@@ -323,7 +323,20 @@
       "range": "Ch. 52"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Jeremiah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Jeremiah.",
+      "url": "https://www.thegospelcoalition.org/scripture/jeremiah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Jeremiah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Jeremiah.",
+      "url": "https://learn.ligonier.org/scripture/jeremiah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -11166,7 +11179,8 @@
       "strongs": [],
       "cross_refs": [
         "Isa 43:18"
-      ]
+      ],
+      "greek": "διὰ τοῦτο ἰδοὺ ἡμέραι ἔρχονται λέγει κύριος καὶ οὐκ ἐροῦσιν ἔτι ζῇ κύριος ὃς ἀνήγαγεν τὸν οἶκον Ισραηλ ἐκ γῆς Αἰγύπτου"
     },
     {
       "chapter": 23,
@@ -11184,7 +11198,8 @@
         "Ezek 39:28",
         "Zeph 3:20",
         "Amos 9:14"
-      ]
+      ],
+      "greek": "ἀλλά ζῇ κύριος ὃς συνήγαγεν ἅπαν τὸ σπέρμα Ισραηλ ἀπὸ γῆς βορρᾶ καὶ ἀπὸ πασῶν τῶν χωρῶν οὗ ἐξῶσεν αὐτοὺς ἐκεῖ καὶ ἀπεκατέστησεν αὐτοὺς εἰς τὴν γῆν αὐτῶν"
     },
     {
       "chapter": 23,
@@ -15967,7 +15982,8 @@
       "hebrew": "וֽ͏ָאֲצַוֶּה֙ אֶת בָּר֔וּךְ לְעֵינֵיהֶ֖ם לֵאמֹֽר׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "ὅσα ἐπροφήτευσεν Ιερεμιας ἐπὶ πάντα τὰ ἔθνη"
     },
     {
       "chapter": 32,

@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 8,
   "verse_count": 117,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Love poetry associated with Solomon",
+  "date_approx": "c. 965 BC",
   "theme": "Love and longing in the poetry of two lovers.",
   "outline": [
     {
@@ -59,7 +59,20 @@
       "range": "Ch. 8"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Song of Solomon",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Song of Solomon.",
+      "url": "https://www.thegospelcoalition.org/scripture/song-of-solomon/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Song of Solomon",
+      "note": "R. C. Sproul and Ligonier teaching resources on Song of Solomon.",
+      "url": "https://learn.ligonier.org/scripture/song-of-solomon"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

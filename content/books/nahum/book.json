@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 3,
   "verse_count": 47,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Nahum of Elkosh",
+  "date_approx": "c. 663–612 BC",
   "theme": "The fall of Nineveh and the end of its cruelty.",
   "outline": [
     {
@@ -29,7 +29,20 @@
       "range": "Ch. 3"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Nahum",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Nahum.",
+      "url": "https://www.thegospelcoalition.org/scripture/nahum/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Nahum",
+      "note": "R. C. Sproul and Ligonier teaching resources on Nahum.",
+      "url": "https://learn.ligonier.org/scripture/nahum"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 3,
   "verse_count": 73,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Joel son of Pethuel",
+  "date_approx": "c. 835 or 500 BC",
   "theme": "A locust plague, the day of the LORD, and the gift of the Spirit.",
   "outline": [
     {
@@ -29,7 +29,20 @@
       "range": "Ch. 3"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Joel",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Joel.",
+      "url": "https://www.thegospelcoalition.org/scripture/joel/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Joel",
+      "note": "R. C. Sproul and Ligonier teaching resources on Joel.",
+      "url": "https://learn.ligonier.org/scripture/joel"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

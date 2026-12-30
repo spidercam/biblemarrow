@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 21,
   "verse_count": 618,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous history",
+  "date_approx": "c. 1050–1000 BC",
   "theme": "Cycles of rebellion, oppression, and deliverance.",
   "outline": [
     {
@@ -137,7 +137,20 @@
       "range": "Ch. 21"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Judges",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Judges.",
+      "url": "https://www.thegospelcoalition.org/scripture/judges/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Judges",
+      "note": "R. C. Sproul and Ligonier teaching resources on Judges.",
+      "url": "https://learn.ligonier.org/scripture/judges"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

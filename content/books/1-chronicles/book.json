@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 29,
   "verse_count": 942,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous chronicler",
+  "date_approx": "c. 450–400 BC",
   "theme": "Israel’s family lines and David’s preparations for the temple.",
   "outline": [
     {
@@ -185,7 +185,20 @@
       "range": "Ch. 29"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 1 Chronicles",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 1 Chronicles.",
+      "url": "https://www.thegospelcoalition.org/scripture/1-chronicles/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 1 Chronicles",
+      "note": "R. C. Sproul and Ligonier teaching resources on 1 Chronicles.",
+      "url": "https://learn.ligonier.org/scripture/1-chronicles"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

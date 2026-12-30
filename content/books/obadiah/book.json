@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 1,
   "verse_count": 21,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Vision of Obadiah",
+  "date_approx": "c. 586 BC",
   "theme": "Judgment on Edom for violence against its brother.",
   "outline": [
     {
@@ -17,7 +17,20 @@
       "range": "Ch. 1"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Obadiah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Obadiah.",
+      "url": "https://www.thegospelcoalition.org/scripture/obadiah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Obadiah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Obadiah.",
+      "url": "https://learn.ligonier.org/scripture/obadiah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

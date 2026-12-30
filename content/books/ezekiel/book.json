@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 48,
   "verse_count": 1273,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Ezekiel the priest",
+  "date_approx": "c. 593–571 BC",
   "theme": "Visions of God’s glory, exile, and a restored people.",
   "outline": [
     {
@@ -299,7 +299,20 @@
       "range": "Ch. 48"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Ezekiel",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Ezekiel.",
+      "url": "https://www.thegospelcoalition.org/scripture/ezekiel/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Ezekiel",
+      "note": "R. C. Sproul and Ligonier teaching resources on Ezekiel.",
+      "url": "https://learn.ligonier.org/scripture/ezekiel"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -4042,7 +4055,8 @@
       "hebrew": "הִ֗יא לֹֽא־תִהְיֶ֤ה לָכֶם֙ לְסִ֔יר וְאַתֶּ֛ם תִּהְי֥וּ בְתוֹכָ֖הּ לְבָשָׂ֑ר אֶל־גְּב֥וּל יִשְׂרָאֵ֖ל אֶשְׁפֹּ֥ט אֶתְכֶֽם׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "αὐτὴ ὑμῖν οὐκ ἔσται εἰς λέβητα καὶ ὑμεῖς οὐ μὴ γένησθε ἐν μέσῳ αὐτῆς εἰς κρέα ἐπὶ τῶν ὁρίων τοῦ Ισραηλ κρινῶ ὑμᾶς"
     },
     {
       "chapter": 11,
@@ -4063,7 +4077,8 @@
         "Ps 78:10",
         "Jer 6:16",
         "Dan 9:10"
-      ]
+      ],
+      "greek": "καὶ ἐπιγνώσεσθε διότι ἐγὼ κύριος"
     },
     {
       "chapter": 11,

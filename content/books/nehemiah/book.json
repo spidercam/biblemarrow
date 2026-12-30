@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 13,
   "verse_count": 406,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Includes Nehemiah’s first-person account",
+  "date_approx": "c. 430–420 BC",
   "theme": "Jerusalem’s walls are rebuilt and the Law is read anew.",
   "outline": [
     {
@@ -89,7 +89,20 @@
       "range": "Ch. 13"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Nehemiah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Nehemiah.",
+      "url": "https://www.thegospelcoalition.org/scripture/nehemiah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Nehemiah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Nehemiah.",
+      "url": "https://learn.ligonier.org/scripture/nehemiah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -3436,7 +3449,8 @@
       "strongs": [],
       "cross_refs": [
         "Ezra 2:66"
-      ]
+      ],
+      "greek": "ἵπποι ἑπτακόσιοι τριάκοντα ἕξ ἡμίονοι διακόσιοι τεσσαράκοντα πέντε"
     },
     {
       "chapter": 7,
@@ -6434,7 +6448,8 @@
       "hebrew": "וְהַתּוֹדָ֧ה הַשֵּׁנִ֛ית הַהוֹלֶ֥כֶת לְמ֖וֹאל וַאֲנִ֣י אַחֲרֶ֑יהָ וַחֲצִ֨י הָעָ֜ם מֵעַ֣ל לְהַחוֹמָ֗ה מֵעַל֙ לְמִגְדַּ֣ל הַתַּנּוּרִ֔ים וְעַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ περὶ αἰνέσεως ἡ δευτέρα ἐπορεύετο συναντῶσα αὐτοῖς καὶ ἐγὼ ὀπίσω αὐτῆς καὶ τὸ ἥμισυ τοῦ λαοῦ ἐπάνω τοῦ τείχους ὑπεράνω τοῦ πύργου τῶν θεννουριμ καὶ ἕως τοῦ τείχους τοῦ πλατέος"
     },
     {
       "chapter": 12,
@@ -6467,7 +6482,8 @@
       "strongs": [],
       "cross_refs": [
         "Ps 42:4"
-      ]
+      ],
+      "greek": "καὶ ἔστησαν αἱ δύο τῆς αἰνέσεως ἐν οἴκῳ τοῦ θεοῦ καὶ ἐγὼ καὶ τὸ ἥμισυ τῶν στρατηγῶν μετ᾿ ἐμοῦ"
     },
     {
       "chapter": 12,
@@ -6479,7 +6495,8 @@
       "hebrew": "וְהַכֹּהֲנִ֡ים אֶלְיָקִ֡ים מַעֲשֵׂיָ֡ה מִ֠נְיָמִין מִיכָיָ֧ה אֶלְיוֹעֵינַ֛י זְכַרְיָ֥ה חֲנַנְיָ֖ה בַּחֲצֹצְרֽוֹת׃",
       "original_lang": "he",
       "strongs": [],
-      "cross_refs": []
+      "cross_refs": [],
+      "greek": "καὶ οἱ ἱερεῖς Ελιακιμ Μαασιας Βενιαμιν Μιχαιας Ελιωηναι Ζαχαριας Ανανιας ἐν σάλπιγξιν"
     },
     {
       "chapter": 12,

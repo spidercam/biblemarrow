@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 4,
   "verse_count": 55,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Oracles attributed to Malachi",
+  "date_approx": "c. 440–430 BC",
   "theme": "A call to faithful worship and the promise of a messenger.",
   "outline": [
     {
@@ -35,7 +35,20 @@
       "range": "Ch. 4"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Malachi",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Malachi.",
+      "url": "https://www.thegospelcoalition.org/scripture/malachi/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Malachi",
+      "note": "R. C. Sproul and Ligonier teaching resources on Malachi.",
+      "url": "https://learn.ligonier.org/scripture/malachi"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

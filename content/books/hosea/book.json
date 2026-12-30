@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 14,
   "verse_count": 197,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Hosea son of Beeri",
+  "date_approx": "c. 755–715 BC",
   "theme": "God’s steadfast love for an unfaithful people.",
   "outline": [
     {
@@ -95,7 +95,20 @@
       "range": "Ch. 14"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Hosea",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Hosea.",
+      "url": "https://www.thegospelcoalition.org/scripture/hosea/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Hosea",
+      "note": "R. C. Sproul and Ligonier teaching resources on Hosea.",
+      "url": "https://learn.ligonier.org/scripture/hosea"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

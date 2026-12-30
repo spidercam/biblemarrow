@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 14,
   "verse_count": 211,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Zechariah son of Berechiah",
+  "date_approx": "520–480 BC",
   "theme": "Visions of Jerusalem renewed and a coming king.",
   "outline": [
     {
@@ -95,7 +95,20 @@
       "range": "Ch. 14"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Zechariah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Zechariah.",
+      "url": "https://www.thegospelcoalition.org/scripture/zechariah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Zechariah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Zechariah.",
+      "url": "https://learn.ligonier.org/scripture/zechariah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

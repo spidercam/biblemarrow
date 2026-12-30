@@ -24,11 +24,11 @@ pub fn translation_masks(bsb: str, kjv: str, web: str) -> str {
     let masks = std.bytes.Bytes.with_capacity(96)
     for row in rows {
         for word in row {
-            let mask: u64 = 0
+            let mask: u8 = 0
             if rows[0].contains(word) { mask += 1 }
             if rows[1].contains(word) { mask += 2 }
             if rows[2].contains(word) { mask += 4 }
-            masks.push_u64(mask)
+            masks.push_byte('0' + mask)
         }
     }
     std.bytes.Bytes.into_str_lossy(move masks)

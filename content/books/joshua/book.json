@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 24,
   "verse_count": 658,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous narrative about Joshua",
+  "date_approx": "c. 1400–1370 BC",
   "theme": "Israel enters the promised land and renews the covenant.",
   "outline": [
     {
@@ -155,7 +155,20 @@
       "range": "Ch. 24"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Joshua",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Joshua.",
+      "url": "https://www.thegospelcoalition.org/scripture/joshua/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Joshua",
+      "note": "R. C. Sproul and Ligonier teaching resources on Joshua.",
+      "url": "https://learn.ligonier.org/scripture/joshua"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 66,
   "verse_count": 1292,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Oracles of Isaiah son of Amoz",
+  "date_approx": "c. 740–680 BC",
   "theme": "Judgment, comfort, and the promise of God’s servant.",
   "outline": [
     {
@@ -407,7 +407,20 @@
       "range": "Ch. 66"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Isaiah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Isaiah.",
+      "url": "https://www.thegospelcoalition.org/scripture/isaiah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Isaiah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Isaiah.",
+      "url": "https://learn.ligonier.org/scripture/isaiah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

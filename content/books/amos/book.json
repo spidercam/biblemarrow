@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 9,
   "verse_count": 146,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Amos of Tekoa",
+  "date_approx": "c. 760–750 BC",
   "theme": "A call for justice in a prosperous but corrupt nation.",
   "outline": [
     {
@@ -65,7 +65,20 @@
       "range": "Ch. 9"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Amos",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Amos.",
+      "url": "https://www.thegospelcoalition.org/scripture/amos/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Amos",
+      "note": "R. C. Sproul and Ligonier teaching resources on Amos.",
+      "url": "https://learn.ligonier.org/scripture/amos"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

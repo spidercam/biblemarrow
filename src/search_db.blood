@@ -17,8 +17,54 @@ pub fn build_search_db(
     let db = bsqlite.Database.open_rw(db_path)?
     defer bsqlite.Database.close(move db)
 
-    let count = populate_search_db(mut db, books, authors, lexicon)?
-    count
+    populate_search_db(mut db, books, authors, lexicon)?
+}
+
+priv fn close_stmt(move st: bsqlite.Statement, mut db: bsqlite.Database) needs { std.sys.Fs } fails { bsqlite.Error } {
+    loop (cur = move st) {
+        match bsqlite.Statement.finish(move cur, mut db) {
+            .Closed => { return }
+            .Failed(e) => { fail e }
+            .WrongOwner(next) => { continue(move next) }
+        }
+    }
+}
+
+priv struct SearchDoc {
+    kind: str
+    id: str
+    title: str
+    subtitle: str
+    snippet: str
+    url: str
+    lang: str
+    body: str
+}
+
+priv fn insert_doc(
+    mut db: bsqlite.Database,
+    mut stmt: bsqlite.Statement,
+    mut fts_stmt: bsqlite.Statement,
+    doc: SearchDoc,
+) needs { std.sys.Fs } fails { bsqlite.Error } {
+    stmt.bind(1u32, bsqlite.OwnedVal.text(doc.kind))?
+    stmt.bind(2u32, bsqlite.OwnedVal.text(doc.id))?
+    stmt.bind(3u32, bsqlite.OwnedVal.text(doc.title))?
+    stmt.bind(4u32, bsqlite.OwnedVal.text(doc.subtitle))?
+    stmt.bind(5u32, bsqlite.OwnedVal.text(doc.snippet))?
+    stmt.bind(6u32, bsqlite.OwnedVal.text(doc.url))?
+    stmt.bind(7u32, bsqlite.OwnedVal.text(doc.lang))?
+    stmt.bind(8u32, bsqlite.OwnedVal.text(doc.body))?
+    let _ = stmt.step(mut db)?
+    stmt.reset(mut db)?
+
+    let rowid = db.last_insert_rowid()
+    fts_stmt.bind(1u32, bsqlite.OwnedVal.Int(rowid))?
+    fts_stmt.bind(2u32, bsqlite.OwnedVal.text(doc.id))?
+    fts_stmt.bind(3u32, bsqlite.OwnedVal.text(doc.title))?
+    fts_stmt.bind(4u32, bsqlite.OwnedVal.text(doc.body))?
+    let _ = fts_stmt.step(mut db)?
+    fts_stmt.reset(mut db)?
 }
 
 pub fn populate_search_db(
@@ -39,75 +85,94 @@ CREATE TABLE search_docs (
     body TEXT NOT NULL
 );
 """)?
+    db.exec("CREATE INDEX idx_search_docs_kind_lang ON search_docs(kind, lang);")?
+    db.exec("CREATE VIRTUAL TABLE search_fts USING fts5(id, title, body, content='search_docs');")?
 
     let author_idx: Map<str, u64> = Map.new<str, u64>()
     for i in 0..authors.len() {
         author_idx.insert(authors[i].id.clone(), i)
     }
 
-    db.exec("BEGIN TRANSACTION;")?
-
-    let sql = "INSERT INTO search_docs (kind, id, title, subtitle, snippet, url, lang, body) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)"
-    let inserted: u64 = 0
-
-    for book in books {
-        for v in book.verses {
-            let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
-            for version in english_versions() {
-                let text = verse_text(v, version)
-                let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}${v.hebrew}"
-                let params: Vec<bsqlite.OwnedVal> = [
-                    bsqlite.OwnedVal.text("verse"),
-                    bsqlite.OwnedVal.text("${book.slug}-${v.chapter}-${v.verse}-${version}"),
-                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse}"),
-                    bsqlite.OwnedVal.text(v.section),
-                    bsqlite.OwnedVal.text(text),
-                    bsqlite.OwnedVal.text("${ch_url}#v${v.verse}"),
-                    bsqlite.OwnedVal.text(version),
-                    bsqlite.OwnedVal.text(verse_body),
-                ]
-                db.exec_params(sql, params.view_of())?
-                inserted += 1
-            }
-
-            for c in v.commentaries {
-                let author_name = if author_idx.get_view(c.author_id) is .Some(ai) { authors[ai].name } else { c.author_id }
-                let plain_body = strip_markdown(c.text)
-                let snip = truncate_plain(plain_body, 160)
-                let c_id = "${book.slug}-${v.chapter}-${v.verse}-${c.author_id}"
-                let c_params: Vec<bsqlite.OwnedVal> = [
-                    bsqlite.OwnedVal.text("commentary"),
-                    bsqlite.OwnedVal.text(c_id),
-                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse} · ${author_name}"),
-                    bsqlite.OwnedVal.text("Commentary · ${v.section}"),
-                    bsqlite.OwnedVal.text(snip),
-                    bsqlite.OwnedVal.text("${ch_url}#${c_id}"),
-                    bsqlite.OwnedVal.text("EN"),
-                    bsqlite.OwnedVal.text("${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${plain_body}"),
-                ]
-                db.exec_params(sql, c_params.view_of())?
-                inserted += 1
+    let inserted = db.transaction() { mut db =>
+        let sql = "INSERT INTO search_docs (kind, id, title, subtitle, snippet, url, lang, body) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)"
+        let fts_sql = "INSERT INTO search_fts (rowid, id, title, body) VALUES (?1, ?2, ?3, ?4)"
+        let stmt = db.prepare(sql)?
+        let fts_stmt = match (try db.prepare(fts_sql)) {
+            .Ok(s) => s
+            .Err(e) => {
+                close_stmt(move stmt, mut db)?
+                fail e
             }
         }
-    }
+        let count: u64 = 0
 
-    for l in lexicon {
-        let lex_body = "${l.strongs} ${l.language} ${l.lemma} ${l.translit} ${l.gloss} ${l.definition} ${l.notes}"
-        let l_params: Vec<bsqlite.OwnedVal> = [
-            bsqlite.OwnedVal.text("lexicon"),
-            bsqlite.OwnedVal.text(l.strongs),
-            bsqlite.OwnedVal.text("${l.lemma} (${l.translit})"),
-            bsqlite.OwnedVal.text("${l.language} · ${l.strongs}"),
-            bsqlite.OwnedVal.text(l.gloss),
-            bsqlite.OwnedVal.text("lexicon/#${l.strongs}"),
-            bsqlite.OwnedVal.text(l.language),
-            bsqlite.OwnedVal.text(lex_body),
-        ]
-        db.exec_params(sql, l_params.view_of())?
-        inserted += 1
-    }
+        let insert_res = try {
+            for book in books {
+                for v in book.verses {
+                    let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
+                    for version in english_versions() {
+                        let text = verse_text(v, version)
+                        let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}${v.hebrew}"
+                        insert_doc(mut db, mut stmt, mut fts_stmt, SearchDoc {
+                            kind: "verse"
+                            id: "${book.slug}-${v.chapter}-${v.verse}-${version}"
+                            title: "${book.short_title} ${v.chapter}:${v.verse}"
+                            subtitle: v.section.clone()
+                            snippet: text
+                            url: "${ch_url}#v${v.verse}"
+                            lang: version.clone()
+                            body: verse_body
+                        })?
+                        count += 1
+                    }
 
-    db.exec("COMMIT;")?
+                    for c in v.commentaries {
+                        let author_name = if author_idx.get_view(c.author_id) is .Some(ai) { authors[ai].name } else { c.author_id }
+                        let plain_body = strip_markdown(c.text)
+                        let snip = truncate_plain(plain_body, 160)
+                        let c_id = "${book.slug}-${v.chapter}-${v.verse}-${c.author_id}"
+                        insert_doc(mut db, mut stmt, mut fts_stmt, SearchDoc {
+                            kind: "commentary"
+                            id: c_id.clone()
+                            title: "${book.short_title} ${v.chapter}:${v.verse} · ${author_name}"
+                            subtitle: "Commentary · ${v.section}"
+                            snippet: snip
+                            url: "${ch_url}#${c_id}"
+                            lang: "EN"
+                            body: "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${author_name} ${plain_body}"
+                        })?
+                        count += 1
+                    }
+                }
+            }
+
+            for l in lexicon {
+                let lex_body = "${l.strongs} ${l.language} ${l.lemma} ${l.translit} ${l.gloss} ${l.definition} ${l.notes}"
+                insert_doc(mut db, mut stmt, mut fts_stmt, SearchDoc {
+                    kind: "lexicon"
+                    id: l.strongs.clone()
+                    title: "${l.lemma} (${l.translit})"
+                    subtitle: "${l.language} · ${l.strongs}"
+                    snippet: l.gloss.clone()
+                    url: "lexicon/#${l.strongs}"
+                    lang: l.language.clone()
+                    body: lex_body
+                })?
+                count += 1
+            }
+        }
+        let fin_fts = try close_stmt(move fts_stmt, mut db)
+        let fin_res = try close_stmt(move stmt, mut db)
+        match insert_res {
+            .Ok(_) => {
+                if fin_fts is .Err(e) { fail e }
+                if fin_res is .Err(e) { fail e }
+            }
+            .Err(e) => { fail e }
+        }
+        count
+    }?
+
     inserted
 }
 
@@ -147,6 +212,54 @@ priv fn split_query_tokens(query: str) -> Vec<str> {
     tokens
 }
 
+priv fn build_fts_query(tokens: Vec<str>) -> str {
+    let parts: Vec<str> = []
+    for tok in tokens {
+        let clean = tok.replace("\"", "")
+        if !clean.is_empty() {
+            parts.push("\"${clean}\"*")
+        }
+    }
+    std.text.join(parts, " ")
+}
+
+priv fn collect_search_rows(rs: bsqlite.RowSet) -> Vec<SearchEntry> {
+    let results: Vec<SearchEntry> = []
+    for i in 0..rs.len() {
+        results.push(SearchEntry {
+            kind: cell_str(rs, i, 0)
+            id: cell_str(rs, i, 1)
+            title: cell_str(rs, i, 2)
+            subtitle: cell_str(rs, i, 3)
+            snippet: cell_str(rs, i, 4)
+            url: cell_str(rs, i, 5)
+            lang: cell_str(rs, i, 6)
+        })
+    }
+    results
+}
+
+priv fn run_search_fts(
+    mut db: bsqlite.Database,
+    tokens: Vec<str>,
+    full_query: str,
+    version_filter: str,
+    version: str,
+    limit: u64,
+) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
+    let fts_q = build_fts_query(tokens)
+    if fts_q.is_empty() { return [] }
+    let params: Vec<bsqlite.OwnedVal> = [
+        bsqlite.OwnedVal.text(fts_q),
+        bsqlite.OwnedVal.text(full_query),
+        bsqlite.OwnedVal.text("${escape_like(full_query)}%"),
+        bsqlite.OwnedVal.text(version),
+    ]
+    let sql = "SELECT d.kind, d.id, d.title, d.subtitle, d.snippet, d.url, d.lang FROM search_fts JOIN search_docs d ON d.rowid = search_fts.rowid WHERE search_fts MATCH ?1 AND (${version_filter}) ORDER BY CASE WHEN lower(d.id) = lower(?2) OR lower(d.title) = lower(?2) THEN 0 WHEN d.title LIKE ?3 ESCAPE '\\' THEN 1 ELSE 2 END, CASE d.kind WHEN 'verse' THEN 0 WHEN 'lexicon' THEN 1 ELSE 2 END, bm25(search_fts) LIMIT ${limit}"
+    let rs = db.query_params(sql, params.view_of())?
+    collect_search_rows(rs)
+}
+
 priv fn run_search_sql(
     mut db: bsqlite.Database,
     tokens: Vec<str>,
@@ -173,19 +286,7 @@ priv fn run_search_sql(
     let sql = "SELECT kind, id, title, subtitle, snippet, url, lang FROM search_docs WHERE (${where_clause}) AND (${version_filter}) ORDER BY CASE WHEN lower(id) = lower(?1) OR lower(title) = lower(?1) THEN 0 WHEN title LIKE ?2 ESCAPE '\\' THEN 1 WHEN title LIKE ?3 ESCAPE '\\' THEN 2 WHEN body LIKE ?3 ESCAPE '\\' THEN 3 ELSE 4 END, CASE kind WHEN 'verse' THEN 0 WHEN 'lexicon' THEN 1 ELSE 2 END LIMIT ${limit}"
 
     let rs = db.query_params(sql, params.view_of())?
-    let results: Vec<SearchEntry> = []
-    for i in 0..rs.len() {
-        results.push(SearchEntry {
-            kind: cell_str(rs, i, 0)
-            id: cell_str(rs, i, 1)
-            title: cell_str(rs, i, 2)
-            subtitle: cell_str(rs, i, 3)
-            snippet: cell_str(rs, i, 4)
-            url: cell_str(rs, i, 5)
-            lang: cell_str(rs, i, 6)
-        })
-    }
-    results
+    collect_search_rows(rs)
 }
 
 priv fn fuzzy_fallback_search(
@@ -239,7 +340,10 @@ pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Ve
         return []
     }
 
-    let primary = run_search_sql(mut db, tokens, trimmed, "kind != 'verse' OR lang = ?4", version, 12)?
+    let primary = (try run_search_fts(mut db, tokens, trimmed, "d.kind != 'verse' OR d.lang = ?4", version, 12)).ok() ?? []
+    if primary.is_empty() {
+        primary = run_search_sql(mut db, tokens, trimmed, "kind != 'verse' OR lang = ?4", version, 12)?
+    }
     let has_verse = false
     for r in primary {
         if r.kind == "verse" {
@@ -248,9 +352,12 @@ pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Ve
     }
     if !has_verse && primary.len() < 12 {
         let remaining = 12 - primary.len()
-        let fallback = run_search_sql(mut db, tokens, trimmed, "kind = 'verse' AND lang != ?4", version, remaining)?
-        for fb in fallback {
-            primary.push(fb.clone())
+        let fallback = (try run_search_fts(mut db, tokens, trimmed, "d.kind = 'verse' AND d.lang != ?4", version, remaining)).ok() ?? []
+        if fallback.is_empty() {
+            fallback = run_search_sql(mut db, tokens, trimmed, "kind = 'verse' AND lang != ?4", version, remaining)?
+        }
+        for fb in move fallback {
+            primary.push(fb)
         }
     }
     if primary.is_empty() {
@@ -313,6 +420,10 @@ test "bsqlite search index indexes and queries verses, commentaries, and lexicon
 
         let n = populate_search_db(mut db, books, authors, lexicon)?
         assert n == 5
+
+        // Verify FTS5 index directly returns ranked hits
+        let fts_hits = run_search_fts(mut db, ["imputation"], "imputation", "d.kind != 'verse' OR d.lang = ?4", "WEB", 12)?
+        assert fts_hits.len() >= 2
 
         let hits = query_search_db(mut db, "imputation", "WEB")?
         assert hits.len() >= 2

@@ -19,135 +19,121 @@ priv fn is_word_byte(b: u8) -> bool {
 pub fn book_to_slug(book: str) -> Option<str> {
     let bytes: [u8] = book
     if bytes.len() == 0 { return .None }
-    let c0 = bytes[0]
-    if c0 == '1' {
-        if book == "1 Samuel" || book == "1 Sam" { return .Some("1-samuel") }
-        if book == "1 Kings" || book == "1 Kgs" || book == "1 Ki" { return .Some("1-kings") }
-        if book == "1 Chronicles" || book == "1 Chr" { return .Some("1-chronicles") }
-        if book == "1 Corinthians" || book == "1 Cor" { return .Some("1-corinthians") }
-        if book == "1 Thessalonians" || book == "1 Thess" || book == "1 Th" { return .Some("1-thessalonians") }
-        if book == "1 Timothy" || book == "1 Tim" { return .Some("1-timothy") }
-        if book == "1 Peter" || book == "1 Pet" { return .Some("1-peter") }
-        if book == "1 John" || book == "1 Jn" { return .Some("1-john") }
-        return .None
+    match bytes[0] {
+        '1' => {
+            if book == "1 Samuel" || book == "1 Sam" { .Some("1-samuel") }
+            else if book == "1 Kings" || book == "1 Kgs" || book == "1 Ki" { .Some("1-kings") }
+            else if book == "1 Chronicles" || book == "1 Chr" { .Some("1-chronicles") }
+            else if book == "1 Corinthians" || book == "1 Cor" { .Some("1-corinthians") }
+            else if book == "1 Thessalonians" || book == "1 Thess" || book == "1 Th" { .Some("1-thessalonians") }
+            else if book == "1 Timothy" || book == "1 Tim" { .Some("1-timothy") }
+            else if book == "1 Peter" || book == "1 Pet" { .Some("1-peter") }
+            else if book == "1 John" || book == "1 Jn" { .Some("1-john") }
+            else { .None }
+        }
+        '2' => {
+            if book == "2 Samuel" || book == "2 Sam" { .Some("2-samuel") }
+            else if book == "2 Kings" || book == "2 Kgs" || book == "2 Ki" { .Some("2-kings") }
+            else if book == "2 Chronicles" || book == "2 Chr" { .Some("2-chronicles") }
+            else if book == "2 Corinthians" || book == "2 Cor" { .Some("2-corinthians") }
+            else if book == "2 Thessalonians" || book == "2 Thess" || book == "2 Th" { .Some("2-thessalonians") }
+            else if book == "2 Timothy" || book == "2 Tim" { .Some("2-timothy") }
+            else if book == "2 Peter" || book == "2 Pet" { .Some("2-peter") }
+            else if book == "2 John" || book == "2 Jn" { .Some("2-john") }
+            else { .None }
+        }
+        '3' => if book == "3 John" || book == "3 Jn" { .Some("3-john") } else { .None }
+        'A' => {
+            if book == "Acts" || book == "Ac" { .Some("acts") }
+            else if book == "Amos" { .Some("amos") }
+            else { .None }
+        }
+        'C' => {
+            if book == "Colossians" || book == "Col" { .Some("colossians") }
+            else if book == "Canticles" { .Some("song-of-solomon") }
+            else { .None }
+        }
+        'D' => {
+            if book == "Deuteronomy" || book == "Deut" { .Some("deuteronomy") }
+            else if book == "Daniel" || book == "Dan" { .Some("daniel") }
+            else { .None }
+        }
+        'E' => {
+            if book == "Exodus" || book == "Exod" || book == "Ex" { .Some("exodus") }
+            else if book == "Ephesians" || book == "Eph" { .Some("ephesians") }
+            else if book == "Ezekiel" || book == "Ezek" || book == "Eze" { .Some("ezekiel") }
+            else if book == "Ecclesiastes" || book == "Eccl" || book == "Ecc" { .Some("ecclesiastes") }
+            else if book == "Ezra" { .Some("ezra") }
+            else if book == "Esther" || book == "Esth" { .Some("esther") }
+            else { .None }
+        }
+        'G' => {
+            if book == "Genesis" || book == "Gen" { .Some("genesis") }
+            else if book == "Galatians" || book == "Gal" { .Some("galatians") }
+            else { .None }
+        }
+        'H' => {
+            if book == "Hebrews" || book == "Heb" { .Some("hebrews") }
+            else if book == "Hosea" || book == "Hos" { .Some("hosea") }
+            else if book == "Habakkuk" || book == "Hab" { .Some("habakkuk") }
+            else if book == "Haggai" || book == "Hag" { .Some("haggai") }
+            else { .None }
+        }
+        'I' => if book == "Isaiah" || book == "Isa" { .Some("isaiah") } else { .None }
+        'J' => {
+            if book == "John" || book == "Jn" { .Some("john") }
+            else if book == "Job" { .Some("job") }
+            else if book == "Jeremiah" || book == "Jer" { .Some("jeremiah") }
+            else if book == "James" || book == "Jas" { .Some("james") }
+            else if book == "Joshua" || book == "Josh" { .Some("joshua") }
+            else if book == "Judges" || book == "Judg" || book == "Jdg" { .Some("judges") }
+            else if book == "Jude" { .Some("jude") }
+            else if book == "Joel" { .Some("joel") }
+            else if book == "Jonah" { .Some("jonah") }
+            else { .None }
+        }
+        'L' => {
+            if book == "Luke" || book == "Lk" { .Some("luke") }
+            else if book == "Leviticus" || book == "Lev" { .Some("leviticus") }
+            else if book == "Lamentations" || book == "Lam" { .Some("lamentations") }
+            else { .None }
+        }
+        'M' => {
+            if book == "Matthew" || book == "Matt" || book == "Mt" { .Some("matthew") }
+            else if book == "Mark" || book == "Mk" { .Some("mark") }
+            else if book == "Micah" || book == "Mic" { .Some("micah") }
+            else if book == "Malachi" || book == "Mal" { .Some("malachi") }
+            else { .None }
+        }
+        'N' => {
+            if book == "Numbers" || book == "Num" { .Some("numbers") }
+            else if book == "Nehemiah" || book == "Neh" { .Some("nehemiah") }
+            else if book == "Nahum" || book == "Nah" { .Some("nahum") }
+            else { .None }
+        }
+        'O' => if book == "Obadiah" || book == "Obad" || book == "Ob" { .Some("obadiah") } else { .None }
+        'P' => {
+            if book == "Psalms" || book == "Ps" || book == "Psalm" || book == "Psa" { .Some("psalms") }
+            else if book == "Proverbs" || book == "Prov" { .Some("proverbs") }
+            else if book == "Philippians" || book == "Phil" || book == "Php" { .Some("philippians") }
+            else if book == "Philemon" || book == "Phlm" { .Some("philemon") }
+            else { .None }
+        }
+        'R' => {
+            if book == "Romans" || book == "Rom" { .Some("romans") }
+            else if book == "Revelation" || book == "Rev" { .Some("revelation") }
+            else if book == "Ruth" { .Some("ruth") }
+            else { .None }
+        }
+        'S' => if book == "Song of Solomon" || book == "Song" || book == "Song of Songs" { .Some("song-of-solomon") } else { .None }
+        'T' => if book == "Titus" || book == "Tit" { .Some("titus") } else { .None }
+        'Z' => {
+            if book == "Zechariah" || book == "Zech" { .Some("zechariah") }
+            else if book == "Zephaniah" || book == "Zeph" || book == "Zep" { .Some("zephaniah") }
+            else { .None }
+        }
+        _ => .None
     }
-    if c0 == '2' {
-        if book == "2 Samuel" || book == "2 Sam" { return .Some("2-samuel") }
-        if book == "2 Kings" || book == "2 Kgs" || book == "2 Ki" { return .Some("2-kings") }
-        if book == "2 Chronicles" || book == "2 Chr" { return .Some("2-chronicles") }
-        if book == "2 Corinthians" || book == "2 Cor" { return .Some("2-corinthians") }
-        if book == "2 Thessalonians" || book == "2 Thess" || book == "2 Th" { return .Some("2-thessalonians") }
-        if book == "2 Timothy" || book == "2 Tim" { return .Some("2-timothy") }
-        if book == "2 Peter" || book == "2 Pet" { return .Some("2-peter") }
-        if book == "2 John" || book == "2 Jn" { return .Some("2-john") }
-        return .None
-    }
-    if c0 == '3' {
-        if book == "3 John" || book == "3 Jn" { return .Some("3-john") }
-        return .None
-    }
-    if c0 == 'A' {
-        if book == "Acts" || book == "Ac" { return .Some("acts") }
-        if book == "Amos" { return .Some("amos") }
-        return .None
-    }
-    if c0 == 'C' {
-        if book == "Colossians" || book == "Col" { return .Some("colossians") }
-        if book == "Canticles" { return .Some("song-of-solomon") }
-        return .None
-    }
-    if c0 == 'D' {
-        if book == "Deuteronomy" || book == "Deut" { return .Some("deuteronomy") }
-        if book == "Daniel" || book == "Dan" { return .Some("daniel") }
-        return .None
-    }
-    if c0 == 'E' {
-        if book == "Exodus" || book == "Exod" || book == "Ex" { return .Some("exodus") }
-        if book == "Ephesians" || book == "Eph" { return .Some("ephesians") }
-        if book == "Ezekiel" || book == "Ezek" || book == "Eze" { return .Some("ezekiel") }
-        if book == "Ecclesiastes" || book == "Eccl" || book == "Ecc" { return .Some("ecclesiastes") }
-        if book == "Ezra" { return .Some("ezra") }
-        if book == "Esther" || book == "Esth" { return .Some("esther") }
-        return .None
-    }
-    if c0 == 'G' {
-        if book == "Genesis" || book == "Gen" { return .Some("genesis") }
-        if book == "Galatians" || book == "Gal" { return .Some("galatians") }
-        return .None
-    }
-    if c0 == 'H' {
-        if book == "Hebrews" || book == "Heb" { return .Some("hebrews") }
-        if book == "Hosea" || book == "Hos" { return .Some("hosea") }
-        if book == "Habakkuk" || book == "Hab" { return .Some("habakkuk") }
-        if book == "Haggai" || book == "Hag" { return .Some("haggai") }
-        return .None
-    }
-    if c0 == 'I' {
-        if book == "Isaiah" || book == "Isa" { return .Some("isaiah") }
-        return .None
-    }
-    if c0 == 'J' {
-        if book == "John" || book == "Jn" { return .Some("john") }
-        if book == "Job" { return .Some("job") }
-        if book == "Jeremiah" || book == "Jer" { return .Some("jeremiah") }
-        if book == "James" || book == "Jas" { return .Some("james") }
-        if book == "Joshua" || book == "Josh" { return .Some("joshua") }
-        if book == "Judges" || book == "Judg" || book == "Jdg" { return .Some("judges") }
-        if book == "Jude" { return .Some("jude") }
-        if book == "Joel" { return .Some("joel") }
-        if book == "Jonah" { return .Some("jonah") }
-        return .None
-    }
-    if c0 == 'L' {
-        if book == "Luke" || book == "Lk" { return .Some("luke") }
-        if book == "Leviticus" || book == "Lev" { return .Some("leviticus") }
-        if book == "Lamentations" || book == "Lam" { return .Some("lamentations") }
-        return .None
-    }
-    if c0 == 'M' {
-        if book == "Matthew" || book == "Matt" || book == "Mt" { return .Some("matthew") }
-        if book == "Mark" || book == "Mk" { return .Some("mark") }
-        if book == "Micah" || book == "Mic" { return .Some("micah") }
-        if book == "Malachi" || book == "Mal" { return .Some("malachi") }
-        return .None
-    }
-    if c0 == 'N' {
-        if book == "Numbers" || book == "Num" { return .Some("numbers") }
-        if book == "Nehemiah" || book == "Neh" { return .Some("nehemiah") }
-        if book == "Nahum" || book == "Nah" { return .Some("nahum") }
-        return .None
-    }
-    if c0 == 'O' {
-        if book == "Obadiah" || book == "Obad" || book == "Ob" { return .Some("obadiah") }
-        return .None
-    }
-    if c0 == 'P' {
-        if book == "Psalms" || book == "Ps" || book == "Psalm" || book == "Psa" { return .Some("psalms") }
-        if book == "Proverbs" || book == "Prov" { return .Some("proverbs") }
-        if book == "Philippians" || book == "Phil" || book == "Php" { return .Some("philippians") }
-        if book == "Philemon" || book == "Phlm" { return .Some("philemon") }
-        return .None
-    }
-    if c0 == 'R' {
-        if book == "Romans" || book == "Rom" { return .Some("romans") }
-        if book == "Revelation" || book == "Rev" { return .Some("revelation") }
-        if book == "Ruth" { return .Some("ruth") }
-        return .None
-    }
-    if c0 == 'S' {
-        if book == "Song of Solomon" || book == "Song" || book == "Song of Songs" { return .Some("song-of-solomon") }
-        return .None
-    }
-    if c0 == 'T' {
-        if book == "Titus" || book == "Tit" { return .Some("titus") }
-        return .None
-    }
-    if c0 == 'Z' {
-        if book == "Zechariah" || book == "Zech" { return .Some("zechariah") }
-        if book == "Zephaniah" || book == "Zeph" || book == "Zep" { return .Some("zephaniah") }
-        return .None
-    }
-    .None
 }
 
 /// Parse a standalone Scripture reference like "Jude 1:3", "Phlm 1:15", or "Rom 8:28".

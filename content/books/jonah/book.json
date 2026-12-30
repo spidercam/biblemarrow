@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 4,
   "verse_count": 48,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous narrative about Jonah",
+  "date_approx": "c. 780–760 BC",
   "theme": "A reluctant prophet encounters God’s mercy toward Nineveh.",
   "outline": [
     {
@@ -35,7 +35,20 @@
       "range": "Ch. 4"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Jonah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Jonah.",
+      "url": "https://www.thegospelcoalition.org/scripture/jonah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Jonah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Jonah.",
+      "url": "https://learn.ligonier.org/scripture/jonah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 10,
   "verse_count": 167,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous court narrative",
+  "date_approx": "c. 470–425 BC",
   "theme": "Esther risks her life to save her people in Persia.",
   "outline": [
     {
@@ -71,7 +71,20 @@
       "range": "Ch. 10"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Esther",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Esther.",
+      "url": "https://www.thegospelcoalition.org/scripture/esther/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Esther",
+      "note": "R. C. Sproul and Ligonier teaching resources on Esther.",
+      "url": "https://learn.ligonier.org/scripture/esther"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

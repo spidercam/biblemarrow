@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 7,
   "verse_count": 105,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Micah of Moresheth",
+  "date_approx": "c. 735–700 BC",
   "theme": "Justice, mercy, and the promised ruler from Bethlehem.",
   "outline": [
     {
@@ -53,7 +53,20 @@
       "range": "Ch. 7"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Micah",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Micah.",
+      "url": "https://www.thegospelcoalition.org/scripture/micah/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Micah",
+      "note": "R. C. Sproul and Ligonier teaching resources on Micah.",
+      "url": "https://learn.ligonier.org/scripture/micah"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

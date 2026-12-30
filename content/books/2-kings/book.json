@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 25,
   "verse_count": 719,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous royal history",
+  "date_approx": "c. 560–540 BC",
   "theme": "The prophets confront Israel and Judah on the road to exile.",
   "outline": [
     {
@@ -161,7 +161,20 @@
       "range": "Ch. 25"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on 2 Kings",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on 2 Kings.",
+      "url": "https://www.thegospelcoalition.org/scripture/2-kings/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: 2 Kings",
+      "note": "R. C. Sproul and Ligonier teaching resources on 2 Kings.",
+      "url": "https://learn.ligonier.org/scripture/2-kings"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

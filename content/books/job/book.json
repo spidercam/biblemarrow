@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 42,
   "verse_count": 1070,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Anonymous wisdom poetry and narrative",
+  "date_approx": "Patriarchal or Solomonic era",
   "theme": "A righteous sufferer wrestles with the justice of God.",
   "outline": [
     {
@@ -263,7 +263,20 @@
       "range": "Ch. 42"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Job",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Job.",
+      "url": "https://www.thegospelcoalition.org/scripture/job/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Job",
+      "note": "R. C. Sproul and Ligonier teaching resources on Job.",
+      "url": "https://learn.ligonier.org/scripture/job"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
@@ -15991,7 +16004,8 @@
       "cross_refs": [
         "Ps 73:13",
         "Mal 3:14"
-      ]
+      ],
+      "greek": "ἢ ἐρεῖς τί ποιήσω ἁμαρτών"
     },
     {
       "chapter": 35,

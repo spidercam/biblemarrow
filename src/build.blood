@@ -110,12 +110,14 @@ priv fn load_one_book_result(books_dir: str, name: str) -> LoadBookResult needs 
             .Ok(v) => v
             .Err(e) => { return LoadBookResult.BadJson(e) }
         }
-        let cursor: u64 = 0
-        for i in 0..b.verses.len() {
-            if cursor + 1 < b.outline.len() && b.outline[cursor + 1].chapter == b.verses[i].chapter && b.outline[cursor + 1].start == b.verses[i].verse {
-                cursor += 1
+        if !b.outline.is_empty() {
+            let cursor: u64 = 0
+            for i in 0..b.verses.len() {
+                if cursor + 1 < b.outline.len() && b.outline[cursor + 1].chapter == b.verses[i].chapter && b.outline[cursor + 1].start == b.verses[i].verse {
+                    cursor += 1
+                }
+                b.verses[i].section = b.outline[cursor].title.clone()
             }
-            b.verses[i].section = b.outline[cursor].title.clone()
         }
     }
     let md_path = std.path.join(full, "commentary.md")
@@ -143,10 +145,7 @@ priv fn load_one_book_result(books_dir: str, name: str) -> LoadBookResult needs 
 pub fn load_books(content_dir: str) -> Vec<Book> needs { std.sys.Fs, std.tasks.Tasks } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
     let books_dir = std.path.join(content_dir, "books")
     let entries = std.sys.Fs.list(books_dir)?
-    let names: Vec<str> = []
-    for e in entries {
-        names.push(e.name.clone())
-    }
+    let names = [e.name.clone() for e in entries]
     names.sort()
 
     let results: Vec<LoadBookResult> = []

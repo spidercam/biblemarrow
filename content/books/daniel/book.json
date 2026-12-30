@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 12,
   "verse_count": 357,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Court stories and visions of Daniel",
+  "date_approx": "c. 536–530 BC",
   "theme": "Faithfulness in exile and God’s rule over kingdoms.",
   "outline": [
     {
@@ -83,7 +83,20 @@
       "range": "Ch. 12"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Daniel",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Daniel.",
+      "url": "https://www.thegospelcoalition.org/scripture/daniel/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Daniel",
+      "note": "R. C. Sproul and Ligonier teaching resources on Daniel.",
+      "url": "https://learn.ligonier.org/scripture/daniel"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,

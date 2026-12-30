@@ -6,8 +6,8 @@
   "translation": "Berean Standard Bible (BSB · Public Domain)",
   "chapters": 10,
   "verse_count": 280,
-  "author_line": "",
-  "date_approx": "",
+  "author_line": "Associated with Ezra the priest",
+  "date_approx": "c. 450–430 BC",
   "theme": "The exiles return to rebuild the temple and renew their worship.",
   "outline": [
     {
@@ -71,7 +71,20 @@
       "range": "Ch. 10"
     }
   ],
-  "book_modern_resources": [],
+  "book_modern_resources": [
+    {
+      "author_id": "carson",
+      "title": "TGC Scripture Index on Ezra",
+      "note": "D. A. Carson and The Gospel Coalition expository resources on Ezra.",
+      "url": "https://www.thegospelcoalition.org/scripture/ezra/"
+    },
+    {
+      "author_id": "sproul",
+      "title": "Ligonier Ministries: Ezra",
+      "note": "R. C. Sproul and Ligonier teaching resources on Ezra.",
+      "url": "https://learn.ligonier.org/scripture/ezra"
+    }
+  ],
   "verses": [
     {
       "chapter": 1,
