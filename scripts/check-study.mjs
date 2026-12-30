@@ -95,7 +95,13 @@ try {
   assert.equal(bundles.length, 1);
   assert.equal(await page.locator(".sd-comm-card").count(), 1);
   assert.equal(await page.locator(".sd-author-select option").count(), 3);
-  await page.locator(".sd-author-select").selectOption("1-chronicles-16-7-poole");
+  const picker = page.locator("#sd-comm-toolbar").getByLabel("Commentator", { exact: true });
+  const initialAuthor = await picker.inputValue();
+  await page.getByRole("button", { name: "Next commentator" }).click();
+  assert.notEqual(await picker.inputValue(), initialAuthor);
+  await page.getByRole("button", { name: "Previous commentator" }).click();
+  assert.equal(await picker.inputValue(), initialAuthor);
+  await picker.selectOption("1-chronicles-16-7-poole");
   await visible('.sd-comm-card[data-author="poole"]');
   await page.locator(".sd-author-select").selectOption("1-chronicles-16-7-henry");
   await visible('.sd-comm-card[data-author="henry"]');

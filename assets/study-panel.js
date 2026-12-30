@@ -123,7 +123,6 @@
   const sdTabsRef = document.getElementById("sd-tabs-ref");
   const sdVersion = document.getElementById("sd-version");
   const more = document.getElementById("sd-more");
-  const context = studyPanel.querySelector(".sd-verse-context");
   const tabPositions = new Map();
 
   const tabButtons = Array.from(document.querySelectorAll(".study-tab"));
@@ -204,7 +203,7 @@
       if (activeTab === name) return;
       tabPositions.set(activeTab, sdBody.scrollTop);
     }
-    const position = reset ? 0 : (tabPositions.get(name) ?? Math.min(sdBody.scrollTop, context.offsetHeight));
+    const position = reset ? 0 : (tabPositions.get(name) ?? 0);
     activeTab = name;
     bm.put("tab", name);
     if (name === "commentaries") pendingCommentary = showCommentary();
@@ -384,27 +383,50 @@
     }
     const select = document.createElement("select");
     select.className = "sd-author-select";
-    select.setAttribute("aria-label", "Commentator");
+    select.id = "sd-author-select";
+    const label = document.createElement("label");
+    label.htmlFor = select.id;
+    label.textContent = "Commentator";
+    const position = document.createElement("span");
+    position.setAttribute("role", "status");
+    const navigation = document.createElement("div");
+    navigation.className = "sd-author-nav";
+    function stepButton(delta) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.title = delta < 0 ? "Previous commentator" : "Next commentator";
+      button.setAttribute("aria-label", button.title);
+      button.onclick = () => {
+        select.selectedIndex = (select.selectedIndex + delta + items.length) % items.length;
+        changeAuthor();
+      };
+      return button;
+    }
+    navigation.append(stepButton(-1), position, stepButton(1));
     for (const item of items) {
       const { author, authorName } = item.dataset;
       select.add(new Option((favorites.has(author) ? "★ " : "") + authorName, item.id));
     }
     function choose(item) {
       select.value = item.id;
+      position.textContent = `${select.selectedIndex + 1} of ${items.length}`;
+      position.setAttribute("aria-label", `${item.dataset.authorName}, ${position.textContent}`);
       selectedNote = { item, ref: passages.get(item) || studyCard.dataset.ref, passage: passages.has(item) };
       delete sdCommList.dataset.loaded;
     }
     choose(
       items.find((item) => item.id === focusId) || items.find((item) => item.dataset.author === author) || items[0],
     );
-    select.onchange = () => {
+    function changeAuthor() {
       choose(items[select.selectedIndex]);
       preferredAuthor = selectedNote.item.dataset.author;
       bm.put("author", preferredAuthor);
       sdBody.scrollTop = 0;
       pendingCommentary = showCommentary();
-    };
-    sdAuthorPills.append(select);
+    }
+    select.onchange = changeAuthor;
+    sdAuthorPills.append(label, select);
+    if (items.length > 1) sdAuthorPills.append(navigation);
     return items.length;
   }
 
