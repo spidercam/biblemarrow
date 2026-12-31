@@ -10,5 +10,10 @@
     "@biomejs/biome": "^2.6.12",
     "cf": "^1.4.0",
     "playwright": "1.66.1"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": ">=8.23.4"
+    }
   }
 }
