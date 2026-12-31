@@ -45,13 +45,13 @@ const groups = [
   "word law covenant promise command testimony",
   "words commands ways laws decrees statutes",
   "day night morning evening year time",
-  "seek find follow serve honor trust obey praise worship love fear",
+  "seek find follow serve trust obey praise worship",
   "give bring send take receive keep offer",
   "hear see know understand remember believe",
   "stand walk live remain dwell rest",
   "great mighty strong powerful glorious holy",
   "righteous faithful wise humble upright",
-  "wicked foolish proud evil sinful",
+  "wicked foolish proud sinful",
 ].map((group) => group.split(" "));
 
 function shuffle(items, seed) {

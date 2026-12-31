@@ -76,7 +76,9 @@ for lang in ["hebrew", "greek"]:
         if "Aramaic" in item.get("derivation", "") or "Chaldee" in item.get("derivation", ""):
             language = "Aramaic"
         dictionary[key] = [language, item.get("lemma", ""), item.get("translit") or item.get("xlit", ""),
-                           item.get("strongs_def", "").strip(), clean_kjv_def(item.get("kjv_def", "")), item.get("derivation", "")]
+                           item.get("strongs_def", "").replace("\ufffd", "").strip(),
+                           clean_kjv_def(item.get("kjv_def", "").replace("\ufffd", "")),
+                           item.get("derivation", "")]
 
 concordance = defaultdict(lambda: defaultdict(list))
 tokens = defaultdict(list)
@@ -107,7 +109,7 @@ for heb, grk, lang, form, translit, parsing, h, g, ref, gloss in rows():
     if not form or lang == "z":
         continue
     code = f"H{h}" if h else f"G{g}" if g else ""
-    tokens[address].append([grk if lang == "Greek" else heb, form, translit, clean(gloss), parsing, code])
+    tokens[address].append([grk if lang == "Greek" else heb, form, translit or "", clean(gloss), parsing or "", code])
     if code:
         refs = concordance[code[:1] + str(int(code[1:]) // 100)][code]
         if not refs or refs[-1] != label:

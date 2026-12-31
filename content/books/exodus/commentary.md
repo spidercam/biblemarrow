@@ -33500,7 +33500,7 @@ was twenty nine talents, and seven hundred and thirty shekels, after the shekel 
 (m) De Ponder. & pretiis. Vet. Num. c. 4, 5. (n) Of Scripture Weights and Measures, c. 4. p. 120, 121. (o) De Antiqu. Numis. l. 2. c. 18. (p) De locis Heb. fol. 90. A.
 
 ## 38:24 :: jfb
-twenty and nine talents, and seven hundred and thirty shekels--equivalent to Â£150,00 sterling.
+twenty and nine talents, and seven hundred and thirty shekels--equivalent to £150,00 sterling.
 
 ## 38:24 :: poole
 Every talent contained three thousand shekels. See Gen 23:15; Exo 30:13. It is not said that all this gold and following silver were used about the building of the tabernacle, for the people brought much more than enough, Exo 36:5. And these remains, it is probable, were put into the sacred treasury, to be used as occasion should require.
@@ -33761,7 +33761,7 @@ was an hundred talents, one thousand seven hundred and threescore fifteen shekel
 (q) Ut supra. (De Ponder & pretiis Vet. Num. c. 4, 5.) (r) Ut supra. (De Antiqu. Numis. l. 2. c. 18.) (s) Apud Scheuchzer. Physic. Sacr. vol. 2. p. 253.
 
 ## 38:25 :: jfb
-the silver of them that were numbered--603,550 men at half a shekel each would contribute 301,775 shekels; which at 2s. 4d. each, amounts to Â£35,207 sterling. It may seem difficult to imagine how the Israelites should be possessed of so much wealth in the desert; but it should be remembered that they were enriched first by the spoils of the Egyptians, and afterwards by those of the Amalekites. Besides, it is highly probable that during their sojourn they traded with the neighboring nations who bordered on the wilderness [HEWLETT].
+the silver of them that were numbered--603,550 men at half a shekel each would contribute 301,775 shekels; which at 2s. 4d. each, amounts to £35,207 sterling. It may seem difficult to imagine how the Israelites should be possessed of so much wealth in the desert; but it should be remembered that they were enriched first by the spoils of the Egyptians, and afterwards by those of the Amalekites. Besides, it is highly probable that during their sojourn they traded with the neighboring nations who bordered on the wilderness [HEWLETT].
 
 Next: Exodus Chapter 39
 

@@ -164,6 +164,9 @@ Our hope] So Christ is called, because the perfection of our life is hid with Ch
 ## 1:1 :: wesley
 Paul an apostle - Familiarity is to be set aside where the things of God are concerned. According to the commandment of God - The authoritative appointment of God the Father. Our Saviour - So styled in many other places likewise, as being the grand orderer of the whole scheme of our salvation. And Christ our hope - That is, the author, object, and ground, of all our hope.
 
+## 1:1 :: robertson
+According to the commandment (κατ' επιταγην). A late Koine word (Polybius, Diodorus), but a Pauline word also in N.T. This very idiom ("by way of command") in 1Co 7:6; 2Co 8:8; Ro 16:26; 1Ti 1:1; Tit 1:3. Paul means to say that he is an apostle under orders. Of God our Saviour (θεου σωτηρος ημων). Genitive case with επιταγην. In the LXX σωτηρ (old word from σωζω for agent in saving, applied to deities, princes, kings, etc.) occurs 20 times, all but two to God. The Romans called the emperor "Saviour God." In the N.T. the designation of God as Saviour is peculiar to Lu 1:47; Jude 1:25; 1Ti 1:3; 2:3; 4:10; Tit 1:3; 2:10; 3:4. In the other Epistles Paul uses it of Christ (Php 3:20; Eph 5:23) as in 2Ti 1:10. In 2Pe 1:1 we have "our God and Saviour Jesus Christ" as in Tit 2:13. Our hope (της ελπιδος ημων). Like Col 1:27. More than the author and object of hope, "its very substance and foundation" (Ellicott).
+
 ## 1:2 :: geneva
 (a) There is as much difference between mercy and grace, as is between the effect and the cause: for grace is that free good will of God, by which he chose us in Christ, and mercy is that free justification which follows it.
 
@@ -214,6 +217,9 @@ Grace, mercy, and peace] Not only grace and peace, as to others. When we pray fo
 
 ## 1:2 :: wesley
 Grace, mercy, peace - St. Paul wishes grace and peace in his epistles to the churches. To Timotheus he adds mercy, the most tender grace towards those who stand in need of it. The experience of this prepares a man to be a minister of the gospel.
+
+## 1:2 :: robertson
+True (γνησιω). Legitimate, not spurious. Old word from γινομα, but Pauline only in N.T. (Php 4:3; 2Co 8:8; Tit 1:4). In Php 2:20 the adverb γνησιως occurs and of Timothy again. Christ Jesus (Χριστου Ιησου). So twice already in verse 1 and as usual in the later Epistles (Col 1:1; Eph 1:1).
 
 ## 1:3 :: geneva
 (2) This whole epistle consists in admonitions, in which all the duties of a faithful pastor are plainly set out. And the first admonition is this, that no innovation is made either in the apostle's doctrine itself, or in the manner of teaching it.
@@ -275,6 +281,9 @@ Ver. 3. That they teach no other doctrine] Either for matter or manner, for subs
 
 ## 1:3 :: wesley
 Charge some to teach no other doctrine - Than I have taught. Let them put nothing in the place of it, add nothing to it.
+
+## 1:3 :: robertson
+As I exhorted (καθως παρεκαλεσα). There is an ellipse of the principal clause in verse 4 (so do I now not being in the Greek). To tarry (προσμεινα). First aorist active infinitive of προσμενω, old verb, attributed by Luke to Paul in Ac 13:43. That thou mightest charge (ινα παραγγειληις). Subfinal clause with ινα and the first aorist active subjunctive of παραγγελλω, old verb, to transmit a message along (παρα) from one to another. See 2Th 3:4, 6, 10. Lock considers this idiom here an elliptical imperative like Eph 4:29; 5:33. Certain men (τισιν). Dative case. Expressly vague (no names as in 1:20), though Paul doubtless has certain persons in Ephesus in mind. Not to teach a different doctrine (μη ετεροδιδασκαλειν). Earliest known use of this compound like κακοδιδασκαλειν of Clement of Rome. Only other N.T. example in 6:3. Eusebius has ετεροδιδασκαλος. Same idea in Ga 1:6; 2Co 11:4; Ro 16:17. Perhaps coined by Paul.
 
 ## 1:4 :: geneva
 (3) The doctrine is corrupted not only by false opinions, but also by vain and curious speculations: the declaration and utterance of which can help our faith in no way. (b) He makes note of one type of vain question.
@@ -344,6 +353,9 @@ Ver. 4. Endless genealogies] It is but laborious loss of time to search into tho
 
 ## 1:4 :: wesley
 Neither give heed - So as either to teach or regard them. To fables - Fabulous Jewish traditions. And endless genealogies - Nor those delivered in scripture, but the long intricate pedigrees whereby they strove to prove their descent from such or such a person. Which afford questions - Which lead only to useless and endless controversies.
+
+## 1:4 :: robertson
+To give heed (προσεχειν). With νουν understood. Old and common idiom in N.T. especially in Luke and Acts (Ac 8:10ff.). Not in Paul's earlier Epistles. 1Ti 3:8; 4:1, 13; Tit 1:14. To fables (μυθοις). Dative case of old word for speech, narrative, story, fiction, falsehood. In N.T. only 2Pe 1:16; 1Ti 1:4; 4:7; Tit 1:14; 2Ti 4:4. Genealogies (γενεαλογιαις). Dative of old word, in LXX, in N.T. only here and Tit 3:9. Endless (απεραντοις). Old verbal compound (from α privative and περαινω, to go through), in LXX, only here in N.T. Excellent examples there for old words used only in the Pastorals because of the subject matter, describing the Gnostic emphasis on aeons. Questionings (εκζητησεις). "Seekings out." Late and rare compound from εκζητεω (itself Koine word, Ro 3:11 from LXX and in papyri). Here only in N.T. Simplex ζητησις in Ac 15:2; 1Ti 6:4; Tit 3:9; 2Ti 2:23. A dispensation (οικονομιαν). Pauline word (1Co 9:17; Col 1:25; Eph 1:9; 3:9; 1Ti 1:4), Lu 16:2-4 only other N.T. examples. In faith (εν πιστε). Pauline use of πιστις.
 
 ## 1:5 :: geneva
 (4) The second admonition is, that the right use and practice of the doctrine must be joined with the doctrine. And that consists in pure charity, and a good conscience, and true faith. (c) Of the Law. (d) There is neither love without a good conscience, nor a good conscience without faith, nor faith without the word of God.
@@ -421,6 +433,9 @@ Ver. 5. Now the end of the commandment] Or, of the charge, to wit, of that charg
 ## 1:5 :: wesley
 Whereas the end of the commandment - of the whole Christian institution. Is love - And this was particularly the end of the commandment which Timotheus was to enforce at Ephesus, 1Tim 1:3,18. The foundation is faith; the end, love. But this can only subsist in an heart purified by faith, and is always attended with a good conscience.
 
+## 1:5 :: robertson
+The end (το τελος). See Ro 6:21; 10:4 for τελος (the good aimed at, reached, result, end). Love (αγαπη). Not "questionings." Ro 13:9. "Three conditions for the growth of love" (Parry): "Out of a pure heart" (εκ καθαρας καρδιας, O.T. conception), "and a good conscience" (κα συνειδησεως αγαθης, for which see Ro 2:25), "and faith unfeigned" (κα πιστεως ανυποκριτου, late compound verbal in 2Co 6:6; Ro 12:9).
+
 ## 1:6 :: geneva
 (5) That which he spoke before generally of vain and curious controversies, he applies to those who, pretending a zeal of the Law, dwelled upon outward things, and never made an end of babbling of foolish trifles.
 
@@ -453,6 +468,9 @@ Having turned aside unto vain jangling] Ignoble quarrels, ubi vincere inglorium 
 
 ## 1:6 :: wesley
 From which - Love and a good conscience. Some are turned aside - An affectation of high and extensive knowledge sets a man at the greatest distance from faith, and all sense of divine things. To vain jangling - And of all vanities, none are more vain than dry, empty disputes on the things of God.
+
+## 1:6 :: robertson
+Having swerved (αστοχησαντες). First aorist active participle of αστοχεω, compound Koine verb (Polybius, Plutarch) from αστοχος (α privative and στοχος, a mark), "having missed the mark." In N.T. only here, 6:21; 2Ti 2:18. With the ablative case ων (which). Have turned aside (εξετραπησαν). Second aorist passive indicative of εκτρεπω, old and common verb, to turn or twist out or aside. In medical sense in Heb 12:13. As metaphor in 1Ti 1:6; 6:20; 2Ti 4:4. Vain talking (ματαιολογιαν). Late word from ματαιολογος, only here in N.T., in the literary Koine.
 
 ## 1:7 :: geneva
 (6) There are none more unlearned, and more impudent in usurping the name of holiness, than foolish babblers, who reason fallaciously.
@@ -498,6 +516,9 @@ Nor whereof they affirm] And are therefore to be slighted. Galatinus (saith Mr S
 ## 1:7 :: wesley
 Understanding neither the very things they speak, nor the subject they speak of.
 
+## 1:7 :: robertson
+Teachers of the law (νομοδιδασκαλο). Compound only in N.T. (here, Lu 5:17; Ac 5:34) and ecclesiastical writers. Though they understand (νοουντες). Concessive participle of νοεω, old verb (Eph 3:4, 20). Neither what (μητε α). Relative α (which things). Nor whereof (μητε περ τινων). Here the interrogative τινων used in sense of relative ων. It may be regarded as the use of an indirect question for variety (Parry). They confidently affirm (διαβεβαιουντα). Present middle indicative of the common Koine compound, in N.T. only here and Tit 3:8.
+
 ## 1:8 :: geneva
 (7) The taking away of an objection: he does not condemn the Law, but requires the right use and practice of it.
 
@@ -538,6 +559,9 @@ Ver. 8. If a man use it lawfully] For discovery of sin, for manuduction to Chris
 
 ## 1:8 :: wesley
 We grant the whole Mosaic law is good, answers excellent purposes, if a man use it in a proper manner. Even the ceremonial is good, as it points to Christ; and the moral law is holy, just, and good, on its own nature; and of admirable use both to convince unbelievers, and to guide believers in all holiness.
+
+## 1:8 :: robertson
+If a man use it lawfully (εαν τις αυτω χρητα). Condition of third class with εαν and present middle subjunctive of χραομα with instrumental case.
 
 ## 1:9 :: geneva
 (8) He indeed escapes the curse of the Law, and therefore does not abhor it, who fleeing and avoiding those things which the Law condemns, gives himself with all his heart to observe it: and he does not make a vain babbling of outward and curious matters. (e) And such a one is he, whom the Lord has endued with true doctrine, and with the Holy Spirit. (f) To those who make an art, as it were, of sinning.
@@ -640,6 +664,9 @@ But for the lawless, &c.] Those masterless monsters, that send messages after Ch
 ## 1:9 :: wesley
 The law doth not lie against a righteous man - Doth not strike or condemn him. But against the lawless and disobedient - They who despise the authority of the lawgiver violate the first commandment, which is the foundation of the law, and the ground of all obedience. Against the ungodly and sinners - Who break the second commandment, worshipping idols, or not worshipping the true God. The unholy and profane - Who break the third commandment by taking his name in vain.
 
+## 1:9 :: robertson
+Is not made for (ου κειτα). The use of κειτα for τεθειτα (perfect passive of τιθημ) is a common enough idiom. See the same point about law in Ga 18-23; Ro 13:13. For "knowing this" (ειδως τουτο) see Eph 5:5. Unruly (ανυποτακτοις). Dative (like all these words) of the late verbal (α privative and υποτασσω). In N.T. only here, Tit 1:6, 10; Heb 2:8. Ungodly (ασεβεσ). See Ro 4:5; 5:6. Sinners (αμαρτωλοις). See Ro 3:7. Unholy (ανοσιοις). Common word (α privative and οσιος. In N.T. only here and 2Ti 3:2. Profane (βεβηλοις). Old word from βαινω, to go, and βηλος, threshold. See Heb 12:16. Murderers of fathers (πατρολωιαις). Late form for common Attic πατραλωιαις (from πατηρ, father, and αλοιαω, to smite) only here in N.T. Murderers of mothers (μητρολωιαις). Late form Attic μητραλωιαις. Only here in N.T. Manslayers (ανδραφονοις). Old compound (ανηρ, man, φονος, murder). Only here in N.T.
+
 ## 1:10 :: gill
 For whoremongers,.... Fornicators and adulterers, who were transgressors of the seventh command, Exodus 20:14 these God will judge, and such shall have their portion in the lake that burns with fire and brimstone:
 
@@ -713,6 +740,9 @@ And if there be any other thing] For the apostle took no delight to mention more
 ## 1:10 :: wesley
 Manstealers - The worst of all thieves, in comparison of whom, highwaymen and housebreakers are innocent. What then are most traders in negroes, procurers of servants for America, and all who list soldiers by lies, tricks, or enticements?
 
+## 1:10 :: robertson
+For abusers of themselves with men (αρσενοκοιταις). Late compound for sodomites. In N.T. only here and 1Co 6:9. Men-stealers (ανδραποδισταις). Old word from ανδραποδιζω (from ανηρ, man, πους, foot, to catch by the foot), to enslave. So enslavers, whether kidnappers (men-stealers) of free men or stealers of the slaves of other men. So slave-dealers. By the use of this word Paul deals a blow at the slave-trade (cf. Philemon). Liars (ψευσταις). Old word, see Ro 3:4. False swearers (επιορκοις). Old word (επι, ορκος, oath). Perjurers. Only here in N.T. For similar lists, see 1Co 5:11; 6:9f.; Ga 5:19f.; Ro 1:28f.; 13:13; Col 3:5; Eph 5:5; 2Ti 3:2f. The sound doctrine (τη υγιαινουση διδασκαλια). Dative case after αντικειτα, for which verb see Ga 5:17 for the conflict between the Spirit and the flesh. "The healthful (υγιαινω, old word for being well, as Lu 5:31; 3Jo 1:2, in figurative sense in N.T. only in the Pastorals) teaching." See Tit 1:9; 2Ti 4:3.
+
 ## 1:11 :: geneva
 (9) He contrasts fond and vain babbling with, not only the Law, but the Gospel also, which does not condemn, but greatly commends the wholesome doctrine contained in the commandments of God. And therefore he calls it a glorious Gospel, and the Gospel of the blessed God, the power of which these babblers did not know. (10) A reason why neither any other Gospel is to be taught than he has taught in the Church, neither after any other way, because there is no other Gospel besides that which God committed to him.
 
@@ -755,6 +785,9 @@ Ver. 11. Of the blessed God] Blessed in himself, and to be everlastingly blessed
 
 ## 1:11 :: wesley
 According to the glorious gospel - Which, far from "making void," does effectually "establish, the law."
+
+## 1:11 :: robertson
+Of the blessed God (του μακαριου θεου). Applied to God only here and 6:15, but in Tit 2:13 μακαριος occurs with ελπις (hope) of the "epiphany of our great God and Saviour Jesus Christ." Which was committed to my trust (ο επιστευθην εγω). "with which (ο accusative retained with first aorist passive verb επιστευθην) I was entrusted."
 
 ## 1:12 :: geneva
 (11) He maintains of necessity his apostleship against some that did find fault with his former life, debasing himself even to hell, to advance only Christ's only, with which he abolished all those his former doings. (g) Who gave me strength, not only when I had no will to do well, but also when I was wholly given to evil.
@@ -816,6 +849,9 @@ Ver. 12. Who hath enabled me] Christ sends none but whom he gifts. Asinos elegit
 
 ## 1:12 :: wesley
 I thank Christ, who hath enabled me, in that he accounted me faithful, having put me into the ministry - The meaning is, I thank him for putting me into the ministry, and enabling me to be faithful therein.
+
+## 1:12 :: robertson
+I thank (χαριν εχω). "I have gratitude to." Common phrase (Lu 17:9), not elsewhere in Paul. That enabled me (τω ενδυναμωσαντ με). First aorist active articular participle of ενδυναμοω. Late verb, but regular Pauline idiom (Ro 4:20; Php 4:13; Eph 6:10; 1Ti 1:12; 2Ti 4:17). Appointing me to his service (θεμενος εις διακονιαν). Second aorist middle participle. Pauline phrase and atmosphere (Ac 20:24; 1Co 3:5; 12:18, 28; 2Co 3:6; 4:1; Col 1:23; Eph. 3:7; 1Ti 4:6; 2Ti 4:5, 11).
 
 ## 1:13 :: geneva
 (h) These are the meritorious works which Paul brags of.
@@ -888,6 +924,9 @@ Ver. 13. Who was before a blasphemer] Chrysostom observes it of Paul, as his gre
 ## 1:13 :: wesley
 A blasphemer - Of Christ. A persecutor - Of his church. A reviler - Of his doctrine and people. But I obtained mercy - He does not say, because I was unconditionally elected; but because I did it in ignorance. Not that his ignorance took away his sin; but it left him capable of mercy; which he would hardly have been, had he acted thus contrary to his own conviction.
 
+## 1:13 :: robertson
+Before (το προτερον). Accusative of general reference of the articular comparative, "as to the former-time," formerly, as in Ga 4:13. Though I was (οντα). Concessive participle agreeing with με. Blasphemer (βλασφημον). Old word either from βλαξ (stupid) and φημη, speech, or from βλαπτω, to injure. Rare in N.T. but Paul uses βλασφημεω, to blaspheme in Ro 2:24. Persecutor (διωκτης). So far found only here. Probably made by Paul from διωκω, which he knew well enough (Ac 22:4, 7; 26:14f.; Ga 1:13, 23; Php 3:6; 2Ti 3:12). Injurious (υβριστην). Substantive, not adjective, "an insolent man." Old word from υβριζω, in N.T. only here and Ro 1:30. I obtained mercy (ελεηθην). First aorist passive indicative of ελεεω, old verb. See 2Co 4:1; Ro 11:30f. Ignorantly (αγνοων). Present active participle of αγνοεω, "not knowing." Old verb (Ro 2:4). In a blindness of heart. In unbelief (εν απιστια). See Ro 11:20, 25.
+
 ## 1:14 :: geneva
 (12) He proves this change by the effects, because he who was a profane man, has become a believer: and he that did most outrageously persecute Christ, burns now in love towards him.
 
@@ -936,6 +975,9 @@ Ver. 14. Was exceeding abundant] Hath abounded to flowing over, υπερεπλε
 
 ## 1:14 :: wesley
 And the grace - Whereby I obtained mercy. Was exceeding abundant with faith - Opposite to my preceding unbelief. And love - Opposite to my blasphemy, persecution, and oppression.
+
+## 1:14 :: robertson
+Abounded exceedingly (υπερεπλεονασεν). Aorist active indicative of the late and rare (So 5:19 and in Herond.) compound υπερπλεοναζω (here alone in N.T.), in later ecclesiastical writers. The simplex πλεοναζω Paul used in Ro 5:20; 6:1 and the kindred υπερεπερισσευσεν used also with η χαρις. Paul is fond of compounds with υπερ. For "faith in Christ Jesus" see Ga 3:26, for "faith and love in Christ Jesus" as here, see 2Ti 1:13.
 
 ## 1:15 :: geneva
 (13) He turns the reproach of the adversaries upon their own head, showing that this singular example of the goodness of God, contributes greatly to the benefit of the whole Church. (i) Worthy to be believed.
@@ -1020,6 +1062,9 @@ Of whom I am chief] Primus, quo nullus prior, as Gerson expounds it; Imo quo nul
 ## 1:15 :: wesley
 This is a faithful saying - A most solemn preface. And worthy of all acceptation - Well deserving to be accepted, received, embraced, with all the faculties of our whole soul. That Christ - Promised. Jesus - Exhibited. Came into the world to save sinners - All sinners, without exception.
 
+## 1:15 :: robertson
+Faithful is the saying (πιστος ο λογος). Five times in the Pastorals (1Ti 1:15; 3:1; 4:9; Tit 3:8; 2Ti 2:11). It will pay to note carefully πιστισ, πιστευω, πιστος. Same use of πιστος (trustworthy) applied to λογος in Tit 1:9; Re 21:5; 22:6. Here and probably in 2Ti 2:11 a definite saying seems to be referred to, possibly a quotation (οτ) of a current saying quite like the Johannine type of teaching. This very phrase (Christ coming into the world) occurs in Joh 9:37; 11:27; 16:28; 18:37. Paul, of course, had no access to the Johannine writings, but such "sayings" were current among the disciples. There is no formal quotation, but "the whole phrase implies a knowledge of Synoptic and Johannine language" (Lock) as in Lu 5:32; Joh 12:47. Acceptation (αποδοχης). Genitive case with αξιος (worthy of). Late word (Polybius, Diod., Jos.) in N.T. only here and 4:9. Chief (πρωτος). Not ην (I was), but ειμ (I am). "It is not easy to think of any one but St. Paul as penning these words" (White). In 1Co 15:9 he had called himself "the least of the apostles" (ελαχιστος των αποστολων). In Eph 3:8 he refers to himself as "the less than the least of all saints" (τω ελαχιστοτερω παντων αγιων). On occasion Paul would defend himself as on a par with the twelve apostles (Ga 2:6-10) and superior to the Judaizers (2Co 11:5f.; 12:11). It is not mock humility here, but sincere appreciation of the sins of his life (cf. Ro 7:24) as a persecutor of the church of God (Ga 1:13), of men and even women (Ac 22:4f.; 26:11). He had sad memories of those days.
+
 ## 1:16 :: burkitt
 Note here, That God is pleased some times to magnify his mercy in the conversion and salvation of the most notorious sinners, that so the greatest of sinners may take encouragement from thence to hope and trust in our Lord Jesus Christ for pardoning mercy; thus here, this great blasphemer and persecutor was received to mercy, for a pattern and example to all such sinners as should hereafter forsake their evil and wicked ways, and give up themselves sincerely to the obedience of the gospel; For this cause I obtained mercy. Such a conspicuous example of Christ's clemency and grace towards so great a sinner, whom he not only pardoned, but preferred to the dignity of an apostle, and sent forth to preach the gospel to the Gentiles, would be a strong motive to the Gentiles to receive the gospel with faith and obedience: there could be no reason for any of them to despair of mercy, when they saw such a pattern, such an illustrious instance of pardoning mercy before their eyes: In me first Jesus Christ showed forth all long-suffering, for a pattern to them which should hereafter believe on him.
 
@@ -1086,6 +1131,9 @@ For a pattern to them, &c.] Therefore the apostle was assured of remission in an
 
 ## 1:16 :: wesley
 For this cause God showed me mercy, that all his longsuffering might be shown, and that none might hereafter despair.
+
+## 1:16 :: robertson
+In me as chief (εν εμο πρωτω). Probably starts with the same sense of πρωτος as in verse 15 (rank), but turns to order (first in line). Paul becomes the "specimen" sinner as an encouragement to all who come after him. Might shew forth (ενδειξητα). First aorist middle subjunctive (purpose with ινα) of ενδεικνυμ, to point out, for which see Eph 2:7 (same form with ινα). Longsuffering (μακροθυμιαν). Common Pauline word (2Co 6:6). For an ensample (προς υποτυπωσιν). Late and rare word (in Galen, Sext. Emp., Diog. Laert., here only in N.T.) from late verb υποτυποω (in papyri) to outline. So substantive here is a sketch, rough outline. Paul is a sample of the kind of sinners that Jesus came to save. See υποδειγμα in 2Pe 2:6.
 
 ## 1:17 :: geneva
 (14) He breaks out into an exclamation, even because of the very zeal of his mind, because he cannot satisfy himself in amplifying the grace of God. (k) See Geneva "Joh 17:3"
@@ -1170,6 +1218,9 @@ The only wise God] The temple of Sophia in Constantinople is now the Turk’s ch
 ## 1:17 :: wesley
 The King of eternity - A phrase frequent with the Hebrews. How unspeakably sweet is the thought of eternity to believers!
 
+## 1:17 :: robertson
+This noble doxology is a burst of gratitude for God's grace to Paul. For other doxologies see Ga 1:5; Ro 11:36; 16:27; Php 4:20; Eph 3:21; 1Ti 6:16. White suggests that Paul may have often used this doxology in his prayers. Lock suggests "a Jewish liturgical formula" (a needless suggestion in view of Paul's wealth of doxologies seen above). For God's creative activity (King of the ages) see 1Co 10:11; Eph 2:7; 3:9, 11. Incorruptible (αφθαρτω). As an epithet of God also in Ro 1:23. Invisible (αορατω). Epithet of God in Col 1:15. The only God (μονω θεω). So Ro 16:27; Joh 5:44; 17:3. For ever and ever (εις τους αιωνας των αιωνων). "Unto the ages of ages." Cf. Eph 3:21 "of the age of the ages."
+
 ## 1:18 :: geneva
 (15) The conclusion of both the former fatherly admonitions, that is, that Timothy striving bravely against all stops, being called to the ministry according to many prophecies which went before of him, should both maintain the doctrine which he had received, and keep also a good conscience. (l) By the help of them.
 
@@ -1236,6 +1287,9 @@ Ver. 18. Son Timothy] This is Timothy’s task, whom the apostle fitly calleth s
 ## 1:18 :: wesley
 This charge I commit to thee - That thou mayest deliver it to the church. According to the prophecies concerning thee - Uttered when thou wast received as an evangelist, 1Tim 4:14; probably by many persons, 1Tim 6:12; that, being encouraged by them, thou mightest war the good warfare.
 
+## 1:18 :: robertson
+I commit (παρατιθεμα). Present middle indicative of old and common verb, to place beside (παρα) as food on table, in the middle to entrust (Lu 12:48) and used by Jesus as he was dying (Lu 23:46). Here it is a banking figure and repeated in 2Ti 2:2. According to the prophecies which went before on thee (κατα τας προαγουσας επ σε προφητειας). Intransitive use of προαγω, to go before. When Timothy first comes before us (Ac 16:2) "he was testified to" (εμαρτυρειτο) by the brethren. He began his ministry rich in hopes, prayers, predictions. That by them thou mayest war the good warfare (ινα στρατευη εν αυταις την καλην στρατειαν). Cognate accusative (στρατειαν, old word from στρατευω, in N.T. only here and 2Co 4:4) with στρατευη (second person singular middle present subjunctive of στρατευω, old verb chiefly in Paul in N.T., 1Co 9:7; 2Co 10:3). As if in defensive armour.
+
 ## 1:19 :: geneva
 (m) Wholesome and sound doctrine. (16) Whoever does not keep a good conscience, loses also by little and little, the gift of understanding. And this he proves by two most lamentable examples.
 
@@ -1297,6 +1351,9 @@ Ver. 19. Holding faith and a good conscience] A good conscience, saith one, is a
 ## 1:19 :: wesley
 Holding fast faith - Which is as a most precious liquor. And a good conscience - Which is as a clean glass. Which - Namely, a good conscience. Some having thrust away - It goes away unwillingly it always says, "Do not hurt me." And they who retain this do not make shipwreck of their faith. Indeed, none can make shipwreck of faith who never had it. These, therefore, were once true believers: yet they fell not only foully, but finally; for ships once wrecked cannot be afterwards saved.
 
+## 1:19 :: robertson
+Holding faith and a good conscience (εχων πιστιν κα αγαθην συνειδησιν). Possibly as a shield (Eph 6:16) or at any rate possessing (Ro 2:20) faith as trust and a good conscience. A leader expects them of his followers and must show them himself. Having thrust from them (απωσαμενο). First aorist indirect middle participle of απωθεω, to push away from one. Old verb (see Ro 11:1f.). Made shipwreck (εναυαγησαν). First aorist active indicative of ναυαγεω, old verb from ναυαγος (shipwrecked, ναυς, ship, αγνυμ, to break), to break a ship to pieces. In N.T. only here and 2Co 11:25. Concerning the faith (περ την πιστιν). Rather, "concerning their faith" (the article here used as a possessive pronoun, a common Greek idiom).
+
 ## 1:20 :: geneva
 (17) Those who fall from God, and his religion, are not to be endured in the Church, but rather ought to be excommunicated. (n) Cast out of the Church, and so delivered them to Satan. (o) That by their pain they might learn how serious it is to blaspheme.
 
@@ -1357,6 +1414,9 @@ Not to blaspheme] That is, not to hold erroneously, and to live scandalously, to
 
 ## 1:20 :: wesley
 Whom - Though absent. I have delivered to Satan, that they may learn not to blaspheme - That by what they suffer they may be in some measure restrained, if they will not repent.
+
+## 1:20 :: robertson
+Hymenaeus (Hυμεναιος). The same heretic reappears in 2Ti 2:17. He and Alexander are the chief "wreckers" of faith in Ephesus. Alexander (Αλεξανδρος). Probably the same as the one in 2Ti 4:14, but not the Jew of that name in Ac 19:33, unless he had become a Christian since then. I delivered unto Satan (παρεδωκα τω Σατανα). See this very idiom (παραδουνα τω Σατανα) in 1Co 5:5. It is a severe discipline of apostolic authority, apparently exclusion and more than mere abandonment (1Th 2:18; 1Co 5:11; 2Co 2:11), though it is an obscure matter. That they might be taught not to blaspheme (ινα παιδευθωσιν μη βλασφημειν). Purpose clause with ινα and first aorist passive subjunctive of παιδευω. For this use of this common late verb, see 1Co 11:32; 2Co 6:9.
 
 ## 2:1 :: calvin
 CHAPTER 2 1 Timothy 2:1-4 1. I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; 1. Adbortor igitur, ut ante omnia fiant deprecationes, obsecrationes, interpellationes, gratiarum actiones pro omnibus hominibus, 2. For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty. 2. Pro regibus et omnibus in eminentia constitutis, ut placidam et quietam vitam degamus cum omni pietate et honestate. 3. For this is good and acceptable in the sight of God our Saviour; 3. Hoc enim bonum et acceptum coram Salvatore nostro Deo, 4. Who will have all men to be saved, and to come unto the knowledge of the truth. 4. Qui omnes homines vult salvos fieri, et ad agnitionem veritatis venire. 1 I exhort therefore. These exercises of godliness maintain and even strengthen us in the sincere worship and fear of God, and cherish the good conscience of which he had spoken. Not inappropriately does he make use of the word therefore, to denote an inference; for those exhortations depend on the preceding commandment. That, above all, prayers be made. First, he speaks of public prayers, which he enjoins to be offered, not only for believers, but for all mankind. Some might reason thus with themselves: “Why should we be anxious about the salvation of unbelievers, with whom we have no connection? Is it not enough, if we, who are brethren, pray mutually for our brethren, and recommend to God the whole of his Church? for we have nothing to do with strangers.” This perverse view Paul meets, and enjoins the Ephesians to include in their prayers all men, and not to limit them to the body of the Church. What is the difference between three out of the four kinds which Paul enumerates, I own that I do not thoroughly understand. The view given by Augustine, who twists Paul’s words so as to denote ceremonial observances customary at that time, is quite childish. A simpler exposition is given by those who think that “requests” are when we ask to be delivered from what is evil; “prayers,” when we desire to obtain something profitable; and “supplications,” when we deplore before God injuries which we have endured. Yet for my own part, I do not draw the difference so ingeniously; or, at least, I prefer another way of distinguishing them. Προσευχαὶ is the Greek word for every kind of prayer; and δεήσεις denotes those forms of petitions in which something definite is asked. In this way the two words agree with each other, as genus and species. ᾿Εντεύξεις is the word commonly used by Paul to signify those prayers which we offer for one another. The word used for it in the Latin Translation is “intercessiones,” intercessions. Yet Plato, in his second dialogue, styled Alcibiades, uses it in a different sense, to moan a definite petition offered by a person for himself; and in the very inscription of the book, and in many passages, he shows plainly, as I have said, that προσευχὴ is a general term. But not to dwell longer than is proper on a matter that is not essential, Paul, in my own opinion, simply enjoins that, whenever public prayers are offered, petitions and supplications should be made for all men, even for those who at present are not at all related to us. And yet this heaping up of words is not superfluous; but Paul appears to me purposely to join together three terms for the same purpose, in order to recommend more warmly, and urge more strongly, earnest and constant prayer. We know now sluggish we are in this religious duty;
@@ -1448,6 +1508,9 @@ For all men] i.e. For all sorts of men, as the word "all" is used Luke 11:42.
 ## 2:1 :: wesley
 I exhort therefore - Seeing God is so gracious. In this chapter he gives directions, With regard to public prayers With regard to doctrine. Supplication is here the imploring help in time of need: prayer is any kind of offering up our desires to God. But true prayer is the vehemency of holy zeal, the ardour of divine love, arising from a calm, undisturbed soul, moved upon by the Spirit of God. Intercession is prayer for others. We may likewise give thanks for all men, in the full sense of the word, for that God "willeth all men to be saved," and Christ is the Mediator of all.
 
+## 2:1 :: robertson
+First of all (πρωτον παντων). Take with παρακαλω. My first request (first in importance). Intercessions (εντευξεις). Late word (Polybius, Plutarch, etc.), only here in N.T. and 4:5, though the verb εντυγχανω in Ro 8:27, 34; 11:2, 25. The other three words for prayer are common (Php 4:6). For all men (υπερ παντων ανθρωπων). The scope of prayer is universal including all kinds of sinners (and saints).
+
 ## 2:2 :: geneva
 (2) An argument taken of the end: that is, because magistrates are appointed to this end, that men might peaceably and quietly live in all godliness and honesty: and therefore we must commend them especially to God, that they may faithfully execute so necessary an office. (a) This word includes every type of duty, which is to be used by men in all their affairs.
 
@@ -1510,6 +1573,9 @@ In all godliness and honesty] And not come to eat the bread of our souls with th
 ## 2:2 :: wesley
 For all that are in authority - Seeing even the lowest country magistrates frequently do much good or much harm. God supports the power of magistracy for the sake of his own people, when, in the present state of men, it could not otherwise be kept up in any nation whatever. Godliness - Inward religion; the true worship of God. Honesty - A comprehensive word taking in the whole duty we owe to our neighbour.
 
+## 2:2 :: robertson
+For kings (υπερ βασιλεων). And this included Nero who had already set fire to Rome and laid it on the Christians whom he was also persecuting. And all them that are in high place (κα παντων των εν υπεροχη οντων). Hυπεροχη is old word (from υπεροχος and this from υπερ and εχω), but in N.T. only here and 1Co 2:1. That we may lead (ινα διαγωμεν). Purpose clause with present active subjunctive of διαγω, an old and common verb, but in N.T. only here and Tit 3:3. Tranquil (ηρεμον). Late adjective from the old adverb ηρεμα (stilly, quietly). Here only in N.T. Quiet (ησυχιον). Old adjective, once in LXX (Isa 66:2), in N.T. only here and 1Pe 3:4. Life (βιον). Old word for course of life (not ζωη). So Lu 8:14. Gravity (σεμνοτητ). Old word from σεμνος (Php 4:8), in N.T. only here, 3:4; Tit 2:7.
+
 ## 2:3 :: geneva
 (3) Another argument, why churches or congregations ought to pray for all men, without any difference of nation, type, age, or order: that is, because the Lord by calling of all types, indeed sometimes those that are the greatest enemies to the Gospel, will have his Church gathered together after this manner, and therefore prayer is to be made for all.
 
@@ -1544,6 +1610,9 @@ Ver. 3. For this is good, &c.] viz. This praying for all men. And should we not 
 
 ## 2:3 :: wesley
 For this - That we pray for all men. Do you ask, "Why are not more converted?" We do not pray enough. Is acceptable in the sight of God our Saviour - Who has actually saved us that believe, and willeth all men to be saved. It is strange that any whom he has actually saved should doubt the universality of his grace!
+
+## 2:3 :: robertson
+Acceptable (αποδεκτον). Late verbal adjective from αποδεχομα. In inscriptions and papyri. In N.T. only here and 5:4.
 
 ## 2:4 :: gill
 Who will have all men to be saved,.... The salvation which God wills that all men should enjoy, is not a mere possibility of salvation, or a mere putting them into a salvable state; or an offer of salvation to them; or a proposal of sufficient means of it to all in his word; but a real, certain, and actual salvation, which he has determined they shall have; and is sure from his own appointment, from the provision of Christ as a Saviour for them, from the covenant of grace, in which everything is secured necessary for it, and from the mission of Christ to effect it, and from its being effected by him: wherefore the will of God, that all men should be saved, is not a conditional will, or what depends on the will of man, or on anything to be performed by him, for then none might be saved; and if any should, it would be of him that willeth, contrary to the express words of Scripture; but it is an absolute and unconditional will respecting their salvation, and which infallibly secures it: nor is it such a will as is distinguishable into antecedent and consequent; with the former of which it is said, God wills the salvation of all men, as they are his creatures, and the work of his hands; and with the latter he wills, or not wills it, according to their future conduct and behaviour; but the will of God concerning man's salvation is entirely one, invariable, unalterable, and unchangeable: nor is it merely his will of approbation or complacency, which expresses only what would be grateful and well pleasing, should it be, and which is not always fulfilled; but it is his ordaining, purposing, and determining will, which is never resisted, so as to be frustrated, but is always accomplished: the will of God, the sovereign and unfrustrable will of God, has the governing sway and influence in the salvation of men; it rises from it, and is according to it; and all who are saved God wills they should be saved; nor are any saved, but whom he wills they should be saved: hence by all men, whom God would have saved, cannot be meant every individual of mankind, since it is not his will that all men, in this large sense, should be saved, unless there are two contrary wills in God; for there are some who were before ordained by him unto condemnation, and are vessels of wrath fitted for destruction; and it is his will concerning some, that they should believe a lie, that they all might be damned; nor is it fact that all are saved, as they would be, if it was his will they should; for who hath resisted his will? but there is a world of ungodly men that will be condemned, and who will go into everlasting punishment: rather therefore all sorts of men, agreeably to the use of the phrase in 1 Timothy 2:1 are here intended, kings and peasants, rich and poor, bond and free, male and female, young and old, greater and lesser sinners; and therefore all are to be prayed for, even all sorts of men, because God will have all men, or all sorts of men, saved; and particularly the Gentiles may be designed, who are sometimes called the world, the whole world, and every creature; whom God would have saved, as well as the Jews, and therefore Heathens, and Heathen magistrates, were to be prayed for as well as Jewish ones. Moreover, the same persons God would have saved, he would have also
@@ -1607,6 +1676,9 @@ And to come to the knowledge] The only way to salvation. Pray therefore that the
 
 ## 2:4 :: wesley
 Who willeth seriously all men - Not a part only, much less the smallest part. To be saved - Eternally. This is treated of, 1Ti 2:5,6. And, in order thereto, to come - They are not compelled. To the knowledge of the truth - Which brings salvation. This is treated of, 1Ti 2:6,7.
+
+## 2:4 :: robertson
+Willeth (θελε). God's wish and will in so far as he can influence men. That all men should be saved (παντας ανθρωπους σωθηνα). First aorist passive infinitive of σωζω with accusative of general reference. See 1Co 10:33; 2Co 5:18f. To the knowledge (εις επιγνωσιν). "The full knowledge" as in Col 1:6; Eph 4:13 (ten times in Paul). See 2Ti 3:7 for the whole phrase "full knowledge of the truth" (αληθεια 14 times in the Pastorals). Paul is anxious as in Colossians and Ephesians that the Gnostics may not lead the people astray. They need the full intellectual apprehension of Christianity.
 
 ## 2:5 :: geneva
 {4} God should not otherwise be manifested to be the only God of all men, unless he should show his goodness in saving all types of men. Neither should Christ be seen to be the only mediator between God and all types of men, by having taken upon him that nature of man which is common to all men, unless he had satisfied for all types of men, and made intercession for all. (b) Christ Jesus who was made man.
@@ -1672,6 +1744,9 @@ One Mediator] Not of redemption only (as the Papists grant), but of intercession
 ## 2:5 :: wesley
 For - The fourth verse is proved by the fifth; the first, by the fourth. There is one God - And they who have not him, through the one Mediator, have no God. One mediator also - We could not rejoice that there is a God, were there not a mediator also; one who stands between God and men, to reconcile man to God, and to transact the whole affair of our salvation. This excludes all other mediators, as saints and angels, whom the Papists set up and idolatrously worship as such: just as the heathens of old set up many mediators, to pacify their superior gods. The man - Therefore all men are to apply to this mediator, "who gave himself for all."
 
+## 2:5 :: robertson
+One God (εις θεος). Regular Pauline argument for a universal gospel (Ga 3:20; Ro 3:30; Eph 4:6). One mediator (εις μεσιτης). Late word (Polybius, Philo) from μεσος (middle), a middle man. In N.T. only here, Ga 3:20; Heb 8:6; 9:15; 12:24. Between God and men (θεου κα ανθρωπων). Ablative case (though objective genitive may explain it) after μεσιτης (notion of separation) as in Ro 10:12; Heb 5:14. Himself man (ανθρωπος). No "himself" (αυτος) in the Greek.
+
 ## 2:6 :: geneva
 (5) A confirmation, because even to the Gentiles is the secret of salvation now revealed and made manifest, the apostle himself being appointed for this office, which he faithfully and sincerely executes.
 
@@ -1715,6 +1790,9 @@ Ver. 6. A ransom] Gr. αντιλυτρον, a counterprice; such as we could nev
 
 ## 2:6 :: wesley
 Who gave himself a ransom for all - Such a ransom, the word signifies, wherein a like or equal is given; as an eye for an eye, or life for life: and this ransom, from the dignity of the person redeeming, was more than equivalent to all mankind. To be testified of in due season - Literally, in his own seasons; those chosen by his own wisdom.
+
+## 2:6 :: robertson
+A ransom for all (αντιλυτρον υπερ παντων). "A reminiscence of the Lord's own saying" (Lock) in Mt 20:28 (Mr 10:45) where we have λυτρον αντ πολλων. In the papyri υπερ is the ordinary preposition for the notion of substitution where benefit is involved as in this passage. Αντ has more the idea of exchange and αντιλυτρον υπερ combines both ideas. Λυτρον is the common word for ransom for a slave or a prisoner. Paul may have coined αντιλυτρον with the saying of Christ in mind (only one MS. of Ps 48:9 and Orph. Litt. 588). See Ga 1:4 "who gave himself for our sins." The testimony (το μαρτυριον). Either the nominative absolute or the accusative absolute in apposition to the preceding clause like το αδυνατον in Ro 8:3. In its own times (καιροις ιδιοις). Locative case as in 6:15; Tit 1:3. See Ga 6:9 for "due season." There is no predicate or participle here, "the testimony in its due seasons" (plural).
 
 ## 2:7 :: geneva
 (c) Faithfully and sincerely: and by faith he means wholesome and sound doctrine, and by truth, an upright and sincere handling of it.
@@ -1777,6 +1855,9 @@ Instead of ενπιστει, in faith, the Cod. Alexand. has εν πνευματ
 7 Whereunto I am ordained a preacher, and an apostle, (I speak the truth in Christ, and lie not;) a teacher of the Gentiles in faith and verity.
 
 Ver. 7. A teacher of the Gentiles] His Epistles therefore should be highly prized by us Gentiles, and diligently studied. St Peter admires them, 2 Peter 3:15, and commends them to the Church’s reading. And because there are some things in them hard to be understood, and easy to be wrested from their right meaning, 2 Peter 3:16, it was therefore grave advice that one gives young Christians, that they should begin at the latter end of St Paul’s Epistles, which treateth of points of practice. Since a corrupt life can never have a sound judgment.
+
+## 2:7 :: robertson
+For which (εις ο). The testimony of Jesus in his self-surrender (verse 6). See εις ο in 2Ti 1:11. I was appointed (ετεθην εγω). First aorist passive indicative of τιθημ. Preacher and apostle (κηρυξ κα αποστολος). In 2Ti 1:10 Paul adds διδασκαλος (herald, apostle, teacher) as he does here with emphasis. In Col 1:23f. he has διακονος (minister). He frequently uses κηρυσσω of himself (1Co 1:23; 9:27; Ga 2:2; Ro 10:8f.). I speak the truth, I lie not (αληθειαν λεγω, ου ψευδομα). A Pauline touch (Ro 9:1). Cf. Ga 1:20; 2Co 11:31. Here alone he calls himself "a teacher of the Gentiles," elsewhere apostle (Ro 11:13), minister (Ro 15:16), prisoner (Eph 3:1).
 
 ## 2:8 :: geneva
 (6) He has spoken of the persons for whom we must pray: and now he teaches that the difference of places is taken away: for in times past, only one nation, and in one certain place, came together to public service. But now churches or congregations are gathered together everywhere, (orderly and decently), and men come together to serve God publicly with common prayer. Neither must we strive for the nation, or for the purification of the body, or for the place, but for the mind, to have it clear from all offence, and full of sure trust and confidence. (d) He talks of the sign for the thing itself, the lifting up of hands for the calling upon God. (e) Without the griefs and offences of the mind, which hinder us from calling upon God with a good conscience. (f) Doubting, which is against faith; Jas 1:6.
@@ -1859,6 +1940,9 @@ Or doubting] Hebrews 11:6; James 1:6; without disceptation or reasoning with car
 
 ## 2:8 :: wesley
 I will - A word strongly expressing his apostolical authority. Therefore - This particle connects the eighth with the first verse. That men pray in every place - Public and private. Wherever men are, there prayer should be. Lifting up holy hands - Pure from all known sin. Without wrath - In any kind, against any creature. And every temper or motion of our soul that is not according to love is wrath. And doubting - Which is contrary to faith. And wrath, or unholy actions, or want of faith in him we call upon, are the three grand hinderances of God's hearing our petitions. Christianity consists of faith and love, embracing truth and grace: therefore the sum of our wishes should be, to pray, and live, and die, without any wrath or doubt.
+
+## 2:8 :: robertson
+I desire (βουλομα). So Php 1:12. The men (τους ανδρας). Accusative of general reference with the infinitive προσευχεσθα. The men in contrast to "women" (γυναικας) in 9. It is public worship, of course, and "in every place" (εν παντ τοπω) for public worship. Many modern Christians feel that there were special conditions in Ephesus as in Corinth which called for strict regulations on the women that do not always apply now. Lifting up holy hands (επαιροντας οσιους χειρας). Standing to pray. Note also οσιους used as feminine (so in Plato) with χειρας instead of οσιας. The point here is that only men should lead in public prayer who can lift up "clean hands" (morally and spiritually clean). See Lu 24:50. Adverb οσιως in 1Th 2:10 and οσιοτης in Eph 4:24. Without wrath and disputing (χωρις οργης κα διαλογισμου). See Php 2:14.
 
 ## 2:9 :: geneva
 (7) Thirdly, he appoints women to learn in the public assemblies with silence and modesty, being dressed pleasantly, without any overindulgence or excess in their clothing.
@@ -1986,6 +2070,9 @@ Or costly array] Which yet great ones may wear; but they may not buy it with ext
 ## 2:9 :: wesley
 With sobriety - Which, in St. Paul's sense, is the virtue which governs our whole life according to true wisdom. Not with curled hair, not with gold - Worn by way of ornament. Not with pearls - Jewels of any kind: a part is put for the whole. Not with costly raiment - These four are expressly forbidden by name to all women (here is no exception) professing godliness, and no art of man can reconcile with the Christian profession the wilful violation of an express command.
 
+## 2:9 :: robertson
+In like manner that women (οσαυτως γυναικας). Βουλομα must be repeated from verse 8, involved in οσαυτως (old adverb, as in Ro 8:26). Parry insists that προσευχομενας (when they pray) must be supplied also. Grammatically that is possible (Lock), but it is hardly consonant with verses 11-15 (White). Adorn themselves (κοσμειν εαυτας). Present active infinitive after βουλομα understood. Old word from κοσμος (arrangement, ornament, order, world). See Lu 21:5; Tit 2:10. See 1Co 11:5ff. for Paul's discussion of women's dress in public worship. In modest apparel (εν καταστολη κοσμιω). Καταστολη is a late word (a letting down, καταστελλω, of demeanour or dress, arrangement of dress). Only here in N.T. Κοσμιος is old adjective from κοσμος and means well-arranged, becoming. W. H. have adverb in margin (κοσμιως). With shamefastness (μετα αιδους). Old word for shame, reverence, in N.T. only here and Heb 12:28. Sobriety (σωφροσυνης). Old word, in N.T. only here, verse 15, and Ac 26:15 (Paul also). Not with braided hair (μη εν πλεγμασιν). Old word from πλεκω, to plait, to braid, for nets, baskets, here only in N.T. Cf. 1Pe 3:1 (εμπλοκης). And gold (εν χρυσιω). Locative case with εν repeated. Some MSS. read χρυσω. Both used for gold ornaments. Or pearls (η μαργαριταις). See Mt 7:6 for this word. Or costly raiment (η ιματισμω πολυτελε). Hιματισμος a common Koine word from ιματιζω, to clothe. Πολυτελης, old word from πολυς and τελος (great price). See Mr 14:3.
+
 ## 2:10 :: gill
 But (which becometh women professing god likeness),.... By which is meant not any particular grace, was it, the fear of God might be designed, and so the Syriac version renders it; nor the whole of internal religion only; nor the form of godliness, or the whole scheme of Gospel truth, which is according to godliness; nor only outward holiness of life and conversation; but the whole of all this, all religion, internal and external, the whole of godliness, both in a doctrinal and in a practical way. All this, these women the apostle gives directions unto, had made a profession of, and had been baptized upon it, and received members of churches; and as yet held their profession: and such persons, it best became them not so much to adorn themselves with any outward adornings, as
 
@@ -2009,6 +2096,9 @@ Verse 10. But (which becometh, c.] That is: Good works are the only ornaments wi
 10 But (which becometh women professing godliness) with good works.
 
 Ver. 10. But which becometh] Our common conversation should be as becometh the gospel of Christ, πολιτευεσθε, Philippians 1:27. And it is a sure sign of a base mind, to think that one can make himself great with anything that is less than himself; or that he can win more credit by his garments than by his graces. The worst apparel, saith one, is nature’s garment; the best, but folly’s garnish.
+
+## 2:10 :: robertson
+Becometh (πρεπε). Old word for seemly. Paul wishes women to wear "becoming" clothes, but θεοσεβειαν (godliness, from θεοσεβης, Joh 9:31, θεοσ, σεβομα, worship) is part of the "style" desired. Only here in N.T. Good dress and good works combined.
 
 ## 2:11 :: burkitt
 Still our apostle is directing Timothy how persons should and ought to manage themselves in the public assemblies, and particularly how women ought to behave themselves at the time and in the place of worship. Let, says he, the women in your assemblies, learn in silence, with all subjection to the better sex; for I suffer not a woman to teach publicly, and to usurp authority over the man, to whom God has given authority over her; but rather according to her duty, let her learn in silence. Here note, 1. That it is only women's public teaching that is here forbidden; not their private teaching their children, or servants, or the younger women, or even their husbands themselves upon a fit occasion. Acts 18:26, we find Priscilla privately instructing Apollos. Note, 2. That none ought to teach but who have authority; and teaching is exercising that authority. A woman therefore teaching publicly, doth usurp an authority not due unto her. Note, 3. There were some women in the Jewish church endowed with extraordinary gifts of the Spirit, and particularly with the gift of prophesying, who did teach publicly; as Miriam, Deborah, Huldah, and Anna. And it is probable, that the speaking of these extraordinary women encouraged others to do the like, whom the apostle here directs his speech against. I suffer not a woman to teach, nor to usurp authority &c.
@@ -2038,6 +2128,9 @@ Verse 11. Let the woman learn in silence] This is generally supposed to be a pro
 11 Let the woman learn in silence with all subjection.
 
 Ver. 11. Let the woman learn] Not to teach, to wit, in the public assemblies, be she never so learned or godly. {See Trapp on "Romans 16:1"}
+
+## 2:11 :: robertson
+In quietness (εν ησυχια). Old word from ησυχιος. In N.T. only here, Ac 22:2; 2Th 3:12. In all subjection (εν παση υποταγη). Late word (Dion. Hal., papyri), in N.T. only here, 2Co 9:13; Ga 2:5. See 1Co 14:33-35.
 
 ## 2:12 :: geneva
 (8) The first argument, why it is not lawful for women to teach in the congregation, because by this means they would be placed above men, for they would be their masters: and this is against God's ordinance.
@@ -2079,6 +2172,9 @@ But to be in silence] Video, taceo, I see and say nothing, was Queen Elizabeth�
 ## 2:12 :: wesley
 To usurp authority over the man - By public teaching.
 
+## 2:12 :: robertson
+I permit not (ουκ επιτρεπω). Old word επιτρεπω, to permit, to allow (1Co 16:7). Paul speaks authoritatively. To teach (διδασκειν). In the public meeting clearly. And yet all modern Christians allow women to teach Sunday school classes. One feels somehow that something is not expressed here to make it all clear. Nor to have dominion over a man (ουδε αυθεντειν ανδρος). The word αυθεντεω is now cleared up by Kretschmer (Glotta, 1912, pp. 289ff.) and by Moulton and Milligan's Vocabulary. See also Nageli, Der Wortschatz des Apostels Paulus and Deissmann, Light, etc., pp. 88f. Αυτοδικεω was the literary word for playing the master while αυθεντεω was the vernacular term. It comes from αυτ-εντες, a self-doer, a master, autocrat. It occurs in the papyri (substantive αυθεντης, master, verb αυθεντεω, to domineer, adjective αυθεντικος, authoritative, "authentic"). Modern Greek has αφεντες = Effendi = "Mr."
+
 ## 2:13 :: geneva
 (9) He proves this ordinance of God, by which the woman is subject to man, first because God made the woman after man, for man's sake.
 
@@ -2113,6 +2209,9 @@ Then Eve] For Adam’s use and help, therefore she must not take upon her. Howbe
 
 ## 2:13 :: wesley
 First - So that woman was originally the inferior.
+
+## 2:13 :: robertson
+Was first formed (πρωτος επλασθη). Note πρωτος, not πρωτον, first before Eve. First aorist passive indicative of πλασσω, old verb, in N.T. only here and Ro 9:20 (cf. Ge 2:7f.).
 
 ## 2:14 :: geneva
 (10) Then, because after sin, God gave the woman this punishment, because the man was deceived by her. (g) Adam was deceived, but through his wife's means, and therefore she is worthily for this reason subject to her husband, and ought to be.
@@ -2161,6 +2260,9 @@ Being deceived, was in the transgression] Uxor mea tota in fermento est, said he
 
 ## 2:14 :: wesley
 And Adam was not deceived - The serpent deceived Eve: Eve did not deceive Adam, but persuaded him. "Thou hast hearkened unto the voice of thy wife," Gen 3:17. The preceding verse showed why a woman should not "usurp authority over the man." this shows why she ought not "to teach." She is more easily deceived, and more easily deceives. The woman being deceived transgressed - "The serpent deceived" her, Gen 3:13, and she transgressed.
+
+## 2:14 :: robertson
+Being beguiled (εξαπατηθεισα). First aorist passive participle of εξαπατεω, old compound verb, in N.T. only by Paul (2Th 2:3; 1Co 3:18; 2Co 11:3; Ro 7:11; 16:18; 1Ti 2:14). Not certain that εξ- here means "completely deceived" in contrast to simplex (ουκ ηπατηθη) used of Adam, though possible. Hath fallen (γεγονεν). Second perfect indicative active, permanent state. See 1Co 11:7.
 
 ## 2:15 :: geneva
 (11) He adds a comfort by the way, that their subjection does not hinder women from being saved as well as men, if they behave themselves in those duties of marriage in a holy and modest manner, with faith and charity.
@@ -2263,6 +2365,9 @@ Ver. 15. Saved in childbearing] δια for εν, ut Romans 11:28. Not by it, as 
 ## 2:15 :: wesley
 Yet she - That is, women in general, who were all involved with Eve in the sentence pronounced, Gen 3:16. Shall be saved in childbearing - Carried safe through the pain and danger which that sentence entails upon them for the transgression; yea, and finally saved, if they continue in loving faith and holy wisdom.
 
+## 2:15 :: robertson
+Through the child-bearing (δια της τεκνογονιας). Late and rare word (in Aristotle). Here alone in N.T. From τεκνογονος and this from τεκνον and root γενω. This translation makes it refer to the birth of the Saviour as glorifying womanhood. That is true, but it is not clear that Paul does not have mostly in mind that child-bearing, not public teaching, is the peculiar function of woman with a glory and dignity all its own. "She will be saved" (σωθησετα) in this function, not by means of it. If they continue (εαν μεινωσιν). Condition of third class, εαν with first aorist active subjunctive of μενω, to continue. Note change to plural from the singular (σωθησετα).
+
 ## 3:1 :: calvin
 CHAPTER 3 1 Timothy 3:1-7 1. This is a true saying, If a man desire the office of a bishop, he desireth a good work. 1. Certus sermo, si quis episcopatum appetit, praeclarum opus desiderat. 2. A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach; 2. Oportet ergo Episcopum irreprehensibilem esse, unius uxoris maritum, sobrium, temperantem, compositum, (vel, honestum,) hospitalem, aptum ad docendum. 3. Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous; 3. Non vinolentum, (vel, ferocem,) non percussorem, non turpiter lucri cupidum, sed aequum, alienum a pugnis, alienum ab avaritia. 4. One that ruleth well his own house, having his children in subjection with all gravity; 4. Qui domui suae bene praesit, qui filios habeat in subjectione, cum omni reverentia. 5. (For if a man know not how to rule his own house, how shall he take care of the church of God?) 5. Quodsi quis propriae domui praeesse non novit, ecclesiam Dei quomodo curabit? 6. Not a novice, lest being lifted up with pride he fall into the condemnation of the devil. 6. Non novicium, ne inflatus in condemnationem incidat diaboli. 7. Moreover he must have a good report of them which are without; lest he fall into reproach and the snare of the devil. 7. Oportet autem illum et bonum testimonium habere ab extraneis, ne in probum incidat et laqueum diaboli. 1 It is a true saying Chrysostom thinks, that this is the conclusion of the preceding doctrine. But I do not approve of the opinion; for Paul commonly makes use of this form of expression as a prelude to what he is about to introduce, Besides, in the former discourse there was no need of so strong an affirmation; but what he is now about to say, is somewhat more weighty. Let these words, therefore, be received as a preface intended to point out the importance of the subject; for Paul now begins a new discourse about ordaining pastors, and appointing the government of the Church. If any one desireth the office of a bishop Having forbidden women to teach, he now takes occasion to speak of the office of a bishop. First, that it may be more clearly seen that it was not without reason that he refused to allow women to undertake so arduous a work; secondly, that it might not be thought that, by excluding women only, he admitted all men indiscriminately; and, thirdly, because it was highly proper that Timothy and others should be reminded what conscientious watchfulness ought to be used in the election of bishops. Thus the context, in my opinion, is as if Paul had said, that so far are women from being fit for undertaking so excellent an office, that not even men ought to be admitted into it without distinction. He desireth an excellent work The Apostle affirms that this is no inconsiderable work, such as any man might venture to undertake. When he says that it is καλός, I have no doubt that he alludes to the ancient Greek proverb, often quoted by Plato, δύσκολα τὰ καλά, which means that “those things which are excellent, are also arduous and difficult;” and thus he unites difficulty with excellence, or rather he argues thus, that it does not belong to every person to discharge the office of a bishop, because it is a thing of great value. I think that Paul’s meaning is now sufficiently clear; though none of the commentators, so far as I perceive, have understood it. The general meaning is, that a selection ought to be made in admitting bishops, because it is a laborious and difficult charge;
 
@@ -2356,6 +2461,9 @@ He desireth a good work] But a hard work. The ministry is not an idle man’s oc
 
 ## 3:1 :: wesley
 He desireth a good work - An excellent, but laborious, employment.
+
+## 3:1 :: robertson
+Faithful is the saying (πιστος ο λογος). Here the phrase points to the preceding words (not like 1:15) and should close the preceding paragraph. If a man seeketh (ε τις ορεγετα). Condition of first class, assumed as true. Present middle indicative of ορεγω, old verb to reach out after something, governing the genitive. In N.T. only here, 6:10; Heb 11:16. The office of a bishop (επισκοπης). Genitive case after ορεγετα. Late and rare word outside of LXX and N.T. (in a Lycaonian inscription). From επισκοπεω and means "over-seership" as in Ac 1:20.
 
 ## 3:2 :: geneva
 (b) Therefore he that shuts out married men from the office of bishops, only because they are married, is antichrist.
@@ -2492,6 +2600,9 @@ Apt to teach] Not able only, as Dr Taylor, martyr, who preached not only every L
 ## 3:2 :: wesley
 Therefore - That he may be capable of it. A bishop - Or pastor of a congregation. Must be blameless - Without fault or just suspicion. The husband of one wife - This neither means that a bishop must be married, nor that he may not marry a second wife; which it is just as lawful for him to do as to marry a first, and may in some cases be his bounden duty. But whereas polygamy and divorce on slight occasions were common both among the Jews and heathens, it teaches us that ministers, of all others, ought to stand clear of those sins. Vigilant, prudent - Lively and zealous, yet calm and wise. Of good behaviour - Naturally flowing from that vigilance and prudence.
 
+## 3:2 :: robertson
+The bishop (τον επισκοπον). The overseer. Old word, in LXX, and inscriptions and papyri. Deissmann (Bible Studies, pp. 230f.) has shown it is applied to communal officials in Rhodes. See Ac 20:28 for its use for the elders (presbyters) in verse 17. So also in Tit 1:5, 7. See Php 1:1. The word does not in the N.T. have the monarchical sense found in Ignatius of a bishop over elders. Without reproach (ανεπιλημπτον). Accusative case of general reference with δε and εινα. Old and common verbal (α privative and επιλαμβανω, not to be taken hold of), irreproachable. In N.T. only here, 5:7; 6:14. Of one wife (μιας γυναικος). One at a time, clearly. Temperate (νηφαλιον). Old adjective. In N.T. only here, verse 11; Tit 2:2. But see νηφω, to be sober in 1Th 5:6, 8. Soberminded (σωφρονα). Another old adjective (from σαος or σως, sound, φρην, mind) in N.T. only here, Tit 1:8; 2:2, 5. Orderly (κοσμιον). See on 2:9. Seemly, decent conduct. Given to hospitality (φιλοξενον). Old word (see φιλοξενια in Ro 12:13), from φιλος and ξενος, in N.T. only here, Tit 1:8; 1Pe 4:9. Apt to teach (διδακτικον). Late form for old διδασκαλικος, one qualified to teach. In Philo and N.T. only (1Ti 3:2; 2Ti 2:24).
+
 ## 3:3 :: geneva
 (c) A common drinker and one that will often partake of it.
 
@@ -2578,6 +2689,9 @@ No brawler] Or wrangler, quarrelsome, like a cock of the game, that is still blo
 
 Not covetous] αφιλαργυρον. Not a lover of silver; and that (Euclio-like) sits abrood upon his heaps of illgotten goods, and will part with nothing.
 
+## 3:3 :: robertson
+No brawler (μη παροινον). Later word for the earlier παροινιος, one who sits long at (beside, παρα) his wine. In N.T. only here and Tit 1:3. No striker (μη πληκτην). Late word from πλησσω, to strike. In N.T. only here and Tit 1:3. Gentle (επιεικη). See on Php 4:5 for this interesting word. Not contentious (αμαχον). Old word (from α privative and μαχη), not a fighter. In N.T. only here and Tit 3:2. No lover of money (αφιλαργυρον). Late word (α privative and compound φιλ-αργυρος) in inscriptions and papyri (Nageli; also Deissmann, Light, etc., pp. 85f.). In N.T. only here and Heb 13:5.
+
 ## 3:4 :: burkitt
 A bishop being a ruler in the church of God, Timothy is advised to choose such a one to rule in the church that well and wisely governs his own family, having his children in due subjection, and both he and they behaving themselves with becoming gravity; and St. Paul subjoins a reason for this apostolical injunction, arguing from the less to the greater, thus: "The church is a large family, the bishop's house a less; the former requires a greater skill in governing of it than the latter: if then a man cannot rule a less province, how shall he manage a greater? If he cannot keep up his authority with decency and becoming gravity in his own family, how shall such a one be thought fit to be entrusted with the care of the church of God?" Great are the obligations which lie upon the ministers of God, above all men, to guide and govern their own families, to keep their children in due subjection, and their servants in great order; because their family miscarriages reflect greatly upon their authority and prudence, and the world will pronounce them unfit for rule in the church of God, who cannot govern their own house. If a man know not how to rule his own house, how shall he take care of the church of God? Learn hence, That he who knows now to rule his own house well, is in a good posture of spirit for public rule; the same wisdom, justice, and holiness for kind, but more extensive, acts in either sphere, and will regularly move in both.
 
@@ -2620,6 +2734,9 @@ Having his children in subjection] Yet Pope Pelagius forbids a bishop to have ei
 ## 3:4 :: wesley
 Having his children in subjection with all seriousness - For levity undermines all domestic authority; and this direction, by a parity of reason, belongs to all parents.
 
+## 3:4 :: robertson
+Ruling (προισταμενον). Present middle participle of προιστημ, old word to place before and (intransitive as here) to stand before. See 1Th 5:12; Ro 12:8. In subjection (εν υποταγη). See verse 11.
+
 ## 3:5 :: gill
 For if a man know not how to rule his own house,.... Which is an affair of less importance, and more easy to be done; not requiring so much resolution, prudence, care, and thought:
 
@@ -2645,6 +2762,9 @@ Verse 5. For if a man know not] Method is a matter of great importance in all th
 5 (For if a man know not how to rule his own house, how shall he take care of the church of God?)
 
 Ver. 5. For if a man know not how] A very cogent argument from the less to the greater; used also by our Saviour, Luke 16:11-12. Eli was justly taxed and Augustus heavily upbraided with their domestic disorders, as therefore unfit for government.
+
+## 3:5 :: robertson
+If a man knoweth not (ε τις ουκ οιδεν). Condition of first class, assumed as true. How to rule (προστηνα). Second aorist active infinitive of same verb προιστημ and with οιδεν means "know how to rule," not "know that he rules." How (πως). Rhetorical question expecting negative answer. Shall he take care of (επιμελησετα). Future middle of επιμελεομα, old compound (επ, direction of care towards) verb, in LXX, in N.T. only here and Lu 10:34f. The church of God (εκκλησιας θεου). Anarthrous as in verse 15, elsewhere with article (1Co 10:32; 15:9; 2Co 1:1; Ga 1:13). The local church described as belonging to God. No one in N.T. but Paul (Ac 20:28) so describes the church. This verse is a parenthesis in the characteristics of the bishop.
 
 ## 3:6 :: geneva
 (d) Lest by reason that he is advanced to that position, he takes occasion to be proud, which will undo him, and so he fall into the same condemnation that the devil himself has fallen into.
@@ -2701,6 +2821,9 @@ He fall into the condemnation of the devil] διαβολος. That is, be condem
 ## 3:6 :: wesley
 Lest being puffed up - With this new honour, or with the applause which frequently follows it. He fall into the condemnation of the devil - The same into which the devil fell.
 
+## 3:6 :: robertson
+Not a novice (μη νεοφυτον). Our "neophyte." Vernacular word from Aristophanes on, in LXX, and in papyri in the original sense of "newly-planted" (νεοσ, φυω). Only here in N.T. Lest (ινα μη). "That not." Being puffed up (τυφωθεις). First aorist passive participle of τυφοω, old word (from τυφος, smoke, pride), to raise a smoke or mist (a smoke-screen of pride). In N.T. only here; 6:4; 2Ti 3:4. He fall into (εμπεση εις). Second aorist active subjunctive with ινα μη, negative purpose, of εμπιπτω, old verb, to fall into. Note both εν and εις as in Mt 12:11; Lu 10:36. The condemnation of the devil (κριμα του διαβολου). See Ro 3:8 for κριμα. Best to take του διαβολου as objective genitive, though subjective in verse 7, "the condemnation passed on or received by the devil" (not just "the slanderer," any slanderer).
+
 ## 3:7 :: burkitt
 Note here, How needful it is for a minister to be of an untainted reputation; a bishop must be of good report, saith St. Paul; it is necessary for his own salvation that he be good, and for the salvation of others that he be accounted so: great is their sin, then, who go about to blast a minister's reputation, because something of reputation is absolutely necessary to render his ministry successful. Note farther, He must have a good report of them that are without, that is, without the church, unbelieving Jews or Gentiles, with whom he formerly conversed; lest becoming contemptible, and so not able to perform his duty as he should, he give occasion to the heathen to blaspheme Christianity, and to reproach him for his former course of life.
 
@@ -2756,6 +2879,9 @@ Of the devil] Or, of the slanderer, who by carrying tales and finding faults, do
 
 ## 3:7 :: wesley
 He ought also to have a good report - To have had a fair character in time past. From them that are without - That are not Christians. Lest he fall into reproach - By their rehearsing his former life, which might discourage and prove a snare to him.
+
+## 3:7 :: robertson
+From them that are without (απο των εξωθεν). "From the outside (of the church) ones." Paul's care for the witness of outsiders is seen in 1Th 4:12; 1Co 10:32; Col 4:5. There are, of course, two sides to this matter. Reproach (ονειδισμον). Late word from ονειδιζω. See Ro 15:3. The snare of the devil (παγιδα του διαβολου). Here subjective genitive, snare set by the devil. Παγις, old word from πηγνυμ, to make fast. So a snare for birds (Lu 21:35), any sudden trap (Ro 11:9), of sin (1Ti 6:9), of the devil (1Ti 3:7; 2Ti 2:26). Ancients used it of the snares of love. The devil sets special snares for preachers (conceit verse 6, money 6:9, women, ambition).
 
 ## 3:8 :: geneva
 (3) Likewise the deacons must first be proved, that there may be a good trial of their honesty, truth, sobriety, mind void of covetousness, that they are well instructed in the doctrine of faith, and to be short, of their good conscience and integrity. (e) These are those that had to look after the poor.
@@ -2823,6 +2949,9 @@ Ver. 8. Not doubletongued] διλογους. That can turn their tales, and tune
 ## 3:8 :: wesley
 Likewise the deacons must be serious - Men of a grave, decent, venerable behaviour. But where are presbyters? Were this order essentially distinct from that of bishops, could the apostle have passed it over in silence? Not desirous of filthy gain - With what abhorrence does he everywhere speak of this! All that is gained (above food and raiment) by ministering in holy things is filthy gain indeed; far more filthy than what is honestly gained by raking kennels, or emptying common sewers.
 
+## 3:8 :: robertson
+Deacons (διακονους). Accusative case of general reference like the preceding with δε εινα understood. Technical sense of the word here as in Php 1:1 which see (two classes of church officers, bishops or elders, deacons). Grave (σεμνους). See Php 4:8. Repeated in verse 11; Tit 2:2. Not double-tongued (μη διλογους). Rare word (δισ, λεγω) saying same thing twice. Xenophon has διλογεω and διλογια. In Pollux, but LXX has διγλωσσος (double-tongued, Latin bilinguis). Only here in N.T. One placed between two persons and saying one thing to one, another to the other. Like Bunyan's Parson "Mr. Two-Tongues." Not given to much wine (μη οινω πολλω προσεχοντας). "Not holding the mind (τον νουν understood as usual with προσεχω, 1Ti 1:4) on much wine" (οινω, dative case). That attitude leads to over-indulgence. Not greedy of filthy lucre (μη αισχροκερδεις). Old word from αισχρος (Eph 5:12) and κερδος (Php 1:21). "Making small gains in mean ways" (Parry). Not genuine in verse 3. In N.T. only here and Tit 1:7 (of bishops).
+
 ## 3:9 :: geneva
 (f) The doctrine of the Gospel, which is indeed a mystery: for flesh and blood do not reveal it.
 
@@ -2857,6 +2986,9 @@ Ver. 9. Holding the mystery] {See Trapp on "1 Timothy 1:19"}
 
 ## 3:9 :: wesley
 Holding fast the faith in a pure conscience - Steadfast in faith, holy in heart and life.
+
+## 3:9 :: robertson
+The mystery of the faith (το μυστηριον της πιστεως). "The inner secret of the faith," the revelation given in Christ. See for μυστηριον in Paul (2Th 2:7; 1Co 2:7; Ro 16:25; Col 1:26; Eph 3:9). In a pure conscience (εν καθαρα συνειδησε). See 1:19. "The casket in which the jewel is to be kept" (Lock).
 
 ## 3:10 :: burkitt
 Here Timothy is directed not to put any person suddenly into the office of a deacon, but to first to prove them for some considerable time; and their sufficiency being approved, let them be ordained, and use the office of a deacon.
@@ -2903,6 +3035,9 @@ Let them use the office of a deacon] Diaconus is said to come of κονις, whi
 
 ## 3:10 :: wesley
 Let these be proved first - Let a trial be made how they believe. Then let them minister - Let them be fixed in that office.
+
+## 3:10 :: robertson
+First be proved (δοκιμαζεσθωσαν πρωτον). Present passive imperative third plural of δοκιμαζω, old and common verb, to test as metals, etc. (1Th 2:4, and often in Paul). How the proposed deacons are to be "first" tested before approved Paul does not say. See Php 1:10 for the two senses (test, approve) of the word. Let them serve as deacons (διακονειτωσαν). Present active imperative of διακονεω (same root as διακονος), common verb, to minister, here "to serve as deacons." Cf. διακονειν in Ac 6:2. See also verse 13. If they be blameless (ανεγκλητο οντες). "Being blameless" (conditional participle, οντες). See 1Co 1:8; Col 1:22 for ανεγκλητος.
 
 ## 3:11 :: geneva
 (4) Regard must also be had for the pastor's and deacon's wives.
@@ -2971,6 +3106,9 @@ Ver. 11. Must their wives be grave] As themselves must, 1 Timothy 3:6. Gravity i
 ## 3:11 :: wesley
 Faithful in all things - Both to God, their husbands, and the poor.
 
+## 3:11 :: robertson
+Women (γυναικας). Accusative with δε εινα understood (οσαυτως, likewise) as in verse 8. Apparently "women as deacons" (Ro 16:1 about Phoebe) and not women in general or just "wives of deacons." See Pliny (Ep. X. 97) ministrae. Not slanderers (μη διαβολους). Original meaning of διαβολος (from διαβαλλω, Lu 16:1), the devil being the chief slanderer (Eph 6:11). "She-devils" in reality (Tit 2:3). "While men are more prone to be διλογους, double-tongued, women are more prone than men to be slanderers" (White). Faithful in all things (πιστας εν πασιν). Perhaps as almoners (Ellicott) the deaconesses had special temptations.
+
 ## 3:12 :: geneva
 (5) They that have than one wife, at one time, must neither by called to be ministers, nor to be deacons.
 
@@ -3004,6 +3142,9 @@ Verse 12. Let the deacons be the husbands of one wife] This is the same that is 
 12 Let the deacons be the husbands of one wife, ruling their children and their own houses well.
 
 Ver. 12. Husbands of one wife, &c.] {See Trapp on "1 Timothy 3:2"} {See Trapp on "1 Timothy 3:4"}
+
+## 3:12 :: robertson
+Of one wife (μιας γυναικος). At a time as in verse 2. Ruling well (προισταμενο καλως). As in 4.
 
 ## 3:13 :: geneva
 (g) Honour and estimation. (h) Bold and assured confidence without fear.
@@ -3054,6 +3195,9 @@ And great boldness in the faith] The peace of a good conscience and the pleropho
 ## 3:13 :: wesley
 They purchase a good degree - Or step, toward some higher office. And much boldness - From the testimony of a good conscience.
 
+## 3:13 :: robertson
+Gain to themselves (εαυτοις περιποιουντα). Present middle indicative of περιποιεω, old verb, to make besides (περ, around, over), to lay by. Reflexive (indirect) middle with reflexive pronoun (εαυτοις) repeated as often happens in the Koine. In N.T. only here, Lu 17:33; Ac 20:28 (Paul also, quoting Isa 43:21). A good standing (βαθμον καλον). Late word from βαινω, in LXX for steps at a door (1Sa 5:5). In plural the steps of a stair. In the inscriptions it means a good foothold or standing. The ecclesiastical writers (Theodoret) take it to be a higher grade or rank, but it is doubtful if Paul means that here. Much boldness (πολλην παρρησιαν). A Pauline phrase (2Co 3:12; 7:4; Php 1:20). In the faith which is in Christ Jesus (εν πιστε τη εν Χριστω Ιησου). Pauline phrase again (Ac 26:18; Ga 3:26; Col 1:4; Eph 1:15; 2Ti 1:13; 3:15).
+
 ## 3:14 :: geneva
 (6) Paul purposing to add many particular things pertaining to the daily office of a pastor, speaks first a word or two concerning his coming to Timothy, that he should be so much the more careful, lest at his coming he might be reproved of negligence.
 
@@ -3086,6 +3230,9 @@ Verse 14. These things write I] That is: I write only these things; because I ho
 14 These things write I unto thee, hoping to come unto thee shortly:
 
 Ver. 14. Hoping to come unto thee] And to be an eyewitness of thy diligence, whereof I doubt not, joying in the mean while, "and beholding your order, and the stedfastness of your faith in Christ," Colossians 2:5.
+
+## 3:14 :: robertson
+Shortly (εν ταχε). Old idiom (locative case of ταχος, quickness, speed). See Ro 16:20. A pseudonymous writer would hardly have put in this phrase. Paul's hopes were not to be realized, but he did not know that.
 
 ## 3:15 :: geneva
 (7) The pastor always has to consider how he carries out his duties in the house of the living God, in which the treasure of the truth is kept. (i) That is, with regard to man: for the Church rested upon that cornerstone, Christ, and is the preserver of the truth, but not the mother.
@@ -3172,6 +3319,9 @@ Ver. 15. In the house of God] See here the dignity of the Church, and the duty o
 
 ## 3:15 :: wesley
 That thou mayest know how to behave - This is the scope of the epistle. In the house of God - Who is the master of the family. Which is - As if he had said, By the house of God, I mean the church.
+
+## 3:15 :: robertson
+But if I tarry long (εαν δε βραδυνω). Condition of third class with εαν and the present active subjunctive of βραδυνω, old verb, to be slow (usually intransitive), from βραδυς (slow, dull, Lu 24:25), in N.T. only here and 2Pe 3:9. That thou mayest know (ινα ειδηις). Final clause with ινα and second perfect active subjunctive of οιδα, to know. How men ought (πως δε). "How it is necessary for thee" (supply σε more naturally than τινα, any one). Indirect question. To behave themselves (αναστρεφεσθα). Present middle (direct) infinitive of αναστρεφω, old verb, to turn up and down. See 2Co 1:12; Eph 2:3. In the house of God (εν οικω θεου). Probably here "household of God," that is "the family of God" rather than "the house (or temple) of God." Christians as yet had no separate houses of worship and οικος commonly means "household." Christians are the ναος (sanctuary) of God (1Co 3:16f.; 2Co 6:16), and Paul calls them οικειο του θεου (Eph 2:19) "members of God's family." It is conduct as members of God's family (οικος) that Paul has in mind. Which (ητις). "Which very house of God," agreeing (feminine) with the predicate word εκκλησια (church). The church of the living God (εκκλησια θεου ζωντος). Probably here the general church or kingdom as in Colossians and Ephesians, though the local church in verse 5. The pillar and ground of the truth (στυλος κα εδραιωμα της αληθειας). Paul changes the metaphor again as he often does. Those words are in apposition to εκκλησια and οικος. On στυλος, old word for pillar, see Ga 2:9; Re 3:12 (only other N.T. examples). Hεδραιωμα, late and rare word (from εδραιοω, to make stable) occurs here first and only in ecclesiastical writers later. Probably it means stay or support rather than foundation or ground. See Co 1:23; 2Ti 2:19 for similar idea. See also Mt 16:18f.
 
 ## 3:16 :: geneva
 (8) There is nothing more excellent than this truth, of which the Church is the keeper and preserver here among men, the ministry of the word being appointed to that end and purpose: for it teaches us the greatest matters that may be thought, that is, that God has become visible in the person of Christ by taking our nature upon him, whose majesty, even though in such great weakness, was manifested in many ways, in so much that the sight of it pierced the very angels. And to conclude, he being preached to the Gentiles was received by them, and is now placed above in unspeakable glory. (k) The power of the Godhead showed itself so marvellously in the weak flesh of Christ, that even though he was a weak man, yet all the world knows he was and is God.
@@ -3330,6 +3480,9 @@ Justified in the Spirit] Or, "by the Spirit," that is, by the divine nature, Rom
 ## 3:16 :: wesley
 The mystery of godliness - Afterwards specified in six articles, which sum up the whole economy of Christ upon earth. Is the pillar and ground - The foundation and support of all the truth taught in his church. God was manifest in the flesh - In the form of a servant, the fashion of a man, for three and thirty years. Justified by the Spirit - Publicly "declared to be the Son of God," by his resurrection from the dead. Seen - Chiefly after his resurrection. By angels - Both good and bad. Preached among the gentiles - This elegantly follows. The angels were the least, the gentiles the farthest, removed from him; and the foundation both of this preaching and of their faith was laid before his assumption. Was believed on in the world - Opposed to heaven, into which he was taken up. The first point is, He was manifested in the flesh; the last, He was taken up into glory.
 
+## 3:16 :: robertson
+Without controversy (ομολογουμενως). Old adverb from the participle ομολογουμενος from ομολογεω. Here only in N.T. "Confessedly." Great (μεγα). See Eph 5:32. "A great mystery." The mystery of godliness (το της ευσεβειας μυστηριον). See verse 9 "the mystery of the faith," and 2:2 for ευσεβεια. Here the phrase explains "a pillar and stay of the truth" (verse 15). See in particular Co 1:27. "The revealed secret of true religion, the mystery of Christianity, the Person of Christ" (Lock). He who (ος). The correct text, not θεος (God) the reading of the Textus Receptus (Syrian text) nor ο (neuter relative, agreeing with μυστηριον) the reading of the Western documents. Westcott and Hort print this relative clause as a fragment of a Christian hymn (like Eph 5:14) in six strophes. That is probably correct. At any rate ος (who) is correct and there is asyndeton (no connective) in the verbs. Christ, to whom ος refers, is the mystery (Col 1:27; 2:2). Was manifested (εφανερωθη). First aorist passive indicative of φανεροω, to manifest. Here used to describe the incarnation (εν σαρκ) of Christ (an answer also to the Docetic Gnostics). The verb is used by Paul elsewhere of the incarnation (Ro 16:26; Col 1:26) as well as of the second coming (Col 3:4). Justified in the spirit (εδικαιωθη εν πνευματ). First aorist passive indicative of δικαιοω, to declare righteous, to vindicate. Christ was vindicated in his own spirit (Heb 9:14) before men by overcoming death and rising from the dead (Ro 1:3f.). Seen of angels (ωφθη αγγελοις). First aorist passive indicative of οραω, to see, with either the instrumental or the dative case of angels (αγγελοις). The words were probably suggested by the appearance of Jesus (ωφθη, the usual form for the resurrection appearances of Christ) of the angels at the tomb and at the ascension of Christ. See Php 2:10; 1Pe 3:22 for the appearance of Jesus to the angels in heaven at the ascension. Some would take "angels" here to be "messengers" (the women). Preached among the nations (εκηρυχθη εν εθνεσιν). First aorist passive indicative of κηρυσσω, to proclaim. The word εθνος may mean "all creation" (Col 1:23) and not just Gentiles as distinct from Jews. Paul had done more of this heralding of Christ among the Gentiles than any one else. It was his glory (Eph 3:1, 8). Cf. 2:7. Believed on in the world (επιστευθη εν κοσμω). First aorist indicative passive again of πιστευω, to believe (2Th 1:10). Cf. 1:15; 2Co 5:19. Received up in glory (ανελημφθη εν δοξη). First aorist passive again (six verbs in the same voice and tense in succession, a rhythmic arrangement like a hymn). Cf. Ro 8:29f. This time the verb is αναλαμβανω, the verb used of the ascension (Ac 1:11, 22, which see). In a wonderful way this stanza of a hymn presents the outline of the life of Christ.
+
 ## 4:1 :: calvin
 CHAPTER 4 1 Timothy 4:1-5 1. Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils; 1. Spiritus autem clare dicit, quod in posterioribus temporibus desciscent quidam a fide, attendentes spiritibus impostoribus, et doctrinis daemoniorum. 2. Speaking lies in hypocrisy; having their conscience seared with a hot iron; 2. In hypocrisi falsiloquorum, cauterio notatam habentium conscientiam; 3. Forbidding to marry, and commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth. 3. Prohibentium matrimonia contrahere, jubentium abstinere a cibis, quos Deus creavit ad percipiendum cum gratiarum actione fidelibus, et qui congnoverunt veritatem. 4. For every creature of God is good, and nothing to be refused, if it be received with thanksgiving: 4. Quod omnis creatura Dei bona, et nihil rejiciendum quod cum gratiarum actione sumatur: 5. For it is sanctified by the word of God and prayer. 5. Sanctificatur enim per sermonem Dei et precationem. 1 Now the Spirit plainly saith He had industriously admonished Timothy about many things; and now he shews the necessity, because it is proper to provide against the danger which the Holy Spirit forewarns to be fast approaching, namely, that false teachers will come, who shall hold out trifles as the doctrine of faith, and who, placing all holiness in outward exercises, shall throw into the shade the spiritual worship of God, which alone is lawful. And, indeed, the servants of God have always had to contend against such persons as Paul here describes. Men being by nature inclined to hypocrisy, Satan easily persuades them that God is worshipped aright by ceremonies and outward discipline; and, indeed, without a teacher, almost all have this conviction deeply rooted in their hearts. Next is added the craftiness of Satan to confirm the error: the consequence is, that, in all ages, there have been impostors, who recommended false worship, by which true godliness was buried. Again, this plague produces another, namely, that, in matters indifferent, men are laid under restraint; for the world easily permits itself to be hindered from doing that which God had declared to be lawful, in order that they may have it in their power to transgress with impunity the laws of God. Here Paul, therefore, in the person of Timothy, forewarns not only the Ephesians, but all the churches throughout the world, about hypocritical teachers, who, by setting up false worship, and by ensnaring consciences with new laws, adulterate the true worship of God, and corrupt the pure doctrine of faith. This is the real object of the passage, which it is especially necessary to remark. Besides, in order that all may hear with more earnest attention what he is going to say, he opens with a preface, that this is an undoubted and very clear prophecy of the Holy Spirit. There is, indeed, no reason to doubt that he drew all the rest from the same Spirit; but, although we ought always to listen to him as communicating the will of Christ, yet in a matter of vast importance he wished especially to testify that he said nothing but by the Spirit of prophecy. By a solemn announcement, therefore, he recommends to us this prophecy; and, not satisfied with doing this, he adds that it is plain, and free from all ambiguity. In the latter times At that time certainly it could not have been expected that, amidst so clear light of the gospel, any would have revolted.
 
@@ -3438,6 +3591,9 @@ Doctrine of devils] Vented by Satan’s emissaries and instruments. About the ti
 ## 4:1 :: wesley
 But the Spirit saith - By St. Paul himself to the Thessalonians, and probably by other contemporary prophets. Expressly - As concerning a thing of great moment, and soon to be fulfilled. That in the latter times - These extend from our Lord's ascension till his coming to judgment. Some - Yea, many, and by degrees the far greater part. Will depart from the faith - The doctrine once delivered to the saints. Giving heed to seducing spirits - Who inspire false prophets.
 
+## 4:1 :: robertson
+Expressly (ρητως). Late adverb, here alone in N.T., from verbal adjective ρητος (from root ρεω). The reference is to the Holy Spirit, but whether to O.T. prophecy (Ac 1:16) or to some Christian utterance (2Th 2:2; 1Co 14:1ff.) we do not know. Parry recalls the words of Jesus in Mt 24:10, 24. In later times (εν υστεροις καιροις). Old adjective (Mt 21:31) usually as adverb, υστερον (Mt 4:2). Relative time from the prediction, now coming true (a present danger). Some shall fall away (αποστησοντα τινες). Future middle of αφιστημ, intransitive use, shall stand off from, to fall away, apostatize (2Co 12:8). From the faith (της πιστεως). Ablative case (separation). Not creed, but faith in God through Christ. Giving heed (προσεχοντες). Supply τον νουν (the mind) as in 3:8. Seducing spirits (πνευμασιν πλανοις). Old adjective (πλανη, wandering), here active sense (deceiving). As substantive in 2Co 6:8. Probably some heathen or the worst of the Gnostics. Doctrines of devils (διδασκαλιαις δαιμονιων). "Teachings of δαιμονς." Definite explanation of the preceding. Cf. 1Co 10:20f.
+
 ## 4:2 :: geneva
 (2) Even though heretics pretend holiness ever so much, yet they have no conscience. (b) For they will as it were practise the art of disguised persons and players, so that we may not think they will lie lurking in some one corner or keep any resemblance of being shameful. (c) Whose conscience became so hard, that there grew a callous over it, and so became to have a canker in it, and now at length required by very necessity to be burned with a hot iron.
 
@@ -3501,6 +3657,9 @@ Having their consciences seared] There is more hope of a sore, than of a seared,
 
 ## 4:2 :: wesley
 These will depart from the faith, by the hypocrisy of them that speak lies, having their own consciences as senseless and unfeeling as flesh that is seared with an hot iron.
+
+## 4:2 :: robertson
+Through the hypocrisy of men that speak lies (εν υποκρισε ψευδολογων). For υποκρισις, see Ga 2:13. Ψευδολογος (ψευδησ, λεγω) Koine word from Aristophanes on. Here only in N.T. "A good classical word for liars on a large scale" (Parry). Branded in their own conscience as with a hot iron (κεκαυστηριασμενων την ιδιαν συνειδησιν). Accusative case συνειδησιν retained with the perfect passive participle of καυστηριαζω, a rare verb only here and once in Strabo. Branded with the mark of Satan (2Ti 2:26) as Paul was with the marks of Christ (Ga 6:17). Agreeing in case with ψευδολογων.
 
 ## 4:3 :: geneva
 (3) He sets down two types of this false doctrine, that is, the law of single life, and the difference of meats. (4) He proves that he justly called such doctrines devilish, first, because the teachers of them make laws of things which are not their own: for have they created the meats? (5) Secondly, because they overthrow with their decrees the reason why they were created by God, that is, that we should use them. (6) Thirdly, because by this means they rob God of his glory, who will be honoured in the use of them. And here with this, the apostle declares that we must use the liberality of God solemnly, and with a good conscience.
@@ -3570,6 +3729,9 @@ Which God hath created] He made the grass before he made the beasts, and the bea
 ## 4:3 :: wesley
 Forbidding priests, monks, and nuns to marry, and commanding all men to abstain from such and such meats at such and such times. Which God hath created to be received by them that know the truth - That all meats are now clean. With thanksgiving - Which supposes a pure conscience.
 
+## 4:3 :: robertson
+Forbidding to marry (κωλυοντων γαμειν). Present active participle of common verb κωλυω, to hinder, genitive case agreeing with ψευδολογων. See Col 2:16, 21f., where Paul condemns the ascetic practices of the Gnostics. The Essenes, Therapeutae and other oriental sects forbade marriage. In 1Co 7 Paul does not condemn marriage. To abstain from meats (απεχεσθα βρωματων). Infinitive dependent, not on κωλυοντων, but on the positive idea κελευοντων (implied, not expressed). Ablative case of βρωματων after απεχεσθα (present direct middle, to hold oneself away from). See 1Co 8-10; Ro 14; 15 for disputes about "meats offered to idols" and Co 1:22f. for the Gnostic asceticism. Which God created (α ο θεος εκτισεν). First active indicative of κτιζω (Co 1:16). Cf. 1Co 10:25. To be received (εις μεταλημψιν). "For reception." Old word, only here in N.T. By them that believe and know (τοις πιστοις κα επεγνωκοσ). Dative case, "for the believers and those who (one article unites closely) have known fully" (perfect active participle of επιγινωσκω), a Pauline use of the word (Col 1:6).
+
 ## 4:4 :: geneva
 (7) He sets an apostolic rule for taking away the difference of meats, against that false doctrine.
 
@@ -3613,6 +3775,9 @@ Verse 4. For every creature of God is good] That is: Every creature which God ha
 4 For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:
 
 Ver. 4. If it be received with thanksgiving] While we taste the sweetness of the Creator in the creature, and are stirred up thereby to praise his name. Doves at every grain they pick look upwards, as giving thanks. The elephant is said to turn up towards heaven the first sprig or branch that he feedeth on, &c. Birds chirp and sing to their Maker.
+
+## 4:4 :: robertson
+Creature (κτισμα). Late word from κτιζω, result of creating. See Ge 1:31; Mr 7:15; Ro 14:14 for the idea stated. To be rejected (αποβλητον). Old verbal adjective in passive sense from αποβαλλω, to throw away, here only in N.T. If it be received (λαμβανομενον). "Being received." Present passive participle of λαμβανω, in conditional sense, "with thanksgiving."
 
 ## 4:5 :: geneva
 (8) He properly uses God's benefits who acknowledges the giver of them by his word, and calls upon him. (d) It is so made pure and holy in respect of us, so that we may use it with a good conscience, as received from the Lord's hands. (e) We confess and acknowledge that God is the maker and giver of those creatures which we use. Secondly, that we are of the number of those, who through Christ's benefit, have recovered that right over all creatures, which Adam lost by his fall. Thirdly, by our prayers we crave of the Lord that we may use those meats with a good conscience, which we receive from his hands. Fourthly, we make an end of our eating and drinking, with thanksgiving and prayer: and so are our meats sanctified to us.
@@ -3663,6 +3828,9 @@ And prayer] For his leave and blessing, that "staff of bread," &c. This is to ea
 
 ## 4:5 :: wesley
 It is sanctified by the word of God - Creating all, and giving it to man for food. And by prayer - The children of God are to pray for the sanctification of all the creatures which they use. And not only the Christians, but even the Jews, yea, the very heathens used to consecrate their table by prayer.
+
+## 4:5 :: robertson
+It is sanctified (αγιαζετα). Present passive indicative of αγιαζω, here "rendered holy" rather than "declared holy." Cf. verse 4. Through the word of God and prayers (δια λογου θεου κα εντευξεως). See 2:1 for εντευξις. Paul seems to refer to Genesis 1. It is almost a hendiadys "by the use of Scripture in prayer."
 
 ## 4:6 :: geneva
 (9) The conclusion with an exhortation to Timothy, to propound these things diligently to the churches, which he had gotten from the apostle even as though he were being fed. (f) Never departing from it in the least.
@@ -3723,6 +3891,9 @@ Ver. 6. Nourished up in the words] Such are fittest to be made ministers as have
 
 {a} Gr. and Lat. Myth. A fabulous monster, rapacious and filthy, having a woman’s face and body and a bird’s wings and claws, and supposed to act as a minister of divine vengeance. A type of eagle. ŒD
 
+## 4:6 :: robertson
+If thou put the brethren in mind of these things (ταυτα υποτιθεμενος τοις αδελφοις). Present middle participle of υποτιθημ, to place under, to suggest, old and common verb, here only in N.T., "suggesting these things to the brethren." Thou shalt be a good minister of Christ Jesus (καλος εση διακονος Χριστου Ιησου). This beautiful phrase covers one's whole service for Christ (3:1-7). Nourished in (εντρεφομενος). Present passive participle of εντρεφω, old verb, to nourish in, used by Plato of "nourished in the laws," here only in the N.T. The words of the faith (τοις λογοις της πιστεως). Locative case. The right diet for babes in Christ. The Bolshevists in Russia are feeding the children on atheism to get rid of God. Which thou hast followed (η παρηκολουθηκας). Perfect active indicative of παρακολουθεω, old verb, to follow beside, of persons (often in old Greek) or of ideas and things (Lu 1:3; 1Ti 4:6; 2Ti 3:10). With associative instrumental case η (which).
+
 ## 4:7 :: geneva
 (10) He contrasts again true doctrine not only with the false and apostate doctrine, but also with all vain and curious wiles. (11) It is not only necessary that the minister of the word be sound in doctrine, but also that his life is godly and religious. (g) In the true serving of God.
 
@@ -3766,6 +3937,9 @@ Exercise thyself] Lay aside thine upper garments, as runners and wrestlers use t
 
 ## 4:7 :: wesley
 Like those who were to contend in the Grecian games, exercise thyself unto godliness - Train thyself up in holiness of heart and life, with the utmost labour, vigour, and diligence.
+
+## 4:7 :: robertson
+Refuse (παραιτου). Present middle imperative second person singular of παραιτεω, old verb, to ask of one and then to beg off from one as in Lu 14:18f.; Ac 25:11; 1Ti 4:7; 5:11; Tit 3:10; 2Ti 2:23. Profane (βεβηλους). See 1:9. Old wives' fables (γραωδεις μυθους). On μυθος, see 1:4. Γραωδεις, late word (Strabo, Galen) from γραυς, old woman, and ειδος (look, appearance). Such as old women tell to children like the Gnostic aeons. Exercise thyself (γυμναζε σεαυτον). Present active imperative of γυμναζω, originally to exercise naked (γυμνος). Old and common verb, but in N.T. only here and Heb 5:14; 12:11.
 
 ## 4:8 :: geneva
 (12) Godliness consists in spiritual exercise, and not in outward strictness of life, which though it is something to be esteemed, if it is used correctly, yet it is in no way comparable with godliness. For it profits not in and of itself, but through the benefit of another; but godliness has the promise both of the present life, and of that which is to come.
@@ -3824,6 +3998,9 @@ But godliness is profitable to all things] The Babylonians are said to make 360 
 ## 4:8 :: wesley
 Bodily exercise profiteth a little - Increases the health and strength of the body.
 
+## 4:8 :: robertson
+Bodily exercise (η σωματικη γυμνασια). Γυμνασια (from γυμναζω), also a common old word, here only in N.T. So also σωματικη (from σωμα, body) in N.T. only here and Lu 3:22. Profitable (ωφελιμος). Another old word (from ωφελεω, to help, to profit), in N.T. only here, Tit 3:8; 2Ti 3:16. For a little (προς ολιγον). "For little." Probably extent in contrast to προς παντα (for all things), though in Jas 4:14 it is time "for a little while." Which now is (της νυν). "The now life." Of that which is to come (της μελλουσης). "Of the coming (future) life."
+
 ## 4:9 :: geneva
 (13) He goes a little from his matter, and shows that those who give themselves to godliness, even though they are afflicted and reproached, are nonetheless not to be considered miserable as other men are, because they are not afflicted for that reason that other men are, and the end of them both is far different one from the other. For how can God forsake his own, who is bountiful even towards his enemies? And he wishes that this doctrine is well learned by them.
 
@@ -3851,6 +4028,9 @@ Verse 9. This is a faithful saying] The truth of this doctrine none need doubt; 
 9 This is a faithful saying and worthy of all acceptation.
 
 Ver. 9. This is a faithful saying] And yet who hath believed our report? The promises are good freehold, and yet little looked after. Godliness hath but cold entertainment, because she lives much upon reversions.
+
+## 4:9 :: robertson
+See 1:15 for these very words, but here the phrase points to the preceding words, not to the following as there.
 
 ## 4:10 :: gill
 For therefore we both labour,.... Not in the word and doctrine, though they did; nor in the exercise of internal godliness, though there is a work in faith, and a labour in love; nor with their own hands, at their trades and business, to support themselves, and others; but by enduring hardships and afflictions, as stripes, imprisonment, weariness, pain, watchings, fastings, hunger, thirst, cold, and nakedness; see 2 Corinthians 11:23.
@@ -3916,6 +4096,9 @@ Specially of those that believe] Who therefore are in a special manner bound to 
 
 ## 4:10 :: wesley
 Therefore - Animated by this promise. We both labour and suffer reproach - We regard neither pleasure, ease, nor honour. Because we trust - For this very thing the world will hate us. In the living God - Who will give us the life he has promised. Who is the Saviour of all men - Preserving them in this life, and willing to save them eternally. But especially - In a more eminent manner. Of them that believe - And so are saved everlastingly.
+
+## 4:10 :: robertson
+To this end (εις τουτο). The godliness (ευσεβεια) of verse 8. See 2Co 6:10 as Paul's own commentary. We labour (κοπιωμεν, Col 1:29) and strive (κα αγωνιζομεθα, Col 1:29). Both Pauline words. Because we have set our hope (οτ ελπικαμεν). Perfect active indicative of ελπιζω (Ro 15:12). Saviour of all men (σωτηρ παντων ανθρωπων). See 1:1 for σωτηρ applied to God as here. Not that all men "are saved" in the full sense, but God gives life (6:13) to all (Ac 17:28). Specially of them that believe (μαλιστα πιστων). Making a distinction in the kinds of salvation meant. "While God is potentially Saviour of all, He is actually Saviour of the πιστο" (White). So Jesus is termed "Saviour of the World" (Joh 4:42). Cf. Ga 6:10.
 
 ## 4:11 :: burkitt
 Still our apostle proceeds in farther direction and advice to Timothy, both as to his preaching and his practice, both as to his doctrine and conversation. 1. As to his preaching, he requires it to be done with due authority: These things command and teach, that is, these things teach commandingly, and with a necessary authority; the ministers of God speak from God, therefore may command from God. 2. As to his conversation, he exhorts him to exercise such a becoming gravity in his deportment, that, though he was very young, none might despise him or his function because of his youth: where piety and modesty meet in young ministers, it will preserve their youth from contempt; and where levity and vanity are found, it will expose not only youth, but gray hairs also, to contempt and scorn. 3. He directs them to be not only a precedent to all ministers, but a pattern to all believers: Be thou an example of the believers, and that, 1. In word, or speech; look that thy discourse be wise and instructive, not idle and impertinent, much less frothy and profane, but let something for edification always drop from thy lips. 2. In conversation, look that thy gravity be beyond thy years, make up in thy deportment what is wanting in thy age observe a just equality, neither too amusing nor too prostrate, behave not thyself neither above nor below thyself. 3. In charity, show benevolence and exercise beneficence towards all mankind, according to thy ability and opportunity: nothing gives a minister a greater advantage for the success of his labours than charitable distributions; this gives us a throne in the hearts of our people, when wisely managed. 4. In spirit, that is, in zeal and warmth of spirit, in fervency and affection, in an active and sprightly zeal for the glory of God and the good of souls, such a zeal as may render thee industrious in feeding, governing, and instructing thy flock. 5. In faith, that is, in fidelity to, and constancy in, the true religion, not enduring either to be huffed or wheedled out of the truth; for it is a sacred depositum, an holy treasure, which we must transmit to our posterity, as our forefathers did to us with their precious blood. 6. In purity, in chastity and cleanliness, abstaining from sensual lusts, from wantonness and worldly-mindedness; choose spiritual delights now, for they are the entertainment which we must live upon to eternal ages. By all this we see how much it is in a minister's own power to procure a due esteem to himself, at least to prevent his own contempt, since an holy and exemplary deportment, faithful and constant labours, never fail to do that in some measure: but if we fail here, what other methods soever we use, we shall find God making good his threatening, 1Sam 2:30, that they which despise him shall be lightly esteemed; nor will any titles, dignities, or pre- eminences above others, secure the guilty from the efficacy of this curse, which will cleave to their persons, yea, to their memories, like a girdle to their loins.
@@ -4038,6 +4221,9 @@ But be thou an example] Gr. τυπος, such a thing as maketh the stamp upon th
 ## 4:12 :: wesley
 Let no one have reason to despise thee for thy youth. To prevent this, Be a pattern in word - Public and private. In spirit - In your whole temper. In faith - When this is placed in the midst of several other Christian graces, it generally means a particular branch of it; fidelity or faithfulness.
 
+## 4:12 :: robertson
+Despise (καταφρονειτω). Imperative active third singular of καταφρονεω, old verb, to think down on, to despise (Ro 2:4). Thy youth (σου της νεοτητος). Genitive case of old word (from νεος) as in Mr 10:20. Be thou (γινου). Present middle imperative of γινομα. "Keep on becoming thou." An ensample (τυπος). Old word from τυπτω, a type. Pauline use of the word (1Th 1:7; 2Th 3:9; Php 3:17; Tit 2:7). To them that believe (των πιστων). Objective genitive. In word (εν λογω). In conversation as well as in public speech. In manner of life (εν αναστροφη). "In bearing" (Ga 1:13; Eph 4:22). In purity (εν αγνεια). Old word from αγνευω (αγνος). Sinlessness of life. Used of a Nazirite (Nu 6:2, 21). Only here and 5:2 in N.T.
+
 ## 4:13 :: geneva
 (15) The private exercise of pastors, is the continual reading of the scriptures, from which they may draw water out of wholesome doctrine and exhortation, both for themselves and for others.
 
@@ -4105,6 +4291,9 @@ Ver. 13. Give attendance to reading] First to reading, and then to exhortation; 
 ## 4:13 :: wesley
 Give thyself to reading - Both publicly and privately. Enthusiasts, observe this! Expect no end without the means.
 
+## 4:13 :: robertson
+Till I come (εως ερχομα). "While I am coming" (present indicative with εως), not "till I come" (εως ελθω). Give heed (προσεχε). Present active imperative, supply τον νουν, "keep on putting thy mind on." The reading (τη αναγνωσε). Old word from αναγινωσκω. See 2Co 3:14. Probably in particular the public reading of the Scriptures (Ac 13:15), though surely private reading is not to be excluded. To exhortation (τη παρακλησε), to teaching (τη διδασκαλια). Two other public functions of the minister. Probably Paul does not mean for the exhortation to precede the instruction, but the reverse in actual public work. Exhortation needs teaching to rest it upon, a hint for preachers today.
+
 ## 4:14 :: gill
 Neglect not the gift that is in thee,.... What qualifies men for the work of the ministry is a gift from God: it is not of nature, nor is it mere natural abilities and capacity; nor is it any thing acquired, it is not human learning, or the knowledge of languages, arts, and sciences; nor is it special saving grace; for a man may have all these, and yet not be apt to teach, or fit for the ministry; but it is a peculiar and distinct gift, it is a gift of interpreting the Scriptures, and of dispensing the mysteries of grace to the edification of others; which, when it meets in a man with all the rest before mentioned, makes him very considerable: and this gift is in a man; it is a treasure put into earthen vessels, a good treasure in the heart, out of which a good minister of Christ brings forth many good things, things new and old, both for the delight and profit of men: and this gift is by no means to be neglected; this talent should not be hid in the earth, or wrapped up in a napkin; it should not lie dormant and useless, but should be stirred up, cultivated, and improved, as it may by reading, meditation, and prayer. And in order to enforce this exhortation on Timothy, the apostle adds,
 
@@ -4164,6 +4353,9 @@ With the laying on of the hands] A custom that came from the Church of the Old T
 ## 4:14 :: wesley
 Neglect not - They neglect it who do not exercise it to the full. The gift - Of feeding the flock, of power, and love, and sobriety. Which was given thee by prophecy - By immediate direction from God. By the laying on of my hands - 2Tim 1:6; while the elders joined also in the solemnity. This presbytery probably consisted of some others, together with Paul and Silas.
 
+## 4:14 :: robertson
+Neglect not (μη αμελε). Present active imperative in prohibition of αμελεω, old verb, rare in N.T. (Mt 22:5; 1Ti 4:14; Heb 2:3; 8:9). From αμελης (α privative and μελε, not to care). Use with genitive. The gift that is in thee (του εν σο χαρισματος). Late word of result from χαριζομα, in papyri (Preisigke), a regular Pauline word in N.T. (1Co 1:7; 2Co 1:11; Ro 1:11; etc.). Here it is God's gift to Timothy as in 2Ti 1:6. By prophecy (δια προφητειας). Accompanied by prophecy (1:18), not bestowed by prophecy. With the laying on of the hands of the presbytery (μετα επιθεσεως των χειρων του πρεσβυτεριου). In Ac 13:2f., when Barnabas and Saul were formally set apart to the mission campaign (not then ordained as ministers, for they were already that), there was the call of the Spirit and the laying on of hands with prayer. Here again μετα does not express instrument or means, but merely accompaniment. In 2Ti 1:6 Paul speaks only of his own laying on of hands, but the rest of the presbytery no doubt did so at the same time and the reference is to this incident. There is no way to tell when and where it was done, whether at Lystra when Timothy joined Paul's party or at Ephesus just before Paul left Timothy there (1:3). Επιθεσις (φρομ επιτιθημ, to lay upon) is an old word, in LXX, etc. In the N.T. we find it only here, 2Ti 1:16; Ac 8:18; Heb 6:2, but the verb επιτιθημ with τας χειρας more frequently (Ac 6:6 of the deacons; 8:19; 13:3; 1Ti 5:22, etc.). Πρεσβυτεριον is a late word (ecclesiastical use also), first for the Jewish Sanhedrin (Lu 22:66; Ac 22:5), then (here only in N.T.) of Christian elders (common in Ignatius), though πρεσβυτερος (elder) for preachers (bishops) is common (Ac 11:30; 15:2; 20:17, etc.).
+
 ## 4:15 :: burkitt
 He exhorted him to read the scriptures before, now to meditate upon what he read. Where note, That if those who were inspired, and divinely qualified, must yet read, meditate, study hard, and employ their whole time to fit themselves for the ministerial work, what shall we think of the ignorance and impudence of our lay-preachers, who, without any such divine qualification, or without any call or commission, without giving themselves wholly to these things, dare presume to teach the scriptures, when they never understood them; nay, can hardly read them! Meditate on these things, and give thyself wholly to them. Be in them, says the original, lay out thy whole strength and time in studying God's will, and making known thy people's duty. Three things are here explicitly condemned in persons set apart for the holy function. 1. Sloth and negligence; it is a painful service we are engaged in, and woe unto us if we be slothful in business, if we be sparing of our pains for fear of shortening our days, and hastening our end; verily the lamp of our lives can never burn out better than in lighting others to heaven. 2. Worldly-mindedness, 1Pe 5:2 feed the flock, but not for filthy lucre: the spiritual man must not so mind earthly things as to make them his principal aim and scope; for if so, he will act accordingly, and defeat all the ends of his ministry. The apostles had no settled maintenance, but their subsistence to seek: yet were wholly in these things. How much should we be so now, who have our maintenance, but their subsistence to seek: yet were wholly in these things. How much should we be so now, who have our maintenance legally secured! How should we seek the kingdom of God, and the welfare of our people's souls, seeing all other things are added to us, in measure, though not in excess! 3. Incumbrance by worldly business: he that must give himself wholly to these things, what leisure can he find for magistracy, for managing law-suits, for farming of lands, and for secular concerns: we cannot make a business of two things so widely different from each other. Can we be spiritual persons, and yet mere seculars in our thoughts and care? Well therefore might St. Paul say to Timothy, But thou, O man of God, flee these things, 1Tim 6:11 Observe lastly, The reason which the apostle subjoins why he would have Timothy do all this: That his profiting may appear to all men; he must read, meditate, pray, and study, that he may improve and profit himself; though he was inspired, yet he must rely upon the Spirit's assistance without his own endeavors: and his improvement by study must appear not barely to himself, but to others, to his people as well as himself, yea, to all persons; his growth and improvement by study and exercise must be so conspicuous, that all his flock may bear witness to it, and bless God for it. Meditate on these things, and give thyself wholly to them, that thy profiting may appear unto all men.
 
@@ -4221,6 +4413,9 @@ Give thyself wholly to them] Gr. εν τουτοις ισθι, Be thou in them: 
 
 ## 4:15 :: wesley
 Meditate - The Bible makes no distinction between this and to contemplate, whatever others do. True meditation is no other than faith, hope, love, joy, melted down together, as it were, by the fire of God's Holy Spirit; and offered up to God in secret. He that is wholly in these, will be little in worldly company, in other studies, in collecting books, medals, or butterflies: wherein many pastors drone away so considerable a part of their lives.
+
+## 4:15 :: robertson
+Be diligent in these things (ταυτα μελετα). Old verb from μελετη (care, practice), present active imperative, "keep on practising these things." In N.T. only here and Ac 4:25. Give thyself wholly to them (εν τουτοις ισθ). Present imperative second person singular of ειμ, "keep on in these things." Note five uses of εν in verse 12 and three datives in verse 14. Plutarch (Pomp. 656 B) says Caesar was εν τουτοις ("in these things"). It is like our "up to his ears" in work (ιν μεδιας ρες) and sticking to his task. Thy progress (σου η προκοπη). Koine word from προκοπτω, to cut forward, to blaze the way, in N.T. only here and Php 1:12, 25. Paul's concern (purpose, ινα and present subjunctive η of ειμ) is that Timothy's "progress" may be "manifest to all." It is inspiring to see a young preacher grow for then the church will grow with him.
 
 ## 4:16 :: geneva
 (h) Faith is by hearing, and hearing by preaching: and therefore the ministers of the word are so said to save themselves and others, because in them the Lord has put the word of reconciliation.
@@ -4305,6 +4500,9 @@ Ver. 16. Thou shalt both save] What a high honour is this to faithful ministers,
 ## 4:16 :: wesley
 Continue in them - In all the preceding advices.
 
+## 4:16 :: robertson
+Take heed to thyself (επεχε σεαυτω). Present active imperative of old verb επεχω, to hold upon (Php 2:1, 16), but here τον νουν (the mind) must be supplied as in Ac 3:5 and as is common with προσεχω. With dative case σεαυτω. "Keep on paying attention to thyself." Some young preachers are careless about their health and habits. Some are too finical. And to the teaching (κα τη διδασκαλια). This is important also. Continue in these things (επιμενε αυτοις). Present active imperative of επιμενω, old and common verb to stay by the side of a person or thing. See Ro 6:1; Col 1:23. "Stay by them," "stick to them," "see them through." "Stick to the business of framing your own life and your teaching on right lines" (Parry). Thou shalt save (σωσεις). Future active of σωζω, effective future, finally save. Cf. 1Co 9:27; Joh 10:9.
+
 ## 5:1 :: calvin
 CHAPTER 5 1 Timothy 5:1-4 1. Rebuke not an elder, but intreat him as a father; and the younger men as brethren; 1. Seniorem ne aspere objurges sed hortare ut patrem, juniores ut fratres; 2. The elder women as mothers; the younger as sisters, with all purity. 2. Mulieres natu grandiores, ut matres; juniores, ut sorores, cum omni castitate. 3. Honour widows that are widows indeed. 3. Viduas honora, quae vere sunt viduae. 4. But if any widow have children or nephews, let them learn first to shew piety at home, and to requite their parents: for that is good and acceptable before God. 4. Porro si qua vidua liberos aut nepotes habet, discunt primum erga propriam domum pietatem colere, et mutuum rependere progenitoribus; hoc enim bonum et acceptum est coram Deo. 1 Do not harshly rebuke an elder He now recommends to Timothy gentleness and moderation in correcting faults. Correction is a medicine, which has always some bitterness, and consequently is disagreeable. Besides, Timothy being a young man, his severity would have been less tolerable, if it had not been somewhat moderated. But exhort him as a father The Apostle enjoins him to reprove elder persons as parents; and he even employs the milder term, exhort It is impossible not to be moved with reverence, when we place before our eyes our father or our mother; in consequence of which, instead of harsher vehemence, we are immediately influenced by modesty. Yet it ought to be observed, that he does not wish old men to be spared or indulged in such a manner as to sin with impunity and without correction; he only wishes that some respect should be paid to their age, that they may more patiently bear to be admonished. The younger as brethren Even towards younger persons he wishes moderation to be used, though not in an equal degree; for the vinegar must always be mingled with oil, but with this difference, that reverence should always be shewn to older persons, and equals should be treated with brotherly gentleness. Hence pastors are taught, that they must not only take into account their office, but must also see particularly what is due to the age of individuals; for the same things are not applicable to all. Let it therefore be remembered, that, if dramatic performers attend to decorum on the stage, it ought not to be neglected by pastors, who occupy so lofty a station.
 
@@ -4375,6 +4573,9 @@ Ver. 1. Rebuke not an elder] Lash him not with the scourge of the tongue, as a p
 ## 5:1 :: wesley
 Rebuke not - Considering your own youth, with such a severity as would otherwise be proper.
 
+## 5:1 :: robertson
+Rebuke not an elder (πρεσβυτερω μη επιπληξηις). Dative case πρεσβυτερω used in the usual sense of an older man, not a minister (bishop as in 3:2) as is shown by "as a father." First aorist (ingressive) active subjunctive with negative μη (prohibition against committing the act) of επιπλησσω, to strike upon, old verb, but here only in N.T. and in figurative sense with words rather than with fists. Respect for age is what is here commanded, an item appropriate to the present time. The younger men as brethren (νεωτερους ως αδελφους). Comparative adjective νεωτερος from νεος (young). No article, "younger men." Wise words for the young minister to know how to conduct himself with old men (reverence) and young men (fellowship, but not stooping to folly with them).
+
 ## 5:2 :: gill
 The elder women as mothers,.... When they offend in any point, they are to be reasoned, and argued, and pleaded with, as children should with their mothers; see Hosea 2:2 and are to be considered as mothers in Israel, and to be treated with great tenderness and respect.
 
@@ -4412,6 +4613,9 @@ There are some who seem to take a barbarous pleasure in expelling members from, 
 2 The elder women as mothers; the younger as sisters, with all purity.
 
 Ver. 2. With all purity] Not with some only, but "with all purity," for fear of the worst, εν παση αγνεια: and lest any impure motion therewhile creep into the heart unawares. The souls of ministers should be purer than the sunbeams, saith Chrysostom. They are by their office the lights of the world: let no snuff abide in them, they are fullones animarum, fullers of men’s souls, to make and keep them white; let them take heed of a smutch. Turpe est doctori, &c. Nihil turpius est Peripatetico claudo. It is a shame for a teacher to be found faulty.
+
+## 5:2 :: robertson
+The elder women as mothers (πρεσβυτερας ως μητερας). Anarthrous again, "older women as mothers." Respect and reverence once more. The younger as sisters, in all purity (νεωτερας ως αδελφας εν παση αγνια). Anarthrous also and comparative form as in verse 1. See 4:12 for αγνια. No sort of behavior will so easily make or mar the young preacher as his conduct with young women.
 
 ## 5:3 :: geneva
 (2) The apostle gives these rules concerning the care of widows. (a) Have care of those widows who have need of help.
@@ -4456,6 +4660,9 @@ Ver. 3. Honour widows indeed] That is, such as are widows not by divorce, but by
 
 ## 5:3 :: wesley
 Honour - That is, maintain out of the public stock.
+
+## 5:3 :: robertson
+That are widows indeed (τας οντως χηρας). For οντως (actually, really), see Lu 23:47; 1Co 14:25; and verse 5. For widows (χηρα) see Mr 12:40, 42; Ac 6:1; 1Co 7:8. Parry notes that in verses 3-8 Paul discusses widows who are in distress and 9-16 those who are in the employment of the local church for certain work. Evidently, as in Acts 6:1-6, so here in Ephesus there had arisen some trouble over the widows in the church. Both for individual cases of need and as a class Timothy is to show proper respect (τιμα, keep on honouring) the widows.
 
 ## 5:4 :: geneva
 (3) Widow's children and nephews must take care of their parents according to their ability. (4) The first reason, because that which they bestow upon their parents, they bestow it upon themselves. (5) Another, because nature itself teaches us to repay our parents. (6) The third: because this duty pleases God.
@@ -4525,6 +4732,9 @@ And to requite their parents] {See Trapp on "Matthew 15:4"} The storks feed thei
 ## 5:4 :: wesley
 Let these learn to requite their parents - For all their former care, trouble, and expense.
 
+## 5:4 :: robertson
+Grandchildren (εκγονα). Old word from εκγινομα, here only in N.T. Let them learn (μανθανετωσαν). The children and grandchildren of a widow. Present active imperative third person plural of μανθανω. "Let them keep on learning." First (πρωτον). Adverb, first before anything else. No "corban" business here. No acts of "piety" toward God will make up for impiety towards parents. To shew piety (ευσεβειν). Present active infinitive with μανθανετωσαν and old verb, in N.T. only here and Ac 17:23. From ευσεβης (ευ, σεβομα), pious, dutiful. Their own family (τον ιδιον οικον). "Their own household." Filial piety is primary unless parents interfere with duty to Christ (Lu 14:26). To requite (αμοιβας αποδιδονα). Present active infinitive of αποδιδωμ, to give back, old and common verb (Ro 2:6), to keep on giving back. Αμοιβας (from αμειβομα, to requite like for like) is old and common word, but here only in N.T. Their parents (τοις προγονοις). Dative case of old and common word προγονος (from προγινομα, to come before), "ancestor." In N.T. only here and 2Ti 1:3. See 2:3 for "acceptable" (αποδεκτον).
+
 ## 5:5 :: geneva
 (7) The second rule. Let the church take care of those who are indeed widows, that is to say, those who are poor and destitute of help from their own friends, and live godly and religiously.
 
@@ -4577,6 +4787,9 @@ And continueth in supplications, &c.] As Anna the prophetess did, Luke 2:36-38. 
 ## 5:5 :: wesley
 Widows indeed - Who have no near relations to provide for them; and who are wholly devoted to God. Desolate - Having neither children, nor grandchildren to relieve her.
 
+## 5:5 :: robertson
+Desolate (μεμονωμενη). Perfect passive participle of μονοω (from μονος), "left alone," old verb, here alone in N.T. Without husband, children, or other close kin. Hath her hope set on God (ηλπικεν επ θεον). Perfect active indicative of ελπιζω, "hath placed her hope (and keeps it) on God." Text doubtful whether God (θεον) or Lord (Κυριον). Continues (προσμενε). See on 1:3. With dative case here. Night and day (νυκτος κα ημερας). "By night and by day" (genitive, not accusative). Paul does not say that she should pray "all night and day."
+
 ## 5:6 :: geneva
 (8) The third rule: let widows that live in pleasure, and neglect the care of their own family, be held and considered as fallers away from God and his religion, and worse than the unfaithful themselves.
 
@@ -4615,6 +4828,9 @@ But she that liveth in pleasure] Gr. σπαταλωσα. The delicate dame, such
 ## 5:6 :: wesley
 She that liveth in pleasure - Delicately, voluptuously, in elegant, regular sensuality, though not in the use of any such pleasures as are unlawful in themselves.
 
+## 5:6 :: robertson
+She that giveth herself to pleasure (η σπαταλωσα). Present active participle of σπλαταλαω, late verb (Polybius) from σπαταλη (riotous, luxurious living). In N.T. only here and Jas 5:5.
+
 ## 5:7 :: gill
 And these things give in charge,.... Concerning rebuking persons of a different age and sex, and concerning the maintenance of widows; and particularly that children provide for their parents when helpless; and that widows trust in God, and give themselves to prayer and supplication, and not live in sin:
 
@@ -4641,6 +4857,9 @@ Ver. 7. And these things give in charge] Often inculcate and set on with a great
 
 ## 5:7 :: wesley
 That they - That is, the widows.
+
+## 5:7 :: robertson
+That they may be without reproach (ινα ανεπιλημπτο ωσιν). See 3:2 for ανεπιλημπτος. Final clause with ινα and present subjunctive.
 
 ## 5:8 :: burkitt
 That is, "If any professing Christianity, and having ability, provides not for his own kindred, but especially for those of his own house, as parents or children, he liveth so contrary to the Christian faith, that in effect he denies it, and is worse than an infidel, who ordinarily take care of their parents, and make provision for their poor relations." The old heathens had this amongst them as an universal principle of nature, to honour the gods, and provide for their parents; affirming, that no man can do any thing more acceptable to the gods than by heaping favours upon their parents; and that nothing can be a greater evidence of atheism and impiety, than to neglect and despise them. Learn hence, That it is most unnatural to be hardened against those to whom we stand engaged by near relation or natural bonds; the light of nature teaches infidels much better.
@@ -4705,6 +4924,9 @@ Specially for those of his own house] Socrates, an infidel, took care of the wel
 
 ## 5:8 :: wesley
 If any provide not - Food and raiment. For his own - Mother and grandmother, being desolate widows. He hath - Virtually. Denied the faith - Which does not destroy, but perfect, natural duties. What has this to do with heaping up money for our children, for which it is often so impertinently alleged? But all men have their reasons for laying up money. One will go to hell for fear of want; another acts like a heathen, lest he should be worse than an infidel.
+
+## 5:8 :: robertson
+Provideth not for his own (των ιδιων ου προνοε). Condition of first class with ε and present active (or middle προνοειτα) indicative of προνοεω, old verb, to think beforehand. Pauline word in N.T. only here, 2Co 8:21; Ro 12:7. With genitive case. He hath denied the faith (την πιστιν ηρνητα). Perfect middle indicative of old verb αρνεομα. His act of impiety belies (Tit 1:16) his claim to the faith (Re 2:13). Worse than an unbeliever (απιστου χειρων). Ablative case of απιστου after the comparative χειρων. Who makes no profession of piety.
 
 ## 5:9 :: geneva
 (9) The fourth rule: let none under sixty years old be taken into the number of widows, to serve the congregations or churches. And they must be those who are free from every reproach of immorality, and are well reported of, for their diligence, charity, and integrity. (b) That has only ever had one husband at a time.
@@ -4772,6 +4994,9 @@ Ver. 9. The wife of one man] As Anna, Luke 2:36. Such are held to be more modest
 
 ## 5:9 :: wesley
 Let not a widow be chosen - Into the number of deaconesses, who attended sick women or travelling preachers. Under threescore - Afterwards they were admitted at forty, if they were eminent for holiness. Having been the wife of one husband - That is, having lived in lawful marriage, whether with one or more persons successively.
+
+## 5:9 :: robertson
+Let none be enrolled as a widow (χηρα καταλεγεσθω). Present passive imperative of καταλεγω, old verb, to set down in an official list, only here in N.T. "Let a widow be enrolled," the negative coming later, "having become of no less than sixty years" (μη ελαττον ετων εξηκοντα γεγονυια). Second perfect active participle of γινομα. For the case of ετων, see Lu 2:42. This list of genuine widows (verses 3, 5) apparently had some kind of church work to do (care for the sick, the orphans, etc.). The wife of one man (ενος ανδρος γυνη). Widows on this list must not be married a second time. This interpretation is not so clear for 3:2, 12; Tit 1:6.
 
 ## 5:10 :: geneva
 (c) This is spoken with regard to the manner of those countries.
@@ -4855,6 +5080,9 @@ Ver. 10. Well reported of, &c.] "A good name is better than precious ointment," 
 ## 5:10 :: wesley
 If she hath washed the feet of the saints - Has been ready to do the meanest offices for them.
 
+## 5:10 :: robertson
+If she hath brought up children (ε ετεκνοτροφησεν). Condition of first class. Late and rare word (Aristotle, Epictetus), first aorist active indicative of τεκνοτροφεω (τεκνοτροφος, from τεκνον, τρεφω), here only in N.T. Qualification for her work as leader. If she hath used hospitality to strangers (ε εξενοδοχησεν). First aorist again and same condition. Late form (Dio Cassius) of old verb ξενοδοκεω (Herodotus), to welcome strangers (ξενους δεχομα). Only here in N.T. Hospitality another qualification for such leadership (3:2). If she hath washed the saints' feet (ε αγιων ποδας ενιψεν). Same condition and tense of νιπτω (old form νιζω), common in N.T. (Joh 13:5). Proof of her hospitality, not of its being a church ordinance. If she hath relieved the afflicted (ε θλιβομενοις επηρκεσεν). Same condition and tense of επαρκεω, to give sufficient aid, old word, in N.T. only here and verse 16. Experience that qualified her for eleemosynary work. If she hath diligently followed (ε επηκολουθησεν). Same condition and tense of επακολουθεω, old verb, to follow close upon (επ). So here, verse 24; 1Pe 2:21. In a word such a widow must show her qualifications for leadership as with bishops and deacons.
+
 ## 5:11 :: geneva
 (10) The first reason why younger widows are not to be admitted to this ministry, that is, because of the unsteadiness of their age they will at length shake off the burden that Christ has laid upon them, and think rather upon marrying again: and so will forsake the ministry to which they had bound themselves. (d) Take them not into the assembly of widows.
 
@@ -4910,6 +5138,9 @@ Ver. 11. To wax wanton] To run away (as pampered palfreys) {a} with the bit betw
 ## 5:11 :: wesley
 Refuse - Do not choose. For when they are waxed wanton against Christ - To whose more immediate service they had addicted themselves. They want to marry - And not with a single eye to the glory of God; and so withdraw themselves from that entire service of the church to which they were before engaged.
 
+## 5:11 :: robertson
+But younger widows refuse (νεωτερας δε χηρας παραιτου). Present middle imperative as in 4:7. "Beg off from." They lack experience as above and they have other ambitions. When they have waxed wanton (οταν καταστρηνιασωσιν). First aorist (ingressive) active subjunctive of καταστρηνιαω, late compound (only here and Ignatius), to feel the impulse of sexual desire, but simplex στρηνιαω (Re 18:7, 9). Souter renders it here "exercise youthful vigour against Christ" (του Χριστου, genitive case after κατα in composition).
+
 ## 5:12 :: gill
 And withal they learn to be idle,.... Being at ease, and without labour, living at the expense of the church: "wandering about from house to house"; having nothing else to do: such an one is what the Jews (z) call , "the gadding widow"; who, as the gloss says,
 
@@ -4962,6 +5193,9 @@ Cast off their first faith] Not that of their baptism (as various of the Indians
 
 ## 5:12 :: wesley
 They have rejected their first faith - Have deserted their trust in God, and have acted contrary to the first conviction, namely, that wholly to devote themselves to his service was the most excellent way. When we first receive power to believe, does not the Spirit of God generally point out what are the most excellent things; and at the same time, give us an holy resolution to walk in the highest degree of Christian severity? And how unwise are we ever to sink into anything below it!
+
+## 5:12 :: robertson
+Condemnation (κριμα). See 3:6. They have rejected (ηθετησαν). First aorist passive of αθετεω, late verb (first in LXX and Polybius), to reject, set aside (from αθετος). See 1Th 4:8; Ga 2:21. Their first faith (την πρωτην πιστιν). "Their first pledge" (promise, contract) to Christ. It is like breaking the marriage contract. Evidently one of the pledges on joining the order of widows was not to marry. Parry suggests a kind of ordination as with deacons and bishops (technical use of κριμα and πιστις).
 
 ## 5:13 :: geneva
 (11) Another reason: because they are for the most part gossips and busybodies, and idly roving up and down, neglecting their charge and duty.
@@ -5032,6 +5266,9 @@ But tattlers also] Gr. φλυαροι, triflers; Magno conatu magnas nugas agunt
 And busybodies] For "every fool will be meddling," Proverbs 20:3.
 
 Speaking things, &c.] It is a very hard thing well to manage many words: εν πολυλογια πολυμωρια, In multiloquio stultiloquium.
+
+## 5:13 :: robertson
+And withal (αμα δε κα). See Phm 1:22 for this very phrase, "and at the same time also." Such young enrolled widows have other perils also. They learn to be idle (αργα μανθανουσιν). There is no εινα (to be) in the Greek. This very idiom without εινα after μανθανω occurs in Plato and Dio Chrysostom, though unusual. Αργα (idle) is old adjective (α privative and εργον, without work). See Mt 20:3; Tit 1:12. Going about (περιερχομενα). Present middle participle of περιερχομα, old compound verb. See Ac 19:13 of strollers. From house to house (τας οικιας). Literally "the houses," "wandering around the houses." Vivid picture of idle tattlers and gossipers. But tattlers also (αλλα κα φλυαρο). Old word from φλυω (to boil up, to throw up bubbles, like blowing soap bubbles). Only here in N.T. Φλυαρεω in 3Jo 1:10 only in N.T. And busybodies (κα περιεργο). Old word (from περι, εργον), busy about trifles to the neglect of important matters. In N.T. only here and Ac 19:19. See 2Th 3:11 for περιεργαζομα. Things which they ought not (τα μη δεοντα). "The not necessary things," and, as a result, often harmful. See Tit 1:11 α μη δε (which things are not necessary).
 
 ## 5:14 :: geneva
 (12) The fifth rule: let younger widows marry and govern their houses in a godly way.
@@ -5111,6 +5348,9 @@ Ver. 14. Give none occasion to the adversary] The devil or his instruments, whos
 ## 5:14 :: wesley
 I counsel therefore the younger women - Widows or virgins, such as are not disposed to live single. To marry, to bear children, to guide the family - Then will they have sufficient employment of their own. And give no occasion of reproach to the adversary - Whether Jew or heathen.
 
+## 5:14 :: robertson
+I desire (βουλομα). See 2:8. The younger widows (νεωτερας). No article and no word for widows, though that is clearly the idea. Νεωτερας is accusative of general reference with γαμειν (to marry) the object (present infinitive active) of βουλομα. Bear children (τεκνογονειν). A compound verb here only in N.T. and nowhere else save in Anthol. See τεκνογονια in 2:15. Rule the household (οικοδεσποτειν). Late verb from οικοδεσποτης (Mr 14:14), twice in the papyri, only here in N.T. Note that the wife is here put as ruler of the household, proper recognition of her influence, "new and improved position" (Liddon) . Occasion (αφορμην). Old word (απο, ορμη), a base to rush from, Pauline use in 2Co 5:12; 11:12; Ga 5:13. To the adversary (τω αντικειμενω). Dative case of the articular participle of αντικειμα, a Pauline idiom (Php 1:28). Reviling (λοιδοριας). Old word (from λοιδορεω), in N.T. only here and 1Pe 3:9. Genitive case with χαριν.
+
 ## 5:15 :: gill
 For some are already turned aside after Satan. Meaning some of those younger widows, whom the apostle knew, and had observed to have departed from the faith they first professed, and turned their backs on Christ, and gave themselves up to carnal lusts and pleasures, and an idle and impure life and conversation, walked according to the course of this world, and the prince of it, by whom they were led captive at his will; for so everyone that apostatizes from a profession of Christ, and follows either false teachers, and their doctrines, as the Gnostics, that condemned marriage, or any sinful and impure way of life, may be said to turn aside after Satan; and as that apostle knew this to be fact, from his own observation, he therefore gives the above advice.
 
@@ -5139,6 +5379,9 @@ Ver. 15. Turned aside after Satan] Revolted from Christian religion, going out o
 
 ## 5:15 :: wesley
 Some - Widows. Have turned aside after Satan - Who has drawn them from Christ.
+
+## 5:15 :: robertson
+Are turned aside (εξετραπησαν). Second aorist (effective) passive indicative of εκτρεπω. See 1:6. After Satan (οπισω του Σατανα). "Behind Satan." Late use of οπισω (behind) as a preposition. Used by Jesus of disciples coming behind (after) him (Mt 16:24).
 
 ## 5:16 :: geneva
 (13) The sixth rule: let the faithful help their widows at their own expense as much as they can, and do not let the congregation be burdened with these expenses.
@@ -5189,6 +5432,9 @@ Verse 16. If any man or woman that believeth] If any Christian man or woman have
 Ver. 16. Have widows] That are widows indeed, that have neither children nor nephews to relieve them, 1 Timothy 5:3, of whom by the law of nature they may require θρεπτηρια, aliment and assistence.
 
 And let not the church be charged] How then will church robbers answer it, if church chargers be in fault? let them give us a just commentary upon Proverbs 20:25, and remember Cardinal Wolsey, and his sacrilegious instruments; five of whom came to fearful ends, as Scultetus recordeth, and concludeth with this wish, Utinam his et similibus exemplis edocti discant homines res semel Deo consecratas timide attrectare, I would that men would be warned by these examples, and better advise how they meddle with church maintenance, thereby to enrich themselves. (Scultet. Annal.)
+
+## 5:16 :: robertson
+That believeth (πιστη). "Believing woman." Hath widows (εχε χηρας). The "any believing woman" is one of the household-rulers of verse 14. The "widows" here are the widows dependent on her and who are considered as candidates to be enrolled in the list. Let her relieve them (επαρκειτω αυταις). For this verb (imperative present active) see verse 10. Let not be burdened (μη βαρεισθω). Present passive imperative (in prohibition μη) of βαρεω, old verb (βαρος, burden), Pauline word (2Co 1:8). That are widows indeed (ταις οντως χηραις). Dative case with επαρκεση (first aorist active subjunctive with ινα, final clause). See verse 3 for this use of οντως with χηραις "the qualified and enrolled widows." Cf. verse 9.
 
 ## 5:17 :: geneva
 (14) Now he gives rules, and shows how he ought to behave himself with the elders, that is to say, with the pastors, and those who have the governance in the discipline of the church, who is president of their company. The first rule: let the church or congregation see to this especially, as God himself has commanded, that the elders that do their duty well, are honestly supported. (e) We must be more concerned for them, than for the rest. (f) There were two types of elders: the one dealt with the government only, and looked to the behaviour of the congregation; the other in addition to that, dealt with both preaching and prayers, to and for the congregation.
@@ -5258,6 +5504,9 @@ They who labour] οι κοπιωντες, even to lassitude, as he doth that cle
 ## 5:17 :: wesley
 Let the elders that rule well - Who approve themselves faithful stewards of all that is committed to their charge. Be counted worthy of double honour - A more abundant provision, seeing that such will employ it all to the glory of God. As it was the most laborious and disinterested men who were put into these offices, so whatever any one had to bestow, in his life or death, was generally lodged in their hands for the poor. By this means the churchmen became very rich in after ages, but as the design of the donors was something else, there is the highest reason why it should be disposed of according to their pious intent. Especially those - Of them. Who labour - Diligently and painfully. In the word and teaching - In teaching the word.
 
+## 5:17 :: robertson
+The elders that rule well (ο καλως προεστωτες πρεσβυτερο). See verse 1 for ordinary sense of πρεσβυτερος for "older man." But here of position in same sense as επισκοπος (3:2) as in Tit 1:5 = επισκοπος in verse 7. Cf. Luke's use of πρεσβυτερος (Ac 20:17) = Paul's επισκοπους (Ac 20:28). Προεστωτες is second perfect active participle of προιστημ (intransitive use) for which see 3:4. Let be counted worthy (αξιουσθωσαν). Present passive imperative of αξιοω, to deem worthy (2Th 1:11). With genitive case here. Of double honour (διπλης τιμης). Old and common contract adjective (διπλοος, two-fold, in opposition to απλοος, single fold). But why "of double honour"? See 6:1 for "of all honour." White suggests "remuneration" rather than "honour" for τιμης (a common use for price or pay). Liddon proposes "honorarium" (both honour and pay and so "double"). Wetstein gives numerous examples of soldiers receiving double pay for unusual services. Some suggest twice the pay given the enrolled widows. Especially those who labour in word and teaching (μαλιστα ο κοπιωντες εν λογω κα διδασκαλια). Either those who work hard or toil (usual meaning of κοπιαω, 2Ti 2:6) in preaching and teaching (most probable meaning. See verse 18) or those who teach and preach and not merely preside (a doubtful distinction in "elders" at this time). See Tit 1:8f. See both κοπιαω and προισταμα used for same men (elders) in 1Th 5:12 and the use of κοπιαω in 1Co 15:10; 16:16.
+
 ## 5:18 :: burkitt
 These words evidently show, that by honour, in the former verse, is to be understood maintenance; a place is here cited where the law of Moses forbade the muzzling of the ox that treadeth out the corn, Deut 25:4 but allowed him feeding all the time of working, in like manner, the labour of the church's guides gives them a right to the church's maintenance and honour; but such as do not labour have a right to neither.
 
@@ -5297,6 +5546,9 @@ Worthy of his hire] Of his food, Matthew 10:10; of his wages, as here. Hardest l
 
 ## 5:18 :: wesley
 Deut 25:4
+
+## 5:18 :: robertson
+Thou shalt not muzzle (ου φιμωσεις). Prohibition by ου and future (volitive) indicative of φιμοω (from φιμος, muzzle), old word, quoted also in 1Co 9:9 as here from De 25:4, and for the same purpose, to show the preacher's right to pay for his work. See 1Co 9:9 for αλοωντα (when he treadeth out the corn). The labourer is worthy of his hire (αξιος ο εργατης του μισθου αυτου). These words occur in precisely this form in Lu 10:7. It appears also in Mt 10:10 with της τροφης (food) instead of του μισθου. In 1Co 9:14 Paul has the sense of it and says: "so also the Lord ordained," clearly meaning that Jesus had so said. It only remains to tell whether Paul here is quoting an unwritten saying of Jesus as he did in Ac 20:35 or even the Gospel of Luke or Q (the Logia of Jesus). There is no way to decide this question. If Luke wrote his Gospel before A.D. 62 as is quite possible and Acts by A.D. 63, he could refer to the Gospel. It is not clear whether Scripture is here meant to apply to this quotation from the Lord Jesus. For εργατης (labourer) see Php 3:2.
 
 ## 5:19 :: geneva
 (15) The second rule: allow no accusation to be considered against an elder, unless there are two or three witnesses.
@@ -5347,6 +5599,9 @@ Ver. 19. Receive not an accusation] If to be accused were sufficient to make a m
 ## 5:19 :: wesley
 Against an elder - Or presbyter. Do not even receive an accusation, unless by two or three witnesses - By the Mosaic law, a private person might be cited (though not condemned) on the testimony of one witness; but St. Paul forbids an elder to be even cited on such evidence, his reputation being of more importance than that of others.
 
+## 5:19 :: robertson
+Against an elder (κατα πρεσβυτερου). In the official sense of verses 17f. Receive not (μη παραδεχου). Present middle imperative with μη (prohibition) of παραδεχομα, to receive, to entertain. Old verb. See Ac 22:18. Accusation (κατηγοριαν). Old word (from κατηγορος). In N.T. only here, Tit 1:6; Joh 18:29 in critical text. Except (εκτος ε μη). For this double construction see 1Co 14:5; 15:2. At the mouth of (επ). Idiomatic use of επ (upon the basis of) as in 2Co 13:1.
+
 ## 5:20 :: geneva
 (16) The third rule: let the leaders so convicted be openly rebuked, so that they may be an example to others.
 
@@ -5394,6 +5649,9 @@ Ver. 20. Them that sin] i.e. Those presbyters that sin publicly, scandalously, a
 
 ## 5:20 :: wesley
 Those - Elders. That sin - Scandalously, and are duly convicted. Rebuke before all - The church.
+
+## 5:20 :: robertson
+Them that sin (τους αμαρτανοντας). The elders who continue to sin (present active participle). In the sight of all (ενωπιον παντων). "In the eye of (ο εν οπ ων, the one who is in the eye of, then combined = ενωπιον) all" the elders (or even of the church). See next verse 21 and Ga 1:20. Public rebuke when a clear case, not promiscuous gossip. May be in fear (φοβον εχωσιν). Present active subjunctive with ινα (final clause), "may keep on having fear" (of exposure). Possibly, "the rest of the elders."
 
 ## 5:21 :: geneva
 (17) The fourth rule: let sincerity be used without any prejudice or respect of persons in ecclesiastical proceedings (especially against the elders), because God himself is present there, and the Lord Jesus Christ with a multitude of angels.
@@ -5455,6 +5713,9 @@ Doing nothing by partiality] κατα προσκλισιν, by tilting the balan
 ## 5:21 :: wesley
 I charge thee before God - Referring to the last judgment, in which we shall stand before God and Christ, with his elect, that is, holy, angels, who are the witnesses of our conversation. The apostle looks through his own labours, and even through time itself, and seems to stand as one already in eternity. That thou observe these things without prejudging - Passing no sentence till the cause is fully heard. Or partiality - For or against any one.
 
+## 5:21 :: robertson
+The elect angels (των εκλεκτων αγγελων). For this triad of God, Christ, angels, see Lu 9:26. "Elect" in the sense of the "holy" angels who kept their own principality (Jude 1:6) and who did not sin (2Pe 2:4). Paul shows his interest in angels in 1Co 4:9; 11:10. Observe (φυλαξηις). First aorist active subjunctive of φυλασσω, to guard, to keep (Ro 2:26). Subfinal use of ινα. Without prejudice (χωρις προκριματος). Late and rare word (from προκινω, to judge beforehand), three times in the papyri, here only in N.T. "Without prejudgment." By partiality (κατα προσκλισιν). Late word from προσκλινω, to incline towards one (Ac 5:36), only here in N.T.
+
 ## 5:22 :: geneva
 (18) The fifth rule: let the minister lay hands suddenly on no man. Let him not be faulty in this, either by favouring any man's folly, or perverse affection. If anything is not done well by his fellow elders, let him keep his conscience pure. (g) As much as you are able, do not rashly admit anyone at all to any ecclesiastical function.
 
@@ -5513,6 +5774,9 @@ Keep thyself pure] See 1 Timothy 5:2, and know that sin is a filthy thing, and d
 
 ## 5:22 :: wesley
 Lay hands suddenly on no man - That is, appoint no man to church offices without full trial and examination; else thou wilt be accessary to, and accountable for, his misbehaviour in his office. Keep thy self pure - From the blood of all men.
+
+## 5:22 :: robertson
+Lay hands hastily (χειρας ταχεως επιτιθε). Present active imperative of επιτιθημ in the sense of approval (ordination) as in Ac 6:6; 13:3. But it is not clear whether it is the case of ministers just ordained as in 4:14 (επιθεσις), or of warning against hasty ordination of untried men, or the recognition and restoration of deposed ministers (verse 20) as suits the context. The prohibition suits either situation, or both. Be partakers of other men's sins (κοινωνε αμαρτιαις αλλοτριαις). Present active imperative of κοινωνεω (from κοινωνος, partner) with μη in prohibition with associative instrumental case as in 2Jo 1:11; Ro 12:13. On αλλοτριος (belonging to another) see Ro 14:4. Keep thyself pure (σεαυτον αγνον τηρε). "Keep on keeping thyself pure." Present active imperative of τηρεω.
 
 ## 5:23 :: geneva
 (19) The sixth rule: let the elders have consideration for their health, in their diet.
@@ -5588,6 +5852,9 @@ Ver. 23. Drink no longer water] Timothy, living among the luxurious Ephesians, w
 
 But use a little wine] Modice, hoc est medice, pro remedio parcius, non pro deliciis redundantius, saith Ambrose; who also somewhere relateth of one Theotimus (a good name but a bad man) that he was so far from taking St Paul’s advice, that having a disease upon his body, and told by the physicians that unless he drank less wine he was like to lose his eyes, Vale lumen amicum, " Farewell, sweet eyesight," said he, choosing rather to lose his sight than his sin; so will many their souls; being like affected to their base lusts, as the panther is said to be to man’s dung, which it exceedingly desireth and maketh after.
 
+## 5:23 :: robertson
+Be no longer a drinker of water (μηκετ υδροποτε). Present active imperative (prohibition) of υδροποτεω, old verb (from υδροποτης, water drinker, υδωρ, πινω), here only in N.T. Not complete asceticism, but only the need of some wine urged in Timothy's peculiar physical condition (a sort of medical prescription for this case). But use a little wine (αλλα αινω ολιγω χρω). Present middle imperative of χραομα with instrumental case. The emphasis is on ολιγω (a little). For thy stomach's sake (δια τον στομαχον). Old word from στομα (mouth). In Homer throat, opening of the stomach (Aristotle), stomach in Plutarch. Here only in N.T. Our word "stomach." Thine often infirmities (τας πυκνας σου ασθενειας). Πυκνος is old word, dense, frequent. In N.T. only here, Lu 5:33; Ac 24:26. Ασθενειας = weaknesses, lack of strength (Ro 8:26). Timothy was clearly a semi-invalid.
+
 ## 5:24 :: geneva
 (20) Because hypocrites sometimes creep into the ministry, even though there is ever so great diligence used, the apostle wishes the pastors not to be therefore troubled, or slack at all in their diligence in trying and examining, because the Lord has appointed a time to discover the faults of such men, and it is our duty to take heed that we do not offend in our trying and examining.
 
@@ -5643,6 +5910,9 @@ Ver. 24. Some men’s sins] The Judge of the earth keepeth his petty sessions no
 ## 5:24 :: wesley
 Some men's sins are manifest beforehand - Before any strict inquiry be made. Going before to judgment - So that you may immediately judge them unworthy of any spiritual office. And some they - Their sins. Follow after - More covertly.
 
+## 5:24 :: robertson
+Evident (προδηλο). "Openly plain," "plain before all." Old word, in N.T. only here and Heb 7:24. Going before unto judgment (προαγουσα εις κρισιν). See 1:18 for προαγω. The sins are so plain that they receive instant condemnation. And some men also they follow after (τισιν δε κα επακολουθουσιν). Associative instrumental case τισιν with επακολουθουσιν for which verb see verse 10, "dog their steps" (Parry) like 1Pe 2:21, not clearly manifest at first, but come out plainly at last. How true that is of secret sins.
+
 ## 5:25 :: geneva
 (21) Another comfort belonging to them, who are sometimes slandered and misreported.
 
@@ -5695,6 +5965,9 @@ Ver. 25. Cannot be hid] As putrid hypocrisy shall be detected (for the name of t
 
 ## 5:25 :: wesley
 They that are otherwise - Not so manifest. Cannot be long hid - From thy knowledge. On this account, also, be not hasty in laying on of hands.
+
+## 5:25 :: robertson
+Such as are otherwise (τα αλλως εχοντα). "Those (deeds, εργα) which have it otherwise." That is good deeds not clearly manifest. Cannot be hid (κρυβηνα ου δυναντα). Second aorist passive infinitive of κρυπτω. There is comfort here for modest preachers and other believers whose good deeds are not known and not blazoned forth. They will come out in the end. See Mt 5:14-16.
 
 ## 6:1 :: calvin
 CHAPTER 6 1 Timothy 6:1-2 1. Let as many servants as are under the yoke count their own masters worthy of all honour, that the name of God and his doctrine be not blasphemed. 1. Quicunque sub jugo sunt servi, suos dominos omni honore dignos existiment; ut ne Dei nomen et doctrina blasphemetur. 2. And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, partakers of the benefit. These things teach and exhort. 2. Qui autem fideles habent dominos, ne despiciant eò quòd fratres sunt; sed magis serviant, quod fideles sint et dilecti, et beneficentiae participes. Haec doce, et exhortare. It appears that, at the beginning of the gospel, slaves cheered their hearts, as if the signal had been given for their emancipation; for Paul labors hard, in all his writings, to repress that desire; and indeed the condition of slavery was so hard that we need not wonder that it was exceedingly hateful. Now, it is customary to seize, for the advantage of the flesh, everything that has the slightest appearance of being in our favor. Thus when they were told that we are all brethren, they instantly concluded that it was unreasonable that they should be the slaves of brethren. But although nothing of all this had come into their mind, still wretched men are always in need of consolation, that may allay the bitterness of their afflictions. Besides, they could not without difficulty be persuaded to bend their necks, willingly and cheerfully, to so harsh a yoke. Such, then, is the object of the present doctrine. 1 They who are slaves under the yoke Owing to the false opinion of his own excellence which every person entertains, there is no one who patiently endures that others should rule over him. They who cannot avoid the necessity do, indeed, reluctantly obey those who are above them; but inwardly they fret and rage, because they think that they suffer wrong. The Apostle cuts off, by a single word, all disputes of this kind, by demanding that all who live “under the yoke” shall submit to it willingly. He means that they must not inquire whether they deserve that lot or a better one; for it is enough that they are bound to this condition. When he enjoins them to esteem worthy of all honor the masters whom they serve, he requires them not only to be faithful and diligent in performing their duties, but to regard and sincerely respect them as persons placed in a higher rank than themselves. No man renders either to a prince or to a master what he owes to them, unless, looking at the eminence to which God has raised them, he honor them, because he is subject to them; for, however unworthy of it they may often be, still that very authority which God bestows on them always entitles them to honor. Besides, no one willingly renders service or obedience to his master, unless he is convinced that he is bound to do so. Hence it follows, that subjection begins with that honor of which Paul wishes that they who rule should be accounted worthy. That the name and doctrine of God may not be blasphemed We are always too ingenious in our behalf. Thus slaves, who have unbelieving masters, are ready enough with the objection, that it is unreasonable that they who serve the devil should have dominion over the children of God. But Paul throws back the argument to the opposite side, that they ought to obey unbelieving masters, in order that the name of God and the gospel may not be evil spoken of;
@@ -5772,6 +6045,9 @@ That the name of God and his doctrine, &c.] Be traduced as a doctrine of liberty
 ## 6:1 :: wesley
 Let servants under the yoke - Of heathen masters. Account them worthy of all honour - All the honour due from a servant to a master. Lest the name of God and his doctrine be blasphemed - As it surely will, if they do otherwise.
 
+## 6:1 :: robertson
+Under the yoke (υπο ζυγον). As slaves (δουλο, bondsmen). Perhaps under heathen masters (1Pe 2:18). For the slave problem, see also Phm 1; Col 3:22; Eph 6:5; Tit 2:9. See Mt 11:29 for Christ's "yoke" (ζυγον, from ζευγνυμ, to join). Their own masters (τους ιδιους δεσποτας). That is always where the shoe pinches. Our "despot" is this very Greek word, the strict correlative of slave (δουλος), while κυριος has a wider outlook. Old word only here, Tit 2:9; 2Ti 2:21; 1Pe 2:18 for human masters. Applied to God in Lu 2:29; Ac 4:24, 29 and to Christ in 2Pe 2:1. The name of God (το ονομα του θεου). See Ro 2:24. If the heathen could say that Christian slaves were not as dependable as non-Christian slaves. Negative purpose with ινα μη and present passive subjunctive (βλασφημητα).
+
 ## 6:2 :: geneva
 (3) The second rule: let not servants that have come to the faith, and have also masters of the same profession and religion, abuse the name of brotherhood, but let them so much the rather obey them. (a) Let this be sufficient, that with regard to those things which pertain to everlasting life, they are partakers of the same good will and love of God, as their masters themselves are. (4) A general conclusion, that these things ought not only to be simply taught, but must with exhortations be diligently learned by them.
 
@@ -5844,6 +6120,9 @@ Ver. 2. Partakers of the benefit] i.e. Of Christ who is here called the benefit,
 ## 6:2 :: wesley
 Let them not despise them - Pay them the less honour or obedience. Because they are brethren - And in that respect on a level with them. They that live in a religious community know the danger of this; and that greater grace is requisite to bear with the faults of a brother, than of an infidel, or man of the world. But rather do them service - Serve them so much the more diligently. Because they are joint partakers of the great benefit - Salvation. These things - Paul, the aged, gives young Timotheus a charge to dwell upon practical holiness. Less experienced teachers are apt to neglect the superstructure, whilst they lay the foundation; but of so great importance did St. Paul see it to enforce obedience to Christ, as well as to preach faith in his blood, that, after strongly urging the life of faith on professors, he even adds another charge for the strict observance of it.
 
+## 6:2 :: robertson
+Let not despise them (μη καταφρονειτωσαν). Negative imperative active third plural of καταφρονεω, to think down on. See 4:12. He must not presume on the equality of Christian brotherhood not allowed by the state's laws. Some of these Christian slaves might be pastors of churches to which the master belonged. For the difficulty of the Christian master's position, see 1Co 7:22; Phm 1:16. But rather (αλλα μαλλον). Render the Christian Master better service. They that partake of the benefit (ο της ενεργεσιας αντιλαμβανομενο). For ευεργεσιας (genitive case after participle) see Ac 4:9, only other N.T. example of this old word. Present middle participle of αντιλαμβανω, old verb, to take in turn, to lay fast hold of, in N.T. only here, Lu 1:54; Ac 20:35.
+
 ## 6:3 :: geneva
 (5) He severely condemns and excommunicates or casts out of the Church as proud men, those who do not content themselves with Christ's doctrine, (that is to say, the doctrine of godliness) but weary both themselves and others, in vain questions (for all other things are vain), because they do not content themselves in Christ's doctrine. He condemns them as lying deceivers, because they savour or sound of nothing but vanity: as mad men, because they trouble themselves so much in matters of nothing: as evil plagues, because they cause great contentions, and corrupt men's minds and judgment. To be short, he condemns them as profane and wicked, because they abuse the precious name of godliness and religion, for the sake of wicked gain.
 
@@ -5902,6 +6181,9 @@ Consent not to wholesome words] Words that have a healing property in them. The 
 
 ## 6:3 :: wesley
 If any teach otherwise - Than strict practical holiness in all Its branches. And consent not to sound words - Literally, healthful words; words that have no taint of falsehood, or tendency to encourage sin. And the doctrine which is after godliness - Exquisitely contrived to answer all the ends, and secure every interest, of real piety.
+
+## 6:3 :: robertson
+Teacheth a different doctrine (ετεροδιδασκαλε). See 1:3 for this verb, present active indicative here in condition of first class. Consenteth not (μη προσερχετα). Also condition of first class with μη instead of ου. Προσερχομα (old verb, to come to, to approach, with dative) is common enough in N.T. (Heb 4:16; 7:25, etc.), but in the metaphorical sense of coming to one's ideas, assenting to, here only in N.T., but is so used in Philo and Irenaeus (Ellicott). Sound words (υγιαινουσιν λογοις). See 1:10 for υγιαινω. The words of our Lord Jesus Christ (τοις του κυριου ημων Ιησου Χριστου). Either subjective genitive (the words from the Lord Jesus, a collection of his sayings in Lock's opinion like 5:18; Ac 20:35, at least in the Spirit of Jesus as Ac 16:7; 1Co 11:23) or objective genitive about Jesus like 2Ti 1:8; 1Co 1:18. According to godliness (κατα ευσεβειαν). Promoting (designed for) godliness as in Tit 1:1.
 
 ## 6:4 :: geneva
 (b) Strivings about words, and not about matter: and by words he means all those things which do not have substance in them, and by which we can reap no profit.
@@ -5989,6 +6271,9 @@ And strifes of words] λογομαχιας, frivolous questions and quarrels. Th
 ## 6:4 :: wesley
 He is puffed up - Which is the cause of his not consenting to the doctrine which is after inward, practical religion. By this mark we may know them. Knowing nothing - As he ought to know. Sick of questions - Doatingly fond of dispute; an evil, but common, disease; especially where practice is forgotten. Such, indeed, contend earnestly for singular phrases, and favourite points of their own. Everything else, however, like the preaching of Christ and his apostles, is all "law," and "bondage," and "carnal reasoning." Strifes of words - Merely verbal controversies. Whereof cometh envy - Of the gifts and success of others. Contention - For the pre - eminence. Such disputants seldom like the prosperity of others, or to be less esteemed themselves. Evil surmisings - It not being their way to think well of those that differ from themselves in opinion.
 
+## 6:4 :: robertson
+He is puffed up (τετυφωτα). Perfect passive indicative of τυφοω, for which see 3:6. Knowing nothing (μηδεν επισταμενος). Present middle participle of επισταμα. Ignorance is a frequent companion of conceit. Doting (νοσων). Present active participle of νοσεω, to be sick, to be morbid over, old word, only here in N.T. Disputes of words (λογομαχιας). Our "logomachy." From λογομαχεω (2Ti 2:14), and that from λογος and μαχομα, to fight over words, late and rare word, here only in N.T. See Plato (Tim. 1085 F) for "wars in words" (μαχας εν λογοις). Whereof (εξ ων). "From which things." Surmisings (υπονοια). Old word from υπονοεω, to surmise, to suspect (Ac 25:18), only here in N.T. All these words are akin (envy, φθονος, strife, ερις, railings or slanders, βλασφημια), all products of an ignorant and conceited mind.
+
 ## 6:5 :: geneva
 (c) Such as we see in those shameless schools of popery, which are nothing else but vain babbling and foolish talking.
 
@@ -6067,6 +6352,9 @@ From such withdraw thyself] Gr. αφιστασο, stand off, keep at a distance,
 ## 6:5 :: wesley
 Supposing that gain is godliness - Thinking the best religion is the getting of money: a far more common case than is usually supposed.
 
+## 6:5 :: robertson
+Wranglings (διαπαρατριβα). Late and rare (Clem. of Alex.) double compound (δια, mutual or thorough, παρατριβα, irritations or rubbings alongside). "Mutual irritations" (Field). Corrupted in mind (διεφθαρμενων τον νουν). Perfect passive participle of διαφθειρω, to corrupt, genitive case agreeing with ανθρωπων (of men) and retaining the accusative τον νουν. Bereft of the truth (απεστερημενων της αληθειας). Perfect passive participle of αποστερεω, old verb (1Co 6:8) with the ablative case after it (αληθειας). A way of gain (πορισμον). Late word from ποριζω, to provide, to gain. Only here in N.T. "Rich Christians." Predicate accusative with εινα (indirect assertion) in apposition with ευσεβειαν, the accusative of general reference.
+
 ## 6:6 :: geneva
 (6) He properly dismisses the name of gain and lucre, confessing that godliness is great gain, but in a far different manner, that is, because it brings true sufficiency.
 
@@ -6110,6 +6398,9 @@ Ver. 6. But godliness with contentment] True piety hath true plenty, and is neve
 
 ## 6:6 :: wesley
 But godliness with content - The inseparable companion of true, vital religion. Is great gain - Brings unspeakable profit in time, as well as eternity.
+
+## 6:6 :: robertson
+With contentment (μετα αυταρκειας). Old word from αυταρκης (αυτοσ, αρκεω) as in Php 4:11. In N.T. only here and 2Co 9:8. This attitude of mind is Paul's conception of "great gain."
 
 ## 6:7 :: geneva
 (7) He mocks the folly of those who do so greedily hunger after frail things, who can in no way be satisfied, and yet nonetheless cannot enjoy their excess.
@@ -6157,6 +6448,9 @@ De Annibale, Silius Ital.
 ## 6:7 :: wesley
 Neither can we carry anything out - To what purpose, then, do we heap together so many things? O, give me one thing, - a safe and ready passage to my own country!
 
+## 6:7 :: robertson
+Brought into (εισηνεγκαμεν, second aorist active stem with first aorist ending, common in the Koine), carry out (εξενεγκειν, second aorist active infinitive). Note play on the prepositions εισ- and εξ-.
+
 ## 6:8 :: gill
 And having food and raiment,.... "Food" includes all things necessary to be ate and drank, of which there is a great variety, and is here expressed in the plural number; and "raiment" every necessary covering, as the word used signifies, and includes an habitation, which is a cover and shelter from the inclementencies of the weather. And now having all these comforts and necessaries of life, food to eat, and drink to extinguish thirst and refresh, raiment to put on, and a house to dwell in,
 
@@ -6191,6 +6485,9 @@ Let us be content] Gr. αρκεσθησομεθα. Let us have enough, let us co
 
 ## 6:8 :: wesley
 Covering - That is, raiment and an house to cover us. This is all that a Christian needs, and all that his religion allows him to desire.
+
+## 6:8 :: robertson
+Food (διατροφας). Plural, supports or nourishments (from διατρεφω, to support). Old word, here only in N.T. Covering (σκεπασματα). Plural, "coverings." Late word from σκεπαζω, to cover. Here only in N.T. We shall be content (αρκεσθησομεθα). First future passive of αρκεω, to be content. Old word. See 2Co 12:9. This is the αυταρκεια of verse 6. There with (τουτοις). Associative instrumental case, "with these."
 
 ## 6:9 :: geneva
 (8) He puts fear into Timothy to avoid covetousness using a different reasoning, that is, because it draws with it an infinite sort of lusts and those very hurtful, with which covetous men do torment themselves to the degree that in the end, they cast away from them their faith and salvation.
@@ -6283,6 +6580,9 @@ Drown men in destruction and perdition] Ita demergunt ut in aquae summitate rurs
 ## 6:9 :: wesley
 They that desire to be rich - To have more than these; for then they would be so far rich; and the very desire banishes content, and exposes them to ruin. Fall - plunge - A sad gradation! Into temptation - Miserable food for the soul! And a snare - Or trap. Dreadful "covering!" And into many foolish and hurtful desires - Which are sown and fed by having more than we need. Then farewell all hope of content! What then remains, but destruction for the body, and perdition for the soul?
 
+## 6:9 :: robertson
+Desire to be rich (βουλομενο πλουτειν). The will (βουλομα) to be rich at any cost and in haste (Pr 28:20). Some MSS. have "trust in riches" in Mr 10:24. Possibly Paul still has teachers and preachers in mind. Fall into (εμπιπτουσιν εις). See on 3:6 for εν -- εις and 3:7 for παγιδα (snare). Foolish (ανοητους). See Ga 3:1, 3. Hurtful (βλαβερας). Old adjective from βλαπτω, to injure, here alone in N.T. Drown (βυθιζουσιν). Late word (literary Koine) from βυθος (bottom), to drag to the bottom. In N.T. only here and Lu 5:7 (of the boat). Drown in the lusts with the issue "in destruction and perdition" (εις ολεθρον κα απωλειαν). Not annihilation, but eternal punishment. The combination only here, but for ολεθρος, see 1Th 5:3; 2Th 1:9; 1Co 5:5 and for απωλεια, see 2Th 2:3; Php 3:19.
+
 ## 6:10 :: geneva
 (d) Sorrow and grief do as it were pierce through the mind of man, and are the harvest and true fruits of covetousness.
 
@@ -6351,6 +6651,9 @@ And pierced themselves through] Undique transfixerunt, They have galled and gore
 
 ## 6:10 :: wesley
 Love of money - Commonly called "prudent care" of what a man has. Is the root - The parent of all manner of evils. Which some coveting have erred - Literally, missed the mark. They aimed not at faith, but at something else. And pierced themselves with many sorrows - From a guilty conscience, tormenting passions, desires contrary to reason, religion, and one another. How cruel are worldly men to themselves!
+
+## 6:10 :: robertson
+The love of money (η φιλαργυρια). Vulgate, avaritia. Common word (from φιλαργυρος, 2Ti 3:12, and that from φιλοσ, αργυρος), only here in N.T. Refers to verse 9 (βουλομενο πλουτειν). A root of all kinds of evil (ριζα παντων των κακων). A root (ριζα). Old word, common in literal (Mt 3:10) and metaphorical sense (Ro 11:11-18). Field (Ot. Norv.) argues for "the root" as the idea of this predicate without saying that it is the only root. Undoubtedly a proverb that Paul here quotes, attributed to Bion and to Democritus (την φιλαργυριαν εινα μητροπολιν παντων των κακων), where "metropolis" takes the place of "root." Surely men today need no proof of the fact that men and women will commit any sin or crime for money. Reaching after (ορεγομενο). Present middle participle of ορεγω (see 3:1) with genitive ης (which). Have been led astray (απεπλανηθησαν). First aorist passive indicative of αποπλαναω, old compound verb, in N.T. only here and Mr 13:22. Have pierced themselves through (εαυτους περιεπειραν). First aorist active (with reflexive pronoun) of late compound περιπειρω, only here in N.T. Perfective use of περ (around, completely to pierce). With many sorrows (οδυναις πολλαις). Instrumental case of οδυνη (consuming, eating grief). In N.T. only here and Ro 9:2.
 
 ## 6:11 :: geneva
 (9) A peculiar exhortation to various virtues, with which it appropriate for the pastors especially to be furnished. (e) Whom the Spirit of God rules.
@@ -6435,6 +6738,9 @@ Follow after righteousness] These are notable antidotes against covetousness. Pa
 ## 6:11 :: wesley
 But thou, O man of God - Whatever all the world else do. A man of God is either a prophet, a messenger of God, or a man devoted to God; a man of another world. Flee - As from a serpent, instead of coveting these things. Follow after righteousness - The whole image of God; though sometimes this word is used, not in the general, but in the particular, acceptation, meaning only that single branch of it which is termed justice. Faith - Which is also taken here in the general and full sense; namely, a divine, supernatural sight of God, chiefly in respect of his mercy in Christ. This faith is the foundation of righteousness, the support of godliness, the root of every grace of the Spirit. Love - This St. Paul intermixes with everything that is good: he, as it were, penetrates whatever he treats of with love, the glorious spring of all inward and outward holiness.
 
+## 6:11 :: robertson
+O man of God (ω ανθρωπε θεου). In N.T. only here and 2Ti 3:17, there general and here personal appeal to Timothy. Cf. De 33:1; 1Sa 2:27. Flee (φευγε), follow after (διωκε). Vivid verbs in present active imperative. The preacher can not afford to parley with such temptations. Meekness (πραυπαθιαν). Late compound from πραυπαθης, in Philo about Abraham, here only in N.T.
+
 ## 6:12 :: burkitt
 The whole verse is an allusion to the Olympic games, particularly to that of racing, where the garland or crown being hung up at the end of the goal, he that came first did lay hold of it, and take it to himself; and because these games were performed in the sight of many spectators, the apostle continues the allusion, and says, Timothy had before many witnesses professed his readiness to suffer for the faith. The sense of the apostle in this advice seems to be this: "Fight the good fight of faith: go on by faith to overcome all temptations and difficulties; press toward the mark, till thou hold on the prize, which is eternal life: to which spiritual welfare and Christian race thou gavest in thy name, when being baptised and ordained, thou madest a public profession of the faith before many witnesses."
 
@@ -6493,6 +6799,9 @@ Lay hold on eternal life] While others lay hold on wealth, honours, &c. Catch at
 ## 6:12 :: wesley
 Fight the good fight of faith - Not about words. Lay hold on eternal life - Just before thee. Thou hast confessed the good confession - Perhaps at his baptism: so likewise, 1Tim 6:13; but with a remarkable variation of the expression. Thou hast confessed the good confession before many witnesses - To which they all assented. He witnessed the good confession; but Pilate did not assent to it.
 
+## 6:12 :: robertson
+Fight the good fight (αγωνιζου τον καλον αγωνα). Cognate accusative with present middle imperative of αγωνιζω, Pauline word (1Co 9:25; Col 1:29). Lay hold on (επιλαβου). Second (ingressive) aorist middle imperative of επιλαμβανω, "get a grip on." See same verb with genitive also in verse 19. Thou wast called (εκληθης). First aorist passive of καλεω as in 1Co 1:9; Col 3:15. The good confession (την καλην ομολογιαν). Cognate accusative with ωμολογησας (first aorist active indicative of ομολογεω, the public confession in baptism which many witnessed. See it also in verse 13 of Jesus.
+
 ## 6:13 :: geneva
 (10) A most earnest request and charge, to observe and keep all the things faithfully, with our eyes set upon the coming of Jesus Christ, whose glory we have to contrast with the vain glittering of this world, and his power with all the terrors of the wicked.
 
@@ -6545,6 +6854,9 @@ Ver. 13. Who before Pontius Pilate] Not dissembling the truth, though jeered by 
 ## 6:13 :: wesley
 I charge thee before God, who quickeneth all things - Who hath quickened thee, and will quicken thee at the great day.
 
+## 6:13 :: robertson
+Who quickeneth all things (του ζωογονουντος τα παντα). Present active participle of ζωογονεω (ζωογονος, from ζωοσ, γενω), late word to give life, to bring forth alive, in N.T. only here and Ac 7:19. See 1Sa 2:6. Before Pontius Pilate (επ Ποντιου Πειλατου). Not "in the time of," but "in the presence of." Witnessed (μαρτυρησαντος). Note μαρτυρεω, not ομολογεω as in verse 12. Christ gave his evidence as a witness to the Kingdom of God. Evidently Paul knew some of the facts that appear in Joh 18.
+
 ## 6:14 :: gill
 That thou keep this commandment,.... Meaning either what he had now last of all enjoined him, to fight the good fight of faith; or the whole of the orders he had given him throughout the epistle, relating both to the doctrine and discipline of the house of God; or rather the work and office of preaching the Gospel, which was committed to him by the Holy Ghost, and enjoined him by the commandment of the everlasting God: and this the apostle, before God and Christ, charges him to observe and keep, in the following manner,
 
@@ -6592,6 +6904,9 @@ Ver. 14. Without spot] Of foul sins, Deuteronomy 32:5.
 Unrebukeable] So as no just exception can be laid against thee for allowance of lesser evils.
 
 Until the appearing] επιφανειαν. Illustrem illum adventure, as Beza renders it; the bright, clear, or radiant appearing. St Paul would have Timothy so carry himself as if Christ should then come, and to remit nothing of his zeal, though he should live till that time.
+
+## 6:14 :: robertson
+That thou keep (τηρησα σε). First aorist active infinitive of τηρεω, with accusative of general reference (σε) in indirect command after παραγγελλω. Without spot (ασπιλον). Late adjective (α privative, σπιλος, spot, Eph 5:27). In inscription and papyri. Without reproach (ανεπιλημπτον). See 3:2; 5:7. Until the appearing (μεχρ της επιφανειας). "Until the epiphany" (the second epiphany or coming of Christ). Late word in inscriptions for important event like the epiphany of Caligula, in the papyri as a medical term. In 2Th 2:18 we have both επιφανεια and παρουσια. See Tit 2:13; 2Ti 1:10; 4:1, 8.
 
 ## 6:15 :: geneva
 (f) He combines many words together for one purpose: by which he confirms the power of God, which if we trust steadfastly in, we will not be moved out of our position.
@@ -6662,6 +6977,9 @@ The blessed and only potentate] A lively and lofty description of God, whom yet 
 
 ## 6:15 :: wesley
 Which - Appearing. In his own times - The power, the knowledge, and the revelation of which, remain in his eternal mind.
+
+## 6:15 :: robertson
+In its own times (καιροις ιδιοις). Locative case. May be "in his own times." See 2:6. Clearly not for us to figure out. Who is the blessed and only Potentate (ο μακαριος κα μονος δυναστης). "The happy and alone Potentate." Δυναστης, old word, in N.T. only here, Lu 1:52; Ac 8:27 (the Eunuch). See 1:11 for μακαριος. The King of kings (ο βασιλευς των βασιλευοντων). "The King of those who rule as kings." Oriental title. So with "Lord of lords." See Re 10:16.
 
 ## 6:16 :: gill
 Who only hath immortality,.... Angels are immortal, and so are the souls of men, and so will be the bodies of men after the resurrection; but then neither of these have immortality of themselves, they have it from God; who only has it, of himself, originally, essentially, and inderivatively.
@@ -6758,6 +7076,9 @@ Nor can see] We can see but God’s back parts and live: we need see no more tha
 ## 6:16 :: wesley
 Who only hath underived, independent immortality. Dwelling in light unapproachable - To the highest angel. Whom no man hath seen, or can see - With bodily eyes. Yet "we shall see him as he is."
 
+## 6:16 :: robertson
+Who only hath immortality (ο μονος εχων αθανασιαν). "The one who alone has immortality." Αθανασια (αθανατος, α privative and θανατος), old word, in N.T. only here and 1Co 15:53f. Domitian demanded that he be addressed as "Dominus et Deus noster." Emperor worship may be behind the use of μονος (alone) here. Unapproachable (απροσιτον). See Ps 104:2. Late compound verbal adjective (α privative, προσ, ιενα, to go). Here only in N.T. Literary Koine word. Nor can see (ουδε ιδειν δυνατα). See αορατον in Col 1:15 and also Joh 1:18; Mt 11:27. The "amen" marks the close of the doxology as in 1:17.
+
 ## 6:17 :: geneva
 (11) He adds as an overabundance as it were a sharp admonition to the rich, that they mainly take heed of two evils, that is, of pride, and deceitful hope, against which he sets three excellent virtues, hope in the living God, liberality towards their neighbour, and gentle conditions. (g) In things pertaining to this life, with whom those men are compared who are rich in good works. (h) Who alone is, and that everlasting: for he sets the frail nature of riches against God.
 
@@ -6839,6 +7160,9 @@ Who giveth us all things richly to enjoy] Thus riches cannot do for us. The cove
 ## 6:17 :: wesley
 What follows seems to be a kind of a postscript. Charge the rich in this world - Rich in such beggarly riches as this world affords. Not to be highminded - O who regards this! Not to think better of themselves for their money, or anything it can purchase. Neither to trust in uncertain riches - Which they may lose in an hour; either for happiness or defence. But in the living God - All the rest is dead clay. Who giveth us - As it were holding them out to us in his hand. All things - Which we have. Richly - Freely, abundantly. To enjoy - As his gift, in him and for him. When we use them thus, we do indeed enjoy all things. Where else is there any notice taken of the rich, in all the apostolic writings, save to denounce woes and vengeance upon them?
 
+## 6:17 :: robertson
+In this present world (εν τω νυν αιων). "In the now age," in contrast with the future. That they be not high-minded (μη υψηλοφρονειν). Present active infinitive with negative in indirect command after παραγγελλε, "not to be high-minded." Only instance of the word save some MSS. of Ro 11:20 (for μη υψηλαφρονε) and a scholion on Pindar. Have their hope set (ηλπικενα). Perfect active infinitive of ελπιζω. On the uncertainty of riches (επ πλουτου αδηλοτητ). Literary Koine word (αδηλοτης), only here in N.T. A "vigorous oxymoron" (White). Cf. Ro 6:4. Riches have wings. But on God (αλλ' επ θεω). He alone is stable, not wealth. Richly all things to enjoy (παντα πλουσιως εις απολαυσιν). "A lavish emphasis to the generosity of God" (Parry). Απολαυσις is old word from απολαυω, to enjoy, in N.T. only here and Heb 11:25.
+
 ## 6:18 :: gill
 That they do good,.... Rich men sometimes do much ill to themselves, to the hurt of their bodies, by luxury, intemperance, and debauchery, and to their souls, to the ruin of them; and to others by fraud, oppression, and violence; for it is in the power of their hands to do much evil, and also to do much good, as they should; and much is required of them, since much is given them to do good with, and for which they are accountable: it becomes them, and especially such as believe in Christ, to do every good work in general, and to do acts of beneficence in particular, both to all men, and to the household of faith.
 
@@ -6898,6 +7222,9 @@ Ready to distribute] A virtue much commended in the kings of Egypt (Diod. Sic. i
 ## 6:18 :: wesley
 To do good - To make this their daily employ, that they may be rich - May abound in all good works. Ready to distribute - Singly to particular persons. Willing to communicate - To join in all public works of charity.
 
+## 6:18 :: robertson
+That they do good (αγαθοεργειν). Late word (αγαθος, εργω), in N.T. only here and Ac 14:17. Rich in good works (πλουτειν εν εργοις καλοις). See Lu 12:21 "rich toward God" and Mt 6:19f. for "treasures in heaven." Ready to distribute (ευμεταδοτους). Late and rare verbal (ευ, μετα, διδωμ). Free to give, liberal. Only here in N.T. Willing to communicate (κοινωνικους). Old adjective, ready to share, gracious, liberal again. Only here in N.T. See Ga 6:6; Php 4:15.
+
 ## 6:19 :: geneva
 (12) The praise of liberality, by the effects of it, because it is a sure testimony of the Spirit of God who dwells in us, and therefore of the salvation that will be given to us.
 
@@ -6945,6 +7272,9 @@ On eternal life] Or, as some copies have it, "Of life indeed," της οντως
 
 ## 6:19 :: wesley
 Treasuring up for themselves a good foundation - Of an abundant reward, by the free mercy of God. That they may lay hold on eternal life - This cannot be done by alms - deeds; yet they "come up for a memorial before God," Acts 10:4. And the lack even of this may be the cause why God will withhold grace and salvation from us.
+
+## 6:19 :: robertson
+Laying up in store (αποθησαυριζοντας). Late literary word (απο and θησαυριζω), only here in N.T. Same paradox as in Mt 6:19f., "laying up in store" by giving it away. Which is life indeed (της οντως ζωης). See 5:3 for οντως. This life is merely the shadow of the eternal reality to come.
 
 ## 6:20 :: geneva
 (13) He repeats the most important of all the former exhortations, which ought to be deeply imprinted in the minds of all ministers of the word, that is, that they avoid all vain babblings of false wisdom, and continue in the simplicity of sincere doctrine.
@@ -7008,6 +7338,9 @@ Ver. 20. That which is, &c.] viz. The treasure of true doctrine, esteeming every
 
 ## 6:20 :: wesley
 Keep that which is committed to thy trust - The charge I have given thee, 1Tim 1:18. Avoid profane empty babblings - How weary of controversy was this acute disputant! And knowledge falsely so called - Most of the ancient heretics were great pretenders to knowledge.
+
+## 6:20 :: robertson
+Guard that which is committed unto thee (την παραθηκην φυλαξον). "Keep (aorist of urgency) the deposit." Παραθηκην (from παρατιθημ, to place beside as a deposit, 2Ti 2:2), a banking figure, common in the papyri in this sense for the Attic παρακαταθηκη (Textus Receptus here, 2Ti 1:12, 14). See substantive also in 2Ti 1:12, 14. Turning away from (εκτρεπομενος). Present middle participle of εκτρεπω, for which see 1:6; 5:15. Babblings (κενοφωνιας). From κενοφωνος, uttering emptiness. Late and rare compound, in N.T. only here and 2Ti 2:16. Oppositions (αντιθεσεις). Old word (αντι, θεσις), antithesis, only here in N.T. Of the knowledge which is falsely so called (της ψευδωνυμου γνωσεως). "Of the falsely named knowledge." Old word (ψευδησ, ονομα). Our "pseudonymous." Only here in N.T.
 
 ## 6:21 :: geneva
 (i) Not only in word, but also in appearance and gesture: to be short, while their behaviour was such that even when they held their peace they would make men believe, their heads were occupied about nothing but high and lofty matters, and therefore they erred concerning the faith.
@@ -7100,6 +7433,9 @@ How necessary learning is at present to interpret the sacred writings, any man m
 Finished correcting for a new edition, Dec. 22d, 1831. - A.C.
 
 ## 6:21 :: trapp
-21 Which some professing have erred concerning the faith. Grace be with thee. Amen. <<The first to Timothy was written from Laodicea, which is the chiefest city of Phrygia Pacatiana.>>
+21 Which some professing have erred concerning the faith. Grace be with thee. Amen. *[The first to Timothy was written from Laodicea, which is the chiefest city of Phrygia Pacatiana.]*
 
 Ver. 21. Which some professing] Gr. Promising, as the Gnostics and other heretics.
+
+## 6:21 :: robertson
+Have erred (ηστοχησαν). First aorist active indicative of αστοχεω. See 1:6 for this word.

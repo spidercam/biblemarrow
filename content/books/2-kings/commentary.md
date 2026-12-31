@@ -3840,7 +3840,7 @@ and ten changes of raiment; both for his own use, and presents.
 (d) De Ponder. & Pret. Vet. Num. c. 4. (e) Scripture Weights and Measures, c. 4. p. 120. (f) Ut supra, (De Ponder. & Pret. Vet. Num.) c. 3.
 
 ## 5:5 :: jfb
-ten talents of silver--Â£3421; 6000 shekels of gold; a large sum of uncertain value.
+ten talents of silver--£3421; 6000 shekels of gold; a large sum of uncertain value.
 
 ten changes of raiment--splendid dresses, for festive occasions--the honor being thought to consist not only in the beauty and fineness of the material, but on having a variety to put on one after another, in the same night.
 
@@ -5383,7 +5383,7 @@ and the fourth part of a cab of doves' dung for five pieces of silver; some of t
 (h) R. Jonah in Ben Melech, Kimchi & Abarbinel in loc. (i) Antiqu. l. 9. c. 4. sect. 4. (k) Universal History, vol. 5. p. 90. (l) Hierozoic. par. 2. l. 1. c. 7. Colossians 44, &c. (m) Shaw's Travels, p. 140. (n) Moses & Aaron, B. 6. c. 9.
 
 ## 6:25 :: jfb
-an ass's head was sold for fourscore pieces of silver--Though the ass was deemed unclean food, necessity might warrant their violation of a positive law when mothers, in their extremity, were found violating the law of nature. The head was the worst part of the animal. Eighty pieces of silver, equal to Â£5 5s.
+an ass's head was sold for fourscore pieces of silver--Though the ass was deemed unclean food, necessity might warrant their violation of a positive law when mothers, in their extremity, were found violating the law of nature. The head was the worst part of the animal. Eighty pieces of silver, equal to £5 5s.
 
 the fourth part of a cab--A cab was the smallest dry measure. The proportion here stated was nearly half a pint for 12s. 6d.
 
@@ -12694,7 +12694,7 @@ Pul the king of Assyria--This is the first Assyrian king after Nimrod who is men
 
 came against the land--Elsewhere it is said "Ephraim [Israel] went to the Assyrian" [Hos 5:13]. The two statements may be reconciled thus: "Pul, of his own motion, induced, perhaps, by the expedition of Menahem against Thapsacus, advanced against the kingdom of Israel; then Menahem sent him a thousand talents in order not only to divert him from his plans of conquest, but at the same time to purchase his friendship and aid for the establishment of his own precarious sovereignty. So Menahem did not properly invite the Assyrian into the land, but only changed the enemy when marching against the country, by this tribute, into a confederate for the security of his usurped dominion. This the prophet Hosea, less concerned about the historical fact than the disposition betrayed therein, might very well censure as a going of Ephraim to the Assyrians (Hos 5:13; Hos 7:1; Hos 8:9), and a covenant-making with Asshur" (Kg2 12:1) [KEIL].
 
-a thousand talents of silver--Equal to Â£262,200. This tribute, which Menahem raised by a tax on the grandees of Israel, bribed Pul to return to his own country (see on Ch1 5:26).
+a thousand talents of silver--Equal to £262,200. This tribute, which Menahem raised by a tax on the grandees of Israel, bribed Pul to return to his own country (see on Ch1 5:26).
 
 ## 15:19 :: keil_delitzsch
 In the time of Menahem, Pul king of Assyria invaded the land, and Menahem gave him 1000 talents of silver - more than two and a half millions of thalers (375,000) - "that his hands might be with him, to confirm the kingdom in his hand." These words are understood by the majority of commentators from the time of Ephraem Syrus, when taken in connection with Hos 5:13, as signifying that Menahem invited Pul, that he might establish his government with his assistance. But the words of Hosea, "Ephraim goes to the Assyrian," sc. to seek for help (Kg2 5:13, cf. Kg2 7:11 and Kg2 8:9), are far too general to be taken as referring specially to Menahem; and the assumption that Menahem invited Pul into the land is opposed by the words in the verse before us, "Pul came over the land." Even the further statement that Menahem gave to Pul 1000 talents of silver when he came into the land, that he might help him to establish his government, presupposes at the most that a party opposed to Menahem had invited the Assyrians, to overthrow the usurper. At any rate, we may imagine, in perfect harmony with the words of our account, that Pul marched against Israel of his own accord, possibly induced to do so by Menahem's expedition against Thapsacus, and that his coming was simply turned to account as a good opportunity for disputing Menahem's possession of the throne he had usurped, so that Menahem, by paying the tribute mentioned, persuaded the Assyrian to withdraw, that he might deprive the opposing party of the Assyrian support, and thereby establish his own rule.
@@ -15371,7 +15371,7 @@ and the king of Assyria appointed unto Hezekiah king of Judah three hundred tale
 (q) Bunting's Travels, &c. p. 99. (r) De Ponder. & Pret. Vet. Num. c. 5.
 
 ## 18:14 :: jfb
-Hezekiah . . . sent to Lachish, saying, . . . that which thou puttest on me will I bear--Disappointed in his expectations of aid from Egypt, and feeling himself unable to resist so mighty a conqueror who was menacing Jerusalem itself, Hezekiah made his submission. The payment of 300 talents of silver, and 30 talents of gold--Â£351,000--brought a temporary respite; but, in raising the imposed tribute, he was obliged not only to drain all the treasures of the palace and the temple, but even to strip the doors and pillars of the sacred edifice of the gold that adorned them.
+Hezekiah . . . sent to Lachish, saying, . . . that which thou puttest on me will I bear--Disappointed in his expectations of aid from Egypt, and feeling himself unable to resist so mighty a conqueror who was menacing Jerusalem itself, Hezekiah made his submission. The payment of 300 talents of silver, and 30 talents of gold--£351,000--brought a temporary respite; but, in raising the imposed tribute, he was obliged not only to drain all the treasures of the palace and the temple, but even to strip the doors and pillars of the sacred edifice of the gold that adorned them.
 
 ## 18:14 :: poole
 I have offended, to wit, against thee, i.e. I have given thee occasion of warring against me, whereof I now repent. Or his ill success might make him think that he had sinned against God in this action, and might make him willing to submit to him, though God graciously prevented it. Of a talent of gold see on Exo 25:39.

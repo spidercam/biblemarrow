@@ -20325,7 +20325,7 @@ so David bought the threshingfloor and the oxen for fifty shekels of silver; whi
 (i) T. Bab. Zebachim, fol. 116. 2.((k) Vid. Gronov. de Pecunia Vet. l. 3. c. 7. p. 369. (l) De Ponder. & Pretiis, c. 5. (m) Tubal-Cain, p. 15. So Hieron. Trad. Heb. fol. 80. F.
 
 ## 24:24 :: jfb
-Nay; . . . I will . . . buy it of thee at a price--The sum mentioned here, namely, fifty shekels of silver, equal Â£6 sterling, was paid for the floor, oxen and wood instruments only, whereas the large sum (Ch1 21:25) was paid afterwards for the whole hill, on which David made preparations for building the temple.
+Nay; . . . I will . . . buy it of thee at a price--The sum mentioned here, namely, fifty shekels of silver, equal £6 sterling, was paid for the floor, oxen and wood instruments only, whereas the large sum (Ch1 21:25) was paid afterwards for the whole hill, on which David made preparations for building the temple.
 
 ## 24:24 :: poole
 Of that which doth cost me nothing; for this would be both dishonourable to God, as if I thought him not worthy of a costly sacrifice; and a disparagement to myself, as if I were unable and unwilling to offer a sacrifice of my own goods; and unsatisfactory to the command of God, which obligeth all offenders, and me in a particular manner, to offer sacrifice of their own estate.

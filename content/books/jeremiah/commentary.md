@@ -35228,7 +35228,7 @@ even seventeen shekels of silver; which, reckoning a shekel at half a crown, wer
 Now a minah or maneh, according to Ezekiel 45:12; was equal to sixty shekels, and so of the value of seven pounds, ten shillings; seven of these made fifty two pounds, ten shillings; and the other ten shekels being one pound, five shillings, the whole amounted to fifty three pounds, fifteen shillings, which would purchase a considerable field.
 
 ## 32:9 :: jfb
-seventeen shekels of silver--As the shekel was only 2s. 4d.., the whole would be under Â£2, a rather small sum, even taking into account the fact of the Chaldean occupation of the land, and the uncertainty of the time when it might come to Jeremiah or his heirs. Perhaps the "seven shekels," which in the Hebrew (see Margin) are distinguished from the "ten pieces of silver," were shekels of gold [MAURER].
+seventeen shekels of silver--As the shekel was only 2s. 4d.., the whole would be under £2, a rather small sum, even taking into account the fact of the Chaldean occupation of the land, and the uncertainty of the time when it might come to Jeremiah or his heirs. Perhaps the "seven shekels," which in the Hebrew (see Margin) are distinguished from the "ten pieces of silver," were shekels of gold [MAURER].
 
 ## 32:9 :: poole
 That is, about £21. 2s. 6d., a small purchase, which argues the field here mentioned to be but some orchard or garden; though we must allow the price of land strangely fallen at this time, when the enemy was besieging the chief city of the country. It should seem they were wont there to make their payments more by weight than by tale.

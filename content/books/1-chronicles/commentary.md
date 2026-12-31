@@ -10446,7 +10446,7 @@ JOAB AND ABISHAI OVERCOME THE AMMONITES. (Ch1 19:6-15)
 
 when the children of Ammon saw that they had made themselves odious to David--One universal feeling of indignation was roused throughout Israel, and all classes supported the king in his determination to avenge this unprovoked insult on the Hebrew nation.
 
-Hanun . . . sent a thousand talents of silver--a sum equal to Â£342,100, to procure the services of foreign mercenaries.
+Hanun . . . sent a thousand talents of silver--a sum equal to £342,100, to procure the services of foreign mercenaries.
 
 chariots and horsemen out of Mesopotamia . . . Syria-maachah, and . . . Zobah--The Mesopotamian troops did not arrive during this campaign (Ch1 19:16). Syria-maachah lay on the north of the possessions of the trans-jordanic Israelites, near Gilead.
 
@@ -15908,11 +15908,11 @@ thine hand, and is all thine own: this he repeats, that God might have all the g
 (r) Relation of Memorable Things in the Tabernacle and Temple, ch. 3. p. 14, 15. (s) Miscellan. tom. 2. p. 258.
 
 ## 29:16 :: jfb
-all this store that we have prepared--It may be useful to exhibit a tabular view of the treasure laid up and contributions stated by the historian as already made towards the erection of the proposed temple. Omitting the brass and iron, and precious stones, which, though specified partly (Ch1 29:7), are represented in other portions as "without weight" (Ch1 22:3, Ch1 22:14), we shall give in this table only the amount of gold and silver; and taking the talent of gold as worth Â£5475 (the talent being 125 pounds in weight), the value of the gold will be about 73s. per ounce. The talent of silver is given at Â£342 3s. 9d., or 4s. 41/2d. per ounce. The total amount of the contributions will be:
+all this store that we have prepared--It may be useful to exhibit a tabular view of the treasure laid up and contributions stated by the historian as already made towards the erection of the proposed temple. Omitting the brass and iron, and precious stones, which, though specified partly (Ch1 29:7), are represented in other portions as "without weight" (Ch1 22:3, Ch1 22:14), we shall give in this table only the amount of gold and silver; and taking the talent of gold as worth £5475 (the talent being 125 pounds in weight), the value of the gold will be about 73s. per ounce. The talent of silver is given at £342 3s. 9d., or 4s. 41/2d. per ounce. The total amount of the contributions will be:
 
 Sum accumulated, and in public treasury (Ch1 22:14):
 
-Gold Â£547,500,000
+Gold £547,500,000
 
 Silver 342,187,500
 
@@ -15928,7 +15928,7 @@ Gold 28,000,000
 
 Silver 3,421,875
 
-A grand total of approximately Â£939,929,687
+A grand total of approximately £939,929,687
 
 Though it has been the common practice of Eastern monarchs to hoard vast sums for the accomplishment of any contemplated project, this amount so far exceeds not only every Oriental collection on record, but even the bounds of probability, that it is very generally allowed that either there is a corruption of the text in Ch1 22:14, or that the reckoning of the historian was by the Babylonian, which was only a half, or the Syrian, which was only a fifth part, of the Hebrew talent. This would bring the Scripture account more into accordance with the statements of JOSEPHUS, as well as within the range of credibility.
 

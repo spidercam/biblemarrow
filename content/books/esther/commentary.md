@@ -2262,7 +2262,7 @@ and I will pay ten thousand talents of silver to the hands of those who have the
 (x) De Pret. & Ponder. Vet. Num. c. 5.
 
 ## 3:9 :: jfb
-I will pay ten thousand talents of silver . . . into the king's treasuries--This sum, reckoning by the Babylonish talent, will be about Â£2,119,000; but estimated according to the Jewish talent, it will considerably exceed Â£3,000,000, an immense contribution to be made out of a private fortune. But classic history makes mention of several persons whose resources seem almost incredible.
+I will pay ten thousand talents of silver . . . into the king's treasuries--This sum, reckoning by the Babylonish talent, will be about £2,119,000; but estimated according to the Jewish talent, it will considerably exceed £3,000,000, an immense contribution to be made out of a private fortune. But classic history makes mention of several persons whose resources seem almost incredible.
 
 ## 3:9 :: poole
 Let it be written; let there be a written edict from the king.

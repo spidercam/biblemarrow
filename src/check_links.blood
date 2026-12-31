@@ -50,7 +50,7 @@ priv fn check_one_author(author: biblemarrow.Author) -> LinkResult needs { http.
             ("Accept-Language", "en-US,en;q=0.9"),
         ]
         timeout: .Some(http.ClientTimeout { connect_ms: 10_000, headers_ms: 15_000, total_ms: 20_000, idle_ms: 15_000 })
-        max_response_bytes: .Some(250_000)
+        max_response_bytes: .Some(1_000_000)
     }
 
     let resp = match (try http.Client.get(author.url, opts)) {
@@ -125,7 +125,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Net, std.sys.Dns,
 
     let results: Vec<LinkResult> = []
     provide { std.tasks.PoolTasks, http.DnsLookup, http.tls.Live, http.Client.Live } {
-        provide { http.Client.Redirects(http.RedirectConfig {}), http.Client.Decompress(512_000) } {
+        provide { http.Client.Redirects(http.RedirectConfig {}), http.Client.Decompress(2_000_000) } {
             scope(max_concurrency = 8) {
                 let tasks: Vec<std.tasks.Task<LinkResult, std.tasks.NoError>> = []
                 for i in 0..authors.len() {

@@ -3516,7 +3516,7 @@ The words that I have read are a little fragment of his autobiography which deal
 I. The attitude to prevalent practices.
 
 ## 5:15 :: jfb
-the former governors . . . had taken . . . bread and wine, besides forty shekels of silver--The income of Eastern governors is paid partly in produce, partly in money. "Bread" means all sorts of provision. The forty shekels of silver per day would amount to a yearly salary of Â£1800 sterling.
+the former governors . . . had taken . . . bread and wine, besides forty shekels of silver--The income of Eastern governors is paid partly in produce, partly in money. "Bread" means all sorts of provision. The forty shekels of silver per day would amount to a yearly salary of £1800 sterling.
 
 ## 5:15 :: poole
 The former governors; not Ezra, who was no governor, but only a priest sent to teach them, and to rectify church abuses; nor Zerubbabel; but others between him and Nehemiah, whom he forbears to name, because he designed not to disgrace any person, but only to reform the abuses.
@@ -4588,7 +4588,7 @@ five hundred and thirty priests' garments; which were laid up in the wardrobe, a
 ## 7:70 :: jfb
 And some of the chief of the fathers, &c.--With Neh 7:69 the register ends, and the thread of Nehemiah's history is resumed. He was the tirshatha, or governor, and the liberality displayed by him and some of the leading men for the suitable equipment of the ministers of religion, forms the subject of the remaining portion of the chapter. Their donations consisted principally in garments. This would appear a singular description of gifts to be made by any one among us; but, in the East, a present of garments, or of any article of use, is conformable to the prevailing sentiments and customs of society.
 
-drams of gold--that is, darics. A daric was a gold coin of ancient Persia, worth Â£1 5s.
+drams of gold--that is, darics. A daric was a gold coin of ancient Persia, worth £1 5s.
 
 ## 7:70 :: poole
 The Tirshatha, i.e. the governor, to wit, Nehemiah. So it is no wonder that the number of the monies, and other things here contributed, differ from that Ezr 2, because this is another collection; that was made in Zerubbabel’s time, and this in Ezra’s.
@@ -4615,7 +4615,7 @@ twenty thousand drachms of gold; which were so many pounds of our money, and som
 (f) Scripture Weights and Measures, ch. 4. p. 115. (g) De Ponder & Pret. Vet. Num. c. 4.
 
 ## 7:71 :: jfb
-pound of silver--that is, mina (sixty shekels, or Â£9).
+pound of silver--that is, mina (sixty shekels, or £9).
 
 ## 7:71 :: clarke
 Verse 71. Two thousand and two hundred pounds] The Septuagint has two thousand THREE hundred minae of silver.

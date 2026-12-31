@@ -165,6 +165,9 @@ Ver. 1. The elder to the elect lady] Salmeron the Jesuit saith (but very absurdl
 ## v1 :: wesley
 The elder - An appellation suited to a familiar letter, but upon a weighty subject. To the elect - That is, Christian. Kuria is undoubtedly a proper name, both here and in 2Jo 1:5; for it was not then usual to apply the title of lady to any but the Roman empress; neither would such a manner of speaking have been suitable to the simplicity and dignity of the apostle. Whom - Both her and her children. I love in the truth - With unfeigned and holy love.
 
+## v1 :: robertson
+And her children (κα τοις τεκνοις αυτης). As with εκλεκτη κυρια, so here τεκνα may be understood either literally as in 1Ti 3:4, or spiritually, as in Ga 4:19, 25; 1Ti 1:2. For the spiritual sense in τεκνια see 1Jo 2:1, 12. Whom (ους). Masculine accusative plural, though τεκνοις is neuter plural (dative), construction according to sense, not according to grammatical gender, "embracing the mother and the children of both sexes" (Vincent). See thus ους in Ga 4:19. I (Εγω). Though ο πρεσβυτερος is third person, he passes at once after the Greek idiom to the first and there is also special emphasis here in the use of αγαπω with the addition of εν αληθεια (in truth, in the highest sphere, as in Joh 17:19; 3Jo 1:1) and ουκ εγω μονος (not I only, "not I alone"). Brooke argues that this language is unsuitable if to a single family and not to a church. But Paul employs this very phrase in sending greetings to Prisca and Aquila (Ro 16:4). That know (ο εγνωκοτες). Perfect active articular participle of γινωσκω, "those that have come to know and still know."
+
 ## v2 :: gill
 For the truth's sake, which dwelleth in us,.... Not for her high birth, nobility, or riches; but either for Christ's sake, who is the truth, and who dwells in the hearts of believers by faith, and who is the same that dwells in one as in another; and on his account it is that saints love one another, because they belong to him, he is formed in them, and his image is stamped upon them; and every like loves its like: or for the Gospel's sake, which has a place, and dwells in every saint, and is the same for matter and substance in one as in another; and unity of mind and judgment produces unity of affection: or for the sake of the truth of grace, the inward principle of grace, which dwells in every regenerate person; a communication of the experience of which knits the saints one to another:
 
@@ -199,6 +202,9 @@ Ver. 2. For the truth’s sake] This is the love that will hold again, and is a 
 
 ## v2 :: wesley
 For the truth's sake, which abideth in us - As a living principle of faith and holiness.
+
+## v2 :: robertson
+For the truth's sake (δια την αληθειαν). Repetition of the word, one of which John is very fond (1Jo 1:6, "the truth, as revealed by the Christ, and gradually unfolded by the Spirit, who is truth" (Brooke). Which abideth in us (την μενουσαν εν ημιν). See Joh 17:19 for "sanctified in truth" and 1Jo 2:6 for abiding in Christ, and so it includes all who are in Christ. It shall be with us (μεθ' ημων εστα). Confident assertion, not a mere wish. Note the order of the words, "With us it shall be" (εστα future middle of ειμ).
 
 ## v3 :: geneva
 (c) With true knowledge which always has love united with it, and following it.
@@ -239,6 +245,9 @@ Ver. 3. Grace be with you, &c.] This blessing belongs not only to the lady and h
 
 ## v3 :: wesley
 Grace takes away guilt; mercy, misery: peace implies the abiding in grace and mercy. It includes the testimony of God's Spirit, both that we are his children, and that all our ways are acceptable to him. This is the very foretaste of heaven itself, where it is perfected. In truth and love - Or, faith and love, as St. Paul speaks. Faith and truth are here synonymous terms.
+
+## v3 :: robertson
+Shall be with us (εστα μεθ' ημων). He picks up the words before in reverse order. Future indicative here, not a wish with the optative (ειε) as we have in 1Pe 1:2; 2Pe 1:2. The salutation is like that in the Pastoral Epistles: "Χαρις, the wellspring in the heart of God; ελεος, its outpourings; ειρηνη, its blessed effect" (David Smith). And from Jesus Christ (κα παρα Ιησου Χριστου). The repetition of παρα (with the ablative) is unique. "It serves to bring out distinctly the twofold personal relation of man to the Father and to the Son" (Westcott). "The Fatherhood of God, as revealed by one who being His Son can reveal the Father, and who as man (Ιησου) can make him known to men" (Brooke).
 
 ## v4 :: geneva
 (2) This true profession consists both in love towards one another which the Lord has commanded, and also especially in wholesome and sound doctrine, which also is delivered to us: for the commandment of God is a sound and sure foundation both of the rule of conduct and of doctrine, and these cannot be separated from one another, (d) According as the truth directs them.
@@ -297,6 +306,9 @@ Walking in the truth] Not taking a step or two, not breaking or leaping over the
 ## v4 :: wesley
 I found of thy children - Probably in their aunt's house, 2Jo 1:13. Walking in the truth - In faith and love.
 
+## v4 :: robertson
+I rejoice (εχαρην). Second aorist passive of χαιρω as in 3Jo 1:3, "of a glad surprise" (D. Smith), as in Mr 14:11, over the discovery about the blessing of their godly home on these lads. Greatly (λιαν). Only here and 3Jo 1:3 in John's writings. I have found (ευρηκα). Perfect active indicative of ευρισκω as in Joh 1:41, our "eureka," here with its usual force, a continued discovery. "He sits down at once and writes to Kyria. How glad she would be that her lads, far away in the great city, were true to their early faith" (David Smith). Certain of thy children (εκ των τεκνων). No τινας as one would expect before εκ, a not infrequent idiom in the N.T. (Joh 16:17). Walking (περιπατουντας). Present active accusative supplementary participle agreeing with τινας understood. Probably members of the church off here in Ephesus. In truth (εν αληθεια). As in verse 1; 3Jo 1:4. We received (ελαβομεν). Second aorist active (possibly, though not certainly, literary plural) of λαμβανω. This very idiom (εντολην λαμβανω) in Joh 10:18; Ac 17:15; Co 4:10. Perhaps the reference here is to 1Jo 2:7f.; 3:23.
+
 ## v5 :: henry
 We come now more into the design and substance of the epistle; and here we have, I. The apostle's request: Now, I beseech thee, lady. Considering what it is that he entreats, the way of address is very remarkable; it is not any particular boon or bounty to himself, but common duty and observance of divine command. Here he might command or charge; but harsher measures are worse than needless where milder will prevail; and the apostolical spirit is, of all other, the most tender and endearing. Whether out of deference to her ladyship, or apostolical meekness, or both, he condescends to beseech: And now I beseech thee, lady. He may be supposed speaking as another apostle does to a certain master to whom he writes: Wherefore, though I might be very bold in Christ (and according to the power with which Christ hath entrusted me) to enjoin thee that which is convenient, yet, for love's sake I rather beseech thee, being such a one as the aged, the elder. Love will avail where authority will not; and we may often see that the more authority is urged the more it is slighted. The apostolical minister will love and beseech his friends into their duty. II. The thing requested of the lady and her children - Christian sacred love: That we love one another, Jo2 1:5. Those that are eminent in any Christian virtue have yet room to grow therein. But, as touching brotherly love, you need not that I write unto you; for you yourselves are taught of God to love one another. But we beseech you, brethren (and sisters), that you increase more and more, Th1 4:9, Th1 4:10. 1. This love is recommended, (1.) From the obligation thereto - the commandment. Divine command should sway our mind and heart. (2.) From the antiquity of the obligation: Not as though I wrote a new commandment unto thee, but that which we had from the beginning, Jo2 1:5. This commandment of mutual Christian love may be said to be a new one in respect of its new enaction and sanction by the Lord Christ; but yet, as to the matter of it (mutual holy love), it is as old as natural, Jewish, or Christian religion. This commandment must every where attend Christianity, that the disciples of it must love one another. 2. Then this love is illustrated from the fruitful nature of it: And this is love, that we walk after his commandments, Jo2 1:5. This is the test of our love to God, our obedience to him. This is love to ourselves, to our own souls, that we walk in obedience to divine commands. In keeping them there is great reward. This is love to one another, to engage one another to walk in holiness; and this is the evidence of our sincere, mutual, Christian love - that we (in other things) walk after God's commands. There may be mutual love that is not religious and Christian; but we know ours to be so, by our attendance to all other commands besides that of mutual love. Universal obedience is the proof of the goodness and sincerity of Christian virtues; and those that aim at all Christian obedience will be sure to attend to Christian love. This is a fundamental duty in the gospel-charter: This is the commandment, that, as you have heard from the beginning, you should walk in it (Jo2 1:6), that is, walk in this love. The foresight of the decay of this love, as well as of other apostasy, might engage the apostle to inculcate this duty, and this primordial command, the more frequently, the more earnestly.
 
@@ -340,6 +352,9 @@ That we love, &c.] God lays no other commands upon us than what we may perform b
 ## v5 :: wesley
 That which we had from the beginning - Of our Lord's ministry. Indeed it was, in some sense, from the beginning of the world. That we may love one another - More abundantly.
 
+## v5 :: robertson
+Beseech (ερωτω). For pray as in 1Jo 5:16. Lady (κυρια). Vocative case and in the same sense as in 1. As though I wrote (ως γραφων). Common idiom ως with the participle (present active) for the alleged reason. New (καινην). As in 1Jo 2:7f., which see. We had (ειχαμεν). Imperfect active (late -α form like ειχαν in Mr 8:7) of εχω and note ειχετε with απ' αρχης in 1Jo 2:7. Not literary plural, John identifying all Christians with himself in this blessing. That we love one another (ινα αγαπωμεν αλληλους). Either a final clause after ερωτω as in Joh 17:15 or an object clause in apposition with εντολην, like 1Jo 2:27; 3:23 and like verse 6.
+
 ## v6 :: burkitt
 As if our apostle had said, "By this we shall make it evidently appear that there is the true love of God in us, if we endeavour to frame our lives according to his commandments;" and this, he assures them, was the great commandment, which they heard from the beginning, when the gospel was preached unto them, namely, that they should believe in Christ, and love one another, and constantly persevere in the practice of these duties. Learn hence, That obedience is the natural effect and necessary product of love, so is it the best evidence, the surest mark and sign of it. This is the love of God; that is, the surest evidence that we love him, if we keep his commandments. Learn, 2. That it is not sufficient that we profess love to God and our neighbour, but we must walk in love, and be found in the exercise, yea, in the persevering exercise, of that grace and duty: This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
@@ -373,6 +388,9 @@ Ver. 6. As ye have heard] He studiously declines the suspicion of novelty. Τα 
 
 ## v6 :: wesley
 And this is the proof of true love, universal obedience built on the love of God. This - Love. Is the great commandment which ye have heard from the beginning - Of our preaching.
+
+## v6 :: robertson
+Love (η αγαπη). The love just mentioned. That we should walk (ινα περιπατωμεν). Object clause in nominative case in apposition with αγαπη, with ινα and the present active subjunctive of περιπατεω, "that we keep on walking." The commandment (η εντολη). The one just mentioned with the same construction with ινα as in 1Jo 3:23. John changes from the first person plural to the second (ηκουσατε as in 1Jo 2:7, περιπατητε) as in 1Jo 2:5, 7. In it (εν αυτη). Either to αληθεια (truth) of verse 4, αγαπη of this verse, or εντολη of this verse. Either makes good sense, probably "in love." With περιπατεω (walk) we have often εν (1Jo 1:7, 11, etc.) or κατα (according to) as in Mr 7:5; 1Co 3:3; 2Co 10:2, etc.
 
 ## v7 :: geneva
 (3) Antichrists fighting against the person and office of Christ had already crept into the Church, in the time of the apostles.
@@ -434,6 +452,9 @@ Are entered into the world] Where the Church also sojourneth, as the unclean bea
 ## v7 :: wesley
 Carefully keep what ye have heard from the beginning, for many seducers are entered into the world, who confess not Jesus Christ that came in the flesh - Who disbelieve either his prophetic, or priestly, or kingly office. Whosoever does this is the seducer - From God. And the antichrist - Fighting against Christ.
 
+## v7 :: robertson
+Deceivers (πλανο). Late adjective (Diodorus, Josephus) meaning wandering, roving (1Ti 4:1). As a substantive in N.T. of Jesus (Mt 27:63), of Paul (2Co 6:8), and here. See the verb (των πλανοντων υμας) in 1Jo 2:26 of the Gnostic deceivers as here and also of Jesus (Joh 7:12). Cf. 1Jo 1:8. Are gone forth (εξηλθαν, alpha ending). Second aorist active indicative of εξερχομα, perhaps an allusion to the crisis when they left the churches (1Jo 2:19, same form). Even they that confess not (ο μη ομολογουντες). "The ones not confessing" (μη regular negative with the participle). The articular participle describes the deceivers (πλανο). That Jesus Christ cometh in the flesh (Ιησουν Χριστον ερχομενον εν σαρκ). "Jesus Christ coming in the flesh." Present middle participle of ερχομα treating the Incarnation as a continuing fact which the Docetic Gnostics flatly denied. In 1Jo 4:2 we have εληλυθοτα (perfect active participle) in this same construction with ομολογεω, because there the reference is to the definite historical fact of the Incarnation. There is no allusion here to the second coming of Christ. This (ουτος). See 1Jo 2:18, 22; 5:6, 20. The deceiver and the antichrist (ο πλανος κα ο αντιχριστος). Article with each word, as in Re 1:17, to bring out sharply each separate phrase, though one individual is referred to. The one par excellence in popular expectation (1Jo 2:22), though many in reality (1Jo 2:18; 3Jo 1:7).
+
 ## v8 :: geneva
 (4) He that makes shipwreck of doctrine, loses all. (e) Beware, and take good heed.
 
@@ -487,6 +508,9 @@ Ver. 8. That we lose not, &c.] The godly, when they fall into foul courses, or g
 ## v8 :: wesley
 That we lose not the things which we have wrought - Which every apostate does. But receive a full reward - Having fully employed all our talents to the glory of him that gave them. Here again the apostle modestly transfers it to himself.
 
+## v8 :: robertson
+Look to yourselves (βλεπετε εαυτους). Imperative active with reflexive pronoun as in Mr 13:9. The verb often used absolutely (Php 3:2) like our "look out." That ye lose not (ινα μη απολεσητε). Negative purpose with ινα μη and first aorist active subjunctive of απολλυμ. This is the correct text (B), not απολεσωμεν (we). Likewise απολαβητε (that ye receive), not απολαβωμεν (we). Which we have wrought (α ηργασαμεθα). This is also correct, first aorist middle indicative of εργαζομα, to work (Joh 6:27f.). John does not wish his labour to be lost. See Ro 1:27 for this use of απολαμβανω for receiving. See Joh 4:36 for μισθος in the harvest. The "full reward" (μισθον πληρη) is the full day's wages which each worker will get (1Co 3:8). John is anxious that they shall hold on with him to the finish.
+
 ## v9 :: burkitt
 Observe here, 1. The character given of the gospel, it is the doctrine of Christ: that is, the doctrine relating to Christ, and the doctrine taught by Christ. Observe, 2. What is affirmed of those that apostatize from, and abide not in, the doctrine of Christ, they have not God; that is, say some, they have not God to be their Father, nor the Spirit to be their guide and sanctifier; they have, say others, no knowledge of God, no interest in God, no influences of grace and holiness derived from God. Observe, 3. The happy condition of those that abide in the doctrine of Christ, they have both the Father and the Son: he that has one, hath both; and he that has not both, has neither: and this having may admit a threefold interpretation, thus; he has the Father and the Son: by way of abode and inhabitation; he dwelleth in God, and God in him; they have the Father and the Son with them by way of society and communion, We will come unto them, and make our abode with them. Lastly, They have the Father and the Son, by way of assistance and approbation; they have God to assist them, to accept them, to reward them.
 
@@ -536,6 +560,9 @@ Ver. 9. Hath not God] And so consequently hath nothing. Habet omnia qui habet ha
 
 ## v9 :: wesley
 Receive this as a certain rule: Whosoever transgresseth - Any law of God. Hath not God - For his Father and his God. He that abideth in the doctrine of Christ - Believing and obeying it. He hath both the Father and the Son - For his God.
+
+## v9 :: robertson
+Whosoever goeth onward (πας ο προαγων). "Every one who goes ahead. Προαγω literally means to go on before (Mr 11:9). That in itself is often the thing to do, but here the bad sense comes out by the parallel clause. And abideth not in the teaching of Christ (κα μη μενων εν τη διδαχη του Χριστου). Not the teaching about Christ, but that of Christ which is the standard of Christian teaching as the walk of Christ is the standard for the Christian's walk (1Jo 2:6). See Joh 7:16; 18:19. These Gnostics claimed to be the progressives, the advanced thinkers, and were anxious to relegate Christ to the past in their onward march. This struggle goes on always among those who approach the study of Christ. Is he a "landmark" merely or is he our goal and pattern? Progress we all desire, but progress toward Christ, not away from him. Reactionary obscurantists wish no progress toward Christ, but desire to stop and camp where they are. "True progress includes the past" (Westcott). Jesus Christ is still ahead of us all calling us to come on to him.
 
 ## v10 :: geneva
 (5) We should have nothing to do with those who defend perverse doctrine.
@@ -593,6 +620,9 @@ Neither bid him God speed] Show not love where you owe nothing but hatred. "I ha
 ## v10 :: wesley
 If any came to you - Either as a teacher or a brother. And bring not this doctrine - That is, advance anything contrary to it. Receive him not into your house - As either a teacher or a brother - Neither bid him God speed - Give him no encouragement therein.
 
+## v10 :: robertson
+If any one cometh and bringeth not (ε τις ερχετα κα ου φερε). Condition of first class with ε and two present indicatives (ερχεται, φερε). This teaching (ταυτην την διδαχην). This teaching of Christ of verse 9, which is the standard by which to test Gnostic deceivers (verse 7). John does not refer to entertaining strangers (He 13:2; 1Ti 5:10), but to the deceiving propagandists who were carrying dissension and danger with them. Receive him not (μη λαμβανετε αυτον). Present active imperative with μη. For λαμβανω in this sense see Joh 1:12; 6:21; 13:20. Into your house (εις οικιαν). Definite without the article like our at home, to town. Give him no greeting (χαιρειν αυτω μη λεγετε). "Say not farewell to him." Apparently χαιρειν here (present active infinitive, object of λεγετε present active imperative with negative μη) is used of farewell as in 2Co 13:11, though usually in the N.T. (Ac 15:23; 23:26; Jas 1:1) of the salutation. But here the point turns on the stranger bringing into the house (or trying to do so) his heretical and harmful teaching which seems to be after the salutation is over. The usual greeting to a house is given in Lu 10:5. On the other hand, if χαιρειν means greeting, not farewell, here, it can very well be understood of the peril of allowing these Gnostic propagandists to spread their pernicious teachings (cf. Mormons or Bolshevists) in home and church (usually meeting in the home). This is assuming that the men were known and not mere strangers.
+
 ## v11 :: gill
 For he that biddeth him God speed,.... Wishes him well, and success in his ministry, or in a friendly and familiar way converses with him:
 
@@ -618,6 +648,9 @@ Ver. 11. Is partaker of his evil] 1. By his sinful silence and dissimulation. 2.
 
 ## v11 :: wesley
 For he that biddeth him God speed - That gives him any encouragement, is accessory to his evil deeds.
+
+## v11 :: robertson
+Partaketh in his evil works (κοινωνε τοις εργοις αυτου τοις πονηροις). Associative instrumental case with κοινωνε as in 1Ti 5:22, common verb from κοινωνος (partner). It is to be borne in mind that the churches often met in private homes (Ro 16:5; Col 4:15), and if these travelling deceivers were allowed to spread their doctrines in these homes and then sent on with endorsement as Apollos was from Ephesus to Corinth (Ac 18:27), there was no way of escaping responsibility for the harm wrought by these propagandists of evil. It is not a case of mere hospitality to strangers.
 
 ## v12 :: henry
 The apostle concludes this letter, 1. With an adjournment of many things to personal conference: Having many things to write unto you I would not write with paper and ink; but I trust to come unto you, and speak face to face, that our joy may be full. Here it is supposed that some things are better spoken than written. The use of pen and ink may be a mercy and a pleasure; but a personal interview may be more so. The apostle was not yet too old for travel, nor consequently for travelling service. The communion of saints should be by all methods maintained; and their communion should tend to their mutual joy. Excellent ministers may have their joy advanced by their Christian friends. That I may be comforted together with you by the mutual faith both of you and me, Rom 1:12. 2. With the presentation of service and salutation from some near relations to the lady: The children of thy elect sister greet thee. Grace was abundant towards this family; here are two elect sisters, and probably their elect children. How will they admire this grace in heaven! The apostle condescends to insert the nieces' duty (as we should call it), or dutiful salutation, to their aunt. The duty of inferior relations is to be cherished. Doubtless the apostle was easy of access, and would admit all friendly and pious communication, and was ready to enhance the good lady's joy in her nieces as well as in her children. May there by many such gracious ladies rejoicing in their gracious descendants and other relations! Amen.
@@ -673,6 +706,9 @@ Ver. 12. That our joy may be full] See, saith one, an apostle furthered and quic
 
 ## v12 :: wesley
 Having many things to write, I was not minded to write now - Only of these, which were then peculiarly needful.
+
+## v12 :: robertson
+I would not (ουκ εβουληθην). Epistolary aorist (first passive indicative). With paper and ink (δια χαρτου κα μελανος). The χαρτης was a leaf of papyrus prepared for writing by cutting the pith into strips and pasting together, old word (Jer 43:23), here only in N.T. Μελας is old adjective for black (Mt 5:36; Re 6:5, 12), and for black ink here, 3Jo 1:13; 2Co 3:3. Apparently John wrote this little letter with his own hand. To come (γενεσθα). Second aorist middle infinitive of γινομα after ελπιζω, I hope. Face to face (στομα προς στομα). "Mouth to mouth." So in 3Jo 1:14; Nu 12:8. "Face to face" (προσωπον προς προσωπον) we have in 1Co 13:12. Your (υμων). Or "our" (ημων). Both true. That may be fulfilled (ινα πεπληρωμενη η). Purpose clause with ινα and the periphrastic perfect passive subjunctive of πληροω, as in 1Jo 1:4, which see.
 
 ## v13 :: gill
 The children of thy elect sister greet thee. Amen. Not the members of a sister church, as some think; but the children of one who was the sister of this lady, according to the flesh; and who, as she was either a very famous and excellent person, or rather one chosen of God likewise unto eternal life and salvation; and whose children also were walking in the truth, and here send their Christian salutation to their aunt; very likely those sister's children lived at Ephesus, where John resided.
@@ -746,3 +782,6 @@ Assuescant, primis et te mirentur ab annis."
 
 ## v13 :: wesley
 The children of thy elect or Christian sister - Absent, if not dead, when the apostle wrote this.
+
+## v13 :: robertson
+Of thine elect sister (της αδελφης σου της εκλεκτης). Same word εκλεκτη as in verse 1; Re 17:4. Apparently children of a deceased sister of the lady of verse 1 who lived in Ephesus and whom John knew as members of his church there.

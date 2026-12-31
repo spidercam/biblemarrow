@@ -218,6 +218,9 @@ Verse 2. Mercy unto you] For even the best have no merit, and must receive every
 
 Peace] With God and your consciences, love both to God and man, be multiplied-be unboundedly increased.
 
+## v2 :: robertson
+Be multiplied (πληθυνθειη). First aorist passive optative of πληθυνω as in 1Pe 1:2; 2Pe 1:2.
+
 ## v3 :: calvin
 Jude had intended a calm treatise on our common salvation, but urgent pastoral necessity compelled him to sound an alarm. The faith was 'once for all delivered' (ἅπαξ): no new revelations or human innovations may be added to the apostolic gospel (Gal 1:8).
 
@@ -368,6 +371,9 @@ The only Lord God, and our Lord Jesus Christ.] Μονον Δεσποτην Θε�
 ## v4 :: wesley
 There are certain men crept in, who were of old described before - Even as early as Enoch; of whom it was foretold, that by their wilful sins they would incur this condemnation. Turning the grace of God - Revealed in the gospel. Into lasciviousness - Into an occasion of more abandoned wickedness.
 
+## v4 :: robertson
+Are crept in (παρεισεδυησαν). Second aorist passive indicative of παρεισδυω (-νω), late (Hippocrates, Plutarch, etc.) compound of παρα (beside) and εις (in) and δυω to sink or plunge, so to slip in secretly as if by a side door, here only in N.T. Set forth (προγεγραμμενο). Perfect passive participle of προγραφω, to write of beforehand, for which verb see Ga 3:1; Ro 15:4. Unto this condemnation (εις τουτο το κριμα). See 2Pe 2:3 for κριμα and εκπαλα. Παλα here apparently alludes to verses 14, 15 (Enoch). Ungodly men (ασεβεις). Keynote of the Epistle (Mayor), in 15 again as in 2Pe 2:5; 3:7. Turning (μετατιθεντες). Present active participle of μετατιθημ, to change, for which verb see Ga 1:6. For the change of "grace" (χαριτα) into "lasciviousness (εις ασελγειαν) see 1Pe 2:16; 4:3; 2Pe 2:19; 3:16. Our only Master and Lord (τον μονον δεσποτην κα κυριον ημων). For the force of the one article for one person see on 2Pe 1:1. For δεσποτην of Christ see 2Pe 2:1. Denying (αρνουμενο). So 2Pe 2:1. See also Mt 10:33; 1Ti 5:8; Tit 1:16; 1Jo 2:22.
+
 ## v5 :: calvin
 Past mercies do not grant immunity to unbelief. Israel was miraculously delivered from Egypt (Exod 12:51), yet the unbelieving generation perished in the desert (Num 14:29). Let no professing Christian presume upon outward sacraments without living faith (1 Cor 10:5).
 
@@ -477,6 +483,9 @@ The judgment of the great day,] The final judgment, when both angels and men sha
 
 ## v6 :: wesley
 And the angels, who kept not their first dignity - Once assigned them under the Son of God. But voluntarily left their own habitation - Then properly their own, by the free gift of God. He reserved - Delivered to be kept. In everlasting chains under darkness - O how unlike their own habitation! When these fallen angels came out of the hands of God, they were holy; else God made that which was evil: and being holy, they were beloved of God; else he hated the image of his own spotless purity. But now he loves them no more; they are doomed to endless destruction. (for if he loved them still, he would love what is sinful:) and both his former love, and his present righteous and eternal displeasure towards the same work of his own hands, are because he changeth not; because he invariably loveth righteousness, and hateth iniquity. 2Pet 2:4.
+
+## v6 :: robertson
+And angels (αγγελους δε). The second example in Jude, the fallen angels, accusative case after τετηρηκεν (perfect active indicative of τηρεω, for which verb see 2Pe 2:4, 7) at the end of the verse (two emphatic positions, beginning and end of the clause). Kept not (μη τηρησαντας). First aorist active participle with negative μη, with play on "kept not" and "he hath kept." Principality (αρχην). Literally, "beginning," "rule," (first place of power as in 1Co 15:24; Ro 8:38). In Ac 10:11 it is used for "corners" (beginnings) of the sheet. In Eph 6:12 the word is used for evil angels. See De 32:8. Both Enoch and Philo (and Milton) discuss the fallen angels. But left (αλλα απολιποντας). Second aorist active participle of απολειπω, old verb, to leave behind (2Ti 4:13, 20). Their own proper habitation (το ιδιον οικητηριον). Old word for dwelling-place (from οικητηρ, dweller at home, from οικος), in N.T. only here and 2Co 5:2 (the body as the abode of the spirit). In everlasting bonds (δεσμοις αιδιοις). Either locative (in) or instrumental (by, with). Αιδιος (from αε, always), old adjective, in N.T. only here and Ro 1:20 (of God's power and deity). It is synonymous with αιωνιος (Mt 25:46). Mayor terms αιδιος an Aristotelian word, while αιωνιος is Platonic. Under darkness (υπο ζοφον). See 2Pe 2:4 for ζοφος. In Wisd. 17:2 we find δεσμιο σκοτους (prisoners of darkness). Great (μεγαλης). Not in 2Pe 2:9, which see for discussion.
 
 ## v7 :: calvin
 Sodom and Gomorrah (Gen 19:24) stand before every age as a public exhibit (δεῖγμα) of divine wrath against unbridled lust. God's holiness has not changed from Genesis to the New Testament.
@@ -605,6 +614,9 @@ Speak evil of dignities.] δοξας δε βλασφημουσιν. They blasphe
 ## v8 :: wesley
 In like manner these dreamers - Sleeping and dreaming all their lives. Despise authority - Those that are invested with it by Christ, and made by him the overseers of his flock. Rail at dignities - The apostle does not seem to speak of worldly dignities. These they had "in admiration for the sake of gain," Jude 1:16; but those holy men, who for the purity of their lives, the soundness of their doctrine, and the greatness of their labours in the work of the ministry, were truly honourable before God and all good men; and who were grossly vilified by those who turned the grace of God into lasciviousness. Probably they were the impure followers of Simon Magus, the same with the Gnostics and Nicolaitans, Rev 2:15. 2Pet 2:10.
 
+## v8 :: robertson
+Yet (μεντο). See Joh 4:27. In spite of these warnings. In like manner (ομοιως). Like the cities of the plain. These also (κα ουτο). The false teachers of verse 4. In their dreamings (ενυπνιαζομενο). Present middle participle of ενυπνιαζω, to dream (from ενυπνιον dream, Ac 2:17, from εν and υπνος, in sleep), in Aristotle, Hippocrates, Plutarch, papyri, LXX (Joe 2:28), here only in N.T. Cf. Col 2:18. Defile (μιαινουσιν). Present active indicative of μιναινω, old verb, to stain, with sin (Tit 1:15) as here. 2Pe 2:10 has μιασμου. Set at nought (αθετουσιν). Present active indicative of αθετεω, to annul. Both κυριοτης (dominion) and δοξα (dignities) occur in 2Pe 2:10, which see for discussion.
+
 ## v9 :: calvin
 Even Michael (Dan 10:13; 12:1), a prince among angels, refrained from railingly usurping God's judgment seat, answering Satan with the words of Zech 3:2: 'The LORD rebuke you!' Humility before God's sovereignty checks reckless speech.
 
@@ -710,6 +722,9 @@ It may be added, that the Jews consider Michael and Samael, one as the friend, t
 ## v9 :: wesley
 Yet Michael - It does not appear whether St. Jude learned this by any revelation or from ancient tradition. It suffices, that these things were not only true, but acknowledged as such by them to whom he wrote. The archangel - This word occurs but once more in the sacred writings, 1Thess 4:16. So that whether there be one archangel only, or more, it is not possible for us to determine. When he disputed with the devil - At what time we know not. Concerning the body of Moses - Possibly the devil would have discovered the place where it was buried, which God for wise reasons had concealed. Durst not bring even against him a railing accusation - Though so far beneath him in every respect. But simply said, (so great was his modesty!) The Lord rebuke thee - I leave thee to the Judge of all.
 
+## v9 :: robertson
+Michael the archangel (ο Μιχαελ ο αρχαγγελος). Michael is mentioned also in Da 10:13, 21; 12:1; Re 12:7. Αρχαγγελος in N.T. occurs only here and 1Th 4:16, but in Da 10:13, 20; 12:1. Contending with the devil (τω διαβολω διακρινομενος). Present middle participle of διακρινω, to separate, to strive with as in Ac 11:2. Dative case διαβολω. When he disputed (οτε διελεγετο). Imperfect middle of διαλεγομα as in Mr 9:34. Concerning the body of Moses (περ του Μωυσεως σωματος). Some refer this to Zec 3:1, others to a rabbinical comment on De 34:6. There is a similar reference to traditions in Ac 7:22; Ga 3:19; Heb 2:2; 2Ti 3:8. But this explanation hardly meets the facts. Durst not bring (ουκ ετολμησεν επενεγκειν). "Did not dare (first aorist active indicative of τολμαω), to bring against him" (second aorist active infinitive of επιφερω). A railing accusation (κρισιν βλασφημιας). "Charge of blasphemy" where 2Pe 2:11 has "βλασφημον κρισιν." Peter also has παρα κυριω (with the Lord), not in Jude. The Lord rebuke thee (επιτιμησα σο κυριος). First aorist active optative of επιτιμαω, a wish about the future. These words occur in Zec 3:1-10 where the angel of the Lord replies to the charges of Satan. Clement of Alex. (Adumb. in Ep. Judae) says that Jude quoted here the Assumption of Moses, one of the apocryphal books. Origen says the same thing. Mayor thinks that the author of the Assumption of Moses took these words from Zechariah and put them in the mouth of the Archangel Michael. There is a Latin version of the Assumption. Some date it as early as B.C. 2, others after A.D. 44.
+
 ## v10 :: calvin
 Here is the twin tragedy of fallen pride: arrogant ignorance in heavenly things (1 Cor 2:14), and beastly self-destruction in earthly appetites (2 Pet 2:12).
 
@@ -802,6 +817,9 @@ Gainsaying of Core.] See the account of the rebellion of Korah, Dathan, and Abir
 
 ## v11 :: wesley
 Woe unto them - Of all the apostles St. Jude alone, and that in this single place, denounces a woe. St. Peter, to the same effect, pronounces them "cursed children." For they have gone in the way of Cain - The murderer. And ran greedily - Literally, have been poured out, like a torrent without banks. After the error of Balaam - The covetous false prophet. And perished in the gainsaying of Korah - Vengeance has overtaken them as it did Korah, rising up against those whom God had sent.
+
+## v11 :: robertson
+Woe to them (ουα αυτοις). Interjection with the dative as is common in the Gospels (Mt 11:21). Went (επορευθησαν). First aorist passive (deponent) indicative of πορευομα. In the way of Cain (τη οδω του Καιν). Locative case οδω. Cain is Jude's fourth example. Not in II Peter, but in Heb 11:4; 1Jo 3:11f. From Ge 4:7. Ran riotously (εξεχυθησαν). First aorist passive indicative of εκχεω, to pour out, "they were poured out," vigorous metaphor for excessive indulgence. But it is used also of God's love for us (Ro 5:5). In the error of Balaam (τη πλανη του Βαλααμ). The fifth example in Jude. In II Peter also (2Pe 2:15). Either locative case (in) or instrumental (by). Πλανη (in Peter also) is the common word for such wandering (Mt 24:4ff., etc.). Perished (απωλοντο). Second aorist middle (intransitive) of απολλυμ. In the gainsaying of Korah (τη αντιλογια του Κορε). Again either locative or instrumental. The word αντιλογια is originally answering back (Heb 6:16), but it may be by act also (Ro 10:21) as here. This is the sixth example in Jude, not in II Peter.
 
 ## v12 :: calvin
 Like the selfish shepherds denounced in Ezek 34:2, they fatten themselves at the church's fellowship meals while wrecking fragile consciences like submerged reefs. Waterless clouds (Prov 25:14) promise refreshment and deliver drought.
@@ -941,6 +959,9 @@ The blackness of darkness] They are such as are going headlong into that outer d
 ## v13 :: wesley
 Wandering stars - Literally, planets, which shine for a time, but have no light in themselves, and will be soon cast into utter darkness. Thus the apostle illustrates their desperate wickedness by comparisons drawn from the air, earth, sea, and heavens.
 
+## v13 :: robertson
+Wild waves (κυματα αγρια). Waves (Mt 8:24, from κυεω, to swell) wild (from αγρος, field, wild honey Mt 3:4) like untamed animals of the forest or the sea. Foaming out (επαφριζοντα). Late and rare present active participle of επαφριζω, used in Moschus for the foaming waves as here. Cf. Isa 57:20. Shame (αισχυνας). Plural "shames" (disgraces). Cf. Php 3:19. Wandering stars (αστερες πλανητα). "Stars wanderers." Πλανητης, old word (from πλαναω), here alone in N.T. Some refer this to comets or shooting stars. See Isa 14:12 for an allusion to Babylon as the day-star who fell through pride. For ever (εις αιωνα). The rest of the relative clause exactly as in 2Pe 2:17.
+
 ## v14 :: calvin
 Even before the Flood, Enoch (Gen 5:21; Heb 11:5) testified to the coming judgment of the Lord. The prophetic past tense 'came' (ἦλθεν) portrays the certainty of Christ's return with His heavenly host (Deut 33:2; Dan 7:10).
 
@@ -998,6 +1019,9 @@ Ten thousand of his saints] This seems to be taken from Da 7:10.
 ## v14 :: wesley
 And of these also - As well as the antediluvian sinners Enoch - So early was the prophecy referred to, Jude 1:4. The seventh from Adam - There were only five of the fathers between Adam and Enoch, 1Chron 1:1 - 3. The first coming of Christ was revealed to Adam; his second, glorious coming, to Enoch; and the seventh from Adam foretold the things which will conclude the seventh age of the world. St. Jude might know this either from some ancient book, or tradition, or immediate revelation. Behold - As if it were already done, the Lord cometh!
 
+## v14 :: robertson
+And to these also (δε κα τουτοις). Dative case, for these false teachers as well as for his contemporaries. Enoch the seventh from Adam (εβδομος απο Αδαμ Hενωχ). The genealogical order occurs in Ge 5:4-20, with Enoch as seventh. He is so termed in Enoch 60:8; 93:3. Prophesied (επροφητευσεν). First aorist active indicative of προφητευω. If the word is given its ordinary meaning as in 1Pe 1:10, then Jude terms the Book of Enoch an inspired book. The words quoted are "a combination of passages from Enoch" (Bigg), chiefly from Enoch 1:9. With ten thousand of his holy ones (εν αγιαις μυριασιν αυτου). "With (εν of accompaniment, Lu 14:31) his holy ten thousands" (μυριας regular word, feminine gender, for ten thousand, Ac 19:19, there an unlimited number like our myriads, Lu 12:1).
+
 ## v15 :: calvin
 The fourfold repetition of 'all' and fourfold repetition of 'ungodly' (ἀσεβής / ἀσέβεια) leave no loophole: God's judgment searches both deeds and defiant words (Matt 12:36; Mal 3:13).
 
@@ -1048,6 +1072,9 @@ Dr. Macknight supposes that Enoch's prophecy was common among the Jews; for the 
 
 ## v15 :: wesley
 To execute judgment - Enoch herein looked beyond the flood. Upon all - Sinners, in general. And to convict all the ungodly, in particular, of all the grievous things which ungodly sinners (a sinner is bad; but the ungodly who sin without fear are worse) have spoken against him, Jude 1:8,10, though they might not think, all those speeches were against him.
+
+## v15 :: robertson
+To execute judgment (ποιησα κρισιν). "To do justice." To convict (ελεγξα). First aorist (effective) active infinitive like ποιησα before it. Ungodly (ασεβεις). See verse 4 and end of this verse. Of ungodliness (ασεβειας). Old word as in Ro 1:18, plural in Jude 1:18 as in Ro 11:26. Which (ων). Genitive by attraction from α (cognate accusative with ησεβησαν, old verb, to act impiously, here alone in N.T. save some MSS. in 2Pe 2:6) to agree with the antecedent εργων (deeds). Hard things (σκληρων). Harsh, rough things as in Joh 6:60. Which (ων). Genitive by attraction from α (object of ελαλησαν, first aorist active indicative of λαλεω) to the case of the antecedent σκληρων. Four times in this verse as a sort of refrain ασεβεις (twice), ασεβειασ, ησεβησαν.
 
 ## v16 :: calvin
 Like grumbling Israel in the wilderness (Exod 16:8; 1 Cor 10:10), they are perpetually discontent with God's providence—boasting loudly with swollen words (2 Pet 2:18) while flattering the rich and influential for personal profit.
@@ -1139,6 +1166,9 @@ Verse 17. Remember - the words] Instead of following those teachers and their co
 ## v17 :: wesley
 By the apostles - He does not exempt himself from the number of apostles. For in the next verse he says, they told you, not us.
 
+## v17 :: robertson
+Remember ye (υμεις μνησθητε). First aorist passive (deponent) imperative of μιμνησκω with genitive ρηματων (words). In 2Pe 3:2 we have the indirect form (infinitive μνησθηνα). The rest as in II Peter, but in simpler and more exact structure and with the absence of των αγιων προφητων (the holy prophets).
+
 ## v18 :: calvin
 Jude summarizes the consensus of apostolic preaching (compare 2 Pet 3:3; 2 Tim 4:3): in the last times—the entire age between Christ's first and second comings—scoffers will cloak ungodly desires in clever skepticism.
 
@@ -1159,6 +1189,9 @@ Ungodly lusts; Greek, lusts of ungodliness; a Hebraism; the vilest lusts.
 Verse 18. Mockers in the last time] See the notes on 1Ti 4:1; 2Ti 3:1, c. and particularly 2Pe 3:2-3, &c., to which Jude seems to refer.
 
 The last time. - The conclusion of the Jewish polity.
+
+## v18 :: robertson
+How that (οτ). Declarative οτ as in verse 5. See discussion of 2Pe 3:3 for differences, no εν εμπαιγμονη here and no των ασεβειων there.
 
 ## v19 :: calvin
 Though false teachers boast of higher enlightenment, Jude strips away their mask with three strokes: they fracture the church (Titus 3:10), they remain merely 'soulish/natural' (ψυχικοί, 1 Cor 2:14), and they do not possess the indwelling Holy Spirit (Rom 8:9).
@@ -1244,6 +1277,9 @@ Praying in the Holy Ghost] Holding fast the Divine influence which ye have recei
 ## v20 :: wesley
 But ye, beloved, not separating, but building yourselves up in your most holy faith - Than which none can be more holy in itself, or more conducive to the most refined and exalted holiness. Praying through the Holy Spirit - Who alone is able to build you up, as he alone laid the foundation. In this and the following verse St. Jude mentions the Father, Son, and Spirit, together with faith, love, and hope.
 
+## v20 :: robertson
+Building up (εποικοδομουντες). Present active participle of εποικοδομεω, old compound with metaphor of a house (οικος), common in Paul (1Co 3:9-17; Col 2:7; Eph 2:20). On your most holy faith (τη αγιωτατη υμων πιστε). For the spiritual temple see also 1Pe 2:3-5. See πιστις (faith) in this sense (cf. Heb 11:1) in 2Pe 1:5 with the list of graces added. A true superlative here αγιωτατη, not elative. Praying in the Holy Spirit (εν πνευματ αγιω προσευχομενο). This is the way to build themselves up on their faith.
+
 ## v21 :: calvin
 God keeps us (Jude 1:1, 24), yet He works through means—calling us to 'keep ourselves in God's love' (John 15:9). Human responsibility and divine preservation are not rivals; God's grace energizes our watchfulness.
 
@@ -1316,6 +1352,9 @@ Instead of Και οὑς μεν ελεειτε διακρινομενοι, and
 ## v22 :: wesley
 Meantime watch over others, as well as yourselves, and give them such help as their various needs require. For instance, Some, that are wavering in judgment, staggered by others' or by their own evil reasoning, endeavour more deeply to convince of the whole truth as it is in Jesus. Some snatch, with a swift and strong hand, out of the fire of sin and temptation. On others show compassion in a milder and gentler way; though still with a jealous fear, lest yourselves be infected with the disease you endeavour to cure.See, therefore, that while you love the sinners, ye retain the utmost abhorrence of their sins, and of any the least degree of, or approach to, them.
 
+## v22 :: robertson
+And on some (κα ους μεν). Demonstrative plural of ος μεν--ος δε (ους δε, below), not the relative ους, but by contrast (μεν, δε). So Mt 13:8. Have mercy (ελεατε). Present active imperative of ελεαω (rare form in Ro 9:16 also for the usual ελεεω Mt 9:27). But A C read ελεγχετε, refute, in place of ελεατε. The text of this verse is in much confusion. Who are in doubt (διακρινομενους). Present middle participle of διακρινω, in the accusative case agreeing with ους μεν, though K L P have the nominative. If the accusative and ελεατε is read, see Jas 1:6 for the idea (doubters). If ελεγχετε is read, see Jude 1:9 for the idea (disputers).
+
 ## v23 :: calvin
 Others are already half-consumed by error and must be snatched urgently 'like a brand plucked from the fire' (Zech 3:2; Amos 4:11). Yet even while showing mercy to the entrenched, we act 'with fear', guarding our own hearts against contamination (Gal 6:1).
 
@@ -1360,6 +1399,9 @@ Hating even the garment spotted by the flesh - The allusion here is not quite ce
 Verse 23. And others save with fear] "Some of them snatch from the fire: but when they repent, have mercy upon them in fear."-Syriac. "And some of them rebuke for their sins; and on others have mercy when they are convicted; and others save from the fire and deliver them."-Erpen's Arabic. Mr. Wesley's note has probably hit the sense. "Meantime watch over others as well as yourselves; and give them such help as their various needs require. For instance, 1. Some that are wavering in judgment, staggered by others' or by their own evil reasoning, endeavour more deeply to convince of the truth as it is in Jesus. 2. Some snatch with a swift and strong hand out of the fire of sin and temptation. 3. On others show compassion, in a milder and gentler way; though still with a jealous fear, lest you yourselves be infected with the disease you endeavour to cure. See therefore that, while ye love the sinners, ye retain the utmost abhorrence of their sins, and of any, the least degree of or approach to them."
 
 Having even the garment spotted by the flesh.] Fleeing from all appearance of evil. Dictum sumptum, ut apparet, a mulieribus sanguine menstruo pollutis, quarum vestes etiam pollutae censebantur: or there may be an allusion to a case of leprosy, for that infected the garments of the afflicted person, and these garments were capable of conveying the contagion to others.
+
+## v23 :: robertson
+And some save (ους δε σωζετε). B omits ους δε. Snatching them out of the fire (εκ πυρος αρπαζοντες). Present active participle of αρπαζω, old verb, to seize. Quotation from Am 4:11 and Zec 3:3. Cf. Ps 106:18. Firemen today literally do this rescue work. Do Christians? And on some have mercy with fear (ους δε ελεατε εν φοβω). In fear "of the contagion of sin while we are rescuing them" (Vincent). For this idea see 1Pe 1:17; 3:15; 2Co 7:1; Php 2:12. Spotted (εσπιλωμενον). Perfect passive participle of σπιλοω, late and common verb (from σπιλος, spot, 2Pe 2:13), in N.T. only here and Jas 3:6.
 
 ## v24 :: calvin
 Having charged believers to keep themselves (Jude 1:21), Jude immediately lifts their eyes to the only One who can actually keep them sure-footed (Ps 121:3; Rom 16:25). We persevere because God preserves.
@@ -1505,3 +1547,6 @@ Of how little authority such subscriptions are, we have already had occasion to 
 With the Epistle of Jude end all the apostolical epistles, and with it the canon of the New Testament, as to gospels and epistles; for the Apocalypse is a work sui generis, and can rank with neither. It is in general a collection of symbolic prophecies, which do not appear to be yet fully understood by the Christian world, and which can only be known when they are fulfilled.
 
 Finished for a new impression, January 4th, 1832. - A. C.
+
+## v25 :: robertson
+To the only God our Saviour (μονω θεω σωτηρ ημων). Dative in the noble doxology. See Ro 16:27, μονω σοφω θεω (to the alone wise God), where also we have δια Ιησου Χριστου, but without του κυριου ημων (our Lord) as here. Σωτηρ is used of God eight times in the N.T., six of them in the Pastoral Epistles. Δοξα (glory) to God or Christ in all the doxologies except 1Ti 6:16. Μεγαλοσυνη (Majesty) is a late LXX word, in N.T. only here and Heb 1:3; 8:1. Before all time (προ παντος του αιωνος). Eternity behind us. See same idea in 1Co 2:7 προ των αιωνων. Now (νυν). The present. For ever more (εις παντας τους αιωνας). "Unto all the ages." All the future. As complete a statement of eternity as can be made in human language.
