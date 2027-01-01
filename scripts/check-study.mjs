@@ -236,6 +236,30 @@ try {
   await page.locator(".resume").click();
   await visible("#lex-drawer[open]");
   await page.keyboard.press("Escape");
+  await go("/plan/?date=2027-01-01&version=BSB");
+  await visible("#ot .plan-chapter");
+  await visible("#nt .plan-chapter");
+  const readings = await page.locator("#plan-text").textContent();
+  await page.addInitScript(() => {
+    if (location.pathname !== "/plan/") return;
+    window.firstPlanFrame = new Promise((resolve) => {
+      requestAnimationFrame(function sample() {
+        if (!document.querySelector(".plan-heading")) return requestAnimationFrame(sample);
+        resolve(document.getElementById("plan-text")?.textContent);
+      });
+    });
+  });
+  for (let i = 0; i < 3; i++) {
+    await page.reload({ waitUntil: "domcontentloaded" });
+    assert.equal(await page.evaluate(() => window.firstPlanFrame), readings);
+    assert.equal(await page.locator("#plan-text").textContent(), readings);
+  }
+  await page.locator('[data-version="KJV"]').click();
+  await visible('#ot .plan-chapter a[href*="version=KJV"]');
+  await page.locator('[data-version="BSB"]').click();
+  await go("/plan/?date=2027-01-02&version=BSB");
+  await visible("#ot .plan-chapter");
+  assert.notEqual(await page.locator("#plan-text").textContent(), readings);
   await page.setViewportSize({ width: 390, height: 850 });
   for (const path of ["/search/?q=John+3:16", "/topics/", "/compare/", "/about/", "/daily/", "/plan/", "/offline/"]) {
     await go(path);

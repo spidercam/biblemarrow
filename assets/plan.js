@@ -86,6 +86,25 @@ function mergeSnapshot(left, right) {
   return merged;
 }
 
+// Keep the schedule and just the two current readings available before the
+// first fetch completes on reload. Progress always comes from live storage.
+function recall(slot, key) {
+  try {
+    const entry = JSON.parse(sessionStorage.getItem(slot));
+    if (entry?.key === key && Date.now() < entry.expires) return entry.value;
+  } catch {
+    // Storage can be disabled.
+  }
+}
+
+function remember(slot, key, value) {
+  try {
+    sessionStorage.setItem(slot, JSON.stringify({ key, value, expires: Date.now() + 300_000 }));
+  } catch {
+    // A full or unavailable cache must not prevent reading.
+  }
+}
+
 function chapterText({ slug, book, chapter, fromVerse, toVerse }, verses, version) {
   const title = single.has(slug) ? book : `${slug === "psalms" ? "Psalm" : book} ${chapter}`;
   const header = el("div", "", "plan-row");
@@ -96,7 +115,7 @@ function chapterText({ slug, book, chapter, fromVerse, toVerse }, verses, versio
   header.append(el("h3", title), study);
   const body = el("div", "", "pericope-verses");
   for (let n = fromVerse; n <= toVerse; n++) {
-    const text = verses.get(`${chapter}:${n}`);
+    const text = verses[n - fromVerse];
     if (text === undefined) throw Error("Missing verse");
     const verse = el("span");
     verse.append(el("sup", String(n)), text || el("span", "", "omitted"));
@@ -108,6 +127,16 @@ function chapterText({ slug, book, chapter, fromVerse, toVerse }, verses, versio
 }
 
 async function loadReading(container, reading, version) {
+  const slot = `bm.reading.${reading.id}`;
+  const key = JSON.stringify([version, reading.passages]);
+  const render = (chapters) =>
+    container.replaceChildren(...reading.passages.map((p, i) => chapterText(p, chapters[i], version)));
+  const cached = recall(slot, key);
+  if (cached) {
+    render(cached);
+    return;
+  }
+  container.setAttribute("aria-busy", "true");
   container.textContent = `Opening ${reading.label}…`;
   try {
     const slugs = [...new Set(reading.passages.map((p) => p.slug))];
@@ -116,12 +145,19 @@ async function loadReading(container, reading, version) {
         slugs.map(async (slug) => [slug, new Map(await window.Marrow.data(`${slug}-${version}.json`))]),
       ),
     );
-    container.replaceChildren(...reading.passages.map((p) => chapterText(p, books.get(p.slug), version)));
+    if (!container.isConnected) return;
+    const chapters = reading.passages.map(({ slug, chapter, fromVerse, toVerse }) =>
+      Array.from({ length: toVerse - fromVerse + 1 }, (_, i) => books.get(slug).get(`${chapter}:${fromVerse + i}`)),
+    );
+    render(chapters);
+    remember(slot, key, chapters);
   } catch {
     container.replaceChildren(
       el("p", `Couldn’t open ${reading.label}. Check your connection or choose another translation.`),
       button("Try again", () => loadReading(container, reading, version)),
     );
+  } finally {
+    container.removeAttribute("aria-busy");
   }
 }
 
@@ -491,13 +527,20 @@ function showPlan(plan, host) {
 
 document.addEventListener("DOMContentLoaded", async function open() {
   const host = document.getElementById("plan");
+  const file = "plan-2027.json";
+  const cached = recall("bm.schedule", file);
+  if (cached) return showPlan(cached, host);
+  host.setAttribute("aria-busy", "true");
   host.textContent = "Opening readings…";
   let plan;
   try {
-    plan = await window.Marrow.data("plan-2027.json");
+    plan = await window.Marrow.data(file);
+    remember("bm.schedule", file, plan);
   } catch {
     host.replaceChildren(el("p", "Couldn’t load the reading plan. Check your connection."), button("Try again", open));
     return;
+  } finally {
+    host.removeAttribute("aria-busy");
   }
   showPlan(plan, host);
 });

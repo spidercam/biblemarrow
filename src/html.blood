@@ -322,7 +322,13 @@ priv fn render_head(meta: PageMeta) -> str {
     if !meta.json_ld.is_empty() {
         out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
     }
-    out.push("  <script src=\"${meta.root}assets/theme.js\" data-root=\"${escape_html(meta.root)}\"></script>\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
+    out.push("  <script src=\"${meta.root}assets/theme.js\" data-root=\"${escape_html(meta.root)}\"></script>\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n")
+    // Run the plan after its dependencies, before painting a cached reading.
+    if meta.canonical_path == "/plan/" {
+        out.push(shared_scripts(meta.root))
+        out.push("  <script type=\"module\" blocking=\"render\" src=\"${meta.root}plan.js\"></script>\n")
+    }
+    out.push("</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
     out
 }
 
@@ -422,11 +428,19 @@ priv enum PageScripts {
     Shared
     Reader
     Lexicon
+    Plan
+}
+
+priv fn shared_scripts(root: str) -> str {
+    "<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
 }
 
 priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts) -> str {
     let modal = render_books_modal(books, root)
-    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
+    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n"
+    if !(scripts is .Plan) {
+        out.push(shared_scripts(root))
+    }
     if scripts is .Reader {
         out.push("<script src=\"${root}assets/study-panel.js\" defer></script>\n")
     }
@@ -1520,14 +1534,14 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
     } else if page == "plan" {
         out.push("<div id=\"plan\"><noscript>Enable JavaScript to use the Bible in a Year reading plan.</noscript></div>")
         out.push(translation_picker())
-        out.push("<div id=\"plan-text\"></div><script type=\"module\" src=\"../plan.js\"></script>")
+        out.push("<div id=\"plan-text\"></div>")
     } else if page == "about" {
         out.push("<p>Bible Marrow is a Reformed reading companion. We read the Old and New Testaments as one story of God’s promises fulfilled in Jesus Christ.</p><h2>Scripture and interpretation</h2><p>The Berean Standard Bible is the default English text. Compare it with the King James Version and World English Bible when wording differs. A blank verse can reflect different numbering or textual traditions.</p><p>Headings, introductions, topical selections and cross-references are reading aids. The introductions offer a Christian reading of each book and use traditional attributions where authorship is uncertain. Read linked verses in their surrounding chapters.</p><h2>Study sources</h2><p>The Hebrew and Aramaic text, Greek New Testament word studies and Greek Septuagint represent distinct sources. Word highlighting estimates English equivalents. A dictionary gloss alone cannot establish meaning in context. Source and license links appear below.</p><p>Historic <a href=\"../authors/\">commentators</a> speak for themselves and sometimes disagree. We distinguish public-domain texts from links to modern ministries. Automated checks cover verse numbering, attribution and internal references. Use Report a text error in Verse Study to suggest a correction on GitHub.</p><h2>Your library</h2><p>Notes, preferences, history and downloads stay in this browser. Export a backup from My study before clearing browser data. Shared links can include search terms and passage choices.</p><p>The <a href=\"../plan/\">Bible in a Year</a> page follows the 2027 Tabletalk reading plan. Checkmarks stay in this browser unless you create a private sync code to share progress across devices.</p>")
     } else {
         out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../resources.js\" type=\"module\"></script>")
     }
     out.push("</main>")
-    out.push(render_footer("../", books, .Shared))
+    out.push(render_footer("../", books, if page == "plan" { .Plan } else { .Shared }))
     out
 }
 

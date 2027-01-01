@@ -3144,6 +3144,8 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 
 /* Bible in a Year */
 .resource.plan-page {max-width:49rem; margin-block:var(--space-l)}
+.plan-page #plan:has(noscript),.plan-page #plan[aria-busy] {min-height:15rem}
+.plan-page #plan-text:empty,.plan-reading > [aria-busy] {min-height:100vh}
 .plan-page h1 {margin-top:.35rem; font-size:clamp(2.1rem,6vw,3.25rem)}
 .plan-row,.plan-nav,.plan-entry,.plan-page label {display:flex; align-items:center; gap:.65rem}
 .plan-row {justify-content:space-between}
@@ -3202,6 +3204,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .plan-sync-join button {min-height:44px}
 @media(max-width:580px) {
   .resource.plan-page {margin-block:1.35rem}
+  .plan-page #plan:has(noscript),.plan-page #plan[aria-busy] {min-height:20rem}
   .plan-panel {padding:.9rem}
   .plan-panel h2 {font-size:1.35rem}
   .plan-nav {gap:.35rem}
