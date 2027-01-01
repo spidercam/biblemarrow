@@ -48,17 +48,152 @@ pub fn query_param(query_bytes: [u8], prefix: str) -> str {
     ""
 }
 
+const PLAN_SYNC_PATH: str = ".biblemarrow-plan-sync.json"
+
+@derive(std.Json)
+pub struct PlanSyncState {
+    pub plan: Map<str, bool>
+    pub times: Map<str, u64>
+}
+
+@derive(std.Json)
+pub struct PlanSyncStore {
+    pub records: Map<str, PlanSyncState>
+}
+
+priv fn empty_sync_state() -> PlanSyncState {
+    PlanSyncState { plan: Map.new<str, bool>(), times: Map.new<str, u64>() }
+}
+
+priv fn empty_sync_store() -> PlanSyncStore {
+    PlanSyncStore { records: Map.new<str, PlanSyncState>() }
+}
+
+priv fn normalize_sync_code(raw: str) -> str {
+    let bytes: [u8] = raw
+    let out = std.bytes.Bytes.with_capacity(bytes.len())
+    for b in bytes {
+        if b >= 'a' && b <= 'z' {
+            out.push_byte(b - 32)
+        } else if (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') {
+            out.push_byte(b)
+        }
+    }
+    std.bytes.Bytes.into_str_lossy(move out)
+}
+
+priv fn valid_sync_code(code: str) -> bool {
+    let n = code.len()
+    n >= 16 && n <= 32
+}
+
+priv fn valid_sync_key(key: str) -> bool {
+    key.starts_with("tabletalk-2027|") && (key.ends_with("|ot") || key.ends_with("|nt"))
+}
+
+priv fn sanitize_sync_state(input: PlanSyncState) -> PlanSyncState {
+    let out = empty_sync_state()
+    for key in input.plan.keys_view() {
+        if !valid_sync_key(key) { continue }
+        let .Some(done) = input.plan.lookup(key) else { continue }
+        let time = if input.times.lookup(key) is .Some(value) {
+            if value > 0 { value + 0 } else { 1 }
+        } else { 1 }
+        out.plan.insert(key.clone(), done)
+        out.times.insert(key.clone(), time)
+    }
+    out
+}
+
+priv fn merge_sync_state(left: PlanSyncState, right: PlanSyncState) -> PlanSyncState {
+    let a = sanitize_sync_state(left)
+    let b = sanitize_sync_state(right)
+    let out = empty_sync_state()
+    for key in a.plan.keys_view() {
+        let .Some(done) = a.plan.lookup(key) else { continue }
+        let time = if a.times.lookup(key) is .Some(value) { value + 0 } else { 1 }
+        out.plan.insert(key.clone(), done)
+        out.times.insert(key.clone(), time)
+    }
+    for key in b.plan.keys_view() {
+        let .Some(done) = b.plan.lookup(key) else { continue }
+        let right_time = if b.times.lookup(key) is .Some(value) { value + 0 } else { 1 }
+        let left_time = if out.times.lookup(key) is .Some(value) { value + 0 } else { 0 }
+        if right_time > left_time {
+            out.plan.insert(key.clone(), done)
+            out.times.insert(key.clone(), right_time)
+        }
+    }
+    out
+}
+
+priv fn load_sync_store() -> PlanSyncStore needs { std.sys.Fs } {
+    if !((try std.sys.Fs.exists(PLAN_SYNC_PATH)).ok() ?? false) {
+        return empty_sync_store()
+    }
+    let .Some(raw) = (try std.sys.Fs.read_text(PLAN_SYNC_PATH)).ok() else {
+        return empty_sync_store()
+    }
+    match (try std.json.decode<PlanSyncStore>(raw)) {
+        .Ok(store) => store
+        .Err(_) => empty_sync_store()
+    }
+}
+
+priv fn save_sync_store(store: PlanSyncStore) -> bool needs { std.sys.Fs } {
+    (try std.sys.Fs.write_atomic(PLAN_SYNC_PATH, std.json.encode<PlanSyncStore>(store))).ok() is .Some(_)
+}
+
+priv fn sync_plan_progress(req: http.Request) -> http.Response needs { std.sys.Fs } {
+    let .Some(raw_code) = req.bearer() else {
+        return http.Response.error_json(400, "bad_code", "Enter a valid sync code.")
+    }
+    let code = normalize_sync_code(raw_code)
+    if !valid_sync_code(code) {
+        return http.Response.error_json(400, "bad_code", "Enter a valid sync code.")
+    }
+    let body = req.body_bytes()
+    if body.len() > 32768 {
+        return http.Response.error_json(400, "too_large", "Could not read that sync request.")
+    }
+    let text = match (try std.text.from_utf8_slice(body)) {
+        .Ok(value) => value
+        .Err(_) => { return http.Response.error_json(400, "bad_json", "Could not read that sync request.") }
+    }
+    let incoming = if text.trim().is_empty() {
+        empty_sync_state()
+    } else {
+        match (try std.json.decode<PlanSyncState>(text)) {
+            .Ok(state) => sanitize_sync_state(state)
+            .Err(_) => { return http.Response.error_json(400, "bad_json", "Could not read that sync request.") }
+        }
+    }
+    let store = load_sync_store()
+    let stored = if store.records.lookup(code) is .Some(state) { state } else { empty_sync_state() }
+    let merged = merge_sync_state(stored, incoming)
+    store.records.insert(code, merged.clone())
+    if !save_sync_store(store) {
+        return http.Response.error_json(500, "sync_failed", "Could not sync reading progress.")
+    }
+    http.Response.json<PlanSyncState>(200, merged)
+}
+
 pub layer MarrowApp(
     search_cache: std.sync.Shared<std.sync.Mutex<cache.Cache<str, Vec<biblemarrow.SearchEntry>>>>,
+    sync_lock: std.sync.Shared<std.sync.Mutex<u64>>,
 ): http.App needs { std.sys.Fs } {
     fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
         b.add(http.Method.Get, "/api/search", 1)?
+        b.add(http.Method.Post, "/api/plan-sync", 4)?
         b.add(http.Method.Get, "/", 2)?
         b.add(http.Method.Get, "/*path", 3)?
     }
 
     fn handle(mut req: http.Request) -> http.Response {
         let rid = req.route_id()
+        if rid == 4 {
+            return sync_lock.with_mutex() { _ => sync_plan_progress(req) }
+        }
         if rid == 1 {
             let q = query_param(req.query(), "q=")
             if q.trim().is_empty() {
@@ -108,6 +243,8 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
     let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
     let search_cache = std.sync.Shared.new_mutex(move lru)
     defer std.sync.Shared.release_mutex(move search_cache)
+    let sync_lock = std.sync.Shared.new_mutex(0u64)
+    defer std.sync.Shared.release_mutex(move sync_lock)
 
     let port_str = std.sys.Env.var("PORT") ?? "4301"
     let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 4301
@@ -120,10 +257,30 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
     std.sys.Stdio.write_out("  Listening on:  http://127.0.0.1:${port}/\n")?
     std.sys.Stdio.write_out("  Search API:    http://127.0.0.1:${port}/api/search?q=imputation\n")?
 
-    provide { MarrowApp(search_cache) } {
+    provide { MarrowApp(search_cache, sync_lock) } {
         http.serve(port)?
     }
     0
+}
+
+test "normalize_sync_code keeps letters and digits" {
+    assert normalize_sync_code("ab12-cd34 ef56") == "AB12CD34EF56"
+    assert valid_sync_code("AB12CD34EF56GH78")
+    assert !valid_sync_code("SHORT")
+}
+
+test "merge_sync_state keeps the later reading mark" {
+    let left = empty_sync_state()
+    left.plan.insert("tabletalk-2027|2027-01-01|ot", true)
+    left.times.insert("tabletalk-2027|2027-01-01|ot", 10)
+    let right = empty_sync_state()
+    right.plan.insert("tabletalk-2027|2027-01-01|ot", false)
+    right.times.insert("tabletalk-2027|2027-01-01|ot", 20)
+    right.plan.insert("tabletalk-2027|2027-01-01|nt", true)
+    right.times.insert("tabletalk-2027|2027-01-01|nt", 15)
+    let merged = merge_sync_state(left, right)
+    assert merged.plan.lookup("tabletalk-2027|2027-01-01|ot") is .Some(false)
+    assert merged.plan.lookup("tabletalk-2027|2027-01-01|nt") is .Some(true)
 }
 
 test "decode_query_value decodes UTF-8 Greek, Hebrew, and punctuation" {

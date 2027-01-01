@@ -332,6 +332,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
     let lex_cls = if active == "lexicon" { "nav-link active" } else { "nav-link" }
     let auth_cls = if active == "authors" { "nav-link active" } else { "nav-link" }
     let support_cls = if active == "support" { "nav-link active" } else { "nav-link" }
+    let plan_cls = if active == "plan" { "nav-link active" } else { "nav-link" }
     let out = "<header class=\"site-header\">\n  <div class=\"header-inner\">\n    <a class=\"brand\" href=\"${home_href}\">\n      <svg viewBox=\"0 0 48 48\" width=\"38\" height=\"38\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M7.5 39V20.5C7.5 11.8 14.2 5.9 24 3.6C33.8 5.9 40.5 11.8 40.5 20.5V39C34.5 39 29.2 40.7 24 44.2C18.8 40.7 13.5 39 7.5 39ZM22.4 9.8h3.2v4.4h4.5v2.9h-4.5v5.8h-3.2v-5.8h-4.5v-2.9h4.5V9.8ZM22.7 37.4c-3.2-2.4-6.9-3.1-10.5-2.7v-9c3.6-.4 7.3.6 10.5 3.3v8.4Zm2.6 0c3.2-2.4 6.9-3.1 10.5-2.7v-9c-3.6-.4-7.3.6-10.5 3.3v8.4Z\"/></svg>Bible Marrow\n    </a>\n    <nav class=\"main-nav\" aria-label=\"Primary\">\n      <a class=\"${home_cls}\" href=\"${home_href}\">Library</a>\n"
     if books.len() <= 4 {
         for b in books {
@@ -340,7 +341,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
             out.push("      <a class=\"${b_cls}\" href=\"${escape_html(b_href)}\">${escape_html(b.short_title)}</a>\n")
         }
     } else {
-        let books_active = active != "home" && active != "lexicon" && active != "authors" && active != "support" && !active.is_empty()
+        let books_active = active != "home" && active != "lexicon" && active != "authors" && active != "support" && active != "plan" && !active.is_empty()
         let books_cls = if books_active { "nav-link nav-books-btn active" } else { "nav-link nav-books-btn" }
         let active_label = "Books"
         for b in books {
@@ -350,6 +351,7 @@ priv fn render_nav(active: str, books: Vec<Book>, root: str) -> str {
         }
         out.push("      <button type=\"button\" id=\"books-trigger\" class=\"${books_cls}\" aria-haspopup=\"dialog\"><span>${escape_html(active_label)}</span><svg class=\"nav-chevron\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button>\n")
     }
+    out.push("      <a class=\"${plan_cls}\" href=\"${root}plan/\">Plan</a>\n")
     out.push("      <a class=\"${lex_cls}\" href=\"${root}lexicon/\">Lexicon</a>\n")
     out.push("      <a class=\"${auth_cls}\" href=\"${root}authors/\">Commentators</a>\n")
     out.push("      <a class=\"${support_cls}\" href=\"${root}support/\">Support</a>\n")
@@ -421,7 +423,7 @@ priv enum PageScripts {
 
 priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts) -> str {
     let modal = render_books_modal(books, root)
-    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
+    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
     if scripts is .Reader {
         out.push("<script src=\"${root}assets/study-panel.js\" defer></script>\n")
     }
@@ -512,6 +514,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
         out.push("<div class=\"examples\">Try <a href=\"jude/#v3\">Jude 3</a> · <a href=\"philemon/#v16\">Philemon 16</a> · <a href=\"lexicon/#G2842\">G2842</a></div>\n")
     }
     out.push("</section>\n")
+    out.push("<a class=\"daily-invite plan-invite\" href=\"plan/\">Bible in a Year <span>Today’s Tabletalk readings</span> →</a>\n")
     out.push("<a class=\"daily-invite\" href=\"daily/\">Daily Verse <span>Find five missing words</span> →</a>\n")
     out.push("<div class=\"library\">\n")
     if books.len() > 4 {
@@ -1478,12 +1481,14 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
 }
 
 pub fn resource_pages() -> Vec<str> {
-    ["search", "compare", "topics", "offline", "about", "daily"]
+    ["search", "compare", "topics", "offline", "about", "daily", "plan"]
 }
 
 pub fn render_resource(books: Vec<Book>, page: str) -> str {
     let (title, description) = if page == "daily" {
         ("Daily Verse", "Find five missing words in today’s Bible verses. Play a new puzzle each day and share your score.")
+    } else if page == "plan" {
+        ("Bible in a Year", "Read the whole Bible in 2027 with the Tabletalk plan. Open today’s Old and New Testament passages, check them off, and keep your place.")
     } else if page == "search" {
         ("Search", "Search Bible verses, commentary, and the lexicon by word or phrase. Narrow your results by book, translation, or commentator.")
     } else if page == "compare" {
@@ -1501,12 +1506,20 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
         canonical_path: "/${page}/"
         root: "../"
     })
-    out.push(render_nav("", books, "../"))
-    out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Library</a><h1>${title}</h1>")
+    out.push(render_nav(if page == "plan" { "plan" } else { "" }, books, "../"))
+    if page == "plan" {
+        out.push("<main id=\"main-content\" class=\"resource plan-page\"><div class=\"plan-row plan-heading\"><div><div class=\"book-kicker\">Tabletalk Magazine · 2027</div><h1>${title}</h1></div><div class=\"plan-row plan-tools\"><button type=\"button\" class=\"reader-nav-btn\" id=\"plan-calendar\" aria-label=\"Reading calendar\" aria-haspopup=\"dialog\" hidden><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4m10-4v4M3 10h18\"/></svg><span>Calendar</span></button><button type=\"button\" class=\"reader-nav-btn\" id=\"plan-sync\" aria-label=\"Sync across devices\" aria-haspopup=\"dialog\" hidden><svg aria-hidden=\"true\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 11a9 9 0 0 0-15.4-5.3L3 8.3M3 3.5v4.8h4.8M3 13a9 9 0 0 0 15.4 5.3l2.6-2.6m0 4.8v-4.8h-4.8\"/></svg><span>Sync</span></button></div></div>")
+    } else {
+        out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Library</a><h1>${title}</h1>")
+    }
     if page == "daily" {
         out.push("<div id=\"daily\"><noscript>Enable JavaScript to play Daily Verse.</noscript></div><script type=\"module\" src=\"../daily.js\"></script>")
+    } else if page == "plan" {
+        out.push("<div id=\"plan\"><noscript>Enable JavaScript to use the Bible in a Year reading plan.</noscript></div>")
+        out.push(translation_picker())
+        out.push("<div id=\"plan-text\"></div><script type=\"module\" src=\"../plan.js\"></script>")
     } else if page == "about" {
-        out.push("<p>Bible Marrow is a Reformed reading companion. We read the Old and New Testaments as one story of God’s promises fulfilled in Jesus Christ.</p><h2>Scripture and interpretation</h2><p>The Berean Standard Bible is the default English text. Compare it with the King James Version and World English Bible when wording differs. A blank verse can reflect different numbering or textual traditions.</p><p>Headings, introductions, topical selections and cross-references are reading aids. The introductions offer a Christian reading of each book and use traditional attributions where authorship is uncertain. Read linked verses in their surrounding chapters.</p><h2>Study sources</h2><p>The Hebrew and Aramaic text, Greek New Testament word studies and Greek Septuagint represent distinct sources. Word highlighting estimates English equivalents. A dictionary gloss alone cannot establish meaning in context. Source and license links appear below.</p><p>Historic <a href=\"../authors/\">commentators</a> speak for themselves and sometimes disagree. We distinguish public-domain texts from links to modern ministries. Automated checks cover verse numbering, attribution and internal references. Use Report a text error in Verse Study to suggest a correction on GitHub.</p><h2>Your library</h2><p>Notes, preferences, history and downloads stay in this browser. Export a backup from My study before clearing browser data. Shared links can include search terms and passage choices.</p>")
+        out.push("<p>Bible Marrow is a Reformed reading companion. We read the Old and New Testaments as one story of God’s promises fulfilled in Jesus Christ.</p><h2>Scripture and interpretation</h2><p>The Berean Standard Bible is the default English text. Compare it with the King James Version and World English Bible when wording differs. A blank verse can reflect different numbering or textual traditions.</p><p>Headings, introductions, topical selections and cross-references are reading aids. The introductions offer a Christian reading of each book and use traditional attributions where authorship is uncertain. Read linked verses in their surrounding chapters.</p><h2>Study sources</h2><p>The Hebrew and Aramaic text, Greek New Testament word studies and Greek Septuagint represent distinct sources. Word highlighting estimates English equivalents. A dictionary gloss alone cannot establish meaning in context. Source and license links appear below.</p><p>Historic <a href=\"../authors/\">commentators</a> speak for themselves and sometimes disagree. We distinguish public-domain texts from links to modern ministries. Automated checks cover verse numbering, attribution and internal references. Use Report a text error in Verse Study to suggest a correction on GitHub.</p><h2>Your library</h2><p>Notes, preferences, history and downloads stay in this browser. Export a backup from My study before clearing browser data. Shared links can include search terms and passage choices.</p><p>The <a href=\"../plan/\">Bible in a Year</a> page follows the 2027 Tabletalk reading plan. Checkmarks stay in this browser unless you create a private sync code to share progress across devices.</p>")
     } else {
         out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../resources.js\" type=\"module\"></script>")
     }
@@ -1658,6 +1671,7 @@ test "only readers and the lexicon load their study scripts" {
         assert html.contains("search.js")
         assert html.contains("reader.js")
         assert html.contains("assets/app.js")
+        assert html.contains(">Plan</a>")
         assert !html.contains("assets/study-panel.js")
         assert !html.contains("assets/lexicon.js")
     }

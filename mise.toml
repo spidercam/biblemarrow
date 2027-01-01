@@ -78,7 +78,7 @@ run = "npm run lint"
 
 [tasks."lint:js"]
 description = "Syntax-check client JS assets and Node scripts"
-run = 'for f in assets/*.js scripts/*.mjs; do node --check "$f" || exit 1; done'
+run = 'for f in assets/*.js scripts/*.mjs worker/*.js; do node --check "$f" || exit 1; done'
 
 [tasks.verify]
 description = "Run Blood checks, build the site and validate the export"
@@ -90,6 +90,7 @@ run = [
   "blood run --release biblemarrow.check_export.main",
   "node .github/scripts/site-check.mjs",
   "node scripts/check-study.mjs",
+  "node scripts/check-plan-sync.mjs",
 ]
 
 [tasks."test:site"]

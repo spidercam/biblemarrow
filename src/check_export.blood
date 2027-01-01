@@ -374,7 +374,7 @@ priv fn check_one_ref_file(data_dir: str, fname: str, dict_keys: Set<str>) -> Op
 
 pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std.sys.Fs, std.tasks.Tasks } {
     // 1. Core assets
-    for asset in ["assets/app.js", "assets/study-panel.js", "assets/lexicon.js", "assets/style.css", "reader.js", "search.js", "resources.js", "daily.js", "sw.js"] {
+    for asset in ["assets/app.js", "assets/study-panel.js", "assets/lexicon.js", "assets/style.css", "reader.js", "search.js", "resources.js", "daily.js", "plan.js", "sw.js"] {
         let p = std.path.join(root, asset)
         let .Some(st) = (try std.sys.Fs.lstat(p)).ok() else {
             return .Err("Missing asset: ${asset}")

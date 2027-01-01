@@ -237,7 +237,7 @@ try {
   await visible("#lex-drawer[open]");
   await page.keyboard.press("Escape");
   await page.setViewportSize({ width: 390, height: 850 });
-  for (const path of ["/search/?q=John+3:16", "/topics/", "/compare/", "/about/", "/daily/", "/offline/"]) {
+  for (const path of ["/search/?q=John+3:16", "/topics/", "/compare/", "/about/", "/daily/", "/plan/", "/offline/"]) {
     await go(path);
     await page.waitForLoadState("networkidle");
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), path);
@@ -255,7 +255,7 @@ try {
   await context.setOffline(false);
   await page.clock.setFixedTime(new Date(2026, 11, 28, 12));
   await go("/");
-  await page.locator(".daily-invite").click();
+  await page.locator('.daily-invite[href="daily/"]').click();
   await page.locator(".daily-hint").click();
   await page.reload();
   const options = page.locator(".daily-choices button");

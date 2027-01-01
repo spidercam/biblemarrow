@@ -43,6 +43,13 @@
       "imageKiB": 0,
       "fontKiB": 150,
       "totalKiB": 390
+    },
+    "/plan/": {
+      "jsKiB": 40,
+      "cssKiB": 28,
+      "imageKiB": 0,
+      "fontKiB": 150,
+      "totalKiB": 420
     }
   },
   "search": {

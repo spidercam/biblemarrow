@@ -359,6 +359,7 @@
 html {
   accent-color: var(--accent);
   text-size-adjust: 100%;
+  scrollbar-gutter: stable;
 }
 body {
   margin: 0;
@@ -3141,6 +3142,82 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .reading-only :is(.chapter-vnum,.reading-progress,.book-header,.chapter-time,.chapter-pager) {display:none!important}
 .reading-only .verse-card {background:none!important;box-shadow:none!important;cursor:text}
 .reading-only .study-main {margin-inline:auto;max-width:var(--reader-width,62ch)}
+
+/* Bible in a Year */
+.resource.plan-page {max-width:49rem; margin-block:var(--space-l)}
+.plan-page h1 {margin-top:.35rem; font-size:clamp(2.1rem,6vw,3.25rem)}
+.plan-row,.plan-nav,.plan-entry,.plan-page label {display:flex; align-items:center; gap:.65rem}
+.plan-row {justify-content:space-between}
+.plan-heading {flex-wrap:wrap}
+.plan-tools .reader-nav-btn {min-height:44px; color:var(--accent)}
+.plan-panel {margin-top:var(--space-s); background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:1rem var(--space-m) 1.35rem; box-shadow:var(--shadow-sm)}
+.plan-note {color:var(--text-muted); font:400 .83rem/1.5 var(--font-sans)}
+.plan-note:not(:empty) {margin-top:.65rem}
+.plan-row.plan-note {flex-wrap:wrap; gap:.1rem .5rem; margin-top:1rem}
+.plan-note span:first-child {font-weight:600; color:var(--text)}
+.plan-page .plan-complete:not(:empty) {margin-top:.75rem; color:var(--accent); text-align:center}
+.plan-panel progress {display:block; width:100%; height:5px; border:none; margin-top:.5rem; border-radius:5px; overflow:hidden; background:var(--surface-alt)}
+.plan-panel progress::-webkit-progress-bar {background:var(--surface-alt)}
+.plan-panel progress::-webkit-progress-value {background:var(--accent)}
+.plan-panel progress::-moz-progress-bar {background:var(--accent)}
+.plan-step {font:400 1.6rem/1 var(--font-sans); flex:none; padding-bottom:3px; width:44px; height:44px}
+.plan-step:disabled {opacity:.4; pointer-events:none}
+.plan-link,.plan-jump {border:0; background:none; padding:0; text-align:left; cursor:pointer; min-height:44px}
+.plan-link,.plan-chapter a {color:var(--accent); font:600 .875rem/1.45 var(--font-sans)}
+.plan-link:enabled:hover,.plan-jump:hover span:last-child {text-decoration:underline; text-underline-offset:.18em}
+.plan-link:disabled {color:var(--text-muted); cursor:default}
+.plan-summary {display:grid; grid-template-columns:1fr 1fr; margin-top:1rem; padding-block:1.1rem; border-block:1px solid var(--border)}
+.plan-entry {gap:.45rem; padding-right:.75rem}
+.plan-entry + .plan-entry {border-left:1px solid var(--border); padding:0 0 0 1rem}
+.plan-jump {flex:1; position:relative; padding-inline-end:1.35rem; font:500 1.55rem/1.2 var(--font-serif); color:var(--text); text-wrap:balance; overflow-wrap:anywhere}
+.plan-jump::after {content:""; position:absolute; right:.25rem; top:40%; width:.55rem; height:.55rem; border:solid var(--accent); border-width:0 1.5px 1.5px 0; transform:rotate(45deg)}
+.plan-jump .book-kicker {display:block; font-family:var(--font-sans); margin-bottom:.25rem}
+.plan-page label {min-height:44px; min-width:44px; justify-content:center; cursor:pointer}
+.plan-check {appearance:none; display:grid; place-items:center; width:32px; height:32px; margin:0; border:1.5px solid var(--text-muted); border-radius:50%; cursor:pointer; transition:background .15s,border-color .15s}
+.plan-page label:hover .plan-check {border-color:var(--accent); background:var(--accent-soft)}
+.plan-page label .plan-check:checked {border-color:var(--accent); background:var(--accent)}
+.plan-check:checked::before {content:""; width:8px; height:15px; margin-top:-3px; transform:rotate(45deg); border:solid var(--surface); border-width:0 2.5px 2.5px 0}
+.plan-page .translation {margin:var(--space-m) auto 0; gap:8px}
+.plan-page .translation button {min-height:38px}
+.plan-reading {scroll-margin-top:1rem; padding-block:var(--space-m)}
+.plan-chapter {font-size:var(--reader-size,clamp(1.22rem,1.15rem + .34vw,1.38rem)); font-family:var(--reader-font,var(--font-serif)); max-inline-size:var(--reader-width,60ch); margin-inline:auto}
+.plan-chapter + .plan-chapter {margin-top:var(--space-l)}
+.plan-chapter .plan-row {margin-bottom:.6rem}
+.plan-chapter h3 {font:500 var(--step-3)/1.2 var(--font-serif)}
+.plan-chapter a {flex:none; padding-block:.6rem}
+.plan-page .plan-chapter sup {font-size:.57em; line-height:0; color:var(--accent); margin-right:.3em; user-select:none}
+.verse-lines .plan-chapter .pericope-verses > span {display:block; margin-block:.4em}
+.plan-finish {margin-top:var(--space-m); padding-block:.8rem; border-block:1px solid var(--border)}
+.plan-finish label {color:var(--text); font-weight:600}
+.plan-grid {display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; text-align:center; font-size:.85rem; color:var(--text-muted)}
+.plan-grid button {min-height:46px; justify-content:center; flex-direction:column; gap:0; padding:3px}
+.plan-grid [aria-current] {background:var(--accent); color:var(--bg); border-color:var(--accent)}
+.plan-grid [data-mark]::after {content:attr(data-mark); font-weight:700}
+.plan-calendar > .reader-nav-btn {min-height:44px; color:var(--accent)}
+.plan-sync-code {margin:.4rem 0 0; font:600 1.05rem/1.4 var(--font-sans); letter-spacing:.04em}
+.plan-sync-actions {justify-content:flex-start; flex-wrap:wrap; margin-top:.55rem}
+.plan-sync-actions .reader-nav-btn {min-height:44px}
+.plan-sync-join {display:flex; flex-wrap:wrap; gap:.55rem; align-items:end; margin-top:.7rem}
+.plan-sync-join label {display:grid; grid-template-columns:minmax(0,1fr); flex:1; gap:.25rem; justify-content:stretch; min-width:min(100%,16rem); font:600 .82rem/1.4 var(--font-sans)}
+.plan-sync-join input {width:100%; min-height:44px; padding:.45rem .7rem; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg); color:var(--text); font:500 1rem/1.3 var(--font-sans)}
+.plan-sync-join button {min-height:44px}
+@media(max-width:580px) {
+  .resource.plan-page {margin-block:1.35rem}
+  .plan-panel {padding:.9rem}
+  .plan-panel h2 {font-size:1.35rem}
+  .plan-nav {gap:.35rem}
+  .plan-summary {grid-template-columns:1fr; padding:0; margin-top:.7rem}
+  .plan-entry,.plan-entry + .plan-entry {padding:.75rem 0; border-left:none}
+  .plan-entry + .plan-entry {border-top:1px solid var(--border)}
+  .plan-jump {font-size:1.35rem}
+  .plan-note {font-size:.78rem}
+  .plan-page .translation button {padding-inline:10px}
+  .plan-page .translation {font-size:.82rem}
+}
+@media(forced-colors:active) {
+  .plan-check {appearance:auto}
+  .plan-check:checked::before {content:none}
+}
 
 /* Daily Verse */
 .daily-invite {display:block; text-align:center; padding:1rem; font:600 .95rem var(--font-sans); border-bottom:1px solid var(--border)}

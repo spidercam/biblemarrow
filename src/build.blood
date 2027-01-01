@@ -264,6 +264,10 @@ pub fn build_site_loaded(
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "support"))?
     std.sys.Fs.make_dir_all(std.path.join(out_dir, "assets"))?
     std.sys.Fs.make_dir_all(data_dir)?
+    let plan_src = std.path.join(content_dir, "plan-2027.json")
+    if std.sys.Fs.exists(plan_src)? {
+        std.sys.Fs.write_atomic(std.path.join(data_dir, "plan-2027.json"), std.sys.Fs.read_text(plan_src)?)?
+    }
 
     let pages_written: u64 = 5 + resource_pages().len()
     let verses_total: u64 = 0
@@ -423,7 +427,7 @@ pub fn build_site_loaded(
             fail e
         }
     }
-    for name in ["reader.js", "search.js", "sw.js", "resources.js", "daily.js"] {
+    for name in ["reader.js", "search.js", "sw.js", "resources.js", "daily.js", "plan.js"] {
         let path = std.path.join(assets_dir, name)
         if std.sys.Fs.exists(path)? {
             std.sys.Fs.write_atomic(std.path.join(out_dir, name), std.sys.Fs.read_text(path)?)?
@@ -516,7 +520,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert stats.books_rendered == 2
         assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.pages_written == 13
+        assert stats.pages_written == 14
         for page in resource_pages() {
             assert std.sys.Fs.exists("dist/${page}/index.html")?
         }

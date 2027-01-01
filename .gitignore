@@ -6,3 +6,4 @@ node_modules/
 *.out
 .DS_Store
 .biblemarrow-search.db*
+.biblemarrow-plan-sync.json

@@ -104,6 +104,8 @@ pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env,
     let lru = cache.Cache.new<str, Vec<biblemarrow.SearchEntry>>(cache.Config { max_entries: 512 })?
     let search_cache = std.sync.Shared.new_mutex(move lru)
     defer std.sync.Shared.release_mutex(move search_cache)
+    let sync_lock = std.sync.Shared.new_mutex(0u64)
+    defer std.sync.Shared.release_mutex(move sync_lock)
 
     std.sys.Stdio.write_out("[dev] Bible Marrow Blood dev server\n")?
     std.sys.Stdio.write_out("[dev] Built ${stats.books_rendered} books (${stats.pages_written} pages, ${docs} SQLite search docs)\n")?
@@ -121,7 +123,7 @@ pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env,
                 stop.with() { a => a.store(true, std.sync.Ordering.Release) }
                 let _ = std.tasks.Task.join(move watcher)
             }
-            provide { biblemarrow.server.MarrowApp(search_cache) } {
+            provide { biblemarrow.server.MarrowApp(search_cache, sync_lock) } {
                 http.serve(port)?
             }
         }

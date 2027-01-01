@@ -29,6 +29,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
 - Select a verse to open Study directly below it. Select it again to close. **Expand** opens a larger workspace and **Esc** returns to the chapter. Keys **1–4** switch between commentary, comparison, original languages and cross-references. The active tool follows you between verses.
 - Blood embeds introductions, reading times and translation word matches in chapter HTML. Commentary bodies load from one compressed file per chapter when you open Commentary or search chapter text. Visited files can be cached offline. Direct commentary links select the cited author.
 
+- Read **Bible in a Year at `/plan/`** with the 2027 Tabletalk plan. Each weekday has an Old Testament and New Testament reading; weekends share one catch-up assignment. Check off each passage as you finish it, move through the calendar, and keep progress in this browser. Create a private sync code on that page to share the same checkmarks across devices without an account.
 - Play **Daily Verse at `/daily/`** to fill in one missing word in each of five BSB passages. Everyone gets the same five rounds for their local date. Hints remove one option and halve the points for a correct answer. Finish all five to extend your streak, copy a spoiler-free score, or open each passage in context. Scores and progress stay in this browser.
 
 - Use **View all results** or `/search/` for shareable searches grouped by testament and book. Quotation marks match phrases. Whole words excludes partial matches. Searching every historic commentary can transfer a large amount of data, so choose a book first on a limited connection.
@@ -79,9 +80,10 @@ content/
   introductions.json Book introductions and key passages rendered at build time
   authors.json       Metadata for all 20 public-domain commentators and 4 external resources
   lexicon.json       Featured lexicon entries
+  plan-2027.json     Tabletalk 2027 Bible in a Year assignments
   books/<slug>/      Per-book data (book.json, headings.json, commentary.md) discovered automatically
 assets/
-  app.js, reader.js, search.js, resources.js, study-panel.js, sw.js, style.css
+  app.js, reader.js, search.js, resources.js, daily.js, plan.js, study-panel.js, sw.js, style.css
   study/             Compressed Strong's dictionary, concordance buckets, and Hebrew/Greek/LXX interlinears
 scripts/
   check-study.mjs         Playwright end-to-end study tools & offline reading check
@@ -89,7 +91,7 @@ scripts/
   import-study.py         Rebuild checked-in headings, Strong's dictionary, concordance, and interlinears
   pages-checks.sh         Parallel CI check runner
 .github/workflows/
-  deploy.yml              Build, verify, and deploy dist/ to Cloudflare Workers Static Assets (`cf deploy dist`)
+  deploy.yml              Build, verify, and deploy the Worker, sync API, and static site (`cf build` then `cf deploy --prebuilt`)
   check-links.yml         Weekly external link verification
 ```
 

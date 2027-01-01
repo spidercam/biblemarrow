@@ -183,9 +183,13 @@ jobs:
             echo "verified" > "$RUNNER_TEMP/blood-verified.ok"
           fi
 
-      - name: Deploy to Cloudflare Workers Static Assets
+      - name: Build Cloudflare Worker and static assets
         if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
-        run: npx cf deploy dist
+        run: npx cf build
+
+      - name: Deploy to Cloudflare Workers
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
+        run: npx cf deploy --prebuilt
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

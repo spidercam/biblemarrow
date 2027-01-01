@@ -314,7 +314,7 @@
         d.append(el("p", "Could not import this backup. Check the file and available storage."));
       }
     };
-    d.append(summary, actions, el("h3", "Reading plans"));
+    d.append(summary, actions, el("h3", "Reading plans"), link("plan/", "Bible in a Year · 2027 →"));
     const saved = bm.get("plan", {});
     for (const name of ["Seven days in John", "A week in the Psalms"]) {
       const chapters = plans[name];
