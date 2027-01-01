@@ -945,7 +945,7 @@
     }
     const status = $("lex-status");
     try {
-      const results = await bm.dictionary(query, language);
+      const results = await bm.dictionary(query, language, 24, false, () => id === request);
       if (id !== request) return;
       for (const item of results) {
         const existing = cards.find((c) => c.id === item.code && !c.hidden);

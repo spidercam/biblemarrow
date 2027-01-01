@@ -3,6 +3,7 @@ _.path = ["{{env.HOME}}/.blood/bin"]
 
 [tasks.build]
 description = "Generate the static site into dist/ using Blood"
+depends = ["clean"]
 run = "blood run --release"
 
 [tasks.test]
@@ -19,7 +20,7 @@ run = "blood run --release biblemarrow.check_links.main"
 
 [tasks.ci]
 description = "Run Blood tests, checks and the release build"
-run = "blood test && blood check && blood lint && blood run --release"
+run = "blood test && blood check && blood lint && mise run build"
 
 [tasks.clean]
 description = "Remove generated dist/ output"

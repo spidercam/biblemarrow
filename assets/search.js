@@ -51,30 +51,35 @@ window.Marrow = (() => {
   };
   const books = async () => (await data("search-index.json")).filter((x) => x.kind === "book");
   const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  async function dictionary(query, lang = "all", limit = 24, whole = false) {
+  // Give input events a chance to invalidate even a fully cached scan.
+  const yieldToInput = () => globalThis.scheduler?.yield?.() ?? new Promise((resolve) => setTimeout(resolve, 0));
+  async function dictionary(query, lang = "all", limit = 24, whole = false, current = () => true) {
     const dict = await data("dictionary.gz");
+    if (!current()) return [];
     const q = fold(query);
     const test = matcher(q, whole);
-    const found = [];
-    for (const [code, [language, lemma, translit, def, gloss, derivation]] of Object.entries(dict)) {
+    const ranks = [[], [], []];
+    const strong = /^[gh]\d+$/.test(q) ? q.toUpperCase() : null;
+    let deadline = performance.now() + 8;
+    for (const code of strong ? [strong] : Object.keys(dict)) {
+      if (performance.now() >= deadline) {
+        await yieldToInput();
+        if (!current()) return [];
+        deadline = performance.now() + 8;
+      }
+      if (!dict[code]) continue;
+      const [language, lemma, translit, def, gloss, derivation] = dict[code];
       if (lang !== "all" && lang !== language) continue;
-      const exact = code === q.toUpperCase();
-      if (/^[gh]\d+$/.test(q) && !exact) continue;
+      const exact = code === strong;
       const word = fold(lemma + " " + translit);
       if (!exact && !test.test(word) && !test.test(fold(def + " " + gloss))) continue;
-      found.push({
-        code,
-        language,
-        lemma,
-        translit,
-        def,
-        gloss,
-        derivation,
-        rank: exact || [fold(lemma), fold(translit)].includes(q) ? 0 : word.includes(q) ? 1 : 2,
-      });
-      if (exact) break;
+      const rank = exact || fold(lemma) === q || fold(translit) === q ? 0 : word.includes(q) ? 1 : 2;
+      if (ranks[rank].length < limit) {
+        ranks[rank].push({ code, language, lemma, translit, def, gloss, derivation, rank });
+      }
+      if (ranks[0].length >= limit) break;
     }
-    return found.sort((a, b) => a.rank - b.rank).slice(0, limit);
+    return ranks.flat().slice(0, limit);
   }
 
   function filters(input, results, refresh) {
@@ -287,9 +292,10 @@ window.Marrow = (() => {
     const firstLoose = isOriginal && rawTerms.length ? matcher(rawTerms[0], whole, true) : null;
     if (!terms.length) return [];
     const catalog = await books();
+    if (!current()) return [];
     const passage = parsePassageQuery(q, bookAliases(catalog));
     if (scope === "lexicon" || /^[gh]\d+$/.test(q)) {
-      return (await dictionary(q.replaceAll('"', ""), "all", limit, whole)).map((x) => ({
+      return (await dictionary(q.replaceAll('"', ""), "all", limit, whole, current)).map((x) => ({
         kind: "lexicon",
         title: x.lemma + " · " + x.code,
         subtitle: x.language + " · " + x.translit,
@@ -309,14 +315,21 @@ window.Marrow = (() => {
         ? library.filter((b) => b.title.toLowerCase().startsWith(q)).slice(0, 3)
         : [];
     const suffix = scope === "verse" ? version + ".json" : scope === "notes" ? "notes.gz" : scope + ".json";
+    let deadline = performance.now() + 8;
     for (let i = 0; i < library.length && matches.length < limit; i += 4) {
       if (!current()) return [];
       progress?.(i, library.length);
       const group = library.slice(i, i + 4);
       const batches = await Promise.all(group.map((b) => data(slug(b) + "-" + suffix)));
+      if (!current()) return [];
       for (const [j, rows] of batches.entries()) {
         const b = group[j];
         for (const row of rows) {
+          if (performance.now() >= deadline) {
+            await yieldToInput();
+            if (!current()) return [];
+            deadline = performance.now() + 8;
+          }
           const address = row[0],
             text = row.at(-1);
           if (notes && controls.author.value && row[1] !== controls.author.value) continue;
