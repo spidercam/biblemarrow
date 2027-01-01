@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "adoption",
+    "name": "Adoption",
+    "summary": "Scripture speaks of adoption as God’s act of bringing sinners into his family through Christ. These passages show the Spirit’s witness, the cost of redemption, and the inheritance that follows.",
+    "refs": [
+      {"label": "Romans 8:14-17", "href": "/romans/8/#v14"},
+      {"label": "Galatians 4:4-7", "href": "/galatians/4/#v4"},
+      {"label": "Ephesians 1:3-6", "href": "/ephesians/1/#v3"}
+    ]
+  },
+  {
+    "slug": "anxiety",
+    "name": "Anxiety",
+    "summary": "Biblical teaching on anxiety does not deny real danger. It directs worried people to God’s care, prayer, and the peace that guards the heart in Christ.",
+    "refs": [
+      {"label": "Psalms 56:3-4", "href": "/psalms/56/#v3"},
+      {"label": "Matthew 6:25-34", "href": "/matthew/6/#v25"},
+      {"label": "Philippians 4:4-9", "href": "/philippians/4/#v4"}
+    ]
+  },
+  {
+    "slug": "creation",
+    "name": "Creation",
+    "summary": "The Bible begins with God making heaven and earth, and the New Testament confesses that all things were made through the Word. Read these passages together to see creation as gift, witness, and Christ’s work.",
+    "refs": [
+      {"label": "Genesis 1:1-5", "href": "/genesis/1/#v1"},
+      {"label": "Psalms 19:1-6", "href": "/psalms/19/#v1"},
+      {"label": "John 1:1-5", "href": "/john/1/#v1"},
+      {"label": "Colossians 1:15-17", "href": "/colossians/1/#v15"}
+    ]
+  },
+  {
+    "slug": "covenant",
+    "name": "Covenant",
+    "summary": "God binds himself to his people by promise. From Abraham to the new covenant in Christ’s blood, these texts show both the continuity of God’s faithfulness and the fulfillment that Hebrews describes.",
+    "refs": [
+      {"label": "Genesis 17:1-8", "href": "/genesis/17/#v1"},
+      {"label": "Jeremiah 31:31-34", "href": "/jeremiah/31/#v31"},
+      {"label": "Luke 22:19-20", "href": "/luke/22/#v19"},
+      {"label": "Hebrews 8:6-13", "href": "/hebrews/8/#v6"}
+    ]
+  },
+  {
+    "slug": "faith",
+    "name": "Faith",
+    "summary": "Faith is trust in God’s promise. Abraham believed, Habakkuk lived by faith, and the apostles describe faith as the way sinners receive righteousness and endure.",
+    "refs": [
+      {"label": "Genesis 15:6", "href": "/genesis/15/#v6"},
+      {"label": "Habakkuk 2:4", "href": "/habakkuk/2/#v4"},
+      {"label": "Romans 4:1-5", "href": "/romans/4/#v1"},
+      {"label": "Hebrews 11:1-6", "href": "/hebrews/11/#v1"}
+    ]
+  },
+  {
+    "slug": "forgiveness",
+    "name": "Forgiveness",
+    "summary": "Forgiveness in Scripture is God’s free pardon and the church’s calling to forgive as it has been forgiven. These passages hold together confession, mercy, and the refusal of revenge.",
+    "refs": [
+      {"label": "Psalms 32:1-5", "href": "/psalms/32/#v1"},
+      {"label": "Matthew 18:21-35", "href": "/matthew/18/#v21"},
+      {"label": "Ephesians 4:31-32", "href": "/ephesians/4/#v31"}
+    ]
+  },
+  {
+    "slug": "grace",
+    "name": "Grace",
+    "summary": "Grace is God’s undeserved favor. The Lord reveals himself as merciful, John speaks of grace upon grace, and Paul insists that salvation is God’s gift rather than a wage.",
+    "refs": [
+      {"label": "Exodus 34:6-7", "href": "/exodus/34/#v6"},
+      {"label": "John 1:14-17", "href": "/john/1/#v14"},
+      {"label": "Ephesians 2:1-10", "href": "/ephesians/2/#v1"},
+      {"label": "Titus 2:11-14", "href": "/titus/2/#v11"}
+    ]
+  },
+  {
+    "slug": "hope",
+    "name": "Hope",
+    "summary": "Biblical hope is confidence in God’s future, not a vague wish. Lamentations, Romans, and 1 Peter locate that hope in God’s steadfast love and the resurrection of Jesus.",
+    "refs": [
+      {"label": "Lamentations 3:21-26", "href": "/lamentations/3/#v21"},
+      {"label": "Romans 5:1-5", "href": "/romans/5/#v1"},
+      {"label": "1 Peter 1:3-9", "href": "/1-peter/1/#v3"}
+    ]
+  },
+  {
+    "slug": "justice",
+    "name": "Justice",
+    "summary": "God requires honest judgment, mercy, and humble walking with him. These passages keep justice close to worship and warn the church against partiality.",
+    "refs": [
+      {"label": "Deuteronomy 16:18-20", "href": "/deuteronomy/16/#v18"},
+      {"label": "Micah 6:8", "href": "/micah/6/#v8"},
+      {"label": "James 2:1-9", "href": "/james/2/#v1"}
+    ]
+  },
+  {
+    "slug": "justification",
+    "name": "Justification",
+    "summary": "Justification is God’s declaration that sinners are righteous in Christ. Isaiah’s servant, Paul’s argument in Romans, and Galatians’ contrast of law and faith belong together.",
+    "refs": [
+      {"label": "Isaiah 53:11", "href": "/isaiah/53/#v11"},
+      {"label": "Romans 3:21-28", "href": "/romans/3/#v21"},
+      {"label": "Galatians 2:15-21", "href": "/galatians/2/#v15"}
+    ]
+  },
+  {
+    "slug": "love",
+    "name": "Love",
+    "summary": "Love of God and neighbor stands at the center of the law, and the New Testament measures love by Christ’s self-giving. Read these texts for both command and gift.",
+    "refs": [
+      {"label": "Deuteronomy 6:4-9", "href": "/deuteronomy/6/#v4"},
+      {"label": "Mark 12:28-34", "href": "/mark/12/#v28"},
+      {"label": "1 Corinthians 13", "href": "/1-corinthians/13/"},
+      {"label": "1 John 4:7-21", "href": "/1-john/4/#v7"}
+    ]
+  },
+  {
+    "slug": "prayer",
+    "name": "Prayer",
+    "summary": "Prayer is honest speech with God: confession, petition, and dependence. The Psalms, the Lord’s Prayer, and Paul’s word about the Spirit’s help give the church its pattern.",
+    "refs": [
+      {"label": "Psalms 51", "href": "/psalms/51/"},
+      {"label": "Matthew 6:5-13", "href": "/matthew/6/#v5"},
+      {"label": "Romans 8:26-27", "href": "/romans/8/#v26"}
+    ]
+  },
+  {
+    "slug": "resurrection",
+    "name": "Resurrection",
+    "summary": "The Bible’s hope is bodily resurrection. Daniel, Martha’s confession, and Paul’s argument in 1 Corinthians 15 show why Christian faith stands or falls with Christ’s rising.",
+    "refs": [
+      {"label": "Daniel 12:2", "href": "/daniel/12/#v2"},
+      {"label": "John 11:21-27", "href": "/john/11/#v21"},
+      {"label": "1 Corinthians 15:12-28", "href": "/1-corinthians/15/#v12"}
+    ]
+  },
+  {
+    "slug": "rest",
+    "name": "Rest",
+    "summary": "God rested on the seventh day, Jesus invites the weary, and Hebrews speaks of a remaining Sabbath rest for God’s people. These passages keep rest tied to finished work and trust.",
+    "refs": [
+      {"label": "Genesis 2:1-3", "href": "/genesis/2/#v1"},
+      {"label": "Matthew 11:28-30", "href": "/matthew/11/#v28"},
+      {"label": "Hebrews 4:1-11", "href": "/hebrews/4/#v1"}
+    ]
+  },
+  {
+    "slug": "suffering",
+    "name": "Suffering",
+    "summary": "Scripture does not treat suffering as unreal. Job, the lament psalms, Romans 8, and 1 Peter teach believers to grieve, hope, and follow the suffering Christ.",
+    "refs": [
+      {"label": "Job 2:7-13", "href": "/job/2/#v7"},
+      {"label": "Psalms 22", "href": "/psalms/22/"},
+      {"label": "Romans 8:18-25", "href": "/romans/8/#v18"},
+      {"label": "1 Peter 4:12-19", "href": "/1-peter/4/#v12"}
+    ]
+  },
+  {
+    "slug": "wisdom",
+    "name": "Wisdom",
+    "summary": "Wisdom begins with the fear of the Lord and is finally found in Christ. Proverbs, Paul’s contrast of worldly wisdom, and James’s call to meekness belong on the same path.",
+    "refs": [
+      {"label": "Proverbs 1:1-7", "href": "/proverbs/1/#v1"},
+      {"label": "1 Corinthians 1:18-31", "href": "/1-corinthians/1/#v18"},
+      {"label": "James 3:13-18", "href": "/james/3/#v13"}
+    ]
+  }
+]

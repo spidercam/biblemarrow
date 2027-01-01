@@ -437,7 +437,7 @@ priv fn shared_scripts(root: str) -> str {
 
 priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts) -> str {
     let modal = render_books_modal(books, root)
-    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n"
+    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built by <a href=\"https://www.cammorgan.com/\">Cam Morgan</a> with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n"
     if !(scripts is .Plan) {
         out.push(shared_scripts(root))
     }
@@ -1348,6 +1348,7 @@ pub fn render_book_ctx(
         if ctx.introductions.get_view(book.slug) is .Some(intro) {
             out.push(introduction_html(book, intro, "../").replace("<template id=\"book-intro\">", "<section class=\"flow\">").replace("</template>", "</section>"))
         }
+        out.push("<p>Open a chapter to read the text with historic commentary, original-language notes, and cross-references. Start with the key passages above, then continue in order.</p>")
         out.push("<h2>Chapters</h2><div class=\"chapter-links\">")
         for ch in 1..(book.chapters + 1) {
             out.push("<a class=\"btn btn-secondary\" href=\"${ch}/\">${escape_html(book.short_title)} ${ch}</a> ")
@@ -1670,33 +1671,99 @@ pub fn render_404(books: Vec<Book>) -> str {
     out
 }
 
-/// Render `dist/sitemap.xml` covering every generated page and discovered book.
-pub fn render_sitemap(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
-    let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
-    out.push("  <url><loc>${SITE_ORIGIN}/</loc></url>\n")
+priv const SITEMAP_LASTMOD: str = "2027-01-01"
+
+priv fn sitemap_url(path: str) -> str {
+    "  <url><loc>${SITE_ORIGIN}${path}</loc><lastmod>${SITEMAP_LASTMOD}</lastmod></url>\n"
+}
+
+/// Render crawlable topic index (`dist/topics/index.html`).
+pub fn render_topics_index(books: Vec<Book>, topics: Vec<Topic>) -> str {
+    let out = render_head(PageMeta {
+        title: "Scripture by topic · Bible Marrow"
+        description: "Follow themes such as grace, prayer, and hope through the Old and New Testaments. Open each passage to read it in context."
+        canonical_path: "/topics/"
+        root: "../"
+    })
+    out.push(render_nav("", books, "../"))
+    out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Library</a><h1>Scripture by topic</h1>")
+    out.push("<p>These reading lists gather passages that speak to a shared theme. Open a topic for a short introduction, then read each reference in its surrounding chapter.</p>")
+    for topic in topics {
+        let id = topic.slug.clone()
+        out.push("<article id=\"${escape_html(id)}\"><h2><a href=\"${escape_html(topic.slug)}/\">${escape_html(topic.name)}</a></h2><p>${escape_html(topic.summary)}</p><p>")
+        for r in topic.refs {
+            out.push("<a class=\"xref-chip xref-local\" href=\"..${escape_html(r.href)}\">${escape_html(r.label)}</a> ")
+        }
+        out.push("</p></article>")
+    }
+    out.push("</main>")
+    out.push(render_footer("../", books, .Shared))
+    out
+}
+
+/// Render one topic page (`dist/topics/<slug>/index.html`).
+pub fn render_topic(books: Vec<Book>, topic: Topic) -> str {
+    let out = render_head(PageMeta {
+        title: "Bible verses about ${topic.name} · Bible Marrow"
+        description: topic.summary.clone()
+        canonical_path: "/topics/${topic.slug}/"
+        root: "../../"
+    })
+    out.push(render_nav("", books, "../../"))
+    out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Scripture by topic</a><h1>Bible verses about ${escape_html(topic.name)}</h1>")
+    out.push("<p>${escape_html(topic.summary)}</p><h2>Passages</h2><ul>")
+    for r in topic.refs {
+        out.push("<li><a href=\"../..${escape_html(r.href)}\">${escape_html(r.label)}</a></li>")
+    }
+    out.push("</ul><p>Read each passage in context, then compare the historic commentaries on the chapter page.</p></main>")
+    out.push(render_footer("../../", books, .Shared))
+    out
+}
+
+pub fn render_feed(books: Vec<Book>, topics: Vec<Topic>) -> str {
+    let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel>\n<title>Bible Marrow</title>\n<link>${SITE_ORIGIN}/</link>\n<description>Book overviews and Scripture topic guides from Bible Marrow.</description>\n"
     for b in books {
-        out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
+        let url = "${SITE_ORIGIN}/${b.slug}/"
+        out.push("<item><title>${escape_html(b.short_title)} Commentary</title><link>${url}</link><guid>${url}</guid><description>${escape_html(b.theme)}</description></item>\n")
+    }
+    for topic in topics {
+        let url = "${SITE_ORIGIN}/topics/${topic.slug}/"
+        out.push("<item><title>Bible verses about ${escape_html(topic.name)}</title><link>${url}</link><guid>${url}</guid><description>${escape_html(topic.summary)}</description></item>\n")
+    }
+    out.push("</channel></rss>\n")
+    out
+}
+
+/// Render `dist/sitemap.xml` covering every generated page and discovered book.
+pub fn render_sitemap(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>, topics: Vec<Topic>) -> str {
+    let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
+    out.push(sitemap_url("/"))
+    for b in books {
+        out.push(sitemap_url("/${escape_html(b.slug)}/"))
         if b.chapters > 1 {
             for c in 1..(b.chapters + 1) {
-                out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/${c}/</loc></url>\n")
+                out.push(sitemap_url("/${escape_html(b.slug)}/${c}/"))
             }
         }
     }
-    out.push("  <url><loc>${SITE_ORIGIN}/lexicon/</loc></url>\n")
-    out.push("  <url><loc>${SITE_ORIGIN}/authors/</loc></url>\n")
+    out.push(sitemap_url("/lexicon/"))
+    out.push(sitemap_url("/authors/"))
     for a in authors {
         if a.license == "public_domain" {
-            out.push("  <url><loc>${SITE_ORIGIN}/authors/${author_slug(a)}/</loc></url>\n")
+            out.push(sitemap_url("/authors/${author_slug(a)}/"))
         }
     }
     for l in lexicon {
-        out.push("  <url><loc>${SITE_ORIGIN}/lexicon/${escape_html(l.strongs)}/</loc></url>\n")
+        out.push(sitemap_url("/lexicon/${escape_html(l.strongs)}/"))
     }
     for page in resource_pages() {
         if page == "search" || page == "offline" || page == "daily" { continue }
-        out.push("  <url><loc>${SITE_ORIGIN}/${page}/</loc></url>\n")
+        out.push(sitemap_url("/${page}/"))
     }
-    out.push("  <url><loc>${SITE_ORIGIN}/support/</loc></url>\n")
+    for topic in topics {
+        out.push(sitemap_url("/topics/${escape_html(topic.slug)}/"))
+    }
+    out.push(sitemap_url("/support/"))
     out.push("</urlset>\n")
     out
 }

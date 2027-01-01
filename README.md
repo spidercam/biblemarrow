@@ -1,6 +1,6 @@
 # Bible Marrow
 
-**Live Site:** [biblemarrow.org](https://www.biblemarrow.org)
+**Live Site:** [biblemarrow.org](https://www.biblemarrow.org) · [John](https://www.biblemarrow.org/john/) · [Grace](https://www.biblemarrow.org/topics/grace/) · [Matthew Henry](https://www.biblemarrow.org/authors/matthew-henry/) · [Strong’s G3056](https://www.biblemarrow.org/lexicon/G3056/)
 
 A verse-by-verse Reformed Bible study platform covering all **66 books** of the Protestant Bible (**1,189 chapters**, **31,102 verses**) with a calm, typography-first reading and study experience—built in the [Blood](https://blood-lang.org/) programming language.
 
@@ -11,7 +11,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
 - **Original-Language Interlinears & Lexicon:**
   - **Old Testament:** Right-to-left Hebrew and Biblical Aramaic (Westminster Leningrad Codex) plus **Greek Septuagint (LXX)** interlinears across all 39 OT books.
   - **New Testament:** Word-by-word Koine Greek interlinear with glosses, morphological parsing, and interactive original-to-English word highlighting.
-  - **Strong's Dictionary & Concordance:** 14,197 Hebrew (`H...`), Aramaic (`H...`), and Greek (`G...`) entries with grammar details and concordance references grouped by book. Verse Study also highlights 39 featured lexicon notes with longer expository comments.
+  - **Strong's Dictionary & Concordance:** 14,197 Hebrew (`H...`), Aramaic (`H...`), and Greek (`G...`) entries with grammar details and concordance references grouped by book. Verse Study also highlights 50 featured lexicon notes with longer expository comments.
 - **20 Historic Public-Domain Commentaries + Curated Modern Voices:**
   - **Public-domain collections (full text, searchable by author):** John Calvin, Martin Luther, Geneva Bible Notes, John Flavel, Matthew Henry, William Burkitt, John Gill, Charles H. Spurgeon, Alexander Maclaren, Jamieson, Fausset & Brown, Keil & Delitzsch, A. T. Robertson, John Trapp, Matthew Poole, John Wesley, Adam Clarke, Robert Haldane, Charles Hodge, Albert Barnes, and J. C. Ryle.
   - **Curated external links (copyright-respectful):** D. A. Carson, R. C. Sproul, J. Vernon McGee, and Francis A. Schaeffer, checked weekly via GitHub Actions.

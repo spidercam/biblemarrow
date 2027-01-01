@@ -137,6 +137,8 @@ jobs:
         run: |
           SECONDS=0
           "$RUNNER_TEMP/bin/generator"
+          python3 -m pip install --quiet pillow
+          python3 scripts/og-images.py
           echo "SITE_BUILD_SECONDS=$SECONDS" >> "$GITHUB_ENV"
 
       - name: Start export smoke test
@@ -193,3 +195,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Notify IndexNow
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
+        run: python3 scripts/indexnow.py

@@ -309,6 +309,12 @@ pub fn build_site_loaded(
     if std.sys.Fs.exists(intro_file)? {
         render_ctx.introductions = std.json.decode<Map<str, std.json.Value>>(std.sys.Fs.read_text(intro_file)?)?
     }
+    let topics: Vec<Topic> = []
+    let topics_file = std.path.join(content_dir, "topics.json")
+    if std.sys.Fs.exists(topics_file)? {
+        topics = std.json.decode<Vec<Topic>>(std.sys.Fs.read_text(topics_file)?)?
+        pages_written += topics.len()
+    }
 
     // Generated files are reproducible. Keep atomic replacement without syncing
     // every file and its parent directory to stable storage.
@@ -329,6 +335,14 @@ pub fn build_site_loaded(
                 std.sys.Fs.make_dir_all(dir)?
                 std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_resource(books, page))?
             }
+            if topics.len() > 0 {
+                std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "topics"), "index.html"), render_topics_index(books, topics))?
+                for topic in topics {
+                    let dir = std.path.join(std.path.join(out_dir, "topics"), topic.slug)
+                    std.sys.Fs.make_dir_all(dir)?
+                    std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_topic(books, topic))?
+                }
+            }
             let support_html = render_support(books)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
             let not_found_html = render_404(books)
@@ -344,10 +358,11 @@ pub fn build_site_loaded(
                 std.sys.Fs.make_dir_all(dir)?
                 std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_entry(books, local_books, l))?
             }
-            let sitemap_xml = render_sitemap(books, authors, lexicon)
+            let sitemap_xml = render_sitemap(books, authors, lexicon, topics)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
             let robots_txt = render_robots()
             std.sys.Fs.write_atomic(std.path.join(out_dir, "robots.txt"), robots_txt)?
+            std.sys.Fs.write_atomic(std.path.join(out_dir, "feed.xml"), render_feed(books, topics))?
 
             let search_entries = build_search_index(books, lexicon)
             let search_json = std.json.encode<Vec<SearchEntry>>(search_entries)
@@ -457,6 +472,11 @@ pub fn build_site_loaded(
         let og_img = std.sys.Fs.read(og_src)?
         std.sys.Fs.write_atomic(std.path.join(out_dir, "og-image.png"), og_img)?
     }
+    for file in std.sys.Fs.list(assets_dir)? {
+        if file.name.ends_with(".txt") && file.name.len() == 36 {
+            std.sys.Fs.write_atomic(std.path.join(out_dir, file.name), std.sys.Fs.read_text(std.path.join(assets_dir, file.name))?)?
+        }
+    }
     let css = std.sys.Fs.read_text(std.path.join(assets_dir, "style.css"))?
     let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
     std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
@@ -517,6 +537,7 @@ See **Phlm 1:1** and *Rom 8:28*.
 {"slug":"philemon","title":"The Epistle to Philemon","short_title":"Philemon","testament":"New Testament","translation":"WEB","chapters":1,"verse_count":1,"author_line":"Paul","date_approx":"AD 60","theme":"Reconciliation.","outline":[{"range":"v. 1","title":"Greeting","start":1}],"book_modern_resources":[],"verses":[{"verse":1,"section":"Greeting","text":"Paul, a prisoner of Christ Jesus.","bsb":"Sample Berean text","kjv":"Sample King James text","greek":"Παῦλος δέσμιος","interlinear":[],"strongs":[],"cross_refs":["Jude 1:3"],"commentaries":[],"modern_links":[]}]}
 """
         std.sys.write_text("content/introductions.json", r#"{"jude":["Jude","Faith & hope",["1:3 Contend"]]}"#)?
+        std.sys.write_text("content/topics.json", r#"[{"slug":"grace","name":"Grace","summary":"Grace is God’s undeserved favor.","refs":[{"label":"Jude 1:3","href":"/jude/#v3"}]}]"#)?
         std.sys.write_text("content/authors.json", authors_json)?
         std.sys.write_text("content/lexicon.json", lexicon_json)?
         std.sys.write_text("content/books/jude/book.json", jude_json)?
@@ -531,7 +552,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert stats.books_rendered == 2
         assert stats.verses_rendered == 2
         assert stats.commentaries_rendered == 1
-        assert stats.pages_written == 14
+        assert stats.pages_written == 15
         for page in resource_pages() {
             assert std.sys.Fs.exists("dist/${page}/index.html")?
         }
@@ -588,6 +609,10 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert sitemap.contains("https://www.biblemarrow.org/jude/")
         assert sitemap.contains("https://www.biblemarrow.org/philemon/")
         assert sitemap.contains("https://www.biblemarrow.org/support/")
+        assert sitemap.contains("https://www.biblemarrow.org/topics/grace/")
+        assert sitemap.contains("<lastmod>2027-01-01</lastmod>")
+        assert std.sys.Fs.read_text("dist/topics/index.html")?.contains("id=\"grace\"")
+        assert std.sys.Fs.read_text("dist/feed.xml")?.contains("<rss version=\"2.0\">")
 
         let support_page = std.sys.Fs.read_text("dist/support/index.html")?
         assert support_page.contains("https://buymeacoffee.com/spidercam")

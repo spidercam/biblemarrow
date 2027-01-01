@@ -4,7 +4,7 @@ _.path = ["{{env.HOME}}/.blood/bin"]
 [tasks.build]
 description = "Generate the static site into dist/ using Blood"
 depends = ["clean"]
-run = "blood run --release"
+run = "blood run --release && python3 scripts/og-images.py"
 
 [tasks.test]
 description = "Run Blood unit and in-memory SSG tests"
