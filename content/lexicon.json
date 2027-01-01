@@ -1,5 +1,17 @@
 [
   {
+    "strongs": "G3056",
+    "language": "Greek",
+    "lemma": "λόγος",
+    "translit": "logos",
+    "pos": "Noun · Masculine",
+    "morphology": "N-NSM (Nominative Singular Masculine)",
+    "gloss": "word, message, account",
+    "definition": "A spoken word, a message or an account given to someone. The surrounding passage determines which sense fits.",
+    "notes": "John opens his Gospel with the Word who was with God and was God. In John 1:14 the Word becomes flesh. Compare the ordinary sense of giving an account in Matthew 12:36.",
+    "refs": ["John 1:1", "John 1:14", "Matt 12:36"]
+  },
+  {
     "strongs": "G2455",
     "language": "Greek",
     "lemma": "Ἰούδας",

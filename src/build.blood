@@ -333,7 +333,18 @@ pub fn build_site_loaded(
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
             let not_found_html = render_404(books)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "404.html"), not_found_html)?
-            let sitemap_xml = render_sitemap(books)
+            for a in authors {
+                if a.license != "public_domain" { continue }
+                let dir = std.path.join(out_dir, "authors/${author_slug(a)}")
+                std.sys.Fs.make_dir_all(dir)?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_commentator(books, a))?
+            }
+            for l in lexicon {
+                let dir = std.path.join(out_dir, "lexicon/${l.strongs}")
+                std.sys.Fs.make_dir_all(dir)?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_entry(books, local_books, l))?
+            }
+            let sitemap_xml = render_sitemap(books, authors, lexicon)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
             let robots_txt = render_robots()
             std.sys.Fs.write_atomic(std.path.join(out_dir, "robots.txt"), robots_txt)?
@@ -536,7 +547,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert jude_page.contains("id=\"sd-compare\"")
         assert jude_page.contains("Faith &amp; hope")
         assert jude_page.contains("1:3 · Contend")
-        assert !jude_page.contains("commentary-body")
+        assert jude_page.contains("John Calvin on Jude 1:3")
         let bundle = std.sys.Fs.read("dist/data/jude-1-study.gz")?
         let commentary = std.text.from_utf8(std.compress.gzip.decompress(bundle, 65536)?)?
         assert commentary.contains("jude-1-3-calvin")

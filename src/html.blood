@@ -515,7 +515,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
 
     out.push("<main id=\"main-content\">\n")
     out.push("<section class=\"panorama\">\n")
-    out.push("<h1>Study the <em>Scriptures</em></h1>\n")
+    out.push("<h1>Verse-by-Verse Bible Commentary</h1>\n")
     out.push("<p>Verse-by-verse commentary with tools for studying Hebrew, Aramaic, and Greek.</p>\n")
     out.push("<div class=\"finder-wrap\">\n")
     out.push("<div class=\"finder-box\">\n")
@@ -545,7 +545,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
         out.push("<div class=\"shelf\">\n")
         for book in books {
             let description = if book.slug == "jude" { "Contending for the faith and trusting in God’s keeping power." } else if book.slug == "philemon" { "Paul’s appeal for forgiveness and reconciliation in Christ." } else { escape_html(book.theme) }
-            let href = book_chapter_href(book.slug, book.chapters, 1, "")
+            let href = "${book.slug}/"
             out.push("<a class=\"volume\" href=\"${escape_html(href)}\">\n")
             out.push("<span aria-hidden=\"true\" class=\"cover ${escape_html(book.slug)}\"><span>${escape_html(book.short_title)}</span></span>\n")
             out.push("<span class=\"summary\"><strong>${escape_html(book.short_title)}</strong>\n")
@@ -573,7 +573,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
             out.push("<div class=\"nt-shelf\">\n")
             for book in books {
                 if book_category(book.slug) != cat { continue }
-                let href = book_chapter_href(book.slug, book.chapters, 1, "")
+                let href = "${book.slug}/"
                 let order = canonical_book_order(book.slug)
                 let chapters = if book.chapters == 1 { "1 chapter" } else { "${book.chapters} chapters" }
                 let (motif_box, motif_path) = cover_motif(order)
@@ -1213,6 +1213,22 @@ pub fn render_book_chapter_ctx(
         out.push_str("    </nav>\n")
     }
 
+    // Keep the interactive verse targets intact and offer one complete note without JS.
+    let featured = false
+    for vi in ch_indices {
+        let v = book.verses[vi]
+        for c in v.commentaries {
+            let .Some(ai) = ctx.author_idx.get_view(c.author_id) else { continue }
+            let a = authors[ai]
+            if a.license != "public_domain" || c.text.is_empty() { continue }
+            out.push_str("<details class=\"chapter-note flow\"><summary>${escape_html(a.name)} on ${escape_html(book.short_title)} ${chapter_num}:${v.verse}</summary>")
+            render_markdown_into_indexed(mut out, c.text, book.slug, chapter_num, local_books, ctx.slug_to_local, root)
+            out.push_str("<a href=\"${root}authors/${author_slug(a)}/\">More from ${escape_html(a.name)}</a></details>")
+            featured = true
+            break
+        }
+        if featured { break }
+    }
     out.push_str("  </main>\n")
 
     // A single study region moves after the selected verse or into the expanded dialog.
@@ -1317,7 +1333,7 @@ pub fn render_book_chapter(
     render_book_chapter_ctx(book, chapter_num, root, canonical_path, all_books, local_books, authors, lexicon, ctx)
 }
 
-/// Render a 1-chapter book study page (`dist/<slug>/index.html`) using a precomputed `RenderCtx`.
+/// Render a book overview or single-chapter study page (`dist/<slug>/index.html`) using a precomputed `RenderCtx`.
 pub fn render_book_ctx(
     book: Book,
     all_books: Vec<Book>,
@@ -1326,11 +1342,24 @@ pub fn render_book_ctx(
     lexicon: Vec<LexiconEntry>,
     ctx: RenderCtx,
 ) -> str {
-    let canonical = if book.chapters > 1 { "/${book.slug}/1/" } else { "/${book.slug}/" }
+    let canonical = "/${book.slug}/"
+    if book.chapters > 1 {
+        let out = reference_header(all_books, "${book.short_title} Commentary", book.theme, canonical, "../")
+        if ctx.introductions.get_view(book.slug) is .Some(intro) {
+            out.push(introduction_html(book, intro, "../").replace("<template id=\"book-intro\">", "<section class=\"flow\">").replace("</template>", "</section>"))
+        }
+        out.push("<h2>Chapters</h2><div class=\"chapter-links\">")
+        for ch in 1..(book.chapters + 1) {
+            out.push("<a class=\"btn btn-secondary\" href=\"${ch}/\">${escape_html(book.short_title)} ${ch}</a> ")
+        }
+        out.push("</div></main>")
+        out.push(render_footer("../", all_books, .Shared))
+        return out
+    }
     render_book_chapter_ctx(book, 1, "../", canonical, all_books, local_books, authors, lexicon, ctx)
 }
 
-/// Render a 1-chapter book study page (`dist/<slug>/index.html`).
+/// Render a book overview or single-chapter study page (`dist/<slug>/index.html`).
 pub fn render_book(
     book: Book,
     all_books: Vec<Book>,
@@ -1338,8 +1367,8 @@ pub fn render_book(
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
 ) -> str {
-    let canonical = if book.chapters > 1 { "/${book.slug}/1/" } else { "/${book.slug}/" }
-    render_book_chapter(book, 1, "../", canonical, all_books, local_books, authors, lexicon)
+    let ctx = make_render_ctx(all_books, local_books, authors, lexicon)
+    render_book_ctx(book, all_books, local_books, authors, lexicon, ctx)
 }
 
 /// Render the Original-Language Study Workbench (`dist/lexicon/index.html`).
@@ -1397,7 +1426,7 @@ pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Ve
         let safe_notes = wrap_script_spans(escape_html(entry.notes))
         out.push("    <article class=\"lex-card flow ${cls}\" id=\"${escape_html(entry.strongs)}\" data-lang=\"${escape_html(entry.language)}\" data-search=\"${escape_html(entry.strongs)} ${escape_html(entry.translit)} ${escape_html(entry.gloss)} ${escape_html(entry.lemma)}\" hidden>\n")
         out.push("      <div class=\"lex-card-head\">\n")
-        out.push("        <a class=\"lex-badge ${cls}\" href=\"#${escape_html(entry.strongs)}\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</a>\n")
+        out.push("        <a class=\"lex-badge ${cls}\" href=\"${escape_html(entry.strongs)}/\">${escape_html(entry.language)} · ${escape_html(entry.strongs)}</a>\n")
         out.push("        <span class=\"lex-pos\">${escape_html(entry.pos)}</span>\n")
         out.push("      </div>\n")
         out.push("      <div class=\"lex-headword-block\">\n")
@@ -1464,7 +1493,7 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
         if a.license == "public_domain" {
             out.push("      <article class=\"author-card flow\">\n")
             out.push("        <span class=\"badge badge-pd\">${escape_html(a.badge)}</span>\n")
-            out.push("        <div class=\"author-card-top\"><h3>${escape_html(a.name)}</h3></div>\n")
+            out.push("        <div class=\"author-card-top\"><h3><a href=\"${author_slug(a)}/\">${escape_html(a.name)}</a></h3></div>\n")
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
             out.push("        <p class=\"author-bio\">${escape_html(a.bio)}</p>\n")
@@ -1521,6 +1550,7 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
         title: "${title} · Bible Marrow"
         description: description
         canonical_path: "/${page}/"
+        noindex: page == "search" || page == "offline"
         root: "../"
     })
     out.push(render_nav(if page == "plan" { "plan" } else { "" }, books, "../"))
@@ -1641,13 +1671,12 @@ pub fn render_404(books: Vec<Book>) -> str {
 }
 
 /// Render `dist/sitemap.xml` covering every generated page and discovered book.
-pub fn render_sitemap(books: Vec<Book>) -> str {
+pub fn render_sitemap(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
     let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     out.push("  <url><loc>${SITE_ORIGIN}/</loc></url>\n")
     for b in books {
-        if b.chapters <= 1 {
-            out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
-        } else {
+        out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/</loc></url>\n")
+        if b.chapters > 1 {
             for c in 1..(b.chapters + 1) {
                 out.push("  <url><loc>${SITE_ORIGIN}/${escape_html(b.slug)}/${c}/</loc></url>\n")
             }
@@ -1655,7 +1684,16 @@ pub fn render_sitemap(books: Vec<Book>) -> str {
     }
     out.push("  <url><loc>${SITE_ORIGIN}/lexicon/</loc></url>\n")
     out.push("  <url><loc>${SITE_ORIGIN}/authors/</loc></url>\n")
+    for a in authors {
+        if a.license == "public_domain" {
+            out.push("  <url><loc>${SITE_ORIGIN}/authors/${author_slug(a)}/</loc></url>\n")
+        }
+    }
+    for l in lexicon {
+        out.push("  <url><loc>${SITE_ORIGIN}/lexicon/${escape_html(l.strongs)}/</loc></url>\n")
+    }
     for page in resource_pages() {
+        if page == "search" || page == "offline" || page == "daily" { continue }
         out.push("  <url><loc>${SITE_ORIGIN}/${page}/</loc></url>\n")
     }
     out.push("  <url><loc>${SITE_ORIGIN}/support/</loc></url>\n")
@@ -1714,4 +1752,52 @@ test "reading estimates round to the nearest minute with a one minute minimum" {
     assert reading_minutes(0) == 1
     assert reading_minutes(329) == 1
     assert reading_minutes(330) == 2
+}
+
+pub fn author_slug(a: Author) -> str {
+    std.text.ascii_lower_str(a.name).replace(".", "").replace(",", "").replace(" & ", " and ").replace(" ", "-")
+}
+
+priv fn reference_header(books: Vec<Book>, title: str, description: str, path: str, root: str) -> str {
+    let out = render_head(PageMeta {
+        title: "${title} — Bible Marrow"
+        description: description.clone()
+        canonical_path: path.clone()
+        root: root.clone()
+    })
+    out.push(render_nav("", books, root))
+    out.push("<main id=\"main-content\" class=\"resource flow\"><h1>${escape_html(title)}</h1><p>${escape_html(description)}</p>")
+    out
+}
+
+pub fn render_entry(books: Vec<Book>, local: Vec<LocalBook>, l: LexiconEntry) -> str {
+    let out = reference_header(books, "Strong’s ${l.strongs} · ${l.lemma} (${l.translit})", l.definition, "/lexicon/${l.strongs}/", "../../")
+    out.push("<p>${escape_html(l.language)} · ${escape_html(l.pos)} · ${escape_html(l.gloss)}</p><p>${escape_html(l.notes)}</p>")
+    for r in l.refs {
+        out.push(render_ref_chip(r, "", 0, local, "../../"))
+    }
+    out.push("<p><a href=\"../#${escape_html(l.strongs)}\">Open in the lexicon</a></p></main>")
+    out.push(render_footer("../../", books, .Shared))
+    out
+}
+
+pub fn render_commentator(books: Vec<Book>, a: Author) -> str {
+    let out = reference_header(books, "${a.name} Commentary", a.bio, "/authors/${author_slug(a)}/", "../../")
+    out.push("<p>${escape_html(a.dates)} · ${escape_html(a.tradition)}</p><p><a href=\"${escape_html(a.url)}\">${escape_html(a.work)}</a></p>")
+    for b in books {
+        let found = false
+        for v in b.verses {
+            for c in v.commentaries {
+                if c.author_id != a.id { continue }
+                let path = book_chapter_href(b.slug, b.chapters, v.chapter, "../../")
+                out.push("<p><a href=\"${path}#${b.slug}-${v.chapter}-${v.verse}-${a.id}\">${escape_html(a.name)} on ${escape_html(b.short_title)} ${v.chapter}:${v.verse}</a></p>")
+                found = true
+                break
+            }
+            if found { break }
+        }
+    }
+    out.push("<p><a href=\"../\">All commentators</a></p></main>")
+    out.push(render_footer("../../", books, .Shared))
+    out
 }
