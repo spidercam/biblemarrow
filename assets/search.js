@@ -23,7 +23,7 @@ window.Marrow = (() => {
       // Limit retained commentary text on long sessions.
       if (file.endsWith("-notes.gz")) {
         const notes = [...cache.keys()].filter((key) => key.endsWith("-notes.gz"));
-        if (notes.length > 5) cache.delete(notes[0]);
+        if (notes.length > 24) cache.delete(notes[0]);
       }
     }
     return cache.get(file);
@@ -53,29 +53,75 @@ window.Marrow = (() => {
   const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   // Give input events a chance to invalidate even a fully cached scan.
   const yieldToInput = () => globalThis.scheduler?.yield?.() ?? new Promise((resolve) => setTimeout(resolve, 0));
-  async function dictionary(query, lang = "all", limit = 24, whole = false, current = () => true) {
+  let dictionaryIndex = null;
+  let dictionaryByCode = null;
+  async function foldedDictionary() {
+    if (dictionaryIndex) return dictionaryIndex;
     const dict = await data("dictionary.gz");
+    dictionaryIndex = Object.keys(dict).map((code) => {
+      const [language, lemma, translit, def, gloss, derivation] = dict[code];
+      return {
+        code,
+        language,
+        lemma,
+        translit,
+        def,
+        gloss,
+        derivation,
+        foldedLemma: fold(lemma),
+        foldedTranslit: fold(translit),
+        foldedWord: fold(lemma + " " + translit),
+        foldedDef: fold(def + " " + gloss),
+      };
+    });
+    dictionaryByCode = new Map(dictionaryIndex.map((entry) => [entry.code, entry]));
+    return dictionaryIndex;
+  }
+  function makeSnippet(text, { passageHit = false, loose = false, terms = [], firstLoose = null } = {}) {
+    if (passageHit) return text.slice(0, 220) + (text.length > 220 ? "…" : "");
+    if (loose) {
+      const nfd = text.normalize("NFD");
+      const hit = firstLoose ? nfd.search(firstLoose) : -1;
+      let offset = Math.max(0, Math.max(hit, 0) - 52);
+      while (offset > 0 && /\p{M}/u.test(nfd[offset])) offset++;
+      let end = offset + 220;
+      while (end < nfd.length && /\p{M}/u.test(nfd[end])) end++;
+      return (offset ? "…" : "") + nfd.slice(offset, end).normalize("NFC") + (nfd.length > end ? "…" : "");
+    }
+    const offset = Math.max(0, text.search(terms[0] || /$^/) - 52);
+    return (offset ? "…" : "") + text.slice(offset, offset + 220) + (text.length > offset + 220 ? "…" : "");
+  }
+  async function dictionary(query, lang = "all", limit = 24, whole = false, current = () => true) {
+    const dict = await foldedDictionary();
     if (!current()) return [];
     const q = fold(query);
     const test = matcher(q, whole);
     const ranks = [[], [], []];
     const strong = /^[gh]\d+$/.test(q) ? q.toUpperCase() : null;
     let deadline = performance.now() + 8;
-    for (const code of strong ? [strong] : Object.keys(dict)) {
+    const strongHit = strong ? dictionaryByCode.get(strong) : null;
+    for (const entry of strong ? (strongHit ? [strongHit] : []) : dict) {
       if (performance.now() >= deadline) {
         await yieldToInput();
         if (!current()) return [];
         deadline = performance.now() + 8;
       }
-      if (!dict[code]) continue;
-      const [language, lemma, translit, def, gloss, derivation] = dict[code];
-      if (lang !== "all" && lang !== language) continue;
-      const exact = code === strong;
-      const word = fold(lemma + " " + translit);
-      if (!exact && !test.test(word) && !test.test(fold(def + " " + gloss))) continue;
-      const rank = exact || fold(lemma) === q || fold(translit) === q ? 0 : word.includes(q) ? 1 : 2;
+      if (lang !== "all" && lang !== entry.language) continue;
+      const exact = entry.code === strong;
+      if (!exact && !test.test(entry.foldedWord) && !test.test(entry.foldedDef)) continue;
+      const rank =
+        exact || entry.foldedLemma === q || entry.foldedTranslit === q ? 0 : entry.foldedWord.includes(q) ? 1 : 2;
       if (ranks[rank].length < limit) {
-        ranks[rank].push({ code, language, lemma, translit, def, gloss, derivation, rank });
+        ranks[rank].push({
+          code: entry.code,
+          language: entry.language,
+          lemma: entry.lemma,
+          translit: entry.translit,
+          def: entry.def,
+          gloss: entry.gloss,
+          derivation: entry.derivation,
+          rank,
+        });
       }
       if (ranks[0].length >= limit) break;
     }
@@ -314,11 +360,79 @@ window.Marrow = (() => {
       limit === 24 && !passage && scope === "verse"
         ? library.filter((b) => b.title.toLowerCase().startsWith(q)).slice(0, 3)
         : [];
-    const suffix = scope === "verse" ? version + ".json" : scope === "notes" ? "notes.gz" : scope + ".json";
+    const suffix = scope === "verse" ? version + ".json" : scope + ".json";
     let deadline = performance.now() + 8;
+    const consider = (b, row) => {
+      const address = row[0],
+        text = row.at(-1);
+      if (notes && controls.author.value && row[1] !== controls.author.value) return false;
+      let passageHit = false;
+      if (passage) {
+        const [chapter, verse] = address.split(":").map(Number);
+        if (
+          chapter !== passage.chapter ||
+          verse < passage.start ||
+          verse > (limit === Infinity && passage.chapterOnly ? Infinity : passage.end)
+        )
+          return false;
+        passageHit = true;
+      } else {
+        const hay = isOriginal ? fold(text) : text;
+        if (!terms.every((t) => t.test(hay))) return false;
+      }
+      let url = href(b, address);
+      if (notes) url = url.split("#")[0] + "#" + slug(b) + "-" + address.replace(":", "-") + "-" + row[1];
+      matches.push({
+        book: b.title,
+        kind: notes ? "commentary" : "verse",
+        title: b.title + " " + address,
+        subtitle: notes
+          ? authors.find((a) => a.id === row[1])?.name || row[1]
+          : scope === "original"
+            ? "Original text"
+            : "Scripture",
+        snippet: limit === Infinity ? "" : makeSnippet(text, { passageHit, loose: isOriginal, terms, firstLoose }),
+        text: limit === Infinity ? text : undefined,
+        passageHit,
+        url,
+        lang: version,
+      });
+      return matches.length >= limit;
+    };
+    if (notes) {
+      const jobs = [];
+      for (const b of library) {
+        const chapters = b.chapters || Number((b.subtitle.match(/(\d+) chapters?/) || [])[1]) || 1;
+        if (passage) {
+          if (passage.chapter >= 1 && passage.chapter <= chapters) jobs.push({ b, chapter: passage.chapter });
+        } else {
+          for (let chapter = 1; chapter <= chapters; chapter++) jobs.push({ b, chapter });
+        }
+      }
+      const concurrency = 8;
+      for (let i = 0; i < jobs.length && matches.length < limit; i += concurrency) {
+        if (!current()) return [];
+        progress?.(i, jobs.length, "chapters");
+        const window = jobs.slice(i, i + concurrency);
+        const batches = await Promise.all(window.map((job) => data(slug(job.b) + "-" + job.chapter + "-notes.gz")));
+        if (!current()) return [];
+        for (const [j, rows] of batches.entries()) {
+          const b = window[j].b;
+          for (const row of rows) {
+            if (performance.now() >= deadline) {
+              await yieldToInput();
+              if (!current()) return [];
+              deadline = performance.now() + 8;
+            }
+            if (consider(b, row)) return matches;
+          }
+        }
+      }
+      return matches;
+    }
     for (let i = 0; i < library.length && matches.length < limit; i += 4) {
       if (!current()) return [];
-      progress?.(i, library.length);
+      progress?.(i, library.length, "books");
       const group = library.slice(i, i + 4);
       const batches = await Promise.all(group.map((b) => data(slug(b) + "-" + suffix)));
       if (!current()) return [];
@@ -330,57 +444,18 @@ window.Marrow = (() => {
             if (!current()) return [];
             deadline = performance.now() + 8;
           }
-          const address = row[0],
-            text = row.at(-1);
-          if (notes && controls.author.value && row[1] !== controls.author.value) continue;
-          let offset = 0;
-          let snippet;
-          if (passage) {
-            const [chapter, verse] = address.split(":").map(Number);
-            if (
-              chapter !== passage.chapter ||
-              verse < passage.start ||
-              verse > (limit === Infinity && passage.chapterOnly ? Infinity : passage.end)
-            )
-              continue;
-            snippet = text.slice(0, 220) + (text.length > 220 ? "…" : "");
-          } else {
-            const hay = isOriginal ? fold(text) : text;
-            if (!terms.every((t) => t.test(hay))) continue;
-            if (isOriginal) {
-              const nfd = text.normalize("NFD");
-              const hit = firstLoose ? nfd.search(firstLoose) : -1;
-              offset = Math.max(0, Math.max(hit, 0) - 52);
-              while (offset > 0 && /\p{M}/u.test(nfd[offset])) offset++;
-              let end = offset + 220;
-              while (end < nfd.length && /\p{M}/u.test(nfd[end])) end++;
-              snippet = (offset ? "…" : "") + nfd.slice(offset, end).normalize("NFC") + (nfd.length > end ? "…" : "");
-            } else {
-              offset = Math.max(0, hay.search(terms[0]) - 52);
-              snippet =
-                (offset ? "…" : "") + text.slice(offset, offset + 220) + (text.length > offset + 220 ? "…" : "");
-            }
-          }
-          let url = href(b, address);
-          if (notes) url = url.split("#")[0] + "#" + slug(b) + "-" + address.replace(":", "-") + "-" + row[1];
-          matches.push({
-            book: b.title,
-            kind: notes ? "commentary" : "verse",
-            title: b.title + " " + address,
-            subtitle: notes
-              ? authors.find((a) => a.id === row[1])?.name || row[1]
-              : scope === "original"
-                ? "Original text"
-                : "Scripture",
-            snippet,
-            url,
-            lang: version,
-          });
-          if (matches.length >= limit) return matches;
+          if (consider(b, row)) return matches;
         }
       }
     }
     return matches;
+  }
+  function snippetForMatch(item, query, whole = false, loose = false) {
+    if (item.snippet) return item.snippet;
+    const rawTerms = searchTerms(query.toLowerCase().replace(/[“”]/g, '"'));
+    const terms = rawTerms.map((t) => matcher(loose ? fold(t) : t, whole));
+    const firstLoose = loose && rawTerms.length ? matcher(rawTerms[0], whole, true) : null;
+    return makeSnippet(item.text || "", { passageHit: item.passageHit, loose, terms, firstLoose });
   }
   const SCRIPT_RE =
     /([\u0590-\u05FF]+(?:[\s\u05BE-]+[\u0590-\u05FF]+)*|[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*(?:[\s'’-]+[\u0370-\u03FF\u1F00-\u1FFF][\u0300-\u036F\u0370-\u03FF\u1F00-\u1FFF]*)*)/g;
@@ -434,6 +509,7 @@ window.Marrow = (() => {
     dictionary,
     filters,
     search,
+    snippetForMatch,
     scriptNodes,
   };
 })();

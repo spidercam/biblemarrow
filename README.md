@@ -20,7 +20,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - Keyboard-friendly navigation: `/` to search verses, commentary, or lexicon entries; `j` / `k` to step between verses; arrow keys and `Enter` in search results.
   - Study settings to toggle individual tools, light/dark themes, reading progress bar, sidebar outline & verse-grid scrollspy, per-verse **Copy** & **Link** buttons, offline caching via service worker (`sw.js`), and print-friendly study-sheet CSS.
   - Typography built on fluid `clamp()` sizing with self-hosted `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
-- **Dual Mode in Blood (`v0.0.25`):**
+- **Dual Mode in Blood (`v0.0.30`):**
   - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified in parallel by Blood (`src/check_export.blood`, `src/check_content.blood`) and deployed via `.github/workflows/deploy.yml`.
   - **Native Blood HTTP + SQLite Server (`mise run server` / `mise run dev`):** Powered by Blood's first-party `http`, `bsqlite`, `fuzzy`, `cache`, and `watch`, indexing verses, commentary, and lexicon entries into `.biblemarrow-search.db` and exposing `/api/search?q=...` with an LRU query cache and fuzzy fallback.
 
@@ -69,7 +69,7 @@ Open [http://localhost:4301](http://localhost:4301), [http://localhost:4301/gene
 | `mise run ci` | Run Blood `test`, `check`, `lint`, JS lint, and `build` |
 | `mise run verify` | Run lint, content checks, `ci`, export checks, and Playwright site/study checks |
 | `mise run clean` | Remove generated `dist/` output |
-| `mise run install-blood` | Install the pinned Blood 0.0.25 toolchain into `~/.blood` after verifying the release checksum |
+| `mise run install-blood` | Install the pinned Blood 0.0.30 toolchain into `~/.blood` after verifying the release checksum |
 
 ## Project Structure
 

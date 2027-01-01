@@ -190,6 +190,7 @@ priv fn build_search_index(books: Vec<Book>, lexicon: Vec<LexiconEntry>) -> Vec<
             url: b_url
             lang: "EN"
             search: "${book.short_title} ${book.title} ${book.slug} ${book.theme}"
+            chapters: book.chapters
         })
     }
     for l in lexicon {
@@ -376,16 +377,34 @@ pub fn build_site_loaded(
         for bi in 0..books.len() {
             io_tasks.push(fork {
                 let book = books[bi]
-                let notes: Vec<Vec<str>> = []
+                // Chapter chunks keep commentary search from downloading a whole book
+                // before the finder has its first page of hits. Keep the book-level
+                // file so a cached older search.js can still load commentary.
+                let chapter_notes: Vec<Vec<Vec<str>>> = []
+                for _ in 0..book.chapters {
+                    chapter_notes.push([])
+                }
+                let book_notes: Vec<Vec<str>> = []
                 for v in book.verses {
+                    if v.chapter == 0 || v.chapter > book.chapters { continue }
                     for c in v.commentaries {
-                        notes.push(["${v.chapter}:${v.verse}", c.author_id.clone(), strip_markdown(c.text)])
+                        let address = "${v.chapter}:${v.verse}"
+                        let author_id = c.author_id.clone()
+                        let text = strip_markdown(c.text)
+                        chapter_notes[v.chapter - 1].push([address.clone(), author_id.clone(), text.clone()])
+                        book_notes.push([address, author_id, text])
                     }
                 }
-                let raw_json = std.json.encode<Vec<Vec<str>>>(notes)
-                let raw_bytes: [u8] = raw_json
-                let gz = std.compress.gzip.compress_level(raw_bytes, 3u8)
-                std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), gz)?
+                for chapter in 1..=book.chapters {
+                    let raw_json = std.json.encode<Vec<Vec<str>>>(chapter_notes[chapter - 1])
+                    let raw_bytes: [u8] = raw_json
+                    let gz = std.compress.gzip.compress_level(raw_bytes, 3u8)
+                    std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-${chapter}-notes.gz"), gz)?
+                }
+                let book_json = std.json.encode<Vec<Vec<str>>>(book_notes)
+                let book_bytes: [u8] = book_json
+                let book_gz = std.compress.gzip.compress_level(book_bytes, 3u8)
+                std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), book_gz)?
 
                 for version in english_versions() {
                     let rows: Vec<Vec<str>> = []
@@ -591,7 +610,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         assert index.contains("To struggle for the faith.")
         assert index.contains("jude/")
         assert !index.contains("index.html")
-        let jude_notes_gz = std.sys.Fs.read("dist/data/jude-notes.gz")?
+        let jude_notes_gz = std.sys.Fs.read("dist/data/jude-1-notes.gz")?
         let jude_notes_raw = std.compress.gzip.decompress(jude_notes_gz, 65536)?
         let jude_notes = std.text.from_utf8(jude_notes_raw)?
         assert jude_notes.contains("Phlm 1:1")

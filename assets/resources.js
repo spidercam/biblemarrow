@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const rows = await bm.search(q, submitted, filters, () => true, {
       limit: Infinity,
       whole: words,
-      progress: (n, total) => (status.textContent = "Searching books · " + n + " of " + total),
+      progress: (n, total, unit = "books") => (status.textContent = "Searching " + unit + " · " + n + " of " + total),
     });
     status.textContent = rows.length.toLocaleString() + " matches for “" + q + "”";
     const loose = filters.scope.value === "original";
@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           url.searchParams.set("version", submitted);
           const article = node("article");
           const text = node("p");
-          const snippet = item.snippet || "";
+          const snippet = bm.snippetForMatch(item, q, words, loose);
           const source = loose ? snippet.normalize("NFD") : snippet;
           let offset = 0;
           if (match)

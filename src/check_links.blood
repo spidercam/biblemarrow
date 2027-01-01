@@ -124,7 +124,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Net, std.sys.Dns,
     let authors = std.json.decode<Vec<biblemarrow.Author>>(raw)?
 
     let results: Vec<LinkResult> = []
-    provide { std.tasks.PoolTasks, http.DnsLookup, http.tls.Live, http.Client.Live } {
+    provide { std.tasks.PoolTasks, http.DnsLookup, tls.awslc.Sys, tls.awslc.Live, http.tls.Live, http.Client.Live } {
         provide { http.Client.Redirects(http.RedirectConfig {}), http.Client.Decompress(2_000_000) } {
             scope(max_concurrency = 8) {
                 let tasks: Vec<std.tasks.Task<LinkResult, std.tasks.NoError>> = []

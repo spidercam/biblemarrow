@@ -124,6 +124,7 @@ pub struct SearchEntry {
     pub url: str
     pub lang: str
     pub search: str = ""
+    pub chapters: u64 = 0
 }
 
 @derive(Copy)

@@ -1,5 +1,5 @@
 [env]
-_.path = ["{{env.HOME}}/.blood/bin"]
+_.path = ["{{env.HOME}}/.blood/toolchains/v0.0.30", "{{env.HOME}}/.blood/bin"]
 
 [tasks.build]
 description = "Generate the static site into dist/ using Blood"
@@ -43,10 +43,10 @@ run = 'PORT="${PORT:-4301}" blood run biblemarrow.server.main'
 raw = true
 
 [tasks.install-blood]
-description = "Install the pinned Blood 0.0.25 toolchain into ~/.blood"
+description = "Install the pinned Blood 0.0.30 toolchain into ~/.blood"
 run = '''
 set -euo pipefail
-ver="0.0.25"
+ver="0.0.30"
 os="$(uname -s)"
 arch="$(uname -m)"
 case "${os}-${arch}" in

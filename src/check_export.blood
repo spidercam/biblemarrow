@@ -327,16 +327,32 @@ priv fn check_one_book_export(
     }
 
     // Check compressed commentary notes, original text JSON, and interlinear gz.
-    let notes_path = std.path.join(data_dir, "${slug}-notes.gz")
-    let notes_text = match read_gzip_text(notes_path, 32 * 1024 * 1024) {
-        .Ok(t) => t
-        .Err(e) => { return .Some(e) }
+    let notes_rows_total: u64 = 0
+    for chapter in 1..=source.chapters {
+        let notes_path = std.path.join(data_dir, "${slug}-${chapter}-notes.gz")
+        let notes_text = match read_gzip_text(notes_path, 32 * 1024 * 1024) {
+            .Ok(t) => t
+            .Err(e) => { return .Some(e) }
+        }
+        let .Some(notes_rows) = (try std.json.decode<Vec<Vec<str>>>(notes_text)).ok() else {
+            return .Some("Invalid JSON in ${notes_path}")
+        }
+        notes_rows_total += notes_rows.len()
+        for row in notes_rows {
+            if row.len() < 3 {
+                return .Some("Short commentary search row in ${notes_path}")
+            }
+            if !row[0].starts_with("${chapter}:") {
+                return .Some("${notes_path}: note ${row[0]} is outside chapter ${chapter}")
+            }
+        }
     }
-    let .Some(notes_rows) = (try std.json.decode<Vec<Vec<str>>>(notes_text)).ok() else {
-        return .Some("Invalid JSON in ${notes_path}")
+    if notes_rows_total == 0 {
+        return .Some("Empty commentary search data for ${slug}")
     }
-    if notes_rows.is_empty() {
-        return .Some("Empty commentary search data: ${notes_path}")
+    let legacy_notes = std.path.join(data_dir, "${slug}-notes.gz")
+    if !((try std.sys.Fs.exists(legacy_notes)).ok() ?? false) {
+        return .Some("Missing legacy commentary search data: ${legacy_notes}")
     }
 
     let orig_path = std.path.join(data_dir, "${slug}-original.json")
@@ -467,7 +483,7 @@ pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std
         let .Some(page) = (try std.sys.Fs.read_text(std.path.join(root, "${slug}/1/index.html"))).ok() else {
             return .Err("Missing ${slug}/1/index.html")
         }
-        let notes_txt = match read_gzip_text(std.path.join(root, "data/${slug}-notes.gz"), 32 * 1024 * 1024) {
+        let notes_txt = match read_gzip_text(std.path.join(root, "data/${slug}-1-notes.gz"), 32 * 1024 * 1024) {
             .Ok(t) => t
             .Err(e) => { return .Err(e) }
         }
