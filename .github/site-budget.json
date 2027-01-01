@@ -1,5 +1,5 @@
 {
-  "exportKiB": 400000,
+  "exportKiB": 520000,
   "loadMs": 5000,
   "routes": {
     "/": {
