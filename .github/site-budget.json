@@ -1,20 +1,48 @@
 {
-  "exportKiB": 795689,
+  "exportKiB": 400000,
   "loadMs": 5000,
   "routes": {
     "/": {
-      "jsKiB": 41,
+      "jsKiB": 28,
       "cssKiB": 26,
-      "imageKiB": 278,
-      "fontKiB": 0,
-      "totalKiB": 367
+      "imageKiB": 230,
+      "fontKiB": 150,
+      "totalKiB": 560
     },
     "/john/1/": {
-      "jsKiB": 41,
+      "jsKiB": 40,
       "cssKiB": 26,
       "imageKiB": 0,
-      "fontKiB": 0,
-      "totalKiB": 474
+      "fontKiB": 150,
+      "totalKiB": 320
+    },
+    "/psalms/119/": {
+      "jsKiB": 40,
+      "cssKiB": 26,
+      "imageKiB": 0,
+      "fontKiB": 150,
+      "totalKiB": 360
+    },
+    "/lexicon/": {
+      "jsKiB": 30,
+      "cssKiB": 26,
+      "imageKiB": 0,
+      "fontKiB": 150,
+      "totalKiB": 380
+    },
+    "/search/": {
+      "jsKiB": 32,
+      "cssKiB": 26,
+      "imageKiB": 0,
+      "fontKiB": 150,
+      "totalKiB": 290
+    },
+    "/daily/": {
+      "jsKiB": 34,
+      "cssKiB": 26,
+      "imageKiB": 0,
+      "fontKiB": 150,
+      "totalKiB": 390
     }
   },
   "search": {

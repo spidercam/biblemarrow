@@ -429,6 +429,10 @@ pub fn build_site_loaded(
             std.sys.Fs.write_atomic(std.path.join(out_dir, name), std.sys.Fs.read_text(path)?)?
         }
     }
+    let headers_src = std.path.join(assets_dir, "_headers")
+    if std.sys.Fs.exists(headers_src)? {
+        std.sys.Fs.write_atomic(std.path.join(out_dir, "_headers"), std.sys.Fs.read_text(headers_src)?)?
+    }
 
     // Copy the library illustration, OG image, and shared assets.
     let hills = std.sys.Fs.read(std.path.join(assets_dir, "hills.webp"))?
@@ -442,10 +446,21 @@ pub fn build_site_loaded(
     let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
     std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
     std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
-    for name in ["study-panel.js", "lexicon.js"] {
+    for name in ["study-panel.js", "lexicon.js", "theme.js"] {
         let src_path = std.path.join(assets_dir, name)
         if std.sys.Fs.exists(src_path)? {
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), name), std.sys.Fs.read_text(src_path)?)?
+        }
+    }
+    let fonts_dir = std.path.join(assets_dir, "fonts")
+    if std.sys.Fs.exists(fonts_dir)? {
+        let fonts_out = std.path.join(std.path.join(out_dir, "assets"), "fonts")
+        std.sys.Fs.make_dir_all(fonts_out)?
+        for file in std.sys.Fs.list(fonts_dir)? {
+            if file.name.ends_with(".woff2") || file.name.ends_with(".txt") {
+                let blob = std.sys.Fs.read(std.path.join(fonts_dir, file.name))?
+                std.sys.Fs.write_atomic(std.path.join(fonts_out, file.name), blob)?
+            }
         }
     }
 

@@ -109,9 +109,9 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net,
     let search_cache = std.sync.Shared.new_mutex(move lru)
     defer std.sync.Shared.release_mutex(move search_cache)
 
-    let port_str = std.sys.Env.var("PORT") ?? "8080"
-    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 8080
-    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 8080u16 }
+    let port_str = std.sys.Env.var("PORT") ?? "4301"
+    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 4301
+    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 4301u16 }
 
     std.sys.Stdio.write_out("Bible Marrow Blood HTTP + SQLite server\n")?
     std.sys.Stdio.write_out("  Books built:   ${stats.books_rendered} (${stats.verses_rendered} verses, ${stats.commentaries_rendered} commentaries)\n")?

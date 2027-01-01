@@ -7,7 +7,7 @@ pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env } fails { std
     for arg in args {
         if arg == "--search-db" {
             with_search_db = true
-        } else {
+        } else if !arg.starts_with("-") {
             out_dir = arg.clone()
         }
     }

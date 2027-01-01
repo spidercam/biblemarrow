@@ -306,7 +306,13 @@ priv fn fuzzy_fallback_search(
         let title = cell_str(rs, i, 2)
         let subtitle = cell_str(rs, i, 3)
         let snippet = cell_str(rs, i, 4)
-        lines.push("${title} ${subtitle} ${snippet}")
+        // Fuzzy fallback matches titles and lexicon glosses. Full verse snippets stay
+        // on the FTS/LIKE path so a miss does not rank 30k verse bodies in memory.
+        if cell_str(rs, i, 0) == "lexicon" {
+            lines.push("${title} ${subtitle} ${snippet}")
+        } else {
+            lines.push(title)
+        }
     }
 
     let matcher = fuzzy.Matcher.new(fuzzy.CaseMode.Insensitive)

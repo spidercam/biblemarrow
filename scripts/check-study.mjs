@@ -9,11 +9,22 @@ import { chromium } from "playwright";
 const root = resolve("dist");
 const server = createServer(async (req, res) => {
   const path = new URL(req.url, "http://localhost").pathname;
-  const file = resolve(root, "." + path + (path.endsWith("/") ? "index.html" : ""));
+  const file = resolve(root, `.${path}${path.endsWith("/") ? "index.html" : ""}`);
   try {
     assert(file.startsWith(root + sep));
     const bytes = await readFile(file);
-    const type = { ".js": "text/javascript", ".css": "text/css", ".html": "text/html", ".json": "application/json" };
+    const type = {
+      ".js": "text/javascript",
+      ".css": "text/css",
+      ".html": "text/html",
+      ".json": "application/json",
+      ".gz": "application/gzip",
+      ".woff2": "font/woff2",
+      ".webp": "image/webp",
+      ".png": "image/png",
+      ".svg": "image/svg+xml",
+      ".txt": "text/plain",
+    };
     res.writeHead(200, { "Content-Type": type[extname(file)] || "application/octet-stream" });
     res.end(bytes);
   } catch {
@@ -23,7 +34,7 @@ const server = createServer(async (req, res) => {
 const browser = await chromium.launch();
 try {
   await new Promise((done) => server.listen(0, "127.0.0.1", done));
-  const origin = "http://127.0.0.1:" + server.address().port;
+  const origin = `http://127.0.0.1:${server.address().port}`;
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     permissions: ["clipboard-read", "clipboard-write"],

@@ -63,7 +63,7 @@
             }
           }
           const q = encodeURIComponent(r);
-          return `<a class="xref-chip" href="https://www.biblegateway.com/passage/?search=${q}&version=WEB" target="_blank" rel="noopener">${escapeHtml(r)}</a>`;
+          return `<a class="xref-chip" href="https://www.biblegateway.com/passage/?search=${q}&version=WEB" target="_blank" rel="noopener noreferrer">${escapeHtml(r)}</a>`;
         })
         .join("");
 

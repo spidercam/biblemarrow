@@ -11,7 +11,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
 - **Original-Language Interlinears & Lexicon:**
   - **Old Testament:** Right-to-left Hebrew and Biblical Aramaic (Westminster Leningrad Codex) plus **Greek Septuagint (LXX)** interlinears across all 39 OT books.
   - **New Testament:** Word-by-word Koine Greek interlinear with glosses, morphological parsing, and interactive original-to-English word highlighting.
-  - **Strong's Dictionary & Concordance:** 14,197 Hebrew (`H...`), Aramaic (`H...`), and Greek (`G...`) entries with grammar details and concordance references grouped by book.
+  - **Strong's Dictionary & Concordance:** 14,197 Hebrew (`H...`), Aramaic (`H...`), and Greek (`G...`) entries with grammar details and concordance references grouped by book. Verse Study also highlights 39 featured lexicon notes with longer expository comments.
 - **20 Historic Public-Domain Commentaries + Curated Modern Voices:**
   - **Public-domain collections (full text, searchable by author):** John Calvin, Martin Luther, Geneva Bible Notes, John Flavel, Matthew Henry, William Burkitt, John Gill, Charles H. Spurgeon, Alexander Maclaren, Jamieson, Fausset & Brown, Keil & Delitzsch, A. T. Robertson, John Trapp, Matthew Poole, John Wesley, Adam Clarke, Robert Haldane, Charles Hodge, Albert Barnes, and J. C. Ryle.
   - **Curated external links (copyright-respectful):** D. A. Carson, R. C. Sproul, J. Vernon McGee, and Francis A. Schaeffer, checked weekly via GitHub Actions.
@@ -19,7 +19,7 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - Continuous chapter reading with editorial passage headings, inline verse numbers, and an inline **Verse Study** workspace (original text, interlinear, word studies, translation comparison, Treasury of Scripture Knowledge cross-references, and an author selector).
   - Keyboard-friendly navigation: `/` to search verses, commentary, or lexicon entries; `j` / `k` to step between verses; arrow keys and `Enter` in search results.
   - Study settings to toggle individual tools, light/dark themes, reading progress bar, sidebar outline & verse-grid scrollspy, per-verse **Copy** & **Link** buttons, offline caching via service worker (`sw.js`), and print-friendly study-sheet CSS.
-  - Typography built on fluid `clamp()` sizing with `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
+  - Typography built on fluid `clamp()` sizing with self-hosted `Newsreader`, `Gentium Plus` (Greek), `Frank Ruhl Libre` (Hebrew/Aramaic), `Inter`, and `JetBrains Mono`.
 - **Dual Mode in Blood (`v0.0.25`):**
   - **Static Site Generator (`blood run --release`):** Generates a zero-ops static site in `dist/`, verified in parallel by Blood (`src/check_export.blood`, `src/check_content.blood`) and deployed via `.github/workflows/deploy.yml`.
   - **Native Blood HTTP + SQLite Server (`mise run server` / `mise run dev`):** Powered by Blood's first-party `http`, `bsqlite`, `fuzzy`, `cache`, and `watch`, indexing verses, commentary, and lexicon entries into `.biblemarrow-search.db` and exposing `/api/search?q=...` with an LRU query cache and fuzzy fallback.
@@ -52,22 +52,23 @@ mise run dev
 mise run server
 ```
 
-Open [http://localhost:8080](http://localhost:8080), [http://localhost:8080/genesis/1/](http://localhost:8080/genesis/1/), [http://localhost:8080/john/3/](http://localhost:8080/john/3/), or [http://localhost:8080/jude/](http://localhost:8080/jude/). Override the port with `PORT=3000 mise run dev`.
+Open [http://localhost:4301](http://localhost:4301), [http://localhost:4301/genesis/1/](http://localhost:4301/genesis/1/), [http://localhost:4301/john/3/](http://localhost:4301/john/3/), or [http://localhost:4301/jude/](http://localhost:4301/jude/). Override the port with `PORT=3000 mise run dev`.
 
 ### Available `mise` Tasks
 
 | Command | Description |
 |---|---|
-| `mise run dev` | Build with Blood, watch `src/`, `content/`, and `assets/`, and serve on `http://localhost:8080` |
+| `mise run dev` | Build with Blood, watch `src/`, `content/`, and `assets/`, and serve on `http://localhost:4301` |
 | `mise run server` | Run native Blood `pkg/http` + `pkg/bsqlite` server with `/api/search?q=...` |
 | `mise run build` | Generate the static site into `dist/` (`blood run --release`) |
 | `mise run serve` | Build once and serve `dist/` without watching |
 | `mise run test` | Run all Blood unit, Markdown, `MemFs` SSG, and `bsqlite` tests |
 | `mise run check` | Type-check and lint (`blood check && blood lint`) |
 | `mise run check-links` | Verify external commentator links are live and serve expected content |
-| `mise run ci` | Run `test`, `check`, `lint`, and `build` |
+| `mise run ci` | Run Blood `test`, `check`, `lint`, JS lint, and `build` |
+| `mise run verify` | Run lint, content checks, `ci`, export checks, and Playwright site/study checks |
 | `mise run clean` | Remove generated `dist/` output |
-| `mise run install-blood` | Install the Blood toolchain into `~/.blood` |
+| `mise run install-blood` | Install the pinned Blood 0.0.25 toolchain into `~/.blood` after verifying the release checksum |
 
 ## Project Structure
 
@@ -94,7 +95,7 @@ scripts/
 
 ## Sources & Attribution
 
-All text, commentary, and study data needed for builds are checked into the repository; running `mise run build` requires no network downloads.
+All text, commentary, and study data needed for builds are checked into the repository; running `mise run build` requires no network downloads. Rebuild inputs for the import scripts are listed in [SOURCES.md](SOURCES.md). Site editorial material is licensed under [CC BY-NC-SA 4.0](LICENSE).
 
 ### English translations
 

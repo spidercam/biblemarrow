@@ -92,9 +92,9 @@ priv fn watch_loop(
 }
 
 pub fn main() -> u8 needs { std.os.Libc, std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock, std.sys.Process } fails { std.sys.IoError, std.Malformed, std.json.Bad, bsqlite.Error, http.RouteConflict, cache.Error } {
-    let port_str = std.sys.Env.var("PORT") ?? "8080"
-    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 8080
-    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 8080u16 }
+    let port_str = std.sys.Env.var("PORT") ?? "4301"
+    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 4301
+    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 4301u16 }
 
     let loaded = provide { std.tasks.PoolTasks } {
         biblemarrow.build_site_loaded("content", "assets", "dist")?

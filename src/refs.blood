@@ -239,7 +239,7 @@ pub fn render_ref_chip(raw: str, local_book_slug: str, local_chapter: u64, local
             return "<a class=\"xref-chip xref-local\" href=\"${href}\">${safe_label}</a>"
         }
         if href.is_empty() { return "<span class=\"xref-chip\">${safe_label}</span>" }
-        return "<a class=\"xref-chip\" href=\"${href}\" target=\"_blank\" rel=\"noopener\">${safe_label}</a>"
+        return "<a class=\"xref-chip\" href=\"${href}\" target=\"_blank\" rel=\"noopener noreferrer\">${safe_label}</a>"
     }
     "<span class=\"xref-chip\">${safe_label}</span>"
 }
@@ -271,7 +271,7 @@ pub fn push_ref_chip_indexed(
         }
         out.push_str("<a class=\"xref-chip\" href=\"")
         out.push_str(href)
-        out.push_str("\" target=\"_blank\" rel=\"noopener\">")
+        out.push_str("\" target=\"_blank\" rel=\"noopener noreferrer\">")
         push_escaped(mut out, raw)
         out.push_str("</a>")
         return
@@ -390,7 +390,7 @@ priv fn link_inline_refs_core(
                         } else {
                             out.push_str("<a class=\"inline-ref\" href=\"")
                             out.push_str(href)
-                            out.push_str("\" target=\"_blank\" rel=\"noopener\">")
+                            out.push_str("\" target=\"_blank\" rel=\"noopener noreferrer\">")
                             out.push_bytes(bytes[i..end_idx])
                             out.push_str("</a>")
                         }

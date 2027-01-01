@@ -1,19 +1,23 @@
 // Keep only successfully visited same-origin content, with network updates on each visit.
 const CACHE_PREFIX = "bible-marrow-";
-const CACHE_NAME = "bible-marrow-v2";
-const MAX_ENTRIES = 160;
+const CACHE_NAME = "bible-marrow-v3";
+const MAX_ENTRIES = 480;
 const PRECACHE = [
   "./",
   "./offline/",
   "./resources.js",
+  "./daily.js",
   "./assets/style.css",
   "./assets/app.js",
+  "./assets/theme.js",
   "./assets/study-panel.js",
   "./assets/lexicon.js",
   "./reader.js",
   "./search.js",
   "./data/search-index.json",
   "./data/authors.json",
+  "./data/lexicon.json",
+  "./data/dictionary.gz",
 ];
 
 async function trimCache(cache) {

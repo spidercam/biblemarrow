@@ -236,8 +236,8 @@ pub fn make_render_ctx(books: Vec<Book>, local_books: Vec<LocalBook>, authors: V
         slug_to_local: slug_to_local
         author_idx: author_idx
         lexicon_idx: lexicon_idx
-        footer_d1: render_footer("../", books)
-        footer_d2: render_footer("../../", books)
+        footer_d1: render_footer("../", books, .Reader)
+        footer_d2: render_footer("../../", books, .Reader)
     }
 }
 
@@ -322,7 +322,7 @@ priv fn render_head(meta: PageMeta) -> str {
     if !meta.json_ld.is_empty() {
         out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
     }
-    out.push("  <script>try { document.documentElement.dataset.theme = localStorage.getItem('biblemarrow-theme') || 'light'; } catch {}</script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Cookie&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap\" rel=\"stylesheet\">\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
+    out.push("  <script src=\"${meta.root}assets/theme.js\" data-root=\"${escape_html(meta.root)}\"></script>\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
     out
 }
 
@@ -412,9 +412,24 @@ priv fn render_books_modal(books: Vec<Book>, root: str) -> str {
     out
 }
 
-priv fn render_footer(root: str, books: Vec<Book>) -> str {
+@derive(Copy)
+priv enum PageScripts {
+    Shared
+    Reader
+    Lexicon
+}
+
+priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts) -> str {
     let modal = render_books_modal(books, root)
-    "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener\">Blood</a> programming language. · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script>window.BIBLEMARROW_ROOT = \"${root}\";</script>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n<script src=\"${root}assets/study-panel.js\" defer></script>\n<script src=\"${root}assets/lexicon.js\" defer></script>\n</body>\n</html>\n"
+    let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
+    if scripts is .Reader {
+        out.push("<script src=\"${root}assets/study-panel.js\" defer></script>\n")
+    }
+    if scripts is .Reader || scripts is .Lexicon {
+        out.push("<script src=\"${root}assets/lexicon.js\" defer></script>\n")
+    }
+    out.push("</body>\n</html>\n")
+    out
 }
 
 priv fn translation_picker() -> str {
@@ -555,14 +570,14 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     }
     out.push("<h2>Study resources</h2>\n")
     out.push("<div class=\"shelf resources\">\n")
-    out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>${lexicon.len()} Greek, Hebrew, and Aramaic entries</small></span></a>\n")
+    out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>14,197 Strong’s entries and ${lexicon.len()} featured study notes</small></span></a>\n")
     out.push("<a href=\"authors/\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
     out.push("<a href=\"search/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"m20.5 20.5-4.35-4.35\"/></svg></i><span>Search<small>Explore all matches by book</small></span></a>\n")
     out.push("<a href=\"compare/\"><i aria-hidden=\"true\">Ⅱ</i><span>Parallel passages<small>Read two passages side by side</small></span></a>\n")
     out.push("<a href=\"topics/\"><i aria-hidden=\"true\">§</i><span>Topics<small>Follow a theme through Scripture</small></span></a>\n")
     out.push("<a href=\"offline/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg></i><span>Offline reading<small>Download books and translations</small></span></a>\n")
     out.push("</div></div></main>\n")
-    out.push(render_footer("", books))
+    out.push(render_footer("", books, .Shared))
     out
 }
 
@@ -804,7 +819,7 @@ pub fn render_book_chapter_ctx(
         out.push_str("</a></li>\n")
     }
     out.push_str("          </ol>\n")
-    out.push_str("          <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> verse · <kbd>[</kbd>/<kbd>]</kbd> chapter · <kbd>1</kbd>–<kbd>3</kbd> tabs · <kbd>f</kbd> focus · <kbd>/</kbd> search · <kbd>?</kbd> preferences</div>\n")
+    out.push_str("          <div class=\"kbd-hint\">Shortcuts: <kbd>j</kbd>/<kbd>k</kbd> verse · <kbd>[</kbd>/<kbd>]</kbd> chapter · <kbd>1</kbd>–<kbd>4</kbd> tabs · <kbd>f</kbd> focus · <kbd>/</kbd> search · <kbd>?</kbd> preferences</div>\n")
     out.push_str("        </div>\n")
     out.push_str("      </div>\n")
     out.push_str("    </aside>\n")
@@ -867,7 +882,7 @@ pub fn render_book_chapter_ctx(
             let aname = if ctx.author_idx.get_view(mr.author_id) is .Some(ai) { authors[ai].name } else { mr.author_id }
             out.push_str("        <a class=\"fr-modal-card\" href=\"")
             push_escaped(mut out, mr.url)
-            out.push_str("\" target=\"_blank\" rel=\"noopener\">\n")
+            out.push_str("\" target=\"_blank\" rel=\"noopener noreferrer\">\n")
             out.push_str("          <span class=\"fr-modal-card-top\"><strong>")
             push_escaped(mut out, aname)
             out.push_str("</strong><span aria-hidden=\"true\">&#8599;</span></span>\n")
@@ -1110,7 +1125,7 @@ pub fn render_book_chapter_ctx(
                 let aname = if ctx.author_idx.get_view(ml.author_id) is .Some(ai) { authors[ai].name } else { ml.author_id }
                 out.push_str("        <a class=\"vml-link\" href=\"")
                 push_escaped(mut out, ml.url)
-                out.push_str("\" target=\"_blank\" rel=\"noopener\"><strong>")
+                out.push_str("\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>")
                 push_escaped(mut out, aname)
                 out.push_str(":</strong> ")
                 push_escaped(mut out, ml.title)
@@ -1262,7 +1277,7 @@ pub fn render_book_chapter_ctx(
     } else if root == "../../" {
         out.push_str(ctx.footer_d2)
     } else {
-        out.push_str(render_footer(root, all_books))
+        out.push_str(render_footer(root, all_books, .Reader))
     }
     std.bytes.Bytes.into_str_lossy(move out)
 }
@@ -1397,7 +1412,7 @@ pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Ve
     }
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books))
+    out.push(render_footer("../", books, .Lexicon))
     out
 }
 
@@ -1433,7 +1448,7 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
             out.push("        <p class=\"author-bio\">${escape_html(a.bio)}</p>\n")
-            out.push("        <a class=\"text-link\" href=\"${escape_html(a.url)}\" target=\"_blank\" rel=\"noopener\">Read source archive &#8599;</a>\n")
+            out.push("        <a class=\"text-link\" href=\"${escape_html(a.url)}\" target=\"_blank\" rel=\"noopener noreferrer\">Read source archive &#8599;</a>\n")
             out.push("      </article>\n")
         }
     }
@@ -1451,14 +1466,14 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
             out.push("        <div class=\"author-dates\">${escape_html(a.dates)} · ${escape_html(a.tradition)}</div>\n")
             out.push("        <p class=\"author-work\"><em>${escape_html(a.work)}</em></p>\n")
             out.push("        <p class=\"author-bio\">${escape_html(a.bio)}</p>\n")
-            out.push("        <a class=\"text-link\" href=\"${escape_html(a.url)}\" target=\"_blank\" rel=\"noopener\">Visit official ministry resource &#8599;</a>\n")
+            out.push("        <a class=\"text-link\" href=\"${escape_html(a.url)}\" target=\"_blank\" rel=\"noopener noreferrer\">Visit official ministry resource &#8599;</a>\n")
             out.push("      </article>\n")
         }
     }
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books))
+    out.push(render_footer("../", books, .Shared))
     out
 }
 
@@ -1467,10 +1482,22 @@ pub fn resource_pages() -> Vec<str> {
 }
 
 pub fn render_resource(books: Vec<Book>, page: str) -> str {
-    let title = if page == "daily" { "Daily Verse" } else if page == "search" { "Search" } else if page == "compare" { "Parallel passages" } else if page == "topics" { "Scripture by topic" } else if page == "offline" { "Offline reading" } else { "About and methodology" }
+    let (title, description) = if page == "daily" {
+        ("Daily Verse", "Find five missing words in today’s Bible verses. Play a new puzzle each day and share your score.")
+    } else if page == "search" {
+        ("Search", "Search Bible verses, commentary, and the lexicon by word or phrase. Narrow your results by book, translation, or commentator.")
+    } else if page == "compare" {
+        ("Parallel passages", "Read two Bible passages side by side. Compare chapters or verse ranges in the Berean Standard Bible, King James Version, and World English Bible.")
+    } else if page == "topics" {
+        ("Scripture by topic", "Follow themes such as grace, prayer, and hope through the Old and New Testaments. Open each passage to read it in context.")
+    } else if page == "offline" {
+        ("Offline reading", "Download individual books or the whole Bible to this browser and read Scripture without an internet connection.")
+    } else {
+        ("About and methodology", "Learn how Bible Marrow selects Bible translations, presents historic commentary, and uses Hebrew, Aramaic, and Greek sources for word studies.")
+    }
     let out = render_head(PageMeta {
         title: "${title} · Bible Marrow"
-        description: if page == "daily" { "Find five missing words in today’s Bible verses. Play a new puzzle each day and share your score." } else { "Study Scripture with Bible Marrow’s reading and study resources." }
+        description: description
         canonical_path: "/${page}/"
         root: "../"
     })
@@ -1484,7 +1511,7 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
         out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../resources.js\" type=\"module\"></script>")
     }
     out.push("</main>")
-    out.push(render_footer("../", books))
+    out.push(render_footer("../", books, .Shared))
     out
 }
 
@@ -1509,7 +1536,7 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push("    I built Bible Marrow to make verse-by-verse Reformed commentary and original-language word studies easy to read alongside Scripture. If it’s helped you in your studies, I’d be grateful for your support.\n")
     out.push("  </p>\n")
     out.push("  <div class=\"giving\">\n")
-    out.push("    <a class=\"coffee\" href=\"https://buymeacoffee.com/spidercam\" target=\"_blank\" rel=\"noreferrer\">\n")
+    out.push("    <a class=\"coffee\" href=\"https://buymeacoffee.com/spidercam\" target=\"_blank\" rel=\"noopener noreferrer\">\n")
     out.push("      <svg viewBox=\"0 0 884 1279\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n")
     out.push("        <path d=\"M791.109 297.518L790.231 297.002L788.201 296.383C789.018 297.072 790.04 297.472 791.109 297.518Z\" fill=\"#000000\"/>\n")
     out.push("        <path d=\"M803.896 388.891L802.916 389.166L803.896 388.891Z\" fill=\"#000000\"/>\n")
@@ -1528,7 +1555,7 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push("      </svg>\n")
     out.push("      <span>Buy me a coffee</span>\n")
     out.push("    </a>\n")
-    out.push("    <a class=\"sponsor\" href=\"https://github.com/sponsors/spidercam\" target=\"_blank\" rel=\"noreferrer\">\n")
+    out.push("    <a class=\"sponsor\" href=\"https://github.com/sponsors/spidercam\" target=\"_blank\" rel=\"noopener noreferrer\">\n")
     out.push("      <svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#bf3989\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 21 3.5 12.5a5.7 5.7 0 0 1 8.5-7.6 5.7 5.7 0 0 1 8.5 7.6Z\"/></svg>\n")
     out.push("      Sponsor on GitHub\n")
     out.push("    </a>\n")
@@ -1546,7 +1573,7 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push("    Bible Marrow is free to read. Thank you for being&nbsp;here.\n")
     out.push("  </p>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books))
+    out.push(render_footer("../", books, .Shared))
     out
 }
 
@@ -1579,7 +1606,7 @@ pub fn render_404(books: Vec<Book>) -> str {
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("/", books))
+    out.push(render_footer("/", books, .Shared))
     out
 }
 
@@ -1609,6 +1636,31 @@ pub fn render_sitemap(books: Vec<Book>) -> str {
 /// Render `dist/robots.txt` pointing crawlers to the sitemap.
 pub fn render_robots() -> str {
     "User-agent: *\nAllow: /\n\nSitemap: ${SITE_ORIGIN}/sitemap.xml\n"
+}
+
+test "only readers and the lexicon load their study scripts" {
+    let ctx = make_render_ctx([], [], [], [])
+    for footer in [ctx.footer_d1, ctx.footer_d2] {
+        assert footer.contains("assets/study-panel.js")
+        assert footer.contains("assets/lexicon.js")
+    }
+    let lexicon = render_lexicon([], [], [])
+    assert lexicon.contains("assets/lexicon.js")
+    assert !lexicon.contains("assets/study-panel.js")
+
+    let pages: Vec<str> = [render_home([], [], []), render_authors([], []), render_support([]), render_404([])]
+    for page in resource_pages() {
+        pages.push(render_resource([], page))
+    }
+    for html in pages {
+        assert html.contains("assets/theme.js")
+        assert !html.contains("<script>")
+        assert html.contains("search.js")
+        assert html.contains("reader.js")
+        assert html.contains("assets/app.js")
+        assert !html.contains("assets/study-panel.js")
+        assert !html.contains("assets/lexicon.js")
+    }
 }
 
 test "escape_html escapes angle brackets and quotes" {
