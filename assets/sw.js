@@ -61,7 +61,7 @@ self.addEventListener("fetch", (event) => {
     return;
   event.respondWith(
     (async () => {
-      const cache = await caches.open(CACHE_NAME);
+      const cacheKey = url.origin + url.pathname + url.search;
       try {
         const response = await fetch(req);
         if (
@@ -70,15 +70,23 @@ self.addEventListener("fetch", (event) => {
           !url.pathname.endsWith("-notes.gz") &&
           !url.pathname.endsWith("-notes.json")
         ) {
-          try {
-            await cache.put(url.origin + url.pathname, response.clone());
-            event.waitUntil(trimCache(cache));
-          } catch {}
+          const copy = response.clone();
+          event.waitUntil(
+            (async () => {
+              try {
+                const cache = await caches.open(CACHE_NAME);
+                await cache.put(cacheKey, copy);
+                await trimCache(cache);
+              } catch {}
+            })(),
+          );
         }
         return response;
       } catch {
+        const cache = await caches.open(CACHE_NAME);
         return (
-          (await cache.match(url.origin + url.pathname)) ||
+          (await cache.match(cacheKey)) ||
+          (url.search ? await cache.match(url.origin + url.pathname) : undefined) ||
           (req.mode === "navigate"
             ? new Response(
                 '<title>Offline</title><p>This chapter has not been saved offline. <a href="' +
