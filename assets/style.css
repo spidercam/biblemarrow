@@ -1366,8 +1366,8 @@ body.verse-lines .chapter-vnum {
   container-type: inline-size;
   display: flex;
   flex-direction: column;
-  height: min(54dvh, 540px);
-  max-height: min(54dvh, 540px);
+  height: min(72dvh, 760px);
+  max-height: min(72dvh, 760px);
   min-height: min(300px, 80dvh);
   margin-block: 1rem 1.4rem;
   border: 2px solid var(--accent);
@@ -1382,7 +1382,8 @@ body.verse-lines .chapter-vnum {
 }
 #study-workspace {
   width: min(860px, 96vw);
-  height: 92dvh;
+  height: 97dvh;
+  max-height: 97dvh;
   padding: 0;
   margin: auto;
   border: 0;
@@ -1412,7 +1413,7 @@ body.verse-lines .chapter-vnum {
   .study-panel .study-tab { font-size: .72rem; padding-inline: .12rem; }
 }
 @media (max-width: 540px) {
-  .study-panel { height: 68dvh; max-height: 68dvh; margin-inline: -6px; }
+  .study-panel { height: 82dvh; max-height: 82dvh; margin-inline: -6px; }
 }
 
 .study-drawer-header {
