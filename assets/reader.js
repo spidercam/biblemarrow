@@ -372,8 +372,7 @@
     );
     d.showModal();
   }
-  const library = button("My study", notebook, "my-study");
-  document.querySelector(".header-actions")?.prepend(library);
+  document.querySelector(".my-study")?.addEventListener("click", notebook);
   const previous = bm.get("history", [])[0];
   if ($("global-finder") && previous) {
     const resume = link(previous.url, "Continue reading · " + previous.label + " →");

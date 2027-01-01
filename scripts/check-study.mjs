@@ -195,7 +195,7 @@ try {
   await page.keyboard.press("?");
   await visible(".journal .kbd-grid");
   await page.keyboard.press("Escape");
-  await click("My study");
+  await page.getByRole("button", { name: "My study", exact: true }).click();
   await page.locator(".journal summary").filter({ hasText: "Romans in sixteen days" }).click();
   await page.locator(".journal details[open] input").first().check();
   await visible('.journal details[open] a:has-text("Read day 2")');

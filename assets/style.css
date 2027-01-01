@@ -2837,7 +2837,7 @@ body.verse-lines .chapter-vnum {
   --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2367563d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 [hidden] { display:none !important }
-.my-study, .resume {
+.resume {
   background:transparent; color:var(--accent); border:0; cursor:pointer;
   font:600 14px/1.4 var(--font-sans); white-space:nowrap;
 }
@@ -3095,7 +3095,6 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
   .header-inner {gap:0;padding-inline:12px}
   .brand {font-size:23px;gap:6px}
   .brand svg {width:30px;height:30px}
-  .my-study {font-size:12px;padding:2px}
   .header-actions .icon-btn {width:34px;height:34px}
   .study-drawer-header {padding-bottom:10px;gap:8px}
   .study-drawer-title span {max-width:85vw}
