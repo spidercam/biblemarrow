@@ -351,8 +351,8 @@ priv fn check_one_book_export(
         return .Some("Empty commentary search data for ${slug}")
     }
     let legacy_notes = std.path.join(data_dir, "${slug}-notes.gz")
-    if !((try std.sys.Fs.exists(legacy_notes)).ok() ?? false) {
-        return .Some("Missing legacy commentary search data: ${legacy_notes}")
+    if (try std.sys.Fs.exists(legacy_notes)).ok() ?? false {
+        return .Some("Unexpected legacy commentary search data: ${legacy_notes}")
     }
 
     let orig_path = std.path.join(data_dir, "${slug}-original.json")
@@ -389,14 +389,40 @@ priv fn check_one_ref_file(data_dir: str, fname: str, dict_keys: Set<str>) -> Op
 }
 
 pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std.sys.Fs, std.tasks.Tasks } {
-    // 1. Core assets
-    for asset in ["assets/app.js", "assets/study-panel.js", "assets/lexicon.js", "assets/style.css", "reader.js", "search.js", "resources.js", "daily.js", "plan.js", "sw.js"] {
-        let p = std.path.join(root, asset)
-        let .Some(st) = (try std.sys.Fs.lstat(p)).ok() else {
-            return .Err("Missing asset: ${asset}")
-        }
-        if st.len == 0 {
-            return .Err("Empty asset: ${asset}")
+    // 1. Core assets (stable sw.js + content-hashed JS/CSS in assets/)
+    let sw_path = std.path.join(root, "sw.js")
+    let .Some(sw_st) = (try std.sys.Fs.lstat(sw_path)).ok() else {
+        return .Err("Missing asset: sw.js")
+    }
+    if sw_st.len == 0 {
+        return .Err("Empty asset: sw.js")
+    }
+    let assets_out = std.path.join(root, "assets")
+    let .Some(asset_entries) = (try std.sys.Fs.list(assets_out)).ok() else {
+        return .Err("Missing assets/ directory")
+    }
+    for spec in [
+        ("style.", ".css"),
+        ("app.", ".js"),
+        ("theme.", ".js"),
+        ("study-panel.", ".js"),
+        ("lexicon.", ".js"),
+        ("reader.", ".js"),
+        ("search.", ".js"),
+        ("resources.", ".js"),
+        ("daily.", ".js"),
+        ("plan.", ".js"),
+    ] {
+        let matched = for e in asset_entries {
+            if e.name.starts_with(spec.0) && e.name.ends_with(spec.1) {
+                let p = std.path.join(assets_out, e.name)
+                if (try std.sys.Fs.lstat(p)).ok() is .Some(st) && st.len > 0 {
+                    break true
+                }
+            }
+        } else { false }
+        if !matched {
+            return .Err("Missing hashed asset matching assets/${spec.0}*${spec.1}")
         }
     }
     let daily_puzzle = std.path.join(root, "data/daily/2027-01-01.json")

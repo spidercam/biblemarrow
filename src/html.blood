@@ -209,16 +209,41 @@ pub fn wrap_script_spans(html: str) -> str {
     std.bytes.Bytes.into_str_lossy(move out)
 }
 
+pub struct AssetManifest {
+    pub style_css: str = "assets/style.css"
+    pub app_js: str = "assets/app.js"
+    pub theme_js: str = "assets/theme.js"
+    pub study_panel_js: str = "assets/study-panel.js"
+    pub lexicon_js: str = "assets/lexicon.js"
+    pub reader_js: str = "assets/reader.js"
+    pub search_js: str = "assets/search.js"
+    pub resources_js: str = "assets/resources.js"
+    pub daily_js: str = "assets/daily.js"
+    pub plan_js: str = "assets/plan.js"
+    pub build_hash: str = "v3"
+}
+
+pub fn default_assets() -> AssetManifest {
+    AssetManifest {}
+}
+
 pub struct RenderCtx {
     pub introductions: Map<str, std.json.Value>
     pub slug_to_local: Map<str, u64>
     pub author_idx: Map<str, u64>
     pub lexicon_idx: Map<str, u64>
+    pub assets: AssetManifest
     pub footer_d1: str
     pub footer_d2: str
 }
 
-pub fn make_render_ctx(books: Vec<Book>, local_books: Vec<LocalBook>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> RenderCtx {
+pub fn make_render_ctx(
+    books: Vec<Book>,
+    local_books: Vec<LocalBook>,
+    authors: Vec<Author>,
+    lexicon: Vec<LexiconEntry>,
+    assets: AssetManifest = default_assets(),
+) -> RenderCtx {
     let slug_to_local: Map<str, u64> = Map.new<str, u64>()
     for i in 0..local_books.len() {
         slug_to_local.insert(local_books[i].slug.clone(), i)
@@ -231,13 +256,16 @@ pub fn make_render_ctx(books: Vec<Book>, local_books: Vec<LocalBook>, authors: V
     for i in 0..lexicon.len() {
         lexicon_idx.insert(lexicon[i].strongs.clone(), i)
     }
+    let footer_d1 = render_footer("../", books, .Reader, assets)
+    let footer_d2 = render_footer("../../", books, .Reader, assets)
     RenderCtx {
         introductions: Map.new<str, std.json.Value>()
         slug_to_local: slug_to_local
         author_idx: author_idx
         lexicon_idx: lexicon_idx
-        footer_d1: render_footer("../", books, .Reader)
-        footer_d2: render_footer("../../", books, .Reader)
+        assets: assets.clone()
+        footer_d1: footer_d1
+        footer_d2: footer_d2
     }
 }
 
@@ -290,6 +318,7 @@ priv struct PageMeta {
     og_type: str = "website"
     noindex: bool = false
     json_ld: str = ""
+    assets: AssetManifest = default_assets()
 }
 
 priv fn render_head(meta: PageMeta) -> str {
@@ -322,11 +351,11 @@ priv fn render_head(meta: PageMeta) -> str {
     if !meta.json_ld.is_empty() {
         out.push("  <script type=\"application/ld+json\">${meta.json_ld}</script>\n")
     }
-    out.push("  <script src=\"${meta.root}assets/theme.js\" data-root=\"${escape_html(meta.root)}\"></script>\n  <link rel=\"stylesheet\" href=\"${meta.root}assets/style.css\">\n")
+    out.push("  <script src=\"${meta.root}${meta.assets.theme_js}\" data-root=\"${escape_html(meta.root)}\"></script>\n  <link rel=\"stylesheet\" href=\"${meta.root}${meta.assets.style_css}\">\n")
     // Run the plan after its dependencies, before painting a cached reading.
     if meta.canonical_path == "/plan/" {
-        out.push(shared_scripts(meta.root))
-        out.push("  <script type=\"module\" blocking=\"render\" src=\"${meta.root}plan.js\"></script>\n")
+        out.push(shared_scripts(meta.root, meta.assets))
+        out.push("  <script type=\"module\" blocking=\"render\" src=\"${meta.root}${meta.assets.plan_js}\"></script>\n")
     }
     out.push("</head>\n<body>\n<a class=\"skip-link\" href=\"#main-content\">Skip to content</a>\n")
     out
@@ -431,21 +460,21 @@ priv enum PageScripts {
     Plan
 }
 
-priv fn shared_scripts(root: str) -> str {
-    "<script src=\"${root}search.js\" defer></script>\n<script src=\"${root}reader.js\" defer></script>\n<script src=\"${root}assets/app.js\" defer></script>\n"
+priv fn shared_scripts(root: str, assets: AssetManifest) -> str {
+    "<script src=\"${root}${assets.search_js}\" defer></script>\n<script src=\"${root}${assets.reader_js}\" defer></script>\n<script src=\"${root}${assets.app_js}\" defer></script>\n"
 }
 
-priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts) -> str {
+priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts, assets: AssetManifest) -> str {
     let modal = render_books_modal(books, root)
     let out = "<footer class=\"site-footer\">\n  <div class=\"footer-inner\">\n    <div>\n      <strong>Bible Marrow</strong> — Built by <a href=\"https://www.cammorgan.com/\">Cam Morgan</a> with the <a href=\"https://blood-lang.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Blood</a> programming language. · <a href=\"${root}plan/\">Bible in a Year</a> · <a href=\"${root}daily/\">Daily Verse</a> · <a href=\"${root}about/\">About &amp; methodology</a> · <a href=\"${root}offline/\">Offline reading</a> · <a href=\"${root}support/\">Support</a>\n    </div>\n    <div class=\"footer-meta\">\n      Scripture from the <a href=\"https://berean.bible/terms.htm\">Berean Standard Bible</a>, <a href=\"https://ebible.org/details.php?id=eng-kjv\">King James Version</a> (UK Crown rights apply), and <a href=\"https://ebible.org/eng-web/\">World English Bible</a>. Hebrew and Aramaic from the <a href=\"https://github.com/scrollmapper/bible_databases/blob/master/formats/json/WLC.json\">Westminster Leningrad Codex</a>. Greek Septuagint (LXX) from <a href=\"https://ebible.org/find/details.php?id=grcbrent\">Brenton’s Septuagint</a>; LXX morphological interlinear from <a href=\"https://github.com/eliranwong/LXX-Rahlfs-1935\">LXX-Rahlfs-1935</a> (Eliran Wong / CCAT) · <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY-NC-SA 4.0</a>. Headings and interlinear from the <a href=\"https://bereanbible.com/downloads.htm\">Berean Bible</a>. Adapted Strong’s dictionaries © 2009–2010 <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA</a>. Bible in a Year follows the <a href=\"https://www.ligonier.org/posts/bible-reading-plans\">Tabletalk Bible Reading Plan</a>.\n    </div>\n  </div>\n</footer>\n${modal}<dialog id=\"search-modal\" class=\"search-modal\" aria-label=\"Search Bible Marrow\">\n  <div class=\"search-modal-inner\">\n    <div class=\"search-modal-bar\">\n      <svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n      <input id=\"modal-finder\" class=\"search-modal-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"modal-finder-results\" aria-label=\"Search verses, commentaries, and words\" placeholder=\"Search verses (e.g. Rom 8:28), keywords, or Strong’s IDs…\" autocomplete=\"off\">\n      <button type=\"button\" class=\"icon-btn search-modal-close\" id=\"search-modal-close\" aria-label=\"Close search\">&times;</button>\n    </div>\n    <div id=\"modal-finder-results\" class=\"search-modal-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n  </div>\n</dialog>\n"
     if !(scripts is .Plan) {
-        out.push(shared_scripts(root))
+        out.push(shared_scripts(root, assets))
     }
     if scripts is .Reader {
-        out.push("<script src=\"${root}assets/study-panel.js\" defer></script>\n")
+        out.push("<script src=\"${root}${assets.study_panel_js}\" defer></script>\n")
     }
     if scripts is .Reader || scripts is .Lexicon {
-        out.push("<script src=\"${root}assets/lexicon.js\" defer></script>\n")
+        out.push("<script src=\"${root}${assets.lexicon_js}\" defer></script>\n")
     }
     out.push("</body>\n</html>\n")
     out
@@ -500,7 +529,7 @@ priv fn cover_motif(order: u64) -> (str, str) {
 }
 
 /// Render the landing page (`dist/index.html`).
-pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>) -> str {
+pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>, assets: AssetManifest = default_assets()) -> str {
     let book_list = if books.len() > 6 { "the Old and New Testaments" } else { format_book_list(books) }
     let home_desc = "Verse-by-verse Bible commentary on ${book_list} with Hebrew, Aramaic, Greek, a lexicon, and BSB, KJV, and WEB Scripture."
     let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
@@ -510,6 +539,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
         canonical_path: "/"
         root: ""
         json_ld: home_ld
+        assets: assets.clone()
     })
     out.push(render_nav("home", books, ""))
 
@@ -597,7 +627,7 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<a href=\"topics/\"><i aria-hidden=\"true\">§</i><span>Topics<small>Follow a theme through Scripture</small></span></a>\n")
     out.push("<a href=\"offline/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg></i><span>Offline reading<small>Download books and translations</small></span></a>\n")
     out.push("</div></div></main>\n")
-    out.push(render_footer("", books, .Shared))
+    out.push(render_footer("", books, .Shared, assets))
     out
 }
 
@@ -702,6 +732,7 @@ pub fn render_book_chapter_ctx(
         root: root.clone()
         og_type: "article"
         json_ld: book_ld
+        assets: ctx.assets.clone()
     }))
     out.push_str(render_nav(book.slug, all_books, root))
     out.push_str("<div class=\"reading-progress\" aria-hidden=\"true\"><div class=\"reading-progress-bar\" id=\"reading-progress-bar\"></div></div>\n")
@@ -1313,7 +1344,7 @@ pub fn render_book_chapter_ctx(
     } else if root == "../../" {
         out.push_str(ctx.footer_d2)
     } else {
-        out.push_str(render_footer(root, all_books, .Reader))
+        out.push_str(render_footer(root, all_books, .Reader, ctx.assets))
     }
     std.bytes.Bytes.into_str_lossy(move out)
 }
@@ -1344,7 +1375,7 @@ pub fn render_book_ctx(
 ) -> str {
     let canonical = "/${book.slug}/"
     if book.chapters > 1 {
-        let out = reference_header(all_books, "${book.short_title} Commentary", book.theme, canonical, "../")
+        let out = reference_header(all_books, "${book.short_title} Commentary", book.theme, canonical, "../", ctx.assets)
         if ctx.introductions.get_view(book.slug) is .Some(intro) {
             out.push(introduction_html(book, intro, "../", true))
         }
@@ -1354,7 +1385,7 @@ pub fn render_book_ctx(
             out.push("<a href=\"${ch}/\" aria-label=\"${title} ${ch}\">${ch}</a>")
         }
         out.push("</div></nav></main>")
-        out.push(render_footer("../", all_books, .Shared))
+        out.push(render_footer("../", all_books, .Shared, ctx.assets))
         return out
     }
     render_book_chapter_ctx(book, 1, "../", canonical, all_books, local_books, authors, lexicon, ctx)
@@ -1373,7 +1404,7 @@ pub fn render_book(
 }
 
 /// Render the Original-Language Study Workbench (`dist/lexicon/index.html`).
-pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Vec<LexiconEntry>) -> str {
+pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Vec<LexiconEntry>, assets: AssetManifest = default_assets()) -> str {
     let lex_desc = "Koine Greek, Biblical Hebrew, and Biblical Aramaic lexicon with Strong's numbers, morphology, and expository notes."
     let lex_url = "${SITE_ORIGIN}/lexicon/"
     let lex_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"DefinedTermSet\",\"name\":\"Greek, Hebrew & Aramaic Lexicon — Bible Marrow\",\"description\":${json_quote(lex_desc)},\"url\":${json_quote(lex_url)}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Lexicon\",\"item\":${json_quote(lex_url)}}]}]}"
@@ -1383,6 +1414,7 @@ pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Ve
         canonical_path: "/lexicon/"
         root: "../"
         json_ld: lex_ld
+        assets: assets.clone()
     })
     out.push(render_nav("lexicon", books, "../"))
 
@@ -1462,12 +1494,12 @@ pub fn render_lexicon(books: Vec<Book>, local_books: Vec<LocalBook>, lexicon: Ve
     }
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books, .Lexicon))
+    out.push(render_footer("../", books, .Lexicon, assets))
     out
 }
 
 /// Render the Authors & Copyright Policy page (`dist/authors/index.html`).
-pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
+pub fn render_authors(books: Vec<Book>, authors: Vec<Author>, assets: AssetManifest = default_assets()) -> str {
     let auth_desc = "Public-domain Reformed commentators hosted in full alongside curated external links to modern Reformed expositors."
     let auth_url = "${SITE_ORIGIN}/authors/"
     let auth_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"name\":\"Commentators & Copyright Policy — Bible Marrow\",\"description\":${json_quote(auth_desc)},\"url\":${json_quote(auth_url)}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Commentators\",\"item\":${json_quote(auth_url)}}]}]}"
@@ -1477,6 +1509,7 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
         canonical_path: "/authors/"
         root: "../"
         json_ld: auth_ld
+        assets: assets.clone()
     })
     out.push(render_nav("authors", books, "../"))
 
@@ -1523,7 +1556,7 @@ pub fn render_authors(books: Vec<Book>, authors: Vec<Author>) -> str {
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books, .Shared))
+    out.push(render_footer("../", books, .Shared, assets))
     out
 }
 
@@ -1531,7 +1564,7 @@ pub fn resource_pages() -> Vec<str> {
     ["search", "compare", "topics", "offline", "about", "daily", "plan"]
 }
 
-pub fn render_resource(books: Vec<Book>, page: str) -> str {
+pub fn render_resource(books: Vec<Book>, page: str, assets: AssetManifest = default_assets()) -> str {
     let (title, description) = if page == "daily" {
         ("Daily Verse", "Find five missing words in today’s Bible verses. Play a new puzzle each day and share your score.")
     } else if page == "plan" {
@@ -1553,6 +1586,7 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
         canonical_path: "/${page}/"
         noindex: page == "search" || page == "offline"
         root: "../"
+        assets: assets.clone()
     })
     out.push(render_nav(if page == "plan" { "plan" } else { "" }, books, "../"))
     if page == "plan" {
@@ -1561,7 +1595,7 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
         out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Library</a><h1>${title}</h1>")
     }
     if page == "daily" {
-        out.push("<div id=\"daily\"><noscript>Enable JavaScript to play Daily Verse.</noscript></div><script type=\"module\" src=\"../daily.js\"></script>")
+        out.push("<div id=\"daily\"><noscript>Enable JavaScript to play Daily Verse.</noscript></div><script type=\"module\" src=\"../${assets.daily_js}\"></script>")
     } else if page == "plan" {
         out.push("<div id=\"plan\"><noscript>Enable JavaScript to use the Bible in a Year reading plan.</noscript></div>")
         out.push(translation_picker())
@@ -1569,20 +1603,21 @@ pub fn render_resource(books: Vec<Book>, page: str) -> str {
     } else if page == "about" {
         out.push("<p>Bible Marrow is a Reformed reading companion. We read the Old and New Testaments as one story of God’s promises fulfilled in Jesus Christ.</p><h2>Scripture and interpretation</h2><p>The Berean Standard Bible is the default English text. Compare it with the King James Version and World English Bible when wording differs. A blank verse can reflect different numbering or textual traditions.</p><p>Headings, introductions, topical selections and cross-references are reading aids. The introductions offer a Christian reading of each book and use traditional attributions where authorship is uncertain. Read linked verses in their surrounding chapters.</p><h2>Study sources</h2><p>The Hebrew and Aramaic text, Greek New Testament word studies and Greek Septuagint represent distinct sources. Word highlighting estimates English equivalents. A dictionary gloss alone cannot establish meaning in context. Source and license links appear below.</p><p>Historic <a href=\"../authors/\">commentators</a> speak for themselves and sometimes disagree. We distinguish public-domain texts from links to modern ministries. Automated checks cover verse numbering, attribution and internal references. Use Report a text error in Verse Study to suggest a correction on GitHub.</p><h2>Your library</h2><p>Notes, preferences, history and downloads stay in this browser. Export a backup from My study before clearing browser data. Shared links can include search terms and passage choices.</p><p>The <a href=\"../plan/\">Bible in a Year</a> page follows the 2027 reading plan. Checkmarks stay in this browser unless you create a private sync code to share progress across devices.</p>")
     } else {
-        out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../resources.js\" type=\"module\"></script>")
+        out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../${assets.resources_js}\" type=\"module\"></script>")
     }
     out.push("</main>")
-    out.push(render_footer("../", books, if page == "plan" { .Plan } else { .Shared }))
+    out.push(render_footer("../", books, if page == "plan" { .Plan } else { .Shared }, assets))
     out
 }
 
 /// Render the Support page (`dist/support/index.html`).
-pub fn render_support(books: Vec<Book>) -> str {
+pub fn render_support(books: Vec<Book>, assets: AssetManifest = default_assets()) -> str {
     let out = render_head(PageMeta {
         title: "Support Bible Marrow"
         description: "Help expand Bible Marrow’s verse-by-verse Scripture commentary, maintain the site, and cover hosting costs."
         canonical_path: "/support/"
         root: "../"
+        assets: assets.clone()
     })
     out.push(render_nav("support", books, "../"))
     out.push("<main class=\"support\" id=\"main-content\">\n")
@@ -1634,18 +1669,19 @@ pub fn render_support(books: Vec<Book>) -> str {
     out.push("    Bible Marrow is free to read. Thank you for being&nbsp;here.\n")
     out.push("  </p>\n")
     out.push("</main>\n")
-    out.push(render_footer("../", books, .Shared))
+    out.push(render_footer("../", books, .Shared, assets))
     out
 }
 
 /// Render a styled 404 page (`dist/404.html`) using root-absolute asset links so it works at any path depth.
-pub fn render_404(books: Vec<Book>) -> str {
+pub fn render_404(books: Vec<Book>, assets: AssetManifest = default_assets()) -> str {
     let out = render_head(PageMeta {
         title: "Page Not Found — Bible Marrow"
         description: "The requested study page could not be found on Bible Marrow."
         canonical_path: ""
         root: "/"
         noindex: true
+        assets: assets.clone()
     })
     out.push(render_nav("", books, "/"))
     out.push("<main id=\"main-content\" class=\"container flow\">\n")
@@ -1667,7 +1703,7 @@ pub fn render_404(books: Vec<Book>) -> str {
     out.push("    </div>\n")
     out.push("  </section>\n")
     out.push("</main>\n")
-    out.push(render_footer("/", books, .Shared))
+    out.push(render_footer("/", books, .Shared, assets))
     out
 }
 
@@ -1678,12 +1714,13 @@ priv fn sitemap_url(path: str) -> str {
 }
 
 /// Render crawlable topic index (`dist/topics/index.html`).
-pub fn render_topics_index(books: Vec<Book>, topics: Vec<Topic>) -> str {
+pub fn render_topics_index(books: Vec<Book>, topics: Vec<Topic>, assets: AssetManifest = default_assets()) -> str {
     let out = render_head(PageMeta {
         title: "Scripture by topic · Bible Marrow"
         description: "Follow themes such as grace, prayer, and hope through the Old and New Testaments. Open each passage to read it in context."
         canonical_path: "/topics/"
         root: "../"
+        assets: assets.clone()
     })
     out.push(render_nav("", books, "../"))
     out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Library</a><h1>Scripture by topic</h1>")
@@ -1697,17 +1734,18 @@ pub fn render_topics_index(books: Vec<Book>, topics: Vec<Topic>) -> str {
         out.push("</p></article>")
     }
     out.push("</main>")
-    out.push(render_footer("../", books, .Shared))
+    out.push(render_footer("../", books, .Shared, assets))
     out
 }
 
 /// Render one topic page (`dist/topics/<slug>/index.html`).
-pub fn render_topic(books: Vec<Book>, topic: Topic) -> str {
+pub fn render_topic(books: Vec<Book>, topic: Topic, assets: AssetManifest = default_assets()) -> str {
     let out = render_head(PageMeta {
         title: "Bible verses about ${topic.name} · Bible Marrow"
         description: topic.summary.clone()
         canonical_path: "/topics/${topic.slug}/"
         root: "../../"
+        assets: assets.clone()
     })
     out.push(render_nav("", books, "../../"))
     out.push("<main id=\"main-content\" class=\"resource flow\"><a href=\"../\">← Scripture by topic</a><h1>Bible verses about ${escape_html(topic.name)}</h1>")
@@ -1716,7 +1754,7 @@ pub fn render_topic(books: Vec<Book>, topic: Topic) -> str {
         out.push("<li><a href=\"../..${escape_html(r.href)}\">${escape_html(r.label)}</a></li>")
     }
     out.push("</ul><p>Read each passage in context, then compare the historic commentaries on the chapter page.</p></main>")
-    out.push(render_footer("../../", books, .Shared))
+    out.push(render_footer("../../", books, .Shared, assets))
     out
 }
 
@@ -1825,31 +1863,32 @@ pub fn author_slug(a: Author) -> str {
     std.text.ascii_lower_str(a.name).replace(".", "").replace(",", "").replace(" & ", " and ").replace(" ", "-")
 }
 
-priv fn reference_header(books: Vec<Book>, title: str, description: str, path: str, root: str) -> str {
+priv fn reference_header(books: Vec<Book>, title: str, description: str, path: str, root: str, assets: AssetManifest) -> str {
     let out = render_head(PageMeta {
         title: "${title} — Bible Marrow"
         description: description.clone()
         canonical_path: path.clone()
         root: root.clone()
+        assets: assets.clone()
     })
     out.push(render_nav("", books, root))
     out.push("<main id=\"main-content\" class=\"resource flow\"><h1>${escape_html(title)}</h1><p>${escape_html(description)}</p>")
     out
 }
 
-pub fn render_entry(books: Vec<Book>, local: Vec<LocalBook>, l: LexiconEntry) -> str {
-    let out = reference_header(books, "Strong’s ${l.strongs} · ${l.lemma} (${l.translit})", l.definition, "/lexicon/${l.strongs}/", "../../")
+pub fn render_entry(books: Vec<Book>, local: Vec<LocalBook>, l: LexiconEntry, assets: AssetManifest = default_assets()) -> str {
+    let out = reference_header(books, "Strong’s ${l.strongs} · ${l.lemma} (${l.translit})", l.definition, "/lexicon/${l.strongs}/", "../../", assets)
     out.push("<p>${escape_html(l.language)} · ${escape_html(l.pos)} · ${escape_html(l.gloss)}</p><p>${escape_html(l.notes)}</p>")
     for r in l.refs {
         out.push(render_ref_chip(r, "", 0, local, "../../"))
     }
     out.push("<p><a href=\"../#${escape_html(l.strongs)}\">Open in the lexicon</a></p></main>")
-    out.push(render_footer("../../", books, .Shared))
+    out.push(render_footer("../../", books, .Shared, assets))
     out
 }
 
-pub fn render_commentator(books: Vec<Book>, a: Author) -> str {
-    let out = reference_header(books, "${a.name} Commentary", a.bio, "/authors/${author_slug(a)}/", "../../")
+pub fn render_commentator(books: Vec<Book>, a: Author, assets: AssetManifest = default_assets()) -> str {
+    let out = reference_header(books, "${a.name} Commentary", a.bio, "/authors/${author_slug(a)}/", "../../", assets)
     out.push("<p>${escape_html(a.dates)} · ${escape_html(a.tradition)}</p><p><a href=\"${escape_html(a.url)}\">${escape_html(a.work)}</a></p>")
     for b in books {
         let found = false
@@ -1865,6 +1904,6 @@ pub fn render_commentator(books: Vec<Book>, a: Author) -> str {
         }
     }
     out.push("<p><a href=\"../\">All commentators</a></p></main>")
-    out.push(render_footer("../../", books, .Shared))
+    out.push(render_footer("../../", books, .Shared, assets))
     out
 }

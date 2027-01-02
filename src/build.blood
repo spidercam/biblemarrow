@@ -224,6 +224,74 @@ pub struct LoadedSite {
     pub lexicon: Vec<LexiconEntry>
 }
 
+@overflow(wrap)
+priv fn content_hash(bytes: [u8]) -> str {
+    let h: u64 = 14695981039346656037
+    for b in bytes {
+        h = (h ^ b.to_u64()) * 1099511628211
+    }
+    let out = std.bytes.Bytes.with_capacity(8)
+    out.push_u64_be(h)
+    std.enc.hex_str(out.view_of())[0..10].clone()
+}
+
+priv struct AssetFile {
+    stem: str
+    ext: str
+}
+
+priv fn emit_hashed_asset(
+    assets_dir: str,
+    out_assets_dir: str,
+    file: AssetFile,
+) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
+    let src_name = "${file.stem}.${file.ext}"
+    let src_path = std.path.join(assets_dir, src_name)
+    if !std.sys.Fs.exists(src_path)? {
+        return "assets/${src_name}"
+    }
+    let blob = std.sys.Fs.read(src_path)?
+    let hash = content_hash(blob)
+    let hashed_name = "${file.stem}.${hash}.${file.ext}"
+    std.sys.Fs.write_atomic(std.path.join(out_assets_dir, hashed_name), blob)?
+    "assets/${hashed_name}"
+}
+
+priv fn emit_hashed_assets(assets_dir: str, out_dir: str) -> AssetManifest needs { std.sys.Fs } fails { std.sys.IoError } {
+    let out_assets = std.path.join(out_dir, "assets")
+    let manifest = AssetManifest {
+        style_css: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "style", ext: "css" })?
+        app_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "app", ext: "js" })?
+        theme_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "theme", ext: "js" })?
+        study_panel_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "study-panel", ext: "js" })?
+        lexicon_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "lexicon", ext: "js" })?
+        reader_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "reader", ext: "js" })?
+        search_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "search", ext: "js" })?
+        resources_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "resources", ext: "js" })?
+        daily_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "daily", ext: "js" })?
+        plan_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "plan", ext: "js" })?
+    }
+    let summary = "${manifest.style_css}|${manifest.app_js}|${manifest.theme_js}|${manifest.study_panel_js}|${manifest.lexicon_js}|${manifest.reader_js}|${manifest.search_js}|${manifest.resources_js}|${manifest.daily_js}|${manifest.plan_js}"
+    let summary_bytes: [u8] = summary
+    manifest.build_hash = content_hash(summary_bytes)
+    manifest
+}
+
+priv fn rewrite_service_worker(src: str, assets: AssetManifest) -> str {
+    src
+        .replace("\"bible-marrow-v3\"", "\"bible-marrow-${assets.build_hash}\"")
+        .replace("\"./resources.js\"", "\"./${assets.resources_js}\"")
+        .replace("\"./daily.js\"", "\"./${assets.daily_js}\"")
+        .replace("\"./plan.js\"", "\"./${assets.plan_js}\"")
+        .replace("\"./assets/style.css\"", "\"./${assets.style_css}\"")
+        .replace("\"./assets/app.js\"", "\"./${assets.app_js}\"")
+        .replace("\"./assets/theme.js\"", "\"./${assets.theme_js}\"")
+        .replace("\"./assets/study-panel.js\"", "\"./${assets.study_panel_js}\"")
+        .replace("\"./assets/lexicon.js\"", "\"./${assets.lexicon_js}\"")
+        .replace("\"./reader.js\"", "\"./${assets.reader_js}\"")
+        .replace("\"./search.js\"", "\"./${assets.search_js}\"")
+}
+
 /// Generate the entire static website from portable JSON + Markdown content into `out_dir`.
 /// Uses Blood's typed `std.sys.Fs` capability so tests can run against `std.sys.MemFs`.
 pub fn build_site(
@@ -305,7 +373,8 @@ pub fn build_site_loaded(
         }
     }
 
-    let render_ctx = make_render_ctx(books, local_books, authors, lexicon)
+    let assets = emit_hashed_assets(assets_dir, out_dir)?
+    let render_ctx = make_render_ctx(books, local_books, authors, lexicon, assets)
     let intro_file = std.path.join(content_dir, "introductions.json")
     if std.sys.Fs.exists(intro_file)? {
         render_ctx.introductions = std.json.decode<Map<str, std.json.Value>>(std.sys.Fs.read_text(intro_file)?)?
@@ -325,42 +394,42 @@ pub fn build_site_loaded(
 
         // Global HTML pages + 404 + sitemap/robots + search/lexicon/authors JSON
         io_tasks.push(fork {
-            let home_html = render_home(books, authors, lexicon)
+            let home_html = render_home(books, authors, lexicon, assets)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "index.html"), home_html)?
-            let lexicon_html = render_lexicon(books, local_books, lexicon)
+            let lexicon_html = render_lexicon(books, local_books, lexicon, assets)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "lexicon"), "index.html"), lexicon_html)?
-            let authors_html = render_authors(books, authors)
+            let authors_html = render_authors(books, authors, assets)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
             for page in resource_pages() {
                 if page == "topics" && topics.len() > 0 { continue }
                 let dir = std.path.join(out_dir, page)
                 std.sys.Fs.make_dir_all(dir)?
-                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_resource(books, page))?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_resource(books, page, assets))?
             }
             if topics.len() > 0 {
                 let topics_dir = std.path.join(out_dir, "topics")
                 std.sys.Fs.make_dir_all(topics_dir)?
-                std.sys.Fs.write_atomic(std.path.join(topics_dir, "index.html"), render_topics_index(books, topics))?
+                std.sys.Fs.write_atomic(std.path.join(topics_dir, "index.html"), render_topics_index(books, topics, assets))?
                 for topic in topics {
                     let dir = std.path.join(std.path.join(out_dir, "topics"), topic.slug)
                     std.sys.Fs.make_dir_all(dir)?
-                    std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_topic(books, topic))?
+                    std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_topic(books, topic, assets))?
                 }
             }
-            let support_html = render_support(books)
+            let support_html = render_support(books, assets)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "support"), "index.html"), support_html)?
-            let not_found_html = render_404(books)
+            let not_found_html = render_404(books, assets)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "404.html"), not_found_html)?
             for a in authors {
                 if a.license != "public_domain" { continue }
                 let dir = std.path.join(out_dir, "authors/${author_slug(a)}")
                 std.sys.Fs.make_dir_all(dir)?
-                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_commentator(books, a))?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_commentator(books, a, assets))?
             }
             for l in lexicon {
                 let dir = std.path.join(out_dir, "lexicon/${l.strongs}")
                 std.sys.Fs.make_dir_all(dir)?
-                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_entry(books, local_books, l))?
+                std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_entry(books, local_books, l, assets))?
             }
             let sitemap_xml = render_sitemap(books, authors, lexicon, topics)
             std.sys.Fs.write_atomic(std.path.join(out_dir, "sitemap.xml"), sitemap_xml)?
@@ -381,21 +450,18 @@ pub fn build_site_loaded(
             io_tasks.push(fork {
                 let book = books[bi]
                 // Chapter chunks keep commentary search from downloading a whole book
-                // before the finder has its first page of hits. Keep the book-level
-                // file so a cached older search.js can still load commentary.
+                // before the finder has its first page of hits.
                 let chapter_notes: Vec<Vec<Vec<str>>> = []
                 for _ in 0..book.chapters {
                     chapter_notes.push([])
                 }
-                let book_notes: Vec<Vec<str>> = []
                 for v in book.verses {
                     if v.chapter == 0 || v.chapter > book.chapters { continue }
                     for c in v.commentaries {
                         let address = "${v.chapter}:${v.verse}"
                         let author_id = c.author_id.clone()
                         let text = strip_markdown(c.text)
-                        chapter_notes[v.chapter - 1].push([address.clone(), author_id.clone(), text.clone()])
-                        book_notes.push([address, author_id, text])
+                        chapter_notes[v.chapter - 1].push([address, author_id, text])
                     }
                 }
                 for chapter in 1..=book.chapters {
@@ -404,10 +470,6 @@ pub fn build_site_loaded(
                     let gz = std.compress.gzip.compress_level(raw_bytes, 3u8)
                     std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-${chapter}-notes.gz"), gz)?
                 }
-                let book_json = std.json.encode<Vec<Vec<str>>>(book_notes)
-                let book_bytes: [u8] = book_json
-                let book_gz = std.compress.gzip.compress_level(book_bytes, 3u8)
-                std.sys.Fs.write_atomic(std.path.join(data_dir, "${book.slug}-notes.gz"), book_gz)?
 
                 for version in english_versions() {
                     let rows: Vec<Vec<str>> = []
@@ -475,11 +537,10 @@ pub fn build_site_loaded(
             fail e
         }
     }
-    for name in ["reader.js", "search.js", "sw.js", "resources.js", "daily.js", "plan.js"] {
-        let path = std.path.join(assets_dir, name)
-        if std.sys.Fs.exists(path)? {
-            std.sys.Fs.write_atomic(std.path.join(out_dir, name), std.sys.Fs.read_text(path)?)?
-        }
+    let sw_src = std.path.join(assets_dir, "sw.js")
+    if std.sys.Fs.exists(sw_src)? {
+        let sw_code = rewrite_service_worker(std.sys.Fs.read_text(sw_src)?, assets)
+        std.sys.Fs.write_atomic(std.path.join(out_dir, "sw.js"), sw_code)?
     }
     let headers_src = std.path.join(assets_dir, "_headers")
     if std.sys.Fs.exists(headers_src)? {
@@ -497,16 +558,6 @@ pub fn build_site_loaded(
     for file in std.sys.Fs.list(assets_dir)? {
         if file.name.ends_with(".txt") && file.name.len() == 36 {
             std.sys.Fs.write_atomic(std.path.join(out_dir, file.name), std.sys.Fs.read_text(std.path.join(assets_dir, file.name))?)?
-        }
-    }
-    let css = std.sys.Fs.read_text(std.path.join(assets_dir, "style.css"))?
-    let js = std.sys.Fs.read_text(std.path.join(assets_dir, "app.js"))?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "style.css"), css)?
-    std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), "app.js"), js)?
-    for name in ["study-panel.js", "lexicon.js", "theme.js"] {
-        let src_path = std.path.join(assets_dir, name)
-        if std.sys.Fs.exists(src_path)? {
-            std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "assets"), name), std.sys.Fs.read_text(src_path)?)?
         }
     }
     let fonts_dir = std.path.join(assets_dir, "fonts")
@@ -569,6 +620,7 @@ See **Phlm 1:1** and *Rom 8:28*.
         std.sys.write_text("assets/og-image.png", "png")?
         std.sys.write_text("assets/style.css", "body { margin: 0; }")?
         std.sys.write_text("assets/app.js", "console.log('ok');")?
+        std.sys.write_text("assets/sw.js", "const CACHE_NAME = \"bible-marrow-v3\";\nconst PRECACHE = [\"./assets/style.css\", \"./assets/app.js\"];\n")?
 
         let stats = build_site("content", "assets", "dist")?
         assert stats.books_rendered == 2
@@ -579,7 +631,19 @@ See **Phlm 1:1** and *Rom 8:28*.
             assert std.sys.Fs.exists("dist/${page}/index.html")?
         }
 
+        let css_hash = content_hash("body { margin: 0; }")
+        let app_hash = content_hash("console.log('ok');")
+        assert std.sys.Fs.exists("dist/assets/style.${css_hash}.css")?
+        assert std.sys.Fs.exists("dist/assets/app.${app_hash}.js")?
+        assert !std.sys.Fs.exists("dist/data/jude-notes.gz")?
+        let sw_out = std.sys.Fs.read_text("dist/sw.js")?
+        assert sw_out.contains("./assets/style.${css_hash}.css")
+        assert sw_out.contains("./assets/app.${app_hash}.js")
+        assert !sw_out.contains("bible-marrow-v3")
+
         let jude_page = std.sys.Fs.read_text("dist/jude/index.html")?
+        assert jude_page.contains("../assets/style.${css_hash}.css")
+        assert jude_page.contains("../assets/app.${app_hash}.js")
         assert jude_page.contains("il-token il-linked")
         assert !jude_page.contains("Study verse 3")
         assert !jude_page.contains("data-view=\"verse\"")
