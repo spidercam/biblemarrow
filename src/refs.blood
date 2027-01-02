@@ -183,6 +183,27 @@ priv fn has_verse(verses: [u64], v: u64) -> bool {
     false
 }
 
+priv fn hex_upper(n: u8) -> u8 {
+    if n < 10 { '0' + n } else { 'A' + (n - 10) }
+}
+
+priv fn url_encode_query(s: str) -> str {
+    let bytes: [u8] = s
+    let out = std.bytes.Bytes.with_capacity(bytes.len() + 16)
+    for b in bytes {
+        if b == ' ' {
+            out.push_byte('+')
+        } else if (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') || b == '-' || b == '_' || b == '.' || b == '~' {
+            out.push_byte(b)
+        } else {
+            out.push_byte('%')
+            out.push_byte(hex_upper((b >> 4) & 15))
+            out.push_byte(hex_upper(b & 15))
+        }
+    }
+    std.bytes.Bytes.into_str_lossy(move out)
+}
+
 /// Preserve printed citations outside a local book's versification as plain text.
 pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_books: Vec<LocalBook>, depth_prefix: str) -> str {
     if book_to_slug(r.book) is .Some(slug) {
@@ -198,7 +219,7 @@ pub fn ref_url(r: ParsedRef, local_book_slug: str, local_chapter: u64, local_boo
             return "${path}#v${r.verse}"
         }
     }
-    let query = r.raw.replace(" ", "+").replace(":", "%3A")
+    let query = url_encode_query(r.raw)
     "https://www.biblegateway.com/passage/?search=${query}&amp;version=WEB"
 }
 
@@ -226,7 +247,7 @@ pub fn ref_url_indexed(
             return "${path}#v${verse}"
         }
     }
-    let query = raw.replace(" ", "+").replace(":", "%3A")
+    let query = url_encode_query(raw)
     "https://www.biblegateway.com/passage/?search=${query}&amp;version=WEB"
 }
 

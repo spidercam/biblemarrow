@@ -105,11 +105,17 @@ function remember(slot, key, value) {
   }
 }
 
+const MAX_CHAPTER_CACHE = 12;
 const chapterCache = new Map();
 const chapterDocs = new Map();
 
 function loadChapterDoc(path) {
-  if (chapterCache.has(path)) return chapterCache.get(path);
+  if (chapterCache.has(path)) {
+    const existing = chapterCache.get(path);
+    chapterCache.delete(path);
+    chapterCache.set(path, existing);
+    return existing;
+  }
   const request = fetch(`../${path}`)
     .then((res) => {
       if (!res.ok) throw Error(`HTTP ${res.status}`);
@@ -118,6 +124,11 @@ function loadChapterDoc(path) {
     .then((html) => {
       const doc = new DOMParser().parseFromString(html, "text/html");
       chapterDocs.set(path, doc);
+      while (chapterDocs.size > MAX_CHAPTER_CACHE) {
+        const oldest = chapterDocs.keys().next().value;
+        chapterDocs.delete(oldest);
+        chapterCache.delete(oldest);
+      }
       return doc;
     })
     .catch((err) => {
@@ -240,6 +251,7 @@ async function loadReading(container, reading, version) {
 
 function calendar({ year, assignments }, current, count, go) {
   const dialog = el("dialog", "", "journal plan-calendar flow");
+  window.Marrow.bindDialogBackdrop(dialog);
   dialog.setAttribute("aria-label", "Reading calendar");
   const header = el("header");
   header.append(
@@ -344,18 +356,25 @@ function showPlan(plan, host) {
     });
     return studyScripts;
   }
+  let pendingStudy = null;
   text.addEventListener("click", async (event) => {
     if (bm.openStudy) return;
     const sel = window.getSelection();
     if (sel && !sel.isCollapsed && sel.toString().trim()) return;
     const card = event.target.closest(".verse-card");
     if (!card) return;
+    const wasPending = Boolean(pendingStudy);
+    pendingStudy = { card, extend: event.shiftKey };
+    if (wasPending) return;
     try {
       await loadStudyScripts();
     } catch {
+      pendingStudy = null;
       return;
     }
-    bm.openStudy?.(card, { extend: event.shiftKey });
+    const next = pendingStudy;
+    pendingStudy = null;
+    if (next?.card.isConnected) bm.openStudy?.(next.card, { extend: next.extend });
   });
   const notice = el("div", "", "plan-note");
   const panel = el("div", "", "plan-panel");
@@ -381,6 +400,7 @@ function showPlan(plan, host) {
   progress.setAttribute("aria-live", "polite");
   progress.append(amount, storage);
   const syncBox = el("dialog", "", "journal plan-sync flow");
+  bm.bindDialogBackdrop(syncBox);
   syncBox.setAttribute("aria-labelledby", "plan-sync-title");
   const syncHeader = el("header");
   const syncTitle = el("h2", "Sync across devices");
@@ -447,26 +467,44 @@ function showPlan(plan, host) {
     if (!linked && !syncStatus.textContent) syncStatus.textContent = "Progress stays in this browser until you sync.";
   }
 
+  let syncGeneration = 0;
+  let syncQueued = false;
+
   async function pushSync() {
     if (!syncCode || temporary) return;
+    if (syncing) {
+      syncQueued = true;
+      return;
+    }
+    const activeCode = syncCode;
+    const gen = ++syncGeneration;
     syncing = true;
+    syncQueued = false;
     syncStatus.textContent = "Syncing…";
     try {
       const response = await fetch("/api/plan-sync", {
         method: "POST",
         headers: {
-          authorization: `Bearer ${syncCode}`,
+          authorization: `Bearer ${activeCode}`,
           "content-type": "application/json",
         },
         body: JSON.stringify(snapshot(saved, times)),
       });
       if (!response.ok) throw new Error("sync");
-      applySnapshot(mergeSnapshot(snapshot(saved, times), await response.json()));
+      const remote = await response.json();
+      if (syncCode !== activeCode || gen !== syncGeneration) return;
+      applySnapshot(mergeSnapshot(snapshot(saved, times), remote));
       syncStatus.textContent = "Synced across your devices.";
     } catch {
-      syncStatus.textContent = "Couldn’t sync just now. Progress is still saved in this browser.";
+      if (syncCode === activeCode && gen === syncGeneration) {
+        syncStatus.textContent = "Couldn’t sync just now. Progress is still saved in this browser.";
+      }
     } finally {
       syncing = false;
+      if (syncQueued && syncCode && !temporary) {
+        syncQueued = false;
+        pushSync();
+      }
     }
   }
 
@@ -482,6 +520,7 @@ function showPlan(plan, host) {
       syncStatus.textContent = "Enter a valid sync code.";
       return;
     }
+    syncGeneration++;
     syncCode = next;
     bm.put("planSync", syncCode);
     refreshSyncUi();
@@ -498,6 +537,8 @@ function showPlan(plan, host) {
   }
 
   function stopSyncing() {
+    syncGeneration++;
+    syncQueued = false;
     syncCode = "";
     bm.put("planSync", "");
     clearTimeout(syncTimer);

@@ -117,7 +117,7 @@ priv fn check_one_book(
             if number != chapter + 1 {
                 errors.push("${slug}: chapter sequence jump ${chapter} -> ${number}")
             }
-            chapter += 1
+            chapter = number
             verse = 0
         }
         verse += 1
@@ -151,6 +151,14 @@ priv fn check_one_book(
         for code in row.strongs {
             if !lexicon_codes.contains(code) {
                 errors.push("${where_ref}: inline strongs '${code}' not in lexicon.json")
+            }
+        }
+        for ml in row.modern_links {
+            if !author_licenses.contains(ml.author_id) || ml.title.trim().is_empty() {
+                errors.push("${where_ref}: invalid modern_link '${ml.author_id}'")
+            }
+            if !ml.url.starts_with("https://") {
+                errors.push("${where_ref}: modern_link URL must use https: '${ml.url}'")
             }
         }
         refs.insert(ref_key)

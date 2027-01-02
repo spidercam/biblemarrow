@@ -113,7 +113,11 @@ priv fn load_one_book_result(books_dir: str, name: str) -> LoadBookResult needs 
         if !b.outline.is_empty() {
             let cursor: u64 = 0
             for i in 0..b.verses.len() {
-                if cursor + 1 < b.outline.len() && b.outline[cursor + 1].chapter == b.verses[i].chapter && b.outline[cursor + 1].start == b.verses[i].verse {
+                while cursor + 1 < b.outline.len()
+                    && (b.outline[cursor + 1].chapter < b.verses[i].chapter
+                        || (b.outline[cursor + 1].chapter == b.verses[i].chapter
+                            && b.outline[cursor + 1].start <= b.verses[i].verse))
+                {
                     cursor += 1
                 }
                 b.verses[i].section = b.outline[cursor].title.clone()
@@ -257,6 +261,20 @@ priv fn emit_hashed_asset(
     "assets/${hashed_name}"
 }
 
+priv fn prune_stale_hashed_assets(out_assets: str, keep: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    if !std.sys.Fs.exists(out_assets)? {
+        return
+    }
+    for entry in std.sys.Fs.list(out_assets)? {
+        if entry.kind is .Dir { continue }
+        let name = entry.name
+        if !(name.ends_with(".css") || name.ends_with(".js")) { continue }
+        let rel = "assets/${name}"
+        if keep.contains(rel) { continue }
+        std.sys.Fs.remove(std.path.join(out_assets, name))?
+    }
+}
+
 priv fn emit_hashed_assets(assets_dir: str, out_dir: str) -> AssetManifest needs { std.sys.Fs } fails { std.sys.IoError } {
     let out_assets = std.path.join(out_dir, "assets")
     let manifest = AssetManifest {
@@ -271,6 +289,19 @@ priv fn emit_hashed_assets(assets_dir: str, out_dir: str) -> AssetManifest needs
         daily_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "daily", ext: "js" })?
         plan_js: emit_hashed_asset(assets_dir, out_assets, AssetFile { stem: "plan", ext: "js" })?
     }
+    let keep: Vec<str> = [
+        manifest.style_css.clone(),
+        manifest.app_js.clone(),
+        manifest.theme_js.clone(),
+        manifest.study_panel_js.clone(),
+        manifest.lexicon_js.clone(),
+        manifest.reader_js.clone(),
+        manifest.search_js.clone(),
+        manifest.resources_js.clone(),
+        manifest.daily_js.clone(),
+        manifest.plan_js.clone(),
+    ]
+    prune_stale_hashed_assets(out_assets, keep)?
     let summary = "${manifest.style_css}|${manifest.app_js}|${manifest.theme_js}|${manifest.study_panel_js}|${manifest.lexicon_js}|${manifest.reader_js}|${manifest.search_js}|${manifest.resources_js}|${manifest.daily_js}|${manifest.plan_js}"
     let summary_bytes: [u8] = summary
     manifest.build_hash = content_hash(summary_bytes)
@@ -279,6 +310,7 @@ priv fn emit_hashed_assets(assets_dir: str, out_dir: str) -> AssetManifest needs
 
 priv fn rewrite_service_worker(src: str, assets: AssetManifest) -> str {
     src
+        .replace("\"bible-marrow-static-v3\"", "\"bible-marrow-static-${assets.build_hash}\"")
         .replace("\"bible-marrow-v3\"", "\"bible-marrow-${assets.build_hash}\"")
         .replace("\"./resources.js\"", "\"./${assets.resources_js}\"")
         .replace("\"./daily.js\"", "\"./${assets.daily_js}\"")
@@ -320,6 +352,7 @@ pub fn build_site_loaded(
         let chapters: Vec<Vec<u64>> = []
         for _ in 0..b.chapters { chapters.push([]) }
         for verse in b.verses {
+            if verse.chapter == 0 || verse.chapter > b.chapters { continue }
             chapters[verse.chapter - 1].push(verse.verse)
         }
         local_books.push(LocalBook { slug: b.slug.clone(), chapters: chapters })

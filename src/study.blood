@@ -1,5 +1,11 @@
 namespace biblemarrow
 
+priv fn is_comparison_letter(c: u32) -> bool {
+    (c >= 97 && c <= 122)
+        || c == 8217
+        || (c >= 192 && c <= 687 && c != 215 && c != 247)
+}
+
 // Each digit records which translations contain a word (BSB 1, KJV 2, WEB 4).
 // Use the same token boundaries as the comparison UI, including curly apostrophes.
 priv fn comparison_words(text: str) -> Vec<str> {
@@ -9,7 +15,7 @@ priv fn comparison_words(text: str) -> Vec<str> {
     let i: u64 = 0
     for c in lower.chars() {
         let next = i + if c < 128 { 1 } else if c < 2048 { 2 } else if c < 65536 { 3 } else { 4 }
-        if !((c >= 97 && c <= 122) || c == 230 || c == 8217) {
+        if !is_comparison_letter(c) {
             if i > start { words.push(lower[start..i].clone()) }
             start = next
         }
@@ -21,13 +27,21 @@ priv fn comparison_words(text: str) -> Vec<str> {
 
 pub fn translation_masks(bsb: str, kjv: str, web: str) -> str {
     let rows = [comparison_words(bsb), comparison_words(kjv), comparison_words(web)]
+    let seen: Map<str, u8> = Map.new<str, u8>()
+    let bits: [u8; 3] = [1u8, 2u8, 4u8]
+    for ri in 0..3 {
+        let bit = bits[ri]
+        for word in rows[ri] {
+            let cur = seen.get_view(word) ?? 0u8
+            if (cur & bit) == 0 {
+                seen.insert(word.clone(), cur | bit)
+            }
+        }
+    }
     let masks = std.bytes.Bytes.with_capacity(96)
     for row in rows {
         for word in row {
-            let mask: u8 = 0
-            if rows[0].contains(word) { mask += 1 }
-            if rows[1].contains(word) { mask += 2 }
-            if rows[2].contains(word) { mask += 4 }
+            let mask = seen.get_view(word) ?? 0u8
             masks.push_byte('0' + mask)
         }
     }

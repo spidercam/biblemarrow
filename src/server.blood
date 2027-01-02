@@ -87,8 +87,20 @@ priv fn valid_sync_code(code: str) -> bool {
     n >= 16 && n <= 32
 }
 
+priv fn is_ascii_digit_u8(b: u8) -> bool {
+    b >= '0' && b <= '9'
+}
+
 priv fn valid_sync_key(key: str) -> bool {
-    key.starts_with("tabletalk-2027|") && (key.ends_with("|ot") || key.ends_with("|nt"))
+    if key.len() != 28 { return false }
+    if !key.starts_with("tabletalk-2027|") { return false }
+    if !(key.ends_with("|ot") || key.ends_with("|nt")) { return false }
+    let bytes: [u8] = key
+    is_ascii_digit_u8(bytes[15]) && is_ascii_digit_u8(bytes[16]) && is_ascii_digit_u8(bytes[17]) && is_ascii_digit_u8(bytes[18])
+        && bytes[19] == '-'
+        && is_ascii_digit_u8(bytes[20]) && is_ascii_digit_u8(bytes[21])
+        && bytes[22] == '-'
+        && is_ascii_digit_u8(bytes[23]) && is_ascii_digit_u8(bytes[24])
 }
 
 priv fn sanitize_sync_state(input: PlanSyncState) -> PlanSyncState {
@@ -127,16 +139,16 @@ priv fn merge_sync_state(left: PlanSyncState, right: PlanSyncState) -> PlanSyncS
     out
 }
 
-priv fn load_sync_store() -> PlanSyncStore needs { std.sys.Fs } {
+priv fn load_sync_store() -> Option<PlanSyncStore> needs { std.sys.Fs } {
     if !((try std.sys.Fs.exists(PLAN_SYNC_PATH)).ok() ?? false) {
-        return empty_sync_store()
+        return .Some(empty_sync_store())
     }
     let .Some(raw) = (try std.sys.Fs.read_text(PLAN_SYNC_PATH)).ok() else {
-        return empty_sync_store()
+        return .None
     }
     match (try std.json.decode<PlanSyncStore>(raw)) {
-        .Ok(store) => store
-        .Err(_) => empty_sync_store()
+        .Ok(store) => .Some(store)
+        .Err(_) => .None
     }
 }
 
@@ -154,7 +166,7 @@ priv fn sync_plan_progress(req: http.Request) -> http.Response needs { std.sys.F
     }
     let body = req.body_bytes()
     if body.len() > 32768 {
-        return http.Response.error_json(400, "too_large", "Could not read that sync request.")
+        return http.Response.error_json(413, "too_large", "Could not read that sync request.")
     }
     let text = match (try std.text.from_utf8_slice(body)) {
         .Ok(value) => value
@@ -168,7 +180,9 @@ priv fn sync_plan_progress(req: http.Request) -> http.Response needs { std.sys.F
             .Err(_) => { return http.Response.error_json(400, "bad_json", "Could not read that sync request.") }
         }
     }
-    let store = load_sync_store()
+    let .Some(store) = load_sync_store() else {
+        return http.Response.error_json(500, "sync_failed", "Could not read saved sync progress.")
+    }
     let stored = if store.records.lookup(code) is .Some(state) { state } else { empty_sync_state() }
     let merged = merge_sync_state(stored, incoming)
     store.records.insert(code, merged.clone())
@@ -225,12 +239,20 @@ pub layer MarrowApp(
             let p = req.param(0) ?? "index.html"
             if p.is_empty() || p.ends_with("/") {
                 "${p}index.html"
+            } else if ((try std.sys.Fs.exists("dist/${p}/index.html")).ok() ?? false) {
+                "${p}/index.html"
             } else {
                 p
             }
         }
         let root = std.path.OsPath.from_str("dist")
-        http.serve_file(root, raw_path, req, http.FileOptions {})
+        let res = http.serve_file(root, raw_path, req, http.FileOptions {})
+        if res.status == 404 && ((try std.sys.Fs.exists("dist/404.html")).ok() ?? false) {
+            let not_found = http.serve_file(root, "404.html", req, http.FileOptions {})
+            not_found.status = 404
+            return not_found
+        }
+        res
     }
 }
 

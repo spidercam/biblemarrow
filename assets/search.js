@@ -2,6 +2,8 @@
 window.Marrow = (() => {
   const root = window.BIBLEMARROW_ROOT;
   const cache = new Map();
+  const CORE_CACHE_KEYS = new Set(["search-index.json", "authors.json", "lexicon.json"]);
+  const MAX_DATA_CACHE = 48;
   function data(file) {
     if (!cache.has(file)) {
       const request = fetch(root + "data/" + file)
@@ -20,11 +22,13 @@ window.Marrow = (() => {
           throw error;
         });
       cache.set(file, request);
-      // Limit retained commentary text on long sessions.
+      // Limit retained commentary and data payloads on long sessions.
       if (file.endsWith("-notes.gz")) {
         const notes = [...cache.keys()].filter((key) => key.endsWith("-notes.gz"));
         if (notes.length > 24) cache.delete(notes[0]);
       }
+      const evictable = [...cache.keys()].filter((key) => !CORE_CACHE_KEYS.has(key));
+      while (evictable.length > MAX_DATA_CACHE) cache.delete(evictable.shift());
     }
     return cache.get(file);
   }
@@ -75,6 +79,7 @@ window.Marrow = (() => {
       };
     });
     dictionaryByCode = new Map(dictionaryIndex.map((entry) => [entry.code, entry]));
+    cache.delete("dictionary.gz");
     return dictionaryIndex;
   }
   function makeSnippet(text, { passageHit = false, loose = false, terms = [], firstLoose = null } = {}) {

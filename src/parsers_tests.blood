@@ -64,3 +64,33 @@ test "property: query_param never traps on arbitrary query bytes" {
         true
     }
 }
+
+test "render_ref_chip percent-encodes quotes in external fallback URLs" {
+    let chip = render_ref_chip("Rom 8:28\" onclick=\"alert(1)", "", 0, [], "")
+    assert !chip.contains("\" onclick=\"")
+    assert chip.contains("%22")
+}
+
+test "author_slug strips unsafe characters" {
+    let a = Author {
+        id: "test"
+        name: "J. C. Ryle & Co. <\"../\">"
+        dates: "1816-1900"
+        tradition: "Anglican"
+        work: "Expository Thoughts"
+        license: "public_domain"
+        badge: "Public Domain"
+        bio: "Bio"
+        url: "https://example.com"
+    }
+    assert author_slug(a) == "j-c-ryle-and-co-"
+}
+
+test "markdown protects code spans and nests bold italic cleanly" {
+    let out = std.bytes.Bytes.with_capacity(128)
+    let empty: Map<str, u64> = Map.new<str, u64>()
+    render_markdown_into_indexed(mut out, "Use `Rom 8:28 *x*` and ***bold italic***.", "jude", 1, [], empty, "../")
+    let html = std.bytes.Bytes.into_str_lossy(move out)
+    assert html.contains("<code>Rom 8:28 *x*</code>")
+    assert html.contains("<strong><em>bold italic</em></strong>")
+}

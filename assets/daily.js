@@ -121,6 +121,7 @@ function element(tag, text, cls) {
 
 function button(label, action, cls = "") {
   const el = element("button", label, "reader-nav-btn " + cls);
+  el.type = "button";
   el.onclick = action;
   return el;
 }
@@ -269,7 +270,11 @@ async function play(host) {
       heading.textContent = "Find the missing word";
       const progress = element("div", "", "daily-meta");
       const reference = element("span", round.book + " " + round.ref + " · BSB");
-      progress.append(element("span", "Verse " + (index + 1) + " of 5"), reference, element("span", score + " / 10"));
+      progress.append(
+        element("span", "Verse " + (index + 1) + " of " + rounds.length),
+        reference,
+        element("span", score + " / 10"),
+      );
       const quote = element("blockquote");
       const word = element("strong", pick ? answer : "_____");
       if (!pick) word.setAttribute("aria-label", "missing word");

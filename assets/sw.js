@@ -1,8 +1,11 @@
 // Keep only successfully visited same-origin content, with network updates on each visit.
-const CACHE_PREFIX = "bible-marrow-";
-const CACHE_NAME = "bible-marrow-v3";
-const MAX_ENTRIES = 480;
-const PRECACHE = [
+const STATIC_PREFIX = "bible-marrow-static-";
+const LEGACY_PREFIX = "bible-marrow-";
+const STATIC_CACHE = "bible-marrow-static-v3";
+const RUNTIME_CACHE = "bible-marrow-runtime-v1";
+const DOWNLOADS_CACHE = "marrow-downloads-v1";
+const MAX_RUNTIME_ENTRIES = 480;
+const CORE_PRECACHE = [
   "./",
   "./offline/",
   "./resources.js",
@@ -16,25 +19,22 @@ const PRECACHE = [
   "./assets/lexicon.js",
   "./reader.js",
   "./search.js",
-  "./data/search-index.json",
-  "./data/authors.json",
-  "./data/lexicon.json",
 ];
+const OPTIONAL_PRECACHE = ["./data/search-index.json", "./data/authors.json", "./data/lexicon.json"];
 
-async function trimCache(cache) {
+async function trimRuntimeCache(cache) {
   const keys = await cache.keys();
-  if (keys.length <= MAX_ENTRIES) return;
-  const pinned = new Set(PRECACHE.map((p) => new URL(p, self.registration.scope).href));
-  const evictable = keys.filter((k) => !pinned.has(k.url));
-  const excess = keys.length - MAX_ENTRIES;
-  await Promise.all(evictable.slice(0, excess).map((k) => cache.delete(k)));
+  if (keys.length <= MAX_RUNTIME_ENTRIES) return;
+  const excess = keys.length - MAX_RUNTIME_ENTRIES;
+  await Promise.all(keys.slice(0, excess).map((k) => cache.delete(k)));
 }
 
 self.addEventListener("install", (event) =>
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CACHE_NAME);
-      await cache.addAll(PRECACHE);
+      const cache = await caches.open(STATIC_CACHE);
+      await cache.addAll(CORE_PRECACHE);
+      await Promise.allSettled(OPTIONAL_PRECACHE.map((url) => cache.add(url)));
       await self.skipWaiting();
     })(),
   ),
@@ -45,7 +45,13 @@ self.addEventListener("activate", (event) =>
     (async () => {
       const keys = await caches.keys();
       await Promise.all(
-        keys.filter((k) => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME).map((k) => caches.delete(k)),
+        keys
+          .filter(
+            (k) =>
+              (k.startsWith(STATIC_PREFIX) && k !== STATIC_CACHE) ||
+              (k.startsWith(LEGACY_PREFIX) && k !== STATIC_CACHE && k !== RUNTIME_CACHE),
+          )
+          .map((k) => caches.delete(k)),
       );
       await self.clients.claim();
     })(),
@@ -95,10 +101,12 @@ self.addEventListener("fetch", (event) => {
     return;
   event.respondWith(
     (async () => {
-      const cacheKey = url.origin + url.pathname + url.search;
+      // Strip query strings on HTML navigations so private params (e.g. ?sync=...) are never persisted
+      // in Cache Storage and query variations (?version=KJV, ?resume=1) do not duplicate cached chapters.
+      const cacheKey = req.mode === "navigate" ? url.origin + url.pathname : url.origin + url.pathname + url.search;
       if (IMMUTABLE_ASSET_RE.test(url.pathname)) {
-        const cache = await caches.open(CACHE_NAME);
-        const cached = await cache.match(cacheKey);
+        const staticCache = await caches.open(STATIC_CACHE);
+        const cached = await staticCache.match(cacheKey);
         if (cached) return cached;
         const response = await fetch(req);
         if (response.ok && response.status === 200) {
@@ -106,16 +114,36 @@ self.addEventListener("fetch", (event) => {
           event.waitUntil(
             (async () => {
               try {
-                await cache.put(cacheKey, copy);
-                await trimCache(cache);
+                await staticCache.put(cacheKey, copy);
               } catch {}
             })(),
           );
         }
         return response;
       }
+
+      async function cachedFallback() {
+        const staticCache = await caches.open(STATIC_CACHE);
+        const runtimeCache = await caches.open(RUNTIME_CACHE);
+        const downloadsCache = await caches.open(DOWNLOADS_CACHE);
+        return (
+          (await runtimeCache.match(cacheKey)) ||
+          (await staticCache.match(cacheKey)) ||
+          (await downloadsCache.match(cacheKey)) ||
+          (url.search
+            ? (await runtimeCache.match(url.origin + url.pathname)) ||
+              (await staticCache.match(url.origin + url.pathname)) ||
+              (await downloadsCache.match(url.origin + url.pathname))
+            : undefined)
+        );
+      }
+
       try {
         const response = await fetch(req);
+        if (response.status >= 500) {
+          const fallback = await cachedFallback();
+          if (fallback) return fallback;
+        }
         if (
           response.ok &&
           response.status === 200 &&
@@ -126,19 +154,17 @@ self.addEventListener("fetch", (event) => {
           event.waitUntil(
             (async () => {
               try {
-                const cache = await caches.open(CACHE_NAME);
-                await cache.put(cacheKey, copy);
-                await trimCache(cache);
+                const runtimeCache = await caches.open(RUNTIME_CACHE);
+                await runtimeCache.put(cacheKey, copy);
+                await trimRuntimeCache(runtimeCache);
               } catch {}
             })(),
           );
         }
         return response;
       } catch {
-        const cache = await caches.open(CACHE_NAME);
         return (
-          (await cache.match(cacheKey)) ||
-          (url.search ? await cache.match(url.origin + url.pathname) : undefined) ||
+          (await cachedFallback()) ||
           (req.mode === "navigate"
             ? new Response(offlinePage(self.registration.scope), {
                 status: 503,

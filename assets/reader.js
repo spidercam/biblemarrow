@@ -24,12 +24,7 @@
     dialog.append(head);
     document.body.append(dialog);
     dialog.onclose = () => dialog.remove();
-    dialog.onclick = (e) => {
-      if (e.target === dialog) {
-        const r = dialog.getBoundingClientRect();
-        if (e.clientX < r.left || e.clientY < r.top || e.clientX > r.right || e.clientY > r.bottom) dialog.close();
-      }
-    };
+    bm.bindDialogBackdrop(dialog);
     return dialog;
   }
   function field(parent, label, input) {
@@ -185,8 +180,10 @@
       !e.altKey &&
       !e.target.matches("input,textarea,select") &&
       !document.querySelector("dialog[open]")
-    )
+    ) {
+      e.preventDefault();
       preferences(true);
+    }
   });
   const plans = {
     "Romans in sixteen days": Array.from({ length: 16 }, (_, i) => "romans/" + (i + 1) + "/"),
@@ -296,12 +293,21 @@
       button("Import backup", () => restore.click()),
       restore,
     );
+    const importError = el("p", "Could not import this backup. Check the file and available storage.");
+    importError.setAttribute("role", "alert");
     restore.onchange = async () => {
+      const file = restore.files?.[0];
+      if (!file) return;
+      restore.value = "";
+      importError.remove();
       try {
-        const backup = JSON.parse(await restore.files[0].text());
+        const backup = JSON.parse(await file.text());
+        if (!backup || typeof backup !== "object" || !backup.notes || typeof backup.notes !== "object") throw Error();
         const merged = bm.get("notes", {});
         for (const [id, n] of Object.entries(backup.notes)) {
           if (
+            !n ||
+            typeof n !== "object" ||
             !/^[a-z0-9-]+\/(?:\d+\/)?#v\d+(?:-\d+)?$/.test(id) ||
             !["BSB", "WEB", "KJV"].includes(n.version) ||
             !Object.hasOwn(colors, n.tint) ||
@@ -312,12 +318,25 @@
           n.url = id.replace("#", "?version=" + n.version + "#");
           if (!merged[id] || merged[id].time < n.time) merged[id] = n;
         }
-        if (!bm.put("notes", merged) || !bm.put("plan", { ...backup.plan, ...bm.get("plan", {}) })) throw Error();
+        const mergedPlan = bm.get("plan", {});
+        const mergedTimes = bm.get("planTimes", {});
+        if (backup.plan !== undefined) {
+          if (!backup.plan || typeof backup.plan !== "object" || Array.isArray(backup.plan)) throw Error();
+          const now = Date.now();
+          for (const [k, v] of Object.entries(backup.plan)) {
+            if (typeof v !== "boolean" || k.length > 128) continue;
+            if (!Object.hasOwn(mergedPlan, k)) {
+              mergedPlan[k] = v;
+              if (!mergedTimes[k]) mergedTimes[k] = now;
+            }
+          }
+        }
+        if (!bm.put("notes", merged) || !bm.put("plan", mergedPlan) || !bm.put("planTimes", mergedTimes)) throw Error();
         paint();
         d.close();
         notebook();
       } catch {
-        d.append(el("p", "Could not import this backup. Check the file and available storage."));
+        d.append(importError);
       }
     };
     d.append(summary, actions, el("h3", "Reading plans"), link("plan/", "Bible in a Year · 2027 →"));
@@ -373,6 +392,13 @@
       button("Clear history and searches", () => {
         bm.put("history", []);
         bm.put("recent", []);
+        bm.put("positions", {});
+        try {
+          for (let i = localStorage.length - 1; i >= 0; i--) {
+            const k = localStorage.key(i);
+            if (k?.startsWith("bm.position:")) localStorage.removeItem(k);
+          }
+        } catch {}
         d.close();
       }),
     );
@@ -574,6 +600,7 @@
       e.preventDefault();
       focus.click();
     }
+    if (e.key === "[" || e.key === "]") e.preventDefault();
     if (e.key === "[") document.querySelector('.chapter-pager a[rel="prev"]')?.click();
     if (e.key === "]") document.querySelector('.chapter-pager a[rel="next"]')?.click();
   });
@@ -584,10 +611,15 @@
       (study?.visible && $(study.verse)) || cards.findLast((c) => c.getBoundingClientRect().top < 145) || cards[0];
     const entry = { url: path + "?version=" + version() + "&resume=1#" + c.id, label: c.dataset.ref, study };
     bm.put("history", [entry, ...bm.get("history", []).filter((h) => h.url.split("?")[0] !== path)].slice(0, 24));
-    bm.put("position:" + path, { id: c.id, offset: c.getBoundingClientRect().top });
+    const positions = bm.get("positions", {});
+    delete positions[path];
+    positions[path] = { id: c.id, offset: c.getBoundingClientRect().top };
+    const keys = Object.keys(positions);
+    while (keys.length > 64) delete positions[keys.shift()];
+    bm.put("positions", positions);
   }
   if (!location.hash && !location.search) {
-    const pos = bm.get("position:" + path);
+    const pos = bm.get("positions", {})[path] || bm.get("position:" + path);
     if (pos && $(pos.id))
       window.addEventListener("load", () => scrollBy(0, $(pos.id).getBoundingClientRect().top - pos.offset), {
         once: true,
@@ -1044,11 +1076,5 @@
 })();
 
 if ("serviceWorker" in navigator && window.isSecureContext) {
-  navigator.serviceWorker
-    .register(window.BIBLEMARROW_ROOT + "sw.js")
-    .then(async () => {
-      await navigator.serviceWorker.ready;
-      if (!navigator.serviceWorker.controller) await fetch(location.pathname);
-    })
-    .catch(() => {});
+  navigator.serviceWorker.register(window.BIBLEMARROW_ROOT + "sw.js").catch(() => {});
 }

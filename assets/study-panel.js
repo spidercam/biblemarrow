@@ -260,13 +260,16 @@
     if (!p) return "";
     const version = bm.version();
     const bit = { BSB: 1, KJV: 2, WEB: 4 }[version];
+    const masks = p.dataset.masks || "";
     let index = 0;
     const compare = (text) =>
       text
         .split(/([\p{L}’]+)/gu)
-        .map((part, i) =>
-          i % 2 && !(Number(p.dataset.masks[index++]) & bit) ? `<mark>${escapeHtml(part)}</mark>` : escapeHtml(part),
-        )
+        .map((part, i) => {
+          if (!(i % 2)) return escapeHtml(part);
+          const mask = masks ? Number(masks[index++]) : bit;
+          return !(mask & bit) ? `<mark>${escapeHtml(part)}</mark>` : escapeHtml(part);
+        })
         .join("");
     const rows = [
       ["BSB", p.dataset.bsb || ""],
@@ -324,6 +327,7 @@
     } catch {
       if (id !== requestId || selectedNote !== note) return;
       const retry = document.createElement("button");
+      retry.type = "button";
       retry.className = "verse-act-btn";
       retry.textContent = "Retry";
       retry.onclick = showCommentary;
@@ -361,6 +365,7 @@
         cite,
       );
     const pin = document.createElement("button");
+    pin.type = "button";
     pin.className = "verse-act-btn";
     const syncPin = () => {
       pin.textContent = favorites.has(authorId) ? "★ Favorite" : "☆ Favorite";
@@ -444,8 +449,10 @@
     }
     function choose(item) {
       select.value = item.id;
-      position.textContent = `${select.selectedIndex + 1} of ${items.length}`;
-      position.setAttribute("aria-label", `${item.dataset.authorName}, ${position.textContent}`);
+      const authorName = document.createElement("span");
+      authorName.className = "sr-only";
+      authorName.textContent = `${item.dataset.authorName}, `;
+      position.replaceChildren(authorName, `${select.selectedIndex + 1} of ${items.length}`);
       selectedNote = { item, ref: passages.get(item) || studyCard.dataset.ref, passage: passages.has(item) };
       delete sdCommList.dataset.loaded;
     }
@@ -569,14 +576,23 @@
     const idx = visible.indexOf(card);
     const prevCard = idx > 0 ? visible[idx - 1] : null;
     const nextCard = idx >= 0 && idx < visible.length - 1 ? visible[idx + 1] : null;
+    // Enable the destination first when moving between the only two verses.
+    if (prevCard && sdPrev) sdPrev.disabled = false;
+    if (nextCard && sdNext) sdNext.disabled = false;
+    if (sdPrev && !prevCard && document.activeElement === sdPrev) {
+      (nextCard && sdNext ? sdNext : sdTabsRef)?.focus();
+    }
+    if (sdNext && !nextCard && document.activeElement === sdNext) {
+      (prevCard && sdPrev ? sdPrev : sdTabsRef)?.focus();
+    }
     if (sdPrev) {
-      sdPrev.disabled = !prevCard;
+      if (!prevCard) sdPrev.disabled = true;
       const prevRef = prevCard?.dataset.ref;
       sdPrev.title = prevRef ? `Previous verse · ${prevRef} (k)` : "Previous verse (k)";
       sdPrev.setAttribute("aria-label", prevRef ? `Previous verse, ${prevRef}` : "Previous verse");
     }
     if (sdNext) {
-      sdNext.disabled = !nextCard;
+      if (!nextCard) sdNext.disabled = true;
       const nextRef = nextCard?.dataset.ref;
       sdNext.title = nextRef ? `Next verse · ${nextRef} (j)` : "Next verse (j)";
       sdNext.setAttribute("aria-label", nextRef ? `Next verse, ${nextRef}` : "Next verse");
@@ -598,10 +614,13 @@
       if (countCommentaries) countCommentaries.textContent = "";
       if (countLanguage) countLanguage.textContent = "";
       if (countXrefs) countXrefs.textContent = "";
+      for (const tab of tabButtons) tab.disabled = true;
       try {
         await bm.prepareCard(card);
       } catch {
         if (token !== openRequest || studyCard !== card) return;
+        for (const tab of tabButtons) tab.disabled = false;
+        setActiveTab("commentaries", true);
         const retry = document.createElement("button");
         retry.type = "button";
         retry.className = "verse-act-btn";
@@ -611,6 +630,7 @@
         return;
       }
       if (token !== openRequest || studyCard !== card || !card.isConnected) return;
+      for (const tab of tabButtons) tab.disabled = false;
       if (sdRef) sdRef.textContent = card.dataset.ref || "";
       if (sdSection) sdSection.textContent = card.dataset.section || "";
     }
@@ -621,11 +641,11 @@
     }
 
     const notesEl = card.querySelector(".notes");
-    const commCount = prepareCommentary(notesEl, focusId, author);
+    const commCount = notesEl ? prepareCommentary(notesEl, focusId, author) : 0;
     tabPanels.language.replaceChildren();
     tabPanels.xrefs.replaceChildren();
-    const langCount = notesEl.querySelectorAll(".lex-pill").length;
-    const xrefCount = notesEl.querySelectorAll(".xref-chip").length;
+    const langCount = notesEl ? notesEl.querySelectorAll(".lex-pill").length : 0;
+    const xrefCount = notesEl ? notesEl.querySelectorAll(".xref-chip").length : 0;
 
     if (countCommentaries) countCommentaries.textContent = commCount ? String(commCount) : "";
     if (countLanguage) countLanguage.textContent = langCount ? String(langCount) : "";
@@ -689,6 +709,7 @@
     const actions = document.createElement("div");
     actions.className = "reader-row study-extras";
     const markdown = document.createElement("button");
+    markdown.type = "button";
     markdown.className = "verse-act-btn";
     markdown.textContent = "Copy Markdown";
     markdown.onclick = () => {
@@ -725,7 +746,12 @@
     sdPrev?.addEventListener("click", () => stepStudy(-1));
     sdNext?.addEventListener("click", () => stepStudy(1));
     sdClose?.addEventListener("click", hideStudyPanel);
-    sdTabsRef?.addEventListener("click", () => sdBody?.scrollTo({ top: 0, behavior: "smooth" }));
+    sdTabsRef?.addEventListener("click", () =>
+      sdBody?.scrollTo({
+        top: 0,
+        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      }),
+    );
     const updateScrollCues = () => {
       studyPanel.classList.toggle("is-scrolled", sdBody.scrollTop > 16);
       sdBody.classList.toggle("has-more-below", sdBody.scrollHeight - sdBody.clientHeight - sdBody.scrollTop > 1);
@@ -851,7 +877,19 @@
       }
     }
   }
-  window.addEventListener("scroll", updatePosition, { passive: true });
+  let positionPending = false;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (positionPending) return;
+      positionPending = true;
+      requestAnimationFrame(() => {
+        positionPending = false;
+        updatePosition();
+      });
+    },
+    { passive: true },
+  );
   new ResizeObserver(updatePosition).observe(document.body);
   filterBook();
 

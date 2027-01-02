@@ -27,4 +27,7 @@ const res = json(200, merged);
 assert.equal(res.headers.get("x-content-type-options"), "nosniff");
 assert.equal(res.headers.get("x-frame-options"), "DENY");
 assert.equal(res.headers.get("strict-transport-security"), "max-age=31536000; includeSubDomains");
+const methodNotAllowed = json(405, { error: "Use POST" }, { allow: "POST" });
+assert.equal(methodNotAllowed.status, 405);
+assert.equal(methodNotAllowed.headers.get("allow"), "POST");
 console.log("plan sync merge ok");

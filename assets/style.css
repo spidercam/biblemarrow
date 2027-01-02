@@ -1095,22 +1095,6 @@ a:hover { text-decoration: underline; }
 }
 
 /* Copy/Link action buttons */
-.verse-act-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--border);
-  background: var(--bg);
-  color: var(--text-muted);
-  font-family: var(--font-sans);
-  font-size: 0.68rem;
-  font-weight: 500;
-  padding: 0.16rem 0.42rem;
-  border-radius: 5px;
-  cursor: pointer;
-  text-decoration: none;
-}
-.verse-act-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .verse-act-btn.copied { background: var(--pd-bg); color: var(--pd-fg); border-color: var(--pd-fg); }
 
 /* Word-by-Word Interactive Interlinear Ribbon */
@@ -1442,7 +1426,7 @@ a:hover { text-decoration: underline; }
 .verse-num-btn { height: 34px; font: 500 13px var(--font-sans); }
 .book-header h1 { font-size: clamp(36px, 4.4vw, 54px); font-weight: 500; letter-spacing: -.04em; }
 .book-kicker { line-height: 1.6; font-size: 11px; }
-.verse-act-btn { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; line-height: 1; border: 1px solid var(--border); min-height: 32px; padding: 0 0.6rem; border-radius: 7px; background: var(--bg); color: var(--text-muted); text-decoration: none; }
+.verse-act-btn { font-family: var(--font-sans); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; line-height: 1; border: 1px solid var(--border); min-height: 32px; padding: 0 0.6rem; border-radius: 7px; background: var(--bg); color: var(--text-muted); text-decoration: none; }
 .verse-act-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .notes { display: none; }
 .study-main, .lex-card, .author-card { overflow-wrap: anywhere; min-width: 0; }

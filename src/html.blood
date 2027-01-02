@@ -1771,11 +1771,11 @@ pub fn render_topic(books: Vec<Book>, topic: Topic, assets: AssetManifest = defa
 pub fn render_feed(books: Vec<Book>, topics: Vec<Topic>) -> str {
     let out = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel>\n<title>Bible Marrow</title>\n<link>${SITE_ORIGIN}/</link>\n<description>Book overviews and Scripture topic guides from Bible Marrow.</description>\n"
     for b in books {
-        let url = "${SITE_ORIGIN}/${b.slug}/"
+        let url = "${SITE_ORIGIN}/${escape_html(b.slug)}/"
         out.push("<item><title>${escape_html(b.short_title)} Commentary</title><link>${url}</link><guid>${url}</guid><description>${escape_html(b.theme)}</description></item>\n")
     }
     for topic in topics {
-        let url = "${SITE_ORIGIN}/topics/${topic.slug}/"
+        let url = "${SITE_ORIGIN}/topics/${escape_html(topic.slug)}/"
         out.push("<item><title>Bible verses about ${escape_html(topic.name)}</title><link>${url}</link><guid>${url}</guid><description>${escape_html(topic.summary)}</description></item>\n")
     }
     out.push("</channel></rss>\n")
@@ -1877,7 +1877,17 @@ test "reading estimates round to the nearest minute with a one minute minimum" {
 }
 
 pub fn author_slug(a: Author) -> str {
-    std.text.ascii_lower_str(a.name).replace(".", "").replace(",", "").replace(" & ", " and ").replace(" ", "-")
+    let base = std.text.ascii_lower_str(a.name).replace(" & ", " and ")
+    let bytes: [u8] = base
+    let out = std.bytes.Bytes.with_capacity(bytes.len())
+    for b in bytes {
+        if (b >= 'a' && b <= 'z') || (b >= '0' && b <= '9') || b == '-' {
+            out.push_byte(b)
+        } else if b == ' ' {
+            out.push_byte('-')
+        }
+    }
+    std.bytes.Bytes.into_str_lossy(move out)
 }
 
 priv fn reference_header(books: Vec<Book>, title: str, description: str, path: str, root: str, assets: AssetManifest) -> str {
@@ -1906,14 +1916,14 @@ pub fn render_entry(books: Vec<Book>, local: Vec<LocalBook>, l: LexiconEntry, as
 
 pub fn render_commentator(books: Vec<Book>, a: Author, assets: AssetManifest = default_assets()) -> str {
     let out = reference_header(books, "${a.name} Commentary", a.bio, "/authors/${author_slug(a)}/", "../../", assets)
-    out.push("<p>${escape_html(a.dates)} · ${escape_html(a.tradition)}</p><p><a href=\"${escape_html(a.url)}\">${escape_html(a.work)}</a></p>")
+    out.push("<p>${escape_html(a.dates)} · ${escape_html(a.tradition)}</p><p><a href=\"${escape_html(a.url)}\" target=\"_blank\" rel=\"noopener noreferrer\">${escape_html(a.work)}</a></p>")
     for b in books {
         let found = false
         for v in b.verses {
             for c in v.commentaries {
                 if c.author_id != a.id { continue }
                 let path = book_chapter_href(b.slug, b.chapters, v.chapter, "../../")
-                out.push("<p><a href=\"${path}#${b.slug}-${v.chapter}-${v.verse}-${a.id}\">${escape_html(a.name)} on ${escape_html(b.short_title)} ${v.chapter}:${v.verse}</a></p>")
+                out.push("<p><a href=\"${escape_html(path)}#${escape_html(b.slug)}-${v.chapter}-${v.verse}-${escape_html(a.id)}\">${escape_html(a.name)} on ${escape_html(b.short_title)} ${v.chapter}:${v.verse}</a></p>")
                 found = true
                 break
             }

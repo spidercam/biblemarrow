@@ -11,14 +11,17 @@ async function readBody(request) {
 }
 
 async function sync(request, env) {
-  if (request.method !== "POST") return json(405, { error: "Use POST to sync reading progress." });
+  if (request.method !== "POST") return json(405, { error: "Use POST to sync reading progress." }, { allow: "POST" });
   const code = request.headers.get("authorization")?.replace(/^Bearer\s+/i, "") || "";
   if (!validCode(code)) return json(400, { error: "Enter a valid sync code." });
 
   let incoming;
   try {
     incoming = sanitizeState(await readBody(request));
-  } catch {
+  } catch (error) {
+    if (error instanceof Error && error.message === "too_large") {
+      return json(413, { error: "Sync request is too large." });
+    }
     return json(400, { error: "Could not read that sync request." });
   }
 

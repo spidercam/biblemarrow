@@ -16,10 +16,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   function button(text, action) {
     return Object.assign(node("button", text, "reader-nav-btn"), { type: "button", onclick: action });
   }
-  function choice(name, options, initial) {
+  function choice(name, options, initial, label = name) {
     const select = node("select");
     select.name = name;
-    select.setAttribute("aria-label", name);
+    select.setAttribute("aria-label", label);
     for (const key of options) select.add(new Option(key, key, false, key === initial));
     return select;
   }
@@ -144,7 +144,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     const pairs = ["left", "right"].map((name, i) => {
       const ref = field(name, params.get(name) ?? (i ? "Luke 11:2-4" : "Matthew 6:9-13"));
       ref.setAttribute("aria-label", name + " passage");
-      const v = choice(name + "Version", versions, params.get(name + "Version") || version.value);
+      const v = choice(
+        name + "Version",
+        versions,
+        params.get(name + "Version") || version.value,
+        i ? "Right translation" : "Left translation",
+      );
       const row = node("div", null, "reader-row");
       row.append(ref, v);
       form.append(row);

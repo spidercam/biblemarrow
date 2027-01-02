@@ -10,13 +10,12 @@
     async function getLexMap() {
       if (lexMap) return lexMap;
       try {
-        const res = await fetch(`${ROOT}data/lexicon.json`);
-        const arr = await res.json();
+        const arr = await bm.data("lexicon.json");
         lexMap = new Map(arr.map((entry) => [entry.strongs, entry]));
+        return lexMap;
       } catch {
-        lexMap = new Map();
+        return new Map();
       }
-      return lexMap;
     }
 
     function openDrawer(entry) {
@@ -77,8 +76,8 @@
     }
 
     document.getElementById("ld-close").addEventListener("click", () => drawer.close());
+    bm.bindDialogBackdrop(drawer);
     drawer.addEventListener("click", (e) => {
-      if (e.clientX < drawer.getBoundingClientRect().left && e.target === drawer) drawer.close();
       if (e.target.closest("a")) drawer.close();
     });
 

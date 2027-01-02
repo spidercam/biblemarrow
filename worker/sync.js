@@ -63,7 +63,7 @@ export async function hashCode(code) {
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-export function json(status, body) {
+export function json(status, body, extraHeaders = {}) {
   return new Response(JSON.stringify(body), {
     status,
     headers: {
@@ -72,6 +72,7 @@ export function json(status, body) {
       "x-content-type-options": "nosniff",
       "x-frame-options": "DENY",
       "strict-transport-security": "max-age=31536000; includeSubDomains",
+      ...extraHeaders,
     },
   });
 }

@@ -10,14 +10,18 @@ pub fn build_search_db(
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
 ) -> u64 needs { std.sys.Fs } fails { std.sys.IoError, bsqlite.Error } {
-    // Open fresh SQLite database file (remove stale file if present so rebuilds are clean)
-    if std.sys.Fs.exists(db_path)? {
-        std.sys.Fs.remove(db_path)?
+    // Build into a temporary file and atomically swap it into place so concurrent readers never see a missing/partial DB.
+    let tmp_path = "${db_path}.tmp"
+    if std.sys.Fs.exists(tmp_path)? {
+        std.sys.Fs.remove(tmp_path)?
     }
-    let db = bsqlite.Database.open_rw(db_path)?
-    defer bsqlite.Database.close(move db)
-
-    populate_search_db(mut db, books, authors, lexicon)?
+    let count: u64 = {
+        let db = bsqlite.Database.open_rw(tmp_path)?
+        defer bsqlite.Database.close(move db)
+        populate_search_db(mut db, books, authors, lexicon)?
+    }
+    std.sys.Fs.rename(tmp_path, db_path)?
+    count
 }
 
 priv fn close_stmt(move st: bsqlite.Statement, mut db: bsqlite.Database) needs { std.sys.Fs } fails { bsqlite.Error } {
@@ -112,7 +116,12 @@ CREATE TABLE search_docs (
                     let ch_url = book_chapter_href(book.slug, book.chapters, v.chapter, "")
                     for version in english_versions() {
                         let text = verse_text(v, version)
-                        let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${v.greek}${v.hebrew}"
+                        let orig = if !v.greek.is_empty() && !v.hebrew.is_empty() {
+                            "${v.greek} ${v.hebrew}"
+                        } else {
+                            "${v.greek}${v.hebrew}"
+                        }
+                        let verse_body = "${book.short_title} ${v.chapter}:${v.verse} ${book.short_title} ${v.verse} ${v.section} ${text} ${orig}"
                         insert_doc(mut db, mut stmt, mut fts_stmt, SearchDoc {
                             kind: "verse"
                             id: "${book.slug}-${v.chapter}-${v.verse}-${version}"
@@ -191,9 +200,13 @@ priv fn escape_like(s: str) -> str {
         .replace("_", "\\_")
 }
 
+priv const MAX_QUERY_BYTES: u64 = 128
+priv const MAX_QUERY_TOKENS: u64 = 8
+
 priv fn split_query_tokens(query: str) -> Vec<str> {
     let tokens: Vec<str> = []
     for raw in query.split(" ") {
+        if tokens.len() >= MAX_QUERY_TOKENS { break }
         let t = raw.trim()
         if !t.is_empty() {
             // Normalize "v3" or "v.3" to "3" when preceded by a book token
@@ -212,10 +225,22 @@ priv fn split_query_tokens(query: str) -> Vec<str> {
     tokens
 }
 
+priv fn strip_fts_punct(tok: str) -> str {
+    let bytes: [u8] = tok
+    let out = std.bytes.Bytes.with_capacity(bytes.len())
+    for b in bytes {
+        if b == '"' || b == '*' || b == '^' || b == '(' || b == ')' || b == '.' || b == ',' || b == ';' || b == '!' || b == '?' {
+            continue
+        }
+        out.push_byte(b)
+    }
+    std.bytes.Bytes.into_str_lossy(move out)
+}
+
 priv fn build_fts_query(tokens: Vec<str>) -> str {
     let parts: Vec<str> = []
     for tok in tokens {
-        let clean = tok.replace("\"", "")
+        let clean = strip_fts_punct(tok)
         if !clean.is_empty() {
             parts.push("\"${clean}\"*")
         }
@@ -337,9 +362,14 @@ priv fn fuzzy_fallback_search(
 /// Supports multi-word AND matching, LIKE wildcard escaping, relevance ranking,
 /// cross-translation fallback, and fuzzy typo-tolerant fallback via `pkg/fuzzy`.
 pub fn query_search_db(mut db: bsqlite.Database, query: str, version: str) -> Vec<SearchEntry> needs { std.sys.Fs } fails { bsqlite.Error } {
-    let trimmed = query.trim()
-    if trimmed.is_empty() {
+    let raw_trimmed = query.trim()
+    if raw_trimmed.is_empty() {
         return []
+    }
+    let trimmed = if raw_trimmed.len() > MAX_QUERY_BYTES {
+        raw_trimmed[0..raw_trimmed.floor_char_boundary(MAX_QUERY_BYTES)].trim()
+    } else {
+        raw_trimmed
     }
     let tokens = split_query_tokens(trimmed)
     if tokens.is_empty() {
