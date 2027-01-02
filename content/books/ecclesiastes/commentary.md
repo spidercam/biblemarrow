@@ -10606,6 +10606,59 @@ For thou shalt find it after many days.] Thou shalt "reap in due time, if thou f
 ## 11:1 :: wesley
 The waters - Freely and liberally bestow it upon the waters; upon those poor creatures, on whom it may seem to be as utterly lost, as the seed which a man casts into the sea or river. Find it - It shall certainly be restored to thee, either by God or men. This is added to prevent an objection, and to quicken us to the duty enjoyned. After - The return may be slow, but it is sure, and will be so much the more plentiful.
 
+## 11:1 :: spurgeon
+*Exposition of Ecclesiastes 11-12 (Metropolitan Tabernacle Pulpit, Sermon #2264)*
+
+Cast your bread upon the waters: for you shall find it after many days. Hoard not your bread, for if you do, it will mildew; it will be of no use to you. Cast it on the waters. Scatter it abroad. Give it to unworthy men if necessary. Some here have seen an allusion to the casting of seed into the Nile when it overflowed its banks. When the waters subsided, the corn would grow and be gathered in, "after many days."
+
+Give a portion to seven. And if that is a perfect number, give beyond it.
+
+And also to eight. Give to more than you can afford to give to! Help some who are doubtful, some who are outside of the perfect number; give them a portion, a fair portion. Our Savior went beyond Solomon, for He said, "Give to every man that asks of you."
+
+For you know not what evil shall be upon the earth. You know not what need there may be of your help, nor what need may come to you, and how you, yourself, may be helped by those whom you help now.
+
+If the clouds are full of rain, they empty themselves upon the earth. The tree falls the way it is inclined, but when it has fallen, there it must be. God grant that you and I may fall the right way when the axe of death hews us down! Which way are we inclined?
+
+He that observes the wind shall not sow; and he that regards the clouds shall not reap. As you know not what is the way of the Spirit, nor how the bones grow in the womb of her that is with child; even so you know not the works of God who makes all. There are great mysteries which we can never comprehend. God alone knows how the soul comes into the body, or even how the body is fashioned. This must remain with Him. We do not know how sinners are regenerated. We know not how the Spirit of God works upon the mind of man and transforms the sinner into a saint. We do not know. There are some who know too much, already. I have not half the desire to know what I have to believe and to love. Oh, that we loved God more, and trusted God more! We might then get to Heaven if we knew even less than we do.
+
+In the morning sow your seed, and in the evening withhold not your hand: for you know not whether shall prosper, either this or that, or whether they both shall be alike good. You cannot make the Gospel enter into men's hearts. You cannot tell how it does enter and change them. The Spirit of God does that; your duty is to go on telling it out. Go on spreading abroad the knowledge of Christ! In the morning and in the evening, and all day long, scatter the good Seed of the Kingdom. You have nothing to do with the result of your sowing, that remains with the Lord. That which you sow in the morning may prosper, or the seed that you scatter in the evening. Possibly God will bless both. You are to keep on sowing, whether you reap or not.
+
+Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun: but if a man lives many years and rejoices in them all; yet let him remember the days of darkness; for they shall be many. All that comes is vanity. Take Christ away and this is a truthful estimate of human life. Put Christ into the question and Solomon does not hit the mark at all. If we have Christ with us, whether the days are light or dark, we walk in the Light of God and our soul is happy and glad! But apart from Christ, the estimate of life which is given here is an exactly accurate one; a little brightness and long darkness, a flash and then midnight. God save you from living a merely natural life! May you rise to the supernatural! May you get out of the lower life of the mere animal into the higher life of the regenerated soul! If the life of God is in you, then you shall go from strength to strength like the sun that shines unto the perfect day.
+
+Rejoice, O young man, in your youth; and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes: but know that for all these things God will bring you into judgment. Young man, will you dare, then, to follow your passions and the devices of your own heart, with this at the back: "God will bring you into judgement?" Oh no, the advice of Solomon apparently so evil, is answered by warning at the end, which is also true, Therefore remove sorrow from your heart, and put away evil from your flesh: for childhood and youth are vanity. "Remove sorrow," or rather, anger, ambition, or anything else that would cause sorrow, "from your heart, and put away evil from your flesh." Let not your fleshly nature rule you! You are in the period when flesh is strong towards evil, when "vanity" is the ruin of many.
+
+Remember now your Creator in the days of your youth. Now we get on solid ground. There is an irony in the advice, "Rejoice, O young man, in your youth; and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes." There is no irony here; there is solid, sound advice: "Remember now your Creator in the days of your youth." May every young man take this advice and carry it out!
+
+While the evil days come not, nor the years draw near, when you shall say, I have no pleasure in them; while the sun, or the light, or the moon, or the stars are not darkened, nor the clouds return after the rain: in the day when the keepers of the house shall tremble. These arms and hands of ours shake by reason of weakness.
+
+And the strong men shall bow themselves. These limbs, these legs of ours, begin to bend under the weight they have to support.
+
+And the grinders cease because they are few. The teeth are gone.
+
+And those that look out of the windows are darkened. The eyesight begins to fail.
+
+And the doors shall be shut in the streets, when the sound of the grinding is low, and he shall rise up at the voice of the bird, and all the daughters of music shall be brought low. The old man sleeps very lightly; anything awakens him. He hides away from public business. The doors are shut in the streets.
+
+Also when they shall be afraid of that which is high, and fears shall be in the way. There is none of the courage of youth. Daring is gone; prudence, not to say cowardice; sits on the throne.
+
+And the almond tree shall flourish. The hair is white and gray, like the early peach or almond tree in the beginning of the year.
+
+And the grasshopper shall be a burden. A little trouble weighs the old man down. He has no energy now. The grasshopper is a burden.
+
+And desire shall fail: because men go to his long home, and the mourners go about the streets; or ever the silver cord is loosed, or the golden cord is broken. Before the spinal cord is broken, or the skull becomes emptied of the living inhabitants.
+
+Or the pitcher is broken at the fountain, or the wheel broken at the cistern. The circulation of the blood begins to fail, the heart grows weak, it will soon stop. The man's career is nearly over.
+
+Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it. This will happen to us all, either to return to dust or else return to God. Whether we die and return to dust, or live until the coming of Christ, our spirit shall return to God who gave it. May the return be a joyous one for each of us!
+
+Vanity of vanities, says the preacher; all is vanity. And moreover, because the preacher was wise, he still taught the people knowledge; yes, he gave good heed, and sought out, and set in order many proverbs. The preacher sought to find out acceptable words: and that which was written was upright, even words of truth. The words of the wise are as goads. They prick us onward, as the goad does the bullock, when he is trying to stop instead of plowing in the furrow.
+
+And as nails fastened by the masters of assemblies, which are given from one shepherd. The words of the wise are driven home, like nails, and clinched. There is one Shepherd who, by means of His servants' words, leads His flock where He would have them go.
+
+And further, by these, my son, be admonished: of making many books there is no end; and much of the study is a weariness of the flesh. Let us hear the conclusion of the whole matter: Fear God, and keep His Commandments: for this is the duty of man. Or, "this is the whole of man." It makes a man of him when he fears God and keeps His Commandments; he has that which makes him "the whole man."
+
+For God shall bring every work into judgment, with every secret thing, whether it is good, or whether it is evil. Depend upon it that it will be so! At the Last Great Day, there will be a revealing of everything, whether it is good, or whether it is evil. No need for the righteous to fear that revealing, for they will only magnify in that day the amazing Grace of God which has put all their iniquities away, and then shall all men know how great the Grace of God was in passing by iniquity, transgression and sin!
+
 ## 11:2 :: gill
 Give a portion to seven, and also to eight,.... Or, a "part" (q); not the whole of a man's substance, for he must have to support himself and his family; he that does not take care of that is worse than an infidel; a man may bestow all his goods on the poor, and not have charity; though no doubt there was true charity, or love, in the poor widow that threw in all her substance into the treasury, which was an extraordinary case, 1 Timothy 5:8; but a man is to give of such things that he has, ordinarily, and not all that he has, Luke 11:41; he is to give according to his ability, and what he can spare from the service of himself and family; and this is to be distributed, and given in parts to the poor, according to their necessities; not all to one, but something to everyone, "to seven, and also to eight": if seven persons apply, give them everyone a part; and, if an eighth person comes, send him not away empty; give to every one that asketh, Luke 6:30; compare with this phrase Micah 5:5; Some think this respects time, so Aben Ezra; that a man should give constantly and continually, should be daily giving, all the seven days of the week, and when the eighth day comes, or the week begins again, go on in the same course. The Targum is,
 

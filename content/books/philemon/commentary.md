@@ -160,6 +160,37 @@ And fellow labourer] This shows, say some, that Philemon was a minister of the g
 ## v1 :: robertson
 A prisoner of Christ Jesus (δεσμιος Χριστου Ιησου). As verse 9 and in Eph 3:1; 4:1. Old adjective from δεσμος (bond, δεω, to bind). Apparently used here on purpose rather than αποστολος as more effective with Philemon and a more touching occasion of pride as Paul writes with his manacled right hand. Timothy (Τιμοθεος). With Paul in Ephesus (Ac 19:22) and probably known to Philemon. Associated with Paul also in I and II Thess., II Cor., Philipp., Col. To Philemon (Φιλημον). A resident of Colossae and a convert of Paul's (verse 19), perhaps coming to Ephesus while Paul was there when his ministry had so much influence over the province of Asia (Ac 19:9f., 26; 1Co 16:19). The name Philemon occurs in the legend of Baucis and Philemon (Ovid's Metamorphoses), but with no connection with the brother here. He was active in the church in Colossae ("our co-worker," συνεργω ημων) and was beloved (αγαπητω) by Paul.
 
+## v1 :: spurgeon
+*Exposition of Philemon (Metropolitan Tabernacle Pulpit, Sermon #3103)*
+
+Paul, a prisoner of Jesus Christ. This is one of Paul's private letters, though it has the stamp of Inspiration upon it. It was not written concerning Church business, nor to teach some great doctrinal Truth of God, but there was a runaway slave who had come to Rome and who had been converted under Paul's ministry. Paul was sending him back to his master, and this was the letter which he was to take with him, to make some sort of apology for him and to ask his master to receive him with kindness and to forgive his fault. Every word of this Epistle is very wisely put. Paul begins by calling himself "a prisoner of Jesus Christ." Who would not grant him his desire when he was wearing a chain for Christ's sake? If a letter were to come to you from some beloved minister whom you knew to be lying in a dungeon and likely soon to die, you would be greatly touched if you noticed the traces of the rust of his chains on the letter. "Paul, a prisoner of Jesus Christ."
+
+And Timothy our brother, unto Philemon our dearly beloved, and fellow laborer, and to our beloved Apphia, and Archippus our fellow soldier, and to the Church in your house. He joins Timothy with himself to give double weight to the message. Probably Timothy was well known to Philemon and much respected by him, so he puts Timothy's name that there might be two to plead with him. Then, notice the loving titles with which Paul addresses Philemon, "our dearly beloved, and fellow laborer." Probably the person whom Paul called, "beloved Apphia" was Philemon's wife, so he writes to her, also, for perhaps the wife was the more tender-hearted of the two, so she might put in a good word for Onesimus, and her husband would all the more readily grant Paul's request. He also mentions Archippus, who was either the pastor of the Church at Colosse, or an Evangelist who stayed occasionally at the house of Philemon. So he mentions him with all the rest of the household who met there for worship and so made up the Church in the house.
+
+Grace to you, and peace from God our Father and the Lord Jesus Christ. I thank my God, making mention of you always in my prayers, hearing of your love and faith which you have toward the Lord Jesus, and toward all saints; that the communication of your faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus. For we have great joy and consolation in your love because the hearts of the saints are refreshed by you, Brother. Paul recalls how much Philemon had done in the comforting of persecuted and poor saints. And when you are about to ask a favor of anyone, it is well to show your gratitude for what you or others have already received from him.
+
+Therefore though I might be much bold in Christ to enjoin you that which is convenient, yet for love's sake I rather beseech you, being such an one as Paul the aged, and now, also, a prisoner of Jesus Christ. He says in effect, "I am an Apostle and I am your spiritual father, so I might have spoken with authority to you and have said, 'It is your duty to do this.' But I am not going to do anything of the kind. I am going to plead with you and beseech it of you as a kindness and a favor. Pay a loving tribute to my old age and, besides that, I am a prisoner shut up in the dungeon for Christ's sake, hear the clanking of my chains, and grant my request for love's sake."
+
+I beseech you for my son Onesimus, whom I have begotten in my bonds. "He came to hear me preach in the prison. He has been listening to me while I am still a captive and he has been given to me, as another son in the Gospel, to be a comfort to me in my bonds. I beseech you for him."
+
+Which in time past was to you unprofitable, but now profitable to you and to me: whom I have sent again. "He was your slave, and therefore I have sent him back to you."
+
+You therefore receive him, that is, my own heart. "Look upon him as though he were my very heart and receive him as you would receive me if I could go to you."
+
+Whom I would have retained with me, that in your place he might have ministered unto me in the bonds of the Gospel: but without your permission would I do nothing; that your benefit should not be as it were of necessity, but willingly. "I would have kept him," says Paul, "for I need someone to be my companion, to comfort me in my distress. But I would not do it without asking your permission, lest I should seem to take advantage of you. Though I know that you would willingly consent to it, yet, nevertheless, that it might be perfectly voluntary on your part, I have sent him back to you, that you may do as you will with him."
+
+For perhaps he therefore departed for a season, that you should receive him forever; not now as a servant, but above a servant, a beloved Brother, especially to me, but how much more unto you, both in the flesh, and in the Lord? If you count me therefore a partner. "If you have true fellowship and communion with me." Receive him as myself. How beautifully this is put all through! It very much reminds me of our Lord Jesus Christ, who seems to say to the Divine Father, "This poor child is in fellowship with Me. Receive him, therefore, as Myself." And this is just what God does in the case of repenting and believing sinners. He receives them just as if He could see Christ in them.
+
+If he has wronged you, or owes you anything, put that on my account. How generously this is put by this poor prisoner at Rome and how gloriously, in this, he is like our Master who stands as Surety for us!
+
+I Paul, have written it with my own hand, I will repay it: albeit I do not say to you how you owe unto me even your own self besides. Paul had been the means of Philemon's conversion, so he was immeasurably in debt to the Apostle. But Paul only gently reminds him of the fact as a reason why he should deal kindly with Onesimus for his sake.
+
+Yes, Brother, let me have joy of you in the Lord: refresh my heart in the Lord. "You have refreshed others, then, surely, you will not now let me be without refreshment! You have been very kind to all sorts of saints, then you cannot be unkind to the man who is your own spiritual father."
+
+Having confidence in your obedience I wrote unto you, knowing that you will do more than I say. This is delicately yet forcibly put, and we feel certain that Philemon must have done as Paul wished, even though we have no record of the fact.
+
+But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you. There salute you Epaphras, my fellow prisoner in Christ Jesus; Marcus, Aristarchus, Demas, Lucas, my fellow laborers. The Grace of our Lord Jesus Christ be with your spirit. Amen.
+
 ## v2 :: geneva
 The gospel sanctifies the whole household: Philemon, Apphia, Archippus (Col 4:17), and the congregation gathering under their roof. Addressing the entire house church gently frames Onesimus's return as a matter of shared Christian witness.
 
@@ -513,9 +544,6 @@ Paul the aged] And therefore venerable. Cognata sunt. Old age and honour are in 
 ## v9 :: robertson
 Paul the aged (Παυλος πρεσβυτης). Paul is called νεανιας (a young man) at the stoning of Stephen (Ac 7:58). He was perhaps a bit under sixty now. Hippocrates calls a man πρεσβυτης from 49 to 56 and γερων after that. The papyri use πρεσβυτης for old man as in Lu 1:18 of Zacharias and in Tit 2:2. But in Eph 6:20 Paul says πρεσβευω εν αλυσε (I am an ambassador in a chain). Hence Lightfoot holds that here πρεσβυτης = πρεσβευτης because of common confusion by the scribes between υ and ευ. In the LXX four times the two words are used interchangeably. There is some confusion also in the papyri and the inscriptions. Undoubtedly ambassador (πρεσβευτης) is possible here as in Eph 6:20 (πρεσβευω) though there is no real reason why Paul should not term himself properly "Paul the aged."
 
-## v10 :: spurgeon
-Paul withholds Onesimus's name until the very end of the sentence, first wrapping him in the warmest words imaginable: *my child, whom I fathered in my chains* (1 Cor 4:15). Grace reaches even a runaway hiding in imperial Rome!
-
 ## v10 :: jfb
 I beseech thee--emphatically repeated from Plm 1:9. In the Greek, the name "Onesimus" is skilfully put last, he puts first a favorable description of him before he mentions the name that had fallen into so bad repute with Philemon. "I beseech thee for my son, whom I have begotten in my bonds, Onesimus." Scripture does not sanction slavery, but at the same time does not begin a political crusade against it. It sets forth principles of love to our fellow men which were sure (as they have done) in due time to undermine and overthrow it, without violently convulsing the then existing political fabric, by stirring up slaves against their masters.
 
@@ -765,9 +793,6 @@ Perhaps (ταχα). Old adverb, in N.T. only here and Ro 5:7. That thou shouldst
 ## v16 :: gill
 Under the Mosaic law (Deut 23:15), escaped servants were treated with mercy; under the gospel, Philemon and Onesimus stand together as fellow heirs *both in the flesh and in the Lord*.
 
-## v16 :: spurgeon
-Here is the quiet dynamite of the gospel: **no longer as a slave, but more than a slave, a beloved brother** (Gal 3:28; Col 3:11). Without calling for violent revolt, Christianity plants the principle of brotherhood that dissolves bondage from the inside out.
-
 ## v16 :: jfb
 No longer as a mere servant or slave (though still he is that), but above a servant, so that thou shalt derive from him not merely the services of a slave, but higher benefits: a servant "in the flesh," he is a brother "in the Lord."
 
@@ -911,11 +936,6 @@ Receive him, ] προσλαβου. Take him to thee, put him in thy bosom, make 
 
 ## v17 :: robertson
 If then thou countest me a partner (ε ουν με εχεις κοινωνον). As I assume that you do, condition of the first class. Receive him as myself (προσλαβου αυτον ως εμε). "Take him to thyself (indirect second aorist middle of προσλαμβανω as in Ac 18:26) as myself." Surpassing delicacy and consummate tact. These words sound the death-knell of human slavery wherever the spirit of Christ is allowed to have its way. It has been a long and hard fight to break the shackles of human bondage even in Christian countries and there are still millions of slaves in pagan and Mohammedan lands. Paul wrote these words with wisdom and courage and sincerity.
-
-## v18 :: spurgeon
-> "Put that to my account."
-
-Here is the whole gospel of **imputation** in six words! Just as Paul steps between the offended master and the indebted servant (Rom 5:13; 2 Cor 5:21; Isa 53:6), so Jesus Christ takes our sin onto His ledger and clothes us in His righteousness.
 
 ## v18 :: jfb
 Greek, "But it (thou art not inclined to 'receive him' because) he hath wronged thee"; a milder term than "robbed thee." Onesimus seems to have confessed some such act to Paul.

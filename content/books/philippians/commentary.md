@@ -1967,6 +1967,51 @@ If there be therefore any consolation - In the grace of Christ. If any comfort -
 ## 2:1 :: robertson
 If (ε). Paul uses four conditions in this verse, all of the first class, assuming the condition to be true. Comfort (παρακλησις). Rather, "ground of appeal to you in Christ." See 1Co 1:10; Eph 4:1. Consolation (παραμυθιον). Old word from παραμυθεομα, persuasive address, incentive. Of love (αγαπης). Objective genitive, "in love" (undefined as in 1Co 13). Fellowship (κοινωνια). Partnership in the Holy Spirit "whose first fruit is love" (Ga 5:22). Any tender mercies (τις σπλαγχνα). Common use of this word for the nobler ςισχερα and so for the higher emotions. But τις is masculine singular and σπλαγχνα is neuter plural. Lightfoot suggests an error of an early transcriber or even of the amanuensis in writing ε τις instead of ε τινα.
 
+## 2:1 :: spurgeon
+*Exposition of Philippians 2:1-18 (Metropolitan Tabernacle Pulpit, Sermon #2281)*
+
+If there is, therefore, any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any heart and mercies, fulfill you my joy, that you be like-minded, having the same love, being of one accord, of one mind. Paul did not mean to doubt that there is "any consolation in Christ, any comfort of love, any fellowship of the Spirit, any heart and mercies," for no one knew better than he did how those blessings abound to them that are in Christ Jesus. He put it by way of argument. If there is consolation in Christ, since there is consolation in Christ, since there is comfort of love, since there is fellowship of the Spirit, be one in Christ. Be not divided. Love one another: "be like-minded, having the same love, being of one accord, of one mind."
+
+Let nothing be done through strife or vainglory. "Nothing." Never give to exceed other givers. Never preach that you may be a better preacher than anybody else. Never work in the Sunday school with the idea of being thought a very successful teacher. "Let nothing be done through strife or vainglory."
+
+But in lowliness of mind let each esteem others better than themselves. There is some point in which your friend excels you. Notice that rather than the point in which you excel him! Try to give him the higher seat. Seek for yourself to take the lowest place.
+
+Look not every man on his own things, but every man also on the things of others. Have a large heart, so that, though you care for yourself in spiritual things and desire your own soul's prosperity, you may have the same desire for every other Christian man or woman.
+
+Let this mind be in you, which was also in Christ Jesus. What an example we have set before us in the Lord Jesus Christ! We are to have the mind of Christ and that in the most Christly way, for here we have Christ set out to the life.
+
+Who, being in the form of God, thought it not robbery to be equal with God. For He was equal with God.
+
+But made Himself of no reputation, emptied Himself of all His honor, of all His glory, of all His majesty. And of all the reverence paid to Him by the holy spirits around the Throne of God.
+
+And took upon Him the form of a servant, and was made in the likeness of men: and being found in fashion as a Man, He humbled Himself. He had not descended low enough, yet, though He had come down all the way from the Godhead to our manhood: "He humbled Himself."
+
+And became obedient unto death, even the death of the Cross. Therefore God also has highly exalted Him. He stooped, who can tell how low? He was raised, who shall tell how high? "Therefore God also has highly exalted Him."
+
+And given Him a name which is above every name. He threw away His name. He emptied Himself of His reputation. How high is His reputation now! How glorious is the name that God has given Him as the reward of His redemptive work!
+
+That at the name of Jesus every knee should bow, of things in Heaven, and things in earth, and things under the earth; and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father. Now is He higher than the highest! Now everyone must confess His Divinity! With shame and terror, His adversaries shall bow before Him! With delight and humble adoration, His friends shall acknowledge Him Lord of All: "that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father." See how the greatest Glory of Christ is the Glory of the Father. He never desired any other Glory but that. The highest honor you can ever have, O child of God, is to bring honor to your Father who is in Heaven! Do you not think so? I know you do!
+
+Therefore, my beloved, as you have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling. Get out of self. Work out your salvation from pride, from vainglory, from disputations and strife.
+
+For it is God which works in you both to will and to do of His good pleasure. You may very well work out what God works in. If He does not work it in, you will never work it out, but while He works within your spirit both to will and to do, you may safely go on to will and to do, for your willing and your doing will produce lowliness of spirit and unity of heart with your Brothers and Sisters.
+
+Do all things without murmuring and disputes. Do not say, "You give me too much to do! You always give me the hard work; you put me in the obscure corner." No, no! "Do all things without murmurings." And do not begin fighting over a holy work, for, if you do, you spoil it in the very beginning, and how can you then hope for a blessing upon it? "Do all things without murmurings and disputes."
+
+That you may be blameless and harmless. None finding fault with you and you not finding fault with others; neither harming nor harmed: "blameless and harmless."
+
+The sons of God, without rebuke. So that men cannot rebuke you and will have to invent a lie before they can do it, and even then the falsehood is too palpable to have any force in it: "without rebuke."
+
+In the midst of a crooked and perverse nation, among whom you shine as lights in the world. You cannot straighten them, but you can shine. They would destroy you if they could, but all you have to do is to shine. If Christians would give more attention to their shining, and pay less attention to the crooked and perverse generation, much more would come of it. But now we are advised to "keep abreast of the times" and to, "catch the spirit of the age." If I could ever catch that spirit, I would hurl it into the bottomless abyss, for it is a spirit that is antagonistic to Christ in all respects! We are to stay clear of all that and, "shine as lights in the world."
+
+Holding forth the Word of Life. You are to hold forth the Word of Life as men hold forth a torch. Your shining is largely to consist in holding forth the Word of Life.
+
+That I may rejoice in the day of Christ, that I have not run in vain, neither labored in vain. God's ministers cannot bear the thought of having labored in vain. And yet if some of us were to die, what would remain of all we have done? I charge you, Brothers and Sisters, to think of what your life-work has been. Will it remain? Will it abide? Will it stand the test of your own departure? Ah, if you have any fear about it, you may well go to God in prayer and cry, "Establish You the work of our hands upon us; yes, the work of our hands, establish You it." Paul cared much about God's work, but he did not trouble about himself.
+
+Yes, and if I am offered upon the sacrifice and service of your faith, I joy, and rejoice with you all. If he might be poured forth as a drink-offering on their behalf, or offered up as a whole burnt-offering in the service of the Savior, he would be glad. He could not bear to have lived in vain, but to spend his life for the glory of his Lord would always be a joy to him.
+
+For the same cause also do you joy, and rejoice with me. To live and to die for Jesus Christ with the blessing of the Father resting upon us; this is a matter for us to joy in unitedly and continually. God help us so to do!
+
 ## 2:2 :: calvin
 2 Fulfil ye my joy. Here again we may see how little anxiety he had as to himself, provided only it went well with the Church of Christ. He was kept shut up in prison, and bound with chains; he was reckoned worthy of capital punishment — before his view were tortures — near at hand was the executioner; yet all these things do not prevent his experiencing unmingled joy, provided he sees that the Churches are in a good condition. Now what he reckons the chief indication of a prosperous condition of the Church is — when mutual agreement prevails in it, and brotherly harmony. Thus the 137th Psalm teaches us in like manner, that our crowning joy is the remembrance of Jerusalem. (Psalm 137:6.) But if this were the completion of Paul’s joy, the Philippians would have been worse than cruel if they had tortured the mind of this holy man with a twofold anguish by disagreement among themselves. That ye think the same thing. The sum is this — that they be joined together in views and inclinations. For he makes mention of agreement in doctrine and mutual love; and afterwards, repeating the same thing, (in my opinion,) he exhorts them to be of one mind, and to have the same views. The expression τὸ αὐτὸ, (the same thing,) implies that they must accommodate themselves to each other. Hence the beginning of love is harmony of views, but that is not sufficient, unless men’s hearts are at the same time joined together in mutual affection. At the same time there were no inconsistency in rendering it thus: — “that ye may be of the same mind — so as to have mutual love, to be one in mind and one in views;” for participles are not unfrequently made use of instead of infinitives. I have adopted, however, the view which seemed to me less forced.
 
@@ -3794,6 +3839,65 @@ The same things - Which you have heard before.
 ## 3:1 :: robertson
 Finally (το λοιπον). Accusative of general reference, literally, "as for the rest." So again in 4:8. It (or just λοιπον) is a common phrase towards the close of Paul's Epistles (2Th 3:1; 2Co 13:11). In Eph 6:10 we have του λοιπου (genitive case). But Paul uses the idiom elsewhere also as in 1Co 7:29; 1Th 4:1 before the close of the letter is in sight. It is wholly needless to understand Paul as about to finish and then suddenly changing his mind like some preachers who announce the end a half dozen times. To write the same things (τα αυτα γραφειν). Present active articular infinitive, "the going on writing the same things." What things? He has just used χαιρετε (go on rejoicing) again and he will repeat it in 4:4. But in verse 2 he uses βλεπετε three times. At any rate Paul, as a true teacher, is not afraid of repetition. Irksome (οκνηρον). Old adjective from οκνεω, to delay, to hesitate. It is not tiresome to me to repeat what is "safe" (ασφαλες) for you. Old adjective from α privative and σφαλλω, to totter, to reel. See Ac 21:34.
 
+## 3:1 :: spurgeon
+*Exposition of Philippians 3 (Metropolitan Tabernacle Pulpit, Sermon #2553)*
+
+Finally, my brethren, rejoice in the Lord. As much as to say, "If this were the last sentence that I should write to you, I would say, 'Finally, my brethren, rejoice in the Lord.' It is your privilege, it is your duty to rejoice in God, not in your health, your wealth, your children, your prosperity, but in the Lord." There is the unchanging and unbounded source of joy. It will do you no harm to rejoice in the Lord! The more you rejoice in Him, the more spiritually minded will you become. "Finally, my brethren." That is, even to the end, not with you, the bitter end, but even to the end of life, rejoice in the Lord. Make this the finis of everything, the end of every day, the end of every year, the end of life. "Finally, my brethren, rejoice in the Lord." Blessed is that religion in which it is a duty to be happy!
+
+To write the same things to you, to me, indeed, is not grievous, but for you it is safe. Saying the same thing over and over again is safe, for your minds do not catch the Truth of God at the first hearing, and your memories are slippery.
+
+Beware of dogs. Men of a doggish, captious, selfish spirit. In Paul's day, there were some who were called Cynics, that is to say, dogs. "Beware of dogs."
+
+Beware of evil workers, beware of the concision. By which Paul meant those Jews who made a great point of circumcision. He calls them here "the cutters," for they mangled and cut the Church of God in pieces. "Beware of the concision."
+
+For we are the circumcision, which worship God in the spirit, and rejoice in Christ Jesus, and have no confidence in the flesh. These are three marks of the true Israel of God. Have you all of them, worshipping God in the spirit, rejoicing in Christ Jesus and having no confidence in the flesh?
+
+Though I might also have confidence in the flesh. If anybody might, Paul might. If birth, if education, or if external religiousness could have saved anybody in the world, it would have saved Saul of Tarsus!
+
+If anyone thinks that he may have confidence in the flesh, I more: circumcised the eighth day. The ritual was observed even to the hour in his case.
+
+Of the stock of Israel. Not an Edomite or a Samaritan, but, "of the stock of Israel" and of the very center of that stock.
+
+Of the tribe of Benjamin. Which remained with Judah, faithful, long after the ten tribes had gone aside.
+
+An Hebrew of the Hebrews; as touching the Law, a Pharisee. That is, one who observed all the minutiae and details of the Ceremonial Law and a good deal more, the traditions of the elders which hung like moss about the old stone of Jewish ceremonialism. Paul had observed all that.
+
+Concerning zeal, persecuting the Church! He was most zealous in the cause that he thought right. Bitterly, cruelly, even to the death, did he persecute the believers in Jesus.
+
+Touching the righteousness which is in the Law, blameless. Paul had been kept from the vices into which many fell. In his young days, he had been pure. And all his days, he had been upright and sincere. As far as he knew, to the best of his light, he had observed the Law of God. In another place, he calls himself the chief of sinners. And so he was because he persecuted the Church of God. But, in another sense, I may say of him that there is no man who stood so good a chance of being justified by works as Paul did, if there could have been any justification in that way.
+
+But what things were gain to me, those I counted loss for Christ. His faith in Jesus reversed all his former estimates, so that his gains he counted to be losses. He thought it so much the worse, concerning zeal, to have persecuted the Church, and so much to his injury to have imagined that he was blameless in the Presence of God.
+
+Yes doubtless, and I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord, for whom I have suffered the loss of all things, and do count them but dung. Offal, refuse, garbage.
+
+That I may win Christ. He had every opportunity of advancement. He was a fine scholar and might have reached the highest degree in connection with the Sanhedrim and the synagogue, but he thought nothing of all that, he threw it all away as worthless and declared that this was his ambition: "That I may win Christ."
+
+And be found in Him, not having my own righteousness, which is of the Law, but that which is through the faith of Christ, the righteousness which is of God by faith. It must be more glorious to be justified by God than by ourselves. It must be more safe to wear the righteousness of Christ than to wear our own. Nothing can so dignify our manhood as to have Christ, Himself, to be "the Lord our Righteousness." This Paul chose in preference to everything else.
+
+That I may know Him, and the power of His resurrection, and the fellowship of His sufferings, being made conformable unto His death; if by any means I might attain unto the resurrection of the dead. See to what Paul is looking forward, resurrection, and therefore he lets this life go as of secondary importance. He is willing to suffer as Christ suffered and to die as Christ died. You and I may never be called to make that great sacrifice, but if we are true followers of Christ, we shall be prepared for it. If ever it should happen that Christ and our life shall be put in competition, we must not deliberate for a moment, for Christ is all, and we must be ready to give up all for Christ.
+
+Not as though I had already attained, either were already perfect. He does not say that anybody has been perfect, but he does say that he was not so himself, and I should think that any man who believed himself to be better than Paul would thereby prove at once that he was not perfect, for he must be sadly lacking in humility.
+
+But I follow after, if that I may apprehend that for which also I am apprehended of Christ Jesus. "All that Christ meant me to be, I want to be. All that Christ meant to give me, I want to have. All that He meant me to do, I want to do, to apprehend, to lay hold of that for which I am laid hold of by Christ Jesus."
+
+Brethren, I count not myself to have apprehended. That is Paul's judgment concerning himself, he has not yet attained to the full all that the religion of Christ can give him.
+
+But this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus. Always making progress, throwing himself into it, having the reward before him, the prize of perfection in Christ, and running towards it with all his might.
+
+Let us, therefore, as many as are mature. Or, "would be perfect."
+
+Be thus minded: and if in anything you are otherwise minded, God shall reveal even this unto you. I admire that sentence. If any Brother has not reached a full knowledge of the Truth of God, let us not condemn him, or cast him out of our company, but say to him, "God shall reveal even this unto you."
+
+Nevertheless, whereto we have already attained, let us walk by the same rule, let us mind the same thing. There are some points upon which we are all agreed. There is some standing ground where the babe in Grace may meet with the man in Christ Jesus. Well, as far as we see eye to eye, let us co-operate with one another, let us have our hearts knit together in a holy unanimity. "Let us walk by the same rule, let us mind the same thing." There are some people who are always looking out for points of difference, their motto seems to be, "If we differ in anything, let us split away from one another." Their great idea is that by dividing we shall conquer! The fact is that by separating ourselves from one another, we shall miss all hope of strength and play into the hands of the adversaries.
+
+Brethren, be followers together of me, and mark them which walk so as you have us for an example. For the true servant of Christ teaches by his life as much as by his words.
+
+(For many walk, of whom I have told you often, and now tell you, even weeping, that they are the enemies of the Cross of Christ, whose end is destruction, whose God is their belly, and whose glory is in their shame, who mind earthly things. For our conversation. Or, citizenship.
+
+Is in Heaven; from whence also we look for the Savior, the Lord Jesus Christ: who shall change our vile body. Vile so far that it has been defiled by sin. Vile in comparison with that body which shall be: "Who shall change our vile body," the body of our humiliation.
+
+That it may be fashioned like unto His glorious body, according to the working whereby He is able even to subdue all things unto Himself.
+
 ## 3:2 :: geneva
 (b) He alludes to circumcision; and while they were boasting in it, they broke apart the Church.
 
@@ -5270,6 +5374,58 @@ So stand - As ye have done hitherto.
 
 ## 4:1 :: robertson
 Longed for (επιποθητο). Late and rare verbal adjective (here alone in N.T.) from επιποθεω. So stand fast (ουτο στηκετε). Present active imperative of στηκω (late present from perfect εστηκα from ιστημ). See 1:27. They were tempted to defection. Standing firm is difficult when a panic starts.
+
+## 4:1 :: spurgeon
+*Exposition of Philippians 4 (Metropolitan Tabernacle Pulpit, Sermon #2351)*
+
+Therefore, my brethren, dearly beloved and longed for, my joy and crown, do stand fast in the Lord, my dearly beloved. You know that the Church at Philippi was very dear to the Apostle's heart. He could never forget the time when he and Silas prayed with the women at the riverside and afterwards prayed and sang praises unto God in the prison, when the prisoners heard them. Lydia and her household and the Philippian jailor were among the first fruits of Paul's work at Philippi and there was always a very intimate love between him and the members of the Church in that place. They cared for him and he cared for them. Twice in this one verse he speaks of them as his, "dearly beloved." He says that he "longed for" them, longed to come and see them face to face, longed that they might be happy in the Lord to the very highest degree. So he says, "my brethren, dearly beloved and longed for, my joy." It was such a joy to him, even, to think of them as his spiritual children and especially to see after what a godly and generous fashion they behaved themselves. Yes, and he calls them his, "crown"; a garland which he had won in spiritual wrestling! The Christian's converts are his joy, here, and they will be his crown forever in Heaven. Paul bade these Philippians, "stand fast in the Lord." It looks like a very simple thing to stand fast, but they who try to do it know how difficult a task it is.
+
+I beseech Euodias, and beseech Syntyche, that they be of the same mind in the Lord. Only two women who had fallen out with one another, but the Apostle is so anxious for perfect unity that he puts in a, "beseech," for each of them. He does not say which was right and which was wrong, but he would have them, "of the same mind in the Lord." Little differences, even between obscure members of the Church, may hinder the work of the Spirit of God. The Holy Spirit is like a dove, and doves love quiet places, they do not come where there is noise and strife. Oh, let us cultivate love towards one another! And if in anything we have disagreed at any time, let us think that we hear Paul saying, tonight, "I beseech Euodias, and I beseech Syntyche, that they be of the same mind in the Lord." Make up, my Sisters! Make up, my Brothers! Whatever the quarrel is, end it and, "be of the same mind in the Lord." Bought with the same precious blood, robed in the same perfect righteousness, on the way to the same Heaven, "be of the same mind in the Lord."
+
+And I entreat you also, true yokefellow, help those women which labored with me in the Gospel, with Clement, also, and with other of my fellow laborers, whose names are in the Book of Life. We do not know who this "true yokefellow" was. Very likely it was Epaphroditus who carried this Epistle to Philippi. Whoever it was, it was someone who had worked with Paul shoulder to shoulder. If two bullocks bear the same yoke and yet do not agree, they make it very uncomfortable for one another. If one tries to lie down and the other wants to stand up, or if one goes faster than the other, the yoke becomes doubly galling. Paul speaks of somebody here as having been his "true yokefellow," and he says to him, "Help those women which labored with me in the Gospel."
+
+What an eminent place women have always held in the service of the Lord Jesus Christ and here Paul speaks of them as laboring with him in the Gospel! Surely Lydia must have been one of those. "With Clement, also, and with other of my fellow laborers, whose names are in the Book of Life." According to some learned commentators, a man's name may be in the Book of Life for a time, but it may be removed. If their teaching is true, that book will be very much scratched and blotted. I thank God that I do not believe in any such book as that! If the Lord Jesus Christ has written my name in the Book of Life, in the great family register of the redeemed, I defy all the devils of Hell to ever get it erased!
+
+Rejoice in the Lord always: and again I say, Rejoice. If you ever rejoice in the Lord, you may always rejoice in the Lord, for He is always the same, and always gracious! There is as much reason for rejoicing in God at one time as at another, since He never changes.
+
+Let your moderation be known unto all men. The word, "moderation," in the Greek, is a very difficult word to translate into English. It does not mean moderation in the sense in which some people use the word, for they make it, as I think, almost an accursed one. "Let your moderation," your gentleness, your willingness, your forbearance, "be known unto all men." That is what it means. Do not push your own rights too far; stop short of what you might fairly demand and when you feel, at any time, a little vehement in temper, check yourself; hold yourself in, bear and forbear. Go not as far as you may, nor even as far as some think that you ought, in defending your own rights. Let your gentleness, your yielding-ness, be known unto all men.
+
+The Lord is at hand. Christ is coming; why do you put yourself out? The Lord is near you to help you; why are you so excessively anxious? Why are you so carried away with the present temporary trial? "The Lord is at hand."
+
+Be careful for nothing. Be anxiously careful for nothing! Sing, with Faber:
+
+> I have no cares, O blessed Lord,
+> For all my cares are Yours.
+
+But in everything, by prayer and supplication, with thanksgiving, let your requests be made known unto God. And the peace of God, which passes all understanding, shall keep your hearts and minds through Christ Jesus. Finally, brethren, whatever things are true, whatever things are honest, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report; if there is any virtue, and if there is any praise, think on these things. Everything of this kind concerns you, therefore help it as far as you can. Be on the side of every cause that may be thus described. If it vindicates truth, uprightness, reverence, religion, chastity, holiness; be on that side. If there is anything the reverse of this, do not have anything to do with it, but if there is any movement in the world that will help forward things that are true, honest, just, pure, lovely and of good report, "think on these things," and so think upon them as to increase their influence among the sons and daughters of men!
+
+Those things, which you have both learned, and received, and heard, and seen in me, do. It is well when a preacher can speak like that, when he has not to say, "Do as I say and not as I do," but when, like the Apostle, he can say: "those things, which you have both learned, received, heard and seen in me, do."
+
+And the God of Peace shall be with you. The God of Peace is always with those who receive His dear Son and who help His Gospel. It is one of the privileges of true Believers that the God of Peace shall be constantly with them.
+
+But I rejoiced in the Lord greatly, that now, at the last, your care of me has flourished again; wherein you were also careful, but you lacked opportunity. Paul was in prison at Rome and these Philippians had made a contribution. And they had sent Epaphroditus with it to relieve the Apostle in his poverty, so he said to them, "You cared for me before; but for a time you had not the opportunity of helping me, and now you have thought of me, again, therefore I rejoice in the Lord greatly."
+
+Not that I speak in respect of want: for I have learned, in whatever state I am, therewith to be content. Is not that a splendid piece of learning? Paul was a learned man and so are you, if you have learned this lesson! You may not be able to put D.D., or ll.D., after your name, but you are a learned man if you can say, "I have learned, in whatever state I am, therewith to be content."
+
+I know both how to be abased and I know how to abound. These are two grand things to learn. There are some who know the first, but who do not know the second. I have known several of God's children who seemed quite eminent for piety when they were abased, but they were never worth anything after they grew rich. They did not know how to abound; they became top-heavy and far too great for their britches! It was not so with the Apostle, for he could truthfully say, "I know both how to be abased and I know how to abound."
+
+Everywhere and in all things I am instructed both to be full and to be hungry, both to abound and to suffer need. Was he not a true Master of Arts? He had mastered the art of being hungry without murmuring, the art of being full without boasting, the art of suffering need without impatience, the art of abounding without setting his affection on worldly things. He was, indeed, a Master of Arts of the very highest order!
+
+I can do all things. That looks like bragging, does it not? Finish the sentence.
+
+Through Christ which strengthens me. There is no improper boasting, here, for Paul could do all things through Christ's mighty power! It has been well said that the angels excel in strength, but the saints excel in their weakness. When we are most weak, and Christ strengthens us, then are the most excellent virtues produced.
+
+Notwithstanding, you have done well, that you did communicate with my affliction. Now you Philippians know, also, that in the beginning of the Gospel, when I departed from Macedonia, no Church communicated with me as concerning giving and receiving, but you, only. For even in Thessalonica you sent once and again unto my necessity. Not because I desired a gift: but I desire fruit that may abound to your account. Their liberality was set down to their account in God's book.
+
+But I have all, and abound: I am full, having received of Epaphroditus the things which were sent from you, an odor of a sweet smell, a sacrifice acceptable, well-pleasing to God. But my God shall supply all your needs according to His riches in Glory by Christ Jesus. It is Paul's God who took care of the Philippians and it is Paul's God who will take care of you and me! "My God," says Paul, "shall supply all your needs; not as you have supplied mine, out of your poverty, but according to His riches in Glory by Christ Jesus"! Do not imagine that you will ever exhaust God's riches in Glory, or drain the national treasury of all-sufficiency, that cannot be.
+
+Now unto God and our Father be Glory forever and ever. Amen. He blesses us, let us bless Him! He supplies all our needs according to His riches in Glory; let us extol his Glory forever and ever.
+
+Salute every saint in Christ Jesus. Give him a shake of the hand. Say, "How are you, my Brother? I wish you well." These hearty salutations ought to be common in every Christian assembly. I always deprecate that wonderful respectability that exists in some places of worship where nobody knows anybody else. They are too respectable to become acquainted with their brethren. If you are in Christ Jesus, get to know one another! "Salute every saint in Christ Jesus."
+
+The brethren which are with me greet you. All the saints salute you, chiefly they that are of Caesar's household. I suppose most of these were only slaves in the imperial household. There may have been one or two, perhaps, of a higher class, but, in all probability, the Gospel first reached the slaves in the Roman palace, that pandemonium of vice, where lust and cruelty abounded. There were saints even there, and God still has some of His jewels lying on dunghills!
+
+The Grace of our Lord Jesus Christ be with you all. Amen.
 
 ## 4:2 :: calvin
 2. I exhort Euodias and Syntyche It is an almost universally received opinion that Paul was desirous to settle a quarrel, I know not of what sort, between those two women. While I am not inclined to contend as to this, the words of Paul do not afford ground enough for such a conjecture to satisfy us that it really was so. It appears, from the testimony which he gives in their favor, that they were very excellent women; for he assigns to them so much honor as to call them fellow-soldiers in the gospel . Hence, as their agreement was a matter of great moment , and, on the other hand, there would be great danger attendant on their disagreement, he stirs them up particularly to concord. We must take notice, however, that, whenever he speaks of agreement, he adds also the bond of it—in the Lord. For every combination will inevitably be accursed, if apart from the Lord, and, on the other hand, nothing is so disjoined, but that it ought to be reunited in Christ.

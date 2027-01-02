@@ -10160,6 +10160,36 @@ For sin and for uncleanness] i.e. For all sorts of sins, though they be such as 
 ## 13:1 :: wesley
 A fountain - The blood of Christ. Opened - The spouse is to Christ a fountain sealed, but Christ is to sinners a fountain opened. Inhabitants of Jerusalem - The inhabitants of Jerusalem are all to whom the gospel is preached. For uncleanness - For purging away all manner of sins and uncleannesses.
 
+## 13:1 :: spurgeon
+*Exposition of Zechariah 13 (Metropolitan Tabernacle Pulpit, Sermon #2719)*
+
+In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and uncleanness. They shall see their pardon when they have truly seen their sin. When once the foulness of their transgression is perceived, then the fountain of cleansing shall be perceived, too. No man ever knows the preciousness of the God-given remedy till he has felt the force of the terrible disease. No one by faith plunges into the crystal fount of perfect cleansing without first lamenting the filthiness which needs to be removed!
+
+And it shall come to pass in that day, says the Lord of Hosts, that I will cut off the names of the idols out of the land and they shall no more be remembered: and also I will cause the false prophets and the unclean spirit to pass out of the land. Where there is pardon, there is sure to be sanctification. The idols must fall and the false prophets must go. We cannot have our sins and have a Savior, too. If we have Christ to blot out our sin, we must have the same Christ to remove sin as to its authority, power and dominion over us.
+
+And it shall come to pass, that when any shall yet prophesy. When any false prophet shall still pretend to prophesy, then his father and his mother that begat him shall say unto him, You shall not live, for you speak lies in the name of the Lord: and his father and his mother that begat him shall thrust him through when he prophesies. So intense shall be the hatred of false prophets, that men shall not spare even their own children! They shall abhor them when they stand up against the Lord of Hosts and against His truth.
+
+And it shall come to pass in that day that the prophets shall be ashamed, every one, of his vision, when he has prophesied; neither shall they wear a rough garment to deceive. They shall give up this wicked employment at once and forever. Just as when one who has pretended to tell fortunes, is converted, and he forsakes that evil occupation, so converted men must never be in association with those who are familiar with the spirits of the dead and who practice sorcery and the like abominations! Everything of the kind is to be abhorred by godly men and they must turn away from it with holy horror and disgust.
+
+But he shall say, I am no prophet, I am an husbandman; for a man taught me to keep cattle from my youth. And one shall say unto him, What are these wounds in your hands? What are these marks of the idol gods and goddesses? Have you not been branded with them? Did you not belong to the accursed fraternity that worship idols and receive the stigmata in their hands?
+
+Then he shall answer, Those with which I was wounded in the house of my friends. Idolatry shall become so detestable a thing that he will say anything rather than acknowledge that he has had anything to do with idols. Those very marks in which the false prophets once gloried, they shall loathe. The Brahmin shall throw away his sacred thread and those who have been tattooed in honor of other false gods shall hate the marks of shame that are upon their persons. Now, Brothers and Sisters, inasmuch as the heathen prophets received in their bodies the marks of their gods, we understand something of what Paul meant when he wrote to the Galatians, "From henceforth let no man trouble me: for I bear in my body the marks of the Lord Jesus." He regarded his Baptism as a kind of watermark that could not be removed. He looked upon the marks of the scourge, with which he had been beaten again and again for Christ's sake, as being proofs that he belonged to Jesus. They stamped him with the broad arrow of the great King, so that all men might know that he was dedicated to Him and to His service, tattooed with marks in his flesh that were indelible and never to be removed!
+
+Awake, O sword, against My Shepherd, and against the Man that is My Fellow, says the Lord of Hosts: smite the Shepherd, and the sheep shall be scattered: and I will turn My hand upon the little ones. And it shall come to pass, that in all the land, says the Lord, two parts therein shall be cut off and die; but the third shall be left therein. So, in the times of God's fiercest judgments, He has a remnant according to the election of Grace who shall escape the sword because that sword has been awakened against Him who was their Representative, their Surety, and who stood as Substitute in their place.
+
+And I will bring the third part through the fire. "Saved, yet so as by fire." This is true in a certain sense of all the righteous. They shall certainly be saved and though the fires of persecution should rage around, the Lord will bring them through the fire. They shall not perish in it, but they shall even derive good from it, "I will bring the third part through the fire."
+
+And will refine them as silver is refined, and will try them as gold is tried. If you are God's people, you will certainly be tried and tested. As surely as ever God has put you in the third part that He will save, He has also ordained that you should pass through the fire. You shall have both within and without, that which shall test your sincerity, and prove whether your faith is of Divine origin or not. There is no easy road to Heaven:
+
+> The path of sorrow, and that path alone,
+> Leads to the land where sorrow is unknown.
+
+Yet we who believe in Jesus are not an unhappy people, the character of God's saints is still according to Paul's paradoxes, "As sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing all things."
+
+They shall call on My name, and I will hear them. What a precious little sentence, "they shall call on My name"! And God will give ear to their prayer, "and I will hear them." The "shall" and the "will" are put close together, and the one is as much the work of God's Grace as the other is! "They shall call on my name, and I will hear them."
+
+I will say: This is My people: and they shall say, The Lord is my God. Note these quick responses, echoes, as it were. They call and God hears! God speaks and they reply. God says, "This is My people." They answer, "The Lord is my God." Blessed are you if you can join in these heart echoes, or can say, with the spouse, "My Beloved is mine, and I am His." Is there this mutual interchange of love between you and the all-glorious Lord? If so, thrice happy are you! But if not, God grant that you may speedily enter into this secret of the Lord! May He bless to every one of us the reading of His Word, for His dear Son's sake! Amen.
+
 ## 13:2 :: geneva
 (b) He promises that God will also purge them from all superstition, and that their religion will be pure. (c) Meaning, the false prophets and teachers, who are the corrupters of all religion, whom the Prophet here calls unclean spirits.
 

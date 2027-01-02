@@ -20,12 +20,18 @@ The source directory must contain:
 
 The importer writes `content/books/<slug>/headings.json` for multi-chapter books and gzip JSON under `assets/study/`: per-book interlinears, `lxx-<slug>.gz` where present, `dictionary.gz`, and `refs-*.gz` concordance buckets.
 
-## Commentary (`scripts/import-commentaries.py`)
+## Commentary (`scripts/import-commentaries.py`, `scripts/import-spurgeon.py`)
 
-See the README section **Historic commentary sources** for the eight imported collections and expected local filenames. Run:
+See the README section **Historic commentary sources** for the expected local filenames. To refresh the eight collections handled by `scripts/import-commentaries.py`, run:
 
 ```sh
 python3 scripts/import-commentaries.py /path/to/sources
+```
+
+To rebuild Charles H. Spurgeon’s commentary (*The Treasury of David* Exposition on Psalms 1–150, *The Gospel of the Kingdom* on Matthew, and single-passage expositions from *The Metropolitan Tabernacle Pulpit*), place `TDavid.zip` (CrossWire SWORD v2.1), `tod_biblehub_raw.json`, `spurgeon_matthew.db` (theWord download 7315), and a checkout of `lyteword/chspurgeon-sermons` (CC0-1.0) in a local directory and run:
+
+```sh
+python3 scripts/import-spurgeon.py /path/to/spurgeon-sources
 ```
 
 ## Fonts
