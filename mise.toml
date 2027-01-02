@@ -39,7 +39,7 @@ raw = true
 
 [tasks.server]
 description = "Run native Blood HTTP + bsqlite search server on http://127.0.0.1:${PORT:-4301}"
-run = 'PORT="${PORT:-4301}" blood run biblemarrow.server.main'
+run = 'PORT="${PORT:-4301}" blood run --release biblemarrow.server.main'
 raw = true
 
 [tasks.install-blood]

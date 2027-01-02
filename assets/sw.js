@@ -52,6 +52,35 @@ self.addEventListener("activate", (event) =>
   ),
 );
 
+const IMMUTABLE_ASSET_RE = /\/assets\/(?:fonts\/[^/]+\.woff2|[^/]+\.[0-9a-f]{8,}\.(?:css|js))$/;
+
+function offlinePage(scope) {
+  return (
+    '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1">' +
+    "<title>Offline · Bible Marrow</title>" +
+    "<style>" +
+    ":root{color-scheme:light dark;--bg:#fbf9f4;--card:#fff;--bd:#ded8cb;--fg:#272822;--muted:#69665e;--accent:#9e1e2f}" +
+    "@media(prefers-color-scheme:dark){:root{--bg:#191815;--card:#23211d;--bd:#38342d;--fg:#efece4;--muted:#aba496;--accent:#e07a85}}" +
+    "*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,sans-serif}" +
+    "main{max-width:440px;width:100%;padding:28px;border:1px solid var(--bd);border-radius:12px;background:var(--card)}" +
+    "h1{margin:0 0 10px;font:600 1.45rem/1.25 Georgia,serif}p{margin:0 0 18px;color:var(--muted)}" +
+    ".actions{display:flex;flex-wrap:wrap;gap:10px}a{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.92rem}" +
+    ".primary{background:var(--accent);color:#fff}.secondary{border:1px solid var(--bd);color:var(--fg)}" +
+    "</style></head><body><main>" +
+    "<h1>You’re offline</h1>" +
+    "<p>This chapter hasn’t been saved offline yet. Return to the library or open books you’ve already downloaded.</p>" +
+    '<div class="actions">' +
+    '<a class="primary" href="' +
+    scope +
+    '">Return to library</a>' +
+    '<a class="secondary" href="' +
+    scope +
+    'offline/">Downloaded books</a>' +
+    "</div></main></body></html>"
+  );
+}
+
 self.addEventListener("fetch", (event) => {
   const req = event.request,
     url = new URL(req.url);
@@ -67,6 +96,24 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     (async () => {
       const cacheKey = url.origin + url.pathname + url.search;
+      if (IMMUTABLE_ASSET_RE.test(url.pathname)) {
+        const cache = await caches.open(CACHE_NAME);
+        const cached = await cache.match(cacheKey);
+        if (cached) return cached;
+        const response = await fetch(req);
+        if (response.ok && response.status === 200) {
+          const copy = response.clone();
+          event.waitUntil(
+            (async () => {
+              try {
+                await cache.put(cacheKey, copy);
+                await trimCache(cache);
+              } catch {}
+            })(),
+          );
+        }
+        return response;
+      }
       try {
         const response = await fetch(req);
         if (
@@ -93,14 +140,10 @@ self.addEventListener("fetch", (event) => {
           (await cache.match(cacheKey)) ||
           (url.search ? await cache.match(url.origin + url.pathname) : undefined) ||
           (req.mode === "navigate"
-            ? new Response(
-                '<title>Offline</title><p>This chapter has not been saved offline. <a href="' +
-                  self.registration.scope +
-                  '">Return to the library</a> or <a href="' +
-                  self.registration.scope +
-                  'offline/">read downloaded books</a></p>',
-                { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } },
-              )
+            ? new Response(offlinePage(self.registration.scope), {
+                status: 503,
+                headers: { "Content-Type": "text/html; charset=utf-8" },
+              })
             : Response.error())
         );
       }

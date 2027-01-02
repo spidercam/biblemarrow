@@ -181,11 +181,24 @@
         return;
       }
       const request = ++generation;
-      resultsEl.innerHTML = '<div class="finder-item" role="status">Searching…</div>';
+      resultsEl.innerHTML =
+        '<div class="finder-item finder-status" role="status"><span>Searching…</span><button type="button" class="finder-cancel">Cancel</button></div>';
+      const statusText = resultsEl.querySelector(".finder-status span");
+      resultsEl.querySelector(".finder-cancel")?.addEventListener("click", () => {
+        if (request !== generation) return;
+        generation++;
+        resultsEl.innerHTML = '<div class="finder-item" role="status">Search cancelled.</div>';
+      });
       setExpanded(true);
       let matches;
       try {
-        matches = await bm.search(q, version, controls, () => request === generation);
+        matches = await bm.search(q, version, controls, () => request === generation, {
+          progress: (n, total, unit = "books") => {
+            if (request === generation && statusText) {
+              statusText.textContent = `Searching ${unit} (${n} of ${total})…`;
+            }
+          },
+        });
       } catch {
         if (request === generation)
           resultsEl.innerHTML =

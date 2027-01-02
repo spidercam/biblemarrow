@@ -137,6 +137,19 @@ window.Marrow = (() => {
     (box || input.closest(".search-modal-bar")).after(bar);
     if (box && results.parentElement !== box.parentElement) box.parentElement.append(results);
     const [scope, book, author] = bar.children;
+    const note = document.createElement("p");
+    note.className = "search-scope-note";
+    note.setAttribute("role", "status");
+    note.setAttribute("aria-live", "polite");
+    note.hidden = true;
+    bar.append(note);
+    const updateNotice = () => {
+      const allCommentary = scope.value === "notes" && !book.value;
+      note.hidden = !allCommentary;
+      note.textContent = allCommentary
+        ? "All-books commentary search downloads chapter notes on demand — pick a book for faster results."
+        : "";
+    };
     bar.onchange = () => {
       book.hidden = scope.value === "lexicon";
       author.hidden = scope.value !== "notes";
@@ -148,6 +161,7 @@ window.Marrow = (() => {
             : scope.value === "original"
               ? "Greek, Hebrew or Aramaic"
               : "Search a passage or keyword";
+      updateNotice();
       refresh();
     };
     const ready = Promise.all([books(), data("authors.json")])

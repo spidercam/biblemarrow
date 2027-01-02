@@ -5,7 +5,7 @@ set -euo pipefail
 site="${RUNNER_TEMP:?}/bin/site"
 if [[ "${GENERATOR_CACHE_HIT:-}" != "true" ]]; then
   mkdir -p "$RUNNER_TEMP/bin"
-  blood build --release --opt 3 biblemarrow.ci.main -o "$site"
+  blood build --release --opt 3 --lto thin biblemarrow.ci.main -o "$site"
 fi
 
 "$site" --check-content
