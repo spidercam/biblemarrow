@@ -31,6 +31,59 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 1
+          # Fetch the large, rarely changed data trees only on cache misses.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/content/books/
+            !/assets/study/
+
+      - name: Identify data trees and preinstalled Node.js
+        id: inputs
+        run: |
+          echo "books=$(git rev-parse HEAD:content/books)" >> "$GITHUB_OUTPUT"
+          echo "study=$(git rev-parse HEAD:assets/study)" >> "$GITHUB_OUTPUT"
+          for bin in "$RUNNER_TOOL_CACHE"/node/24.*/x64/bin; do
+            if [[ -x "$bin/node" ]]; then
+              echo "$bin" >> "$GITHUB_PATH"
+              echo "node=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+
+      - name: Install Node.js if missing from the runner
+        if: steps.inputs.outputs.node != 'true'
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Cache installed frontend dependencies and Chromium
+        id: frontend
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            node_modules
+            ~/.cache/ms-playwright
+          key: frontend-v1-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('package.json', 'package-lock.json') }}
+
+      - name: Start frontend setup and lint
+        env:
+          FRONTEND_CACHE_HIT: ${{ steps.frontend.outputs.cache-hit }}
+        run: bash scripts/ci-frontend.sh start
+
+      - name: Cache book and study data
+        id: data
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            content/books
+            assets/study
+          key: data-v1-${{ steps.inputs.outputs.books }}-${{ steps.inputs.outputs.study }}
+
+      - name: Fetch uncached data from the checked-out commit
+        if: steps.data.outputs.cache-hit != 'true'
+        run: git sparse-checkout disable
 
       - name: Cache static site CLI
         id: generator
@@ -45,24 +98,6 @@ jobs:
         with:
           path: ${{ runner.temp }}/blood-verified.ok
           key: blood-verified-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
-
-      - name: Setup Node.js for Cloudflare CLI
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: 24
-          cache: npm
-
-      - name: Cache Playwright browsers
-        id: playwright-cache
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Start frontend install, lint and Playwright setup
-        env:
-          PLAYWRIGHT_CACHE_HIT: ${{ steps.playwright-cache.outputs.cache-hit }}
-        run: bash scripts/ci-frontend.sh start
 
       - name: Use installed Clang or install it if missing
         if: steps.generator.outputs.cache-hit != 'true' || steps.blood-verified.outputs.cache-hit != 'true'
@@ -150,17 +185,13 @@ jobs:
       - name: Check source content
         run: '"$RUNNER_TEMP/bin/site" --check-content'
 
-      - name: Cache pip packages
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/.cache/pip
-          key: pip-pillow-${{ runner.os }}-${{ hashFiles('scripts/og-images.py') }}
-
       - name: Generate static site
         run: |
           SECONDS=0
+          python3 -m pip install --quiet --disable-pip-version-check pillow &
+          pid_pillow=$!
           "$RUNNER_TEMP/bin/site" --build
-          python3 -m pip install --quiet pillow
+          wait "$pid_pillow"
           node scripts/build-daily.mjs &
           pid_daily=$!
           python3 scripts/og-images.py &
@@ -187,7 +218,7 @@ jobs:
           study=$!
           status=0
           if [[ "$BUILD_WORKER" == "true" ]]; then
-            npx cf build || status=1
+            node_modules/.bin/cf build || status=1
           fi
           wait "$budgets" || status=1
           wait "$study" || status=1
@@ -204,7 +235,7 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
-        run: npx cf deploy --prebuilt
+        run: node_modules/.bin/cf deploy --prebuilt
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

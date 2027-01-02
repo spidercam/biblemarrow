@@ -32,9 +32,8 @@ const server = createServer(async (req, res) => {
   }
 });
 const browser = await chromium.launch();
-try {
-  await new Promise((done) => server.listen(0, "127.0.0.1", done));
-  const origin = `http://127.0.0.1:${server.address().port}`;
+// Keep storage, offline mode and the simulated clock isolated between journeys.
+async function session(origin) {
   const context = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     permissions: ["clipboard-read", "clipboard-write"],
@@ -55,6 +54,11 @@ try {
   }
   const click = (text) => page.getByText(text, { exact: true }).first().click();
   const visible = (selector) => page.locator(selector).first().waitFor();
+  return { context, page, errors, go, click, visible, checkAccessibility };
+}
+
+async function checkReader(origin) {
+  const { context, page, errors, go, click, visible, checkAccessibility } = await session(origin);
   await go("/");
   const compact = page.getByRole("checkbox", { name: "Compact view" });
   const summaries = page.locator(".nt-book-theme:visible");
@@ -236,6 +240,11 @@ try {
   await page.locator(".resume").click();
   await visible("#lex-drawer[open]");
   await page.keyboard.press("Escape");
+  assert.deepEqual(errors, []);
+}
+
+async function checkResources(origin) {
+  const { context, page, errors, go, click, visible, checkAccessibility } = await session(origin);
   await go("/plan/?date=2027-01-01&version=BSB");
   await visible("#ot .plan-chapter");
   await visible("#nt .plan-chapter");
@@ -309,6 +318,12 @@ try {
   assert.equal(await page.locator(".daily-week b").nth(5).textContent(), "9");
   await visible("text=Verse 1 of 5");
   assert.deepEqual(errors, []);
+}
+
+try {
+  await new Promise((done) => server.listen(0, "127.0.0.1", done));
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  await Promise.all([checkReader(origin), checkResources(origin)]);
   console.log("Study tools, session restoration and offline reading passed");
 } finally {
   await browser.close();

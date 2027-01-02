@@ -8,11 +8,15 @@ case "${1:?}" in
     mkdir -p "$stamp"
     (
       status=0
-      npm ci --no-audit --no-fund || status=$?
+      if [[ "${FRONTEND_CACHE_HIT:-}" != "true" ]]; then
+        npm ci --no-audit --no-fund || status=$?
+        if [[ $status -eq 0 ]]; then node_modules/.bin/playwright install --only-shell chromium || status=$?; fi
+      fi
       if [[ $status -eq 0 ]]; then npm run lint || status=$?; fi
-      if [[ $status -eq 0 ]]; then npx playwright install-deps chromium || status=$?; fi
-      if [[ $status -eq 0 && "${PLAYWRIGHT_CACHE_HIT:-}" != "true" ]]; then
-        npx playwright install --only-shell chromium || status=$?
+      # Hosted runners usually have the shared libraries already. Only use apt
+      # when Chromium cannot launch. The browser suites still run on every push.
+      if [[ $status -eq 0 ]] && ! node --input-type=module -e 'import { chromium } from "playwright"; await (await chromium.launch()).close()'; then
+        node_modules/.bin/playwright install-deps chromium || status=$?
       fi
       echo "$status" > "$stamp/status.tmp"
       mv "$stamp/status.tmp" "$stamp/status"
