@@ -1,11 +1,36 @@
 namespace biblemarrow
 
-/// Append HTML-escaped text directly into a `Bytes` buffer in a single pass.
+/// Append HTML-escaped text directly into a `Bytes` buffer in a single SIMD-accelerated pass.
 pub fn push_escaped(mut out: std.bytes.Bytes, s: str) {
     let bytes: [u8] = s
     let n = bytes.len()
     let start: u64 = 0
     let i: u64 = 0
+    let v_amp = std.simd.u8x16.splat('&')
+    let v_lt = std.simd.u8x16.splat('<')
+    let v_gt = std.simd.u8x16.splat('>')
+    let v_qt = std.simd.u8x16.splat('"')
+    while i + 16 <= n {
+        let v = std.simd.u8x16.load_slice(bytes, i)
+        let m = (v == v_amp) | (v == v_lt) | (v == v_gt) | (v == v_qt)
+        if !std.simd.boolx16.any(m) {
+            i += 16
+            continue
+        }
+        let end = i + 16
+        while i < end {
+            let b = bytes[i]
+            if b == '&' || b == '<' || b == '>' || b == '"' {
+                if i > start { out.push_bytes(bytes[start..i]) }
+                if b == '&' { out.push_str("&amp;") }
+                else if b == '<' { out.push_str("&lt;") }
+                else if b == '>' { out.push_str("&gt;") }
+                else { out.push_str("&quot;") }
+                start = i + 1
+            }
+            i += 1
+        }
+    }
     while i < n {
         let b = bytes[i]
         if b == '&' || b == '<' || b == '>' || b == '"' {
@@ -94,8 +119,7 @@ priv fn is_combining_at_bytes(bytes: [u8], i: u64, n: u64) -> bool {
 }
 
 /// Append HTML with inline Hebrew/Aramaic and Greek runs wrapped in semantic serif spans.
-pub fn push_wrapped_script_spans(mut out: std.bytes.Bytes, html: str) {
-    let bytes: [u8] = html
+pub fn push_wrapped_script_spans_bytes(mut out: std.bytes.Bytes, bytes: [u8]) {
     let n = bytes.len()
     let has_script = false
     let scan: u64 = 0
@@ -189,6 +213,12 @@ pub fn push_wrapped_script_spans(mut out: std.bytes.Bytes, html: str) {
     }
 }
 
+/// Append HTML with inline Hebrew/Aramaic and Greek runs wrapped in semantic serif spans.
+pub fn push_wrapped_script_spans(mut out: std.bytes.Bytes, html: str) {
+    let bytes: [u8] = html
+    push_wrapped_script_spans_bytes(mut out, bytes)
+}
+
 /// Wrap inline Hebrew/Aramaic and Greek runs in semantic serif spans while preserving HTML tags.
 pub fn wrap_script_spans(html: str) -> str {
     let bytes: [u8] = html
@@ -231,6 +261,7 @@ pub struct RenderCtx {
     pub introductions: Map<str, std.json.Value>
     pub slug_to_local: Map<str, u64>
     pub author_idx: Map<str, u64>
+    pub author_dates: Vec<str>
     pub lexicon_idx: Map<str, u64>
     pub assets: AssetManifest
     pub footer_d1: str
@@ -249,8 +280,10 @@ pub fn make_render_ctx(
         slug_to_local.insert(local_books[i].slug.clone(), i)
     }
     let author_idx: Map<str, u64> = Map.new<str, u64>()
+    let author_dates: Vec<str> = Vec.with_capacity<str>(authors.len())
     for i in 0..authors.len() {
         author_idx.insert(authors[i].id.clone(), i)
+        author_dates.push("${authors[i].dates} · ${authors[i].tradition}")
     }
     let lexicon_idx: Map<str, u64> = Map.new<str, u64>()
     for i in 0..lexicon.len() {
@@ -262,6 +295,7 @@ pub fn make_render_ctx(
         introductions: Map.new<str, std.json.Value>()
         slug_to_local: slug_to_local
         author_idx: author_idx
+        author_dates: author_dates
         lexicon_idx: lexicon_idx
         assets: assets.clone()
         footer_d1: footer_d1
@@ -679,7 +713,7 @@ priv struct PassageNote {
 
 // Henry's expositions run up to the next entry. In Luke 3 his last entry
 // covers the baptism, so use only explicit genealogy ranges there.
-priv fn passage_notes(book: Book, chapter: u64, indices: Vec<u64>) -> Vec<PassageNote> {
+priv fn passage_notes(book: Book, chapter: u64, indices: [u64]) -> Vec<PassageNote> {
     let notes: Vec<PassageNote> = []
     if book.slug == "luke" && chapter == 3 {
         notes.push(PassageNote { author: "poole", start: 24, end: 38 })
@@ -733,10 +767,12 @@ priv fn reading_minutes(words: u64) -> u64 {
     if words < 220 { 1 } else { (words + 110) / 220 }
 }
 
-/// Render a single chapter using precomputed lookup indices and cached footer HTML.
-pub fn render_book_chapter_ctx(
+/// Render a single chapter directly into a reusable `Bytes` buffer using precomputed verse indices.
+pub fn render_book_chapter_ctx_into(
+    mut out: std.bytes.Bytes,
     book: Book,
     chapter_num: u64,
+    ch_indices: [u64],
     root: str,
     canonical_path: str,
     all_books: Vec<Book>,
@@ -744,7 +780,7 @@ pub fn render_book_chapter_ctx(
     authors: Vec<Author>,
     lexicon: Vec<LexiconEntry>,
     ctx: RenderCtx,
-) -> str {
+) {
     let is_multi = book.chapters > 1
     let book_title = if is_multi {
         "${book.short_title} ${chapter_num} Commentary — Bible Marrow"
@@ -764,7 +800,6 @@ pub fn render_book_chapter_ctx(
     let book_url = "${SITE_ORIGIN}${canonical_path}"
     let book_ld = "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ScholarlyArticle\",\"headline\":${json_quote(book_title)},\"description\":${json_quote(book_desc)},\"url\":${json_quote(book_url)},\"image\":\"${SITE_ORIGIN}/og-image.png\",\"inLanguage\":[${languages}],\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Library\",\"item\":\"${SITE_ORIGIN}/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":${json_quote(book.short_title)},\"item\":${json_quote(book_url)}}]}]}"
 
-    let out = std.bytes.Bytes.with_capacity(65536)
     out.push_str(render_head(PageMeta {
         title: book_title
         description: book_desc
@@ -776,14 +811,6 @@ pub fn render_book_chapter_ctx(
     }))
     out.push_str(render_nav(book.slug, all_books, root))
     out.push_str("<div class=\"reading-progress\" aria-hidden=\"true\"><div class=\"reading-progress-bar\" id=\"reading-progress-bar\"></div></div>\n")
-
-    // Collect verse indices for this chapter without cloning Verse structs or commentary text.
-    let ch_indices: Vec<u64> = []
-    for vi in 0..book.verses.len() {
-        if book.verses[vi].chapter == chapter_num {
-            ch_indices.push(vi)
-        }
-    }
 
     out.push_str("<div class=\"study-layout\">\n")
 
@@ -1069,7 +1096,7 @@ pub fn render_book_chapter_ctx(
         out.push_str("</button><p class=\"scripture-text\" data-kjv=\"")
         push_escaped(mut out, v.kjv)
         out.push_str("\" data-masks=\"")
-        out.push_str(translation_masks(v.bsb, v.kjv, v.text))
+        push_translation_masks(mut out, v.bsb, v.kjv, v.text)
         out.push_str("\" data-web=\"")
         push_escaped(mut out, v.text)
         out.push_str("\">")
@@ -1316,6 +1343,28 @@ pub fn render_book_chapter_ctx(
     } else {
         out.push_str(render_footer(root, all_books, .Reader, ctx.assets))
     }
+}
+
+/// Render a single chapter using precomputed lookup indices and cached footer HTML.
+pub fn render_book_chapter_ctx(
+    book: Book,
+    chapter_num: u64,
+    root: str,
+    canonical_path: str,
+    all_books: Vec<Book>,
+    local_books: Vec<LocalBook>,
+    authors: Vec<Author>,
+    lexicon: Vec<LexiconEntry>,
+    ctx: RenderCtx,
+) -> str {
+    let ch_indices: Vec<u64> = []
+    for vi in 0..book.verses.len() {
+        if book.verses[vi].chapter == chapter_num {
+            ch_indices.push(vi)
+        }
+    }
+    let out = std.bytes.Bytes.with_capacity(65536)
+    render_book_chapter_ctx_into(mut out, book, chapter_num, ch_indices, root, canonical_path, all_books, local_books, authors, lexicon, ctx)
     std.bytes.Bytes.into_str_lossy(move out)
 }
 

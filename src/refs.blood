@@ -337,6 +337,228 @@ priv fn match_book_at(s: str, pos: u64) -> Option<str> {
     match_book_at_bytes(s, bytes, pos)
 }
 
+priv fn push_url_encoded_query(mut out: std.bytes.Bytes, bytes: [u8]) {
+    for b in bytes {
+        if b == ' ' {
+            out.push_byte('+')
+        } else if (b >= 'a' && b <= 'z') || (b >= 'A' && b <= 'Z') || (b >= '0' && b <= '9') || b == '-' || b == '_' || b == '.' || b == '~' {
+            out.push_byte(b)
+        } else {
+            out.push_byte('%')
+            out.push_byte(hex_upper((b >> 4) & 15))
+            out.push_byte(hex_upper(b & 15))
+        }
+    }
+}
+
+priv fn push_inline_ref_anchor(
+    mut out: std.bytes.Bytes,
+    slug: str,
+    chapter: u64,
+    verse: u64,
+    ref_bytes: [u8],
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
+    depth_prefix: str,
+) {
+    let local_idx: Option<u64> = if use_map {
+        if slug_to_local.get_view(slug) is .Some(idx) { .Some(idx) } else { .None }
+    } else {
+        let found: Option<u64> = .None
+        for bi in 0..local_books.len() {
+            if local_books[bi].slug == slug {
+                found = .Some(bi)
+                break
+            }
+        }
+        found
+    }
+
+    if local_idx is .Some(idx) {
+        let b = local_books[idx]
+        if chapter == 0 || chapter > b.chapters.len() || !has_verse(b.chapters[chapter - 1], verse) {
+            out.push_bytes(ref_bytes)
+            return
+        }
+        out.push_str("<a class=\"inline-ref inline-ref-local\" href=\"")
+        if slug == local_book_slug && chapter == local_chapter {
+            out.push_str("#v")
+            out.push_u64(verse)
+        } else {
+            out.push_str(depth_prefix)
+            out.push_str(slug)
+            if b.chapters.len() <= 1 {
+                out.push_str("/#v")
+            } else {
+                out.push_byte('/')
+                out.push_u64(chapter)
+                out.push_str("/#v")
+            }
+            out.push_u64(verse)
+        }
+        out.push_str("\">")
+        out.push_bytes(ref_bytes)
+        out.push_str("</a>")
+        return
+    }
+
+    out.push_str("<a class=\"inline-ref\" href=\"https://www.biblegateway.com/passage/?search=")
+    push_url_encoded_query(mut out, ref_bytes)
+    out.push_str("&amp;version=WEB\" target=\"_blank\" rel=\"noopener noreferrer\">")
+    out.push_bytes(ref_bytes)
+    out.push_str("</a>")
+}
+
+// Find a book name ending at `name_end` (immediately before " <ch>:<v>"),
+// trying 3-word ("Song of Solomon"), 2-word ("1 John"), then 1-word ("Rom").
+priv fn match_book_ending_at(s: str, bytes: [u8], chunk_start: u64, name_end: u64) -> Option<(u64, str)> {
+    let w1 = name_end
+    while w1 > chunk_start && is_word_byte(bytes[w1 - 1]) {
+        w1 -= 1
+    }
+    if w1 == name_end { return .None }
+    let lead = bytes[w1]
+    if lead < 'A' || lead > 'Z' { return .None }
+
+    // 3-word: "Song of Solomon" / "Song of Songs"
+    if w1 >= chunk_start + 8
+        && bytes[w1 - 8] == 'S' && bytes[w1 - 7] == 'o' && bytes[w1 - 6] == 'n' && bytes[w1 - 5] == 'g'
+        && bytes[w1 - 4] == ' ' && bytes[w1 - 3] == 'o' && bytes[w1 - 2] == 'f' && bytes[w1 - 1] == ' '
+        && (w1 - 8 == 0 || !is_word_byte(bytes[w1 - 9]))
+    {
+        if book_to_slug(s[(w1 - 8)..name_end]) is .Some(slug) {
+            return .Some((w1 - 8, slug))
+        }
+    }
+
+    // 2-word: "1 Samuel", "2 Kgs", "3 John", etc.
+    if w1 >= chunk_start + 2
+        && bytes[w1 - 1] == ' '
+        && (bytes[w1 - 2] == '1' || bytes[w1 - 2] == '2' || bytes[w1 - 2] == '3')
+        && (w1 - 2 == 0 || !is_word_byte(bytes[w1 - 3]))
+    {
+        if book_to_slug(s[(w1 - 2)..name_end]) is .Some(slug) {
+            return .Some((w1 - 2, slug))
+        }
+    }
+
+    // 1-word: "Rom", "Genesis", "Jude", etc.
+    if w1 == 0 || !is_word_byte(bytes[w1 - 1]) {
+        if book_to_slug(s[w1..name_end]) is .Some(slug) {
+            return .Some((w1, slug))
+        }
+    }
+    .None
+}
+
+/// Escape HTML and auto-link inline Scripture references directly into `out`.
+/// Scans for `:` first so non-reference capitalized words are skipped completely.
+pub fn push_linked_inline_refs_core(
+    mut out: std.bytes.Bytes,
+    plain_text: str,
+    local_book_slug: str,
+    local_chapter: u64,
+    local_books: Vec<LocalBook>,
+    slug_to_local: Map<str, u64>,
+    use_map: bool,
+    depth_prefix: str,
+) {
+    let bytes: [u8] = plain_text
+    let n = bytes.len()
+    let chunk_start: u64 = 0
+    let pos: u64 = 0
+    let v_colon = std.simd.u8x16.splat(':')
+    while pos < n {
+        while pos + 16 <= n {
+            let v = std.simd.u8x16.load_slice(bytes, pos)
+            if !std.simd.boolx16.any(v == v_colon) {
+                pos += 16
+            } else {
+                break
+            }
+        }
+        if pos >= n { break }
+        if bytes[pos] != ':' {
+            pos += 1
+            continue
+        }
+        let colon = pos
+        if colon < 3 || colon + 1 >= n || !is_ascii_digit(bytes[colon - 1]) || !is_ascii_digit(bytes[colon + 1]) {
+            pos += 1
+            continue
+        }
+        let ch_start = colon - 1
+        while ch_start > chunk_start && is_ascii_digit(bytes[ch_start - 1]) {
+            ch_start -= 1
+        }
+        if ch_start < chunk_start + 2 || bytes[ch_start - 1] != ' ' {
+            pos += 1
+            continue
+        }
+        let ch: u64 = 0
+        let ch_ok = for k in ch_start..colon {
+            if ch > 1000000 { break false }
+            ch = ch * 10 + (bytes[k] - '0').to_u64()
+        } else {
+            true
+        }
+        if !ch_ok || ch == 0 {
+            pos += 1
+            continue
+        }
+        let name_end = ch_start - 1
+        let .Some((ref_start, slug)) = match_book_ending_at(plain_text, bytes, chunk_start, name_end) else {
+            pos += 1
+            continue
+        }
+        let scan = colon + 1
+        let vs: u64 = 0
+        let v_ok = true
+        while scan < n && is_ascii_digit(bytes[scan]) {
+            if vs > 1000000 { v_ok = false } else { vs = vs * 10 + (bytes[scan] - '0').to_u64() }
+            scan += 1
+        }
+        if !v_ok || scan == colon + 1 || vs == 0 {
+            pos = scan
+            continue
+        }
+        let end_idx = scan
+        if end_idx + 1 < n && (bytes[end_idx] == '-' || bytes[end_idx] == ',') {
+            let probe = end_idx + 1
+            if probe < n && is_ascii_digit(bytes[probe]) {
+                while probe < n && is_ascii_digit(bytes[probe]) {
+                    probe += 1
+                }
+                end_idx = probe
+            }
+        }
+        if ref_start > chunk_start {
+            push_escaped(mut out, plain_text[chunk_start..ref_start])
+        }
+        push_inline_ref_anchor(
+            mut out,
+            slug,
+            ch,
+            vs,
+            bytes[ref_start..end_idx],
+            local_book_slug,
+            local_chapter,
+            local_books,
+            slug_to_local,
+            use_map,
+            depth_prefix,
+        )
+        chunk_start = end_idx
+        pos = end_idx
+    }
+    if chunk_start < n {
+        push_escaped(mut out, plain_text[chunk_start..n])
+    }
+}
+
 priv fn link_inline_refs_core(
     plain_text: str,
     local_book_slug: str,
@@ -346,85 +568,8 @@ priv fn link_inline_refs_core(
     use_map: bool,
     depth_prefix: str,
 ) -> str {
-    let escaped = escape_html(plain_text)
-    if !escaped.contains(":") { return escaped }
-    let bytes: [u8] = escaped
-    let n = bytes.len()
-    let out = std.bytes.Bytes.with_capacity(n + 64)
-    let chunk_start: u64 = 0
-    let i: u64 = 0
-    while i < n {
-        let at_boundary = i == 0 || !is_word_byte(bytes[i - 1])
-        let lead = bytes[i]
-        if at_boundary && ((lead >= 'A' && lead <= 'Z') || is_ascii_digit(lead)) {
-            if match_book_at_bytes(escaped, bytes, i) is .Some(book_name) {
-                let scan = i + book_name.len() + 1
-                let ch_start = scan
-                let ch: u64 = 0
-                let ch_ok = true
-                while scan < n && is_ascii_digit(bytes[scan]) {
-                    if ch > 1000000 { ch_ok = false } else { ch = ch * 10 + (bytes[scan] - '0').to_u64() }
-                    scan += 1
-                }
-                if ch_ok && scan > ch_start && ch > 0 && scan < n && bytes[scan] == ':' {
-                    scan += 1
-                    let v_start = scan
-                    let vs: u64 = 0
-                    let v_ok = true
-                    while scan < n && is_ascii_digit(bytes[scan]) {
-                        if vs > 1000000 { v_ok = false } else { vs = vs * 10 + (bytes[scan] - '0').to_u64() }
-                        scan += 1
-                    }
-                    if v_ok && scan > v_start && vs > 0 {
-                        let end_idx = scan
-                        if end_idx + 1 < n && (bytes[end_idx] == '-' || bytes[end_idx] == ',') {
-                            let probe = end_idx + 1
-                            if probe < n && is_ascii_digit(bytes[probe]) {
-                                while probe < n && is_ascii_digit(bytes[probe]) {
-                                    probe += 1
-                                }
-                                end_idx = probe
-                            }
-                        }
-                        let ref_text = escaped[i..end_idx]
-                        let href = if use_map {
-                            ref_url_indexed(book_name, ch, vs, ref_text, local_book_slug, local_chapter, local_books, slug_to_local, depth_prefix)
-                        } else {
-                            let parsed = ParsedRef {
-                                book: book_name
-                                chapter: ch
-                                verse: vs
-                                raw: ref_text.clone()
-                            }
-                            ref_url(parsed, local_book_slug, local_chapter, local_books, depth_prefix)
-                        }
-                        out.push_bytes(bytes[chunk_start..i])
-                        chunk_start = end_idx
-                        if href.is_empty() {
-                            out.push_bytes(bytes[i..end_idx])
-                        } else if !href.starts_with("https://") {
-                            out.push_str("<a class=\"inline-ref inline-ref-local\" href=\"")
-                            out.push_str(href)
-                            out.push_str("\">")
-                            out.push_bytes(bytes[i..end_idx])
-                            out.push_str("</a>")
-                        } else {
-                            out.push_str("<a class=\"inline-ref\" href=\"")
-                            out.push_str(href)
-                            out.push_str("\" target=\"_blank\" rel=\"noopener noreferrer\">")
-                            out.push_bytes(bytes[i..end_idx])
-                            out.push_str("</a>")
-                        }
-                        i = end_idx
-                        continue
-                    }
-                }
-            }
-        }
-        i += 1
-    }
-    if chunk_start == 0 { return escaped }
-    out.push_bytes(bytes[chunk_start..n])
+    let out = std.bytes.Bytes.with_capacity(plain_text.len() + 64)
+    push_linked_inline_refs_core(mut out, plain_text, local_book_slug, local_chapter, local_books, slug_to_local, use_map, depth_prefix)
     std.bytes.Bytes.into_str_lossy(move out)
 }
 
