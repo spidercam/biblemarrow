@@ -267,6 +267,7 @@ async function checkResources(origin) {
   await visible('#ot .plan-chapter a[href*="version=KJV"]');
   await page.locator('[data-version="BSB"]').click();
   await visible('#ot .plan-chapter a[href*="version=BSB"]');
+  assert.equal(await page.locator("#plan-genesis-1-v1").evaluate((el) => getComputedStyle(el).borderTopStyle), "none");
   await page.locator("#plan-genesis-1-v1 .chapter-vnum").click();
   await visible("#plan-genesis-1-v1 + #study-drawer .sd-comm-body");
   assert.match(await page.locator("#tab-language").textContent(), /^Original/);
