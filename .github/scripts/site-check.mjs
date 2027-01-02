@@ -156,10 +156,23 @@ async function check(path, width, limits, browser) {
   }
 }
 
+async function pool(items, limit, fn) {
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const index = next++;
+      await fn(items[index]);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+}
+
 const browser = await chromium.launch({ channel: config.channel });
 try {
+  const jobs = [];
   for (const [path, limits] of Object.entries(config.routes))
-    for (const width of [390, 1440]) await check(path, width, limits, browser);
+    for (const width of [390, 1440]) jobs.push([path, width, limits]);
+  await pool(jobs, 4, ([path, width, limits]) => check(path, width, limits, browser));
 } finally {
   await browser.close();
   if (process.env.GITHUB_STEP_SUMMARY)

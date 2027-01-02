@@ -64,7 +64,11 @@ function shuffle(items, seed) {
   return result;
 }
 
-function makeRound(book, verses, turn, seed) {
+const versePools = new WeakMap();
+
+function playableVerses(verses) {
+  const cached = versePools.get(verses);
+  if (cached) return cached;
   const pool = [];
   for (const [ref, text] of verses) {
     if (text.length < 42 || text.length > 190 || !/^[A-Z]/.test(text) || !/[.!?]$/.test(text)) continue;
@@ -74,6 +78,12 @@ function makeRound(book, verses, turn, seed) {
     );
     if (targets.length) pool.push({ ref, text, targets });
   }
+  versePools.set(verses, pool);
+  return pool;
+}
+
+function makeRound(book, verses, turn, seed) {
+  const pool = playableVerses(verses);
   if (!pool.length) throw Error("No playable verses");
   const { ref, text, targets } = shuffle(pool, 8173)[turn % pool.length];
   const { 0: answer, index } = shuffle(targets, seed)[0];
@@ -137,11 +147,10 @@ async function play(host) {
   host.textContent = "Opening today’s verses…";
   let rounds;
   try {
-    rounds = await puzzle(day, async (book) => {
-      const response = await fetch("../data/" + book + "-BSB.json");
-      if (!response.ok) throw Error("Missing book");
-      return response.json();
-    });
+    const iso = new Date(day * 86400000).toISOString().slice(0, 10);
+    const response = await fetch(`../data/daily/${iso}.json`);
+    if (!response.ok) throw Error("Missing puzzle");
+    rounds = await response.json();
   } catch {
     host.replaceChildren(
       element("p", "Couldn’t load today’s verses. Check your connection."),

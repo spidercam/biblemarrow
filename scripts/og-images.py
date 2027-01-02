@@ -4,7 +4,9 @@
 from __future__ import annotations
 
 import html
+import os
 import re
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -98,10 +100,17 @@ def rewrite(path: Path, image_url: str) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def write_card(job: tuple[str, str, str]) -> None:
+    title, desc, dest = job
+    card(title, desc, Path(dest))
+
+
 def main() -> None:
     pages = [DIST / "index.html"]
     pages += sorted(DIST.glob("*/index.html"))
     pages += sorted(DIST.glob("*/*/index.html"))
+    cards: dict[str, tuple[str, str, str]] = {}
+    rewrites: list[tuple[Path, str]] = []
     for page in pages:
         if not page.exists() or page.name != "index.html":
             continue
@@ -112,15 +121,22 @@ def main() -> None:
             book_rel = f"{parts[0]}/index.html"
             image_name = og_name(book_rel)
             image_path = OG_DIR / image_name
-            if not image_path.exists() and (DIST / book_rel).exists():
+            if str(image_path) not in cards and (DIST / book_rel).exists():
                 title, desc = page_meta(DIST / book_rel)
-                card(title, desc, image_path)
-            rewrite(page, f"{ORIGIN}/og/{image_name}")
+                cards[str(image_path)] = (title, desc, str(image_path))
+            rewrites.append((page, f"{ORIGIN}/og/{image_name}"))
             continue
         title, desc = page_meta(page)
         image_name = og_name(rel)
-        card(title, desc, OG_DIR / image_name)
-        rewrite(page, f"{ORIGIN}/og/{image_name}")
+        image_path = OG_DIR / image_name
+        cards[str(image_path)] = (title, desc, str(image_path))
+        rewrites.append((page, f"{ORIGIN}/og/{image_name}"))
+    OG_DIR.mkdir(parents=True, exist_ok=True)
+    workers = min(4, os.cpu_count() or 1)
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        list(pool.map(write_card, cards.values()))
+    for page, image_url in rewrites:
+        rewrite(page, image_url)
     print(f"Wrote Open Graph cards for {len(pages)} pages")
 
 

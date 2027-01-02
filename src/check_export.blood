@@ -399,6 +399,13 @@ pub fn check_export(root: str, content_dir: str) -> Result<str, str> needs { std
             return .Err("Empty asset: ${asset}")
         }
     }
+    let daily_puzzle = std.path.join(root, "data/daily/2027-01-01.json")
+    let .Some(daily_st) = (try std.sys.Fs.lstat(daily_puzzle)).ok() else {
+        return .Err("Missing data/daily/2027-01-01.json")
+    }
+    if daily_st.len == 0 {
+        return .Err("Empty data/daily/2027-01-01.json")
+    }
 
     // 2. Walk dist/ for HTML pages and Cloudflare 25 MiB asset limit
     let html_keys: Vec<str> = []
