@@ -480,6 +480,82 @@ priv fn render_footer(root: str, books: Vec<Book>, scripts: PageScripts, assets:
     out
 }
 
+priv fn study_drawer_html(language_tab: str) -> str {
+    let out = "  <dialog id=\"study-workspace\" aria-label=\"Expanded verse study\"></dialog>\n"
+    out.push("  <aside aria-label=\"Verse study\" class=\"study-panel\" id=\"study-drawer\" tabindex=\"-1\" hidden>\n")
+    out.push("    <div class=\"study-drawer-header\">\n")
+    out.push("      <div class=\"study-drawer-title\">\n")
+    out.push("        <button type=\"button\" id=\"sd-tabs-ref\" title=\"Back to verse\"><strong id=\"sd-ref\" aria-live=\"polite\">Select a verse</strong></button><span id=\"sd-version\"></span>\n")
+    out.push("        <span id=\"sd-section\"></span>\n")
+    out.push("      </div>\n")
+    out.push("      <div class=\"sd-actions\">\n")
+    out.push("        <button type=\"button\" class=\"icon-btn\" id=\"sd-copy\" title=\"Copy verse text\" aria-label=\"Copy verse text\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg></button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn\" id=\"sd-link\" title=\"Copy permalink\" aria-label=\"Copy permalink\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/></svg></button>\n")
+    out.push("        <details id=\"sd-more\"><summary title=\"More verse actions\" aria-label=\"More verse actions\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\"><circle cx=\"4\" cy=\"10\" r=\"1.6\"/><circle cx=\"10\" cy=\"10\" r=\"1.6\"/><circle cx=\"16\" cy=\"10\" r=\"1.6\"/></svg></summary></details>\n")
+    out.push("      </div>\n")
+    out.push("      <div class=\"study-drawer-controls\">\n")
+    out.push("        <button type=\"button\" class=\"verse-act-btn\" id=\"sd-expand\" aria-haspopup=\"dialog\">Expand</button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 15l6-6 6 6\"/></svg></button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9l6 6 6-6\"/></svg></button>\n")
+    out.push("        <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" title=\"Close study panel\" aria-label=\"Close verse study\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></button>\n")
+    out.push("      </div>\n")
+    out.push("    </div>\n")
+    out.push("    <div class=\"sd-verse-context\">\n")
+    out.push("      <p class=\"sd-scripture\" id=\"sd-scripture\"></p>\n")
+    out.push("    </div>\n")
+    out.push("    <div class=\"study-tabs\">\n      <div role=\"tablist\" aria-label=\"Verse study sections\">\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Commentary <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-compare\" class=\"study-tab\" data-tab=\"compare\" aria-selected=\"false\" aria-controls=\"sd-compare\">Compare</button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">${language_tab} <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
+    out.push("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
+    out.push("      </div>\n")
+    out.push("    </div>\n")
+    out.push("    <div class=\"study-drawer-body\" id=\"sd-body\">\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-commentaries\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-commentaries\">\n")
+    out.push("        <div id=\"sd-user-note\" class=\"sd-user-note\" hidden></div>\n")
+    out.push("        <div class=\"sd-comm-toolbar\" id=\"sd-comm-toolbar\">\n")
+    out.push("          <div class=\"filter-pills sd-author-pills\" id=\"sd-author-pills\" aria-label=\"Filter commentaries by author\"></div>\n")
+    out.push("        </div>\n")
+    out.push("        <div class=\"sd-comm-list flow\" id=\"sd-comm-list\"></div>\n")
+    out.push("        <div class=\"sd-modern-wrap\" id=\"sd-modern-wrap\" hidden></div>\n")
+    out.push("      </section>\n")
+    out.push("      <section role=\"tabpanel\" id=\"sd-compare\" class=\"study-tabpanel sd-compare flow\" aria-labelledby=\"tab-compare\" hidden><dl class=\"sd-compare-list\" id=\"sd-compare-list\"></dl></section>\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-language\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-language\" hidden></section>\n")
+    out.push("      <section role=\"tabpanel\" id=\"panel-xrefs\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-xrefs\" hidden></section>\n")
+    out.push("    </div>\n")
+    out.push("  </aside>\n")
+    out
+}
+
+priv fn lex_drawer_html(root: str) -> str {
+    let out = "<dialog aria-label=\"Word study\" class=\"lex-drawer\" id=\"lex-drawer\">\n"
+    out.push("  <div class=\"lex-drawer-header\">\n")
+    out.push("    <div>\n")
+    out.push("      <span class=\"lex-drawer-lang\" id=\"ld-lang\"></span>\n")
+    out.push("      <span class=\"lex-drawer-code\" id=\"ld-code\"></span>\n")
+    out.push("    </div>\n")
+    out.push("    <button type=\"button\" class=\"icon-btn\" id=\"ld-close\" aria-label=\"Close word study\">&times;</button>\n")
+    out.push("  </div>\n")
+    out.push("  <div class=\"lex-drawer-body flow\">\n")
+    out.push("    <h2 class=\"ld-lemma\" id=\"ld-lemma\"></h2>\n")
+    out.push("    <div class=\"ld-translit\" id=\"ld-translit\"></div>\n")
+    out.push("    <div class=\"ld-gloss\" id=\"ld-gloss\"></div>\n")
+    out.push("    <dl class=\"ld-facts\">\n")
+    out.push("      <dt>Part of Speech</dt><dd id=\"ld-pos\"></dd>\n")
+    out.push("      <dt>Morphology</dt><dd id=\"ld-morph\"></dd>\n")
+    out.push("    </dl>\n")
+    out.push("    <h3>Lexical Definition</h3>\n")
+    out.push("    <p id=\"ld-def\"></p>\n")
+    out.push("    <h3>Expository Significance</h3>\n")
+    out.push("    <p id=\"ld-notes\"></p>\n")
+    out.push("    <h3>Key Scripture Occurrences</h3>\n")
+    out.push("    <div class=\"ld-refs\" id=\"ld-refs\"></div>\n")
+    out.push("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"${root}lexicon/\">Open in Full Lexicon Workbench &rarr;</a>\n")
+    out.push("  </div>\n")
+    out.push("</dialog>\n")
+    out
+}
+
 priv fn translation_picker() -> str {
     let out = "<div class=\"translation\" hidden>\n"
     out.push("  <span id=\"version-name\" aria-live=\"polite\">Berean Standard Bible</span>\n")
@@ -1263,81 +1339,11 @@ pub fn render_book_chapter_ctx(
     out.push_str("  </main>\n")
 
     // A single study region moves after the selected verse or into the expanded dialog.
-    out.push_str("  <dialog id=\"study-workspace\" aria-label=\"Expanded verse study\"></dialog>\n")
-    out.push_str("  <aside aria-label=\"Verse study\" class=\"study-panel\" id=\"study-drawer\" tabindex=\"-1\" hidden>\n")
-    out.push_str("    <div class=\"study-drawer-header\">\n")
-    out.push_str("      <div class=\"study-drawer-title\">\n")
-    out.push_str("        <button type=\"button\" id=\"sd-tabs-ref\" title=\"Back to verse\"><strong id=\"sd-ref\" aria-live=\"polite\">Select a verse</strong></button><span id=\"sd-version\"></span>\n")
-    out.push_str("        <span id=\"sd-section\"></span>\n")
-    out.push_str("      </div>\n")
-    out.push_str("      <div class=\"sd-actions\">\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-copy\" title=\"Copy verse text\" aria-label=\"Copy verse text\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg></button>\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-link\" title=\"Copy permalink\" aria-label=\"Copy permalink\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/></svg></button>\n")
-    out.push_str("        <details id=\"sd-more\"><summary title=\"More verse actions\" aria-label=\"More verse actions\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\"><circle cx=\"4\" cy=\"10\" r=\"1.6\"/><circle cx=\"10\" cy=\"10\" r=\"1.6\"/><circle cx=\"16\" cy=\"10\" r=\"1.6\"/></svg></summary></details>\n")
-    out.push_str("      </div>\n")
-    out.push_str("      <div class=\"study-drawer-controls\">\n")
-    out.push_str("        <button type=\"button\" class=\"verse-act-btn\" id=\"sd-expand\" aria-haspopup=\"dialog\">Expand</button>\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-prev\" title=\"Previous verse (k)\" aria-label=\"Previous verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 15l6-6 6 6\"/></svg></button>\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn sd-nav-btn\" id=\"sd-next\" title=\"Next verse (j)\" aria-label=\"Next verse\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9l6 6 6-6\"/></svg></button>\n")
-    out.push_str("        <button type=\"button\" class=\"icon-btn\" id=\"sd-close\" title=\"Close study panel\" aria-label=\"Close verse study\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18M6 6l12 12\"/></svg></button>\n")
-    out.push_str("      </div>\n")
-    out.push_str("    </div>\n")
-    out.push_str("    <div class=\"sd-verse-context\">\n")
-    out.push_str("      <p class=\"sd-scripture\" id=\"sd-scripture\"></p>\n")
-    out.push_str("    </div>\n")
-    out.push_str("    <div class=\"study-tabs\">\n      <div role=\"tablist\" aria-label=\"Verse study sections\">\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-commentaries\" class=\"study-tab\" data-tab=\"commentaries\" aria-selected=\"true\" aria-controls=\"panel-commentaries\" title=\"Commentaries\">Commentary <span class=\"tab-count\" id=\"count-commentaries\"></span></button>\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-compare\" class=\"study-tab\" data-tab=\"compare\" aria-selected=\"false\" aria-controls=\"sd-compare\">Compare</button>\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-language\" class=\"study-tab\" data-tab=\"language\" aria-selected=\"false\" aria-controls=\"panel-language\">")
-    out.push_str(language_tab)
-    out.push_str(" <span class=\"tab-count\" id=\"count-language\"></span></button>\n")
-    out.push_str("      <button type=\"button\" role=\"tab\" id=\"tab-xrefs\" class=\"study-tab\" data-tab=\"xrefs\" aria-selected=\"false\" aria-controls=\"panel-xrefs\">Refs <span class=\"tab-count\" id=\"count-xrefs\"></span></button>\n")
-    out.push_str("      </div>\n")
-    out.push_str("    </div>\n")
-    out.push_str("    <div class=\"study-drawer-body\" id=\"sd-body\">\n")
-    out.push_str("      <section role=\"tabpanel\" id=\"panel-commentaries\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-commentaries\">\n")
-    out.push_str("        <div id=\"sd-user-note\" class=\"sd-user-note\" hidden></div>\n")
-    out.push_str("        <div class=\"sd-comm-toolbar\" id=\"sd-comm-toolbar\">\n")
-    out.push_str("          <div class=\"filter-pills sd-author-pills\" id=\"sd-author-pills\" aria-label=\"Filter commentaries by author\"></div>\n")
-    out.push_str("        </div>\n")
-    out.push_str("        <div class=\"sd-comm-list flow\" id=\"sd-comm-list\"></div>\n")
-    out.push_str("        <div class=\"sd-modern-wrap\" id=\"sd-modern-wrap\" hidden></div>\n")
-    out.push_str("      </section>\n")
-    out.push_str("      <section role=\"tabpanel\" id=\"sd-compare\" class=\"study-tabpanel sd-compare flow\" aria-labelledby=\"tab-compare\" hidden><dl class=\"sd-compare-list\" id=\"sd-compare-list\"></dl></section>\n")
-    out.push_str("      <section role=\"tabpanel\" id=\"panel-language\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-language\" hidden></section>\n")
-    out.push_str("      <section role=\"tabpanel\" id=\"panel-xrefs\" class=\"study-tabpanel flow\" aria-labelledby=\"tab-xrefs\" hidden></section>\n")
-    out.push_str("    </div>\n")
-    out.push_str("  </aside>\n")
+    out.push_str(study_drawer_html(language_tab))
     out.push_str("</div>\n")
 
     // Interactive Lexicon Drawer
-    out.push_str("<dialog aria-label=\"Word study\" class=\"lex-drawer\" id=\"lex-drawer\">\n")
-    out.push_str("  <div class=\"lex-drawer-header\">\n")
-    out.push_str("    <div>\n")
-    out.push_str("      <span class=\"lex-drawer-lang\" id=\"ld-lang\"></span>\n")
-    out.push_str("      <span class=\"lex-drawer-code\" id=\"ld-code\"></span>\n")
-    out.push_str("    </div>\n")
-    out.push_str("    <button type=\"button\" class=\"icon-btn\" id=\"ld-close\" aria-label=\"Close word study\">&times;</button>\n")
-    out.push_str("  </div>\n")
-    out.push_str("  <div class=\"lex-drawer-body flow\">\n")
-    out.push_str("    <h2 class=\"ld-lemma\" id=\"ld-lemma\"></h2>\n")
-    out.push_str("    <div class=\"ld-translit\" id=\"ld-translit\"></div>\n")
-    out.push_str("    <div class=\"ld-gloss\" id=\"ld-gloss\"></div>\n")
-    out.push_str("    <dl class=\"ld-facts\">\n")
-    out.push_str("      <dt>Part of Speech</dt><dd id=\"ld-pos\"></dd>\n")
-    out.push_str("      <dt>Morphology</dt><dd id=\"ld-morph\"></dd>\n")
-    out.push_str("    </dl>\n")
-    out.push_str("    <h3>Lexical Definition</h3>\n")
-    out.push_str("    <p id=\"ld-def\"></p>\n")
-    out.push_str("    <h3>Expository Significance</h3>\n")
-    out.push_str("    <p id=\"ld-notes\"></p>\n")
-    out.push_str("    <h3>Key Scripture Occurrences</h3>\n")
-    out.push_str("    <div class=\"ld-refs\" id=\"ld-refs\"></div>\n")
-    out.push_str("    <a class=\"btn btn-secondary ld-full-link\" id=\"ld-full-link\" href=\"")
-    out.push_str(root)
-    out.push_str("lexicon/\">Open in Full Lexicon Workbench &rarr;</a>\n")
-    out.push_str("  </div>\n")
-    out.push_str("</dialog>\n")
+    out.push_str(lex_drawer_html(root))
 
     if root == "../" {
         out.push_str(ctx.footer_d1)
@@ -1599,13 +1605,17 @@ pub fn render_resource(books: Vec<Book>, page: str, assets: AssetManifest = defa
     } else if page == "plan" {
         out.push("<div id=\"plan\"><noscript>Enable JavaScript to use the Bible in a Year reading plan.</noscript></div>")
         out.push(translation_picker())
-        out.push("<div id=\"plan-text\"></div>")
+        out.push("<div id=\"plan-text\" data-study-js=\"../${assets.study_panel_js}\" data-lex-js=\"../${assets.lexicon_js}\"></div>")
     } else if page == "about" {
         out.push("<p>Bible Marrow is a Reformed reading companion. We read the Old and New Testaments as one story of God’s promises fulfilled in Jesus Christ.</p><h2>Scripture and interpretation</h2><p>The Berean Standard Bible is the default English text. Compare it with the King James Version and World English Bible when wording differs. A blank verse can reflect different numbering or textual traditions.</p><p>Headings, introductions, topical selections and cross-references are reading aids. The introductions offer a Christian reading of each book and use traditional attributions where authorship is uncertain. Read linked verses in their surrounding chapters.</p><h2>Study sources</h2><p>The Hebrew and Aramaic text, Greek New Testament word studies and Greek Septuagint represent distinct sources. Word highlighting estimates English equivalents. A dictionary gloss alone cannot establish meaning in context. Source and license links appear below.</p><p>Historic <a href=\"../authors/\">commentators</a> speak for themselves and sometimes disagree. We distinguish public-domain texts from links to modern ministries. Automated checks cover verse numbering, attribution and internal references. Use Report a text error in Verse Study to suggest a correction on GitHub.</p><h2>Your library</h2><p>Notes, preferences, history and downloads stay in this browser. Export a backup from My study before clearing browser data. Shared links can include search terms and passage choices.</p><p>The <a href=\"../plan/\">Bible in a Year</a> page follows the 2027 reading plan. Checkmarks stay in this browser unless you create a private sync code to share progress across devices.</p>")
     } else {
         out.push("<div id=\"resource\" class=\"flow\" data-page=\"${page}\"><noscript>Enable JavaScript to use this tool.</noscript></div><script defer src=\"../${assets.resources_js}\" type=\"module\"></script>")
     }
     out.push("</main>")
+    if page == "plan" {
+        out.push(study_drawer_html("Original"))
+        out.push(lex_drawer_html("../"))
+    }
     out.push(render_footer("../", books, if page == "plan" { .Plan } else { .Shared }, assets))
     out
 }
@@ -1821,8 +1831,15 @@ test "only readers and the lexicon load their study scripts" {
     assert lexicon.contains("assets/lexicon.js")
     assert !lexicon.contains("assets/study-panel.js")
 
+    let plan_page = render_resource([], "plan")
+    assert plan_page.contains("id=\"study-drawer\"")
+    assert plan_page.contains("id=\"lex-drawer\"")
+    assert plan_page.contains("data-study-js=\"../assets/study-panel.js\"")
+    assert !plan_page.contains("<script src=\"../assets/study-panel.js\"")
+
     let pages: Vec<str> = [render_home([], [], []), render_authors([], []), render_support([]), render_404([])]
     for page in resource_pages() {
+        if page == "plan" { continue }
         pages.push(render_resource([], page))
     }
     for html in pages {

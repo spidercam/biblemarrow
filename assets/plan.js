@@ -105,20 +105,95 @@ function remember(slot, key, value) {
   }
 }
 
+const chapterCache = new Map();
+const chapterDocs = new Map();
+
+function loadChapterDoc(path) {
+  if (chapterCache.has(path)) return chapterCache.get(path);
+  const request = fetch(`../${path}`)
+    .then((res) => {
+      if (!res.ok) throw Error(`HTTP ${res.status}`);
+      return res.text();
+    })
+    .then((html) => {
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      chapterDocs.set(path, doc);
+      return doc;
+    })
+    .catch((err) => {
+      chapterCache.delete(path);
+      throw err;
+    });
+  chapterCache.set(path, request);
+  return request;
+}
+
+function rebaseLinks(root, base) {
+  for (const a of root.querySelectorAll("a[href]")) {
+    const href = a.getAttribute("href");
+    if (href && !href.startsWith("#") && !/^[a-z][a-z0-9+.-]*:/i.test(href)) {
+      a.href = new URL(href, base).href;
+    }
+  }
+}
+
+async function preparePlanCard(card) {
+  if (card.querySelector(".notes")) return;
+  const path = card.dataset.path;
+  const doc = await loadChapterDoc(path);
+  const src = doc.getElementById(`v${card.dataset.verse}`);
+  if (!src) throw Error("Missing verse study");
+  if (src.dataset.ref) card.dataset.ref = src.dataset.ref;
+  card.dataset.section = src.dataset.section || "";
+  if (src.dataset.passages) card.dataset.passages = src.dataset.passages;
+  if (src.dataset.nearby) card.dataset.nearby = src.dataset.nearby;
+  const langTab = doc.getElementById("tab-language")?.firstChild?.textContent?.trim();
+  if (langTab) card.dataset.langTab = langTab;
+  const srcP = src.querySelector(".scripture-text");
+  const dstP = card.querySelector(".scripture-text");
+  if (srcP && dstP) {
+    dstP.dataset.bsb = srcP.textContent;
+    dstP.dataset.kjv = srcP.dataset.kjv || "";
+    dstP.dataset.web = srcP.dataset.web || "";
+    dstP.dataset.masks = srcP.dataset.masks || "";
+  }
+  const notes = src.querySelector(".notes")?.cloneNode(true);
+  if (notes) {
+    rebaseLinks(notes, new URL(`../${path}`, location.href));
+    card.append(notes);
+  }
+}
+
 function chapterText({ slug, book, chapter, fromVerse, toVerse }, verses, version) {
   const title = single.has(slug) ? book : `${slug === "psalms" ? "Psalm" : book} ${chapter}`;
   const header = el("div", "", "plan-row");
   const study = el("a", "Study chapter →");
   study.setAttribute("aria-label", `Study chapter → ${title}`);
-  const path = single.has(slug) ? slug : `${slug}/${chapter}`;
-  study.href = `../${path}/?version=${version}#v${fromVerse}`;
+  const path = single.has(slug) ? `${slug}/` : `${slug}/${chapter}/`;
+  study.href = `../${path}?version=${version}#v${fromVerse}`;
   header.append(el("h3", title), study);
   const body = el("div", "", "pericope-verses");
   for (let n = fromVerse; n <= toVerse; n++) {
     const text = verses[n - fromVerse];
     if (text === undefined) throw Error("Missing verse");
-    const verse = el("span");
-    verse.append(el("sup", String(n)), text || el("span", "", "omitted"));
+    const ref = single.has(slug) ? `${book} 1:${n}` : `${title}:${n}`;
+    const verse = el("article", "", "verse-card");
+    verse.id = `plan-${slug}-${chapter}-v${n}`;
+    verse.dataset.book = slug;
+    verse.dataset.chapter = String(chapter);
+    verse.dataset.verse = String(n);
+    verse.dataset.path = path;
+    verse.dataset.ref = ref;
+    const vnum = el("button", String(n), "chapter-vnum");
+    vnum.type = "button";
+    vnum.setAttribute("aria-controls", "study-drawer");
+    vnum.setAttribute("aria-expanded", "false");
+    vnum.dataset.studyVerse = String(n);
+    vnum.setAttribute("aria-label", `Study ${ref}`);
+    const p = el("p", "", "scripture-text");
+    if (text) p.textContent = text;
+    else p.append(el("span", "", "omitted"));
+    verse.append(vnum, p);
     body.append(verse, " ");
   }
   const section = el("section", "", "plan-chapter");
@@ -129,8 +204,10 @@ function chapterText({ slug, book, chapter, fromVerse, toVerse }, verses, versio
 async function loadReading(container, reading, version) {
   const slot = `bm.reading.${reading.id}`;
   const key = JSON.stringify([version, reading.passages]);
-  const render = (chapters) =>
+  const render = (chapters) => {
     container.replaceChildren(...reading.passages.map((p, i) => chapterText(p, chapters[i], version)));
+    window.Marrow.refreshStudy?.();
+  };
   const cached = recall(slot, key);
   if (cached) {
     render(cached);
@@ -222,6 +299,8 @@ function calendar({ year, assignments }, current, count, go) {
 
 function showPlan(plan, host) {
   const bm = window.Marrow;
+  bm.prepareCard = preparePlanCard;
+  bm.chapterDoc = (card) => chapterDocs.get(card?.dataset.path);
   const { assignments, id, year } = plan;
   const find = (date) => assignments.findIndex((a) => a.start <= date && date <= a.end);
   const key = (item, reading) => [id, item.id, reading.id].join("|");
@@ -243,6 +322,41 @@ function showPlan(plan, host) {
   calendarButton.hidden = false;
   calendarButton.onclick = () => calendar(plan, index, count, go);
   const text = document.getElementById("plan-text");
+  let studyScripts;
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = () => {
+        script.remove();
+        reject(Error(`Failed to load ${src}`));
+      };
+      document.head.append(script);
+    });
+  }
+  function loadStudyScripts() {
+    if (studyScripts) return studyScripts;
+    const urls = [text.dataset.studyJs, text.dataset.lexJs].filter(Boolean);
+    studyScripts = Promise.all(urls.map(loadScript)).catch((err) => {
+      studyScripts = null;
+      throw err;
+    });
+    return studyScripts;
+  }
+  text.addEventListener("click", async (event) => {
+    if (bm.openStudy) return;
+    const sel = window.getSelection();
+    if (sel && !sel.isCollapsed && sel.toString().trim()) return;
+    const card = event.target.closest(".verse-card");
+    if (!card) return;
+    try {
+      await loadStudyScripts();
+    } catch {
+      return;
+    }
+    bm.openStudy?.(card, { extend: event.shiftKey });
+  });
   const notice = el("div", "", "plan-note");
   const panel = el("div", "", "plan-panel");
   const bar = el("div", "", "plan-row");
@@ -443,6 +557,7 @@ function showPlan(plan, host) {
   }
 
   function renderText() {
+    bm.closeStudy?.();
     const item = assignments[index];
     text.replaceChildren();
     for (const reading of item.readings) {

@@ -226,8 +226,14 @@
     "A week in the Psalms": [1, 8, 23, 46, 51, 103, 139].map((n) => "psalms/" + n + "/"),
   };
   const toolbar = $("reader-actions");
-  const cards = [...document.querySelectorAll(".verse-card")];
+  const getCards = () => [...document.querySelectorAll(".verse-card")];
   const path = toolbar?.dataset.path;
+  const cardPath = (card) => card?.dataset.path || path || "";
+  const cardHash = (card) => (card?.dataset.verse ? "v" + card.dataset.verse : card?.id || "");
+  const chapterCards = (card) => {
+    const p = cardPath(card);
+    return getCards().filter((c) => cardPath(c) === p);
+  };
   const version = () => document.querySelector('[data-version][aria-pressed="true"]')?.dataset.version || "BSB";
   function link(href, text) {
     const a = el("a", text);
@@ -381,28 +387,31 @@
   }
 
   function paint() {
+    const cards = getCards();
     const notes = bm.get("notes", {});
     for (const c of cards) {
       delete c.dataset.tint;
       c.classList.remove("bookmarked");
     }
     for (const [key, n] of Object.entries(notes)) {
-      if (!key.startsWith(path + "#")) continue;
-      const [start, end = start] = key.split("#v")[1].split("-").map(Number);
+      const [notePath, hash] = key.split("#v");
+      if (!hash) continue;
+      const [start, end = start] = hash.split("-").map(Number);
       for (const c of cards)
-        if (+c.dataset.verse >= start && +c.dataset.verse <= end) {
+        if (cardPath(c) === notePath && +c.dataset.verse >= start && +c.dataset.verse <= end) {
           c.dataset.tint = n.tint;
           c.classList.add("bookmarked");
         }
     }
   }
-  if (!toolbar) return;
+  bm.paintNotes = paint;
+  if (!toolbar && !$("study-drawer")) return;
   paint();
   let selected = [],
-    anchor;
-  function range(first, last) {
-    selected = cards.slice(Math.min(first, last), Math.max(first, last) + 1);
-    for (const c of cards) {
+    anchorCard = null;
+  function range(scope, first, last) {
+    selected = scope.slice(Math.min(first, last), Math.max(first, last) + 1);
+    for (const c of getCards()) {
       c.classList.toggle("in-range", selected.length > 1 && selected.includes(c));
     }
     save.textContent = selected.length > 1 ? "Save " + selected.length + " verses" : "Save or note";
@@ -412,20 +421,28 @@
   }
   const label = () => selected[0].dataset.ref + (selected.length > 1 ? "–" + selected.at(-1).dataset.verse : "");
   const quote = () => selected.map((c) => c.querySelector(".scripture-text").textContent).join(" ");
-  const key = () => path + "#" + selected[0].id + (selected.length > 1 ? "-" + selected.at(-1).dataset.verse : "");
-  bm.selection = () => ({ label: label(), quote: quote(), hash: key().split("#")[1] });
+  const key = () =>
+    cardPath(selected[0]) +
+    "#" +
+    cardHash(selected[0]) +
+    (selected.length > 1 ? "-" + selected.at(-1).dataset.verse : "");
+  bm.selection = () => ({ label: label(), quote: quote(), hash: key().split("#")[1], path: cardPath(selected[0]) });
   bm.select = (card, extend) => {
-    if (!extend || anchor == null) anchor = cards.indexOf(card);
-    range(anchor, cards.indexOf(card));
+    const scope = chapterCards(card);
+    if (!extend || !anchorCard || cardPath(anchorCard) !== cardPath(card) || !scope.includes(anchorCard)) {
+      anchorCard = card;
+    }
+    range(scope, scope.indexOf(anchorCard), scope.indexOf(card));
   };
   function renderUserNote(card) {
     const box = $("sd-user-note");
     if (!box || !card) return;
     const v = Number(card.dataset.verse);
+    const p = cardPath(card);
     const notes = bm.get("notes", {});
     let match = null;
     for (const [k, n] of Object.entries(notes)) {
-      if (!k.startsWith(path + "#v")) continue;
+      if (!k.startsWith(p + "#v")) continue;
       const [start, end = start] = k.split("#v")[1].split("-").map(Number);
       if (v >= start && v <= end) {
         match = n;
@@ -449,16 +466,17 @@
   }
   bm.renderUserNote = renderUserNote;
   function edit() {
+    const scope = chapterCards(selected[0]);
     const d = modal("Save passage");
     const start = field(
       d,
       "From verse",
-      select(Object.fromEntries(cards.map((c) => [c.dataset.verse, c.dataset.verse])), selected[0].dataset.verse),
+      select(Object.fromEntries(scope.map((c) => [c.dataset.verse, c.dataset.verse])), selected[0].dataset.verse),
     );
     const end = field(
       d,
       "Through verse",
-      select(Object.fromEntries(cards.map((c) => [c.dataset.verse, c.dataset.verse])), selected.at(-1).dataset.verse),
+      select(Object.fromEntries(scope.map((c) => [c.dataset.verse, c.dataset.verse])), selected.at(-1).dataset.verse),
     );
     const preview = el("blockquote");
     d.append(preview);
@@ -493,7 +511,7 @@
     }
     const remove = button("Remove saved passage", () => commit(true));
     function load() {
-      range(start.selectedIndex, end.selectedIndex);
+      range(scope, start.selectedIndex, end.selectedIndex);
       const n = bm.get("notes", {})[key()];
       preview.textContent = label() + " · " + quote();
       remove.hidden = !n;
@@ -512,6 +530,8 @@
   }
   const save = button("Save or note", edit, "verse-act-btn");
   $("sd-copy").before(save);
+  if (!toolbar) return;
+  const cards = getCards();
   const intro = button("Introduction", () => {
     const d = modal(cards[0].dataset.ref.replace(/ \d+:\d+$/, ""));
     d.append($("book-intro").content.cloneNode(true));
@@ -822,7 +842,9 @@
     if (target.querySelector(".alignment")) return;
     const box = el("section", "Loading word studies…", "alignment");
     target.append(box);
-    const { book, chapter } = $("reader-actions").dataset;
+    const actions = $("reader-actions");
+    const book = card.dataset.book || actions?.dataset.book;
+    const chapter = card.dataset.chapter || actions?.dataset.chapter;
     const lxxLine = target.querySelector(".lxx-line");
     try {
       const [rows, lxxRows] = await Promise.all([

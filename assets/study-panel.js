@@ -7,9 +7,10 @@
   const copyText = bm.copyText;
 
   const quickJump = document.getElementById("verse-quick-jump");
-  const verseCards = Array.from(document.querySelectorAll(".verse-card"));
+  let verseCards = Array.from(document.querySelectorAll(".verse-card"));
   const progressBar = document.getElementById("reading-progress-bar");
-  if (!verseCards.length) return;
+  const studyPanel = document.getElementById("study-drawer");
+  if (!verseCards.length && !studyPanel) return;
 
   const tools = document.getElementById("tools");
   const toolsPanel = document.getElementById("study-tools");
@@ -108,8 +109,7 @@
   }
 
   // Inline Study and the expanded workspace share a single selection.
-  const studyMain = document.querySelector(".study-main");
-  const studyPanel = document.getElementById("study-drawer");
+  const studyMain = document.querySelector(".study-main, #plan-text");
   const sdRef = document.getElementById("sd-ref");
   const sdSection = document.getElementById("sd-section");
   const sdScripture = document.getElementById("sd-scripture");
@@ -141,13 +141,23 @@
   const sdModernWrap = document.getElementById("sd-modern-wrap");
 
   const favorites = new Set(bm.get("favorites", []));
-  const chapterPath = document.getElementById("reader-actions").dataset.path;
+  const readerActions = document.getElementById("reader-actions");
+  const chapterPath = readerActions?.dataset.path || "";
+  const cardBook = (card) => card?.dataset.book || readerActions?.dataset.book || "";
+  const cardChapter = (card) => card?.dataset.chapter || readerActions?.dataset.chapter || "";
+  const cardPath = (card) => card?.dataset.path || chapterPath;
+  const cardUrlBase = (card) => {
+    const p = cardPath(card);
+    return p ? new URL(ROOT + p, location.href) : new URL(location.href);
+  };
   const resume =
+    chapterPath &&
     params.has("resume") &&
     bm.get("history", []).find((h) => h.url === chapterPath + location.search + location.hash)?.study;
   let word = null;
   let pendingWords;
   let studyCard = null;
+  let openRequest = 0;
   let activeTab = bm.get("tab", "commentaries");
   let preferredAuthor = bm.get("author", "all");
   const workspace = document.getElementById("study-workspace");
@@ -180,19 +190,23 @@
     returnInline();
   };
 
-  function hideStudyPanel() {
-    if (workspace.open) returnInline();
+  function hideStudyPanel({ restoreFocus = true } = {}) {
+    if (workspace.open) {
+      workspace.close();
+      expand.textContent = "Expand";
+    }
     more.open = false;
     studyPanel.hidden = true;
+    workspace.after(studyPanel);
     bm.clearWordHighlight?.();
     studyCard?.classList.remove("chapter-active");
     const trigger = studyCard?.querySelector(".chapter-vnum");
     trigger?.setAttribute("aria-expanded", "false");
-    trigger?.focus({ preventScroll: true });
+    if (restoreFocus) trigger?.focus({ preventScroll: true });
     studyCard = null;
     selectedNote = null;
     word = null;
-    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    if (readerActions && location.hash) history.replaceState(null, "", location.pathname + location.search);
     updatePosition();
   }
 
@@ -274,16 +288,17 @@
   // Blood emits source element IDs and inclusive end verses for passage notes.
   function passageNotes(card) {
     const notes = new Map();
+    const doc = bm.chapterDoc?.(card);
     for (const source of card.dataset.passages?.split(" ") ?? []) {
       const [id, end] = source.split(":");
-      const item = document.getElementById(id);
+      const item = document.getElementById(id) || doc?.getElementById(id);
       if (item) notes.set(item, `${item.closest(".verse-card").dataset.ref}–${end}`);
     }
     return notes;
   }
 
-  const { book, chapter } = document.getElementById("reader-actions").dataset;
-  const loadChapter = () => bm.data(`${book}-${chapter}-study.gz`);
+  const loadChapter = (book = cardBook(studyCard), chapter = cardChapter(studyCard)) =>
+    bm.data(`${book}-${chapter}-study.gz`);
   let pendingCommentary;
   let selectedNote;
   let requestId = 0;
@@ -296,10 +311,13 @@
     const id = ++requestId;
     const { item, ref, passage } = note;
     const { author: authorId, authorName } = item.dataset;
+    const book = cardBook(studyCard);
+    const chapter = cardChapter(studyCard);
+    const base = cardUrlBase(studyCard);
     sdCommList.textContent = "Loading commentary…";
     let entry;
     try {
-      const entries = await loadChapter();
+      const entries = await loadChapter(book, chapter);
       if (id !== requestId || selectedNote !== note) return;
       entry = entries[item.id];
       if (!entry) throw new Error("Missing commentary");
@@ -322,6 +340,14 @@
     const bodyWrap = document.createElement("div");
     bodyWrap.className = "sd-comm-body flow";
     bodyWrap.innerHTML = html;
+    if (!readerActions) {
+      for (const a of bodyWrap.querySelectorAll("a[href]")) {
+        const href = a.getAttribute("href");
+        if (href && !href.startsWith("#") && !/^[a-z][a-z0-9+.-]*:/i.test(href)) {
+          a.href = new URL(href, base).href;
+        }
+      }
+    }
     const footer = document.createElement("div");
     footer.className = "sd-comm-footer";
     const cite = document.createElement("button");
@@ -331,7 +357,7 @@
     cite.onclick = () =>
       copyText(
         // biome-ignore lint/performance/useDomNodeTextContent: preserve paragraph line breaks when copying commentary
-        `${bodyWrap.innerText}\n\n— ${[authorName, work, ref].filter(Boolean).join(", ")}\n${location.origin}${location.pathname}#${item.id}`,
+        `${bodyWrap.innerText}\n\n— ${[authorName, work, ref].filter(Boolean).join(", ")}\n${base.origin}${base.pathname}#${item.id}`,
         cite,
       );
     const pin = document.createElement("button");
@@ -371,12 +397,21 @@
     if (modern) sdModernWrap.append(modern.cloneNode(true));
     sdModernWrap.hidden = !modern;
     if (!items.length) {
-      const nearby = document.getElementById(studyCard.dataset.nearby);
+      const nearbyId = studyCard.dataset.nearby;
+      const nearby =
+        (nearbyId && document.getElementById(nearbyId)) ||
+        (nearbyId && visible.find((c) => cardPath(c) === cardPath(studyCard) && `v${c.dataset.verse}` === nearbyId));
+      const remoteNearby = !nearby && nearbyId ? bm.chapterDoc?.(studyCard)?.getElementById(nearbyId) : null;
       sdCommList.textContent = "No commentary starts at this verse. ";
       if (nearby) {
         const link = document.createElement("a");
         link.href = `#${nearby.id}`;
         link.textContent = `Read nearby commentary at ${nearby.dataset.ref}`;
+        sdCommList.append(link);
+      } else if (remoteNearby) {
+        const link = document.createElement("a");
+        link.href = `${ROOT}${cardPath(studyCard)}#${nearbyId}`;
+        link.textContent = `Read nearby commentary at ${remoteNearby.dataset.ref}`;
         sdCommList.append(link);
       }
       return 0;
@@ -504,15 +539,16 @@
     panel.appendChild(xrefSec);
   }
 
-  function openStudy(card, { focusId = null, updateHash = true, author = preferredAuthor, extend = false } = {}) {
+  async function openStudy(card, { focusId = null, updateHash = true, author = preferredAuthor, extend = false } = {}) {
     if (!studyPanel || !card) return;
+    const token = ++openRequest;
     bm.clearWordHighlight?.();
     bm.select(card, extend);
     if (studyCard !== card) {
       word = null;
-      studyCard?.querySelector(".chapter-vnum").setAttribute("aria-expanded", "false");
+      studyCard?.querySelector(".chapter-vnum")?.setAttribute("aria-expanded", "false");
       studyCard?.classList.remove("chapter-active");
-      card.querySelector(".chapter-vnum").setAttribute("aria-expanded", "true");
+      card.querySelector(".chapter-vnum")?.setAttribute("aria-expanded", "true");
       card.classList.add("chapter-active");
     }
     studyCard = card;
@@ -520,7 +556,7 @@
     placeStudy();
     activeCard = card;
     setActiveVerse(card.dataset.verse || "", card.dataset.section || "");
-    if (updateHash && card.id) {
+    if (updateHash && readerActions && card.id) {
       history.replaceState(null, "", `#${card.id}`);
     }
 
@@ -550,6 +586,39 @@
       sdScripture.textContent = (card.querySelector(".scripture-text")?.textContent || "").trim();
     }
     bm.renderUserNote?.(card);
+    more.open = false;
+
+    if (!card.querySelector(".notes") && bm.prepareCard) {
+      sdCommToolbar.hidden = true;
+      sdModernWrap.hidden = true;
+      sdCommList.textContent = "Loading verse study…";
+      tabPanels.language.replaceChildren();
+      tabPanels.xrefs.replaceChildren();
+      sdCompareList.replaceChildren();
+      if (countCommentaries) countCommentaries.textContent = "";
+      if (countLanguage) countLanguage.textContent = "";
+      if (countXrefs) countXrefs.textContent = "";
+      try {
+        await bm.prepareCard(card);
+      } catch {
+        if (token !== openRequest || studyCard !== card) return;
+        const retry = document.createElement("button");
+        retry.type = "button";
+        retry.className = "verse-act-btn";
+        retry.textContent = "Retry";
+        retry.onclick = () => openStudy(card, { focusId, updateHash, author, extend });
+        sdCommList.replaceChildren("Verse study unavailable. ", retry);
+        return;
+      }
+      if (token !== openRequest || studyCard !== card || !card.isConnected) return;
+      if (sdRef) sdRef.textContent = card.dataset.ref || "";
+      if (sdSection) sdSection.textContent = card.dataset.section || "";
+    }
+
+    const langTab = document.getElementById("tab-language");
+    if (langTab?.firstChild?.nodeType === Node.TEXT_NODE && card.dataset.langTab) {
+      langTab.firstChild.textContent = `${card.dataset.langTab} `;
+    }
 
     const notesEl = card.querySelector(".notes");
     const commCount = prepareCommentary(notesEl, focusId, author);
@@ -562,7 +631,6 @@
     if (countLanguage) countLanguage.textContent = langCount ? String(langCount) : "";
     if (countXrefs) countXrefs.textContent = xrefCount ? String(xrefCount) : "";
 
-    more.open = false;
     setActiveTab(focusId ? "commentaries" : activeTab, true);
 
     sdBody.scrollTop = 0;
@@ -593,7 +661,8 @@
     const refresh = () => {
       const version = bm.version();
       const passage = ref || bm.selection().label;
-      const url = `${location.origin}${location.pathname}?version=${version}#${id || bm.selection().hash}`;
+      const base = cardUrlBase(studyCard);
+      const url = `${base.origin}${base.pathname}?version=${version}#${id || bm.selection().hash}`;
       a.href =
         "https://github.com/spidercam/biblemarrow/issues/new?" +
         new URLSearchParams({
@@ -625,7 +694,8 @@
     markdown.onclick = () => {
       const version = bm.version();
       const { label, quote, hash } = bm.selection();
-      const url = `${location.origin}${location.pathname}?version=${version}#${hash}`;
+      const base = cardUrlBase(studyCard);
+      const url = `${base.origin}${base.pathname}?version=${version}#${hash}`;
       copyText(`> ${quote}\n>\n> — [${label} (${version})](${url})`, markdown);
     };
     const parallel = document.createElement("a");
@@ -671,7 +741,8 @@
     });
     sdLink?.addEventListener("click", async () => {
       if (!studyCard) return;
-      const url = new URL(`${window.location.origin}${window.location.pathname}`);
+      const base = cardUrlBase(studyCard);
+      const url = new URL(`${base.origin}${base.pathname}`);
       url.searchParams.set("version", bm.version());
       url.hash = bm.selection().hash;
       await copyText(url.href, sdLink);
@@ -680,7 +751,7 @@
       const link = e.target.closest("a");
       if (!link) return;
       const href = link.getAttribute("href") || "";
-      if (href.startsWith("#v")) {
+      if (href.startsWith("#v") || href.startsWith("#plan-")) {
         const target = document.getElementById(href.slice(1));
         if (target?.classList.contains("verse-card")) {
           e.preventDefault();
@@ -788,6 +859,16 @@
     const token = e.target.closest("[data-align-idx],.il-token,.lex-pill");
     if (token) word = { index: token.dataset.alignIdx, code: token.dataset.strongs };
   });
+  bm.openStudy = openStudy;
+  bm.closeStudy = () => {
+    if (studyCard || isPanelVisible() || workspace.open) hideStudyPanel({ restoreFocus: false });
+  };
+  bm.refreshStudy = () => {
+    verseCards = Array.from(document.querySelectorAll(".verse-card"));
+    visible = verseCards.filter((c) => !c.hidden);
+    bm.paintNotes?.();
+    updatePosition();
+  };
   bm.studyState = () => ({
     verse: studyCard?.id,
     tab: activeTab,

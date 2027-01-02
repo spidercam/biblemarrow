@@ -3235,7 +3235,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .plan-page #plan:has(noscript),.plan-page #plan[aria-busy] {min-height:15rem}
 .plan-page #plan-text:empty,.plan-reading > [aria-busy] {min-height:100vh}
 .plan-page h1 {margin-top:.35rem; font-size:clamp(2.1rem,6vw,3.25rem)}
-.plan-row,.plan-nav,.plan-entry,.plan-page label {display:flex; align-items:center; gap:.65rem}
+.plan-row,.plan-nav,.plan-entry,.plan-entry label,.plan-finish label {display:flex; align-items:center; gap:.65rem}
 .plan-row {justify-content:space-between}
 .plan-heading {flex-wrap:wrap}
 .plan-tools .reader-nav-btn {min-height:44px; color:var(--accent)}
@@ -3252,7 +3252,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .plan-step {font:400 1.6rem/1 var(--font-sans); flex:none; padding-bottom:3px; width:44px; height:44px}
 .plan-step:disabled {opacity:.4; pointer-events:none}
 .plan-link,.plan-jump {border:0; background:none; padding:0; text-align:left; cursor:pointer; min-height:44px}
-.plan-link,.plan-chapter a {color:var(--accent); font:600 .875rem/1.45 var(--font-sans)}
+.plan-link,.plan-chapter > .plan-row a {color:var(--accent); font:600 .875rem/1.45 var(--font-sans)}
 .plan-link:enabled:hover,.plan-jump:hover span:last-child {text-decoration:underline; text-underline-offset:.18em}
 .plan-link:disabled {color:var(--text-muted); cursor:default}
 .plan-summary {display:grid; grid-template-columns:1fr 1fr; margin-top:1rem; padding-block:1.1rem; border-block:1px solid var(--border)}
@@ -3261,10 +3261,10 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .plan-jump {flex:1; position:relative; padding-inline-end:1.35rem; font:500 1.55rem/1.2 var(--font-serif); color:var(--text); text-wrap:balance; overflow-wrap:anywhere}
 .plan-jump::after {content:""; position:absolute; right:.25rem; top:40%; width:.55rem; height:.55rem; border:solid var(--accent); border-width:0 1.5px 1.5px 0; transform:rotate(45deg)}
 .plan-jump .book-kicker {display:block; font-family:var(--font-sans); margin-bottom:.25rem}
-.plan-page label {min-height:44px; min-width:44px; justify-content:center; cursor:pointer}
+.plan-entry label,.plan-finish label {min-height:44px; min-width:44px; justify-content:center; cursor:pointer}
 .plan-check {appearance:none; display:grid; place-items:center; width:32px; height:32px; margin:0; border:1.5px solid var(--text-muted); border-radius:50%; cursor:pointer; transition:background .15s,border-color .15s}
-.plan-page label:hover .plan-check {border-color:var(--accent); background:var(--accent-soft)}
-.plan-page label .plan-check:checked {border-color:var(--accent); background:var(--accent)}
+.plan-entry label:hover .plan-check,.plan-finish label:hover .plan-check {border-color:var(--accent); background:var(--accent-soft)}
+.plan-entry label .plan-check:checked,.plan-finish label .plan-check:checked {border-color:var(--accent); background:var(--accent)}
 .plan-check:checked::before {content:""; width:8px; height:15px; margin-top:-3px; transform:rotate(45deg); border:solid var(--surface); border-width:0 2.5px 2.5px 0}
 .plan-page .translation {margin:var(--space-m) auto 0; gap:8px}
 .plan-page .translation button {min-height:38px}
@@ -3273,9 +3273,7 @@ mark {background:#f5dd95;color:#392a0e;border-radius:2px}
 .plan-chapter + .plan-chapter {margin-top:var(--space-l)}
 .plan-chapter .plan-row {margin-bottom:.6rem}
 .plan-chapter h3 {font:500 var(--step-3)/1.2 var(--font-serif)}
-.plan-chapter a {flex:none; padding-block:.6rem}
-.plan-page .plan-chapter sup {font-size:.57em; line-height:0; color:var(--accent); margin-right:.3em; user-select:none}
-.verse-lines .plan-chapter .pericope-verses > span {display:block; margin-block:.4em}
+.plan-chapter > .plan-row a {flex:none; padding-block:.6rem}
 .plan-finish {margin-top:var(--space-m); padding-block:.8rem; border-block:1px solid var(--border)}
 .plan-finish label {color:var(--text); font-weight:600}
 .plan-grid {display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; text-align:center; font-size:.85rem; color:var(--text-muted)}
