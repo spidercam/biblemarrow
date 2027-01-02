@@ -1,0 +1,35 @@
+namespace biblemarrow.ci
+
+/// Build only the static site and its checks, without the local SQLite search database.
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    for arg in std.os.args() {
+        if arg == "--build" {
+            let stats = provide { std.tasks.PoolTasks } {
+                biblemarrow.build_site("content", "assets", "dist")?
+            }
+            std.sys.Stdio.write_out("Built ${stats.pages_written} pages with ${stats.verses_rendered} verses and ${stats.commentaries_rendered} commentaries.\n")?
+            return 0
+        }
+        if arg == "--check-content" || arg == "--check-export" {
+            let result = provide { std.tasks.PoolTasks } {
+                if arg == "--check-content" {
+                    biblemarrow.check_content.check_content("content")
+                } else {
+                    biblemarrow.check_export.check_export("dist", "content")
+                }
+            }
+            match result {
+                .Ok(summary) => {
+                    std.sys.Stdio.write_out("${summary}\n")?
+                    return 0
+                }
+                .Err(msg) => {
+                    std.sys.Stdio.write_err_bytes("${arg} failed: ${msg}\n")?
+                    return 1
+                }
+            }
+        }
+    }
+    std.sys.Stdio.write_err_bytes("Expected --build, --check-content or --check-export\n")?
+    2
+}

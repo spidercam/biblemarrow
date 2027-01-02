@@ -32,12 +32,12 @@ jobs:
           persist-credentials: false
           fetch-depth: 1
 
-      - name: Cache release Blood binaries
+      - name: Cache static site CLI
         id: generator
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/bin
-          key: blood-bin-v2-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
+          key: blood-static-v1-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}-${{ hashFiles('package.blood', 'package.lock', 'src/**/*.blood') }}
 
       - name: Cache Blood verification result
         id: blood-verified
@@ -141,25 +141,14 @@ jobs:
         if: steps.blood-verified.outputs.cache-hit != 'true'
         run: bash scripts/pages-checks.sh blood
 
-      - name: Compile release Blood binaries
+      - name: Compile static generator and checks together
         if: steps.generator.outputs.cache-hit != 'true'
         run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/bin" "$RUNNER_TEMP/blood-db-generator" "$RUNNER_TEMP/blood-db-export" "$RUNNER_TEMP/blood-db-content"
-          blood build --db "$RUNNER_TEMP/blood-db-generator" --release --opt 3 biblemarrow.main -o "$RUNNER_TEMP/bin/generator" &
-          pid_generator=$!
-          blood build --db "$RUNNER_TEMP/blood-db-export" --release --opt 3 biblemarrow.check_export.main -o "$RUNNER_TEMP/bin/check-export" &
-          pid_export=$!
-          blood build --db "$RUNNER_TEMP/blood-db-content" --release --opt 3 biblemarrow.check_content.main -o "$RUNNER_TEMP/bin/check-content" &
-          pid_content=$!
-          status=0
-          wait "$pid_generator" || status=1
-          wait "$pid_export" || status=1
-          wait "$pid_content" || status=1
-          exit "$status"
+          mkdir -p "$RUNNER_TEMP/bin"
+          blood build --release --opt 3 biblemarrow.ci.main -o "$RUNNER_TEMP/bin/site"
 
       - name: Check source content
-        run: "$RUNNER_TEMP/bin/check-content"
+        run: '"$RUNNER_TEMP/bin/site" --check-content'
 
       - name: Cache pip packages
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -170,7 +159,7 @@ jobs:
       - name: Generate static site
         run: |
           SECONDS=0
-          "$RUNNER_TEMP/bin/generator"
+          "$RUNNER_TEMP/bin/site" --build
           python3 -m pip install --quiet pillow
           node scripts/build-daily.mjs &
           pid_daily=$!
@@ -188,11 +177,21 @@ jobs:
       - name: Wait for frontend install, lint and Playwright setup
         run: bash scripts/ci-frontend.sh wait
 
-      - name: Check page budgets and accessibility
-        run: node .github/scripts/site-check.mjs
-
-      - name: Check study tools, session restoration and offline reading
-        run: node scripts/check-study.mjs
+      - name: Run browser checks and prepare the Worker in parallel
+        env:
+          BUILD_WORKER: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master' }}
+        run: |
+          node .github/scripts/site-check.mjs &
+          budgets=$!
+          node scripts/check-study.mjs &
+          study=$!
+          status=0
+          if [[ "$BUILD_WORKER" == "true" ]]; then
+            npx cf build || status=1
+          fi
+          wait "$budgets" || status=1
+          wait "$study" || status=1
+          exit "$status"
 
       - name: Require passing tests, type-check, lint and export smoke test
         env:
@@ -202,10 +201,6 @@ jobs:
           if [[ "${SKIP_BLOOD_CHECKS:-}" != "true" ]]; then
             echo "verified" > "$RUNNER_TEMP/blood-verified.ok"
           fi
-
-      - name: Build Cloudflare Worker and static assets
-        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
-        run: npx cf build
 
       - name: Deploy to Cloudflare Workers
         if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'

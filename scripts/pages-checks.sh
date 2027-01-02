@@ -29,8 +29,8 @@ case "${1:?}" in
     ;;
   export)
     mkdir -p "$checks"
-    if [[ -x "${RUNNER_TEMP}/bin/check-export" ]]; then
-      start_check export "${RUNNER_TEMP}/bin/check-export"
+    if [[ -x "${RUNNER_TEMP}/bin/site" ]]; then
+      start_check export "${RUNNER_TEMP}/bin/site" --check-export
     else
       start_check export blood run --release biblemarrow.check_export.main
     fi
