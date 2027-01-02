@@ -20,7 +20,7 @@ The source directory must contain:
 
 The importer writes `content/books/<slug>/headings.json` for multi-chapter books and gzip JSON under `assets/study/`: per-book interlinears, `lxx-<slug>.gz` where present, `dictionary.gz`, and `refs-*.gz` concordance buckets.
 
-## Commentary (`scripts/import-commentaries.py`, `scripts/import-spurgeon.py`, `scripts/import-reformed.py`)
+## Commentary (`scripts/import-commentaries.py`, `scripts/import-spurgeon.py`, `scripts/import-reformed.py`, `scripts/import-batch2.py`, `scripts/import-bengel.py`)
 
 See the README section **Historic commentary sources** for the expected local filenames. To refresh the eight collections handled by `scripts/import-commentaries.py`, run:
 
@@ -38,6 +38,18 @@ To rebuild Thomas Manton (Jude), John Lightfoot (Gospels), and Henry Alford (*Th
 
 ```sh
 python3 scripts/import-reformed.py /path/to/reformed-sources
+```
+
+To rebuild the Calvin/Henry fixes (Jude, Philemon, 3 John) plus Robert Leighton (1 Peter), J. B. Lightfoot (Colossians & Philemon), Marvin R. Vincent (*Word Studies in the New Testament*), and Charles Bridges (1846 Proverbs), place `CalvinCommentaries.zip`, `MHC.zip`, `leighton_1peter.json`, `jb_lightfoot_col_phm.txt` (Gutenberg #50857), `vws.gz` (MySword), and `bridges_mp_pages.json` in a local directory and run:
+
+```sh
+python3 scripts/import-batch2.py /path/to/batch2-sources
+```
+
+To rebuild Johann Albrecht Bengel’s *Gnomon of the New Testament* (1860 English edition), place `bengel.raw` (theWord download 5967) in a local directory and run:
+
+```sh
+python3 scripts/import-bengel.py /path/to/reformed-sources
 ```
 
 ## Fonts

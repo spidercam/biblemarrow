@@ -175,6 +175,42 @@ And her children (κα τοις τεκνοις αυτης). As with εκλεκτ
 
 1–3.] ADDRESS AND GREETING. The elder (the Apostle, known by this name: see prolegg., “On the writer of the Epistle”) to the (not, an: see prolegg. “whom the Epistle was written”) elect lady (see prolegg. ibid.), and to her children whom (οὕς, masc., probably embraces the whole, mother and children of both sexes: see 3Jn_1:1. 2Jn_1:4 is no reason why we should regard the masc. relative as applying to sons only: when proceeding to single out some for praise, as there, he naturally speaks in the masculine) I love in truth (not merely, in reality, as Œc., ἔστι γὰρ καὶ ἐπιπλάστως ἀγαπᾷν, στόματι: but in truth, such truth being the result, as stated below, of the truth of the Gospel abiding in him: “amor non modo verus amor, sed veritate evangelica nititur.” Bengel. See 1Jn_3:18, and note on 1Jn_3:19), and not I alone, but also all who know the truth (there is no need to limit this πάντες to all dwelling in or near the abode of the Writer, as Grot., Carpzov., De Wette, al., or all who were personally acquainted with those addressed, as Lücke: it is a general expression: the communion of love is as wide as the communion of faith), on account of the truth (objective: God’s truth revealed in His Son, see 1Jn_2:4), which abideth in us, and shall be with us (the Apostle continues the construction as if he had previously written ἣ μένει) for ever (cf. John 14:16-17. These words are a reminiscence of our Lord’s words there, παρʼ ὑμῖν μένει, καὶ ἐν ὑμῖν ἐστίν. The future is not the expression of a wish, as some, e. g. Lücke, have supposed; but of confidence, as that also which follows, which takes its tinge and form from this): there shall be with us (by the ἡμῶν the Apostle includes himself in the greeting, as he had before done in the introductory clauses. ἔσται, again, not a wish: see above: we must of necessity connect this second ἔσται with the first. But the very fact of a greeting being conveyed, must somewhat modify the absolute future sense, and introduce something of the votive character. It is as Bengel, “votum cum affirmatione”—a wish expressed by a confident assertion of its fulfilment) grace, mercy, peace (see reff. Trench says well, N. T. Synonyms, pp. 164, 5, edn. 1865, “χάρις has reference to the sins of men, ἔλεος to their misery. God’s χάρις, His free grace and gift, is extended to men as they are guilty: His ἔλεος is extended to them as they are miserable.” And thus χάρις always comes first, because guilt must be done away, before misery can be assuaged: see further in Trench, and in Düsterdieck, h.l. εἰρήνη is the whole sum and substance of the possession and enjoyment of God’s grace and mercy; cf. Luke 2:14; Romans 5:1 (Romans 10:15); John 14:27; John 16:33) from God the Father and from Jesus Christ the Son of the Father (from the Father as their original fountain, who of His great love hath decreed and secured them for us: from Jesus Christ the Son of the Father, this solemn title being used for the more complete setting forth of the union of Jesus with the Father in the essence of the Godhead), in truth and love (not to be understood of the Holy Spirit, the third Person in the blessed Trinity, as Lyra,—nor to be joined with τοῦ υἱοῦ τ. πατρός, “filio verissimo et dilectissimo,” as Barthol.-Petrus (continuator of Estius) and Whitby, nor to be filled up by “ut perseveretis,” as Corn.-a-lap.,—nor to be taken as adding two more to χάρις ἔλεος εἰρήνη, making ἐν = cum, as Tirinus and Schlichting;—nor as Grot., al.—is it “per cognitionem veri et dilectionem mutuam: nam per hæc Dei beneficia provocamus, conservamus, augemus:” but the real sense is an approximation to this last;—truth and love are the conditional element in which the grace, mercy, and peace are to be received and enjoyed. So Bengel, Lücke, De Wette, Huther, Düsterdieck).
 
+## v1 :: bengel
+2Jn 1:1. Ὁ πρεσβύτερος, The Elder) This Epistle also has three parts:—
+
+I.THE INSCRIPTION, 2Jn 1:1-2.
+
+II. THE COMMENDATION of those who practise hospitality: in which—
+
+1. He approves of the former benefits of Cains, 2Jn 1:2-6.
+
+2. He draws forth the commendation itself, introducing reasons and examples on both sides [of a good and of the opposite character], 2Jn 1:6-10.
+
+III. THE CONCLUSION, 2Jn 1:13-13.
+
+—Γαΐῳ, to Caius) Caius of Corinth, who is mentioned Rom 16:23, either closely resembled this Caius, the friend of John, in his hospitality, or he was the same person: if he were the same person, he either migrated from Achaia into Asia, or John sent this letter to Corinth.
+
+## v1 :: vincent
+The elder [ο πρεσβυτερος] . The word is used originally of seniority in age. So Luk 14:25. Afterward as a term of rank or office. Applied to members of the Sanhedrim (Mt 16:21; Act 6:12). Those who presided over the Christian assemblies or churches (Act 11:30; 1Ti 5:17, 19). The twenty - four members of the heavenly court in John's vision (Rev 4:4, 10; Rev 5:5, 6, 8, 11, 1 4). Here, with reference to official position, coupled, presumably, with age.
+
+Unto the elect lady [εκλεκτη κυρια] . An expression which baffles all the commentators. It is supposed by some that the title describes a person, by others, a society. The views of the former class as to the person designated, are
+
+(1.) That the letter was addressed to a certain Babylonian named Electa.
+
+(2.) To a person named Kyria.
+
+(3.) To Electa Kyria, a compound proper name. Those who regard the phrase as describing a society, divide on the question whether a particular Christian society or the whole Church is intended. It is impossible to settle the question satisfactorily.
+
+Children [τεκνοις] . May be taken either in a literal or in a spiritual sense. For the later, see 1 Timothy 1, 2; Gal 4:25; 3Jo 1:4. Compare also vv. 4, 13. The explanation turns on the meaning of ejklekth kuria. If it mean the Church, children will have the spiritual sense. If it be a proper name, the literal.
+
+Whom [ους] . Comprehensive, embracing the mother and the children of both sexes.
+
+I love [αγαπω] . See on Joh 5:20.
+
+In the truth (ejn ajlhqeia. Omit the. The expression in truth marks the atmosphere or element of truth in which something is said, or felt, or done. See Joh 17:17. In truth is equivalent to truly, really. Compare Col 1:6; Joh 17:19.
+
+That have known [οι εγνωκοτες] . Either have come to know, or as Rev., know. The perfect tense of ginwskw, to learn to know, is rendered as a present : I have learned to know, therefore I know. See on 1Jo 2:3.
+
 ## v2 :: gill
 For the truth's sake, which dwelleth in us,.... Not for her high birth, nobility, or riches; but either for Christ's sake, who is the truth, and who dwells in the hearts of believers by faith, and who is the same that dwells in one as in another; and on his account it is that saints love one another, because they belong to him, he is formed in them, and his image is stamped upon them; and every like loves its like: or for the Gospel's sake, which has a place, and dwells in every saint, and is the same for matter and substance in one as in another; and unity of mind and judgment produces unity of affection: or for the sake of the truth of grace, the inward principle of grace, which dwells in every regenerate person; a communication of the experience of which knits the saints one to another:
 
@@ -212,6 +248,20 @@ For the truth's sake, which abideth in us - As a living principle of faith and h
 
 ## v2 :: robertson
 For the truth's sake (δια την αληθειαν). Repetition of the word, one of which John is very fond (1Jo 1:6, "the truth, as revealed by the Christ, and gradually unfolded by the Spirit, who is truth" (Brooke). Which abideth in us (την μενουσαν εν ημιν). See Joh 17:19 for "sanctified in truth" and 1Jo 2:6 for abiding in Christ, and so it includes all who are in Christ. It shall be with us (μεθ' ημων εστα). Confident assertion, not a mere wish. Note the order of the words, "With us it shall be" (εστα future middle of ειμ).
+
+## v2 :: bengel
+2Jn 1:2. Ἀγαπητὲ, beloved) This expression occurs three times, in 2Jn 1:2; 2Jn 1:5; 2Jn 1:11.—περὶ πάντων, respecting all things) that which relates to all parts [in all respects].—εὐοδοῦσθαι, to prosper) in property, etc.—ὑγιαίνειν, to be in health) in body.—καθὼς, even as) Where the soul is in health, it is possible for all things to be in health.
+
+even in addressing illustrious persons, in preference to appellatives. But the Elder elegantly interposes, between his own name, and that of the lady, a word denoting the spiritual relationship, from which this short Epistle proceeded. The word Κυρία again occurs, 2Jn 1:5. The Syrian Version retains the proper name: and the Synopsis of Athanasius[1] says, γράφει Κυρίᾳ, he writes to Cyria, where he uses the proper name, but omits the epithet ἐκλεκτὴ, elect. But it frequently happens that proper names and appellatives are confused with one another. See Wesseling, Probabil., p. 199, etc.—οὕς, whom) This refers to the mother and her children.—ἐν ἀληθείᾳ, in truth) Love is not only true love, but it rests on the truth of the Gospel: 2Jn 1:3, at the end.—πάντες, all) The communion of saints.
+
+[1] The “Synopsis Sacræ Scripturæ” is included in the writings of Athanasius, but has no claim to be considered his. It is however a valuable relic of antiquity. See Dictionary of Greek and Roman Biography.—T.
+
+2Jn 1:2. Διὰ, on account of) Construe with ἀγαπῶ, I love. They who love in truth, also love on account of truth.—τὴν μένουσαν, which abides) which still is. It is followed by the future, shall be. Τὴν μένουσαν—καὶ ἔσται, resolve into, WHICH abides, and shall be: 1Co 7:37, note.
+
+## v2 :: vincent
+Which dwelleth [την μενουσαν] . Rev., abideth. Enlarging on the idea of the truth : that which abideth. See on 1Jo 4:9, on the phrase to abide in, see on 1Jo 2:6.
+
+Shall be with us [μεθ ημων εσται] . With us has the emphatic position in the sentence : and with us it shall be. Note the change from abideth in to shall be with, and see on Joh 14:16, 17.
 
 ## v3 :: geneva
 (c) With true knowledge which always has love united with it, and following it.
@@ -255,6 +305,28 @@ Grace takes away guilt; mercy, misery: peace implies the abiding in grace and me
 
 ## v3 :: robertson
 Shall be with us (εστα μεθ' ημων). He picks up the words before in reverse order. Future indicative here, not a wish with the optative (ειε) as we have in 1Pe 1:2; 2Pe 1:2. The salutation is like that in the Pastoral Epistles: "Χαρις, the wellspring in the heart of God; ελεος, its outpourings; ειρηνη, its blessed effect" (David Smith). And from Jesus Christ (κα παρα Ιησου Χριστου). The repetition of παρα (with the ablative) is unique. "It serves to bring out distinctly the twofold personal relation of man to the Father and to the Son" (Westcott). "The Fatherhood of God, as revealed by one who being His Son can reveal the Father, and who as man (Ιησου) can make him known to men" (Brooke).
+
+## v3 :: bengel
+2Jn 1:3. Ἔσται, shall be) יהי. A prayer, together with an affirmation.—μεθʼ ὑμῶν, with you) See the App. Crit. Ed. ii. on this passage.[2] The Latin Version has vobiscum, with you: and this is properly consonant with the salutation. Comp. 3Jn 1:2.—χάρις, ἔλεος, εἰρήνη, grace, mercy, and peace) Grace removes guilt; mercy removes misery; peace expresses a continuance in grace and mercy.—εἰρήνη, peace) even under the assaults of temptation.—Κυρίου, Lord) This is the only passage in which the Epistles of St John contain the title of Lord, which is well adapted to a salutation.[3] He usually calls Him the Son of God.—ἐν ἀληθείᾳ καὶ ἀγάπῃ, in truth and love) Respecting the former he speaks in 2Jn 1:4; respecting the latter, in 2Jn 1:5. St Paul is accustomed to use the appellations, faith and love, for truth and faith are synonymous: and the Hebrew אמת is constantly translated in the Septuagint by either word. Comp. 3Jn 1:3, the truth that is in thee.
+
+[2] B (according to Lachm., not so Tisch.) Vulg. Elzev. Rec. Text, have ἔσται μεθʼ ὑμῶν. But A and later Syr. omit the words. Stephens’ Rec. Text has ἡμῶν.—E.
+
+[3] But the margin of both Ed., even in this passage, prefers the omission of the word Κυρίου; and the Germ. Vers. omits it altogether.—E. B.
+
+AB Vulg. Theb. Syr. omit it. Rec. Text supports it, with Memph. and later Syr. alone of the oldest authorities.—E.
+
+## v3 :: vincent
+Grace be with you, mercy and peace [εσται μεθ ημων χαρις ελεος ειρηνη] . The verb is in the future tense : shall be. In the Pauline Epistles the salutations contain no verb. In 1 and 2 Peter and Jude, plhqunqeih be multiplied, is used. Grace [χαρις] is of rare occurrence in John's writings (Joh 1:14, 16, 17; Rev 1:4; Rev 22:21); and the kindred carizomai to favor, be kind, forgive, and carisma gift, are not found at all. See on Luk 1:30. Mercy [ελεος] , only here in John. See on Luk 1:50. The pre - Christian definitions of the word include the element of grief experienced on account of the unworthy suffering of another. So Aristotle. The Latin misericordia (miser "wretched," cor "the heart ") carries the same idea. So Cicero defines it, the sorrow arising from the wretchedness of another suffering wrongfully. Strictly speaking, the word as applied to God, cannot include either of these elements, since grief cannot be ascribed to Him, and suffering is the legitimate result of sin. The sentiment in God assumes the character of pitying love. Mercy is kindness and goodwill toward the miserable and afflicted, joined with a desire to relieve them. Trench observes :" In the Divine mind, and in the order of our salvation as conceived therein, the mercy precedes the grace. God so loved the world with a pitying love (herein was the mercy), that He gave His only - begotten Son (herein the grace), that the world through Him might be saved. But in the order of the manifestation of God 's purposes of salvation, the grace must go before the mercy and make way for it. It is true that the same persons are the subjects of both, being at once the guilty and the miserable; yet the righteousness of God, which it is quite as necessary should be maintained as His love, demands that the guilt should be done away before the misery can be assuaged; only the forgiven may be blessed. He must pardon before He can heal.... From this it follows that in each of the apostolic salutations where these words occur, grace precedes mercy " (" Synonyms of the New Testament ").
+
+With you. The best texts read with us.
+
+From God - from Jesus Christ [παρα θεου - παρα ιησου χριστου] . Note the repeated preposition, bringing out the twofold relation to the Father and Son. In the Pauline salutations ajpo from, is invariably used with God, and never repeated with Jesus Christ. On the use of para from, see on Joh 6:46; 1Jo 1:5.
+
+God the Father. The more common expression is "God our Father."
+
+The Son of the Father. The phrase occurs nowhere else. Compare Joh 1:18; 1Jo 2:22, 23; 1Jo 1:3.
+
+In truth and in love. The combination is not found elsewhere. The words indicate the contents of the whole Epistle.
 
 ## v4 :: geneva
 (2) This true profession consists both in love towards one another which the Lord has commanded, and also especially in wholesome and sound doctrine, which also is delivered to us: for the commandment of God is a sound and sure foundation both of the rule of conduct and of doctrine, and these cannot be separated from one another, (d) According as the truth directs them.
@@ -323,6 +395,20 @@ Again, there is no hint whatever given that the rest, or that others, of her chi
 
 4–11.] Truth and love: These were the two ground-tones of the Epistle. And now the Apostle proceeds to describe his joy at finding the children of the ἐκλεκτὴ κυρία walking in truth (2Jn_1:4), and to enforce the commandment to love one another (5, 6): and this in presence of the fact that many deceivers are in the world who would rob us of our Christian reward, and of our share in God (7–9). These are not to be treated as brethren, nor greeted, lest we partake of their evil deeds (10, 11).
 
+## v4 :: bengel
+2Jn 1:4. Εὓρηκα, I have found) A thing rarely found at the present day, a joy rarely experienced.—ἐκ τῶν τέκνων σου, of thy children) Cyria had at the least four children. Comp. 2Jn 1:1 with 2Jn 1:4. John had found these children in the house of their maternal aunt, 2Jn 1:13.—καθὼς, even as) The rule.
+
+## v4 :: vincent
+I rejoiced. Expressions of thankful joy are common in the Pauline salutations. See Romans, 1 Corinthians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, Philemon.
+
+Greatly [λιαν] . The word is found in John's writings only here and 3Jo 1:3.
+
+I found [ευρηκα] . See on Joh 1:41. Rev., I have found.
+
+Of thy children [εκ των τεκνων] . The rendering is obscure. Rev., rightly, supplies certain. Compare Joh 16:17.
+
+In truth [εν αληθεια] . Compare 3Jo 1:3. See on 1Jo 1:8.
+
 ## v5 :: henry
 We come now more into the design and substance of the epistle; and here we have, I. The apostle's request: Now, I beseech thee, lady. Considering what it is that he entreats, the way of address is very remarkable; it is not any particular boon or bounty to himself, but common duty and observance of divine command. Here he might command or charge; but harsher measures are worse than needless where milder will prevail; and the apostolical spirit is, of all other, the most tender and endearing. Whether out of deference to her ladyship, or apostolical meekness, or both, he condescends to beseech: And now I beseech thee, lady. He may be supposed speaking as another apostle does to a certain master to whom he writes: Wherefore, though I might be very bold in Christ (and according to the power with which Christ hath entrusted me) to enjoin thee that which is convenient, yet, for love's sake I rather beseech thee, being such a one as the aged, the elder. Love will avail where authority will not; and we may often see that the more authority is urged the more it is slighted. The apostolical minister will love and beseech his friends into their duty. II. The thing requested of the lady and her children - Christian sacred love: That we love one another, Jo2 1:5. Those that are eminent in any Christian virtue have yet room to grow therein. But, as touching brotherly love, you need not that I write unto you; for you yourselves are taught of God to love one another. But we beseech you, brethren (and sisters), that you increase more and more, Th1 4:9, Th1 4:10. 1. This love is recommended, (1.) From the obligation thereto - the commandment. Divine command should sway our mind and heart. (2.) From the antiquity of the obligation: Not as though I wrote a new commandment unto thee, but that which we had from the beginning, Jo2 1:5. This commandment of mutual Christian love may be said to be a new one in respect of its new enaction and sanction by the Lord Christ; but yet, as to the matter of it (mutual holy love), it is as old as natural, Jewish, or Christian religion. This commandment must every where attend Christianity, that the disciples of it must love one another. 2. Then this love is illustrated from the fruitful nature of it: And this is love, that we walk after his commandments, Jo2 1:5. This is the test of our love to God, our obedience to him. This is love to ourselves, to our own souls, that we walk in obedience to divine commands. In keeping them there is great reward. This is love to one another, to engage one another to walk in holiness; and this is the evidence of our sincere, mutual, Christian love - that we (in other things) walk after God's commands. There may be mutual love that is not religious and Christian; but we know ours to be so, by our attendance to all other commands besides that of mutual love. Universal obedience is the proof of the goodness and sincerity of Christian virtues; and those that aim at all Christian obedience will be sure to attend to Christian love. This is a fundamental duty in the gospel-charter: This is the commandment, that, as you have heard from the beginning, you should walk in it (Jo2 1:6), that is, walk in this love. The foresight of the decay of this love, as well as of other apostasy, might engage the apostle to inculcate this duty, and this primordial command, the more frequently, the more earnestly.
 
@@ -372,6 +458,16 @@ Beseech (ερωτω). For pray as in 1Jo 5:16. Lady (κυρια). Vocative case 
 ## v5 :: alford
 5.] And now (so καὶ νῦν, coupling to what has gone before, 1Jn_2:28. It has also a force of breaking off, and passing to that which is the main subject, or most in the Writer’s thoughts, which here is, that this walking in truth is a walking after God’s commandments in love) I entreat thee (see on ἐρωτάω and αἰτέω, 1Jn_5:15-16. Here ἐρωτῶ carries, as Schlichting, “blandior quædam admonendi ratio:” with the assumed fact of a right thus to entreat) lady, not as writing to thee a new commandment, but (as writing to thee …: the construction is not strictly logical) that which we had from the beginning (see on this, 1Jn_2:7), that (ἵνα here is not epexegetic of ἐντολή, as so often in St. John, but is to be taken in its proper sense, as the aim of ἐρωτῶ, and dependent on it) we love one another (the expression of the commandment in the first person is a mark of gentleness and delicacy: a sign that he who wrote it kept the commandment himself.)
 
+## v5 :: bengel
+2Jn 1:5. Οὐχ ὡς—καινὴν, not as—new) Love performs both pages:[4] truth produces nothing else.
+
+[4] The Old as well as the New Testament love to God, and love to our neighbour—E.
+
+## v5 :: vincent
+New [καινην] . See on Mt 26:29.
+
+We had [ειχαμεν] . The apostle identifies himself with his readers.
+
 ## v6 :: burkitt
 As if our apostle had said, "By this we shall make it evidently appear that there is the true love of God in us, if we endeavour to frame our lives according to his commandments;" and this, he assures them, was the great commandment, which they heard from the beginning, when the gospel was preached unto them, namely, that they should believe in Christ, and love one another, and constantly persevere in the practice of these duties. Learn hence, That obedience is the natural effect and necessary product of love, so is it the best evidence, the surest mark and sign of it. This is the love of God; that is, the surest evidence that we love him, if we keep his commandments. Learn, 2. That it is not sufficient that we profess love to God and our neighbour, but we must walk in love, and be found in the exercise, yea, in the persevering exercise, of that grace and duty: This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
@@ -413,6 +509,20 @@ Love (η αγαπη). The love just mentioned. That we should walk (ινα πε�
 6.] And (“eine eigenthumliche Kreisbewegung der Gedanken, wie Johannes sie liebt.” Düsterd.) this is the love (ἡ ἀγάπη here is subject, not predicate: the love (intended by this command) is this, i. e. may be thus described), that (the explicative ἵνα of St. John) we walk according to His commandments. The commandment (the one commandment in which God’s other commandments are summed up) is this, even as ye heard from the beginning that ye should walk in it (the apodosis to αὕτη ἐστίν begins with καθώς: = “is this, even that which ye heard from the beginning, that ye should walk in it,” viz. in ἀγάπη.
 
 ἀπʼ ἀρχῆς, as above, 2Jn_1:5, and 1Jn_2:7).
+
+## v6 :: bengel
+2Jn 1:6. Αὐτοῦ, of Him) the Father, 2Jn 1:4.—ἐν αὐτῇ, in it) in love. This verse contains a very pleasing Epanodos.[5]—ΠΕΡΙΠΑΤῆΤΕ, ye walk) He had just before said, that we walk. Now the second person answers to the verb, ye have heard; that is, from us the apostles.
+
+[5] Repetition of the same words in inverse order. See Append.—E.
+
+## v6 :: vincent
+Love [η αγαπη] . The love just mentioned in the verb we love. That [ινα] . See on Joh 14:13.
+
+After His commandments [κατα τας εντολας αυτου] . For walk, with kata after, according to, see Mr 7:5; Rom 8:4; Rom 14:15; 1Co 3:3; 2Co 10:2. Very often with ejn in. See Joh 8:12; Joh 11:9, 10; 2Co 4:2; 1Jo 1:7, 11. Both constructions are found 2Co 10:2, 3.
+
+From the beginning [απ αρχης] . See on Joh 1:1.
+
+In it [εν αυτη] . In love : not the commandment.
 
 ## v7 :: geneva
 (3) Antichrists fighting against the person and office of Christ had already crept into the Church, in the time of the apostles.
@@ -480,6 +590,18 @@ Deceivers (πλανο). Late adjective (Diodorus, Josephus) meaning wandering, r
 ## v7 :: alford
 7.] The condition of Love is Truth, see 2Jn_1:3. And the necessity of fresh exhortation to walk in love, in that love whose condition is truth, lies in the fact that there are many deceivers gone forth, denying the Truth: of whom we are to beware, and not, by extending to them a spurious sympathy, to become partakers with them. Because (see above. ὅτι cannot be referred to βλέπετε ἑαυτούς, 2Jn_1:8, for its apodosis, as is done by Grot., Carpzov., J. Lange, as this would involve a length of protasis, broken by a parenthetical clause, οὗτός ἐστιν κ.τ.λ., quite alien from St. John’s style. Nor can we well understand ὅτι with Bengel, “ratio cur jubeat retinere audita a principio:” because the foregoing is not a command “retinere audita a principio;” this latter particular being only introduced by the way, not as a principal feature) many deceivers (makers to wander, see reff.) went forth (here probably, on account of the aor., “from us,” as in 1Jn_2:19. In 1Jn_4:1, it is perf., ἐξεληλύθασιν, where I have preferred the sense, “are gone forth from him who sent them,” viz. the evil one. Huther prefers this latter sense here also) into the world (namely) they who confess not (instead of οὐχ ὁμολογοῦντες, the Apostle writes οἱ μὴ ὁμολογοῦντες, thereby not merely characterizing the πλάνοι as not confessing &c., but absolutely identifying all who repudiate the confession which follows, as belonging to the class of πλάνοι. The subjective μή is the necessary consequence of such an arrangement, involving an hypothesis within the limits of the relative οἵ,—the repudiation of the confession: see 1Jn_4:3, note) Jesus Christ coming in (the) flesh (ἐρχόμενον, altogether timeless, and representing the great truth of the Incarnation itself, as distinguished from its historical manifestation (ἐλθών, 1Jn_5:6), and from the abiding effect of that historical manifestation (ἐληλυθότα, 1Jn_4:2): and all three, as confessions of the Person Ἰησοῦς χριστός, distinguished from the accus. with infin. construction: see note on 1Jn_4:2. He who denies the ἔρχεσθαι ἐν σαρκί, denies the possibility of the Incarnation: he who denies the ἐλθεῖν or ἐληλυθέναι, denies its actuality. Other interpretations, such as that of Œc., εἰπὼν δέ, … ἐρχόμενον ἐν σαρκί, ἀλλʼ οὐκ ἐλθόντα, ἐμφαίνοντός ἐστιν ὡς τοὺς ἀθετοῦντας λέγει τὴν δευτέραν τοῦ κυρίου παρουσίαν, … that of Erasm., Schlicht., Bengel,—“qui veniebat,” and of Baumg.-Crus., “who was to come,” are beside the mark). This (viz., “he that fulfils the above character.” No supply, such as ὂς οὖν μὴ ταῦτα ὁμολογεῖ, Œc., is needed. See the same construction, 1Jn_2:22) is the deceiver and the antichrist (see notes on 1Jn_2:18; 1Jn_2:22, as to the personal relation of these πολλοί to the one great Antichrist of prophecy. The οὗτος, pointing to a class, makes each one of these, in his place, a representative and “præcursor Antichristi”).
 
+## v7 :: bengel
+2Jn 1:7. Ὅτι, because) The reason why he bids them keep the things which they have heard from the beginning.—πολλοὶ, many) 1Jn 2:18; 1Jn 4:1.—εἰσῆλθον) have entered. The world is averse from God and Christ, busily intent upon its own husks: but to oppose God and Christ is of the leaven of Satan.—ἐρχόμενον, who came) Thus ἐρχομένων, 3Jn 1:3. Comp. ἐληλυθότα, who is come, 1Jn 4:2.—οὗτός ἐστιν, this is) A gradation. This very person is the character of a great impostor and antichrist. No other of a more dreadful appearance is to be sought.—πλάνος, a seducer) opposed to God.—ἀντίχριστος, antichrist) opposed to Christ. The warning against antichrist belongs even to women and young men: 1Jn 1:4-5. Antichrist denies the Father and the Son; and does not confess that Jesus Christ is come in the flesh.
+
+## v7 :: vincent
+Deceivers [πλανοι] . See on we deceive ourselves, 1Jo 1:8. Are entered into [εξηλθαν εις] . Rev., are gone forth into. The A. V. follows the reading eijshlqon entered into. The tense is the aorist, strictly rendered, went forth. It may indicate a particular crisis, at which they went forth from the Christian society.
+
+Who confess not [οι μη ομολογουντες] . The article with the participle describes the character of this class of deceivers, and does not merely assert a definite fact concerning them. Compare Mr 14:41, "other women which came up with Him" [αι συνσνσβασαι] . Confess. See on Mt 7:23; Mt 10:32.
+
+Is come [ερχομενον] . Wrong. The verb is in the present participle, coming, which describes the manhood of Christ as still being manifested. See on 1Jo 3:5. In 1Jo 4:2 we have the manifestation treated as a past fact by the perfect tense, ejlhluqo. ta has come. Rev., that Jesus Christ cometh. So in 1Th 1:10, thv ojrghv thv ejrcomenhv is the wrath which is coming; which has already begun its movement and is advancing : not merely, as A. V., the wrath to come, which makes it wholly a future event. See on lingereth, 2Pe 2:3.
+
+An antichrist [ο αντιχριστος] Rev, rendering the definite article, the antichrist. See on 1Jo 2:18.
+
 ## v8 :: geneva
 (4) He that makes shipwreck of doctrine, loses all. (e) Beware, and take good heed.
 
@@ -541,6 +663,20 @@ Look to yourselves (βλεπετε εαυτους). Imperative active with refle
 
 If this reading be right, the use which Roman-Catholic expositors, as Bart.-Petrus, Mayer, al., have tried to make of this verse to establish the merit of human works (“opera bona per Spiritum Dei facta mercedem apud Deum mereri,” B.-Petrus), falls at once to the ground. Nor indeed does it fare much better if either of the other readings be taken. If the whole be in the first person, then the apostolic μισθός, the souls which are to be their hire, must be understood: if in the second, no human merit, but the reward laid up for faithfulness, and for every thing done in His name, must be understood, which is reckoned of grace, and not of debt).
 
+## v8 :: bengel
+2Jn 1:8. Ἑαυτοὺς, your own selves) in my absence.—ἵνα μὴ ἀπολέσητε, κ.τ.λ.) I think that the apostle wrote: ἵνα μὴ ἀπολέσητε ἅ εἰργάσασθε, ἀλλὰ μισθὸν πλήρη ἀπολάβωμεν, that ye lose not the things which ye have wrought, but that we receive a full reward.[6] Whence some have put the whole admonitory sentence in the second person, others again, afterwards, in the first person.—ἀλλὰ, but) There is no half reward of the saints; it is either lost altogether, or received in full. There is a direct opposition. We must however consider the different degrees in glory.—πλήρη, full) In full communion with God: 2Jn 1:9.
+
+[6] The margin of the 2d Ed. and also the Germ. Vers. are in consonance. But in respect to the second member, the Germ. Version is at variance with the opinion here given, for it retains the second person; and in this very particular confirms the observation of the Gnomon, which presently follows, on the word ἀλλά.—E. B.
+
+AB Vulg. Iren. Lucif. read ἀπολέσητε and ἀπολάβητε: Rec. Text, with inferior authorities, ἀπολέσωμεν and ἀπολάβωμεν.—E.
+
+## v8 :: vincent
+Look to yourselves that [βλεπετε εαυτους ινα] . %Ina in order that, marks the intent of the caution. See on Joh 14:13.
+
+We lose [απολεσωμεν] . The best texts read ajpoleshte, ye lose. So Rev, with destroy in margin. For the meanings of the verb see on Luk 9:25. We receive [απολαβωμεν] . The best texts read ajpolabhte ye receive. The compounded preposition ajpo, has the force of back : receive back from God.
+
+Reward [μισθον] . See on 2Pe 2:13, and compare Mt 5:12; Joh 4:36; 1Co 3:8; Rev 11:18; Rev 22:12.
+
 ## v9 :: burkitt
 Observe here, 1. The character given of the gospel, it is the doctrine of Christ: that is, the doctrine relating to Christ, and the doctrine taught by Christ. Observe, 2. What is affirmed of those that apostatize from, and abide not in, the doctrine of Christ, they have not God; that is, say some, they have not God to be their Father, nor the Spirit to be their guide and sanctifier; they have, say others, no knowledge of God, no interest in God, no influences of grace and holiness derived from God. Observe, 3. The happy condition of those that abide in the doctrine of Christ, they have both the Father and the Son: he that has one, hath both; and he that has not both, has neither: and this having may admit a threefold interpretation, thus; he has the Father and the Son: by way of abode and inhabitation; he dwelleth in God, and God in him; they have the Father and the Son with them by way of society and communion, We will come unto them, and make our abode with them. Lastly, They have the Father and the Son, by way of assistance and approbation; they have God to assist them, to accept them, to reward them.
 
@@ -600,6 +736,18 @@ Whosoever goeth onward (πας ο προαγων). "Every one who goes ahead. Π
 [1] When, in the Gospels, and in the Evangelic statement, 1 Corinthians 11:23-25, the sign (║) occurs in a reference, it is signified that the word occurs in the parallel place in the other Gospels, which will always be found indicated at the head of the note on the paragraph. When the sign (║) is qualified, thus, ‘║ Mk.,’ or ‘║ Mt. Mk.,’ &c., it is signified that the word occurs in the parallel place in that Gospel or Gospels, but not in the other or others.
 
 [2] The MS. referred to by this symbol is that commonly called the Alexandrine, or CODEX ALEXANDRINUS. It once belonged to Cyrillus Lucaris, patriarch of Alexandria and then of Constantinople, who in the year 1628 presented it to our King Charles I. It is now in the British Museum. It is on parchment in four volumes, of which three contain the Old, and one the New Testament, with the Epistle of Clement to the Corinthians. This fourth volume is exhibited open in a glass case. It will be seen by the letters in the inner margin of this edition, that the first 24 chapters of Matthew are wanting in it, its first leaf commencing ὁ νυμφίος, ch. Matthew 25:6 :—as also the leaves containing ἵνα, John 6:50,—to καὶ σύ, John 8:52. It is generally agreed that it was written at Alexandria;—it does not, however, in the Gospels, represent that commonly known as the Alexandrine text, but approaches much more nearly to the Constantinopolitan, or generally received text. The New Testament, according to its text, was edited, in uncial types cast to imitate those of the MS., by Woide, London, 1786, the Old Testament by Baber, London, 1819: and its N.T. text has now been edited in common type by Mr. B. H. Cowper, London, 1861. The date of this MS. has been variously assigned, but it is now pretty generally agreed to be the fifth century.
+
+## v9 :: bengel
+2Jn 1:9. Ὁ παραβαινων, he who transgresseth) from perfidy.—ἐν τῇ διδαχῇ τοῦ Χριστοῦ, in the doctrine of Christ) in the doctrine which teaches that Jesus is the Christ, the Son of God.—οὗτος) he, I say.
+
+## v9 :: vincent
+Whosoever transgresseth [πας ο παραβαινων] . The best texts read proagwn goeth onward. So Rev., with taketh the lead in margin. The meaning is, whosoever advances beyond the limits of Christian doctrine. Others explain of those who would set themselves up as teachers, or take the lead. Such false progress is contrasted with abiding in the teaching. On the construction, pav every one, with the article and participle, see on 1Jo 3:3.
+
+Abideth - in [μενων εν] . See on 1Jo 2:6.
+
+Doctrine [διδαχη] . Better, as Rev., teaching.
+
+Of Christ. Not the teaching concerning Christ, but the teaching of Christ Himself and of His apostles. See Heb 2:3. So according to New Testament usage. See Joh 18:19; Act 2:12; Rev 2:14, 15. In the doctrine of Christ. Omit of Christ. Didach teaching, is used thus absolutely, Rom 16:17; Tit 1:9.
 
 ## v10 :: geneva
 (5) We should have nothing to do with those who defend perverse doctrine.
@@ -667,6 +815,16 @@ If any one cometh and bringeth not (ε τις ερχετα κα ου φερε). 
 
 This command has been by some laid to the fiery and zealous spirit of St. John, and it has been said that a true Christian spirit of love teaches us otherwise. But as rightly understood, we see that this is not so. Nor are we at liberty to set aside direct ethical injunctions of the Lord’s Apostles in this manner. Varieties of individual character may play on the surface of their writings: but in these solemn commands which come up from the depths, we must recognize the power of that One Spirit of Truth which moved them all as one. It would have been infinitely better for the Church now, if this command had been observed in all ages by her faithful sons).
 
+## v10 :: bengel
+2Jn 1:10. Ἔρχεται, comes) as a teacher or brother.—ταύτην) this, of Christ.—οὐ φέρει, does not bring) by a true profession.—καὶ) and moreover.—χαίρειν, salutation) Let him be to you as a heathen, to whom however a salutation is more safely addressed: 1Co 5:10. He is speaking of a familiar greeting, and that of brethren and Christians. Salutations appear to have been more unusual of old among strangers and foreigners.
+
+## v10 :: vincent
+If there come any [ει τις ερχεται] . Better, Rev., if anyone cometh. The indicative mood assumes the fact : if anyone comes, as there are those that come. Cometh is used in an official sense as of a teacher. See on 1Jo 3:5.
+
+Bring [φερει] . For the use of the verb see Joh 18:29; Act 25:18; 2Pe 2:11; 2Pe 1:17, 18; 1Pe 1:13.
+
+Neither bid him God speed [και χαιρειν αυτω μη λεγετε] . Lit., and say not unto him "greeting!" Cairein rejoice, hail, was the customary form of salutation. It was also used in bidding farewell; but in the New Testament always of greeting (Act 14:23; Act 23:26; Jas 1:1). 70 "Now whoever cometh and teacheth you all these things, before spoken, receive him; but if the teacher himself turn aside and teach another teaching, so as to overthrow this, do not hear him" (" Teaching of the Twelve Apostles, " ch. 11. See on Mt 10:10).
+
 ## v11 :: gill
 For he that biddeth him God speed,.... Wishes him well, and success in his ministry, or in a friendly and familiar way converses with him:
 
@@ -695,6 +853,18 @@ For he that biddeth him God speed - That gives him any encouragement, is accesso
 
 ## v11 :: robertson
 Partaketh in his evil works (κοινωνε τοις εργοις αυτου τοις πονηροις). Associative instrumental case with κοινωνε as in 1Ti 5:22, common verb from κοινωνος (partner). It is to be borne in mind that the churches often met in private homes (Ro 16:5; Col 4:15), and if these travelling deceivers were allowed to spread their doctrines in these homes and then sent on with endorsement as Apollos was from Ephesus to Corinth (Ac 18:27), there was no way of escaping responsibility for the harm wrought by these propagandists of evil. It is not a case of mere hospitality to strangers.
+
+## v11 :: bengel
+2Jn 1:11. Γὰρ, for) Severity in love.—κοινωνεῖ, he partakes) For he declares him to be capable of joy and salvation, even in that antichristian state. [The bearings and relations of purer doctrine are of the nicest kind.—V. g.]—ἔργοις) his works: opposed to faith and love.—τοῖς πονηροῖς, evil) On the contrary, the partaking in good works brings a blessing.
+
+## v11 :: vincent
+Is partaker [κοινωνει] . The verb occurs nowhere else in John's writings. The kindred noun koinwnia fellowship, is peculiar to the First Epistle. See on 1Jo 1:3; also on partners (Luk 5:10); fellowship (Act 2:42); partaker (1Pe 5:1.).
+
+Paper [χαρτου] . Only here in the New Testament. The Egyptian papyrus or byblus, Cyperus papyrus, anciently very common, but not now found within the limits of the country. It is a tall, smooth flag or reed, with a large triangular stalk, containing the pith which furnished the paper. The paper was manufactured by cutting the pith into strips, arranging them horizontally, and then placing across them another layer of strips, uniting the two layers by a paste, and subjecting the whole to a heavy pressure. The upper and middle portions of the reed were used for this purpose. The fact that the plant is no longer found is significant in connection with Isaiah's prophecy that "the flags (Hebrews suph, papyrus) shall waste away" (Isa 19:6). The plant grew in shallow water or in marshes, and is accordingly represented on the monuments as at the side of a stream or in irrigated lands. 71 The Jews wrote on various materials, such as the leaves of the olive and palm, the rind of the pomegranate, and the skins of animals. The tablet (pinakidion, Luk 1:63) was in very common use. It consisted of thin pieces of wood, strung together, and either plain, or covered with papyrus or with wax.
+
+Ink [μελανος] . Lit., that which is black. The word occurs only once outside of John's Epistles (2Co 3:3), and only three times in all (2 John 12; 3Jo 1:13). Ink was prepared of soot or of vegetable or mineral substances. Gum and vitriol were also used. Colored inks, red and gold, were also employed. 72 To come unto you [γενεσθαι προς υμας] . Or, to be present with you. For the phrase, see 1Co 2:3; 1Co 16:10.
+
+Face to face [στομα προς στομα] . Lit, mouth to mouth. Compare proswpon prov proswpon, face to face, 1Co 8:12. Full [πεπληρωμενη] . Rev., rightly, fulfilled.
 
 ## v12 :: henry
 The apostle concludes this letter, 1. With an adjournment of many things to personal conference: Having many things to write unto you I would not write with paper and ink; but I trust to come unto you, and speak face to face, that our joy may be full. Here it is supposed that some things are better spoken than written. The use of pen and ink may be a mercy and a pleasure; but a personal interview may be more so. The apostle was not yet too old for travel, nor consequently for travelling service. The communion of saints should be by all methods maintained; and their communion should tend to their mutual joy. Excellent ministers may have their joy advanced by their Christian friends. That I may be comforted together with you by the mutual faith both of you and me, Rom 1:12. 2. With the presentation of service and salutation from some near relations to the lady: The children of thy elect sister greet thee. Grace was abundant towards this family; here are two elect sisters, and probably their elect children. How will they admire this grace in heaven! The apostle condescends to insert the nieces' duty (as we should call it), or dutiful salutation, to their aunt. The duty of inferior relations is to be cherished. Doubtless the apostle was easy of access, and would admit all friendly and pious communication, and was ready to enhance the good lady's joy in her nieces as well as in her children. May there by many such gracious ladies rejoicing in their gracious descendants and other relations! Amen.
@@ -756,6 +926,11 @@ I would not (ουκ εβουληθην). Epistolary aorist (first passive indica
 
 ## v12 :: alford
 12, 13.] CONCLUSION. Having many things to write to you, I would not (communicate them) by means of paper and ink (“ὁ χάρτης,” says Lücke, “the Egyptian papyrus, probably the so-called Augustan or Claudian,—τὸ μέλαν, the ink, commonly made of soot and water thickened with gum,—ὁ κάλαμος (3Jn_1:13), the writing-reed, probably split, μεσοσχιδής or μεσότομος,—were the N. T. writing materials”), but I hope to come to you (reff., and note on Revelation 1:9) and to speak mouth to mouth (so πρόσωπον πρὸς πρόσωπον 1 Corinthians 13:12. στόμα πρὸς στόμα in Xen. Mem. ii. 6. 32 is not said of conversation), that your joy may be filled full (see 1Jn_1:4, viz. by hearing from the mouth of the Apostle himself those messages of life and truth which he forbore writing now; not, as Schlichting and Benson, by his bodily presence: still less as Bart.-Petrus, “Apostolos non omnia voluisse scripto committere quæ ad salutem pertinentia vellent nota esse fidelibus, sed multa sermone solo tradidisse” (see also Corn.-a-lapide h. l.), than which it is hardly possible to imagine a sillier comment: for the first Epistle was written with this very same view, 2Jn_1:4). There greet thee the children of thine elect sister (these words are variously interpreted according as the κυρία is understood of a lady, or of a church. The non-mention of the κυρία herself here seems, it must be confessed, rather to favour the latter hypothesis). See on the whole, the prolegomena.
+
+## v12 :: bengel
+2Jn 1:12. Πολλὰ) many things, of a joyful character. This therefore, which the apostle writes, was especially necessary, and admitted of no delay.—οὐκ ἠβουλήθην, I did not wish) The very task of writing is not always pleasing to a heart full of sacred love.—διὰ χάρτου καὶ μέλανος, with paper and ink) Ταπείνωσις,[7] a lowering of the style. Put in antithesis to face to face. For this short Epistle, the apostle made use of paper, and not parchment.
+
+[7] Ταπείνωσις, as water for baptism, Act 10:47.—T.
 
 ## v13 :: gill
 The children of thy elect sister greet thee. Amen. Not the members of a sister church, as some think; but the children of one who was the sister of this lady, according to the flesh; and who, as she was either a very famous and excellent person, or rather one chosen of God likewise unto eternal life and salvation; and whose children also were walking in the truth, and here send their Christian salutation to their aunt; very likely those sister's children lived at Ephesus, where John resided.
@@ -832,3 +1007,8 @@ The children of thy elect or Christian sister - Absent, if not dead, when the ap
 
 ## v13 :: robertson
 Of thine elect sister (της αδελφης σου της εκλεκτης). Same word εκλεκτη as in verse 1; Re 17:4. Apparently children of a deceased sister of the lady of verse 1 who lived in Ephesus and whom John knew as members of his church there.
+
+## v13 :: bengel
+2Jn 1:13. Ἀσπάζεταί σε, salute you) The courteousness of the apostle is seen, who announces the salutation in the words of the children. [Most delightful fellowship between the apostle and his juniors.—V. g.][8]
+
+[8] Bengel, J. A. (1866). Vol. 5: Gnomon of the New Testament (M. E. Bengel & J. C. F. Steudel, Ed.) (W. Fletcher, Trans.) (155–158). Edinburgh: T&T Clark.

@@ -12,8 +12,8 @@ A verse-by-verse Reformed Bible study platform covering all **66 books** of the 
   - **Old Testament:** Right-to-left Hebrew and Biblical Aramaic (Westminster Leningrad Codex) plus **Greek Septuagint (LXX)** interlinears across all 39 OT books.
   - **New Testament:** Word-by-word Koine Greek interlinear with glosses, morphological parsing, and interactive original-to-English word highlighting.
   - **Strong's Dictionary & Concordance:** 14,197 Hebrew (`H...`), Aramaic (`H...`), and Greek (`G...`) entries with grammar details and concordance references grouped by book. Verse Study also highlights 50 featured lexicon notes with longer expository comments.
-- **23 Historic Public-Domain Commentaries + Curated Modern Voices:**
-  - **Public-domain collections (full text, searchable by author):** John Calvin, Martin Luther, Geneva Bible Notes, John Flavel, Matthew Henry, William Burkitt, John Gill, Charles H. Spurgeon, Alexander Maclaren, Jamieson, Fausset & Brown, Keil & Delitzsch, A. T. Robertson, John Trapp, Matthew Poole, John Wesley, Adam Clarke, Robert Haldane, Charles Hodge, Albert Barnes, J. C. Ryle, Thomas Manton, John Lightfoot, and Henry Alford.
+- **28 Historic Public-Domain Commentaries + Curated Modern Voices:**
+  - **Public-domain collections (full text, searchable by author):** John Calvin, Martin Luther, Geneva Bible Notes, John Flavel, Matthew Henry, William Burkitt, John Gill, Charles H. Spurgeon, Alexander Maclaren, Jamieson, Fausset & Brown, Keil & Delitzsch, A. T. Robertson, John Trapp, Matthew Poole, John Wesley, Adam Clarke, Robert Haldane, Charles Hodge, Albert Barnes, J. C. Ryle, Thomas Manton, John Lightfoot, Henry Alford, Robert Leighton, J. B. Lightfoot, Marvin R. Vincent, Johann Albrecht Bengel, and Charles Bridges.
   - **Curated external links (copyright-respectful):** D. A. Carson, R. C. Sproul, J. Vernon McGee, and Francis A. Schaeffer, checked weekly via GitHub Actions.
 - **Calm, Focused Reading & Study UX:**
   - Continuous chapter reading with editorial passage headings, inline verse numbers, and an inline **Verse Study** workspace (original text, interlinear, word studies, translation comparison, Treasury of Scripture Knowledge cross-references, and an author selector).
@@ -78,7 +78,7 @@ src/                 Blood source (SSG, HTML templates, Markdown parser, Scriptu
                      HTTP server, native `watch` dev server, parallel export/content/link checkers, `verify` property tests)
 content/
   introductions.json Book introductions and key passages rendered at build time
-  authors.json       Metadata for all 23 public-domain commentators and 4 external resources
+  authors.json       Metadata for all 28 public-domain commentators and 4 external resources
   lexicon.json       Featured lexicon entries
   plan-2027.json     Tabletalk 2027 Bible in a Year assignments
   books/<slug>/      Per-book data (book.json, headings.json, commentary.md) discovered automatically
@@ -87,6 +87,8 @@ assets/
   study/             Compressed Strong's dictionary, concordance buckets, and Hebrew/Greek/LXX interlinears
 scripts/
   check-study.mjs         Playwright end-to-end study tools & offline reading check
+  import-batch2.py        Refresh Calvin/Henry fixes plus Leighton, J. B. Lightfoot, Vincent, and Bridges
+  import-bengel.py        Refresh Bengel's Gnomon of the New Testament commentary Markdown
   import-commentaries.py  Refresh historic public-domain commentary Markdown from source archives
   import-reformed.py      Refresh Manton, Lightfoot, and Alford commentary Markdown
   import-spurgeon.py      Refresh Charles H. Spurgeon commentary Markdown from public-domain sources
@@ -127,6 +129,7 @@ To refresh the eight imported collections below, save the source files in a loca
 - [Grace Gems](https://www.gracegems.org/19/literature.htm) provides J. C. Ryle’s Gospel expositions. Save the chapter pages from [Matthew](https://www.gracegems.org/Ryle/Matthew.htm), [Mark](https://www.gracegems.org/Ryle/Mark.htm), [Luke](https://www.gracegems.org/Ryle/Luke.htm), and [John](https://www.gracegems.org/Ryle/John.htm) as `m01`–`m28`, `mark01`–`mark16`, `l01`–`l24`, and `j01`–`j21` (without the `.htm` suffix). Only the exposition is indexed.
 - Charles H. Spurgeon’s commentary (`scripts/import-spurgeon.py`) draws on CrossWire’s [TDavid](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TDavid) v2.1 (`TDavid.zip`, Exposition only on Psalms 1–150, supplemented for the 29 verses omitted by `archive.spurgeon.org`), theWord’s [Spurgeon Matthew Commentary](https://www.theword-commentary-modules.com/spurgeon-matthew-commentary/) (`spurgeon_matthew.db`, download 7315, *The Gospel of the Kingdom*, 1893), and the CC0-1.0 [Metropolitan Tabernacle Pulpit](https://github.com/lyteword/chspurgeon-sermons) single-passage expositions across 51 additional books.
 - Three additional Reformed and Protestant collections (`scripts/import-reformed.py`) draw on theWord modules for [Thomas Manton on Jude](https://www.theword-commentary-modules.com/manton-thomas-exposition-on-jude/) (`manton_jude.raw`, download 5424) and [Henry Alford’s *The Greek Testament*](https://www.theword-commentary-modules.com/alford-greek-new-testament-commentary/) (`alford.raw`, download 2062), plus CrossWire’s [John Lightfoot](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Lightfoot) SWORD archive (`Lightfoot.zip`).
+- Additional New Testament and Proverbs collections plus Calvin/Henry fixes (`scripts/import-batch2.py`, `scripts/import-bengel.py`) draw on CrossWire’s [CalvinCommentaries](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=CalvinCommentaries) and [MHC](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC) archives, the keyed 1693–1694 EEBO-TCP text of [Robert Leighton on 1 Peter](https://whcjb.github.io/leighton/1peter/en/), Project Gutenberg [#50857](https://www.gutenberg.org/ebooks/50857) for J. B. Lightfoot on Colossians and Philemon, [MySword VWS](https://mysword.info/download-mysword/commentaries) (`vws.gz`) for Marvin R. Vincent’s *Word Studies in the New Testament*, theWord download 5967 for [Johann Albrecht Bengel’s *Gnomon of the New Testament*](https://www.theword-commentary-modules.com/bengel-john-gnomon-of-the-nt-commentary-dictionary-5-vols/) (1860 English edition), and the unmodernized 1846 text of [Charles Bridges on Proverbs](https://morningproverb.com/commentary/charles-bridges/proverbs/1).
 
 ## Local verification
 

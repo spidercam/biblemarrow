@@ -253,6 +253,61 @@
     "url": "https://www.theword-commentary-modules.com/alford-greek-new-testament-commentary/"
   },
   {
+    "id": "leighton",
+    "name": "Robert Leighton",
+    "dates": "1611–1684",
+    "tradition": "Scottish Reformed",
+    "work": "A Practical Commentary upon the First Epistle of Peter (1693–1694)",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "Scottish Reformed theologian and Archbishop of Glasgow celebrated by Spurgeon and the Puritans for his warm, Christ-centered exposition of 1 Peter.",
+    "url": "https://whcjb.github.io/leighton/1peter/en/"
+  },
+  {
+    "id": "jb_lightfoot",
+    "name": "J. B. Lightfoot",
+    "dates": "1828–1889",
+    "tradition": "Anglican · NT Greek Scholar",
+    "work": "St. Paul’s Epistles to the Colossians and Philemon (1875)",
+    "license": "public_domain",
+    "badge": "Public Domain · Greek NT",
+    "bio": "Cambridge professor and Bishop of Durham whose grammatical-historical commentaries on Paul’s epistles set a lasting standard for New Testament exegesis.",
+    "url": "https://www.gutenberg.org/ebooks/50857"
+  },
+  {
+    "id": "vincent",
+    "name": "Marvin R. Vincent",
+    "dates": "1834–1922",
+    "tradition": "Presbyterian · NT Greek Scholar",
+    "work": "Word Studies in the New Testament (1887–1900)",
+    "license": "public_domain",
+    "badge": "Public Domain · Greek Notes",
+    "bio": "Professor of Sacred Literature at Union Theological Seminary who unpacked the nuance and force of Greek words across the New Testament for English readers.",
+    "url": "https://mysword.info/download-mysword/commentaries"
+  },
+  {
+    "id": "bengel",
+    "name": "Johann Albrecht Bengel",
+    "dates": "1687–1752",
+    "tradition": "Lutheran Pietist · NT Scholar",
+    "work": "Gnomon of the New Testament (1742; 1860 English ed.)",
+    "license": "public_domain",
+    "badge": "Public Domain · Greek NT",
+    "bio": "German Lutheran textual critic and pastor whose terse, penetrating Greek notes shaped John Wesley and generations of Protestant expositors.",
+    "url": "https://www.theword-commentary-modules.com/bengel-john-gnomon-of-the-nt-commentary-dictionary-5-vols/"
+  },
+  {
+    "id": "bridges",
+    "name": "Charles Bridges",
+    "dates": "1794–1869",
+    "tradition": "Evangelical Anglican · Reformed",
+    "work": "An Exposition of the Book of Proverbs (1846)",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "An evangelical Anglican pastor whose warm, Scripture-saturated exposition of Proverbs applies Solomonic wisdom to Christian faith and daily life.",
+    "url": "https://morningproverb.com/commentary/charles-bridges/proverbs/1"
+  },
+  {
     "id": "carson",
     "name": "D. A. Carson",
     "dates": "b. 1946",
