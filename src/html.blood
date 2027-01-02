@@ -921,7 +921,7 @@ pub fn render_book_chapter_ctx(
     }
 
     if ctx.introductions.get_view(book.slug) is .Some(intro) {
-        out.push_str(introduction_html(book, intro, root))
+        out.push_str(introduction_html(book, intro, root, false))
     }
     let reader_path = book_chapter_href(book.slug, book.chapters, chapter_num, "")
     out.push_str("    <div id=\"reader-actions\" data-path=\"")
@@ -1346,14 +1346,14 @@ pub fn render_book_ctx(
     if book.chapters > 1 {
         let out = reference_header(all_books, "${book.short_title} Commentary", book.theme, canonical, "../")
         if ctx.introductions.get_view(book.slug) is .Some(intro) {
-            out.push(introduction_html(book, intro, "../").replace("<template id=\"book-intro\">", "<section class=\"flow\">").replace("</template>", "</section>"))
+            out.push(introduction_html(book, intro, "../", true))
         }
-        out.push("<p>Open a chapter to read the text with historic commentary, original-language notes, and cross-references. Start with the key passages above, then continue in order.</p>")
-        out.push("<h2>Chapters</h2><div class=\"chapter-links\">")
+        let title = escape_html(book.short_title)
+        out.push("<nav class=\"chapter-index\" aria-labelledby=\"chapters\"><header><h2 id=\"chapters\">Chapters</h2><span>${title}</span></header><div class=\"chapter-links\">")
         for ch in 1..(book.chapters + 1) {
-            out.push("<a class=\"btn btn-secondary\" href=\"${ch}/\">${escape_html(book.short_title)} ${ch}</a> ")
+            out.push("<a href=\"${ch}/\" aria-label=\"${title} ${ch}\">${ch}</a>")
         }
-        out.push("</div></main>")
+        out.push("</div></nav></main>")
         out.push(render_footer("../", all_books, .Shared))
         return out
     }

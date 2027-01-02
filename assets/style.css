@@ -2774,6 +2774,82 @@ body.verse-lines .chapter-vnum {
   min-height: 34px;
   align-self: stretch;
 }
+/* Book overview */
+.resource > p:has(+ .book-introduction) {
+  margin-top: 1rem;
+  font: italic 400 clamp(1.375rem, 1.1rem + 1vw, 1.65rem)/1.35 var(--font-serif);
+  text-wrap: balance;
+}
+.book-introduction { margin-top: 0.5rem; }
+.book-introduction small {
+  display: block;
+  color: var(--text-muted);
+  font: 500 0.875rem/1.5 var(--font-sans);
+}
+.book-introduction p {
+  margin-top: 1.5rem;
+  max-width: 65ch;
+}
+.book-introduction h2 { margin-top: 2rem; }
+.key-passages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1rem;
+}
+.key-passages a {
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 6px;
+  font: 500 0.9375rem/1.4 var(--font-sans);
+}
+
+.chapter-index {
+  container-type: inline-size;
+  margin-block-start: 2rem;
+}
+.chapter-index header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.chapter-index header::before {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--border);
+}
+.chapter-index h2 { order: -1; }
+.chapter-index header span {
+  color: var(--text-muted);
+  font: 500 0.875rem/1.4 var(--font-sans);
+}
+.chapter-links {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+@container (min-width: 33rem) {
+  .chapter-links { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+}
+.chapter-links a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: 500 1rem/1.25 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+.chapter-links a:is(:hover, :focus-visible) {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
 .chapter-grid {
   margin-bottom: 14px;
 }

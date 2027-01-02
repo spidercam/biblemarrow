@@ -60,13 +60,16 @@ pub fn chapter_commentary(book: Book, chapter: u64, local_books: Vec<LocalBook>,
     std.json.encode<Map<str, Vec<str>>>(entries)
 }
 
-pub fn introduction_html(book: Book, intro: std.json.Value, root: str) -> str {
+pub fn introduction_html(book: Book, intro: std.json.Value, root: str, book_page: bool) -> str {
     let .Some(author) = intro.at_view(0) else { return "" }
     let .Some(overview) = intro.at_view(1) else { return "" }
     let .Some(outline) = intro.at_view(2) else { return "" }
     let .Some(name) = author.as_str() else { return "" }
     let .Some(summary) = overview.as_str() else { return "" }
-    let out = "<template id=\"book-intro\"><small>${escape_html(name)}</small><p>${escape_html(summary)}</p><h3>Outline &amp; key passages</h3>"
+    let out = if book_page { "<section class=\"book-introduction\">" } else { "<template id=\"book-intro\">" }
+    let heading = if book_page { "h2" } else { "h3" }
+    out.push("<small>${escape_html(name)}</small><p>${escape_html(summary)}</p><${heading}>Outline &amp; key passages</${heading}>")
+    if book_page { out.push("<div class=\"key-passages\">") }
     for i in 0..outline.len() {
         let .Some(entry) = outline.at_view(i) else { continue }
         let .Some(item) = entry.as_str() else { continue }
@@ -80,6 +83,6 @@ pub fn introduction_html(book: Book, intro: std.json.Value, root: str) -> str {
         let label = escape_html(item[(space + 1)..item.len()].clone())
         out.push("<a class=\"inline-ref-local\" href=\"${url}#v${v}\">${ch}:${v} · ${label}</a>")
     }
-    out.push("</template>")
+    out.push(if book_page { "</div></section>" } else { "</template>" })
     out
 }
