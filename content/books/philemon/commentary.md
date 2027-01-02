@@ -191,6 +191,29 @@ Having confidence in your obedience I wrote unto you, knowing that you will do m
 
 But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you. There salute you Epaphras, my fellow prisoner in Christ Jesus; Marcus, Aristarchus, Demas, Lucas, my fellow laborers. The Grace of our Lord Jesus Christ be with your spirit. Amen.
 
+## v1 :: alford
+1.] δέσμιος χ. Ἰ., prisoner of Christ Jesus, i.e. one whom He (or His cause) has placed in bonds: cf. τοῖς δεσμ. τοῦ εὐαγγελίου, Philemon 1:13. He does not designate himself as ἀπόστολος, or the like, as writing familiarly, and not authoritatively.
+
+Τιμόθ.] see Prolegg. to 1 Tim. § i. 10.
+
+συνεργῷ] for construction, see Romans 16:3; Romans 16:9; Romans 16:21. We cannot say when or how, but may well infer that it was at Colossæ, in building up the church there, while the Apostle was at Ephesus: see Prolegg. to Col. § ii. 7.
+
+ἡμῶν] Storr (cited in Koch) remarks, “In epistolarum inscriptione, quamvis pronomina et verba tertiæ personæ usitatiora sint, interdum tamen etiam pronomina et verba primæ personæ ut ἡμῶν l. n., et Philemon 1:2 (cf. 1 Timothy 1:1), ἡμῖν 2 Peter 1:1; ἐμοί Galatians 1:2 et ἐλάβομεν Romans 1:5 (cf. Titus 1:3) reperire licet. Cf. Cic. epp. ad diversos lib. iv. Ephesians 1, et lib. iii. Ephesians 2. Nempe verbum, quod ad omissum vocabulum χαίρειν intelligi debet, cum in tertia, tum in prima persona accipi potest, ut in laudatis inscriptionibus latinis S. P. D. et L. D. legere licet. ‘(ego) M. T. C. et Cicero meus salutem plurimam dicimus,’ et ‘(ego) M. T. C. Appio Pulchro, ut spero, censori, salutem dico:’ cum legamus alias, v. c., lib. xvi. Ephesians 3, lib. xiv. ep. 14, dicunt, vel v. c., Ephesians 1-5, dicit.”
+
+Ἀπφία is the Latin name Appia, also written Ἀππ., see Acts 28:15; cf. Kühner, Gramm. § 44. She appears to have been the wife of Philemon (Chrys., Thdrt.); certainly, as well as Archippus, she must have belonged to his family, or they would hardly be thus specially addressed in a private letter concerning a family matter.
+
+Ἀρχίππῳ] Cf. Colossians 4:17.
+
+συνστρατιώτῃ] see reff. and 2 Timothy 2:3. He was perhaps Philemon’s son (so Michael., Olsh., al.): or a family friend (ἕτερόν τινα ἴσως φίλον, Chrys.: so Thl.): or the minister of the family (ὁ δὲ Ἄρχιππος τὴν διδασκαλίαν αὐτῶν ἐπεπίστευτο, Thdrt.): the former hypothesis being perhaps the most probable, as the letter concerns a family matter: but see on next clause. To what grade in the ministry he belonged, it is idle to enquire: nor does Colossians 4:17 furnish us with any data.
+
+τῇ κατʼ οἶκ. σ. ἐκκλ.] This appears to have consisted not merely of the family itself, but of a certain assembly of Christians who met in the house of Philemon: see the same expression in Colossians 4:15, of Nymphas: and in Romans 16:3-5; 1 Corinthians 16:19, of Aquila and Prisca.
+
+Meyer remarks the tact of the Apostle in associating with Philemon those connected with his house, but not going beyond the limits of the house. The former part is noticed also by Chrys.: συμπαραλαμβάνει κ. ἕτερον (-ρους) μεθʼ ἑαυτοῦ ὥστε κἀκεῖνον ὑπὸ πολλῶν ἀξιούμενον μᾶλλον εἶξαι κ. δοῦναι τὴν χάριν.
+
+ΠΡΟΣ ΦΙΛΗΜΟΝΑ
+
+1–3.] ADDRESS AND GREETING.
+
 ## v2 :: geneva
 The gospel sanctifies the whole household: Philemon, Apphia, Archippus (Col 4:17), and the congregation gathering under their roof. Addressing the entire house church gently frames Onesimus's return as a matter of shared Christian witness.
 
@@ -300,6 +323,11 @@ Ver. 4. I thank my God] Thus the apostle begins most of his Epistles. As any man
 ## v4 :: robertson
 Always (παντοτε). Goes with ευχαριστω though so far away in the Greek sentence. Making mention of thee (μνειαν σου ποιουμενος). See 1Th 1:2 for this phrase. In (επ). Upon the occasion of.
 
+## v4 :: alford
+4.] See Romans 1:8; 1 Corinthians 1:4. πάντοτε belongs to εὐχαριστῶ (Ephesians 1:16), not to μνείαν ποιούμενος. The first part., ποιούμενος, expands εὐχαριστῶ,—the 2nd, ἀκούων, gives the ground of the εὐχαριστία—for that I hear.…
+
+4–7.] RECOGNITION OF THE CHRISTIAN CHARACTER AND USEFULNESS OF PHILEMON.
+
 ## v5 :: calvin
 Paul joins **faith toward the Lord Jesus** and **love toward all the saints** (Eph 1:15; Gal 5:6). Faith looks upward to Christ as its sole object; love flows outward to every member of His body—which will soon include Onesimus.
 
@@ -340,6 +368,9 @@ Ver. 5. Hearing of thy love and faith] Love is first mentioned, as more noticed.
 
 ## v5 :: robertson
 Hearing (ακουων). Through Epaphras (Col 1:7, 8; 4:12), possibly from Onesimus also. And towards all the saints (κα εις παντας τους αγιους). He spoke of "thy love and faith" (σου την αγαπην κα την πιστιν) "towards the Lord Jesus" (προς τον Κυριον Ιησουν) and by a sort of momentum (Vincent) he carries both words over to the saints, though it can be explained as chiasm (Ga 4:4) also.
+
+## v5 :: alford
+5.] It is far better (with Thdrt., Grot., De W., all.) to take ἀγάπη and πίστις as to be distributed between εἰς τὸν κύριον Ἰησοῦν and εἰς πάντας τοὺς ἁγίους, than, with Meyer, to insist on the ἥν as a bar to this, and interpret πίστις in the wider sense (?) of ‘fidelity,’ or with Ellic. to split up πίστις into spiritual faith towards the Lord, and practical faith towards the saints. ἥν is naturally in concord with the nearest subst. The πρός of the rec. has perhaps been a correction for reverence sake. εἰς is ‘towards,’ but more as contributing to—‘towards the behoof of:’ whereas πρός is simple direction: cf. Philemon 1:6.
 
 ## v6 :: jfb
 That--The aim of my thanksgiving and prayers for thee is, in order that the, &c.
@@ -394,6 +425,9 @@ Ver. 6. That the communication, &c.] This is that which St Paul prayed for Phile
 ## v6 :: wesley
 6. I pray that the communication of thy faith may become effectual - That is, that thy faith may be effectually communicated to others, who see and acknowledge thy piety and charity.
 
+## v6 :: alford
+6.] ὅπως belongs, as usually constructed, to the former clause, εὐχαριστῶ—προσευχῶν μου. The mixing of prayer and thanksgiving in that clause does not exclude the idea of intercessory prayer, nor does (as Meyer maintains) the subsequent clause make against this: the ἀκούων κ.τ.λ. was the reason why he ηὐχαρίστει ἐπὶ τῶν προσευχῶν αὐτοῦ, and ὅπως κ.τ.λ. the aim of his doing so. To join ὅπως κ.τ.λ. with ἣν ἔχεις is flat in the extreme, and perfectly inconceivable as a piece of St. Paul’s writing. In order that the communication of thy faith (with others) may become effectual in (as the element in which it works) the thorough knowledge (entire appreciation and experimental recognition (by us)) of every good thing (good gifts and graces,—cf. Romans 7:18, the negation of this in the carnal man) which is in us, to (the glory of; connect with ἐνεργὴς γένηται) Christ [Jesus]. This seems the only simple and unobjectionable rendering. To understand ἡ κοιν. τῆς π. σου, ‘fides tua quam communem nobiscum habes,’ as Bengel (and indeed Chrys., Thl., al.), is very objectionable: to join εἰς χρ. [Ἰησ.] with πίστεως (Calv., Est., al.) still more so: to render ἐπίγνωσις passively, ‘recognition by others’ (‘παθητικῶς sumitur habetque innotescendi significationem,’ Grot.: so Erasm., Beza, Est., all.) worst of all. The interpretation given above, I find in the main to be that of De W., Meyer, and Koch.
+
 ## v7 :: gill
 The Greek `σπλάγχνα` (*splanchna*) mirrors the Hebrew `רַחֲמִים` (tender compassions, Ps 103:13). Philemon was already famous for refreshing weary saints—a pattern Paul will now invoke in Phlm 1:20.
 
@@ -431,6 +465,13 @@ Ver. 7. The bowels of the saints are refreshed] Gr. αναπεπαυται. Rest
 
 ## v7 :: robertson
 I had (εσχον). Ingressive second aorist active indicative of εχω, not ειχομην as the Textus Receptus has it. Paul refers to his joy when he first heard the good news about Philemon's activity (verse 5). The hearts (τα σπλαγχνα). See Php 1:8 for this use of this word for the nobler viscera (heart, lungs, liver) and here for the emotional nature. Have been refreshed (αναπεπαυτα). Perfect passive indicative of old compound verb αναπαυω as in Mt 11:28, a relief and refreshment whether temporary (Mr 6:31) or eternal (Re 14:13).
+
+## v7 :: alford
+7.] If we read χάριν with the rec., it will be best interpreted by 2 Corinthians 1:15, as a benefit,—an outpouring of the divine χάρις—not χάρ. ἔχειν in the sense of 1 Timothy 1:12; 2 Timothy 1:3, ‘to give thanks’ for then it seems always to be followed by a dative. The γάρ gives a reason for the prayer of Philemon 1:6 as De W., not, as Meyer, for the thanksgiving of Philemon 1:4; see above.
+
+ὅτι κ.τ.λ.] further specification of τῇ ἀγάπῃ σου, whose work consisted in ministering to the various wants and afflications of the saints at Colossæ.
+
+ἀδελφέ is skilfully placed last, as introducing the request which follows.
 
 ## v8 :: calvin
 Apostolic authority is real, yet mature shepherds prefer persuasion in love over bare command whenever conscience can be won willingly (1 Thess 2:6).
@@ -492,6 +533,15 @@ Ver. 8. That which is convenient] το ανηκον, or, that which is thy duty.
 ## v8 :: robertson
 Though I have (εχων). Concessive participle (present active). That which is befitting (το ανηκον). Neuter singular accusative of the articular participle (present active) of ανηκω, to come up to requirements and so to be befitting. For idea in ανηκω, see Col 3:18; Eph 5:4. This idiom is in later writers. I rather beseech (μαλλον παρακαλω). Rather than command (επιτασσω) which he has a perfect right to do.
 
+## v8 :: alford
+8.] διό relates to διὰ τ. ἀγάπ. below, and refers back to the last verse; it is not to be joined to the participial clause as Chrys., al.: it was not on account of Philemon 1:7 that St. Paul had confidence to command him, but that he preferred beseeching him.
+
+ἐν χριστῷ as usual, the element in which the παῤῥησία found place.
+
+τὸ ἀνῆκον, a delicate hint, that the reception of Onesimus was to be classed under this category—that which is fitting (reff.).
+
+8–21.]. PETITION FOR THE FAVOURABLE RECEPTION OF ONESIMUS.
+
 ## v9 :: henry
 Two tender pleas stand side by side: **Paul the aged** and **a prisoner of Jesus Christ** (Phlm 1:1). Love achieves what coercion never can.
 
@@ -543,6 +593,15 @@ Paul the aged] And therefore venerable. Cognata sunt. Old age and honour are in 
 
 ## v9 :: robertson
 Paul the aged (Παυλος πρεσβυτης). Paul is called νεανιας (a young man) at the stoning of Stephen (Ac 7:58). He was perhaps a bit under sixty now. Hippocrates calls a man πρεσβυτης from 49 to 56 and γερων after that. The papyri use πρεσβυτης for old man as in Lu 1:18 of Zacharias and in Tit 2:2. But in Eph 6:20 Paul says πρεσβευω εν αλυσε (I am an ambassador in a chain). Hence Lightfoot holds that here πρεσβυτης = πρεσβευτης because of common confusion by the scribes between υ and ευ. In the LXX four times the two words are used interchangeably. There is some confusion also in the papyri and the inscriptions. Undoubtedly ambassador (πρεσβευτης) is possible here as in Eph 6:20 (πρεσβευω) though there is no real reason why Paul should not term himself properly "Paul the aged."
+
+## v9 :: alford
+9. τὴν ἀγάπην] is not to be restricted to ‘this thy love’ (of Philemon 1:7; so Calv., al.), or ‘our mutual love’ (Grot., al.), but is quite general—‘that Christian love, of which thou shewest so bright an example:’ Philemon 1:7.
+
+τοιοῦτος ὤν] reason for the μᾶλλον—‘I prefer this way, as the more efficacious, being such an one, &c.’ The ‘cum sis talis’ of the Vulgate is evidently a mistake. I believe Meyer is right in maintaining that τοιοῦτος cannot be taken as preparatory to ὡς, ‘such an one, as …’ as in E. V., and commonly. I have therefore punctuated accordingly, as has Ellic. The rendering will be: Being such an one (as declared in διὸ.… παρακαλῶ),—as (1) Paul the aged and (2) now a prisoner also of Christ Jesus (two points are made, and not three as Chrys., all.—Παῦλος πρεσβύτης going together, and the fact of his being a prisoner, adding weight (καί). The fact of πρεσβύτης is interesting, as connected with the date of this Epistle and those to Eph. and Col.: see Prolegg. to Eph. § iv.), I beseech thee, &c.
+
+If we read ἐγώ before ἐγέννησα, the repetition of ἐμοῦ—ἐγώ will serve, as Meyer remarks, to mark more forcibly the character of his own child, and ἐν τοῖς δεσμοίς gives more weight still to the entreaty.
+
+Ὀνήσιμον is not (with Erasm.-Schmid) to be treated as if it were a play on the name ὃν ἐγένν … ὀνήσιμον, ‘profitable to me:’ but simply to be regarded as an accusative by attraction.
 
 ## v10 :: jfb
 I beseech thee--emphatically repeated from Plm 1:9. In the Greek, the name "Onesimus" is skilfully put last, he puts first a favorable description of him before he mentions the name that had fallen into so bad repute with Philemon. "I beseech thee for my son, whom I have begotten in my bonds, Onesimus." Scripture does not sanction slavery, but at the same time does not begin a political crusade against it. It sets forth principles of love to our fellow men which were sure (as they have done) in due time to undermine and overthrow it, without violently convulsing the then existing political fabric, by stirring up slaves against their masters.
@@ -604,6 +663,9 @@ Ver. 11. But now profitable] So is every true convert; there is little cause tha
 ## v11 :: wesley
 11. Now profitable - None should be expected to be a good servant before he is a good man. He manifestly alludes to his name, Onesimus, which signifies profitable.
 
+## v11 :: alford
+11.] Here there certainly appears to be a play on the name—‘quondam … parum suo nomini respondens,—nunc in diversum mutatus.’ Erasm. (No play on χριστός (as Koch, al.) must be thought of, as too far-fetched, and because the datives σοί and ἐμοί fix the adjectives to their ordinary meanings.) He had been ἄχρηστος in having run away, and apparently (Philemon 1:18) defrauded his master as well. Meyer quotes from Plato, Lys. p. 204 B: φαῦλος κ. ἄχρηστος: and from ib. Rep. p. 411 B: χρήσιμον ἐξ ἀχρήστου ἐποίησεν. On account of the σοὶ καὶ ἐμοί, εὔχρηστον must not be limited to the sense of outward profit, but extended to a spiritual meaning as well—profitable to me, as the fruit of my ministry,—to thee as a servant, and also as a Christian brother (Philemon 1:16).
+
 ## v12 :: calvin
 Paul sends Onesimus back calling him **my very heart** (`τὰ ἐμὰ σπλάγχνα`, Phlm 1:7). Whatever honor or kindness Philemon would show to Paul himself, let him extend to this converted brother.
 
@@ -662,6 +724,11 @@ Ver. 12. That is mine own bowels] Pray for me, mine own heart root in the Lord (
 ## v12 :: robertson
 I have sent back (ανεπεμψα). Epistolary aorist. As it will look when Onesimus arrives. In his own person (αυτον). "Himself," intensive pronoun with ον (whom). My very heart (τα εμα σπλαγχνα). As in verse 7. He almost loves Onesimus as his own son.
 
+## v12 :: alford
+12.] There does not appear to be any allusion to the fact of sonship in τὰ ἐμὰ σπλἁγχνα, as Chrys., Thdrt. (ἐμός ἐστιν υἱός, ἐκ τῶν ἐμῶν γεγέννηται σπλάγχνων), al.: for thus the spritual similitude would be confused, being here introduced materially. But the expression more probably means, mine own heart—‘as dear to me as mine own heart.’ Meyer compares the expressions in Plautus,—‘meum corculum,’ Cas. iv. 4. 14,—‘meum mel, meum cor,’ Pœn. i. 2. 154. Cf. also, ‘Hic habitat tuus ille hospes, mea viscera, Thesbon,’ Marius Victor, in Suicer, Thes. ii. 998, and examples of both meanings in Wetst., Suicer, and Koch.
+
+The construction (see var. readd.) is an anacoluthon: the Apostle goes off into the relative clause, and loses sight, as so often, of the construction with which he began: taking it up again at Philemon 1:17.
+
 ## v13 :: henry
 Though Paul longed to keep Onesimus to minister to him in prison, gospel ethics respect lawful obligations and seek willing fellowship rather than taking shortcuts.
 
@@ -695,6 +762,17 @@ Ver. 13. In the bonds of the gospel] Which is bound after a sort, when the preac
 
 ## v13 :: robertson
 I would fain have kept (εβουλομην κατεχειν). Imperfect middle and present infinitive, "I was wishing to hold back." Again from the standpoint of the arrival of Onesimus. In thy behalf (υπερ σου). So "in thy stead," "in place of thee." He might minister (διακονη). Present active subjunctive (retained after εβουλομην) with ινα, purpose continued, "that he might keep on ministering."
+
+## v13 :: alford
+13.] ἐγώ, emphatic, I, for my part.
+
+ἐβουλόμην, nearly as ηὐχόμην, in Romans 9:3 (though in that place there certainly is, as Ellic. remarks, a more distinct reference to a suppressed conditional clause),—was wishing,—had a mind, = could have wished, in our idiom.
+
+ἠθέλησα, Philemon 1:14, differs from ἐβουλόμην, (1) in that it means simply willed, as distinguished from the stronger wished, (2) in that it marks the time immediately preceding the return of Onesimus, whereas the imperfect spreads the wish over the period previous. I was (long) minded … but (on considering) I was not willing.
+
+ὑπὲρ σοῦ] For, wert thou here, thou wouldst minister to me: I was minded therefore to retain him in thy place. διακονῇ, pres. subj. representing the ἐβουλόμην as a still continuing wish.
+
+ἐν τοῖς δεσμ. τοῦ εὐαγγελίου] explained wel by Thdrt., ὀφείλεις μοι διακονίαν ὡς μαθητὴς διδασκάλῳ, κ. διδασκάλῳ τὰ θεῖα κηρύττοντι: not without allusion also to the fetters which the Gospel had laid on himself.
 
 ## v14 :: calvin
 True Christian goodness is never squeezed out by compulsion (2 Cor 9:7; 1 Pet 5:2). God delights in cheerful, voluntary mercy.
@@ -735,6 +813,9 @@ Ver. 14. Would I do nothing] Posse et nolle nobile est. He that goes to the utmo
 
 ## v14 :: robertson
 Without thy mind (χωρις της σης γνωμης). Judgment, purpose (1Co 1:10; 7:25). Ablative case with χωρις (apart from). I would do nothing (ουδεν ηθελησα ποιησα). First aorist active indicative of θελω, I decided, I wished, decision reached (cf. εβουλομην in verse 13. Thy goodness (το αγαθον σου). Neuter articular adjective (thy good deed). As of necessity (ως κατα αναγκην). "As if according to compulsion." See 2Co 9:7. But of free will (αλλα κατα εκουσιον). According to what is voluntary (Nu 15:3). Perhaps τροπον (way, manner) is to be understood with the adjective εκουσιος (old word, here alone in N.T.), from εκων (1Co 9:17; Ro 8:20).
+
+## v14 :: alford
+14.] But without thy decision (= consent: so χωρὶς τῆς αὐτοῦ γνώμης, Polyb. iii. 21. 7; xxi. 8. 7: μετὰ τῆς τοῦ Δ. γνώμ., id. ii. 11. 5) I was willing (see above) to do nothing (general expression, but meant to apply only to the particular thing in hand; = ‘nothing in the matter’), that thy good (service towards me: but not in this particular only: the expression is general—the particular case would serve as an example of it) might be not as (appearing as if it were: ‘particula ὡς, substantivis, participiis, totisque enuntiationibus præposita, rei veritate sublata aliquid opinione, errore, simulatione niti declarat.’ Fritz. on Romans , 2. p. 360) of (after the fashion of, according to: ᾔδει ὅτι πάντες κατʼ ἀνάγκην αὐτῷ κοινωνήσουσι τῶν πραγμάτων, Polyb. iii. 67. 5) necessity, but of free will.
 
 ## v15 :: calvin
 Notice the reverent **divine passive** (`ἐχωρίσθη`, *he was separated for a while*): Paul looks past human sin to the secret providence of God, who overrules a brief flight so that Philemon might receive Onesimus back *forever* (Gen 50:20; Rom 8:28).
@@ -789,6 +870,17 @@ He departed for a season] Here the apostle makes the best of an ill matter. Conv
 
 ## v15 :: robertson
 Perhaps (ταχα). Old adverb, in N.T. only here and Ro 5:7. That thou shouldst have him (ινα αυτον απεχηις). Final clause with ινα and present active subjunctive of απεχω, to have back, "that thou might keep on having him back." For ever (αιωνιον). "Eternal," here and hereafter. Surely a noble thing for Paul to say and a word that would touch the best in Philemon.
+
+## v15 :: alford
+15.] τάχα is delicately said, to conciliate Philemon: so Chrys., καλῶς τὸ τάχα, ἵνα εἴξῃ ὁ δεσπότης· ἐπειδὴ γὰρ ἀπὸ αὐθαδείας γέγονεν ἡ φυγὴ κ. διεστραμμένης διανοίας, κ. οὐκ ἀπὸ προαιρέσεως, λέγει τάχα. And Jerome says, ‘occulta sunt quippe judicia Dei, et temerarium est quasi de certo pronunciare.’ He refers to Genesis 45:5, where Joseph suggests the purpose which God’s providence had in sending him down into Egypt.
+
+ἐχωρίσθη] εὐφήμως καὶ τὴν φυγὴν χωρισμὸν καλεῖ, ἵνα μὴ τῷ ὀνόματι τῆς θυγῆς παροξύνῃ τὸν δεσπότην, Thl.: similarly Chrys.
+
+πρὸς ὥραν] much has been built upon this as indicating that the Epistle was written not so far from Colossæ as Rome: but without ground: the contrast is between πρὸς ὥραν and αἰώνιον.
+
+αἰώνιον agrees with αὐτόν: see reff.: and imports οὐκ ἐν τῷ παρόντι μόνον καιρῷ, ἀλλὰ κ. ἐν τῷ μέλλοντι, as Chrys.
+
+ἀπέχῃς] see reff., and note on Matthew 6:2—mayest have him for thine own—possess him fully, entirely. So Antonin., xi. 1, says that the λογικὴ ψυχή does not bear fruit for others to reap, &c., but ὅπου ἂν καταληφθῇ, πλῆρες κ. ἀπροσδεὲς ἑαυτῇ τὸ προτεθὲν ποιεῖ ὥστε εἰπεῖν, Ἐγὼ ἀπέχω τὰ ἐμά.
 
 ## v16 :: gill
 Under the Mosaic law (Deut 23:15), escaped servants were treated with mercy; under the gospel, Philemon and Onesimus stand together as fellow heirs *both in the flesh and in the Lord*.
@@ -870,6 +962,11 @@ And in the Lord] Sanctior est copula cordis quam corporis. "He that is joined to
 ## v16 :: robertson
 No longer as a servant (ουκετ ως δουλον). "No longer as a slave." So it has to be here. So it should be always. Paul sends Onesimus, the converted runaway slave, back to his legal master, but shows that he expects Philemon the Christian to treat Onesimus as a brother in Christ, not as a slave. But more than a servant (αλλ' υπερ δουλον). "But beyond a slave." A brother beloved (αδελφον αγαπητον). A brother in Christ. How much rather to thee (ποσω δε μαλλον σο). "By how much more to thee," because of Philemon's legal ownership of this now Christian slave. "In the flesh Philemon had the brother for a slave; in the Lord he had the slave for a brother" (Meyer).
 
+## v16 :: alford
+16.] And that, in a different relation from the one before subsisting. But οὐκέτι ὡς δοῦλον does not imply his manumission; rather the contrary: the stress is on ὡς and ὑπέρ—‘no longer as a slave (though he be one), but above a slave.’
+
+μάλιστα, ‘of all other men,’ of all those without thy house, with whom he has been connected: but πόσῳ μᾶλλον σοί, with whom he stands in so near and lasting a relation.
+
 ## v17 :: calvin
 If Philemon counts Paul his partner (`κοινωνόν`, Phlm 1:6), then union with Christ makes them one: *receive him as you would receive me* (Rom 15:7).
 
@@ -937,6 +1034,9 @@ Receive him, ] προσλαβου. Take him to thee, put him in thy bosom, make 
 ## v17 :: robertson
 If then thou countest me a partner (ε ουν με εχεις κοινωνον). As I assume that you do, condition of the first class. Receive him as myself (προσλαβου αυτον ως εμε). "Take him to thyself (indirect second aorist middle of προσλαμβανω as in Ac 18:26) as myself." Surpassing delicacy and consummate tact. These words sound the death-knell of human slavery wherever the spirit of Christ is allowed to have its way. It has been a long and hard fight to break the shackles of human bondage even in Christian countries and there are still millions of slaves in pagan and Mohammedan lands. Paul wrote these words with wisdom and courage and sincerity.
 
+## v17 :: alford
+17.] takes up again the sentiment (and the construction) broken off at the end of Philemon 1:12. The κοινωνία referred to is that shewn by the ἀγάπη of him, common to both, mentioned in the last verse: but extending far wider than it, even to the community of faith, and hope, and love between them as Christian men: not that of goods, as Bengel: ‘ut tua sint mea et mea tua.’
+
 ## v18 :: jfb
 Greek, "But it (thou art not inclined to 'receive him' because) he hath wronged thee"; a milder term than "robbed thee." Onesimus seems to have confessed some such act to Paul.
 
@@ -978,6 +1078,13 @@ Verse 18. If he hath wronged thee, or oweth thee aught] Had the apostle been ass
 Ver. 18. If he hath wronged thee] His shameful escape the apostle sweetly mitigateth by the name of wrong; his theft, of debt. See Philemon 1:15; cf. Genesis 14:5.
 
 Put that on mine account] To the like effect speaks the Lord Christ on our behalf to his heavenly Father, in his daily intercession.
+
+## v18 :: alford
+18.] δέ, in contrast to the favourable reception bespoken for him in the last verse. ‘Confessus erat Onesimus Paulo, quæ fecerat,’ Bengel. οὐκ εἶπον, εἴ τι ἔκλεψεν ἀλλὰ τί; εἴ τι ἠδίκησεν. ἅμα κ. τὸ ἁμάρτημα ὡμολόγησε, καὶ οὐχ ὡς δούλου ἁμάρτημα ἀλλὰ ὡς φίλου πρὸς φίλον, τῷ τῆς ἀδικίας μᾶλλον ἢ τῷ τῆς κλοπῆς ὀνόματι χρησάμενος, Chrys.
+
+ἢ ὀφείλει is said of the same matter, and is merely explanatory of ἠδίκησεν: τοῦτο referring to both verbs.
+
+The weight of manuscript testimony to ἐλλόγα overbears the mere assertion of Fritzsche (on Romans 5:13)—‘λογᾶν est dicturire (Luc. Lexiph., p. 15), sed ἐλλογᾶν vox nulla est:’—that reckon, or impute to me: hardly perhaps, notwithstanding the engagement of the next verse, with a view to actual repayment, but rather to inducing Philemon to forego exacting it.
 
 ## v19 :: henry
 Paul signs an unmistakable IOU with his own hand (Gal 6:11), then adds a gentle reminder: Philemon himself owes his eternal soul to the gospel Paul preached to him (Matt 18:33).
@@ -1022,6 +1129,13 @@ Howbeit in both the Testaments we shall scarcely read of any godly man tainted w
 
 ## v19 :: robertson
 Write (εγραψα). Epistolary aorist. With mine hand (τη εμη χειρ). Instrumental case and a note of hand that can be collected. See 2Th 3:17; 1Co 16:21; Col 4:18. I will repay it (εγω αποτισω). Future active indicative of αποτινω (αποτιω) to pay back, to pay off. The more usual word was αποδωσω. This is Paul's promissory note. Deissmann (Light, etc., p. 331) notes how many of the papyri are concerning debts. That I say not (ινα μη λεγω). Neat idiom as in 2Co 9:4, delicately reminding Philemon that Paul had led him also to Christ. Thou owest to me even thine own self besides (κα σεαυτον μο προσοφειλεις). Old verb, only here in N.T., Paul using the verb οφειλω of verse 18 with προς added. He used every available argument to bring Philemon to see the higher ground of brotherhood in Christ about Onesimus.
+
+## v19 :: alford
+19.] The inference from this is, that the whole Epistle was autographic: for it would be most unnatural to suppose the Apostle to break off his amanuensis here, and write this engagement with his own hand.
+
+ἵνα μὴ λέγω] “est σχῆμα παρασιωπήσεως sive reticentiæ, cum dicimus nos omittere velle, quod maxime dicimus,” Grot. ἵνα μή does not exactly, as Meyer, give the purpose of St. Paul in ἔγραψα—ἀποτίσω: but rather that of an understood clause,—‘yield me this request, lest I should have to remind thee, &c.’ Ellic. paraphrases, ‘repay: yes I say this, not doubting thee, but not wishing to press on thee all the claim that I might justly urge.’ καὶ τοῦτο ἀπὸ ἀγάπης καὶ κατὰ τὸν τὴς φιλίας λόγον, καὶ τοῦ σφόδρα θαῤῥεῖν ἦν, Chrys. And this may well be the right view.
+
+καὶ σεαυτόν] οὐ τὰ σαυτοῦ μόνον, Chr. διʼ ἐμοῦ γάρ, φησί, τῆς σωτηρίας ἀπήλαυσας· καὶ ἐντεῦθεν δῆλον, ὡς τῆς ἀποστολικῆς διδασκαλίας ἠξιώθη ὁ Φιλήμων, Thdrt.
 
 ## v20 :: burkitt
 Observe here, 1. A pathetic repetition of our apostle's former petition, with the force and strength of a fresh and additional argument. Thus, "O my brother, that which revives me in a prison, and refreshes my bowels, now I am in bonds, that assuredly thou oughtest to do; but thy remitting and receiving Onesimus will thus refresh me, therefore do it." Learn thence, That whatsoever Christians know will rejoice the hearts and revive the spirits, of one another, ought in mutual condescension and kindness to be performed each towards other upon their mutual requests. How unnatural it is for one member to vex and grieve another! as unbecoming is it in the body spiritual as it is in the body natural. Brother let me have joy in the Lord, refresh my bowels in the Lord. Observe, 2. Our apostle's holy confidence in Philemon's obedience and compliance; Having confidence in thy obedience, I know thou wilt do more than I say. See here what credit and honour conscience and obedience puts upon a man: Philemon's good conscience occasioned St. Paul's confidence: it is a special honour when the general course of a man's life is so steady, so uniform, and even, that either our ministers or pious friends dare to be confident in us, vouch for us, and engage for our obedience and compliance with whatever becomes us. Observe, 3. St. Paul having finished his request for Onesimus, speaks one word for himself, namely, that a lodging might be prepared for him; hoping, it seems, for a deliverance out of prison by the help of the church's prayers. Prepare me a lodging. Religion is no enemy to hospitality; nay, it requires it, and encourages it, Rom 12:13 Heb 13:2. It is a duty imcumbant upon all, but especially ministers: but an unkind world takes care that some have scarce bread sufficient for their families, much less have an ability for hospitality, or indeed for those necessary acts of charity which are required by God and expected by man, to render their labours amongst their people both acceptable and successful. The ministers of God, when they ask bread of some, they give them a stone, and when they demand their dues of others, they sting like a scorpion; but, blessed be God, it is not thus universally. Note, lastly, what it was St. Paul grounded his expectation of deliverance upon, namely, the help and benefit of the church's prayers: I trust through your prayers I shall be given unto you. Learn that our deliverance from trouble is to be expected and sought by the means of the prayers of such as fear God; yet mark, Though prayer obtains much, yet it merits nothing at God's hand. I trust through your prayers I shall be given, that is, freely given unto you; though we obtain blessings by prayer, yet not for the merit of our prayers. If mercy were due to us, thankfulness were not due to God.
@@ -1070,6 +1184,13 @@ Ver. 20. Yea, brother, let me have joy] οναιμην, or benefit by thee; an e
 ## v20 :: wesley
 20. Refresh my bowels in Christ - Give me the most exquisite and Christian pleasure.
 
+## v20 :: alford
+20.] ναί, as so often when we make requests, asserts our assent with the subject of the request: so Philippians 4:3, al. ἐγώ and σοῦ are both emphatic—and the unusual word ὀναίμην, thus thrown into the background, is an evident allusion to the name Ὀνήσιμος. “The form ὀναίμην is similarly used by Ignatius (Polyc. 1, 6, pp. 720, 725; Magn. 12, p. 672, al.),—once (Ephesians 2, p. 645), curiously enough, but apparently by mere accident, after a mention of an Onesimus.” Ellicott. (Lobeck, on Phryn., p. 12, gives a complete account of the forms and tenses of this verb which are in use.) The sentiment itself is a reference to σεαυτόν μοι προσοφείλεις:—this being so, let me have profit of thee.
+
+ἐν κυρίῳ,—not in worldly gain, but in the Lord—in thine increase and richness in the graces of His Spirit.
+
+ἀνάπαυσον …] refresh (viz. by acceding to my request) my heart (as above—the seat of the affections. τὰ σπλάγχνα μου must not for a moment be imagined, with Jer., Est., Schrader, al., to designate Onesimus, who was so called in Philemon 1:12; which would be most unnatural) in Christ (as ἐν κυρίῳ above).
+
 ## v21 :: calvin
 Confidence in a brother's obedience honors the work of the Spirit in him and invites him to exceed even what is asked (2 Cor 7:16).
 
@@ -1098,6 +1219,11 @@ Ver. 21. Knowing that thou wilt, &c.] Who could ever have the heart to resist su
 
 ## v21 :: robertson
 Obedience (υπακοη). "Compliance" seems less harsh to us in the light of 9. I write (εγραψα). Epistolary aorist again. Even beyond what I say (κα υπερ α λεγω). That can only mean that Paul "knows" (ειδως, second perfect active participle of οιδα) that Philemon will set Onesimus free. He prefers that it come as Philemon's idea and wish rather than as a command from Paul. Paul has been criticized for not denouncing slavery in plain terms. But, when one considers the actual conditions in the Roman empire, he is a wise man who can suggest a better plan than the one pursued here for the ultimate overthrow of slavery.
+
+## v21 :: alford
+21.] Serves to put Philemon in mind of the apostolic authority with which he writes: and hints delicately (perhaps: but this may be doubtful: compare Ellic. here) at the manumission of Onesimus, which he has not yet requested.
+
+καί, also, besides doing what I say.
 
 ## v22 :: henry
 Christian hospitality and intercessory prayer go hand in hand: Paul trusts that through their prayers (2 Cor 1:11; Phil 1:25) God will restore him to Colossae—and hints he will soon see Onesimus's warm welcome with his own eyes.
@@ -1137,6 +1263,9 @@ Ver. 22. But withal, prepare, &c.] Thus he despatcheth his own private business 
 ## v22 :: robertson
 But withal (αμα δε). Along with your kindly reception of Onesimus. On αμα, see Ac 24:26; 27:40. A lodging (ξενιαν). Old word from ξενος, stranger. In N.T. only here and Ac 28:23. I shall be granted unto you (χαρισθησομα υμιν). First future passive of χαριζομα. Used either as a favour as here and Ac 3:14 or for destruction (Ac 25:11).
 
+## v22 :: alford
+22. ἅμα δὲ κιά] But at the same time (as thou fulfillest my request), also.… We may, perhaps, take this direction as serving to secure the favourable reception of Onesimus: for the Apostle would himself come and see how his request had fared: πολλὴ γὰρ ἦν ἡ χάρις κ. ἡ τιμὴ Παύλου ἐνδημοῦντος, Παύλου μετὰ ἡλικίαν, Παύλου μετὰ δεσμούς, Chrys. Or it may be, as Ellic., that Philemon was not to consider the Epistle as a mere petition for Onesimus, but as containing special messages on other matters to himself. ὑμῶν and ὑμῖν refer to those names in Philemon 1:1-2.
+
 ## v23 :: geneva
 Epaphras, the faithful pastor who first brought the gospel to Colossae (Col 1:7; 4:12), now shares Paul's imprisonment and joins in greeting Philemon.
 
@@ -1166,6 +1295,9 @@ Ver. 23. Epaphras my fellowprisoner] Clapped up, belike, for visiting and counte
 
 ## v23 :: robertson
 Epaphras (Επαφρας). The Colossian preacher who apparently started the work in Colossae, Hierapolis, and Laodicea, and who had come to Rome to enlist Paul's help in the fight against incipient Gnosticism in the Lycus Valley. My fellow-prisoner (ο συναιχμαλωτος μου). See on Ro 16:7 for this word, also in Col 4:10. Used metaphorically like the verb αιχμαλωτιζω in 2Co 10:5, though some hold that Epaphras became a prisoner with Paul in Rome.
+
+## v23 :: alford
+23–25.] CONCLUSION: See on Colossians 4:10; Colossians 4:12; Colossians 4:14, where the same persons send greeting. Ἰησοῦς ὁ λεγόμενος Ἰοῦστος (Colossians 4:11) does not appear here.
 
 ## v24 :: henry
 Mark—once the cause of sharp disagreement in Acts 15—now stands reconciled as Paul's *fellow worker* (Col 4:10), a living proof beside Onesimus that grace restores broken relationships.
@@ -1355,3 +1487,6 @@ Ver. 25. The grace of our Lord] Say the world what it will, a grain of grace is 
 
 ## v25 :: robertson
 Grace (η χαρις). This great word occurred in the greeting (verse 3) as it does in the farewell.
+
+## v25 :: alford
+25.] For this form of salutation, see reff. On all matters regarding the date and circumstances of writing the Epistle; see the Prolegomena.

@@ -220,6 +220,39 @@
     "url": "https://ccel.org/ccel/ryle"
   },
   {
+    "id": "manton",
+    "name": "Thomas Manton",
+    "dates": "1620–1677",
+    "tradition": "English Puritan · Presbyterian",
+    "work": "A Practical Commentary on the Epistle of Jude (1658)",
+    "license": "public_domain",
+    "badge": "Public Domain · Commentary",
+    "bio": "A leading English Puritan pastor and clerk of the Westminster Assembly known for clear, thorough, and Christ-centered verse-by-verse exposition.",
+    "url": "https://ccel.org/ccel/manton"
+  },
+  {
+    "id": "lightfoot",
+    "name": "John Lightfoot",
+    "dates": "1602–1675",
+    "tradition": "Westminster Divine · Hebraist",
+    "work": "A Commentary on the New Testament from the Talmud and Hebraica",
+    "license": "public_domain",
+    "badge": "Public Domain · Hebraic NT",
+    "bio": "An English Puritan scholar and Westminster Assembly divine who illuminated the four Gospels through rabbinic literature and Second Temple Jewish background.",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Lightfoot"
+  },
+  {
+    "id": "alford",
+    "name": "Henry Alford",
+    "dates": "1810–1871",
+    "tradition": "Anglican · Greek Scholar",
+    "work": "The Greek Testament (1849–1861)",
+    "license": "public_domain",
+    "badge": "Public Domain · Greek NT",
+    "bio": "Dean of Canterbury whose critical and exegetical commentary on the Greek New Testament examines grammar, textual variants, and historical context across all 27 books.",
+    "url": "https://www.theword-commentary-modules.com/alford-greek-new-testament-commentary/"
+  },
+  {
     "id": "carson",
     "name": "D. A. Carson",
     "dates": "b. 1946",
