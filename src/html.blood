@@ -607,7 +607,7 @@ priv fn cover_motif(order: u64) -> (str, str) {
 /// Render the landing page (`dist/index.html`).
 pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconEntry>, assets: AssetManifest = default_assets()) -> str {
     let book_list = if books.len() > 6 { "the Old and New Testaments" } else { format_book_list(books) }
-    let home_desc = "Verse-by-verse Bible commentary on ${book_list} with Hebrew, Aramaic, Greek, a lexicon, and BSB, KJV, and WEB Scripture."
+    let home_desc = "Study ${book_list} with Reformed commentary, a Hebrew, Aramaic, and Greek lexicon, and three Bible translations (BSB, KJV, and WEB)."
     let home_ld = "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Bible Marrow\",\"url\":\"${SITE_ORIGIN}/\",\"description\":${json_quote(home_desc)}}"
     let out = render_head(PageMeta {
         title: "Bible Marrow — Verse-by-Verse Bible Commentary"
@@ -622,11 +622,11 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<main id=\"main-content\">\n")
     out.push("<section class=\"panorama\">\n")
     out.push("<h1>Verse-by-Verse Bible Commentary</h1>\n")
-    out.push("<p>Verse-by-verse commentary with tools for studying Hebrew, Aramaic, and Greek.</p>\n")
+    out.push("<p>Read Scripture alongside Reformed commentary and explore the original Hebrew, Aramaic, and Greek.</p>\n")
     out.push("<div class=\"finder-wrap\">\n")
     out.push("<div class=\"finder-box\">\n")
     out.push("<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg>\n")
-    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search a passage or keyword\" autocomplete=\"off\">\n")
+    out.push("<input aria-label=\"Search verses, commentaries, and words\" id=\"global-finder\" class=\"finder-input\" type=\"search\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls=\"finder-results\" placeholder=\"Search by passage or keyword\" autocomplete=\"off\">\n")
     out.push("<kbd class=\"finder-kbd\">/</kbd>\n")
     out.push("</div>\n")
     out.push("<div id=\"finder-results\" class=\"finder-results\" role=\"listbox\" aria-label=\"Search results\" hidden></div>\n")
@@ -686,8 +686,9 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
                 out.push("<a class=\"nt-book-card\" href=\"${escape_html(href)}\">\n")
                 out.push("<span class=\"nt-book-top\">\n")
                 out.push("<svg aria-hidden=\"true\" viewBox=\"${motif_box}\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"${motif_path}\"/></svg>\n")
-                out.push("<strong>${escape_html(book.short_title)}</strong>\n")
-                out.push("<small>${chapters}<br>${book.verse_count} verses</small></span>\n")
+                let title_class = if book.short_title.len() > 11 { " class=\"long-title\"" } else { "" }
+                out.push("<strong${title_class}>${escape_html(book.short_title)}</strong>\n")
+                out.push("<small>${chapters}</small></span>\n")
                 out.push("  <span class=\"nt-book-theme\">${escape_html(book.theme)}</span>\n")
                 out.push("</a>\n")
             }
@@ -698,8 +699,8 @@ pub fn render_home(books: Vec<Book>, authors: Vec<Author>, lexicon: Vec<LexiconE
     out.push("<div class=\"shelf resources\">\n")
     out.push("<a href=\"lexicon/\"><i aria-hidden=\"true\">Αα</i><span>Lexicon<small>14,197 Strong’s entries and ${lexicon.len()} featured study notes</small></span></a>\n")
     out.push("<a href=\"authors/\"><i aria-hidden=\"true\">¶</i><span>Commentators<small>Works and study links from ${authors.len()} sources</small></span></a>\n")
-    out.push("<a href=\"search/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"m20.5 20.5-4.35-4.35\"/></svg></i><span>Search<small>Explore all matches by book</small></span></a>\n")
-    out.push("<a href=\"compare/\"><i aria-hidden=\"true\">Ⅱ</i><span>Parallel passages<small>Read two passages side by side</small></span></a>\n")
+    out.push("<a href=\"search/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"m20.5 20.5-4.35-4.35\"/></svg></i><span>Search<small>Find verses by book or keyword</small></span></a>\n")
+    out.push("<a href=\"compare/\"><i aria-hidden=\"true\">Ⅱ</i><span>Parallel passages<small>Compare two texts side by side</small></span></a>\n")
     out.push("<a href=\"topics/\"><i aria-hidden=\"true\">§</i><span>Topics<small>Follow a theme through Scripture</small></span></a>\n")
     out.push("<a href=\"offline/\"><i aria-hidden=\"true\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg></i><span>Offline reading<small>Download books and translations</small></span></a>\n")
     out.push("</div></div></main>\n")
