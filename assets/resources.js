@@ -179,34 +179,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       }),
     );
   }
-  function topics() {
-    status.textContent = "A selection of starting points. Open a passage to read the surrounding chapter.";
-    const topics = {
-      Adoption: ["Romans 8:14-17", "Galatians 4:4-7", "Ephesians 1:3-6"],
-      Anxiety: ["Psalms 56:3-4", "Matthew 6:25-34", "Philippians 4:4-9"],
-      Creation: ["Genesis 1:1-5", "Psalms 19:1-6", "John 1:1-5", "Colossians 1:15-17"],
-      Covenant: ["Genesis 17:1-8", "Jeremiah 31:31-34", "Luke 22:19-20", "Hebrews 8:6-13"],
-      Faith: ["Genesis 15:6", "Habakkuk 2:4", "Romans 4:1-5", "Hebrews 11:1-6"],
-      Forgiveness: ["Psalms 32:1-5", "Matthew 18:21-35", "Ephesians 4:31-32"],
-      Grace: ["Exodus 34:6-7", "John 1:14-17", "Ephesians 2:1-10", "Titus 2:11-14"],
-      Hope: ["Lamentations 3:21-26", "Romans 5:1-5", "1 Peter 1:3-9"],
-      Justice: ["Deuteronomy 16:18-20", "Micah 6:8", "James 2:1-9"],
-      Justification: ["Isaiah 53:11", "Romans 3:21-28", "Galatians 2:15-21"],
-      Love: ["Deuteronomy 6:4-9", "Mark 12:28-34", "1 Corinthians 13", "1 John 4:7-21"],
-      Prayer: ["Psalms 51", "Matthew 6:5-13", "Romans 8:26-27"],
-      Resurrection: ["Daniel 12:2", "John 11:21-27", "1 Corinthians 15:12-28"],
-      Rest: ["Genesis 2:1-3", "Matthew 11:28-30", "Hebrews 4:1-11"],
-      Suffering: ["Job 2:7-13", "Psalms 22", "Romans 8:18-25", "1 Peter 4:12-19"],
-      Wisdom: ["Proverbs 1:1-7", "1 Corinthians 1:18-31", "James 3:13-18"],
-    };
-    for (const [name, refs] of Object.entries(topics)) {
-      const group = node("article");
-      group.id = name.toLowerCase();
-      group.append(node("h2", name));
-      for (const ref of refs) group.append(reference(ref, version.value), " ");
-      output.append(group);
-    }
-  }
   async function offline() {
     if (!window.caches || !navigator.serviceWorker)
       throw Error("Offline reading requires a secure browser with site storage enabled.");
@@ -298,7 +270,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   try {
     books = await bm.books();
     aliases = bm.bookAliases(books);
-    await { search: results, compare, topics, offline }[host.dataset.page]();
+    await { search: results, compare, offline }[host.dataset.page]();
   } catch (e) {
     status.textContent = e.message.startsWith("Offline reading")
       ? e.message

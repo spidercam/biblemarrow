@@ -341,12 +341,13 @@ window.Marrow = (() => {
     if (!current()) return [];
     const passage = parsePassageQuery(q, bookAliases(catalog));
     if (scope === "lexicon" || /^[gh]\d+$/.test(q)) {
+      const featured = new Set((await data("search-index.json")).filter((x) => x.kind === "lexicon").map((x) => x.id));
       return (await dictionary(q.replaceAll('"', ""), "all", limit, whole, current)).map((x) => ({
         kind: "lexicon",
-        title: x.lemma + " · " + x.code,
-        subtitle: x.language + " · " + x.translit,
+        title: `${x.lemma} · ${x.code}`,
+        subtitle: `${x.language} · ${x.translit}`,
         snippet: x.def || x.gloss,
-        url: "lexicon/#" + x.code,
+        url: featured.has(x.code) ? `lexicon/${x.code}/` : `lexicon/#${x.code}`,
       }));
     }
     const library = catalog.filter(

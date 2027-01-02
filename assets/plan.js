@@ -364,8 +364,8 @@ function showPlan(plan, host) {
 
   function startSync(value) {
     const next = normalizeCode(value);
-    if (next.length < 16) {
-      syncStatus.textContent = "Enter the full sync code.";
+    if (next.length < 16 || next.length > 32) {
+      syncStatus.textContent = "Enter a valid sync code.";
       return;
     }
     syncCode = next;
@@ -414,7 +414,10 @@ function showPlan(plan, host) {
     box.name = key(item, reading);
     box.setAttribute("aria-label", `Mark ${reading.label} as read`);
     box.onchange = () => {
-      if (!temporary) saved = bm.get("plan", {});
+      if (!temporary) {
+        saved = bm.get("plan", {});
+        times = bm.get("planTimes", {});
+      }
       saved[box.name] = box.checked;
       times[box.name] = Date.now();
       persist();
@@ -516,9 +519,13 @@ function showPlan(plan, host) {
       if (syncCode && !syncing) pushSync();
     }
   });
-  const linked = normalizeCode(new URL(location.href).searchParams.get("sync"));
-  if (linked.length >= 16) startSync(linked);
-  else {
+  const syncUrl = new URL(location.href);
+  const linked = normalizeCode(syncUrl.searchParams.get("sync"));
+  if (linked.length >= 16 && linked.length <= 32) {
+    syncUrl.searchParams.delete("sync");
+    history.replaceState(null, "", syncUrl);
+    startSync(linked);
+  } else {
     refreshSyncUi();
     if (syncCode) pushSync();
   }

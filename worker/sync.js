@@ -47,6 +47,16 @@ export function mergeState(left, right) {
   return merged;
 }
 
+export function statesEqual(left, right) {
+  const leftKeys = Object.keys(left.plan);
+  const rightKeys = Object.keys(right.plan);
+  if (leftKeys.length !== rightKeys.length) return false;
+  for (const key of leftKeys) {
+    if (left.plan[key] !== right.plan[key] || left.times[key] !== right.times[key]) return false;
+  }
+  return true;
+}
+
 export async function hashCode(code) {
   const bytes = new TextEncoder().encode(normalizeCode(code));
   const digest = await crypto.subtle.digest("SHA-256", bytes);
@@ -59,6 +69,9 @@ export function json(status, body) {
     headers: {
       "content-type": "application/json; charset=utf-8",
       "cache-control": "no-store",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
     },
   });
 }

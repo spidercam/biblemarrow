@@ -9,7 +9,6 @@ const PRECACHE = [
   "./daily.js",
   "./plan.js",
   "./plan/",
-  "./data/plan-2027.json",
   "./assets/style.css",
   "./assets/app.js",
   "./assets/theme.js",
@@ -20,7 +19,6 @@ const PRECACHE = [
   "./data/search-index.json",
   "./data/authors.json",
   "./data/lexicon.json",
-  "./data/dictionary.gz",
 ];
 
 async function trimCache(cache) {

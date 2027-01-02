@@ -46,7 +46,11 @@
       document.getElementById("ld-def").replaceChildren(bm.scriptNodes(entry.definition || ""));
       document.getElementById("ld-notes").replaceChildren(bm.scriptNodes(entry.notes || ""));
       const fullLink = document.getElementById("ld-full-link");
-      fullLink.href = entry.strongs ? `${ROOT}lexicon/#${encodeURIComponent(entry.strongs)}` : `${ROOT}lexicon/`;
+      fullLink.href = entry.strongs
+        ? lexMap?.has(entry.strongs)
+          ? `${ROOT}lexicon/${encodeURIComponent(entry.strongs)}/`
+          : `${ROOT}lexicon/#${encodeURIComponent(entry.strongs)}`
+        : `${ROOT}lexicon/`;
 
       const refsBox = document.getElementById("ld-refs");
       refsBox.innerHTML = (entry.refs || [])

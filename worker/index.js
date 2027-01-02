@@ -1,10 +1,12 @@
-import { hashCode, json, mergeState, sanitizeState, validCode } from "./sync.js";
+import { hashCode, json, mergeState, sanitizeState, statesEqual, validCode } from "./sync.js";
 
 const MAX_BODY = 32_768;
 
 async function readBody(request) {
+  const contentLength = Number(request.headers.get("content-length"));
+  if (Number.isFinite(contentLength) && contentLength > MAX_BODY) throw new Error("too_large");
   const text = await request.text();
-  if (text.length > MAX_BODY) throw new Error("too_large");
+  if (new TextEncoder().encode(text).byteLength > MAX_BODY) throw new Error("too_large");
   return text ? JSON.parse(text) : {};
 }
 
@@ -21,9 +23,11 @@ async function sync(request, env) {
   }
 
   const key = `plan:${await hashCode(code)}`;
-  const stored = sanitizeState(await env.PLAN_SYNC.get(key, { type: "json", cacheTtl: 30 }));
+  const stored = sanitizeState(await env.PLAN_SYNC.get(key, { type: "json" }));
   const merged = mergeState(stored, incoming);
-  await env.PLAN_SYNC.put(key, JSON.stringify(merged));
+  if (!statesEqual(stored, merged)) {
+    await env.PLAN_SYNC.put(key, JSON.stringify(merged));
+  }
   return json(200, merged);
 }
 

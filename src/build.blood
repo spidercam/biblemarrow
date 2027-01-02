@@ -332,12 +332,15 @@ pub fn build_site_loaded(
             let authors_html = render_authors(books, authors)
             std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "authors"), "index.html"), authors_html)?
             for page in resource_pages() {
+                if page == "topics" && topics.len() > 0 { continue }
                 let dir = std.path.join(out_dir, page)
                 std.sys.Fs.make_dir_all(dir)?
                 std.sys.Fs.write_atomic(std.path.join(dir, "index.html"), render_resource(books, page))?
             }
             if topics.len() > 0 {
-                std.sys.Fs.write_atomic(std.path.join(std.path.join(out_dir, "topics"), "index.html"), render_topics_index(books, topics))?
+                let topics_dir = std.path.join(out_dir, "topics")
+                std.sys.Fs.make_dir_all(topics_dir)?
+                std.sys.Fs.write_atomic(std.path.join(topics_dir, "index.html"), render_topics_index(books, topics))?
                 for topic in topics {
                     let dir = std.path.join(std.path.join(out_dir, "topics"), topic.slug)
                     std.sys.Fs.make_dir_all(dir)?

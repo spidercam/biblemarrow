@@ -192,12 +192,15 @@ jobs:
           budgets=$!
           node scripts/check-study.mjs &
           study=$!
+          node scripts/check-plan-sync.mjs &
+          plan_sync=$!
           status=0
           if [[ "$BUILD_WORKER" == "true" ]]; then
             node_modules/.bin/cf build || status=1
           fi
           wait "$budgets" || status=1
           wait "$study" || status=1
+          wait "$plan_sync" || status=1
           exit "$status"
 
       - name: Require passing tests, type-check, lint and export smoke test
