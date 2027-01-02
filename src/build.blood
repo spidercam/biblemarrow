@@ -593,6 +593,18 @@ pub fn build_site_loaded(
             std.sys.Fs.write_atomic(std.path.join(out_dir, file.name), std.sys.Fs.read_text(std.path.join(assets_dir, file.name))?)?
         }
     }
+    if books.len() > 4 {
+        let covers_out = std.path.join(out_dir, "assets/covers")
+        std.sys.Fs.make_dir_all(covers_out)?
+        let covers_dir = std.path.join(assets_dir, "covers")
+        for book in books {
+            for suffix in [".webp", "@2x.webp"] {
+                let file = "${book.slug}${suffix}"
+                let cover = std.sys.Fs.read(std.path.join(covers_dir, file))?
+                std.sys.Fs.write_atomic(std.path.join(covers_out, file), cover)?
+            }
+        }
+    }
     let fonts_dir = std.path.join(assets_dir, "fonts")
     if std.sys.Fs.exists(fonts_dir)? {
         let fonts_out = std.path.join(std.path.join(out_dir, "assets"), "fonts")

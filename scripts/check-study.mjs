@@ -63,6 +63,18 @@ async function checkReader(origin) {
   const compact = page.getByRole("checkbox", { name: "Compact view" });
   const summaries = page.locator(".nt-book-theme:visible");
   assert.equal(await summaries.count(), 66);
+  const covers = page.locator(".nt-book-top img");
+  assert.equal(await covers.count(), 66);
+  const sources = await covers.evaluateAll(async (images) => {
+    await Promise.all(
+      images.map((image) => {
+        image.loading = "eager";
+        return image.decode();
+      }),
+    );
+    return images.map((image) => image.src);
+  });
+  assert.equal(new Set(sources).size, 66);
   await compact.check();
   await page.reload();
   assert(await compact.isChecked());

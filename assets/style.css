@@ -2615,48 +2615,59 @@ body.verse-lines .chapter-vnum {
   gap: 26px 22px;
 }
 .nt-book-card {
-  --ink: #713536;
-  --paper: #efd1b7;
   display: flex;
   flex-direction: column;
   gap: 12px;
   container-type: inline-size;
   color: var(--text);
 }
-.nt-book-card:nth-child(5n+2) { --ink: #264958; --paper: #c3dbe0; }
-.nt-book-card:nth-child(5n+3) { --ink: #354f41; --paper: #d3debf; }
-.nt-book-card:nth-child(5n+4) { --ink: #854225; --paper: #f1d6a4; }
-.nt-book-card:nth-child(5n) { --ink: #524058; --paper: #ded2df; }
 .nt-book-card:hover { text-decoration: none; }
 .nt-book-top {
   position: relative;
   display: flex;
   flex-direction: column;
   aspect-ratio: 0.76;
-  padding: 16% 6% 0 12%;
-  overflow: hidden;
-  color: var(--ink);
-  background: var(--paper);
-  border-radius: 2px;
-  box-shadow: 0 2px 4px #36231020;
+  color: #fafafa;
+  background: linear-gradient(90deg, #0003, transparent 2%, #0002 3.6%, #fff2 4.3%, transparent 5.5%), #151515;
+  border-radius: 3px 6px 6px 3px;
+  box-shadow: inset 0 0 0 1px #ffffff0d, 0 0 0 1px #0002, 0 2px 3px #0001, 0 8px 14px -6px #0003;
 }
 .nt-book-top strong {
-  font: 510 15cqi/1.04 var(--font-serif);
-  letter-spacing: -.04em;
-  text-wrap: balance;
+  display: grid;
+  place-items: center;
+  height: 23%;
+  font: 560 13.8cqi/1 var(--font-sans);
+  letter-spacing: -.06em;
 }
-.nt-book-top strong.long-title { font-size: 12cqi; }
-.nt-book-top svg {
-  position: absolute;
-  width: 107%;
-  height: 78cqi;
-  bottom: -5%;
-  left: -3%;
-  stroke-width: 1.1;
+.nt-book-top strong.long-title { font-size: 11.2cqi; }
+.nt-book-top strong.extra-long-title { font-size: 10cqi; }
+.nt-book-top img {
+  width: 75%;
+  height: auto;
+  margin: 1.3cqi 0 0 13.5%;
+  border-radius: 50% 50% 0 0;
 }
 .nt-book-top small {
-  margin-top: 3cqi;
-  font: 400 max(11px, 7cqi)/1.35 var(--font-sans);
+  position: absolute;
+  inset: auto 10% 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 450 max(10px, 5.7cqi)/1.2 var(--font-mono);
+  letter-spacing: -.025em;
+  color: #bbb;
+}
+.nt-book-top small span {
+  display: flex;
+  align-items: center;
+  gap: 5cqi;
+  color: white;
+}
+.nt-book-top small span::after {
+  content: "";
+  width: clamp(0px, 80cqi - 88px, 13cqi);
+  height: 1px;
+  background: #555;
 }
 .nt-book-theme {
   font-size: .84rem;
@@ -2690,14 +2701,17 @@ body.verse-lines .chapter-vnum {
   padding: 12px 10px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--ink);
+  border-left: 4px solid var(--text-muted);
   box-shadow: none;
   transform: none;
 }
 .library:has(.compact-toggle input:checked) :is(.nt-book-theme, .nt-book-top :not(strong)) { display: none; }
 .library:has(.compact-toggle input:checked) .nt-book-top strong {
+  display: block;
+  height: auto;
   color: var(--text);
   font-size: 1.05rem;
+  letter-spacing: -.035em;
   overflow-wrap: anywhere;
 }
 .library:has(.compact-toggle input:checked) .nt-book-card:hover strong { color: var(--accent); }
